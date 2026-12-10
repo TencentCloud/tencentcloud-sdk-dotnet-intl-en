@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccelerationDomainRequest : AbstractModel
+    public class CreateAccelerationDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID of the acceleration domain name.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Acceleration domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Origin server information.
         /// </summary>
-        [JsonProperty("OriginInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginInfo")]
         public OriginInfo OriginInfo{ get; set; }
 
         /// <summary>
@@ -48,21 +46,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>HTTP: Origin-pull over HTTP protocol;</li>
         /// <li>HTTPS: origin-pull over the HTTPS protocol.</li>If not specified, the default is FOLLOW.
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP origin-pull port. Default value: 80. Value range: 1–65535.
         /// This parameter is valid only when OriginProtocol is FOLLOW or HTTP.
         /// </summary>
-        [JsonProperty("HttpOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginPort")]
         public ulong? HttpOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS origin port. Default value: 443. Value range: 1–65535.
         /// This parameter is valid only when OriginProtocol is FOLLOW or HTTPS.
         /// </summary>
-        [JsonProperty("HttpsOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsOriginPort")]
         public ulong? HttpsOriginPort{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enabled status;</li>
         /// <li>off: Disabled.</li>If not specified, the default is: follow.
         /// </summary>
-        [JsonProperty("IPv6Status")]
+        [Newtonsoft.Json.JsonProperty("IPv6Status")]
         public string IPv6Status{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// Note: Shared CNAME is currently in beta test. To use it, contact us to enable it.
         /// </summary>
-        [JsonProperty("SharedCNAME")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAME")]
         public string SharedCNAME{ get; set; }
 
 

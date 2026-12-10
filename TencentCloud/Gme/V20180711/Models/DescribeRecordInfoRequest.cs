@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordInfoRequest : AbstractModel
+    public class DescribeRecordInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the ongoing task, which is returned from the `StartRecord` API.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
 

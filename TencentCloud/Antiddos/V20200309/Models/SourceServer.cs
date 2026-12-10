@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceServer : AbstractModel
+    public class SourceServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Types of the real server address, such as IP or domain name.
         /// </summary>
-        [JsonProperty("RealServer")]
+        [Newtonsoft.Json.JsonProperty("RealServer")]
         public string RealServer{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `2`: IP
         /// ]
         /// </summary>
-        [JsonProperty("RsType")]
+        [Newtonsoft.Json.JsonProperty("RsType")]
         public long? RsType{ get; set; }
 
         /// <summary>
         /// Forward weight of the real server. Value range: 1–100.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Port number. Value range: 0-65535.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
 

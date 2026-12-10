@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupPoliciesRequest : AbstractModel
+    public class DescribeSecurityGroupPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The security group instance ID, such as `sg-33ocnj9n`. It can be obtained through DescribeSecurityGroups.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`direction` - String - Direction of the rule. Valid values: `ALL`, `INBOUND` and `OUTBOUND`.</li>
         /// <li>`description` - String - Policy description. Fuzzy matching is supported.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

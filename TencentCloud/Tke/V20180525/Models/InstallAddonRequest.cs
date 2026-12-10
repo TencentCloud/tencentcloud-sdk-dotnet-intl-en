@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallAddonRequest : AbstractModel
+    public class InstallAddonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID (only supported for standard tke clusters).
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Add-on name
         /// </summary>
-        [JsonProperty("AddonName")]
+        [Newtonsoft.Json.JsonProperty("AddonName")]
         public string AddonName{ get; set; }
 
         /// <summary>
         /// Add-on version. If it is not specified, the latest version is installed by default.
         /// </summary>
-        [JsonProperty("AddonVersion")]
+        [Newtonsoft.Json.JsonProperty("AddonVersion")]
         public string AddonVersion{ get; set; }
 
         /// <summary>
         /// Add-on parameters in a base64-encoded JSON string. You can query add-on parameters via `DescribeAddonValues`.
         /// </summary>
-        [JsonProperty("RawValues")]
+        [Newtonsoft.Json.JsonProperty("RawValues")]
         public string RawValues{ get; set; }
 
         /// <summary>
         /// Specifies whether to perform only an installation check. when set to true, only checks are performed without installing components.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

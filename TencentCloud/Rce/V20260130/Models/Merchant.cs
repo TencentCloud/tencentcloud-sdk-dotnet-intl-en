@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Merchant : AbstractModel
+    public class Merchant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The ID of the merchant</p>
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
         /// <summary>
         /// <p>The name of the merchant</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Merchant registration time</p><p>Parameter format: Millisecond-level time with UTC time zone compliant with ISO 8601</p>
         /// </summary>
-        [JsonProperty("RegisterTime")]
+        [Newtonsoft.Json.JsonProperty("RegisterTime")]
         public string RegisterTime{ get; set; }
 
         /// <summary>
         /// <p>Merchant category code</p><p>Parameter format: 4-digit No. compliant with ISO 18245</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>The phone number of the merchant</p><p>parameter format: format with "+", region code, and number that complies with the E.164 standard</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// <p>The email of the merchant</p>
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>The url of the merchant shop on the website</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// <p>The address of the merchant</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public Address Address{ get; set; }
 
         /// <summary>
         /// <p>The level of the merchant</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>The type of the merchant</p><p>Enumeration value:</p><ul><li>person: Person</li><li>company: Company</li></ul>
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string BusinessType{ get; set; }
 
         /// <summary>
         /// <p>The volume of goods on sale of the merchant</p>
         /// </summary>
-        [JsonProperty("GoodsQuantity")]
+        [Newtonsoft.Json.JsonProperty("GoodsQuantity")]
         public long? GoodsQuantity{ get; set; }
 
         /// <summary>
         /// <p>The historical sales volume of the merchant</p>
         /// </summary>
-        [JsonProperty("HistoricSalesQuantity")]
+        [Newtonsoft.Json.JsonProperty("HistoricSalesQuantity")]
         public long? HistoricSalesQuantity{ get; set; }
 
         /// <summary>
         /// <p>The historical sales amount of the merchant</p>
         /// </summary>
-        [JsonProperty("HistoricSalesAmount")]
+        [Newtonsoft.Json.JsonProperty("HistoricSalesAmount")]
         public Amount HistoricSalesAmount{ get; set; }
 
 

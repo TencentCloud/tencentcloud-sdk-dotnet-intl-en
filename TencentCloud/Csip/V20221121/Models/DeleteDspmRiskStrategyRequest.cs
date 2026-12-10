@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDspmRiskStrategyRequest : AbstractModel
+    public class DeleteDspmRiskStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Policy id. Only deletion of custom policies is supported (rule_source=custom). For built-in policies, disable them through IsEnabled in ModifyDspmRiskStrategy.</p>
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong?[] StrategyId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

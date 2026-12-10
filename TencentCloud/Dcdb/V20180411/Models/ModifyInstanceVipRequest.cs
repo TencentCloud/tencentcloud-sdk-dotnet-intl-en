@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceVipRequest : AbstractModel
+    public class ModifyInstanceVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance VIP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// IPv6 flag
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public ulong? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// VIP retention period in hours. Value range: 0-168. Default value: `24`. `0` indicates that the VIP will be released immediately, but there will be 1-minute delay.
         /// </summary>
-        [JsonProperty("VipReleaseDelay")]
+        [Newtonsoft.Json.JsonProperty("VipReleaseDelay")]
         public ulong? VipReleaseDelay{ get; set; }
 
 

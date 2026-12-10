@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileDownloadUrlRequest : AbstractModel
+    public class DescribeFileDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Shard ID
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
         /// Unsigned file path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
 

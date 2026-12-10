@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMark : AbstractModel
+    public class WaterMark : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The watermark type. 0 (default): image; 1: text; 2: timestamp.
         /// </summary>
-        [JsonProperty("WaterMarkType")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkType")]
         public ulong? WaterMarkType{ get; set; }
 
         /// <summary>
         /// The information of watermark images. This parameter is required if the watermark type is image.
         /// </summary>
-        [JsonProperty("WaterMarkImage")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkImage")]
         public WaterMarkImage WaterMarkImage{ get; set; }
 
         /// <summary>
         /// The information of the text watermark. This parameter is required if `WaterMarkType` is `1`.
         /// </summary>
-        [JsonProperty("WaterMarkChar")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkChar")]
         public WaterMarkChar WaterMarkChar{ get; set; }
 
         /// <summary>
         /// The information of the timestamp watermark. This parameter is required if `WaterMarkType` is `2`.
         /// </summary>
-        [JsonProperty("WaterMarkTimestamp")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkTimestamp")]
         public WaterMarkTimestamp WaterMarkTimestamp{ get; set; }
 
 

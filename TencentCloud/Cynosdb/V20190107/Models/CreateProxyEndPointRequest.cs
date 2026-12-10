@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProxyEndPointRequest : AbstractModel
+    public class CreateProxyEndPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>VPC ID.</p>
         /// </summary>
-        [JsonProperty("UniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqueVpcId")]
         public string UniqueVpcId{ get; set; }
 
         /// <summary>
         /// <p>VPC subnet ID.</p>
         /// </summary>
-        [JsonProperty("UniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqueSubnetId")]
         public string UniqueSubnetId{ get; set; }
 
         /// <summary>
         /// <p>Connection pool type: SessionConnectionPool (session-level connection pool).</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the connection pool.<br>yes: enable.<br>no: disabled.</p>
         /// </summary>
-        [JsonProperty("OpenConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("OpenConnectionPool")]
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>Connection pool threshold: unit (seconds), optional range: 0-300 seconds.</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }
 
         /// <summary>
         /// <p>Bound security group ID array.</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>vip information that should be bound, which must correspond to UniqueVpcId.</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>Weight mode:<br>system: system-assigned.<br>custom: custom.</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to automatically add a read-only instance.<br>yes: automatically add a read-only instance.<br>no: do not automatically add a read-only instance.</p>
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public string AutoAddRo{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable fault migration.<br>yes: enabled. Once enabled, when a database proxy failure occurs, the connection address will be routed to the primary instance.<br>no: disabled.<br>Description:<br>This item can be set only when the RwType parameter value is READWRITE.</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// <p>Consistency type:<br>eventual: final consistency.<br>global: global consistency.<br>session: session consistency.<br>Description:<br>This item can be set only when the RwType parameter value is READWRITE.</p>
         /// </summary>
-        [JsonProperty("ConsistencyType")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyType")]
         public string ConsistencyType{ get; set; }
 
         /// <summary>
         /// <p>Read-write attribute:<br>READWRITE: read-write separation. Only when this parameter is set to READWRITE can you set the FailOver and ConsistencyType parameters.<br>READONLY: read-only.</p>
         /// </summary>
-        [JsonProperty("RwType")]
+        [Newtonsoft.Json.JsonProperty("RwType")]
         public string RwType{ get; set; }
 
         /// <summary>
         /// <p>Consistency timeout. Value range: 0–1000000 (µs). When set to 0, if a read-only instance has latency causing the consistency policy to fail, the request will wait indefinitely.</p>
         /// </summary>
-        [JsonProperty("ConsistencyTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyTimeOut")]
         public long? ConsistencyTimeOut{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable transaction splitting. Once enabled, reads and writes are split within a transaction and executed on different instances.</p>
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// <p>Access mode: <br>nearby: nearest access. <br>balance: balanced distribution.</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Instance weight.</p>
         /// </summary>
-        [JsonProperty("InstanceWeights")]
+        [Newtonsoft.Json.JsonProperty("InstanceWeights")]
         public ProxyInstanceWeight[] InstanceWeights{ get; set; }
 
         /// <summary>
         /// <p>Load balancing mode</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
         /// </summary>
-        [JsonProperty("LoadBalanceMode")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceMode")]
         public string LoadBalanceMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable full transactional sharding. In a transaction, split the reads before and after the transactional write to different instances for execution.</p>
         /// </summary>
-        [JsonProperty("TransAllSplit")]
+        [Newtonsoft.Json.JsonProperty("TransAllSplit")]
         public bool? TransAllSplit{ get; set; }
 
 

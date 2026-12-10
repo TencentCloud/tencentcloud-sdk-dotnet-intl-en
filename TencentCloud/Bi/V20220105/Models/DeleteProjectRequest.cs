@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteProjectRequest : AbstractModel
+    public class DeleteProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Random number.
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public string Seed{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 1: project dashboard. 
         /// 2: my dashboard.
         /// </summary>
-        [JsonProperty("DefaultPanelType")]
+        [Newtonsoft.Json.JsonProperty("DefaultPanelType")]
         public long? DefaultPanelType{ get; set; }
 
 

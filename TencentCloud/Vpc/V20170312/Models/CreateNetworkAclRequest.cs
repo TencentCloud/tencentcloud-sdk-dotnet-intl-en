@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetworkAclRequest : AbstractModel
+    public class CreateNetworkAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID, which can be obtained from the `VpcId` field in the response of the [`DescribeVpcs`](https://intl.cloud.tencent.com/document/product/215/15778?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Network ACL name, which can contain up to 60 bytes.
         /// </summary>
-        [JsonProperty("NetworkAclName")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclName")]
         public string NetworkAclName{ get; set; }
 
         /// <summary>
         /// Network ACL type. Valid values: `TRIPLE` and `QUINTUPLE`.
         /// </summary>
-        [JsonProperty("NetworkAclType")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclType")]
         public string NetworkAclType{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomAgentRunModePolicy : AbstractModel
+    public class CustomAgentRunModePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Run Memory</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// <p>Running cpu.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Packet capture limit</p>
         /// </summary>
-        [JsonProperty("NetworkPps")]
+        [Newtonsoft.Json.JsonProperty("NetworkPps")]
         public ulong? NetworkPps{ get; set; }
 
 

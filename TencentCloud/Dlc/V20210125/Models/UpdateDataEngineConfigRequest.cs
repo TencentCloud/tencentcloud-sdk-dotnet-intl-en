@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDataEngineConfigRequest : AbstractModel
+    public class UpdateDataEngineConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// </summary>
-        [JsonProperty("DataEngineIds")]
+        [Newtonsoft.Json.JsonProperty("DataEngineIds")]
         public string[] DataEngineIds{ get; set; }
 
         /// <summary>
         /// Commands of engine configuration. UpdateSparkSQLLakefsPath (updates the configuration of the native table) and UpdateSparkSQLResultPath (updates the configuration of the result path) are supported.
         /// </summary>
-        [JsonProperty("DataEngineConfigCommand")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigCommand")]
         public string DataEngineConfigCommand{ get; set; }
 
         /// <summary>
         /// Whether to use lakeFS as result storage
         /// </summary>
-        [JsonProperty("UseLakeFs")]
+        [Newtonsoft.Json.JsonProperty("UseLakeFs")]
         public bool? UseLakeFs{ get; set; }
 
         /// <summary>
         /// User-defined result path
         /// </summary>
-        [JsonProperty("CustomResultPath")]
+        [Newtonsoft.Json.JsonProperty("CustomResultPath")]
         public string CustomResultPath{ get; set; }
 
 

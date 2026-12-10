@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropLiveStreamRequest : AbstractModel
+    public class DropLiveStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Your push domain.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// The push path, which should be the same as `AppName` in the push and playback URL. The default value is `live`.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
 

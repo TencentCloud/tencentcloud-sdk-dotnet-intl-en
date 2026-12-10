@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostsCertificate : AbstractModel
+    public class HostsCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>eofreecert: configure EdgeOne free certificate;</li> 
         /// <li>sslcert: configure an SSL certificate;</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Server certificate configuration.
         /// </summary>
-        [JsonProperty("HostCertInfo")]
+        [Newtonsoft.Json.JsonProperty("HostCertInfo")]
         public HostCertInfo[] HostCertInfo{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>apply: manage EdgeOne;</li>
         /// <li>none: EdgeOne is not managed.</li>If not specified, the default value is none.
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         [System.Obsolete]
         public string ApplyType{ get; set; }
 

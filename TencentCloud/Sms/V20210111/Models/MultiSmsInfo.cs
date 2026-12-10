@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiSmsInfo : AbstractModel
+    public class MultiSmsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target mobile number in the E.164 standard in the format of +[country/region code][mobile number]. Up to 200 mobile numbers are supported in one request (which should be all global mobile numbers). For example, +60198890000, which has a + sign followed by 60 (country/region code) and then by 198890000 (mobile number).
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Template ID, which can be viewed on the **Body Templates** page in [Global SMS](https://console.cloud.tencent.com/smsv2/isms-template). You must enter the ID of an approved template.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Template parameter. If there is no template parameter, leave this field empty.
         /// <dx-alert infotype="notice" title="Note">The number of template parameters should be consistent with that of the template variables of `TemplateId`.</dx-alert>
         /// </summary>
-        [JsonProperty("TemplateParamSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateParamSet")]
         public string[] TemplateParamSet{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Sms.V20210111.Models
         /// Note: This parameter applies solely to Global SMS. If you do not require a dedicated Sender ID, the public Sender ID will be used by default, and this parameter may be left blank.
         /// Example: Qsms
         /// </summary>
-        [JsonProperty("SenderId")]
+        [Newtonsoft.Json.JsonProperty("SenderId")]
         public string SenderId{ get; set; }
 
         /// <summary>
         /// User session content, which can carry context information such as user-side ID and will be returned as-is by the server. Note that the length must be less than 512 bytes.
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
 

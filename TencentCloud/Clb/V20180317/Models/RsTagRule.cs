@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RsTagRule : AbstractModel
+    public class RsTagRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CLB listener ID.</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>List of real servers with tags to be modified.</p>
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public Target[] Targets{ get; set; }
 
         /// <summary>
         /// <p>Forwarding rule ID, required for layer-7 rules, not required for layer-4 rules.</p>
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// <p>Modified tag of the backend service. This parameter has a lower priority than the Tag parameter in the aforementioned <a href="https://www.tencentcloud.com/document/api/214/30694?from_cn_redirect=1#Target">Target</a>. The final tag value is based on the Tag parameter in the Target. The Tag parameter in RsTagRule will be used only when the Tag parameter in the Target is empty.</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
 

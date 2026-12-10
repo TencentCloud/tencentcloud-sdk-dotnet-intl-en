@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVLPlanRequest : AbstractModel
+    public class ModifyVLPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plan ID</p>
         /// </summary>
-        [JsonProperty("VLPlanId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanId")]
         public string VLPlanId{ get; set; }
 
         /// <summary>
         /// <p>New plan name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>New plan description.</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>ID of the newly associated visual understanding template</p>
         /// </summary>
-        [JsonProperty("VLTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VLTemplateId")]
         public string VLTemplateId{ get; set; }
 
         /// <summary>
         /// <p>New storage days, range [7, 1080]. 0 means no modification</p>
         /// </summary>
-        [JsonProperty("FileExpires")]
+        [Newtonsoft.Json.JsonProperty("FileExpires")]
         public long? FileExpires{ get; set; }
 
         /// <summary>
         /// <p>New callback configuration</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackURL Callback{ get; set; }
 
 

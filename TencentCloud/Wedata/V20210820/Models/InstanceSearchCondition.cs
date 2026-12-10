@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSearchCondition : AbstractModel
+    public class InstanceSearchCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task Scheduling Cycle Type
         /// </summary>
-        [JsonProperty("CycleList")]
+        [Newtonsoft.Json.JsonProperty("CycleList")]
         public string[] CycleList{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("DateFrom")]
+        [Newtonsoft.Json.JsonProperty("DateFrom")]
         public string DateFrom{ get; set; }
 
         /// <summary>
         /// Expire Time
         /// </summary>
-        [JsonProperty("DateTo")]
+        [Newtonsoft.Json.JsonProperty("DateTo")]
         public string DateTo{ get; set; }
 
         /// <summary>
         /// Instance Filtering Conditions
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public InstanceCondition Instance{ get; set; }
 
         /// <summary>
         /// Fuzzy Query Keywords
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Sorting Method
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// Sort Fields
         /// </summary>
-        [JsonProperty("SortCol")]
+        [Newtonsoft.Json.JsonProperty("SortCol")]
         public string SortCol{ get; set; }
 
         /// <summary>
         /// Instance Status Type
         /// </summary>
-        [JsonProperty("StateList")]
+        [Newtonsoft.Json.JsonProperty("StateList")]
         public string[] StateList{ get; set; }
 
 

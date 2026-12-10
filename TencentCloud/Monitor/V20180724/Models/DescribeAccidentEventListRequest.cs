@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccidentEventListRequest : AbstractModel
+    public class DescribeAccidentEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API component name. The value for the current API is monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Start time, which is the timestamp one day prior by default.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time, which is the current timestamp by default.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Number of parameters that can be returned on each page. Value range: 1 - 100. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Parameter offset on each page. The value starts from 0 and the default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Sorting rule by UpdateTime. Valid values: asc and desc.
         /// </summary>
-        [JsonProperty("UpdateTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeOrder")]
         public string UpdateTimeOrder{ get; set; }
 
         /// <summary>
         /// Sorting rule by OccurTime. Valid values: asc or desc. Sorting by UpdateTimeOrder takes priority.
         /// </summary>
-        [JsonProperty("OccurTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("OccurTimeOrder")]
         public string OccurTimeOrder{ get; set; }
 
         /// <summary>
         /// Filter by event type. The value 1 indicates service issues. The value 2 indicates other subscriptions.
         /// </summary>
-        [JsonProperty("AccidentType")]
+        [Newtonsoft.Json.JsonProperty("AccidentType")]
         public long?[] AccidentType{ get; set; }
 
         /// <summary>
         /// Filter by event. The value 1 indicates CVM storage issues. The value 2 indicates CVM network connection issues. The value 3 indicates that the CVM has an exception. The value 202 indicates that an ISP network jitter occurs.
         /// </summary>
-        [JsonProperty("AccidentEvent")]
+        [Newtonsoft.Json.JsonProperty("AccidentEvent")]
         public long?[] AccidentEvent{ get; set; }
 
         /// <summary>
         /// Filter by event status. The value 0 indicates that the event has been recovered. The value 1 indicates that the event has not been recovered.
         /// </summary>
-        [JsonProperty("AccidentStatus")]
+        [Newtonsoft.Json.JsonProperty("AccidentStatus")]
         public long?[] AccidentStatus{ get; set; }
 
         /// <summary>
         /// Filter by region where the event occurs. The value gz indicates Guangzhou. The value sh indicates Shanghai.
         /// </summary>
-        [JsonProperty("AccidentRegion")]
+        [Newtonsoft.Json.JsonProperty("AccidentRegion")]
         public string[] AccidentRegion{ get; set; }
 
         /// <summary>
         /// Filter by affected resource, such as ins-19a06bka.
         /// </summary>
-        [JsonProperty("AffectResource")]
+        [Newtonsoft.Json.JsonProperty("AffectResource")]
         public string AffectResource{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixItem : AbstractModel
+    public class VulFixItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability ID. Choose either VulId or KBId</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// <p>KB patch ID. Either VulId or KBId is required.</p>
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
 

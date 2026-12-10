@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudModerationRequest : AbstractModel
+    public class DeleteCloudModerationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SDKAppId of TRTC, which is the same as the SDKAppId corresponding to the TRTC room.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Unique ID of the moderation task, which is returned after the task is started.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

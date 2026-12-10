@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupLimitsResponse : AbstractModel
+    public class DescribeSecurityGroupLimitsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group quota limit.
         /// </summary>
-        [JsonProperty("SecurityGroupLimitSet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupLimitSet")]
         public SecurityGroupLimitSet SecurityGroupLimitSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

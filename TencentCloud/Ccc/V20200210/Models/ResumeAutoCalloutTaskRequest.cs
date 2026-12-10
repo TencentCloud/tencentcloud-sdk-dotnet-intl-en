@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeAutoCalloutTaskRequest : AbstractModel
+    public class ResumeAutoCalloutTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// App ID (required). you can view it at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
 

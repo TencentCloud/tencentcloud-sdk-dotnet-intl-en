@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetRiskInfo : AbstractModel
+    public class AssetRiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Risk type</p>
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public string ResultType{ get; set; }
 
         /// <summary>
         /// <p>Total number of risks</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>Number of severe risks</p>
         /// </summary>
-        [JsonProperty("RiskCritical")]
+        [Newtonsoft.Json.JsonProperty("RiskCritical")]
         public ulong? RiskCritical{ get; set; }
 
         /// <summary>
         /// <p>High risk count</p>
         /// </summary>
-        [JsonProperty("RiskHigh")]
+        [Newtonsoft.Json.JsonProperty("RiskHigh")]
         public ulong? RiskHigh{ get; set; }
 
         /// <summary>
         /// <p>Number of medium risks</p>
         /// </summary>
-        [JsonProperty("RiskMedium")]
+        [Newtonsoft.Json.JsonProperty("RiskMedium")]
         public ulong? RiskMedium{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk assets</p>
         /// </summary>
-        [JsonProperty("RiskLow")]
+        [Newtonsoft.Json.JsonProperty("RiskLow")]
         public ulong? RiskLow{ get; set; }
 
 

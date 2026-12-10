@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackTask : AbstractModel
+    public class RollbackTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task execution information.
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
         /// <summary>
         /// Task execution result. Valid values: INITIAL: initializing, RUNNING: running, SUCCESS: succeeded, FAILED: failed, KILLED: terminated, REMOVED: deleted, PAUSED: paused.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Task execution progress. Value range: [0,100].
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// Task start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Rollback task detail.
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public RollbackInstancesInfo[] Detail{ get; set; }
 
 

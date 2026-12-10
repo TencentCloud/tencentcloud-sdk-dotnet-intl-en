@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGrafanaInstanceRequest : AbstractModel
+    public class CreateGrafanaInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Array of subnet IDs
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// Whether to enable public network access
         /// </summary>
-        [JsonProperty("EnableInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableInternet")]
         public bool? EnableInternet{ get; set; }
 
         /// <summary>
         /// Initial Grafana password
         /// </summary>
-        [JsonProperty("GrafanaInitPassword")]
+        [Newtonsoft.Json.JsonProperty("GrafanaInitPassword")]
         public string GrafanaInitPassword{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public PrometheusTag[] TagSpecification{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
 

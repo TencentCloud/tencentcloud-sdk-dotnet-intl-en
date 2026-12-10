@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query field name. Valid values: resourceName (resource name), resourceId (resource ID), resourceType (resource type), resourceRegion (resource region), resourceDelete (deletion status; 0 indicates not deleted and 1 indicates deleted), and resourceRegionAndZone (region and availability zone).
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Queried field values.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

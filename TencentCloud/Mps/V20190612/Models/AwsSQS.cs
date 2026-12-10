@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AwsSQS : AbstractModel
+    public class AwsSQS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQS queue area.
         /// </summary>
-        [JsonProperty("SQSRegion")]
+        [Newtonsoft.Json.JsonProperty("SQSRegion")]
         public string SQSRegion{ get; set; }
 
         /// <summary>
         /// SQS queue name.
         /// </summary>
-        [JsonProperty("SQSQueueName")]
+        [Newtonsoft.Json.JsonProperty("SQSQueueName")]
         public string SQSQueueName{ get; set; }
 
         /// <summary>
         /// id for read-write access to SQS.
         /// </summary>
-        [JsonProperty("S3SecretId")]
+        [Newtonsoft.Json.JsonProperty("S3SecretId")]
         public string S3SecretId{ get; set; }
 
         /// <summary>
         /// key for read-write access to SQS.
         /// </summary>
-        [JsonProperty("S3SecretKey")]
+        [Newtonsoft.Json.JsonProperty("S3SecretKey")]
         public string S3SecretKey{ get; set; }
 
 

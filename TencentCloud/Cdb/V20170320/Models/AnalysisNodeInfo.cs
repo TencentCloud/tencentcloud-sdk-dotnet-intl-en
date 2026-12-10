@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisNodeInfo : AbstractModel
+    public class AnalysisNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Node status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Data loading status.
         /// </summary>
-        [JsonProperty("DataStatus")]
+        [Newtonsoft.Json.JsonProperty("DataStatus")]
         public string DataStatus{ get; set; }
 
         /// <summary>
         /// Number of CPU cores, in cores.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size, in MB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Disk size, in GB.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public ulong? Storage{ get; set; }
 
         /// <summary>
         /// Node AZ.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Data synchronization error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

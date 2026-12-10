@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseCDBProxyRequest : AbstractModel
+    public class CloseCDBProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Proxy group ID, which can be obtained through the [DescribeCdbProxyInfo](https://www.tencentcloud.com/document/api/236/90585?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// Whether only to disable read/write separation. Valid values: `true`, `false`. Default value: `false`.
         /// </summary>
-        [JsonProperty("OnlyCloseRW")]
+        [Newtonsoft.Json.JsonProperty("OnlyCloseRW")]
         public bool? OnlyCloseRW{ get; set; }
 
 

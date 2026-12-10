@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GAAPInstanceList : AbstractModel
+    public class GAAPInstanceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance details
         /// </summary>
-        [JsonProperty("InstanceList")]
+        [Newtonsoft.Json.JsonProperty("InstanceList")]
         public GAAPInstanceDetail[] InstanceList{ get; set; }
 
         /// <summary>
         /// Total number.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Error message	
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

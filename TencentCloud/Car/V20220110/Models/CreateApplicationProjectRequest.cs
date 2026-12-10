@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationProjectRequest : AbstractModel
+    public class CreateApplicationProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project name, which is user-defined.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Bound application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Concurrency type required for project operation.S1: concurrency for rendering small cloud applications.M1: concurrency for rendering medium cloud applications.L1: concurrency for rendering large cloud applications.L2: concurrency for rendering large cloud applications.XL2: concurrency for rendering extra large cloud applications.MM1_HD: concurrency for performance-based cloud ARM (HD).MM1_FHD: concurrency for performance-based cloud ARM (FHD).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Whether to enable warm-up. The default value is false.
         /// </summary>
-        [JsonProperty("IsPreload")]
+        [Newtonsoft.Json.JsonProperty("IsPreload")]
         public bool? IsPreload{ get; set; }
 
         /// <summary>
         /// Application startup parameters.
         /// </summary>
-        [JsonProperty("ApplicationParams")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParams")]
         public string ApplicationParams{ get; set; }
 
         /// <summary>
         /// Resolution, in the format of widthxheight, such as 1920x1080.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Project type.SHARED: shared by all applications.EXCLUSIVE (default value): dedicated for one application.
         /// </summary>
-        [JsonProperty("ProjectType")]
+        [Newtonsoft.Json.JsonProperty("ProjectType")]
         public string ProjectType{ get; set; }
 
         /// <summary>
         /// Frame rate.
         /// </summary>
-        [JsonProperty("FPS")]
+        [Newtonsoft.Json.JsonProperty("FPS")]
         public long? FPS{ get; set; }
 
         /// <summary>
         /// Waiting time for application pre-launch.
         /// </summary>
-        [JsonProperty("PreloadDuration")]
+        [Newtonsoft.Json.JsonProperty("PreloadDuration")]
         public string PreloadDuration{ get; set; }
 
         /// <summary>
         /// Waiting time for reconnection.
         /// </summary>
-        [JsonProperty("ReconnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ReconnectTimeout")]
         public string ReconnectTimeout{ get; set; }
 
         /// <summary>
         /// Minimum bitrate, in Mbps.
         /// </summary>
-        [JsonProperty("MinBitrate")]
+        [Newtonsoft.Json.JsonProperty("MinBitrate")]
         public long? MinBitrate{ get; set; }
 
         /// <summary>
         /// Maximum bitrate, in Mbps.
         /// </summary>
-        [JsonProperty("MaxBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxBitrate")]
         public long? MaxBitrate{ get; set; }
 
         /// <summary>
         /// Upstream audio options.DisableMixIntoStreamPush: not mixing upstream audio in streaming.
         /// </summary>
-        [JsonProperty("UpstreamAudioOption")]
+        [Newtonsoft.Json.JsonProperty("UpstreamAudioOption")]
         public string UpstreamAudioOption{ get; set; }
 
         /// <summary>
         /// Video encoding configuration.
         /// </summary>
-        [JsonProperty("VideoEncodeConfig")]
+        [Newtonsoft.Json.JsonProperty("VideoEncodeConfig")]
         public VideoEncodeConfig VideoEncodeConfig{ get; set; }
 
         /// <summary>
         /// Upper limit of the XR application resolution.If the project concurrency type is L or L2, the upper limit is 5000; if the project concurrency type is XL2, the upper limit is 6000.
         /// </summary>
-        [JsonProperty("XRMaxWidth")]
+        [Newtonsoft.Json.JsonProperty("XRMaxWidth")]
         public ulong? XRMaxWidth{ get; set; }
 
         /// <summary>
         /// ID of the background image COS file.
         /// </summary>
-        [JsonProperty("BackgroundImageCOSFileId")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageCOSFileId")]
         public string BackgroundImageCOSFileId{ get; set; }
 
         /// <summary>
         /// Project category.DESKTOP: desktop (default value).MOBILE: mobile.
         /// </summary>
-        [JsonProperty("ProjectCategory")]
+        [Newtonsoft.Json.JsonProperty("ProjectCategory")]
         public string ProjectCategory{ get; set; }
 
         /// <summary>
         /// Disabled code list.
         /// </summary>
-        [JsonProperty("DisableVideoCodecs")]
+        [Newtonsoft.Json.JsonProperty("DisableVideoCodecs")]
         public string[] DisableVideoCodecs{ get; set; }
 
 

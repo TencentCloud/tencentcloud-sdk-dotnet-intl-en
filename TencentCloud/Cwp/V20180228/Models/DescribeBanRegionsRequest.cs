@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBanRegionsRequest : AbstractModel
+    public class DescribeBanRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Blocking mode. STANDARD_MODE: standard mode; DEEP_MODE: deep mode.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

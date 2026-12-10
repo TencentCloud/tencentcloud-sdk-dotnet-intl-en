@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkflowByIdRequest : AbstractModel
+    public class DeleteWorkflowByIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Handling method for downstream tasks after deletion, true: all downstream tasks run normally false: all downstream tasks fail
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
         /// <summary>
         /// Notify downstream task owners after task deletion, true: notify false: do not notify
         /// </summary>
-        [JsonProperty("EnableNotify")]
+        [Newtonsoft.Json.JsonProperty("EnableNotify")]
         public bool? EnableNotify{ get; set; }
 
 

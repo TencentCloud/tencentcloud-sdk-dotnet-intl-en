@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateClusterOwnerRequest : AbstractModel
+    public class UpdateClusterOwnerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of cluster ClusterCaMD5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5List")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5List")]
         public string[] ClusterCaMD5List{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Owner name</p>
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomConfig : AbstractModel
+    public class CustomConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// device
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public string Device{ get; set; }
 
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Device type
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// Memory, measured in MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Number of cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
 

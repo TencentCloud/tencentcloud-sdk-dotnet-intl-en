@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentInfo : AbstractModel
+    public class ContentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content format, support json, csv, parquet
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// CSV format content description
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Csv")]
+        [Newtonsoft.Json.JsonProperty("Csv")]
         public CsvInfo Csv{ get; set; }
 
         /// <summary>
         /// JSON format content description
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Json")]
+        [Newtonsoft.Json.JsonProperty("Json")]
         public JsonInfo Json{ get; set; }
 
         /// <summary>
         /// `Parquet` format description
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Parquet")]
+        [Newtonsoft.Json.JsonProperty("Parquet")]
         public ParquetInfo Parquet{ get; set; }
 
 

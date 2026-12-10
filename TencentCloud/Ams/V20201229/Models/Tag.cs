@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tag : AbstractModel
+    public class Tag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,28 +28,28 @@ namespace TencentCloud.Ams.V20201229.Models
         /// When `Label` is `Gender`, `Name` can be `Male` and `Female`.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Confidence score. Value: 1 to 100. 
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// Start time for the recognition (ms)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// End time for the recognition (ms)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public float? EndTime{ get; set; }
 
 

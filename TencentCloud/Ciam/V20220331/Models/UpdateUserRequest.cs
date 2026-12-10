@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserRequest : AbstractModel
+    public class UpdateUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User directory ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Mobile number
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Email address
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Address
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// User group
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string[] UserGroup{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthdate")]
+        [Newtonsoft.Json.JsonProperty("Birthdate")]
         public long? Birthdate{ get; set; }
 
         /// <summary>
         /// Custom attribute
         /// </summary>
-        [JsonProperty("CustomizationAttributes")]
+        [Newtonsoft.Json.JsonProperty("CustomizationAttributes")]
         public MemberMap[] CustomizationAttributes{ get; set; }
 
         /// <summary>
         /// Index field 1
         /// </summary>
-        [JsonProperty("IndexedAttribute1")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute1")]
         public string IndexedAttribute1{ get; set; }
 
         /// <summary>
         /// Index field 2
         /// </summary>
-        [JsonProperty("IndexedAttribute2")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute2")]
         public string IndexedAttribute2{ get; set; }
 
         /// <summary>
         /// Index field 3
         /// </summary>
-        [JsonProperty("IndexedAttribute3")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute3")]
         public string IndexedAttribute3{ get; set; }
 
         /// <summary>
         /// Index field 4
         /// </summary>
-        [JsonProperty("IndexedAttribute4")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute4")]
         public string IndexedAttribute4{ get; set; }
 
         /// <summary>
         /// Index field 5
         /// </summary>
-        [JsonProperty("IndexedAttribute5")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute5")]
         public string IndexedAttribute5{ get; set; }
 
 

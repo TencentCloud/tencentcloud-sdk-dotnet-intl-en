@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractBlindWatermarkRequest : AbstractModel
+    public class ExtractBlindWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Digital watermark type. Valid values: <li>blind-basic: basic copyright digital watermark;</li> <li>blind-trace: traceable ab sequence watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// File input information for the Media Processing Service (MPS) task.
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public ExtractBlindWatermarkInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// VOD application ID used for watermarking. Note that whether a FILEID or URL is imported, it must be in line with the SubAppId used for watermarking to extract the watermark.
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Configuration of the digital watermark extraction task.
         /// </summary>
-        [JsonProperty("ExtractBlindWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtractBlindWatermarkConfig")]
         public ExtractBlindWatermarkTaskConfig ExtractBlindWatermarkConfig{ get; set; }
 
         /// <summary>
         /// Source context identifier used to pass through user request information. This field will be returned in the ExtractBlindWatermarkComplete callback and task flow status change callback. Maximum length: 1000 characters.
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// Identification Code for Task Deduplication. If there has been a request with the same identification code within the past 3 days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Task Priority. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
 

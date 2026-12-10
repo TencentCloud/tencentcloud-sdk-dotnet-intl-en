@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSensitiveAPIRequest : AbstractModel
+    public class DeleteSensitiveAPIRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

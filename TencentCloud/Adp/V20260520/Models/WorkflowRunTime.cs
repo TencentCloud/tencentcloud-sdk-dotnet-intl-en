@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunTime : AbstractModel
+    public class WorkflowRunTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation time (a millisecond timestamp).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Start time (timestamp in milliseconds)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time (timestamp in milliseconds)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

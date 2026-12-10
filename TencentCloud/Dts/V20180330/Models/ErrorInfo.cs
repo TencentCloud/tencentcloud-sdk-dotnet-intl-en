@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorInfo : AbstractModel
+    public class ErrorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specific error log, including error code and error message
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string ErrorLog{ get; set; }
 
         /// <summary>
         /// Help document URL corresponding to error
         /// </summary>
-        [JsonProperty("HelpDoc")]
+        [Newtonsoft.Json.JsonProperty("HelpDoc")]
         public string HelpDoc{ get; set; }
 
 

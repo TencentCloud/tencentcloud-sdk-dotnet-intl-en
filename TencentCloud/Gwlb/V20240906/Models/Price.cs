@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// It describes the instance price.Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public ItemPrice InstancePrice{ get; set; }
 
         /// <summary>
         /// It describes the price of GLCU.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LcuPrice")]
+        [Newtonsoft.Json.JsonProperty("LcuPrice")]
         public ItemPrice LcuPrice{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CookieKey : AbstractModel
+    public class CookieKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: No
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Used cookies (separated by ';')
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

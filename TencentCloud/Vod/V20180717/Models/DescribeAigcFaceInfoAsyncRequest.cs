@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcFaceInfoAsyncRequest : AbstractModel
+    public class DescribeAigcFaceInfoAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Input video information that needs to get face information, containing up to one file.</p>
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcFaceInputFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// <p>Identifier for deduplication. If a request with the same identifier has been sent within the past three days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Source context. This is used to pass user request information. The audio and video quality revival complete callback returns the value of this field. The maximum length is 1000 characters.</p>
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// <p>Task priority. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p>
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
 

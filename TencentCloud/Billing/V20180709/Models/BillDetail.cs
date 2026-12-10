@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillDetail : AbstractModel
+    public class BillDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name: The name of a Tencent Cloud product purchased by the user, such as CVM.
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// Subproduct name: The subcategory of a Tencent Cloud product purchased by the user, such as CVM Standard S1.
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
         /// <summary>
         /// Billing mode, which can be yearly/monthly subscription or pay-as-you-go.
         /// </summary>
-        [JsonProperty("PayModeName")]
+        [Newtonsoft.Json.JsonProperty("PayModeName")]
         public string PayModeName{ get; set; }
 
         /// <summary>
         /// Project name: The project to which a resource belongs, which is user-designated. If a resource has not been assigned to a project, it will automatically belong to the default project.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Region: The region to which a resource belongs, such as South China (Guangzhou).
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Availability zone: availability zone of a resource, e.g. Guangzhou Zone 3
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Instance ID: The object ID of a billed resource, such as a CVM instance ID. This object ID may vary due to various forms and contents of resources in different products.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Instance name: The resource name set by the user in the console. If it is not set, it will be empty by default.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Transaction type, which can be yearly/monthly subscription purchase, yearly/monthly subscription renewal, or pay-as-you-go deduction.
         /// </summary>
-        [JsonProperty("ActionTypeName")]
+        [Newtonsoft.Json.JsonProperty("ActionTypeName")]
         public string ActionTypeName{ get; set; }
 
         /// <summary>
         /// Order ID: The sub-order number corresponding to the yearly/monthly subscription mode. In the postpaid billing model, the bill amount does not exist as an order concept, and this parameter can be ignored.
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// Transaction ID: The bill number for a deducted payment
         /// </summary>
-        [JsonProperty("BillId")]
+        [Newtonsoft.Json.JsonProperty("BillId")]
         public string BillId{ get; set; }
 
         /// <summary>
         /// Transaction time: The time at which a payment was deducted
         /// </summary>
-        [JsonProperty("PayTime")]
+        [Newtonsoft.Json.JsonProperty("PayTime")]
         public string PayTime{ get; set; }
 
         /// <summary>
         /// Usage start time: The time at which product or service usage starts
         /// </summary>
-        [JsonProperty("FeeBeginTime")]
+        [Newtonsoft.Json.JsonProperty("FeeBeginTime")]
         public string FeeBeginTime{ get; set; }
 
         /// <summary>
         /// Usage end time: The time at which product or service usage ends
         /// </summary>
-        [JsonProperty("FeeEndTime")]
+        [Newtonsoft.Json.JsonProperty("FeeEndTime")]
         public string FeeEndTime{ get; set; }
 
         /// <summary>
         /// Component list
         /// </summary>
-        [JsonProperty("ComponentSet")]
+        [Newtonsoft.Json.JsonProperty("ComponentSet")]
         public BillDetailComponent[] ComponentSet{ get; set; }
 
         /// <summary>
         /// Payer account ID: The account ID of the payer, which is the unique identifier of a Tencent Cloud user.
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// Owner account ID: The account ID of the actual resource user
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Operator account ID: The account or role ID of the operator who purchases or activates a resource
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public BillTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Product code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Transaction type code
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Price attribute: Other attributes of the component that affect discount pricing besides unit price and duration
         /// </summary>
-        [JsonProperty("PriceInfo")]
+        [Newtonsoft.Json.JsonProperty("PriceInfo")]
         public string[] PriceInfo{ get; set; }
 
         /// <summary>
         /// Associated transaction document ID: Document ID associated with this transaction, such as a write-off order, the original order, a resettlement order, or the original purchase order number recorded in a refund order.
         /// </summary>
-        [JsonProperty("AssociatedOrder")]
+        [Newtonsoft.Json.JsonProperty("AssociatedOrder")]
         public BillDetailAssociatedOrder AssociatedOrder{ get; set; }
 
         /// <summary>
         /// Calculation explanation: A detailed explanation to calculations of billing settlement for special transaction types, such as refund and configuration changes.
         /// </summary>
-        [JsonProperty("Formula")]
+        [Newtonsoft.Json.JsonProperty("Formula")]
         public string Formula{ get; set; }
 
         /// <summary>
         /// Billing Rules: The detailed billing rules for each product shown in the portal explanation link
         /// </summary>
-        [JsonProperty("FormulaUrl")]
+        [Newtonsoft.Json.JsonProperty("FormulaUrl")]
         public string FormulaUrl{ get; set; }
 
         /// <summary>
         /// Billing day
         /// </summary>
-        [JsonProperty("BillDay")]
+        [Newtonsoft.Json.JsonProperty("BillDay")]
         public string BillDay{ get; set; }
 
         /// <summary>
         /// Billing month
         /// </summary>
-        [JsonProperty("BillMonth")]
+        [Newtonsoft.Json.JsonProperty("BillMonth")]
         public string BillMonth{ get; set; }
 
         /// <summary>
         /// Billing record ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Domestic and international codes
         /// </summary>
-        [JsonProperty("RegionType")]
+        [Newtonsoft.Json.JsonProperty("RegionType")]
         public string RegionType{ get; set; }
 
         /// <summary>
         /// Domestic and international: Resource region type (domestic, international)
         /// </summary>
-        [JsonProperty("RegionTypeName")]
+        [Newtonsoft.Json.JsonProperty("RegionTypeName")]
         public string RegionTypeName{ get; set; }
 
         /// <summary>
         /// Remark attribute (instance configuration): Additional remark information, such as reserved instance type and transaction type for reserved instances, regional information of both ends for CCN products.
         /// </summary>
-        [JsonProperty("ReserveDetail")]
+        [Newtonsoft.Json.JsonProperty("ReserveDetail")]
         public string ReserveDetail{ get; set; }
 
         /// <summary>
         /// discount object
         /// </summary>
-        [JsonProperty("DiscountObject")]
+        [Newtonsoft.Json.JsonProperty("DiscountObject")]
         public string DiscountObject{ get; set; }
 
         /// <summary>
         /// Offer type
         /// </summary>
-        [JsonProperty("DiscountType")]
+        [Newtonsoft.Json.JsonProperty("DiscountType")]
         public string DiscountType{ get; set; }
 
         /// <summary>
         /// discount content
         /// </summary>
-        [JsonProperty("DiscountContent")]
+        [Newtonsoft.Json.JsonProperty("DiscountContent")]
         public string DiscountContent{ get; set; }
 
 

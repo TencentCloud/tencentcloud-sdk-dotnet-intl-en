@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskHeadTailResult : AbstractModel
+    public class AiAnalysisTaskHeadTailResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task status. Valid values are PROCESSING, SUCCESS, and FAIL.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Error code. 0: Task successful. Other values: Task failed.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Opening and closing segments recognition task input.
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AiAnalysisTaskHeadTailInput Input{ get; set; }
 
         /// <summary>
         /// Output of the opening and closing credits task.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public AiAnalysisTaskHeadTailOutput Output{ get; set; }
 
 

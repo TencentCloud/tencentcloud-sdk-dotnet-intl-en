@@ -17,551 +17,549 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertExtraInfo : AbstractModel
+    public class AlertExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Related attack events
         /// </summary>
-        [JsonProperty("RelateEvent")]
+        [Newtonsoft.Json.JsonProperty("RelateEvent")]
         public RelatedEvent RelateEvent{ get; set; }
 
         /// <summary>
         /// Leaked content
         /// </summary>
-        [JsonProperty("LeakContent")]
+        [Newtonsoft.Json.JsonProperty("LeakContent")]
         public string LeakContent{ get; set; }
 
         /// <summary>
         /// Leak APIs
         /// </summary>
-        [JsonProperty("LeakAPI")]
+        [Newtonsoft.Json.JsonProperty("LeakAPI")]
         public string LeakAPI{ get; set; }
 
         /// <summary>
         /// secretID
         /// </summary>
-        [JsonProperty("SecretID")]
+        [Newtonsoft.Json.JsonProperty("SecretID")]
         public string SecretID{ get; set; }
 
         /// <summary>
         /// Matched rule
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleDesc")]
         public string RuleDesc{ get; set; }
 
         /// <summary>
         /// Protocol port
         /// </summary>
-        [JsonProperty("ProtocolPort")]
+        [Newtonsoft.Json.JsonProperty("ProtocolPort")]
         public string ProtocolPort{ get; set; }
 
         /// <summary>
         /// Attack content
         /// </summary>
-        [JsonProperty("AttackContent")]
+        [Newtonsoft.Json.JsonProperty("AttackContent")]
         public string AttackContent{ get; set; }
 
         /// <summary>
         /// Attack IP profiling.
         /// </summary>
-        [JsonProperty("AttackIPProfile")]
+        [Newtonsoft.Json.JsonProperty("AttackIPProfile")]
         public string AttackIPProfile{ get; set; }
 
         /// <summary>
         /// Attack IP tag
         /// </summary>
-        [JsonProperty("AttackIPTags")]
+        [Newtonsoft.Json.JsonProperty("AttackIPTags")]
         public string AttackIPTags{ get; set; }
 
         /// <summary>
         /// Request method
         /// </summary>
-        [JsonProperty("RequestMethod")]
+        [Newtonsoft.Json.JsonProperty("RequestMethod")]
         public string RequestMethod{ get; set; }
 
         /// <summary>
         /// HTTP log
         /// </summary>
-        [JsonProperty("HttpLog")]
+        [Newtonsoft.Json.JsonProperty("HttpLog")]
         public string HttpLog{ get; set; }
 
         /// <summary>
         /// Attacked domain name
         /// </summary>
-        [JsonProperty("AttackDomain")]
+        [Newtonsoft.Json.JsonProperty("AttackDomain")]
         public string AttackDomain{ get; set; }
 
         /// <summary>
         /// File path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// user_agent
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// Request headers
         /// </summary>
-        [JsonProperty("RequestHeaders")]
+        [Newtonsoft.Json.JsonProperty("RequestHeaders")]
         public string RequestHeaders{ get; set; }
 
         /// <summary>
         /// Login username
         /// </summary>
-        [JsonProperty("LoginUserName")]
+        [Newtonsoft.Json.JsonProperty("LoginUserName")]
         public string LoginUserName{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulnerabilityName")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityName")]
         public string VulnerabilityName{ get; set; }
 
         /// <summary>
         /// Public vulnerability and exposure
         /// </summary>
-        [JsonProperty("CVE")]
+        [Newtonsoft.Json.JsonProperty("CVE")]
         public string CVE{ get; set; }
 
         /// <summary>
         /// Service process
         /// </summary>
-        [JsonProperty("ServiceProcess")]
+        [Newtonsoft.Json.JsonProperty("ServiceProcess")]
         public string ServiceProcess{ get; set; }
 
         /// <summary>
         /// File name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File size
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// File MD5
         /// </summary>
-        [JsonProperty("FileMD5")]
+        [Newtonsoft.Json.JsonProperty("FileMD5")]
         public string FileMD5{ get; set; }
 
         /// <summary>
         /// Last access time of the file
         /// </summary>
-        [JsonProperty("FileLastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("FileLastAccessTime")]
         public string FileLastAccessTime{ get; set; }
 
         /// <summary>
         /// File modification time
         /// </summary>
-        [JsonProperty("FileModifyTime")]
+        [Newtonsoft.Json.JsonProperty("FileModifyTime")]
         public string FileModifyTime{ get; set; }
 
         /// <summary>
         /// Last access Time
         /// </summary>
-        [JsonProperty("RecentAccessTime")]
+        [Newtonsoft.Json.JsonProperty("RecentAccessTime")]
         public string RecentAccessTime{ get; set; }
 
         /// <summary>
         /// Last modification time
         /// </summary>
-        [JsonProperty("RecentModifyTime")]
+        [Newtonsoft.Json.JsonProperty("RecentModifyTime")]
         public string RecentModifyTime{ get; set; }
 
         /// <summary>
         /// Virus name
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// Virus file tag
         /// </summary>
-        [JsonProperty("VirusFileTags")]
+        [Newtonsoft.Json.JsonProperty("VirusFileTags")]
         public string VirusFileTags{ get; set; }
 
         /// <summary>
         /// Behavioral characteristics
         /// </summary>
-        [JsonProperty("BehavioralCharacteristics")]
+        [Newtonsoft.Json.JsonProperty("BehavioralCharacteristics")]
         public string BehavioralCharacteristics{ get; set; }
 
         /// <summary>
         /// Process name (PID)
         /// </summary>
-        [JsonProperty("ProcessNamePID")]
+        [Newtonsoft.Json.JsonProperty("ProcessNamePID")]
         public string ProcessNamePID{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Process command line
         /// </summary>
-        [JsonProperty("ProcessCommandLine")]
+        [Newtonsoft.Json.JsonProperty("ProcessCommandLine")]
         public string ProcessCommandLine{ get; set; }
 
         /// <summary>
         /// Process permission
         /// </summary>
-        [JsonProperty("ProcessPermissions")]
+        [Newtonsoft.Json.JsonProperty("ProcessPermissions")]
         public string ProcessPermissions{ get; set; }
 
         /// <summary>
         /// Execute commands
         /// </summary>
-        [JsonProperty("ExecutedCommand")]
+        [Newtonsoft.Json.JsonProperty("ExecutedCommand")]
         public string ExecutedCommand{ get; set; }
 
         /// <summary>
         /// Affected file name
         /// </summary>
-        [JsonProperty("AffectedFileName")]
+        [Newtonsoft.Json.JsonProperty("AffectedFileName")]
         public string AffectedFileName{ get; set; }
 
         /// <summary>
         /// Bait path
         /// </summary>
-        [JsonProperty("DecoyPath")]
+        [Newtonsoft.Json.JsonProperty("DecoyPath")]
         public string DecoyPath{ get; set; }
 
         /// <summary>
         /// Malicious process file size
         /// </summary>
-        [JsonProperty("MaliciousProcessFileSize")]
+        [Newtonsoft.Json.JsonProperty("MaliciousProcessFileSize")]
         public string MaliciousProcessFileSize{ get; set; }
 
         /// <summary>
         /// MD5 of the malicious process file
         /// </summary>
-        [JsonProperty("MaliciousProcessFileMD5")]
+        [Newtonsoft.Json.JsonProperty("MaliciousProcessFileMD5")]
         public string MaliciousProcessFileMD5{ get; set; }
 
         /// <summary>
         /// Malicious process name (PID)
         /// </summary>
-        [JsonProperty("MaliciousProcessNamePID")]
+        [Newtonsoft.Json.JsonProperty("MaliciousProcessNamePID")]
         public string MaliciousProcessNamePID{ get; set; }
 
         /// <summary>
         /// Malicious process path
         /// </summary>
-        [JsonProperty("MaliciousProcessPath")]
+        [Newtonsoft.Json.JsonProperty("MaliciousProcessPath")]
         public string MaliciousProcessPath{ get; set; }
 
         /// <summary>
         /// Malicious process startup time
         /// </summary>
-        [JsonProperty("MaliciousProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaliciousProcessStartTime")]
         public string MaliciousProcessStartTime{ get; set; }
 
         /// <summary>
         /// Command
         /// </summary>
-        [JsonProperty("CommandContent")]
+        [Newtonsoft.Json.JsonProperty("CommandContent")]
         public string CommandContent{ get; set; }
 
         /// <summary>
         /// Startup user
         /// </summary>
-        [JsonProperty("StartupUser")]
+        [Newtonsoft.Json.JsonProperty("StartupUser")]
         public string StartupUser{ get; set; }
 
         /// <summary>
         /// User group
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// Added permission
         /// </summary>
-        [JsonProperty("NewPermissions")]
+        [Newtonsoft.Json.JsonProperty("NewPermissions")]
         public string NewPermissions{ get; set; }
 
         /// <summary>
         /// Parent process
         /// </summary>
-        [JsonProperty("ParentProcess")]
+        [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public string ParentProcess{ get; set; }
 
         /// <summary>
         /// Class name
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// Class loader to which it belongs
         /// </summary>
-        [JsonProperty("ClassLoader")]
+        [Newtonsoft.Json.JsonProperty("ClassLoader")]
         public string ClassLoader{ get; set; }
 
         /// <summary>
         /// Individual file size
         /// </summary>
-        [JsonProperty("ClassFileSize")]
+        [Newtonsoft.Json.JsonProperty("ClassFileSize")]
         public string ClassFileSize{ get; set; }
 
         /// <summary>
         /// Class file MD5
         /// </summary>
-        [JsonProperty("ClassFileMD5")]
+        [Newtonsoft.Json.JsonProperty("ClassFileMD5")]
         public string ClassFileMD5{ get; set; }
 
         /// <summary>
         /// Parent class name
         /// </summary>
-        [JsonProperty("ParentClassName")]
+        [Newtonsoft.Json.JsonProperty("ParentClassName")]
         public string ParentClassName{ get; set; }
 
         /// <summary>
         /// Inherit interfaces
         /// </summary>
-        [JsonProperty("InheritedInterface")]
+        [Newtonsoft.Json.JsonProperty("InheritedInterface")]
         public string InheritedInterface{ get; set; }
 
         /// <summary>
         /// Annotation
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Payload content
         /// </summary>
-        [JsonProperty("PayloadContent")]
+        [Newtonsoft.Json.JsonProperty("PayloadContent")]
         public string PayloadContent{ get; set; }
 
         /// <summary>
         /// Callback address profile
         /// </summary>
-        [JsonProperty("CallbackAddressPortrait")]
+        [Newtonsoft.Json.JsonProperty("CallbackAddressPortrait")]
         public string CallbackAddressPortrait{ get; set; }
 
         /// <summary>
         /// Callback address tag
         /// </summary>
-        [JsonProperty("CallbackAddressTag")]
+        [Newtonsoft.Json.JsonProperty("CallbackAddressTag")]
         public string CallbackAddressTag{ get; set; }
 
         /// <summary>
         /// Process MD5
         /// </summary>
-        [JsonProperty("ProcessMD5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMD5")]
         public string ProcessMD5{ get; set; }
 
         /// <summary>
         /// File permission
         /// </summary>
-        [JsonProperty("FilePermission")]
+        [Newtonsoft.Json.JsonProperty("FilePermission")]
         public string FilePermission{ get; set; }
 
         /// <summary>
         /// Information fields that come from log analysis
         /// </summary>
-        [JsonProperty("FromLogAnalysisData")]
+        [Newtonsoft.Json.JsonProperty("FromLogAnalysisData")]
         public KeyValue[] FromLogAnalysisData{ get; set; }
 
         /// <summary>
         /// Cache hit probe
         /// </summary>
-        [JsonProperty("HitProbe")]
+        [Newtonsoft.Json.JsonProperty("HitProbe")]
         public string HitProbe{ get; set; }
 
         /// <summary>
         /// Hit a honeypot
         /// </summary>
-        [JsonProperty("HitHoneyPot")]
+        [Newtonsoft.Json.JsonProperty("HitHoneyPot")]
         public string HitHoneyPot{ get; set; }
 
         /// <summary>
         /// Command list
         /// </summary>
-        [JsonProperty("CommandList")]
+        [Newtonsoft.Json.JsonProperty("CommandList")]
         public string CommandList{ get; set; }
 
         /// <summary>
         /// Description of the attack event
         /// </summary>
-        [JsonProperty("AttackEventDesc")]
+        [Newtonsoft.Json.JsonProperty("AttackEventDesc")]
         public string AttackEventDesc{ get; set; }
 
         /// <summary>
         /// Process information.
         /// </summary>
-        [JsonProperty("ProcessInfo")]
+        [Newtonsoft.Json.JsonProperty("ProcessInfo")]
         public string ProcessInfo{ get; set; }
 
         /// <summary>
         /// Use username and password
         /// </summary>
-        [JsonProperty("UserNameAndPwd")]
+        [Newtonsoft.Json.JsonProperty("UserNameAndPwd")]
         public string UserNameAndPwd{ get; set; }
 
         /// <summary>
         /// Host protection policy ID
         /// </summary>
-        [JsonProperty("StrategyID")]
+        [Newtonsoft.Json.JsonProperty("StrategyID")]
         public string StrategyID{ get; set; }
 
         /// <summary>
         /// Host protection policy name
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// Host protection hit policy, which is a combination of the policy ID and policy name.
         /// </summary>
-        [JsonProperty("HitStrategy")]
+        [Newtonsoft.Json.JsonProperty("HitStrategy")]
         public string HitStrategy{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// PID
         /// </summary>
-        [JsonProperty("PID")]
+        [Newtonsoft.Json.JsonProperty("PID")]
         public string PID{ get; set; }
 
         /// <summary>
         /// Pod name of the container
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Pod ID of the container
         /// </summary>
-        [JsonProperty("PodID")]
+        [Newtonsoft.Json.JsonProperty("PodID")]
         public string PodID{ get; set; }
 
         /// <summary>
         /// Http response
         /// </summary>
-        [JsonProperty("Response")]
+        [Newtonsoft.Json.JsonProperty("Response")]
         public string Response{ get; set; }
 
         /// <summary>
         /// System call
         /// </summary>
-        [JsonProperty("SystemCall")]
+        [Newtonsoft.Json.JsonProperty("SystemCall")]
         public string SystemCall{ get; set; }
 
         /// <summary>
         /// Operation type.
         /// </summary>
-        [JsonProperty("Verb")]
+        [Newtonsoft.Json.JsonProperty("Verb")]
         public string Verb{ get; set; }
 
         /// <summary>
         /// Log ID.
         /// </summary>
-        [JsonProperty("LogID")]
+        [Newtonsoft.Json.JsonProperty("LogID")]
         public string LogID{ get; set; }
 
         /// <summary>
         /// Change content
         /// </summary>
-        [JsonProperty("Different")]
+        [Newtonsoft.Json.JsonProperty("Different")]
         public string Different{ get; set; }
 
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Event description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Target address (container reverse shell)
         /// </summary>
-        [JsonProperty("TargetAddress")]
+        [Newtonsoft.Json.JsonProperty("TargetAddress")]
         public string TargetAddress{ get; set; }
 
         /// <summary>
         /// Malicious request domain name (malicious outbound connection of a container)
         /// </summary>
-        [JsonProperty("MaliciousRequestDomain")]
+        [Newtonsoft.Json.JsonProperty("MaliciousRequestDomain")]
         public string MaliciousRequestDomain{ get; set; }
 
         /// <summary>
         /// Rule type (exceptional request of the K8s API in the container)
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Requested resource (exceptional request for K8s API of a container)
         /// </summary>
-        [JsonProperty("RequestURI")]
+        [Newtonsoft.Json.JsonProperty("RequestURI")]
         public string RequestURI{ get; set; }
 
         /// <summary>
         /// Request initiating user (container K8s API abnormal request)
         /// </summary>
-        [JsonProperty("RequestUser")]
+        [Newtonsoft.Json.JsonProperty("RequestUser")]
         public string RequestUser{ get; set; }
 
         /// <summary>
         /// Request object (exceptional K8s API request in a container)
         /// </summary>
-        [JsonProperty("RequestObject")]
+        [Newtonsoft.Json.JsonProperty("RequestObject")]
         public string RequestObject{ get; set; }
 
         /// <summary>
         /// object (for exceptional requests from the K8s API in a container)
         /// </summary>
-        [JsonProperty("ResponseObject")]
+        [Newtonsoft.Json.JsonProperty("ResponseObject")]
         public string ResponseObject{ get; set; }
 
         /// <summary>
         /// File type (container file tampering)
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// Tag feature (container malicious outbound connection)
         /// </summary>
-        [JsonProperty("TIType")]
+        [Newtonsoft.Json.JsonProperty("TIType")]
         public string TIType{ get; set; }
 
         /// <summary>
         /// Source IP address (exceptional request to the K8s API of a container)
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
 

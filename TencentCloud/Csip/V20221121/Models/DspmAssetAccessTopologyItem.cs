@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetAccessTopologyItem : AbstractModel
+    public class DspmAssetAccessTopologyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Asset account
         /// </summary>
-        [JsonProperty("AssetAccount")]
+        [Newtonsoft.Json.JsonProperty("AssetAccount")]
         public string AssetAccount{ get; set; }
 
         /// <summary>
         /// Host address
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Account type.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// Asset address
         /// </summary>
-        [JsonProperty("AssetIp")]
+        [Newtonsoft.Json.JsonProperty("AssetIp")]
         public string AssetIp{ get; set; }
 
         /// <summary>
         /// Origin ip address
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// Origin ip type
         /// </summary>
-        [JsonProperty("SourceIpType")]
+        [Newtonsoft.Json.JsonProperty("SourceIpType")]
         public string SourceIpType{ get; set; }
 
         /// <summary>
         /// Access frequency (times/day)
         /// </summary>
-        [JsonProperty("AccessFrequency")]
+        [Newtonsoft.Json.JsonProperty("AccessFrequency")]
         public DspmFrequency AccessFrequency{ get; set; }
 
         /// <summary>
         /// SQL execution frequency. Queries/hr.
         /// </summary>
-        [JsonProperty("ExecSQLFrequency")]
+        [Newtonsoft.Json.JsonProperty("ExecSQLFrequency")]
         public DspmFrequency ExecSQLFrequency{ get; set; }
 
         /// <summary>
         /// Access start time.
         /// </summary>
-        [JsonProperty("AccessBeginTime")]
+        [Newtonsoft.Json.JsonProperty("AccessBeginTime")]
         public string AccessBeginTime{ get; set; }
 
         /// <summary>
         /// Access end time
         /// </summary>
-        [JsonProperty("AccessEndTime")]
+        [Newtonsoft.Json.JsonProperty("AccessEndTime")]
         public string AccessEndTime{ get; set; }
 
         /// <summary>
         /// Number of account risks
         /// </summary>
-        [JsonProperty("AccountRisk")]
+        [Newtonsoft.Json.JsonProperty("AccountRisk")]
         public long? AccountRisk{ get; set; }
 
         /// <summary>
         /// Number of asset risks
         /// </summary>
-        [JsonProperty("AssetRisk")]
+        [Newtonsoft.Json.JsonProperty("AssetRisk")]
         public long? AssetRisk{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Identity type. null for non-identity accounts. 0: Undefined; 2: Long-term identity; 3: Temporary identity
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
         /// <summary>
         /// uin of the user belonging to the cloud account.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// User information to which it belongs.
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// Alarm count of the account
         /// </summary>
-        [JsonProperty("AccountAlarm")]
+        [Newtonsoft.Json.JsonProperty("AccountAlarm")]
         public long? AccountAlarm{ get; set; }
 
         /// <summary>
         /// Number of asset alarms
         /// </summary>
-        [JsonProperty("AssetAlarm")]
+        [Newtonsoft.Json.JsonProperty("AssetAlarm")]
         public long? AssetAlarm{ get; set; }
 
 

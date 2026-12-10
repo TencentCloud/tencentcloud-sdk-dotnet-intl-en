@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAIRecognitionTemplateRequest : AbstractModel
+    public class DeleteAIRecognitionTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a video content recognition template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

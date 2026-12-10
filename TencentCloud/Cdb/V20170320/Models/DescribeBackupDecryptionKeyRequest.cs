@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDecryptionKeyRequest : AbstractModel
+    public class DescribeBackupDecryptionKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, in the format such as cdb-fybaegd8. This matches the instance ID displayed on the TencentDB console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backup ID of the instance, which can be obtained through the [DescribeBackups](https://www.tencentcloud.com/document/api/236/15842?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// Backup type. data - data backup, binlog - log backup. The default value is data.
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
 

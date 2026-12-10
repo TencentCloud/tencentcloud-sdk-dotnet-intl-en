@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchSuspendIntegrationTasksRequest : AbstractModel
+    public class BatchSuspendIntegrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Task Type, 201 for real-time tasks, 202 for offline tasks
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Event Type (START, STOP, SUSPEND, SUSPEND_WITHOUT_SP, RESUME, COMMIT, TIMESTAMP)	
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// This batch operation involves tasks for auditing
         /// </summary>
-        [JsonProperty("TaskNames")]
+        [Newtonsoft.Json.JsonProperty("TaskNames")]
         public string[] TaskNames{ get; set; }
 
 

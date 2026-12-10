@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataTransformRequest : AbstractModel
+    public class CreateDataTransformRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task type. 1: Specify topic; 2: Dynamic creation. For details, please refer to Creating Processing Task Document (https://intl.cloud.tencent.com/document/product/614/63940?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("FuncType")]
+        [Newtonsoft.Json.JsonProperty("FuncType")]
         public long? FuncType{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Cannot contain character '|'
         /// -Longest 128 characters
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -55,14 +53,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -[Create a processing task](https://www.tencentcloud.com/document/product/614/63940?from_cn_redirect=1) 
         /// -[Function overview](https://www.tencentcloud.com/document/product/614/70395?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// Processing type.
         /// 1: Process preview using random data from the source log topic; 2: Process preview using user-defined test data; 3: Create real processing tasks.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
@@ -70,20 +68,20 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Target topic_id. Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// Alias limitation: 1. Cannot be an empty string. 2. Cannot contain the character '|'.
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: 1 (enabled) and 2 (disabled).
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// Test data for preview processing results
         /// Obtain the target log topic ID through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("PreviewLogStatistics")]
+        [Newtonsoft.Json.JsonProperty("PreviewLogStatistics")]
         public PreviewLogStatistic[] PreviewLogStatistics{ get; set; }
 
         /// <summary>
@@ -92,38 +90,38 @@ namespace TencentCloud.Cls.V20201016.Models
         /// false: Create a fallback logset and log topic and write to fallback topic.
         /// true: Discard log data.
         /// </summary>
-        [JsonProperty("BackupGiveUpData")]
+        [Newtonsoft.Json.JsonProperty("BackupGiveUpData")]
         public bool? BackupGiveUpData{ get; set; }
 
         /// <summary>
         /// Whether to enable service log shipping. Valid values: 1: disable; 2: enable.
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// Data processing type. Valid values: 0: standard processing task; 1: pre-processing task. A pre-processing task can process the collected logs and then write them into a log topic.
         /// </summary>
-        [JsonProperty("DataTransformType")]
+        [Newtonsoft.Json.JsonProperty("DataTransformType")]
         public ulong? DataTransformType{ get; set; }
 
         /// <summary>
         /// Log status of failed jobs, 1: not retain (default), 2: retain.
         /// </summary>
-        [JsonProperty("KeepFailureLog")]
+        [Newtonsoft.Json.JsonProperty("KeepFailureLog")]
         public ulong? KeepFailureLog{ get; set; }
 
         /// <summary>
         /// Field name of a failed log.
         /// </summary>
-        [JsonProperty("FailureLogKey")]
+        [Newtonsoft.Json.JsonProperty("FailureLogKey")]
         public string FailureLogKey{ get; set; }
 
         /// <summary>
         /// Specify the start time of data processing, a Unix second-level timestamp.
         /// -For any time range within the log topic lifecycle, if it exceeds the lifecycle, only process the part with data within the lifecycle.
         /// </summary>
-        [JsonProperty("ProcessFromTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ProcessFromTimestamp")]
         public ulong? ProcessFromTimestamp{ get; set; }
 
         /// <summary>
@@ -132,26 +130,26 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Cannot specify a future time
         /// -Leave blank to run constantly
         /// </summary>
-        [JsonProperty("ProcessToTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ProcessToTimestamp")]
         public ulong? ProcessToTimestamp{ get; set; }
 
         /// <summary>
         /// Preview a task (TaskType is 1 or 2) that is already created and used the capacity to associate with external data. This parameter is required.
         /// Data processing task ID - Search the data processing task list basic information (https://www.tencentcloud.com/document/product/614/72182?from_cn_redirect=1) to get the data processing task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Associated data source information
         /// </summary>
-        [JsonProperty("DataTransformSqlDataSources")]
+        [Newtonsoft.Json.JsonProperty("DataTransformSqlDataSources")]
         public DataTransformSqlDataSource[] DataTransformSqlDataSources{ get; set; }
 
         /// <summary>
         /// Set environment variable
         /// </summary>
-        [JsonProperty("EnvInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvInfos")]
         public EnvInfo[] EnvInfos{ get; set; }
 
 

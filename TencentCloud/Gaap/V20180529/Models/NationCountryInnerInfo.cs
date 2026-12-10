@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NationCountryInnerInfo : AbstractModel
+    public class NationCountryInnerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country name
         /// </summary>
-        [JsonProperty("NationCountryName")]
+        [Newtonsoft.Json.JsonProperty("NationCountryName")]
         public string NationCountryName{ get; set; }
 
         /// <summary>
         /// Country internal code
         /// </summary>
-        [JsonProperty("NationCountryInnerCode")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerCode")]
         public string NationCountryInnerCode{ get; set; }
 
 

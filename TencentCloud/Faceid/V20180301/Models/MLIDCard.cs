@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MLIDCard : AbstractModel
+    public class MLIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Identity card number
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// IKAD labor ID card
         /// MyKid Juvenile ID card
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Date of birth (currently this field only supports IKAD labor ID card and MyKad ID card)
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
 

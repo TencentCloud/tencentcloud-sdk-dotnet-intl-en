@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRouteTableRequest : AbstractModel
+    public class CreateRouteTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the VPC instance to be operated on. You can obtain the parameter value from the VpcId field in the returned result of DescribeVpcs API.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The route table name. The maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralSetting : AbstractModel
+    public class GeneralSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Static image overlay configuration.
         /// </summary>
-        [JsonProperty("StaticImageSettings")]
+        [Newtonsoft.Json.JsonProperty("StaticImageSettings")]
         public StaticImageSettings StaticImageSettings{ get; set; }
 
         /// <summary>
         /// Real-time graphic overlay configuration.
         /// </summary>
-        [JsonProperty("MotionGraphicsSettings")]
+        [Newtonsoft.Json.JsonProperty("MotionGraphicsSettings")]
         public MotionGraphicsSetting MotionGraphicsSettings{ get; set; }
 
         /// <summary>
         /// Thumbnail configuration
         /// </summary>
-        [JsonProperty("ThumbnailSettings")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailSettings")]
         public ThumbnailSettings ThumbnailSettings{ get; set; }
 
 

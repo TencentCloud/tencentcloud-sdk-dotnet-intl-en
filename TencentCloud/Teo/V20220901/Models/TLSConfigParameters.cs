@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TLSConfigParameters : AbstractModel
+    public class TLSConfigParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TLS version. At least one is required. If multiple versions are specified, they need to be consecutive version numbers. For example, if you enable TLS 1, 1.1, 1.2, and 1.3, you cannot only enable 1 and 1.2 while disabling 1.1. Valid values: <li>TLSv1: TLSv1 version</li><li>TLSv1.1: TLSv1.1 version</li><li>TLSv1.2: TLSv1.2 version</li><li>TLSv1.3: TLSv1.3 version.</li>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string[] Version{ get; set; }
 
         /// <summary>
         /// Cipher suite. For details, see [TLS version and cipher suite description](https://www.tencentcloud.com/document/product/1552/86545?from_cn_redirect=1). Valid values: <li>loose-v2023: loose-v2023 cipher suite;</li><li>general-v2023: general-v2023 cipher suite;</li><li>strict-v2023: strict-v2023 cipher suite.</li>
         /// </summary>
-        [JsonProperty("CipherSuite")]
+        [Newtonsoft.Json.JsonProperty("CipherSuite")]
         public string CipherSuite{ get; set; }
 
 

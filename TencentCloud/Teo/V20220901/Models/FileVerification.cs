@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileVerification : AbstractModel
+    public class FileVerification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The EdgeOne backend server will get the file verification information via http://{Host}{URL Path} (for example, http://www.example.com/.well-known/teo-verification/z12h416twn.txt). This field is the URL Path part you need to create, and Host is the current accelerated domain.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Verify the content of the file. You need to fill in the content of this field into the txt file returned by the Path field.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

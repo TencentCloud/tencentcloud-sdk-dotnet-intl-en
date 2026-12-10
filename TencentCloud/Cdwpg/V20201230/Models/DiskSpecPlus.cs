@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskSpecPlus : AbstractModel
+    public class DiskSpecPlus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of disks.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
         /// <summary>
         /// Maximum disk capacity.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// Minimum disk capacity.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public long? MinDiskSize{ get; set; }
 
         /// <summary>
         /// Disk type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Disk type details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskDesc")]
+        [Newtonsoft.Json.JsonProperty("DiskDesc")]
         public string DiskDesc{ get; set; }
 
         /// <summary>
         /// Model type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CvmClass")]
+        [Newtonsoft.Json.JsonProperty("CvmClass")]
         public string CvmClass{ get; set; }
 
 

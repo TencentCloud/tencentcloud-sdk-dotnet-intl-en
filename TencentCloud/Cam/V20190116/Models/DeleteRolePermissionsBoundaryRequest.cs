@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRolePermissionsBoundaryRequest : AbstractModel
+    public class DeleteRolePermissionsBoundaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role ID (either it or the role name must be entered)
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// Role name (either it or the role ID must be entered)
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

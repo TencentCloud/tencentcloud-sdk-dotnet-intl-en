@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDnsRecordsRequest : AbstractModel
+    public class DescribeDnsRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query filter
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public DnsRecordFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorts the order
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Valid values: `asc`, and `desc`.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// Valid values: `all`, and `any`.
         /// </summary>
-        [JsonProperty("Match")]
+        [Newtonsoft.Json.JsonProperty("Match")]
         public string Match{ get; set; }
 
         /// <summary>
         /// Limit on paginated queries. Default value: 100. Maximum value: 1000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset for paginated queries. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
 

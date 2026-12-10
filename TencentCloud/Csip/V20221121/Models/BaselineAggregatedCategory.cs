@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineAggregatedCategory : AbstractModel
+    public class BaselineAggregatedCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Basic information of the baseline subcategory (including category ID, name, and description).</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public BaselineCategory Category{ get; set; }
 
         /// <summary>
         /// <p>Distribution statistics of detection-failed items in this subcategory by risk level.</p>
         /// </summary>
-        [JsonProperty("NotPassItemRiskLevelStatistic")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemRiskLevelStatistic")]
         public BaselineRiskLevelStatistic[] NotPassItemRiskLevelStatistic{ get; set; }
 
         /// <summary>
         /// <p>Number of detection items with a PASS result in this subcategory.</p>
         /// </summary>
-        [JsonProperty("PassItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassItemCount")]
         public ulong? PassItemCount{ get; set; }
 
         /// <summary>
         /// <p>Number of detection items with NOT_PASS result in this subcategory.</p>
         /// </summary>
-        [JsonProperty("NotPassItemCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemCount")]
         public ulong? NotPassItemCount{ get; set; }
 
         /// <summary>
         /// <p>Pass rate of detection items under this subcategory, unit: percentage (0-100), rounded to two decimal places.</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public float? PassRate{ get; set; }
 
         /// <summary>
         /// <p>Whether the baseline category has been scanned</p>
         /// </summary>
-        [JsonProperty("Scanned")]
+        [Newtonsoft.Json.JsonProperty("Scanned")]
         public bool? Scanned{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupHealthInfo : AbstractModel
+    public class TargetGroupHealthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable the health check.
         /// </summary>
-        [JsonProperty("HealthCheckEnabled")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckEnabled")]
         public bool? HealthCheckEnabled{ get; set; }
 
         /// <summary>
         /// Target group ID in the format of lbtg- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// List of service health check statuses.
         /// </summary>
-        [JsonProperty("TargetHealthStatusInfos")]
+        [Newtonsoft.Json.JsonProperty("TargetHealthStatusInfos")]
         public TargetHealthStatusInfo[] TargetHealthStatusInfos{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// RemoveHeader: Delete HTTP Header.
         /// Forward action must include one of TargetGroup, Redirect, or FixedResponse, and the execution order is placed last.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

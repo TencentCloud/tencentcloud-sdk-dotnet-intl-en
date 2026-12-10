@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAILinkSettingRequest : AbstractModel
+    public class ModifyAILinkSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0: Turn off the AI-Link engine, 1: Turn on the AI-Link engine</p>
         /// </summary>
-        [JsonProperty("AILinkEnable")]
+        [Newtonsoft.Json.JsonProperty("AILinkEnable")]
         public ulong? AILinkEnable{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Deep mode 0-Off 1-On</p>
         /// </summary>
-        [JsonProperty("RuleScopeDeep")]
+        [Newtonsoft.Json.JsonProperty("RuleScopeDeep")]
         public ulong? RuleScopeDeep{ get; set; }
 
         /// <summary>
         /// <p>Balanced mode. 0: off; 1: on</p>
         /// </summary>
-        [JsonProperty("RuleScopeBalanced")]
+        [Newtonsoft.Json.JsonProperty("RuleScopeBalanced")]
         public ulong? RuleScopeBalanced{ get; set; }
 
         /// <summary>
         /// <p>Precision mode 0-Disable 1-Enable</p>
         /// </summary>
-        [JsonProperty("RuleScopePrecise")]
+        [Newtonsoft.Json.JsonProperty("RuleScopePrecise")]
         public ulong? RuleScopePrecise{ get; set; }
 
         /// <summary>
         /// <p>1 for all professional/flagship edition hosts, 0 for the selected host list</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Selected host Quuid list (required when Scope=0)</p>
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         [System.Obsolete]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// <p>Exclusion host Quuid list (this parameter is valid only when Scope=1)</p>
         /// </summary>
-        [JsonProperty("ExcludeQuuids")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuids")]
         [System.Obsolete]
         public string[] ExcludeQuuids{ get; set; }
 
         /// <summary>
         /// <p>Automatic inclusion of new assets: 0 excludes, 1 includes</p>
         /// </summary>
-        [JsonProperty("AutoInclude")]
+        [Newtonsoft.Json.JsonProperty("AutoInclude")]
         public ulong? AutoInclude{ get; set; }
 
         /// <summary>
         /// <p>Tag ID</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>0,1</p><p>Enumeration values:</p><ul><li>0: Partial</li><li>1: All</li></ul>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public ulong? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>Exclude Cluster ID</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDs")]
         public string[] ExcludeClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Instance ID exclusion</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIds")]
         public string[] ExcludeInstanceIds{ get; set; }
 
 

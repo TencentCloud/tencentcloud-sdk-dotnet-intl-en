@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Canvas : AbstractModel
+    public class Canvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,21 +28,21 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>White: white background</li>
         /// Default value: Black.
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// Canvas width, i.e., the output video width. Value range: 0–3840. Unit: px.
         /// Default value: 0, which means the video width is the same as that of the first video clip on the first video track.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Canvas height, i.e. the height (or long side) of the output video. Value range: 0–3840. Unit: px.
         /// Default value: 0, which means the video height is the same as that of the first video clip on the first video track.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

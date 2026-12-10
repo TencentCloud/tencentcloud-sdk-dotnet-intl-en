@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountDetailInfo : AbstractModel
+    public class AccountDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserDescription")]
+        [Newtonsoft.Json.JsonProperty("UserDescription")]
         public string UserDescription{ get; set; }
 
 

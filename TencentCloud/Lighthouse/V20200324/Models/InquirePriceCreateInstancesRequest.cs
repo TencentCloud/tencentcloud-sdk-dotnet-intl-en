@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateInstancesRequest : AbstractModel
+    public class InquirePriceCreateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance package ID.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Parameter setting for prepaid mode. This parameter can specify the purchase period, whether to enable auto-renewal, and other attributes of the yearly/monthly subscribed instances.
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// Number of instances to be created. Default value: 1.
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// Application image ID, which is required if a paid application image is used and can be obtained from the `BlueprintId` returned by the [DescribeBlueprints](https://intl.cloud.tencent.com/document/product/1207/47689?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
 

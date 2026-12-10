@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceGroupNewRequest : AbstractModel
+    public class DescribeResourceGroupNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query type. Network–VPC; business recognition–resource; resource tag–tag
         /// </summary>
-        [JsonProperty("QueryType")]
+        [Newtonsoft.Json.JsonProperty("QueryType")]
         public string QueryType{ get; set; }
 
         /// <summary>
         /// Asset group ID, 0: all asset group IDs
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// all: all, including subgroups; own: my asset groups only
         /// </summary>
-        [JsonProperty("ShowType")]
+        [Newtonsoft.Json.JsonProperty("ShowType")]
         public string ShowType{ get; set; }
 
 

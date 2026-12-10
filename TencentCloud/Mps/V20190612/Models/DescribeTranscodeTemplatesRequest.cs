@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeTemplatesRequest : AbstractModel
+    public class DescribeTranscodeTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID filter of transcoding templates. Array length limit: 100.
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public long?[] Definitions{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Preset: Preset template;</li>
         /// <li>Custom: Custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Video: Video container format that can contain both video stream and audio stream;</li>
         /// <li>PureAudio: Audio container format that can contain only audio stream.</li>
         /// </summary>
-        [JsonProperty("ContainerType")]
+        [Newtonsoft.Json.JsonProperty("ContainerType")]
         public string ContainerType{ get; set; }
 
         /// <summary>
@@ -51,19 +49,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Common: Common transcoding template;</li>
         /// <li>TEHD: TESHD template.</li>
         /// </summary>
-        [JsonProperty("TEHDType")]
+        [Newtonsoft.Json.JsonProperty("TEHDType")]
         public string TEHDType{ get; set; }
 
         /// <summary>
         /// Paging offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Enhance: Audio/Video enhancement template.</li>
         /// This parameter is left empty by default, which indicates to return all types of templates.
         /// </summary>
-        [JsonProperty("TranscodeType")]
+        [Newtonsoft.Json.JsonProperty("TranscodeType")]
         public string TranscodeType{ get; set; }
 
         /// <summary>
         /// Filter condition for transcoding template identifiers, with a length limit of 64 characters.	
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// educational_video: Education: At the time of compression, emphasis is placed on the clarity and readability of text and images to help students better understand the content, ensuring that the teaching content is clearly conveyed. 
         /// no_config: Not configured.
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// low_compress: Image quality priority: Priority is given to ensuring image quality, and the size of compressed files may be relatively large. Only audio and video TSC transcoding fees are charged for this policy. 
         /// no_config: Not configured.
         /// </summary>
-        [JsonProperty("CompressType")]
+        [Newtonsoft.Json.JsonProperty("CompressType")]
         public string CompressType{ get; set; }
 
         /// <summary>
@@ -117,7 +115,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>LQ_material: low-definition material/old video restoration. It enhances overall resolution, and solves issues of old videos, such as low resolution, blur, distortion, scratches, and color temperature due to their age.</li>
         /// <li>lecture: live shows, e-commerce, conferences, and lectures. It improves the face display effect and performs specific optimizations, including face region enhancement, noise reduction, and artifacts removal, for scenarios involving human explanation, such as live shows, e-commerce, conferences, and lectures.</li>
         /// </summary>
-        [JsonProperty("EnhanceSceneType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceSceneType")]
         public string EnhanceSceneType{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>TEHD-100: top speed codec video transcoding.</li>
         /// <li>TEHD-200: top speed codec audio transcoding.</li>
         /// </summary>
-        [JsonProperty("EnhanceTranscodeType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceTranscodeType")]
         public string EnhanceTranscodeType{ get; set; }
 
         /// <summary>
@@ -135,7 +133,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AudioEnhance (audio enhancement only).</li>
         /// <li>VideoAudioEnhance: video and audio enhancement included.</li>
         /// </summary>
-        [JsonProperty("EnhanceType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceType")]
         public string EnhanceType{ get; set; }
 
 

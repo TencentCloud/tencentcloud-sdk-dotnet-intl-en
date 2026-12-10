@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamProcessErrorInfo : AbstractModel
+    public class LiveStreamProcessErrorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0: no error;</li>
         /// <li>Non-zero indicates an error. Refer to Message for error information.</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

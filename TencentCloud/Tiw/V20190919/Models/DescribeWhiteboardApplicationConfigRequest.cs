@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhiteboardApplicationConfigRequest : AbstractModel
+    public class DescribeWhiteboardApplicationConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// recording: Real-time recording.
         /// transcode: Document transcoding.
         /// </summary>
-        [JsonProperty("TaskTypes")]
+        [Newtonsoft.Json.JsonProperty("TaskTypes")]
         public string[] TaskTypes{ get; set; }
 
         /// <summary>
         /// SdkAppIds to be used to query configurations.
         /// </summary>
-        [JsonProperty("SdkAppIds")]
+        [Newtonsoft.Json.JsonProperty("SdkAppIds")]
         public long?[] SdkAppIds{ get; set; }
 
 

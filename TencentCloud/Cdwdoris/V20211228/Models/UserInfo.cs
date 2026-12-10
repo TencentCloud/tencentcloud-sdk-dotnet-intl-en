@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserInfo : AbstractModel
+    public class UserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// The IP address of the user link
         /// </summary>
-        [JsonProperty("WhiteHost")]
+        [Newtonsoft.Json.JsonProperty("WhiteHost")]
         public string WhiteHost{ get; set; }
 
         /// <summary>
         /// IP address of the user link before modification
         /// </summary>
-        [JsonProperty("OldWhiteHost")]
+        [Newtonsoft.Json.JsonProperty("OldWhiteHost")]
         public string OldWhiteHost{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Original password
         /// </summary>
-        [JsonProperty("OldPwd")]
+        [Newtonsoft.Json.JsonProperty("OldPwd")]
         public string OldPwd{ get; set; }
 
         /// <summary>
         /// UIN of the bound sub-user
         /// </summary>
-        [JsonProperty("CamUin")]
+        [Newtonsoft.Json.JsonProperty("CamUin")]
         public string CamUin{ get; set; }
 
         /// <summary>
         /// Ranger group id list
         /// </summary>
-        [JsonProperty("CamRangerGroupIds")]
+        [Newtonsoft.Json.JsonProperty("CamRangerGroupIds")]
         public long?[] CamRangerGroupIds{ get; set; }
 
 

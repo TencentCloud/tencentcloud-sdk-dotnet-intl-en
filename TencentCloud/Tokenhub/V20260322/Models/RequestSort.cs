@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestSort : AbstractModel
+    public class RequestSort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sorting field name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Sorting order. Value: ASC (ascending), DESC (descending).
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

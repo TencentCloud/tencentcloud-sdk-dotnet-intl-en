@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpartaProtectionInfoRequest : AbstractModel
+    public class DescribeSpartaProtectionInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// Instance
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

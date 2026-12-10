@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApproveMNPPaymentOpenRes : AbstractModel
+    public class ApproveMNPPaymentOpenRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Execution result of the API operation. Valid values: true: Operation succeeded; false: Operation failed.</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// <p>The unique ID of the mini program payment activation. Used for the API where the superapp actively disables mini program payment.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
 

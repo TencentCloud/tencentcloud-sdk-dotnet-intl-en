@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneDomain : AbstractModel
+    public class ZoneDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Custom or Preset</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Domain name.</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>Domain name status</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Bound environment slug. Default value: Production</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// <p>Site ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Acceleration region</p>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <p>CNAME</p>
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// <p>Primary domain name.</p>
         /// </summary>
-        [JsonProperty("MainDomain")]
+        [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }
 
         /// <summary>
         /// <p>IPv6</p>
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public SwitchConfig Ipv6{ get; set; }
 
         /// <summary>
         /// <p>HTTP/2</p>
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public SwitchConfig Http2{ get; set; }
 
         /// <summary>
         /// <p>OCSP</p>
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public SwitchConfig OcspStapling{ get; set; }
 
         /// <summary>
         /// <p>Force HTTPS</p>
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirectConfig ForceRedirect{ get; set; }
 
         /// <summary>
         /// <p>HSTS</p>
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public HstsConfig Hsts{ get; set; }
 
         /// <summary>
         /// <p>Ownership verification</p>
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudFunctionItem : AbstractModel
+    public class CloudFunctionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud function name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Function status
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Cloud function type
         /// </summary>
-        [JsonProperty("FunctionType")]
+        [Newtonsoft.Json.JsonProperty("FunctionType")]
         public string FunctionType{ get; set; }
 
         /// <summary>
         /// Resource tag
         /// </summary>
-        [JsonProperty("InstanceTag")]
+        [Newtonsoft.Json.JsonProperty("InstanceTag")]
         public string InstanceTag{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Custom domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// Displayed content of function status
         /// </summary>
-        [JsonProperty("InstanceStatusDisplay")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDisplay")]
         public string InstanceStatusDisplay{ get; set; }
 
         /// <summary>
         /// Core asset tag
         /// </summary>
-        [JsonProperty("CoreAssetFlag")]
+        [Newtonsoft.Json.JsonProperty("CoreAssetFlag")]
         public string CoreAssetFlag{ get; set; }
 
         /// <summary>
         /// Public network access URL
         /// </summary>
-        [JsonProperty("PublicURL")]
+        [Newtonsoft.Json.JsonProperty("PublicURL")]
         public string PublicURL{ get; set; }
 
         /// <summary>
         /// VPC access URL
         /// </summary>
-        [JsonProperty("PrivateURL")]
+        [Newtonsoft.Json.JsonProperty("PrivateURL")]
         public string PrivateURL{ get; set; }
 
         /// <summary>
         /// Account
         /// </summary>
-        [JsonProperty("AccountInfo")]
+        [Newtonsoft.Json.JsonProperty("AccountInfo")]
         public string AccountInfo{ get; set; }
 
 

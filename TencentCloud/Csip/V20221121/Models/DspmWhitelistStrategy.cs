@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmWhitelistStrategy : AbstractModel
+    public class DspmWhitelistStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Allowlist policy id</p>
         /// </summary>
-        [JsonProperty("WhitelistStrategyId")]
+        [Newtonsoft.Json.JsonProperty("WhitelistStrategyId")]
         public string WhitelistStrategyId{ get; set; }
 
         /// <summary>
         /// <p>Policy type</p>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// <p>Allowlist policy name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Policy type</p>
         /// </summary>
-        [JsonProperty("StrategyCategory")]
+        [Newtonsoft.Json.JsonProperty("StrategyCategory")]
         public string StrategyCategory{ get; set; }
 
         /// <summary>
         /// <p>Policy rule</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Modification time.</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>Asset id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>Account</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// <p>Host</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>Policy rule content description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Allowlist type. risk - risk allowlist; alarm - alarm allowlist.</p>
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// <p>app id of the asset's associated account</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Account nickname</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>uin of the associated account of the asset</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Type of allowlist</p>
         /// </summary>
-        [JsonProperty("WhitelistType")]
+        [Newtonsoft.Json.JsonProperty("WhitelistType")]
         public string WhitelistType{ get; set; }
 
 

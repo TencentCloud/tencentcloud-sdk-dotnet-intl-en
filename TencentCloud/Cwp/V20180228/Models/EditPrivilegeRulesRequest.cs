@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditPrivilegeRulesRequest : AbstractModel
+    public class EditPrivilegeRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID (Leave it blank when adding rules.)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Client ID array
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// Host IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Whether it is a S permission process
         /// </summary>
-        [JsonProperty("SMode")]
+        [Newtonsoft.Json.JsonProperty("SMode")]
         public ulong? SMode{ get; set; }
 
         /// <summary>
         /// Whether the rule is global (not global by default)
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// ID of the associated event when the user clicks Add to Allowlist on the event list and details page (leave this parameter blank for rule addition)
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

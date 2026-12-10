@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlignmentItem : AbstractModel
+    public class AlignmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TimeBeginMs")]
+        [Newtonsoft.Json.JsonProperty("TimeBeginMs")]
         public ulong? TimeBeginMs{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TimeEndMs")]
+        [Newtonsoft.Json.JsonProperty("TimeEndMs")]
         public ulong? TimeEndMs{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TextBegin")]
+        [Newtonsoft.Json.JsonProperty("TextBegin")]
         public ulong? TextBegin{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TextEnd")]
+        [Newtonsoft.Json.JsonProperty("TextEnd")]
         public ulong? TextEnd{ get; set; }
 
 

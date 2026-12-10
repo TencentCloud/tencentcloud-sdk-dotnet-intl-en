@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCatalogRequest : AbstractModel
+    public class DeleteCatalogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Data catalog name
+        /// Data catalog name.
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
-        /// Unique id of the workspace where the call is made
+        /// Unique id of the workspace where the call is made.
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+        /// Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
-        /// Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+        /// Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
 

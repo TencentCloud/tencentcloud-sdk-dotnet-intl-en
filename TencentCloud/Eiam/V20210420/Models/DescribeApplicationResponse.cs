@@ -17,122 +17,120 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationResponse : AbstractModel
+    public class DescribeApplicationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Displayed application name, which can contain up to 64 characters and is the same as the application name by default.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Last modification time of the application in ISO 8601 format.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastModifiedDate")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedDate")]
         public string LastModifiedDate{ get; set; }
 
         /// <summary>
         /// Client ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Application type, i.e., the application template type selected during application creation.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// Application creation time in ISO 8601 format.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public string CreatedDate{ get; set; }
 
         /// <summary>
         /// Application ID, which is globally unique.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Token validity period in seconds.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TokenExpired")]
+        [Newtonsoft.Json.JsonProperty("TokenExpired")]
         public long? TokenExpired{ get; set; }
 
         /// <summary>
         /// Client secret.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
         /// <summary>
         /// Public key information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// Authorization address.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthorizeUrl")]
+        [Newtonsoft.Json.JsonProperty("AuthorizeUrl")]
         public string AuthorizeUrl{ get; set; }
 
         /// <summary>
         /// Access address of the application icon image.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// Security level.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecureLevel")]
+        [Newtonsoft.Json.JsonProperty("SecureLevel")]
         public string SecureLevel{ get; set; }
 
         /// <summary>
         /// Application status.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppStatus")]
+        [Newtonsoft.Json.JsonProperty("AppStatus")]
         public bool? AppStatus{ get; set; }
 
         /// <summary>
         /// Description.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

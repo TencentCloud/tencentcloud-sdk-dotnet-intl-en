@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePackageInfo : AbstractModel
+    public class ResourcePackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Package type</p><p>Enumeration values:</p><ul><li>1: Free edition</li><li>2: Pro edition</li><li>3: Enterprise edition</li></ul>
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public ulong? PackageType{ get; set; }
 
         /// <summary>
         /// <p>Total resource package quantity</p>
         /// </summary>
-        [JsonProperty("ResourceTotal")]
+        [Newtonsoft.Json.JsonProperty("ResourceTotal")]
         public long? ResourceTotal{ get; set; }
 
         /// <summary>
         /// <p>Resource package usage</p>
         /// </summary>
-        [JsonProperty("ResourceUsage")]
+        [Newtonsoft.Json.JsonProperty("ResourceUsage")]
         public float? ResourceUsage{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base capacity.</p>
         /// </summary>
-        [JsonProperty("KnowledgeCapacity")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeCapacity")]
         public float? KnowledgeCapacity{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base amount</p>
         /// </summary>
-        [JsonProperty("KnowledgeUsage")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeUsage")]
         public float? KnowledgeUsage{ get; set; }
 
         /// <summary>
         /// <p>Resource pack status</p><p>Enumeration values:</p><ul><li>1: Normal</li><li>3: Expired</li><li>4: About to expire</li></ul>
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiParagraphInfo : AbstractModel
+    public class AiParagraphInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Segment summary.
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// Segment title.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Segment keyword.
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// Starting time point of the segment, in seconds.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// End time point of the segment, in seconds.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordBackupTemplateModify : AbstractModel
+    public class UpdateRecordBackupTemplateModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name (not required if you do not rename)
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Cloud upload time period (settings can be done by week. Multiple time periods can be set for each day, with each time period not less than 10 minutes)
         /// </summary>
-        [JsonProperty("TimeSections")]
+        [Newtonsoft.Json.JsonProperty("TimeSections")]
         public RecordTemplateTimeSections[] TimeSections{ get; set; }
 
         /// <summary>
         /// Recording time period (set by week. Multiple time periods can be set each day, each not less than 10 minutes)
         /// </summary>
-        [JsonProperty("DevTimeSections")]
+        [Newtonsoft.Json.JsonProperty("DevTimeSections")]
         public RecordTemplateTimeSections[] DevTimeSections{ get; set; }
 
         /// <summary>
         /// Cloud speed multiplication (supports 1x, 2x, and 4x).
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
 

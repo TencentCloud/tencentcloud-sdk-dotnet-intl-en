@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskCenterRiskStatusRequest : AbstractModel
+    public class ModifyRiskCenterRiskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risky Asset Related Data
         /// </summary>
-        [JsonProperty("RiskStatusKeys")]
+        [Newtonsoft.Json.JsonProperty("RiskStatusKeys")]
         public RiskCenterStatusKey[] RiskStatusKeys{ get; set; }
 
         /// <summary>
         /// Disposition status. 1: Handled; 2: Ignored; 3: Cancel disposed; 4: Cancel ignored.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Risk Type. 0: Port Risk; 1: Vulnerability Risk; 2: Weak Password Risk; 3: Web Sites Content Risk; 4: Configuration Risk; 5: Exposed Risk Service
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

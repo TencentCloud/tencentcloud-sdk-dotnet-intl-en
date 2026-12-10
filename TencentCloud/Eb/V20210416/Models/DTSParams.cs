@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DTSParams : AbstractModel
+    public class DTSParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

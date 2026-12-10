@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkflowRunRequest : AbstractModel
+    public class CreateWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID. For how to obtain it, see <a href="https://www.tencentcloud.com/document/product/1759/109469?from_cn_redirect=1#4eecb8c1-6ce4-45f5-8fa2-b269449d8efa">AppId</a></p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Execution environment. 1: Development domain, 2: Production domain</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public ulong? Domain{ get; set; }
 
         /// <summary>
         /// <p>User input.</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>API parameter configuration</p>
         /// </summary>
-        [JsonProperty("CustomVariableList")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableList")]
         public CustomVariable[] CustomVariableList{ get; set; }
 
         /// <summary>
         /// <p>uid</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

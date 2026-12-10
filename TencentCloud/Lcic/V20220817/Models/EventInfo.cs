@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventInfo : AbstractModel
+    public class EventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Unix timestamp (seconds) when the event occurred.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
@@ -42,14 +40,14 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// `VisibleOn`: The page is visible.
         /// `VisibleOff`: The page is invisible.
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// The details of the event, including the room ID and the user to whom the event occurred.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventData")]
+        [Newtonsoft.Json.JsonProperty("EventData")]
         public EventDataInfo EventData{ get; set; }
 
 

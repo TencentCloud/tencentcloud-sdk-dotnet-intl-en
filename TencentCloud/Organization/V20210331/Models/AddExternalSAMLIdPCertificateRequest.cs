@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddExternalSAMLIdPCertificateRequest : AbstractModel
+    public class AddExternalSAMLIdPCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// X509 certificate in PEM format, provided by the SAML identity provider.
         /// </summary>
-        [JsonProperty("X509Certificate")]
+        [Newtonsoft.Json.JsonProperty("X509Certificate")]
         public string X509Certificate{ get; set; }
 
 

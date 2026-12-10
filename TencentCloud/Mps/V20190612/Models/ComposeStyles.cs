@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeStyles : AbstractModel
+    public class ComposeStyles : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The style ID, which identifies an element style.
         /// Note: The style ID can be up to 32 characters long and can contain letters, digits, and special characters -_
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// The type. Valid values:
         /// <li>`Subtitle`: The subtitle style. </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The subtitle style details. This parameter is valid if `Type` is `Subtitle`.
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public ComposeSubtitleStyle Subtitle{ get; set; }
 
 

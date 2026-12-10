@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulInfoRequest : AbstractModel
+    public class ExportVulInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
 

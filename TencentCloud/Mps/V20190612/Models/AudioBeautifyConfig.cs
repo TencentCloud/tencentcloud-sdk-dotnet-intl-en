@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioBeautifyConfig : AbstractModel
+    public class AudioBeautifyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Capability configuration switch. Available values: </p><li>ON: Enable;</li><li>OFF: Disable.</li>Default value: ON.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Type, multiple selections allowed. Available values:</p><li>declick: noise removal</li><li>deesser: de-ess</li>Default value: declick.
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
 

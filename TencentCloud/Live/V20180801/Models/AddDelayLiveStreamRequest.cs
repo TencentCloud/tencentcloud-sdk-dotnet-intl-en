@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDelayLiveStreamRequest : AbstractModel
+    public class AddDelayLiveStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push path, which is the same as the `AppName` in push and playback addresses and is `live` by default.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Delay time in seconds, up to 600s.
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public ulong? DelayTime{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1. The configuration will expire after 7 days by default and can last up to 7 days.
         /// 2. The Beijing time is in UTC+8. This value should be in the format as required by ISO 8601. For more information, please see [ISO Date and Time Format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#iso-.E6.97.A5.E6.9C.9F.E6.A0.BC.E5.BC.8F).
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

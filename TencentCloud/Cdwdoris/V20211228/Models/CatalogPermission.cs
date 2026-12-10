@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CatalogPermission : AbstractModel
+    public class CatalogPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// catalog Name
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// catalog permission
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
 

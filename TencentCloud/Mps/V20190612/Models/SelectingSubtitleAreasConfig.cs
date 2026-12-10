@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectingSubtitleAreasConfig : AbstractModel
+    public class SelectingSubtitleAreasConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Automatically select a custom region.
         /// For the selected areas, the AI model is used to automatically detect and extract the target content.
         /// </summary>
-        [JsonProperty("AutoAreas")]
+        [Newtonsoft.Json.JsonProperty("AutoAreas")]
         public EraseArea[] AutoAreas{ get; set; }
 
         /// <summary>
         /// Width of the sample video or image, in pixels.
         /// </summary>
-        [JsonProperty("SampleWidth")]
+        [Newtonsoft.Json.JsonProperty("SampleWidth")]
         public ulong? SampleWidth{ get; set; }
 
         /// <summary>
         /// Height of the sample video or image, in pixels.
         /// </summary>
-        [JsonProperty("SampleHeight")]
+        [Newtonsoft.Json.JsonProperty("SampleHeight")]
         public ulong? SampleHeight{ get; set; }
 
 

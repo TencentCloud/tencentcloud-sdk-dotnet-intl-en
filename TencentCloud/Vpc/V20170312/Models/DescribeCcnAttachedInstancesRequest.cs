@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnAttachedInstancesRequest : AbstractModel
+    public class DescribeCcnAttachedInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The returned quantity
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`instance-region` - String - The associated instance region. </li>
         /// <li>`instance-id` - String - The instance ID of the associated instance. </li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The ID of the CCN instance
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// The order field supports `CcnId`, `InstanceType`, `InstanceId`, `InstanceName`, `InstanceRegion`, `AttachedTime`, and `State`.
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// Order methods. Ascending: `ASC`, Descending: `DESC`.
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

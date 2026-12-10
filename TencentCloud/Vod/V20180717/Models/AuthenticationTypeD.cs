@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticationTypeD : AbstractModel
+    public class AuthenticationTypeD : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key used for signature calculation.
         /// Only allow upper- and lower-case letters and digits, with a length of 6–32 characters.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Signature expiration time setting;
         /// In seconds. Maximum settable value: 630720000.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// List of filename extensions for authentication/no authentication settings;
         /// If it contains the character *, it indicates all files.
         /// </summary>
-        [JsonProperty("FileExtensions")]
+        [Newtonsoft.Json.JsonProperty("FileExtensions")]
         public string[] FileExtensions{ get; set; }
 
         /// <summary>
         /// whitelist: allowlist, means to authenticate all types except those in the FileExtensions list;
         /// blacklist: blocklist, means authentication is only applicable to the types in FileExtensions.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
         /// Signature parameter name settings;
         /// Only allow upper- and lower-case letters, digits, or underscores, with a length of 1–100 characters. It cannot start with a digit.
         /// </summary>
-        [JsonProperty("SignParam")]
+        [Newtonsoft.Json.JsonProperty("SignParam")]
         public string SignParam{ get; set; }
 
         /// <summary>
         /// Timestamp parameter name settings;
         /// Only allow upper- and lower-case letters, digits, or underscores, with a length of 1–100 characters. It cannot start with a digit.
         /// </summary>
-        [JsonProperty("TimeParam")]
+        [Newtonsoft.Json.JsonProperty("TimeParam")]
         public string TimeParam{ get; set; }
 
         /// <summary>
@@ -71,14 +69,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>dec: decimal</li>
         /// <li>hex: hexadecimal</li>
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// Secondary key for signature calculation.
         /// Only allow upper- and lower-case letters and digits, with a length of 6–32 characters.
         /// </summary>
-        [JsonProperty("BackupSecretKey")]
+        [Newtonsoft.Json.JsonProperty("BackupSecretKey")]
         public string BackupSecretKey{ get; set; }
 
 

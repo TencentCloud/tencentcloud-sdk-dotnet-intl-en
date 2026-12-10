@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CardVerifyResult : AbstractModel
+    public class CardVerifyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the authentication or OCR process is successful.
         /// </summary>
-        [JsonProperty("IsPass")]
+        [Newtonsoft.Json.JsonProperty("IsPass")]
         public bool? IsPass{ get; set; }
 
         /// <summary>
         /// Whether the user modified the card recognition result
         /// </summary>
-        [JsonProperty("IsEdit")]
+        [Newtonsoft.Json.JsonProperty("IsEdit")]
         public bool? IsEdit{ get; set; }
 
         /// <summary>
         /// The download URL of the video used for identity document verification, which is valid for 10 minutes. This parameter is returned only if video-based identity document verification is enabled.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CardVideo")]
+        [Newtonsoft.Json.JsonProperty("CardVideo")]
         public FileInfo CardVideo{ get; set; }
 
         /// <summary>
         /// The download URL of the identity document image, which is valid for 10 minutes.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CardImage")]
+        [Newtonsoft.Json.JsonProperty("CardImage")]
         public FileInfo CardImage{ get; set; }
 
         /// <summary>
@@ -149,26 +147,26 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - NationalityCode (string): Country/region code.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CardInfoOcrJson")]
+        [Newtonsoft.Json.JsonProperty("CardInfoOcrJson")]
         public FileInfo CardInfoOcrJson{ get; set; }
 
         /// <summary>
         /// The request ID of a single process.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// The recognition results of ID card
         /// </summary>
-        [JsonProperty("CardInfo")]
+        [Newtonsoft.Json.JsonProperty("CardInfo")]
         [System.Obsolete]
         public CardInfo CardInfo{ get; set; }
 
         /// <summary>
         /// License OCR result
         /// </summary>
-        [JsonProperty("NormalCardInfo")]
+        [Newtonsoft.Json.JsonProperty("NormalCardInfo")]
         public NormalCardInfo NormalCardInfo{ get; set; }
 
         /// <summary>
@@ -183,19 +181,19 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -8102 Alarm for document information consistency verification,
         /// -9109 This capability is not enabled.
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// Details of the OCR modifications for this EKYC card, when the user manually modifies the card recognition results (IsEdit=true), EditDetails will return the modified fields. When IsEdit=false, EditDetails is empty.
         /// </summary>
-        [JsonProperty("EditDetails")]
+        [Newtonsoft.Json.JsonProperty("EditDetails")]
         public EditDetail[] EditDetails{ get; set; }
 
         /// <summary>
         /// Detected card type. Returns the corresponding document type combining country or region name and document type. Enums: Passport, IndonesiaIDCard, MalaysiaIDCard, SingaporeIDCard, ThailandIDCard, ThailandPinkCard, VietnamIDCard, MyanmarDriverLicense, HongKongIDCard, MacaoIDCard, TaiwanIDCard, HmtTravelPermit, HmtMainlandTravelPermit, HmtResidencePermit, HmtResidencePermitBack, MainlandIDCard, MainlandIDCardBack, MainlandTempIDCard, MainlandTempIDCardBack, BrazilIDCard, BrazilIDCardBack, BrazilRNM, BrazilRNMBack, BrazilRNE, BrazilDriverLicense, BrazilDriverLicenseBack, MexicoVoterCard, PhilippinesUMID, PhilippinesDriverLicense, PhilippinesVoteID, PhilippinesSSSID, PhilippinesTINID, PhilippinesNationalID, PhilippinesPRCID, PhilippinesPostalID, PhilippinesHealthCard, Other.
         /// </summary>
-        [JsonProperty("DetectedCardType")]
+        [Newtonsoft.Json.JsonProperty("DetectedCardType")]
         public string DetectedCardType{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMailProfileRequest : AbstractModel
+    public class CreateMailProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Email configuration.
         /// </summary>
-        [JsonProperty("ProfileInfo")]
+        [Newtonsoft.Json.JsonProperty("ProfileInfo")]
         public ProfileInfo ProfileInfo{ get; set; }
 
         /// <summary>
         /// Configuration level. Valid values: `User` (user-level), `Instance` (instance-level). For database inspection emails, it should be `User`. For scheduled task emails, it should be `Instance`.
         /// </summary>
-        [JsonProperty("ProfileLevel")]
+        [Newtonsoft.Json.JsonProperty("ProfileLevel")]
         public string ProfileLevel{ get; set; }
 
         /// <summary>
         /// Configuration name, which needs to be unique. For database inspection emails, this name can be customized as needed. For scheduled task emails, the name should be in the format of "scheduler_" + {instanceId}, such as "schduler_cdb-test".
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// Configuration type. Valid values: `dbScan_mail_configuration` (email configuration of the database inspection report), `scheduler_mail_configuration` (email configuration of the scheduled task report).
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TDSQL-C for MySQL).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Instance ID bound with the configuration, which is set when the configuration level is `Instance`. Only one instance can be bound at a time. When the configuration level is `User`, leave this parameter empty.
         /// </summary>
-        [JsonProperty("BindInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("BindInstanceIds")]
         public string[] BindInstanceIds{ get; set; }
 
 

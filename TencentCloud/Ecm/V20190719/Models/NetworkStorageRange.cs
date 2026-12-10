@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkStorageRange : AbstractModel
+    public class NetworkStorageRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network bandwidth cap
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// Upper limit of the data disk size
         /// </summary>
-        [JsonProperty("MaxSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSystemDiskSize")]
         public long? MaxSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Lower limit of the network bandwidth
         /// </summary>
-        [JsonProperty("MinBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MinBandwidth")]
         public long? MinBandwidth{ get; set; }
 
         /// <summary>
         /// Lower limit of the data disk size
         /// </summary>
-        [JsonProperty("MinSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinSystemDiskSize")]
         public long? MinSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Maximum data disk size
         /// </summary>
-        [JsonProperty("MaxDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDataDiskSize")]
         public long? MaxDataDiskSize{ get; set; }
 
         /// <summary>
         /// Minimum data disk size
         /// </summary>
-        [JsonProperty("MinDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDataDiskSize")]
         public long? MinDataDiskSize{ get; set; }
 
         /// <summary>
         /// Suggested bandwidth
         /// </summary>
-        [JsonProperty("SuggestBandwidth")]
+        [Newtonsoft.Json.JsonProperty("SuggestBandwidth")]
         public long? SuggestBandwidth{ get; set; }
 
         /// <summary>
         /// Suggested disk size
         /// </summary>
-        [JsonProperty("SuggestDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SuggestDataDiskSize")]
         public long? SuggestDataDiskSize{ get; set; }
 
         /// <summary>
         /// Suggested system disk size
         /// </summary>
-        [JsonProperty("SuggestSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SuggestSystemDiskSize")]
         public long? SuggestSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Peak number of CPU cores
         /// </summary>
-        [JsonProperty("MaxVcpu")]
+        [Newtonsoft.Json.JsonProperty("MaxVcpu")]
         public long? MaxVcpu{ get; set; }
 
         /// <summary>
         /// Minimum number of CPU cores
         /// </summary>
-        [JsonProperty("MinVcpu")]
+        [Newtonsoft.Json.JsonProperty("MinVcpu")]
         public long? MinVcpu{ get; set; }
 
         /// <summary>
         /// Maximum number of CPU cores per request
         /// </summary>
-        [JsonProperty("MaxVcpuPerReq")]
+        [Newtonsoft.Json.JsonProperty("MaxVcpuPerReq")]
         public long? MaxVcpuPerReq{ get; set; }
 
         /// <summary>
         /// Bandwidth increment
         /// </summary>
-        [JsonProperty("PerBandwidth")]
+        [Newtonsoft.Json.JsonProperty("PerBandwidth")]
         public long? PerBandwidth{ get; set; }
 
         /// <summary>
         /// Data disk increment
         /// </summary>
-        [JsonProperty("PerDataDisk")]
+        [Newtonsoft.Json.JsonProperty("PerDataDisk")]
         public long? PerDataDisk{ get; set; }
 
         /// <summary>
         /// Total number of modules
         /// </summary>
-        [JsonProperty("MaxModuleNum")]
+        [Newtonsoft.Json.JsonProperty("MaxModuleNum")]
         public long? MaxModuleNum{ get; set; }
 
 

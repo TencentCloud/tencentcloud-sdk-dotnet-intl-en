@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventSettingsDestinationResp : AbstractModel
+    public class EventSettingsDestinationResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL of the COS bucket where recording files are saved
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

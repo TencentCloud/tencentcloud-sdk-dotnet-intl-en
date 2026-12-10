@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ip.V20210409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCreditAllocationHistoryRequest : AbstractModel
+    public class QueryCreditAllocationHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public ulong? ClientUin{ get; set; }
 
         /// <summary>
         /// Page number
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// Number of data entries per page
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

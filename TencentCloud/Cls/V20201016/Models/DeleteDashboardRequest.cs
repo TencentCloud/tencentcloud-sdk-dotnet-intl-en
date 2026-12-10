@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDashboardRequest : AbstractModel
+    public class DeleteDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dashboard ID
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
 

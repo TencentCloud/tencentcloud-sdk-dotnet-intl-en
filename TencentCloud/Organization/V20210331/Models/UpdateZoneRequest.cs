@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateZoneRequest : AbstractModel
+    public class UpdateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID, which starts with the z- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Space name, which must be globally unique and contain 2-64 characters including lowercase letters, digits, and hyphens (-). It can neither start or end with a hyphen (-) nor contain two consecutive hyphens (-).
         /// </summary>
-        [JsonProperty("NewZoneName")]
+        [Newtonsoft.Json.JsonProperty("NewZoneName")]
         public string NewZoneName{ get; set; }
 
 

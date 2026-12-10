@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSAlarmThreshold : AbstractModel
+    public class DDoSAlarmThreshold : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm threshold type. 1: inbound traffic, 2: cleansed traffic
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public ulong? AlarmType{ get; set; }
 
         /// <summary>
         /// Alarm threshold, which should be greater than 0 (currently scheduled value)
         /// </summary>
-        [JsonProperty("AlarmThreshold")]
+        [Newtonsoft.Json.JsonProperty("AlarmThreshold")]
         public ulong? AlarmThreshold{ get; set; }
 
 

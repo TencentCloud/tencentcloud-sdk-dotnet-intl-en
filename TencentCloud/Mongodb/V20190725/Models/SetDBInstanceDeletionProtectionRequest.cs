@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetDBInstanceDeletionProtectionRequest : AbstractModel
+    public class SetDBInstanceDeletionProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID list, in the format of cmgo-p8vnipr5. It is the same as the format of the instance ID displayed on the TencentDB for MongoDB console page.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Instance termination protection switch. Valid values: 0 - disabled; 1 - enabled.
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public ulong? EnableDeletionProtection{ get; set; }
 
 

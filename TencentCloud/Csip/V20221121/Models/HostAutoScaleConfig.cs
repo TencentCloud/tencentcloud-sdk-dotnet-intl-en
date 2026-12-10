@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostAutoScaleConfig : AbstractModel
+    public class HostAutoScaleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OFF: disabled.
         /// Supplemental description: If not passed, no modification is made. Map the underlying auto-purchase switch auto_repurchase_switch.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ULTIMATE: Flagship edition
         /// Supplementary description: No modification will be made if this parameter is not passed in.
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
 

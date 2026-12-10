@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceRequest : AbstractModel
+    public class ModifyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Tcr.V20190924.Models
         /// Standard: `standard`
         /// Premium: `premium`
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Whether to enable deletion protection. It defaults to `false`. 
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
 

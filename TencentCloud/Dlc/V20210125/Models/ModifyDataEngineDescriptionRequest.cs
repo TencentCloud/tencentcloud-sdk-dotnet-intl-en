@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataEngineDescriptionRequest : AbstractModel
+    public class ModifyDataEngineDescriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the engine to be modified
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Engine description and its maximum length is 250 characters.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

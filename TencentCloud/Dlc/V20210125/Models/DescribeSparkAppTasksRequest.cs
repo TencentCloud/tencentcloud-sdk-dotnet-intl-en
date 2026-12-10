@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSparkAppTasksRequest : AbstractModel
+    public class DescribeSparkAppTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Spark job ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Paginated query offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Paginated query limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Execution instance ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The update start time in the format of yyyy-MM-dd HH:mm:ss.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// The update end time in the format of yyyy-MM-dd HH:mm:ss.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Filter by this parameter, which can be `task-state`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

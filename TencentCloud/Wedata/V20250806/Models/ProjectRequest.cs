@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectRequest : AbstractModel
+    public class ProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project id, english name, starts with a letter, can contain letters, numbers, and underscores, and must not exceed 32 characters.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// The project display name can be a chinese name, starts with a letter, and can contain letters, numbers, and underscores, with a maximum of 32 characters.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Project mode, SIMPLE (default): SIMPLE mode STANDARD: STANDARD mode.
         /// </summary>
-        [JsonProperty("ProjectModel")]
+        [Newtonsoft.Json.JsonProperty("ProjectModel")]
         public string ProjectModel{ get; set; }
 
 

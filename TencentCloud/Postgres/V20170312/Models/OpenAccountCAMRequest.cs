@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenAccountCAMRequest : AbstractModel
+    public class OpenAccountCAMRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database instance ID.
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Account name that requires enabling the CAM service.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

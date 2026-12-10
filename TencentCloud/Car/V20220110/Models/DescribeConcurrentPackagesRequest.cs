@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrentPackagesRequest : AbstractModel
+    public class DescribeConcurrentPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscript.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filter List
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

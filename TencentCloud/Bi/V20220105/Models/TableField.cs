@@ -17,168 +17,166 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableField : AbstractModel
+    public class TableField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field name in the db
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// bi display name
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// Field type in the db
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Abstract field types after BI categorization, such as string, number, time
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// Complex detail type generated after calculation formula of combination of fields
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FieldComplexType")]
+        [Newtonsoft.Json.JsonProperty("FieldComplexType")]
         public string FieldComplexType{ get; set; }
 
         /// <summary>
         /// Field description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// Field calculation formula
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FormatRule")]
+        [Newtonsoft.Json.JsonProperty("FormatRule")]
         public string FormatRule{ get; set; }
 
         /// <summary>
         /// Whether to filter empty data fields
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsFilter")]
+        [Newtonsoft.Json.JsonProperty("IsFilter")]
         public bool? IsFilter{ get; set; }
 
         /// <summary>
         /// Compute field type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public string CalcType{ get; set; }
 
         /// <summary>
         /// Formula content of the calculated field
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CalcFormula")]
+        [Newtonsoft.Json.JsonProperty("CalcFormula")]
         public string CalcFormula{ get; set; }
 
         /// <summary>
         /// Chinese formula content of the calculated field, displayed on the front-end
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CalcDesc")]
+        [Newtonsoft.Json.JsonProperty("CalcDesc")]
         public string CalcDesc{ get; set; }
 
         /// <summary>
         /// Associate dictionary table id
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DictId")]
+        [Newtonsoft.Json.JsonProperty("DictId")]
         public ulong? DictId{ get; set; }
 
         /// <summary>
         /// Associate dictionary table name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DictName")]
+        [Newtonsoft.Json.JsonProperty("DictName")]
         public string DictName{ get; set; }
 
         /// <summary>
         /// Optional, join tables to add field
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableNodeId")]
+        [Newtonsoft.Json.JsonProperty("TableNodeId")]
         public string TableNodeId{ get; set; }
 
         /// <summary>
         /// excel
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExcelName")]
+        [Newtonsoft.Json.JsonProperty("ExcelName")]
         public string ExcelName{ get; set; }
 
         /// <summary>
         /// Optional, join tables to add field, name of the table the field belongs to
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// api data source path name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JsonPathName")]
+        [Newtonsoft.Json.JsonProperty("JsonPathName")]
         public string JsonPathName{ get; set; }
 
         /// <summary>
         /// Geographic field identifier
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
         /// <summary>
         /// Map id
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GeoJsonId")]
+        [Newtonsoft.Json.JsonProperty("GeoJsonId")]
         public ulong? GeoJsonId{ get; set; }
 
         /// <summary>
         /// Style configuration for null value display
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EmptyValueConfig")]
+        [Newtonsoft.Json.JsonProperty("EmptyValueConfig")]
         public EmptyValueConfig EmptyValueConfig{ get; set; }
 
         /// <summary>
         /// Original column name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbFieldName")]
+        [Newtonsoft.Json.JsonProperty("DbFieldName")]
         public string DbFieldName{ get; set; }
 
         /// <summary>
         /// Whether to copy field operation
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsCopyOperation")]
+        [Newtonsoft.Json.JsonProperty("IsCopyOperation")]
         public bool? IsCopyOperation{ get; set; }
 
         /// <summary>
         /// Whether to copy from common fields
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsCopyFromNormal")]
+        [Newtonsoft.Json.JsonProperty("IsCopyFromNormal")]
         public bool? IsCopyFromNormal{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackMNPVersionRequest : AbstractModel
+    public class RollbackMNPVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program version ID.
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Mini program version number.
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
 

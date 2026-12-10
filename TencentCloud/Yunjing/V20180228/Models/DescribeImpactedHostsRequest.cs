@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImpactedHostsRequest : AbstractModel
+    public class DescribeImpactedHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability category ID.
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Number of results to be returned. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Filter.
         /// <li>Status - String - Required: No - Filter by status (UN_OPERATED: to be processed, FIXED: fixed)</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

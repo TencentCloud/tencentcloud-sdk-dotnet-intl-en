@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputBizCryptoData : AbstractModel
+    public class InputBizCryptoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to authorize.
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public string IsAuthorized{ get; set; }
 
         /// <summary>
         /// Encryption type.
         /// </summary>
-        [JsonProperty("CryptoType")]
+        [Newtonsoft.Json.JsonProperty("CryptoType")]
         public string CryptoType{ get; set; }
 
         /// <summary>
         /// Encrypted content.
         /// </summary>
-        [JsonProperty("CryptoContent")]
+        [Newtonsoft.Json.JsonProperty("CryptoContent")]
         public string CryptoContent{ get; set; }
 
 

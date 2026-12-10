@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachedUserPolicy : AbstractModel
+    public class AttachedUserPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Policy type (`1`: custom policy; `2`: preset policy).
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// Creation mode (`1`: create by product feature or project permission; other values: create by policy syntax).
         /// </summary>
-        [JsonProperty("CreateMode")]
+        [Newtonsoft.Json.JsonProperty("CreateMode")]
         public string CreateMode{ get; set; }
 
         /// <summary>
         /// Information on policies inherited from the user group.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public AttachedUserPolicyGroupInfo[] Groups{ get; set; }
 
         /// <summary>
         /// Whether the product has been deprecated (`0`: no; `1`: yes).
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Deactived")]
+        [Newtonsoft.Json.JsonProperty("Deactived")]
         public ulong? Deactived{ get; set; }
 
         /// <summary>
         /// List of deprecated products.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeactivedDetail")]
+        [Newtonsoft.Json.JsonProperty("DeactivedDetail")]
         public string[] DeactivedDetail{ get; set; }
 
 

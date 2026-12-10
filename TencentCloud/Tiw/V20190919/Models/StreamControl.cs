@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamControl : AbstractModel
+    public class StreamControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// The actual recording uses the prefix match of the video stream ID. The real stream becomes the specified stream once its ID prefix matches with the stream ID.
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// Default value: false
         /// </summary>
-        [JsonProperty("DisableRecord")]
+        [Newtonsoft.Json.JsonProperty("DisableRecord")]
         public bool? DisableRecord{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// Default value: false
         /// </summary>
-        [JsonProperty("DisableAudio")]
+        [Newtonsoft.Json.JsonProperty("DisableAudio")]
         public bool? DisableAudio{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// Default value: false
         /// </summary>
-        [JsonProperty("PullSmallVideo")]
+        [Newtonsoft.Json.JsonProperty("PullSmallVideo")]
         public bool? PullSmallVideo{ get; set; }
 
 

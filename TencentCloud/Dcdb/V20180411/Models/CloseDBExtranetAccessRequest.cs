@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseDBExtranetAccessRequest : AbstractModel
+    public class CloseDBExtranetAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of an instance for which to disable public network access. The ID is in the format of dcdbt-ow728lmc and can be obtained through the `DescribeDCDBInstances` API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether IPv6 is used. Default value: 0
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
 

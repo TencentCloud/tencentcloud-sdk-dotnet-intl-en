@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadL7LogsResponse : AbstractModel
+    public class DownloadL7LogsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer-7 offline log data
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public L7OfflineLog[] Data{ get; set; }
 
         /// <summary>
         /// Page size
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Page number
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// Total number of pages
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public long? Pages{ get; set; }
 
         /// <summary>
         /// Total number of entries
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

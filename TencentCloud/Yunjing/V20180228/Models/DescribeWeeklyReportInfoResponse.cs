@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWeeklyReportInfoResponse : AbstractModel
+    public class DescribeWeeklyReportInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account owner name.
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// Total number of servers.
         /// </summary>
-        [JsonProperty("MachineNum")]
+        [Newtonsoft.Json.JsonProperty("MachineNum")]
         public ulong? MachineNum{ get; set; }
 
         /// <summary>
         /// Number of online CWP agents
         /// </summary>
-        [JsonProperty("OnlineMachineNum")]
+        [Newtonsoft.Json.JsonProperty("OnlineMachineNum")]
         public ulong? OnlineMachineNum{ get; set; }
 
         /// <summary>
         /// Number of offline CWP agents.
         /// </summary>
-        [JsonProperty("OfflineMachineNum")]
+        [Newtonsoft.Json.JsonProperty("OfflineMachineNum")]
         public ulong? OfflineMachineNum{ get; set; }
 
         /// <summary>
         /// Number of servers on CWP Pro.
         /// </summary>
-        [JsonProperty("ProVersionMachineNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionMachineNum")]
         public ulong? ProVersionMachineNum{ get; set; }
 
         /// <summary>
         /// Weekly report start time
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// Weekly report end time
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
@@ -72,43 +70,43 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>MIDDLE: medium</li>
         /// <li>LOW: low</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Number of trojan records.
         /// </summary>
-        [JsonProperty("MalwareNum")]
+        [Newtonsoft.Json.JsonProperty("MalwareNum")]
         public ulong? MalwareNum{ get; set; }
 
         /// <summary>
         /// Number of unusual login locations.
         /// </summary>
-        [JsonProperty("NonlocalLoginNum")]
+        [Newtonsoft.Json.JsonProperty("NonlocalLoginNum")]
         public ulong? NonlocalLoginNum{ get; set; }
 
         /// <summary>
         /// Number of successful brute force attacks.
         /// </summary>
-        [JsonProperty("BruteAttackSuccessNum")]
+        [Newtonsoft.Json.JsonProperty("BruteAttackSuccessNum")]
         public ulong? BruteAttackSuccessNum{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities.
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public ulong? VulNum{ get; set; }
 
         /// <summary>
         /// Download address for exported file.
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

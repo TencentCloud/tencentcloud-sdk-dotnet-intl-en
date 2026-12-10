@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Database : AbstractModel
+    public class Database : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Specifies the database owner.
         /// </summary>
-        [JsonProperty("DatabaseOwner")]
+        [Newtonsoft.Json.JsonProperty("DatabaseOwner")]
         public string DatabaseOwner{ get; set; }
 
         /// <summary>
         /// Specifies the database character encoding.
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public string Encoding{ get; set; }
 
         /// <summary>
         /// Specifies the database sorting rule.
         /// </summary>
-        [JsonProperty("Collate")]
+        [Newtonsoft.Json.JsonProperty("Collate")]
         public string Collate{ get; set; }
 
         /// <summary>
         /// Specifies the character category of the database.
         /// </summary>
-        [JsonProperty("Ctype")]
+        [Newtonsoft.Json.JsonProperty("Ctype")]
         public string Ctype{ get; set; }
 
         /// <summary>
         /// Specifies whether the database allows connections.
         /// </summary>
-        [JsonProperty("AllowConn")]
+        [Newtonsoft.Json.JsonProperty("AllowConn")]
         public bool? AllowConn{ get; set; }
 
         /// <summary>
         /// Maximum number of connections for the database. -1 indicates unlimited.
         /// </summary>
-        [JsonProperty("ConnLimit")]
+        [Newtonsoft.Json.JsonProperty("ConnLimit")]
         public long? ConnLimit{ get; set; }
 
         /// <summary>
         /// Specifies the database permission list.
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string Privileges{ get; set; }
 
 

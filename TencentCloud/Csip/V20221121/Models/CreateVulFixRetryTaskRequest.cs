@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulFixRetryTaskRequest : AbstractModel
+    public class CreateVulFixRetryTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Repair task ID that needs to retry</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// <p>Specify the instance ID list of the host that needs to retry. If not passed, retry all failed hosts.</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

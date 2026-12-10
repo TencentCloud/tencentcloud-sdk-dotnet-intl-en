@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordRetrieveTaskRequest : AbstractModel
+    public class AddRecordRetrieveTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task name. It supports Chinese, English, digits, _, and -, with a length not exceeding 32 characters. The name must be globally unique and cannot be empty or repeated.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Start time for retrieving the video recording in UTC seconds, for example: 1662114146. The longest period between the start and end times is one day and cannot span multiple days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End time for retrieving the video recording, in UTC seconds, for example: 1662114146. The period between the start and end times can be up to one day and cannot span multiple days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Retrieval mode. 1: ultrafast mode. Others not supported currently.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// Retrieval replica validity period of the video recording. Minimum: 1 day. Maximum: 365 days.
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public long? Expiration{ get; set; }
 
         /// <summary>
         /// Device channel. A task can contain up to 32 device channels.
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public ChannelInfo[] Channels{ get; set; }
 
         /// <summary>
         /// Retrieve the task description
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
 

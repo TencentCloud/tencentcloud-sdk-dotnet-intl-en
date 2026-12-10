@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAuditPolicyRequest : AbstractModel
+    public class DeleteAuditPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audit policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

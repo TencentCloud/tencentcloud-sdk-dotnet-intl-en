@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPasswordEvent : AbstractModel
+    public class ModifyPasswordEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The reason why the password was updated</p><p>Enumeration value:</p><ul><li>user_modify: User self-initiated modification</li><li>forgot_password: Forget password</li><li>forced_reset: System forcing reset</li></ul>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

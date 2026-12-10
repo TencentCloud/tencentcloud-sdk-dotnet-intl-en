@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBaselineListRequest : AbstractModel
+    public class ExportBaselineListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>AliasName - String - server name/server IP address</li>
         /// <li>Uuid - String - host UUID</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("IfDetail")]
+        [Newtonsoft.Json.JsonProperty("IfDetail")]
         public ulong? IfDetail{ get; set; }
 
 

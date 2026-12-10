@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenDBExtranetAccessRequest : AbstractModel
+    public class OpenDBExtranetAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID, such as postgres-hez4fh0v. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable public network Ipv6. valid values: 1 (yes), 0 (no).
         /// Default value: 0
         /// </summary>
-        [JsonProperty("IsIpv6")]
+        [Newtonsoft.Json.JsonProperty("IsIpv6")]
         public long? IsIpv6{ get; set; }
 
 

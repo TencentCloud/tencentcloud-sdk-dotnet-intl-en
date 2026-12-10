@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductConf : AbstractModel
+    public class ProductConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,25 +35,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `15`: Redis 6.2 Memory Edition (Standard Architecture).
         /// - `16`: Redis 6.2 Memory Edition (Cluster Architecture).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Product names, including Redis Master-Replica Edition, Redis Standalone Edition, Redis 4.0 Cluster Edition, CKV Master-Replica Edition, and CKV Standalone Edition.
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Minimum purchasable quantity
         /// </summary>
-        [JsonProperty("MinBuyNum")]
+        [Newtonsoft.Json.JsonProperty("MinBuyNum")]
         public long? MinBuyNum{ get; set; }
 
         /// <summary>
         /// Maximum purchasable quantity
         /// </summary>
-        [JsonProperty("MaxBuyNum")]
+        [Newtonsoft.Json.JsonProperty("MaxBuyNum")]
         public long? MaxBuyNum{ get; set; }
 
         /// <summary>
@@ -63,43 +61,43 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `true`: Sold out.
         /// - `false`: Not sold out.
         /// </summary>
-        [JsonProperty("Saleout")]
+        [Newtonsoft.Json.JsonProperty("Saleout")]
         public bool? Saleout{ get; set; }
 
         /// <summary>
         /// Product engine. Valid values: Redis and CKV.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Compatible versions, including Redis 2.8, 3.2, 4.0, 5.0, and 6.2.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Total capacity in GB
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public string[] TotalSize{ get; set; }
 
         /// <summary>
         /// Shard size in GB
         /// </summary>
-        [JsonProperty("ShardSize")]
+        [Newtonsoft.Json.JsonProperty("ShardSize")]
         public string[] ShardSize{ get; set; }
 
         /// <summary>
         /// Quantity of replicas
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public string[] ReplicaNum{ get; set; }
 
         /// <summary>
         /// Quantity of shards
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public string[] ShardNum{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `1`: Monthly subscription.
         /// - `0`: Pay-as-you-go.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
@@ -115,7 +113,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true: Supported.
         /// - false: Not supported.
         /// </summary>
-        [JsonProperty("EnableRepicaReadOnly")]
+        [Newtonsoft.Json.JsonProperty("EnableRepicaReadOnly")]
         [System.Obsolete]
         public bool? EnableRepicaReadOnly{ get; set; }
 
@@ -124,7 +122,7 @@ namespace TencentCloud.Redis.V20180412.Models
         ///  - true: read-only replica supported.
         ///  - false: not supported.
         /// </summary>
-        [JsonProperty("EnableReplicaReadOnly")]
+        [Newtonsoft.Json.JsonProperty("EnableReplicaReadOnly")]
         public bool? EnableReplicaReadOnly{ get; set; }
 
 

@@ -17,157 +17,155 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GameServerSession : AbstractModel
+    public class GameServerSession : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game server session creation time
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Creator ID. Up to 1024 ASCII characters are allowed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// The current number of players, which cannot be less than 0.
         /// </summary>
-        [JsonProperty("CurrentPlayerSessionCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentPlayerSessionCount")]
         public ulong? CurrentPlayerSessionCount{ get; set; }
 
         /// <summary>
         /// CVM DNS ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DnsName")]
+        [Newtonsoft.Json.JsonProperty("DnsName")]
         public string DnsName{ get; set; }
 
         /// <summary>
         /// Fleet ID
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Game attributes. Up to 16 groups of attributes are allowed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("GameProperties")]
+        [Newtonsoft.Json.JsonProperty("GameProperties")]
         public GameProperty[] GameProperties{ get; set; }
 
         /// <summary>
         /// The attribute details of game server session. Up to 4096 ASCII characters are allowed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("GameServerSessionData")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionData")]
         public string GameServerSessionData{ get; set; }
 
         /// <summary>
         /// Game server session ID. It should contain 1 to 48 ASCII characters.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
         /// <summary>
         /// CVM IP address
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// Battle progress details. Up to 400,000 ASCII characters are allowed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchmakerData")]
+        [Newtonsoft.Json.JsonProperty("MatchmakerData")]
         public string MatchmakerData{ get; set; }
 
         /// <summary>
         /// The maximum number of players, which cannot be less than 0.
         /// </summary>
-        [JsonProperty("MaximumPlayerSessionCount")]
+        [Newtonsoft.Json.JsonProperty("MaximumPlayerSessionCount")]
         public ulong? MaximumPlayerSessionCount{ get; set; }
 
         /// <summary>
         /// The name of game server session. Up to 1024 ASCII characters are allowed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Player session creation policy. Valid values: ACCEPT_ALL, DENY_ALL
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("PlayerSessionCreationPolicy")]
+        [Newtonsoft.Json.JsonProperty("PlayerSessionCreationPolicy")]
         public string PlayerSessionCreationPolicy{ get; set; }
 
         /// <summary>
         /// Port number. It should be a value between 1 to 60000.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Game server session status. Valid values: ACTIVE, ACTIVATING, TERMINATED, TERMINATING, ERROR
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Additional information of game server session status
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public string StatusReason{ get; set; }
 
         /// <summary>
         /// Termination time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TerminationTime")]
+        [Newtonsoft.Json.JsonProperty("TerminationTime")]
         public string TerminationTime{ get; set; }
 
         /// <summary>
         /// Instance type. Up to 128 ASCII characters are allowed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Current custom count
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CurrentCustomCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentCustomCount")]
         public long? CurrentCustomCount{ get; set; }
 
         /// <summary>
         /// Maximum custom count
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxCustomCount")]
+        [Newtonsoft.Json.JsonProperty("MaxCustomCount")]
         public long? MaxCustomCount{ get; set; }
 
         /// <summary>
         /// Weight
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Session availability status, i.e., whether it is blocked. Valid value: Enable, Disable
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AvailabilityStatus")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityStatus")]
         public string AvailabilityStatus{ get; set; }
 
 

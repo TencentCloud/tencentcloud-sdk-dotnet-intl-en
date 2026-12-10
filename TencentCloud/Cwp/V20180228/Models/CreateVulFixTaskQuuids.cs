@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulFixTaskQuuids : AbstractModel
+    public class CreateVulFixTaskQuuids : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hosts that need to fix vulnerabilities. All hosts need to have the vulnerability with the ID of VulId and be in a pending fix status.
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Repair method. 0: Update components or install patches. 1: Disable service.
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public ulong? FixMethod{ get; set; }
 
         /// <summary>
         /// kb id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
 

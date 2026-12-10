@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageTasksRequest : AbstractModel
+    public class DescribeImageTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task status filter condition.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Number of returned records.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Scrolling identifier which is used for pulling in batches. If a single request cannot pull all the data entries, the API will return `ScrollToken`, and if the next request carries it, the next pull will start from the next entry.</p>
         /// </summary>
-        [JsonProperty("ScrollToken")]
+        [Newtonsoft.Json.JsonProperty("ScrollToken")]
         public string ScrollToken{ get; set; }
 
         /// <summary>
         /// <p>Task start time.</p><p>Parameter format: YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Task end time.</p><p>Parameter format: YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Filter subtask status.</p>
         /// </summary>
-        [JsonProperty("SubTaskHasFailed")]
+        [Newtonsoft.Json.JsonProperty("SubTaskHasFailed")]
         public bool? SubTaskHasFailed{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInvokerRecordsRequest : AbstractModel
+    public class DescribeInvokerRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// Call the [DescribeInvokers](https://www.tencentcloud.com/document/api/1340/61759?from_cn_redirect=1) api to query execution.
         /// </summary>
-        [JsonProperty("InvokerIds")]
+        [Newtonsoft.Json.JsonProperty("InvokerIds")]
         public string[] InvokerIds{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAutoScaleStrategyRequest : AbstractModel
+    public class DeleteAutoScaleStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Automatic scaling rule type. Valid values: 1 (scaling by load metric) and 2 (scaling by time rule).
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public long? StrategyId{ get; set; }
 
         /// <summary>
         /// Scaling group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
 

@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBEndpointInfo : AbstractModel
+    public class DBEndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance region
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Instances network access type. Valid values: `extranet` (public network); `ipv6` (public IPv6); `cvm` (self-build on CVM); `dcg` (Direct Connect); `vpncloud` (VPN access); `cdb` (database); `ccn` (CCN); `intranet` (intranet); `vpc` (VPC). Note that the valid values are subject to the current link.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// Database type, such as `mysql`, `redis`, `mongodb`, `postgresql`, `mariadb`, and `percona`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
         /// Node type, empty or simple indicates a general node, cluster indicates a cluster node; for mongo services, valid values: replicaset (mongodb replica set), standalone (mongodb single node), cluster (mongodb cluster); for redis instances, valid values: empty or simple (single node), cluster (cluster), cluster-cache (cache cluster), cluster-proxy (proxy cluster).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Database information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public DBInfo[] Info{ get; set; }
 
         /// <summary>
         /// Instance service provider, such as "aliyun" and "others".
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Supplier")]
+        [Newtonsoft.Json.JsonProperty("Supplier")]
         public string Supplier{ get; set; }
 
         /// <summary>
@@ -70,20 +68,20 @@ namespace TencentCloud.Dts.V20211206.Models
         /// 'AuthFlag': "1",	'AuthMechanism':"SCRAM-SHA-1"]
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtraAttr")]
+        [Newtonsoft.Json.JsonProperty("ExtraAttr")]
         public KeyValuePairOption[] ExtraAttr{ get; set; }
 
         /// <summary>
         /// Network environment of the database. This parameter is required when `AccessType` is `ccn`. Valid values: `UserIDC` (user IDC), `TencentVPC` (Tencent Cloud VPC).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseNetEnv")]
+        [Newtonsoft.Json.JsonProperty("DatabaseNetEnv")]
         public string DatabaseNetEnv{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConnectType")]
+        [Newtonsoft.Json.JsonProperty("ConnectType")]
         public string ConnectType{ get; set; }
 
 

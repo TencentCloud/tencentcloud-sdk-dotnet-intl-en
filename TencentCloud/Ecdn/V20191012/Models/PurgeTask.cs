@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgeTask : AbstractModel
+    public class PurgeTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Purge task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Purged URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Purge task status. fail: failed, done: succeeded, process: purging.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Purge type. url: URL purge; path: directory purge.
         /// </summary>
-        [JsonProperty("PurgeType")]
+        [Newtonsoft.Json.JsonProperty("PurgeType")]
         public string PurgeType{ get; set; }
 
         /// <summary>
         /// Resource purge method. flush: purges updated resources, delete: purges all resources.
         /// </summary>
-        [JsonProperty("FlushType")]
+        [Newtonsoft.Json.JsonProperty("FlushType")]
         public string FlushType{ get; set; }
 
         /// <summary>
         /// Purge task submission time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

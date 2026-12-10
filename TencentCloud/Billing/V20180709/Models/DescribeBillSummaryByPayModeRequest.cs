@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillSummaryByPayModeRequest : AbstractModel
+    public class DescribeBillSummaryByPayModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value must be of the same month as `EndTime`. Query period must start and end on the same month and the query result returned will be of the entire month. For example, if both `BeginTime` and `EndTime` are `2018-09`, the data returned will be for the entire month of September 2018.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// The value must be of the same month as `BeginTime`. Query period must start and end on the same month and the query result returned will be of the entire month. For example, if both `BeginTime` and `EndTime` are `2018-09`, the data returned will be for the entire month of September 2018.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Query bill data user's UIN
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNatFwInstanceRequest : AbstractModel
+    public class CreateNatFwInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Firewall instance name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Bandwidth
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Mode. 1: use existing; 0: create new
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// Parameter passed for the Create New mode. Either NewModeItems or NatgwList is required.
         /// </summary>
-        [JsonProperty("NewModeItems")]
+        [Newtonsoft.Json.JsonProperty("NewModeItems")]
         public NewModeItems NewModeItems{ get; set; }
 
         /// <summary>
         /// NAT gateway list for the Using Existing mode. Either NewModeItems or NatgwList is required.
         /// </summary>
-        [JsonProperty("NatGwList")]
+        [Newtonsoft.Json.JsonProperty("NatGwList")]
         public string[] NatGwList{ get; set; }
 
         /// <summary>
         /// Primary zone. The default zone is selected if it is empty.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Secondary zone. The default zone is selected if it is empty.
         /// </summary>
-        [JsonProperty("ZoneBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
         /// <summary>
         /// Remote disaster recovery. 1: enable; 0: disable; empty: disable by default
         /// </summary>
-        [JsonProperty("CrossAZone")]
+        [Newtonsoft.Json.JsonProperty("CrossAZone")]
         public long? CrossAZone{ get; set; }
 
         /// <summary>
         /// IP range of the firewall
         /// </summary>
-        [JsonProperty("FwCidrInfo")]
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
         public FwCidrInfo FwCidrInfo{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageCodecParam : AbstractModel
+    public class ImageCodecParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metadata. The number of metadata entries cannot exceed 1.
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MetaData[] MetaData{ get; set; }
 
 

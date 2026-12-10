@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetAsset : AbstractModel
+    public class SubnetAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// VPC id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC Name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// cidr
         /// </summary>
-        [JsonProperty("CIDR")]
+        [Newtonsoft.Json.JsonProperty("CIDR")]
         public string CIDR{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// CVM Count
         /// </summary>
-        [JsonProperty("CVM")]
+        [Newtonsoft.Json.JsonProperty("CVM")]
         public long? CVM{ get; set; }
 
         /// <summary>
         /// Available IP Count
         /// </summary>
-        [JsonProperty("AvailableIp")]
+        [Newtonsoft.Json.JsonProperty("AvailableIp")]
         public long? AvailableIp{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Configuration risk
         /// </summary>
-        [JsonProperty("ConfigureRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigureRisk")]
         public long? ConfigureRisk{ get; set; }
 
         /// <summary>
         /// Number of tasks
         /// </summary>
-        [JsonProperty("ScanTask")]
+        [Newtonsoft.Json.JsonProperty("ScanTask")]
         public long? ScanTask{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Core or Not
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// New Asset or Not. 1: New
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
 

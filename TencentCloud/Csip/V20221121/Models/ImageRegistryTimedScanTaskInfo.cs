@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRegistryTimedScanTaskInfo : AbstractModel
+    public class ImageRegistryTimedScanTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>Scan category</p><p>Enumeration values:</p><ul><li>CVE: vulnerability</li><li>RISK: risk</li><li>VIRUS: Trojan</li></ul>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
         /// <summary>
         /// <p>Scheduled task scheduling configuration</p>
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ImageScanScheduleConfig Schedule{ get; set; }
 
         /// <summary>
         /// <p>Scan target image filtering configuration</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public ImageScanAssetTarget Target{ get; set; }
 
         /// <summary>
         /// <p>Mirror filter configuration</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public ImageScanRegistryFilter Filter{ get; set; }
 
         /// <summary>
         /// <p>Timeout period, in seconds</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Last scan time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// <p>Scheduled task associated account name</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>appid of the account associated with the scheduled task</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>uin of the associated account for the scheduled task</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Configuration creation time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Configuration update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

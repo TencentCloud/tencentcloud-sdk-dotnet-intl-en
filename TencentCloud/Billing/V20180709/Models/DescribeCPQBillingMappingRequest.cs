@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCPQBillingMappingRequest : AbstractModel
+    public class DescribeCPQBillingMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// The number of entries returned at a time. The maximum value is `100`.	
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
         /// <summary>
         /// Quoted subproduct name
         /// </summary>
-        [JsonProperty("SpuName")]
+        [Newtonsoft.Json.JsonProperty("SpuName")]
         public string SpuName{ get; set; }
 
         /// <summary>
         /// Quoted product name
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("BusinessName")]
+        [Newtonsoft.Json.JsonProperty("BusinessName")]
         public string BusinessName{ get; set; }
 
         /// <summary>
         /// Subproduct name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Component type name
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// Component name
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// Product code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Component type code
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// Component code
         /// </summary>
-        [JsonProperty("ItemCode")]
+        [Newtonsoft.Json.JsonProperty("ItemCode")]
         public string ItemCode{ get; set; }
 
 

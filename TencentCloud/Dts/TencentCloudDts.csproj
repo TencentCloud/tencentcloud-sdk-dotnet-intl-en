@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{27DE4D5F-4AFE-3F22-B8A9-6865D22FBF4A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1427</VersionPrefix>
+    <VersionPrefix>3.0.1444</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -48,6 +48,7 @@
 
   <ItemGroup>
     <Compile Include="V20211206\DtsClient.cs" />
+    <Compile Include="V20211206\Models\AccountOption.cs" />
     <Compile Include="V20211206\Models\CheckStep.cs" />
     <Compile Include="V20211206\Models\CheckStepInfo.cs" />
     <Compile Include="V20211206\Models\Column.cs" />
@@ -110,6 +111,8 @@
     <Compile Include="V20211206\Models\DescribeCompareTasksResponse.cs" />
     <Compile Include="V20211206\Models\DescribeConsumerGroupsRequest.cs" />
     <Compile Include="V20211206\Models\DescribeConsumerGroupsResponse.cs" />
+    <Compile Include="V20211206\Models\DescribeMigrateAccountListRequest.cs" />
+    <Compile Include="V20211206\Models\DescribeMigrateAccountListResponse.cs" />
     <Compile Include="V20211206\Models\DescribeMigrateDBInstancesRequest.cs" />
     <Compile Include="V20211206\Models\DescribeMigrateDBInstancesResponse.cs" />
     <Compile Include="V20211206\Models\DescribeMigrationCheckJobRequest.cs" />
@@ -204,6 +207,7 @@
     <Compile Include="V20211206\Models\PipelineInfo.cs" />
     <Compile Include="V20211206\Models\ProcessProgress.cs" />
     <Compile Include="V20211206\Models\ProcessStepTip.cs" />
+    <Compile Include="V20211206\Models\RateLimit.cs" />
     <Compile Include="V20211206\Models\RateLimitOption.cs" />
     <Compile Include="V20211206\Models\RecoverMigrateJobRequest.cs" />
     <Compile Include="V20211206\Models\RecoverMigrateJobResponse.cs" />
@@ -224,10 +228,12 @@
     <Compile Include="V20211206\Models\RoleItem.cs" />
     <Compile Include="V20211206\Models\SkipCheckItemRequest.cs" />
     <Compile Include="V20211206\Models\SkipCheckItemResponse.cs" />
+    <Compile Include="V20211206\Models\SkipDdlOnError.cs" />
     <Compile Include="V20211206\Models\SkipSyncCheckItemRequest.cs" />
     <Compile Include="V20211206\Models\SkipSyncCheckItemResponse.cs" />
     <Compile Include="V20211206\Models\SkippedDetail.cs" />
     <Compile Include="V20211206\Models\SkippedItem.cs" />
+    <Compile Include="V20211206\Models\SourceAccountItem.cs" />
     <Compile Include="V20211206\Models\StartCompareRequest.cs" />
     <Compile Include="V20211206\Models\StartCompareResponse.cs" />
     <Compile Include="V20211206\Models\StartMigrateJobRequest.cs" />

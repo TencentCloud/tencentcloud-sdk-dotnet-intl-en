@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetHealthRequest : AbstractModel
+    public class DescribeTargetHealthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of CLB instances to be queried.
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
 

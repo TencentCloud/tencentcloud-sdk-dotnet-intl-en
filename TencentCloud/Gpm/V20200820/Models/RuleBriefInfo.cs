@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleBriefInfo : AbstractModel
+    public class RuleBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name. It supports [a-zA-Z\d-\.]*.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// The associated match
         /// </summary>
-        [JsonProperty("MatchCodeList")]
+        [Newtonsoft.Json.JsonProperty("MatchCodeList")]
         public StringKV[] MatchCodeList{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// RuleCode
         /// </summary>
-        [JsonProperty("RuleCode")]
+        [Newtonsoft.Json.JsonProperty("RuleCode")]
         public string RuleCode{ get; set; }
 
 

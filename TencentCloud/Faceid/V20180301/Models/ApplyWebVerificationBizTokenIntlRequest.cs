@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyWebVerificationBizTokenIntlRequest : AbstractModel
+    public class ApplyWebVerificationBizTokenIntlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The Web redirect URL after verification, including the protocol header, host name, and path, for example, https://www.tencentcloud.com/products/faceid.<br>After the verification process is completed, the BizToken of the current process is appended to the redirect URL, and the redirect is performed in the format of https://www.tencentcloud.com/products/faceid?token={BizToken}.</p>
         /// </summary>
-        [JsonProperty("RedirectURL")]
+        [Newtonsoft.Json.JsonProperty("RedirectURL")]
         public string RedirectURL{ get; set; }
 
         /// <summary>
         /// <p>Base64-encoded string of the comparison photo. The Data URI scheme header needs to be removed from the encoded string, and the size cannot exceed 8 MB.</p>
         /// </summary>
-        [JsonProperty("CompareImageBase64")]
+        [Newtonsoft.Json.JsonProperty("CompareImageBase64")]
         public string CompareImageBase64{ get; set; }
 
         /// <summary>
         /// <p>Business passthrough parameter, with a maximum length of 1,000 characters. It is returned in the GetWebVerificationResultIntl API.</p>
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
         /// <summary>
         /// <p>Id generated in the console configuration</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Related configurations of the custom verification page.</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public WebVerificationConfigIntl Config{ get; set; }
 
 

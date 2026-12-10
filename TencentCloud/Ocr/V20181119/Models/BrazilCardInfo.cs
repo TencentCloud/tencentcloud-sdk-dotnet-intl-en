@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrazilCardInfo : AbstractModel
+    public class BrazilCardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RNE document.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RNE")]
+        [Newtonsoft.Json.JsonProperty("RNE")]
         public BrazilRNEInfo RNE{ get; set; }
 
         /// <summary>
         /// Specifies the document.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RNM")]
+        [Newtonsoft.Json.JsonProperty("RNM")]
         public BrazilRNMInfo RNM{ get; set; }
 
         /// <summary>
         /// Driver license document.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DriverLicense")]
+        [Newtonsoft.Json.JsonProperty("DriverLicense")]
         public BrazilDriverLicenseInfo DriverLicense{ get; set; }
 
         /// <summary>
         /// ID card document.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IDCard")]
+        [Newtonsoft.Json.JsonProperty("IDCard")]
         public BrazilIDCardInfo IDCard{ get; set; }
 
 

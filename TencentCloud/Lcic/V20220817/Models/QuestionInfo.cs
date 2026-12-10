@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuestionInfo : AbstractModel
+    public class QuestionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The question ID.
         /// </summary>
-        [JsonProperty("QuestionId")]
+        [Newtonsoft.Json.JsonProperty("QuestionId")]
         public string QuestionId{ get; set; }
 
         /// <summary>
         /// The question.
         /// </summary>
-        [JsonProperty("QuestionContent")]
+        [Newtonsoft.Json.JsonProperty("QuestionContent")]
         public string QuestionContent{ get; set; }
 
         /// <summary>
         /// The time limit for the question. If you set this parameter to `0`, there will not be a time limit.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// The correct answer. Bits are used to indicate the options that should be chosen. For example, `0x1` indicates option A; `0x11` indicates A and B, and so on.
         /// </summary>
-        [JsonProperty("CorrectAnswer")]
+        [Newtonsoft.Json.JsonProperty("CorrectAnswer")]
         public long? CorrectAnswer{ get; set; }
 
         /// <summary>
         /// The statistics for each type of answer.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AnswerStats")]
+        [Newtonsoft.Json.JsonProperty("AnswerStats")]
         public AnswerStat[] AnswerStats{ get; set; }
 
 

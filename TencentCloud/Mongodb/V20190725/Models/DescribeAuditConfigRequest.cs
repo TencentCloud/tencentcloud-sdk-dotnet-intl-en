@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditConfigRequest : AbstractModel
+    public class DescribeAuditConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, in the format of cmgo-xftsghuy. It is the same as the instance ID displayed on the TencentDB console page.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoScaleStrategyRequest : AbstractModel
+    public class ModifyAutoScaleStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Automatic scaling rule type. Valid values: 1 (scaling by load metric) and 2 (scaling by time).
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// Metric for load-based scaling.
         /// </summary>
-        [JsonProperty("LoadAutoScaleStrategies")]
+        [Newtonsoft.Json.JsonProperty("LoadAutoScaleStrategies")]
         public LoadAutoScaleStrategy[] LoadAutoScaleStrategies{ get; set; }
 
         /// <summary>
         /// Time-based scaling rule.
         /// </summary>
-        [JsonProperty("TimeAutoScaleStrategies")]
+        [Newtonsoft.Json.JsonProperty("TimeAutoScaleStrategies")]
         public TimeAutoScaleStrategy[] TimeAutoScaleStrategies{ get; set; }
 
         /// <summary>
         /// Scaling group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
 

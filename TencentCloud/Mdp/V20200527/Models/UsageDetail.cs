@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetail : AbstractModel
+    public class UsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ad insertion configuration uniq_id.
         /// </summary>
-        [JsonProperty("UniqId")]
+        [Newtonsoft.Json.JsonProperty("UniqId")]
         public string UniqId{ get; set; }
 
         /// <summary>
         /// Ad insertion configuration id.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Ad insertion configuration name.
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// Ad type.
         /// </summary>
-        [JsonProperty("AdType")]
+        [Newtonsoft.Json.JsonProperty("AdType")]
         public string AdType{ get; set; }
 
         /// <summary>
         /// Number of successful ad requests.
         /// </summary>
-        [JsonProperty("AdRequestSuccess")]
+        [Newtonsoft.Json.JsonProperty("AdRequestSuccess")]
         public ulong? AdRequestSuccess{ get; set; }
 
         /// <summary>
         /// Number of failed ad requests.
         /// </summary>
-        [JsonProperty("AdRequestFail")]
+        [Newtonsoft.Json.JsonProperty("AdRequestFail")]
         public ulong? AdRequestFail{ get; set; }
 
         /// <summary>
         /// Number of ad exposures.
         /// </summary>
-        [JsonProperty("Impression")]
+        [Newtonsoft.Json.JsonProperty("Impression")]
         public ulong? Impression{ get; set; }
 
         /// <summary>
         /// Number of ad playbacks started.
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public ulong? Start{ get; set; }
 
         /// <summary>
         /// Ad plays at 1/4 point.
         /// </summary>
-        [JsonProperty("FirstQuarter")]
+        [Newtonsoft.Json.JsonProperty("FirstQuarter")]
         public ulong? FirstQuarter{ get; set; }
 
         /// <summary>
         /// Ad plays at 1/2 point.
         /// </summary>
-        [JsonProperty("Midpoint")]
+        [Newtonsoft.Json.JsonProperty("Midpoint")]
         public ulong? Midpoint{ get; set; }
 
         /// <summary>
         /// Ad plays at 3/4 point.
         /// </summary>
-        [JsonProperty("ThirdQuarter")]
+        [Newtonsoft.Json.JsonProperty("ThirdQuarter")]
         public ulong? ThirdQuarter{ get; set; }
 
         /// <summary>
         /// Number of ad playbacks completed.
         /// </summary>
-        [JsonProperty("Complete")]
+        [Newtonsoft.Json.JsonProperty("Complete")]
         public ulong? Complete{ get; set; }
 
         /// <summary>
         /// Advertising tag time.
         /// </summary>
-        [JsonProperty("AdMarkerTime")]
+        [Newtonsoft.Json.JsonProperty("AdMarkerTime")]
         [System.Obsolete]
         public float? AdMarkerTime{ get; set; }
 
         /// <summary>
         /// Personalization replacement time.
         /// </summary>
-        [JsonProperty("ReplacedTime")]
+        [Newtonsoft.Json.JsonProperty("ReplacedTime")]
         [System.Obsolete]
         public float? ReplacedTime{ get; set; }
 
         /// <summary>
         /// Fill factor for personalized ads.
         /// </summary>
-        [JsonProperty("MidFillRate")]
+        [Newtonsoft.Json.JsonProperty("MidFillRate")]
         [System.Obsolete]
         public float? MidFillRate{ get; set; }
 
         /// <summary>
         /// Number of pre-roll ad requests.
         /// </summary>
-        [JsonProperty("PreReqNum")]
+        [Newtonsoft.Json.JsonProperty("PreReqNum")]
         [System.Obsolete]
         public ulong? PreReqNum{ get; set; }
 
         /// <summary>
         /// Number of pre-roll ad replacements.
         /// </summary>
-        [JsonProperty("PreReplacedNum")]
+        [Newtonsoft.Json.JsonProperty("PreReplacedNum")]
         [System.Obsolete]
         public ulong? PreReplacedNum{ get; set; }
 
         /// <summary>
         /// Ad replacement rate.
         /// </summary>
-        [JsonProperty("PreReplaceRate")]
+        [Newtonsoft.Json.JsonProperty("PreReplaceRate")]
         [System.Obsolete]
         public float? PreReplaceRate{ get; set; }
 
         /// <summary>
         /// Number of ad tags found in the list
         /// </summary>
-        [JsonProperty("ADMarkerFound")]
+        [Newtonsoft.Json.JsonProperty("ADMarkerFound")]
         public ulong? ADMarkerFound{ get; set; }
 
         /// <summary>
         /// Request advertising frequency from ADS
         /// </summary>
-        [JsonProperty("MakeAdsRequest")]
+        [Newtonsoft.Json.JsonProperty("MakeAdsRequest")]
         public ulong? MakeAdsRequest{ get; set; }
 
         /// <summary>
         /// Received VAST returns from ADS
         /// </summary>
-        [JsonProperty("VASTResponse")]
+        [Newtonsoft.Json.JsonProperty("VASTResponse")]
         public ulong? VASTResponse{ get; set; }
 
         /// <summary>
         /// Successfully filled the ad count
         /// </summary>
-        [JsonProperty("FilledAvail")]
+        [Newtonsoft.Json.JsonProperty("FilledAvail")]
         public ulong? FilledAvail{ get; set; }
 
         /// <summary>
         /// The number of issues encountered during ad replacement execution
         /// </summary>
-        [JsonProperty("WarningNoAd")]
+        [Newtonsoft.Json.JsonProperty("WarningNoAd")]
         public ulong? WarningNoAd{ get; set; }
 
         /// <summary>
         /// The number of timeouts returned by ADS
         /// </summary>
-        [JsonProperty("ErrorAdsTimeout")]
+        [Newtonsoft.Json.JsonProperty("ErrorAdsTimeout")]
         public ulong? ErrorAdsTimeout{ get; set; }
 
         /// <summary>
         /// The number of empty VAST responses returned by ADS
         /// </summary>
-        [JsonProperty("EmptyVASTResponse")]
+        [Newtonsoft.Json.JsonProperty("EmptyVASTResponse")]
         public ulong? EmptyVASTResponse{ get; set; }
 
         /// <summary>
         /// The number of empty VMAP responses returned by ADS
         /// </summary>
-        [JsonProperty("EmptyVMAPResponse")]
+        [Newtonsoft.Json.JsonProperty("EmptyVMAPResponse")]
         public ulong? EmptyVMAPResponse{ get; set; }
 
         /// <summary>
         /// Date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSuperPlayerConfigsRequest : AbstractModel
+    public class DescribeSuperPlayerConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the application ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Player configuration name filter condition, with an array length limit of 100.
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Preset: system predefined configuration;</li>
         /// <li>Custom: user-customized configuration.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

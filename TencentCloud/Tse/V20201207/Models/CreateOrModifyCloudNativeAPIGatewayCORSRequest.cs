@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrModifyCloudNativeAPIGatewayCORSRequest : AbstractModel
+    public class CreateOrModifyCloudNativeAPIGatewayCORSRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Resource type bound to the cross-origin plug-in: route|service
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// id of the route or service
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// Whether to enable the plug-in
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Cross-Origin Access-Control-Allow-Origin
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
         /// Cross-Origin Access-Control-Allow-Headers header
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string[] Headers{ get; set; }
 
         /// <summary>
         /// Access-Control-Allow-Methods for CORS
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// Access-Control-Expose-Headers
         /// </summary>
-        [JsonProperty("ExposedHeaders")]
+        [Newtonsoft.Json.JsonProperty("ExposedHeaders")]
         public string[] ExposedHeaders{ get; set; }
 
         /// <summary>
         /// preflight request cache time
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
         /// Access-Control-Allow-Credentials for CORS
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public bool? Credentials{ get; set; }
 
         /// <summary>
         /// Whether to pass through the OPTIONS request to the backend
         /// </summary>
-        [JsonProperty("PreFlightContinue")]
+        [Newtonsoft.Json.JsonProperty("PreFlightContinue")]
         public bool? PreFlightContinue{ get; set; }
 
 

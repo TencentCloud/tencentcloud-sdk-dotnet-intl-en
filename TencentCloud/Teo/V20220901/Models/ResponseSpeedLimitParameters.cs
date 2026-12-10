@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseSpeedLimitParameters : AbstractModel
+    public class ResponseSpeedLimitParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>LimitAfterSpecificBytesDownloaded: Start speed limit after downloading specific bytes at full speed;</li>
         /// <li>LimitAfterSpecificSecondsDownloaded: Start rate limiting after downloading at full speed for a specified time.</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Rate-limiting value. Specify the rate limit. Fill in a value with a unit or a variable. Currently supported unit: KB/s.
         /// </summary>
-        [JsonProperty("MaxSpeed")]
+        [Newtonsoft.Json.JsonProperty("MaxSpeed")]
         public string MaxSpeed{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// -When Mode is LimitAfterSpecificSecondsDownloaded, valid values of the measurement unit: s.
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
 

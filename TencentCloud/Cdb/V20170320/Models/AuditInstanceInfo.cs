@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditInstanceInfo : AbstractModel
+    public class AuditInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagInfoUnit[] TagList{ get; set; }
 
         /// <summary>
         /// Database kernel type.
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Database kernel version.
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
 

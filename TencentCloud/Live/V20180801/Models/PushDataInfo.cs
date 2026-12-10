@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushDataInfo : AbstractModel
+    public class PushDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Push path.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Push client IP.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// IP of the server that receives the stream.
         /// </summary>
-        [JsonProperty("ServerIp")]
+        [Newtonsoft.Json.JsonProperty("ServerIp")]
         public string ServerIp{ get; set; }
 
         /// <summary>
         /// Pushed video frame rate in Hz.
         /// </summary>
-        [JsonProperty("VideoFps")]
+        [Newtonsoft.Json.JsonProperty("VideoFps")]
         public ulong? VideoFps{ get; set; }
 
         /// <summary>
         /// Video bitrate (bps) for publishing
         /// </summary>
-        [JsonProperty("VideoSpeed")]
+        [Newtonsoft.Json.JsonProperty("VideoSpeed")]
         public ulong? VideoSpeed{ get; set; }
 
         /// <summary>
         /// Pushed audio frame rate in Hz.
         /// </summary>
-        [JsonProperty("AudioFps")]
+        [Newtonsoft.Json.JsonProperty("AudioFps")]
         public ulong? AudioFps{ get; set; }
 
         /// <summary>
         /// Audio bitrate (bps) for publishing
         /// </summary>
-        [JsonProperty("AudioSpeed")]
+        [Newtonsoft.Json.JsonProperty("AudioSpeed")]
         public ulong? AudioSpeed{ get; set; }
 
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// Push start time.
         /// </summary>
-        [JsonProperty("BeginPushTime")]
+        [Newtonsoft.Json.JsonProperty("BeginPushTime")]
         public string BeginPushTime{ get; set; }
 
         /// <summary>
         /// Audio codec,
         /// Example: AAC.
         /// </summary>
-        [JsonProperty("Acodec")]
+        [Newtonsoft.Json.JsonProperty("Acodec")]
         public string Acodec{ get; set; }
 
         /// <summary>
         /// Video codec,
         /// Example: H.264.
         /// </summary>
-        [JsonProperty("Vcodec")]
+        [Newtonsoft.Json.JsonProperty("Vcodec")]
         public string Vcodec{ get; set; }
 
         /// <summary>
         /// Resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Sample rate.
         /// </summary>
-        [JsonProperty("AsampleRate")]
+        [Newtonsoft.Json.JsonProperty("AsampleRate")]
         public ulong? AsampleRate{ get; set; }
 
         /// <summary>
         /// Audio bitrate (bps) in metadata
         /// </summary>
-        [JsonProperty("MetaAudioSpeed")]
+        [Newtonsoft.Json.JsonProperty("MetaAudioSpeed")]
         public ulong? MetaAudioSpeed{ get; set; }
 
         /// <summary>
         /// Video bitrate (bps) in metadata
         /// </summary>
-        [JsonProperty("MetaVideoSpeed")]
+        [Newtonsoft.Json.JsonProperty("MetaVideoSpeed")]
         public ulong? MetaVideoSpeed{ get; set; }
 
         /// <summary>
         /// Frame rate in `metadata`.
         /// </summary>
-        [JsonProperty("MetaFps")]
+        [Newtonsoft.Json.JsonProperty("MetaFps")]
         public ulong? MetaFps{ get; set; }
 
 

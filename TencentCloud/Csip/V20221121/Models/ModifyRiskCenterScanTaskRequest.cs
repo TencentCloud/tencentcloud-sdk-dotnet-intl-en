@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskCenterScanTaskRequest : AbstractModel
+    public class ModifyRiskCenterScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 0: Full Scan; 1: Specified Asset Scan; 2: Excluded Asset Scan; 3: Manual Entry Scan. 1 and 2 require the Assets field; 3 requires SelfDefiningAssets.
         /// </summary>
-        [JsonProperty("ScanAssetType")]
+        [Newtonsoft.Json.JsonProperty("ScanAssetType")]
         public long? ScanAssetType{ get; set; }
 
         /// <summary>
         /// Scan items. port/poc/weakpass/webcontent/configrisk
         /// </summary>
-        [JsonProperty("ScanItem")]
+        [Newtonsoft.Json.JsonProperty("ScanItem")]
         public string[] ScanItem{ get; set; }
 
         /// <summary>
         /// 0: Periodic Task; 1: Scan Now; 2: Scheduled Scan; 3: Custom. If 0, 2, 3, ScanPlanContent is required.
         /// </summary>
-        [JsonProperty("ScanPlanType")]
+        [Newtonsoft.Json.JsonProperty("ScanPlanType")]
         public long? ScanPlanType{ get; set; }
 
         /// <summary>
         /// Task ID to be Modified
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Scanned Asset Information List
         /// </summary>
-        [JsonProperty("Assets")]
+        [Newtonsoft.Json.JsonProperty("Assets")]
         public TaskAssetObject[] Assets{ get; set; }
 
         /// <summary>
         /// Scan Plan Details
         /// </summary>
-        [JsonProperty("ScanPlanContent")]
+        [Newtonsoft.Json.JsonProperty("ScanPlanContent")]
         public string ScanPlanContent{ get; set; }
 
         /// <summary>
         /// IP/Domain/URL Array
         /// </summary>
-        [JsonProperty("SelfDefiningAssets")]
+        [Newtonsoft.Json.JsonProperty("SelfDefiningAssets")]
         public string[] SelfDefiningAssets{ get; set; }
 
         /// <summary>
         /// Advanced Configuration
         /// </summary>
-        [JsonProperty("TaskAdvanceCFG")]
+        [Newtonsoft.Json.JsonProperty("TaskAdvanceCFG")]
         public TaskAdvanceCFG TaskAdvanceCFG{ get; set; }
 
         /// <summary>
         /// Checkup Mode. 0: Standard Mode; 1: Quick Mode; 2: Advanced Mode. Standard Mode by default.
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public long? TaskMode{ get; set; }
 
         /// <summary>
         /// webhook URL for task completion callbacks
         /// </summary>
-        [JsonProperty("FinishWebHook")]
+        [Newtonsoft.Json.JsonProperty("FinishWebHook")]
         public string FinishWebHook{ get; set; }
 
 

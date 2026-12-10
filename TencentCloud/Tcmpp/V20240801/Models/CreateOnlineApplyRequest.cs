@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOnlineApplyRequest : AbstractModel
+    public class CreateOnlineApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program version ID
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

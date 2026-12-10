@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ckafka : AbstractModel
+    public class Ckafka : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - Obtain the instance id by searching the instance list information (https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1).
         /// - Obtain the instance id by [creating an instance](https://www.tencentcloud.com/document/product/597/53207?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain the TopicName by creating a topic (https://www.tencentcloud.com/document/product/597/73566?from_cn_redirect=1).
         /// -Obtain the TopicName through [Get Topic List](https://www.tencentcloud.com/document/product/597/40847?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - Obtain vip information by searching the instance attributes (https://www.tencentcloud.com/document/product/597/40836?from_cn_redirect=1).
         /// -If the delivery task is created via the role ARN method, the Vip field can be empty.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain vip port information by [obtaining instance attributes](https://www.tencentcloud.com/document/product/597/40836?from_cn_redirect=1).
         /// -If it is created by the role ARN method, the Vport field can be empty.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Get InstanceName by [creating an instance](https://www.tencentcloud.com/document/product/597/53207?from_cn_redirect=1).
         /// - If the delivery task is created via the role ARN method, the InstanceName field can be empty.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain the TopicId through [Get Topic List](https://www.tencentcloud.com/document/product/597/40847?from_cn_redirect=1).
         /// - If the delivery task is created via the role ARN method, the TopicId field can be empty.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
 

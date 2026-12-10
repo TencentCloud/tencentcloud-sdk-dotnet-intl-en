@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HistorySummary : AbstractModel
+    public class HistorySummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Assistant.
         /// </summary>
-        [JsonProperty("Assistant")]
+        [Newtonsoft.Json.JsonProperty("Assistant")]
         public string Assistant{ get; set; }
 
         /// <summary>
         /// User.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOriginDataRequest : AbstractModel
+    public class DescribeOriginDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// The specified start time will be rounded down based on the granularity parameter `Interval`. For example, if you set the start time to 2018-09-04 10:40:00 with 1-hour granularity, the time will be rounded down to 2018-09-04 10:00:00.
         /// The period between the start time and end time can be up to 90 days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// The specified end time will be rounded down based on the granularity parameter `Interval`. For example, if you set the end time to 2018-09-04 10:40:00 with 1-hour granularity, the time will be rounded down to 2018-09-04 10:00:00.
         /// The period between the start time and end time can be up to 90 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `5xx`: Returns the aggregate list of 5xx origin-pull status codes and the data for origin-pull status codes starting with 5 (in entries)
         /// It is supported to specify a status code for query. The return will be empty if the status code has never been generated.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Specifies the list of domain names to query. You can query up to 30 domain names at a time.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If the domain name is not specified, the specified project will be queried. Up to 30 acceleration domain names can be queried at a time.
         /// If the domain name information is specified, this parameter can be ignored.
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public long? Project{ get; set; }
 
         /// <summary>
@@ -78,14 +76,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `hour`: Return data with 1-hour granularity. It’s available when the query period is within 31 days.
         /// `day`: Return data with 1-day granularity. It’s available when the query period is longer than 31 days.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
         /// Domains specifies multiple domain names to import. default (false) indicates aggregated data for multiple domain names.
         /// Specifies as required to be true, returns detailed data for each Domain (statusCode, 2xx, 3xx, 4xx, 5xx metrics not currently supported).
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public bool? Detail{ get; set; }
 
         /// <summary>
@@ -93,13 +91,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `mainland`: Query CDN data in the Chinese mainland.
         /// `overseas`: Query CDN data outside the Chinese mainland.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Specifies a time zone to query. The default time zone is UTC+08:00.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

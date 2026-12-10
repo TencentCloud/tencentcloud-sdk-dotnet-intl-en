@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindZoneToPlanRequest : AbstractModel
+    public class BindZoneToPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID of the selected site that is not bound to a package.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Target package ID to be bound.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
 

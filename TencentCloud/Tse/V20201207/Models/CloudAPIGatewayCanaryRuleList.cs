@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAPIGatewayCanaryRuleList : AbstractModel
+    public class CloudAPIGatewayCanaryRuleList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grayscale rule
         /// </summary>
-        [JsonProperty("CanaryRuleList")]
+        [Newtonsoft.Json.JsonProperty("CanaryRuleList")]
         public CloudNativeAPIGatewayCanaryRule[] CanaryRuleList{ get; set; }
 
         /// <summary>
         /// Total number.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

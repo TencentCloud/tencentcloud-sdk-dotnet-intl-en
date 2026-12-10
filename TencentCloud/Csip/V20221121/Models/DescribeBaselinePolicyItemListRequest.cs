@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselinePolicyItemListRequest : AbstractModel
+    public class DescribeBaselinePolicyItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Baseline policy ID.</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong? PolicyID{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Baseline parent category ID for filtering detection items under the specified parent category.</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>Number of entries returned per page for paging query. Default value: 10. Maximum value: 100.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Paginated query offset. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>List of Universal Filter Criteria. Supported filter fields:</p><ul><li>CategoryID: subcategory ID, exact matching</li><li>Name: detection item name, fuzzy matching</li><li>RiskLevel: risk level, exact matching. Value: LOW, MEDIUM, HIGH, CRITICAL</li><li>SupportCustomValue: whether editing is supported, exact matching. Value: true, false</li></ul>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

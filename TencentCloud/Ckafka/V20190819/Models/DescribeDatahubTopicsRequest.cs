@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatahubTopicsRequest : AbstractModel
+    public class DescribeDatahubTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Search term</p><p>Performs fuzzy matching on the Name, TopicName, or TopicId field.</p>
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// <p>Offset position of this page, defaults to 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of returned results this time</p><p>Value ranges from 1 to 100</p><p>Default value: 20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Whether to query the topic list from the connection query</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("QueryFromConnectResource")]
+        [Newtonsoft.Json.JsonProperty("QueryFromConnectResource")]
         public bool? QueryFromConnectResource{ get; set; }
 
         /// <summary>
         /// <p>Connection ID.</p>
         /// </summary>
-        [JsonProperty("ConnectResourceId")]
+        [Newtonsoft.Json.JsonProperty("ConnectResourceId")]
         public string ConnectResourceId{ get; set; }
 
         /// <summary>
         /// <p>topic resource expression</p>
         /// </summary>
-        [JsonProperty("TopicRegularExpression")]
+        [Newtonsoft.Json.JsonProperty("TopicRegularExpression")]
         public string TopicRegularExpression{ get; set; }
 
 

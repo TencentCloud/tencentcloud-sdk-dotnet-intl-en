@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgRecordSource : AbstractModel
+    public class MsgRecordSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel type for dialogue message access: 0=not specified, 1=agent, 2=experience page (Tencent Cloud), 3=evaluation dialogue, 4=experience page (phone number), 5=dialogue API connection, 6=evaluation task dialogue, 10=workflow debugging, 10000=WeChat official account, 10001=WeChat service account, 10002=WeCom app, 10003=web components, 10004=WeChat Customer Service, 10005=WeChat mini program, 10006=Yuanqi, 10007=App Treasure, 10008=Yuanbao, 10009=WeCom intelligent bot, 10010=Yuanqi API, 10011=LINE, 10012=Telegram, 10100=PC manager, 20001=honor Intelligent Agent platform, 20002=Xiaomi app store; user_id (string) is the unique ID of the visitor under this channel.
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public ulong? ChannelType{ get; set; }
 
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("FromId")]
+        [Newtonsoft.Json.JsonProperty("FromId")]
         public string FromId{ get; set; }
 
         /// <summary>
         /// User source type of the message sender: 1=user (visitor/C-end user), 2=robot (AI reply), 3=agent (human customer service); from_id (string) is the unique user ID under this source type.
         /// </summary>
-        [JsonProperty("FromType")]
+        [Newtonsoft.Json.JsonProperty("FromType")]
         public ulong? FromType{ get; set; }
 
         /// <summary>
         /// User profile photo
         /// </summary>
-        [JsonProperty("UserAvatar")]
+        [Newtonsoft.Json.JsonProperty("UserAvatar")]
         public string UserAvatar{ get; set; }
 
         /// <summary>
         /// Visitor ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Visitor name
         /// </summary>
-        [JsonProperty("UserNickname")]
+        [Newtonsoft.Json.JsonProperty("UserNickname")]
         public string UserNickname{ get; set; }
 
 

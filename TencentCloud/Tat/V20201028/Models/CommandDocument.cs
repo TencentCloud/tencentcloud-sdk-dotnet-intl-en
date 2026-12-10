@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandDocument : AbstractModel
+    public class CommandDocument : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64-encoded command.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Command type. value is one of SHELL, POWERSHELL, BAT.
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// Timeout period. unit: seconds.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// Execution path.
         /// </summary>
-        [JsonProperty("WorkingDirectory")]
+        [Newtonsoft.Json.JsonProperty("WorkingDirectory")]
         public string WorkingDirectory{ get; set; }
 
         /// <summary>
         /// The user who executes the command.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// URL of the COS bucket to store the output
         /// </summary>
-        [JsonProperty("OutputCOSBucketUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSBucketUrl")]
         public string OutputCOSBucketUrl{ get; set; }
 
         /// <summary>
         /// Prefix of the output file name 
         /// </summary>
-        [JsonProperty("OutputCOSKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSKeyPrefix")]
         public string OutputCOSKeyPrefix{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project name, up to 24 characters.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Project description, up to 120 characters, default is empty if not filled.
         /// </summary>
-        [JsonProperty("ProjectDescription")]
+        [Newtonsoft.Json.JsonProperty("ProjectDescription")]
         public string ProjectDescription{ get; set; }
 
         /// <summary>
         /// Permission mode, black for blocklist, white for allowlist. defaults to black if not specified.
         /// </summary>
-        [JsonProperty("PolicyMode")]
+        [Newtonsoft.Json.JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantMemberProjectRoleRequest : AbstractModel
+    public class GrantMemberProjectRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -308335260844662784 (operation and maintenance engineer).
         /// -308335260945326080 (ordinary member).
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
 

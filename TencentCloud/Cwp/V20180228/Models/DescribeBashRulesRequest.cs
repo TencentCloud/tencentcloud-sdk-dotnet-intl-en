@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBashRulesRequest : AbstractModel
+    public class DescribeBashRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: system rule; 1: user rule.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>BashAction - Int - required: no - action</li>
         /// <li>Status - Int - required: no - effective status</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

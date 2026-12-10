@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RolePolicie : AbstractModel
+    public class RolePolicie : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID.
         /// </summary>
-        [JsonProperty("RolePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyId")]
         public long? RolePolicyId{ get; set; }
 
         /// <summary>
         /// Permission policy name.
         /// </summary>
-        [JsonProperty("RolePolicyName")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyName")]
         public string RolePolicyName{ get; set; }
 
         /// <summary>
         /// Permission policy type.
         /// </summary>
-        [JsonProperty("RolePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyType")]
         public string RolePolicyType{ get; set; }
 
         /// <summary>
         /// Custom policy content. This parameter is only returned for custom policies.
         /// </summary>
-        [JsonProperty("RolePolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyDocument")]
         public string RolePolicyDocument{ get; set; }
 
         /// <summary>
         /// The time when the permission policy is added to the permission configuration.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
 

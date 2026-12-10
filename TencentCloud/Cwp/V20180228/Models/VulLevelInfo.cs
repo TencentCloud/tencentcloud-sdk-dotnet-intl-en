@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulLevelInfo : AbstractModel
+    public class VulLevelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// // Severity level: 1 - low-risk; 2 - medium-risk; 3 - high-risk; 4 - critical
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public ulong? VulLevel{ get; set; }
 
         /// <summary>
         /// Quantity
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

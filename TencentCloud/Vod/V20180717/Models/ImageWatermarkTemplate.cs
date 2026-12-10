@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageWatermarkTemplate : AbstractModel
+    public class ImageWatermarkTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark image address.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with %, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
         /// <li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels.</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels;</li>
         /// 0px: means Height is scaled proportionally to the video width according to Width.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>repeat_last_frame: After the watermark has finished playing, stay on the last frame;</li>
         /// <li>repeat: The watermark loops until the video ends.</li>
         /// </summary>
-        [JsonProperty("RepeatType")]
+        [Newtonsoft.Json.JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0: completely opaque.</li>
         /// <li>100: completely transparent.</li>
         /// </summary>
-        [JsonProperty("Transparency")]
+        [Newtonsoft.Json.JsonProperty("Transparency")]
         public long? Transparency{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSourceData : AbstractModel
+    public class MediaSourceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,31 +31,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>WebPageRecord: comes from panoramic recording.</li>
         /// <li>Unknown: Unknown source.</li>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// Field passed through when the user creates a file.
         /// </summary>
-        [JsonProperty("SourceContext")]
+        [Newtonsoft.Json.JsonProperty("SourceContext")]
         public string SourceContext{ get; set; }
 
         /// <summary>
         /// Live recording information is valid when the file source is Record.
         /// </summary>
-        [JsonProperty("LiveRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("LiveRecordInfo")]
         public LiveRecordInfo LiveRecordInfo{ get; set; }
 
         /// <summary>
         /// TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
         /// </summary>
-        [JsonProperty("TrtcRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("TrtcRecordInfo")]
         public TrtcRecordInfo TrtcRecordInfo{ get; set; }
 
         /// <summary>
         /// Panoramic recording information. Valid when the file source is WebPageRecord.
         /// </summary>
-        [JsonProperty("WebPageRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("WebPageRecordInfo")]
         public WebPageRecordInfo WebPageRecordInfo{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgeUrlsCacheRequest : AbstractModel
+    public class PurgeUrlsCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of URLs. The protocol header such as `http://` or `https://` needs to be included.
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If `overseas` is passed in, only the content cached on nodes outside the Chinese mainland will be purged.
         /// The specified purging region should match the domain name acceleration region.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Whether to encode Chinese characters for purge
         /// </summary>
-        [JsonProperty("UrlEncode")]
+        [Newtonsoft.Json.JsonProperty("UrlEncode")]
         public bool? UrlEncode{ get; set; }
 
 

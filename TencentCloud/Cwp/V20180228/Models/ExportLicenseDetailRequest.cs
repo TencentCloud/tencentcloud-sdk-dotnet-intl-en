@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportLicenseDetailRequest : AbstractModel
+    public class ExportLicenseDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li> LicenseType authorization type. 0: Pro Edition-pay-as-you-go; 1: Pro Edition-yearly/monthly subscription; 2: Ultimate Edition-yearly/monthly subscription</li>
         /// <li>ResourceId resource ID</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Whether to export all authorization details
         /// </summary>
-        [JsonProperty("IsHistory")]
+        [Newtonsoft.Json.JsonProperty("IsHistory")]
         public bool? IsHistory{ get; set; }
 
         /// <summary>
         /// Tag filtering; filter by the platform's tag capabilities. In this case, you should pass in the tag key and tag value as an object.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Export month, this parameter is optional only when IsHistory is active.
         /// </summary>
-        [JsonProperty("ExportMonth")]
+        [Newtonsoft.Json.JsonProperty("ExportMonth")]
         public string ExportMonth{ get; set; }
 
 

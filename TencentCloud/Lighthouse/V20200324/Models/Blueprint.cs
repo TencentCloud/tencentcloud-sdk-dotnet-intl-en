@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Blueprint : AbstractModel
+    public class Blueprint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID, which is the unique identifier of `Blueprint`.
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// Image title to be displayed.
         /// </summary>
-        [JsonProperty("DisplayTitle")]
+        [Newtonsoft.Json.JsonProperty("DisplayTitle")]
         public string DisplayTitle{ get; set; }
 
         /// <summary>
         /// Image version to be displayed.
         /// </summary>
-        [JsonProperty("DisplayVersion")]
+        [Newtonsoft.Json.JsonProperty("DisplayVersion")]
         public string DisplayVersion{ get; set; }
 
         /// <summary>
         /// Image description information.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// OS name.
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// OS type.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// OS type, such as LINUX_UNIX and WINDOWS.
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public string PlatformType{ get; set; }
 
         /// <summary>
         /// Image type, such as APP_OS, PURE_OS, and PRIVATE.
         /// </summary>
-        [JsonProperty("BlueprintType")]
+        [Newtonsoft.Json.JsonProperty("BlueprintType")]
         public string BlueprintType{ get; set; }
 
         /// <summary>
         /// Image picture URL.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// System disk size required by image in GB.
         /// </summary>
-        [JsonProperty("RequiredSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("RequiredSystemDiskSize")]
         public long? RequiredSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Image status.
         /// </summary>
-        [JsonProperty("BlueprintState")]
+        [Newtonsoft.Json.JsonProperty("BlueprintState")]
         public string BlueprintState{ get; set; }
 
         /// <summary>
@@ -96,58 +94,58 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Image name.
         /// </summary>
-        [JsonProperty("BlueprintName")]
+        [Newtonsoft.Json.JsonProperty("BlueprintName")]
         public string BlueprintName{ get; set; }
 
         /// <summary>
         /// Whether the image supports automation tools.
         /// </summary>
-        [JsonProperty("SupportAutomationTools")]
+        [Newtonsoft.Json.JsonProperty("SupportAutomationTools")]
         public bool? SupportAutomationTools{ get; set; }
 
         /// <summary>
         /// Memory size required by image in GB.
         /// </summary>
-        [JsonProperty("RequiredMemorySize")]
+        [Newtonsoft.Json.JsonProperty("RequiredMemorySize")]
         public long? RequiredMemorySize{ get; set; }
 
         /// <summary>
         /// ID of the Lighthouse image shared from a CVM image
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// URL of official website of the open-source project
         /// </summary>
-        [JsonProperty("CommunityUrl")]
+        [Newtonsoft.Json.JsonProperty("CommunityUrl")]
         public string CommunityUrl{ get; set; }
 
         /// <summary>
         /// Guide documentation URL
         /// </summary>
-        [JsonProperty("GuideUrl")]
+        [Newtonsoft.Json.JsonProperty("GuideUrl")]
         public string GuideUrl{ get; set; }
 
         /// <summary>
         /// Array of IDs of scenes associated with an image
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SceneIdSet")]
+        [Newtonsoft.Json.JsonProperty("SceneIdSet")]
         public string[] SceneIdSet{ get; set; }
 
         /// <summary>
         /// Docker version.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
 

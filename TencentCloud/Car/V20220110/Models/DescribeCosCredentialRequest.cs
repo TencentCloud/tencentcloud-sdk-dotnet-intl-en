@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosCredentialRequest : AbstractModel
+    public class DescribeCosCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application file name (the file must be a compressed package with a zip/rar/7z file name extension).
         /// </summary>
-        [JsonProperty("ApplicationFileName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationFileName")]
         public string ApplicationFileName{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTRTCRealTimeQualityDataRequest : AbstractModel
+    public class DescribeTRTCRealTimeQualityDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User SDKAppId (e.g., 1400xxxxxx)
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// Start time, unix timestamp, Unit: seconds (Query time range depends on the monitoring dashboard function version, standard edition can query the last 3 hours, premium edition can query the last 12 hours)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time, unix timestamp, Unit: seconds
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Room ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

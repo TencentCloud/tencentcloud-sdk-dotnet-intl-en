@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindingItem : AbstractModel
+    public class BindingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID (model ID or service ID).
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource type. Value: endpoint (service), model (model).
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

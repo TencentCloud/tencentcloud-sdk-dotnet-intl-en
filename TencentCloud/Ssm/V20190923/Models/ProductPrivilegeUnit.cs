@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductPrivilegeUnit : AbstractModel
+    public class ProductPrivilegeUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// 
         /// When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters.
         /// </summary>
-        [JsonProperty("PrivilegeName")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeName")]
         public string PrivilegeName{ get; set; }
 
         /// <summary>
@@ -56,19 +54,19 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// 4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
         /// Note: If this parameter is not passed, the permission will be cleared.
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public string[] Privileges{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is DatabasePrivileges.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
@@ -76,56 +74,56 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// Database - explicitly specifies the database instance.
         /// TableName - explicitly specifies the table.
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("SequenceName")]
+        [Newtonsoft.Json.JsonProperty("SequenceName")]
         public string SequenceName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("ProcedureName")]
+        [Newtonsoft.Json.JsonProperty("ProcedureName")]
         public string ProcedureName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
         /// Currently required only for PostgreSQL.
         /// </summary>
-        [JsonProperty("MatviewName")]
+        [Newtonsoft.Json.JsonProperty("MatviewName")]
         public string MatviewName{ get; set; }
 
 

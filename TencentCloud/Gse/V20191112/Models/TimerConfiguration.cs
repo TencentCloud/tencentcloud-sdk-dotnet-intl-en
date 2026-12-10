@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimerConfiguration : AbstractModel
+    public class TimerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The recurrence pattern of auto-scaling. `0`: undefined, `1`: once, `2`: daily, `3`: monthly, `4`: weekly
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerType")]
+        [Newtonsoft.Json.JsonProperty("TimerType")]
         public long? TimerType{ get; set; }
 
         /// <summary>
         /// Details of the recurrence pattern of auto-scaling
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerValue")]
+        [Newtonsoft.Json.JsonProperty("TimerValue")]
         public TimerValue TimerValue{ get; set; }
 
         /// <summary>
         /// Start time of the scheduled scaling policy
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time of the scheduled scaling policy
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

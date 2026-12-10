@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareResult : AbstractModel
+    public class CompareResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,31 +38,31 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 2016: The similarity did not reach the standard passing threshold.
         /// 2017: Facial occlusion detected.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// The description of the final verification result.
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// The liveness algorithm package generated during this SDK-based liveness detection.
         /// </summary>
-        [JsonProperty("LiveData")]
+        [Newtonsoft.Json.JsonProperty("LiveData")]
         public FileInfo LiveData{ get; set; }
 
         /// <summary>
         /// The download URL of the video used for verification, which contains specific color reflection effects, is valid for 10 minutes.
         /// </summary>
-        [JsonProperty("LiveVideo")]
+        [Newtonsoft.Json.JsonProperty("LiveVideo")]
         public FileInfo LiveVideo{ get; set; }
 
         /// <summary>
         /// Records the specific action performed by the user, used for AI Face Shield analysis.
         /// </summary>
-        [JsonProperty("ActionVideo")]
+        [Newtonsoft.Json.JsonProperty("ActionVideo")]
         public FileInfo ActionVideo{ get; set; }
 
         /// <summary>
@@ -76,26 +74,26 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 1005: Liveness detection failed.
         /// 1201: Lighting is too dark or overexposed.
         /// </summary>
-        [JsonProperty("LiveErrorCode")]
+        [Newtonsoft.Json.JsonProperty("LiveErrorCode")]
         public string LiveErrorCode{ get; set; }
 
         /// <summary>
         /// The description of the liveness detection result.
         /// </summary>
-        [JsonProperty("LiveErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("LiveErrorMsg")]
         public string LiveErrorMsg{ get; set; }
 
         /// <summary>
         /// The download URL of the face screenshot during verification, which is valid for 10 minutes.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BestFrame")]
+        [Newtonsoft.Json.JsonProperty("BestFrame")]
         public FileInfo BestFrame{ get; set; }
 
         /// <summary>
         /// The download URL of the profile photo screenshot from the identity document, which is valid for 10 minutes.
         /// </summary>
-        [JsonProperty("ProfileImage")]
+        [Newtonsoft.Json.JsonProperty("ProfileImage")]
         public FileInfo ProfileImage{ get; set; }
 
         /// <summary>
@@ -110,40 +108,40 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 2017: Facial occlusion detected.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CompareErrorCode")]
+        [Newtonsoft.Json.JsonProperty("CompareErrorCode")]
         public string CompareErrorCode{ get; set; }
 
         /// <summary>
         /// The description of the face comparison result.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CompareErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("CompareErrorMsg")]
         public string CompareErrorMsg{ get; set; }
 
         /// <summary>
         /// The similarity score of face comparison.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Sim")]
+        [Newtonsoft.Json.JsonProperty("Sim")]
         public float? Sim{ get; set; }
 
         /// <summary>
         /// This parameter is disused.
         /// </summary>
-        [JsonProperty("IsNeedCharge")]
+        [Newtonsoft.Json.JsonProperty("IsNeedCharge")]
         public bool? IsNeedCharge{ get; set; }
 
         /// <summary>
         /// The identity document photo info edited by the user. Currently, this parameter is not applied.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CardInfoInputJson")]
+        [Newtonsoft.Json.JsonProperty("CardInfoInputJson")]
         public FileInfo CardInfoInputJson{ get; set; }
 
         /// <summary>
         /// The request ID of this verification process.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
@@ -162,7 +160,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 12 - Unqualified collection quality.
         /// 13 - Suspected adversarial sample attack.
         /// </summary>
-        [JsonProperty("LivenessInfoTag")]
+        [Newtonsoft.Json.JsonProperty("LivenessInfoTag")]
         public string[] LivenessInfoTag{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogContent : AbstractModel
+    public class LogContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log Timestamp, in milliseconds
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// Log Package ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// Log content
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCategoryListRequest : AbstractModel
+    public class DescribeCategoryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Associated knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria (multiple Filters are in an AND relationship, and multiple Values of the same Filter are in an OR relationship): CategoryType - classification type, enumeration value, exact match (CATEGORY_TYPE_DOC=1/CATEGORY_TYPE_QA=2); ParentCategoryId - parent category ID, exact match</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// <p>Pagination page number, starting from 0</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of items per page. Default: 10. Maximum: 100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Keyword search</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>Switch configuration</p>
         /// </summary>
-        [JsonProperty("SummaryListSwitch")]
+        [Newtonsoft.Json.JsonProperty("SummaryListSwitch")]
         public SummaryListSwitch SummaryListSwitch{ get; set; }
 
 

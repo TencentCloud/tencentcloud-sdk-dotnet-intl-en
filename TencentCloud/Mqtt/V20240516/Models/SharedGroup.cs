@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SharedGroup : AbstractModel
+    public class SharedGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tencent Cloud MQTT instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Shared subscription group name
         /// </summary>
-        [JsonProperty("SharedName")]
+        [Newtonsoft.Json.JsonProperty("SharedName")]
         public string SharedName{ get; set; }
 
         /// <summary>
         /// Shared group load balancing strategy 1.RANDOM 2.HASH_PARTITION
         /// </summary>
-        [JsonProperty("LbStrategy")]
+        [Newtonsoft.Json.JsonProperty("LbStrategy")]
         public long? LbStrategy{ get; set; }
 
         /// <summary>
         /// Takes effect under the HASH_PARTITION policy. It indicates the delay time when a Client disconnects or a new Client comes online to join the subscription group for consumption.
         /// Range: 0–600 seconds
         /// </summary>
-        [JsonProperty("ExpiryInterval")]
+        [Newtonsoft.Json.JsonProperty("ExpiryInterval")]
         public long? ExpiryInterval{ get; set; }
 
         /// <summary>
         /// Remark, length not exceeding 128 characters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// createTime, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Last update time, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

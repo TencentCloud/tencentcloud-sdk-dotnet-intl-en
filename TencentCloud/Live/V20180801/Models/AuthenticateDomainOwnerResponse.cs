@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticateDomainOwnerResponse : AbstractModel
+    public class AuthenticateDomainOwnerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// If `VerifyType` is `dnsCheck`, this is the TXT record that should be added for verification.
         /// If `VerifyType` is `fileCheck`, this is the file that should be uploaded for verification.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -37,20 +35,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// If the value of this parameter is 0 or greater, the domain has been verified.
         /// If the value of this parameter is smaller than 0, the domain has not been verified.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// The primary domain of the domain verified.
         /// Verification is not required if another domain under the same primary domain has been successfully verified.
         /// </summary>
-        [JsonProperty("MainDomain")]
+        [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

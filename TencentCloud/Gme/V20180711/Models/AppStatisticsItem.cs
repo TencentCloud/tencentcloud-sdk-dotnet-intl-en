@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppStatisticsItem : AbstractModel
+    public class AppStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Voice Chat statistics
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealtimeSpeechStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("RealtimeSpeechStatisticsItem")]
         public RealTimeSpeechStatisticsItem RealtimeSpeechStatisticsItem{ get; set; }
 
         /// <summary>
         /// Voice Message statistics
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VoiceMessageStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("VoiceMessageStatisticsItem")]
         public VoiceMessageStatisticsItem VoiceMessageStatisticsItem{ get; set; }
 
         /// <summary>
         /// Phrase Filtering statistics
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VoiceFilterStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("VoiceFilterStatisticsItem")]
         public VoiceFilterStatisticsItem VoiceFilterStatisticsItem{ get; set; }
 
         /// <summary>
         /// Reference period
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// Recording-to-Text usage statistics
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AudioTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("AudioTextStatisticsItem")]
         public AudioTextStatisticsItem AudioTextStatisticsItem{ get; set; }
 
         /// <summary>
         /// Stream-to-Text usage statistics
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StreamTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("StreamTextStatisticsItem")]
         public StreamTextStatisticsItem StreamTextStatisticsItem{ get; set; }
 
         /// <summary>
         /// Usage statistics of Voice-to-Text of outside-MLC requests
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OverseaTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("OverseaTextStatisticsItem")]
         public OverseaTextStatisticsItem OverseaTextStatisticsItem{ get; set; }
 
         /// <summary>
         /// Real-time Voice-to-Text usage statistics
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealtimeTextStatisticsItem")]
+        [Newtonsoft.Json.JsonProperty("RealtimeTextStatisticsItem")]
         public RealtimeTextStatisticsItem RealtimeTextStatisticsItem{ get; set; }
 
 

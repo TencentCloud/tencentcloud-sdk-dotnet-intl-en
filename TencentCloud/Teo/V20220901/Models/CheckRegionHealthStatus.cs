@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckRegionHealthStatus : AbstractModel
+    public class CheckRegionHealthStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Health check region, which is a two-letter code according to ISO-3166-1.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>Unhealthy: unhealthy;</li>
         /// <li>Undetected: no data detected.</li>Note: If all origin servers in a single health check region are healthy, the status is healthy; otherwise, it is unhealthy.
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public string Healthy{ get; set; }
 
         /// <summary>
         /// Origin server health status.
         /// </summary>
-        [JsonProperty("OriginHealthStatus")]
+        [Newtonsoft.Json.JsonProperty("OriginHealthStatus")]
         public OriginHealthStatus[] OriginHealthStatus{ get; set; }
 
 

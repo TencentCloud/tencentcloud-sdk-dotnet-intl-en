@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagsInfoOfTable : AbstractModel
+    public class TagsInfoOfTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table instance ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table group ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Tag information
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfoUnit[] Tags{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
 

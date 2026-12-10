@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePersonSampleRequest : AbstractModel
+    public class CreatePersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Material name. Length limited to 20 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,26 +34,26 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 2. Review: for inappropriate content, equivalent to Review.Face.
         /// 3. All: include all of the above, equivalent to 1+2.
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether it is the default application or a newly created one.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Material description, with a length limit of 1024 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
         /// Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
         /// </summary>
-        [JsonProperty("FaceContents")]
+        [Newtonsoft.Json.JsonProperty("FaceContents")]
         public string[] FaceContents{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Array length limit: 20 tags;</li>
         /// <li>Single tag length limit: 128 characters.</li>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

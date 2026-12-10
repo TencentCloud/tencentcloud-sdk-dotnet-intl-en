@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSSmartEraseTaskInput : AbstractModel
+    public class MPSSmartEraseTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>id of the intelligent erasure template.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Custom parameters for smart erasing. When Definition is set to 0, this parameter is valid. This parameter is used in highly customized scenarios. It is recommended to prioritize using Definition to specify smart erasing parameters.</p>
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public MPSRawSmartEraseParameter RawParameter{ get; set; }
 
         /// <summary>
         /// <p>Custom parameters for intelligent erasure. When the value of Definition is not 0, this parameter is valid. When certain erasure parameters in this structure are specified, the specified parameters will be used to overwrite those in the intelligent erasure template. This parameter is used in highly customized scenarios. It is recommended to use only Definition to specify intelligent erasure parameters.</p>
         /// </summary>
-        [JsonProperty("OverrideParameter")]
+        [Newtonsoft.Json.JsonProperty("OverrideParameter")]
         public MPSOverrideEraseParameter OverrideParameter{ get; set; }
 
 

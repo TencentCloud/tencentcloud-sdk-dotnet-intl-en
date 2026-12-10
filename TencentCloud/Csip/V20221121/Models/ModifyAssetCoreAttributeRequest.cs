@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetCoreAttributeRequest : AbstractModel
+    public class ModifyAssetCoreAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag or untag core assets.
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public string OperateType{ get; set; }
 
         /// <summary>
         /// Asset ID collection
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

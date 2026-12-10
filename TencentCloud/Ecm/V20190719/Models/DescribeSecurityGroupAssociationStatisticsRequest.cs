@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupAssociationStatisticsRequest : AbstractModel
+    public class DescribeSecurityGroupAssociationStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security instance ID, such as `esg-33ocnj9n`, which can be obtained through [DescribeSecurityGroups](https://intl.cloud.tencent.com/document/product/1108/47697?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

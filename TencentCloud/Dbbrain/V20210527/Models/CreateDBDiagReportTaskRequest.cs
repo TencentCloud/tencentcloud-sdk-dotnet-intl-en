@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBDiagReportTaskRequest : AbstractModel
+    public class CreateDBDiagReportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time, such as "2020-11-08T14:00:00+08:00".
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time, such as "2020-11-09T14:00:00+08:00".
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Whether to send an email. Valid values: `0` (yes), `1` (no).
         /// </summary>
-        [JsonProperty("SendMailFlag")]
+        [Newtonsoft.Json.JsonProperty("SendMailFlag")]
         public long? SendMailFlag{ get; set; }
 
         /// <summary>
         /// Array of the IDs of recipients to receive email.
         /// </summary>
-        [JsonProperty("ContactPerson")]
+        [Newtonsoft.Json.JsonProperty("ContactPerson")]
         public long?[] ContactPerson{ get; set; }
 
         /// <summary>
         /// Array of IDs of recipient groups to receive email.
         /// </summary>
-        [JsonProperty("ContactGroup")]
+        [Newtonsoft.Json.JsonProperty("ContactGroup")]
         public long?[] ContactGroup{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TDSQL-C for MySQL). Default value: `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

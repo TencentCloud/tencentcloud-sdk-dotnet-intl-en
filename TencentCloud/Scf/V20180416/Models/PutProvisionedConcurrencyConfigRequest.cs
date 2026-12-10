@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutProvisionedConcurrencyConfigRequest : AbstractModel
+    public class PutProvisionedConcurrencyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the function for which to set the provisioned concurrency
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Function version number. Note: the `$LATEST` version does not support provisioned concurrency
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// Provisioned concurrency amount. Note: there is an upper limit for the sum of provisioned concurrency amounts of all versions, which currently is the function's maximum concurrency quota minus 100
         /// </summary>
-        [JsonProperty("VersionProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("VersionProvisionedConcurrencyNum")]
         public ulong? VersionProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// Function namespace. Default value: `default`
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Scheduled provisioned concurrency scaling action
         /// </summary>
-        [JsonProperty("TriggerActions")]
+        [Newtonsoft.Json.JsonProperty("TriggerActions")]
         public TriggerAction[] TriggerActions{ get; set; }
 
         /// <summary>
@@ -62,25 +60,25 @@ namespace TencentCloud.Scf.V20180416.Models
         /// 
         /// `TrackingTarget`, `MinCapacity` and `MaxCapacity` are required, and `VersionProvisionedConcurrencyNum` must be `0`. 
         /// </summary>
-        [JsonProperty("ProvisionedType")]
+        [Newtonsoft.Json.JsonProperty("ProvisionedType")]
         public string ProvisionedType{ get; set; }
 
         /// <summary>
         /// The target concurrency utilization. Range: (0,1) (two decimal places)
         /// </summary>
-        [JsonProperty("TrackingTarget")]
+        [Newtonsoft.Json.JsonProperty("TrackingTarget")]
         public float? TrackingTarget{ get; set; }
 
         /// <summary>
         /// The minimum number of instances. It can not be smaller than `1`.
         /// </summary>
-        [JsonProperty("MinCapacity")]
+        [Newtonsoft.Json.JsonProperty("MinCapacity")]
         public ulong? MinCapacity{ get; set; }
 
         /// <summary>
         /// The maximum number of instances
         /// </summary>
-        [JsonProperty("MaxCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacity")]
         public ulong? MaxCapacity{ get; set; }
 
 

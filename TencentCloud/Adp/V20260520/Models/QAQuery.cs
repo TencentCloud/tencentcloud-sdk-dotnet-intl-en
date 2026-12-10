@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QAQuery : AbstractModel
+    public class QAQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Query keyword (fuzzy search)</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>Query scope (fields that query acts on): 1=question, 2=tag or tag value, 3=answer; multiple selections supported, unavailable by default</p>
         /// </summary>
-        [JsonProperty("QueryScopeList")]
+        [Newtonsoft.Json.JsonProperty("QueryScopeList")]
         public long?[] QueryScopeList{ get; set; }
 
 

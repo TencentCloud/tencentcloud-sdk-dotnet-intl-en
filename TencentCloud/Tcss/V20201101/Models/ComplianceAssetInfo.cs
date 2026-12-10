@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetInfo : AbstractModel
+    public class ComplianceAssetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Customer asset ID.</p>
         /// </summary>
-        [JsonProperty("CustomerAssetId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetId")]
         public ulong? CustomerAssetId{ get; set; }
 
         /// <summary>
         /// <p>Asset category.</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Asset name.</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>When the asset is an image, this field represents the image tag.</p>
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// <p>The host IP address where the asset is located.</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>Name of the node to which the asset belongs.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>Check status.</p><p>CHECK_INIT: pending check</p><p>CHECK_RUNNING: checking</p><p>CHECK_FINISHED: check completed</p><p>CHECK_FAILED: check failed</p>
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of check items passed by this type of asset.</p>
         /// </summary>
-        [JsonProperty("PassedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassedPolicyItemCount")]
         public ulong? PassedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// <p>Number of check items failed by this type of asset.</p>
         /// </summary>
-        [JsonProperty("FailedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedPolicyItemCount")]
         public ulong? FailedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// <p>Last check time.</p>
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// <p>Check result:<br>RESULT_FAILED: failed<br>RESULT_PASSED: passed</p>
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
 
         /// <summary>
         /// <p>Host node instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Image repository information.</p>
         /// </summary>
-        [JsonProperty("ImageRegistryInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryInfo")]
         public ImageRegistryInfo ImageRegistryInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Unique asset ID.</p><p>Default value: -</p>
         /// </summary>
-        [JsonProperty("AssetUniqueID")]
+        [Newtonsoft.Json.JsonProperty("AssetUniqueID")]
         public string AssetUniqueID{ get; set; }
 
 

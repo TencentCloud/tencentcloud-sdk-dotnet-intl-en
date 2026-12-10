@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigDataRequest : AbstractModel
+    public class DescribeConfigDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Configuration name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Source channel. Please keep the default value.
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
 

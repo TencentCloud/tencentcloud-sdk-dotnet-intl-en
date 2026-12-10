@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLLMWafToolCallRuleRequest : AbstractModel
+    public class ModifyLLMWafToolCallRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Service ID.</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>List of rule IDs to modify.</p>
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public string[] RuleIds{ get; set; }
 
         /// <summary>
         /// <p>Rule action.</p>
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// <p>Switch.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

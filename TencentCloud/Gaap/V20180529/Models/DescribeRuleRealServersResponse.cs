@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleRealServersResponse : AbstractModel
+    public class DescribeRuleRealServersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity of origin servers that can be bound
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Information list of origin servers that can be bound
         /// </summary>
-        [JsonProperty("RealServerSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerSet")]
         public RealServer[] RealServerSet{ get; set; }
 
         /// <summary>
         /// Quantity of bound origin servers
         /// </summary>
-        [JsonProperty("BindRealServerTotalCount")]
+        [Newtonsoft.Json.JsonProperty("BindRealServerTotalCount")]
         public ulong? BindRealServerTotalCount{ get; set; }
 
         /// <summary>
         /// Bound origin server information list
         /// </summary>
-        [JsonProperty("BindRealServerSet")]
+        [Newtonsoft.Json.JsonProperty("BindRealServerSet")]
         public BindRealServer[] BindRealServerSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateCustomerCreditRequest : AbstractModel
+    public class AllocateCustomerCreditRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specific value of the credit allocated to the customer
         /// </summary>
-        [JsonProperty("AddedCredit")]
+        [Newtonsoft.Json.JsonProperty("AddedCredit")]
         public float? AddedCredit{ get; set; }
 
         /// <summary>
         /// Customer UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public ulong? ClientUin{ get; set; }
 
         /// <summary>
         /// Remark
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

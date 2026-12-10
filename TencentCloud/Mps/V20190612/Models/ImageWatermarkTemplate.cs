@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageWatermarkTemplate : AbstractModel
+    public class ImageWatermarkTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark image address.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the string ends in %, the `Width` of the watermark will be the specified percentage of the video width; for example, `10%` means that `Width` is 10% of the video width;</li>
         /// <li>If the string ends in px, the `Width` of the watermark will be in px; for example, `100px` means that `Width` is 100 px.</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the string ends in px, the `Height` of the watermark will be in pixels. For example, `100px` means that `Height` is 100 pixels.</li>
         /// `0px` means that `Height` will be proportionally scaled according to the video width.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>repeat_last_frame: stays on the last frame after watermark playback ends.</li>
         /// <li>repeat (default): repeats the playback until the video ends.</li>
         /// </summary>
-        [JsonProperty("RepeatType")]
+        [Newtonsoft.Json.JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }
 
 

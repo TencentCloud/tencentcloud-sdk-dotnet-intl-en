@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputInfo : AbstractModel
+    public class CreateOutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output name.
         /// </summary>
-        [JsonProperty("OutputName")]
+        [Newtonsoft.Json.JsonProperty("OutputName")]
         public string OutputName{ get; set; }
 
         /// <summary>
         /// Output description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Output relay protocol. Supports SRT, RTP, RTMP, RTMP_PULL, RTSP_PULL, and RIST.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Output region.
         /// </summary>
-        [JsonProperty("OutputRegion")]
+        [Newtonsoft.Json.JsonProperty("OutputRegion")]
         public string OutputRegion{ get; set; }
 
         /// <summary>
         /// Configuration of the output SRT.
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public CreateOutputSrtSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// Configuration of the output RTMP.
         /// </summary>
-        [JsonProperty("RTMPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPSettings")]
         public CreateOutputRTMPSettings RTMPSettings{ get; set; }
 
         /// <summary>
         /// Configuration of the output RTP.
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public CreateOutputInfoRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// IP whitelist list in CIDR format, for example, 0.0.0.0/0.
         /// Valid when Protocol is RTMP_PULL. If empty, it represents no limit on client IP.
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// Maximum number of concurrent stream pulls. Maximum value: 4. Default value: 4.
         /// </summary>
-        [JsonProperty("MaxConcurrent")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrent")]
         public ulong? MaxConcurrent{ get; set; }
 
         /// <summary>
         /// ID of the bound input security group.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Availability zone. output supports a maximum of one user-submitted input availability zone.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Output type: Internet/TencentCSS/StreamLive
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public string OutputType{ get; set; }
 
         /// <summary>
         /// Output RIST configuration.
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public CreateOutputRistSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// For streams with multiple audio/video tracks, you can specify the track to be used
         /// </summary>
-        [JsonProperty("PidSelector")]
+        [Newtonsoft.Json.JsonProperty("PidSelector")]
         [System.Obsolete]
         public PidSelector PidSelector{ get; set; }
 
         /// <summary>
         /// Output module type, including Pinpoint (single-point output, supports up to four concurrent outputs); MultiMesh (multiple streams output, supports more than four concurrent outputs, currently up to 200). The default type is Pinpoint output. For a single Flow, only one MultiMesh output is allowed per zone.
         /// </summary>
-        [JsonProperty("OutputKind")]
+        [Newtonsoft.Json.JsonProperty("OutputKind")]
         public string OutputKind{ get; set; }
 
         /// <summary>
         /// For streams with multiple audio/video tracks, you can specify the track to be used
         /// </summary>
-        [JsonProperty("StreamSelector")]
+        [Newtonsoft.Json.JsonProperty("StreamSelector")]
         public StreamSelector StreamSelector{ get; set; }
 
 

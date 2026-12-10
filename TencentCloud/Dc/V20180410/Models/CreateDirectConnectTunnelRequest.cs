@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDirectConnectTunnelRequest : AbstractModel
+    public class CreateDirectConnectTunnelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Direct Connect ID, such as `dc-kd7d06of`.
         /// </summary>
-        [JsonProperty("DirectConnectId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectId")]
         public string DirectConnectId{ get; set; }
 
         /// <summary>
         /// Dedicated tunnel name.
         /// </summary>
-        [JsonProperty("DirectConnectTunnelName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelName")]
         public string DirectConnectTunnelName{ get; set; }
 
         /// <summary>
         /// Connection owner, who is the current customer by default.
         /// The developer account ID should be entered for shared connections.
         /// </summary>
-        [JsonProperty("DirectConnectOwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectOwnerAccount")]
         public string DirectConnectOwnerAccount{ get; set; }
 
         /// <summary>
@@ -49,32 +47,32 @@ namespace TencentCloud.Dc.V20180410.Models
         /// BMVPC: BM VPC.
         /// CCN: Cloud Connect Network.
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// Network region.
         /// </summary>
-        [JsonProperty("NetworkRegion")]
+        [Newtonsoft.Json.JsonProperty("NetworkRegion")]
         public string NetworkRegion{ get; set; }
 
         /// <summary>
         /// Unified VPC ID or BMVPC ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Direct connect gateway ID, such as `dcg-d545ddf`.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// Direct Connect bandwidth in Mbps.
         /// Default value: connection bandwidth value.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
@@ -82,19 +80,19 @@ namespace TencentCloud.Dc.V20180410.Models
         /// STATIC: Static routing.
         /// Default value: BGP routing.
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// BgpPeer, which is BGP information on the user side and includes Asn and AuthKey.
         /// </summary>
-        [JsonProperty("BgpPeer")]
+        [Newtonsoft.Json.JsonProperty("BgpPeer")]
         public BgpPeer BgpPeer{ get; set; }
 
         /// <summary>
         /// Static routing, i.e., IP range of the user's IDC.
         /// </summary>
-        [JsonProperty("RouteFilterPrefixes")]
+        [Newtonsoft.Json.JsonProperty("RouteFilterPrefixes")]
         public RouteFilterPrefix[] RouteFilterPrefixes{ get; set; }
 
         /// <summary>
@@ -102,61 +100,61 @@ namespace TencentCloud.Dc.V20180410.Models
         /// 0: sub-interface not enabled.
         /// Default value: Non-zero.
         /// </summary>
-        [JsonProperty("Vlan")]
+        [Newtonsoft.Json.JsonProperty("Vlan")]
         public long? Vlan{ get; set; }
 
         /// <summary>
         /// TencentAddress: Tencent-side IP address.
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// CustomerAddress: User-side IP address.
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// TencentBackupAddress, i.e., Tencent-side standby IP address
         /// </summary>
-        [JsonProperty("TencentBackupAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupAddress")]
         public string TencentBackupAddress{ get; set; }
 
         /// <summary>
         /// Cloud Attached Connection Service ID
         /// </summary>
-        [JsonProperty("CloudAttachId")]
+        [Newtonsoft.Json.JsonProperty("CloudAttachId")]
         public string CloudAttachId{ get; set; }
 
         /// <summary>
         /// Whether to enable BFD
         /// </summary>
-        [JsonProperty("BfdEnable")]
+        [Newtonsoft.Json.JsonProperty("BfdEnable")]
         public long? BfdEnable{ get; set; }
 
         /// <summary>
         /// Whether to enable NQA
         /// </summary>
-        [JsonProperty("NqaEnable")]
+        [Newtonsoft.Json.JsonProperty("NqaEnable")]
         public long? NqaEnable{ get; set; }
 
         /// <summary>
         /// BFD configuration information
         /// </summary>
-        [JsonProperty("BfdInfo")]
+        [Newtonsoft.Json.JsonProperty("BfdInfo")]
         public BFDInfo BfdInfo{ get; set; }
 
         /// <summary>
         /// NQA configuration information
         /// </summary>
-        [JsonProperty("NqaInfo")]
+        [Newtonsoft.Json.JsonProperty("NqaInfo")]
         public NQAInfo NqaInfo{ get; set; }
 
         /// <summary>
         /// Tag key-value pair
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

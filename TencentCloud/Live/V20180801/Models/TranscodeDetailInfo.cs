@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeDetailInfo : AbstractModel
+    public class TranscodeDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Start time (Beijing time) in the format of `yyyy-mm-dd HH:MM`.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time (Beijing time) in the format of `yyyy-mm-dd HH:MM`.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Transcoding duration in minutes.
         /// Note: given the possible interruptions during push, duration here is the sum of actual duration of transcoding instead of the interval between the start time and end time.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Live.V20180801.Models
         /// topspeed_H264: top speed codec - H264,
         /// topspeed_H265: top speed codec - H265.
         /// </summary>
-        [JsonProperty("ModuleCodec")]
+        [Newtonsoft.Json.JsonProperty("ModuleCodec")]
         public string ModuleCodec{ get; set; }
 
         /// <summary>
         /// Bitrate.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
         /// <summary>
         /// The task type. Valid values: Transcode, MixStream, WaterMark, Webrtc.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// Resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `Mainland`: Inside the Chinese mainland.
         /// `Overseas`: Outside the Chinese mainland.
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
 

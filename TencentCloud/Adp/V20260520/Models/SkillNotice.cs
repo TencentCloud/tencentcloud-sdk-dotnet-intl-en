@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillNotice : AbstractModel
+    public class SkillNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 2 | Warning, string literal: "warning" |
         /// | 3 | Error, string literal: "error" |
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// Copywriting (post-i18n string)
         /// </summary>
-        [JsonProperty("NoticeContent")]
+        [Newtonsoft.Json.JsonProperty("NoticeContent")]
         public string NoticeContent{ get; set; }
 
         /// <summary>
         /// Version ID of the Skill that triggers this notice
         /// </summary>
-        [JsonProperty("TriggerVersionId")]
+        [Newtonsoft.Json.JsonProperty("TriggerVersionId")]
         public string TriggerVersionId{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 1 | Release failure |
         /// | 2 | Shared approval rejected |
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

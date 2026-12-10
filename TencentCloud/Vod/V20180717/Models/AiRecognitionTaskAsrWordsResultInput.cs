@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskAsrWordsResultInput : AbstractModel
+    public class AiRecognitionTaskAsrWordsResultInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID for speech keyword recognition.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

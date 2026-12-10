@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ip.V20210409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccountRequest : AbstractModel
+    public class CreateAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account type of a new customer. Valid values: `personal`, `company`.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// Registered email address, which should be valid and correct.
         /// For example, account@qq.com.
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
@@ -42,38 +40,38 @@ namespace TencentCloud.Ip.V20210409.Models
         /// Length limit: 8-20 characters
         /// A password must contain numbers, letters, and special symbols [!@#$%^&*()]. Spaces are not allowed.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Confirm the password. It must be the same as the `Password` field.
         /// </summary>
-        [JsonProperty("ConfirmPassword")]
+        [Newtonsoft.Json.JsonProperty("ConfirmPassword")]
         public string ConfirmPassword{ get; set; }
 
         /// <summary>
         /// Customer mobile number, which should be valid and correct.
         /// A global mobile number within 1-32 digits is allowed, such as 18888888888.
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// Customer’s country/region code, which can be obtained via the `GetCountryCodes` API, such as “852”.
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// Customer’s ISO2 standard country/region code, which can be obtained via the `GetCountryCodes` API. It should correspond to the `CountryCode` field, such as `HK`.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Expanded field, which is left empty by default.
         /// </summary>
-        [JsonProperty("Extended")]
+        [Newtonsoft.Json.JsonProperty("Extended")]
         public string Extended{ get; set; }
 
 

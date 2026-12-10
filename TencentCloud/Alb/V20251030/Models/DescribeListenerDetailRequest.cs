@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenerDetailRequest : AbstractModel
+    public class DescribeListenerDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Listener ID, in the format of lst- followed by 8 alphanumeric characters.</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Cloud Load Balancer instance ID. The format is alb- followed by 8 alphanumeric characters.</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
 

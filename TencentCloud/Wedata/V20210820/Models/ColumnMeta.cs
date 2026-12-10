@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnMeta : AbstractModel
+    public class ColumnMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field English Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// Field Chinese Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NameCn")]
+        [Newtonsoft.Json.JsonProperty("NameCn")]
         public string NameCn{ get; set; }
 
         /// <summary>
         /// Field TypeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Field DescriptionNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Field Sequence Number
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// Is Partition Field
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IsPartition")]
+        [Newtonsoft.Json.JsonProperty("IsPartition")]
         public bool? IsPartition{ get; set; }
 
         /// <summary>
         /// Field nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// HBase Column Family Attribute Set
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnFamiliesFieldSet")]
+        [Newtonsoft.Json.JsonProperty("ColumnFamiliesFieldSet")]
         public Pair[] ColumnFamiliesFieldSet{ get; set; }
 
         /// <summary>
         /// Corresponding Code Table Dictionary ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DictionaryId")]
+        [Newtonsoft.Json.JsonProperty("DictionaryId")]
         public string DictionaryId{ get; set; }
 
         /// <summary>
         /// Corresponding Code Table Dictionary Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DictionaryName")]
+        [Newtonsoft.Json.JsonProperty("DictionaryName")]
         public string DictionaryName{ get; set; }
 
         /// <summary>
         /// Security Level: Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// Security Level: Value Range 1-10
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LevelRank")]
+        [Newtonsoft.Json.JsonProperty("LevelRank")]
         public long? LevelRank{ get; set; }
 
 

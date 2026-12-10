@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentReleasePreviewListRequest : AbstractModel
+    public class DescribeAgentReleasePreviewListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Page number.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of items per page: between 1 and 200</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Query keyword, used for fuzzy matching of heading</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria</p><p>Input parameter limits: supports StartTime, EndTime, ActionList, ReleaseStatusList</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
 

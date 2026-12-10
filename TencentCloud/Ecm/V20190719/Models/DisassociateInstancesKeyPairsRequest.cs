@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateInstancesKeyPairsRequest : AbstractModel
+    public class DisassociateInstancesKeyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Log in to the console to query instance IDs.
         /// Get the instance IDs from the `InstanceId` field in the information returned by the `DescribeInstances` API.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Log in to the console to query key IDs.
         /// Get the key pair IDs from the `KeyId` field in the information returned by the `DescribeKeyPairs` API.
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 
         /// Default value: FALSE.
         /// </summary>
-        [JsonProperty("ForceStop")]
+        [Newtonsoft.Json.JsonProperty("ForceStop")]
         public bool? ForceStop{ get; set; }
 
 

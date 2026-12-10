@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeActionLogRequest : AbstractModel
+    public class DescribeActionLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `bgp`: Anti-DDoS Pro (single IP); `bgp-multip`: Anti-DDoS Pro (multi-IP), `net`: Anti-DDoS Ultimate
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Search value, which can only be resource ID or user `UIN`
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// Number of entries per page. A value of 0 means no pagination
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Page start offset, whose value is (page number - 1) * number of entries per page
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

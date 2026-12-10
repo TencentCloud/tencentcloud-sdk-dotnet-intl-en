@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterMetricConfigsRequest : AbstractModel
+    public class DescribeClusterMetricConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// <li>name - String - required: no - filter by [configuration name]</li>
         /// <li>Each request can have up to 10 Filters. The total upper limit of ALL Filter.Values is 100.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Page offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of entries per page. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

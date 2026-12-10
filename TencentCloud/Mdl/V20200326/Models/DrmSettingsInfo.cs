@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrmSettingsInfo : AbstractModel
+    public class DrmSettingsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether DRM encryption is enabled. Option: CLOSE/OPEN. Default: CLOSE.
         /// Currently only support HLS/DASH/HLS_ARCHIVE/DASH_ARCHIVE/HLS_MEDIAPACKAGE/DASH_MEDIAPACKAGE.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
@@ -36,26 +34,26 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// CustomDRMKeys refers to the custom encryption key.
         /// SDMCDRM refers to the DRM key management system using SMDC.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// Scheme is CustomDRMKeys, required, filled in by the user.
         /// Scheme is SDMCDRM, optional, defaults to ChannelId. The format supports digits, upper- and lower-case letters, hyphens, and underscores, with a length of [1, 36].
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// Required when Scheme is CustomDRMKeys. The content is the key customized by users.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public DrmKey[] Keys{ get; set; }
 
         /// <summary>
         /// SDMC key configuration information, used when Scheme is SDMCDRM.
         /// </summary>
-        [JsonProperty("SDMCSettings")]
+        [Newtonsoft.Json.JsonProperty("SDMCSettings")]
         public SDMCSettingsInfo SDMCSettings{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// HLS-FMP4 supports `FAIRPLAY`, `WIDEVINE`, `PLAYREADY`, `AES128`, and permutation and combination of two or three from `FAIRPLAY`, `WIDEVINE`, `PLAYREADY` (use commas to concatenate, such as "FAIRPLAY,WIDEVINE,PLAYREADY").
         /// DASH supports `WIDEVINE`, `PLAYREADY`, and the permutation and combination of `PLAYREADY` and `WIDEVINE` (use commas to concatenate, such as "PLAYREADY,WIDEVINE").
         /// </summary>
-        [JsonProperty("DrmType")]
+        [Newtonsoft.Json.JsonProperty("DrmType")]
         public string DrmType{ get; set; }
 
 

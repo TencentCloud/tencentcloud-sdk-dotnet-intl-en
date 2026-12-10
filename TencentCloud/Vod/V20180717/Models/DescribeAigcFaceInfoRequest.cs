@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcFaceInfoRequest : AbstractModel
+    public class DescribeAigcFaceInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether it is the default application or a newly created one.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Need to get the input video info containing face information. It can contain up to one file.
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcFaceInputFileInfo[] FileInfos{ get; set; }
 
 

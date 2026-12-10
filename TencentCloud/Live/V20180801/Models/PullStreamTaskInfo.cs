@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullStreamTaskInfo : AbstractModel
+    public class PullStreamTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// PullVodPushLive: Video files
         /// PullPicPushLive: Images
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
@@ -44,35 +42,35 @@ namespace TencentCloud.Live.V20180801.Models
         /// If `SourceType` is `PullLiveToLive`, there can be only one source URL.
         /// If `SourceType` is `PullVodToLive`, there can be at most 10 source URLs.
         /// </summary>
-        [JsonProperty("SourceUrls")]
+        [Newtonsoft.Json.JsonProperty("SourceUrls")]
         public string[] SourceUrls{ get; set; }
 
         /// <summary>
         /// The push domain name.
         /// The pulled stream is pushed to this domain.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// The application to push to.
         /// The pulled stream is pushed to this application.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The stream name.
         /// The pulled stream is pushed under this name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// The push parameter.
         /// A custom push parameter.
         /// </summary>
-        [JsonProperty("PushArgs")]
+        [Newtonsoft.Json.JsonProperty("PushArgs")]
         public string PushArgs{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2019-01-08T10:00:00Z.
         /// Note: Beijing time is 8 hours ahead of UTC. The [ISO 8601 format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format) is used.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2019-01-08T10:00:00Z.
         /// Note: Beijing time is 8 hours ahead of UTC. The [ISO 8601 format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format) is used.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `na-ashburn`: Eastern US
         /// `ap-tokyo`: Japan
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// > 0: The number of loop times. A task will end either when the videos are looped for the specified number of times or at the specified task end time, whichever is earlier.
         /// This parameter is valid only if the source is video files.
         /// </summary>
-        [JsonProperty("VodLoopTimes")]
+        [Newtonsoft.Json.JsonProperty("VodLoopTimes")]
         public long? VodLoopTimes{ get; set; }
 
         /// <summary>
@@ -131,7 +129,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// This parameter is valid only if the source is video files.
         /// </summary>
-        [JsonProperty("VodRefreshType")]
+        [Newtonsoft.Json.JsonProperty("VodRefreshType")]
         public string VodRefreshType{ get; set; }
 
         /// <summary>
@@ -140,7 +138,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2019-01-08T10:00:00Z.
         /// Note: Beijing time is 8 hours ahead of UTC. The [ISO 8601 format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format) is used.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -149,25 +147,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2019-01-08T10:00:00Z.
         /// Note: Beijing time is 8 hours ahead of UTC. The [ISO 8601 format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format) is used.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// The task creator.
         /// </summary>
-        [JsonProperty("CreateBy")]
+        [Newtonsoft.Json.JsonProperty("CreateBy")]
         public string CreateBy{ get; set; }
 
         /// <summary>
         /// The operator of the last update.
         /// </summary>
-        [JsonProperty("UpdateBy")]
+        [Newtonsoft.Json.JsonProperty("UpdateBy")]
         public string UpdateBy{ get; set; }
 
         /// <summary>
         /// The callback URL.
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
@@ -178,21 +176,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// VodSourceFileFinish: Callback for stopping pulling from video files
         /// ResetTaskConfig: Callback for modifying a task
         /// </summary>
-        [JsonProperty("CallbackEvents")]
+        [Newtonsoft.Json.JsonProperty("CallbackEvents")]
         public string[] CallbackEvents{ get; set; }
 
         /// <summary>
         /// Note: This parameter is not returned currently.
         /// The information of the last callback.
         /// </summary>
-        [JsonProperty("CallbackInfo")]
+        [Newtonsoft.Json.JsonProperty("CallbackInfo")]
         public string CallbackInfo{ get; set; }
 
         /// <summary>
         /// Note: This parameter is not returned currently.
         /// Error message.
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
@@ -200,7 +198,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// enable: Enabled
         /// pause: Paused
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -208,13 +206,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// The latest pull information.
         /// The information includes the source URL, offset, and report time.
         /// </summary>
-        [JsonProperty("RecentPullInfo")]
+        [Newtonsoft.Json.JsonProperty("RecentPullInfo")]
         public RecentPullInfo RecentPullInfo{ get; set; }
 
         /// <summary>
         /// The remarks for the task.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -223,21 +221,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// PullVodPushLive: Video files
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupSourceType")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceType")]
         public string BackupSourceType{ get; set; }
 
         /// <summary>
         /// The URL of the backup source.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupSourceUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceUrl")]
         public string BackupSourceUrl{ get; set; }
 
         /// <summary>
         /// The information of watermarks to add.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WatermarkList")]
+        [Newtonsoft.Json.JsonProperty("WatermarkList")]
         public PullPushWatermarkInfo[] WatermarkList{ get; set; }
 
         /// <summary>
@@ -246,19 +244,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1: Use local mode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VodLocalMode")]
+        [Newtonsoft.Json.JsonProperty("VodLocalMode")]
         public long? VodLocalMode{ get; set; }
 
         /// <summary>
         ///  Recording template ID.
         /// </summary>
-        [JsonProperty("RecordTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RecordTemplateId")]
         public string RecordTemplateId{ get; set; }
 
         /// <summary>
         /// Newly added streaming address. Used for the scenario of pushing two streams with a single task.
         /// </summary>
-        [JsonProperty("BackupToUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupToUrl")]
         public string BackupToUrl{ get; set; }
 
 

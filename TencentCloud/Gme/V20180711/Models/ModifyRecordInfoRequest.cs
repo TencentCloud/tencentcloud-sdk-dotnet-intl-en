@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordInfoRequest : AbstractModel
+    public class ModifyRecordInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the ongoing task, which is returned from the `StartRecord` API.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Recording mode. Valid values: `1`: single stream; `2`: mixed streams; `3`: single stream and mixed streams.
         /// </summary>
-        [JsonProperty("RecordMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMode")]
         public ulong? RecordMode{ get; set; }
 
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// Allowlist or blocklist for stream subscription.
         /// </summary>
-        [JsonProperty("SubscribeRecordUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeRecordUserIds")]
         public SubscribeRecordUserIds SubscribeRecordUserIds{ get; set; }
 
 

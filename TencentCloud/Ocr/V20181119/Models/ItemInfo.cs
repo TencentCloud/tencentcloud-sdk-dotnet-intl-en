@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemInfo : AbstractModel
+    public class ItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The key information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public Key Key{ get; set; }
 
         /// <summary>
         /// The value information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public Value Value{ get; set; }
 
 

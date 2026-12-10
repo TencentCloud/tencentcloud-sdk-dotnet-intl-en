@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDetail : AbstractModel
+    public class TaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Task progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// Task completion time
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// Subtask
         /// </summary>
-        [JsonProperty("SubTasks")]
+        [Newtonsoft.Json.JsonProperty("SubTasks")]
         public SubTaskDetail[] SubTasks{ get; set; }
 
         /// <summary>
         /// Time taken by the task
         /// </summary>
-        [JsonProperty("ElapsedTime")]
+        [Newtonsoft.Json.JsonProperty("ElapsedTime")]
         public long? ElapsedTime{ get; set; }
 
         /// <summary>
         /// Task progress details
         /// </summary>
-        [JsonProperty("ProcessInfo")]
+        [Newtonsoft.Json.JsonProperty("ProcessInfo")]
         public ProcessDetail ProcessInfo{ get; set; }
 
 

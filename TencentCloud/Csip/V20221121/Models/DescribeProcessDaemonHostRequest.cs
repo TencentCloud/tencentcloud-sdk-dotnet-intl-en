@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProcessDaemonHostRequest : AbstractModel
+    public class DescribeProcessDaemonHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Name - string - Required: No - MachineName InstanceId - string - Required: No - instance ID PublicIp - string - Required: No - public IP address PrivateIp - string - Required: No - private IP address</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Limit entries. Default: 10. Maximum: 100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset. Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Sorting method: [ASC: Ascending | DESC: Descending]</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Optional sorting column: [Id]</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

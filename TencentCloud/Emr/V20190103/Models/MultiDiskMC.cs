@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiDiskMC : AbstractModel
+    public class MultiDiskMC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of cloud disks of this type.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 15: High-IO Cloud Disk
         /// 16: Remote SSD Disk
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Disk size.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// Cloud disk size (bytes).
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
 

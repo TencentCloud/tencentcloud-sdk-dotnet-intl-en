@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompressionRule : AbstractModel
+    public class CompressionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// true: must be set as true, enables compression
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public bool? Compress{ get; set; }
 
         /// <summary>
         /// The minimum file size to trigger compression (in bytes)
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinLength")]
+        [Newtonsoft.Json.JsonProperty("MinLength")]
         public long? MinLength{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// The maximum value is 30 MB.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxLength")]
+        [Newtonsoft.Json.JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `brotli`: Brotli compression
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Algorithms")]
+        [Newtonsoft.Json.JsonProperty("Algorithms")]
         public string[] Algorithms{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// File suffixes such as jpg and txt are supported.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FileExtensions")]
+        [Newtonsoft.Json.JsonProperty("FileExtensions")]
         public string[] FileExtensions{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If this field is specified, `FileExtensions` does not take effect.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `contentType`, enter `text/html`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

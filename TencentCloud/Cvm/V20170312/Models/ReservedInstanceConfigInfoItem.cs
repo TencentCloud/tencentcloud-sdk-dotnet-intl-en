@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedInstanceConfigInfoItem : AbstractModel
+    public class ReservedInstanceConfigInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Abbreviation name of the instance type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Full name of the instance type.
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Priority.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// List of instance families.
         /// </summary>
-        [JsonProperty("InstanceFamilies")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilies")]
         public ReservedInstanceFamilyItem[] InstanceFamilies{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAssetSyncTaskInfo : AbstractModel
+    public class CosAssetSyncTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Synchronization task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Last scanning time.
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public long? LastScanTime{ get; set; }
 
 

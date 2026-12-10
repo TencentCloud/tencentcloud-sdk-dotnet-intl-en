@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleShadowConfig : AbstractModel
+    public class SubtitleShadowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text shadow configuration switch, 0 for off, 1 for on, default 0
         /// </summary>
-        [JsonProperty("SubtitleShadowConfigSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubtitleShadowConfigSwitch")]
         public long? SubtitleShadowConfigSwitch{ get; set; }
 
         /// <summary>
         /// Shadow width, default unit pixel, underlying default value 0, no shading
         /// </summary>
-        [JsonProperty("ShadowWidth")]
+        [Newtonsoft.Json.JsonProperty("ShadowWidth")]
         public float? ShadowWidth{ get; set; }
 
         /// <summary>
         /// Shadow width unit. 0 for pixel, 1 for percentage. Default is 0 (pixel).
         /// </summary>
-        [JsonProperty("ShadowWidthUnit")]
+        [Newtonsoft.Json.JsonProperty("ShadowWidthUnit")]
         public long? ShadowWidthUnit{ get; set; }
 
         /// <summary>
         /// Shadow color. 6-digit base 16 RGB. Black by default if left blank (when shadow is set).
         /// </summary>
-        [JsonProperty("ShadowColor")]
+        [Newtonsoft.Json.JsonProperty("ShadowColor")]
         public string ShadowColor{ get; set; }
 
         /// <summary>
         /// Shadow transparency. A positive floating-point number in the range of (0, 1]. By default if left blank, the value is 1, which means completely opaque (with shadow configured).
         /// </summary>
-        [JsonProperty("ShadowAlpha")]
+        [Newtonsoft.Json.JsonProperty("ShadowAlpha")]
         public float? ShadowAlpha{ get; set; }
 
 

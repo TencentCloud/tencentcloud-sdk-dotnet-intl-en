@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryAccountVerificationStatusRequest : AbstractModel
+    public class QueryAccountVerificationStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public long? ClientUin{ get; set; }
 
 

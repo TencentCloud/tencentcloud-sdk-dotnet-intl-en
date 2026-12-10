@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrefetchOriginLimitRequest : AbstractModel
+    public class ModifyPrefetchOriginLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Acceleration domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -42,14 +40,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>Overseas: global availability zone (excluding the Chinese mainland);</li>
         /// <li>MainlandChina: Chinese mainland availability zone.</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Origin-pull bandwidth limit.
         /// Upper limit of bandwidth for returning to the origin during preheating. Value range: 100-100,000. Unit: Mbps.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable restriction;</li>
         /// <li>off: Delete restriction.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

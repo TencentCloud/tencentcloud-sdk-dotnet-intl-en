@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardPlusPackageConfig : AbstractModel
+    public class StandardPlusPackageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the region of the anti-ddos pro package.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Protection TIMES: TWO_TIMES: full protection twice. UNLIMITED: UNLIMITED protection.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProtectCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectCount")]
         public string ProtectCount{ get; set; }
 
         /// <summary>
         /// Specifies the number of protected ips.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProtectIpCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectIpCount")]
         public ulong? ProtectIpCount{ get; set; }
 
         /// <summary>
         /// Protection bandwidth is 50 Mbps.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// Disabled by default.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBandwidthFlag")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidthFlag")]
         public bool? ElasticBandwidthFlag{ get; set; }
 
 

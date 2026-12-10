@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveRecordRequest : AbstractModel
+    public class DeleteLiveRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Task ID returned by the `CreateLiveRecord` API.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

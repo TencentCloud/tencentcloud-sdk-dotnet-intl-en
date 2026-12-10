@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllUserContactRequest : AbstractModel
+    public class DescribeAllUserContactRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service type, which is fixed to `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Array of recipient names. Fuzzy search is supported.
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
 

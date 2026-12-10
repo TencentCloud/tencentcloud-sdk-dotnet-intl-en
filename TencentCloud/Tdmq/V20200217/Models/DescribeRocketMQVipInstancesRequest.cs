@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQVipInstancesRequest : AbstractModel
+    public class DescribeRocketMQVipInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// Instance name - specifies the instance name.
         /// Status - specifies the instance status.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The maximum number of queried items, which defaults to 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Start offset for query
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventListenerOpsDto : AbstractModel
+    public class EventListenerOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Keyword, if it is a task, then it is the Task ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Trigger methodNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Event Attributes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public string Properties{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreationTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreationTimestamp")]
         public string CreationTimestamp{ get; set; }
 
 

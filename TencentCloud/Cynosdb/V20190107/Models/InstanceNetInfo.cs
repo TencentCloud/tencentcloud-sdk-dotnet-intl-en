@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNetInfo : AbstractModel
+    public class InstanceNetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network type.
         /// </summary>
-        [JsonProperty("InstanceGroupType")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupType")]
         public string InstanceGroupType{ get; set; }
 
         /// <summary>
         /// Instance group ID
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public string InstanceGroupId{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Network type. 0: basic network; 1: vpc network; 2: Blackstone Network
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public long? NetType{ get; set; }
 
         /// <summary>
         /// VPC IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// VPC port.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Public network domain name.
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("WanIP")]
+        [Newtonsoft.Json.JsonProperty("WanIP")]
         public string WanIP{ get; set; }
 
         /// <summary>
         /// External port
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
         /// Public network status
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public string WanStatus{ get; set; }
 
 

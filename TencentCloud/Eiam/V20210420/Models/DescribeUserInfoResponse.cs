@@ -17,122 +17,120 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserInfoResponse : AbstractModel
+    public class DescribeUserInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Username.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// User status. Valid values: NORMAL: normal; FREEZE: frozen; LOCKED: locked; NOT_ENABLED: disabled.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Nickname
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// User remarks.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// List of IDs of the user's user groups.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// User ID, which can contain up to 64 characters.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User's email address.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// User's mobile number.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Unique ID of the user's primary organization.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// Data source
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// User expiration time in ISO 8601 format.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("ExpirationTime")]
         public string ExpirationTime{ get; set; }
 
         /// <summary>
         /// User activation time in ISO 8601 format.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActivationTime")]
+        [Newtonsoft.Json.JsonProperty("ActivationTime")]
         public string ActivationTime{ get; set; }
 
         /// <summary>
         /// Whether the password of the current user needs to be reset. `false` indicates no.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PwdNeedReset")]
+        [Newtonsoft.Json.JsonProperty("PwdNeedReset")]
         public bool? PwdNeedReset{ get; set; }
 
         /// <summary>
         /// List of IDs of the user's secondary organizations.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecondaryOrgNodeIdList")]
+        [Newtonsoft.Json.JsonProperty("SecondaryOrgNodeIdList")]
         public string[] SecondaryOrgNodeIdList{ get; set; }
 
         /// <summary>
         /// Whether the user is an admin. Valid values: 0: no; 1: yes.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminFlag")]
+        [Newtonsoft.Json.JsonProperty("AdminFlag")]
         public long? AdminFlag{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

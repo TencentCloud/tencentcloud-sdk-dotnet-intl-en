@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleConfiguration : AbstractModel
+    public class RoleConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission configuration ID.
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// Permission configuration name.
         /// </summary>
-        [JsonProperty("RoleConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationName")]
         public string RoleConfigurationName{ get; set; }
 
         /// <summary>
         /// Permission configuration description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Session duration. It indicates the maximum session duration when CIC users use the access configuration to access member accounts.
         /// Unit: seconds.
         /// </summary>
-        [JsonProperty("SessionDuration")]
+        [Newtonsoft.Json.JsonProperty("SessionDuration")]
         public long? SessionDuration{ get; set; }
 
         /// <summary>
         /// Initial access page. It indicates the initial access page URL when CIC users use the access configuration to access member accounts.
         /// </summary>
-        [JsonProperty("RelayState")]
+        [Newtonsoft.Json.JsonProperty("RelayState")]
         public string RelayState{ get; set; }
 
         /// <summary>
         /// Creation time of the permission configuration.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time of the permission configuration.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// If the input parameter FilterTargets is provided, check whether the member account has been configured with permissions. If configured, return true; otherwise, return false.
         /// </summary>
-        [JsonProperty("IsSelected")]
+        [Newtonsoft.Json.JsonProperty("IsSelected")]
         public bool? IsSelected{ get; set; }
 
 

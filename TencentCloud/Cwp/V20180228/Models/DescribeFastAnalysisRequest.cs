@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFastAnalysisRequest : AbstractModel
+    public class DescribeFastAnalysisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time. Unit: ms.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// End time. Unit: ms.
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// Query statement, up to 4096 in statement length
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Log field name
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
 

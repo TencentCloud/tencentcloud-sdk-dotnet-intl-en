@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePluginsRequest : AbstractModel
+    public class UpdatePluginsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Name list of plug-ins that needs to be installed
         /// </summary>
-        [JsonProperty("InstallPluginList")]
+        [Newtonsoft.Json.JsonProperty("InstallPluginList")]
         public string[] InstallPluginList{ get; set; }
 
         /// <summary>
         /// List of plug-in names to uninstall
         /// </summary>
-        [JsonProperty("RemovePluginList")]
+        [Newtonsoft.Json.JsonProperty("RemovePluginList")]
         public string[] RemovePluginList{ get; set; }
 
         /// <summary>
         /// Whether to force restart. Default value: false
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// Whether to reinstall. Default value: false
         /// </summary>
-        [JsonProperty("ForceUpdate")]
+        [Newtonsoft.Json.JsonProperty("ForceUpdate")]
         public bool? ForceUpdate{ get; set; }
 
         /// <summary>
         /// 0: System plugin
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public ulong? PluginType{ get; set; }
 
 

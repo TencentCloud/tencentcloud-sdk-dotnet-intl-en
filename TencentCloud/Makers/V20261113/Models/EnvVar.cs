@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvVar : AbstractModel
+    public class EnvVar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Variable name, up to 255 characters</p>
+        /// <p>Variable name, up to 255 characters.</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// <p>Variable value, up to 1000</p>
+        /// <p>Variable value, up to 1000 characters.</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
-        /// <p>Variable ID. It is not passed in upon creation.</p>
+        /// <p>Variable ID. Do not pass this parameter when creating.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>Remark. Up to 255 characters</p>
+        /// <p>Remarks, up to 255 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
-        /// <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+        /// <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string[] Env{ get; set; }
 
 

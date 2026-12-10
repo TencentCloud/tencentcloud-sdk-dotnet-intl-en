@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodLimitsInstance : AbstractModel
+    public class PodLimitsInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The availability zone where the model is located
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The instance family to which the model belongs
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// Instance type
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// The maximum number of Pods in the VPC-CNI mode supported by the model
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PodLimits")]
+        [Newtonsoft.Json.JsonProperty("PodLimits")]
         public PodLimitsByType PodLimits{ get; set; }
 
 

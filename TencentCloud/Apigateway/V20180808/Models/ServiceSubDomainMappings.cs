@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceSubDomainMappings : AbstractModel
+    public class ServiceSubDomainMappings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the default path mapping is used. true: use the default path mapping; false: use the custom path mapping (`PathMappingSet` is required in this case).
         /// </summary>
-        [JsonProperty("IsDefaultMapping")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMapping")]
         public bool? IsDefaultMapping{ get; set; }
 
         /// <summary>
         /// Custom path mapping list.
         /// </summary>
-        [JsonProperty("PathMappingSet")]
+        [Newtonsoft.Json.JsonProperty("PathMappingSet")]
         public PathMapping[] PathMappingSet{ get; set; }
 
 

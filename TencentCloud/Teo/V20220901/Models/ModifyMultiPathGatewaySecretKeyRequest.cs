@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMultiPathGatewaySecretKeyRequest : AbstractModel
+    public class ModifyMultiPathGatewaySecretKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Key for multi-channel security acceleration gateway integration, base64 string. The string length before encoding is 32-48 characters.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

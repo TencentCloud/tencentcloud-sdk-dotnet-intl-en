@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountDescriptionRequest : AbstractModel
+    public class ModifyAccountDescriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of cdb-c1nl9rpv. It is the same as the instance ID displayed on the TencentDB Console page.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// TDSQL for MySQL accounts. Obtain through the [DescribeAccounts](https://www.tencentcloud.com/document/api/236/17499?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public Account[] Accounts{ get; set; }
 
         /// <summary>
         /// Remark information of the database account. Input limit: 255 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

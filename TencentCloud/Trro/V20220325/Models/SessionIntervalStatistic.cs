@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionIntervalStatistic : AbstractModel
+    public class SessionIntervalStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of active on-site devices.
         /// </summary>
-        [JsonProperty("ActiveFieldDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveFieldDeviceNum")]
         public ulong? ActiveFieldDeviceNum{ get; set; }
 
         /// <summary>
         /// Number of active remote devices.
         /// </summary>
-        [JsonProperty("ActiveRemoteDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveRemoteDeviceNum")]
         public ulong? ActiveRemoteDeviceNum{ get; set; }
 
         /// <summary>
         /// Number of sessions.
         /// </summary>
-        [JsonProperty("SessionNum")]
+        [Newtonsoft.Json.JsonProperty("SessionNum")]
         public ulong? SessionNum{ get; set; }
 
         /// <summary>
         /// Session age, unit: minutes.
         /// </summary>
-        [JsonProperty("TotalDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalDuration")]
         public ulong? TotalDuration{ get; set; }
 
         /// <summary>
         /// Timestamp in seconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// Timestamp in seconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Proportion of excellent sessions, unit: %.
         /// </summary>
-        [JsonProperty("NotBadSessionRatio")]
+        [Newtonsoft.Json.JsonProperty("NotBadSessionRatio")]
         public ulong? NotBadSessionRatio{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Usage : AbstractModel
+    public class Usage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input Token quantity.
         /// </summary>
-        [JsonProperty("PromptTokens")]
+        [Newtonsoft.Json.JsonProperty("PromptTokens")]
         public long? PromptTokens{ get; set; }
 
         /// <summary>
         /// Output Token quantity.
         /// </summary>
-        [JsonProperty("CompletionTokens")]
+        [Newtonsoft.Json.JsonProperty("CompletionTokens")]
         public long? CompletionTokens{ get; set; }
 
         /// <summary>
         /// Total Token quantity.
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
         /// <summary>
         /// Details of the input token.
         /// </summary>
-        [JsonProperty("PromptTokensDetails")]
+        [Newtonsoft.Json.JsonProperty("PromptTokensDetails")]
         public PromptTokensDetails PromptTokensDetails{ get; set; }
 
 

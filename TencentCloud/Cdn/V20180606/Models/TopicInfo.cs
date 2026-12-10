@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicInfo : AbstractModel
+    public class TopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Whether to enable publishing
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public long? Enabled{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Either `cdn` or `ecdn`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// Whether the logset has been removed from CLS
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public string Deleted{ get; set; }
 
 

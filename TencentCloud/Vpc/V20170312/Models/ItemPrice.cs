@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemPrice : AbstractModel
+    public class ItemPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The pay-as-you-go billing method. Unit: USD.
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// Pay-as-you-go billing method. Value Range: HOUR: Indicates billing by the hour. Scenarios using this hourly billing unit include: Instances postpaid on an hourly basis (POSTPAID_BY_HOUR), and bandwidth postpaid on an hourly basis (BANDWIDTH_POSTPAID_BY_HOUR). GB: Indicates billing on a per-GB basis. Scenarios using this billing unit include: Traffic postpaid on an hourly basis (TRAFFIC_POSTPAID_BY_HOUR).
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// Original price of the prepaid product. Unit: USD.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// Discount price of the prepaid product. Unit: USD.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

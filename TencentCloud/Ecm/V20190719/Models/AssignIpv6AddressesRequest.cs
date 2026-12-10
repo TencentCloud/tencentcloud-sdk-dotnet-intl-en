@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6AddressesRequest : AbstractModel
+    public class AssignIpv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM region
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// ENI instance ID, such as `eni-1snva0vd`. Currently, only the primary ENI will be assigned the ID.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// List of specified IPv6 addresses. You can specify up to 10 IPv6 addresses at a time. The quota is calculated together with that of `Ipv6AddressCount`, a required input parameter alternative to this one.
         /// </summary>
-        [JsonProperty("Ipv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Addresses")]
         public Ipv6Address[] Ipv6Addresses{ get; set; }
 
         /// <summary>
         /// Number of automatically assigned IPv6 addresses. The total number of private IP addresses cannot exceed the quota. The quota is calculated together with that of `Ipv6Addresses`, a required input parameter alternative to this one.
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public long? Ipv6AddressCount{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// `CUCC`: China Unicom
         /// `CMCC`: China Mobile
         /// </summary>
-        [JsonProperty("Ipv6ISP")]
+        [Newtonsoft.Json.JsonProperty("Ipv6ISP")]
         public string Ipv6ISP{ get; set; }
 
 

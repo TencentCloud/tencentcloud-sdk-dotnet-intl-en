@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafRule : AbstractModel
+    public class WafRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> on: enabled;</li>
         /// <li> off: disabled</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// List of blocklisted IDs. Adding a rule ID to this parameter list disables the ID, meaning the rule ID no longer takes effect.
         /// </summary>
-        [JsonProperty("BlockRuleIDs")]
+        [Newtonsoft.Json.JsonProperty("BlockRuleIDs")]
         public long?[] BlockRuleIDs{ get; set; }
 
         /// <summary>
         /// List of observation mode IDs. Add a rule ID to this parameter list to make the ID take effect in observation mode, that is, the rule ID enters observation mode.
         /// </summary>
-        [JsonProperty("ObserveRuleIDs")]
+        [Newtonsoft.Json.JsonProperty("ObserveRuleIDs")]
         public long?[] ObserveRuleIDs{ get; set; }
 
 

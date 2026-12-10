@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagDataInfo : AbstractModel
+    public class TagDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cost allocation tag key.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Tag type. Valid values: `0` (general tags), `1` (cost allocation tags).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Set the allocation tag time. Ordinary tags do not return.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

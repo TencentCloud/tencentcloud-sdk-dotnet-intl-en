@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScreenShotSheetNumListRequest : AbstractModel
+    public class DescribeScreenShotSheetNumListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in UTC time in the format of `yyyy-mm-ddTHH:MM:SSZ`.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time in UTC time in the format of `yyyy-mm-ddTHH:MM:SSZ`. Data for the last year can be queried.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Region information. Valid values: Mainland, Oversea. The former is to query data within Mainland China, while the latter outside Mainland China. If this parameter is left empty, data of all regions will be queried.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Push domain name (data at the domain name level after November 1, 2019 can be queried).
         /// </summary>
-        [JsonProperty("PushDomains")]
+        [Newtonsoft.Json.JsonProperty("PushDomains")]
         public string[] PushDomains{ get; set; }
 
         /// <summary>
         /// Data granularity. There is a 1.5-hour delay in data reporting. Valid values: `Minute` (5-minute granularity; query period of up to 31 days); `Day` (1-day granularity based on UTC+8:00; query period of up to 186 days)
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
 

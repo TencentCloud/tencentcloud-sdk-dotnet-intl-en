@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddVpcCniSubnetsRequest : AbstractModel
+    public class AddVpcCniSubnetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The subnets added for the cluster container network
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// ID of the VPC where the cluster resides
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Whether to skip adding the VPC IP range to `NonMasqueradeCIDRs` field of `ip-masq-agent-config`. Default value: `false`
         /// </summary>
-        [JsonProperty("SkipAddingNonMasqueradeCIDRs")]
+        [Newtonsoft.Json.JsonProperty("SkipAddingNonMasqueradeCIDRs")]
         public bool? SkipAddingNonMasqueradeCIDRs{ get; set; }
 
 

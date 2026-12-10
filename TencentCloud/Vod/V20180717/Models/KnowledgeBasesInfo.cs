@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeBasesInfo : AbstractModel
+    public class KnowledgeBasesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of knowledge bases currently imported for the media asset</p>
         /// </summary>
-        [JsonProperty("Bases")]
+        [Newtonsoft.Json.JsonProperty("Bases")]
         public string[] Bases{ get; set; }
 
         /// <summary>
         /// <p>Media analysis info in the knowledge base</p>
         /// </summary>
-        [JsonProperty("KnowledgeAnalysisInfos")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeAnalysisInfos")]
         public KnowledgeAnalysisInfo[] KnowledgeAnalysisInfos{ get; set; }
 
         /// <summary>
         /// <p>Current repository list imported for the media asset, as well as detailed information such as the parsing template used</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseDetails")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseDetails")]
         public KnowledgeBaseDetail[] KnowledgeBaseDetails{ get; set; }
 
 

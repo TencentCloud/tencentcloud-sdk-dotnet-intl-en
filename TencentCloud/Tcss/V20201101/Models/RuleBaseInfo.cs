@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleBaseInfo : AbstractModel
+    public class RuleBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the editing user
         /// </summary>
-        [JsonProperty("EditUserName")]
+        [Newtonsoft.Json.JsonProperty("EditUserName")]
         public string EditUserName{ get; set; }
 
         /// <summary>
         /// Number of associated images
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public ulong? EffectImageCount{ get; set; }
 
         /// <summary>
         /// Valid values: `true` (default policy); `false` (custom policy).
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// Whether the rule applies to all images. true indicates it takes effect for all images.
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// Valid values: `true` (enable the policy); `false` (disable the policy).
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Policy update time. Can be empty.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

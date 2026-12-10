@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAnalysisTemplateItem : AbstractModel
+    public class AIAnalysisTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of intelligent analysis template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Intelligent analysis template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Intelligent analysis template description.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent categorization task.
         /// </summary>
-        [JsonProperty("ClassificationConfigure")]
+        [Newtonsoft.Json.JsonProperty("ClassificationConfigure")]
         public ClassificationConfigureInfo ClassificationConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent tagging task.
         /// </summary>
-        [JsonProperty("TagConfigure")]
+        [Newtonsoft.Json.JsonProperty("TagConfigure")]
         public TagConfigureInfo TagConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent cover generating task.
         /// </summary>
-        [JsonProperty("CoverConfigure")]
+        [Newtonsoft.Json.JsonProperty("CoverConfigure")]
         public CoverConfigureInfo CoverConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent frame-specific tagging task.
         /// </summary>
-        [JsonProperty("FrameTagConfigure")]
+        [Newtonsoft.Json.JsonProperty("FrameTagConfigure")]
         public FrameTagConfigureInfo FrameTagConfigure{ get; set; }
 
         /// <summary>
         /// Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// * Custom
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

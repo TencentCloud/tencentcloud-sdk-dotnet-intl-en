@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDirectConnectsRequest : AbstractModel
+    public class DescribeDirectConnectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter conditions:
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Array of connection IDs.
         /// </summary>
-        [JsonProperty("DirectConnectIds")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectIds")]
         public string[] DirectConnectIds{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagMachine : AbstractModel
+    public class TagMachine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Private IP of server
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Public IP of server
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Server region
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// Server region type
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
 

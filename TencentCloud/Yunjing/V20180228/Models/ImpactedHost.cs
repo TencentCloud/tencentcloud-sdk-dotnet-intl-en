@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImpactedHost : AbstractModel
+    public class ImpactedHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Server IP.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Server name.
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Last detection time.
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
@@ -54,31 +52,31 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>SCANING: scanning</li>
         /// <li>FIXED: fixed</li>
         /// </summary>
-        [JsonProperty("VulStatus")]
+        [Newtonsoft.Json.JsonProperty("VulStatus")]
         public string VulStatus{ get; set; }
 
         /// <summary>
         /// CWP agent `UUID`.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Vulnerability description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Vulnerability category ID.
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Whether it is the CWP Pro.
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
 

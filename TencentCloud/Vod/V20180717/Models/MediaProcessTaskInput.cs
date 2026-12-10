@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaProcessTaskInput : AbstractModel
+    public class MediaProcessTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of video transcoding tasks.
         /// </summary>
-        [JsonProperty("TranscodeTaskSet")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTaskSet")]
         public TranscodeTaskInput[] TranscodeTaskSet{ get; set; }
 
         /// <summary>
         /// List of video-to-animated-image tasks.
         /// </summary>
-        [JsonProperty("AnimatedGraphicTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTaskSet")]
         public AnimatedGraphicTaskInput[] AnimatedGraphicTaskSet{ get; set; }
 
         /// <summary>
         /// List of time point screencapturing tasks for videos.
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTaskSet")]
         public SnapshotByTimeOffsetTaskInput[] SnapshotByTimeOffsetTaskSet{ get; set; }
 
         /// <summary>
         /// List of sampled screenshot tasks for videos.
         /// </summary>
-        [JsonProperty("SampleSnapshotTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTaskSet")]
         public SampleSnapshotTaskInput[] SampleSnapshotTaskSet{ get; set; }
 
         /// <summary>
         /// List of image sprite tasks for videos.
         /// </summary>
-        [JsonProperty("ImageSpriteTaskSet")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTaskSet")]
         public ImageSpriteTaskInput[] ImageSpriteTaskSet{ get; set; }
 
         /// <summary>
         /// Task list of screencapturing for cover images of videos.
         /// </summary>
-        [JsonProperty("CoverBySnapshotTaskSet")]
+        [Newtonsoft.Json.JsonProperty("CoverBySnapshotTaskSet")]
         public CoverBySnapshotTaskInput[] CoverBySnapshotTaskSet{ get; set; }
 
         /// <summary>
         /// List of video to adaptive streaming tasks.
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTaskSet")]
         public AdaptiveDynamicStreamingTaskInput[] AdaptiveDynamicStreamingTaskSet{ get; set; }
 
 

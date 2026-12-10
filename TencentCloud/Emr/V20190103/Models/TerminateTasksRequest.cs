@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateTasksRequest : AbstractModel
+    public class TerminateTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Resource ID list for nodes pending termination. Resource ID format: emr-vm-xxxxxxxx. You can query valid resource IDs by logging in to the [console](https://console.cloud.tencent.com/emr).
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
 

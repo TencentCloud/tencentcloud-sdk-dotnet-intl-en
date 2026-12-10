@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionResourceTemplate : AbstractModel
+    public class SessionResourceTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// Valid values for the memory resource type: `m.small`, `m.medium`, `m.large`, and `m.xlarge`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
@@ -39,21 +37,21 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// Valid values for the memory resource type: `m.small`, `m.medium`, `m.large`, and `m.xlarge`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// The executor count. The minimum value is 1 and the maximum value is less than the cluster specification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNums")]
         public ulong? ExecutorNums{ get; set; }
 
         /// <summary>
         /// The maximum executor count (in dynamic mode). The minimum value is 1 and the maximum value is less than the cluster specification. If you set `ExecutorMaxNumbers` to a value smaller than that of `ExecutorNums`, the value of `ExecutorMaxNumbers` is automatically changed to that of `ExecutorNums`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMaxNumbers")]
         public ulong? ExecutorMaxNumbers{ get; set; }
 
 

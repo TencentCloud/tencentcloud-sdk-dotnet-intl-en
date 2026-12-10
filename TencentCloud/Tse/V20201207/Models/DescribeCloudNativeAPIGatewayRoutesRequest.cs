@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayRoutesRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Pagination query limit count [0,1000], default value 0
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Page offset amount for pagination. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Service name, exact match
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Route name, exact match
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
         /// Filter conditions. Multiple filter conditions have an AND relationship with each other, supporting name, path, host, method, service, and protocol.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ListFilter[] Filters{ get; set; }
 
 

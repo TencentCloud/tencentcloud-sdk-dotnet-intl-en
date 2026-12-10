@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageRegistryRequest : AbstractModel
+    public class ModifyImageRegistryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Account</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>Password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository url</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>Image repository type</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>Network type</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository version</p>
         /// </summary>
-        [JsonProperty("RegistryVersion")]
+        [Newtonsoft.Json.JsonProperty("RegistryVersion")]
         public string RegistryVersion{ get; set; }
 
         /// <summary>
         /// <p>region to which the mirror repository belongs</p>
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// <p>Speed limit value</p>
         /// </summary>
-        [JsonProperty("SpeedLimit")]
+        [Newtonsoft.Json.JsonProperty("SpeedLimit")]
         public ulong? SpeedLimit{ get; set; }
 
         /// <summary>
         /// <p>Security mode (certificate verification)</p><p>Enumeration values:</p><ul><li>0: Security mode</li><li>1: Non-secure mode</li></ul>
         /// </summary>
-        [JsonProperty("Insecure")]
+        [Newtonsoft.Json.JsonProperty("Insecure")]
         public ulong? Insecure{ get; set; }
 
         /// <summary>
         /// <p>Whether to auto-scan</p>
         /// </summary>
-        [JsonProperty("NeedScan")]
+        [Newtonsoft.Json.JsonProperty("NeedScan")]
         public bool? NeedScan{ get; set; }
 
         /// <summary>
         /// <p>Synchronization method</p><p>Enumeration values:</p><ul><li>0: full synchronization</li><li>1: incremental synchronization</li></ul>
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public ulong? SyncMode{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Connectivity detection configuration</p>
         /// </summary>
-        [JsonProperty("ConnectivityDetectConfig")]
+        [Newtonsoft.Json.JsonProperty("ConnectivityDetectConfig")]
         public ConnectivityDetectConfig[] ConnectivityDetectConfig{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFunctionRuleRequest : AbstractModel
+    public class ModifyFunctionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Zone ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Rule ID. You can first use the DescribeFunctionRules API to get the RuleId of the rule that needs to be modified, then import the modified rule content. The original rule content will be overwritten.</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Rule condition list. There is an OR relationship between different conditions of the same trigger rule. If not specified, the original configuration is maintained.</p>
         /// </summary>
-        [JsonProperty("FunctionRuleConditions")]
+        [Newtonsoft.Json.JsonProperty("FunctionRuleConditions")]
         public FunctionRuleCondition[] FunctionRuleConditions{ get; set; }
 
         /// <summary>
         /// <p>Function selection configuration type:</p><li> direct: directly specify the execution function;</li><li> weight: select a function based on weight ratio;</li><li> region: select a function based on the client IP country/region.</li>Defaults to direct if not specified.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Specify the function ID to be executed. This parameter is valid only when TriggerType is direct or left empty.</p>
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// <p>Function selection configuration based on client IP country/region. This parameter is valid only when TriggerType is region, and RegionMappingSelections is required. RegionMappingSelections must contain one configuration with Regions as Default, and requires at least one other specific Region.</p>
         /// </summary>
-        [JsonProperty("RegionMappingSelections")]
+        [Newtonsoft.Json.JsonProperty("RegionMappingSelections")]
         public FunctionRegionSelection[] RegionMappingSelections{ get; set; }
 
         /// <summary>
         /// <p>Weight-based function selection configuration. This parameter is valid only when TriggerType is weight and WeightedSelections is required. The sum of all weights in WeightedSelections need to be 100.</p>
         /// </summary>
-        [JsonProperty("WeightedSelections")]
+        [Newtonsoft.Json.JsonProperty("WeightedSelections")]
         public FunctionWeightedSelection[] WeightedSelections{ get; set; }
 
         /// <summary>
         /// <p>Rule description, which can contain up to 60 characters. If this parameter is not input, the original configuration is maintained.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

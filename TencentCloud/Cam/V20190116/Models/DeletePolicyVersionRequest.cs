@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePolicyVersionRequest : AbstractModel
+    public class DeletePolicyVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy version ID
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public ulong?[] VersionId{ get; set; }
 
 

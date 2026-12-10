@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupActionConfig : AbstractModel
+    public class TaskGroupActionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order of this action in the action group. The entire order starts from 1. If this parameter is left blank or set to an invalid value, the action whose parameters need to be modified in the template cannot be matched.
         /// </summary>
-        [JsonProperty("TaskGroupActionOrder")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionOrder")]
         public ulong? TaskGroupActionOrder{ get; set; }
 
         /// <summary>
         /// General action parameters, which need to be passed in after JSON serialization. The parameters can be obtained by using the template details query API. If this field is left blank, action parameters in the template are used by default.
         /// </summary>
-        [JsonProperty("TaskGroupActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionGeneralConfiguration")]
         public string TaskGroupActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// Custom action parameters, which need to be passed in after JSON serialization. The parameters can be obtained by using the template details query API. If this field is left blank, action parameters in the template are used by default.
         /// </summary>
-        [JsonProperty("TaskGroupActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionCustomConfiguration")]
         public string TaskGroupActionCustomConfiguration{ get; set; }
 
 

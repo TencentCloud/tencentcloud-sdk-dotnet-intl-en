@@ -17,35 +17,33 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Auto scaling group ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Launch configuration ID
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// Launch configuration name
         /// </summary>
-        [JsonProperty("LaunchConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationName")]
         public string LaunchConfigurationName{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>`IN_LAUNCHING_HOOK`: the lifecycle hook is being scaled out.</li>.
         /// <Li>`IN_TERMINATING_HOOK`: the lifecycle hook is being scaled in.</li>.
         /// </summary>
-        [JsonProperty("LifeCycleState")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleState")]
         public string LifeCycleState{ get; set; }
 
         /// <summary>
@@ -79,49 +77,49 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>UNHEALTHY: instance ping unreachable</li>.
         /// <Li>CLB_UNHEALTHY: the instance port listened by clb is unhealthy</li>.
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string HealthStatus{ get; set; }
 
         /// <summary>
         /// Whether to add scale-in protection
         /// </summary>
-        [JsonProperty("ProtectedFromScaleIn")]
+        [Newtonsoft.Json.JsonProperty("ProtectedFromScaleIn")]
         public bool? ProtectedFromScaleIn{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Creation type. Value range: AUTO_CREATION, MANUAL_ATTACHING.
         /// </summary>
-        [JsonProperty("CreationType")]
+        [Newtonsoft.Json.JsonProperty("CreationType")]
         public string CreationType{ get; set; }
 
         /// <summary>
         /// Instance join time is displayed in a format that conforms to the ISO8601 standard and uses UTC time.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Version number
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         public long? VersionNumber{ get; set; }
 
         /// <summary>
         /// Auto scaling group name
         /// </summary>
-        [JsonProperty("AutoScalingGroupName")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupName")]
         public string AutoScalingGroupName{ get; set; }
 
         /// <summary>
@@ -131,13 +129,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>IN_WARMUP: preheating.</li>.
         /// <Li>AFTER_WARMUP: indicates the preheating is completed.</li>.
         /// </summary>
-        [JsonProperty("WarmupStatus")]
+        [Newtonsoft.Json.JsonProperty("WarmupStatus")]
         public string WarmupStatus{ get; set; }
 
         /// <summary>
         /// Placement group ID. Only one can be specified.
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
 

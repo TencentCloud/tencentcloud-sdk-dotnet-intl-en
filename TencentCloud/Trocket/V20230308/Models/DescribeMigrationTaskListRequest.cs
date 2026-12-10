@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationTaskListRequest : AbstractModel
+    public class DescribeMigrationTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query criteria list
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Query start position
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Query result limit count
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

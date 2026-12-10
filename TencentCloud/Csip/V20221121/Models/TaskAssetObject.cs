@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskAssetObject : AbstractModel
+    public class TaskAssetObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Asset category
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// IP/Domain/Asset ID, Database ID, etc.
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public string Asset{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Unique ID of Multi-Cloud Assets
         /// </summary>
-        [JsonProperty("Arn")]
+        [Newtonsoft.Json.JsonProperty("Arn")]
         public string Arn{ get; set; }
 
 

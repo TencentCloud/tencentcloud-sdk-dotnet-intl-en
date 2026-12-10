@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectRequest : AbstractModel
+    public class DescribeProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID. It is common to use the Project ID for queries, and either this or projectName must be present.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Whether to Display Associated Cluster Information
         /// </summary>
-        [JsonProperty("DescribeClusters")]
+        [Newtonsoft.Json.JsonProperty("DescribeClusters")]
         public bool? DescribeClusters{ get; set; }
 
         /// <summary>
         /// Whether to Display Information of Associated Execution Group, only partial information.
         /// </summary>
-        [JsonProperty("DescribeExecutors")]
+        [Newtonsoft.Json.JsonProperty("DescribeExecutors")]
         public bool? DescribeExecutors{ get; set; }
 
         /// <summary>
         /// Default not to display project administrator information
         /// </summary>
-        [JsonProperty("DescribeAdminUsers")]
+        [Newtonsoft.Json.JsonProperty("DescribeAdminUsers")]
         public bool? DescribeAdminUsers{ get; set; }
 
         /// <summary>
         /// Default not to count the number of project personnel
         /// </summary>
-        [JsonProperty("DescribeMemberCount")]
+        [Newtonsoft.Json.JsonProperty("DescribeMemberCount")]
         public bool? DescribeMemberCount{ get; set; }
 
         /// <summary>
         /// Default not to query creator's information
         /// </summary>
-        [JsonProperty("DescribeCreator")]
+        [Newtonsoft.Json.JsonProperty("DescribeCreator")]
         public bool? DescribeCreator{ get; set; }
 
         /// <summary>
         /// The project name is unique within a tenant, generally used for conversion to Project ID.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
 

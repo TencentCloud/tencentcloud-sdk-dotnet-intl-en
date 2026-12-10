@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulLevelSummaryRequest : AbstractModel
+    public class DescribeVulLevelSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability type. Valid values: `SYSTEM` (system vulnerability); `WEB` (web application vulnerability); `EMERGENCY` (emergency vulnerability).
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
 

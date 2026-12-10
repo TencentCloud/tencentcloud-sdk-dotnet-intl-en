@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TotalPrice : AbstractModel
+    public class TotalPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <P>Original total price.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// <P>Total price after discount.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

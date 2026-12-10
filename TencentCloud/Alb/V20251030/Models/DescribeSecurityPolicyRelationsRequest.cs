@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPolicyRelationsRequest : AbstractModel
+    public class DescribeSecurityPolicyRelationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security policy ID list. ID format: tls- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("SecurityPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyIds")]
         public string[] SecurityPolicyIds{ get; set; }
 
 

@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScriptInfoResponse : AbstractModel
+    public class ScriptInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Script Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File Extension Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FileExtensionType")]
+        [Newtonsoft.Json.JsonProperty("FileExtensionType")]
         public string FileExtensionType{ get; set; }
 
         /// <summary>
         /// File TypeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// md5 Value
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Md5Value")]
+        [Newtonsoft.Json.JsonProperty("Md5Value")]
         public string Md5Value{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update timeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// File sizeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public float? Size{ get; set; }
 
         /// <summary>
         /// Local Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// Remote Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// UsernameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// User ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Path Depth
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PathDepth")]
+        [Newtonsoft.Json.JsonProperty("PathDepth")]
         public long? PathDepth{ get; set; }
 
         /// <summary>
         /// Project IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Additional Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// Local Temporary File Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LocalTempPath")]
+        [Newtonsoft.Json.JsonProperty("LocalTempPath")]
         public string LocalTempPath{ get; set; }
 
         /// <summary>
         /// Local Compressed File Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ZipPath")]
+        [Newtonsoft.Json.JsonProperty("ZipPath")]
         public string ZipPath{ get; set; }
 
         /// <summary>
         /// COS Bucket Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// COS Region
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

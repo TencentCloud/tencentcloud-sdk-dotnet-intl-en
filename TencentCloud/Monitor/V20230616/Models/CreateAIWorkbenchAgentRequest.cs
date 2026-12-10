@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIWorkbenchAgentRequest : AbstractModel
+    public class CreateAIWorkbenchAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent Name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Agent description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Agent Category</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>Agent tag</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Agent prompt content</p>
         /// </summary>
-        [JsonProperty("Instruction")]
+        [Newtonsoft.Json.JsonProperty("Instruction")]
         public InstructionConfig Instruction{ get; set; }
 
         /// <summary>
         /// <p>List of associated skill IDs.</p>
         /// </summary>
-        [JsonProperty("SkillIds")]
+        [Newtonsoft.Json.JsonProperty("SkillIds")]
         public string[] SkillIds{ get; set; }
 
         /// <summary>
         /// <p>Source: builtin / custom</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Map ID of the associated resource</p>
         /// </summary>
-        [JsonProperty("ResourceMapId")]
+        [Newtonsoft.Json.JsonProperty("ResourceMapId")]
         public string ResourceMapId{ get; set; }
 
         /// <summary>
         /// <p>Associated mcp tool</p>
         /// </summary>
-        [JsonProperty("MCPIds")]
+        [Newtonsoft.Json.JsonProperty("MCPIds")]
         public string[] MCPIds{ get; set; }
 
         /// <summary>
         /// <p>Resource tag</p>
         /// </summary>
-        [JsonProperty("CamTags")]
+        [Newtonsoft.Json.JsonProperty("CamTags")]
         public Tag[] CamTags{ get; set; }
 
         /// <summary>
         /// <p>agent runtime environment variable</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
 

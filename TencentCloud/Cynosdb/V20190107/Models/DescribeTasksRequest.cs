@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Starting value of task start time
         /// </summary>
-        [JsonProperty("StartTimeBegin")]
+        [Newtonsoft.Json.JsonProperty("StartTimeBegin")]
         public string StartTimeBegin{ get; set; }
 
         /// <summary>
         /// End value of the task start time
         /// </summary>
-        [JsonProperty("StartTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("StartTimeEnd")]
         public string StartTimeEnd{ get; set; }
 
         /// <summary>
         /// Filter criteria. Supported search fields: "ClusterId", "ClusterName", "InstanceId", "InstanceName", "Status", "TaskId", "TaskType"
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Query the list length
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// List offset for queries
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

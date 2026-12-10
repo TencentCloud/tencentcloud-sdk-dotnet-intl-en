@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleItem : AbstractModel
+    public class ModifyRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// category: Subitem-level rule
         /// Severity: severity-level rule
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Dimension ID
         /// </summary>
-        [JsonProperty("DimensionId")]
+        [Newtonsoft.Json.JsonProperty("DimensionId")]
         public string DimensionId{ get; set; }
 
         /// <summary>
         /// Sub-item ID, category, and severity level are required.
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
@@ -54,19 +52,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Medium: medium-risk
         /// low: low-risk
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// Deduction limit
         /// </summary>
-        [JsonProperty("MaxDeductScore")]
+        [Newtonsoft.Json.JsonProperty("MaxDeductScore")]
         public long? MaxDeductScore{ get; set; }
 
         /// <summary>
         /// Points deducted per time.
         /// </summary>
-        [JsonProperty("DeductPerItem")]
+        [Newtonsoft.Json.JsonProperty("DeductPerItem")]
         public long? DeductPerItem{ get; set; }
 
 

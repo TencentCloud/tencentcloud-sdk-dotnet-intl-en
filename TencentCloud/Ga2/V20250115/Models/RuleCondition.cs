@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCondition : AbstractModel
+    public class RuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Condition type of Layer 7 forwarding rule</p><p>Enumeration values:</p><ul><li>Path: Path</li></ul>
         /// </summary>
-        [JsonProperty("RuleConditionType")]
+        [Newtonsoft.Json.JsonProperty("RuleConditionType")]
         public string RuleConditionType{ get; set; }
 
         /// <summary>
         /// <p>Layer 7 forwarding rule condition value</p><p>Parameter format: The format must match the regular expression: ^[a-zA-Z0-9_.-/]{1,80}$</p><p>The array length cannot exceed 1.</p>
         /// </summary>
-        [JsonProperty("RuleConditionValue")]
+        [Newtonsoft.Json.JsonProperty("RuleConditionValue")]
         public string[] RuleConditionValue{ get; set; }
 
 

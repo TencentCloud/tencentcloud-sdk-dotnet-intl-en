@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchPersonsReturnsByGroupResponse : AbstractModel
+    public class SearchPersonsReturnsByGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of the persons included in searched groups. If the quality of all faces in the input image does not meet the requirement, 0 will be returned.
         /// </summary>
-        [JsonProperty("PersonNum")]
+        [Newtonsoft.Json.JsonProperty("PersonNum")]
         public ulong? PersonNum{ get; set; }
 
         /// <summary>
         /// Recognition result.
         /// </summary>
-        [JsonProperty("ResultsReturnsByGroup")]
+        [Newtonsoft.Json.JsonProperty("ResultsReturnsByGroup")]
         public ResultsReturnsByGroup[] ResultsReturnsByGroup{ get; set; }
 
         /// <summary>
         /// Algorithm model version used for face recognition.
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

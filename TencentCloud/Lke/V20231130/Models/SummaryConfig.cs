@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryConfig : AbstractModel
+    public class SummaryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model configuration.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModel Model{ get; set; }
 
         /// <summary>
         /// Knowledge summary output configuration.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public SummaryOutput Output{ get; set; }
 
         /// <summary>
         /// Welcome words, within 200 characters.
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public string Greeting{ get; set; }
 
 

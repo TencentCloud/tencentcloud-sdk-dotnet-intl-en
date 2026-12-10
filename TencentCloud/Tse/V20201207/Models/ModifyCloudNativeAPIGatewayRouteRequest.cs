@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayRouteRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// ID of the associated service
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
         /// <summary>
         /// Route ID, unique at the instance level
         /// </summary>
-        [JsonProperty("RouteID")]
+        [Newtonsoft.Json.JsonProperty("RouteID")]
         public string RouteID{ get; set; }
 
         /// <summary>
         /// Route name, unique at the instance level, does not provide
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
@@ -67,19 +65,19 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - LOCK
         /// - UNLOCK
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// Domain name of the route
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// Path of the route
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
@@ -87,68 +85,68 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - https
         /// - http
         /// </summary>
-        [JsonProperty("Protocols")]
+        [Newtonsoft.Json.JsonProperty("Protocols")]
         public string[] Protocols{ get; set; }
 
         /// <summary>
         /// Preserve Host when forwarding to backend
         /// </summary>
-        [JsonProperty("PreserveHost")]
+        [Newtonsoft.Json.JsonProperty("PreserveHost")]
         public bool? PreserveHost{ get; set; }
 
         /// <summary>
         /// HTTP redirection status code
         /// </summary>
-        [JsonProperty("HttpsRedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("HttpsRedirectStatusCode")]
         public long? HttpsRedirectStatusCode{ get; set; }
 
         /// <summary>
         /// StripPath when forwarding to backend
         /// </summary>
-        [JsonProperty("StripPath")]
+        [Newtonsoft.Json.JsonProperty("StripPath")]
         public bool? StripPath{ get; set; }
 
         /// <summary>
         /// Whether to enable mandatory HTTPS
         /// </summary>
-        [JsonProperty("ForceHttps")]
+        [Newtonsoft.Json.JsonProperty("ForceHttps")]
         [System.Obsolete]
         public bool? ForceHttps{ get; set; }
 
         /// <summary>
         /// Destination port for Layer 4 match	
         /// </summary>
-        [JsonProperty("DestinationPorts")]
+        [Newtonsoft.Json.JsonProperty("DestinationPorts")]
         public ulong?[] DestinationPorts{ get; set; }
 
         /// <summary>
         /// Headers of the route
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public KVMapping[] Headers{ get; set; }
 
         /// <summary>
         /// Whether to cache the request body, default true
         /// </summary>
-        [JsonProperty("RequestBuffering")]
+        [Newtonsoft.Json.JsonProperty("RequestBuffering")]
         public bool? RequestBuffering{ get; set; }
 
         /// <summary>
         /// Whether to cache response body, default true
         /// </summary>
-        [JsonProperty("ResponseBuffering")]
+        [Newtonsoft.Json.JsonProperty("ResponseBuffering")]
         public bool? ResponseBuffering{ get; set; }
 
         /// <summary>
         /// Add priority
         /// </summary>
-        [JsonProperty("RegexPriority")]
+        [Newtonsoft.Json.JsonProperty("RegexPriority")]
         public long? RegexPriority{ get; set; }
 
         /// <summary>
         /// QueryString parameter
         /// </summary>
-        [JsonProperty("QueryStringParameters")]
+        [Newtonsoft.Json.JsonProperty("QueryStringParameters")]
         public KVMapping[] QueryStringParameters{ get; set; }
 
 

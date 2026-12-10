@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFunctionRuleRequest : AbstractModel
+    public class CreateFunctionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Rule condition list. There is an OR relationship between different conditions of the same trigger rule.
         /// </summary>
-        [JsonProperty("FunctionRuleConditions")]
+        [Newtonsoft.Json.JsonProperty("FunctionRuleConditions")]
         public FunctionRuleCondition[] FunctionRuleConditions{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> region: country/region selection function based on client IP.</li>
         /// Default value: direct.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// ID of the function to execute. This parameter is valid only when TriggerType is direct or not specified.
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// Function selection configuration based on client IP country/region. This parameter is valid only when TriggerType is region, and RegionMappingSelections is required. RegionMappingSelections must include at least one configuration with Regions set to Default.
         /// </summary>
-        [JsonProperty("RegionMappingSelections")]
+        [Newtonsoft.Json.JsonProperty("RegionMappingSelections")]
         public FunctionRegionSelection[] RegionMappingSelections{ get; set; }
 
         /// <summary>
         /// Weight-based function selection configuration. This parameter is valid only when TriggerType is weight, and WeightedSelections is required. The sum of all weights in WeightedSelections needs to be 100.
         /// </summary>
-        [JsonProperty("WeightedSelections")]
+        [Newtonsoft.Json.JsonProperty("WeightedSelections")]
         public FunctionWeightedSelection[] WeightedSelections{ get; set; }
 
         /// <summary>
         /// Rule description, which can contain up to 60 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

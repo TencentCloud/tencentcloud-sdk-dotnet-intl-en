@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutServiceConfGroupsInfo : AbstractModel
+    public class ScaleOutServiceConfGroupsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component version name, for example, HDFS-2.8.5.
         /// </summary>
-        [JsonProperty("ServiceComponentName")]
+        [Newtonsoft.Json.JsonProperty("ServiceComponentName")]
         public string ServiceComponentName{ get; set; }
 
         /// <summary>
         /// Configuration group name, such as hdfs-core-defaultGroup. The ConfGroupName parameter is passed in to represent the configuration group dimension.
         ///                                                              If the ConfGroupName parameter is not passed, the cluster dimension is used.
         /// </summary>
-        [JsonProperty("ConfGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupName")]
         public string ConfGroupName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserRoleRequest : AbstractModel
+    public class CreateUserRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RoleArn info
         /// </summary>
-        [JsonProperty("Arn")]
+        [Newtonsoft.Json.JsonProperty("Arn")]
         public string Arn{ get; set; }
 
         /// <summary>
         /// Role description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Role name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Authorized path list in cos
         /// </summary>
-        [JsonProperty("CosPermissionList")]
+        [Newtonsoft.Json.JsonProperty("CosPermissionList")]
         public CosPermission[] CosPermissionList{ get; set; }
 
         /// <summary>
         /// cam policy json
         /// </summary>
-        [JsonProperty("PermissionJson")]
+        [Newtonsoft.Json.JsonProperty("PermissionJson")]
         public string PermissionJson{ get; set; }
 
         /// <summary>
         /// Whether resident is set to: 1 non-resident (default), 2 resident (only able to set one resident).
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrowserImpersonationDetectionRule : AbstractModel
+    public class BrowserImpersonationDetectionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the browser spoofing identification rule.<br>You can perform different rule configuration operations by rule ID:<br> <li> <b>Add</b> a new rule: leave the ID empty or unspecified;</li><li><b>Modify</b> an existing rule: specify the rule ID that needs to be updated/modified;</li><li><b>Delete</b> an existing rule: existing rules not included in the Rules list in the BrowserImpersonationDetection parameter will be deleted.</li>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Name of the browser spoofing identification rule.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether to enable the browser forgery identification rule. Valid values: <li>on: enable;</li><li>off: disable.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Specific content of the browser spoofing identification rule. It only supports the configuration of request Method, request Path, and request URL, which must comply with expression syntax. For detailed specifications, see the product document.
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// Handling method for browser spoofing identification rules, including Cookie verification, session tracking configuration, and client behavior validation configuration.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public BrowserImpersonationDetectionAction Action{ get; set; }
 
 

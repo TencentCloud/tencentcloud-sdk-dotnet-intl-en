@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIp6AddressesRequest : AbstractModel
+    public class DescribeIp6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of unique IDs that identify IPv6 instances. The unique ID of an IPv6 instance is in the format of `eip-11112222`. Parameters `Ip6AddressIds` and `Filters` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("Ip6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("Ip6AddressIds")]
         public string[] Ip6AddressIds{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>address-ip - String - Required: No - (Filter condition) Filter by the IP address of IPv6 instances.</li>
         /// <li>network-interface-id - String - Required: No - (Filter condition) Filter by the unique ID of ENIs.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0. For more information on `Offset`, see the relevant section in the API [Introduction](https://www.tencentcloud.com/document/api/213/15688).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100. For more information on `Limit`, see the relevant section in the API [Introduction](https://www.tencentcloud.com/document/api/213/15688).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

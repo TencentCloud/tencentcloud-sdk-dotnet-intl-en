@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBlueprintRequest : AbstractModel
+    public class CreateBlueprintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image name, which can contain up to 60 characters.
         /// </summary>
-        [JsonProperty("BlueprintName")]
+        [Newtonsoft.Json.JsonProperty("BlueprintName")]
         public string BlueprintName{ get; set; }
 
         /// <summary>
         /// Image description, which can contain up to 60 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// ID of the instance for which to make an image.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Default: `True` 
         /// Note that if you create an image when the instance is running, there might be data loss.
         /// </summary>
-        [JsonProperty("ForcePowerOff")]
+        [Newtonsoft.Json.JsonProperty("ForcePowerOff")]
         public bool? ForcePowerOff{ get; set; }
 
 

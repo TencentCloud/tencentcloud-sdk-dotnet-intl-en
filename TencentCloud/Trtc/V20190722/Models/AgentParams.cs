@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentParams : AbstractModel
+    public class AgentParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The [user ID](https://intl.cloud.tencent.com/document/product/647/37714) of the relaying robot in the TRTC room, which cannot be the same as a user ID already in use. We recommend you include the room ID in this user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The signature (similar to a login password) required for the relaying robot to enter the room. For information on how to calculate the signature, see [What is UserSig?](https://intl.cloud.tencent.com/document/product/647/38104). |
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// The timeout period (seconds) for relaying to stop automatically after all the users whose streams are mixed leave the room. The value cannot be smaller than 5 or larger than 86400 (24 hours). Default value: 30.
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
 

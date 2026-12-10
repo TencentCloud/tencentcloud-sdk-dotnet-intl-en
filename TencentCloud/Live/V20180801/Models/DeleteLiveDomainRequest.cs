@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveDomainRequest : AbstractModel
+    public class DeleteLiveDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name to be deleted.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Type. 0: push, 1: playback.
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public ulong? DomainType{ get; set; }
 
 

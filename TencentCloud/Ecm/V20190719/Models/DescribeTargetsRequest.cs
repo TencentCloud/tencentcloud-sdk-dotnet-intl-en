@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetsRequest : AbstractModel
+    public class DescribeTargetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// List of listener IDs.
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
         /// <summary>
         /// Listener protocol type.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public long? Protocol{ get; set; }
 
         /// <summary>
         /// Listener port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
 

@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaseStateAction : AbstractModel
+    public class BaseStateAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the edit button is visible.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowEdit")]
+        [Newtonsoft.Json.JsonProperty("ShowEdit")]
         public bool? ShowEdit{ get; set; }
 
         /// <summary>
         /// Whether the edit button is clickable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsEdit")]
+        [Newtonsoft.Json.JsonProperty("IsEdit")]
         public bool? IsEdit{ get; set; }
 
         /// <summary>
         /// Edit button text.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EditText")]
+        [Newtonsoft.Json.JsonProperty("EditText")]
         public string EditText{ get; set; }
 
         /// <summary>
         /// Edit-disabled hint.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EditTips")]
+        [Newtonsoft.Json.JsonProperty("EditTips")]
         public string EditTips{ get; set; }
 
         /// <summary>
         /// Whether the deletion button is visible.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowDel")]
+        [Newtonsoft.Json.JsonProperty("ShowDel")]
         public bool? ShowDel{ get; set; }
 
         /// <summary>
         /// Whether the deletion button is clickable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsDel")]
+        [Newtonsoft.Json.JsonProperty("IsDel")]
         public bool? IsDel{ get; set; }
 
         /// <summary>
         /// Delete button text.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DelText")]
+        [Newtonsoft.Json.JsonProperty("DelText")]
         public string DelText{ get; set; }
 
         /// <summary>
         /// Delete-disabled hint.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DelTips")]
+        [Newtonsoft.Json.JsonProperty("DelTips")]
         public string DelTips{ get; set; }
 
         /// <summary>
         /// Whether the copy button is visible.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowCopy")]
+        [Newtonsoft.Json.JsonProperty("ShowCopy")]
         public bool? ShowCopy{ get; set; }
 
         /// <summary>
         /// Whether it is visible.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowView")]
+        [Newtonsoft.Json.JsonProperty("ShowView")]
         public bool? ShowView{ get; set; }
 
         /// <summary>
         /// Whether renaming is allowed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowRename")]
+        [Newtonsoft.Json.JsonProperty("ShowRename")]
         public bool? ShowRename{ get; set; }
 
 

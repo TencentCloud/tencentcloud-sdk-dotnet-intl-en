@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnTagResourcesRequest : AbstractModel
+    public class UnTagResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Tag.V20180813.Models
         /// For example: ResourceList.1 = qcs::${ServiceType}:${Region}:uin/${Account}:${ResourcePrefix}/${ResourceId}.
         /// Value range of N: 0–9
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public string[] ResourceList{ get; set; }
 
         /// <summary>
         /// Tag key.
         /// Value range: 0–9
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCompareTaskRequest : AbstractModel
+    public class CreateCompareTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Data consistency check task name. If this parameter is left empty, the value of `CompareTaskId` will be assigned to it.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Data comparison object mode. Valid values: `sameAsMigrate` (all migration objects); `custom` (custom mode). Default value: `sameAsMigrate`.
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// Configuration of the data consistency check object
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public CompareObject Objects{ get; set; }
 
         /// <summary>
         /// Consistency check options
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public CompareOptions Options{ get; set; }
 
 

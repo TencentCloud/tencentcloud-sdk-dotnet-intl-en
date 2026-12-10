@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunBrief : AbstractModel
+    public class WorkflowRunBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Workflow running ID
+        /// Workflow run ID.
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
-        /// Start time in milliseconds.
+        /// Run start time, in milliseconds timestamp.
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
-        /// <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+        /// <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
-        /// Runtime error code
+        /// Run error code.
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
 

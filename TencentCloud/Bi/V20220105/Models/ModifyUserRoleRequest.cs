@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserRoleRequest : AbstractModel
+    public class ModifyUserRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Role ID list.
         /// </summary>
-        [JsonProperty("RoleIdList")]
+        [Newtonsoft.Json.JsonProperty("RoleIdList")]
         public long?[] RoleIdList{ get; set; }
 
         /// <summary>
         /// Mailbox.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Mobile number.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Telephone country code.
         /// </summary>
-        [JsonProperty("AreaCode")]
+        [Newtonsoft.Json.JsonProperty("AreaCode")]
         public string AreaCode{ get; set; }
 
         /// <summary>
         /// WeCom user ID.
         /// </summary>
-        [JsonProperty("AppUserId")]
+        [Newtonsoft.Json.JsonProperty("AppUserId")]
         public string AppUserId{ get; set; }
 
         /// <summary>
         /// Whether to enable mobile phone verification code login (0: disabled, 1: enabled).
         /// </summary>
-        [JsonProperty("LoginSecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("LoginSecurityStatus")]
         public long? LoginSecurityStatus{ get; set; }
 
         /// <summary>
         /// Whether to enable password expiration reminder (0: disabled, 1: enabled).
         /// </summary>
-        [JsonProperty("ResetPassWordTip")]
+        [Newtonsoft.Json.JsonProperty("ResetPassWordTip")]
         public long? ResetPassWordTip{ get; set; }
 
         /// <summary>
         /// Force password reset (0: disabled, 1: enabled).
         /// </summary>
-        [JsonProperty("ForceResetPassWord")]
+        [Newtonsoft.Json.JsonProperty("ForceResetPassWord")]
         public long? ForceResetPassWord{ get; set; }
 
         /// <summary>
         /// Password expiration reminder period: 30, 60, 90 (default), or 180 days.
         /// </summary>
-        [JsonProperty("PasswordExpired")]
+        [Newtonsoft.Json.JsonProperty("PasswordExpired")]
         public long? PasswordExpired{ get; set; }
 
 

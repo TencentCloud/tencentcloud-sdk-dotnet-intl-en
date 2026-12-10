@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwnNumberApplyDetailItem : AbstractModel
+    public class OwnNumberApplyDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number type: 0 - inbound | 1 - outbound | 2 - inbound and outbound.
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// Line number.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Maximum concurrent call number.
         /// </summary>
-        [JsonProperty("MaxCallCount")]
+        [Newtonsoft.Json.JsonProperty("MaxCallCount")]
         public long? MaxCallCount{ get; set; }
 
         /// <summary>
         /// Maximum number of concurrencies per second.
         /// </summary>
-        [JsonProperty("MaxCallPSec")]
+        [Newtonsoft.Json.JsonProperty("MaxCallPSec")]
         public long? MaxCallPSec{ get; set; }
 
         /// <summary>
         /// Outbound called number format, use {+e.164} or {e.164}. 
         /// </summary>
-        [JsonProperty("OutboundCalleeFormat")]
+        [Newtonsoft.Json.JsonProperty("OutboundCalleeFormat")]
         public string OutboundCalleeFormat{ get; set; }
 
         /// <summary>
         /// Specifies the carrier number.
         /// </summary>
-        [JsonProperty("CarrierPhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("CarrierPhoneNumber")]
         public string CarrierPhoneNumber{ get; set; }
 
 

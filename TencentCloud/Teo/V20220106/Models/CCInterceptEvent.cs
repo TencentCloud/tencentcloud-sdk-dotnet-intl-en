@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCInterceptEvent : AbstractModel
+    public class CCInterceptEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client IP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Number of blocks per minute
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InterceptNum")]
+        [Newtonsoft.Json.JsonProperty("InterceptNum")]
         public long? InterceptNum{ get; set; }
 
         /// <summary>
         /// Block time in rate-limiting policy per minute in seconds
         /// </summary>
-        [JsonProperty("InterceptTime")]
+        [Newtonsoft.Json.JsonProperty("InterceptTime")]
         public long? InterceptTime{ get; set; }
 
 

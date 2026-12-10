@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBindingPolicyObjectListRequest : AbstractModel
+    public class DescribeBindingPolicyObjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Policy group ID. If the ID is in the format of “policy-xxxx”, please enter it in the `PolicyId` field. Enter 0 in this field.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Alarm policy ID in the format of “policy-xxxx”. If a value has been entered in this field, you can enter 0 in the `GroupId` field.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// The number of alarm objects returned each time. Value range: 1-100. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset, which starts from 0 and is set to 0 by default. For example, the parameter `Offset=0&Limit=20` returns the zeroth to 19th alarm objects, and `Offset=20&Limit=20` returns the 20th to 39th alarm objects, and so on.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Dimensions of filtering objects.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public DescribeBindingPolicyObjectListDimension[] Dimensions{ get; set; }
 
 

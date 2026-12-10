@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPActiveUserRealTimeStatisticsRequest : AbstractModel
+    public class DescribeMNPActiveUserRealTimeStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Fixed value: mnp_data_analysis.
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
         /// IndexId 
         /// realtime_pv_num or realtime_uv_num.
         /// </summary>
-        [JsonProperty("IndexId")]
+        [Newtonsoft.Json.JsonProperty("IndexId")]
         public string IndexId{ get; set; }
 
         /// <summary>
         /// Input parameter base64 string: {"Platform":0,"DataType":"1","BeginDate":"20251125","EndDate":"20251125"}.
         /// </summary>
-        [JsonProperty("QueryData")]
+        [Newtonsoft.Json.JsonProperty("QueryData")]
         public string QueryData{ get; set; }
 
 

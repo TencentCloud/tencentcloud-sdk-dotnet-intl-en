@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckTemplateRule : AbstractModel
+    public class HealthCheckTemplateRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Health check item name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of health check rules
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Fix action
         /// </summary>
-        [JsonProperty("RepairAction")]
+        [Newtonsoft.Json.JsonProperty("RepairAction")]
         public string RepairAction{ get; set; }
 
         /// <summary>
         /// Fix impact
         /// </summary>
-        [JsonProperty("RepairEffect")]
+        [Newtonsoft.Json.JsonProperty("RepairEffect")]
         public string RepairEffect{ get; set; }
 
         /// <summary>
         /// Whether it is recommended to enable check
         /// </summary>
-        [JsonProperty("ShouldEnable")]
+        [Newtonsoft.Json.JsonProperty("ShouldEnable")]
         public bool? ShouldEnable{ get; set; }
 
         /// <summary>
         /// Whether repair is suggested.
         /// </summary>
-        [JsonProperty("ShouldRepair")]
+        [Newtonsoft.Json.JsonProperty("ShouldRepair")]
         public bool? ShouldRepair{ get; set; }
 
         /// <summary>
         /// Severity
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
 

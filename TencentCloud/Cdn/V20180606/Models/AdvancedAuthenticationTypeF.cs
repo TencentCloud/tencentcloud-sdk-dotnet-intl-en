@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedAuthenticationTypeF : AbstractModel
+    public class AdvancedAuthenticationTypeF : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Signature field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SignParam")]
+        [Newtonsoft.Json.JsonProperty("SignParam")]
         public string SignParam{ get; set; }
 
         /// <summary>
         /// Time field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimeParam")]
+        [Newtonsoft.Json.JsonProperty("TimeParam")]
         public string TimeParam{ get; set; }
 
         /// <summary>
         /// Transaction field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TransactionParam")]
+        [Newtonsoft.Json.JsonProperty("TransactionParam")]
         public string TransactionParam{ get; set; }
 
         /// <summary>
         /// CMK used for signature calculation, allowing 6 to 32 bytes of letters and digits.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Alternative key used for signature calculation, which is used after the CMK fails in authentication. It allows 6 to 32 bytes of letters and digits.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupSecretKey")]
+        [Newtonsoft.Json.JsonProperty("BackupSecretKey")]
         public string BackupSecretKey{ get; set; }
 
 

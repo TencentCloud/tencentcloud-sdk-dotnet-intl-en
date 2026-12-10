@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConditionsTemplateListRequest : AbstractModel
+    public class DescribeConditionsTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value is fixed to `monitor`.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// View name, which can be obtained via [DescribeAllNamespaces](https://intl.cloud.tencent.com/document/product/248/48683?from_cn_redirect=1). For the monitoring of Tencent Cloud services, the value of this parameter is `QceNamespacesNew.N.Id` of the output parameter of `DescribeAllNamespaces`, for example, `cvm_device`.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// Filter by trigger condition template name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Filter by trigger condition template ID.
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
         /// <summary>
         /// Pagination parameter, which specifies the number of returned results per page. Value range: 1-100. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset starting from 0. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Sorting method by update time. `asc`: Ascending order; `desc`: Descending order.
         /// </summary>
-        [JsonProperty("UpdateTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeOrder")]
         public string UpdateTimeOrder{ get; set; }
 
         /// <summary>
         /// Sorting order based on the number of associated policies. Valid values: `asc` (ascending order), `desc` (descending order).
         /// </summary>
-        [JsonProperty("PolicyCountOrder")]
+        [Newtonsoft.Json.JsonProperty("PolicyCountOrder")]
         public string PolicyCountOrder{ get; set; }
 
 

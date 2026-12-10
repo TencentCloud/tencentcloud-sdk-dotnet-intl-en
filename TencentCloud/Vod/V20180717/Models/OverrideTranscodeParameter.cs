@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverrideTranscodeParameter : AbstractModel
+    public class OverrideTranscodeParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Container format. Valid values: mp4, flv, hls, mp3, flac, ogg, m4a, and wav. Among them, mp3, flac, ogg, m4a, and wav are for audio-only files.</p>
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// <p>Indicates whether to remove video data. Parameter value:<br>&lt;li&gt;0: Data is reserved;&lt;\li&gt;<br>&lt;li&gt;1: Data is removed.&lt;\li&gt;</p>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public ulong? RemoveVideo{ get; set; }
 
         /// <summary>
         /// <p>Indicates whether to remove audio data. Valid values:<br>&lt;li&gt;0: Data is reserved;&lt;\li&gt;<br>&lt;li&gt;1: Data is removed.&lt;\li&gt;</p>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public ulong? RemoveAudio{ get; set; }
 
         /// <summary>
         /// <p>Video stream configuration parameters.</p>
         /// </summary>
-        [JsonProperty("VideoTemplate")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplate")]
         public VideoTemplateInfoForUpdate VideoTemplate{ get; set; }
 
         /// <summary>
         /// <p>Audio stream configuration parameters.</p>
         /// </summary>
-        [JsonProperty("AudioTemplate")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplate")]
         public AudioTemplateInfoForUpdate AudioTemplate{ get; set; }
 
         /// <summary>
         /// <p>TSC transcoding configuration parameters.</p>
         /// </summary>
-        [JsonProperty("TEHDConfig")]
+        [Newtonsoft.Json.JsonProperty("TEHDConfig")]
         public TEHDConfigForUpdate TEHDConfig{ get; set; }
 
         /// <summary>
         /// <p>Standard extended fields for special usage.</p>
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
 

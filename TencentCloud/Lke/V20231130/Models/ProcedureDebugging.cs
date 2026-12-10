@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcedureDebugging : AbstractModel
+    public class ProcedureDebugging : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Retrieve query.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// System prompt.
         /// </summary>
-        [JsonProperty("System")]
+        [Newtonsoft.Json.JsonProperty("System")]
         public string System{ get; set; }
 
         /// <summary>
         /// Multiple rounds of historical information.
         /// </summary>
-        [JsonProperty("Histories")]
+        [Newtonsoft.Json.JsonProperty("Histories")]
         public HistorySummary[] Histories{ get; set; }
 
         /// <summary>
         /// Retrieve knowledge.
         /// </summary>
-        [JsonProperty("Knowledge")]
+        [Newtonsoft.Json.JsonProperty("Knowledge")]
         public KnowledgeSummary[] Knowledge{ get; set; }
 
         /// <summary>
         /// Task process.
         /// </summary>
-        [JsonProperty("TaskFlow")]
+        [Newtonsoft.Json.JsonProperty("TaskFlow")]
         public TaskFlowSummary TaskFlow{ get; set; }
 
         /// <summary>
         /// Workflow debugging information.
         /// </summary>
-        [JsonProperty("WorkFlow")]
+        [Newtonsoft.Json.JsonProperty("WorkFlow")]
         public WorkFlowSummary WorkFlow{ get; set; }
 
         /// <summary>
         /// Agent debugging information.
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public AgentDebugInfo Agent{ get; set; }
 
         /// <summary>
         /// Custom parameter.
         /// </summary>
-        [JsonProperty("CustomVariables")]
+        [Newtonsoft.Json.JsonProperty("CustomVariables")]
         public string[] CustomVariables{ get; set; }
 
 

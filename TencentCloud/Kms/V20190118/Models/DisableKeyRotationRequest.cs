@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableKeyRotationRequest : AbstractModel
+    public class DisableKeyRotationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique CMK ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Trusted service member account information. valid at that time when the current account is admin or delegated admin.
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

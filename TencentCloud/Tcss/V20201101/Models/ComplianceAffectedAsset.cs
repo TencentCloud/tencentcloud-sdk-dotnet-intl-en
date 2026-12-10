@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAffectedAsset : AbstractModel
+    public class ComplianceAffectedAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique asset item ID allocated to the customer.</p>
         /// </summary>
-        [JsonProperty("CustomerAssetId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetId")]
         public ulong? CustomerAssetId{ get; set; }
 
         /// <summary>
         /// <p>Asset item name.</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>Asset item type.</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Check status.</p><p>CHECK_INIT: pending check</p><p>CHECK_RUNNING: checking</p><p>CHECK_FINISHED: check completed</p><p>CHECK_FAILED: check failed</p>
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// <p>Node name.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>Last check time in the format of YYYY-MM-DD HH:m::SS.</p><p>If never checked, this field will be 0000-00-00 00:00:00.</p>
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// <p>Check result. Valid values:</p><p>RESULT_FAILED: failed</p><p>RESULT_PASSED: passed</p>
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
 
         /// <summary>
         /// <p>Host IP address.</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>Image tag.</p>
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// <p>Check item verification information.</p>
         /// </summary>
-        [JsonProperty("VerifyInfo")]
+        [Newtonsoft.Json.JsonProperty("VerifyInfo")]
         public string VerifyInfo{ get; set; }
 
         /// <summary>
         /// <p>Host instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Image repository information.</p>
         /// </summary>
-        [JsonProperty("ImageRegistryInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryInfo")]
         public ImageRegistryInfo ImageRegistryInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Unique asset ID.</p><p>Default value: -</p>
         /// </summary>
-        [JsonProperty("AssetUniqueID")]
+        [Newtonsoft.Json.JsonProperty("AssetUniqueID")]
         public string AssetUniqueID{ get; set; }
 
 

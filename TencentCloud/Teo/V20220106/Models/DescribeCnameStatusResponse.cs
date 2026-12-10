@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCnameStatusResponse : AbstractModel
+    public class DescribeCnameStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of CNAME statuses
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public CnameStatus[] Status{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

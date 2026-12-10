@@ -17,82 +17,80 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryBasePrice : AbstractModel
+    public class InquiryBasePrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Original price unit.
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// Discount unit price.
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// Total original price.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// Total discount price.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// Discount (unit: %).
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// Number of purchased items
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// Currency for payment
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// Dedicated disk response parameter
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Validity period
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// Unit of the validity period (`m`: Month; `h`: Hour)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Purchase quantity.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgRecordResult : AbstractModel
+    public class MsgRecordResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Indicates the call result of the message: 0=CALL_RESULT_UNKNOWN (all/unknown), 1=CALL_RESULT_SUCCESS (success), 2=CALL_RESULT_FAILED (failed). fail_reason (string) describes the failure reason when the call failed.
         /// </summary>
-        [JsonProperty("CallResult")]
+        [Newtonsoft.Json.JsonProperty("CallResult")]
         public long? CallResult{ get; set; }
 
         /// <summary>
         /// Custom variable, json string
         /// </summary>
-        [JsonProperty("CustomerVariable")]
+        [Newtonsoft.Json.JsonProperty("CustomerVariable")]
         public string CustomerVariable{ get; set; }
 
         /// <summary>
         /// Failure cause.
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// Time to first token
         /// </summary>
-        [JsonProperty("FirstTokenLatency")]
+        [Newtonsoft.Json.JsonProperty("FirstTokenLatency")]
         public ulong? FirstTokenLatency{ get; set; }
 
         /// <summary>
         /// Number of input tokens.
         /// </summary>
-        [JsonProperty("InputToken")]
+        [Newtonsoft.Json.JsonProperty("InputToken")]
         public ulong? InputToken{ get; set; }
 
         /// <summary>
         /// Number of output tokens.
         /// </summary>
-        [JsonProperty("OutputToken")]
+        [Newtonsoft.Json.JsonProperty("OutputToken")]
         public ulong? OutputToken{ get; set; }
 
         /// <summary>
         /// Total number of tokens.
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         public ulong? TotalToken{ get; set; }
 
         /// <summary>
         /// Total token duration
         /// </summary>
-        [JsonProperty("TotalTokenLatency")]
+        [Newtonsoft.Json.JsonProperty("TotalTokenLatency")]
         public ulong? TotalTokenLatency{ get; set; }
 
 

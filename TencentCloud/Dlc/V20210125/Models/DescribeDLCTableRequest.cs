@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDLCTableRequest : AbstractModel
+    public class DescribeDLCTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Data table name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Catalog name
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// Keyword
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Match rules
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// Table type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

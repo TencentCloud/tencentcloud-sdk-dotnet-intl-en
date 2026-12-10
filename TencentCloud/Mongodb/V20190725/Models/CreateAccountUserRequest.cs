@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccountUserRequest : AbstractModel
+    public class CreateAccountUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. For example, cmgo-p8vn****. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/MongoDB), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - The value range for the character length is [1, 64].
         /// - Allowed characters include uppercase letters, lowercase letters, digits (1–9), underscores (\_), and hyphens (-).
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - The value range for the character length is [8, 32].
         /// - It should include at least two of the following: letters, digits, and special characters (the exclamation mark (!), at sign (@), number sign (#), percent sign (%), caret (^), asterisk (*), parentheses (), and underscore (_)).
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Password corresponding to the mongouser account. mongouser is the default account of the system; it indicates the password set during instance creation.
         /// </summary>
-        [JsonProperty("MongoUserPassword")]
+        [Newtonsoft.Json.JsonProperty("MongoUserPassword")]
         public string MongoUserPassword{ get; set; }
 
         /// <summary>
         /// Account remarks.
         /// </summary>
-        [JsonProperty("UserDesc")]
+        [Newtonsoft.Json.JsonProperty("UserDesc")]
         public string UserDesc{ get; set; }
 
         /// <summary>
         /// Read/Write permission information of the account.
         /// </summary>
-        [JsonProperty("AuthRole")]
+        [Newtonsoft.Json.JsonProperty("AuthRole")]
         public Auth[] AuthRole{ get; set; }
 
 

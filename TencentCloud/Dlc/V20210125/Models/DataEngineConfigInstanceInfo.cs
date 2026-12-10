@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineConfigInstanceInfo : AbstractModel
+    public class DataEngineConfigInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// Collection of user-defined configuration items
         /// </summary>
-        [JsonProperty("DataEngineConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigPairs")]
         public DataEngineConfigPair[] DataEngineConfigPairs{ get; set; }
 
         /// <summary>
         /// Template of the resource parameter configuration of the job cluster
         /// </summary>
-        [JsonProperty("SessionResourceTemplate")]
+        [Newtonsoft.Json.JsonProperty("SessionResourceTemplate")]
         public SessionResourceTemplate SessionResourceTemplate{ get; set; }
 
 

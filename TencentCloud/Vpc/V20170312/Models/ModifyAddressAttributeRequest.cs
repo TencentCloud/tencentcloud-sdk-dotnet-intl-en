@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAddressAttributeRequest : AbstractModel
+    public class ModifyAddressAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the EIP, such as `eip-11112222`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// The EIP name after modification. The maximum length is 20 characters.
         /// </summary>
-        [JsonProperty("AddressName")]
+        [Newtonsoft.Json.JsonProperty("AddressName")]
         public string AddressName{ get; set; }
 
         /// <summary>
         /// Whether the set EIP is a direct connection EIP. TRUE: yes. FALSE: no. Note that this parameter is available only to users who have activated the EIP direct connection function.
         /// </summary>
-        [JsonProperty("EipDirectConnection")]
+        [Newtonsoft.Json.JsonProperty("EipDirectConnection")]
         public string EipDirectConnection{ get; set; }
 
 

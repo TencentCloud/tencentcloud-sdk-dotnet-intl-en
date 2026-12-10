@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveBandwidthPackageResourcesRequest : AbstractModel
+    public class RemoveBandwidthPackageResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the bandwidth package, such as `bwp-xxxx`.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// The resource type. Valid values: `Address` and `LoadBalance`.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// The resource IP, such as `eip-xxxx` and `lb-xxxx`.
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
 

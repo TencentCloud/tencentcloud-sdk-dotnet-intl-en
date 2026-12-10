@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDefaultParametersRequest : AbstractModel
+    public class DescribeDefaultParametersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database version. specifies the major version number, such as 11, 12, 13. can be obtained from the [DescribeDBVersions](https://www.tencentcloud.com/document/api/409/89018?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("DBMajorVersion")]
+        [Newtonsoft.Json.JsonProperty("DBMajorVersion")]
         public string DBMajorVersion{ get; set; }
 
         /// <summary>
         /// Database engine, such as postgresql, mssql_compatible.
         /// </summary>
-        [JsonProperty("DBEngine")]
+        [Newtonsoft.Json.JsonProperty("DBEngine")]
         public string DBEngine{ get; set; }
 
 

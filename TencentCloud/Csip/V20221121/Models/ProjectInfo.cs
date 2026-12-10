@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectInfo : AbstractModel
+    public class ProjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Project name</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>Project ID.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
 

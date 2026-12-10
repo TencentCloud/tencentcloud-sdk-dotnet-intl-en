@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIAnalysisTemplateRequest : AbstractModel
+    public class CreateAIAnalysisTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the video analysis template, length limited to 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of the video analysis template, length limited to 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Intelligent Classification Task Control Parameters.
         /// </summary>
-        [JsonProperty("ClassificationConfigure")]
+        [Newtonsoft.Json.JsonProperty("ClassificationConfigure")]
         public ClassificationConfigureInfo ClassificationConfigure{ get; set; }
 
         /// <summary>
         /// Intelligent tag task control parameter.
         /// </summary>
-        [JsonProperty("TagConfigure")]
+        [Newtonsoft.Json.JsonProperty("TagConfigure")]
         public TagConfigureInfo TagConfigure{ get; set; }
 
         /// <summary>
         /// Intelligent Cover Task Control Parameters.
         /// </summary>
-        [JsonProperty("CoverConfigure")]
+        [Newtonsoft.Json.JsonProperty("CoverConfigure")]
         public CoverConfigureInfo CoverConfigure{ get; set; }
 
         /// <summary>
         /// Intelligent frame-specific tagging task control parameter.
         /// </summary>
-        [JsonProperty("FrameTagConfigure")]
+        [Newtonsoft.Json.JsonProperty("FrameTagConfigure")]
         public FrameTagConfigureInfo FrameTagConfigure{ get; set; }
 
 

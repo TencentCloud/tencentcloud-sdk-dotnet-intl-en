@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QaReference : AbstractModel
+    public class QaReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>QA business ID</p>
         /// </summary>
-        [JsonProperty("QaBizId")]
+        [Newtonsoft.Json.JsonProperty("QaBizId")]
         public string QaBizId{ get; set; }
 
         /// <summary>
         /// <p>Document fragment reference ID</p>
         /// </summary>
-        [JsonProperty("ReferBizId")]
+        [Newtonsoft.Json.JsonProperty("ReferBizId")]
         public string ReferBizId{ get; set; }
 
         /// <summary>
         /// <p>Business ID of the knowledge base where the QA resides</p>
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// <p>Name of the knowledge base where the QA resides</p>
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
 

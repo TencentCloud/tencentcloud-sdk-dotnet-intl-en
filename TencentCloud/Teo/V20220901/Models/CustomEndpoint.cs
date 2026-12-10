@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomEndpoint : AbstractModel
+    public class CustomEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Address of the custom HTTP API for real-time log shipping. Currently, only HTTP and HTTPS protocols are supported.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Custom SecretId used for generating an encrypted signature. This parameter is required if the origin server needs authentication.
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// Custom SecretKey used for generating an encrypted signature. This parameter is required if the origin server needs authentication.
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// Type of data compression. Valid values:<li>gzip: gzip compression.</li>If this parameter is not input, compression is disabled.
         /// </summary>
-        [JsonProperty("CompressType")]
+        [Newtonsoft.Json.JsonProperty("CompressType")]
         public string CompressType{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>http: HTTP protocol;</li>
         /// <li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Custom request header carried in log shipping. For a header carried by default in EdgeOne log pushing, such as Content-Type, the header value you input will overwrite the default value. The header value references a single variable ${batchSize} to obtain the number of log entries included in each POST request.
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public Header[] Headers{ get; set; }
 
 

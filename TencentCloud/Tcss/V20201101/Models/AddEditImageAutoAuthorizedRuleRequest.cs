@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddEditImageAutoAuthorizedRuleRequest : AbstractModel
+    public class AddEditImageAutoAuthorizedRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scope. Valid values: `MANUAL` (specified servers); `ALL` (all images).
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public string RangeType{ get; set; }
 
         /// <summary>
         /// Maximum number of image licenses per day. `0`: Unlimited.
         /// </summary>
-        [JsonProperty("MaxDailyCount")]
+        [Newtonsoft.Json.JsonProperty("MaxDailyCount")]
         public long? MaxDailyCount{ get; set; }
 
         /// <summary>
         /// Whether the rule takes effect. Valid values: `0` (no); `1` (yes).
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// IDs of specified servers. This parameter is required when the scope is `MANUAL` and `HostIdFilters` is empty.
         /// </summary>
-        [JsonProperty("HostIdSet")]
+        [Newtonsoft.Json.JsonProperty("HostIdSet")]
         public string[] HostIdSet{ get; set; }
 
         /// <summary>
         /// Rule ID, which is required during editing.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Filter. This parameter is required when the scope is `MANUAL` and `HostIdSet` is empty.
         /// </summary>
-        [JsonProperty("HostIdFilters")]
+        [Newtonsoft.Json.JsonProperty("HostIdFilters")]
         public AssetFilters[] HostIdFilters{ get; set; }
 
         /// <summary>
         /// Specified server IDs to be excluded
         /// </summary>
-        [JsonProperty("ExcludeHostIdSet")]
+        [Newtonsoft.Json.JsonProperty("ExcludeHostIdSet")]
         public string[] ExcludeHostIdSet{ get; set; }
 
 

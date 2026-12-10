@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLiveCallbackRuleRequest : AbstractModel
+    public class DeleteLiveCallbackRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Push path, which is the same as the `AppName` in push and playback addresses and is `live` by default.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
 

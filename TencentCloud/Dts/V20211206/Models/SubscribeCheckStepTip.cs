@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeCheckStepTip : AbstractModel
+    public class SubscribeCheckStepTip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error or warning detailsNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Help documentation
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HelpDoc")]
+        [Newtonsoft.Json.JsonProperty("HelpDoc")]
         public string HelpDoc{ get; set; }
 
 

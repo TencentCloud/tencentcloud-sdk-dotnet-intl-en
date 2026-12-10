@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PSTNSessionInfo : AbstractModel
+    public class PSTNSessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session id.
         /// </summary>
-        [JsonProperty("SessionID")]
+        [Newtonsoft.Json.JsonProperty("SessionID")]
         public string SessionID{ get; set; }
 
         /// <summary>
         /// Temporary room id for session.
         /// </summary>
-        [JsonProperty("RoomID")]
+        [Newtonsoft.Json.JsonProperty("RoomID")]
         public string RoomID{ get; set; }
 
         /// <summary>
         /// Caller.
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// Called.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// Start time. unix timestamp.
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public string StartTimestamp{ get; set; }
 
         /// <summary>
         /// Answer time. unix timestamp.
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public string AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("StaffEmail")]
+        [Newtonsoft.Json.JsonProperty("StaffEmail")]
         public string StaffEmail{ get; set; }
 
         /// <summary>
         /// Agent id.
         /// </summary>
-        [JsonProperty("StaffNumber")]
+        [Newtonsoft.Json.JsonProperty("StaffNumber")]
         public string StaffNumber{ get; set; }
 
         /// <summary>
         /// Agent status inprogress ongoing.
         /// </summary>
-        [JsonProperty("SessionStatus")]
+        [Newtonsoft.Json.JsonProperty("SessionStatus")]
         public string SessionStatus{ get; set; }
 
         /// <summary>
         /// Session call direction, 0 - inbound | 1 - outbound.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// Ring time. unix timestamp.
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// Caller number protection id. effective when the number protection map feature is activated, and the caller field is empty.
         /// </summary>
-        [JsonProperty("ProtectedCaller")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCaller")]
         public string ProtectedCaller{ get; set; }
 
         /// <summary>
         /// Called number protection id. effective when the number protection map feature is activated, and the callee field is empty.
         /// </summary>
-        [JsonProperty("ProtectedCallee")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCallee")]
         public string ProtectedCallee{ get; set; }
 
 

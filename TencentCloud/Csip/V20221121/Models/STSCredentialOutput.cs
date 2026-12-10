@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class STSCredentialOutput : AbstractModel
+    public class STSCredentialOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Credential provider identifier (original), for example tencentCam, aws, aliyun
         /// </summary>
-        [JsonProperty("System")]
+        [Newtonsoft.Json.JsonProperty("System")]
         public string System{ get; set; }
 
         /// <summary>
         /// SecretID (masked)
         /// Supplemental description: Reserve the first 3 and last 4 digits, replace the middle with ***. If the length is less than 7, use *** as a complete replacement.
         /// </summary>
-        [JsonProperty("SecretID")]
+        [Newtonsoft.Json.JsonProperty("SecretID")]
         public string SecretID{ get; set; }
 
         /// <summary>
         /// SecretKey (masked)
         /// Supplemental description: Reserve the first 3 and last 4 digits, replace the middle with ***. If the length is less than 7, use *** as a complete replacement.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

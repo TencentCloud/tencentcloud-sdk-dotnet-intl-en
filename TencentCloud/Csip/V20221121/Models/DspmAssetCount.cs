@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetCount : AbstractModel
+    public class DspmAssetCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of assets
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// Number of assets with dangerous risks
         /// </summary>
-        [JsonProperty("DangerRiskCount")]
+        [Newtonsoft.Json.JsonProperty("DangerRiskCount")]
         public long? DangerRiskCount{ get; set; }
 
         /// <summary>
         /// Number of assets with low risk
         /// </summary>
-        [JsonProperty("LowRiskCount")]
+        [Newtonsoft.Json.JsonProperty("LowRiskCount")]
         public long? LowRiskCount{ get; set; }
 
         /// <summary>
         /// Number of instances with pending risks
         /// </summary>
-        [JsonProperty("RiskAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAssetCount")]
         public long? RiskAssetCount{ get; set; }
 
         /// <summary>
         /// Number of instances with pending alarms
         /// </summary>
-        [JsonProperty("AlarmAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmAssetCount")]
         public long? AlarmAssetCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetLoadBalancerSecurityGroupsRequest : AbstractModel
+    public class SetLoadBalancerSecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Array of security group IDs. You can bind up to 5 security groups to a CLB instance. If you want to unbind all security groups, leave this parameter empty or pass in an empty array
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
 

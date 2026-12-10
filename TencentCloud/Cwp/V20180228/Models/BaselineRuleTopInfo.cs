@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineRuleTopInfo : AbstractModel
+    public class BaselineRuleTopInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Baseline detection item name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Detection item hazard level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Total number of events
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
         /// <summary>
         /// Detection item ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
 

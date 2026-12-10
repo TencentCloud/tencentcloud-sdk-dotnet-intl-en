@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTaskSearchResult : AbstractModel
+    public class TranscodeTaskSearchResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation time of the task.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Unique task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -42,31 +40,31 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - PROCESSING: Transcoding in progress.
         /// - FINISHED: Transcoding finished.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Original name of the transcoded document.
         /// </summary>
-        [JsonProperty("OriginalFilename")]
+        [Newtonsoft.Json.JsonProperty("OriginalFilename")]
         public string OriginalFilename{ get; set; }
 
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Transcoding task result.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public TranscodeTaskResult Result{ get; set; }
 
         /// <summary>
         /// Specifies whether the transcoding is static.
         /// </summary>
-        [JsonProperty("IsStatic")]
+        [Newtonsoft.Json.JsonProperty("IsStatic")]
         public bool? IsStatic{ get; set; }
 
 

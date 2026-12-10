@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCatalogRequest : AbstractModel
+    public class ListCatalogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number, starting from 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Pagination size. maximum 500.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Parent directory ID (this parameter is not supported).
         /// </summary>
-        [JsonProperty("ParentCatalogId")]
+        [Newtonsoft.Json.JsonProperty("ParentCatalogId")]
         public string ParentCatalogId{ get; set; }
 
 

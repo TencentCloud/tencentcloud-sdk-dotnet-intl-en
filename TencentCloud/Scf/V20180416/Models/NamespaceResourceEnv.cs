@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceResourceEnv : AbstractModel
+    public class NamespaceResourceEnv : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource pool based on a TKE cluster
         /// </summary>
-        [JsonProperty("TKE")]
+        [Newtonsoft.Json.JsonProperty("TKE")]
         public NamespaceResourceEnvTKE TKE{ get; set; }
 
         /// <summary>
         /// Namespace of the near-offline computing type
         /// </summary>
-        [JsonProperty("OFFLINE")]
+        [Newtonsoft.Json.JsonProperty("OFFLINE")]
         public bool? OFFLINE{ get; set; }
 
 

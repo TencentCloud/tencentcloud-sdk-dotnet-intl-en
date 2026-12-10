@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareMember : AbstractModel
+    public class ShareMember : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shared member UIN.
         /// </summary>
-        [JsonProperty("ShareMemberUin")]
+        [Newtonsoft.Json.JsonProperty("ShareMemberUin")]
         public long? ShareMemberUin{ get; set; }
 
 

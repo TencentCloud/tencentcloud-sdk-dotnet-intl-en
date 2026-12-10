@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VipEntity : AbstractModel
+    public class VipEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Virtual IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Virtual port
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
 

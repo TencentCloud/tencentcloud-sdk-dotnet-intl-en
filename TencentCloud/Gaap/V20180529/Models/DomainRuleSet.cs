@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainRuleSet : AbstractModel
+    public class DomainRuleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding rule domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Forwarding rule list of the domain name.
         /// </summary>
-        [JsonProperty("RuleSet")]
+        [Newtonsoft.Json.JsonProperty("RuleSet")]
         public RuleInfo[] RuleSet{ get; set; }
 
         /// <summary>
         /// Server certificate ID of the domain. When it is `default`, it indicates that the default certificate will be used (i.e., the certificate configured for the listener).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Server certificate name of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
         /// <summary>
         /// Client certificate ID of the domain. When it is `default`, it indicates that the default certificate will be used (i.e., the certificate configured for the listener).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
         /// Client certificate name of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateAlias")]
         public string ClientCertificateAlias{ get; set; }
 
         /// <summary>
         /// Basic authentication configuration ID of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BasicAuthConfId")]
+        [Newtonsoft.Json.JsonProperty("BasicAuthConfId")]
         public string BasicAuthConfId{ get; set; }
 
         /// <summary>
@@ -77,21 +75,21 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public long? BasicAuth{ get; set; }
 
         /// <summary>
         /// Basic authentication configuration name of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BasicAuthConfAlias")]
+        [Newtonsoft.Json.JsonProperty("BasicAuthConfAlias")]
         public string BasicAuthConfAlias{ get; set; }
 
         /// <summary>
         /// Origin server authentication certificate ID of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealServerCertificateId")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateId")]
         public string RealServerCertificateId{ get; set; }
 
         /// <summary>
@@ -100,21 +98,21 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealServerAuth")]
+        [Newtonsoft.Json.JsonProperty("RealServerAuth")]
         public long? RealServerAuth{ get; set; }
 
         /// <summary>
         /// Origin server authentication certificate name of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealServerCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateAlias")]
         public string RealServerCertificateAlias{ get; set; }
 
         /// <summary>
         /// Connection authentication certificate ID of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GaapCertificateId")]
+        [Newtonsoft.Json.JsonProperty("GaapCertificateId")]
         public string GaapCertificateId{ get; set; }
 
         /// <summary>
@@ -123,35 +121,35 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GaapAuth")]
+        [Newtonsoft.Json.JsonProperty("GaapAuth")]
         public long? GaapAuth{ get; set; }
 
         /// <summary>
         /// Connection authentication certificate name of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GaapCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("GaapCertificateAlias")]
         public string GaapCertificateAlias{ get; set; }
 
         /// <summary>
         /// Origin server authentication domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealServerCertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateDomain")]
         public string RealServerCertificateDomain{ get; set; }
 
         /// <summary>
         /// Returns IDs and aliases of multiple certificates when there are multiple client certificates.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolyClientCertificateAliasInfo")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateAliasInfo")]
         public CertificateAliasInfo[] PolyClientCertificateAliasInfo{ get; set; }
 
         /// <summary>
         /// Returns IDs and aliases of multiple certificates when there are multiple origin certificates.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolyRealServerCertificateAliasInfo")]
+        [Newtonsoft.Json.JsonProperty("PolyRealServerCertificateAliasInfo")]
         public CertificateAliasInfo[] PolyRealServerCertificateAliasInfo{ get; set; }
 
         /// <summary>
@@ -161,14 +159,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 2: deleting.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public ulong? DomainStatus{ get; set; }
 
         /// <summary>
         /// Blocking-related status of the domain name. `BANNED`: the domain name is blocked; `RECOVER`: the domain name is unblocked or normal; `BANNING`: the domain name is being blocked; `RECOVERING`: the domain name is being unblocked; `BAN_FAILED`: the blocking fails; RECOVER_FAILED: the unblocking fails.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BanStatus")]
+        [Newtonsoft.Json.JsonProperty("BanStatus")]
         public string BanStatus{ get; set; }
 
         /// <summary>
@@ -177,7 +175,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `1`: enable HTTP3.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
 

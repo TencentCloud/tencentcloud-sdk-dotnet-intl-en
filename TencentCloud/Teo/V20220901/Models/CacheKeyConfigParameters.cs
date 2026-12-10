@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheKeyConfigParameters : AbstractModel
+    public class CacheKeyConfigParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: enable full path cache (i.e., disable parameter ignoring);</li>
         /// <li>off: Disable full path cache (parameter ignorable enabled).</li>
         /// </summary>
-        [JsonProperty("FullURLCache")]
+        [Newtonsoft.Json.JsonProperty("FullURLCache")]
         public string FullURLCache{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Ignore;</li>
         /// <li>off: Not ignore.</li>
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public string IgnoreCase{ get; set; }
 
         /// <summary>
         /// Query string retention configuration parameter. This field and FullURLCache must be set simultaneously, but cannot both be on.
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public CacheKeyQueryString QueryString{ get; set; }
 
 

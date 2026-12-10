@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNode : AbstractModel
+    public class InstanceNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
         /// <summary>
         /// cn
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// ip
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
 

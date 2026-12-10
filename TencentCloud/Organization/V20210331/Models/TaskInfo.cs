@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Permission configuration ID.
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// Permission configuration name.
         /// </summary>
-        [JsonProperty("RoleConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationName")]
         public string RoleConfigurationName{ get; set; }
 
         /// <summary>
         /// UIN of the authorized target member account.
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// Type of the synchronized target account. ManagerUin: admin account; MemberUin: member account.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// Identity ID for the user authorization. If the identity type is CIC user, it is the user ID; if the identity type is user group, it is the user group ID.
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
         /// Identity type for the user authorization. User: CIC user; Group: CIC user group.
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// Task type.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// InProgress: The task is being executed; Success: The task execution succeeded; Failed: The task execution failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Reason for failure
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
 

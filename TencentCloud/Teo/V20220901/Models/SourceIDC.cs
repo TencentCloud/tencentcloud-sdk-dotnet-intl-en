@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceIDC : AbstractModel
+    public class SourceIDC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Handling method for requests from a specified IDC. Supported values of the Name parameter of SecurityAction: <li>Deny: block;</li><li>Monitor: observe;</li><li>Disabled: not enabled, which disables the specified rule;</li><li>Challenge: challenge, where ChallengeOption in ChallengeActionParameters supports JSChallenge and ManagedChallenge;</li><li>Allow: allow (to be deprecated).</li>
         /// </summary>
-        [JsonProperty("BaseAction")]
+        [Newtonsoft.Json.JsonProperty("BaseAction")]
         public SecurityAction BaseAction{ get; set; }
 
         /// <summary>
         /// Handling method for the request from the specified IDC.
         /// </summary>
-        [JsonProperty("BotManagementActionOverrides")]
+        [Newtonsoft.Json.JsonProperty("BotManagementActionOverrides")]
         public BotManagementActionOverrides[] BotManagementActionOverrides{ get; set; }
 
 

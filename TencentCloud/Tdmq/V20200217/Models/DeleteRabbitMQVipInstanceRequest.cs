@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRabbitMQVipInstanceRequest : AbstractModel
+    public class DeleteRabbitMQVipInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as amqp-xxxxxxxx. valid InstanceId can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether the request is from the international website. Default value: false.
         /// </summary>
-        [JsonProperty("IsIntl")]
+        [Newtonsoft.Json.JsonProperty("IsIntl")]
         public bool? IsIntl{ get; set; }
 
 

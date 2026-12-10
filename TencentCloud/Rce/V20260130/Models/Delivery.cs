@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Delivery : AbstractModel
+    public class Delivery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The method of the delivery</p><ul><li>physical</li><li>electronic</li></ul>
         /// </summary>
-        [JsonProperty("DeliveryMethod")]
+        [Newtonsoft.Json.JsonProperty("DeliveryMethod")]
         public string DeliveryMethod{ get; set; }
 
         /// <summary>
         /// <p>The fee of the delivery</p>
         /// </summary>
-        [JsonProperty("DeliveryAmount")]
+        [Newtonsoft.Json.JsonProperty("DeliveryAmount")]
         public Amount DeliveryAmount{ get; set; }
 
         /// <summary>
         /// <p>The address of the delivery</p>
         /// </summary>
-        [JsonProperty("DeliveryAddress")]
+        [Newtonsoft.Json.JsonProperty("DeliveryAddress")]
         public Address DeliveryAddress{ get; set; }
 
         /// <summary>
         /// <p>Phone number of the consignee</p><p>parameter format: format with "+", region code, and number that complies with the E.164 standard</p>
         /// </summary>
-        [JsonProperty("ConsigneePhone")]
+        [Newtonsoft.Json.JsonProperty("ConsigneePhone")]
         public string ConsigneePhone{ get; set; }
 
         /// <summary>
         /// <p>Email of the consignee</p>
         /// </summary>
-        [JsonProperty("ConsigneeEmail")]
+        [Newtonsoft.Json.JsonProperty("ConsigneeEmail")]
         public string ConsigneeEmail{ get; set; }
 
         /// <summary>
         /// <p>Full name of the consignee</p>
         /// </summary>
-        [JsonProperty("ConsigneeName")]
+        [Newtonsoft.Json.JsonProperty("ConsigneeName")]
         public string ConsigneeName{ get; set; }
 
         /// <summary>
         /// <p> Whether is the delivery expedited</p>
         /// </summary>
-        [JsonProperty("Expedited")]
+        [Newtonsoft.Json.JsonProperty("Expedited")]
         public bool? Expedited{ get; set; }
 
         /// <summary>
         /// <p>The carrier of the delivery, usually a logistics company</p>
         /// </summary>
-        [JsonProperty("DeliveryCarrier")]
+        [Newtonsoft.Json.JsonProperty("DeliveryCarrier")]
         public string DeliveryCarrier{ get; set; }
 
         /// <summary>
         /// <p>The number(s) used to track the delivery</p>
         /// </summary>
-        [JsonProperty("DeliveryTracking")]
+        [Newtonsoft.Json.JsonProperty("DeliveryTracking")]
         public string DeliveryTracking{ get; set; }
 
 

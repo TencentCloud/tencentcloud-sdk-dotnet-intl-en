@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamSpecRelation : AbstractModel
+    public class ParamSpecRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parameter information belonging to specification.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public string Memory{ get; set; }
 
         /// <summary>
         /// Default value of the parameter for this specification.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Parameter value unit. returns null if the parameter has no units.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Numerical type (integer, real) parameter specifies the upper bound.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// Specifies the numerical type (integer, real) parameter and its lower bound.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// Value range of the enum parameter
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
 

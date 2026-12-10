@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatahubTopicRequest : AbstractModel
+    public class CreateDatahubTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Name is a string of no more than 128 characters, must start with "AppId-", and the remaining part can contain letters, digits, and hyphens (-). It can be queried through the API DescribeAppInfo.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Number of partitions, maximum value is 500, larger than 0</p>
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// <p>Message retention period in milliseconds. Current min value is 60000 ms.</p>
         /// </summary>
-        [JsonProperty("RetentionMs")]
+        [Newtonsoft.Json.JsonProperty("RetentionMs")]
         public long? RetentionMs{ get; set; }
 
         /// <summary>
         /// <p>Topic remark is a string of no more than 64 characters, which can contain letters, digits, and hyphens (-).</p>
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// <p>Tag list</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

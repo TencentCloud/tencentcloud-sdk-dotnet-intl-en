@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxyStatisticsRequest : AbstractModel
+    public class DescribeProxyStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection ID
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Start time (2019-03-25 12:00:00)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time (2019-03-25 12:00:00)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Statistical metric name list. Valid values: `InBandwidth` (inbound bandwidth); `OutBandwidth` (outbound bandwidth); Concurrent (concurrence); `InPackets` (inbound packets); `OutPackets` (outbound packets); `PacketLoss` (packet loss rate); `Latency` (latency); `HttpQPS` (the number of HTTP requests); `HttpsQPS` (the number of HTTPS requests).
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Time range: ≤ 7 day. Supported minimum granularity: 300 seconds;
         /// Time range: ≤ 30 days. Supported minimum granularity: 36,00 seconds;
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
         /// <summary>
         /// Specifies the ISP. Valid values: `CMCC`, `CUCC`, and `CTCC`. If it is not specified, all ISP data will be returned. Note that this field is valid only when a non-BGP connection is used.
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
 

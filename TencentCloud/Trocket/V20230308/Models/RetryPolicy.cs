@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryPolicy : AbstractModel
+    public class RetryPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -EXPONENTIAL: Fixed interval
         /// -CUSTOMIZED: Tier backoff
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// Fixed retry interval. This parameter takes effect when a fixed interval-based retry policy is configured.
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public long? RetryInterval{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTRTCMarketQualityDataRequest : AbstractModel
+    public class DescribeTRTCMarketQualityDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User SdkAppId (for example: 1400xxxxxx).
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }
 
         /// <summary>
         /// Query start time, and the format is YYYY-MM-DD. (query time range is based on the monitoring dashboard feature version. the basic version supports querying the last 30 days, and the advanced version supports querying the last 60 days).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Query end time in YYYY-MM-DD format.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// d: day. at this time, return the data of UTC time at zero point within a specified time range.
         /// h: billed hourly. at this point, return the data of full hour UTC time within a specified time range.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// Whether the returned data is a decimal.
         /// </summary>
-        [JsonProperty("IsFloat")]
+        [Newtonsoft.Json.JsonProperty("IsFloat")]
         public bool? IsFloat{ get; set; }
 
 

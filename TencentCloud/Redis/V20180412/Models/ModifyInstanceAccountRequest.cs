@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceAccountRequest : AbstractModel
+    public class ModifyInstanceAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID. Log in to the <a href="https://console.cloud.tencent.com/redis/instance/list">Redis console</a> and copy the instance ID from the instance list.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Specify the account that needs modification.</p><ul><li>root: refers to the automatically generated account when a Redis Database Instance is created. Users cannot modify its read-write permissions, but can only modify its request routing strategy.</li><li>Custom account: an account manually created by users once an instance is created successfully. Users can modify its read and write permissions and request routing strategy at any time.</li></ul>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>Specifies the access password for the account to be modified.</p>
         /// </summary>
-        [JsonProperty("AccountPassword")]
+        [Newtonsoft.Json.JsonProperty("AccountPassword")]
         public string AccountPassword{ get; set; }
 
         /// <summary>
         /// <p>Account description.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Specify the policy for request routing of read-write requests for the modified account.</p><ul><li>master: means read-write requests are routed to the primary node.</li><li>replication: means read-write requests are routed to the secondary node.</li></ul>
         /// </summary>
-        [JsonProperty("ReadonlyPolicy")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyPolicy")]
         public string[] ReadonlyPolicy{ get; set; }
 
         /// <summary>
         /// <p>Specify the read/write permission of the account to be modified.</p><ul><li>r: Read-only.</li><li>w: Write-only.</li><li>rw: Read-write.</li></ul>
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public string Privilege{ get; set; }
 
         /// <summary>
         /// <p>Specifies whether to set the default account (root) to a password-free account. Custom accounts do not support password-free access.</p><ul><li>true: The default account (root) is set to a password-free account.</li><li>false: The default account (root) is not set to a password-free account.</li></ul>
         /// </summary>
-        [JsonProperty("NoAuth")]
+        [Newtonsoft.Json.JsonProperty("NoAuth")]
         public bool? NoAuth{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable password encryption for transmission.</p><ul><li>true: Encrypted.</li><li>false: Not encrypted (default value).</li></ul>
         /// </summary>
-        [JsonProperty("EncryptPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptPassword")]
         public bool? EncryptPassword{ get; set; }
 
         /// <summary>
         /// <p>Disabled command configuration at the account level.</p><ul><li>Default value: [] (empty array, meaning no commands are disabled)</li><li>Input parameter limitation: Only the following specified database commands can be configured (multiple selections are supported)<br>flushall, flushdb, keys, hgetall, eval, evalsha, script, scan, psetex, set, hmset, hset, lpush, rpush, sadd, zadd, del, mget, mset, bitop, exists, msetnx, blpop, brpop, rpoplpush, brpoplpush, smove, sunion, sinter, sdiff, sunionstore, sinterstore, sdiffstore, zunionstore, zinterstore, pfmerge, pfcount, pfadd.</li></ul><p>Default value: ""</p>
         /// </summary>
-        [JsonProperty("DisableCommands")]
+        [Newtonsoft.Json.JsonProperty("DisableCommands")]
         public string[] DisableCommands{ get; set; }
 
         /// <summary>
         /// <p>Whether to modify the command disablement configuration at the account level. Pass in only when the command list needs to be updated.</p><ul><li>true: Modify (an overwrite update will be performed based on the new command list passed in).</li><li>false: Do not modify (default value).</li></ul>
         /// </summary>
-        [JsonProperty("ModifyDisableCommands")]
+        [Newtonsoft.Json.JsonProperty("ModifyDisableCommands")]
         public bool? ModifyDisableCommands{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveStreamTemplate : AbstractModel
+    public class AdaptiveStreamTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Video parameter information.</p>
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public VideoTemplateInfo Video{ get; set; }
 
         /// <summary>
         /// <p>Audio parameter information.</p>
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public AudioTemplateInfo Audio{ get; set; }
 
         /// <summary>
         /// <p>Indicates whether to remove the audio stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public ulong? RemoveAudio{ get; set; }
 
         /// <summary>
         /// <p>Indicates whether to remove the video stream. Value range:</p><li>0: No.</li><li>1: Yes.</li>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public ulong? RemoveVideo{ get; set; }
 
         /// <summary>
         /// <p>Top Speed Codec transcoding parameters.</p>
         /// </summary>
-        [JsonProperty("TEHDConfig")]
+        [Newtonsoft.Json.JsonProperty("TEHDConfig")]
         public TEHDConfig TEHDConfig{ get; set; }
 
         /// <summary>
         /// <p>Audio/video enhancement configurations.</p>
         /// </summary>
-        [JsonProperty("EnhanceConfig")]
+        [Newtonsoft.Json.JsonProperty("EnhanceConfig")]
         public EnhanceConfig EnhanceConfig{ get; set; }
 
         /// <summary>
         /// <p>Extended parameter.</p>
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskRequest : AbstractModel
+    public class CreateTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Task Name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 26 Offline Synchronization,30 Python,31 PySpark,32 DLC,33 Impala,34 Hive SQL,35 Shell,36 Spark SQL,39 Spark,40 TCHouse-P,92 MapReduce
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Extended Attributes
         /// </summary>
-        [JsonProperty("TaskExt")]
+        [Newtonsoft.Json.JsonProperty("TaskExt")]
         public TaskExtInfo[] TaskExt{ get; set; }
 
 

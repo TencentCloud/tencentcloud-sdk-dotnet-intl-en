@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportInfo : AbstractModel
+    public class ExportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log topic ID.</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Log export task ID</p>
         /// </summary>
-        [JsonProperty("ExportId")]
+        [Newtonsoft.Json.JsonProperty("ExportId")]
         public string ExportId{ get; set; }
 
         /// <summary>
         /// <p>Query statements of log export</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>Filenames of exported logs</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>Log file size</p><p>Unit: Byte</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// <p>Sorting of log export time</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Log export format</p>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>Number of logs to be exported</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// <p>Log download status. Processing: export in progress, Completed: export completed, Failed: export failure, Expired: log export expired (valid for 3 days), Queuing: queuing</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Start time of log export, with a timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// <p>End time of log export, timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// <p>Log export path, valid for one hour. Please download using this path as soon as possible.</p>
         /// </summary>
-        [JsonProperty("CosPath")]
+        [Newtonsoft.Json.JsonProperty("CosPath")]
         public string CosPath{ get; set; }
 
         /// <summary>
         /// <p>Log export creation time<br>Date and Time Formats: yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Syntax rule. Default value is 0.<br>0: Lucene syntax, 1: CQL syntax.</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>Export fields</p>
         /// </summary>
-        [JsonProperty("DerivedFields")]
+        [Newtonsoft.Json.JsonProperty("DerivedFields")]
         public string[] DerivedFields{ get; set; }
 
 

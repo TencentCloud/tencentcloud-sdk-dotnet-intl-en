@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateInstancesRequest : AbstractModel
+    public class TerminateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the instances to be terminated.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Whether to enable scheduled termination. Default value: no.
         /// </summary>
-        [JsonProperty("TerminateDelay")]
+        [Newtonsoft.Json.JsonProperty("TerminateDelay")]
         public bool? TerminateDelay{ get; set; }
 
         /// <summary>
         /// Scheduled termination time, such as `2019-08-05 12:01:30`. If you don't enable scheduled termination, you can ignore this parameter.
         /// </summary>
-        [JsonProperty("TerminateTime")]
+        [Newtonsoft.Json.JsonProperty("TerminateTime")]
         public string TerminateTime{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// true: the ENI and EIP will also be deleted;
         /// false: only the server will be terminated, while the ENI and EIP will be retained.
         /// </summary>
-        [JsonProperty("AssociatedResourceDestroy")]
+        [Newtonsoft.Json.JsonProperty("AssociatedResourceDestroy")]
         public bool? AssociatedResourceDestroy{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LimitRule : AbstractModel
+    public class LimitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Request matching conditions
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RuleFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Parameter throttling based on composite
         /// </summary>
-        [JsonProperty("LimitBy")]
+        [Newtonsoft.Json.JsonProperty("LimitBy")]
         public KeyValue[] LimitBy{ get; set; }
 
         /// <summary>
         /// Throttling threshold
         /// </summary>
-        [JsonProperty("QpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("QpsThresholds")]
         public QpsThreshold[] QpsThresholds{ get; set; }
 
         /// <summary>
         /// Precise throttling threshold
         /// </summary>
-        [JsonProperty("AccurateQpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("AccurateQpsThresholds")]
         public AccurateQpsThreshold[] AccurateQpsThresholds{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMNGAppSecretStatusResp : AbstractModel
+    public class ModifyMNGAppSecretStatusResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Operation result.</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
 

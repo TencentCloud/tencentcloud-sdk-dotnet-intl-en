@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineStrategyListRequest : AbstractModel
+    public class DescribeBaselineStrategyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination parameters (The maximum number is 100.)
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Rule switch: 1 - on; 0 - off; 2: all
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public ulong? Enabled{ get; set; }
 
 

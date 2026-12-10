@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFunctionRequest : AbstractModel
+    public class DeleteFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Function ID.
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationNodeDetail : AbstractModel
+    public class IntegrationNodeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Integration Node Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Integration Node Type
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Node Data Source Type
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// Node Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Node Configuration Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public RecordField[] Config{ get; set; }
 
         /// <summary>
         /// Node Extension Configuration Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtConfig")]
         public RecordField[] ExtConfig{ get; set; }
 
         /// <summary>
         /// Node Schema
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public IntegrationNodeSchema[] Schema{ get; set; }
 
         /// <summary>
         /// Node Mapping
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NodeMapping")]
+        [Newtonsoft.Json.JsonProperty("NodeMapping")]
         public IntegrationNodeMapping NodeMapping{ get; set; }
 
         /// <summary>
         /// owner uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
 

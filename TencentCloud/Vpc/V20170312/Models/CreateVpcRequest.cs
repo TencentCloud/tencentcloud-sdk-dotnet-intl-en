@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcRequest : AbstractModel
+    public class CreateVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The VPC name. The maximum length is 60 bytes.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPC CIDR block, which must fall within the following three private network IP ranges: 10.0.0.0/12, 172.16.0.0/12, and 192.168.0.0/16.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Whether multicast is enabled. `true`: Enabled. `false`: Not enabled.
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public string EnableMulticast{ get; set; }
 
         /// <summary>
         /// DNS address. A maximum of 4 addresses is supported.
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public string[] DnsServers{ get; set; }
 
         /// <summary>
         /// Domain name of DHCP
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}]
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Vpc association with CCN route publish policy. true: enables cidr route publishing. false: enables subnet route publishing. default is subnet route publishing when creating a vpc. to select cidr route publishing, submit a ticket for adding to allowlist.
         /// </summary>
-        [JsonProperty("EnableRouteVpcPublish")]
+        [Newtonsoft.Json.JsonProperty("EnableRouteVpcPublish")]
         public bool? EnableRouteVpcPublish{ get; set; }
 
 

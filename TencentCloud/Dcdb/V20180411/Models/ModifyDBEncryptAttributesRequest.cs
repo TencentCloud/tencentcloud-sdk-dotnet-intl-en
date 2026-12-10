@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBEncryptAttributesRequest : AbstractModel
+    public class ModifyDBEncryptAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of `tdsqlshard-ow728lmc`
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to enable the data encryption (Once enabled, it can’t be disabled). Valid values: `1` (Yes), `0` (No. Default).
         /// </summary>
-        [JsonProperty("EncryptEnabled")]
+        [Newtonsoft.Json.JsonProperty("EncryptEnabled")]
         public long? EncryptEnabled{ get; set; }
 
 

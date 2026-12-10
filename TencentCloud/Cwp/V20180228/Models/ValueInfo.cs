@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueInfo : AbstractModel
+    public class ValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field delimiter
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// Field type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Whether the analysis feature is enabled for the field
         /// </summary>
-        [JsonProperty("SqlFlag")]
+        [Newtonsoft.Json.JsonProperty("SqlFlag")]
         public bool? SqlFlag{ get; set; }
 
         /// <summary>
         /// Whether Chinese characters are contained
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
 

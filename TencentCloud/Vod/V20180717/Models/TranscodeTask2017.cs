@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTask2017 : AbstractModel
+    public class TranscodeTask2017 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Transcoding task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,43 +33,43 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0: success;</li>
         /// <li>Other value: failure.</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Transcoded file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Name of the transcoded file.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Video duration, in seconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// Address of a cover.
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// Playback information generated after video transcoding.
         /// </summary>
-        [JsonProperty("PlayInfoSet")]
+        [Newtonsoft.Json.JsonProperty("PlayInfoSet")]
         public TranscodePlayInfo2017[] PlayInfoSet{ get; set; }
 
 

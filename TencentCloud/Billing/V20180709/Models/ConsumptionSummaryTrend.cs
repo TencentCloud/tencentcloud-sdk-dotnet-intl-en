@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumptionSummaryTrend : AbstractModel
+    public class ConsumptionSummaryTrend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trend type, upward for rising, downward for falling, none for no change
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Trend value. The value of this field is null when Type is none.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

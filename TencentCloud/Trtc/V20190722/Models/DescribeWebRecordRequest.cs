@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebRecordRequest : AbstractModel
+    public class DescribeWebRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The task ID returned when starting web-page recording
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// SdkAppId passed when initiating web-page recording
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// RecordId passed when initiating recording. When passing this value, you need to pass SdkAppId
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
 

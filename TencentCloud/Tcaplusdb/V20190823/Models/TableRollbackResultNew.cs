@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableRollbackResultNew : AbstractModel
+    public class TableRollbackResultNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table instance ID in the format of `tcaplus-3be64cbb`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// Task ID, which is valid for the API that creates one task
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Table name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table data structure type, such as `GENERIC` or `LIST`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Table data interface description language (IDL) type, such as `PROTO` or `TDR`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// ID of the table group where a table resides
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Error message
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// Task ID list, which is valid for the API that creates multiple tasks
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// ID of uploaded key file
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Number of keys successfully verified
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SuccKeyNum")]
+        [Newtonsoft.Json.JsonProperty("SuccKeyNum")]
         public ulong? SuccKeyNum{ get; set; }
 
         /// <summary>
         /// Total number of keys contained in key file
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalKeyNum")]
+        [Newtonsoft.Json.JsonProperty("TotalKeyNum")]
         public ulong? TotalKeyNum{ get; set; }
 
 

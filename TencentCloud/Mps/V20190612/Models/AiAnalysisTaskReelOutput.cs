@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskReelOutput : AbstractModel
+    public class AiAnalysisTaskReelOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Path of the commentary video.
         /// </summary>
-        [JsonProperty("VideoPath")]
+        [Newtonsoft.Json.JsonProperty("VideoPath")]
         public string VideoPath{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1. When a file is returned, `VideoPath` returns a file path, and `VideoPaths` also fills an element with the same path.
         /// 2. When multiple files are returned, `VideoPath` returns an empty string, and `VideoPaths` returns the file path list.
         /// </summary>
-        [JsonProperty("VideoPaths")]
+        [Newtonsoft.Json.JsonProperty("VideoPaths")]
         public string[] VideoPaths{ get; set; }
 
         /// <summary>
         /// Script file path.
         /// </summary>
-        [JsonProperty("ScriptPath")]
+        [Newtonsoft.Json.JsonProperty("ScriptPath")]
         public string ScriptPath{ get; set; }
 
         /// <summary>
         /// Storage location of the commentary video.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

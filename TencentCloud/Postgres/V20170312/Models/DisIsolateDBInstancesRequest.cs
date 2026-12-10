@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisIsolateDBInstancesRequest : AbstractModel
+    public class DisIsolateDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID list, which can be obtained through the <a href="https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1">DescribeDBInstances</a> API. Supports simultaneous de-isolation of multiple instances.</p>
         /// </summary>
-        [JsonProperty("DBInstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceIdSet")]
         public string[] DBInstanceIdSet{ get; set; }
 
         /// <summary>
         /// <p>Purchase duration, in months.</p><li>Prepaid: supports 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, and 36.</li><li>Postpaid: this parameter does not take effect.</li>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// <p>Whether to use a voucher:</p><li>true: Use</li><li>false: Non-use</li>Default value: false
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// <p>Voucher id list.</p>
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
 

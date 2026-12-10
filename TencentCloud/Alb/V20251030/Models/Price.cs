@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Describes instance pricing. Unit: CNY/hour.
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public PostPayPriceInfo InstancePrice{ get; set; }
 
         /// <summary>
         /// Describes the lcu price. Unit: CNY/lcu.
         /// </summary>
-        [JsonProperty("LcuPrice")]
+        [Newtonsoft.Json.JsonProperty("LcuPrice")]
         public PostPayPriceInfo LcuPrice{ get; set; }
 
 

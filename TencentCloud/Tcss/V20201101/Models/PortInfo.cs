@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortInfo : AbstractModel
+    public class PortInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Public IP
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// Server port
         /// </summary>
-        [JsonProperty("PublicPort")]
+        [Newtonsoft.Json.JsonProperty("PublicPort")]
         public ulong? PublicPort{ get; set; }
 
         /// <summary>
         /// Container port
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public ulong? ContainerPort{ get; set; }
 
         /// <summary>
         /// Container PID
         /// </summary>
-        [JsonProperty("ContainerPID")]
+        [Newtonsoft.Json.JsonProperty("ContainerPID")]
         public ulong? ContainerPID{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// Server IP
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Monitored address in the container
         /// </summary>
-        [JsonProperty("ListenContainer")]
+        [Newtonsoft.Json.JsonProperty("ListenContainer")]
         public string ListenContainer{ get; set; }
 
         /// <summary>
         /// Monitored address outside the container
         /// </summary>
-        [JsonProperty("ListenHost")]
+        [Newtonsoft.Json.JsonProperty("ListenHost")]
         public string ListenHost{ get; set; }
 
         /// <summary>
         /// Operating account
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Public IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// Pod IP
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// Pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// UID of the super node
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
 

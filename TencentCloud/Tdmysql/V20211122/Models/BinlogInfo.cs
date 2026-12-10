@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogInfo : AbstractModel
+    public class BinlogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the log service
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// Log service type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Unique ID of the instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

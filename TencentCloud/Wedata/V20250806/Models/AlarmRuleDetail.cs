@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmRuleDetail : AbstractModel
+    public class AlarmRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 2: Trigger after all retries are completed (default)
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public long? Trigger{ get; set; }
 
         /// <summary>
@@ -41,65 +39,65 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 2: Trigger after all retries are completed
         /// </summary>
-        [JsonProperty("DataBackfillOrRerunTrigger")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillOrRerunTrigger")]
         public long? DataBackfillOrRerunTrigger{ get; set; }
 
         /// <summary>
         /// Timeout configuration of the periodic instance.
         /// </summary>
-        [JsonProperty("TimeOutExtInfo")]
+        [Newtonsoft.Json.JsonProperty("TimeOutExtInfo")]
         public TimeOutStrategyInfo[] TimeOutExtInfo{ get; set; }
 
         /// <summary>
         /// Specifies the timeout configuration details for rerunning a backfill instance.
         /// </summary>
-        [JsonProperty("DataBackfillOrRerunTimeOutExtInfo")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillOrRerunTimeOutExtInfo")]
         public TimeOutStrategyInfo[] DataBackfillOrRerunTimeOutExtInfo{ get; set; }
 
         /// <summary>
         /// Specifies the detail of Alarm configuration for project fluctuation.
         /// </summary>
-        [JsonProperty("ProjectInstanceStatisticsAlarmInfoList")]
+        [Newtonsoft.Json.JsonProperty("ProjectInstanceStatisticsAlarmInfoList")]
         public ProjectInstanceStatisticsAlarmInfo[] ProjectInstanceStatisticsAlarmInfoList{ get; set; }
 
         /// <summary>
         /// Describes the Alarm configuration information for offline integration reconciliation.
         /// </summary>
-        [JsonProperty("ReconciliationExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ReconciliationExtInfo")]
         public ReconciliationStrategyInfo[] ReconciliationExtInfo{ get; set; }
 
         /// <summary>
         /// Configure allowlist for monitored object.
         /// </summary>
-        [JsonProperty("MonitorWhiteTasks")]
+        [Newtonsoft.Json.JsonProperty("MonitorWhiteTasks")]
         public MonitorWhiteTask[] MonitorWhiteTasks{ get; set; }
 
         /// <summary>
         /// 3.0 Workflow completion time (period) Alarm policy.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowCompletionTimeCycleExtInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkflowCompletionTimeCycleExtInfo")]
         public TimeOutStrategyInfo[] WorkflowCompletionTimeCycleExtInfo{ get; set; }
 
         /// <summary>
         /// Workflow execution triggers the Alarm condition.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowExecutionTrigger")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionTrigger")]
         public long? WorkflowExecutionTrigger{ get; set; }
 
         /// <summary>
         /// Workflow execution failure Alarm condition.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowExecutionFailureTrigger")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionFailureTrigger")]
         public long? WorkflowExecutionFailureTrigger{ get; set; }
 
         /// <summary>
         /// Workflow execution successful Alarm condition.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowExecutionSuccessTrigger")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionSuccessTrigger")]
         public long? WorkflowExecutionSuccessTrigger{ get; set; }
 
 

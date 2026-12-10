@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotOperationLogsRequest : AbstractModel
+    public class DescribeSnapshotOperationLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// Start time in the format of "YYYY-MM-DD hh:mm:ss".
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time in the format of "YYYY-MM-DD hh:mm:ss".
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

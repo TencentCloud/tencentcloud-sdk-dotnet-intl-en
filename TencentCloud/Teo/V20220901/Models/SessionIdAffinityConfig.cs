@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionIdAffinityConfig : AbstractModel
+    public class SessionIdAffinityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Transmission location of the session ID parameter. If left empty, it defaults to Header.</p><p>Enumeration values:</p><ul><li>Header: Pass the parameter in the request header.</li></ul><p>Default value: Header.</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Request header name for transmitting the session ID. Required when Source is Header.<br>If left empty, it defaults to EO-Infer-Session-Id.</p><p>Input limits: 1-64 characters in length. Only letters, digits, and hyphens are supported.</p><p>Default value: EO-Infer-Session-Id.</p>
         /// </summary>
-        [JsonProperty("HeaderName")]
+        [Newtonsoft.Json.JsonProperty("HeaderName")]
         public string HeaderName{ get; set; }
 
 

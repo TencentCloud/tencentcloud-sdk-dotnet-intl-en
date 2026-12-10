@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamOnlineListRequest : AbstractModel
+    public class DescribeLiveStreamOnlineListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push domain name. If you use multiple paths, enter the `DomainName`.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Push path, which is the same as the `AppName` in push and playback addresses and is `live` by default. If you use multiple paths, enter the `AppName`.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Page number to get. Default value: 1.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// Value: any integer between 10 and 100.
         /// Default value: 10.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Stream name, which is used for exact query.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
 

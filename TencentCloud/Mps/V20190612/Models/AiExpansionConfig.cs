@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiExpansionConfig : AbstractModel
+    public class AiExpansionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Capability configuration switch. Available values: ON: Enable; OFF: Disable. Default value: ON.</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Target ratio, for example, "16:9"</p>
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
         /// <p>Target width (pixel)</p><p>Value range: [0, 2048]</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>Target height (pixel)</p><p>Value range: [0, 2048]</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

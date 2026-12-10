@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotLogData : AbstractModel
+    public class BotLogData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data set of bot attack logs
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public BotLog[] List{ get; set; }
 
         /// <summary>
         /// Current page
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// Number of items per page
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Total number of pages
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public long? Pages{ get; set; }
 
         /// <summary>
         /// Total number of items
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
 

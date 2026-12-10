@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallbackStatusStatisticsRequest : AbstractModel
+    public class CallbackStatusStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in the format of `yyyymmddhh` accurate to the hour, such as 2021050113 (13:00 on May 1, 2021).
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time in the format of `yyyymmddhh` accurate to the hour, such as 2021050118 (18:00 on May 1, 2021).
         /// Note: `EndTime` must be after `BeginTime`, and the difference should not exceed 32 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// The SMS `SdkAppId` generated after an application is added in the [SMS console](https://console.cloud.tencent.com/smsv2/app-manage), such as 1400006666.
         /// </summary>
-        [JsonProperty("SmsSdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppId")]
         public string SmsSdkAppId{ get; set; }
 
         /// <summary>
         /// Upper limit.
         /// Note: this parameter is currently fixed at 0.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// Note: this parameter is currently fixed at 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

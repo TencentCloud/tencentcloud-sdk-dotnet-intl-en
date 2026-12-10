@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryRocketMQDlqMessageRequest : AbstractModel
+    public class RetryRocketMQDlqMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// namespace. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Group Name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Dead Letter Message ID
         /// </summary>
-        [JsonProperty("MessageIds")]
+        [Newtonsoft.Json.JsonProperty("MessageIds")]
         public string[] MessageIds{ get; set; }
 
 

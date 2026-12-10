@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMaintenanceSpanRequest : AbstractModel
+    public class ModifyMaintenanceSpanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, in the format of mssql-k8voqdlz.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the days in each week allowed for maintenance. For example, [1,2,3,4,5,6,7] indicates that all days from Monday to Sunday are allowed for maintenance. If this parameter is left unspecified, this value is not modified.
         /// </summary>
-        [JsonProperty("Weekly")]
+        [Newtonsoft.Json.JsonProperty("Weekly")]
         public long?[] Weekly{ get; set; }
 
         /// <summary>
         /// Maintenance start time each day. For example, 10:24 indicates that the maintenance window starts at 10:24. If this parameter is left unspecified, this value is not modified.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Maintenance duration each day, in hours. For example, 1 indicates that the duration is 1 hour after maintenance starts. If this parameter is left unspecified, this value is not modified.
         /// </summary>
-        [JsonProperty("Span")]
+        [Newtonsoft.Json.JsonProperty("Span")]
         public ulong? Span{ get; set; }
 
 

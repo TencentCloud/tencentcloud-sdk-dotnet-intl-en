@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePluginRequest : AbstractModel
+    public class DeletePluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the plugin to be deleted
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
 

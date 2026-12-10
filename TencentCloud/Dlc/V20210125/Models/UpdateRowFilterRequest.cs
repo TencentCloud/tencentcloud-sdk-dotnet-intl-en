@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRowFilterRequest : AbstractModel
+    public class UpdateRowFilterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the row filter policy, which can be obtained using the `DescribeUserInfo` or `DescribeWorkGroupInfo` API.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// The new filter policy.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy Policy{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAddressDetail : AbstractModel
+    public class InternetAddressDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Internet tunnel’s IP address ID
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Internet tunnel’s network address
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Subnet")]
+        [Newtonsoft.Json.JsonProperty("Subnet")]
         public string Subnet{ get; set; }
 
         /// <summary>
         /// Mask length of a network address
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaskLen")]
+        [Newtonsoft.Json.JsonProperty("MaskLen")]
         public long? MaskLen{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Dc.V20180410.Models
         /// 3: China Unicom
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddrType")]
+        [Newtonsoft.Json.JsonProperty("AddrType")]
         public long? AddrType{ get; set; }
 
         /// <summary>
@@ -60,56 +58,56 @@ namespace TencentCloud.Dc.V20180410.Models
         /// 1: disabled
         /// 2: returned
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Applied at
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// Disabled at
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public string StopTime{ get; set; }
 
         /// <summary>
         /// Returned at
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// Region
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// User ID
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Address protocol. Valid values: 0: IPv4; 1: IPv6
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddrProto")]
+        [Newtonsoft.Json.JsonProperty("AddrProto")]
         public long? AddrProto{ get; set; }
 
         /// <summary>
         /// Retention period of a released IP address, in days
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReserveTime")]
+        [Newtonsoft.Json.JsonProperty("ReserveTime")]
         public long? ReserveTime{ get; set; }
 
 

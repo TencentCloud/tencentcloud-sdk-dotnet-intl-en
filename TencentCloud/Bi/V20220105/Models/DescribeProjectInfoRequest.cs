@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectInfoRequest : AbstractModel
+    public class DescribeProjectInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 1: project dashboard. 
         /// 2: my dashboard.
         /// </summary>
-        [JsonProperty("DefaultPanelType")]
+        [Newtonsoft.Json.JsonProperty("DefaultPanelType")]
         public long? DefaultPanelType{ get; set; }
 
 

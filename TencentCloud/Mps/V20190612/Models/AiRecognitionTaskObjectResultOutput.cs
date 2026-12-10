@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskObjectResultOutput : AbstractModel
+    public class AiRecognitionTaskObjectResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intelligent object recognition result set.
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public AiRecognitionTaskObjectResultItem[] ResultSet{ get; set; }
 
 

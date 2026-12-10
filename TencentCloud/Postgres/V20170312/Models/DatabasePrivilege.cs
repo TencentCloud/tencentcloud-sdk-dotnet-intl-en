@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabasePrivilege : AbstractModel
+    public class DatabasePrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The database object. when ObjectType is database, DatabaseName/SchemaName/TableName can be empty. when ObjectType is schema, SchemaName/TableName can be empty. when ObjectType is column, TableName cannot be empty. other cases can be empty.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public DatabaseObject Object{ get; set; }
 
         /// <summary>
         /// Specifies the permission list of the specified account for the database object.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivilegeSet")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeSet")]
         public string[] PrivilegeSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectionProtectionConfig : AbstractModel
+    public class ConnectionProtectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Limit on the number of new connections per second from a source IP. 0 indicates no limit (disabled), and a value greater than 0 enables the limit. New connections are limited after the threshold is reached.</p><p>Value range: [0, 4294967295]</p>
         /// </summary>
-        [JsonProperty("SourceIPNewConnectionLimit")]
+        [Newtonsoft.Json.JsonProperty("SourceIPNewConnectionLimit")]
         public ulong? SourceIPNewConnectionLimit{ get; set; }
 
         /// <summary>
         /// <p>Limit on the number of concurrent connections from a source IP. 0 indicates no limit (disabled), and a value greater than 0 enables the limit. New connections are limited after the threshold is reached.</p><p>Value range: [0, 4294967295]</p>
         /// </summary>
-        [JsonProperty("SourceIPConcurrentConnectionLimit")]
+        [Newtonsoft.Json.JsonProperty("SourceIPConcurrentConnectionLimit")]
         public ulong? SourceIPConcurrentConnectionLimit{ get; set; }
 
         /// <summary>
         /// <p>Limit on the number of new connections per second to a destination IP. 0 indicates no limit (disabled), and a value greater than 0 enables the limit. New connections are limited after the threshold is reached.</p><p>Value range: [0, 4294967295]</p>
         /// </summary>
-        [JsonProperty("DestinationIPNewConnectionLimit")]
+        [Newtonsoft.Json.JsonProperty("DestinationIPNewConnectionLimit")]
         public ulong? DestinationIPNewConnectionLimit{ get; set; }
 
         /// <summary>
         /// <p>Limit on the number of concurrent connections to a destination IP. 0 indicates no limit (disabled), and a value greater than 0 enables the limit. New connections are limited after the threshold is reached.</p><p>Value range: [0, 4294967295]</p>
         /// </summary>
-        [JsonProperty("DestinationIPConcurrentConnectionLimit")]
+        [Newtonsoft.Json.JsonProperty("DestinationIPConcurrentConnectionLimit")]
         public ulong? DestinationIPConcurrentConnectionLimit{ get; set; }
 
         /// <summary>
         /// <p>Limit on abnormal connections from a source IP.</p>
         /// </summary>
-        [JsonProperty("AbnormalConnectionLimit")]
+        [Newtonsoft.Json.JsonProperty("AbnormalConnectionLimit")]
         public AbnormalConnectionLimit AbnormalConnectionLimit{ get; set; }
 
 

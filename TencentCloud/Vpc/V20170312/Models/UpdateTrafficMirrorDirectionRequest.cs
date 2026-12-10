@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTrafficMirrorDirectionRequest : AbstractModel
+    public class UpdateTrafficMirrorDirectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic mirroring instance ID.
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// Traffic mirroring collection direction.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
 

@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TcrNamespaceInfo : AbstractModel
+    public class TcrNamespaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Access level
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public bool? Public{ get; set; }
 
         /// <summary>
         /// Namespace ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public long? NamespaceId{ get; set; }
 
         /// <summary>
         /// Cloud tag of the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// Namespace metadata
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public KeyValueString[] Metadata{ get; set; }
 
 

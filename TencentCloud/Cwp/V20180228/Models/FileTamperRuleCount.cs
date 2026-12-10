@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRuleCount : AbstractModel
+    public class FileTamperRuleCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Number of Association Rules
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Name of the Association Rule (Show Only One of Them)
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

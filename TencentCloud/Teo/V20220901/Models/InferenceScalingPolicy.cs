@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceScalingPolicy : AbstractModel
+    public class InferenceScalingPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy Name. Length limit: 1–30 characters. Must be unique within the same service.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy type. It cannot be modified after creation. Value: <li>ScheduledScaling: scheduled scaling.</li>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// Scheduled scaling configuration. This field is required when the value of PolicyType is ScheduledScaling.
         /// </summary>
-        [JsonProperty("ScheduledScalingPolicy")]
+        [Newtonsoft.Json.JsonProperty("ScheduledScalingPolicy")]
         public InferenceScheduledScalingPolicy ScheduledScalingPolicy{ get; set; }
 
 

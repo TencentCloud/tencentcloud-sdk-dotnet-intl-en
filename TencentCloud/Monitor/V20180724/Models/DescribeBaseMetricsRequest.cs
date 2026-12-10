@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaseMetricsRequest : AbstractModel
+    public class DescribeBaseMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service namespace. Tencent Cloud services have different namespaces. For more information on service namespaces, see the monitoring metric documentation of each service. For example, see [CVM Monitoring Metrics](https://intl.cloud.tencent.com/document/product/248/6843?from_cn_redirect=1) for the namespace of CVM
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Metric name. Tencent Cloud services have different metric names. For more information on metric names, see the monitoring metric documentation of each service. For example, see [CVM Monitoring Metrics](https://intl.cloud.tencent.com/document/product/248/6843?from_cn_redirect=1) for the metric names of CVM
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Filter by dimension. This parameter is optional.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string[] Dimensions{ get; set; }
 
 

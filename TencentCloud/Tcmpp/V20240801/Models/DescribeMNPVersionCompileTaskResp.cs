@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPVersionCompileTaskResp : AbstractModel
+    public class DescribeMNPVersionCompileTaskResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Task ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 1: Pending; 20: Running; 30: Failed; 60: Succeeded 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// Task status message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskMsg")]
         public string TaskMsg{ get; set; }
 
         /// <summary>
         /// QR code address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QrCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QrCodeUrl")]
         public string QrCodeUrl{ get; set; }
 
         /// <summary>
         /// Packet size
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PkgSize")]
+        [Newtonsoft.Json.JsonProperty("PkgSize")]
         public long? PkgSize{ get; set; }
 
         /// <summary>
         /// Subpackage information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubPkgInfos")]
+        [Newtonsoft.Json.JsonProperty("SubPkgInfos")]
         public DescribeMNPVersionCompileTaskSubSimpleInfo[] SubPkgInfos{ get; set; }
 
         /// <summary>
         /// QR code content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QrCodeContent")]
+        [Newtonsoft.Json.JsonProperty("QrCodeContent")]
         public string QrCodeContent{ get; set; }
 
         /// <summary>
         /// Additional information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public DescribeMNPVersionCompileTaskExtInfo ExtInfo{ get; set; }
 
 

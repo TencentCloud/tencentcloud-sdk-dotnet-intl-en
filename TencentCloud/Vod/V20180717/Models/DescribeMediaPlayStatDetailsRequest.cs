@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMediaPlayStatDetailsRequest : AbstractModel
+    public class DescribeMediaPlayStatDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Start time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Day: By day.</li>
         /// The granularity is determined by the time span by default. If the time span is less than 1 day, the granularity is hour. If the time span is equal to or greater than 1 day, the granularity is day.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
 

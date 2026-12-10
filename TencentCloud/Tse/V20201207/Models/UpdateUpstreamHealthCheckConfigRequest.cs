@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUpstreamHealthCheckConfigRequest : AbstractModel
+    public class UpdateUpstreamHealthCheckConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Gateway service name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Health check configuration
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public UpstreamHealthCheckConfig HealthCheckConfig{ get; set; }
 
 

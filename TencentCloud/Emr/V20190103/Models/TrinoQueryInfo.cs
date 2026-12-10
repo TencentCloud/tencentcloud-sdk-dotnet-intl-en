@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrinoQueryInfo : AbstractModel
+    public class TrinoQueryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// catalog
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// Submission IP address.
         /// </summary>
-        [JsonProperty("ClientIpAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientIpAddr")]
         public string ClientIpAddr{ get; set; }
 
         /// <summary>
         /// Number of segments.
         /// </summary>
-        [JsonProperty("CompletedSplits")]
+        [Newtonsoft.Json.JsonProperty("CompletedSplits")]
         public string CompletedSplits{ get; set; }
 
         /// <summary>
         /// CPU time.
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public long? CpuTime{ get; set; }
 
         /// <summary>
         /// Cumulative memory.
         /// </summary>
-        [JsonProperty("CumulativeMemory")]
+        [Newtonsoft.Json.JsonProperty("CumulativeMemory")]
         public long? CumulativeMemory{ get; set; }
 
         /// <summary>
         /// Execution duration.
         /// </summary>
-        [JsonProperty("DurationMillis")]
+        [Newtonsoft.Json.JsonProperty("DurationMillis")]
         public long? DurationMillis{ get; set; }
 
         /// <summary>
         /// End time (s).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Query ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Internal transmission volume.
         /// </summary>
-        [JsonProperty("InternalNetworkBytes")]
+        [Newtonsoft.Json.JsonProperty("InternalNetworkBytes")]
         public long? InternalNetworkBytes{ get; set; }
 
         /// <summary>
         /// Number of output bytes.
         /// </summary>
-        [JsonProperty("OutputBytes")]
+        [Newtonsoft.Json.JsonProperty("OutputBytes")]
         public long? OutputBytes{ get; set; }
 
         /// <summary>
         /// Peak memory.
         /// </summary>
-        [JsonProperty("PeakUserMemoryBytes")]
+        [Newtonsoft.Json.JsonProperty("PeakUserMemoryBytes")]
         public long? PeakUserMemoryBytes{ get; set; }
 
         /// <summary>
         /// Physical input volume.
         /// </summary>
-        [JsonProperty("PhysicalInputBytes")]
+        [Newtonsoft.Json.JsonProperty("PhysicalInputBytes")]
         public long? PhysicalInputBytes{ get; set; }
 
         /// <summary>
         /// Processed input volume.
         /// </summary>
-        [JsonProperty("ProcessedInputBytes")]
+        [Newtonsoft.Json.JsonProperty("ProcessedInputBytes")]
         public long? ProcessedInputBytes{ get; set; }
 
         /// <summary>
         /// Compilation duration.
         /// </summary>
-        [JsonProperty("SqlCompileTime")]
+        [Newtonsoft.Json.JsonProperty("SqlCompileTime")]
         public long? SqlCompileTime{ get; set; }
 
         /// <summary>
         /// Start time (s).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Execution status.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Execution statement.
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// Submission user.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Number of bytes written.
         /// </summary>
-        [JsonProperty("WrittenBytes")]
+        [Newtonsoft.Json.JsonProperty("WrittenBytes")]
         public long? WrittenBytes{ get; set; }
 
         /// <summary>
         /// Error log.
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

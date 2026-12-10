@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcBlackWhiteIpListRequest : AbstractModel
+    public class DescribeCcBlackWhiteIpListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. Valid values: `bgpip-multip` (Anti-DDoS Pro) and `bgpip` (Anti-DDoS Advanced).
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Starting offset of the page. Value: (number of pages – 1) * items per page.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of results returned in one page
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// IP address, which is required when an Anti-DDoS Advanced instance is used.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Domain name, which is required when an Anti-DDoS Advanced instance is used.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Protocol, which is required when an Anti-DDoS Advanced instance is used.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Specifies a blocklist/allowlist IP.
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// Specifies whether is an IP blocklist or IP allowlist.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
 

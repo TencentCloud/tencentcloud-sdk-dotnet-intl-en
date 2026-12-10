@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicy : AbstractModel
+    public class DescribePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protection policy ID list
         /// </summary>
-        [JsonProperty("TaskPolicyIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskPolicyIdList")]
         public string[] TaskPolicyIdList{ get; set; }
 
         /// <summary>
         /// Protection policy status
         /// </summary>
-        [JsonProperty("TaskPolicyStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskPolicyStatus")]
         public string TaskPolicyStatus{ get; set; }
 
         /// <summary>
         /// Policy rule
         /// </summary>
-        [JsonProperty("TaskPolicyRule")]
+        [Newtonsoft.Json.JsonProperty("TaskPolicyRule")]
         public string TaskPolicyRule{ get; set; }
 
         /// <summary>
         /// Process method when the guardrail policy takes effect. 1: sequential execution, 2: pausing.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskPolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("TaskPolicyDealType")]
         public long? TaskPolicyDealType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQVirtualHostRequest : AbstractModel
+    public class CreateRabbitMQVirtualHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as amqp-xxxxxxxx. valid InstanceId can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost name
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Message trace flag. Valid values: `true` (Enabled), `false` (Disabled, which is the default value).
         /// </summary>
-        [JsonProperty("TraceFlag")]
+        [Newtonsoft.Json.JsonProperty("TraceFlag")]
         public bool? TraceFlag{ get; set; }
 
         /// <summary>
         /// Whether to create an image queue policy. Default value: true.
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public bool? MirrorQueuePolicyFlag{ get; set; }
 
 

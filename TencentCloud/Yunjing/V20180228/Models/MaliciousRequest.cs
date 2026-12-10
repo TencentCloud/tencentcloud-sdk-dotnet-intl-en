@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaliciousRequest : AbstractModel
+    public class MaliciousRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// CWP agent `UUID`.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Private IP of server.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Server name.
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Malicious request domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Number of malicious requests.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Process name.
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
@@ -72,50 +70,50 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>TRUSTED: trusted</li>
         /// <li>UN_TRUSTED: untrusted</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Malicious request domain name description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Reference address.
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// Discovery time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Record merge time.
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// Process MD5
         /// Value.
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// Executed command line.
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Process `PID`.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
 

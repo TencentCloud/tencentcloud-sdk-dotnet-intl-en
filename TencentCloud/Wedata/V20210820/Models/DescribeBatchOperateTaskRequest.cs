@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchOperateTaskRequest : AbstractModel
+    public class DescribeBatchOperateTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public string Page{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
@@ -49,49 +47,49 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Frozen: 'O'
         /// Stopping: 'T'
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
         /// <summary>
         /// List of Responsible Persons
         /// </summary>
-        [JsonProperty("OwnerNameList")]
+        [Newtonsoft.Json.JsonProperty("OwnerNameList")]
         public string[] OwnerNameList{ get; set; }
 
         /// <summary>
         /// Workflow List
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
         /// Task Name Search
         /// </summary>
-        [JsonProperty("TaskNameFilter")]
+        [Newtonsoft.Json.JsonProperty("TaskNameFilter")]
         public string TaskNameFilter{ get; set; }
 
         /// <summary>
         /// Task Type List
         /// </summary>
-        [JsonProperty("TaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeList")]
         public string[] TaskTypeList{ get; set; }
 
         /// <summary>
         /// Folder List
         /// </summary>
-        [JsonProperty("FordIdList")]
+        [Newtonsoft.Json.JsonProperty("FordIdList")]
         public string[] FordIdList{ get; set; }
 
         /// <summary>
         /// Task ID Search
         /// </summary>
-        [JsonProperty("TaskIdFilter")]
+        [Newtonsoft.Json.JsonProperty("TaskIdFilter")]
         public string TaskIdFilter{ get; set; }
 
         /// <summary>
         /// Responsible Person Search
         /// </summary>
-        [JsonProperty("OwnerNameFilter")]
+        [Newtonsoft.Json.JsonProperty("OwnerNameFilter")]
         public string OwnerNameFilter{ get; set; }
 
         /// <summary>
@@ -99,14 +97,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// UpdateTime
         /// CreateTime
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// asc: Ascending
         /// desc: Descending
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
@@ -115,49 +113,49 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// SparkSql
         /// presto
         /// </summary>
-        [JsonProperty("DataEngineList")]
+        [Newtonsoft.Json.JsonProperty("DataEngineList")]
         public string[] DataEngineList{ get; set; }
 
         /// <summary>
         /// Operator Name
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// Data Source ID List
         /// </summary>
-        [JsonProperty("DatasourceIdList")]
+        [Newtonsoft.Json.JsonProperty("DatasourceIdList")]
         public string[] DatasourceIdList{ get; set; }
 
         /// <summary>
         /// Data Source Type List
         /// </summary>
-        [JsonProperty("DatasourceTypeList")]
+        [Newtonsoft.Json.JsonProperty("DatasourceTypeList")]
         public string[] DatasourceTypeList{ get; set; }
 
         /// <summary>
         /// Scheduling Unit Type List
         /// </summary>
-        [JsonProperty("CycleUnitList")]
+        [Newtonsoft.Json.JsonProperty("CycleUnitList")]
         public string[] CycleUnitList{ get; set; }
 
         /// <summary>
         /// Filter out tasks that can be submitted?
         /// </summary>
-        [JsonProperty("CanSubmit")]
+        [Newtonsoft.Json.JsonProperty("CanSubmit")]
         public bool? CanSubmit{ get; set; }
 
 

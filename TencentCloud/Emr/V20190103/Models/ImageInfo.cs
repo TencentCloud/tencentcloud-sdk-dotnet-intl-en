@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfo : AbstractModel
+    public class ImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// TCR instance ID.
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Namespace.
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// Image repository name.
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// Image version.
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// Image pull policy.
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
         /// <summary>
         /// Image address.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
 

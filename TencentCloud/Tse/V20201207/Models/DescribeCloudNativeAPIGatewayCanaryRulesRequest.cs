@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayCanaryRulesRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayCanaryRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Grayscale rule type Standard | Lane
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Number of tables in the list
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// List offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

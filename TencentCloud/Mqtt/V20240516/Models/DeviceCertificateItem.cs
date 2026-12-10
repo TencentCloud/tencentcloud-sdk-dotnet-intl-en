@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceCertificateItem : AbstractModel
+    public class DeviceCertificateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client ID.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// device certificate
         /// </summary>
-        [JsonProperty("DeviceCertificate")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificate")]
         public string DeviceCertificate{ get; set; }
 
         /// <summary>
         /// Device certificate SN serial number, used for unique identification of a device certificate
         /// </summary>
-        [JsonProperty("DeviceCertificateSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }
 
         /// <summary>
         /// Device certificate Cn
         /// </summary>
-        [JsonProperty("DeviceCertificateCn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateCn")]
         public string DeviceCertificateCn{ get; set; }
 
         /// <summary>
         /// Serial number of the CA cert that issued the cert
         /// </summary>
-        [JsonProperty("CaSn")]
+        [Newtonsoft.Json.JsonProperty("CaSn")]
         public string CaSn{ get; set; }
 
         /// <summary>
         /// Certificate format, currently only support PEM
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
@@ -67,37 +65,37 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// REVOKED: Revoked
         /// PENDING_ACTIVATION: To be activated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Organization unit
         /// </summary>
-        [JsonProperty("OrganizationalUnit")]
+        [Newtonsoft.Json.JsonProperty("OrganizationalUnit")]
         public string OrganizationalUnit{ get; set; }
 
         /// <summary>
         /// Last activation time, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("LastActivationTime")]
+        [Newtonsoft.Json.JsonProperty("LastActivationTime")]
         public long? LastActivationTime{ get; set; }
 
         /// <summary>
         /// Last cancellation activation time, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("LastInactivationTime")]
+        [Newtonsoft.Json.JsonProperty("LastInactivationTime")]
         public long? LastInactivationTime{ get; set; }
 
         /// <summary>
         /// createTime, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// Update time, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
@@ -105,19 +103,19 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// API, Manual Registration   
         /// Automatic JITP registration
         /// </summary>
-        [JsonProperty("CertificateSource")]
+        [Newtonsoft.Json.JsonProperty("CertificateSource")]
         public string CertificateSource{ get; set; }
 
         /// <summary>
         /// Certificate expiration date, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("NotAfterTime")]
+        [Newtonsoft.Json.JsonProperty("NotAfterTime")]
         public long? NotAfterTime{ get; set; }
 
         /// <summary>
         /// Start date when the certificate takes effect, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("NotBeforeTime")]
+        [Newtonsoft.Json.JsonProperty("NotBeforeTime")]
         public long? NotBeforeTime{ get; set; }
 
 

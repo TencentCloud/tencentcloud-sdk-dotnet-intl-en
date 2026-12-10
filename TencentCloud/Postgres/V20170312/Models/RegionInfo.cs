@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region abbreviation
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Region name
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Region number
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Availability status. UNAVAILABLE: unavailable, AVAILABLE: available
         /// </summary>
-        [JsonProperty("RegionState")]
+        [Newtonsoft.Json.JsonProperty("RegionState")]
         public string RegionState{ get; set; }
 
         /// <summary>
         /// Whether the international site is supported in this region. valid values: 0 (no support), 1 (support).
         /// </summary>
-        [JsonProperty("SupportInternational")]
+        [Newtonsoft.Json.JsonProperty("SupportInternational")]
         public ulong? SupportInternational{ get; set; }
 
 

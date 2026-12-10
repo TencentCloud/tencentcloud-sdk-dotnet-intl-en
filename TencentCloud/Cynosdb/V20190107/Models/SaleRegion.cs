@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaleRegion : AbstractModel
+    public class SaleRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// English name of the region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Region numeric ID.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// Region Name in Chinese
         /// </summary>
-        [JsonProperty("RegionZh")]
+        [Newtonsoft.Json.JsonProperty("RegionZh")]
         public string RegionZh{ get; set; }
 
         /// <summary>
         /// List of available saleable zones
         /// </summary>
-        [JsonProperty("ZoneSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneSet")]
         public SaleZone[] ZoneSet{ get; set; }
 
         /// <summary>
         /// Engine type.
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Region module support status
         /// </summary>
-        [JsonProperty("Modules")]
+        [Newtonsoft.Json.JsonProperty("Modules")]
         public Module[] Modules{ get; set; }
 
 

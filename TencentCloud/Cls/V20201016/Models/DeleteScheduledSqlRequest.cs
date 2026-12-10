@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScheduledSqlRequest : AbstractModel
+    public class DeleteScheduledSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID, which can be obtained through [Scheduled SQL Analysis Task List](https://www.tencentcloud.com/document/product/614/95519?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Source log topic ID. Search the scheduled SQL analysis task list (https://www.tencentcloud.com/document/product/614/95519?from_cn_redirect=1) to obtain it.
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
 

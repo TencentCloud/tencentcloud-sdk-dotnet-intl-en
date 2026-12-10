@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionData : AbstractModel
+    public class SessionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session definition
         /// </summary>
-        [JsonProperty("Res")]
+        [Newtonsoft.Json.JsonProperty("Res")]
         public SessionItem[] Res{ get; set; }
 
 

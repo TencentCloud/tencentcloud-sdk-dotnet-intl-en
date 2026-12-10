@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCompliancePolicyItemToWhitelistRequest : AbstractModel
+    public class AddCompliancePolicyItemToWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of check items to be ignored
         /// </summary>
-        [JsonProperty("CustomerPolicyItemIdSet")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemIdSet")]
         public ulong?[] CustomerPolicyItemIdSet{ get; set; }
 
 

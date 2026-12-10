@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMetricSubscribeRequest : AbstractModel
+    public class ModifyMetricSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic ID of a metric collection task. This parameter is required.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Metric collection task ID. This parameter is required.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Name. It can contain a maximum of 64 characters and should start with a letter. Digits (0-9), uppercase letters (A-Z), lowercase letters (a-z), underscores (_), and Chinese characters are allowed.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Cloud product namespace.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Metric configuration information.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public MetricConfig[] Metrics{ get; set; }
 
         /// <summary>
         /// Instance configuration information.
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public InstanceConfig InstanceInfo{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 2: Enable
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
 

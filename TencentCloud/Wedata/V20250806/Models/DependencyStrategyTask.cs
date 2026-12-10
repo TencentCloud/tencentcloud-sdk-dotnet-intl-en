@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyStrategyTask : AbstractModel
+    public class DependencyStrategyTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Wait upstream task instance policy: EXECUTING (execute); WAITING (wait).
         /// </summary>
-        [JsonProperty("PollingNullStrategy")]
+        [Newtonsoft.Json.JsonProperty("PollingNullStrategy")]
         public string PollingNullStrategy{ get; set; }
 
         /// <summary>
@@ -42,14 +40,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// If any of the above conditions are met, the dependency check for that parent task instance is considered satisfied. In all other cases, the system must wait for the parent instance.
         /// </summary>
-        [JsonProperty("TaskDependencyExecutingStrategies")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencyExecutingStrategies")]
         public string[] TaskDependencyExecutingStrategies{ get; set; }
 
         /// <summary>
         /// This field is required only when TaskDependencyExecutingStrategies includes PARENT_TIMEOUT.
         /// Specifies the timeout duration (in minutes) for the downstream task's dependency on the parent instance execution.
         /// </summary>
-        [JsonProperty("TaskDependencyExecutingTimeoutValue")]
+        [Newtonsoft.Json.JsonProperty("TaskDependencyExecutingTimeoutValue")]
         public long? TaskDependencyExecutingTimeoutValue{ get; set; }
 
 

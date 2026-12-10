@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVulDefenceSettingRequest : AbstractModel
+    public class ModifyVulDefenceSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is enabled. Valid values: `0` (disabled); `1` (enabled).
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// Servers to enable exploit prevention. Values: `0` (custom); `1` (all).
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// Specified servers with exploit prevention enabled
         /// </summary>
-        [JsonProperty("HostIDs")]
+        [Newtonsoft.Json.JsonProperty("HostIDs")]
         public string[] HostIDs{ get; set; }
 
         /// <summary>
         /// Super nodes to enable exploit prevention. Values: `0` (custom); `1` (all).
         /// </summary>
-        [JsonProperty("SuperScope")]
+        [Newtonsoft.Json.JsonProperty("SuperScope")]
         public long? SuperScope{ get; set; }
 
         /// <summary>
         /// List of super node IDs
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

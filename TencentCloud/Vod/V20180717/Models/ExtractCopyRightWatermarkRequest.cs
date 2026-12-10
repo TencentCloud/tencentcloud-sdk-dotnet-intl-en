@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractCopyRightWatermarkRequest : AbstractModel
+    public class ExtractCopyRightWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL of the media requiring watermark extraction.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Identify source context, used to pass through user request information. This field value will be returned in ExtractCopyRightWatermarkComplete callback and task flow status change callback. Maximum length: 1000 characters.
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// Identification Code for Task Deduplication. If there has been a request with the same identification code within the past 3 days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Task Priority. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
         /// <summary>
         /// Reserved field, used for special purposes.
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

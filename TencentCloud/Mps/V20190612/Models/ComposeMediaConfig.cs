@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeMediaConfig : AbstractModel
+    public class ComposeMediaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The information of the output video.
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public ComposeTargetInfo TargetInfo{ get; set; }
 
         /// <summary>
         /// The canvas information of the output video.
         /// </summary>
-        [JsonProperty("Canvas")]
+        [Newtonsoft.Json.JsonProperty("Canvas")]
         public ComposeCanvas Canvas{ get; set; }
 
         /// <summary>
         /// The global styles. This parameter is used together with `Tracks` to specify styles, such as the subtitle style.
         /// </summary>
-        [JsonProperty("Styles")]
+        [Newtonsoft.Json.JsonProperty("Styles")]
         public ComposeStyles[] Styles{ get; set; }
 
         /// <summary>
         /// The information of media tracks (consisting of video, audio, image, and text elements) used to composite the video. About tracks and the timeline:
         /// <ul><li>The timeline of a track is the same as the timeline of the output video. </li><li>The elements of different tracks are overlaid at the same time point in the timeline.</li><ul><li>Video, image, and text elements are overlaid according to their track number, with the first track on top. </li><li>Audio elements are mixed. </li></ul></ul>Note: The different elements of the same track cannot be overlaid (except subtitles).
         /// </summary>
-        [JsonProperty("Tracks")]
+        [Newtonsoft.Json.JsonProperty("Tracks")]
         public ComposeMediaTrack[] Tracks{ get; set; }
 
 

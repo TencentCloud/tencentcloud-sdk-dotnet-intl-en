@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DdosPacketFilter : AbstractModel
+    public class DdosPacketFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to remove all settings when empty strings are passed in. Default value: `off` (remove)
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Array of objects in feature filtering configuration
         /// </summary>
-        [JsonProperty("PacketFilter")]
+        [Newtonsoft.Json.JsonProperty("PacketFilter")]
         public DDoSFeaturesFilter[] PacketFilter{ get; set; }
 
 

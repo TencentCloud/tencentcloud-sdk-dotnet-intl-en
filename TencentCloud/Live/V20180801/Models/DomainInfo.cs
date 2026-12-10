@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainInfo : AbstractModel
+    public class DomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LVB domain name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: push.
         /// 1: playback.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: deactivated.
         /// 1: activated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// The time when the domain was added.
         /// Note: Beijing time (UTC+8) is used.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: no.
         /// 1: yes.
         /// </summary>
-        [JsonProperty("BCName")]
+        [Newtonsoft.Json.JsonProperty("BCName")]
         public ulong? BCName{ get; set; }
 
         /// <summary>
         /// Domain name corresponding to CNAME record.
         /// </summary>
-        [JsonProperty("TargetDomain")]
+        [Newtonsoft.Json.JsonProperty("TargetDomain")]
         public string TargetDomain{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2: global.
         /// 3: outside Mainland China.
         /// </summary>
-        [JsonProperty("PlayType")]
+        [Newtonsoft.Json.JsonProperty("PlayType")]
         public long? PlayType{ get; set; }
 
         /// <summary>
@@ -81,26 +79,26 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: LVB.
         /// 1: LCB.
         /// </summary>
-        [JsonProperty("IsDelayLive")]
+        [Newtonsoft.Json.JsonProperty("IsDelayLive")]
         public long? IsDelayLive{ get; set; }
 
         /// <summary>
         /// Information of currently used CNAME record.
         /// </summary>
-        [JsonProperty("CurrentCName")]
+        [Newtonsoft.Json.JsonProperty("CurrentCName")]
         public string CurrentCName{ get; set; }
 
         /// <summary>
         /// Disused parameter, which can be ignored.
         /// </summary>
-        [JsonProperty("RentTag")]
+        [Newtonsoft.Json.JsonProperty("RentTag")]
         public long? RentTag{ get; set; }
 
         /// <summary>
         /// A disused parameter.
         /// Note: Beijing time (UTC+8) is used.
         /// </summary>
-        [JsonProperty("RentExpireTime")]
+        [Newtonsoft.Json.JsonProperty("RentExpireTime")]
         public string RentExpireTime{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1: LVB on Mini Program.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsMiniProgramLive")]
+        [Newtonsoft.Json.JsonProperty("IsMiniProgramLive")]
         public long? IsMiniProgramLive{ get; set; }
 
 

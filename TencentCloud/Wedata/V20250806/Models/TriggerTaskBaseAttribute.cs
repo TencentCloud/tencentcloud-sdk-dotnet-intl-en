@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskBaseAttribute : AbstractModel
+    public class TriggerTaskBaseAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -50,42 +48,42 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - 140:Run Workflow
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Last saved version no.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskLatestVersionNo")]
+        [Newtonsoft.Json.JsonProperty("TaskLatestVersionNo")]
         public string TaskLatestVersionNo{ get; set; }
 
         /// <summary>
         /// Version no. of last submission.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskLatestSubmitVersionNo")]
+        [Newtonsoft.Json.JsonProperty("TaskLatestSubmitVersionNo")]
         public string TaskLatestSubmitVersionNo{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
@@ -95,77 +93,77 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Latest submission status of the task, whether it has been submitted: true/false.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Submit")]
+        [Newtonsoft.Json.JsonProperty("Submit")]
         public bool? Submit{ get; set; }
 
         /// <summary>
         /// Task creation time, for example: 2022-02-12 11:13:41.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last update time, for example: 2025-08-13 16:34:06.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// Last updated by name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastUpdateUserName")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateUserName")]
         public string LastUpdateUserName{ get; set; }
 
         /// <summary>
         /// Last maintenance time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastOpsTime")]
+        [Newtonsoft.Json.JsonProperty("LastOpsTime")]
         public string LastOpsTime{ get; set; }
 
         /// <summary>
         /// Last operator name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastOpsUserName")]
+        [Newtonsoft.Json.JsonProperty("LastOpsUserName")]
         public string LastOpsUserName{ get; set; }
 
         /// <summary>
         /// Task owner ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Task description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// Latest update uid.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// Create a user ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
@@ -177,7 +175,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// If the tf_01 folder does not exist, first create this folder (use the CreateTaskFolder api) for a successful operation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderPath")]
         public string TaskFolderPath{ get; set; }
 
 

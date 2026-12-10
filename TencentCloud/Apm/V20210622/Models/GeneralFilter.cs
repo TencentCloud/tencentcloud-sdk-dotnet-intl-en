@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralFilter : AbstractModel
+    public class GeneralFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter dimension name.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Values after filtering.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

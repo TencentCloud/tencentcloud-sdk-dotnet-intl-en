@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrontabResumeSuspendStrategy : AbstractModel
+    public class CrontabResumeSuspendStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduled starting time, such as 8: 00 a.m. on Monday and Wednesday
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResumeTime")]
+        [Newtonsoft.Json.JsonProperty("ResumeTime")]
         public string ResumeTime{ get; set; }
 
         /// <summary>
         /// Scheduled suspension time, such as 8: 00 p.m. on Monday and Wednesday
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SuspendTime")]
+        [Newtonsoft.Json.JsonProperty("SuspendTime")]
         public string SuspendTime{ get; set; }
 
         /// <summary>
         /// The suspension setting. Valid values: `0` (suspension after task end, default) and `1` (force suspension).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SuspendStrategy")]
+        [Newtonsoft.Json.JsonProperty("SuspendStrategy")]
         public long? SuspendStrategy{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntlDomainBatchRequest : AbstractModel
+    public class CreateIntlDomainBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The profile ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// The purchase period (years) of the domain. Value range: [1-10]
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// The domains (maximum 4,000) to purchase.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// The payment method. Valid values: `0` (online payment), `1` (account balance), `2` (package), `3` (offline settlement).
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Whether to enable auto-renewal.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public bool? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Whether to enable the transfer prohibition lock.
         /// </summary>
-        [JsonProperty("TransferProhibition")]
+        [Newtonsoft.Json.JsonProperty("TransferProhibition")]
         public bool? TransferProhibition{ get; set; }
 
         /// <summary>
         /// Whether to enable the update prohibition lock.
         /// </summary>
-        [JsonProperty("UpdateProhibition")]
+        [Newtonsoft.Json.JsonProperty("UpdateProhibition")]
         public bool? UpdateProhibition{ get; set; }
 
         /// <summary>
         /// The custom DNS servers
         /// </summary>
-        [JsonProperty("CustomDns")]
+        [Newtonsoft.Json.JsonProperty("CustomDns")]
         public string[] CustomDns{ get; set; }
 
 

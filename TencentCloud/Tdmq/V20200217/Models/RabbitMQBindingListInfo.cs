@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQBindingListInfo : AbstractModel
+    public class RabbitMQBindingListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Routing relationship ID.
         /// </summary>
-        [JsonProperty("BindingId")]
+        [Newtonsoft.Json.JsonProperty("BindingId")]
         public long? BindingId{ get; set; }
 
         /// <summary>
         /// VhostName
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Source exchange name.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Destination type. Valid values: queue and exchange.
         /// </summary>
-        [JsonProperty("DestinationType")]
+        [Newtonsoft.Json.JsonProperty("DestinationType")]
         public string DestinationType{ get; set; }
 
         /// <summary>
         /// Destination resource name.
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// Binds the key.
         /// </summary>
-        [JsonProperty("RoutingKey")]
+        [Newtonsoft.Json.JsonProperty("RoutingKey")]
         public string RoutingKey{ get; set; }
 
         /// <summary>
         /// Source exchange type.
         /// </summary>
-        [JsonProperty("SourceExchangeType")]
+        [Newtonsoft.Json.JsonProperty("SourceExchangeType")]
         public string SourceExchangeType{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Creation timestamp.
         /// </summary>
-        [JsonProperty("CreateTs")]
+        [Newtonsoft.Json.JsonProperty("CreateTs")]
         public ulong? CreateTs{ get; set; }
 
         /// <summary>
         /// Modification timestamp.
         /// </summary>
-        [JsonProperty("ModifyTs")]
+        [Newtonsoft.Json.JsonProperty("ModifyTs")]
         public ulong? ModifyTs{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterAsGroupsRequest : AbstractModel
+    public class DeleteClusterAsGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The cluster ID, obtained through the [DescribeClusters](https://www.tencentcloud.com/document/api/457/32025) API.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster scaling group ID list
         /// </summary>
-        [JsonProperty("AutoScalingGroupIds")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupIds")]
         public string[] AutoScalingGroupIds{ get; set; }
 
         /// <summary>
         /// Whether to keep nodes in the scaling group. Default to **false** (not keep)
         /// </summary>
-        [JsonProperty("KeepInstance")]
+        [Newtonsoft.Json.JsonProperty("KeepInstance")]
         public bool? KeepInstance{ get; set; }
 
 

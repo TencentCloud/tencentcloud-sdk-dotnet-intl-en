@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocQuery : AbstractModel
+    public class DocQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Query keyword (name fuzzy search)</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>Query scope (fields that the query applies to): 1=file name, 2=tag or tag value; multiple selections supported, invalid by default</p>
         /// </summary>
-        [JsonProperty("QueryScopeList")]
+        [Newtonsoft.Json.JsonProperty("QueryScopeList")]
         public long?[] QueryScopeList{ get; set; }
 
 

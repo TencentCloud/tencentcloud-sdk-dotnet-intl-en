@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkspaceUsersRsp : AbstractModel
+    public class ListWorkspaceUsersRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User list.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public WorkspaceUserInfo[] Items{ get; set; }
 
         /// <summary>
         /// Current page
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Page Size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Total number of records
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Total pages
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
 
         /// <summary>
         /// Extended information (returned by the server in consecutive pagination scenarios; include it as is in the next pagination request)
         /// </summary>
-        [JsonProperty("ExtendInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtendInfo")]
         public string ExtendInfo{ get; set; }
 
 

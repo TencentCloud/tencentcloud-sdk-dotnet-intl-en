@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQRoleConfig : AbstractModel
+    public class RocketMQRoleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role name, corresponding to the secret key.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// accessKey
         /// </summary>
-        [JsonProperty("RoleToken")]
+        [Newtonsoft.Json.JsonProperty("RoleToken")]
         public string RoleToken{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Role permission
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Permission type. Permissions are granted by cluster by default. Cluster: cluster level; TopicAndGroup: topic/consumer group level.
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
         /// Permission configuration in the topic and group dimensions.
         /// </summary>
-        [JsonProperty("DetailedRolePerms")]
+        [Newtonsoft.Json.JsonProperty("DetailedRolePerms")]
         public DetailedRolePerm[] DetailedRolePerms{ get; set; }
 
 

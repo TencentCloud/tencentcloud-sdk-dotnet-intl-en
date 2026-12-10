@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmExportTaskRequest : AbstractModel
+    public class DescribeDspmExportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Task status: 0: not started; 1: executing; 2: executed successfully; 3: timed out; 4: execution failed.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

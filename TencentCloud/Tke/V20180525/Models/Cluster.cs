@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cluster : AbstractModel
+    public class Cluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster description
         /// </summary>
-        [JsonProperty("ClusterDescription")]
+        [Newtonsoft.Json.JsonProperty("ClusterDescription")]
         public string ClusterDescription{ get; set; }
 
         /// <summary>
         /// Cluster version. The default value is 1.10.5.
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// Cluster operating system. centOS 7.2x86_64 or ubuntu 16.04.1 LTSx86_64. Default value: ubuntu 16.04.1 LTSx86_64
         /// </summary>
-        [JsonProperty("ClusterOs")]
+        [Newtonsoft.Json.JsonProperty("ClusterOs")]
         public string ClusterOs{ get; set; }
 
         /// <summary>
         /// Cluster type. Managed cluster: MANAGED_CLUSTER; Self-deployed cluster: INDEPENDENT_CLUSTER.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Cluster network-related parameters
         /// </summary>
-        [JsonProperty("ClusterNetworkSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterNetworkSettings")]
         public ClusterNetworkSettings ClusterNetworkSettings{ get; set; }
 
         /// <summary>
         /// Current number of nodes in the cluster
         /// </summary>
-        [JsonProperty("ClusterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterNodeNum")]
         public ulong? ClusterNodeNum{ get; set; }
 
         /// <summary>
         /// ID of the project to which the cluster belongs
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Tag description list.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// Cluster status. Values: `Trading` (Preparing), `Creating`, `Running`, `Deleting`, `Idling` (Idle), `Recovering`, `Scaling`, `Upgrading` (Upgrading the cluster), `WaittingForConnect` (Pending registration), `Pause` (Cluster upgrade paused), `NodeUpgrading` (Upgrading the node), `RuntimeUpgrading` (Upgrading the node runtime), `MasterScaling` (Scaling Master), `ClusterLevelUpgrading` (Adjusting cluster specification level), `ResourceIsolate` (Isolating), `ResourceIsolated` (Isolated), `ResourceReverse` (Overdue payment made. Recovering the cluster), and `Abnormal`.
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// Cluster attributes (including a map of different cluster attributes, with attribute fields including NodeNameType (lan-ip mode and hostname mode, with lan-ip mode as default))
         /// </summary>
-        [JsonProperty("Property")]
+        [Newtonsoft.Json.JsonProperty("Property")]
         public string Property{ get; set; }
 
         /// <summary>
         /// Number of primary nodes currently in the cluster
         /// </summary>
-        [JsonProperty("ClusterMaterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterMaterNodeNum")]
         public ulong? ClusterMaterNodeNum{ get; set; }
 
         /// <summary>
         /// ID of the image used by the cluster
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Container image tag
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("OsCustomizeType")]
+        [Newtonsoft.Json.JsonProperty("OsCustomizeType")]
         public string OsCustomizeType{ get; set; }
 
         /// <summary>
         /// Runtime environment of the cluster. Values can be `docker` or `containerd`.
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ContainerRuntime")]
+        [Newtonsoft.Json.JsonProperty("ContainerRuntime")]
         public string ContainerRuntime{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Whether Deletion Protection is enabled
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// Specifies whether the cluster supports external nodes.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EnableExternalNode")]
+        [Newtonsoft.Json.JsonProperty("EnableExternalNode")]
         public bool? EnableExternalNode{ get; set; }
 
         /// <summary>
         /// Cluster models. It’s valid for managed clusters.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// The target cluster model for auto-upgrade
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoUpgradeClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeClusterLevel")]
         public bool? AutoUpgradeClusterLevel{ get; set; }
 
         /// <summary>
         /// Whether to enable qGPU Sharing
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QGPUShareEnable")]
+        [Newtonsoft.Json.JsonProperty("QGPUShareEnable")]
         public bool? QGPUShareEnable{ get; set; }
 
         /// <summary>
         /// Runtime version
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// Number of current etcd in the cluster
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterEtcdNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterEtcdNodeNum")]
         public ulong? ClusterEtcdNodeNum{ get; set; }
 
         /// <summary>
         /// CDC Id
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

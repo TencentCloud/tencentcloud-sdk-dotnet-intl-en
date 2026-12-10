@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBAccount : AbstractModel
+    public class DBAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Host from which a user can log in (corresponding to the `host` field for a MySQL user; a user is uniquely identified by username and host; this parameter is in IP format and ends with % for IP range; % can be entered; if this parameter is left empty, % will be used by default).
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// User remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last updated time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Read-only flag. 0: no; 1: for the account's SQL requests, the replica will be used first, and if it is unavailable, the primary will be used; 2: the replica will be used first, and if it is unavailable, the operation will fail.
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public long? ReadOnly{ get; set; }
 
         /// <summary>
         /// This field is meaningful for read-only accounts, indicating that a replica should be selected if its delay from the primary is less than this value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DelayThresh")]
+        [Newtonsoft.Json.JsonProperty("DelayThresh")]
         public long? DelayThresh{ get; set; }
 
         /// <summary>
         /// Whether to specify a replica server for read-only account. Valid values: `0` (No replica server is specified, which means that the proxy will select another available replica server to keep connection with the client if the current replica server doesn’t meet the requirement). `1` (The replica server is specified, which means that the connection will be disconnected if the specified replica server doesn’t meet the requirement.)
         /// </summary>
-        [JsonProperty("SlaveConst")]
+        [Newtonsoft.Json.JsonProperty("SlaveConst")]
         public long? SlaveConst{ get; set; }
 
         /// <summary>
         /// Maximum number of connections. `0` indicates no limit.
         /// </summary>
-        [JsonProperty("MaxUserConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxUserConnections")]
         public long? MaxUserConnections{ get; set; }
 
 

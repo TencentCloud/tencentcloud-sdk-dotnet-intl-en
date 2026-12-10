@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceCreateInstanceRequest : AbstractModel
+    public class InquiryPriceCreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance type. - 2: Redis 2.8 memory edition (standard architecture). - 6: Redis 4.0 memory edition (standard architecture). - 7: Redis 4.0 memory edition (cluster architecture). - 8: Redis 5.0 memory edition (standard architecture). - 9: Redis 5.0 memory edition (cluster architecture). - 15: Redis 6.2 memory edition (standard architecture). - 16: Redis 6.2 memory edition (cluster architecture). - 17: Redis 7.0 memory edition (standard architecture). - 18: Redis 7.0 memory edition (cluster architecture). - 200: Memcached 1.6 memory edition (cluster architecture).</p>
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public ulong? TypeId{ get; set; }
 
         /// <summary>
         /// <p>Memory capacity, measured in MB. The value must be a multiple of 1024. The specific specifications are subject to those returned by <a href="https://www.tencentcloud.com/document/api/239/30600?from_cn_redirect=1">Query Product Sales Specifications</a>. When TypeId is standard architecture, MemSize is the total memory capacity of the instance; when TypeId is cluster architecture, MemSize is the memory capacity of a single shard.</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// <p>Instance count. The number of instances to purchase at a time is subject to the specifications returned by <a href="https://www.tencentcloud.com/document/api/239/30600?from_cn_redirect=1">query product sales specifications</a>.</p>
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public ulong? GoodsNum{ get; set; }
 
         /// <summary>
         /// <p>Purchase period needs to be filled in when creating an annual and monthly subscription instance. For pay-as-you-go instances, just fill in 1. Unit: month. Value ranges from 1 to 36 [1,2,3,4,5,6,7,8,9,10,11,12,24,36].</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>Payment method. - 0: Pay-As-You-Go. - 1: Monthly Subscription.</p>
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public long? BillingMode{ get; set; }
 
         /// <summary>
         /// <p>ID of the AZ to which the instance belongs. See <a href="https://www.tencentcloud.com/document/product/239/4106?from_cn_redirect=1">Regions and AZs</a>. <strong>Description</strong>: Please specify at least one of <strong>ZoneId</strong> and <strong>ZoneName</strong>.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Number of instance shards. - The shard number should be set to 1 for the standard architecture. - The number of shards can be set to 1, 3, 5, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96, or 128 for the cluster architecture.</p>
         /// </summary>
-        [JsonProperty("RedisShardNum")]
+        [Newtonsoft.Json.JsonProperty("RedisShardNum")]
         public long? RedisShardNum{ get; set; }
 
         /// <summary>
         /// <p>Number of instance replicas. Valid values: 1, 2, 3, 4, and 5.</p>
         /// </summary>
-        [JsonProperty("RedisReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("RedisReplicasNum")]
         public long? RedisReplicasNum{ get; set; }
 
         /// <summary>
         /// <p>Whether replica read-only is supported. For Redis 2.8 standard architecture and CKV standard architecture, this parameter is not required. - true: replica read-only not required. - false: read-only replica supported.</p>
         /// </summary>
-        [JsonProperty("ReplicasReadonly")]
+        [Newtonsoft.Json.JsonProperty("ReplicasReadonly")]
         public bool? ReplicasReadonly{ get; set; }
 
         /// <summary>
         /// <p>Name of the AZ to which the instance belongs. See <a href="https://www.tencentcloud.com/document/product/239/4106?from_cn_redirect=1">Regions and AZs</a>. <strong>Description</strong>: Please specify at least one of <strong>ZoneId</strong> and <strong>ZoneName</strong>.</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>Deployment method. - local: local disk, defaults to local. - cloud: cloud disk. - cdc: dedicated cluster edition.</p>
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
 

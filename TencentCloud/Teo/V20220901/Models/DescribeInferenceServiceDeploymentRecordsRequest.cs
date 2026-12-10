@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInferenceServiceDeploymentRecordsRequest : AbstractModel
+    public class DescribeInferenceServiceDeploymentRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Inference service ID.</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>Sorting field. Valid values: <li>create-time: deployment creation time.</li> Default value: create-time.</p>
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// <p>Sorting method. Valid values: <li>asc: in ascending order;</li><li>desc: in descending order.</li> Default value: desc.</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>Paging offset. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Number of returned entries. Default value: 20. Maximum value: 100.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

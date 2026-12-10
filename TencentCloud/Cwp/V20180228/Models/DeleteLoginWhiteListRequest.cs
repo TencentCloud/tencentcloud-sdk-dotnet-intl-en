@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLoginWhiteListRequest : AbstractModel
+    public class DeleteLoginWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Allowlist ID (maximum 100)</p>
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
 

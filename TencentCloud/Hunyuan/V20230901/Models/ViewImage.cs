@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewImage : AbstractModel
+    public class ViewImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the viewing angle type.
         /// Valid values: back, left, right.
         /// </summary>
-        [JsonProperty("ViewType")]
+        [Newtonsoft.Json.JsonProperty("ViewType")]
         public string ViewType{ get; set; }
 
         /// <summary>
         /// Image Url.
         /// </summary>
-        [JsonProperty("ViewImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ViewImageUrl")]
         public string ViewImageUrl{ get; set; }
 
         /// <summary>
         /// base64 address of the image.
         /// </summary>
-        [JsonProperty("ViewImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ViewImageBase64")]
         public string ViewImageBase64{ get; set; }
 
 

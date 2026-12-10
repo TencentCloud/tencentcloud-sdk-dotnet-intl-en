@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceVO : AbstractModel
+    public class InstanceVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of an instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -44,28 +42,28 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Folder name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string[] InChargeList{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public TaskTypeOpsDto TaskType{ get; set; }
 
         /// <summary>
@@ -113,21 +111,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// * C: CRONTAB_CYCLE
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskCycleType")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleType")]
         public string TaskCycleType{ get; set; }
 
         /// <summary>
         /// Instance data time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// Specifies the limit on the number of retries issued each time a running failure occurs.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public ulong? TryLimit{ get; set; }
 
         /// <summary>
@@ -135,14 +133,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Will be reset to 0 and then recounted when triggered for execution by once again manually rerunning or using a supplementary entry instance and other methods.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// Cumulative running times.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalRunNum")]
+        [Newtonsoft.Json.JsonProperty("TotalRunNum")]
         public ulong? TotalRunNum{ get; set; }
 
         /// <summary>
@@ -153,7 +151,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -2 indicates a non-periodic instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
@@ -169,42 +167,42 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -[2] indicates a success.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public ulong? InstanceState{ get; set; }
 
         /// <summary>
         /// Start time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Operation completion time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Time spent.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
         /// <summary>
         /// Planned scheduling time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SchedulerTime")]
+        [Newtonsoft.Json.JsonProperty("SchedulerTime")]
         public string SchedulerTime{ get; set; }
 
         /// <summary>
         /// Execution resource group ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
@@ -212,7 +210,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupName")]
         public string ExecutorGroupName{ get; set; }
 
 

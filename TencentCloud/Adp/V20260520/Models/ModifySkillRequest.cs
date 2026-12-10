@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySkillRequest : AbstractModel
+    public class ModifySkillRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SkillId</p>
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>Space ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>skill description</p>
         /// </summary>
-        [JsonProperty("DisplayDescription")]
+        [Newtonsoft.Json.JsonProperty("DisplayDescription")]
         public string DisplayDescription{ get; set; }
 
         /// <summary>
         /// <p>skill name</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>skill package file address (zip); importing it triggers new version generation. It must be imported together with SkillVersion and UpdateDescription</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>Icon address</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>skill version number (import together with FileUrl)</p>
         /// </summary>
-        [JsonProperty("SkillVersion")]
+        [Newtonsoft.Json.JsonProperty("SkillVersion")]
         public string SkillVersion{ get; set; }
 
         /// <summary>
         /// <p>Version change description (import together with FileUrl).</p>
         /// </summary>
-        [JsonProperty("UpdateDescription")]
+        [Newtonsoft.Json.JsonProperty("UpdateDescription")]
         public string UpdateDescription{ get; set; }
 
 

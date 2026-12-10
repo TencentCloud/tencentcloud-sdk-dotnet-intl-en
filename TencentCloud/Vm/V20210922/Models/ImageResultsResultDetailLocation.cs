@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageResultsResultDetailLocation : AbstractModel
+    public class ImageResultsResultDetailLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// X-coordinate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// Y-coordinate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
         /// <summary>
         /// Width
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Height
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Rotation angle
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Rotate")]
+        [Newtonsoft.Json.JsonProperty("Rotate")]
         public float? Rotate{ get; set; }
 
 

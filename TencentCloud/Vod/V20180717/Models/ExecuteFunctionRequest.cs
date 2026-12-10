@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteFunctionRequest : AbstractModel
+    public class ExecuteFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Backend interface name invoked.</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>API parameter. The specific parameter format should be coordinated with the backend during the call.</p>
         /// </summary>
-        [JsonProperty("FunctionArg")]
+        [Newtonsoft.Json.JsonProperty("FunctionArg")]
         public string FunctionArg{ get; set; }
 
         /// <summary>
         /// <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether default or newly created), this field must be filled in as the app ID.</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Source context. This is used to pass user request information. The task status change callback returns the value of this field. The maximum length is 1000 characters.</p>
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// <p>Identifier for deduplication. If a request with the same identifier has been sent within the past seven days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Reserved field, used for special purposes.</p>
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

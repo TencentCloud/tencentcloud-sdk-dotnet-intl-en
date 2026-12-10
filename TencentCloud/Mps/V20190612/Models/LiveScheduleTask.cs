@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveScheduleTask : AbstractModel
+    public class LiveScheduleTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Live orchestration task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,32 +33,32 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>PROCESSING: processing</li>
         /// <li>FINISH: completed</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// An error code other than 0 is returned in case of a source exception. Use the error code of the specific task when a value of 0 is returned.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// The corresponding exception message is returned in case of a source exception. If no source exception occurs, use the message of each specific task.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Live stream URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// The task output.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LiveActivityResultSet")]
+        [Newtonsoft.Json.JsonProperty("LiveActivityResultSet")]
         public LiveActivityResult[] LiveActivityResultSet{ get; set; }
 
 

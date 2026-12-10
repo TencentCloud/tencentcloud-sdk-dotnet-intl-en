@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainRequest : AbstractModel
+    public class CreateDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The group ID of the domain. You can view the group information of this domain via the `DescribeDomainGroupList` API.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// Whether the domain is starred. Valid values: yes, no.
         /// </summary>
-        [JsonProperty("IsMark")]
+        [Newtonsoft.Json.JsonProperty("IsMark")]
         public string IsMark{ get; set; }
 
 

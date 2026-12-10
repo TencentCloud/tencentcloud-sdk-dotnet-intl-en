@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimilarQuestionModifySpec : AbstractModel
+    public class SimilarQuestionModifySpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Content of the similar question (required for CREATE and UPDATE)</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>Operation type: 1=create, 2=modify, 3=delete<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>MODIFY_ACTION_UNKNOWN</td><td>0</td><td></td></tr><tr><td>MODIFY_ACTION_CREATE</td><td>1</td><td>Create</td></tr><tr><td>MODIFY_ACTION_UPDATE</td><td>2</td><td>Modify</td></tr><tr><td>MODIFY_ACTION_DELETE</td><td>3</td><td>Delete</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("ModifyAction")]
+        [Newtonsoft.Json.JsonProperty("ModifyAction")]
         public long? ModifyAction{ get; set; }
 
         /// <summary>
         /// <p>Similar question ID (required for UPDATE and DELETE)</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionId")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionId")]
         public string SimilarQuestionId{ get; set; }
 
 

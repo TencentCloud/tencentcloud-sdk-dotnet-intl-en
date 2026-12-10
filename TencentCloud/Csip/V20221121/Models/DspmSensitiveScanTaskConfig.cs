@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmSensitiveScanTaskConfig : AbstractModel
+    public class DspmSensitiveScanTaskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is a scheduled task
         /// </summary>
-        [JsonProperty("IsScheduled")]
+        [Newtonsoft.Json.JsonProperty("IsScheduled")]
         public bool? IsScheduled{ get; set; }
 
         /// <summary>
         /// Scheduling cycle configuration
         /// </summary>
-        [JsonProperty("ScheduleConfig")]
+        [Newtonsoft.Json.JsonProperty("ScheduleConfig")]
         public DspmScheduleConfig ScheduleConfig{ get; set; }
 
         /// <summary>
         /// Whether to scan now
         /// </summary>
-        [JsonProperty("IsRunAtOnce")]
+        [Newtonsoft.Json.JsonProperty("IsRunAtOnce")]
         public bool? IsRunAtOnce{ get; set; }
 
 

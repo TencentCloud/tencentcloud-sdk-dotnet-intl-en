@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageAnimateJobRequest : AbstractModel
+    public class DescribeImageAnimateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

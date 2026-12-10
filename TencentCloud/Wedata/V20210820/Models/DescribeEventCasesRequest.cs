@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventCasesRequest : AbstractModel
+    public class DescribeEventCasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -36,44 +34,44 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - Not Expired: consuming
         /// - All: all
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Event name
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         [System.Obsolete]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Event Segmentation Type
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// Event Broadcast Type
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         [System.Obsolete]
         public string EventBroadcastType{ get; set; }
 
@@ -84,68 +82,68 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - Pending Consumption: ACTIVE
         /// - Consuming: CONSUMING
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         [System.Obsolete]
         public string Status{ get; set; }
 
         /// <summary>
         /// Minimum Creation Time of Event Instance
         /// </summary>
-        [JsonProperty("CreationTimeStart")]
+        [Newtonsoft.Json.JsonProperty("CreationTimeStart")]
         public string CreationTimeStart{ get; set; }
 
         /// <summary>
         /// Maximum Creation Time of Event Instance
         /// </summary>
-        [JsonProperty("CreationTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreationTimeEnd")]
         public string CreationTimeEnd{ get; set; }
 
         /// <summary>
         /// Minimum Trigger Time of Event Instance
         /// </summary>
-        [JsonProperty("EventTriggeredTimeStart")]
+        [Newtonsoft.Json.JsonProperty("EventTriggeredTimeStart")]
         public string EventTriggeredTimeStart{ get; set; }
 
         /// <summary>
         /// Maximum Trigger Time of Event Instance
         /// </summary>
-        [JsonProperty("EventTriggeredTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("EventTriggeredTimeEnd")]
         public string EventTriggeredTimeEnd{ get; set; }
 
         /// <summary>
         /// Minimum Consumption Time of Event Instance
         /// </summary>
-        [JsonProperty("LogTimeStart")]
+        [Newtonsoft.Json.JsonProperty("LogTimeStart")]
         public string LogTimeStart{ get; set; }
 
         /// <summary>
         /// Maximum Consumption Time of Event Instance
         /// </summary>
-        [JsonProperty("LogTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("LogTimeEnd")]
         public string LogTimeEnd{ get; set; }
 
         /// <summary>
         /// Event Instance Data Timestamp
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// Event Instance Validity Period
         /// </summary>
-        [JsonProperty("TimeToLive")]
+        [Newtonsoft.Json.JsonProperty("TimeToLive")]
         public string TimeToLive{ get; set; }
 
         /// <summary>
         /// Sort Fields
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// Sorting Order
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
 

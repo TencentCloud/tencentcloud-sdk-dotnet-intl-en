@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConfig : AbstractModel
+    public class HealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: enable.
         /// - **false**: not enabled.
         /// </summary>
-        [JsonProperty("HealthCheckEnabled")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckEnabled")]
         public bool? HealthCheckEnabled{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 	- **"0-99"**
         /// > This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP**, **HTTPS**, **GRPC**, or **GRPCS**.
         /// </summary>
-        [JsonProperty("HealthCheckCodes")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckCodes")]
         public string[] HealthCheckCodes{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Value range: **2**-**10**.
         /// Default value: **2**.
         /// </summary>
-        [JsonProperty("HealthCheckHealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHealthyThreshold")]
         public ulong? HealthCheckHealthyThreshold{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// -En dash (-) cannot appear at the beginning or end.
         /// >This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP**, **HTTPS**, **GRPC**, or **GRPCS**.
         /// </summary>
-        [JsonProperty("HealthCheckHost")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHost")]
         public string HealthCheckHost{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **HTTP1.0** 
         /// > This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP** or **HTTPS**.
         /// </summary>
-        [JsonProperty("HealthCheckHttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHttpVersion")]
         public string HealthCheckHttpVersion{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Valid values: **2**-**300**.
         /// Default value: **5**.
         /// </summary>
-        [JsonProperty("HealthCheckInterval")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckInterval")]
         public ulong? HealthCheckInterval{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **HEAD** (default value)
         /// > This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP** or **HTTPS**.
         /// </summary>
-        [JsonProperty("HealthCheckMethod")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckMethod")]
         public string HealthCheckMethod{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Length: 1–80 characters. Only letters, digits, characters `-/.%?#&=` and extended characters `_;~!()*[]@$^:',+` can be used. The URL must start with a forward slash (/).
         /// > The forwarding rule path parameter takes effect only when **HealthCheckProtocol** is set to **HTTP**, **HTTPS**, **GRPC**, or **GRPCS**.
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// Default value: **0**, which indicates the backend server port.
         /// </summary>
-        [JsonProperty("HealthCheckPort")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPort")]
         public ulong? HealthCheckPort{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **GRPC**: Check whether the server application is healthy by sending a POST request.
         /// - **GRPCS**: Send a POST request to check whether the server application is healthy.
         /// </summary>
-        [JsonProperty("HealthCheckProtocol")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckProtocol")]
         public string HealthCheckProtocol{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Valid values: **2**-**60**.
         /// Default value: **2**.
         /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
         public ulong? HealthCheckTimeout{ get; set; }
 
         /// <summary>
@@ -137,7 +135,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Value range: **2**-**10**.
         /// Default value: **2**.
         /// </summary>
-        [JsonProperty("HealthCheckUnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckUnhealthyThreshold")]
         public ulong? HealthCheckUnhealthyThreshold{ get; set; }
 
 

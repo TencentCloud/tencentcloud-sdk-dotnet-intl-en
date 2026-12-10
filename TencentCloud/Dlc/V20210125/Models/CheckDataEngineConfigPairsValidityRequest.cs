@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDataEngineConfigPairsValidityRequest : AbstractModel
+    public class CheckDataEngineConfigPairsValidityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the minor version of the engine
         /// </summary>
-        [JsonProperty("ChildImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ChildImageVersionId")]
         public string ChildImageVersionId{ get; set; }
 
         /// <summary>
         /// User-defined parameters
         /// </summary>
-        [JsonProperty("DataEngineConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigPairs")]
         public DataEngineConfigPair[] DataEngineConfigPairs{ get; set; }
 
         /// <summary>
         /// ID of the major version of the engine. If there is the ID of the minor version, only the ID of the minor version needs to be input. If not, the latest ID of the minor version under the major version will be acquired.
         /// </summary>
-        [JsonProperty("ImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionId")]
         public string ImageVersionId{ get; set; }
 
 

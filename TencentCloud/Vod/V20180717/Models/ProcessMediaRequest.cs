@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessMediaRequest : AbstractModel
+    public class ProcessMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Media file ID, the globally unique identifier of the file in VOD, assigned by the VOD backend after successful upload. You can get this field in the <a href="https://www.tencentcloud.com/document/product/266/7830?from_cn_redirect=1">video upload completion event notification</a> or the <a href="https://console.cloud.tencent.com/vod/media">VOD console</a>.<br>Either FileId or MediaStoragePath must be provided.</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>Storage path of the media.<br>Only sub-apps in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> can initiate tasks through MediaStoragePath.<br>Either FileId or MediaStoragePath must be provided.</p>
         /// </summary>
-        [JsonProperty("MediaStoragePath")]
+        [Newtonsoft.Json.JsonProperty("MediaStoragePath")]
         public string MediaStoragePath{ get; set; }
 
         /// <summary>
         /// <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Video processing type task parameters.</p>
         /// </summary>
-        [JsonProperty("MediaProcessTask")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessTask")]
         public MediaProcessTaskInput MediaProcessTask{ get; set; }
 
         /// <summary>
         /// <p>Audio and video content review type task parameters *.<br><font color="red">* Not recommended for use</font>. Recommended for use: <a href="https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1">audio and video moderation (ReviewAudioVideo)</a> or <a href="https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1">image moderation (ReviewImage)</a>.</p>
         /// </summary>
-        [JsonProperty("AiContentReviewTask")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the audio and video content analysis task.</p>
         /// </summary>
-        [JsonProperty("AiAnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
         /// <p>Audio/video content recognition type task parameter.</p>
         /// </summary>
-        [JsonProperty("AiRecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTask")]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
         /// <p>Priority of the task flow. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p>
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
         /// <summary>
         /// <p>Task flow status change notification mode. Valid values are Finish, Change, and None. If this is not specified, the default value is Finish.</p>
         /// </summary>
-        [JsonProperty("TasksNotifyMode")]
+        [Newtonsoft.Json.JsonProperty("TasksNotifyMode")]
         public string TasksNotifyMode{ get; set; }
 
         /// <summary>
         /// <p>Source context. This is used to pass user request information. The task status change callback returns the value of this field. The maximum length is 1000 characters.</p>
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// <p>Identifier for deduplication. If a request with the same identifier has been sent within the past three days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Reserved field, used for special purpose.</p>
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// <p>Valid when FileID is empty. Pull the Url to generate a new media asset and a new FileID. Media processing products will be affiliated products of the new media asset.</p><p>Note: Storage fees will occur for the new media asset.</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>The media processing transcoding result is output as a standalone media asset. Enabling this option will output the product as a standalone media asset and generate a brand new FileID. Currently, only TranscodeTask transcoding tasks support output as a standalone media asset.</p><p>Enumeration values:</p><ul><li>ON: enable</li><li>OFF: disable</li></ul><p>Default value: OFF</p><p>Note: New media assets incur storage fees. This option does not currently support enabling for video opening/closing credits, traceable watermark, and other features in transcoding tasks.</p>
         /// </summary>
-        [JsonProperty("OutputAsIndependentMedia")]
+        [Newtonsoft.Json.JsonProperty("OutputAsIndependentMedia")]
         public string OutputAsIndependentMedia{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralAIGC : AbstractModel
+    public class CloneViralAIGC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Video duration</p><p>Range: [4, 15]</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>Aspect ratio. Options: 16:9/4:3/1:1/3:4/9:16/21:9/adaptive</p>
         /// </summary>
-        [JsonProperty("AspectRatio")]
+        [Newtonsoft.Json.JsonProperty("AspectRatio")]
         public string AspectRatio{ get; set; }
 
         /// <summary>
         /// <p>Resolution. Supports 720p (default)/1080p/2k/4k</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>Model tier. flagship (default), standard</p>
         /// </summary>
-        [JsonProperty("ModelTier")]
+        [Newtonsoft.Json.JsonProperty("ModelTier")]
         public string ModelTier{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ArchitectureInfo : AbstractModel
+    public class ArchitectureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Architecture type.</p>
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// <p>Architecture type name.</p>
         /// </summary>
-        [JsonProperty("ArchitectureName")]
+        [Newtonsoft.Json.JsonProperty("ArchitectureName")]
         public string ArchitectureName{ get; set; }
 
         /// <summary>
         /// <p>Architecture type display order.</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// <p>Instance specification families included in the architecture.</p>
         /// </summary>
-        [JsonProperty("InstanceFamilies")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilies")]
         public string[] InstanceFamilies{ get; set; }
 
 

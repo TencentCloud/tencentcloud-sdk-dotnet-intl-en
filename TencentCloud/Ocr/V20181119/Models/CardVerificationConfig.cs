@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CardVerificationConfig : AbstractModel
+    public class CardVerificationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to perform card field recognition, true by default</p>
         /// </summary>
-        [JsonProperty("EnableRecognition")]
+        [Newtonsoft.Json.JsonProperty("EnableRecognition")]
         public bool? EnableRecognition{ get; set; }
 
         /// <summary>
         /// <p>Whether to perform quality detection (blurry/reflective/incomplete border/obstruction). false by default</p>
         /// </summary>
-        [JsonProperty("EnableQualityCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableQualityCheck")]
         public bool? EnableQualityCheck{ get; set; }
 
         /// <summary>
         /// <p>Whether to perform tampering detection (PS/synthesis/electronic). false by default</p>
         /// </summary>
-        [JsonProperty("EnableTamperCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableTamperCheck")]
         public bool? EnableTamperCheck{ get; set; }
 
         /// <summary>
         /// <p>Whether to perform photocopy detection. false by default</p>
         /// </summary>
-        [JsonProperty("EnableCopyCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableCopyCheck")]
         public bool? EnableCopyCheck{ get; set; }
 
         /// <summary>
         /// <p>Whether to perform rephotography detection. false by default</p>
         /// </summary>
-        [JsonProperty("EnableRecaptureCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableRecaptureCheck")]
         public bool? EnableRecaptureCheck{ get; set; }
 
         /// <summary>
         /// <p>Whether to perform format validation (dependent recognition). false by default</p>
         /// </summary>
-        [JsonProperty("EnableFormatCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableFormatCheck")]
         public bool? EnableFormatCheck{ get; set; }
 
         /// <summary>
         /// <p>Whether to perform both sides consistency check (dependent on recognition), false by default</p>
         /// </summary>
-        [JsonProperty("EnableConsistencyCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableConsistencyCheck")]
         public bool? EnableConsistencyCheck{ get; set; }
 
 

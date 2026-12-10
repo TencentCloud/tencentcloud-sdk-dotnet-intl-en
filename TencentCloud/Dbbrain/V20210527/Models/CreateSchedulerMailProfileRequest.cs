@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSchedulerMailProfileRequest : AbstractModel
+    public class CreateSchedulerMailProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value range: 1-7, representing Monday to Sunday respectively.
         /// </summary>
-        [JsonProperty("WeekConfiguration")]
+        [Newtonsoft.Json.JsonProperty("WeekConfiguration")]
         public long?[] WeekConfiguration{ get; set; }
 
         /// <summary>
         /// Email configuration.
         /// </summary>
-        [JsonProperty("ProfileInfo")]
+        [Newtonsoft.Json.JsonProperty("ProfileInfo")]
         public ProfileInfo ProfileInfo{ get; set; }
 
         /// <summary>
         /// Configuration name, which needs to be unique. For scheduled task emails, the name should be in the format of "scheduler_" + {instanceId}, such as "schduler_cdb-test".
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
         /// <summary>
         /// ID of the instance for which to configure subscription.
         /// </summary>
-        [JsonProperty("BindInstanceId")]
+        [Newtonsoft.Json.JsonProperty("BindInstanceId")]
         public string BindInstanceId{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TDSQL-C for MySQL). Default value: `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

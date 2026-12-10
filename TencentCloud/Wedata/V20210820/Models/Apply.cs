@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Apply : AbstractModel
+    public class Apply : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Applicant ID
         /// </summary>
-        [JsonProperty("ApplicantId")]
+        [Newtonsoft.Json.JsonProperty("ApplicantId")]
         public string ApplicantId{ get; set; }
 
         /// <summary>
         /// Applicant Name
         /// </summary>
-        [JsonProperty("ApplicantName")]
+        [Newtonsoft.Json.JsonProperty("ApplicantName")]
         public string ApplicantName{ get; set; }
 
         /// <summary>
         /// Approval Remarks
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Approval Category Key
         /// </summary>
-        [JsonProperty("ApproveClassification")]
+        [Newtonsoft.Json.JsonProperty("ApproveClassification")]
         public string ApproveClassification{ get; set; }
 
         /// <summary>
         /// Approval Form ID
         /// </summary>
-        [JsonProperty("ApproveId")]
+        [Newtonsoft.Json.JsonProperty("ApproveId")]
         public string ApproveId{ get; set; }
 
         /// <summary>
         /// Approval Type Key
         /// </summary>
-        [JsonProperty("ApproveType")]
+        [Newtonsoft.Json.JsonProperty("ApproveType")]
         public string ApproveType{ get; set; }
 
         /// <summary>
         /// Application Reason
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Creation Time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Approval Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
         /// <summary>
         /// Approval Category Name
         /// </summary>
-        [JsonProperty("ApproveClassificationName")]
+        [Newtonsoft.Json.JsonProperty("ApproveClassificationName")]
         public string ApproveClassificationName{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Approval Type Name
         /// </summary>
-        [JsonProperty("ApproveTypeName")]
+        [Newtonsoft.Json.JsonProperty("ApproveTypeName")]
         public string ApproveTypeName{ get; set; }
 
         /// <summary>
         /// Approval Exception or Failure Information
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// Apply for Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ApplyName")]
+        [Newtonsoft.Json.JsonProperty("ApplyName")]
         public string ApplyName{ get; set; }
 
         /// <summary>
         /// Approver ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ApproverId")]
+        [Newtonsoft.Json.JsonProperty("ApproverId")]
         public string ApproverId{ get; set; }
 
         /// <summary>
         /// Approver Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ApproverName")]
+        [Newtonsoft.Json.JsonProperty("ApproverName")]
         public string ApproverName{ get; set; }
 
         /// <summary>
         /// Project for Approval
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ApproveProjectName")]
+        [Newtonsoft.Json.JsonProperty("ApproveProjectName")]
         public string ApproveProjectName{ get; set; }
 
 

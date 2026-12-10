@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetAppCountRequest : AbstractModel
+    public class DescribeAssetAppCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Search criteria: Search for processes of all software whose names contain Name and return a list.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

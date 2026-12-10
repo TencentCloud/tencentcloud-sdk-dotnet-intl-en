@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulExportJobRequest : AbstractModel
+    public class CreateVulExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// Export field
         /// </summary>
-        [JsonProperty("ExportField")]
+        [Newtonsoft.Json.JsonProperty("ExportField")]
         public string[] ExportField{ get; set; }
 
         /// <summary>
         /// Number of results to be returned. Default value: `10000`. Maximum value: `10000`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Filter
         /// <li>ComponentName- String - Required: No - Image component name</li><li>ComponentVersion- String - Required: No - Image component version</li><li>ComponentType- String - Required: No - Image component type</li><li>VulLevel- String - Required: No - Vulnerability severity</li><li>HasVul- String - Required: No - Whether there is a vulnerability. Valid values: `true` (yes); `false` (no). If `ComponentName` is not passed in or is `ALL`, it indicates all.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting field
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// Sorting order. Valid values: `desc`, `asc`.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

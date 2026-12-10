@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TeamAdminUserInfo : AbstractModel
+    public class TeamAdminUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Admin user ID.</p>
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// <p>Admin user account.</p>
         /// </summary>
-        [JsonProperty("AdminUserAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminUserAccount")]
         public string AdminUserAccount{ get; set; }
 
         /// <summary>
         /// <p>Admin username.</p>
         /// </summary>
-        [JsonProperty("AdminUserName")]
+        [Newtonsoft.Json.JsonProperty("AdminUserName")]
         public string AdminUserName{ get; set; }
 
 

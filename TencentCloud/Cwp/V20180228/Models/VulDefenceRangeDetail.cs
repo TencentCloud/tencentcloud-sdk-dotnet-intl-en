@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefenceRangeDetail : AbstractModel
+    public class VulDefenceRangeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Vulnerability level. 1: low-risk; 2: medium-risk; 3: high-risk; 4: critical.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
         /// cve id
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// Release time
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// Status. 0: defending; 1: allowlisted. It indicates that the vulnerability is included in an allowlist, which may not be a global allowlist.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventConsumeTasksRequest : AbstractModel
+    public class DescribeEventConsumeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event Instance ID
         /// </summary>
-        [JsonProperty("EventCaseId")]
+        [Newtonsoft.Json.JsonProperty("EventCaseId")]
         public string EventCaseId{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

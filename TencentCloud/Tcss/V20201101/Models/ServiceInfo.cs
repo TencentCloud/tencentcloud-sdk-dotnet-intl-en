@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceInfo : AbstractModel
+    public class ServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// Server IP
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// Service name, such as `nginx` and `redis`
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Account
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// Listened port
         /// </summary>
-        [JsonProperty("Listen")]
+        [Newtonsoft.Json.JsonProperty("Listen")]
         public string[] Listen{ get; set; }
 
         /// <summary>
         /// Configuration
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// Number of associated processes
         /// </summary>
-        [JsonProperty("ProcessCnt")]
+        [Newtonsoft.Json.JsonProperty("ProcessCnt")]
         public ulong? ProcessCnt{ get; set; }
 
         /// <summary>
         /// Access log
         /// </summary>
-        [JsonProperty("AccessLog")]
+        [Newtonsoft.Json.JsonProperty("AccessLog")]
         public string AccessLog{ get; set; }
 
         /// <summary>
         /// Error log
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string ErrorLog{ get; set; }
 
         /// <summary>
         /// Data directory
         /// </summary>
-        [JsonProperty("DataPath")]
+        [Newtonsoft.Json.JsonProperty("DataPath")]
         public string DataPath{ get; set; }
 
         /// <summary>
         /// Web directory
         /// </summary>
-        [JsonProperty("WebRoot")]
+        [Newtonsoft.Json.JsonProperty("WebRoot")]
         public string WebRoot{ get; set; }
 
         /// <summary>
         /// ID of the associated process
         /// </summary>
-        [JsonProperty("Pids")]
+        [Newtonsoft.Json.JsonProperty("Pids")]
         public ulong?[] Pids{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `app`, `web`, `db`.
         /// </summary>
-        [JsonProperty("MainType")]
+        [Newtonsoft.Json.JsonProperty("MainType")]
         public string MainType{ get; set; }
 
         /// <summary>
         /// Execution file
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// Service command line parameter
         /// </summary>
-        [JsonProperty("Parameter")]
+        [Newtonsoft.Json.JsonProperty("Parameter")]
         public string Parameter{ get; set; }
 
         /// <summary>
         /// Container ID
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Public IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// Pod IP
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// Pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// UID of the super node
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
 

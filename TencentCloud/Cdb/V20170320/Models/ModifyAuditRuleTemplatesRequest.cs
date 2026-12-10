@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAuditRuleTemplatesRequest : AbstractModel
+    public class ModifyAuditRuleTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audit rule template ID, which can be obtained through the [DescribeAuditRuleTemplates](https://www.tencentcloud.com/document/api/236/101811?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RuleTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateIds")]
         public string[] RuleTemplateIds{ get; set; }
 
         /// <summary>
         /// Modified audit rule.
         /// </summary>
-        [JsonProperty("RuleFilters")]
+        [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public RuleFilters[] RuleFilters{ get; set; }
 
         /// <summary>
         /// Modified rule template name.
         /// </summary>
-        [JsonProperty("RuleTemplateName")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateName")]
         public string RuleTemplateName{ get; set; }
 
         /// <summary>
         /// Modified rule template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Alarm level. Valid values: 1 - Low risk, 2 - Medium risk, 3 - High risk.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Alarm policy. Valid values: 0 - Alarm disabled, 1 - Alarm enabled.
         /// </summary>
-        [JsonProperty("AlarmPolicy")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public ulong? AlarmPolicy{ get; set; }
 
 

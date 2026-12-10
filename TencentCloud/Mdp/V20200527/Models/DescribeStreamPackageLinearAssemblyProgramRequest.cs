@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageLinearAssemblyProgramRequest : AbstractModel
+    public class DescribeStreamPackageLinearAssemblyProgramRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// program id.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

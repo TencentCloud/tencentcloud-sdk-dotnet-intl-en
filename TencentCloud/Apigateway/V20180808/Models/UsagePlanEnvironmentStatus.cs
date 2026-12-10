@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsagePlanEnvironmentStatus : AbstractModel
+    public class UsagePlanEnvironmentStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of environments of the service bound to usage plan.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Environment status of services bound to usage plan.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentList")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentList")]
         public UsagePlanEnvironment[] EnvironmentList{ get; set; }
 
 

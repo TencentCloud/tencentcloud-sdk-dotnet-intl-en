@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSSmartErasePrivacyConfig : AbstractModel
+    public class MPSSmartErasePrivacyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Privacy protection removal method.</p><p>Enumeration values:</p><ul><li>blur: Blurry</li><li>mosaic: Mosaic</li></ul>
         /// </summary>
-        [JsonProperty("PrivacyModel")]
+        [Newtonsoft.Json.JsonProperty("PrivacyModel")]
         public string PrivacyModel{ get; set; }
 
         /// <summary>
         /// <p>Privacy protection objective (during use in API Explorer, no need to import an array; just add the corresponding item and fill in the value).</p><p>Enumeration values:</p><ul><li>face: human face</li><li>plate: license plate</li></ul>
         /// </summary>
-        [JsonProperty("PrivacyTargets")]
+        [Newtonsoft.Json.JsonProperty("PrivacyTargets")]
         public string[] PrivacyTargets{ get; set; }
 
 

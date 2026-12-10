@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficPackagesRequest : AbstractModel
+    public class DescribeTrafficPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic package IDs. Multiple values can be used.
         /// </summary>
-        [JsonProperty("TrafficPackageIds")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageIds")]
         public string[] TrafficPackageIds{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li> `traffic-package-name` - String - Optional - Filter by the traffic package name. Fuzzy match is not supported.</li>
         /// <li> `status` - String - Optional - Filter by the traffic package status. Values: [AVAILABLE|EXPIRED|EXHAUSTED].</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ name
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// AZ description
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// AZ ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// AZ status: AVAILABLE or UNAVAILABLE AVAILABLE means the AZ is available while UNAVAILABLE means the AZ is unavailable.
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public string ZoneState{ get; set; }
 
 

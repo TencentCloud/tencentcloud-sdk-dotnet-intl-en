@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLiveInputsRequest : AbstractModel
+    public class DescribeStreamLiveInputsRequest : TencentCloud.Common.AbstractModel
     {
         
 

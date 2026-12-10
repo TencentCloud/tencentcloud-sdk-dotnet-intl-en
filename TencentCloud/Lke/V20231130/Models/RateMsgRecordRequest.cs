@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateMsgRecordRequest : AbstractModel
+    public class RateMsgRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application appkey.
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
         /// <summary>
         /// Message ID.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 1: like; 2: dislike.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// Reason.
         /// </summary>
-        [JsonProperty("Reasons")]
+        [Newtonsoft.Json.JsonProperty("Reasons")]
         public string[] Reasons{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBSArchiveLogsRequest : AbstractModel
+    public class DescribeDBSArchiveLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Logging ID</p>
         /// </summary>
-        [JsonProperty("ArchiveLogId")]
+        [Newtonsoft.Json.JsonProperty("ArchiveLogId")]
         public long? ArchiveLogId{ get; set; }
 
         /// <summary>
         /// <p>End time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Backup status: pending, running, success, failed</p>
         /// </summary>
-        [JsonProperty("FilterStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterStatus")]
         public string FilterStatus{ get; set; }
 
         /// <summary>
         /// <p>Limit on number</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Sorting field, enumerate: StartTime, EndTime, ExpiredTime, FileSize, BackupDuration</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>Sorting method: ASC: sequential, DESC: reverse</p>
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

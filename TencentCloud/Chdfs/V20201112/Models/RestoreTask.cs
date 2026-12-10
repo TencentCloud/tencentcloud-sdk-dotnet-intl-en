@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreTask : AbstractModel
+    public class RestoreTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Restoration task ID
         /// </summary>
-        [JsonProperty("RestoreTaskId")]
+        [Newtonsoft.Json.JsonProperty("RestoreTaskId")]
         public ulong? RestoreTaskId{ get; set; }
 
         /// <summary>
         /// Restoration task file path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// Restoration task type (`1`: standard; `2`: expedited; `3`: bulk, with only the expedited type available currently)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Validity period (in days) of the temporary copy generated during restoration
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong? Days{ get; set; }
 
         /// <summary>
         /// Restoration task status (1: binding file; 2: file binding completed; 3: restoring file; 4: file restoration completed)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

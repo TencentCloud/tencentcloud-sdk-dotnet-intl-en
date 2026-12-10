@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUsersResponse : AbstractModel
+    public class ListUsersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of users returned for the query.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserList")]
+        [Newtonsoft.Json.JsonProperty("UserList")]
         public UserInformation[] UserList{ get; set; }
 
         /// <summary>
         /// Total number of users returned for the query, which will be returned only when the `IncludeTotal` input parameter is set to `true`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

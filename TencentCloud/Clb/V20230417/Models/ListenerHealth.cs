@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerHealth : AbstractModel
+    public class ListenerHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// listener name
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// Listener protocol
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Listener port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// List of forwarding rules of the listener
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RuleHealth[] Rules{ get; set; }
 
 

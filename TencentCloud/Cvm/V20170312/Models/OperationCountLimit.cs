@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationCountLimit : AbstractModel
+    public class OperationCountLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance operation. Valid values: <br><li>`INSTANCE_DEGRADE`: downgrade an instance<br><li>`INTERNET_CHARGE_TYPE_CHANGE`: modify the billing plan of the network connection
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Number of operations already performed. If it returns `-1`, it means there is no limit on the times of the operation.
         /// </summary>
-        [JsonProperty("CurrentCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentCount")]
         public long? CurrentCount{ get; set; }
 
         /// <summary>
         /// Maximum number of times you can perform an operation. If it returns `-1`, it means there is no limit on the times of the operation. If it returns `0`, it means that configuration modification is not supported.
         /// </summary>
-        [JsonProperty("LimitCount")]
+        [Newtonsoft.Json.JsonProperty("LimitCount")]
         public long? LimitCount{ get; set; }
 
 

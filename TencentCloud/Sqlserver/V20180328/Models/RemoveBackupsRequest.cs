@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveBackupsRequest : AbstractModel
+    public class RemoveBackupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. For example, mssql-j8kv137v.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backup names to be deleted. Backup names can be obtained through the FileName field of the DescribeBackups API. The number of backups for batch deletion in a single request should not exceed 10. This field is required when the values of StartTime and EndTime are null.
         /// </summary>
-        [JsonProperty("BackupNames")]
+        [Newtonsoft.Json.JsonProperty("BackupNames")]
         public string[] BackupNames{ get; set; }
 
         /// <summary>
         /// Start time for batch deletion of manual backups. This field is required when the value of BackupNames is null.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Deadline for batch deletion of manual backups. This field is required when the value of BackupNames is null.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgIdentity : AbstractModel
+    public class OrgIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity ID.
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public long? IdentityId{ get; set; }
 
         /// <summary>
         /// Identity name.
         /// </summary>
-        [JsonProperty("IdentityAliasName")]
+        [Newtonsoft.Json.JsonProperty("IdentityAliasName")]
         public string IdentityAliasName{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Identity policy.
         /// </summary>
-        [JsonProperty("IdentityPolicy")]
+        [Newtonsoft.Json.JsonProperty("IdentityPolicy")]
         public IdentityPolicy[] IdentityPolicy{ get; set; }
 
         /// <summary>
         /// Identity type. 1: preset; 2: custom.
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public ulong? IdentityType{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

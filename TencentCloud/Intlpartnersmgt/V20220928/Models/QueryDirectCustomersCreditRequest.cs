@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDirectCustomersCreditRequest : AbstractModel
+    public class QueryDirectCustomersCreditRequest : TencentCloud.Common.AbstractModel
     {
         
 

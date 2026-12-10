@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxyGroupListRequest : AbstractModel
+    public class DescribeProxyGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset. The default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. The default value is 20. The maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0: default project
         /// Other values: specified project
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
@@ -51,14 +49,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `RealServerRegion` - String - Required: No - Filter by origin server region. You can also check the value of `RegionId` returned by the `DescribeDestRegions` API.
         /// `PackageType` - String - Required: No - Filter by type of connection groups, which can be `Thunder` (general connection group) or `Accelerator` (silver connection group).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Tag list. If this field exists, the list of the resources with the tag will be pulled.
         /// It supports up to 5 tags. If there are two or more tags, the connection groups tagged any of them will be pulled.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
 

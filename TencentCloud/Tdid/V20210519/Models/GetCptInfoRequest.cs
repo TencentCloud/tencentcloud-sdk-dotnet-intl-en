@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCptInfoRequest : AbstractModel
+    public class GetCptInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The claim protocol type (CPT) index.
         /// </summary>
-        [JsonProperty("CptIndex")]
+        [Newtonsoft.Json.JsonProperty("CptIndex")]
         public ulong? CptIndex{ get; set; }
 
 

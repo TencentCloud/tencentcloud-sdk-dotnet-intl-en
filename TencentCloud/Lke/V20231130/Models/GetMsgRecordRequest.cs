@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMsgRecordRequest : AbstractModel
+    public class GetMsgRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Session ID.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Application AppKey. When Type=5 [API Visitor], this field is required. </br> How to obtain it: </br> 1. After the application is released, obtain it at [Application Page]-[Release Management]-[Call Information]-[API Management]. </br> 2. Refer to item 2 in https://cloud.tencent.com/document/product/1759/109469.
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
         /// <summary>
         /// Scenario, experience: 1; formal: 2.
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public ulong? Scene{ get; set; }
 
         /// <summary>
         /// Last record ID. Retrieve messages in reverse order. You can only select either MidRecordId or LastRecordId.
         /// </summary>
-        [JsonProperty("LastRecordId")]
+        [Newtonsoft.Json.JsonProperty("LastRecordId")]
         public string LastRecordId{ get; set; }
 
         /// <summary>
         /// If this value is input, it means pulling a total of count message records before and after the record ID. You can only select either MidRecordId or LastRecordId.
         /// </summary>
-        [JsonProperty("MidRecordId")]
+        [Newtonsoft.Json.JsonProperty("MidRecordId")]
         public string MidRecordId{ get; set; }
 
 

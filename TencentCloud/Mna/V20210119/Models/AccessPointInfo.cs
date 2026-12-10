@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessPointInfo : AbstractModel
+    public class AccessPointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access point operator.</p>
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// <p>Endpoint address.</p>
         /// </summary>
-        [JsonProperty("PublicAddr")]
+        [Newtonsoft.Json.JsonProperty("PublicAddr")]
         public string PublicAddr{ get; set; }
 
         /// <summary>
         /// <p>Access point region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Access point region.</p>
         /// </summary>
-        [JsonProperty("BigArea")]
+        [Newtonsoft.Json.JsonProperty("BigArea")]
         public string BigArea{ get; set; }
 
         /// <summary>
         /// <p>Whether the access point is available.</p><p>Enumeration value:</p><ul><li>true: The access point is available.</li><li>false: The access point is unavailable.</li></ul>
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("GwGroupId")]
+        [Newtonsoft.Json.JsonProperty("GwGroupId")]
         public string GwGroupId{ get; set; }
 
 

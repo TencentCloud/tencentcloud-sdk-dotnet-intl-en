@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BandwidthPackageBillBandwidth : AbstractModel
+    public class BandwidthPackageBillBandwidth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current billable usage, in Mbps
         /// </summary>
-        [JsonProperty("BandwidthUsage")]
+        [Newtonsoft.Json.JsonProperty("BandwidthUsage")]
         public float? BandwidthUsage{ get; set; }
 
 

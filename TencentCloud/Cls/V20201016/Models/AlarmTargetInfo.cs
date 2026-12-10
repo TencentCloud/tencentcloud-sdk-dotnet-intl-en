@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmTargetInfo : AbstractModel
+    public class AlarmTargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Logset name
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Log topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Query statement
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Monitoring object number
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public long? Number{ get; set; }
 
         /// <summary>
         /// Offset of the query start time from the alarm execution time in minutes. The value cannot be positive. Value range: -1440–0.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public long? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// Offset of the query end time from the alarm execution time in minutes. The value cannot be positive and must be greater than `StartTimeOffset`. Value range: -1440–0.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public long? EndTimeOffset{ get; set; }
 
         /// <summary>
@@ -77,14 +75,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 0: Lucene syntax; 1: CQL syntax.
         /// For detailed explanation, refer to <a href="https://www.tencentcloud.com/document/product/614/47044?from_cn_redirect=1#RetrievesConditionalRules" target="_blank">Retrieve Syntax Rules</a>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// Topic type.
         /// 0: log topic; 1: metric topic
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public ulong? BizType{ get; set; }
 
 

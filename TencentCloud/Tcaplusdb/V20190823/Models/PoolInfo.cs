@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoolInfo : AbstractModel
+    public class PoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("PoolUid")]
+        [Newtonsoft.Json.JsonProperty("PoolUid")]
         public long? PoolUid{ get; set; }
 
         /// <summary>
         /// Whether IPv6 is supported
         /// </summary>
-        [JsonProperty("Ipv6Enable")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Enable")]
         public long? Ipv6Enable{ get; set; }
 
         /// <summary>
         /// Remaining available cluster resources
         /// </summary>
-        [JsonProperty("AvailableAppCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableAppCount")]
         public long? AvailableAppCount{ get; set; }
 
         /// <summary>
         /// The list of machines at the storage layer (tcapsvr)
         /// </summary>
-        [JsonProperty("ServerList")]
+        [Newtonsoft.Json.JsonProperty("ServerList")]
         public ServerMachineInfo[] ServerList{ get; set; }
 
         /// <summary>
         /// The list of machines at the access layer (tcaproxy)
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public ProxyMachineInfo[] ProxyList{ get; set; }
 
 

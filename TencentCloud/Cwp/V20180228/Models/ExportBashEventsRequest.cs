@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBashEventsRequest : AbstractModel
+    public class ExportBashEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter parameters
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

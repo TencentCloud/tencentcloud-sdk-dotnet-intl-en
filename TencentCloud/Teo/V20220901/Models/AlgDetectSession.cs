@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgDetectSession : AbstractModel
+    public class AlgDetectSession : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>detect: verify;</li>
         /// <li>update_detect: refresh the Cookie and validate it.</li>
         /// </summary>
-        [JsonProperty("DetectMode")]
+        [Newtonsoft.Json.JsonProperty("DetectMode")]
         public string DetectMode{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>off: Disable;</li>
         /// <li>`on`: Enable.</li>
         /// </summary>
-        [JsonProperty("SessionAnalyzeSwitch")]
+        [Newtonsoft.Json.JsonProperty("SessionAnalyzeSwitch")]
         public string SessionAnalyzeSwitch{ get; set; }
 
         /// <summary>
         /// Statistical cycle for the check result indicating no Cookie is carried or the Cookie has expired. Unit: seconds. Default: 10. Value range: 5–3600.
         /// </summary>
-        [JsonProperty("InvalidStatTime")]
+        [Newtonsoft.Json.JsonProperty("InvalidStatTime")]
         public long? InvalidStatTime{ get; set; }
 
         /// <summary>
         /// Trigger threshold for the check result indicating no Cookie is carried or the Cookie has expired. Unit: count. Default: 300. Value range: 1–100000000.
         /// </summary>
-        [JsonProperty("InvalidThreshold")]
+        [Newtonsoft.Json.JsonProperty("InvalidThreshold")]
         public long? InvalidThreshold{ get; set; }
 
         /// <summary>
         /// Cookie verification result.
         /// </summary>
-        [JsonProperty("AlgDetectResults")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectResults")]
         public AlgDetectResult[] AlgDetectResults{ get; set; }
 
         /// <summary>
         /// Session rate and periodic feature verification result.
         /// </summary>
-        [JsonProperty("SessionBehaviors")]
+        [Newtonsoft.Json.JsonProperty("SessionBehaviors")]
         public AlgDetectResult[] SessionBehaviors{ get; set; }
 
 

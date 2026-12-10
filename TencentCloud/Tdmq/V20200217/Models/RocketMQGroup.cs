@@ -17,134 +17,132 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQGroup : AbstractModel
+    public class RocketMQGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer group name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The number of online consumers.
         /// </summary>
-        [JsonProperty("ConsumerNum")]
+        [Newtonsoft.Json.JsonProperty("ConsumerNum")]
         public ulong? ConsumerNum{ get; set; }
 
         /// <summary>
         /// Consumption TPS.
         /// </summary>
-        [JsonProperty("TPS")]
+        [Newtonsoft.Json.JsonProperty("TPS")]
         [System.Obsolete]
         public ulong? TPS{ get; set; }
 
         /// <summary>
         /// The total number of heaped messages.
         /// </summary>
-        [JsonProperty("TotalAccumulative")]
+        [Newtonsoft.Json.JsonProperty("TotalAccumulative")]
         [System.Obsolete]
         public long? TotalAccumulative{ get; set; }
 
         /// <summary>
         /// 0: Cluster consumption mode; 1: Broadcast consumption mode; -1: Unknown.
         /// </summary>
-        [JsonProperty("ConsumptionMode")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionMode")]
         public long? ConsumptionMode{ get; set; }
 
         /// <summary>
         /// Whether to allow consumption.
         /// </summary>
-        [JsonProperty("ReadEnabled")]
+        [Newtonsoft.Json.JsonProperty("ReadEnabled")]
         public bool? ReadEnabled{ get; set; }
 
         /// <summary>
         /// The number of partitions in a retry topic.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetryPartitionNum")]
+        [Newtonsoft.Json.JsonProperty("RetryPartitionNum")]
         public ulong? RetryPartitionNum{ get; set; }
 
         /// <summary>
         /// Creation time in milliseconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time in milliseconds.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// Client protocol.
         /// </summary>
-        [JsonProperty("ClientProtocol")]
+        [Newtonsoft.Json.JsonProperty("ClientProtocol")]
         public string ClientProtocol{ get; set; }
 
         /// <summary>
         /// Description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Consumer type. Enumerated values: `ACTIVELY` or `PASSIVELY`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerType")]
+        [Newtonsoft.Json.JsonProperty("ConsumerType")]
         public string ConsumerType{ get; set; }
 
         /// <summary>
         /// Whether to enable broadcast consumption.
         /// </summary>
-        [JsonProperty("BroadcastEnabled")]
+        [Newtonsoft.Json.JsonProperty("BroadcastEnabled")]
         public bool? BroadcastEnabled{ get; set; }
 
         /// <summary>
         /// Group type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// The number of retries
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetryMaxTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryMaxTimes")]
         public ulong? RetryMaxTimes{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Namespace
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Number of subscribed topics.
         /// </summary>
-        [JsonProperty("SubscribeTopicNum")]
+        [Newtonsoft.Json.JsonProperty("SubscribeTopicNum")]
         public long? SubscribeTopicNum{ get; set; }
 
         /// <summary>
         /// List of bound tags
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

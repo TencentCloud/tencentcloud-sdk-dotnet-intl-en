@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfo : AbstractModel
+    public class ImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image Url.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Image Base64.
         /// </summary>
-        [JsonProperty("Base64")]
+        [Newtonsoft.Json.JsonProperty("Base64")]
         public string Base64{ get; set; }
 
 

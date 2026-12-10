@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosRechargeRequest : AbstractModel
+    public class CreateCosRechargeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -Obtain the logset Id by searching the [logset list](https://www.tencentcloud.com/document/product/614/58624?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// COS import task name, supports up to 128 bytes.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -51,50 +49,50 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -Get COS buckets via [GET Service (List Buckets)](https://www.tencentcloud.com/document/product/436/8291?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// The region where the COS bucket is located, see the supported [region list](https://intl.cloud.tencent.com/document/product/436/6224?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// The type of log collected. `json_log`: JSON logs; `delimiter_log`: separator logs; `minimalist_log`: full text in a single line
         /// Default value: `minimalist_log`
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// The prefix of the folder where COS files are located. By default, it is null, meaning that all files under the bucket will be shipped.
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// Valid values: supported: "", "gzip", "lzop", "snappy"; Default value: ""; no compression.
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public string Compress{ get; set; }
 
         /// <summary>
         /// Extraction rule. If `ExtractRule` is set, `LogType` must be set.
         /// </summary>
-        [JsonProperty("ExtractRuleInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtractRuleInfo")]
         public ExtractRuleInfo ExtractRuleInfo{ get; set; }
 
         /// <summary>
         /// COS import task type. Valid values: 1: one-time import task (default value); 2: continuous import task.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
         /// <summary>
         /// Metadata.
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string[] Metadata{ get; set; }
 
 

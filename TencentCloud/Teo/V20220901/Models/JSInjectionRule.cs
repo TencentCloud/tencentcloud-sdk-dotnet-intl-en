@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JSInjectionRule : AbstractModel
+    public class JSInjectionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Rule name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Rule priority. A smaller value indicates higher priority. Value range: 0-100. Default value: 0.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Match condition content. It must comply with the expression syntax. For detailed specifications, see the product document.
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> no-injection: Do not inject JavaScript;</li>
         /// <li> inject-sdk-only: Inject the SDKs of all currently supported authentication methods, including TC-RCE and TC-CAPTCHA. Note: To execute authentication detection, configure challenge rules.</li>
         /// </summary>
-        [JsonProperty("InjectJS")]
+        [Newtonsoft.Json.JsonProperty("InjectJS")]
         public string InjectJS{ get; set; }
 
 

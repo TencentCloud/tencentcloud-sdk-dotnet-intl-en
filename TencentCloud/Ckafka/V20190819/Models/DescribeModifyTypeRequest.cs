@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModifyTypeRequest : AbstractModel
+    public class DescribeModifyTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka cluster instance Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Bandwidth after upgrade, unit mb</p>
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// <p>Disk capacity after upgrade, in GB</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>Disk type, such as CLOUD_PREMIUM</p>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>Number of partitions</p>
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// <p>topic count</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public long? Topic{ get; set; }
 
         /// <summary>
         /// <p>Instance type such as sp_ckafka_profession</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Resize portal</p>
         /// </summary>
-        [JsonProperty("ModifyEntry")]
+        [Newtonsoft.Json.JsonProperty("ModifyEntry")]
         public string ModifyEntry{ get; set; }
 
         /// <summary>
         /// <p>Whether to modify AZ  false: Not modify AZ  true: Modify AZ  Default false</p>
         /// </summary>
-        [JsonProperty("ModifyZone")]
+        [Newtonsoft.Json.JsonProperty("ModifyZone")]
         public bool? ModifyZone{ get; set; }
 
 

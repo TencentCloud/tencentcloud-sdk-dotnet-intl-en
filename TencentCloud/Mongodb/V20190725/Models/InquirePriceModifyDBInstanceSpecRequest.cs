@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceModifyDBInstanceSpecRequest : AbstractModel
+    public class InquirePriceModifyDBInstanceSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. For example, cmgo-p8vn****. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance memory size after configuration changes, in GB. The [DescribeSpecInfo](https://www.tencentcloud.com/document/product/240/38567?from_cn_redirect=1) API can be called to obtain the specific sales specifications for memory.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Instance disk size after configuration changes, in GB. The [DescribeSpecInfo](https://www.tencentcloud.com/document/product/240/38567?from_cn_redirect=1) API can be called to obtain the maximum and minimum disk sizes corresponding to each CPU specification.
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
         /// <summary>
@@ -48,21 +46,21 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Sharded cluster instance, which refers to the number of primary and secondary nodes per shard for the instance after configuration changes.
         /// **Note**: Do not initiate tasks of adjusting the number of nodes and shards and the node specifications simultaneously.
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// Sharded cluster instance, which refers to the number of shards for the instance after configuration changes. Value range: [2, 36].
         /// **Note**: The number of shards after changes cannot be less than the current number. Do not initiate tasks of adjusting the number of nodes and shards and the node specifications simultaneously.
         /// </summary>
-        [JsonProperty("ReplicateSetNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicateSetNum")]
         public long? ReplicateSetNum{ get; set; }
 
         /// <summary>
         /// CPU size after configuration changes, in C. The [DescribeSpecInfo](https://www.tencentcloud.com/document/product/240/38567?from_cn_redirect=1) API can be called to obtain the specific sales specifications for CPU.
         /// Note: For Common I Instance Type pricing, you need to pass in the CPU core size corresponding to the memory.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
 

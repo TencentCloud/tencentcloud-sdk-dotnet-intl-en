@@ -18,25 +18,22 @@
 namespace TencentCloud.Aiart.V20221229
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Aiart.V20221229.Models;
 
-   public class AiartClient : AbstractClient{
+   public class AiartClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "aiart.intl.tencentcloudapi.com";
        private const string version = "2022-12-29";
-       private const string sdkVersion = "SDK_NET_3.0.1407";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public AiartClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public AiartClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Aiart.V20221229
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public AiartClient(Credential credential, string region, ClientProfile profile)
+        public AiartClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

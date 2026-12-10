@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ECMEnhancedService : AbstractModel
+    public class ECMEnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether Cloud Monitoring is enabled
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public ECMRunMonitorServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// Whether Cloud Workload Protection is enabled
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public ECMRunSecurityServiceEnabled MonitorService{ get; set; }
 
 

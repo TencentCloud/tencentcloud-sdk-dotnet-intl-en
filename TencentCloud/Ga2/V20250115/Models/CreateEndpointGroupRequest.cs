@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEndpointGroupRequest : AbstractModel
+    public class CreateEndpointGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Global acceleration instance ID.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Listener ID.</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Node group type.</p><p>Enumeration values:</p><ul><li>VIRTUAL: custom endpoint node group</li><li>DEFAULT: default terminal node group</li></ul>
         /// </summary>
-        [JsonProperty("EndpointGroupType")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupType")]
         public string EndpointGroupType{ get; set; }
 
         /// <summary>
         /// <p>Terminal node group configuration.</p>
         /// </summary>
-        [JsonProperty("EndpointGroupConfiguration")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupConfiguration")]
         public EndpointGroupConfiguration EndpointGroupConfiguration{ get; set; }
 
 

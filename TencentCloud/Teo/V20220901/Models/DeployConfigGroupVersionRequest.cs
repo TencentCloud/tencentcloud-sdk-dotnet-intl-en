@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployConfigGroupVersionRequest : AbstractModel
+    public class DeployConfigGroupVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Environment ID. Please enter the environment ID to which the version needs to be released.
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Version information to release. You can update versions of multiple different configuration groups at the same time. Each configuration group supports updating only one version at a time.
         /// </summary>
-        [JsonProperty("ConfigGroupVersionInfos")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroupVersionInfos")]
         public ConfigGroupVersionInfo[] ConfigGroupVersionInfos{ get; set; }
 
         /// <summary>
         /// Change description. Used to describe the content and reason for this change. Supports up to 100 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

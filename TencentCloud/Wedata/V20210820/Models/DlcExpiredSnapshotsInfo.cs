@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcExpiredSnapshotsInfo : AbstractModel
+    public class DlcExpiredSnapshotsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable snapshot expiration governance: enable, none
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredSnapshotsEnable")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSnapshotsEnable")]
         public string ExpiredSnapshotsEnable{ get; set; }
 
         /// <summary>
         /// Name of the engine used to run snapshot expiration governance
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Number of recent snapshots to retain
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RetainLast")]
+        [Newtonsoft.Json.JsonProperty("RetainLast")]
         public ulong? RetainLast{ get; set; }
 
         /// <summary>
         /// Snapshots expired before specified days
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BeforeDays")]
+        [Newtonsoft.Json.JsonProperty("BeforeDays")]
         public ulong? BeforeDays{ get; set; }
 
         /// <summary>
         /// Number of parallel processes for cleaning up expired snapshots
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxConcurrentDeletes")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentDeletes")]
         public ulong? MaxConcurrentDeletes{ get; set; }
 
         /// <summary>
         /// Snapshot expiration governance run cycle, unit: minutes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

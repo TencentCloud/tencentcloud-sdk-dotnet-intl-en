@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScriptOrigin : AbstractModel
+    public class ScriptOrigin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine number.
         /// </summary>
-        [JsonProperty("MachineNumber")]
+        [Newtonsoft.Json.JsonProperty("MachineNumber")]
         public long? MachineNumber{ get; set; }
 
         /// <summary>
         /// Machine specification.
         /// </summary>
-        [JsonProperty("MachineSpecification")]
+        [Newtonsoft.Json.JsonProperty("MachineSpecification")]
         public string MachineSpecification{ get; set; }
 
         /// <summary>
         /// Duration.
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
 

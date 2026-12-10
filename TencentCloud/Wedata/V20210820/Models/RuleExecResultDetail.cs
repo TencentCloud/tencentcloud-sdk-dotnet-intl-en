@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecResultDetail : AbstractModel
+    public class RuleExecResultDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public ulong? DatasourceId{ get; set; }
 
         /// <summary>
         /// Data Source Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Database GUID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Instance IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// table guid
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Table nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// rule execution record
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleExecResult")]
+        [Newtonsoft.Json.JsonProperty("RuleExecResult")]
         public RuleExecResult RuleExecResult{ get; set; }
 
         /// <summary>
         /// table owner userId
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerUserId")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerUserId")]
         public ulong? TableOwnerUserId{ get; set; }
 
         /// <summary>
         /// 2.HIVE 3.DLC
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public ulong? DatasourceType{ get; set; }
 
 

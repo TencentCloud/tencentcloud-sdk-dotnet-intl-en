@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OnceSchedule : AbstractModel
+    public class OnceSchedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trigger time.
         /// </summary>
-        [JsonProperty("FireTime")]
+        [Newtonsoft.Json.JsonProperty("FireTime")]
         public string FireTime{ get; set; }
 
 

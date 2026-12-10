@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSnapshotByTimePicInfoItem : AbstractModel
+    public class MediaSnapshotByTimePicInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time offset of this screenshot in the video file, in seconds.
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public float? TimeOffset{ get; set; }
 
         /// <summary>
         /// Path of the screenshot.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// List of template IDs for watermarking if the screenshot is watermarked.
         /// </summary>
-        [JsonProperty("WaterMarkDefinition")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkDefinition")]
         public long?[] WaterMarkDefinition{ get; set; }
 
 

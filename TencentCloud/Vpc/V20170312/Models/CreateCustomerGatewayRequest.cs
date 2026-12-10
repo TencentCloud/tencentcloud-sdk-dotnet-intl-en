@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomerGatewayRequest : AbstractModel
+    public class CreateCustomerGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer gateway can be named freely, but the maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// Customer gateway public IP.
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

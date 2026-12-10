@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceAffinityConfig : AbstractModel
+    public class InferenceAffinityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Master switch for inference service affinity.</p><p>Enumeration values:</p><ul><li>On: Enable inference service affinity;</li><li>Off: Disable inference service affinity.</li></ul>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Affinity approach for inference service.</p><p>Enumeration values:</p><ul><li>SessionId: Affinity based on session ID.</li></ul><p>Default value: SessionId.</p>
         /// </summary>
-        [JsonProperty("AffinityMode")]
+        [Newtonsoft.Json.JsonProperty("AffinityMode")]
         public string AffinityMode{ get; set; }
 
         /// <summary>
         /// <p>Inference service affinity configuration. Required when AffinityMode is SessionId.</p>
         /// </summary>
-        [JsonProperty("SessionIdAffinityConfig")]
+        [Newtonsoft.Json.JsonProperty("SessionIdAffinityConfig")]
         public SessionIdAffinityConfig SessionIdAffinityConfig{ get; set; }
 
 

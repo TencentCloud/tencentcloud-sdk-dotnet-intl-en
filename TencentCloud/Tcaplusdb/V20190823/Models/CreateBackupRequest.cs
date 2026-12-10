@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupRequest : AbstractModel
+    public class CreateBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster where the table to be backed up resides
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Information list of tables to be backed up
         /// </summary>
-        [JsonProperty("SelectedTables")]
+        [Newtonsoft.Json.JsonProperty("SelectedTables")]
         public SelectedTableInfoNew[] SelectedTables{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

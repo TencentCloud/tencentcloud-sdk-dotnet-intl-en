@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportConfMeta : AbstractModel
+    public class ExportConfMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Classification")]
+        [Newtonsoft.Json.JsonProperty("Classification")]
         public string Classification{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ServiceVersion")]
+        [Newtonsoft.Json.JsonProperty("ServiceVersion")]
         public string ServiceVersion{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public string Properties{ get; set; }
 
 

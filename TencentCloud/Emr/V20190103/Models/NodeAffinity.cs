@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeAffinity : AbstractModel
+    public class NodeAffinity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node affinity - forced scheduling settings.
         /// </summary>
-        [JsonProperty("RequiredDuringSchedulingIgnoredDuringExecution")]
+        [Newtonsoft.Json.JsonProperty("RequiredDuringSchedulingIgnoredDuringExecution")]
         public NodeSelector RequiredDuringSchedulingIgnoredDuringExecution{ get; set; }
 
         /// <summary>
         /// Node affinity - tolerance scheduling.
         /// </summary>
-        [JsonProperty("PreferredDuringSchedulingIgnoredDuringExecution")]
+        [Newtonsoft.Json.JsonProperty("PreferredDuringSchedulingIgnoredDuringExecution")]
         public PreferredSchedulingTerm[] PreferredDuringSchedulingIgnoredDuringExecution{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSensitiveApiApplyDetail : AbstractModel
+    public class DescribeSensitiveApiApplyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIId")]
+        [Newtonsoft.Json.JsonProperty("APIId")]
         public string APIId{ get; set; }
 
         /// <summary>
         /// API request method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIMethod")]
+        [Newtonsoft.Json.JsonProperty("APIMethod")]
         public string APIMethod{ get; set; }
 
         /// <summary>
         /// Reason for application
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplyReason")]
+        [Newtonsoft.Json.JsonProperty("ApplyReason")]
         public string ApplyReason{ get; set; }
 
         /// <summary>
         /// Reason for rejection
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
         /// <summary>
         /// Approval status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// API function description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
         /// <summary>
         /// API type. 1: System; 2: Custom
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
 

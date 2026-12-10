@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecLogAlertMsgInfo : AbstractModel
+    public class SecLogAlertMsgInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alert type
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public string MsgType{ get; set; }
 
         /// <summary>
         /// Alert value
         /// </summary>
-        [JsonProperty("MsgValue")]
+        [Newtonsoft.Json.JsonProperty("MsgValue")]
         public string MsgValue{ get; set; }
 
         /// <summary>
         /// Status. Valid values: `0` (disabled); `1` (enabled).
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public bool? State{ get; set; }
 
 

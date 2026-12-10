@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Switch : AbstractModel
+    public class Switch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Details of the audit switch
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public SwitchInfo Audit{ get; set; }
 
         /// <summary>
         /// Details of the event switch
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public SwitchInfo Event{ get; set; }
 
         /// <summary>
         /// Details of common logs
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public SwitchInfo Log{ get; set; }
 
         /// <summary>
         /// Details of master log
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MasterLog")]
+        [Newtonsoft.Json.JsonProperty("MasterLog")]
         public SwitchInfo MasterLog{ get; set; }
 
 

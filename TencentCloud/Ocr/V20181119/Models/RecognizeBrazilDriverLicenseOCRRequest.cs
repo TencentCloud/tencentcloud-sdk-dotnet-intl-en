@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeBrazilDriverLicenseOCRRequest : AbstractModel
+    public class RecognizeBrazilDriverLicenseOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Base64 value of the image. It is required that the image after Base64 encoding should not exceed 7M, the resolution is recommended to be 500*800 or above, and PNG, JPG, JPEG, and BMP formats are supported. It is recommended that the card part occupies at least 2/3 of the picture. One of ImageUrl and ImageBase64 of the image must be provided. If both are provided, only ImageUrl will be used.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// The Base64 value of the image. It is required that the image after Base64 encoding should not exceed 7M, the resolution is recommended to be 500*800 or above, and PNG, JPG, JPEG, and BMP formats are supported. It is recommended that the card part occupies at least 2/3 of the picture. One of ImageUrl and ImageBase64 of the image must be provided. If both are provided, only ImageUrl will be used.
         /// </summary>
-        [JsonProperty("BackImageBase64")]
+        [Newtonsoft.Json.JsonProperty("BackImageBase64")]
         public string BackImageBase64{ get; set; }
 
         /// <summary>
         /// The URL address of the image. It is required that the image after Base64 encoding should not exceed 7M, the resolution is recommended to be 500*800 or above, and PNG, JPG, JPEG, and BMP formats are supported. It is recommended that the card part occupies at least 2/3 of the picture. It is recommended that images be stored in Tencent Cloud to ensure higher download speed and stability.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// The URL address of the image. It is required that the image after Base64 encoding should not exceed 7M, the resolution is recommended to be 500*800 or above, and PNG, JPG, JPEG, and BMP formats are supported. It is recommended that the card part occupies at least 2/3 of the picture. It is recommended that images be stored in Tencent Cloud to ensure higher download speed and stability.
         /// </summary>
-        [JsonProperty("BackImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackImageUrl")]
         public string BackImageUrl{ get; set; }
 
         /// <summary>
         /// Picture switch. The default is false, and the base64 encoding of the avatar photo is not returned. When set to true, the base64 encoding of the portrait photo is returned.
         /// </summary>
-        [JsonProperty("CropPortrait")]
+        [Newtonsoft.Json.JsonProperty("CropPortrait")]
         public bool? CropPortrait{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// NEW (new version). 
         /// The default value is OLD.
         /// </summary>
-        [JsonProperty("LicenceVersion")]
+        [Newtonsoft.Json.JsonProperty("LicenceVersion")]
         public string LicenceVersion{ get; set; }
 
 

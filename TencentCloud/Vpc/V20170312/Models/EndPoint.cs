@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndPoint : AbstractModel
+    public class EndPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint ID
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string EndPointId{ get; set; }
 
         /// <summary>
         /// The unique ID of the VPC. obtain through the API [DescribeVpcs](https://www.tencentcloud.com/document/product/215/15778?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// APP ID
         /// </summary>
-        [JsonProperty("EndPointOwner")]
+        [Newtonsoft.Json.JsonProperty("EndPointOwner")]
         public string EndPointOwner{ get; set; }
 
         /// <summary>
         /// Endpoint name
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// Endpoint service VPC ID
         /// </summary>
-        [JsonProperty("ServiceVpcId")]
+        [Newtonsoft.Json.JsonProperty("ServiceVpcId")]
         public string ServiceVpcId{ get; set; }
 
         /// <summary>
         /// Endpoint service VIP
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// Endpoint service ID
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// Endpoint VIP
         /// </summary>
-        [JsonProperty("EndPointVip")]
+        [Newtonsoft.Json.JsonProperty("EndPointVip")]
         public string EndPointVip{ get; set; }
 
         /// <summary>
         /// Endpoint status. Valid values: `ACTIVE` (available), `PENDING` (to be accepted), `ACCEPTING` (being accepted), `REJECTED` (rejected), and `FAILED` (failed).
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Creation time. format: YYYY-MM-DD HH:MM:SS.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// ID list of security group instances bound with endpoints
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public string[] GroupSet{ get; set; }
 
         /// <summary>
         /// Endpoint service name.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// CDC cluster unique ID.
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// Tag key-value pair.		
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskAsrFullTextSegmentItem : AbstractModel
+    public class AiRecognitionTaskAsrFullTextSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Confidence of a recognized segment. Value range: 0-100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Start time offset of a recognized segment, in seconds.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// End time offset of a recognized segment, in seconds.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// Recognized text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

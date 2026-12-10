@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleInfo : AbstractModel
+    public class RoleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role ID
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// Role name
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Role policy document
         /// </summary>
-        [JsonProperty("PolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("PolicyDocument")]
         public string PolicyDocument{ get; set; }
 
         /// <summary>
         /// Role description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Time role created
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Time role last updated
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// If login is allowed for the role
         /// </summary>
-        [JsonProperty("ConsoleLogin")]
+        [Newtonsoft.Json.JsonProperty("ConsoleLogin")]
         public ulong? ConsoleLogin{ get; set; }
 
         /// <summary>
         /// User role. Valid values: `user`, `system`, `service_linked`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public string RoleType{ get; set; }
 
         /// <summary>
         /// Valid period
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionDuration")]
+        [Newtonsoft.Json.JsonProperty("SessionDuration")]
         public ulong? SessionDuration{ get; set; }
 
         /// <summary>
         /// Task identifier for deleting a service-linked role 
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeletionTaskId")]
+        [Newtonsoft.Json.JsonProperty("DeletionTaskId")]
         public string DeletionTaskId{ get; set; }
 
         /// <summary>
         /// Tags.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RoleTags[] Tags{ get; set; }
 
         /// <summary>
         /// The Role Arn 
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
 

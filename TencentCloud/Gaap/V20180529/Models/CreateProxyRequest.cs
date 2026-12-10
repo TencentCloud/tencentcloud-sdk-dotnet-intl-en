@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProxyRequest : AbstractModel
+    public class CreateProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID of connection.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Name of the connection
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
         /// Access region.
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// Connection bandwidth cap. Unit: Mbps.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// Connection concurrence cap, which indicates the maximum number of simultaneous online connections. Unit: 10,000 connections.
         /// </summary>
-        [JsonProperty("Concurrent")]
+        [Newtonsoft.Json.JsonProperty("Concurrent")]
         public ulong? Concurrent{ get; set; }
 
         /// <summary>
         /// Origin server region. If GroupId exists, the origin server region is the one of connection group, and this field is not required. If GroupId does not exist, this field is reuqired.
         /// </summary>
-        [JsonProperty("RealServerRegion")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegion")]
         public string RealServerRegion{ get; set; }
 
         /// <summary>
         /// A unique string supplied by the client to ensure that the request is idempotent. Its maximum length is 64 ASCII characters. If this parameter is not specified, the idem-potency of the request cannot be guaranteed.
         /// For more information, please see How to Ensure Idempotence.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// Connection group ID. This parameter is required when the connection is created in the connection group. Otherwise, this field is ignored.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// List of tags to be added for connection.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
         /// <summary>
         /// ID of the replicated connection. Only a running connection can be replicated.
         /// The connection is to be replicated if this parameter is set.
         /// </summary>
-        [JsonProperty("ClonedProxyId")]
+        [Newtonsoft.Json.JsonProperty("ClonedProxyId")]
         public string ClonedProxyId{ get; set; }
 
         /// <summary>
         /// Billing mode (0: bill-by-bandwidth, 1: bill-by-traffic. Default value: bill-by-bandwidth)
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// IP version. Valid values: `IPv4` (default), `IPv6`.
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// Network type. `normal`: general BGP; `cn2`: dedicated BGP; `triple`: Non-BGP (provided by the top 3 ISPs in the Chinese mainland).
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// Package type of connection groups. Valid values: `Thunder` (general), `Accelerator` (specific for games), and `CrossBorder` (cross-MLC-border connection).
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// (Disused) HTTP3.0 is supported by default when `IPAddressVersion` is `IPv4`.
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
 

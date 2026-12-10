@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HdrConfig : AbstractModel
+    public class HdrConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>OFF: disabled.</li>
         /// Default value: ON.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: The video encoding method should be h264 or h265.
         /// Note: The video encoding bit depth is 10.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteProtectionRequest : AbstractModel
+    public class DeleteProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the protection instance.</p>
         /// </summary>
-        [JsonProperty("ProtectionId")]
+        [Newtonsoft.Json.JsonProperty("ProtectionId")]
         public string ProtectionId{ get; set; }
 
 

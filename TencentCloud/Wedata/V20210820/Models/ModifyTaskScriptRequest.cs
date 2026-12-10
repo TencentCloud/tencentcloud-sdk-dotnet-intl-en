@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskScriptRequest : AbstractModel
+    public class ModifyTaskScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Script content Base64 encoded
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// Integrated Task Script Configuration
         /// </summary>
-        [JsonProperty("IntegrationNodeDetails")]
+        [Newtonsoft.Json.JsonProperty("IntegrationNodeDetails")]
         public IntegrationNodeDetail[] IntegrationNodeDetails{ get; set; }
 
 

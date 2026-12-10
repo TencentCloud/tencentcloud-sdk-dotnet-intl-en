@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricSet : AbstractModel
+    public class MetricSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace. Each Tencent Cloud product has a namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Metric Name
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Unit used by the metric
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Unit used by the metric
         /// </summary>
-        [JsonProperty("UnitCname")]
+        [Newtonsoft.Json.JsonProperty("UnitCname")]
         public string UnitCname{ get; set; }
 
         /// <summary>
         /// Statistical period in seconds supported by the metric, such as 60 and 300
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long?[] Period{ get; set; }
 
         /// <summary>
         /// Metric method during the statistical period
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public PeriodsSt[] Periods{ get; set; }
 
         /// <summary>
         /// Meaning of the statistical metric
         /// </summary>
-        [JsonProperty("Meaning")]
+        [Newtonsoft.Json.JsonProperty("Meaning")]
         public MetricObjectMeaning Meaning{ get; set; }
 
         /// <summary>
         /// Dimension description
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public DimensionsDesc[] Dimensions{ get; set; }
 
         /// <summary>
         /// Metric name (in Chinese).
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricCName")]
+        [Newtonsoft.Json.JsonProperty("MetricCName")]
         public string MetricCName{ get; set; }
 
         /// <summary>
         /// Metric name (in English).
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricEName")]
+        [Newtonsoft.Json.JsonProperty("MetricEName")]
         public string MetricEName{ get; set; }
 
 

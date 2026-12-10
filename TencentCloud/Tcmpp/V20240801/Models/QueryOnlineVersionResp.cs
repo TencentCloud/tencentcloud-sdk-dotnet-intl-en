@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryOnlineVersionResp : AbstractModel
+    public class QueryOnlineVersionResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// Version ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// Version note
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersionNote")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionNote")]
         public string MNPVersionNote{ get; set; }
 
         /// <summary>
         /// Update time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

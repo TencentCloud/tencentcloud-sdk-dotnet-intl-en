@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioParams : AbstractModel
+    public class AudioParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 2: 44100 Hz
         /// 3: 16000 Hz
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1: Mono-channel
         /// 2: Dual-channel (default)
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public ulong? Channel{ get; set; }
 
         /// <summary>
         /// The audio bitrate (bps). Value range: [32000, 128000]. Default: 64000.
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public ulong? BitRate{ get; set; }
 
 

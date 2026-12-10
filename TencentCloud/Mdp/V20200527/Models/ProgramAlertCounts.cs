@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProgramAlertCounts : AbstractModel
+    public class ProgramAlertCounts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Program ID.
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// Program name.
         /// </summary>
-        [JsonProperty("ProgramName")]
+        [Newtonsoft.Json.JsonProperty("ProgramName")]
         public string ProgramName{ get; set; }
 
         /// <summary>
         /// Alarm classification.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// The number of occurrences
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("LastModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedTime")]
         public ulong? LastModifiedTime{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableSpaceData : AbstractModel
+    public class TableSpaceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// Database table storage engine.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Data space in MB.
         /// </summary>
-        [JsonProperty("DataLength")]
+        [Newtonsoft.Json.JsonProperty("DataLength")]
         public float? DataLength{ get; set; }
 
         /// <summary>
         /// Index space in MB.
         /// </summary>
-        [JsonProperty("IndexLength")]
+        [Newtonsoft.Json.JsonProperty("IndexLength")]
         public float? IndexLength{ get; set; }
 
         /// <summary>
         /// Fragmented space in MB.
         /// </summary>
-        [JsonProperty("DataFree")]
+        [Newtonsoft.Json.JsonProperty("DataFree")]
         public float? DataFree{ get; set; }
 
         /// <summary>
         /// Total space usage in MB.
         /// </summary>
-        [JsonProperty("TotalLength")]
+        [Newtonsoft.Json.JsonProperty("TotalLength")]
         public float? TotalLength{ get; set; }
 
         /// <summary>
         /// Fragmented rate (%).
         /// </summary>
-        [JsonProperty("FragRatio")]
+        [Newtonsoft.Json.JsonProperty("FragRatio")]
         public float? FragRatio{ get; set; }
 
         /// <summary>
         /// Number of rows.
         /// </summary>
-        [JsonProperty("TableRows")]
+        [Newtonsoft.Json.JsonProperty("TableRows")]
         public long? TableRows{ get; set; }
 
         /// <summary>
         /// Size in MB of the physical file exclusive to a table.
         /// </summary>
-        [JsonProperty("PhysicalFileSize")]
+        [Newtonsoft.Json.JsonProperty("PhysicalFileSize")]
         public float? PhysicalFileSize{ get; set; }
 
 

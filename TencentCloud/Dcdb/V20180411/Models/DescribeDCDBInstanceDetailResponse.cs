@@ -17,376 +17,374 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBInstanceDetailResponse : AbstractModel
+    public class DescribeDCDBInstanceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as dcdbt-7oaxtcb7.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance status. Valid values: `0` (creating), `1` (running task), `2` (running), `3` (uninitialized), `-1` (isolated).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Current status of the instance
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Instance private IP address
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Private port of instance
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Number of instance nodes. Valid values: `2` (1-source-1-replica), `3` (1-source-2-replica).
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Instance region, such as ap-guangzhou.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Instance VPC ID, such as vpc-r9jr0de3.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID of an instance, such as subnet-6rqs61o2.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Public network status. Valid values: `0` (not enabled), `1` (enabled), `2` (disabled), `3`: (enabling), `4` (disabling).
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public long? WanStatus{ get; set; }
 
         /// <summary>
         /// Domain name for public network access, which can be resolved by the public network.
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// Public IP address, which can be accessed over the public network.
         /// </summary>
-        [JsonProperty("WanVip")]
+        [Newtonsoft.Json.JsonProperty("WanVip")]
         public string WanVip{ get; set; }
 
         /// <summary>
         /// Public network access port
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
         /// Project ID of the instance
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Automatic renewal flag for an instance. Valid values: `0` (normal renewal), `1` (auto-renewal), `3` (no renewal upon expiration).
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Dedicated cluster ID
         /// </summary>
-        [JsonProperty("ExclusterId")]
+        [Newtonsoft.Json.JsonProperty("ExclusterId")]
         public string ExclusterId{ get; set; }
 
         /// <summary>
         /// Billing mode. Valid values: `prepaid` (yearly/monthly subscription), `postpaid` (pay-as-you-go).
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Creation time of the instance in the format of 2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Expiration time of the instance in the format of 2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// Database version information
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// Whether the instance supports audit. Valid values: `1` (yes), `0` (no).
         /// </summary>
-        [JsonProperty("IsAuditSupported")]
+        [Newtonsoft.Json.JsonProperty("IsAuditSupported")]
         public long? IsAuditSupported{ get; set; }
 
         /// <summary>
         /// Whether data encryption is supported for an instance. Valid values: `1` (yes), `0` (no).
         /// </summary>
-        [JsonProperty("IsEncryptSupported")]
+        [Newtonsoft.Json.JsonProperty("IsEncryptSupported")]
         public long? IsEncryptSupported{ get; set; }
 
         /// <summary>
         /// Instance machine model
         /// </summary>
-        [JsonProperty("Machine")]
+        [Newtonsoft.Json.JsonProperty("Machine")]
         public string Machine{ get; set; }
 
         /// <summary>
         /// Instance memory size in GB, which is the sum of the memory of all shards.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Instance disk storage size in GB, which is the sum of the disk size of all shards.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Instance storage space utilization. It is calculated by dividing the sum of the used disk size of all shards by the total disk size of all shards.
         /// </summary>
-        [JsonProperty("StorageUsage")]
+        [Newtonsoft.Json.JsonProperty("StorageUsage")]
         public float? StorageUsage{ get; set; }
 
         /// <summary>
         /// Size of log storage space in GB
         /// </summary>
-        [JsonProperty("LogStorage")]
+        [Newtonsoft.Json.JsonProperty("LogStorage")]
         public long? LogStorage{ get; set; }
 
         /// <summary>
         /// Product type ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Source AZ
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string MasterZone{ get; set; }
 
         /// <summary>
         /// Replica AZ
         /// </summary>
-        [JsonProperty("SlaveZones")]
+        [Newtonsoft.Json.JsonProperty("SlaveZones")]
         public string[] SlaveZones{ get; set; }
 
         /// <summary>
         /// Shard information
         /// </summary>
-        [JsonProperty("Shards")]
+        [Newtonsoft.Json.JsonProperty("Shards")]
         public ShardBriefInfo[] Shards{ get; set; }
 
         /// <summary>
         /// Private network IPv6 address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// Number of CPU cores of an instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Instance QPS
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
         /// Database engine
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbEngine")]
+        [Newtonsoft.Json.JsonProperty("DbEngine")]
         public string DbEngine{ get; set; }
 
         /// <summary>
         /// Whether IPv6 is supported.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// Public IPv6 address, which can be accessed over the public network
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WanVipv6")]
+        [Newtonsoft.Json.JsonProperty("WanVipv6")]
         public string WanVipv6{ get; set; }
 
         /// <summary>
         /// Public network status. Valid values: `0` (not enabled), `1` (enabled), `2` (disabled), `3`: (enabling), `4` (disabling).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WanStatusIpv6")]
+        [Newtonsoft.Json.JsonProperty("WanStatusIpv6")]
         public long? WanStatusIpv6{ get; set; }
 
         /// <summary>
         /// Public network IPv6 port
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WanPortIpv6")]
+        [Newtonsoft.Json.JsonProperty("WanPortIpv6")]
         public long? WanPortIpv6{ get; set; }
 
         /// <summary>
         /// Tag information
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// DCN type. Valid values: `0` (N/A), `1` (source instance), `2` (disaster recovery read-only instance)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DcnFlag")]
+        [Newtonsoft.Json.JsonProperty("DcnFlag")]
         public long? DcnFlag{ get; set; }
 
         /// <summary>
         /// DCN status. Valid values: `0` (N/A), `1` (creating), `2` (syncing), `3` (disconnected).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DcnStatus")]
+        [Newtonsoft.Json.JsonProperty("DcnStatus")]
         public long? DcnStatus{ get; set; }
 
         /// <summary>
         /// The number of DCN disaster recovery instances
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DcnDstNum")]
+        [Newtonsoft.Json.JsonProperty("DcnDstNum")]
         public long? DcnDstNum{ get; set; }
 
         /// <summary>
         /// Instance type. Valid values: `1` (dedicated primary instance), `2` (non-dedicated primary instance), `3` (non-dedicated disaster recovery read-only instance), `4` (dedicated disaster recovery read-only instance)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// Whether the instance supports setting the connection limit, which is not supported for kernel version 10.1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsMaxUserConnectionsSupported")]
+        [Newtonsoft.Json.JsonProperty("IsMaxUserConnectionsSupported")]
         public bool? IsMaxUserConnectionsSupported{ get; set; }
 
         /// <summary>
         /// The displayed database version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// Encryption status. Valid values: `0` (disabled), `1` (enabled).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EncryptStatus")]
+        [Newtonsoft.Json.JsonProperty("EncryptStatus")]
         public long? EncryptStatus{ get; set; }
 
         /// <summary>
         /// Type of dedicated cluster. Valid values: `0` (public cloud), `1` (finance cage), `2` (CDC cluster).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExclusterType")]
+        [Newtonsoft.Json.JsonProperty("ExclusterType")]
         public long? ExclusterType{ get; set; }
 
         /// <summary>
         /// Nearby VPC access
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RsAccessStrategy")]
+        [Newtonsoft.Json.JsonProperty("RsAccessStrategy")]
         public long? RsAccessStrategy{ get; set; }
 
         /// <summary>
         /// Unclaimed network resource
         /// </summary>
-        [JsonProperty("ReservedNetResources")]
+        [Newtonsoft.Json.JsonProperty("ReservedNetResources")]
         public ReservedNetResource[] ReservedNetResources{ get; set; }
 
         /// <summary>
         /// Whether physical replication is supported.
         /// </summary>
-        [JsonProperty("IsPhysicalReplicationSupported")]
+        [Newtonsoft.Json.JsonProperty("IsPhysicalReplicationSupported")]
         public bool? IsPhysicalReplicationSupported{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IsDcnStrongSyncSupported")]
+        [Newtonsoft.Json.JsonProperty("IsDcnStrongSyncSupported")]
         public long? IsDcnStrongSyncSupported{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IsDcnSwitchSupported")]
+        [Newtonsoft.Json.JsonProperty("IsDcnSwitchSupported")]
         public long? IsDcnSwitchSupported{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ProtectedProperty")]
+        [Newtonsoft.Json.JsonProperty("ProtectedProperty")]
         public long? ProtectedProperty{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

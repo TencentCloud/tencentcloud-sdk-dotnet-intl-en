@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRemoteBackupConfigRequest : AbstractModel
+    public class ModifyRemoteBackupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of cdb-c1nl9rpv. It is the same as the instance ID displayed in the TencentDB console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Remote data backup. Valid values:`off` (disable), `on` (enable).
         /// </summary>
-        [JsonProperty("RemoteBackupSave")]
+        [Newtonsoft.Json.JsonProperty("RemoteBackupSave")]
         public string RemoteBackupSave{ get; set; }
 
         /// <summary>
         /// Remote log backup. Valid values: `off` (disable), `on` (enable). Only when the parameter `RemoteBackupSave` is `on`, the `RemoteBinlogSave` parameter can be set to `on`.
         /// </summary>
-        [JsonProperty("RemoteBinlogSave")]
+        [Newtonsoft.Json.JsonProperty("RemoteBinlogSave")]
         public string RemoteBinlogSave{ get; set; }
 
         /// <summary>
         /// The custom backup region list
         /// </summary>
-        [JsonProperty("RemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteRegion")]
         public string[] RemoteRegion{ get; set; }
 
         /// <summary>
         /// Remote backup retention period in days
         /// </summary>
-        [JsonProperty("ExpireDays")]
+        [Newtonsoft.Json.JsonProperty("ExpireDays")]
         public long? ExpireDays{ get; set; }
 
 

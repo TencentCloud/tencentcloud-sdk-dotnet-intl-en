@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserSyncProvisioningRequest : AbstractModel
+    public class UpdateUserSyncProvisioningRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// User synchronization ID.
         /// </summary>
-        [JsonProperty("UserProvisioningId")]
+        [Newtonsoft.Json.JsonProperty("UserProvisioningId")]
         public string UserProvisioningId{ get; set; }
 
         /// <summary>
         /// User synchronization description.
         /// </summary>
-        [JsonProperty("NewDescription")]
+        [Newtonsoft.Json.JsonProperty("NewDescription")]
         public string NewDescription{ get; set; }
 
         /// <summary>
         /// Conflict policy. It indicates the handling policy for existence of a user with the same username when CIC users are synchronized to CAM. Valid values: KeepBoth: Keep both, that is, add the _cic suffix to the CIC user's username and then try to create a CAM user with the username when CIC users are synchronized to CAM and a user with the same username already exists in CAM; TakeOver: Replace, that is, directly replace the existing CAM user with the synchronized CIC user when CIC users are synchronized to CAM and a user with the same username already exists in CAM.
         /// </summary>
-        [JsonProperty("NewDuplicationStateful")]
+        [Newtonsoft.Json.JsonProperty("NewDuplicationStateful")]
         public string NewDuplicationStateful{ get; set; }
 
         /// <summary>
         /// Deletion policy. It indicates the handling policy for CAM users already synchronized when the CAM user synchronization is deleted. Valid values: Delete: Delete the CAM users already synchronized from CIC to CAM when the CAM user synchronization is deleted; Keep: Keep the CAM users already synchronized from CIC to CAM when the CAM user synchronization is deleted.
         /// </summary>
-        [JsonProperty("NewDeletionStrategy")]
+        [Newtonsoft.Json.JsonProperty("NewDeletionStrategy")]
         public string NewDeletionStrategy{ get; set; }
 
 

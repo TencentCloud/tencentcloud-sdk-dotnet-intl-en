@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomGroupRequest : AbstractModel
+    public class CreateCustomGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Custom group name.</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>Custom group type. It cannot be modified after creation. Different types of custom groups support different entry types.</p><p>Valid values:</p><ul><li>TLSFingerprint: TLS fingerprint group, supporting JA3 and JA4 entries</li><li>UA: UA group, supporting UA entries</li><li>Referer: Referer group, supporting Referer entries</li></ul>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>List of custom group entries.</p>
         /// </summary>
-        [JsonProperty("GroupItems")]
+        [Newtonsoft.Json.JsonProperty("GroupItems")]
         public CustomGroupItem[] GroupItems{ get; set; }
 
 

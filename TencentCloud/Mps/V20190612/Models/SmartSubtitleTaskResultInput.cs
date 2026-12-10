@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitleTaskResultInput : AbstractModel
+    public class SmartSubtitleTaskResultInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Smart subtitle template ID.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Custom smart subtitle parameter. It takes effect when Definition is set to 0.<br>This parameter is used in highly customized scenarios. We recommend that you use Definition to specify smart subtitle parameters.</p>
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public RawSmartSubtitleParameter RawParameter{ get; set; }
 
         /// <summary>
         /// <p>Extended parameter.</p>
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProbeAction : AbstractModel
+    public class ProbeAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP GET action.
         /// </summary>
-        [JsonProperty("HTTPGet")]
+        [Newtonsoft.Json.JsonProperty("HTTPGet")]
         public HTTPGetAction HTTPGet{ get; set; }
 
         /// <summary>
         /// Executes check command action.
         /// </summary>
-        [JsonProperty("Exec")]
+        [Newtonsoft.Json.JsonProperty("Exec")]
         public ExecAction Exec{ get; set; }
 
         /// <summary>
         /// TCP Socket check action.
         /// </summary>
-        [JsonProperty("TCPSocket")]
+        [Newtonsoft.Json.JsonProperty("TCPSocket")]
         public TCPSocketAction TCPSocket{ get; set; }
 
         /// <summary>
         /// Probe type. The default value is HTTPGet. Valid values: HTTPGet, Exec, and TCPSocket.
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
 

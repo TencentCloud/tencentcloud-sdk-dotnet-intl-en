@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAttributeLabelRequest : AbstractModel
+    public class ModifyAttributeLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Label ID.
         /// </summary>
-        [JsonProperty("AttributeBizId")]
+        [Newtonsoft.Json.JsonProperty("AttributeBizId")]
         public string AttributeBizId{ get; set; }
 
         /// <summary>
         /// Label name.
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
         /// Label identifier (abolished).
         /// </summary>
-        [JsonProperty("AttrKey")]
+        [Newtonsoft.Json.JsonProperty("AttrKey")]
         public string AttrKey{ get; set; }
 
         /// <summary>
         /// Login to user's root account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// Deleted label value.
         /// </summary>
-        [JsonProperty("DeleteLabelBizIds")]
+        [Newtonsoft.Json.JsonProperty("DeleteLabelBizIds")]
         public string[] DeleteLabelBizIds{ get; set; }
 
         /// <summary>
         /// Newly-added or edited label.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AttributeLabel[] Labels{ get; set; }
 
 

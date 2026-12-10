@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VULViewVULRisk : AbstractModel
+    public class VULViewVULRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Affect assets
         /// </summary>
-        [JsonProperty("NoHandleCount")]
+        [Newtonsoft.Json.JsonProperty("NoHandleCount")]
         public long? NoHandleCount{ get; set; }
 
         /// <summary>
         /// Risk level. low: low risk, high: high risk, middle: medium risk, info: notification, extreme: critical.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Component
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// Latest Recognition Time
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// First Recognition Time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Number of Affected Assets
         /// </summary>
-        [JsonProperty("AffectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AffectAssetCount")]
         public ulong? AffectAssetCount{ get; set; }
 
         /// <summary>
         /// Risk ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Scan Source. See API Return Enumeration Type for details.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// Front-end Index
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// Vulnerability type
         /// </summary>
-        [JsonProperty("VULType")]
+        [Newtonsoft.Json.JsonProperty("VULType")]
         public string VULType{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// cve
         /// </summary>
-        [JsonProperty("CVE")]
+        [Newtonsoft.Json.JsonProperty("CVE")]
         public string CVE{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Vulnerability Payload
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// Vulnerability Impact Component
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Technical reference
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string References{ get; set; }
 
         /// <summary>
         /// Affected versions
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// Risk Points
         /// </summary>
-        [JsonProperty("VULURL")]
+        [Newtonsoft.Json.JsonProperty("VULURL")]
         public string VULURL{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// User appid.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Fixing suggestion
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// Emergency Vulnerability Type. 1-Emergency Vulnerability; 0-Non-emergency Vulnerability.
         /// </summary>
-        [JsonProperty("EMGCVulType")]
+        [Newtonsoft.Json.JsonProperty("EMGCVulType")]
         public long? EMGCVulType{ get; set; }
 
 

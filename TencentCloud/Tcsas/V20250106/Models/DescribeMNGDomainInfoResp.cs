@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGDomainInfoResp : AbstractModel
+    public class DescribeMNGDomainInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Multiple domains concatenated with semicolons (;).</p>
         /// </summary>
-        [JsonProperty("DomainUrl")]
+        [Newtonsoft.Json.JsonProperty("DomainUrl")]
         public string DomainUrl{ get; set; }
 
         /// <summary>
         /// <p>Domain type. Valid values: 1: Requests domain; 2: web-view domain.</p>
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
 

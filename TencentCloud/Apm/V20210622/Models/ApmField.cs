@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmField : AbstractModel
+    public class ApmField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Indicator numerical value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// Units corresponding to the metric.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Year-Over-Year result array, recommended to use.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CompareVals")]
+        [Newtonsoft.Json.JsonProperty("CompareVals")]
         public APMKVItem[] CompareVals{ get; set; }
 
         /// <summary>
         /// Indicator numerical value of the previous period in year-over-year comparison.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastPeriodValue")]
+        [Newtonsoft.Json.JsonProperty("LastPeriodValue")]
         public APMKV[] LastPeriodValue{ get; set; }
 
         /// <summary>
         /// Year-On-Year metric value. deprecated, not recommended for use.
         /// </summary>
-        [JsonProperty("CompareVal")]
+        [Newtonsoft.Json.JsonProperty("CompareVal")]
         public string CompareVal{ get; set; }
 
         /// <summary>
         /// Metric Chinese Name
         /// </summary>
-        [JsonProperty("NameCN")]
+        [Newtonsoft.Json.JsonProperty("NameCN")]
         public string NameCN{ get; set; }
 
         /// <summary>
         /// Metric English name
         /// </summary>
-        [JsonProperty("NameEN")]
+        [Newtonsoft.Json.JsonProperty("NameEN")]
         public string NameEN{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RolePrivilege : AbstractModel
+    public class RolePrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivilegeId")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeId")]
         public string PrivilegeId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivilegeName")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeName")]
         public string PrivilegeName{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RestPath")]
+        [Newtonsoft.Json.JsonProperty("RestPath")]
         public string RestPath{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RestMethod")]
+        [Newtonsoft.Json.JsonProperty("RestMethod")]
         public string RestMethod{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -68,14 +66,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// Permission type: N, R, RW, RWD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

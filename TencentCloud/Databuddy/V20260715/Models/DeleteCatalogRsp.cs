@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCatalogRsp : AbstractModel
+    public class DeleteCatalogRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation result
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
 

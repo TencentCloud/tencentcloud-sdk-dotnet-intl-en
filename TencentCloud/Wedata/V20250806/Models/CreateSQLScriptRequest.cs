@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSQLScriptRequest : AbstractModel
+    public class CreateSQLScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Script name.
         /// </summary>
-        [JsonProperty("ScriptName")]
+        [Newtonsoft.Json.JsonProperty("ScriptName")]
         public string ScriptName{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Parent folder path, /aaa/bbb/ccc. root directory is empty string or /.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Specifies the script configuration for data exploration.
         /// </summary>
-        [JsonProperty("ScriptConfig")]
+        [Newtonsoft.Json.JsonProperty("ScriptConfig")]
         public SQLScriptConfig ScriptConfig{ get; set; }
 
         /// <summary>
         /// Specifies the script content, if any, needs to be base64 encoded.
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// Access permission: SHARED, PRIVATE.
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public string AccessScope{ get; set; }
 
 

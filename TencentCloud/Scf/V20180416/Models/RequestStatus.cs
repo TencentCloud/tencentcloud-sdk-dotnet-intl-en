@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestStatus : AbstractModel
+    public class RequestStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Return value after the function is executed
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// Request ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// Request start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Result of the request. `0`: succeeded, `1`: running, `-1`: exception
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
         /// <summary>
         /// Time consumed for the request in ms
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Time consumed by the request in MB
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public float? MemUsage{ get; set; }
 
         /// <summary>
         /// Retry Attempts
         /// </summary>
-        [JsonProperty("RetryNum")]
+        [Newtonsoft.Json.JsonProperty("RetryNum")]
         public long? RetryNum{ get; set; }
 
 

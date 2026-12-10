@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetViewCFGRisk : AbstractModel
+    public class AssetViewCFGRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Configuration name
         /// </summary>
-        [JsonProperty("CFGName")]
+        [Newtonsoft.Json.JsonProperty("CFGName")]
         public string CFGName{ get; set; }
 
         /// <summary>
         /// Check type
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Affect assets
         /// </summary>
-        [JsonProperty("AffectAsset")]
+        [Newtonsoft.Json.JsonProperty("AffectAsset")]
         public string AffectAsset{ get; set; }
 
         /// <summary>
         /// Risk level. low: low risk. high: high risk. middle: medium risk. info: notification. extreme: critical.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// First Recognition Time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Latest Recognition Time
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// Source.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Relevant standards
         /// </summary>
-        [JsonProperty("CFGSTD")]
+        [Newtonsoft.Json.JsonProperty("CFGSTD")]
         public string CFGSTD{ get; set; }
 
         /// <summary>
         /// Configuration detail
         /// </summary>
-        [JsonProperty("CFGDescribe")]
+        [Newtonsoft.Json.JsonProperty("CFGDescribe")]
         public string CFGDescribe{ get; set; }
 
         /// <summary>
         /// Fixing suggestion
         /// </summary>
-        [JsonProperty("CFGFix")]
+        [Newtonsoft.Json.JsonProperty("CFGFix")]
         public string CFGFix{ get; set; }
 
         /// <summary>
         /// Help Document Link
         /// </summary>
-        [JsonProperty("CFGHelpURL")]
+        [Newtonsoft.Json.JsonProperty("CFGHelpURL")]
         public string CFGHelpURL{ get; set; }
 
         /// <summary>
         /// Front-end Usage Index
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// User appid.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// This field is displayed when the asset type is LBL, to help locate the specific LB.
         /// </summary>
-        [JsonProperty("ClbId")]
+        [Newtonsoft.Json.JsonProperty("ClbId")]
         public string ClbId{ get; set; }
 
 

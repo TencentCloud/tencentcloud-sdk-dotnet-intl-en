@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleDisableWanIpRequest : AbstractModel
+    public class ModifyModuleDisableWanIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module ID
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// Whether to prohibit public IP assignment. Valid values: true: no; false: yes.
         /// </summary>
-        [JsonProperty("DisableWanIp")]
+        [Newtonsoft.Json.JsonProperty("DisableWanIp")]
         public bool? DisableWanIp{ get; set; }
 
 

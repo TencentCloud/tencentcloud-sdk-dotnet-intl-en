@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamLinkOutputInfoRequest : AbstractModel
+    public class ModifyStreamLinkOutputInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 01937702ecc509dc0f3269ca3420
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// Output configuration that needs to be modified.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public ModifyOutputInfo Output{ get; set; }
 
 

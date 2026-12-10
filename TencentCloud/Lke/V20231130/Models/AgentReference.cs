@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentReference : AbstractModel
+    public class AgentReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source document ID.
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Document business ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// Document name.
         /// </summary>
-        [JsonProperty("DocName")]
+        [Newtonsoft.Json.JsonProperty("DocName")]
         public string DocName{ get; set; }
 
         /// <summary>
         /// Q&A business ID.
         /// </summary>
-        [JsonProperty("QaBizId")]
+        [Newtonsoft.Json.JsonProperty("QaBizId")]
         public string QaBizId{ get; set; }
 
         /// <summary>
         /// Index of search engine.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
         /// Title.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

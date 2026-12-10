@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskFolderRequest : AbstractModel
+    public class CreateTaskFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Absolute path of the parent folder, such as /abc/de. if it is the root directory, pass /.
         /// </summary>
-        [JsonProperty("ParentTaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentTaskFolderPath")]
         public string ParentTaskFolderPath{ get; set; }
 
         /// <summary>
         /// Folder name to be created.
         /// </summary>
-        [JsonProperty("TaskFolderName")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderName")]
         public string TaskFolderName{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// TI_ONE | ti-one machine learning.
         /// ACROSS_WORKFLOWS | cross-workflow.
         /// </summary>
-        [JsonProperty("TaskFolderType")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderType")]
         public string TaskFolderType{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
 

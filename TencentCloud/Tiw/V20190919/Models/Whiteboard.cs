@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Whiteboard : AbstractModel
+    public class Whiteboard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whiteboard video width in the real-time recording result. The value must be equal to or greater than 2. Default value: 1280.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Whiteboard video height in the real-time recording result. The value must be equal to or greater than 2. Default value: 960.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Whiteboard initialization parameter, which is passed through to the whiteboard SDK
         /// </summary>
-        [JsonProperty("InitParam")]
+        [Newtonsoft.Json.JsonProperty("InitParam")]
         public string InitParam{ get; set; }
 
 

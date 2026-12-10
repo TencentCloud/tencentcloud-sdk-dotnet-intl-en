@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunSecurityServiceEnabled : AbstractModel
+    public class RunSecurityServiceEnabled : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable [Cloud Security](https://intl.cloud.tencent.com/document/product/296?from_cn_redirect=1). Valid values: <br><li>TRUE: enable Cloud Security <br><li>FALSE: do not enable Cloud Security <br><br>Default value: TRUE.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmNotifyHistory : AbstractModel
+    public class AlarmNotifyHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique notification ID.
         /// </summary>
-        [JsonProperty("NotifyId")]
+        [Newtonsoft.Json.JsonProperty("NotifyId")]
         public string NotifyId{ get; set; }
 
         /// <summary>
         /// Alert policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Alarm cycle iD
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Notification time in Unix timestamp (in seconds).
         /// </summary>
-        [JsonProperty("NotifyTime")]
+        [Newtonsoft.Json.JsonProperty("NotifyTime")]
         public long? NotifyTime{ get; set; }
 
         /// <summary>
         /// Trigger time in Unix timestamp (in seconds).
         /// </summary>
-        [JsonProperty("TriggerTime")]
+        [Newtonsoft.Json.JsonProperty("TriggerTime")]
         public long? TriggerTime{ get; set; }
 
         /// <summary>
         /// Alarm severity level. Valid values: None, Note, Warn, and Serious.
         /// </summary>
-        [JsonProperty("TriggerLevel")]
+        [Newtonsoft.Json.JsonProperty("TriggerLevel")]
         public string TriggerLevel{ get; set; }
 
         /// <summary>
         /// alert content
         /// </summary>
-        [JsonProperty("AlarmContent")]
+        [Newtonsoft.Json.JsonProperty("AlarmContent")]
         public string AlarmContent{ get; set; }
 
         /// <summary>
         /// Alarm object
         /// </summary>
-        [JsonProperty("AlarmObject")]
+        [Newtonsoft.Json.JsonProperty("AlarmObject")]
         public string AlarmObject{ get; set; }
 
         /// <summary>
         /// Alarm notification channel collection involved this time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChannelSet")]
+        [Newtonsoft.Json.JsonProperty("ChannelSet")]
         public string[] ChannelSet{ get; set; }
 
         /// <summary>
         /// Recipient information of the channel
         /// </summary>
-        [JsonProperty("ChannelsReceivers")]
+        [Newtonsoft.Json.JsonProperty("ChannelsReceivers")]
         public ChannelsReceivers[] ChannelsReceivers{ get; set; }
 
         /// <summary>
         /// Alarm policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Prometheus Instance ID, valid only when MT_PROME
         /// </summary>
-        [JsonProperty("PromeInstanceID")]
+        [Newtonsoft.Json.JsonProperty("PromeInstanceID")]
         public string PromeInstanceID{ get; set; }
 
         /// <summary>
         /// Region of the Prometheus Instance. Valid at that time only for MT_PROME.
         /// </summary>
-        [JsonProperty("PromeInstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("PromeInstanceRegion")]
         public string PromeInstanceRegion{ get; set; }
 
         /// <summary>
         /// Notification template related configuration information
         /// </summary>
-        [JsonProperty("Notices")]
+        [Newtonsoft.Json.JsonProperty("Notices")]
         public NotifyRelatedNotice[] Notices{ get; set; }
 
         /// <summary>
         /// Alarm trigger status. Valid values: Trigger and Recovery.
         /// </summary>
-        [JsonProperty("TriggerStatus")]
+        [Newtonsoft.Json.JsonProperty("TriggerStatus")]
         public string TriggerStatus{ get; set; }
 
         /// <summary>
         /// Console page address related to the present Prometheus notification history, valid only when MR_PROME
         /// </summary>
-        [JsonProperty("PromeConsoleURL")]
+        [Newtonsoft.Json.JsonProperty("PromeConsoleURL")]
         public string PromeConsoleURL{ get; set; }
 
         /// <summary>
         /// Alarm label
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AlarmLable[] Labels{ get; set; }
 
 

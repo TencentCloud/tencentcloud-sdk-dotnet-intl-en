@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIVRSessionRequest : AbstractModel
+    public class CreateIVRSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Called.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// Specified ivr id. currently, it supports inbound and automatic outbound types.
         /// </summary>
-        [JsonProperty("IVRId")]
+        [Newtonsoft.Json.JsonProperty("IVRId")]
         public long? IVRId{ get; set; }
 
         /// <summary>
         /// List of calling numbers.
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Custom variable.
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// User data.
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
 

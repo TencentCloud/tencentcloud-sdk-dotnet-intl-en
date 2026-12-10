@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpnGatewayAttributeRequest : AbstractModel
+    public class ModifyVpnGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the VPN gateway instance.
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// The VPN gateway name. The maximum length is 60 bytes.
         /// </summary>
-        [JsonProperty("VpnGatewayName")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayName")]
         public string VpnGatewayName{ get; set; }
 
         /// <summary>
         /// VPN gateway billing mode. Currently, only the conversion of prepaid (yearly/monthly subscription) to postpaid (that is, pay-as-you-go) is supported. That is, the parameters only supports POSTPAID_BY_HOUR.
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("BgpAsn")]
+        [Newtonsoft.Json.JsonProperty("BgpAsn")]
         public ulong? BgpAsn{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MaxConnection")]
+        [Newtonsoft.Json.JsonProperty("MaxConnection")]
         public ulong? MaxConnection{ get; set; }
 
 

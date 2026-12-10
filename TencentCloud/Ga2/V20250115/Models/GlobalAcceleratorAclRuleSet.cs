@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalAcceleratorAclRuleSet : AbstractModel
+    public class GlobalAcceleratorAclRuleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access control policy ID.
         /// </summary>
-        [JsonProperty("GlobalAcceleratorPolicyId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorPolicyId")]
         public string GlobalAcceleratorPolicyId{ get; set; }
 
         /// <summary>
         /// Acl rule ID.
         /// </summary>
-        [JsonProperty("GlobalAcceleratorAclRuleId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorAclRuleId")]
         public string GlobalAcceleratorAclRuleId{ get; set; }
 
         /// <summary>
         /// Protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// IP range.
         /// </summary>
-        [JsonProperty("SourceCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SourceCidrBlock")]
         public string SourceCidrBlock{ get; set; }
 
         /// <summary>
         /// Action.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

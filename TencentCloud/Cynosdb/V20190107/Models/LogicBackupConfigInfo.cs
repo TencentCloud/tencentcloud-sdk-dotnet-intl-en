@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogicBackupConfigInfo : AbstractModel
+    public class LogicBackupConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether automatic logical backup is enabled</p>
         /// </summary>
-        [JsonProperty("LogicBackupEnable")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupEnable")]
         public string LogicBackupEnable{ get; set; }
 
         /// <summary>
         /// <p>Start time of automatic logical backup</p>
         /// </summary>
-        [JsonProperty("LogicBackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupTimeBeg")]
         public ulong? LogicBackupTimeBeg{ get; set; }
 
         /// <summary>
         /// <p>Auto logic backup end time</p>
         /// </summary>
-        [JsonProperty("LogicBackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupTimeEnd")]
         public ulong? LogicBackupTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>Automated logic backup retention time<br>Unit: seconds</p>
         /// </summary>
-        [JsonProperty("LogicReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("LogicReserveDuration")]
         public ulong? LogicReserveDuration{ get; set; }
 
         /// <summary>
         /// <p>Whether cross-regional logical backup is enabled<br>Available values: ON/OFF</p>
         /// </summary>
-        [JsonProperty("LogicCrossRegionsEnable")]
+        [Newtonsoft.Json.JsonProperty("LogicCrossRegionsEnable")]
         public string LogicCrossRegionsEnable{ get; set; }
 
         /// <summary>
         /// <p>Cross-regional logical backup</p>
         /// </summary>
-        [JsonProperty("LogicCrossRegions")]
+        [Newtonsoft.Json.JsonProperty("LogicCrossRegions")]
         public string[] LogicCrossRegions{ get; set; }
 
         /// <summary>
         /// <p>Backup delivery relationship</p>
         /// </summary>
-        [JsonProperty("AutoCopyVaults")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyVaults")]
         public CreateBackupVaultItem[] AutoCopyVaults{ get; set; }
 
         /// <summary>
         /// <p>Day</p><p>Unit: cross-regional logical backup retention time</p>
         /// </summary>
-        [JsonProperty("LogicCrossRegionSaveDays")]
+        [Newtonsoft.Json.JsonProperty("LogicCrossRegionSaveDays")]
         public long? LogicCrossRegionSaveDays{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTransmitStatisRequest : AbstractModel
+    public class DescribeTransmitStatisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced, `net`: Anti-DDoS Ultimate, `bgp`: Anti-DDoS Pro (single IP), `bgp-multip`: Anti-DDoS Pro (multi-IP)
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -41,31 +39,31 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// traffic: traffic bandwidth;
         /// pkg: packet rate;
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Statistical time granularity (300: 5-minute, 3600: hourly, 86400: daily)
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// Statistics start time. The second part is kept at 0, and the minute part is a multiple of 5
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Statistics end time. The second part is kept at 0, and the minute part is a multiple of 5
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Resource IP, which is required and only supports one IP if `Business` is `bgp-multip`. If this field is left empty, all IPs of a resource instance will be counted by default. If the resource instance has multiple IPs (such as Anti-DDoS Ultimate), the statistical method is summation;
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
 

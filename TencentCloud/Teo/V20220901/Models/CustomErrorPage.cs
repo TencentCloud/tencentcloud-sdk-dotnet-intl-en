@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomErrorPage : AbstractModel
+    public class CustomErrorPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom error page ID.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Custom error page name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Custom error page type.
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// Custom error page description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Custom error page content.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Custom error page reference.
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public ErrorPageReference[] References{ get; set; }
 
 

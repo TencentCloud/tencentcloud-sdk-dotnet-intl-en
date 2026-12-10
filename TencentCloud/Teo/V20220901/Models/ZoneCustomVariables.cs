@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneCustomVariables : AbstractModel
+    public class ZoneCustomVariables : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of site-level custom variables. CustomVariable.Name requires the use of user.zone. as a prefix. Variables are initialized sequentially in array order. InitialValue supports references only to variables before the current variable, not to the current variable itself or variables after it.</p>
         /// </summary>
-        [JsonProperty("CustomVariables")]
+        [Newtonsoft.Json.JsonProperty("CustomVariables")]
         public CustomVariable[] CustomVariables{ get; set; }
 
         /// <summary>
         /// <p>Site-level custom variable computation rules. The computation supports references to defined site-level custom variables. This list currently only supports one rule, and additional entries are invalid.</p>
         /// </summary>
-        [JsonProperty("CustomVariableOperations")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableOperations")]
         public CustomVariableOperation[] CustomVariableOperations{ get; set; }
 
 

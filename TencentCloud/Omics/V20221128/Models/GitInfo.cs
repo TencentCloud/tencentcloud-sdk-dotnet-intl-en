@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GitInfo : AbstractModel
+    public class GitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Git URL
         /// </summary>
-        [JsonProperty("GitHttpPath")]
+        [Newtonsoft.Json.JsonProperty("GitHttpPath")]
         public string GitHttpPath{ get; set; }
 
         /// <summary>
         /// Git username .
         /// </summary>
-        [JsonProperty("GitUserName")]
+        [Newtonsoft.Json.JsonProperty("GitUserName")]
         public string GitUserName{ get; set; }
 
         /// <summary>
         /// Git password or Token
         /// </summary>
-        [JsonProperty("GitTokenOrPassword")]
+        [Newtonsoft.Json.JsonProperty("GitTokenOrPassword")]
         public string GitTokenOrPassword{ get; set; }
 
         /// <summary>
         /// Branch
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
 

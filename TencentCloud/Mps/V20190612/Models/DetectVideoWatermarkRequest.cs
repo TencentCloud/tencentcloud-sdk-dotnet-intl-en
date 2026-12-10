@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectVideoWatermarkRequest : AbstractModel
+    public class DetectVideoWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input information, which supports only URL and COS.</p>
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// <p>Extended parameter. This is left empty by default.</p>
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
 

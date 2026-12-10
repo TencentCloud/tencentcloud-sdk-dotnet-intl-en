@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionWhiteConfig : AbstractModel
+    public class VersionWhiteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of days before expiration
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public ulong? Deadline{ get; set; }
 
         /// <summary>
         /// Number of authorizations
         /// </summary>
-        [JsonProperty("LicenseNum")]
+        [Newtonsoft.Json.JsonProperty("LicenseNum")]
         public ulong? LicenseNum{ get; set; }
 
         /// <summary>
         /// Whether application can be made
         /// </summary>
-        [JsonProperty("IsApplyFor")]
+        [Newtonsoft.Json.JsonProperty("IsApplyFor")]
         public bool? IsApplyFor{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
 

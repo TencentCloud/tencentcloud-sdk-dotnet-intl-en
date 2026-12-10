@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamPackageLinearAssemblyChannelRequest : AbstractModel
+    public class CreateStreamPackageLinearAssemblyChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Define the characteristics of the channel. Standard supports live broadcast and on-demand sources. Basic only supports on-demand source arrangement. Optional values: Standard and Basic.
         /// </summary>
-        [JsonProperty("Tier")]
+        [Newtonsoft.Json.JsonProperty("Tier")]
         public string Tier{ get; set; }
 
         /// <summary>
         /// The source switching modes in the channel are divided into Linear and Loop. Basic only supports Linear, and Standatd supports both.
         /// Optional values: Linear, Standatd.
         /// </summary>
-        [JsonProperty("PlaybackMode")]
+        [Newtonsoft.Json.JsonProperty("PlaybackMode")]
         public string PlaybackMode{ get; set; }
 
         /// <summary>
         /// Time shift enable switch, only valid when Tier is Standard.
         /// </summary>
-        [JsonProperty("TimeShiftEnable")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftEnable")]
         public bool? TimeShiftEnable{ get; set; }
 
         /// <summary>
         /// Time shift configuration, effective when the time shift switch is turned on.
         /// </summary>
-        [JsonProperty("TimeShiftConf")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftConf")]
         public TimeShiftInfo TimeShiftConf{ get; set; }
 
         /// <summary>
         /// Spacer configuration is only valid when PlaybackMode is Linear.
         /// </summary>
-        [JsonProperty("SlateConf")]
+        [Newtonsoft.Json.JsonProperty("SlateConf")]
         public SlateInfo SlateConf{ get; set; }
 
         /// <summary>
         /// Output configuration.
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public OutputReq[] Outputs{ get; set; }
 
 

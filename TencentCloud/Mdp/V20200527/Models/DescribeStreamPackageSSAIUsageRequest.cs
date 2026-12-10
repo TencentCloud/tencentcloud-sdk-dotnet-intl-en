@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageSSAIUsageRequest : AbstractModel
+    public class DescribeStreamPackageSSAIUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Specifies the channel id you want to query.
         /// </summary>
-        [JsonProperty("ChannelIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
         public string[] ChannelIds{ get; set; }
 
         /// <summary>
         /// Specifies the ad type you want to query. valid values: Preroll/Midroll. if empty, query all types by default.
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
 

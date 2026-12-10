@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindNumberCallInInterfaceRequest : AbstractModel
+    public class BindNumberCallInInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// App ID (required). can be used to view https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Number to be bound.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// Specifies the callback url to be bound.
         /// </summary>
-        [JsonProperty("CallInInterface")]
+        [Newtonsoft.Json.JsonProperty("CallInInterface")]
         public Interface CallInInterface{ get; set; }
 
         /// <summary>
         /// Bind number type. specifies the type of the bind number. inner: internal number | number: line number.
         /// </summary>
-        [JsonProperty("NumberType")]
+        [Newtonsoft.Json.JsonProperty("NumberType")]
         public string NumberType{ get; set; }
 
 

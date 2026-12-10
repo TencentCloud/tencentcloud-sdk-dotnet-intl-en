@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertIdRelatedWithLoadBalancers : AbstractModel
+    public class CertIdRelatedWithLoadBalancers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// List of CLB instances associated with the certificate
         /// </summary>
-        [JsonProperty("LoadBalancers")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancers")]
         public LoadBalancer[] LoadBalancers{ get; set; }
 
 

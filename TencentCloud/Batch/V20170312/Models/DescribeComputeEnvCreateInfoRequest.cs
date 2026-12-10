@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComputeEnvCreateInfoRequest : AbstractModel
+    public class DescribeComputeEnvCreateInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compute environment ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
 

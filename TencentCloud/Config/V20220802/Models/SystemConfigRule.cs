@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SystemConfigRule : AbstractModel
+    public class SystemConfigRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule ID.</p>
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// <p>Rule name.</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Rule parameters</p>
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameterForManage[] InputParameter{ get; set; }
 
         /// <summary>
         /// <p>Rule trigger condition</p>
         /// </summary>
-        [JsonProperty("SourceCondition")]
+        [Newtonsoft.Json.JsonProperty("SourceCondition")]
         public SourceConditionForManage[] SourceCondition{ get; set; }
 
         /// <summary>
         /// <p>Supported resource types.</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string[] Label{ get; set; }
 
         /// <summary>
         /// <p>Risk level, 1, 2, 3</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Corresponding function</p>
         /// </summary>
-        [JsonProperty("ServiceFunction")]
+        [Newtonsoft.Json.JsonProperty("ServiceFunction")]
         public string ServiceFunction{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Trigger type.</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string[] TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Number of use</p>
         /// </summary>
-        [JsonProperty("ReferenceCount")]
+        [Newtonsoft.Json.JsonProperty("ReferenceCount")]
         public ulong? ReferenceCount{ get; set; }
 
         /// <summary>
         /// <p>Rule type.</p>
         /// </summary>
-        [JsonProperty("IdentifierType")]
+        [Newtonsoft.Json.JsonProperty("IdentifierType")]
         public string IdentifierType{ get; set; }
 
 

@@ -17,112 +17,110 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleColumnInfo : AbstractModel
+    public class SimpleColumnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Column ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Qualified Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("QualifiedName")]
+        [Newtonsoft.Json.JsonProperty("QualifiedName")]
         public string QualifiedName{ get; set; }
 
         /// <summary>
         /// Column nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// Column Chinese Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnNameCn")]
+        [Newtonsoft.Json.JsonProperty("ColumnNameCn")]
         public string ColumnNameCn{ get; set; }
 
         /// <summary>
         /// Column Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnType")]
+        [Newtonsoft.Json.JsonProperty("ColumnType")]
         public string ColumnType{ get; set; }
 
         /// <summary>
         /// Column Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Prefix Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PrefixPath")]
+        [Newtonsoft.Json.JsonProperty("PrefixPath")]
         public string PrefixPath{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Downstream Quantity
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DownStreamCount")]
+        [Newtonsoft.Json.JsonProperty("DownStreamCount")]
         public long? DownStreamCount{ get; set; }
 
         /// <summary>
         /// Upstream Quantity
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpStreamCount")]
+        [Newtonsoft.Json.JsonProperty("UpStreamCount")]
         public long? UpStreamCount{ get; set; }
 
         /// <summary>
         /// Relationship Parameters
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RelationParams")]
+        [Newtonsoft.Json.JsonProperty("RelationParams")]
         public string RelationParams{ get; set; }
 
         /// <summary>
         /// ParameterNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// Task Collection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public string[] Tasks{ get; set; }
 
 

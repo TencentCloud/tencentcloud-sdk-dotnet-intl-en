@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseResult : AbstractModel
+    public class DiagnoseResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// DecodeException: decoding exception.
         /// HLSRequirements: HLS format exception.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -88,25 +86,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// HLSMediaSegmentsDTSJitterDeviation: DTS jumps between segments without EXT-X-DISCONTINUITY.
         /// TimecodeTrackExist: MP4 has a tmcd track
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// PTS timestamp when the anomaly is diagnosed.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public float? Timestamp{ get; set; }
 
         /// <summary>
         /// Exception description from diagnosis.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Diagnose the abnormal UTC+8 time in ISO date format.
         /// </summary>
-        [JsonProperty("DateTime")]
+        [Newtonsoft.Json.JsonProperty("DateTime")]
         public string DateTime{ get; set; }
 
         /// <summary>
@@ -117,7 +115,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Notice: Important stream information
         /// Info: general stream information.
         /// </summary>
-        [JsonProperty("SeverityLevel")]
+        [Newtonsoft.Json.JsonProperty("SeverityLevel")]
         public string SeverityLevel{ get; set; }
 
 

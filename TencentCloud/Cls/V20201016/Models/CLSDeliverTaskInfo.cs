@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLSDeliverTaskInfo : AbstractModel
+    public class CLSDeliverTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Main account id</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// <p>Source topic information</p>
         /// </summary>
-        [JsonProperty("SourceTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTopicConfig")]
         public SourceTopicConfig SourceTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>Target topic information</p>
         /// </summary>
-        [JsonProperty("TargetTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetTopicConfig")]
         public TargetTopicConfig TargetTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>Shipping Rule</p>
         /// </summary>
-        [JsonProperty("DeliverRule")]
+        [Newtonsoft.Json.JsonProperty("DeliverRule")]
         public DeliverRule DeliverRule{ get; set; }
 
         /// <summary>
         /// <p>Compliance guarantee</p>
         /// </summary>
-        [JsonProperty("Compliance")]
+        [Newtonsoft.Json.JsonProperty("Compliance")]
         public ulong? Compliance{ get; set; }
 
         /// <summary>
         /// <p>Task status.</p><p>Enumeration values: </p><ul><li>0: Running, </li><li>1: Paused, </li><li>2: Completed, </li><li>3: Exception.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Status.</p><p>Enumeration values: </p><ul><li>0: Running, </li><li>1: Suspended.</li></ul>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>Task progress percentage</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// <p>Whether delivery service log is enabled.</p><p>Enumeration values:</p><ul><li>1: Disabled</li><li>2: Enabled</li></ul>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p><p>Unit: unix second-level timestamp</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time</p><p>Unit: unix second-level timestamp</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

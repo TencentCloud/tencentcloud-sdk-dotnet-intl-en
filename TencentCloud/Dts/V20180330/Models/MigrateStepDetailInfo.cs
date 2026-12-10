@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateStepDetailInfo : AbstractModel
+    public class MigrateStepDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Step number
         /// </summary>
-        [JsonProperty("StepNo")]
+        [Newtonsoft.Json.JsonProperty("StepNo")]
         public long? StepNo{ get; set; }
 
         /// <summary>
         /// Step name
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// Step ID
         /// </summary>
-        [JsonProperty("StepId")]
+        [Newtonsoft.Json.JsonProperty("StepId")]
         public string StepId{ get; set; }
 
         /// <summary>
         /// Step status. Value range: 0 (default), 1 (succeeded), 2 (failed), 3 (in progress), 4 (not started)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Start time of current step in the format of `yyyy-mm-dd hh:mm:ss`. This field is meaningless if it does not exist or is empty
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoomItem : AbstractModel
+    public class RoomItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The room ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// The room status. `0`: Not started; `1`: Started; `2`: Ended.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// The scheduled start time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// The scheduled end time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// The actual start time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealStartTime")]
+        [Newtonsoft.Json.JsonProperty("RealStartTime")]
         public ulong? RealStartTime{ get; set; }
 
         /// <summary>
         /// The actual end time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealEndTime")]
+        [Newtonsoft.Json.JsonProperty("RealEndTime")]
         public ulong? RealEndTime{ get; set; }
 
         /// <summary>
@@ -79,108 +77,108 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// `3`: FHD
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public ulong? Resolution{ get; set; }
 
         /// <summary>
         /// The maximum number of mic-on users allowed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRTCMember")]
+        [Newtonsoft.Json.JsonProperty("MaxRTCMember")]
         public ulong? MaxRTCMember{ get; set; }
 
         /// <summary>
         /// The URL of the room's recording. This parameter has been deprecated. Please use `RecordUrl` instead.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReplayUrl")]
+        [Newtonsoft.Json.JsonProperty("ReplayUrl")]
         public string ReplayUrl{ get; set; }
 
         /// <summary>
         /// The recording URL (HTTPS), which is generated only after a room ends.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
         /// <summary>
         /// The maximum number of users allowed (including teachers) in the room. The default value is `0`, which indicates that no limit is set. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxMicNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxMicNumber")]
         public ulong? MaxMicNumber{ get; set; }
 
         /// <summary>
         /// Whether the students' consent is required to control their cameras/microphones.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EnableDirectControl")]
+        [Newtonsoft.Json.JsonProperty("EnableDirectControl")]
         public ulong? EnableDirectControl{ get; set; }
 
         /// <summary>
         /// Enable Focus Mode. 0: View all participants (default) 1: View only teacher and TA
         /// </summary>
-        [JsonProperty("InteractionMode")]
+        [Newtonsoft.Json.JsonProperty("InteractionMode")]
         public long? InteractionMode{ get; set; }
 
         /// <summary>
         /// Landscape/Portrait. 0: Landscape broadcast (default); 1: Portrait broadcast. Currently supported only for video-only type on mobile devices.
         /// </summary>
-        [JsonProperty("VideoOrientation")]
+        [Newtonsoft.Json.JsonProperty("VideoOrientation")]
         public long? VideoOrientation{ get; set; }
 
         /// <summary>
         /// Enable post-class evaluation. 0: Disable (default) 1: Enable
         /// </summary>
-        [JsonProperty("IsGradingRequiredPostClass")]
+        [Newtonsoft.Json.JsonProperty("IsGradingRequiredPostClass")]
         public long? IsGradingRequiredPostClass{ get; set; }
 
         /// <summary>
         /// Room Type: 0 Small Classroom(default); 1 Lecture Hall(public class)
         /// </summary>
-        [JsonProperty("RoomType")]
+        [Newtonsoft.Json.JsonProperty("RoomType")]
         public long? RoomType{ get; set; }
 
         /// <summary>
         /// Overtime duration: Unit in minutes. 0: No limitation (default); -1: Overtime prohibited; Values >0: Overtime duration in minutes, maximum 120 minutes
         /// </summary>
-        [JsonProperty("EndDelayTime")]
+        [Newtonsoft.Json.JsonProperty("EndDelayTime")]
         public long? EndDelayTime{ get; set; }
 
         /// <summary>
         /// Live Streaming Type: 0: Regular (default) 1: Simulated Live
         /// </summary>
-        [JsonProperty("LiveType")]
+        [Newtonsoft.Json.JsonProperty("LiveType")]
         public ulong? LiveType{ get; set; }
 
         /// <summary>
         /// Simulated Live Playback Link
         /// </summary>
-        [JsonProperty("RecordLiveUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordLiveUrl")]
         public string RecordLiveUrl{ get; set; }
 
         /// <summary>
         /// Whether to auto-start class: 0: Do not auto-start (default) 1: Auto-start. Effective when live_type=1
         /// </summary>
-        [JsonProperty("EnableAutoStart")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoStart")]
         public ulong? EnableAutoStart{ get; set; }
 
         /// <summary>
         /// Background image for recording files, supports png, jpg, jpeg, bmp formats. Alpha channel is currently not supported.
         /// </summary>
-        [JsonProperty("RecordBackground")]
+        [Newtonsoft.Json.JsonProperty("RecordBackground")]
         public string RecordBackground{ get; set; }
 
         /// <summary>
         /// Recording custom scenes. This parameter is valid only when recordlayout=9. The data content consists of user-defined scene parameters in json key-value pair format, where the value is of string type.
         /// </summary>
-        [JsonProperty("RecordScene")]
+        [Newtonsoft.Json.JsonProperty("RecordScene")]
         public string RecordScene{ get; set; }
 
         /// <summary>
         /// Recording custom language. This parameter is valid only when recordlayout=9.
         /// </summary>
-        [JsonProperty("RecordLang")]
+        [Newtonsoft.Json.JsonProperty("RecordLang")]
         public string RecordLang{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindStaffSkillGroupListRequest : AbstractModel
+    public class BindStaffSkillGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("StaffEmail")]
+        [Newtonsoft.Json.JsonProperty("StaffEmail")]
         public string StaffEmail{ get; set; }
 
         /// <summary>
         /// Bound skill group list (required).
         /// </summary>
-        [JsonProperty("StaffSkillGroupList")]
+        [Newtonsoft.Json.JsonProperty("StaffSkillGroupList")]
         public StaffSkillGroupList[] StaffSkillGroupList{ get; set; }
 
         /// <summary>
         /// Bound skill group list.
         /// </summary>
-        [JsonProperty("SkillGroupList")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupList")]
         [System.Obsolete]
         public long?[] SkillGroupList{ get; set; }
 

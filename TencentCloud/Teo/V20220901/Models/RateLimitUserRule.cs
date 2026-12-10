@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitUserRule : AbstractModel
+    public class RateLimitUserRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rate limit statistical threshold, in times. Value range: 0-4294967294.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public long? Threshold{ get; set; }
 
         /// <summary>
         /// Rate limit statistical time. Value range: 10/20/30/40/50/60. Unit: seconds.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Rule name can only contain English characters, digits, and underscores, and cannot begin with an underscore.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Handling action. Valid values: <li>monitor: observe;</li> <li>drop: block;</li><li> redirect: redirect;</li><li> page: specified page;</li><li>alg: JavaScript challenge.</li>	
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Penalty duration. Value range: 0-2 days.
         /// </summary>
-        [JsonProperty("PunishTime")]
+        [Newtonsoft.Json.JsonProperty("PunishTime")]
         public long? PunishTime{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>minutes: minute;</li>
         /// <li>hour: hour.</li>
         /// </summary>
-        [JsonProperty("PunishTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("PunishTimeUnit")]
         public string PunishTimeUnit{ get; set; }
 
         /// <summary>
@@ -68,25 +66,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: enabled</li>
         /// <li>off: Disable.</li>Default on takes effect.
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public string RuleStatus{ get; set; }
 
         /// <summary>
         /// Rule details.
         /// </summary>
-        [JsonProperty("AclConditions")]
+        [Newtonsoft.Json.JsonProperty("AclConditions")]
         public AclCondition[] AclConditions{ get; set; }
 
         /// <summary>
         /// Rule weight. Value range: 0-100.
         /// </summary>
-        [JsonProperty("RulePriority")]
+        [Newtonsoft.Json.JsonProperty("RulePriority")]
         public long? RulePriority{ get; set; }
 
         /// <summary>
         /// Rule Id. Output only.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
@@ -94,13 +92,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>sip: Client IP.</li>
         /// Defaults to an empty string.
         /// </summary>
-        [JsonProperty("FreqFields")]
+        [Newtonsoft.Json.JsonProperty("FreqFields")]
         public string[] FreqFields{ get; set; }
 
         /// <summary>
         /// Update time. Output usage only. Defaults to the current time when modified.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -109,31 +107,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>client_to_eo: (request) Client to EdgeOne.</li>
         /// Default value: source_to_eo.
         /// </summary>
-        [JsonProperty("FreqScope")]
+        [Newtonsoft.Json.JsonProperty("FreqScope")]
         public string[] FreqScope{ get; set; }
 
         /// <summary>
         /// Name of the custom return page. Required when Action is page, and cannot be empty.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Custom response Id, which can be obtained through the API for querying the custom error page list. The default value is default, which uses the system default page. Required and cannot be empty when Action is page.	
         /// </summary>
-        [JsonProperty("CustomResponseId")]
+        [Newtonsoft.Json.JsonProperty("CustomResponseId")]
         public string CustomResponseId{ get; set; }
 
         /// <summary>
         /// code of the custom return page. Required when Action is page. The value cannot be empty. Value range: 100-600. 3xx response codes are unsupported. Default value: 567.
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public long? ResponseCode{ get; set; }
 
         /// <summary>
         /// Address for redirection. Required when Action is `redirect` and cannot be empty.
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
 

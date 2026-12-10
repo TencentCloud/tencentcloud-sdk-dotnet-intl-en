@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLifecyclePoliciesRequest : AbstractModel
+    public class DescribeLifecyclePoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle management policy name.
         /// </summary>
-        [JsonProperty("LifecyclePolicyName")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyName")]
         public string LifecyclePolicyName{ get; set; }
 
         /// <summary>
         /// Number of lifecycle management policies per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Page number of the list.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// File system ID.
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Lifecycle management policy ID.
         /// </summary>
-        [JsonProperty("LifecyclePolicyID")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyID")]
         public string LifecyclePolicyID{ get; set; }
 
 

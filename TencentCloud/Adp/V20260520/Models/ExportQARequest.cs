@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportQARequest : AbstractModel
+    public class ExportQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the knowledge base it belongs to</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Filter conditions (multiple Filters are in an AND relationship, and multiple Values of the same Filter are in an OR relationship): Status-QA status, enumeration value, exact match; CategoryId-category ID, exact match; SourceType-QA source type, enumeration value, exact match; EffectiveDomain-application scope, exact match; DocId-associated document ID, exact match; CreateTime-creation time, Unix seconds, BETWEEN passes [start second, end second]; UpdateTime-update time, Unix seconds, BETWEEN passes [start second, end second]; QaId-QA ID list, exact match, supports multiple values</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// <p>Query condition (keyword + query scope), consistent with DescribeQASummaryList</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public QAQuery Query{ get; set; }
 
 

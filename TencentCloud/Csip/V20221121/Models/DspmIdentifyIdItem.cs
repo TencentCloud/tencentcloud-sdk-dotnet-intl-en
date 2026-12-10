@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyIdItem : AbstractModel
+    public class DspmIdentifyIdItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity id.
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Identity type. 0: undefined; 2: long-term identity; 3: temporary identity
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
         /// <summary>
         /// User belonging to the cloud account uin.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// Creator account uin user.
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public DspmUinUser CreatorUin{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Status. 0: inactive; 1: active
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Information of the personal user it belongs to
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
 

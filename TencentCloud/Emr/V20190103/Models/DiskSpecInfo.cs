@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskSpecInfo : AbstractModel
+    public class DiskSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of disks.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>CLOUD_BSSD: Balanced SSD</li>
         /// <li>REMOTE_SSD: Remote SSD Disk</li>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Data capacity (GB).
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Additional performance.
         /// </summary>
-        [JsonProperty("ExtraPerformance")]
+        [Newtonsoft.Json.JsonProperty("ExtraPerformance")]
         public long? ExtraPerformance{ get; set; }
 
 

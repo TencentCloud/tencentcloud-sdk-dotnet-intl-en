@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPortraitRulesRequest : AbstractModel
+    public class DescribeSecurityPortraitRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Top-level domain name
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Subdomain name/Application name
         /// </summary>
-        [JsonProperty("Entity")]
+        [Newtonsoft.Json.JsonProperty("Entity")]
         public string Entity{ get; set; }
 
 

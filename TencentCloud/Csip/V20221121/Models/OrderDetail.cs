@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderDetail : AbstractModel
+    public class OrderDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Resource ID</p>
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
         /// <p>Billing item</p>
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// <p>Order status</p><ul><li>1: normal</li><li>2: isolation period</li><li>3: terminated</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Order type</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
 

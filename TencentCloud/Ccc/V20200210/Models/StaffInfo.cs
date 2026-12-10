@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffInfo : AbstractModel
+    public class StaffInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// Agent phone number.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Agent nickname.
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// Agent id.
         /// </summary>
-        [JsonProperty("StaffNumber")]
+        [Newtonsoft.Json.JsonProperty("StaffNumber")]
         public string StaffNumber{ get; set; }
 
         /// <summary>
         /// User role ID. if a user is bound to multiple roles, RoleIdList takes precedence.
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         [System.Obsolete]
         public ulong? RoleId{ get; set; }
 
         /// <summary>
         /// User role id list.
         /// </summary>
-        [JsonProperty("RoleIdList")]
+        [Newtonsoft.Json.JsonProperty("RoleIdList")]
         [System.Obsolete]
         public ulong? RoleIdList{ get; set; }
 
         /// <summary>
         /// Specifies the user role id list.
         /// </summary>
-        [JsonProperty("RoleList")]
+        [Newtonsoft.Json.JsonProperty("RoleList")]
         public ulong?[] RoleList{ get; set; }
 
         /// <summary>
         /// Affiliated skill group list.
         /// </summary>
-        [JsonProperty("SkillGroupList")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupList")]
         public SkillGroupItem[] SkillGroupList{ get; set; }
 
         /// <summary>
         /// Last modification time.
         /// </summary>
-        [JsonProperty("LastModifyTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTimestamp")]
         public long? LastModifyTimestamp{ get; set; }
 
         /// <summary>
         /// Agent extension number (starting with 1 to 8, 4 - 6 digits).
         /// </summary>
-        [JsonProperty("ExtensionNumber")]
+        [Newtonsoft.Json.JsonProperty("ExtensionNumber")]
         public string ExtensionNumber{ get; set; }
 
         /// <summary>
         /// Call forwarding configuration.
         /// </summary>
-        [JsonProperty("ForwardingConfig")]
+        [Newtonsoft.Json.JsonProperty("ForwardingConfig")]
         public ForwardingConfig ForwardingConfig{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipSyncCheckItemRequest : AbstractModel
+    public class SkipSyncCheckItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID, such as "sync-4ddgid2".
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// ID of the check step to be skipped, which is obtained in the `StepInfos[i].StepId` field returned by the `DescribeCheckSyncJobResult` API, such as "OptimizeCheck".
         /// </summary>
-        [JsonProperty("StepIds")]
+        [Newtonsoft.Json.JsonProperty("StepIds")]
         public string[] StepIds{ get; set; }
 
 

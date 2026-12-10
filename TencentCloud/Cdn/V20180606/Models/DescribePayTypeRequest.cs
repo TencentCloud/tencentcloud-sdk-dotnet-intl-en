@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePayTypeRequest : AbstractModel
+    public class DescribePayTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `Global`: Queries billing methods available across the globe.
         /// If it is not specified, it defaults to `mainland`.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Specifies the product to query, either `cdn` (default) or `ecdn`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `https`: HTTPS requests
         /// It defaults to `flux` if not specified. 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

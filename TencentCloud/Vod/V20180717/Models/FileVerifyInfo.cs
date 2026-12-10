@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileVerifyInfo : AbstractModel
+    public class FileVerifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File validation URL guide.
         /// </summary>
-        [JsonProperty("FileVerifyUrl")]
+        [Newtonsoft.Json.JsonProperty("FileVerifyUrl")]
         public string FileVerifyUrl{ get; set; }
 
         /// <summary>
         /// File verification domain name list.
         /// </summary>
-        [JsonProperty("FileVerifyDomains")]
+        [Newtonsoft.Json.JsonProperty("FileVerifyDomains")]
         public string[] FileVerifyDomains{ get; set; }
 
         /// <summary>
         /// File verification file name.
         /// </summary>
-        [JsonProperty("FileVerifyName")]
+        [Newtonsoft.Json.JsonProperty("FileVerifyName")]
         public string FileVerifyName{ get; set; }
 
 

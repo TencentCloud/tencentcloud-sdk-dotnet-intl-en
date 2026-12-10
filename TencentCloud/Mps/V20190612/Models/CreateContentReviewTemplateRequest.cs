@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateContentReviewTemplateRequest : AbstractModel
+    public class CreateContentReviewTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the content moderation template. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The template description. Length limit: 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Control parameter for a pornography detection task.
         /// </summary>
-        [JsonProperty("PornConfigure")]
+        [Newtonsoft.Json.JsonProperty("PornConfigure")]
         public PornConfigureInfo PornConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter for a violence detection task.
         /// </summary>
-        [JsonProperty("TerrorismConfigure")]
+        [Newtonsoft.Json.JsonProperty("TerrorismConfigure")]
         public TerrorismConfigureInfo TerrorismConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter for a sensitive content detection task.
         /// </summary>
-        [JsonProperty("PoliticalConfigure")]
+        [Newtonsoft.Json.JsonProperty("PoliticalConfigure")]
         public PoliticalConfigureInfo PoliticalConfigure{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Drug-related.</li>
         /// Note: this parameter is not supported yet.
         /// </summary>
-        [JsonProperty("ProhibitedConfigure")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedConfigure")]
         public ProhibitedConfigureInfo ProhibitedConfigure{ get; set; }
 
         /// <summary>
         /// Custom content moderation parameters.
         /// </summary>
-        [JsonProperty("UserDefineConfigure")]
+        [Newtonsoft.Json.JsonProperty("UserDefineConfigure")]
         public UserDefineConfigureInfo UserDefineConfigure{ get; set; }
 
 

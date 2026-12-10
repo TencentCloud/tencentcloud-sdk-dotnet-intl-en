@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityConfig : AbstractModel
+    public class SecurityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Managed rule. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("WafConfig")]
+        [Newtonsoft.Json.JsonProperty("WafConfig")]
         public WafConfig WafConfig{ get; set; }
 
         /// <summary>
         /// Rate limit. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("RateLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("RateLimitConfig")]
         public RateLimitConfig RateLimitConfig{ get; set; }
 
         /// <summary>
         /// Custom rule. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("AclConfig")]
+        [Newtonsoft.Json.JsonProperty("AclConfig")]
         public AclConfig AclConfig{ get; set; }
 
         /// <summary>
         /// Bot configuration. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("BotConfig")]
+        [Newtonsoft.Json.JsonProperty("BotConfig")]
         public BotConfig BotConfig{ get; set; }
 
         /// <summary>
         /// Switch setting of the 7-layer protection. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("SwitchConfig")]
+        [Newtonsoft.Json.JsonProperty("SwitchConfig")]
         public SwitchConfig SwitchConfig{ get; set; }
 
         /// <summary>
         /// Basic access control. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("IpTableConfig")]
+        [Newtonsoft.Json.JsonProperty("IpTableConfig")]
         public IpTableConfig IpTableConfig{ get; set; }
 
         /// <summary>
         /// Exception rule configuration. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("ExceptConfig")]
+        [Newtonsoft.Json.JsonProperty("ExceptConfig")]
         public ExceptConfig ExceptConfig{ get; set; }
 
         /// <summary>
         /// Custom block page settings. If the parameter is null or not filled, the last set configuration is used by default.
         /// </summary>
-        [JsonProperty("DropPageConfig")]
+        [Newtonsoft.Json.JsonProperty("DropPageConfig")]
         public DropPageConfig DropPageConfig{ get; set; }
 
         /// <summary>
         /// Template configuration. This parameter is output-only.
         /// </summary>
-        [JsonProperty("TemplateConfig")]
+        [Newtonsoft.Json.JsonProperty("TemplateConfig")]
         public TemplateConfig TemplateConfig{ get; set; }
 
         /// <summary>
         /// Slow attack configuration. If the parameter is null or not filled, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("SlowPostConfig")]
+        [Newtonsoft.Json.JsonProperty("SlowPostConfig")]
         public SlowPostConfig SlowPostConfig{ get; set; }
 
         /// <summary>
         /// Detection length limit configuration. For output usage only.
         /// </summary>
-        [JsonProperty("DetectLengthLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("DetectLengthLimitConfig")]
         public DetectLengthLimitConfig DetectLengthLimitConfig{ get; set; }
 
 

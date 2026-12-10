@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserTagInfo : AbstractModel
+    public class UserTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Tag dimension ID</p>
+        /// <p>Tag dimension ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the Items[].TagId output parameter of the ListTags API, or obtained after creating a tag through CreateTags. It does not need to be passed in for name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in the output parameters of query APIs. If the ID does not exist or has been deleted, the API reports the error TagNotExist.</p>
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public string TagId{ get; set; }
 
         /// <summary>
-        /// <p>Tag name, filled during queries, not passed when writing</p>
+        /// <p>Tag name. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It does not need to be passed in for ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags), and the server ignores it. It is returned in the output parameters of query APIs.</p>
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
-        /// <p>All tag values bound to this dimension</p>
+        /// <p>Set of tag values bound to this tag dimension. For the element structure, see TagValueInfo. In ID-mode write APIs, the TagValueId element is required. In name-mode APIs, the TagValue element is required. It is returned in the output parameters of query APIs.</p>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public TagValueInfo[] Values{ get; set; }
 
 

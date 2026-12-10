@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetProviderDistributeInfo : AbstractModel
+    public class AssetProviderDistributeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of Tencent Cloud assets</p>
         /// </summary>
-        [JsonProperty("TencentAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TencentAssetCount")]
         public ulong? TencentAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of Alibaba Cloud assets</p>
         /// </summary>
-        [JsonProperty("AliAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AliAssetCount")]
         public ulong? AliAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of Amazon Web Services assets</p>
         /// </summary>
-        [JsonProperty("AwsAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AwsAssetCount")]
         public ulong? AwsAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of assets in other cloud environments</p>
         /// </summary>
-        [JsonProperty("OtherAssetCount")]
+        [Newtonsoft.Json.JsonProperty("OtherAssetCount")]
         public ulong? OtherAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of Microsoft cloud assets</p>
         /// </summary>
-        [JsonProperty("AzureAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AzureAssetCount")]
         public ulong? AzureAssetCount{ get; set; }
 
 

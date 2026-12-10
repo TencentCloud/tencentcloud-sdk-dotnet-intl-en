@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuperResolutionInfo : AbstractModel
+    public class SuperResolutionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: Turn on super resolution;</li>
         /// <li>OFF: Disable super resolution.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -38,14 +36,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>hq: for high resolution video super-resolution.</li>
         /// Default value: lq.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Super resolution multiple. Available value: 2.
         /// Default value: 2.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
 

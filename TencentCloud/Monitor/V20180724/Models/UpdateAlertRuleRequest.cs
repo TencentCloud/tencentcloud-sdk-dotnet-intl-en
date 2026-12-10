@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAlertRuleRequest : AbstractModel
+    public class UpdateAlertRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus alerting rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Prometheus instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -43,37 +41,37 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>3=RuleDisabled</li>
         /// Default value: 2 (enabled).
         /// </summary>
-        [JsonProperty("RuleState")]
+        [Newtonsoft.Json.JsonProperty("RuleState")]
         public long? RuleState{ get; set; }
 
         /// <summary>
         /// Alerting rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Alerting rule expression
         /// </summary>
-        [JsonProperty("Expr")]
+        [Newtonsoft.Json.JsonProperty("Expr")]
         public string Expr{ get; set; }
 
         /// <summary>
         /// Alerting rule duration
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// List of alerting rule recipient groups
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
         /// List of alerting rule tags
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public PrometheusRuleKV[] Labels{ get; set; }
 
         /// <summary>
@@ -81,13 +79,13 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// 
         /// Alert object and alert message are special fields of Prometheus Rule Annotations, which need to be passed in through `annotations` and correspond to `summary` and `description` keys respectively.
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public PrometheusRuleKV[] Annotations{ get; set; }
 
         /// <summary>
         /// Alerting rule template category
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceRequest : AbstractModel
+    public class UpgradeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Database CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Database memory in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Upgrade type: upgradeImmediate, upgradeInMaintain
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
@@ -53,43 +51,43 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 1. common: universal type.
         /// 2. exclusive: dedicated.
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public ulong? StorageLimit{ get; set; }
 
         /// <summary>
         /// Whether to automatically select a voucher. 1: Yes; 0: No. Default is 0.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Transaction mode 0-Place order and pay 1-Place order
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
         /// <summary>
         /// NormalUpgrade: adjust. FastUpgrade: rapid configuration change. If the configuration adjustment is judged to cause a transient disconnection, the configuration adjustment process will be terminated.
         /// </summary>
-        [JsonProperty("UpgradeMode")]
+        [Newtonsoft.Json.JsonProperty("UpgradeMode")]
         public string UpgradeMode{ get; set; }
 
         /// <summary>
         /// Synchronously upgrade proxy
         /// </summary>
-        [JsonProperty("UpgradeProxy")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProxy")]
         public UpgradeProxy UpgradeProxy{ get; set; }
 
 

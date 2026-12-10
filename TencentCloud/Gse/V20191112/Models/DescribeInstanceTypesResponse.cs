@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceTypesResponse : AbstractModel
+    public class DescribeInstanceTypesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of server types
         /// </summary>
-        [JsonProperty("InstanceTypeList")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeList")]
         public InstanceTypeInfo[] InstanceTypeList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

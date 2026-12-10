@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PornImageResult : AbstractModel
+    public class PornImageResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authentication involves scoring offensive content, with a score from 0 to 100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review;</li>
         /// <li>block.</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>vulgar: Vulgar;</li>
         /// <li>intimacy: intimate behavior.</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

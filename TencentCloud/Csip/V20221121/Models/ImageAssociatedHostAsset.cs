@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageAssociatedHostAsset : AbstractModel
+    public class ImageAssociatedHostAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host UUID.</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>Host quuid</p>
         /// </summary>
-        [JsonProperty("QUuid")]
+        [Newtonsoft.Json.JsonProperty("QUuid")]
         public string QUuid{ get; set; }
 
         /// <summary>
         /// <p>host name</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>Account name associated with the host</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>appid of the account associated with the host</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>uin of the account associated with the host</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Host private network address</p>
         /// </summary>
-        [JsonProperty("InnerIp")]
+        [Newtonsoft.Json.JsonProperty("InnerIp")]
         public string InnerIp{ get; set; }
 
         /// <summary>
         /// <p>Host public network address</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>Host instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Host status</p>
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLogsetRequest : AbstractModel
+    public class CreateLogsetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -Supports a maximum of 255 characters. The `|` character is not supported.
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// Tag description list. Up to 10 tag key-value pairs are supported and must be unique.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -The end requires the use of - to concatenate the User APPID, which can be queried on the https://console.cloud.tencent.com/developer page.
         /// -If you specify this field, ensure uniqueness across all regions.
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
 

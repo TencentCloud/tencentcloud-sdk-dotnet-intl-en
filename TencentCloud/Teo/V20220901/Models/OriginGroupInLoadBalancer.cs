@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginGroupInLoadBalancer : AbstractModel
+    public class OriginGroupInLoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>priority_2: second priority.</li>
         /// <li>priority_3: third priority.</li> You can increase numbers for other priorities, up to "priority_10".
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public string Priority{ get; set; }
 
         /// <summary>
         /// Origin server group ID.
         /// </summary>
-        [JsonProperty("OriginGroupId")]
+        [Newtonsoft.Json.JsonProperty("OriginGroupId")]
         public string OriginGroupId{ get; set; }
 
 

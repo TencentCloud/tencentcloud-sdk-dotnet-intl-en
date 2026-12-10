@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCredentialStatusRequest : AbstractModel
+    public class GetCredentialStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The credential ID.
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
 

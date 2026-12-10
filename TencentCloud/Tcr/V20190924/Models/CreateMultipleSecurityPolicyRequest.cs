@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMultipleSecurityPolicyRequest : AbstractModel
+    public class CreateMultipleSecurityPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Security group policy
         /// </summary>
-        [JsonProperty("SecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicySet")]
         public SecurityPolicy[] SecurityGroupPolicySet{ get; set; }
 
 

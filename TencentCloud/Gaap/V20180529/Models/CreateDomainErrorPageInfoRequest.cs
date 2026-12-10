@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainErrorPageInfoRequest : AbstractModel
+    public class CreateDomainErrorPageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Original error code
         /// </summary>
-        [JsonProperty("ErrorNos")]
+        [Newtonsoft.Json.JsonProperty("ErrorNos")]
         public long?[] ErrorNos{ get; set; }
 
         /// <summary>
         /// New response packet
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// New error code
         /// </summary>
-        [JsonProperty("NewErrorNo")]
+        [Newtonsoft.Json.JsonProperty("NewErrorNo")]
         public long? NewErrorNo{ get; set; }
 
         /// <summary>
         /// Response header to be deleted
         /// </summary>
-        [JsonProperty("ClearHeaders")]
+        [Newtonsoft.Json.JsonProperty("ClearHeaders")]
         public string[] ClearHeaders{ get; set; }
 
         /// <summary>
         /// Response header to be set
         /// </summary>
-        [JsonProperty("SetHeaders")]
+        [Newtonsoft.Json.JsonProperty("SetHeaders")]
         public HttpHeaderParam[] SetHeaders{ get; set; }
 
 

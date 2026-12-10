@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineRule : AbstractModel
+    public class BaselineRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Name, up to 128 English characters in length
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule type [0: system|1: custom].
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// Rule Classification
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleDesc")]
         public string RuleDesc{ get; set; }
 
         /// <summary>
         /// Number of Hosts
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// Adaptation Item ID List
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Item[] Items{ get; set; }
 
         /// <summary>
         /// [0: all Pro and Ultimate Editions|1: host ID|2: IP].
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public long? AssetType{ get; set; }
 
         /// <summary>
         /// Host Id collection
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
         /// <summary>
         /// Host IP address
         /// </summary>
-        [JsonProperty("HostIps")]
+        [Newtonsoft.Json.JsonProperty("HostIps")]
         public string[] HostIps{ get; set; }
 
 

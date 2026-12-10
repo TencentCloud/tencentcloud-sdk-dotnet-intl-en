@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhilippinesUMID : AbstractModel
+    public class PhilippinesUMID : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("Surname")]
+        [Newtonsoft.Json.JsonProperty("Surname")]
         public string Surname{ get; set; }
 
         /// <summary>
         /// Middle name
         /// </summary>
-        [JsonProperty("MiddleName")]
+        [Newtonsoft.Json.JsonProperty("MiddleName")]
         public string MiddleName{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("GivenName")]
+        [Newtonsoft.Json.JsonProperty("GivenName")]
         public string GivenName{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Birthday
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// crn code
         /// </summary>
-        [JsonProperty("CRN")]
+        [Newtonsoft.Json.JsonProperty("CRN")]
         public string CRN{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyQualityControlTemplateRequest : AbstractModel
+    public class ModifyQualityControlTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a media quality inspection template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Media quality inspection template name, with a length limit of 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Media quality inspection configuration parameters.
         /// </summary>
-        [JsonProperty("QualityControlItemSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlItemSet")]
         public QualityControlItemConfig[] QualityControlItemSet{ get; set; }
 
         /// <summary>
         /// Recording file format. Valid values:
         /// <li>PNG: PNG image.</li>
         /// </summary>
-        [JsonProperty("RecordFormat")]
+        [Newtonsoft.Json.JsonProperty("RecordFormat")]
         public string RecordFormat{ get; set; }
 
         /// <summary>
         /// Spot check policy for media quality inspection.
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public QualityControlStrategy Strategy{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDependOpsTasksRequest : AbstractModel
+    public class DescribeDependOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Upstream/Downstream Levels 1-6
         /// </summary>
-        [JsonProperty("Deep")]
+        [Newtonsoft.Json.JsonProperty("Deep")]
         public ulong? Deep{ get; set; }
 
         /// <summary>
         /// 1: Indicates querying upstream nodes; 0: Indicates querying downstream nodes; 2: Indicates querying both upstream and downstream nodes
         /// </summary>
-        [JsonProperty("Up")]
+        [Newtonsoft.Json.JsonProperty("Up")]
         public ulong? Up{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
 

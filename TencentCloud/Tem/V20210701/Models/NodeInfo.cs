@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeInfo : AbstractModel
+    public class NodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Availability zone of the node
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Node subnet ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Number of available IPs
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableIpCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpCount")]
         public string AvailableIpCount{ get; set; }
 
         /// <summary>
         /// CIDR block
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
 

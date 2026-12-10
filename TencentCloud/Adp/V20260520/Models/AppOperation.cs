@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppOperation : AbstractModel
+    public class AppOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Creator UIN
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// Creator account (for private scenarios)
         /// </summary>
-        [JsonProperty("CreatorUserAccount")]
+        [Newtonsoft.Json.JsonProperty("CreatorUserAccount")]
         public string CreatorUserAccount{ get; set; }
 
         /// <summary>
         /// Last modified (Unix timestamp in seconds).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Last modified by
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
         /// <summary>
         /// Modifier UIN
         /// </summary>
-        [JsonProperty("UpdaterUin")]
+        [Newtonsoft.Json.JsonProperty("UpdaterUin")]
         public string UpdaterUin{ get; set; }
 
 

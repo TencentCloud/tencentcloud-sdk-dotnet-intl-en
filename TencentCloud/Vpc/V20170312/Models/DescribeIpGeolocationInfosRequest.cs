@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpGeolocationInfosRequest : AbstractModel
+    public class DescribeIpGeolocationInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The list of IP addresses (only IPv4 addresses are available currently) to be queried; upper limit: 100
         /// </summary>
-        [JsonProperty("AddressIps")]
+        [Newtonsoft.Json.JsonProperty("AddressIps")]
         public string[] AddressIps{ get; set; }
 
         /// <summary>
         /// Fields of the IP addresses to be queried.
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public IpField Fields{ get; set; }
 
 

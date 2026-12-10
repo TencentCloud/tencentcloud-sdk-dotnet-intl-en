@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNotifySettingAkRequest : AbstractModel
+    public class ModifyNotifySettingAkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm type/severity (Type: AbnBehavior - exception behavior, LeakDetect - leakage detection; Severity: 1 - notification, 2 - low risk, 3 - medium risk, 4 - high risk, 5 - critical)</p>
         /// </summary>
-        [JsonProperty("Alert")]
+        [Newtonsoft.Json.JsonProperty("Alert")]
         public LevelOption[] Alert{ get; set; }
 
         /// <summary>
         /// <p>Alarm notification granularity</p><p>Enumeration values:</p><ul><li>0: Push by alert aggregation</li><li>1: Push by invocation record</li></ul>
         /// </summary>
-        [JsonProperty("AlertGranularity")]
+        [Newtonsoft.Json.JsonProperty("AlertGranularity")]
         public long? AlertGranularity{ get; set; }
 
         /// <summary>
         /// <p>Asset event</p><p>Enumeration values:</p><ul><li>NewAk: newly-added AK</li></ul>
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public string[] Asset{ get; set; }
 
         /// <summary>
         /// <p>Notification start time</p><p>Parameter format: hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>Notification end time</p><p>Parameter format: hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationUsageAnalysisRes : AbstractModel
+    public class DescribeApplicationUsageAnalysisRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of active users.</p>
         /// </summary>
-        [JsonProperty("ActiveUsers")]
+        [Newtonsoft.Json.JsonProperty("ActiveUsers")]
         public long? ActiveUsers{ get; set; }
 
         /// <summary>
         /// <p>Number of new devices.</p>
         /// </summary>
-        [JsonProperty("NewUsers")]
+        [Newtonsoft.Json.JsonProperty("NewUsers")]
         public long? NewUsers{ get; set; }
 
         /// <summary>
         /// <p>Number of mini program launches.</p>
         /// </summary>
-        [JsonProperty("StartsNums")]
+        [Newtonsoft.Json.JsonProperty("StartsNums")]
         public long? StartsNums{ get; set; }
 
         /// <summary>
         /// <p>Average usage duration per user.</p>
         /// </summary>
-        [JsonProperty("AvgUsageDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgUsageDuration")]
         public string AvgUsageDuration{ get; set; }
 
         /// <summary>
         /// <p>Number of valid ad impressions.</p>
         /// </summary>
-        [JsonProperty("AdvertImpressions")]
+        [Newtonsoft.Json.JsonProperty("AdvertImpressions")]
         public long? AdvertImpressions{ get; set; }
 
         /// <summary>
         /// <p>Estimated ad earnings.</p>
         /// </summary>
-        [JsonProperty("AdvertEstimatedEarnings")]
+        [Newtonsoft.Json.JsonProperty("AdvertEstimatedEarnings")]
         public string AdvertEstimatedEarnings{ get; set; }
 
 

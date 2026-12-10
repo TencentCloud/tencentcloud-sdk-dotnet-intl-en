@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlobalDomainRequest : AbstractModel
+    public class DeleteGlobalDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain ID.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public long? DomainId{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

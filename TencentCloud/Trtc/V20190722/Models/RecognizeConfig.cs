@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeConfig : AbstractModel
+    public class RecognizeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -65,32 +63,32 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// **Note**:.
         /// If the language you need is not available, contact our technical staff.
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// **Fuzzy recognition is an advanced edition capacity, charged as advanced edition by default, and only supports filling in basic version and advanced edition language.**.
         /// Note: does not support entering "zh-dialect".
         /// </summary>
-        [JsonProperty("AlternativeLanguage")]
+        [Newtonsoft.Json.JsonProperty("AlternativeLanguage")]
         public string[] AlternativeLanguage{ get; set; }
 
         /// <summary>
         /// Hot word list: this parameter is used for improving recognition accuracy. each hot word is limited to "term|weight", with no more than 30 characters (a maximum of 10 chinese characters) per term. weight ranges from 1 to 11 or 100, for example: "tencent cloud|5" or "ASR|11". hot word list limitation: multiple terms separated by commas, supports up to 300 hot words, for example: "tencent cloud|10, speech recognition|5, ASR|11".
         /// </summary>
-        [JsonProperty("HotWordList")]
+        [Newtonsoft.Json.JsonProperty("HotWordList")]
         public string HotWordList{ get; set; }
 
         /// <summary>
         /// Specifies the time when automatic speech recognition (asr) vad is active. value range: 240-2000. default: 1000. unit: ms. a smaller value enables faster speech recognition sentence segmentation.
         /// </summary>
-        [JsonProperty("VadSilenceTime")]
+        [Newtonsoft.Json.JsonProperty("VadSilenceTime")]
         public ulong? VadSilenceTime{ get; set; }
 
         /// <summary>
         /// The vad far-field voice suppression capacity (does not impact asr recognition performance) ranges from 0 to 3, with a default value of 0. recommended setting is 2 for better far-field voice suppression.
         /// </summary>
-        [JsonProperty("VadLevel")]
+        [Newtonsoft.Json.JsonProperty("VadLevel")]
         public ulong? VadLevel{ get; set; }
 
 

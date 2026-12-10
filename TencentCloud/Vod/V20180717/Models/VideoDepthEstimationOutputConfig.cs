@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoDepthEstimationOutputConfig : AbstractModel
+    public class VideoDepthEstimationOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Storage mode. Valid values: Temporary (default, the output is stored temporarily for 7 days and no FileId is returned) and Permanent (the output is written to the media asset library of the current application and a FileId is returned).</p>
         /// </summary>
-        [JsonProperty("StorageMode")]
+        [Newtonsoft.Json.JsonProperty("StorageMode")]
         public string StorageMode{ get; set; }
 
         /// <summary>
         /// <p>Name of the output media asset. This parameter takes effect only when StorageMode is Permanent. If not specified, the default value is depthVideoGenFile.</p>
         /// </summary>
-        [JsonProperty("MediaName")]
+        [Newtonsoft.Json.JsonProperty("MediaName")]
         public string MediaName{ get; set; }
 
         /// <summary>
         /// <p>Expiration time of the output media asset, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>. This parameter takes effect only when StorageMode is Permanent. If not specified, the media asset never expires.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Whether to retain the audio of the original video. By default, the audio is not retained.</p><p>Valid values:</p><ul><li>ON: Retain the audio</li><li>OFF: Do not retain the audio</li></ul>
         /// </summary>
-        [JsonProperty("KeepAudio")]
+        [Newtonsoft.Json.JsonProperty("KeepAudio")]
         public string KeepAudio{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertInfo : AbstractModel
+    public class CertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the certificate. If it's not specified, `CertContent` and `CertKey` are required. For a server certificate, you also need to specify `CertName`. 
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Name of the uploaded certificate. It's required if `CertId` is not specified.
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// Public key of the uploaded certificate. This is required if `CertId` is not specified.
         /// </summary>
-        [JsonProperty("CertContent")]
+        [Newtonsoft.Json.JsonProperty("CertContent")]
         public string CertContent{ get; set; }
 
         /// <summary>
         /// Private key of the uploaded server certificate. This is required if `CertId` is not specified.
         /// </summary>
-        [JsonProperty("CertKey")]
+        [Newtonsoft.Json.JsonProperty("CertKey")]
         public string CertKey{ get; set; }
 
 

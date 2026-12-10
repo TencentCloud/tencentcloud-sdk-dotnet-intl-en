@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStaffStatusHistoryRequest : AbstractModel
+    public class DescribeStaffStatusHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// App ID (required). can be used to view https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Agent account.
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// Start timestamp. Unix second-level timestamp. supports up to nearly 180 days.
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// End timestamp, Unix second-level timestamp. the interval range between end time and start time is less than 7 days.
         /// </summary>
-        [JsonProperty("EndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimestamp")]
         public long? EndTimestamp{ get; set; }
 
         /// <summary>
         /// Specifies the cursor used during paginated retrieval.
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// Specifies the pagination size.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

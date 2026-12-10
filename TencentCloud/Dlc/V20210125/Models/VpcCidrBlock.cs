@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcCidrBlock : AbstractModel
+    public class VpcCidrBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subnet ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CidrId")]
+        [Newtonsoft.Json.JsonProperty("CidrId")]
         public string CidrId{ get; set; }
 
         /// <summary>
         /// Subnet IP range
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CidrAddr")]
+        [Newtonsoft.Json.JsonProperty("CidrAddr")]
         public string CidrAddr{ get; set; }
 
 

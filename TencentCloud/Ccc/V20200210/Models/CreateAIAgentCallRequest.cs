@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIAgentCallRequest : AbstractModel
+    public class CreateAIAgentCallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// AI agent id.
         /// </summary>
-        [JsonProperty("AIAgentId")]
+        [Newtonsoft.Json.JsonProperty("AIAgentId")]
         public ulong? AIAgentId{ get; set; }
 
         /// <summary>
         /// Callee number.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// Caller number list
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Prompt variable.
         /// </summary>
-        [JsonProperty("PromptVariables")]
+        [Newtonsoft.Json.JsonProperty("PromptVariables")]
         [System.Obsolete]
         public Variable[] PromptVariables{ get; set; }
 
@@ -62,13 +60,13 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 2. the dify-inputs-user specifies the user value for dify.
         /// 3. dify-inputs-conversation_id is the conversation_id value of dify.
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports current parameter.
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
 

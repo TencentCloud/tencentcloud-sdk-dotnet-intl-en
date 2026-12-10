@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SCFFunctionVersionInfo : AbstractModel
+    public class SCFFunctionVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function version name
         /// Parameter format: $LATEST or a digital version number, such as 1, 2, 3
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Version status. The current implementation returns the same value as the Version field.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

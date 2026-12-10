@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaResultRequest : AbstractModel
+    public class DescribeCaptchaResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Fixed value: 9.</p>
         /// </summary>
-        [JsonProperty("CaptchaType")]
+        [Newtonsoft.Json.JsonProperty("CaptchaType")]
         public ulong? CaptchaType{ get; set; }
 
         /// <summary>
         /// <p>User verification ticket returned by the frontend callback function</p>
         /// </summary>
-        [JsonProperty("Ticket")]
+        [Newtonsoft.Json.JsonProperty("Ticket")]
         public string Ticket{ get; set; }
 
         /// <summary>
         /// <p>Public network IP of the verification</p>
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// <p>Random string returned by the frontend callback function</p>
         /// </summary>
-        [JsonProperty("Randstr")]
+        [Newtonsoft.Json.JsonProperty("Randstr")]
         public string Randstr{ get; set; }
 
         /// <summary>
         /// <p>Captcha appId. Log in to the <a href="https://console.cloud.tencent.com/captcha/graphical">verification code console</a>. In the [Key] column of the verification list, you can see CaptchaAppId.</p>
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public ulong? CaptchaAppId{ get; set; }
 
         /// <summary>
         /// <p>Captcha application key. Log in to the <a href="https://console.cloud.tencent.com/captcha/graphical">verification code console</a>, and view AppSecretKey in the [Key] column of the verification list. AppSecretKey is a key for server-side verification of verification code tickets. Keep it confidential and do not leak it to third parties.</p>
         /// </summary>
-        [JsonProperty("AppSecretKey")]
+        [Newtonsoft.Json.JsonProperty("AppSecretKey")]
         public string AppSecretKey{ get; set; }
 
         /// <summary>
         /// <p>Reserved field</p>
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public ulong? BusinessId{ get; set; }
 
         /// <summary>
         /// <p>Reserved field</p>
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public ulong? SceneId{ get; set; }
 
         /// <summary>
         /// <p>mac address or unique device identifier</p>
         /// </summary>
-        [JsonProperty("MacAddress")]
+        [Newtonsoft.Json.JsonProperty("MacAddress")]
         public string MacAddress{ get; set; }
 
         /// <summary>
         /// <p>Mobile device number</p>
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// <p>Whether to return the time when the frontend obtains the verification code. Value: 1: need to return</p>
         /// </summary>
-        [JsonProperty("NeedGetCaptchaTime")]
+        [Newtonsoft.Json.JsonProperty("NeedGetCaptchaTime")]
         public long? NeedGetCaptchaTime{ get; set; }
 
 

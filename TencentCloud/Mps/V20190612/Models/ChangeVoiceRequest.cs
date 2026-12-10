@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeVoiceRequest : AbstractModel
+    public class ChangeVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>base64-encoded audio to be converted.</p>
         /// </summary>
-        [JsonProperty("AudioData")]
+        [Newtonsoft.Json.JsonProperty("AudioData")]
         public string AudioData{ get; set; }
 
         /// <summary>
         /// <p>Audio Url to be switched. Valid when AudioData is empty.</p>
         /// </summary>
-        [JsonProperty("AudioUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioUrl")]
         public string AudioUrl{ get; set; }
 
         /// <summary>
         /// <p>Voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Output parameters.</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public SyncDubbingOutputOption Output{ get; set; }
 
         /// <summary>
         /// <p>Extended parameters in the format of a JSON string.</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

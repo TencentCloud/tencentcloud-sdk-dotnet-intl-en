@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvanceHttps : AbstractModel
+    public class AdvanceHttps : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom TLS data switch
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CustomTlsStatus")]
+        [Newtonsoft.Json.JsonProperty("CustomTlsStatus")]
         public string CustomTlsStatus{ get; set; }
 
         /// <summary>
         /// TLS version settings. Valid values: `TLSv1`, `TLSV1.1`, `TLSV1.2`, and `TLSv1.3`. Only consecutive versions can be enabled at the same time.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TlsVersion")]
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
         public string[] TlsVersion{ get; set; }
 
         /// <summary>
         /// Custom encryption suite
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cipher")]
+        [Newtonsoft.Json.JsonProperty("Cipher")]
         public string Cipher{ get; set; }
 
         /// <summary>
@@ -52,21 +50,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `twoWay`: Enables two-way origin-pull verification
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyOriginType")]
+        [Newtonsoft.Json.JsonProperty("VerifyOriginType")]
         public string VerifyOriginType{ get; set; }
 
         /// <summary>
         /// Configuration information of the origin-pull certificate
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertInfo")]
+        [Newtonsoft.Json.JsonProperty("CertInfo")]
         public ServerCert CertInfo{ get; set; }
 
         /// <summary>
         /// Configuration information of the origin server certificate
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginCertInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginCertInfo")]
         public ClientCert OriginCertInfo{ get; set; }
 
 

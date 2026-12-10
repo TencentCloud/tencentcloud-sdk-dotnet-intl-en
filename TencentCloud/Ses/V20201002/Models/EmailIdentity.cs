@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmailIdentity : AbstractModel
+    public class EmailIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sender domain name</p>
         /// </summary>
-        [JsonProperty("IdentityName")]
+        [Newtonsoft.Json.JsonProperty("IdentityName")]
         public string IdentityName{ get; set; }
 
         /// <summary>
         /// <p>Validation type, fixed as DOMAIN</p>
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public string IdentityType{ get; set; }
 
         /// <summary>
         /// <p>Whether verified</p>
         /// </summary>
-        [JsonProperty("SendingEnabled")]
+        [Newtonsoft.Json.JsonProperty("SendingEnabled")]
         public bool? SendingEnabled{ get; set; }
 
         /// <summary>
         /// <p>Current reputation level</p>
         /// </summary>
-        [JsonProperty("CurrentReputationLevel")]
+        [Newtonsoft.Json.JsonProperty("CurrentReputationLevel")]
         public ulong? CurrentReputationLevel{ get; set; }
 
         /// <summary>
         /// <p>Maximum message sending capacity of the current day</p>
         /// </summary>
-        [JsonProperty("DailyQuota")]
+        [Newtonsoft.Json.JsonProperty("DailyQuota")]
         public ulong? DailyQuota{ get; set; }
 
         /// <summary>
         /// <p>Independent ip for domain configuration</p>
         /// </summary>
-        [JsonProperty("SendIp")]
+        [Newtonsoft.Json.JsonProperty("SendIp")]
         public string[] SendIp{ get; set; }
 
         /// <summary>
         /// <p>tag</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagList[] TagList{ get; set; }
 
         /// <summary>
         /// <p>dkim bit number</p><p>Enumeration value:</p><ul><li>0: 1024</li><li>1: 2048</li><li>2: Dual signature</li></ul><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("DKIMOption")]
+        [Newtonsoft.Json.JsonProperty("DKIMOption")]
         public ulong? DKIMOption{ get; set; }
 
 

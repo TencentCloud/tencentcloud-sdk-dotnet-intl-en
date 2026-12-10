@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserDetailResp : AbstractModel
+    public class DescribeUserDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User account.
         /// </summary>
-        [JsonProperty("UserAccount")]
+        [Newtonsoft.Json.JsonProperty("UserAccount")]
         public string UserAccount{ get; set; }
 
         /// <summary>
         /// User account type. Valid values: 1: Super admin; 2: Platform admin; 3: Regular member. If left empty, all types are returned.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// User name.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

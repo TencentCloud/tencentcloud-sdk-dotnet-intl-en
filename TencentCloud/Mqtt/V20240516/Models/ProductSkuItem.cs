@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductSkuItem : AbstractModel
+    public class ProductSkuItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// PRO: Professional Edition
         /// PLATINUM: Platinum version
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Specification code
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
@@ -44,43 +42,43 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 1: available for sale
         /// 0: unsellable
         /// </summary>
-        [JsonProperty("OnSale")]
+        [Newtonsoft.Json.JsonProperty("OnSale")]
         public bool? OnSale{ get; set; }
 
         /// <summary>
         /// Limit on the number of topics.
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// Sum of the quantity of messages produced and consumed per second in an MQTT cluster.
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// Number of client connections
         /// </summary>
-        [JsonProperty("ClientNumLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientNumLimit")]
         public long? ClientNumLimit{ get; set; }
 
         /// <summary>
         /// Maximum number of subscriptions for a single client
         /// </summary>
-        [JsonProperty("MaxSubscriptionPerClient")]
+        [Newtonsoft.Json.JsonProperty("MaxSubscriptionPerClient")]
         public long? MaxSubscriptionPerClient{ get; set; }
 
         /// <summary>
         /// Number of authorization rules
         /// </summary>
-        [JsonProperty("AuthorizationPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationPolicyLimit")]
         public long? AuthorizationPolicyLimit{ get; set; }
 
         /// <summary>
         /// Billing item information
         /// </summary>
-        [JsonProperty("PriceTags")]
+        [Newtonsoft.Json.JsonProperty("PriceTags")]
         public PriceTag[] PriceTags{ get; set; }
 
 

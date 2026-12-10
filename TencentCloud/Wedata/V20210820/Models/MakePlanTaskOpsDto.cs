@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MakePlanTaskOpsDto : AbstractModel
+    public class MakePlanTaskOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Basic task informationNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskBaseInfo")]
         public TaskOpsDto TaskBaseInfo{ get; set; }
 
         /// <summary>
         /// Supplemental instances already generated for this task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// Supplementary Task Instance Completion Percentage
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CompletePercent")]
+        [Newtonsoft.Json.JsonProperty("CompletePercent")]
         public long? CompletePercent{ get; set; }
 
         /// <summary>
         /// Supplementary Task Instance Success Percentage
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public long? SuccessPercent{ get; set; }
 
         /// <summary>
         /// Estimated Total Number of Instances Generated, as generation is asynchronous, -1 indicates instances are not fully generated yet
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceTotalCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceTotalCount")]
         public long? InstanceTotalCount{ get; set; }
 
 

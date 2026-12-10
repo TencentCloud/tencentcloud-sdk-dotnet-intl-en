@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareFaceLivenessRequest : AbstractModel
+    public class CompareFaceLivenessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - The size of the Base64-encoded image data can be up to 3 MB. JPG and PNG formats are supported.
         /// - Please use the standard Base64 encoding method (with = padding). Refer to RFC4648 for the encoding specification.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - The size of the Base64-encoded video data can be up to 8 MB. MP4, AVI, and FLV formats are supported.
         /// -Use standard Base64 encoding (with = padding), following RFC4648.
         /// </summary>
-        [JsonProperty("VideoBase64")]
+        [Newtonsoft.Json.JsonProperty("VideoBase64")]
         public string VideoBase64{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// SILENT is silent mode.
         /// -Choose one of the two modes to pass in.
         /// </summary>
-        [JsonProperty("LivenessType")]
+        [Newtonsoft.Json.JsonProperty("LivenessType")]
         public string LivenessType{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -Multiple actions parameter passing example: "4,2".
         /// -When the LivenessType parameter is set to SILENT, leave it blank.
         /// </summary>
-        [JsonProperty("ValidateData")]
+        [Newtonsoft.Json.JsonProperty("ValidateData")]
         public string ValidateData{ get; set; }
 
 

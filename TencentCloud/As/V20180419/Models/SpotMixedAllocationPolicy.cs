@@ -17,18 +17,16 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpotMixedAllocationPolicy : AbstractModel
+    public class SpotMixedAllocationPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The minimum number of the scaling group’s capacity that must be fulfilled by pay-as-you-go instances. It defaults to 0 if not specified. Its value cannot exceed the max capacity of the scaling group.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BaseCapacity")]
+        [Newtonsoft.Json.JsonProperty("BaseCapacity")]
         public ulong? BaseCapacity{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.As.V20180419.Models
         /// For example, if the desired capacity is 3, the `BaseCapacity` is set to 1, and the `OnDemandPercentageAboveBaseCapacity` is set to 1, the scaling group will have 2 pay-as-you-go instance (one comes from the base capacity, and the other comes from the rounded up value of the proportion), and 1 spot instance.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OnDemandPercentageAboveBaseCapacity")]
+        [Newtonsoft.Json.JsonProperty("OnDemandPercentageAboveBaseCapacity")]
         public ulong? OnDemandPercentageAboveBaseCapacity{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <br><li>`CAPACITY_OPTIMIZED`: the optimal capacity policy. For each model in the launch configuration, AS tries to purchase it based on the largest stock in each availability zone, minimizing the automatic repossession probability of spot instances.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SpotAllocationStrategy")]
+        [Newtonsoft.Json.JsonProperty("SpotAllocationStrategy")]
         public string SpotAllocationStrategy{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.As.V20180419.Models
         /// Default value: `TRUE`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CompensateWithBaseInstance")]
+        [Newtonsoft.Json.JsonProperty("CompensateWithBaseInstance")]
         public bool? CompensateWithBaseInstance{ get; set; }
 
 

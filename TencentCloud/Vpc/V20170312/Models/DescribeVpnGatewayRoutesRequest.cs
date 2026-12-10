@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnGatewayRoutesRequest : AbstractModel
+    public class DescribeVpnGatewayRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID of the VPN gateway
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// Filter condition. Valid values: `DestinationCidr`, `InstanceId`, and `InstanceType`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results per page. Default value: 20; maximum value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopComputeRequest : AbstractModel
+    public class StopComputeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Computational resource ID
+        /// <p>Workspace ID.</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
-        public string ResourceId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
+        public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// Workspace ID
+        /// <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
-        public string WorkspaceId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
+        public string ComputeResourceId{ get; set; }
 
 
         /// <summary>
@@ -42,8 +40,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "ResourceId", this.ResourceId);
             this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
+            this.SetParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
         }
     }
 }

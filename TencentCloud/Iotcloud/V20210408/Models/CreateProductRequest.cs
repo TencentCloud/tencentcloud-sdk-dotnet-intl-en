@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProductRequest : AbstractModel
+    public class CreateProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name, which cannot be same as that of an existing product. Naming rule: [a-zA-Z0-9:_-]{1,32}.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Product properties
         /// </summary>
-        [JsonProperty("ProductProperties")]
+        [Newtonsoft.Json.JsonProperty("ProductProperties")]
         public ProductProperties ProductProperties{ get; set; }
 
         /// <summary>
         /// Skey, which is required to create a CLAA product.
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
 

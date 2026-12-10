@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageLayer : AbstractModel
+    public class ImageLayer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image layer serial number</p>
         /// </summary>
-        [JsonProperty("LayerIndex")]
+        [Newtonsoft.Json.JsonProperty("LayerIndex")]
         public ulong? LayerIndex{ get; set; }
 
         /// <summary>
         /// <p>Image layer id</p>
         /// </summary>
-        [JsonProperty("LayerId")]
+        [Newtonsoft.Json.JsonProperty("LayerId")]
         public string LayerId{ get; set; }
 
         /// <summary>
         /// <p>Image layer command line</p>
         /// </summary>
-        [JsonProperty("LayerCmd")]
+        [Newtonsoft.Json.JsonProperty("LayerCmd")]
         public string LayerCmd{ get; set; }
 
         /// <summary>
         /// <p>Mirror layer size</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>Critical vulnerability count</p>
         /// </summary>
-        [JsonProperty("CriticalLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulCnt")]
         public ulong? CriticalLevelVulCnt{ get; set; }
 
         /// <summary>
         /// <p>High-risk vulnerability count</p>
         /// </summary>
-        [JsonProperty("HighLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulCnt")]
         public ulong? HighLevelVulCnt{ get; set; }
 
         /// <summary>
         /// <p>medium-risk vulnerability count</p>
         /// </summary>
-        [JsonProperty("MediumLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulCnt")]
         public ulong? MediumLevelVulCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk vulnerabilities</p>
         /// </summary>
-        [JsonProperty("LowLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulCnt")]
         public ulong? LowLevelVulCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of Trojans</p>
         /// </summary>
-        [JsonProperty("VirusCnt")]
+        [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of sensitive information entries.</p>
         /// </summary>
-        [JsonProperty("SensitiveCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCnt")]
         public ulong? SensitiveCnt{ get; set; }
 
         /// <summary>
         /// <p>Image layer creation time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LayerCreateTime")]
+        [Newtonsoft.Json.JsonProperty("LayerCreateTime")]
         public string LayerCreateTime{ get; set; }
 
 

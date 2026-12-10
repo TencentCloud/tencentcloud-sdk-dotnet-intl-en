@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoliticalImgReviewTemplateInfoForUpdate : AbstractModel
+    public class PoliticalImgReviewTemplateInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON</li>
         /// <li>OFF</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>celebrity</li>
         /// <li>military (people in military)</li>
         /// </summary>
-        [JsonProperty("LabelSet")]
+        [Newtonsoft.Json.JsonProperty("LabelSet")]
         public string[] LabelSet{ get; set; }
 
         /// <summary>
         /// Threshold score for violation. If this score is reached or exceeded during intelligent audit, it will be deemed that a suspected violation has occurred. Value range: 0-100.
         /// </summary>
-        [JsonProperty("BlockConfidence")]
+        [Newtonsoft.Json.JsonProperty("BlockConfidence")]
         public long? BlockConfidence{ get; set; }
 
         /// <summary>
         /// Threshold score for human audit. If this score is reached or exceeded during intelligent audit, human audit will be considered necessary. Value range: 0-100.
         /// </summary>
-        [JsonProperty("ReviewConfidence")]
+        [Newtonsoft.Json.JsonProperty("ReviewConfidence")]
         public long? ReviewConfidence{ get; set; }
 
 

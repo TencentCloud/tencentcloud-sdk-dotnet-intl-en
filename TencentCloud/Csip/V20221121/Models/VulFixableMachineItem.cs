@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixableMachineItem : AbstractModel
+    public class VulFixableMachineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Vulnerability ID list, grouped by the SupportAutoFix dimension: When SupportAutoFix=1, it is a repairable vulnerability ID; when SupportAutoFix=0, it is a non-repairable vulnerability ID</p>
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public long?[] VulIds{ get; set; }
 
         /// <summary>
         /// <p>Host instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>Host IP address.</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>Public IP Address</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>Operating system type<br>Enumeration values:<br>linux: Linux operating system<br>windows: Windows operating system</p>
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
         /// <summary>
         /// <p>OS name</p>
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// <p>Host online status<br>Enumeration value:<br>ONLINE: online<br>OFFLINE: offline</p>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// <p>Is auto-repair supported<br>Enumeration values:<br>0: No support<br>1: Support</p>
         /// </summary>
-        [JsonProperty("SupportAutoFix")]
+        [Newtonsoft.Json.JsonProperty("SupportAutoFix")]
         public long? SupportAutoFix{ get; set; }
 
         /// <summary>
         /// <p>Current remediation status<br>Enumeration values:<br>0: unfixed<br>1: in remediation<br>2: fix failed<br>3: successful fix<br>4: remediation timeout</p>
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// <p>Last repair time<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)</p>
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// <p>Non-repairable reason. Returned when SupportAutoFix is 0.</p>
         /// </summary>
-        [JsonProperty("NotFixableReason")]
+        [Newtonsoft.Json.JsonProperty("NotFixableReason")]
         public string NotFixableReason{ get; set; }
 
         /// <summary>
         /// <p>List of fix commands. Returned when SupportAutoFix is 1</p>
         /// </summary>
-        [JsonProperty("FixCommands")]
+        [Newtonsoft.Json.JsonProperty("FixCommands")]
         public string[] FixCommands{ get; set; }
 
         /// <summary>
         /// <p>Associated component list</p>
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string[] Components{ get; set; }
 
         /// <summary>
         /// <p>Asset tag list</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public MiniTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>Associated account AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Paid edition info<br>Enumeration values:<br>BASIC: Basic version<br>PRO: Pro edition<br>ULTIMATE: Flagship edition</p>
         /// </summary>
-        [JsonProperty("PayVersion")]
+        [Newtonsoft.Json.JsonProperty("PayVersion")]
         public string PayVersion{ get; set; }
 
 

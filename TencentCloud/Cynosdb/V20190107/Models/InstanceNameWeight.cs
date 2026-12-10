@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNameWeight : AbstractModel
+    public class InstanceNameWeight : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance name, which is the name specified by InstanceInitInfo.InstanceName during cluster creation
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Weight
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
 

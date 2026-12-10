@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmMetricRecord : AbstractModel
+    public class ApmMetricRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field array, used for the query result of indicators.
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public ApmField[] Fields{ get; set; }
 
         /// <summary>
         /// Tag array, used to distinguish the objects of groupby.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
 

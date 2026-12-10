@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EscalateNoticeInfo : AbstractModel
+    public class EscalateNoticeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm notification template recipient information.
         /// </summary>
-        [JsonProperty("NoticeReceivers")]
+        [Newtonsoft.Json.JsonProperty("NoticeReceivers")]
         public NoticeReceiver[] NoticeReceivers{ get; set; }
 
         /// <summary>
         /// Callback information of alarm notification template.
         /// </summary>
-        [JsonProperty("WebCallbacks")]
+        [Newtonsoft.Json.JsonProperty("WebCallbacks")]
         public WebCallback[] WebCallbacks{ get; set; }
 
         /// <summary>
         /// Alarm escalation switch. `true`: enable alarm escalation, `false`: disable alarm escalation. Default: false.
         /// </summary>
-        [JsonProperty("Escalate")]
+        [Newtonsoft.Json.JsonProperty("Escalate")]
         public bool? Escalate{ get; set; }
 
         /// <summary>
         /// Escalate alarms interval. Unit: minutes, range `[1, 14400]`.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Unclaimed and unrecovered: Upgrade if the alert is not restored and no one claims it.
         /// -Unrecovered: Upgrade if the alarm persists without recovery.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Notification channel configuration for the next step after alarm severity escalation. A maximum of five steps can be configured.
         /// </summary>
-        [JsonProperty("EscalateNotice")]
+        [Newtonsoft.Json.JsonProperty("EscalateNotice")]
         public EscalateNoticeInfo EscalateNotice{ get; set; }
 
 

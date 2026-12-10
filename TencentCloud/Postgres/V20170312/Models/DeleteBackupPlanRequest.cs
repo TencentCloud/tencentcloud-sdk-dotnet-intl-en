@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBackupPlanRequest : AbstractModel
+    public class DeleteBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Backup plan ID. obtain through the api [DescribeBackupPlans](https://www.tencentcloud.com/document/product/409/45151?lang=en).
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
 

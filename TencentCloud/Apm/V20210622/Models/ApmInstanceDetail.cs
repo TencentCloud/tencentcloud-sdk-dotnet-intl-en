@@ -17,228 +17,226 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmInstanceDetail : AbstractModel
+    public class ApmInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Business system name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Business system description information.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Status of the business system.
         /// {Initializing; running; throttling}.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Region where the business system belongs.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Business system tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// AppID information.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Creator uin.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
         /// <summary>
         /// Storage used (unit: mb).
         /// </summary>
-        [JsonProperty("AmountOfUsedStorage")]
+        [Newtonsoft.Json.JsonProperty("AmountOfUsedStorage")]
         public float? AmountOfUsedStorage{ get; set; }
 
         /// <summary>
         /// Quantity of server applications of the business system.
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// Average daily reported span count.
         /// </summary>
-        [JsonProperty("CountOfReportSpanPerDay")]
+        [Newtonsoft.Json.JsonProperty("CountOfReportSpanPerDay")]
         public long? CountOfReportSpanPerDay{ get; set; }
 
         /// <summary>
         /// Retention period of trace data (unit: days).
         /// </summary>
-        [JsonProperty("TraceDuration")]
+        [Newtonsoft.Json.JsonProperty("TraceDuration")]
         public long? TraceDuration{ get; set; }
 
         /// <summary>
         /// Business system report limit.
         /// </summary>
-        [JsonProperty("SpanDailyCounters")]
+        [Newtonsoft.Json.JsonProperty("SpanDailyCounters")]
         public long? SpanDailyCounters{ get; set; }
 
         /// <summary>
         /// Whether the business system billing is Activated (0 = not activated, 1 = activated).
         /// </summary>
-        [JsonProperty("BillingInstance")]
+        [Newtonsoft.Json.JsonProperty("BillingInstance")]
         public long? BillingInstance{ get; set; }
 
         /// <summary>
         /// Error warning line (unit: %).
         /// </summary>
-        [JsonProperty("ErrRateThreshold")]
+        [Newtonsoft.Json.JsonProperty("ErrRateThreshold")]
         public long? ErrRateThreshold{ get; set; }
 
         /// <summary>
         /// Sampling rate (unit: %).
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// Error sampling switch (0: off, 1: on).
         /// </summary>
-        [JsonProperty("ErrorSample")]
+        [Newtonsoft.Json.JsonProperty("ErrorSample")]
         public long? ErrorSample{ get; set; }
 
         /// <summary>
         /// Sampling slow call saving threshold (unit: ms).
         /// </summary>
-        [JsonProperty("SlowRequestSavedThreshold")]
+        [Newtonsoft.Json.JsonProperty("SlowRequestSavedThreshold")]
         public long? SlowRequestSavedThreshold{ get; set; }
 
         /// <summary>
         /// CLS log region.
         /// </summary>
-        [JsonProperty("LogRegion")]
+        [Newtonsoft.Json.JsonProperty("LogRegion")]
         public string LogRegion{ get; set; }
 
         /// <summary>
         /// Log source.
         /// </summary>
-        [JsonProperty("LogSource")]
+        [Newtonsoft.Json.JsonProperty("LogSource")]
         public string LogSource{ get; set; }
 
         /// <summary>
         /// Log feature switch (0: off; 1: on).
         /// </summary>
-        [JsonProperty("IsRelatedLog")]
+        [Newtonsoft.Json.JsonProperty("IsRelatedLog")]
         public long? IsRelatedLog{ get; set; }
 
         /// <summary>
         /// Log topic id.
         /// </summary>
-        [JsonProperty("LogTopicID")]
+        [Newtonsoft.Json.JsonProperty("LogTopicID")]
         public string LogTopicID{ get; set; }
 
         /// <summary>
         /// Quantity of client applications of the business system.
         /// </summary>
-        [JsonProperty("ClientCount")]
+        [Newtonsoft.Json.JsonProperty("ClientCount")]
         public long? ClientCount{ get; set; }
 
         /// <summary>
         /// The quantity of active applications in this business system in the last two days.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// CLS log set.
         /// </summary>
-        [JsonProperty("LogSet")]
+        [Newtonsoft.Json.JsonProperty("LogSet")]
         public string LogSet{ get; set; }
 
         /// <summary>
         /// Retention period of metric data (unit: days).
         /// </summary>
-        [JsonProperty("MetricDuration")]
+        [Newtonsoft.Json.JsonProperty("MetricDuration")]
         public long? MetricDuration{ get; set; }
 
         /// <summary>
         /// List of custom display tags.
         /// </summary>
-        [JsonProperty("CustomShowTags")]
+        [Newtonsoft.Json.JsonProperty("CustomShowTags")]
         public string[] CustomShowTags{ get; set; }
 
         /// <summary>
         /// Business system billing mode (1: prepaid, 0: pay-as-you-go).
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Indicates whether the billing mode of the business system takes effect.
         /// </summary>
-        [JsonProperty("PayModeEffective")]
+        [Newtonsoft.Json.JsonProperty("PayModeEffective")]
         public bool? PayModeEffective{ get; set; }
 
         /// <summary>
         /// Response time warning line (unit: ms).
         /// </summary>
-        [JsonProperty("ResponseDurationWarningThreshold")]
+        [Newtonsoft.Json.JsonProperty("ResponseDurationWarningThreshold")]
         public long? ResponseDurationWarningThreshold{ get; set; }
 
         /// <summary>
         /// Whether it is free (0 = no; 1 = limited free; 2 = completely free), default 0.
         /// </summary>
-        [JsonProperty("Free")]
+        [Newtonsoft.Json.JsonProperty("Free")]
         public long? Free{ get; set; }
 
         /// <summary>
         /// Indicates whether it is the default business system of tsf (0 = no, 1 = yes).
         /// </summary>
-        [JsonProperty("DefaultTSF")]
+        [Newtonsoft.Json.JsonProperty("DefaultTSF")]
         public long? DefaultTSF{ get; set; }
 
         /// <summary>
         /// Whether to associate the dashboard (0 = off, 1 = on).
         /// </summary>
-        [JsonProperty("IsRelatedDashboard")]
+        [Newtonsoft.Json.JsonProperty("IsRelatedDashboard")]
         public long? IsRelatedDashboard{ get; set; }
 
         /// <summary>
         /// Associated dashboard id.
         /// </summary>
-        [JsonProperty("DashboardTopicID")]
+        [Newtonsoft.Json.JsonProperty("DashboardTopicID")]
         public string DashboardTopicID{ get; set; }
 
         /// <summary>
         /// Whether to enable component vulnerability detection (0 = no, 1 = yes).
         /// </summary>
-        [JsonProperty("IsInstrumentationVulnerabilityScan")]
+        [Newtonsoft.Json.JsonProperty("IsInstrumentationVulnerabilityScan")]
         public long? IsInstrumentationVulnerabilityScan{ get; set; }
 
         /// <summary>
         /// Whether to enable sql injection analysis (0: off, 1: on).
         /// </summary>
-        [JsonProperty("IsSqlInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsSqlInjectionAnalysis")]
         public long? IsSqlInjectionAnalysis{ get; set; }
 
         /// <summary>
@@ -249,127 +247,127 @@ namespace TencentCloud.Apm.V20210622.Models
         /// Account in arrears.
         /// }.
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public long? StopReason{ get; set; }
 
         /// <summary>
         /// Whether to enable detection of remote command execution (0 = disabled; 1 = enabled).
         /// </summary>
-        [JsonProperty("IsRemoteCommandExecutionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteCommandExecutionAnalysis")]
         public long? IsRemoteCommandExecutionAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable detection of Java webshell execution (0 = disabled; 1 = enabled).
         /// </summary>
-        [JsonProperty("IsMemoryHijackingAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsMemoryHijackingAnalysis")]
         public long? IsMemoryHijackingAnalysis{ get; set; }
 
         /// <summary>
         /// CLS index type. (0 = full-text index; 1 = key-value index).
         /// </summary>
-        [JsonProperty("LogIndexType")]
+        [Newtonsoft.Json.JsonProperty("LogIndexType")]
         public long? LogIndexType{ get; set; }
 
         /// <summary>
         /// Index key of traceId. It is valid when the CLS index type is key-value index.
         /// </summary>
-        [JsonProperty("LogTraceIdKey")]
+        [Newtonsoft.Json.JsonProperty("LogTraceIdKey")]
         public string LogTraceIdKey{ get; set; }
 
         /// <summary>
         /// Whether to enable the detection of deleting arbitrary files. (0 - disabled; 1: enabled.)
         /// </summary>
-        [JsonProperty("IsDeleteAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteAnyFileAnalysis")]
         public long? IsDeleteAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable the detection of reading arbitrary files. (0 - disabled; 1 - enabled.)
         /// </summary>
-        [JsonProperty("IsReadAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsReadAnyFileAnalysis")]
         public long? IsReadAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable the detection of uploading arbitrary files. (0 - disabled; 1 - enabled.)
         /// </summary>
-        [JsonProperty("IsUploadAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsUploadAnyFileAnalysis")]
         public long? IsUploadAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable the detection of the inclusion of arbitrary files. (0: disabled, 1: enabled.)
         /// </summary>
-        [JsonProperty("IsIncludeAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsIncludeAnyFileAnalysis")]
         public long? IsIncludeAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable traversal detection of the directory. (0 - disabled; 1 - enabled).
         /// </summary>
-        [JsonProperty("IsDirectoryTraversalAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDirectoryTraversalAnalysis")]
         public long? IsDirectoryTraversalAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable template engine injection detection. (0: disabled; 1: enabled.)
         /// </summary>
-        [JsonProperty("IsTemplateEngineInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsTemplateEngineInjectionAnalysis")]
         public long? IsTemplateEngineInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable script engine injection detection. (0 - disabled; 1 - enabled.)
         /// </summary>
-        [JsonProperty("IsScriptEngineInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsScriptEngineInjectionAnalysis")]
         public long? IsScriptEngineInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable expression injection detection. (0 - disabled; 1 - enabled.)
         /// </summary>
-        [JsonProperty("IsExpressionInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsExpressionInjectionAnalysis")]
         public long? IsExpressionInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable JNDI injection detection. (0 - disabled; 1 - enabled.)
         /// </summary>
-        [JsonProperty("IsJNDIInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJNDIInjectionAnalysis")]
         public long? IsJNDIInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable JNI injection detection. (0 - disabled, 1 - enabled).
         /// </summary>
-        [JsonProperty("IsJNIInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJNIInjectionAnalysis")]
         public long? IsJNIInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable Webshell backdoor detection. (0 - disabled; 1 - enabled).
         /// </summary>
-        [JsonProperty("IsWebshellBackdoorAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsWebshellBackdoorAnalysis")]
         public long? IsWebshellBackdoorAnalysis{ get; set; }
 
         /// <summary>
         /// Whether to enable deserialization detection. (0 - disabled; 1 - enabled).
         /// </summary>
-        [JsonProperty("IsDeserializationAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDeserializationAnalysis")]
         public long? IsDeserializationAnalysis{ get; set; }
 
         /// <summary>
         /// Business system authentication token.
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// Convergence threshold for URL long segments.
         /// </summary>
-        [JsonProperty("UrlLongSegmentThreshold")]
+        [Newtonsoft.Json.JsonProperty("UrlLongSegmentThreshold")]
         public long? UrlLongSegmentThreshold{ get; set; }
 
         /// <summary>
         /// Convergence threshold for URL numerical segments.
         /// </summary>
-        [JsonProperty("UrlNumberSegmentThreshold")]
+        [Newtonsoft.Json.JsonProperty("UrlNumberSegmentThreshold")]
         public long? UrlNumberSegmentThreshold{ get; set; }
 
         /// <summary>
         /// Index key of spanId: This parameter is valid only when the CLS index type is key-value index
         /// </summary>
-        [JsonProperty("LogSpanIdKey")]
+        [Newtonsoft.Json.JsonProperty("LogSpanIdKey")]
         public string LogSpanIdKey{ get; set; }
 
 

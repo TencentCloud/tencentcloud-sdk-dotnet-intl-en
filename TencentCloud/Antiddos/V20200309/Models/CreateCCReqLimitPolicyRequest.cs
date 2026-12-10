@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCCReqLimitPolicyRequest : AbstractModel
+    public class CreateCCReqLimitPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Protocol. Valid values: `HTTP` and `HTTPS`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Configuration field
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public CCReqLimitPolicyRecord Policy{ get; set; }
 
         /// <summary>
         /// Whether it’s a global CC frequency limit
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public long? IsGlobal{ get; set; }
 
 

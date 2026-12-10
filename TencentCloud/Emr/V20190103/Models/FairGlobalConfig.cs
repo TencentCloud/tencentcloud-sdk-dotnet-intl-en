@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FairGlobalConfig : AbstractModel
+    public class FairGlobalConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Program upper limit</p> on the corresponding page.
         /// </summary>
-        [JsonProperty("UserMaxAppsDefault")]
+        [Newtonsoft.Json.JsonProperty("UserMaxAppsDefault")]
         public long? UserMaxAppsDefault{ get; set; }
 
 

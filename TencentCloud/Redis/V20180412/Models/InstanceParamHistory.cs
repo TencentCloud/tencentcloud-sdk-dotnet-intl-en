@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceParamHistory : AbstractModel
+    public class InstanceParamHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// The value of the parameter before modification
         /// </summary>
-        [JsonProperty("PreValue")]
+        [Newtonsoft.Json.JsonProperty("PreValue")]
         public string PreValue{ get; set; }
 
         /// <summary>
         /// The value of the parameter after modification
         /// </summary>
-        [JsonProperty("NewValue")]
+        [Newtonsoft.Json.JsonProperty("NewValue")]
         public string NewValue{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `2`: The parameter configuration has been modified successfully.
         /// - `3`: Failed to modify the parameter configuration.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVoucherInfoRequest : AbstractModel
+    public class DescribeVoucherInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>How many data entries per page, 20 is selected by default, maximum not exceeding 1000</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Page number, starts from 1 by default</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Voucher status: pending use: unUsed, Used: used, delivered: delivered, discarded: cancel, expired: overdue</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Voucher id</p>
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// <p>Voucher order id</p>
         /// </summary>
-        [JsonProperty("CodeId")]
+        [Newtonsoft.Json.JsonProperty("CodeId")]
         public string CodeId{ get; set; }
 
         /// <summary>
         /// <p>product code</p>
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// <p>Activity id</p>
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// <p>Voucher name</p>
         /// </summary>
-        [JsonProperty("VoucherName")]
+        [Newtonsoft.Json.JsonProperty("VoucherName")]
         public string VoucherName{ get; set; }
 
         /// <summary>
         /// <p>Start time of delivery. Example: 2021-01-01</p>
         /// </summary>
-        [JsonProperty("TimeFrom")]
+        [Newtonsoft.Json.JsonProperty("TimeFrom")]
         public string TimeFrom{ get; set; }
 
         /// <summary>
         /// <p>Delivery end time. Example: 2021-01-01</p>
         /// </summary>
-        [JsonProperty("TimeTo")]
+        [Newtonsoft.Json.JsonProperty("TimeTo")]
         public string TimeTo{ get; set; }
 
         /// <summary>
         /// <p>Specified sorting field: BeginTime start time, EndTime expiry time, CreateTime creation time</p>
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// <p>Specify ascending/descending order: desc, asc</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>Payment mode, postPay (postpaid)/prePay (prepaid)/riPay (reserved instance)/"" or "*" means all modes. If payMode is "" or "*", productCode and subProductCode must be empty.</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>Payment scenario PayMode=postPay: spotpay - spot instance, "settle account" - standard post-paid. PayMode=prePay: purchase - monthly subscription new purchase, renew - annual and monthly renewal (auto renewal), modify - monthly subscription configuration change. PayMode=riPay: oneOffFee - prepayment of reserved instance, hourlyFee - hourly charge for reserved instance, * - support all payment scenarios.</p>
         /// </summary>
-        [JsonProperty("PayScene")]
+        [Newtonsoft.Json.JsonProperty("PayScene")]
         public string PayScene{ get; set; }
 
         /// <summary>
         /// <p>Operator is used by default as user uin</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>The primary types of vouchers are has_price and no_price, which represent the cash voucher with a price and the cash voucher without a price respectively.</p>
         /// </summary>
-        [JsonProperty("VoucherMainType")]
+        [Newtonsoft.Json.JsonProperty("VoucherMainType")]
         public string VoucherMainType{ get; set; }
 
         /// <summary>
         /// <p>Voucher subtype: Discount is a discount voucher, and deduct is a deduction voucher.</p>
         /// </summary>
-        [JsonProperty("VoucherSubType")]
+        [Newtonsoft.Json.JsonProperty("VoucherSubType")]
         public string VoucherSubType{ get; set; }
 
         /// <summary>
         /// <p>Voucher validity start time</p>
         /// </summary>
-        [JsonProperty("StartTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("StartTimeFrom")]
         public string StartTimeFrom{ get; set; }
 
         /// <summary>
         /// <p>Voucher validity time end time</p>
         /// </summary>
-        [JsonProperty("StartTimeTo")]
+        [Newtonsoft.Json.JsonProperty("StartTimeTo")]
         public string StartTimeTo{ get; set; }
 
         /// <summary>
         /// <p>Voucher expiration time start time</p>
         /// </summary>
-        [JsonProperty("EndTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("EndTimeFrom")]
         public string EndTimeFrom{ get; set; }
 
         /// <summary>
         /// <p>Voucher expiration time end time</p>
         /// </summary>
-        [JsonProperty("EndTimeTo")]
+        [Newtonsoft.Json.JsonProperty("EndTimeTo")]
         public string EndTimeTo{ get; set; }
 
         /// <summary>
         /// <p>Voucher issuance start time</p>
         /// </summary>
-        [JsonProperty("CreateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeFrom")]
         public string CreateTimeFrom{ get; set; }
 
         /// <summary>
         /// <p>Voucher issuance time end time</p>
         /// </summary>
-        [JsonProperty("CreateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeTo")]
         public string CreateTimeTo{ get; set; }
 
         /// <summary>
         /// <p>Language parameter</p><p>Default value: zh</p><p>Expect the product name to return in Chinese or other languages. Currently only support Chinese and English. Return in Chinese when "zh" is entered or left blank; return in English in other cases.</p>
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
 

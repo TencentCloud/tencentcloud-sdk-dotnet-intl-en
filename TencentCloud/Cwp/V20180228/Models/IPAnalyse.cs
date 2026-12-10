@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPAnalyse : AbstractModel
+    public class IPAnalyse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 2 Malicious
         /// 3 Unknown
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Tag feature
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Family information
         /// </summary>
-        [JsonProperty("Family")]
+        [Newtonsoft.Json.JsonProperty("Family")]
         public string[] Family{ get; set; }
 
         /// <summary>
         /// profile
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string[] Profile{ get; set; }
 
         /// <summary>
         /// Internet service provider.
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
 

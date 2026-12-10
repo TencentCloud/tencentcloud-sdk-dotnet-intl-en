@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputFile3D : AbstractModel
+    public class InputFile3D : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the file Url with a valid period of 24 hours.	
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Specifies the file format.	
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceOriginData : AbstractModel
+    public class ResourceOriginData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Project ID: ID of the specifically queried project
         /// `all`: Details at the account level
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Origin-pull data details
         /// </summary>
-        [JsonProperty("OriginData")]
+        [Newtonsoft.Json.JsonProperty("OriginData")]
         public CdnData[] OriginData{ get; set; }
 
 

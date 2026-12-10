@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageSourcesRequest : AbstractModel
+    public class DescribeStreamPackageSourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Paging query page number, the value range is [1, 1000].
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Paging query the size of each page, the value range is [1, 1000].
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Location Id, query all sources under the location.
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// The type of source is divided into live broadcast and on-demand VOD.
         /// Optional values: Live, VOD.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbWatermarkDetectionInfo : AbstractModel
+    public class AbWatermarkDetectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Types of testing
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// State
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Result
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// Error code
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// Input information
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public AbWatermarkInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// Task notification configuration
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
         /// Create time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Input file information
         /// </summary>
-        [JsonProperty("InputFileInfo")]
+        [Newtonsoft.Json.JsonProperty("InputFileInfo")]
         public InputFileInfo InputFileInfo{ get; set; }
 
 

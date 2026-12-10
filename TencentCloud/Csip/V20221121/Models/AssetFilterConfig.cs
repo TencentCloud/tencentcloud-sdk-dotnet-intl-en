@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetFilterConfig : AbstractModel
+    public class AssetFilterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Query attributes</p>
         /// </summary>
-        [JsonProperty("Attr")]
+        [Newtonsoft.Json.JsonProperty("Attr")]
         public string Attr{ get; set; }
 
         /// <summary>
         /// <p>Show</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>Style</p>
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public string Style{ get; set; }
 
         /// <summary>
         /// <p>Value.</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>Show in English</p>
         /// </summary>
-        [JsonProperty("LabelEn")]
+        [Newtonsoft.Json.JsonProperty("LabelEn")]
         public string LabelEn{ get; set; }
 
         /// <summary>
         /// <p>Asset private field filter</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public AssetFilterOptions[] Options{ get; set; }
 
 

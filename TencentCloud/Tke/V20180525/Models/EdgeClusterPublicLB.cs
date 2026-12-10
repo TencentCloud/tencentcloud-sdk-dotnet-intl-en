@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeClusterPublicLB : AbstractModel
+    public class EdgeClusterPublicLB : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the public LB is enabled
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Public network CIDR block allowed to access
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllowFromCidrs")]
+        [Newtonsoft.Json.JsonProperty("AllowFromCidrs")]
         public string[] AllowFromCidrs{ get; set; }
 
 

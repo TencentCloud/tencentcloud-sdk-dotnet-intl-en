@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherAccountInfo : AbstractModel
+    public class OtherAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UIN of another account.
         /// </summary>
-        [JsonProperty("OtherUin")]
+        [Newtonsoft.Json.JsonProperty("OtherUin")]
         public string OtherUin{ get; set; }
 
         /// <summary>
         /// Authorized role name of another account.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

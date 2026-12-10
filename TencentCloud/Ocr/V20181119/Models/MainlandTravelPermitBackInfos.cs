@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MainlandTravelPermitBackInfos : AbstractModel
+    public class MainlandTravelPermitBackInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IDNumber")]
+        [Newtonsoft.Json.JsonProperty("IDNumber")]
         public string IDNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("HistoryNumber")]
+        [Newtonsoft.Json.JsonProperty("HistoryNumber")]
         public string HistoryNumber{ get; set; }
 
 

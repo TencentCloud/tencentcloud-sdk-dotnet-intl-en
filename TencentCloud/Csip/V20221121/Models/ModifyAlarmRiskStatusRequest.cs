@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmRiskStatusRequest : AbstractModel
+    public class ModifyAlarmRiskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm or risk id
         /// </summary>
-        [JsonProperty("AlarmRiskIdSet")]
+        [Newtonsoft.Json.JsonProperty("AlarmRiskIdSet")]
         public CosAlarmRiskIdInfo[] AlarmRiskIdSet{ get; set; }
 
         /// <summary>
         /// Risk or alarm status. 1: alarm, 2: risk
         /// </summary>
-        [JsonProperty("AlarmRiskType")]
+        [Newtonsoft.Json.JsonProperty("AlarmRiskType")]
         public long? AlarmRiskType{ get; set; }
 
         /// <summary>
         /// Handling status
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
 

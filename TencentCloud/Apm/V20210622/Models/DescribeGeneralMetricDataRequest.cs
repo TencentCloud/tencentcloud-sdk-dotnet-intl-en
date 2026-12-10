@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGeneralMetricDataRequest : AbstractModel
+    public class DescribeGeneralMetricDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name to be queried, which cannot be customized. (for details, see <https://intl.cloud.tencent.com/document/product/248/101681?from_cn_redirect=1>.).
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
         /// Business system id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// View name. the input cannot be customized. [for details, see.](https://intl.cloud.tencent.com/document/product/248/101681?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// The dimension information to be filtered; different views have corresponding metric dimensions. (for details, see <https://intl.cloud.tencent.com/document/product/248/101681?from_cn_redirect=1>.).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public GeneralFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Aggregated dimension; different views have corresponding metric dimensions. (for details, see <https://intl.cloud.tencent.com/document/product/248/101681?from_cn_redirect=1>.).
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// The timestamp of the start time, supporting the query of metric data within 30 days. (unit: seconds).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// The timestamp of the end time, supporting the query of metric data within 30 days. (unit: seconds).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Apm.V20210622.Models
         ///  -If the time span is [12,48] hours, it is aggregated at a five-minute granularity.
         ///  -If the time span is (48, +inf) hours, it is aggregated at an hourly granularity.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Apm.V20210622.Models
         /// -Asc: sorts query metrics in ascending order.
         /// - desc: sort query metrics in descending order.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public OrderBy OrderBy{ get; set; }
 
         /// <summary>
         /// Maximum number of queried metrics. currently, up to 50 data entries can be displayed. the value range for pagesize is 1-50. submit pagesize to show the limited number based on the value of pagesize.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

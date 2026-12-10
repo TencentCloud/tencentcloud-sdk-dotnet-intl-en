@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocOperator : AbstractModel
+    public class DocOperator : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Modifier</p>
         /// </summary>
-        [JsonProperty("Modifier")]
+        [Newtonsoft.Json.JsonProperty("Modifier")]
         public Operator Modifier{ get; set; }
 
         /// <summary>
         /// <p>Operation permission</p>
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public DocPermission Permission{ get; set; }
 
 

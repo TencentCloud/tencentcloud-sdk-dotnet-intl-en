@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStorageRequest : AbstractModel
+    public class CreateStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Storage region must be a region supported by the system.
         /// You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>Storage naming cannot begin or end with "-".</li>
         /// <li>The maximum length of a storage name is 64 characters.</li>
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitCertificateInformationRequest : AbstractModel
+    public class SubmitCertificateInformationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Paid certificate id of materials to be submitted.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
@@ -35,158 +33,158 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// online: tencent cloud generates the CSR and private key based on the submitted parameter information and stores them encryptedly.
         /// parse: generate the CSR and private key by itself, and apply for a certificate by uploading the CSR.
         /// </summary>
-        [JsonProperty("CsrType")]
+        [Newtonsoft.Json.JsonProperty("CsrType")]
         public string CsrType{ get; set; }
 
         /// <summary>
         /// The content of the uploaded csr.
         /// If CsrType is parse, this field is required.
         /// </summary>
-        [JsonProperty("CsrContent")]
+        [Newtonsoft.Json.JsonProperty("CsrContent")]
         public string CsrContent{ get; set; }
 
         /// <summary>
         /// The common name bound to the certificate. if a CSR is uploaded, the domain name must be consistent with the common name resolved from the CSR.
         /// </summary>
-        [JsonProperty("CertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("CertificateDomain")]
         public string CertificateDomain{ get; set; }
 
         /// <summary>
         /// Other domain names bound to the certificate. not required for single domain and wildcard domain certificates. required for multiple domain names and multiple wildcard domain names.
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// Private key password, which is currently only used for the password when generating jks and pfx format certificates; other formats of private key certificates are not encrypted.	
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
         /// <summary>
         /// This field is required. Company name.
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// This field is required.  Department name.
         /// </summary>
-        [JsonProperty("OrganizationDivision")]
+        [Newtonsoft.Json.JsonProperty("OrganizationDivision")]
         public string OrganizationDivision{ get; set; }
 
         /// <summary>
         /// This field is required. Company's detailed address.
         /// </summary>
-        [JsonProperty("OrganizationAddress")]
+        [Newtonsoft.Json.JsonProperty("OrganizationAddress")]
         public string OrganizationAddress{ get; set; }
 
         /// <summary>
         /// This field is required.Country name such as CN.
         /// </summary>
-        [JsonProperty("OrganizationCountry")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCountry")]
         public string OrganizationCountry{ get; set; }
 
         /// <summary>
         /// This field is required, which specifies the city where the company is located.
         /// </summary>
-        [JsonProperty("OrganizationCity")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCity")]
         public string OrganizationCity{ get; set; }
 
         /// <summary>
         /// This field is required, specifying the province where the company is located.
         /// </summary>
-        [JsonProperty("OrganizationRegion")]
+        [Newtonsoft.Json.JsonProperty("OrganizationRegion")]
         public string OrganizationRegion{ get; set; }
 
         /// <summary>
         /// Postal code of the organization
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// This field is required, the company's fixed-line phone area code.
         /// </summary>
-        [JsonProperty("PhoneAreaCode")]
+        [Newtonsoft.Json.JsonProperty("PhoneAreaCode")]
         public string PhoneAreaCode{ get; set; }
 
         /// <summary>
         /// This field is required, the company's landline number.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Certificate validation method. Validation types: DNS_AUTO = Automatic DNS validation (only supported for domains resolved by Tencent Cloud DNS with a normal resolution status), DNS = Manual DNS validation, FILE = File validation.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// This field is required, manager name.
         /// </summary>
-        [JsonProperty("AdminFirstName")]
+        [Newtonsoft.Json.JsonProperty("AdminFirstName")]
         public string AdminFirstName{ get; set; }
 
         /// <summary>
         /// This field is required, the manager's surname.
         /// </summary>
-        [JsonProperty("AdminLastName")]
+        [Newtonsoft.Json.JsonProperty("AdminLastName")]
         public string AdminLastName{ get; set; }
 
         /// <summary>
         /// This field is required, the manager's mobile phone number.
         /// </summary>
-        [JsonProperty("AdminPhoneNum")]
+        [Newtonsoft.Json.JsonProperty("AdminPhoneNum")]
         public string AdminPhoneNum{ get; set; }
 
         /// <summary>
         /// This field is required, the manager's email address.
         /// </summary>
-        [JsonProperty("AdminEmail")]
+        [Newtonsoft.Json.JsonProperty("AdminEmail")]
         public string AdminEmail{ get; set; }
 
         /// <summary>
         /// This field is required, the manager position.
         /// </summary>
-        [JsonProperty("AdminPosition")]
+        [Newtonsoft.Json.JsonProperty("AdminPosition")]
         public string AdminPosition{ get; set; }
 
         /// <summary>
         /// This field is required, the contact person name.
         /// </summary>
-        [JsonProperty("ContactFirstName")]
+        [Newtonsoft.Json.JsonProperty("ContactFirstName")]
         public string ContactFirstName{ get; set; }
 
         /// <summary>
         /// This field is required, the contact person's surname.
         /// </summary>
-        [JsonProperty("ContactLastName")]
+        [Newtonsoft.Json.JsonProperty("ContactLastName")]
         public string ContactLastName{ get; set; }
 
         /// <summary>
         /// This field is required, the contact person's email address.
         /// </summary>
-        [JsonProperty("ContactEmail")]
+        [Newtonsoft.Json.JsonProperty("ContactEmail")]
         public string ContactEmail{ get; set; }
 
         /// <summary>
         /// This field is required, the contact person's mobile phone number.
         /// </summary>
-        [JsonProperty("ContactNumber")]
+        [Newtonsoft.Json.JsonProperty("ContactNumber")]
         public string ContactNumber{ get; set; }
 
         /// <summary>
         /// This field is required, the contact person position.
         /// </summary>
-        [JsonProperty("ContactPosition")]
+        [Newtonsoft.Json.JsonProperty("ContactPosition")]
         public string ContactPosition{ get; set; }
 
         /// <summary>
         /// Indicates whether it is a dv certificate. default value is false.
         /// </summary>
-        [JsonProperty("IsDV")]
+        [Newtonsoft.Json.JsonProperty("IsDV")]
         public bool? IsDV{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebProtectionDataRequest : AbstractModel
+    public class DescribeWebProtectionDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// List of statistical metrics
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// List of site IDs
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// List of subdomain names
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Protocol type
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
         /// <summary>
@@ -77,13 +75,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// 
         /// "all":"All"
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// Query time granularity. Valid values: {min,5min,hour,day}
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
 

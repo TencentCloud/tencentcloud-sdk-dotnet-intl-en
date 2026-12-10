@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceUpdateInstanceRequest : AbstractModel
+    public class InquiryPriceUpdateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>s: second. When PayMode is set to 0, TimeUnit can only be set to s.</li>
         /// <li>m: month. When PayMode is set to 1, TimeUnit can only be set to m.</li>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>When TimeUnit is set to s, this parameter can only be set to 3600, indicating a pay-as-you-go instance.</li>
         /// <li>When TimeUnit is set to m, the number entered for this parameter indicates the purchase duration of a yearly/monthly subscription instance. For example, the value 1 indicates one month.</li>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
@@ -45,32 +43,32 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>0: pay-as-you-go</li>
         /// <li>1: monthly subscription</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("UpdateSpec")]
+        [Newtonsoft.Json.JsonProperty("UpdateSpec")]
         public UpdateInstanceSettings UpdateSpec{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// Currency type. Valid values:
         /// <li>CNY: RMB</li>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// ID list of resources modified in batches.
         /// </summary>
-        [JsonProperty("ResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdList")]
         public string[] ResourceIdList{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DubbingOutputConfig : AbstractModel
+    public class DubbingOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Output method</p><p>Enumeration values:</p><ul><li>FinalVideoOnly: default, final video only</li><li>AudioAndSubtitle: translated audio + translated subtitles</li><li>Custom: custom</li></ul><p>Default value: FinalVideoOnly</p><p>No translated audio + subtitles are returned when external subtitles are used</p>
         /// </summary>
-        [JsonProperty("OutputMode")]
+        [Newtonsoft.Json.JsonProperty("OutputMode")]
         public string OutputMode{ get; set; }
 
         /// <summary>
         /// <p>Output video switch</p><p>Enumeration values: </p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: ON</p><p>Only takes effect in Custom mode</p>
         /// </summary>
-        [JsonProperty("OutputFinalVideo")]
+        [Newtonsoft.Json.JsonProperty("OutputFinalVideo")]
         public string OutputFinalVideo{ get; set; }
 
         /// <summary>
         /// <p>Switch for output subtitle files (contains both original voice subtitles and target language subtitles)</p><p>Enumeration values:</p><ul><li>ON: turn on</li><li>OFF: turn off</li></ul><p>Default value: OFF</p>
         /// </summary>
-        [JsonProperty("OutputSubtitle")]
+        [Newtonsoft.Json.JsonProperty("OutputSubtitle")]
         public string OutputSubtitle{ get; set; }
 
         /// <summary>
         /// <p>Output translation dubbing audio switch</p><p>Enumeration values: </p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: OFF</p><p>Only takes effect in Custom mode</p>
         /// </summary>
-        [JsonProperty("OutputDstAudio")]
+        [Newtonsoft.Json.JsonProperty("OutputDstAudio")]
         public string OutputDstAudio{ get; set; }
 
         /// <summary>
         /// <p>Suppression subtitle configuration message.</p>
         /// </summary>
-        [JsonProperty("EmbedSubtitleConfig")]
+        [Newtonsoft.Json.JsonProperty("EmbedSubtitleConfig")]
         public DubbingEmbedSubtitleConfig EmbedSubtitleConfig{ get; set; }
 
 

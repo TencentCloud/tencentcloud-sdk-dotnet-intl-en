@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudRecordingRequest : AbstractModel
+    public class ModifyCloudRecordingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `SDKAppID` of the room whose streams are recorded.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The unique ID of the recording task, which is returned after recording starts successfully.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The new stream mixing layout to use.
         /// </summary>
-        [JsonProperty("MixLayoutParams")]
+        [Newtonsoft.Json.JsonProperty("MixLayoutParams")]
         public MixLayoutParams MixLayoutParams{ get; set; }
 
         /// <summary>
         /// The allowlist/blocklist for stream subscription.
         /// </summary>
-        [JsonProperty("SubscribeStreamUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeStreamUserIds")]
         public SubscribeStreamUserIds SubscribeStreamUserIds{ get; set; }
 
 

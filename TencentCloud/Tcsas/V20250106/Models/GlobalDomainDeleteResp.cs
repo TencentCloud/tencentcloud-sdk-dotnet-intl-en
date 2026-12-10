@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalDomainDeleteResp : AbstractModel
+    public class GlobalDomainDeleteResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation result.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
 

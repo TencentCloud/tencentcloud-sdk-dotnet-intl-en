@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptConfig : AbstractModel
+    public class ExceptConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Exception rule details. If null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("ExceptUserRules")]
+        [Newtonsoft.Json.JsonProperty("ExceptUserRules")]
         public ExceptUserRule[] ExceptUserRules{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageComponent : AbstractModel
+    public class ImageComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Component name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Component version</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Component path</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// <p>Number of vulnerabilities</p>
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// <p>Image component Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Component Id</p>
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public ulong? ComponentId{ get; set; }
 
 

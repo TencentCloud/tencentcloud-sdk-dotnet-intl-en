@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdleLoadBalancersRequest : AbstractModel
+    public class DescribeIdleLoadBalancersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned CLB instances. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// The Region of the cloud load balancer can be obtained through the `RegionSet.Region` field in the API return value of [DescribeRegions](https://www.tencentcloud.com/document/product/1596/77930?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("LoadBalancerRegion")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerRegion")]
         public string LoadBalancerRegion{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSHConfig : AbstractModel
+    public class SSHConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable SSH.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Public key information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// Port number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Login command.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoginCommand")]
+        [Newtonsoft.Json.JsonProperty("LoginCommand")]
         public string LoginCommand{ get; set; }
 
         /// <summary>
         /// Whether to change the login address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsAddressChanged")]
+        [Newtonsoft.Json.JsonProperty("IsAddressChanged")]
         public bool? IsAddressChanged{ get; set; }
 
         /// <summary>
         /// Pod access information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PodSSHInfo")]
+        [Newtonsoft.Json.JsonProperty("PodSSHInfo")]
         public PodSSHInfo PodSSHInfo{ get; set; }
 
 

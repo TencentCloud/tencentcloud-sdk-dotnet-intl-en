@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceResponse : AbstractModel
+    public class DescribeInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,98 +29,98 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// PRO edition.
         /// PLATINUM. platinum version.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Number of topics
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// Maximum number of topics per instance
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// Number of consumer groups
         /// </summary>
-        [JsonProperty("GroupNum")]
+        [Newtonsoft.Json.JsonProperty("GroupNum")]
         public long? GroupNum{ get; set; }
 
         /// <summary>
         /// Maximum number of consumer groups per instance
         /// </summary>
-        [JsonProperty("GroupNumLimit")]
+        [Newtonsoft.Json.JsonProperty("GroupNumLimit")]
         public long? GroupNumLimit{ get; set; }
 
         /// <summary>
         /// Message retention time, in hours
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// Maximum adjustable message retention time, in hours
         /// </summary>
-        [JsonProperty("RetentionUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionUpperLimit")]
         public long? RetentionUpperLimit{ get; set; }
 
         /// <summary>
         /// Minimum adjustable message retention time, in hours
         /// </summary>
-        [JsonProperty("RetentionLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionLowerLimit")]
         public long? RetentionLowerLimit{ get; set; }
 
         /// <summary>
         /// TPS throttle value
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// Elastic TPS throttle value
         /// </summary>
-        [JsonProperty("ScaledTpsLimit")]
+        [Newtonsoft.Json.JsonProperty("ScaledTpsLimit")]
         public long? ScaledTpsLimit{ get; set; }
 
         /// <summary>
         /// Maximum delayed message time, in hours
         /// </summary>
-        [JsonProperty("MaxMessageDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageDelay")]
         public long? MaxMessageDelay{ get; set; }
 
         /// <summary>
         /// Creation time. **It is a Unix timestamp (ms).**
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// Message sending and receiving ratio
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
         /// <summary>
         /// Tag.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
@@ -130,25 +128,25 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndpointList")]
+        [Newtonsoft.Json.JsonProperty("EndpointList")]
         public Endpoint[] EndpointList{ get; set; }
 
         /// <summary>
         /// Maximum number of topic queues
         /// </summary>
-        [JsonProperty("TopicQueueNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicQueueNumUpperLimit")]
         public long? TopicQueueNumUpperLimit{ get; set; }
 
         /// <summary>
         /// Minimum queue count for topic
         /// </summary>
-        [JsonProperty("TopicQueueNumLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicQueueNumLowerLimit")]
         public long? TopicQueueNumLowerLimit{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -164,13 +162,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -MODIFY_FAILURE: configuration adjustment failure.
         /// -DELETING: deleting.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Instance specification.
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
@@ -179,13 +177,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - POSTPAID: POSTPAID pay-as-you-go billing.
         /// - PREPAID: PREPAID annual and monthly.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Whether to enable elastic TPS.
         /// </summary>
-        [JsonProperty("ScaledTpsEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScaledTpsEnabled")]
         public bool? ScaledTpsEnabled{ get; set; }
 
         /// <summary>
@@ -194,66 +192,66 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// - 0: no automatic renewal.
         /// - 1: specifies automatic renewal.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// Expiration time. **It is a Unix timestamp (ms).**
         /// </summary>
-        [JsonProperty("ExpiryTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiryTime")]
         public long? ExpiryTime{ get; set; }
 
         /// <summary>
         /// Specifies the limit on the number of roles.
         /// </summary>
-        [JsonProperty("RoleNumLimit")]
+        [Newtonsoft.Json.JsonProperty("RoleNumLimit")]
         public long? RoleNumLimit{ get; set; }
 
         /// <summary>
         /// Whether ACL is enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AclEnabled")]
+        [Newtonsoft.Json.JsonProperty("AclEnabled")]
         public bool? AclEnabled{ get; set; }
 
         /// <summary>
         /// Number of topics within the free quota.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNumLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLowerLimit")]
         public long? TopicNumLowerLimit{ get; set; }
 
         /// <summary>
         /// Maximum settable number of topics.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
         /// <summary>
         /// AZ list. See [ZoneInfo](https://www.tencentcloud.com/document/api/1596/77932?from_cn_redirect=1#ZoneInfo) returned by the API [DescribeZones](https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1) in Data Type.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Number of proxy nodes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Proxy scheduling details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneScheduledList")]
+        [Newtonsoft.Json.JsonProperty("ZoneScheduledList")]
         public ZoneScheduledItem[] ZoneScheduledList{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyRuleIn : AbstractModel
+    public class SecurityPolicyRuleIn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source IP or IP range of the request.
         /// </summary>
-        [JsonProperty("SourceCidr")]
+        [Newtonsoft.Json.JsonProperty("SourceCidr")]
         public string SourceCidr{ get; set; }
 
         /// <summary>
         /// Policy: Allow (ACCEPT) or reject (DROP).
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Rule alias
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// Protocol: TCP or UDP. ALL indicates all protocols.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Consecutive ports: 3306-20000
         /// All ports: ALL
         /// </summary>
-        [JsonProperty("DestPortRange")]
+        [Newtonsoft.Json.JsonProperty("DestPortRange")]
         public string DestPortRange{ get; set; }
 
 

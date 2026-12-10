@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetProcedureTemplateRequest : AbstractModel
+    public class ResetProcedureTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task flow name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services from December 25, 2023, this field must be filled with the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Transcoding template description. Length limit: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Video processing type task parameters.</p>
         /// </summary>
-        [JsonProperty("MediaProcessTask")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessTask")]
         public MediaProcessTaskInput MediaProcessTask{ get; set; }
 
         /// <summary>
         /// <p>Task parameter for AI intelligent content moderation type *. <br><font color="red">*: This parameter is used to initiate legacy review and is not recommended. It is recommended to use the ReviewAudioVideoTask parameter to initiate review.</font></p>
         /// </summary>
-        [JsonProperty("AiContentReviewTask")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the AI intelligent content analysis task.</p>
         /// </summary>
-        [JsonProperty("AiAnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the AI content recognition type task.</p>
         /// </summary>
-        [JsonProperty("AiRecognitionTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTaskSet")]
         public AiRecognitionTaskInput[] AiRecognitionTaskSet{ get; set; }
 
         /// <summary>
         /// <p>This parameter is not recommended. We recommend using AiRecognitionTaskSet.</p>
         /// </summary>
-        [JsonProperty("AiRecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTask")]
         [System.Obsolete]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the audio and video moderation task.</p>
         /// </summary>
-        [JsonProperty("ReviewAudioVideoTask")]
+        [Newtonsoft.Json.JsonProperty("ReviewAudioVideoTask")]
         public ProcedureReviewAudioVideoTaskInput ReviewAudioVideoTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the import intelligent media assets knowledge base task.</p>
         /// </summary>
-        [JsonProperty("ImportMediaKnowledgeTaskSet")]
+        [Newtonsoft.Json.JsonProperty("ImportMediaKnowledgeTaskSet")]
         public ImportMediaKnowledgeTaskInput[] ImportMediaKnowledgeTaskSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleEngineCustomAction : AbstractModel
+    public class RuleEngineCustomAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique ID of the custom configuration.</p>
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public string ActionId{ get; set; }
 
         /// <summary>
         /// <p>Custom configuration name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Custom configuration description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Custom configuration parameter definition list.</p>
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public RuleEngineCustomActionParameterSchema[] Parameters{ get; set; }
 
         /// <summary>
         /// <p>Custom configuration supported match conditions.</p><p>For supported match conditions, see the official documentation <a href="https://www.tencentcloud.com/document/product/1552/125344?from_cn_redirect=1">General Reference - Configuration Syntax - Variables</a>.</p>
         /// </summary>
-        [JsonProperty("SupportedConditions")]
+        [Newtonsoft.Json.JsonProperty("SupportedConditions")]
         public string[] SupportedConditions{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRoleListRequest : AbstractModel
+    public class DescribeUserRoleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// Number of pages.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// All page numbers.
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// 0: enterprise user. 1: visitor. If left blank, it indicates all users.
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// Keyword for fuzzy search.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Whether to only obtain users bound to the WeCom app.
         /// </summary>
-        [JsonProperty("IsOnlyBindAppUser")]
+        [Newtonsoft.Json.JsonProperty("IsOnlyBindAppUser")]
         public bool? IsOnlyBindAppUser{ get; set; }
 
 

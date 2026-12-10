@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebProtectionDataResponse : AbstractModel
+    public class DescribeWebProtectionDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data details
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SecEntry[] Data{ get; set; }
 
         /// <summary>
         /// Status. 1: failed; 0: succeeded
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Message
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// Query time granularity. Valid values: {min,5min,hour,day}
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInterfaceAttachment : AbstractModel
+    public class NetworkInterfaceAttachment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVM instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The serial number of ENI in the CVM instance.
         /// </summary>
-        [JsonProperty("DeviceIndex")]
+        [Newtonsoft.Json.JsonProperty("DeviceIndex")]
         public ulong? DeviceIndex{ get; set; }
 
         /// <summary>
         /// The account information of the CVM owner.
         /// </summary>
-        [JsonProperty("InstanceAccountId")]
+        [Newtonsoft.Json.JsonProperty("InstanceAccountId")]
         public string InstanceAccountId{ get; set; }
 
         /// <summary>
         /// Binding time
         /// </summary>
-        [JsonProperty("AttachTime")]
+        [Newtonsoft.Json.JsonProperty("AttachTime")]
         public string AttachTime{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataFlowInfo : AbstractModel
+    public class DataFlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data flow management ID</p>
         /// </summary>
-        [JsonProperty("DataFlowId")]
+        [Newtonsoft.Json.JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
         /// <p>Data flow name</p>
         /// </summary>
-        [JsonProperty("DataFlowName")]
+        [Newtonsoft.Json.JsonProperty("DataFlowName")]
         public string DataFlowName{ get; set; }
 
         /// <summary>
         /// <p>Source data type</p>
         /// </summary>
-        [JsonProperty("SourceStorageType")]
+        [Newtonsoft.Json.JsonProperty("SourceStorageType")]
         public string SourceStorageType{ get; set; }
 
         /// <summary>
         /// <p>Source storage address</p>
         /// </summary>
-        [JsonProperty("SourceStorageAddress")]
+        [Newtonsoft.Json.JsonProperty("SourceStorageAddress")]
         public string SourceStorageAddress{ get; set; }
 
         /// <summary>
         /// <p>Source path</p>
         /// </summary>
-        [JsonProperty("SourcePath")]
+        [Newtonsoft.Json.JsonProperty("SourcePath")]
         public string SourcePath{ get; set; }
 
         /// <summary>
         /// <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
         /// <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// <p>File system ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
         /// </summary>
-        [JsonProperty("AutoRefresh")]
+        [Newtonsoft.Json.JsonProperty("AutoRefresh")]
         public ulong? AutoRefresh{ get; set; }
 
         /// <summary>
         /// <p>Topic parameter used by KafkaConsumer for consumption</p>
         /// </summary>
-        [JsonProperty("UserKafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopic")]
         public string UserKafkaTopic{ get; set; }
 
         /// <summary>
         /// <p>Service address</p>
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// <p>Kafka consumer username</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
         /// </summary>
-        [JsonProperty("AutoRefreshStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoRefreshStatus")]
         public string AutoRefreshStatus{ get; set; }
 
         /// <summary>
         /// <p>Time when automatic refresh is enabled</p>
         /// </summary>
-        [JsonProperty("AutoRefreshTime")]
+        [Newtonsoft.Json.JsonProperty("AutoRefreshTime")]
         public string AutoRefreshTime{ get; set; }
 
 

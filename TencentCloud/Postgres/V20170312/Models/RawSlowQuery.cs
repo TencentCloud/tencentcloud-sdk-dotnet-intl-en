@@ -17,82 +17,80 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawSlowQuery : AbstractModel
+    public class RawSlowQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Slow SQL statement</p>
         /// </summary>
-        [JsonProperty("RawQuery")]
+        [Newtonsoft.Json.JsonProperty("RawQuery")]
         public string RawQuery{ get; set; }
 
         /// <summary>
         /// <p>Database for slow SQL queries</p>
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>Slow SQL execution duration</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// <p>Client that executes Slow SQL</p>
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// <p>userName that executes slow SQL</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Start time of Slow SQL execution</p>
         /// </summary>
-        [JsonProperty("SessionStartTime")]
+        [Newtonsoft.Json.JsonProperty("SessionStartTime")]
         public string SessionStartTime{ get; set; }
 
         /// <summary>
         /// <p>Process ID of the slow SQL being executed</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// <p>Session ID that executes slow SQL.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Transaction ID of the executed slow SQL</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VirtualTransactionId")]
+        [Newtonsoft.Json.JsonProperty("VirtualTransactionId")]
         public string VirtualTransactionId{ get; set; }
 
         /// <summary>
         /// <p>Status code for executing slow SQL</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlStateCode")]
+        [Newtonsoft.Json.JsonProperty("SqlStateCode")]
         public string SqlStateCode{ get; set; }
 
         /// <summary>
         /// <p>client name that executes slow SQL</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

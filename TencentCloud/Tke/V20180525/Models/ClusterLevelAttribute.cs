@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterLevelAttribute : AbstractModel
+    public class ClusterLevelAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster model
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Model name
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// Number of Pods
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public ulong? PodCount{ get; set; }
 
         /// <summary>
         /// Number of ConfigMap
         /// </summary>
-        [JsonProperty("ConfigMapCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigMapCount")]
         public ulong? ConfigMapCount{ get; set; }
 
         /// <summary>
         /// Number of ReplicaSets
         /// </summary>
-        [JsonProperty("RSCount")]
+        [Newtonsoft.Json.JsonProperty("RSCount")]
         public ulong? RSCount{ get; set; }
 
         /// <summary>
         /// Number of CRDs
         /// </summary>
-        [JsonProperty("CRDCount")]
+        [Newtonsoft.Json.JsonProperty("CRDCount")]
         public ulong? CRDCount{ get; set; }
 
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Number of other resources
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OtherCount")]
+        [Newtonsoft.Json.JsonProperty("OtherCount")]
         public ulong? OtherCount{ get; set; }
 
 

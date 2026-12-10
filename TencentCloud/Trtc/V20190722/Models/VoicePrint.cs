@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrint : AbstractModel
+    public class VoicePrint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The default is 0, which means voiceprint is not enabled. 1 means voiceprint is enabled, at which point you need to fill in the voiceprint id.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// VoicePrint Mode requires filling in when set to 1. currently only support a VoicePrint id.
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
 

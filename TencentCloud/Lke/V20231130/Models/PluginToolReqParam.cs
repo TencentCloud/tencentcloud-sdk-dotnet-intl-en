@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginToolReqParam : AbstractModel
+    public class PluginToolReqParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parameter description.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Parameter type, 0: string; 1: int; 2: float; 3: bool; 4: object; 5: array_string; 6: array_int; 7: array_float; 8: array_bool; 9: array_object, 99: null, 100: upspecified.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Whether the parameter is required.
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// Parameter default value.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// Sub-parameter. "ParamType" is useful when it is "OBJECT " or "ARRAY<>" type.
         /// </summary>
-        [JsonProperty("SubParams")]
+        [Newtonsoft.Json.JsonProperty("SubParams")]
         public PluginToolReqParam[] SubParams{ get; set; }
 
         /// <summary>
         /// Whether the plugin parameter configuration is hidden and invisible. true - Hidden and invisible; false - Visible.
         /// </summary>
-        [JsonProperty("GlobalHidden")]
+        [Newtonsoft.Json.JsonProperty("GlobalHidden")]
         public bool? GlobalHidden{ get; set; }
 
         /// <summary>
         /// OneOf type parameter.
         /// </summary>
-        [JsonProperty("OneOf")]
+        [Newtonsoft.Json.JsonProperty("OneOf")]
         public PluginToolReqParam[] OneOf{ get; set; }
 
         /// <summary>
         /// AnyOf type parameter.
         /// </summary>
-        [JsonProperty("AnyOf")]
+        [Newtonsoft.Json.JsonProperty("AnyOf")]
         public PluginToolReqParam[] AnyOf{ get; set; }
 
 

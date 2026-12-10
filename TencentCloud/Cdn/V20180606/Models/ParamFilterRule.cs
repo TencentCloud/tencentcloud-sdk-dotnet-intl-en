@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamFilterRule : AbstractModel
+    public class ParamFilterRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Numeric array. value range: less than 10.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// http status code (only supports 403).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public string ReturnCode{ get; set; }
 
 

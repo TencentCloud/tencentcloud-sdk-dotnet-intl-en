@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DstInfo : AbstractModel
+    public class DstInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target instance region, such as ap-guangzhou
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Target instance ID, such as cdb-jd92ijd8
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Target instance VIP, which has been disused and does not need to be entered
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         [System.Obsolete]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Target instance Vport, which has been disused and does not need to be entered
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         [System.Obsolete]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Only valid for MySQL currently. For instance-level migration, the value range is: 1 (read-only), 0 (read/write)
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public long? ReadOnly{ get; set; }
 
         /// <summary>
         /// Target database account
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Target database password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

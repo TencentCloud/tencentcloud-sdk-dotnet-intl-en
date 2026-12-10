@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListProcessLineageRequest : AbstractModel
+    public class ListProcessLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique task ID.
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public string ProcessId{ get; set; }
 
         /// <summary>
         /// TASK type //scheduling tasks SCHEDULE_TASK, //INTEGRATION tasks INTEGRATION_TASK, //THIRD-party reporting THIRD_REPORT, //DATA modeling TABLE_MODEL, //MODEL create metrics MODEL_METRIC, //atomic metrics create derived metrics METRIC_METRIC, //DATA SERVICE DATA_SERVICE.
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// Page number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Pagination size.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Source: WEDATA|THIRD default WEDATA.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
 

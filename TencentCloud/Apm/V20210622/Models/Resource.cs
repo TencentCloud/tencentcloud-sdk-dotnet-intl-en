@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// TKE resource layer information.
         /// </summary>
-        [JsonProperty("TKEMeta")]
+        [Newtonsoft.Json.JsonProperty("TKEMeta")]
         public TkeMeta[] TKEMeta{ get; set; }
 
         /// <summary>
         /// CVM resource information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CVMMeta")]
+        [Newtonsoft.Json.JsonProperty("CVMMeta")]
         public CVMMeta[] CVMMeta{ get; set; }
 
 

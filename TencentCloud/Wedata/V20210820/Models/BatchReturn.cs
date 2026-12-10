@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchReturn : AbstractModel
+    public class BatchReturn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution Result
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// Execution remarks
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// Execution ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorId")]
+        [Newtonsoft.Json.JsonProperty("ErrorId")]
         public string ErrorId{ get; set; }
 
 

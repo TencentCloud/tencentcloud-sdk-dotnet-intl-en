@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerGatewaysRequest : AbstractModel
+    public class DescribeCustomerGatewaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer gateway ID, such as `cgw-2wqq41m9`. Each request can have a maximum of 100 instances. `CustomerGatewayIds` and `Filters` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("CustomerGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayIds")]
         public string[] CustomerGatewayIds{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>customer-gateway-name - String - (Filter condition) The name of the user gateway, such as `test-cgw`.</li>
         /// <li>ip-address - String - (Filter condition) The public IP address, such as `58.211.1.12`.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0. For more information on Offset, see the relevant section in the API [Introduction](https://intl.cloud.tencent.com/document/api/213/11646?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

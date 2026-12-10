@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShowCaseResp : AbstractModel
+    public class DescribeShowCaseResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// Mini program description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPDesc")]
+        [Newtonsoft.Json.JsonProperty("MNPDesc")]
         public string MNPDesc{ get; set; }
 
         /// <summary>
         /// Mini program version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// Mini program introduction
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersionIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionIntro")]
         public string MNPVersionIntro{ get; set; }
 
         /// <summary>
         /// Mini program QR code
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QRCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QRCodeUrl")]
         public string QRCodeUrl{ get; set; }
 
         /// <summary>
         /// Application information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppList")]
+        [Newtonsoft.Json.JsonProperty("AppList")]
         public ShowCaseRelAppInfo[] AppList{ get; set; }
 
         /// <summary>
         /// Path to the demo
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TestEntrancePath")]
+        [Newtonsoft.Json.JsonProperty("TestEntrancePath")]
         public string TestEntrancePath{ get; set; }
 
 

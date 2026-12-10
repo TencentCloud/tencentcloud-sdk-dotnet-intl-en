@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSampleSnapshotTemplateRequest : AbstractModel
+    public class DeleteSampleSnapshotTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the sampled screenshot template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

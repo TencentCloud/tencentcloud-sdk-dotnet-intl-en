@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDisasterRecoverGroupsRequest : AbstractModel
+    public class DeleteDisasterRecoverGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID list of spread placement groups, obtainable via the [DescribeDisasterRecoverGroups](https://intl.cloud.tencent.com/document/api/213/17810?from_cn_redirect=1) API. You can operate up to 10 spread placement groups in each request.
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
 

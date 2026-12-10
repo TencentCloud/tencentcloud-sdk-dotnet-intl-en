@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TImeCycle : AbstractModel
+    public class TImeCycle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to choose Monday for scaling during the period.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Monday")]
+        [Newtonsoft.Json.JsonProperty("Monday")]
         public bool? Monday{ get; set; }
 
         /// <summary>
         /// During scaling, whether to choose Tuesday for expansion.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Tuesday")]
+        [Newtonsoft.Json.JsonProperty("Tuesday")]
         public bool? Tuesday{ get; set; }
 
         /// <summary>
         /// Whether to choose Wednesday for scaling during the period.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Wednesday")]
+        [Newtonsoft.Json.JsonProperty("Wednesday")]
         public bool? Wednesday{ get; set; }
 
         /// <summary>
         /// Whether to choose Thursday for scaling during the period.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Thursday")]
+        [Newtonsoft.Json.JsonProperty("Thursday")]
         public bool? Thursday{ get; set; }
 
         /// <summary>
         /// Whether to choose Friday for scaling during the period.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Friday")]
+        [Newtonsoft.Json.JsonProperty("Friday")]
         public bool? Friday{ get; set; }
 
         /// <summary>
         /// Whether to choose Saturday for scaling during the period.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Saturday")]
+        [Newtonsoft.Json.JsonProperty("Saturday")]
         public bool? Saturday{ get; set; }
 
         /// <summary>
         /// Whether to choose Sunday for scaling during the period.
         /// Description: Value "true" means select, value "false" means not select.
         /// </summary>
-        [JsonProperty("Sunday")]
+        [Newtonsoft.Json.JsonProperty("Sunday")]
         public bool? Sunday{ get; set; }
 
 

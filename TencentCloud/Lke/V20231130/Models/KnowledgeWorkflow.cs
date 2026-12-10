@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeWorkflow : AbstractModel
+    public class KnowledgeWorkflow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable the workflow.
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public bool? IsEnabled{ get; set; }
 
         /// <summary>
         /// Whether to enable PDL.
         /// </summary>
-        [JsonProperty("UsePdl")]
+        [Newtonsoft.Json.JsonProperty("UsePdl")]
         public bool? UsePdl{ get; set; }
 
 

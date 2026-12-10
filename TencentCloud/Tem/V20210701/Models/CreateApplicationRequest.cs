@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationRequest : AbstractModel
+    public class CreateApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether to use the default image service. `1`: yes; `0`: no
         /// </summary>
-        [JsonProperty("UseDefaultImageService")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultImageService")]
         public long? UseDefaultImageService{ get; set; }
 
         /// <summary>
         /// Type of the bound repository. `0`: TCR Personal; `1`: TCR Enterprise
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public long? RepoType{ get; set; }
 
         /// <summary>
         /// TCR Enterprise instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Address of the bound image server
         /// </summary>
-        [JsonProperty("RepoServer")]
+        [Newtonsoft.Json.JsonProperty("RepoServer")]
         public string RepoServer{ get; set; }
 
         /// <summary>
         /// Name of the bound image repository
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// Source channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// Application subnet
         /// </summary>
-        [JsonProperty("SubnetList")]
+        [Newtonsoft.Json.JsonProperty("SubnetList")]
         public string[] SubnetList{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - JAVA
         /// - OTHER
         /// </summary>
-        [JsonProperty("CodingLanguage")]
+        [Newtonsoft.Json.JsonProperty("CodingLanguage")]
         public string CodingLanguage{ get; set; }
 
         /// <summary>
@@ -92,25 +90,25 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - JAR
         /// - WAR
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// Whether to enable APM tracing for the Java application. `1`: Enable, `0`: Disable
         /// </summary>
-        [JsonProperty("EnableTracing")]
+        [Newtonsoft.Json.JsonProperty("EnableTracing")]
         public long? EnableTracing{ get; set; }
 
         /// <summary>
         /// Parameters of the default image service
         /// </summary>
-        [JsonProperty("UseDefaultImageServiceParameters")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultImageServiceParameters")]
         public UseDefaultRepoParameters UseDefaultImageServiceParameters{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

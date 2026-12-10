@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Snapshot : AbstractModel
+    public class Snapshot : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Location of the snapshot.
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <li>false: snapshot of the local region.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("CopyFromRemote")]
+        [Newtonsoft.Json.JsonProperty("CopyFromRemote")]
         public bool? CopyFromRemote{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <Li>TORECYCLE: to be recycled.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("SnapshotState")]
+        [Newtonsoft.Json.JsonProperty("SnapshotState")]
         public string SnapshotState{ get; set; }
 
         /// <summary>
@@ -61,61 +59,61 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <li>false: non-permanent snapshot.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// Snapshot name, the user-defined snapshot alias. Call [ModifySnapshotAttribute](https://intl.cloud.tencent.com/document/product/362/15650?from_cn_redirect=1) to modify this field.
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// The expiration time of the snapshot. If the snapshot is permanently retained, this field is blank.
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// The progress percentage for snapshot creation. This field is always 100 after the snapshot is created successfully.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// List of images associated with snapshot.
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public Image[] Images{ get; set; }
 
         /// <summary>
         /// Number of snapshots currently shared
         /// </summary>
-        [JsonProperty("ShareReference")]
+        [Newtonsoft.Json.JsonProperty("ShareReference")]
         public ulong? ShareReference{ get; set; }
 
         /// <summary>
         /// Specifies the SNAPSHOT type. valid values: `PRIVATE_SNAPSHOT` (PRIVATE SNAPSHOT) or `SHARED_SNAPSHOT` (SHARED SNAPSHOT).
         /// </summary>
-        [JsonProperty("SnapshotType")]
+        [Newtonsoft.Json.JsonProperty("SnapshotType")]
         public string SnapshotType{ get; set; }
 
         /// <summary>
         /// Specifies the disk capacity of the CBS for creating this snapshot, in GiB.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// ID of the cloud disk used to create this snapshot.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Destination region of the snapshot currently under cross region replication. if not, return `[]`.
         /// </summary>
-        [JsonProperty("CopyingToRegions")]
+        [Newtonsoft.Json.JsonProperty("CopyingToRegions")]
         public string[] CopyingToRegions{ get; set; }
 
         /// <summary>
@@ -125,19 +123,19 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <li>false: snapshot created for non-encrypted disk.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public bool? Encrypt{ get; set; }
 
         /// <summary>
         /// Creation time of the snapshot.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Number of images associated with snapshot.
         /// </summary>
-        [JsonProperty("ImageCount")]
+        [Newtonsoft.Json.JsonProperty("ImageCount")]
         public ulong? ImageCount{ get; set; }
 
         /// <summary>
@@ -147,25 +145,25 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <Li>DATA_DISK: specifies the data disk.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Snapshot ID.
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// The time when the snapshot sharing starts
         /// </summary>
-        [JsonProperty("TimeStartShare")]
+        [Newtonsoft.Json.JsonProperty("TimeStartShare")]
         public string TimeStartShare{ get; set; }
 
         /// <summary>
         /// List of tags associated with the snapshot.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

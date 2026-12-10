@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAgeCodeRule : AbstractModel
+    public class MaxAgeCodeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Action to execute.
         /// `clear`: Clear the cache-control header.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Specifies the HTTP status code in the range 400-599.
         /// </summary>
-        [JsonProperty("StatusCodes")]
+        [Newtonsoft.Json.JsonProperty("StatusCodes")]
         public string[] StatusCodes{ get; set; }
 
 

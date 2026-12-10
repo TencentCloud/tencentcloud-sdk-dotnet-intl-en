@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelAlertInfos : AbstractModel
+    public class ChannelAlertInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm details of pipeline 0 under this channel.
         /// </summary>
-        [JsonProperty("Pipeline0")]
+        [Newtonsoft.Json.JsonProperty("Pipeline0")]
         public ChannelPipelineAlerts[] Pipeline0{ get; set; }
 
         /// <summary>
         /// Alarm details of pipeline 1 under this channel.
         /// </summary>
-        [JsonProperty("Pipeline1")]
+        [Newtonsoft.Json.JsonProperty("Pipeline1")]
         public ChannelPipelineAlerts[] Pipeline1{ get; set; }
 
         /// <summary>
         /// Pipeline 0 total active alarm count
         /// </summary>
-        [JsonProperty("PipelineAActiveAlerts")]
+        [Newtonsoft.Json.JsonProperty("PipelineAActiveAlerts")]
         public long? PipelineAActiveAlerts{ get; set; }
 
         /// <summary>
         /// Pipeline 1 total active alarm count
         /// </summary>
-        [JsonProperty("PipelineBActiveAlerts")]
+        [Newtonsoft.Json.JsonProperty("PipelineBActiveAlerts")]
         public long? PipelineBActiveAlerts{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExplainRow : AbstractModel
+    public class ExplainRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Serial number for querying</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>Query type. Common values: SIMPLE (simple query, excluding subqueries or UNION), PRIMARY (outermost query), SUBQUERY (first SELECT in a subquery), DERIVED (derived table/subquery in the FROM clause), UNION (second or later SELECT in a UNION), UNION RESULT (result set of a UNION).</p>
         /// </summary>
-        [JsonProperty("SelectType")]
+        [Newtonsoft.Json.JsonProperty("SelectType")]
         public string SelectType{ get; set; }
 
         /// <summary>
         /// <p>Data table name</p>
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// <p>Query matching partition</p>
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public string Partitions{ get; set; }
 
         /// <summary>
         /// <p>Access type (very important, a key metric for query efficiency), arranged from best to worst: system &gt; const &gt; eq_ref &gt; ref &gt; fulltext &gt; ref_or_null &gt; index_merge &gt; unique_subquery &gt; index_subquery &gt; range &gt; index &gt; ALL. Common value descriptions: • system: The table has only one row (system table) • const: Matches one row through the primary key or unique index, commonly used in WHERE pk = 1 • eq_ref: Uses the primary key or unique index when connecting, and each index value matches only one row • ref: Uses a non-unique index search, which may match multiple rows • range: Index range scan, such as BETWEEN, &gt;, &lt;, IN • index: Full index scan (traverses the entire index tree) • ALL: Full-table scan (worst, needs optimization)</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Indexes that may be used in querying. NULL means no index is available.</p>
         /// </summary>
-        [JsonProperty("PossibleKeys")]
+        [Newtonsoft.Json.JsonProperty("PossibleKeys")]
         public string PossibleKeys{ get; set; }
 
         /// <summary>
         /// <p>Indexes actually used. NULL means no index is used.</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>Actual used index length (number of bytes). It can be used to determine which columns in a composite index are actually used. A shorter value indicates fewer index columns used.</p>
         /// </summary>
-        [JsonProperty("KeyLen")]
+        [Newtonsoft.Json.JsonProperty("KeyLen")]
         public string KeyLen{ get; set; }
 
         /// <summary>
         /// <p>Display which columns or constants to compare with the indexes in the key column. Common values: const, a column name, func (function result).</p>
         /// </summary>
-        [JsonProperty("Ref")]
+        [Newtonsoft.Json.JsonProperty("Ref")]
         public string Ref{ get; set; }
 
         /// <summary>
         /// <p>Estimated Number of Rows to Scan</p>
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public long? Rows{ get; set; }
 
         /// <summary>
         /// <p>Refers to the estimated percentage of rows remaining after table condition filtering. 100% means no additional filtering, and higher values are better.</p>
         /// </summary>
-        [JsonProperty("Filtered")]
+        [Newtonsoft.Json.JsonProperty("Filtered")]
         public float? Filtered{ get; set; }
 
         /// <summary>
         /// <p>Additional information (very important), common values: • Using index: covering index, no need to return to the table (good) • Using where: filter with WHERE after the storage engine returns rows • Using temporary: used a temporary table (commonly used in GROUP BY/ORDER BY, needs optimization) • Using filesort: used file sort instead of index sorting (needs optimization) • Using index condition: used pushdown of index (ICP)</p>
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
 

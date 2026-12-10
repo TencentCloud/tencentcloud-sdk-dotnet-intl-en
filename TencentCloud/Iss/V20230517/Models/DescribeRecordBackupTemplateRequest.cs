@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordBackupTemplateRequest : AbstractModel
+    public class DescribeRecordBackupTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID (obtain from the ListRecordBackupTemplates API used to query the video recording cloud template list)
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

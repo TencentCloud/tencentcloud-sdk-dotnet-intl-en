@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LookupAttribute : AbstractModel
+    public class LookupAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid values: RequestId, EventName, ReadOnly, Username, ResourceType, ResourceName, AccessKeyId, and EventId
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttributeKey")]
+        [Newtonsoft.Json.JsonProperty("AttributeKey")]
         public string AttributeKey{ get; set; }
 
         /// <summary>
         /// Value of `AttributeValue`
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttributeValue")]
+        [Newtonsoft.Json.JsonProperty("AttributeValue")]
         public string AttributeValue{ get; set; }
 
 

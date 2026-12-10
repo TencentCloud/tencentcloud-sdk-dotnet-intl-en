@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAttackTotalCountRequest : AbstractModel
+    public class GetAttackTotalCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Domain names queried. Fill in all for all domain names.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Query criteria, "" by default
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public string QueryString{ get; set; }
 
 

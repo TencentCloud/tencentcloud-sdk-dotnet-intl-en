@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseServiceRequest : AbstractModel
+    public class ReleaseServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the service to be published.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Name of the environment to be published. Valid values: test (test environment), prepub (pre-release environment), release (release environment).
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// Release description.
         /// </summary>
-        [JsonProperty("ReleaseDesc")]
+        [Newtonsoft.Json.JsonProperty("ReleaseDesc")]
         public string ReleaseDesc{ get; set; }
 
         /// <summary>
         /// `apiId` list, which is reserved. Full API release is used by default.
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
 

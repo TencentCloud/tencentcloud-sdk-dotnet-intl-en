@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetMachineDetail : AbstractModel
+    public class AssetMachineDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Server UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Private IP address of server
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Operating system name
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// CPU information
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public string Cpu{ get; set; }
 
         /// <summary>
         /// Memory capacity, in GB
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// Memory utilization, in percentage
         /// </summary>
-        [JsonProperty("MemLoad")]
+        [Newtonsoft.Json.JsonProperty("MemLoad")]
         public string MemLoad{ get; set; }
 
         /// <summary>
         /// Hard disk capacity, in GB
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// Hard disk usage, in percentage
         /// </summary>
-        [JsonProperty("DiskLoad")]
+        [Newtonsoft.Json.JsonProperty("DiskLoad")]
         public string DiskLoad{ get; set; }
 
         /// <summary>
         /// Number of partitions
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public ulong? PartitionCount{ get; set; }
 
         /// <summary>
         /// Host public IP address
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Number of CPU
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public ulong? CpuSize{ get; set; }
 
         /// <summary>
         /// CPU load
         /// </summary>
-        [JsonProperty("CpuLoad")]
+        [Newtonsoft.Json.JsonProperty("CpuLoad")]
         public string CpuLoad{ get; set; }
 
         /// <summary>
         /// Protection level: 0 Basic version, 1 Pro edition, 2 Flagship edition, 3 Lightweight edition
         /// </summary>
-        [JsonProperty("ProtectLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectLevel")]
         public ulong? ProtectLevel{ get; set; }
 
         /// <summary>
         /// Risk status: UNKNOW - unknown; RISK - risky; SAFT - Safe
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// Days protected
         /// </summary>
-        [JsonProperty("ProtectDays")]
+        [Newtonsoft.Json.JsonProperty("ProtectDays")]
         public ulong? ProtectDays{ get; set; }
 
         /// <summary>
         /// Professional edition activation time
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// Professional edition expiration time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Kernel version
         /// </summary>
-        [JsonProperty("CoreVersion")]
+        [Newtonsoft.Json.JsonProperty("CoreVersion")]
         public string CoreVersion{ get; set; }
 
         /// <summary>
         /// Linux/Windows
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
         /// <summary>
         /// Agent version
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// Installation time
         /// </summary>
-        [JsonProperty("InstallTime")]
+        [Newtonsoft.Json.JsonProperty("InstallTime")]
         public string InstallTime{ get; set; }
 
         /// <summary>
         /// System startup time
         /// </summary>
-        [JsonProperty("BootTime")]
+        [Newtonsoft.Json.JsonProperty("BootTime")]
         public string BootTime{ get; set; }
 
         /// <summary>
         /// Last online time
         /// </summary>
-        [JsonProperty("LastLiveTime")]
+        [Newtonsoft.Json.JsonProperty("LastLiveTime")]
         public string LastLiveTime{ get; set; }
 
         /// <summary>
         /// Manufacturer
         /// </summary>
-        [JsonProperty("Producer")]
+        [Newtonsoft.Json.JsonProperty("Producer")]
         public string Producer{ get; set; }
 
         /// <summary>
         /// Serial number
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// Network interface
         /// </summary>
-        [JsonProperty("NetCards")]
+        [Newtonsoft.Json.JsonProperty("NetCards")]
         public AssetNetworkCardInfo[] NetCards{ get; set; }
 
         /// <summary>
         /// Partition
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public AssetDiskPartitionInfo[] Disks{ get; set; }
 
         /// <summary>
         /// 0: online; 1: offline
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Business group ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Server model
         /// </summary>
-        [JsonProperty("DeviceVersion")]
+        [Newtonsoft.Json.JsonProperty("DeviceVersion")]
         public string DeviceVersion{ get; set; }
 
         /// <summary>
         /// Offline time
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// Host ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Data update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Host Additional Information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// CpuLoadVul
         /// </summary>
-        [JsonProperty("CpuLoadVul")]
+        [Newtonsoft.Json.JsonProperty("CpuLoadVul")]
         public string CpuLoadVul{ get; set; }
 
         /// <summary>
         /// Time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
 

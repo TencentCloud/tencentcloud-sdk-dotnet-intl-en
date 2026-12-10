@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustCdbProxyRequest : AbstractModel
+    public class AdjustCdbProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Proxy group ID, which can be obtained through the [DescribeCdbProxyInfo](https://www.tencentcloud.com/document/api/236/90585?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
@@ -46,19 +44,19 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// Cpu: Number of node cores for one agent (Unit: core)
         /// Mem: Memory size of each proxy node (unit: MB)
         /// </summary>
-        [JsonProperty("ProxyNodeCustom")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeCustom")]
         public ProxyNodeCustom[] ProxyNodeCustom{ get; set; }
 
         /// <summary>
         /// Rebalance. Valid values:  `auto` (automatic), `manual` (manual).
         /// </summary>
-        [JsonProperty("ReloadBalance")]
+        [Newtonsoft.Json.JsonProperty("ReloadBalance")]
         public string ReloadBalance{ get; set; }
 
         /// <summary>
         /// The upgrade switch time. Valid values:  `nowTime` (upgrade immediately), `timeWindow` (upgrade during instance maintenance time).
         /// </summary>
-        [JsonProperty("UpgradeTime")]
+        [Newtonsoft.Json.JsonProperty("UpgradeTime")]
         public string UpgradeTime{ get; set; }
 
 

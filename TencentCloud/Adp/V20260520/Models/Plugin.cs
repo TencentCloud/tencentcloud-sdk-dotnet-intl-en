@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Plugin : AbstractModel
+    public class Plugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plug-in configuration
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public PluginConfig Config{ get; set; }
 
         /// <summary>
         /// Creation time, Unix Timestamp
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Plug-in operation management information
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public PluginOperation Operation{ get; set; }
 
         /// <summary>
         /// Plugin ID
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// Plugin version number
         /// </summary>
-        [JsonProperty("PluginVersion")]
+        [Newtonsoft.Json.JsonProperty("PluginVersion")]
         public long? PluginVersion{ get; set; }
 
         /// <summary>
         /// Basic plug-in information.
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public PluginProfile Profile{ get; set; }
 
         /// <summary>
         /// Plug-in statistical information
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public PluginStatistics Statistics{ get; set; }
 
         /// <summary>
         /// <p>Plug-in status. 1: available, 2: unavailable </p><p>Enumeration values:</p><ul><li>1: available</li><li>2: unavailable</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Tool list
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public Tool[] ToolList{ get; set; }
 
         /// <summary>
         /// Update time, Unix timestamp
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Plugin status information by user dimension
         /// </summary>
-        [JsonProperty("UserState")]
+        [Newtonsoft.Json.JsonProperty("UserState")]
         public PluginUserState UserState{ get; set; }
 
 

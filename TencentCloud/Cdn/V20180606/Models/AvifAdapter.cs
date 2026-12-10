@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvifAdapter : AbstractModel
+    public class AvifAdapter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: This field may return·`null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// "Webp": whether avif to webp is enabled, "jpeg": whether avif to jpeg is enabled. if both webp and jpeg are enabled, webp must be before jpeg.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FallbackFormats")]
+        [Newtonsoft.Json.JsonProperty("FallbackFormats")]
         public string[] FallbackFormats{ get; set; }
 
 

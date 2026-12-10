@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4RuleEntry : AbstractModel
+    public class L4RuleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding protocol. Valid values: [TCP, UDP]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Forwarding port
         /// </summary>
-        [JsonProperty("VirtualPort")]
+        [Newtonsoft.Json.JsonProperty("VirtualPort")]
         public ulong? VirtualPort{ get; set; }
 
         /// <summary>
         /// Real server port
         /// </summary>
-        [JsonProperty("SourcePort")]
+        [Newtonsoft.Json.JsonProperty("SourcePort")]
         public ulong? SourcePort{ get; set; }
 
         /// <summary>
         /// Forwarding method. Valid values: [1 (forwarding via domain name), 2 (forwarding via IP)]
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// Session persistence duration in seconds
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
         /// <summary>
         /// Forward list
         /// </summary>
-        [JsonProperty("SourceList")]
+        [Newtonsoft.Json.JsonProperty("SourceList")]
         public L4RuleSource[] SourceList{ get; set; }
 
         /// <summary>
         /// Load balancing method. Valid values: [1 (weighted round robin), 2 (source IP hash)]
         /// </summary>
-        [JsonProperty("LbType")]
+        [Newtonsoft.Json.JsonProperty("LbType")]
         public ulong? LbType{ get; set; }
 
         /// <summary>
         /// Session persistence status. Valid values: [0 (disabled), 1 (enabled)];
         /// </summary>
-        [JsonProperty("KeepEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepEnable")]
         public ulong? KeepEnable{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Watermark removal status. Valid values: [0 (disabled), 1 (enabled)]
         /// </summary>
-        [JsonProperty("RemoveSwitch")]
+        [Newtonsoft.Json.JsonProperty("RemoveSwitch")]
         public ulong? RemoveSwitch{ get; set; }
 
 

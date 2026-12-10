@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGSensitiveAPIPermissionListResp : AbstractModel
+    public class DescribeMNGSensitiveAPIPermissionListResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of entries.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>List data.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public DescribeMNGSensitiveAPIPermissionListData[] DataList{ get; set; }
 
 

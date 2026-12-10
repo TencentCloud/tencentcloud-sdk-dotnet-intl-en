@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKeySandboxCredentialListRequest : AbstractModel
+    public class DescribeKeySandboxCredentialListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CredentialName - Credential name (fuzzy matching)
         /// CredentialType - Credential type (exact match). Valid values: access, sts
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

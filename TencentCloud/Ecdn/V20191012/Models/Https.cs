@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Https : AbstractModel
+    public class Https : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTPS configuration switch. Valid values: on, off. If the domain name with HTTPS configuration enabled is being deployed, this switch will be `off`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Whether to enable HTTP2. Valid values: on, off.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public string Http2{ get; set; }
 
         /// <summary>
         /// Whether to enable the OCSP feature. Valid values: on, off.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public string OcspStapling{ get; set; }
 
         /// <summary>
         /// Whether to enable the client certificate verification feature. Valid values: on, off. The client certificate information must be uploaded if this feature is enabled.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyClient")]
+        [Newtonsoft.Json.JsonProperty("VerifyClient")]
         public string VerifyClient{ get; set; }
 
         /// <summary>
         /// Server certificate configuration information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertInfo")]
+        [Newtonsoft.Json.JsonProperty("CertInfo")]
         public ServerCert CertInfo{ get; set; }
 
         /// <summary>
         /// Client certificate configuration information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientCertInfo")]
+        [Newtonsoft.Json.JsonProperty("ClientCertInfo")]
         public ClientCert ClientCertInfo{ get; set; }
 
         /// <summary>
         /// Whether to enable SPDY. Valid values: on, off.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Spdy")]
+        [Newtonsoft.Json.JsonProperty("Spdy")]
         public string Spdy{ get; set; }
 
         /// <summary>
         /// HTTPS certificate deployment status. Valid values: closed (disabled), deploying (deploying), deployed (deployment succeeded), failed (deployment failed). This parameter cannot be used as an input parameter.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SslStatus")]
+        [Newtonsoft.Json.JsonProperty("SslStatus")]
         public string SslStatus{ get; set; }
 
         /// <summary>
         /// HSTS configuration
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public Hsts Hsts{ get; set; }
 
 

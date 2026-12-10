@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrategyConfig : AbstractModel
+    public class StrategyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: disables rolling restart.
         /// 1: enables rolling start.
         /// </summary>
-        [JsonProperty("RollingRestartSwitch")]
+        [Newtonsoft.Json.JsonProperty("RollingRestartSwitch")]
         public long? RollingRestartSwitch{ get; set; }
 
         /// <summary>
         /// Number of instances to restart per batch for rolling restart. Maximum value: 99999.
         /// </summary>
-        [JsonProperty("BatchSize")]
+        [Newtonsoft.Json.JsonProperty("BatchSize")]
         public long? BatchSize{ get; set; }
 
         /// <summary>
         /// Stop and wait time for rolling restart per batch. Maximum interval: 5 minutes. Unit: seconds.
         /// </summary>
-        [JsonProperty("TimeWait")]
+        [Newtonsoft.Json.JsonProperty("TimeWait")]
         public long? TimeWait{ get; set; }
 
         /// <summary>
         /// Operation failure processing policy. Valid values: 0 (blocking upon the failure) and 1 (automatically skipping the failure).
         /// </summary>
-        [JsonProperty("DealOnFail")]
+        [Newtonsoft.Json.JsonProperty("DealOnFail")]
         public long? DealOnFail{ get; set; }
 
         /// <summary>
         /// Parameters required in the instruction.
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public Arg[] Args{ get; set; }
 
 

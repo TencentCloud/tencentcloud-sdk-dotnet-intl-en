@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTaskInstanceLogRequest : AbstractModel
+    public class GetTaskInstanceLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **Project ID**. specifies the project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **Instance unique id**.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// For example: the first run of a cyclic instance has a lifecycle number of 0. If the user reruns that instance later, the second execution will have a lifecycle number of 1;
         /// By default, the latest execution is used.
         /// </summary>
-        [JsonProperty("LifeRoundNum")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundNum")]
         public ulong? LifeRoundNum{ get; set; }
 
         /// <summary>
         /// **Log level** default All - Info - Debug - Warn - Error - All.
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public string LogLevel{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// For subsequent queries, use the value of the NextCursor field returned from the previous query.
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
 

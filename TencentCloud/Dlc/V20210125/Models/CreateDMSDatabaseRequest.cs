@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDMSDatabaseRequest : AbstractModel
+    public class CreateDMSDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Basic metadata object
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public Asset Asset{ get; set; }
 
         /// <summary>
         /// Schema directory
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// Db storage path
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

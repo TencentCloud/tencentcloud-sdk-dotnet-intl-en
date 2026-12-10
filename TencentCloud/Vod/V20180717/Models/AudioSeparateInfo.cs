@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioSeparateInfo : AbstractModel
+    public class AudioSeparateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable audio separation;</li>
         /// <li>OFF: disables audio separation</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>music: singing accompaniment scenario</li>
         /// Default value: normal.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>background: Output background sound when the scenario is normal, and output accompaniment when the scenario is music</li>
         /// Default value: vocal.
         /// </summary>
-        [JsonProperty("Track")]
+        [Newtonsoft.Json.JsonProperty("Track")]
         public string Track{ get; set; }
 
 

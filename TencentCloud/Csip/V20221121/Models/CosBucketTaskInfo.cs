@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBucketTaskInfo : AbstractModel
+    public class CosBucketTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Bucket name</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Last scan time</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public long? LastScanTime{ get; set; }
 
         /// <summary>
         /// <p>Number of recognized files</p>
         /// </summary>
-        [JsonProperty("IdentifyFileCount")]
+        [Newtonsoft.Json.JsonProperty("IdentifyFileCount")]
         public ulong? IdentifyFileCount{ get; set; }
 
         /// <summary>
         /// <p>Number of sensitive files</p>
         /// </summary>
-        [JsonProperty("SensitiveFileCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveFileCount")]
         public ulong? SensitiveFileCount{ get; set; }
 
 

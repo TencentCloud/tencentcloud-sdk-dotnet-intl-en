@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineItemIgnoreListRequest : AbstractModel
+    public class DescribeBaselineItemIgnoreListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ignore rule ID.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Limit Entries, 10 by default, up to 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Request offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <li>CategoryId - int64 - Required or Not: No - Rule ID</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting order [ASC: ascending|DESC: descending]
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Optional sorting column [ID]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

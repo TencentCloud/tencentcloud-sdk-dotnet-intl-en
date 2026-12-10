@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioPidSelectionInfo : AbstractModel
+    public class AudioPidSelectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio `Pid`. Default value: 0.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VaultInfo : AbstractModel
+    public class VaultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Safe id
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// Safe name
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// Safe region
         /// </summary>
-        [JsonProperty("VaultRegion")]
+        [Newtonsoft.Json.JsonProperty("VaultRegion")]
         public string VaultRegion{ get; set; }
 
         /// <summary>
         /// Safe status
         /// </summary>
-        [JsonProperty("VaultStatus")]
+        [Newtonsoft.Json.JsonProperty("VaultStatus")]
         public string VaultStatus{ get; set; }
 
         /// <summary>
         /// Backup retention period
         /// </summary>
-        [JsonProperty("BackupSaveSeconds")]
+        [Newtonsoft.Json.JsonProperty("BackupSaveSeconds")]
         public long? BackupSaveSeconds{ get; set; }
 
 

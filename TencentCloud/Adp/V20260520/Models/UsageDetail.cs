@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetail : AbstractModel
+    public class UsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Invocation source</p>
         /// </summary>
-        [JsonProperty("CallSource")]
+        [Newtonsoft.Json.JsonProperty("CallSource")]
         public CallSource CallSource{ get; set; }
 
         /// <summary>
         /// <p>Measurement ID, used for reconciliation/tracing</p>
         /// </summary>
-        [JsonProperty("DosageId")]
+        [Newtonsoft.Json.JsonProperty("DosageId")]
         public string DosageId{ get; set; }
 
         /// <summary>
         /// <p>Call timestamp (Unix seconds).</p>
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// <p>Exclusive to MODEL domain</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ModelUsageDetail Model{ get; set; }
 
         /// <summary>
         /// <p>Exclusive to the PLUGIN domain</p>
         /// </summary>
-        [JsonProperty("Plugin")]
+        [Newtonsoft.Json.JsonProperty("Plugin")]
         public PluginUsageDetail Plugin{ get; set; }
 
         /// <summary>
         /// <p>Call chain tracing ID</p>
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// <p>User ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

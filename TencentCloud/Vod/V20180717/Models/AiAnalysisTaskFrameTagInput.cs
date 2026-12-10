@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskFrameTagInput : AbstractModel
+    public class AiAnalysisTaskFrameTagInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the intelligent video frame-by-frame tagging template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

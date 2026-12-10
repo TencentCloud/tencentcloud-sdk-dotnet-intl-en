@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NativeGatewayServerGroups : AbstractModel
+    public class NativeGatewayServerGroups : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Group information array.
         /// </summary>
-        [JsonProperty("GatewayGroupList")]
+        [Newtonsoft.Json.JsonProperty("GatewayGroupList")]
         public NativeGatewayServerGroup[] GatewayGroupList{ get; set; }
 
 

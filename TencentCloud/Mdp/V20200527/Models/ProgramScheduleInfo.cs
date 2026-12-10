@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProgramScheduleInfo : AbstractModel
+    public class ProgramScheduleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// program name.
         /// </summary>
-        [JsonProperty("ProgramName")]
+        [Newtonsoft.Json.JsonProperty("ProgramName")]
         public string ProgramName{ get; set; }
 
         /// <summary>
         /// program id.
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// source type.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// source id.
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// The id of the source location.
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// Start timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// Duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
 

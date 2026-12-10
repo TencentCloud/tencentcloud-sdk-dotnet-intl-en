@@ -17,227 +17,225 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Machine : AbstractModel
+    public class Machine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>Host operating system.</p>
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// <p>Host status. <li>OFFLINE: Offline</li> <li>ONLINE: Online</li> <li>SHUTDOWN: Shut down</li> <li>UNINSTALLED: Unprotected</li></p>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// <p>ONLINE: Protected; OFFLINE: Offline; UNINSTALLED: Not installed</p>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>RUNNING: Running; STOPED: Shut down; EXPIRED: Pending reclamation</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>CWP Uuid. Returns an empty string if the client is offline long-term.</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>Unique Uuid of a CVM or BM machine.</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Number of vulnerabilities.</p>
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public long? VulNum{ get; set; }
 
         /// <summary>
         /// <p>Host IP.</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>Whether the host is Pro Edition.</p><li>true: Yes</li><li>false: No</li>
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
         /// <summary>
         /// <p>Host public IP.</p>
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// <p>Host status.</p><li>POSTPAY: Postpaid (pay-as-you-go)</li><li>PREPAY: Prepaid (monthly or yearly subscription)</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>Number of trojans.</p>
         /// </summary>
-        [JsonProperty("MalwareNum")]
+        [Newtonsoft.Json.JsonProperty("MalwareNum")]
         public long? MalwareNum{ get; set; }
 
         /// <summary>
         /// <p>Tag information</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public MachineTag[] Tag{ get; set; }
 
         /// <summary>
         /// <p>Number of baseline risks.</p>
         /// </summary>
-        [JsonProperty("BaselineNum")]
+        [Newtonsoft.Json.JsonProperty("BaselineNum")]
         public long? BaselineNum{ get; set; }
 
         /// <summary>
         /// <p>Number of network risks.</p>
         /// </summary>
-        [JsonProperty("CyberAttackNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackNum")]
         public long? CyberAttackNum{ get; set; }
 
         /// <summary>
         /// <p>Risk status.</p><li>SAFE: Safe</li><li>RISK: Risk</li><li>UNKNOWN: Unknown</li>
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public string SecurityStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of intrusion events</p>
         /// </summary>
-        [JsonProperty("InvasionNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionNum")]
         public long? InvasionNum{ get; set; }
 
         /// <summary>
         /// <p>Region information</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>Instance status. TERMINATED_PRO_VERSION: terminated.</p>
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// <p>Tamper-proof; authorization status: 1 - authorized; 0 - unauthorized</p>
         /// </summary>
-        [JsonProperty("LicenseStatus")]
+        [Newtonsoft.Json.JsonProperty("LicenseStatus")]
         public ulong? LicenseStatus{ get; set; }
 
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Whether the asset scanning API is available. 0: No; 1: Yes</p>
         /// </summary>
-        [JsonProperty("HasAssetScan")]
+        [Newtonsoft.Json.JsonProperty("HasAssetScan")]
         public ulong? HasAssetScan{ get; set; }
 
         /// <summary>
         /// <p>Machine zone type. CVM: Cloud Virtual Machine; BM: Blackstone; ECM: Edge Computing Machine; LH: Lighthouse; Other: Hybrid cloud zone</p>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>Kernel version</p>
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// <p>Protection edition: BASIC_VERSION: Basic Edition; PRO_VERSION: Pro Edition; Flagship: Ultimate Edition; GENERAL_DISCOUNT: Lighthouse Edition</p>
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// <p>Cloud tag information</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public Tags[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>Whether the host was added within the last 15 days. 0: No; 1: Yes</p>
         /// </summary>
-        [JsonProperty("IsAddedOnTheFifteen")]
+        [Newtonsoft.Json.JsonProperty("IsAddedOnTheFifteen")]
         public ulong? IsAddedOnTheFifteen{ get; set; }
 
         /// <summary>
         /// <p>Host IP list</p>
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string IpList{ get; set; }
 
         /// <summary>
         /// <p>Network</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Additional information</p>
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Remarks</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>CWP agent version</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>APPID of the machine</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>CSC paid edition</p>
         /// </summary>
-        [JsonProperty("CSIPProtectType")]
+        [Newtonsoft.Json.JsonProperty("CSIPProtectType")]
         public string CSIPProtectType{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalDomainCheckResp : AbstractModel
+    public class GlobalDomainCheckResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of duplicate domain names
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RepeatUrls")]
+        [Newtonsoft.Json.JsonProperty("RepeatUrls")]
         public string[] RepeatUrls{ get; set; }
 
         /// <summary>
         /// List of allowed domain names
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExistsWhiteUrls")]
+        [Newtonsoft.Json.JsonProperty("ExistsWhiteUrls")]
         public string[] ExistsWhiteUrls{ get; set; }
 
         /// <summary>
         /// List of blocked domain names
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExistsBlackUrls")]
+        [Newtonsoft.Json.JsonProperty("ExistsBlackUrls")]
         public string[] ExistsBlackUrls{ get; set; }
 
 

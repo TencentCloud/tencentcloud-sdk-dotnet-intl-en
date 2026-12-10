@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressesRequest : AbstractModel
+    public class DescribeAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM region
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// List of unique IDs of EIPs, such as `eip-11112222`. `AddressIds` and `Filters` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("AddressIds")]
+        [Newtonsoft.Json.JsonProperty("AddressIds")]
         public string[] AddressIds{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// network-interface-id - String - Required: no - (Filter) Filter by ID of the ENI bound to the EIP, such as `eni-11112222`.
         /// is-arrears - String - Required: no - (Filter) Filter by whether the EIP is overdue (TRUE: the EIP is overdue | FALSE: the billing status of the EIP is normal)
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of results to be returned. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

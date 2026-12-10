@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfo : AbstractModel
+    public class ImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image type. Valid values: TCR ( which indicates a Tencent Container Registry (TCR) image), CCR (which indicates a TCR Personal Edition image), PreSet (which indicates a platform preset image), and CUSTOM (which indicates a third-party custom image).
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// Image address.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// Region corresponding to the TCR image.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// Instance ID corresponding to the TCR image.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Whether to allow exporting all content.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllowSaveAllContent")]
+        [Newtonsoft.Json.JsonProperty("AllowSaveAllContent")]
         public bool? AllowSaveAllContent{ get; set; }
 
         /// <summary>
         /// Image name.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Whether to support data generation.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportDataPipeline")]
+        [Newtonsoft.Json.JsonProperty("SupportDataPipeline")]
         public bool? SupportDataPipeline{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ImageSecret")]
+        [Newtonsoft.Json.JsonProperty("ImageSecret")]
         public ImageSecret ImageSecret{ get; set; }
 
 

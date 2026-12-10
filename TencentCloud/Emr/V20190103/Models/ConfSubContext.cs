@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfSubContext : AbstractModel
+    public class ConfSubContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlTemplate : AbstractModel
+    public class QualityControlTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a media quality inspection template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Media quality inspection template name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -53,14 +51,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Media quality inspection configuration parameters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QualityControlItemSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlItemSet")]
         public QualityControlItemConfig[] QualityControlItemSet{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -76,13 +74,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Spot check policy for media quality inspection.
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public QualityControlStrategy Strategy{ get; set; }
 
 

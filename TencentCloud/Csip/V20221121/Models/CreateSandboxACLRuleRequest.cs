@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSandboxACLRuleRequest : AbstractModel
+    public class CreateSandboxACLRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// Input parameter limit: length 1-128
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH: HIGH risk
         /// CRITICAL: Critical
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST: HOST
         /// CONTAINER: Container
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// Effective scope
         /// Input limitation: if EffectScope.EffectType is INCLUDE, EffectAssets must be non-empty.
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ON: enable
         /// OFF: disabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -75,21 +73,21 @@ namespace TencentCloud.Csip.V20221121.Models
         /// BLOCK: Block and alarm
         /// MONITOR: Alarm
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// List of referenced system rule IDs
         /// Input limit: up to 100; provide at least one of this parameter and UserRuleContent
         /// </summary>
-        [JsonProperty("SystemRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleIDList")]
         public long?[] SystemRuleIDList{ get; set; }
 
         /// <summary>
         /// Content of user-defined rules
         /// Input parameter limit: up to 100 sub-rules; provide at least one of this parameter or SystemRuleIDList.
         /// </summary>
-        [JsonProperty("UserRuleContent")]
+        [Newtonsoft.Json.JsonProperty("UserRuleContent")]
         public TrafficSandboxACLRuleContentItem[] UserRuleContent{ get; set; }
 
 

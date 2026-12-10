@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRealServerStatisticsResponse : AbstractModel
+    public class DescribeRealServerStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server status statistics of specified listener
         /// </summary>
-        [JsonProperty("StatisticsData")]
+        [Newtonsoft.Json.JsonProperty("StatisticsData")]
         public StatisticsDataInfo[] StatisticsData{ get; set; }
 
         /// <summary>
         /// Status statistics of multiple origin servers
         /// </summary>
-        [JsonProperty("RsStatisticsData")]
+        [Newtonsoft.Json.JsonProperty("RsStatisticsData")]
         public MetricStatisticsInfo[] RsStatisticsData{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTelCallInfoRequest : AbstractModel
+    public class DescribeTelCallInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start timestamp, Unix timestamp (query dimension only supports day, for example, to query may 1, you should pass startTime:"2023-05-01 00:00:00","endTime":"2023-05-01 23:59:59" timestamp; to query may 1 and may 2, you should pass startTime:"2023-05-01 00:00:00","endTime":"2023-05-02 23:59:59" timestamp)</p>.
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public long? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// <p>End timestamp, Unix timestamp. the maximum query time range is 90 days (query dimension only supports day, for example, to query may 1, you should pass startTime:"2023-05-01 00:00:00","endTime":"2023-05-01 23:59:59" timestamp; to query may 1 and may 2, you should pass startTime:"2023-05-01 00:00:00","endTime":"2023-05-02 23:59:59" timestamp).</p>.
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public long? EndTimeStamp{ get; set; }
 
         /// <summary>
         /// <p>Application ID list. for multiple ids, the return value is the sum of multiple ids.</p>.
         /// </summary>
-        [JsonProperty("SdkAppIdList")]
+        [Newtonsoft.Json.JsonProperty("SdkAppIdList")]
         public long?[] SdkAppIdList{ get; set; }
 
 

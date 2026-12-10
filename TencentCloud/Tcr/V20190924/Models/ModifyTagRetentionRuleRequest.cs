@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTagRetentionRuleRequest : AbstractModel
+    public class ModifyTagRetentionRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// ID of the original namespace
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public long? NamespaceId{ get; set; }
 
         /// <summary>
         /// Retention policy
         /// </summary>
-        [JsonProperty("RetentionRule")]
+        [Newtonsoft.Json.JsonProperty("RetentionRule")]
         public RetentionRule RetentionRule{ get; set; }
 
         /// <summary>
         /// Original execution cycle
         /// </summary>
-        [JsonProperty("CronSetting")]
+        [Newtonsoft.Json.JsonProperty("CronSetting")]
         public string CronSetting{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// Whether to disable the rule
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public bool? Disabled{ get; set; }
 
 

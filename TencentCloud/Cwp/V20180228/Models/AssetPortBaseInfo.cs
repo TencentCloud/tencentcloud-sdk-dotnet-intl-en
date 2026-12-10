@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetPortBaseInfo : AbstractModel
+    public class AssetPortBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private IP address of the host
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Public IP address of the host
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Operating System Information
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// Host business group ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Host tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public MachineTag[] Tag{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process version
         /// </summary>
-        [JsonProperty("ProcessVersion")]
+        [Newtonsoft.Json.JsonProperty("ProcessVersion")]
         public string ProcessVersion{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Process ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// Running user
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Start parameter
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// Process TTY
         /// </summary>
-        [JsonProperty("Teletype")]
+        [Newtonsoft.Json.JsonProperty("Teletype")]
         public string Teletype{ get; set; }
 
         /// <summary>
         /// Port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// User group
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Process MD5
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// Parent process ID
         /// </summary>
-        [JsonProperty("Ppid")]
+        [Newtonsoft.Json.JsonProperty("Ppid")]
         public string Ppid{ get; set; }
 
         /// <summary>
         /// Parent process name
         /// </summary>
-        [JsonProperty("ParentProcessName")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessName")]
         public string ParentProcessName{ get; set; }
 
         /// <summary>
         /// Port protocol
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// Bound IP
         /// </summary>
-        [JsonProperty("BindIp")]
+        [Newtonsoft.Json.JsonProperty("BindIp")]
         public string BindIp{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Data update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// First collection time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Whether to add [0: no | 1: yes]
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         ///  Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

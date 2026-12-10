@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRollbackTimeRequest : AbstractModel
+    public class DescribeRollbackTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of databases to be queried
         /// </summary>
-        [JsonProperty("DBs")]
+        [Newtonsoft.Json.JsonProperty("DBs")]
         public string[] DBs{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRiskDnsEventExportJobRequest : AbstractModel
+    public class CreateRiskDnsEventExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -41,31 +39,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// <li>`HostIP` - String - Optional - Private IP. </li>
         /// <li>`PublicIP` - String - Optional - Public IP. </li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
         /// <summary>
         /// The number of results displayed per page. The maximum value is 100,000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Sort order: `asc`, `desc`
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting field: Number of events: EventCount
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

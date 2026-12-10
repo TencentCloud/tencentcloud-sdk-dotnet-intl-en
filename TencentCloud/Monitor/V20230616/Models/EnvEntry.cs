@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvEntry : AbstractModel
+    public class EnvEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Environment variable value</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>Whether to mask</p>
         /// </summary>
-        [JsonProperty("Sensitive")]
+        [Newtonsoft.Json.JsonProperty("Sensitive")]
         public bool? Sensitive{ get; set; }
 
 

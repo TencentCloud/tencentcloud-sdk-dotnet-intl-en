@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConditionMatch : AbstractModel
+    public class ConditionMatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
         /// </summary>
-        [JsonProperty("ImageIDMatchString")]
+        [Newtonsoft.Json.JsonProperty("ImageIDMatchString")]
         public string ImageIDMatchString{ get; set; }
 
         /// <summary>
         /// <p>Image name match string (choose one of three, one and only one is non-empty)</p>
         /// </summary>
-        [JsonProperty("ImageNameMatchString")]
+        [Newtonsoft.Json.JsonProperty("ImageNameMatchString")]
         public string ImageNameMatchString{ get; set; }
 
         /// <summary>
         /// <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
         /// </summary>
-        [JsonProperty("ImageAddressMatchString")]
+        [Newtonsoft.Json.JsonProperty("ImageAddressMatchString")]
         public string ImageAddressMatchString{ get; set; }
 
         /// <summary>
         /// <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
 

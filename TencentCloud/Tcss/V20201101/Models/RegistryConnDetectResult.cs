@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegistryConnDetectResult : AbstractModel
+    public class RegistryConnDetectResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConnDetectStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectStatus")]
         public string ConnDetectStatus{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConnDetectMessage")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectMessage")]
         public string ConnDetectMessage{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
 

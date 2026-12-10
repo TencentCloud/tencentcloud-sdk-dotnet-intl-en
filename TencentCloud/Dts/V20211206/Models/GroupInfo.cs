@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer group account
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// Consumer group name
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// Consumer group descriptionNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Consumer group offset. This field is for compatibility with the previous single partition scenario, where the value is the offset of the last partition. For the offset of each partition, please refer to the StateOfPartition field.
         /// </summary>
-        [JsonProperty("ConsumerGroupOffset")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupOffset")]
         public long? ConsumerGroupOffset{ get; set; }
 
         /// <summary>
         /// The amount of data that has not been consumed by the consumer group. This field is for compatibility with the previous single partition scenario, where the value is the amount of unconsumed data in the last partition. For the amount of unconsumed data in each partition, refer to the StateOfPartition field.
         /// </summary>
-        [JsonProperty("ConsumerGroupLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupLag")]
         public long? ConsumerGroupLag{ get; set; }
 
         /// <summary>
         /// Consumption delay (in seconds)
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// Consumption status of each partition
         /// </summary>
-        [JsonProperty("StateOfPartition")]
+        [Newtonsoft.Json.JsonProperty("StateOfPartition")]
         public MonitorInfo[] StateOfPartition{ get; set; }
 
         /// <summary>
         /// Consumer group creation time, the format is: YYYY-MM-DD hh:mm:ss.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Consumer group update time, the format is: YYYY-MM-DD hh:mm:ss.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// Consumer group states, including Dead, Empty, Stable, etc. Only Dead and Empty states can perform reset operations.
         /// </summary>
-        [JsonProperty("ConsumerGroupState")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupState")]
         public string ConsumerGroupState{ get; set; }
 
         /// <summary>
         /// The partition is being consumed by each consumer.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PartitionAssignment")]
+        [Newtonsoft.Json.JsonProperty("PartitionAssignment")]
         public PartitionAssignment[] PartitionAssignment{ get; set; }
 
 

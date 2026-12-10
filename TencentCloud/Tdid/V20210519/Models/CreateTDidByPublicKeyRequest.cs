@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTDidByPublicKeyRequest : AbstractModel
+    public class CreateTDidByPublicKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The public key.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// The encrypted public key.
         /// </summary>
-        [JsonProperty("EncryptPubKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptPubKey")]
         public string EncryptPubKey{ get; set; }
 
 

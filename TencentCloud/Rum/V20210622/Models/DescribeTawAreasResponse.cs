@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTawAreasResponse : AbstractModel
+    public class DescribeTawAreasResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of regions
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Region list
         /// </summary>
-        [JsonProperty("AreaSet")]
+        [Newtonsoft.Json.JsonProperty("AreaSet")]
         public RumAreaInfo[] AreaSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

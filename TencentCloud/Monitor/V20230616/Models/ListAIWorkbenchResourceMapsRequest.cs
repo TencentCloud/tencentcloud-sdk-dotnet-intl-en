@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchResourceMapsRequest : AbstractModel
+    public class ListAIWorkbenchResourceMapsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of items per page</p>
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// <p>Page number.</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>Search by name</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

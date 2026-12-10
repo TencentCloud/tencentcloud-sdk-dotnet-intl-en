@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceAPIToken : AbstractModel
+    public class InferenceAPIToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Reasoning API Token ID.
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// Name of the reasoning API Token.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Content of the reasoning API Token.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

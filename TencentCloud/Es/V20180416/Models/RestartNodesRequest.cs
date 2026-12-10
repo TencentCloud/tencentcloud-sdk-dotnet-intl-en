@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartNodesRequest : AbstractModel
+    public class RestartNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node name list
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
         /// Whether to perform forced reboot.
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// Optional restart mode. `in-place`: restart; `blue-green`: blue-green restart. Default value: `in-place`.
         /// </summary>
-        [JsonProperty("RestartMode")]
+        [Newtonsoft.Json.JsonProperty("RestartMode")]
         public string RestartMode{ get; set; }
 
         /// <summary>
         /// Node status, for use in blue-green mode; offline node blue/green at risk
         /// </summary>
-        [JsonProperty("IsOffline")]
+        [Newtonsoft.Json.JsonProperty("IsOffline")]
         public bool? IsOffline{ get; set; }
 
         /// <summary>
         /// cvm delay listing time
         /// </summary>
-        [JsonProperty("CvmDelayOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("CvmDelayOnlineTime")]
         public ulong? CvmDelayOnlineTime{ get; set; }
 
         /// <summary>
         /// Number of concurrent shard migrations
         /// </summary>
-        [JsonProperty("ShardAllocationConcurrents")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationConcurrents")]
         public ulong? ShardAllocationConcurrents{ get; set; }
 
         /// <summary>
         /// Shard migration concurrency speed
         /// </summary>
-        [JsonProperty("ShardAllocationBytes")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationBytes")]
         public ulong? ShardAllocationBytes{ get; set; }
 
         /// <summary>
         /// Whether to enable the placement group asynchronous task
         /// </summary>
-        [JsonProperty("EnableScheduleRecoverGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleRecoverGroup")]
         public bool? EnableScheduleRecoverGroup{ get; set; }
 
         /// <summary>
         /// Time period of the async task for the placement group
         /// </summary>
-        [JsonProperty("EnableScheduleOperationDuration")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleOperationDuration")]
         public EnableScheduleOperationDuration EnableScheduleOperationDuration{ get; set; }
 
         /// <summary>
         /// Event ID list.
         /// </summary>
-        [JsonProperty("EventTypeIds")]
+        [Newtonsoft.Json.JsonProperty("EventTypeIds")]
         public string[] EventTypeIds{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class App : AbstractModel
+    public class App : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The operating system your application is running on</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>The operating system version  your application is running on</p>
         /// </summary>
-        [JsonProperty("OSVersion")]
+        [Newtonsoft.Json.JsonProperty("OSVersion")]
         public string OSVersion{ get; set; }
 
         /// <summary>
         /// <p>The manufacturer of  the device your application is running on</p>
         /// </summary>
-        [JsonProperty("DeviceManufacturer")]
+        [Newtonsoft.Json.JsonProperty("DeviceManufacturer")]
         public string DeviceManufacturer{ get; set; }
 
         /// <summary>
         /// <p>The model of the device your application is running on</p>
         /// </summary>
-        [JsonProperty("DeviceModel")]
+        [Newtonsoft.Json.JsonProperty("DeviceModel")]
         public string DeviceModel{ get; set; }
 
         /// <summary>
         /// <p>The ID of the device your application is running on</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>The name of your application</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>The version of your application</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>The language of your application</p>
         /// </summary>
-        [JsonProperty("ClientLanguage")]
+        [Newtonsoft.Json.JsonProperty("ClientLanguage")]
         public string ClientLanguage{ get; set; }
 
 

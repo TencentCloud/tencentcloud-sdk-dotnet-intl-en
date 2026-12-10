@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProcessImageTemplatesRequest : AbstractModel
+    public class DescribeProcessImageTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filtering condition for the unique identifier of the image processing template. The array length cannot exceed 100.
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public long?[] Definitions{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. The default value is 10, and the maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Filtering condition for the identifier of the image processing template.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Sorting method. It is valid after OrderBy is set. Valid values: 0: ascending; 1: descending. The default value is 0.
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Definition: Template Unique Identifier 
         /// Default value: creation time.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Filtering condition for the template type. Valid values: <li>Preset: system preset template;</li> <li>Custom: user-defined template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

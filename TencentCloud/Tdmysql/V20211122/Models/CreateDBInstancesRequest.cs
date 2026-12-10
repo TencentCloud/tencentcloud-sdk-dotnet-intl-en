@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBInstancesRequest : AbstractModel
+    public class CreateDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Creating an Instance Region</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Character type vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Character type subnetid</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Purchase specification</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>Node disk capacity (unit: GB)</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>Number of storage nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Number of node replicas for storage, up to 5, must be an odd number</p>
         /// </summary>
-        [JsonProperty("Replications")]
+        [Newtonsoft.Json.JsonProperty("Replications")]
         public long? Replications{ get; set; }
 
         /// <summary>
         /// <p>Instance count. Maximum is 10.</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>Create an instance version, using the current latest version by default</p>
         /// </summary>
-        [JsonProperty("CreateVersion")]
+        [Newtonsoft.Json.JsonProperty("CreateVersion")]
         public string CreateVersion{ get; set; }
 
         /// <summary>
         /// <p>Instance name. The required length is 1-60. It can contain Chinese characters, English case, digits, hyphens (-), and underscores (_).</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Tag key-value pair array</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Initialize instance parameters. For example:<br>character_set_server (character set, defaults to utf8),<br>lower_case_table_names (table name case sensitivity, 0 - sensitive; 1 - insensitive, default is 0)</p>
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public InstanceParam[] InitParams{ get; set; }
 
         /// <summary>
         /// <p>Time unit, m: month</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>Commodity duration size</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>CPU cores of the storage node</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Storage node memory size</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Payment mode. 0 means pay-as-you-go/postpaid, 1 means prepaid.</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>Number of control nodes</p>
         /// </summary>
-        [JsonProperty("MCNum")]
+        [Newtonsoft.Json.JsonProperty("MCNum")]
         public long? MCNum{ get; set; }
 
         /// <summary>
         /// <p>Custom port</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>Multi-AZ availability zone list</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Whether to use a coupon.</p>
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// <p>Coupon list</p>
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// <p>Instance Architecture Type, separate: decoupled architecture; hybrid: peer-to-peer architecture</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Disk Type, CLOUD_HSSD enhanced SSD, CLOUD_TCS local SSD disk</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>AZ mode. 1: Single AZ, 2: Multi-AZ non-primary AZ, 3: Multi-AZ primary AZ</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>Instance mode</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>Parameter template id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Compatible mode, enum:MySQL,HBase</p>
         /// </summary>
-        [JsonProperty("SQLMode")]
+        [Newtonsoft.Json.JsonProperty("SQLMode")]
         public string SQLMode{ get; set; }
 
         /// <summary>
         /// <p>ccu configuration change of the SVLS instance</p><p>Input limit: This parameter no longer takes effect when AutoScaleConfigs is also input</p>
         /// </summary>
-        [JsonProperty("AutoScaleConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleConfig")]
         public AutoScalingConfig AutoScaleConfig{ get; set; }
 
         /// <summary>
         /// <p>List of bound security groups</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>root userName. The current version defaults to dbaadmin, and the passed value will reset to dbaadmin.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>dbaadmin password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable transparent encryption. 0: disable, 1: enable</p>
         /// </summary>
-        [JsonProperty("EncryptionEnable")]
+        [Newtonsoft.Json.JsonProperty("EncryptionEnable")]
         public long? EncryptionEnable{ get; set; }
 
         /// <summary>
         /// <p>Relevant restrictions on automatic configuration adjustment for SVLS instances</p><p>Input parameter restriction: The AutoScaleConfig parameter will no longer take effect when passed in</p>
         /// </summary>
-        [JsonProperty("AutoScaleConfigs")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleConfigs")]
         public AutoScalingConfig[] AutoScaleConfigs{ get; set; }
 
 

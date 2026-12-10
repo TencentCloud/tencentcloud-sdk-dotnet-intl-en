@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateAction : AbstractModel
+    public class MigrateAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of all operations in the task
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllAction")]
+        [Newtonsoft.Json.JsonProperty("AllAction")]
         public string[] AllAction{ get; set; }
 
         /// <summary>
         /// List of allowed operations in the task under the current status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllowedAction")]
+        [Newtonsoft.Json.JsonProperty("AllowedAction")]
         public string[] AllowedAction{ get; set; }
 
 

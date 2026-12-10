@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiGatewayInstanceList : AbstractModel
+    public class ApiGatewayInstanceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// API gateway instance details.	
         /// </summary>
-        [JsonProperty("InstanceList")]
+        [Newtonsoft.Json.JsonProperty("InstanceList")]
         public ApiGatewayInstanceDetail[] InstanceList{ get; set; }
 
         /// <summary>
         /// The total number of APIGATEWAY instances in this region.	
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Whether to query exceptions.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

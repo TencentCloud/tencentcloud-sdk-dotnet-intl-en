@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogDeliveryType : AbstractModel
+    public class LogDeliveryType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log shipping type.
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public long? LogType{ get; set; }
 
         /// <summary>
         /// Name of the shipped log type.
         /// </summary>
-        [JsonProperty("LogTypeName")]
+        [Newtonsoft.Json.JsonProperty("LogTypeName")]
         public string LogTypeName{ get; set; }
 
         /// <summary>
         /// Description of the shipped log type.
         /// </summary>
-        [JsonProperty("LogTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("LogTypeDesc")]
         public string LogTypeDesc{ get; set; }
 
 

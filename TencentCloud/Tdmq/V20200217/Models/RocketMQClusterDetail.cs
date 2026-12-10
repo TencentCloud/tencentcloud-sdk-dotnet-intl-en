@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterDetail : AbstractModel
+    public class RocketMQClusterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Basic cluster information.
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public RocketMQClusterInfo Info{ get; set; }
 
         /// <summary>
         /// Cluster configuration information.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public RocketMQClusterConfig Config{ get; set; }
 
         /// <summary>
         /// Cluster status. 0: Creating; 1: Normal; 2: Terminating; 3: Deleted; 4. Isolated; 5. Creation failed; 6: Deletion failed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

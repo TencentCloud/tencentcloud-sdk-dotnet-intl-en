@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreDBInstanceObjectsRequest : AbstractModel
+    public class RestoreDBInstanceObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// List of objects to be restored. if the object to be restored is named user, the restored name is user_bak_${LinuxTime}. ${LinuxTime} cannot be specified and is set by the system based on the linux time at task initiation.
         /// </summary>
-        [JsonProperty("RestoreObjects")]
+        [Newtonsoft.Json.JsonProperty("RestoreObjects")]
         public string[] RestoreObjects{ get; set; }
 
         /// <summary>
         /// Backup set used for recovery. either `BackupSetId` or `RestoreTargetTime` must be provided, and only one can be passed. obtain through the api [DescribeBaseBackups](https://www.tencentcloud.com/document/product/409/54343).
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public string BackupSetId{ get; set; }
 
         /// <summary>
         /// Recovery target time, Beijing Time (UTC+8). Either `BackupSetId` or `RestoreTargetTime` must be provided, and only one can be passed.
         /// </summary>
-        [JsonProperty("RestoreTargetTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreTargetTime")]
         public string RestoreTargetTime{ get; set; }
 
 

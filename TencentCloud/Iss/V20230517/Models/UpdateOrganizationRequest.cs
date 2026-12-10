@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationRequest : AbstractModel
+    public class UpdateOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization ID (obtain from the DescribeOrganization API for querying organizations)
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// Organization name. Chinese, English, digits, spaces, Chinese and English parentheses, underscores (_), and hyphens (-) are supported. The length cannot exceed 64 characters, and the organization name must be unique.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

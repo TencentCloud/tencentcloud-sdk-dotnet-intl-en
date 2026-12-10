@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoutEvent : AbstractModel
+    public class LogoutEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The detail information of the user</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>The user name entered when the user logged in</p>
         /// </summary>
-        [JsonProperty("UserLoginName")]
+        [Newtonsoft.Json.JsonProperty("UserLoginName")]
         public string UserLoginName{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

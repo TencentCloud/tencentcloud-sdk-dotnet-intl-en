@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAiDramaTaskRequest : AbstractModel
+    public class CreateAiDramaTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ai comic input</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AiDramaInput Input{ get; set; }
 
         /// <summary>
         /// <p>User cos information</p>
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public VideoDramaCosInfo CosInfo{ get; set; }
 
 

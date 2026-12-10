@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Background color of the logo.
         /// </summary>
-        [JsonProperty("ColorCode")]
+        [Newtonsoft.Json.JsonProperty("ColorCode")]
         public string ColorCode{ get; set; }
 
         /// <summary>
         /// Project logo.
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// Whether to allow user requests.
         /// </summary>
-        [JsonProperty("IsApply")]
+        [Newtonsoft.Json.JsonProperty("IsApply")]
         public bool? IsApply{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 1: project dashboard. 
         /// 2: my dashboard.
         /// </summary>
-        [JsonProperty("DefaultPanelType")]
+        [Newtonsoft.Json.JsonProperty("DefaultPanelType")]
         public long? DefaultPanelType{ get; set; }
 
         /// <summary>
         /// Management platform.
         /// </summary>
-        [JsonProperty("ManagePlatform")]
+        [Newtonsoft.Json.JsonProperty("ManagePlatform")]
         public string ManagePlatform{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartialModule : AbstractModel
+    public class PartialModule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>managed-group: managed rule group;</li>
         /// <li>waf: to be deprecated, managed rule.</li>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// List of specific rule IDs that require exceptions under the module.
         /// </summary>
-        [JsonProperty("Include")]
+        [Newtonsoft.Json.JsonProperty("Include")]
         public long?[] Include{ get; set; }
 
 

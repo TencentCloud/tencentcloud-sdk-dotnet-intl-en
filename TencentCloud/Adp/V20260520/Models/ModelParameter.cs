@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelParameter : AbstractModel
+    public class ModelParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Default value.</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>Available Option List</p>
         /// </summary>
-        [JsonProperty("EnumValueList")]
+        [Newtonsoft.Json.JsonProperty("EnumValueList")]
         public string[] EnumValueList{ get; set; }
 
         /// <summary>
         /// <p>Maximum value (valid only for numerical type).</p>
         /// </summary>
-        [JsonProperty("MaxValue")]
+        [Newtonsoft.Json.JsonProperty("MaxValue")]
         public float? MaxValue{ get; set; }
 
         /// <summary>
         /// <p>Minimum value (valid only for numerical types).</p>
         /// </summary>
-        [JsonProperty("MinValue")]
+        [Newtonsoft.Json.JsonProperty("MinValue")]
         public float? MinValue{ get; set; }
 
         /// <summary>
         /// <p>Hyperparameter name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Hyperparameter type. 1-floating-point number, 2-integer, 3-string</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

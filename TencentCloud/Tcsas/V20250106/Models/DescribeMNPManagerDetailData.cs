@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPManagerDetailData : AbstractModel
+    public class DescribeMNPManagerDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini program category.</p>
         /// </summary>
-        [JsonProperty("MNPType")]
+        [Newtonsoft.Json.JsonProperty("MNPType")]
         public string MNPType{ get; set; }
 
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Mini program name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini program icon.</p>
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// <p>Mini program introduction.</p>
         /// </summary>
-        [JsonProperty("MNPIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPIntro")]
         public string MNPIntro{ get; set; }
 
         /// <summary>
         /// <p>Mini program description.</p>
         /// </summary>
-        [JsonProperty("MNPDesc")]
+        [Newtonsoft.Json.JsonProperty("MNPDesc")]
         public string MNPDesc{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>Access status. Valid values: 1: Not connected; 2: Connected.</p>
         /// </summary>
-        [JsonProperty("AccessStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessStatus")]
         public long? AccessStatus{ get; set; }
 
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// <p>Team ID.</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// <p>Mini program available status. Valid values: 1: Available; 2: Not available.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>The mini program name and description in multiple languages.</p>
         /// </summary>
-        [JsonProperty("I18nList")]
+        [Newtonsoft.Json.JsonProperty("I18nList")]
         public MNPDetailI18nVO[] I18nList{ get; set; }
 
         /// <summary>
         /// <p>Team type ID. Valid values: 1: Mini program team; 2: Superapp team; 3: Service provider team.</p>
         /// </summary>
-        [JsonProperty("TeamTypeId")]
+        [Newtonsoft.Json.JsonProperty("TeamTypeId")]
         public long? TeamTypeId{ get; set; }
 
         /// <summary>
         /// <p>Age rating information.</p>
         /// </summary>
-        [JsonProperty("AgeRatings")]
+        [Newtonsoft.Json.JsonProperty("AgeRatings")]
         public AgeRatingItem[] AgeRatings{ get; set; }
 
         /// <summary>
         /// <p>Merchant ID bound to the team to which the mini program belongs.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MerchantId")]
+        [Newtonsoft.Json.JsonProperty("MerchantId")]
         public string MerchantId{ get; set; }
 
 

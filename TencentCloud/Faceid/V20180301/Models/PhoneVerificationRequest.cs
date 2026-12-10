@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhoneVerificationRequest : AbstractModel
+    public class PhoneVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity card number.
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Mobile number.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Users with encryption requirements can import the CiphertextBlob of kms. Read the <a href="https://www.tencentcloud.com/document/product/1007/47180?from_cn_redirect=1">data encryption</a> document about encrypting data.
         /// </summary>
-        [JsonProperty("CiphertextBlob")]
+        [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
         /// When using the encryption service, fill in the field to be encrypted.
         /// -This API can fill in one or more of encrypted IdCard, Name, and Phone.
         /// </summary>
-        [JsonProperty("EncryptList")]
+        [Newtonsoft.Json.JsonProperty("EncryptList")]
         public string[] EncryptList{ get; set; }
 
         /// <summary>
         /// Users with encryption requirements import the initial vector for CBC encryption.
         /// </summary>
-        [JsonProperty("Iv")]
+        [Newtonsoft.Json.JsonProperty("Iv")]
         public string Iv{ get; set; }
 
 

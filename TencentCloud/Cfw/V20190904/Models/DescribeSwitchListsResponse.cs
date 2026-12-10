@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSwitchListsResponse : AbstractModel
+    public class DescribeSwitchListsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total entries
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// List data
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SwitchListsData[] Data{ get; set; }
 
         /// <summary>
         /// Region list
         /// </summary>
-        [JsonProperty("AreaLists")]
+        [Newtonsoft.Json.JsonProperty("AreaLists")]
         public string[] AreaLists{ get; set; }
 
         /// <summary>
         /// Number of enabled firewalls
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("OnNum")]
+        [Newtonsoft.Json.JsonProperty("OnNum")]
         public ulong? OnNum{ get; set; }
 
         /// <summary>
         /// Number of disabled firewalls
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("OffNum")]
+        [Newtonsoft.Json.JsonProperty("OffNum")]
         public ulong? OffNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

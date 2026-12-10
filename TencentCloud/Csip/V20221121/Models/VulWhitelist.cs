@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulWhitelist : AbstractModel
+    public class VulWhitelist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Account</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Asset list</p>
         /// </summary>
-        [JsonProperty("AssetList")]
+        [Newtonsoft.Json.JsonProperty("AssetList")]
         public string[] AssetList{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Policy switch (0-off, 1-on)</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public long? Switch{ get; set; }
 
         /// <summary>
         /// <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
         /// </summary>
-        [JsonProperty("AssetRange")]
+        [Newtonsoft.Json.JsonProperty("AssetRange")]
         public ulong? AssetRange{ get; set; }
 
         /// <summary>
         /// <p>Patch KB id</p>
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public ulong? KBId{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability Id</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
 

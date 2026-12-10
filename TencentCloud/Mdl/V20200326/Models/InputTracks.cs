@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputTracks : AbstractModel
+    public class InputTracks : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio track configuration message.
         /// </summary>
-        [JsonProperty("Tracks")]
+        [Newtonsoft.Json.JsonProperty("Tracks")]
         public InputTrack[] Tracks{ get; set; }
 
 

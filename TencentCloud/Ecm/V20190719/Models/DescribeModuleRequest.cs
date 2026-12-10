@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModuleRequest : AbstractModel
+    public class DescribeModuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// security-group-id - string Required: no - (Filter) Filter by ID of the security group bound to the module.
         /// Each request can contain up to 10 `Filters` and 5 `Filter.Values`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0. For more information on `Offset`, see the relevant section of the API overview.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100. For more information on `Limit`, see the relevant section of the API overview.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// timestamp: sort by instance creation time.
         /// If this parameter is not specified, instances will be sorted by creation time by default.
         /// </summary>
-        [JsonProperty("OrderByField")]
+        [Newtonsoft.Json.JsonProperty("OrderByField")]
         public string OrderByField{ get; set; }
 
         /// <summary>
         /// Sorting order. 0: descending; 1: ascending. If this parameter is not specified, it will be descending by default.
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public long? OrderDirection{ get; set; }
 
 

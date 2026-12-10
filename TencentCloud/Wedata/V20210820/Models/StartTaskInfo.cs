@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartTaskInfo : AbstractModel
+    public class StartTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Batch task type, for example, START, TIMESTAMP, RESTORE, RESUME, etc.\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// Task Id list\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Batch task configuration, currently only used for real-time integration based on time point startup. For time point startup, a RecordField configuration with name=timestamp, value=specific timestamp needs to be set\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public RecordField[] Config{ get; set; }
 
         /// <summary>
         /// Operation TypeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

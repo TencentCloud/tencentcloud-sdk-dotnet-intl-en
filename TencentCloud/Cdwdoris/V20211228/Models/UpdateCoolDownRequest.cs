@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCoolDownRequest : AbstractModel
+    public class UpdateCoolDownRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to enable. 0: disable; 1: enable.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Address of the COS bucket where the user stores layered hot and cold data
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
 

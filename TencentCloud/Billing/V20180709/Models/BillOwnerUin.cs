@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillOwnerUin : AbstractModel
+    public class BillOwnerUin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User UIN: Account ID of the actual resource user
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
 

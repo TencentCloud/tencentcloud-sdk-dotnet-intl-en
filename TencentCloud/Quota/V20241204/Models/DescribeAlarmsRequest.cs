@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Quota.V20241204.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmsRequest : AbstractModel
+    public class DescribeAlarmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of items per page. maximum 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Product ID.
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// Quota ID.
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public long? QuotaId{ get; set; }
 
         /// <summary>
         /// Alarm, quota name.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Member uins.
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// AlAlarm metric.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public long? Metrics{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

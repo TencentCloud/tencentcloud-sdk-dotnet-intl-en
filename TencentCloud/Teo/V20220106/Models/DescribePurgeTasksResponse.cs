@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurgeTasksResponse : AbstractModel
+    public class DescribePurgeTasksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total entries that match the specified query condition
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// List of tasks returned
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public Task[] Tasks{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCSRSetRequest : AbstractModel
+    public class DescribeCSRSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of CSRs on each page. The default value is 10, and the maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// The pagination offset, starting from 0.	
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The domain for CSR filtering
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The encryption algorithm for CSR filtering
         /// </summary>
-        [JsonProperty("EncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgo")]
         public string EncryptAlgo{ get; set; }
 
 

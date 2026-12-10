@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDataEngineImageRequest : AbstractModel
+    public class SwitchDataEngineImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// New image version ID
         /// </summary>
-        [JsonProperty("NewImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("NewImageVersionId")]
         public string NewImageVersionId{ get; set; }
 
 

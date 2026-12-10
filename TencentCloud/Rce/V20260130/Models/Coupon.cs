@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Coupon : AbstractModel
+    public class Coupon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The unique ID of each coupon</p>
         /// </summary>
-        [JsonProperty("CouponId")]
+        [Newtonsoft.Json.JsonProperty("CouponId")]
         public string CouponId{ get; set; }
 
         /// <summary>
         /// <p>The name of the coupon</p>
         /// </summary>
-        [JsonProperty("CouponName")]
+        [Newtonsoft.Json.JsonProperty("CouponName")]
         public string CouponName{ get; set; }
 
         /// <summary>
         /// <p>The start time of the coupon</p><p>Parameter format: Millisecond-level time with UTC time zone compliant with ISO 8601.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>The expiration time of the coupon</p><p>Parameter format: Millisecond-level time with UTC time zone compliant with ISO 8601 standard</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>The percentage rate of the coupon. If discount off is 10%,please send 0.1</p>
         /// </summary>
-        [JsonProperty("PercentageRate")]
+        [Newtonsoft.Json.JsonProperty("PercentageRate")]
         public float? PercentageRate{ get; set; }
 
         /// <summary>
         /// <p>The discount amount of the coupon</p>
         /// </summary>
-        [JsonProperty("DiscountAmount")]
+        [Newtonsoft.Json.JsonProperty("DiscountAmount")]
         public Amount DiscountAmount{ get; set; }
 
         /// <summary>
         /// <p>The threshold amount of the coupon</p>
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public float? Threshold{ get; set; }
 
 

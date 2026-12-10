@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskSchedulingParameterBrief : AbstractModel
+    public class TaskSchedulingParameterBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("ParamKey")]
+        [Newtonsoft.Json.JsonProperty("ParamKey")]
         public string ParamKey{ get; set; }
 
         /// <summary>
         /// Parameter value.
         /// </summary>
-        [JsonProperty("ParamValue")]
+        [Newtonsoft.Json.JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlobalDomainResp : AbstractModel
+    public class CreateGlobalDomainResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation result. 
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// Duplicate domains.
         /// </summary>
-        [JsonProperty("RepeatUrls")]
+        [Newtonsoft.Json.JsonProperty("RepeatUrls")]
         public string[] RepeatUrls{ get; set; }
 
         /// <summary>
         /// Domains that already exist in the allowlist.
         /// </summary>
-        [JsonProperty("ExistsWhiteUrls")]
+        [Newtonsoft.Json.JsonProperty("ExistsWhiteUrls")]
         public string[] ExistsWhiteUrls{ get; set; }
 
         /// <summary>
         /// Domains that already exist in the blocklist. 
         /// </summary>
-        [JsonProperty("ExistsBlackUrls")]
+        [Newtonsoft.Json.JsonProperty("ExistsBlackUrls")]
         public string[] ExistsBlackUrls{ get; set; }
 
 

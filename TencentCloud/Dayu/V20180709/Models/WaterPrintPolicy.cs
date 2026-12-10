@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterPrintPolicy : AbstractModel
+    public class WaterPrintPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCP port range, such as ["2000-3000","3500-4000"]
         /// </summary>
-        [JsonProperty("TcpPortList")]
+        [Newtonsoft.Json.JsonProperty("TcpPortList")]
         public string[] TcpPortList{ get; set; }
 
         /// <summary>
         /// UDP port range, such as ["2000-3000","3500-4000"]
         /// </summary>
-        [JsonProperty("UdpPortList")]
+        [Newtonsoft.Json.JsonProperty("UdpPortList")]
         public string[] UdpPortList{ get; set; }
 
         /// <summary>
         /// Watermark offset. Value range: [0, 100)
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Whether to automatically remove. Valid values: [0 (no), 1 (yes)]
         /// </summary>
-        [JsonProperty("RemoveSwitch")]
+        [Newtonsoft.Json.JsonProperty("RemoveSwitch")]
         public ulong? RemoveSwitch{ get; set; }
 
         /// <summary>
         /// Whether it is enabled. Valid values: [0 (no), 1 (yes)]
         /// </summary>
-        [JsonProperty("OpenStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenStatus")]
         public ulong? OpenStatus{ get; set; }
 
 

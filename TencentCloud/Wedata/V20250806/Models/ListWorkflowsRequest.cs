@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkflowsRequest : AbstractModel
+    public class ListWorkflowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Specifies the data page number of the request. default value is 1. valid values: equal to or greater than 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Specifies the number of data records displayed per page. default: 10. value range: 10 to 200.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Search keywords.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Workflow folder.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Workflow type. valid values: cycle and manual.
         /// </summary>
-        [JsonProperty("WorkflowType")]
+        [Newtonsoft.Json.JsonProperty("WorkflowType")]
         public string WorkflowType{ get; set; }
 
         /// <summary>
         /// bundleId item.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Owner ID
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Creator ID.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Modification time interval yyyy-MM-dd HH:MM:ss. fill in two times in the array.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string[] ModifyTime{ get; set; }
 
         /// <summary>
         /// Creation time range yyyy-MM-dd HH:MM:ss. two times must be filled in the array.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string[] CreateTime{ get; set; }
 
 

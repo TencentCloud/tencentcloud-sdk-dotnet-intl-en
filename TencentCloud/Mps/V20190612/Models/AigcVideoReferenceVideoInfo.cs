@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoReferenceVideoInfo : AbstractModel
+    public class AigcVideoReferenceVideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>url of the reference video. It must be accessible from the external network.<br>It can be used as a feature reference video or a video for editing, with the default being a video for editing. You can selectively retain the original sound of the video.<br>The ReferType parameter specifies the reference video type: feature indicates feature reference video, and base indicates video for editing.<br>When the reference video is a video for editing, you cannot define the first and last frame of the video.</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// <p>The ReferType parameter specifies the reference video type: feature indicates feature reference video, and base indicates video for editing.</p>
         /// </summary>
-        [JsonProperty("ReferType")]
+        [Newtonsoft.Json.JsonProperty("ReferType")]
         public string ReferType{ get; set; }
 
         /// <summary>
         /// <p>The KeepOriginalSound parameter specifies whether to keep the original sound of the video. Valid values: yes (keep the original sound); no (remove the original sound). This parameter also applies to feature reference videos (feature).</p>
         /// </summary>
-        [JsonProperty("KeepOriginalSound")]
+        [Newtonsoft.Json.JsonProperty("KeepOriginalSound")]
         public string KeepOriginalSound{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DealData : AbstractModel
+    public class DealData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order Number List: the number of elements matches the number of elements in the Goods array of the request package. Product details correspond to orders in sequence
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
         /// <summary>
         /// Large Order Number, a large order number can have multiple sub-orders, indicating the same order placement [{},{}]
         /// </summary>
-        [JsonProperty("BigDealId")]
+        [Newtonsoft.Json.JsonProperty("BigDealId")]
         public string BigDealId{ get; set; }
 
 

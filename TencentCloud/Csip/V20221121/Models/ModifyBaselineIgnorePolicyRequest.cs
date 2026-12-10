@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineIgnorePolicyRequest : AbstractModel
+    public class ModifyBaselineIgnorePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Detection item ID, identifying which detection item to set an ignore policy for.</p>
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public ulong? ItemID{ get; set; }
 
         /// <summary>
         /// <p>Ignorable range type.</p><p>Enumeration values:</p><ul><li>ALL: all assets</li><li>PICK: specified asset</li></ul>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// <p>Remark information.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Ignore policy record ID. Pass 0 when creating, and pass the corresponding record ID when updating.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Custom asset ID list. This parameter is valid only when PICK is selected. Import instance-id or cluster ID.</p>
         /// </summary>
-        [JsonProperty("ScopeIncludeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeIncludeList")]
         public string[] ScopeIncludeList{ get; set; }
 
         /// <summary>
         /// <p>Remove asset ID list. This parameter is valid only when set to ALL. Input instance-id or cluster ID.</p>
         /// </summary>
-        [JsonProperty("ScopeExcludeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeExcludeList")]
         public string[] ScopeExcludeList{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

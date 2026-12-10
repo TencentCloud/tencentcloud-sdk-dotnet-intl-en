@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheConfigCache : AbstractModel
+    public class CacheConfigCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Unit: second. The maximum value is 365 days.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// This is disabled by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CompareMaxAge")]
+        [Newtonsoft.Json.JsonProperty("CompareMaxAge")]
         public string CompareMaxAge{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// This is disabled by default. If enabled, the `no-store` and `no-cache` resources returned from the origin server will be cached according to `CacheRules` rules.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreCacheControl")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCacheControl")]
         public string IgnoreCacheControl{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// It is disabled by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreSetCookie")]
+        [Newtonsoft.Json.JsonProperty("IgnoreSetCookie")]
         public string IgnoreSetCookie{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// none: when the cache expires and the file is retrieved from the origin server again to get the mtime and Length, it does not validate the mtime in the origin response. if the origin response carries a Content-Length header, the cache is updated only when the file size changes. if the origin response does not carry a Content-Length header, the cache is updated.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginMtimeCheckType")]
+        [Newtonsoft.Json.JsonProperty("OriginMtimeCheckType")]
         public string OriginMtimeCheckType{ get; set; }
 
 

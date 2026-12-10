@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeregisterTargetGroupInstancesRequest : AbstractModel
+    public class DeregisterTargetGroupInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group ID.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// Information on server to be unbound.
         /// </summary>
-        [JsonProperty("TargetGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupInstances")]
         public TargetGroupInstance[] TargetGroupInstances{ get; set; }
 
 

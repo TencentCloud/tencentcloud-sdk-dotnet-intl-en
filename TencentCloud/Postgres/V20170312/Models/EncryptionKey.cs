@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptionKey : AbstractModel
+    public class EncryptionKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the KeyId for KMS instance encryption.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Alias name of the KMS instance encryption Key.
         /// </summary>
-        [JsonProperty("KeyAlias")]
+        [Newtonsoft.Json.JsonProperty("KeyAlias")]
         public string KeyAlias{ get; set; }
 
         /// <summary>
         /// Specifies the ciphertext of the instance encryption key DEK.
         /// </summary>
-        [JsonProperty("DEKCipherTextBlob")]
+        [Newtonsoft.Json.JsonProperty("DEKCipherTextBlob")]
         public string DEKCipherTextBlob{ get; set; }
 
         /// <summary>
         /// Whether the key is enabled. valid values: 1 (enabled), 0 (disabled).
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// Specifies the region of the KMS key.
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
         /// <summary>
         /// Creation time of the DEK key.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Specifies the Id of the KMS service cluster where the key resides. being empty indicates the key is in the default KMS cluster. a non-empty value indicates the key is in the specified KMS service cluster.
         /// </summary>
-        [JsonProperty("KMSClusterId")]
+        [Newtonsoft.Json.JsonProperty("KMSClusterId")]
         public string KMSClusterId{ get; set; }
 
 

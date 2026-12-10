@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateDetailInfo : AbstractModel
+    public class MigrateDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of steps
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public long? StepAll{ get; set; }
 
         /// <summary>
         /// Current step
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public long? StepNow{ get; set; }
 
         /// <summary>
         /// Overall progress, such as "10"
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// Progress of current step, such as "1"
         /// </summary>
-        [JsonProperty("CurrentStepProgress")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepProgress")]
         public string CurrentStepProgress{ get; set; }
 
         /// <summary>
         /// Master/slave lag in MB, which is valid during incremental sync and currently supported by TencentDB for Redis and MySQL
         /// </summary>
-        [JsonProperty("MasterSlaveDistance")]
+        [Newtonsoft.Json.JsonProperty("MasterSlaveDistance")]
         public long? MasterSlaveDistance{ get; set; }
 
         /// <summary>
         /// Master/slave lag in seconds, which is valid during incremental sync and currently supported by TencentDB for MySQL
         /// </summary>
-        [JsonProperty("SecondsBehindMaster")]
+        [Newtonsoft.Json.JsonProperty("SecondsBehindMaster")]
         public long? SecondsBehindMaster{ get; set; }
 
         /// <summary>
         /// Step information
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public MigrateStepDetailInfo[] StepInfo{ get; set; }
 
 

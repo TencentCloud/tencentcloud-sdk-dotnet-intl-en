@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectListData : AbstractModel
+    public class ProjectListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public Project[] List{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 1
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalPages")]
+        [Newtonsoft.Json.JsonProperty("TotalPages")]
         public ulong? TotalPages{ get; set; }
 
 

@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibraDBInstanceDetailResponse : AbstractModel
+    public class DescribeLibraDBInstanceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Root account</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Account unique ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>AZ.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Instance status</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Status description</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>Libra analysis engine version</p>
         /// </summary>
-        [JsonProperty("LibraDBVersion")]
+        [Newtonsoft.Json.JsonProperty("LibraDBVersion")]
         public string LibraDBVersion{ get; set; }
 
         /// <summary>
         /// <p>cpu cores.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Memory size.</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>Storage size</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// <p>Storage type</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Instance type.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Instance role</p>
         /// </summary>
-        [JsonProperty("InstanceRole")]
+        [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Selling mode</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>Start time</p>
         /// </summary>
-        [JsonProperty("PeriodStartTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodStartTime")]
         public string PeriodStartTime{ get; set; }
 
         /// <summary>
         /// <p>Termination time</p>
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// <p>Renewal flag</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Network type</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public long? NetType{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Virtual IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>Port</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>Instance network info</p>
         /// </summary>
-        [JsonProperty("InstanceNetInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceNetInfo")]
         public InstanceNetInfo InstanceNetInfo{ get; set; }
 
         /// <summary>
         /// <p>Instance tag information</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Instance node information</p>
         /// </summary>
-        [JsonProperty("NodeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeInfo")]
         public LibraDBNodeInfo[] NodeInfo{ get; set; }
 
         /// <summary>
         /// <p>Number of instance nodes</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>Analyze the information after the instance upgrade version</p>
         /// </summary>
-        [JsonProperty("AnalysisUpgradeVersionInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisUpgradeVersionInfo")]
         public UpgradeAnalysisInstanceVersionInfo AnalysisUpgradeVersionInfo{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

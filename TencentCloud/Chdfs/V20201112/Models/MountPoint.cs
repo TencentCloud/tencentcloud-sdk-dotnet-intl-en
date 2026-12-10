@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountPoint : AbstractModel
+    public class MountPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mount point ID
         /// </summary>
-        [JsonProperty("MountPointId")]
+        [Newtonsoft.Json.JsonProperty("MountPointId")]
         public string MountPointId{ get; set; }
 
         /// <summary>
         /// Mount point name
         /// </summary>
-        [JsonProperty("MountPointName")]
+        [Newtonsoft.Json.JsonProperty("MountPointName")]
         public string MountPointName{ get; set; }
 
         /// <summary>
         /// File system ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Mount point status (1: enabled; 2: disabled)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// List of IDs of the bound permission groups
         /// </summary>
-        [JsonProperty("AccessGroupIds")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupIds")]
         public string[] AccessGroupIds{ get; set; }
 
 

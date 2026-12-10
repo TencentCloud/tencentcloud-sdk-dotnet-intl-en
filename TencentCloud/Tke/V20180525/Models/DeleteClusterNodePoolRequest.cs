@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterNodePoolRequest : AbstractModel
+    public class DeleteClusterNodePoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ClusterId of a node pool
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// IDs of node pools to delete
         /// </summary>
-        [JsonProperty("NodePoolIds")]
+        [Newtonsoft.Json.JsonProperty("NodePoolIds")]
         public string[] NodePoolIds{ get; set; }
 
         /// <summary>
         /// Indicates whether nodes in a node pool are retained when the node pool is deleted. (The nodes are removed from the cluster. However, the corresponding instances will not be terminated.)
         /// </summary>
-        [JsonProperty("KeepInstance")]
+        [Newtonsoft.Json.JsonProperty("KeepInstance")]
         public bool? KeepInstance{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventNotifySetting : AbstractModel
+    public class EventNotifySetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Inference stream callback configuration. Currently supports rtmp_push, rtmps_push, and rtmp_pull input types.
         /// </summary>
-        [JsonProperty("PushEventSettings")]
+        [Newtonsoft.Json.JsonProperty("PushEventSettings")]
         public PushEventSetting PushEventSettings{ get; set; }
 
 

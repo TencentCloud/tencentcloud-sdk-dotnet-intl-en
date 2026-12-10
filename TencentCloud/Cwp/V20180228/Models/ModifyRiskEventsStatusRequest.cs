@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskEventsStatusRequest : AbstractModel
+    public class ModifyRiskEventsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation. 0: mark as handled; 1: ignore; 2: delete records; 3: isolate Trojan viruses; 4: recover isolating Trojan viruses; 5: add files to the trusted list; 6: delete files from the trusted list; 7: scan abnormal processes; 8: add to the allowlist.
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public ulong? Operate{ get; set; }
 
         /// <summary>
         /// Operation event types, file scan: MALWARE, exceptional login: HOST_LOGIN, password brute attack: BRUTE_ATTACK, malicious request: MALICIOUS_REQUEST, high-risk command: BASH_EVENT, local privilege escalation: PRIVILEGE_EVENT, reverse shell: REVERSE_SHELL, exceptional process: PROCESS.
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// An array of event IDs that need to be modified, and batch operation is supported.
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// Whether to update all, i.e. whether to operate on all events; this parameter is invalid when IDs are not left blank.
         /// </summary>
-        [JsonProperty("UpdateAll")]
+        [Newtonsoft.Json.JsonProperty("UpdateAll")]
         public bool? UpdateAll{ get; set; }
 
         /// <summary>
         /// Excluded event ID: When operating on all events, this ID needs to be excluded.
         /// </summary>
-        [JsonProperty("ExcludeId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeId")]
         public ulong?[] ExcludeId{ get; set; }
 
         /// <summary>
         /// When Operate is Trojan isolation, it indicates whether to kill the process, other operations are invalid
         /// </summary>
-        [JsonProperty("KillProcess")]
+        [Newtonsoft.Json.JsonProperty("KillProcess")]
         public bool? KillProcess{ get; set; }
 
         /// <summary>
         /// When RiskType is cross-region log-in and IDs are left blank, you can modify the status of events from all source IPs.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string[] Ip{ get; set; }
 
         /// <summary>
@@ -83,14 +81,14 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>BeginTime - String - required: no - process startup time - end</li>
         /// <li>Status - String - required: no - filter by status: 0 - pending; 1 - under detection; 2 - detected; 3 - exited; 4 - trusted</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// When Operate is Trojan isolation
         /// <li>This operation will fix tampered system commands, scheduled tasks, and other system files. Please ensure that yum/apt is available during the operation.</li>
         /// </summary>
-        [JsonProperty("DoClean")]
+        [Newtonsoft.Json.JsonProperty("DoClean")]
         public bool? DoClean{ get; set; }
 
 

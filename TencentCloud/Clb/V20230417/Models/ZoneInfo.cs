@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the AZ in numeric form, such as 100001
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// Unique ID of the AZ in string format, such as ap-guangzhou-1
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// AZ name, such as Guangzhou 1
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Region of the availability zone, such as ap-guangzhou.
         /// </summary>
-        [JsonProperty("ZoneRegion")]
+        [Newtonsoft.Json.JsonProperty("ZoneRegion")]
         public string ZoneRegion{ get; set; }
 
         /// <summary>
         /// Whether the availability zone is a local availability zone. For example, false.
         /// </summary>
-        [JsonProperty("LocalZone")]
+        [Newtonsoft.Json.JsonProperty("LocalZone")]
         public bool? LocalZone{ get; set; }
 
         /// <summary>
         /// Whether the availability zone is an edge availability zone. For example, false.
         /// </summary>
-        [JsonProperty("EdgeZone")]
+        [Newtonsoft.Json.JsonProperty("EdgeZone")]
         public bool? EdgeZone{ get; set; }
 
 

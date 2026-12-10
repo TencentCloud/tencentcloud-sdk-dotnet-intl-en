@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cache : AbstractModel
+    public class Cache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Cache expiration time settings.
         /// Unit: seconds. Maximum settable to 365 days.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("IgnoreCacheControl")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCacheControl")]
         [System.Obsolete]
         public string IgnoreCacheControl{ get; set; }
 

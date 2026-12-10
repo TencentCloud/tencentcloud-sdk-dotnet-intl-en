@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyDisk : AbstractModel
+    public class ApplyDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the snapshot ID associated with the snapshot group.
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// Specifies the original cloud disk ID of the snapshot associated with the snapshot group.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
 

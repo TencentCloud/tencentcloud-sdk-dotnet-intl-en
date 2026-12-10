@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMNGSensitiveAPIPermissionApprovalRequest : AbstractModel
+    public class CreateMNGSensitiveAPIPermissionApprovalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API ID.</p>
         /// </summary>
-        [JsonProperty("APIId")]
+        [Newtonsoft.Json.JsonProperty("APIId")]
         public string APIId{ get; set; }
 
         /// <summary>
         /// <p>Reason for request.</p>
         /// </summary>
-        [JsonProperty("ApplyReason")]
+        [Newtonsoft.Json.JsonProperty("ApplyReason")]
         public string ApplyReason{ get; set; }
 
         /// <summary>
         /// <p>Mini game appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

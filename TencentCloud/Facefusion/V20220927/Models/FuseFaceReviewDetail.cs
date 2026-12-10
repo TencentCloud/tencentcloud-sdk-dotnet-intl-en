@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FuseFaceReviewDetail : AbstractModel
+    public class FuseFaceReviewDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Reserved field
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// Label Names Matched by Content Moderation
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 70-80: Suggestion = REVIEW
         /// 80-100: Suggestion = BLOCK
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// REVIEW: Suspicious
         /// BLOCK: Violation
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
 

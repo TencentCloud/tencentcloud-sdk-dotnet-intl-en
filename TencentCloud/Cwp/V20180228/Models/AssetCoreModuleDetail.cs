@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetCoreModuleDetail : AbstractModel
+    public class AssetCoreModuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Size
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// Dependent processes
         /// </summary>
-        [JsonProperty("Processes")]
+        [Newtonsoft.Json.JsonProperty("Processes")]
         public string Processes{ get; set; }
 
         /// <summary>
         /// Dependent modules
         /// </summary>
-        [JsonProperty("Modules")]
+        [Newtonsoft.Json.JsonProperty("Modules")]
         public string Modules{ get; set; }
 
         /// <summary>
         /// Parameter information.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public AssetCoreModuleParam[] Params{ get; set; }
 
         /// <summary>
         /// Data update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

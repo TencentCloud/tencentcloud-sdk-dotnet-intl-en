@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseDoc : AbstractModel
+    public class ReleaseDoc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File name.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File type.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// Status description.
         /// </summary>
-        [JsonProperty("ActionDesc")]
+        [Newtonsoft.Json.JsonProperty("ActionDesc")]
         public string ActionDesc{ get; set; }
 
         /// <summary>
         /// Reason for failure.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Document business ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
 

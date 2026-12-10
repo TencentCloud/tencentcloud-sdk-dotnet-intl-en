@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Snapshot : AbstractModel
+    public class Snapshot : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot ID.
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// Type of the disk for which the snapshot is created. Valid values: <li>SYSTEM_DISK: system disk</li>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// ID of the disk for which the snapshot is created.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Size of the disk in GB for which the snapshot is created.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Snapshot name, which is a custom snapshot alias.
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>CREATING: creating</li>
         /// <li>ROLLBACKING: rolling back</li>
         /// </summary>
-        [JsonProperty("SnapshotState")]
+        [Newtonsoft.Json.JsonProperty("SnapshotState")]
         public string SnapshotState{ get; set; }
 
         /// <summary>
         /// Snapshot creation or rollback progress in percentage. After success, the value of this field will become 100.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Example values: CreateInstanceSnapshot, RollbackInstanceSnapshot.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
@@ -85,21 +83,21 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>FAILED: operation failed</li>
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// Unique request ID for the last snapshot operation. It is recorded only during snapshot creation and rollback.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LatestOperationRequestId")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationRequestId")]
         public string LatestOperationRequestId{ get; set; }
 
         /// <summary>
         /// Snapshot creation time.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

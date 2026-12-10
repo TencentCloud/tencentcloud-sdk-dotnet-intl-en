@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurgeQuotaResponse : AbstractModel
+    public class DescribePurgeQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL purge usage and quota.
         /// </summary>
-        [JsonProperty("UrlPurge")]
+        [Newtonsoft.Json.JsonProperty("UrlPurge")]
         public Quota UrlPurge{ get; set; }
 
         /// <summary>
         /// Directory purge usage and quota.
         /// </summary>
-        [JsonProperty("PathPurge")]
+        [Newtonsoft.Json.JsonProperty("PathPurge")]
         public Quota PathPurge{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

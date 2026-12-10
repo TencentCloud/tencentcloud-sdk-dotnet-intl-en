@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEventBusRequest : AbstractModel
+    public class CreateEventBusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event bus name: it can contain 2-60 letters, digits, underscores, and hyphens and must start with a letter and end with a digit or letter.
         /// </summary>
-        [JsonProperty("EventBusName")]
+        [Newtonsoft.Json.JsonProperty("EventBusName")]
         public string EventBusName{ get; set; }
 
         /// <summary>
         /// Event bus description, which can contain up to 200 characters of any type.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Log retention period
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public long? SaveDays{ get; set; }
 
         /// <summary>
         /// Whether to enable log storage
         /// </summary>
-        [JsonProperty("EnableStore")]
+        [Newtonsoft.Json.JsonProperty("EnableStore")]
         public bool? EnableStore{ get; set; }
 
 

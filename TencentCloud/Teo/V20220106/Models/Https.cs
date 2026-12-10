@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Https : AbstractModel
+    public class Https : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `off`: Disable
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public string Http2{ get; set; }
 
         /// <summary>
@@ -40,21 +38,21 @@ namespace TencentCloud.Teo.V20220106.Models
         /// It is disabled by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public string OcspStapling{ get; set; }
 
         /// <summary>
         /// TLS version settings. Valid values: `TLSv1`, `TLSV1.1`, `TLSV1.2`, and `TLSv1.3`. Only consecutive versions can be enabled at the same time.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TlsVersion")]
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
         public string[] TlsVersion{ get; set; }
 
         /// <summary>
         /// HSTS Configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public Hsts Hsts{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTemplateMemberRequest : AbstractModel
+    public class ModifyTemplateMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template instance ID, which can be the instance ID of a parameter template of the following four types: IP address, protocol port, IP address group, and protocol port group.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Information on the parameter template to be modified. The template can be of the following four types: IP address, protocol port, IP address group, and protocol port group. The type should be consistent with that of the template specified by the TemplateId parameter. The parameter sequence should be the same as that of TemplateMember, and the input parameter length should be consistent with that of TemplateMember.
         /// </summary>
-        [JsonProperty("OriginalTemplateMember")]
+        [Newtonsoft.Json.JsonProperty("OriginalTemplateMember")]
         public MemberInfo[] OriginalTemplateMember{ get; set; }
 
         /// <summary>
         /// New parameter template information. The template can be of the following four types: IP address, protocol port, IP address group, and protocol port group. The type should be consistent with that of the template specified by the TemplateId parameter. The parameter sequence should be the same as that of OriginalTemplateMember, and the input parameter length should be consistent with that of OriginalTemplateMember.
         /// </summary>
-        [JsonProperty("TemplateMember")]
+        [Newtonsoft.Json.JsonProperty("TemplateMember")]
         public MemberInfo[] TemplateMember{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskChargePrepaid : AbstractModel
+    public class DiskChargePrepaid : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the duration for purchasing cloud block storage (cbs) in months. default unit: month. valid values: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, 36.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// </ul>
         /// Default value: NOTIFY_AND_MANUAL_RENEW.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// Specifies the current expiration time of the child machine when the expiration time of the cloud block storage needs to align with the mounted child machine. you can input this parameter. if Period is input at this time, it indicates the duration of child machine renewal. the cloud disk will automatically renew according to the expiration time after the child machine is renewed.
         /// </summary>
-        [JsonProperty("CurInstanceDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurInstanceDeadline")]
         public string CurInstanceDeadline{ get; set; }
 
 

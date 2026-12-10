@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WidgetVO : AbstractModel
+    public class WidgetVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// Component name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WidgetName")]
+        [Newtonsoft.Json.JsonProperty("WidgetName")]
         public string WidgetName{ get; set; }
 
 

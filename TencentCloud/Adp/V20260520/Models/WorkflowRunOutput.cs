@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunOutput : AbstractModel
+    public class WorkflowRunOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workflow output
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// Current reply message
         /// </summary>
-        [JsonProperty("LatestMessage")]
+        [Newtonsoft.Json.JsonProperty("LatestMessage")]
         public ReplyMessage LatestMessage{ get; set; }
 
 

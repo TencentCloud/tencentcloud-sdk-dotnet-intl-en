@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryGroup : AbstractModel
+    public class CategoryGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Category.</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>Total.</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>Rule list.</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RuleDetail[] Rules{ get; set; }
 
 

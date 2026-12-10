@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAMLScreeningResultRequest : AbstractModel
+    public class GetAMLScreeningResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User's unique identifier in the customer system, up to 256 characters.</p>
         /// </summary>
-        [JsonProperty("UniqueCustomerID")]
+        [Newtonsoft.Json.JsonProperty("UniqueCustomerID")]
         public string UniqueCustomerID{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskViewInfo : AbstractModel
+    public class CosRiskViewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Policy name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Policy classification
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// Policy risk level
         /// </summary>
-        [JsonProperty("PolicyRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("PolicyRiskLevel")]
         public long? PolicyRiskLevel{ get; set; }
 
         /// <summary>
         /// Policy description
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// Number of buckets to be processed
         /// </summary>
-        [JsonProperty("HandleBucketCount")]
+        [Newtonsoft.Json.JsonProperty("HandleBucketCount")]
         public long? HandleBucketCount{ get; set; }
 
         /// <summary>
         /// Most recent risk detection time in Unix timestamp in milliseconds
         /// </summary>
-        [JsonProperty("LastScanTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastScanTimestamp")]
         public long? LastScanTimestamp{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProtectedTelCdrRequest : AbstractModel
+    public class DescribeProtectedTelCdrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public long? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// End timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public long? EndTimeStamp{ get; set; }
 
         /// <summary>
         /// For the application id, you can check https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Page size, upper limit 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Page number starting from 0.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
 

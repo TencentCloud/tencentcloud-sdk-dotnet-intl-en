@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListBGPInstancesRequest : AbstractModel
+    public class DescribeListBGPInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Starting offset of the page. Value: (number of pages – 1) * items per page.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of items per page. The default value is 20 when `Limit = 0`. The maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Filters by IP.
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID filter. For example, `bgp-00000001`.
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
         /// <summary>
         /// Filters by region. For example, `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public string FilterRegion{ get; set; }
 
         /// <summary>
         /// Filters by name.
         /// </summary>
-        [JsonProperty("FilterName")]
+        [Newtonsoft.Json.JsonProperty("FilterName")]
         public string FilterName{ get; set; }
 
         /// <summary>
         /// Line filter. Valid values: 1: BGP; 2: Non-BGP.
         /// </summary>
-        [JsonProperty("FilterLine")]
+        [Newtonsoft.Json.JsonProperty("FilterLine")]
         public ulong? FilterLine{ get; set; }
 
         /// <summary>
         /// Filters by instance status. `idle`: Running; `attacking`: Being attacked; `blocking`: Being blocked.
         /// </summary>
-        [JsonProperty("FilterStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterStatus")]
         public string FilterStatus{ get; set; }
 
         /// <summary>
         /// Filters by binding status. `bounding`: The instance is bound; `failed`: The binding failed.
         /// </summary>
-        [JsonProperty("FilterBoundStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterBoundStatus")]
         public string FilterBoundStatus{ get; set; }
 
         /// <summary>
         /// Array of instance IDs
         /// </summary>
-        [JsonProperty("FilterInstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceIdList")]
         public string[] FilterInstanceIdList{ get; set; }
 
         /// <summary>
         /// Enterprise edition. Values: `1` (the Convoy package included), `2` (the Convoy package not included)
         /// </summary>
-        [JsonProperty("FilterEnterpriseFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterEnterpriseFlag")]
         public ulong? FilterEnterpriseFlag{ get; set; }
 
         /// <summary>
         /// Whether it’s a Lighthouse edition
         /// </summary>
-        [JsonProperty("FilterLightFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterLightFlag")]
         public ulong? FilterLightFlag{ get; set; }
 
         /// <summary>
         /// Whether it’s a Channel edition
         /// </summary>
-        [JsonProperty("FilterChannelFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterChannelFlag")]
         public ulong? FilterChannelFlag{ get; set; }
 
         /// <summary>
         /// Filters by tag
         /// </summary>
-        [JsonProperty("FilterTag")]
+        [Newtonsoft.Json.JsonProperty("FilterTag")]
         public TagFilter FilterTag{ get; set; }
 
         /// <summary>
         /// Filters out trial instances. Values: `1` (emergency protection instances), `2` (PLG instances)
         /// </summary>
-        [JsonProperty("FilterTrialFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterTrialFlag")]
         public ulong? FilterTrialFlag{ get; set; }
 
         /// <summary>
         /// Filters out Convoy instances
         /// </summary>
-        [JsonProperty("FilterConvoy")]
+        [Newtonsoft.Json.JsonProperty("FilterConvoy")]
         public ulong? FilterConvoy{ get; set; }
 
         /// <summary>
         /// Whether to exclude the advanced information (such as `InstanceList[0].Usage`). Values: `true` (exclude), `false` (do not exclude). The default value is `false`.
         /// </summary>
-        [JsonProperty("ExcludeAdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("ExcludeAdvancedInfo")]
         public bool? ExcludeAdvancedInfo{ get; set; }
 
 

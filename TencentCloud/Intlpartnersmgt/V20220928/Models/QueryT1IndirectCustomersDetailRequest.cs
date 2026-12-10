@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryT1IndirectCustomersDetailRequest : AbstractModel
+    public class QueryT1IndirectCustomersDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Second-level reseller UIN.
         /// </summary>
-        [JsonProperty("SubAgentUin")]
+        [Newtonsoft.Json.JsonProperty("SubAgentUin")]
         public long? SubAgentUin{ get; set; }
 
         /// <summary>
         /// Pagination parameter: current page number. it starts from 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// Pagination parameter, indicates the number of entries per page. supports [1, 100] data entries per request.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkInfo : AbstractModel
+    public class WatermarkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark ID.
         /// </summary>
-        [JsonProperty("WatermarkId")]
+        [Newtonsoft.Json.JsonProperty("WatermarkId")]
         public long? WatermarkId{ get; set; }
 
         /// <summary>
         /// Watermark image URL.
         /// </summary>
-        [JsonProperty("PictureUrl")]
+        [Newtonsoft.Json.JsonProperty("PictureUrl")]
         public string PictureUrl{ get; set; }
 
         /// <summary>
         /// Display position: X-axis offset.
         /// </summary>
-        [JsonProperty("XPosition")]
+        [Newtonsoft.Json.JsonProperty("XPosition")]
         public long? XPosition{ get; set; }
 
         /// <summary>
         /// Display position: Y-axis offset.
         /// </summary>
-        [JsonProperty("YPosition")]
+        [Newtonsoft.Json.JsonProperty("YPosition")]
         public long? YPosition{ get; set; }
 
         /// <summary>
         /// Watermark name.
         /// </summary>
-        [JsonProperty("WatermarkName")]
+        [Newtonsoft.Json.JsonProperty("WatermarkName")]
         public string WatermarkName{ get; set; }
 
         /// <summary>
         /// Current status. 0: not used. 1: in use.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// The time when the watermark was added.
         /// Note: Beijing time (UTC+8) is used.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Watermark width.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Watermark height.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

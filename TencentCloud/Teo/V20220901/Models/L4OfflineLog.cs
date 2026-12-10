@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4OfflineLog : AbstractModel
+    public class L4OfflineLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer 4 Proxy Instance ID.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
@@ -35,43 +33,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>mainland: within the Chinese mainland;</li>
         /// <li>overseas: global (excluding the Chinese mainland).</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Name of the offline log data packet.
         /// </summary>
-        [JsonProperty("LogPacketName")]
+        [Newtonsoft.Json.JsonProperty("LogPacketName")]
         public string LogPacketName{ get; set; }
 
         /// <summary>
         /// Offline log download URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Log packaging time. This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("LogTime")]
+        [Newtonsoft.Json.JsonProperty("LogTime")]
         public long? LogTime{ get; set; }
 
         /// <summary>
         /// Start time for log packaging.
         /// </summary>
-        [JsonProperty("LogStartTime")]
+        [Newtonsoft.Json.JsonProperty("LogStartTime")]
         public string LogStartTime{ get; set; }
 
         /// <summary>
         /// Log packaging end time.
         /// </summary>
-        [JsonProperty("LogEndTime")]
+        [Newtonsoft.Json.JsonProperty("LogEndTime")]
         public string LogEndTime{ get; set; }
 
         /// <summary>
         /// Log size in bytes.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
 

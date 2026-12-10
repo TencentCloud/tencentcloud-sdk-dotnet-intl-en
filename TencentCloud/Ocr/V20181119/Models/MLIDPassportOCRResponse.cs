@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MLIDPassportOCRResponse : AbstractModel
+    public class MLIDPassportOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parsed passport ID extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Parsed full name extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parsed date of birth extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("DateOfBirth")]
+        [Newtonsoft.Json.JsonProperty("DateOfBirth")]
         public string DateOfBirth{ get; set; }
 
         /// <summary>
         /// Parsed gender extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Parsed expiry date extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("DateOfExpiration")]
+        [Newtonsoft.Json.JsonProperty("DateOfExpiration")]
         public string DateOfExpiration{ get; set; }
 
         /// <summary>
         /// Parsed issuing country extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("IssuingCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuingCountry")]
         public string IssuingCountry{ get; set; }
 
         /// <summary>
         /// Parsed country-region code extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// This field is deprecated and will always return an empty array. Usage is not recommended.
         /// </summary>
-        [JsonProperty("Warn")]
+        [Newtonsoft.Json.JsonProperty("Warn")]
         [System.Obsolete]
         public long?[] Warn{ get; set; }
 
         /// <summary>
         /// Base64-encoded identity photo
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// This field is deprecated and will always return "1". Usage is not recommended.
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         [System.Obsolete]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// Parsed MRZ line 1 raw sequence extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("CodeSet")]
+        [Newtonsoft.Json.JsonProperty("CodeSet")]
         public string CodeSet{ get; set; }
 
         /// <summary>
         /// Parsed MRZ line 2 raw sequence extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("CodeCrc")]
+        [Newtonsoft.Json.JsonProperty("CodeCrc")]
         public string CodeCrc{ get; set; }
 
         /// <summary>
         /// Parsed surname extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("Surname")]
+        [Newtonsoft.Json.JsonProperty("Surname")]
         public string Surname{ get; set; }
 
         /// <summary>
         /// Parsed given name extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("GivenName")]
+        [Newtonsoft.Json.JsonProperty("GivenName")]
         public string GivenName{ get; set; }
 
         /// <summary>
         /// Parsed document type extracted from the MRZ (Machine-Readable Zone) of passport
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Document content in the visual zone
         /// </summary>
-        [JsonProperty("PassportRecognizeInfos")]
+        [Newtonsoft.Json.JsonProperty("PassportRecognizeInfos")]
         public PassportRecognizeInfos PassportRecognizeInfos{ get; set; }
 
         /// <summary>
@@ -133,25 +131,25 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// -9108 Alarm for blurry certificate 
         /// -9109 This capability is not enabled. Please contact customer support to activate the alert service.
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// The number of cards detected in the input image.(Currently supported only in ap-bangkok region)
         /// </summary>
-        [JsonProperty("CardCount")]
+        [Newtonsoft.Json.JsonProperty("CardCount")]
         public long? CardCount{ get; set; }
 
         /// <summary>
         /// Whether the passport information is complete.
         /// </summary>
-        [JsonProperty("IsComplete")]
+        [Newtonsoft.Json.JsonProperty("IsComplete")]
         public bool? IsComplete{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

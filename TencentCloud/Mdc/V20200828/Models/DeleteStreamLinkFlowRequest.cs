@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamLinkFlowRequest : AbstractModel
+    public class DeleteStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Transport stream Id.</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
 

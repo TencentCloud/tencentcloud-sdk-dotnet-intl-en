@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfo : AbstractModel
+    public class TableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data table GUID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Guid")]
+        [Newtonsoft.Json.JsonProperty("Guid")]
         public string Guid{ get; set; }
 
         /// <summary>
         /// Data table name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Table description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Database name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Schema name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// Table type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
@@ -72,49 +70,49 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Technical metadata of the table.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TechnicalMetadata")]
+        [Newtonsoft.Json.JsonProperty("TechnicalMetadata")]
         public TechnicalMetadata TechnicalMetadata{ get; set; }
 
         /// <summary>
         /// Business metadata of the table.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BusinessMetadata")]
+        [Newtonsoft.Json.JsonProperty("BusinessMetadata")]
         public BusinessMetadata BusinessMetadata{ get; set; }
 
         /// <summary>
         /// Data catalog.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// Data source ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// Data source type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public string DatasourceType{ get; set; }
 
 

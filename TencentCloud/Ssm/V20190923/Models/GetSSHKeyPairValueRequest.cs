@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSSHKeyPairValueRequest : AbstractModel
+    public class GetSSHKeyPairValueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Secret name. This secret can only be of the SSH key pair secret type.
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
         /// </summary>
-        [JsonProperty("SSHKeyId")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyId")]
         public string SSHKeyId{ get; set; }
 
 

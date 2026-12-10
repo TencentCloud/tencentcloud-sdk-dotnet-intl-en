@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorNoticeRule : AbstractModel
+    public class MonitorNoticeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tencent Cloud observability platform notification template ID</p>
         /// </summary>
-        [JsonProperty("NoticeId")]
+        [Newtonsoft.Json.JsonProperty("NoticeId")]
         public string NoticeId{ get; set; }
 
         /// <summary>
         /// <p>ID of the Tencent Cloud observability platform content template. The default content template is used when empty.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContentTmplId")]
+        [Newtonsoft.Json.JsonProperty("ContentTmplId")]
         public string ContentTmplId{ get; set; }
 
         /// <summary>
         /// <p>Alarm level. 0: Warn; 1: Information; 2: Critical</p>
         /// </summary>
-        [JsonProperty("AlarmLevels")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevels")]
         public ulong?[] AlarmLevels{ get; set; }
 
 

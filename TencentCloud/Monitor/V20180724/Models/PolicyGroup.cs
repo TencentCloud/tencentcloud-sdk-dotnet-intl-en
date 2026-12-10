@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyGroup : AbstractModel
+    public class PolicyGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the alarm policy can be set to default.
         /// </summary>
-        [JsonProperty("CanSetDefault")]
+        [Newtonsoft.Json.JsonProperty("CanSetDefault")]
         public bool? CanSetDefault{ get; set; }
 
         /// <summary>
         /// Alarm policy group ID.
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public long? GroupID{ get; set; }
 
         /// <summary>
         /// Alarm policy group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// Whether the alarm policy is set to default.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// Whether the alarm policy is enabled.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// UIN of the last modifier.
         /// </summary>
-        [JsonProperty("LastEditUin")]
+        [Newtonsoft.Json.JsonProperty("LastEditUin")]
         public long? LastEditUin{ get; set; }
 
         /// <summary>
         /// Number of unshielded instances.
         /// </summary>
-        [JsonProperty("NoShieldedInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("NoShieldedInstanceCount")]
         public long? NoShieldedInstanceCount{ get; set; }
 
         /// <summary>
         /// Parent policy group ID.
         /// </summary>
-        [JsonProperty("ParentGroupID")]
+        [Newtonsoft.Json.JsonProperty("ParentGroupID")]
         public long? ParentGroupID{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// Alarm recipient information.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReceiverInfos")]
+        [Newtonsoft.Json.JsonProperty("ReceiverInfos")]
         public PolicyGroupReceiverInfo[] ReceiverInfos{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Modification time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// The total number of associated instances.
         /// </summary>
-        [JsonProperty("TotalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalInstanceCount")]
         public long? TotalInstanceCount{ get; set; }
 
         /// <summary>
         /// View.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// Whether the logical relationship between rules is AND.
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceData : AbstractModel
+    public class ModifyInstanceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU after configuration change
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Memory after configuration change
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Storage limit after configuration change
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// CPU before specification adjustment
         /// </summary>
-        [JsonProperty("OldCpu")]
+        [Newtonsoft.Json.JsonProperty("OldCpu")]
         public long? OldCpu{ get; set; }
 
         /// <summary>
         /// Memory before specification modification
         /// </summary>
-        [JsonProperty("OldMemory")]
+        [Newtonsoft.Json.JsonProperty("OldMemory")]
         public long? OldMemory{ get; set; }
 
         /// <summary>
         /// Storage limit before configuration change
         /// </summary>
-        [JsonProperty("OldStorageLimit")]
+        [Newtonsoft.Json.JsonProperty("OldStorageLimit")]
         public long? OldStorageLimit{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 1. common: universal type.
         /// 2. exclusive: dedicated.
         /// </summary>
-        [JsonProperty("OldDeviceType")]
+        [Newtonsoft.Json.JsonProperty("OldDeviceType")]
         public string OldDeviceType{ get; set; }
 
         /// <summary>
@@ -73,25 +71,25 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 1. common: universal type.
         /// 2. exclusive: dedicated.
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// Upgrade method. Switch after the upgrade is completed or switch during the maintenance window.
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// Number of libra nodes
         /// </summary>
-        [JsonProperty("LibraNodeCount")]
+        [Newtonsoft.Json.JsonProperty("LibraNodeCount")]
         public long? LibraNodeCount{ get; set; }
 
         /// <summary>
         /// Original libra node count
         /// </summary>
-        [JsonProperty("OldLibraNodeCount")]
+        [Newtonsoft.Json.JsonProperty("OldLibraNodeCount")]
         public long? OldLibraNodeCount{ get; set; }
 
 

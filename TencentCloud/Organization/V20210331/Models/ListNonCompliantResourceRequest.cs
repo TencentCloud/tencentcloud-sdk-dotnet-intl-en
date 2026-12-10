@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListNonCompliantResourceRequest : AbstractModel
+    public class ListNonCompliantResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Limit. Value range: 1–50.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// Member UIN.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public ulong? MemberUin{ get; set; }
 
         /// <summary>
         /// Token value obtained from the previous page response.
         /// If it is the first request, set to empty.
         /// </summary>
-        [JsonProperty("PaginationToken")]
+        [Newtonsoft.Json.JsonProperty("PaginationToken")]
         public string PaginationToken{ get; set; }
 
         /// <summary>
         /// Tag key.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
 

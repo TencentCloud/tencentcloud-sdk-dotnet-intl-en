@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiQualityControlResultInfo : AbstractModel
+    public class LiveStreamAiQualityControlResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content quality inspection result list.
         /// </summary>
-        [JsonProperty("QualityControlResults")]
+        [Newtonsoft.Json.JsonProperty("QualityControlResults")]
         [System.Obsolete]
         public QualityControlResult[] QualityControlResults{ get; set; }
 
         /// <summary>
         /// Format diagnostic result list.
         /// </summary>
-        [JsonProperty("DiagnoseResults")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseResults")]
         [System.Obsolete]
         public DiagnoseResult[] DiagnoseResults{ get; set; }
 
         /// <summary>
         /// Content quality inspection result list.
         /// </summary>
-        [JsonProperty("QualityControlResultSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlResultSet")]
         public QualityControlResult[] QualityControlResultSet{ get; set; }
 
         /// <summary>
         /// Format diagnostic result list.
         /// </summary>
-        [JsonProperty("DiagnoseResultSet")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseResultSet")]
         public DiagnoseResult[] DiagnoseResultSet{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterBaselineRiskPolicyListRequest : AbstractModel
+    public class DescribeClusterBaselineRiskPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Appid of the cluster's account, used to specify the account for querying baseline risk policies.</p>
         /// </summary>
-        [JsonProperty("ClusterAppid")]
+        [Newtonsoft.Json.JsonProperty("ClusterAppid")]
         public ulong? ClusterAppid{ get; set; }
 
         /// <summary>
         /// <p>Cluster CaMD5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// List of member IDs of the group account.
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

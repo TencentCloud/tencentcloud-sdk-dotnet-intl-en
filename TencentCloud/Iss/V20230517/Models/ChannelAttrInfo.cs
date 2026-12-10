@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelAttrInfo : AbstractModel
+    public class ChannelAttrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device ID to which the device channel belongs
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Device name of the device channel
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Device channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Device channel name
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
 

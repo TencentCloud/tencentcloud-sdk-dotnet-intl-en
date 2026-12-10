@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SliceStorageParams : AbstractModel
+    public class SliceStorageParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information about Tencent COS and third-party cloud storage accounts.
         /// </summary>
-        [JsonProperty("CloudSliceStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudSliceStorage")]
         public CloudSliceStorage CloudSliceStorage{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrtcUsage : AbstractModel
+    public class TrtcUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time point in the format of `YYYY-MM-DD HH:mm:ss`. If more than one day is queried, `HH:mm:ss` is `00:00:00`.
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
         /// The usage (minutes). Each element of this parameter corresponds to an element of `UsageKey` in the order they are listed.
         /// </summary>
-        [JsonProperty("UsageValue")]
+        [Newtonsoft.Json.JsonProperty("UsageValue")]
         public float?[] UsageValue{ get; set; }
 
 

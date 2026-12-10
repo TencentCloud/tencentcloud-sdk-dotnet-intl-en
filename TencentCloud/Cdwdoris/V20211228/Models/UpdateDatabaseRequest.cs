@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDatabaseRequest : AbstractModel
+    public class UpdateDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The database name to be modified
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Modify the operation type, such as SET_QUOTA, RENAME, SET_REPLICA_QUOTA, and SET_PROPERTIES. Modify the operation type, such as SET_QUOTA, RENAME, SET_REPLICA_QUOTA, and SET_PROPERTIES.
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// InstanceId
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Quota value, which is used to set the quota of data volume or replicas.
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public string Quota{ get; set; }
 
         /// <summary>
         /// New database name, used for renaming operation.
         /// </summary>
-        [JsonProperty("NewDbName")]
+        [Newtonsoft.Json.JsonProperty("NewDbName")]
         public string NewDbName{ get; set; }
 
         /// <summary>
         /// Attribute key-value pair to be set
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public PropertiesMap[] Properties{ get; set; }
 
         /// <summary>
         /// Use the user who has corresponding permissions for operations. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password corresponding to the user. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// The name of the catalog, if left unspecified, defaults to "internal".
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
 

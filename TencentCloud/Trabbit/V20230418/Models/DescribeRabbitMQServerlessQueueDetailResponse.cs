@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessQueueDetailResponse : AbstractModel
+    public class DescribeRabbitMQServerlessQueueDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost parameter.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Specifies the queue type. the valid values are classic or quorum.
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
         /// Number of online consumers.
         /// </summary>
-        [JsonProperty("Consumers")]
+        [Newtonsoft.Json.JsonProperty("Consumers")]
         public long? Consumers{ get; set; }
 
         /// <summary>
         /// Durable flag.
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// Automatic cleanup.
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// MessageTTL parameter, dedicated for classic type.
         /// </summary>
-        [JsonProperty("MessageTTL")]
+        [Newtonsoft.Json.JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
         /// AutoExpire parameter.
         /// </summary>
-        [JsonProperty("AutoExpire")]
+        [Newtonsoft.Json.JsonProperty("AutoExpire")]
         public long? AutoExpire{ get; set; }
 
         /// <summary>
         /// MaxLength parameter.
         /// </summary>
-        [JsonProperty("MaxLength")]
+        [Newtonsoft.Json.JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
         /// MaxLengthBytes parameter.
         /// </summary>
-        [JsonProperty("MaxLengthBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxLengthBytes")]
         public long? MaxLengthBytes{ get; set; }
 
         /// <summary>
         /// DeliveryLimit parameter. specifies the parameter dedicated to the quorum type.
         /// </summary>
-        [JsonProperty("DeliveryLimit")]
+        [Newtonsoft.Json.JsonProperty("DeliveryLimit")]
         public long? DeliveryLimit{ get; set; }
 
         /// <summary>
         /// OverflowBehaviour parameter specifies a value of drop-head, reject-publish, or reject-publish-dlx.
         /// </summary>
-        [JsonProperty("OverflowBehaviour")]
+        [Newtonsoft.Json.JsonProperty("OverflowBehaviour")]
         public string OverflowBehaviour{ get; set; }
 
         /// <summary>
         /// DeadLetterExchange parameter.
         /// </summary>
-        [JsonProperty("DeadLetterExchange")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
         /// The DeadLetterRoutingKey parameter.
         /// </summary>
-        [JsonProperty("DeadLetterRoutingKey")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
         /// <summary>
         /// SingleActiveConsumer parameter.
         /// </summary>
-        [JsonProperty("SingleActiveConsumer")]
+        [Newtonsoft.Json.JsonProperty("SingleActiveConsumer")]
         public bool? SingleActiveConsumer{ get; set; }
 
         /// <summary>
         /// MaximumPriority parameter. specifies that it is dedicated for the classic type.
         /// </summary>
-        [JsonProperty("MaximumPriority")]
+        [Newtonsoft.Json.JsonProperty("MaximumPriority")]
         public long? MaximumPriority{ get; set; }
 
         /// <summary>
         /// LazyMode parameter, dedicated for classic type.
         /// </summary>
-        [JsonProperty("LazyMode")]
+        [Newtonsoft.Json.JsonProperty("LazyMode")]
         public bool? LazyMode{ get; set; }
 
         /// <summary>
         /// MasterLocator parameter, dedicated for classic type.
         /// </summary>
-        [JsonProperty("MasterLocator")]
+        [Newtonsoft.Json.JsonProperty("MasterLocator")]
         public string MasterLocator{ get; set; }
 
         /// <summary>
         /// MaxInMemoryLength parameter, dedicated for quorum type.
         /// </summary>
-        [JsonProperty("MaxInMemoryLength")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryLength")]
         public long? MaxInMemoryLength{ get; set; }
 
         /// <summary>
         /// The MaxInMemoryBytes parameter is dedicated to the quorum type.
         /// </summary>
-        [JsonProperty("MaxInMemoryBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryBytes")]
         public long? MaxInMemoryBytes{ get; set; }
 
         /// <summary>
         /// Create timestamp, in seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Node.
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// Arbitration queue dead letter consistency policy.
         /// </summary>
-        [JsonProperty("DeadLetterStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterStrategy")]
         public string DeadLetterStrategy{ get; set; }
 
         /// <summary>
         /// Leadership election policy for arbitration queue.
         /// </summary>
-        [JsonProperty("QueueLeaderLocator")]
+        [Newtonsoft.Json.JsonProperty("QueueLeaderLocator")]
         public string QueueLeaderLocator{ get; set; }
 
         /// <summary>
         /// Specifies the initial replica group size of the arbitration queue.
         /// </summary>
-        [JsonProperty("QuorumInitialGroupSize")]
+        [Newtonsoft.Json.JsonProperty("QuorumInitialGroupSize")]
         public long? QuorumInitialGroupSize{ get; set; }
 
         /// <summary>
         /// Whether it is an exclusive queue.
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public bool? Exclusive{ get; set; }
 
         /// <summary>
         /// The name of the policy that takes effect.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Additional parameters key-value.
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

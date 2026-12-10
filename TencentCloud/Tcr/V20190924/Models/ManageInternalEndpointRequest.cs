@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageInternalEndpointRequest : AbstractModel
+    public class ManageInternalEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Create/Delete
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// ID of the VPC to be connected to
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// ID of the subnet to be connected to
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// ID of the requested region, which is used as the region of the replica instance
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Name of the requested region, which is used as the region of the replica instance
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeResourceSpec : AbstractModel
+    public class NodeResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specifications type, such as S2.MEDIUM8.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>System disk. The number of system disks does not exceed 1.</p>
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskSpecInfo[] SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>List of tags to be bound.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Cloud data disk. The total number of cloud data disks does not exceed 15.</p>
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public DiskSpecInfo[] DataDisk{ get; set; }
 
         /// <summary>
         /// <p>Local data disk.</p>
         /// </summary>
-        [JsonProperty("LocalDataDisk")]
+        [Newtonsoft.Json.JsonProperty("LocalDataDisk")]
         public DiskSpecInfo[] LocalDataDisk{ get; set; }
 
         /// <summary>
         /// <p>Node configuration information. Currently provided only for the Terraform platform to validate parameters.</p>
         /// </summary>
-        [JsonProperty("SoftwareConfig")]
+        [Newtonsoft.Json.JsonProperty("SoftwareConfig")]
         public ServiceDeploy[] SoftwareConfig{ get; set; }
 
         /// <summary>
         /// <p>Custom hostname.</p>
         /// </summary>
-        [JsonProperty("CustomNodeName")]
+        [Newtonsoft.Json.JsonProperty("CustomNodeName")]
         public string CustomNodeName{ get; set; }
 
 

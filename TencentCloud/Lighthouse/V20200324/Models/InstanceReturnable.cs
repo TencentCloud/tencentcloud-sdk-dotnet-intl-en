@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceReturnable : AbstractModel
+    public class InstanceReturnable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether the instance can be returned.
         /// </summary>
-        [JsonProperty("IsReturnable")]
+        [Newtonsoft.Json.JsonProperty("IsReturnable")]
         public bool? IsReturnable{ get; set; }
 
         /// <summary>
         /// Error code of instance return failure.
         /// </summary>
-        [JsonProperty("ReturnFailCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailCode")]
         public long? ReturnFailCode{ get; set; }
 
         /// <summary>
         /// Error message of instance return failure.
         /// </summary>
-        [JsonProperty("ReturnFailMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailMessage")]
         public string ReturnFailMessage{ get; set; }
 
 

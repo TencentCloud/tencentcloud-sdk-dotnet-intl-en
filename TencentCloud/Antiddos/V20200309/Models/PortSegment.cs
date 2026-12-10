@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortSegment : AbstractModel
+    public class PortSegment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start port. Value range: 1–65535.
         /// </summary>
-        [JsonProperty("BeginPort")]
+        [Newtonsoft.Json.JsonProperty("BeginPort")]
         public ulong? BeginPort{ get; set; }
 
         /// <summary>
         /// End port. The value should be in the range 1–65535 and cannot be less than that of the start port.
         /// </summary>
-        [JsonProperty("EndPort")]
+        [Newtonsoft.Json.JsonProperty("EndPort")]
         public ulong? EndPort{ get; set; }
 
 

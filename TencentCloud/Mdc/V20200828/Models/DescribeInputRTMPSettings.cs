@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInputRTMPSettings : AbstractModel
+    public class DescribeInputRTMPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RTMP push path.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// RTMP push StreamKey.
         /// RTMP push URL splicing rule: rtmp://Ip:1935/AppName/StreamKey
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

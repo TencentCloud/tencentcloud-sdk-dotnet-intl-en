@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodePoolRuntime : AbstractModel
+    public class NodePoolRuntime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// Runtime type
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuntimeType")]
+        [Newtonsoft.Json.JsonProperty("RuntimeType")]
         public string RuntimeType{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NodePoolName")]
+        [Newtonsoft.Json.JsonProperty("NodePoolName")]
         public string NodePoolName{ get; set; }
 
 

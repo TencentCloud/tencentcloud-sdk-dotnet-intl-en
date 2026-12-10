@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsImportInfo : AbstractModel
+    public class EsImportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 1. Import history data
         /// 2. Import real-time data
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Start time. Unit: unix second-level timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End time. Unit: unix second-level timestamp.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Import mode is 2. Required for importing real-time data.
         /// </summary>
-        [JsonProperty("MaxDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxDelay")]
         public ulong? MaxDelay{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Import mode is 2. Required for importing real-time data.
         /// </summary>
-        [JsonProperty("CheckInterval")]
+        [Newtonsoft.Json.JsonProperty("CheckInterval")]
         public ulong? CheckInterval{ get; set; }
 
 

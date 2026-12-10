@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunInstancesForNode : AbstractModel
+    public class RunInstancesForNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node role. Values: MASTER_ETCD, WORKER. You only need to specify MASTER_ETCD when creating a self-deployed cluster (INDEPENDENT_CLUSTER).
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// Pass-through parameter for CVM creation in the format of a JSON string. For more information, see the API for [creating a CVM instance](https://intl.cloud.tencent.com/document/product/213/15730?from_cn_redirect=1). Pass any parameter other than common parameters. ImageId will be replaced with the image corresponding to the TKE cluster operating system.
         /// </summary>
-        [JsonProperty("RunInstancesPara")]
+        [Newtonsoft.Json.JsonProperty("RunInstancesPara")]
         public string[] RunInstancesPara{ get; set; }
 
         /// <summary>
         /// An advanced node setting. This parameter overrides the InstanceAdvancedSettings item set at the cluster level and corresponds to RunInstancesPara in a one-to-one sequential manner (currently valid for the ExtraArgs node custom parameter only).
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettingsOverrides")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettingsOverrides")]
         public InstanceAdvancedSettings[] InstanceAdvancedSettingsOverrides{ get; set; }
 
 

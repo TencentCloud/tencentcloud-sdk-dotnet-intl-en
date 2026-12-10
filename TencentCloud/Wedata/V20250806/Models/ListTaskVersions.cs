@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTaskVersions : AbstractModel
+    public class ListTaskVersions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record list	
         /// 	
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public TaskVersion[] Items{ get; set; }
 
         /// <summary>
         /// Total number of records that meet the query condition.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Total number of pages that meet the query condition.
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public ulong? TotalPageNumber{ get; set; }
 
         /// <summary>
         /// Number of records on current page.
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public ulong? PageCount{ get; set; }
 
         /// <summary>
         /// Specifies the number of entries in the current request data page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Specifies the data page number of the current request.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
 

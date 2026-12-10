@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceInfo : AbstractModel
+    public class SourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Microservice engine integration IP address information
         /// </summary>
-        [JsonProperty("Addresses")]
+        [Newtonsoft.Json.JsonProperty("Addresses")]
         public string[] Addresses{ get; set; }
 
         /// <summary>
         /// VPC information of the microservice engine
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public SourceInstanceVpcInfo VpcInfo{ get; set; }
 
         /// <summary>
         /// Microservice engine authentication information
         /// </summary>
-        [JsonProperty("Auth")]
+        [Newtonsoft.Json.JsonProperty("Auth")]
         public SourceInstanceAuth Auth{ get; set; }
 
 

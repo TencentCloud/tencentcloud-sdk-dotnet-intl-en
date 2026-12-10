@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupStorageLocationsRequest : AbstractModel
+    public class DescribeBackupStorageLocationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Names of repositories. If it’s not specified, all storage repository names in the current region are returned.
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
 

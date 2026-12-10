@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomRuleRequest : AbstractModel
+    public class DeleteCustomRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Deleted domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Deleted rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Version of WAF. clb-waf indicates CLB WAF; sparta-waf indicates SaaS WAF. sparta-waf by default.
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// List of rules to be deleted in batches
         /// </summary>
-        [JsonProperty("DomainRuleIdList")]
+        [Newtonsoft.Json.JsonProperty("DomainRuleIdList")]
         public DomainRuleId[] DomainRuleIdList{ get; set; }
 
 

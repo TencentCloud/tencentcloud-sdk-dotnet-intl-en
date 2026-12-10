@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MNPI18NSyncDto : AbstractModel
+    public class MNPI18NSyncDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Language type. Valid values: en-US: English; zh-CN: Simplified Chinese; zh-Hant: Traditional Chinese; fr-FR: French; ar-SA: Arabic; id-ID: Indonesian; vi-VN: Vietnamese.
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
         /// <summary>
         /// <p>Whether this is the default language. Valid values: 0: No; 1: Yes. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>Mini program name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini program introduction.</p>
         /// </summary>
-        [JsonProperty("MNPIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPIntro")]
         public string MNPIntro{ get; set; }
 
 

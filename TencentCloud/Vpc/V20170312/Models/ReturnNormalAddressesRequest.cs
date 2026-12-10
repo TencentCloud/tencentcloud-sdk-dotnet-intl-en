@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReturnNormalAddressesRequest : AbstractModel
+    public class ReturnNormalAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EIP addresses. Example: 101.35.139.183
         /// </summary>
-        [JsonProperty("AddressIps")]
+        [Newtonsoft.Json.JsonProperty("AddressIps")]
         public string[] AddressIps{ get; set; }
 
 

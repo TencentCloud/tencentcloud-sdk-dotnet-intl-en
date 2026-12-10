@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceDataReservedSpaceRequest : AbstractModel
+    public class ModifyInstanceDataReservedSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Target reserved space size to modify</p><p>Unit: GB</p>
         /// </summary>
-        [JsonProperty("ReservedSpaceGB")]
+        [Newtonsoft.Json.JsonProperty("ReservedSpaceGB")]
         public float? ReservedSpaceGB{ get; set; }
 
 

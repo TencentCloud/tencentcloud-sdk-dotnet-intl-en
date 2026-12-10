@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportData : AbstractModel
+    public class ReportData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID/domain name ID.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Project name/domain name.
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Total traffic/max bandwidth in bytes and bps, respectively.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// Percentage of individual resource out of all resources.
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
         /// <summary>
         /// Total billable traffic/max billable bandwidth in bytes and bps, respectively.
         /// </summary>
-        [JsonProperty("BillingValue")]
+        [Newtonsoft.Json.JsonProperty("BillingValue")]
         public long? BillingValue{ get; set; }
 
         /// <summary>
         /// Percentage of billable amount out of total amount.
         /// </summary>
-        [JsonProperty("BillingPercentage")]
+        [Newtonsoft.Json.JsonProperty("BillingPercentage")]
         public float? BillingPercentage{ get; set; }
 
 

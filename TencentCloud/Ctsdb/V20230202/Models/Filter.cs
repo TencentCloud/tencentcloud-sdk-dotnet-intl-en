@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ctsdb.V20230202.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter parameter.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Filter expression.
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// Value involved in filtering.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeL4RulesErrHealthResponse : AbstractModel
+    public class DescribeL4RulesErrHealthResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of exceptional rules
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// Exceptional rule list. Returned value description: `Key` is the rule ID, while `Value` is the exceptional IP. Multiple IPs are separated by ","
         /// </summary>
-        [JsonProperty("ErrHealths")]
+        [Newtonsoft.Json.JsonProperty("ErrHealths")]
         public KeyValue[] ErrHealths{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// Exception message for health check in the format of `"SourceIp:1.1.1.1|SourcePort:1234|AbnormalStatTime:1570689065|AbnormalReason:connection time out|Interval:20|CheckNum:6|FailNum:6"`. Multiple error messages for the source IP should be separated by `,`,
         /// SourceIp: real server IP, SourcePort: real server port, AbnormalStatTime: exception time, AbnormalReason: cause of exception, Interval: check frequency, CheckNum: number of checks, FailNum: number of failures;
         /// </summary>
-        [JsonProperty("ExtErrHealths")]
+        [Newtonsoft.Json.JsonProperty("ExtErrHealths")]
         public KeyValueRecord[] ExtErrHealths{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

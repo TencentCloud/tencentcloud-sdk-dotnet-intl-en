@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckEdgeClusterCIDRRequest : AbstractModel
+    public class CheckEdgeClusterCIDRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Cluster Pod CIDR block
         /// </summary>
-        [JsonProperty("PodCIDR")]
+        [Newtonsoft.Json.JsonProperty("PodCIDR")]
         public string PodCIDR{ get; set; }
 
         /// <summary>
         /// Cluster service CIDR block
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
 

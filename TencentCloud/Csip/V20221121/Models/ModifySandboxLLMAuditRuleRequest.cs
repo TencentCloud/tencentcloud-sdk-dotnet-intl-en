@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySandboxLLMAuditRuleRequest : AbstractModel
+    public class ModifySandboxLLMAuditRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Input parameter limit: length 1-128
         /// Default value: no modification if not passed
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -48,21 +46,21 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CRITICAL: Critical
         /// Default value: no modification if not passed
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Referenced LLM audit system rule ID list (string)
         /// Input parameter limit: if not passed, it means no modification; if passed, it overwrites all values, length 1-1000; each element length 1-128.
         /// </summary>
-        [JsonProperty("SystemRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleIDList")]
         public string[] SystemRuleIDList{ get; set; }
 
         /// <summary>
         /// Effective scope
         /// Default value: no modification if not passed
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// MONITOR: Alarm
         /// Default value: no modification if not passed
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OFF: disabled.
         /// Default value: no modification if not passed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

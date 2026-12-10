@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInfoItem : AbstractModel
+    public class ClusterInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster version
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// Cluster OS
         /// </summary>
-        [JsonProperty("ClusterOs")]
+        [Newtonsoft.Json.JsonProperty("ClusterOs")]
         public string ClusterOs{ get; set; }
 
         /// <summary>
         /// Cluster type
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Number of nodes in the cluster
         /// </summary>
-        [JsonProperty("ClusterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterNodeNum")]
         public ulong? ClusterNodeNum{ get; set; }
 
         /// <summary>
         /// Cluster region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -72,85 +70,85 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// Unprotected
         /// Partially defended
         /// </summary>
-        [JsonProperty("DefenderStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenderStatus")]
         public string DefenderStatus{ get; set; }
 
         /// <summary>
         /// Cluster status
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// Cluster operation sub-status.
         /// </summary>
-        [JsonProperty("ClusterSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterSubStatus")]
         public string ClusterSubStatus{ get; set; }
 
         /// <summary>
         /// Cluster check mode. Valid values: `Cluster_Normal`, `Cluster_Actived`.
         /// </summary>
-        [JsonProperty("ClusterCheckMode")]
+        [Newtonsoft.Json.JsonProperty("ClusterCheckMode")]
         public string ClusterCheckMode{ get; set; }
 
         /// <summary>
         /// Whether automatic and regular check is enabled
         /// </summary>
-        [JsonProperty("ClusterAutoCheck")]
+        [Newtonsoft.Json.JsonProperty("ClusterAutoCheck")]
         public bool? ClusterAutoCheck{ get; set; }
 
         /// <summary>
         /// Cause of the failure to deploy the defender. When it is `UserDaemonSetNotReady`, `UnreadyNodeNum` is changed to "The defenders on N nodes are ready". If it is another value, the error message is directly displayed.
         /// </summary>
-        [JsonProperty("DefenderErrorReason")]
+        [Newtonsoft.Json.JsonProperty("DefenderErrorReason")]
         public string DefenderErrorReason{ get; set; }
 
         /// <summary>
         /// Number of nodes where the defender is not ready
         /// </summary>
-        [JsonProperty("UnreadyNodeNum")]
+        [Newtonsoft.Json.JsonProperty("UnreadyNodeNum")]
         public ulong? UnreadyNodeNum{ get; set; }
 
         /// <summary>
         /// Number of critical check items
         /// </summary>
-        [JsonProperty("SeriousRiskCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousRiskCount")]
         public long? SeriousRiskCount{ get; set; }
 
         /// <summary>
         /// Number of high-risk check items
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public long? HighRiskCount{ get; set; }
 
         /// <summary>
         /// Number of medium-risk check items
         /// </summary>
-        [JsonProperty("MiddleRiskCount")]
+        [Newtonsoft.Json.JsonProperty("MiddleRiskCount")]
         public long? MiddleRiskCount{ get; set; }
 
         /// <summary>
         /// Number of prompt-risk check items
         /// </summary>
-        [JsonProperty("HintRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HintRiskCount")]
         public long? HintRiskCount{ get; set; }
 
         /// <summary>
         /// Check failure cause
         /// </summary>
-        [JsonProperty("CheckFailReason")]
+        [Newtonsoft.Json.JsonProperty("CheckFailReason")]
         public string CheckFailReason{ get; set; }
 
         /// <summary>
         /// Check status. Valid values: `Task_Running`, `NoRisk`, `HasRisk`, `Uncheck`, `Task_Error`.
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// Task creation time and check time
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
@@ -164,74 +162,74 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ACCESSING: installing
         /// Uninstalling: AccessedUninstalling
         /// </summary>
-        [JsonProperty("AccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedStatus")]
         public string AccessedStatus{ get; set; }
 
         /// <summary>
         /// Reason for Access Failure
         /// </summary>
-        [JsonProperty("AccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedSubStatus")]
         public string AccessedSubStatus{ get; set; }
 
         /// <summary>
         /// Access/Uninstallation failure reason.
         /// </summary>
-        [JsonProperty("AccessedErrorReason")]
+        [Newtonsoft.Json.JsonProperty("AccessedErrorReason")]
         public string AccessedErrorReason{ get; set; }
 
         /// <summary>
         /// Total number of nodes
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// Offline Node Count
         /// </summary>
-        [JsonProperty("OffLineNodeCount")]
+        [Newtonsoft.Json.JsonProperty("OffLineNodeCount")]
         public ulong? OffLineNodeCount{ get; set; }
 
         /// <summary>
         /// Number of Nodes Without Agent Installed
         /// </summary>
-        [JsonProperty("UnInstallAgentNodeCount")]
+        [Newtonsoft.Json.JsonProperty("UnInstallAgentNodeCount")]
         public ulong? UnInstallAgentNodeCount{ get; set; }
 
         /// <summary>
         /// Number of billing cores (elastic billing cores + regular billing cores).
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MasterAddresses")]
+        [Newtonsoft.Json.JsonProperty("MasterAddresses")]
         public string[] MasterAddresses{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// Cluster audit switch status:
         /// Closed / Closing / CloseFailed / Opened / Opening / OpenFailed
         /// </summary>
-        [JsonProperty("ClusterAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditStatus")]
         public string ClusterAuditStatus{ get; set; }
 
         /// <summary>
         /// Information on the failure to enable/disable cluster audit.
         /// </summary>
-        [JsonProperty("ClusterAuditFailedInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditFailedInfo")]
         public string ClusterAuditFailedInfo{ get; set; }
 
         /// <summary>
         /// Owner name.
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
 

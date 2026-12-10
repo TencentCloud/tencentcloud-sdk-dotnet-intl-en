@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysePayModeDetail : AbstractModel
+    public class AnalysePayModeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing mode code
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Billing mode Name
         /// </summary>
-        [JsonProperty("PayModeName")]
+        [Newtonsoft.Json.JsonProperty("PayModeName")]
         public string PayModeName{ get; set; }
 
 

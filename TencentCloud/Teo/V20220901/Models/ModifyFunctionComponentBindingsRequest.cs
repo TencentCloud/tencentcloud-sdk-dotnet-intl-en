@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFunctionComponentBindingsRequest : AbstractModel
+    public class ModifyFunctionComponentBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Function ID.
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>unbind: Unbind a component;</li>
         /// <li>rebind: Reset the binding relationship. Clear all existing bindings and set to the passed-in bound list. If an empty list is passed in, all bindings are cleared.</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// List of bound function components to manipulate. If Operation is rebind and an empty list is imported, it means clearing all bindings.
         /// </summary>
-        [JsonProperty("FunctionComponentBindings")]
+        [Newtonsoft.Json.JsonProperty("FunctionComponentBindings")]
         public FunctionComponentBinding[] FunctionComponentBindings{ get; set; }
 
 

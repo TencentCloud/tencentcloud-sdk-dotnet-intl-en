@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportKeyPairRequest : AbstractModel
+    public class ImportKeyPairRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key pair name, which can contain up to 25 digits, letters, and underscores.
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// Public key content of the key pair, which is in the OpenSSH RSA format.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
 

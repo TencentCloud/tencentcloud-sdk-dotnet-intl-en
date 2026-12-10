@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupProIspDataInfo : AbstractModel
+    public class GroupProIspDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// District.
         /// </summary>
-        [JsonProperty("ProvinceName")]
+        [Newtonsoft.Json.JsonProperty("ProvinceName")]
         public string ProvinceName{ get; set; }
 
         /// <summary>
         /// ISP.
         /// </summary>
-        [JsonProperty("IspName")]
+        [Newtonsoft.Json.JsonProperty("IspName")]
         public string IspName{ get; set; }
 
         /// <summary>
         /// Detailed data at the minute level.
         /// </summary>
-        [JsonProperty("DetailInfoList")]
+        [Newtonsoft.Json.JsonProperty("DetailInfoList")]
         public CdnPlayStatData[] DetailInfoList{ get; set; }
 
 

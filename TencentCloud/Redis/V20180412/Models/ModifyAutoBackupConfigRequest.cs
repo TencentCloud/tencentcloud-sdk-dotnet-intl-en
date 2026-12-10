@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoBackupConfigRequest : AbstractModel
+    public class ModifyAutoBackupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specifies the instance ID. Example: crs-xjhsdj****. Log in to the <a href="https://console.cloud.tencent.com/redis">Redis console</a> and copy the instance ID in the instance list.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Set the automatic backup cycle. It can be set to Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, or Sunday. This parameter cannot be modified for the moment.</p>
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public string[] WeekDays{ get; set; }
 
         /// <summary>
         /// <p>Backup time period. It can be set to every full hour. Format: 00:00-01:00, 01:00-02:00...... 23:00-00:00.</p>
         /// </summary>
-        [JsonProperty("TimePeriod")]
+        [Newtonsoft.Json.JsonProperty("TimePeriod")]
         public string TimePeriod{ get; set; }
 
         /// <summary>
         /// <p>Automatic backup type. Currently, it can only be configured as: 1, scheduled backup.</p>
         /// </summary>
-        [JsonProperty("AutoBackupType")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupType")]
         public long? AutoBackupType{ get; set; }
 
         /// <summary>
         /// <p>Number of days to save full backup files. Only support setting to 7, unit: days. For a longer period, please <a href="https://console.cloud.tencent.com/workorder/category">submit a ticket</a> to apply.</p>
         /// </summary>
-        [JsonProperty("BackupStorageDays")]
+        [Newtonsoft.Json.JsonProperty("BackupStorageDays")]
         public long? BackupStorageDays{ get; set; }
 
 

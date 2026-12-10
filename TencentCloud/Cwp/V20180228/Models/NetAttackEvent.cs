@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetAttackEvent : AbstractModel
+    public class NetAttackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Client ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Target port
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// Source IP
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// Source location
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Attack time
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// Host Additional Information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Attack Status: 0: Attack Attempt 1: Confirmed Attack (Successful Attack).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Processing Status: 0 Pending, 1 Processed, 2 Allowlisted, 3 Ignored, 4 Deleted, 5: Defense Enabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Whether vulnerabilities support defense. 0: No 1: Yes
         /// </summary>
-        [JsonProperty("VulSupportDefense")]
+        [Newtonsoft.Json.JsonProperty("VulSupportDefense")]
         public ulong? VulSupportDefense{ get; set; }
 
         /// <summary>
         /// Whether to enable vulnerability defense: 0 - No, 1 - Yes
         /// </summary>
-        [JsonProperty("VulDefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("VulDefenceStatus")]
         public ulong? VulDefenceStatus{ get; set; }
 
         /// <summary>
         /// Machine payment version, 0 Basic version, 1 Pro edition, 2 Flagship edition, 3 Lightweight edition
         /// </summary>
-        [JsonProperty("PayVersion")]
+        [Newtonsoft.Json.JsonProperty("PayVersion")]
         public ulong? PayVersion{ get; set; }
 
         /// <summary>
         /// cvm uuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Attacks
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Whether to add new hosts today
         /// </summary>
-        [JsonProperty("New")]
+        [Newtonsoft.Json.JsonProperty("New")]
         public bool? New{ get; set; }
 
         /// <summary>
         /// Whether application protection is enabled. 0: disabled, 1: enabled
         /// </summary>
-        [JsonProperty("RaspOpen")]
+        [Newtonsoft.Json.JsonProperty("RaspOpen")]
         public long? RaspOpen{ get; set; }
 
         /// <summary>
         /// ip analysis
         /// </summary>
-        [JsonProperty("IPAnalyse")]
+        [Newtonsoft.Json.JsonProperty("IPAnalyse")]
         public IPAnalyse IPAnalyse{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAigcApiTokenRequest : AbstractModel
+    public class DeleteAigcApiTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>ID of the VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Token of the API
         /// </summary>
-        [JsonProperty("ApiToken")]
+        [Newtonsoft.Json.JsonProperty("ApiToken")]
         public string ApiToken{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vm.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageResultResult : AbstractModel
+    public class ImageResultResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is used to return the maliciousness scenario in the detection result. Returned values: **Normal**: normal; **Porn**: pornographic; **Abuse**: abusive; **AppLogo**: advertising logo; **Custom**: custom type of non-compliant content and other offensive, unsafe, or inappropriate types of content.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// This parameter indicates whether the moderated content hit a maliciousness tag. Valid values: 0 (**no**), 1 (**yes**).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
@@ -43,49 +41,49 @@ namespace TencentCloud.Vm.V20201229.Models
         /// Returned values: **Block**, **Review**, **Pass**.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// This field is used to return the maliciousness tag in the detection result.<br>Returned values: **Normal**: normal; **Porn**: pornographic; **Abuse**: abusive; **Ad**: advertising; **Custom**: custom type of non-compliant content and other offensive, unsafe, or inappropriate types of content.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// This field is used to return the detection result for a subtag under the maliciousness tag, such as *Porn-SexBehavior*.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// This field is used to return the confidence under the current tag. Value range: 0 (**the lowest confidence**)–100 (**the highest confidence**), where a higher value indicates that the text is more likely to fall into the category of the current returned tag; for example, *Porn-SexBehavior 99* indicates that the text is highly likely to fall into the category of content involving sexual behaviors.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// This field is used to return the list of specific object names hit by the moderated image in a sensitive scenario.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// This field is used to return the OCR result of an image. OCR can recognize text of **up to 5,000 bytes**.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// This field is used to return other detailed information of the image moderation sub-result, such as text position and custom library. For the detailed returned content, see the description of the `ImageResultsResultDetail` data structure.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public ImageResultsResultDetail[] Details{ get; set; }
 
 

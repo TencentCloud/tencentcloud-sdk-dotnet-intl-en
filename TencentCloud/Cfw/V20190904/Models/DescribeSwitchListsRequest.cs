@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSwitchListsRequest : AbstractModel
+    public class DescribeSwitchListsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Firewall status. 0: disabled; 1: enabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Asset type, e.g. CVM/NAT/VPN/CLB/others
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Region, e.g. Shanghai, Chongqing, Guangzhou, etc.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Search value, e.g. "{"common":"106.54.189.45"}"
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
         /// <summary>
         /// Number of entries. Default: 10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Sort order. desc: descending; asc: ascending
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting field. PortTimes (number of risky ports)
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

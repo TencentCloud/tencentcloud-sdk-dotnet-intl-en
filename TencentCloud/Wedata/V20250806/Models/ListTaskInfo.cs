@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTaskInfo : AbstractModel
+    public class ListTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task Array
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public TaskBaseAttribute[] Items{ get; set; }
 
         /// <summary>
         /// Current request data page number.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of entries in the current request.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Total number of data entries that meet the query condition.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Total number of pages that meet the query condition.
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public ulong? TotalPageNumber{ get; set; }
 
 

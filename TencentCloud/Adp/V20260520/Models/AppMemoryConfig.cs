@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppMemoryConfig : AbstractModel
+    public class AppMemoryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable long-term memory
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Long memory duration
         /// </summary>
-        [JsonProperty("LongMemoryDay")]
+        [Newtonsoft.Json.JsonProperty("LongMemoryDay")]
         public ulong? LongMemoryDay{ get; set; }
 
         /// <summary>
         /// Model configuration
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ModelDetailInfo Model{ get; set; }
 
         /// <summary>
         /// prompt content
         /// </summary>
-        [JsonProperty("PromptContent")]
+        [Newtonsoft.Json.JsonProperty("PromptContent")]
         public string PromptContent{ get; set; }
 
         /// <summary>
         /// Prompt word mode. Enumeration value: 1: custom
         /// </summary>
-        [JsonProperty("PromptMode")]
+        [Newtonsoft.Json.JsonProperty("PromptMode")]
         public long? PromptMode{ get; set; }
 
 

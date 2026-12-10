@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter field name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Filter field values.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// Whether to enable reverse query.
         /// </summary>
-        [JsonProperty("Negative")]
+        [Newtonsoft.Json.JsonProperty("Negative")]
         public bool? Negative{ get; set; }
 
         /// <summary>
         /// Whether to enable fuzzy matching.
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

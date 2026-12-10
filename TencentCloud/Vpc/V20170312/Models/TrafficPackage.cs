@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPackage : AbstractModel
+    public class TrafficPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique traffic package ID
         /// </summary>
-        [JsonProperty("TrafficPackageId")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageId")]
         public string TrafficPackageId{ get; set; }
 
         /// <summary>
         /// Traffic package name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TrafficPackageName")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageName")]
         public string TrafficPackageName{ get; set; }
 
         /// <summary>
         /// Traffic package size in GB
         /// </summary>
-        [JsonProperty("TotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalAmount")]
         public float? TotalAmount{ get; set; }
 
         /// <summary>
         /// Traffic package balance in GB
         /// </summary>
-        [JsonProperty("RemainingAmount")]
+        [Newtonsoft.Json.JsonProperty("RemainingAmount")]
         public float? RemainingAmount{ get; set; }
 
         /// <summary>
         /// Traffic package status. Valid values: `AVAILABLE`, `EXPIRED`, `EXHAUSTED`, `REFUNDED`, `DELETED`
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Traffic package creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Traffic package expiration time
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// Used traffic in GB
         /// </summary>
-        [JsonProperty("UsedAmount")]
+        [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public float? UsedAmount{ get; set; }
 
         /// <summary>
         /// Traffic package tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Traffic package type (idle-time or full-time)
         /// </summary>
-        [JsonProperty("DeductType")]
+        [Newtonsoft.Json.JsonProperty("DeductType")]
         public string DeductType{ get; set; }
 
 

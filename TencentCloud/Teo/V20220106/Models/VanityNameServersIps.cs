@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VanityNameServersIps : AbstractModel
+    public class VanityNameServersIps : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the custom name server
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// IPv4 address of the custom name server
         /// </summary>
-        [JsonProperty("IPv4")]
+        [Newtonsoft.Json.JsonProperty("IPv4")]
         public string IPv4{ get; set; }
 
 

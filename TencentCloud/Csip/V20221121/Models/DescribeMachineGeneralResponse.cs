@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineGeneralResponse : AbstractModel
+    public class DescribeMachineGeneralResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of assets</p>
         /// </summary>
-        [JsonProperty("MachineCnt")]
+        [Newtonsoft.Json.JsonProperty("MachineCnt")]
         public ulong? MachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of protected machines</p>
         /// </summary>
-        [JsonProperty("ProtectMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("ProtectMachineCnt")]
         public ulong? ProtectMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of protected basic edition machines</p>
         /// </summary>
-        [JsonProperty("BaseMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("BaseMachineCnt")]
         public ulong? BaseMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of protected Pro Edition machines</p>
         /// </summary>
-        [JsonProperty("SpecialtyMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("SpecialtyMachineCnt")]
         public ulong? SpecialtyMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of protected ultimate edition machines</p>
         /// </summary>
-        [JsonProperty("FlagshipMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("FlagshipMachineCnt")]
         public ulong? FlagshipMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of risky machines</p>
         /// </summary>
-        [JsonProperty("RiskMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskMachineCnt")]
         public ulong? RiskMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of risky machines compared to yesterday</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayRiskMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayRiskMachineCnt")]
         public long? CompareYesterdayRiskMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of unprotected machines compared with yesterday</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayNotProtectMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayNotProtectMachineCnt")]
         public long? CompareYesterdayNotProtectMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of new machines about to expire compared with that yesterday</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayDeadlineMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayDeadlineMachineCnt")]
         public long? CompareYesterdayDeadlineMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of machines about to expire</p>
         /// </summary>
-        [JsonProperty("DeadlineMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("DeadlineMachineCnt")]
         public ulong? DeadlineMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of unprotected machines</p>
         /// </summary>
-        [JsonProperty("NotProtectMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("NotProtectMachineCnt")]
         public ulong? NotProtectMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of protected lightweight machines (Lighthouse machines)</p>
         /// </summary>
-        [JsonProperty("LHGeneralDiscountCnt")]
+        [Newtonsoft.Json.JsonProperty("LHGeneralDiscountCnt")]
         public ulong? LHGeneralDiscountCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of new hosts compared to yesterday</p>
         /// </summary>
-        [JsonProperty("CompareYesterdayMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("CompareYesterdayMachineCnt")]
         public long? CompareYesterdayMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Automatic cleanup time. Maximum: 720 hours. Minimum: 0. Default: 0. 0 means disabling</p>
         /// </summary>
-        [JsonProperty("MachineDestroyAfterOfflineHours")]
+        [Newtonsoft.Json.JsonProperty("MachineDestroyAfterOfflineHours")]
         public ulong? MachineDestroyAfterOfflineHours{ get; set; }
 
         /// <summary>
         /// <p>Server type array</p>
         /// </summary>
-        [JsonProperty("CloudFrom")]
+        [Newtonsoft.Json.JsonProperty("CloudFrom")]
         public CloudFromCnt[] CloudFrom{ get; set; }
 
         /// <summary>
         /// <p>Number of Tencent Cloud machines</p>
         /// </summary>
-        [JsonProperty("TencentCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("TencentCloudMachineCnt")]
         public ulong? TencentCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of Alibaba Cloud machines</p>
         /// </summary>
-        [JsonProperty("AliCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("AliCloudMachineCnt")]
         public ulong? AliCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Baidu cloud service provider machine number</p>
         /// </summary>
-        [JsonProperty("BaiduCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("BaiduCloudMachineCnt")]
         public ulong? BaiduCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of IDC machines</p>
         /// </summary>
-        [JsonProperty("IDCMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("IDCMachineCnt")]
         public ulong? IDCMachineCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of machines from other cloud service vendors</p>
         /// </summary>
-        [JsonProperty("OtherCloudMachineCnt")]
+        [Newtonsoft.Json.JsonProperty("OtherCloudMachineCnt")]
         public ulong? OtherCloudMachineCnt{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

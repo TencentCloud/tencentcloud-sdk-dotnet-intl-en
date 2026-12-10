@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLivePullStreamTaskRequest : AbstractModel
+    public class ModifyLivePullStreamTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The operator.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// If `SourceType` is `PullLivePushLive`, you can specify only one source URL.
         /// If `SourceType` is `PullVodPushLive`, you can specify at most 30 source URLs.
         /// </summary>
-        [JsonProperty("SourceUrls")]
+        [Newtonsoft.Json.JsonProperty("SourceUrls")]
         public string[] SourceUrls{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2019-01-08T10:00:00Z.
         /// Note: Beijing time is 8 hours ahead of UTC. The [ISO 8601 format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format) is used.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2019-01-08T10:00:00Z.
         /// Note: Beijing time is 8 hours ahead of UTC. The [ISO 8601 format](https://intl.cloud.tencent.com/document/product/266/11732#iso-date-format) is used.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// > 0: The number of loop times. A task will end either when the videos are looped for the specified number of times or at the specified task end time, whichever is earlier.
         /// This parameter is valid only if the source is video files.
         /// </summary>
-        [JsonProperty("VodLoopTimes")]
+        [Newtonsoft.Json.JsonProperty("VodLoopTimes")]
         public long? VodLoopTimes{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// ContinueBreakPoint: Finish the current video first and then pull from the new source.
         /// This parameter is valid only if the source is video files.
         /// </summary>
-        [JsonProperty("VodRefreshType")]
+        [Newtonsoft.Json.JsonProperty("VodRefreshType")]
         public string VodRefreshType{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// enable
         /// pause
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -100,21 +98,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// VodSourceFileFinish: Callback for stopping pulling from video files
         /// ResetTaskConfig: Callback for modifying a task
         /// </summary>
-        [JsonProperty("CallbackEvents")]
+        [Newtonsoft.Json.JsonProperty("CallbackEvents")]
         public string[] CallbackEvents{ get; set; }
 
         /// <summary>
         /// A custom callback URL.
         /// Callbacks will be sent to this URL.
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// The index of the video to start from.
         /// The value of this parameter cannot be smaller than 1 or larger than the number of elements in `SourceUrls`.
         /// </summary>
-        [JsonProperty("FileIndex")]
+        [Newtonsoft.Json.JsonProperty("FileIndex")]
         public long? FileIndex{ get; set; }
 
         /// <summary>
@@ -122,13 +120,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// Notes:
         /// 1. This parameter should be used together with `FileIndex`.
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public long? OffsetTime{ get; set; }
 
         /// <summary>
         /// The remarks for the task.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -141,14 +139,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 3. When pull from the primary source is interrupted, the system will pull from the backup source.
         /// 4. If the backup source is a video file, each time the video is finished, the system will check if the primary source is recovered and will switch back if it is.
         /// </summary>
-        [JsonProperty("BackupSourceType")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceType")]
         public string BackupSourceType{ get; set; }
 
         /// <summary>
         /// The URL of the backup source.
         /// You can specify only one backup source URL.
         /// </summary>
-        [JsonProperty("BackupSourceUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceUrl")]
         public string BackupSourceUrl{ get; set; }
 
         /// <summary>
@@ -162,7 +160,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 6. If you want to stop using watermarks, pass in an empty array.
         /// 7. Currently, animated watermarks are not supported.
         /// </summary>
-        [JsonProperty("WatermarkList")]
+        [Newtonsoft.Json.JsonProperty("WatermarkList")]
         public PullPushWatermarkInfo[] WatermarkList{ get; set; }
 
         /// <summary>
@@ -171,7 +169,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1: Use local mode
         /// Note: If you enable local mode, MP4 files will be downloaded to local storage, and the local files will be used for push. This ensures more reliable push. Pushing a local file will incur additional fees.
         /// </summary>
-        [JsonProperty("VodLocalMode")]
+        [Newtonsoft.Json.JsonProperty("VodLocalMode")]
         public long? VodLocalMode{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tag : AbstractModel
+    public class Tag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Tag value.
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// Tag type. Valid values: Custom: custom tag; System: system tag; All: all tags. Default value: All.Note: This field may return null, indicating that no value is obtained.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbListenerRule : AbstractModel
+    public class ClbListenerRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The rule ID.
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// The domains bound.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Whether the rule matches the domains to be associated with a certificate.
         /// </summary>
-        [JsonProperty("IsMatch")]
+        [Newtonsoft.Json.JsonProperty("IsMatch")]
         public bool? IsMatch{ get; set; }
 
         /// <summary>
         /// Certificate data bound to the rule.
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public Certificate Certificate{ get; set; }
 
         /// <summary>
         /// Domain list not matched.
         /// </summary>
-        [JsonProperty("NoMatchDomains")]
+        [Newtonsoft.Json.JsonProperty("NoMatchDomains")]
         public string[] NoMatchDomains{ get; set; }
 
         /// <summary>
         /// Rule binding path.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

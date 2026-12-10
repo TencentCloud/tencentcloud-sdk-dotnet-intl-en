@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceClusterNode : AbstractModel
+    public class InstanceClusterNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node group name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ID of the runtime node of an instance
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
         /// Cluster role. Valid values:  - `0` (master) - `1` (replica)
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public long? Role{ get; set; }
 
         /// <summary>
         /// Node status. Valid values:  - `0` (read/write) - `1` (read) - `2` (backup)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Service status. Valid values: `0` (down), `1` (on).
         /// </summary>
-        [JsonProperty("Connected")]
+        [Newtonsoft.Json.JsonProperty("Connected")]
         public long? Connected{ get; set; }
 
         /// <summary>
         /// Node creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Node elimination time
         /// </summary>
-        [JsonProperty("DownTime")]
+        [Newtonsoft.Json.JsonProperty("DownTime")]
         public string DownTime{ get; set; }
 
         /// <summary>
         /// Node slot distribution range
         /// </summary>
-        [JsonProperty("Slots")]
+        [Newtonsoft.Json.JsonProperty("Slots")]
         public string Slots{ get; set; }
 
         /// <summary>
         /// Distribution of node keys
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long? Keys{ get; set; }
 
         /// <summary>
         /// Node QPS Number of executions per second on sharded nodes Unit: Counts/sec
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
         /// QPS slope of a node
         /// </summary>
-        [JsonProperty("QpsSlope")]
+        [Newtonsoft.Json.JsonProperty("QpsSlope")]
         public float? QpsSlope{ get; set; }
 
         /// <summary>
         /// Node storage
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Node storage slope
         /// </summary>
-        [JsonProperty("StorageSlope")]
+        [Newtonsoft.Json.JsonProperty("StorageSlope")]
         public float? StorageSlope{ get; set; }
 
 

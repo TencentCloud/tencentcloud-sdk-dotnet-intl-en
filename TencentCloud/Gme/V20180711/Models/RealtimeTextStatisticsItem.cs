@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealtimeTextStatisticsItem : AbstractModel
+    public class RealtimeTextStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistical value (in seconds)
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public float? Data{ get; set; }
 
 

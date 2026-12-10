@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkFlowExecuteDtoByPage : AbstractModel
+    public class WorkFlowExecuteDtoByPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total numberNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// data
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public WorkFlowExecuteDto[] Items{ get; set; }
 
         /// <summary>
         /// Page sizeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

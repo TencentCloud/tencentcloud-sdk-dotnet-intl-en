@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhiteboardPushSearchRequest : AbstractModel
+    public class DescribeWhiteboardPushSearchRequest : TencentCloud.Common.AbstractModel
     {
         
 

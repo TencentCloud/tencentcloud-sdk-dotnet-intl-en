@@ -17,122 +17,120 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlockIgnoreRule : AbstractModel
+    public class BlockIgnoreRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Rule IP.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ioc")]
+        [Newtonsoft.Json.JsonProperty("Ioc")]
         public string Ioc{ get; set; }
 
         /// <summary>
         /// Threat level.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Source event name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Direction. Valid values: 0: outbound; 1: inbound.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// Protocol.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Rule type. Valid values: 1: block; 2: allow.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// Time when a rule starts to take effect.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Time when a rule expires.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Reason for ignoring.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreReason")]
+        [Newtonsoft.Json.JsonProperty("IgnoreReason")]
         public string IgnoreReason{ get; set; }
 
         /// <summary>
         /// Security event source.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
         /// <summary>
         /// Number of rule matching times.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchTimes")]
+        [Newtonsoft.Json.JsonProperty("MatchTimes")]
         public long? MatchTimes{ get; set; }
 
         /// <summary>
         /// Country.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

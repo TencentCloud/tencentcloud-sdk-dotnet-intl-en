@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallSource : AbstractModel
+    public class CallSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Caller ID, whose meaning is determined by subject_type (such as app_id, kb_id)</p>
         /// </summary>
-        [JsonProperty("SubjectId")]
+        [Newtonsoft.Json.JsonProperty("SubjectId")]
         public string SubjectId{ get; set; }
 
         /// <summary>
         /// <p>Name of the calling entity</p>
         /// </summary>
-        [JsonProperty("SubjectName")]
+        [Newtonsoft.Json.JsonProperty("SubjectName")]
         public string SubjectName{ get; set; }
 
         /// <summary>
         /// <p>Caller type: APP/KB/WIDGET/OPEN_CLAW/KB_RECALL_TEST/WORKBENCH/MODEL_API</p><table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>METRIC_SOURCE_TYPE_UNSPECIFIED</td><td>0</td><td></td></tr><tr><td>METRIC_SOURCE_TYPE_APP</td><td>1</td><td>Application development</td></tr><tr><td>METRIC_SOURCE_TYPE_KB</td><td>2</td><td>Knowledge base</td></tr><tr><td>METRIC_SOURCE_TYPE_WIDGET</td><td>3</td><td>Widget</td></tr><tr><td>METRIC_SOURCE_TYPE_OPEN_CLAW</td><td>4</td><td>ClawPro</td></tr><tr><td>METRIC_SOURCE_TYPE_KB_RECALL_TEST</td><td>5</td><td>Knowledge base recall test</td></tr><tr><td>METRIC_SOURCE_TYPE_WORKBENCH</td><td>6</td><td>Intelligent workbench</td></tr><tr><td>METRIC_SOURCE_TYPE_MODEL_API</td><td>7</td><td>Model API call</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("SubjectType")]
+        [Newtonsoft.Json.JsonProperty("SubjectType")]
         public long? SubjectType{ get; set; }
 
 

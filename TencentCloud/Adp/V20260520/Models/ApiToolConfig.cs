@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiToolConfig : AbstractModel
+    public class ApiToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Request body parameters</p>
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public RequestParam[] Body{ get; set; }
 
         /// <summary>
         /// <p>Example</p>
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public ToolExample Example{ get; set; }
 
         /// <summary>
         /// <p>External call address of API plug-in</p>
         /// </summary>
-        [JsonProperty("ExternalApiUrl")]
+        [Newtonsoft.Json.JsonProperty("ExternalApiUrl")]
         public string ExternalApiUrl{ get; set; }
 
         /// <summary>
         /// <p>Header</p>
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public RequestParam[] Header{ get; set; }
 
         /// <summary>
         /// <p>Request method</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>Output</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public ResponseParam[] Outputs{ get; set; }
 
         /// <summary>
         /// <p>Query parameter</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public RequestParam[] Query{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>STREAM_MODE_UNARY</td><td>0</td><td>Non-streaming</td></tr><tr><td>STREAM_MODE_STREAMING</td><td>1</td><td>Streaming</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("StreamMode")]
+        [Newtonsoft.Json.JsonProperty("StreamMode")]
         public long? StreamMode{ get; set; }
 
         /// <summary>
         /// <p>Address</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

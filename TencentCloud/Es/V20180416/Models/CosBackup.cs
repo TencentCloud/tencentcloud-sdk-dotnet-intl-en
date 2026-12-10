@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBackup : AbstractModel
+    public class CosBackup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable cos automatic backup</p>
         /// </summary>
-        [JsonProperty("IsAutoBackup")]
+        [Newtonsoft.Json.JsonProperty("IsAutoBackup")]
         public bool? IsAutoBackup{ get; set; }
 
         /// <summary>
         /// <p>Automatic backup execution time (accurate to the hour), e.g. "22:00"</p>
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// <p>Backup snapshot prefix</p>
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// <p>0 (Tencent Cloud repository); 1 (customer repository)</p>
         /// </summary>
-        [JsonProperty("EsRepositoryType")]
+        [Newtonsoft.Json.JsonProperty("EsRepositoryType")]
         public ulong? EsRepositoryType{ get; set; }
 
         /// <summary>
         /// <p>Managed snapshot repository name.</p>
         /// </summary>
-        [JsonProperty("PaasEsRepository")]
+        [Newtonsoft.Json.JsonProperty("PaasEsRepository")]
         public string PaasEsRepository{ get; set; }
 
         /// <summary>
         /// <p>Customer snapshot repository name</p>
         /// </summary>
-        [JsonProperty("UserEsRepository")]
+        [Newtonsoft.Json.JsonProperty("UserEsRepository")]
         public string UserEsRepository{ get; set; }
 
         /// <summary>
         /// <p>cos storage folder directory</p>
         /// </summary>
-        [JsonProperty("CosBasePath")]
+        [Newtonsoft.Json.JsonProperty("CosBasePath")]
         public string CosBasePath{ get; set; }
 
         /// <summary>
         /// <p>Snapshot storage cycle in days</p>
         /// </summary>
-        [JsonProperty("StorageDuration")]
+        [Newtonsoft.Json.JsonProperty("StorageDuration")]
         public ulong? StorageDuration{ get; set; }
 
         /// <summary>
         /// <p>Auto backup frequency in hours.</p>
         /// </summary>
-        [JsonProperty("AutoBackupInterval")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupInterval")]
         public ulong? AutoBackupInterval{ get; set; }
 
         /// <summary>
         /// <p>Backup lock. Valid values: 0 (not locked) and 1 (locked).</p>
         /// </summary>
-        [JsonProperty("CosRetention")]
+        [Newtonsoft.Json.JsonProperty("CosRetention")]
         public ulong? CosRetention{ get; set; }
 
         /// <summary>
         /// <p>Lock expiration date, such as 2022-12-10T08:34:48.000Z.</p>
         /// </summary>
-        [JsonProperty("RetainUntilDate")]
+        [Newtonsoft.Json.JsonProperty("RetainUntilDate")]
         public string RetainUntilDate{ get; set; }
 
         /// <summary>
         /// <p>Lock grace period</p>
         /// </summary>
-        [JsonProperty("RetentionGraceTime")]
+        [Newtonsoft.Json.JsonProperty("RetentionGraceTime")]
         public ulong? RetentionGraceTime{ get; set; }
 
         /// <summary>
         /// <p>Cross-region backup. Valid values: 0 (disabled) and 1 (enabled).</p>
         /// </summary>
-        [JsonProperty("RemoteCos")]
+        [Newtonsoft.Json.JsonProperty("RemoteCos")]
         public ulong? RemoteCos{ get; set; }
 
         /// <summary>
         /// <p>Region name for cross-regional backup, such as ap-guangzhou.</p>
         /// </summary>
-        [JsonProperty("RemoteCosRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteCosRegion")]
         public string RemoteCosRegion{ get; set; }
 
         /// <summary>
         /// <p>Policy name.</p>
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// <p>Backup index list. If left empty, it means to back up all indexes.</p>
         /// </summary>
-        [JsonProperty("Indices")]
+        [Newtonsoft.Json.JsonProperty("Indices")]
         public string Indices{ get; set; }
 
         /// <summary>
         /// <p>cos multi-AZ backup. 0: single AZ; 1: multi-AZ</p>
         /// </summary>
-        [JsonProperty("MultiAz")]
+        [Newtonsoft.Json.JsonProperty("MultiAz")]
         public ulong? MultiAz{ get; set; }
 
         /// <summary>
         /// <p>Maximum speed of write to the repository per node max_snapshot_bytes_per_sec, default 40m</p>
         /// </summary>
-        [JsonProperty("MaxSnapshotPerSec")]
+        [Newtonsoft.Json.JsonProperty("MaxSnapshotPerSec")]
         public string MaxSnapshotPerSec{ get; set; }
 
         /// <summary>
         /// <p>Maximum speed of reading the repository per node max_restore_bytes_per_sec. Default is 40m before 710, and default unlimited from 710 onwards</p>
         /// </summary>
-        [JsonProperty("MaxRestorePerSec")]
+        [Newtonsoft.Json.JsonProperty("MaxRestorePerSec")]
         public string MaxRestorePerSec{ get; set; }
 
         /// <summary>
         /// <p>Policy creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

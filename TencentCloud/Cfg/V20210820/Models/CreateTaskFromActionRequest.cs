@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskFromActionRequest : AbstractModel
+    public class CreateTaskFromActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Action ID, which can be obtained by using the action list API DescribeActionLibraryList.
         /// </summary>
-        [JsonProperty("TaskActionId")]
+        [Newtonsoft.Json.JsonProperty("TaskActionId")]
         public ulong? TaskActionId{ get; set; }
 
         /// <summary>
         /// ID of the instance participating in the experiment.
         /// </summary>
-        [JsonProperty("TaskInstances")]
+        [Newtonsoft.Json.JsonProperty("TaskInstances")]
         public string[] TaskInstances{ get; set; }
 
         /// <summary>
         /// Experiment name. If this parameter is left blank, the action name is used by default.
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// Experiment description. If this parameter is left blank, the action description is used by default.
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// General action parameters, which need to be passed in after JSON serialization. The parameters can be obtained by using the action details API DescribeActionFieldConfigList. If this field is left blank, the default action parameters are used by default.
         /// </summary>
-        [JsonProperty("TaskActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskActionGeneralConfiguration")]
         public string TaskActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// Action custom parameters need to be passed in as json serialization. They can be obtained from the action details interface DescribeActionFieldConfigList. If not filled in, the default action parameters will be used. Note: Required parameters have no default values. Be sure to pass in valid values.
         /// </summary>
-        [JsonProperty("TaskActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskActionCustomConfiguration")]
         public string TaskActionCustomConfiguration{ get; set; }
 
         /// <summary>
         /// Automatic experiment pause time, in minutes. If this parameter is left blank, the default value 60 is used.
         /// </summary>
-        [JsonProperty("TaskPauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TaskPauseDuration")]
         public ulong? TaskPauseDuration{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TaskTags")]
+        [Newtonsoft.Json.JsonProperty("TaskTags")]
         public TagWithCreate[] TaskTags{ get; set; }
 
 

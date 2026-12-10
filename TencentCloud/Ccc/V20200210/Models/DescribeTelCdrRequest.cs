@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTelCdrRequest : AbstractModel
+    public class DescribeTelCdrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start timestamp, unix timestamp in seconds. supports up to the past 180 days.
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public long? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// End timestamp, unix timestamp in seconds. the range between the end time and start time is less than 90 days.
         /// </summary>
-        [JsonProperty("EndTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimeStamp")]
         public long? EndTimeStamp{ get; set; }
 
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Page size (required), up to 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <Page number (required), starting from 0.>.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Instance id (deprecated).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         [System.Obsolete]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// Maximum number of returned entries (deprecated).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset (deprecated).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Filter by phone number.
         /// </summary>
-        [JsonProperty("Phones")]
+        [Newtonsoft.Json.JsonProperty("Phones")]
         public string[] Phones{ get; set; }
 
         /// <summary>
         /// Filter by sessionid.
         /// </summary>
-        [JsonProperty("SessionIds")]
+        [Newtonsoft.Json.JsonProperty("SessionIds")]
         public string[] SessionIds{ get; set; }
 
 

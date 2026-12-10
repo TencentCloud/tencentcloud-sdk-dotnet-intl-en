@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetStaffStatusItem : AbstractModel
+    public class SetStaffStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent account.
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// Status. specifies the instance status. valid values: free (idle), notReady (busy), rest (short break).	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Specifies the reason if the break state is set.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageSpriteTemplateRequest : AbstractModel
+    public class ModifyImageSpriteTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of an image sprite generating template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Name of an image sprite generating template. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Subimage width of an image sprite in px. Value range: [128, 4,096].
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Subimage height of an image sprite in px. Value range: [128, 4,096].
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>close: disabled. In this case, `Width` represents the width of a video, while `Height` the height.</li>
         /// Default value: open.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Percent: By percent.</li>
         /// <li>Time: By time interval.</li>
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If `SampleType` is `Percent`, sampling will be performed at an interval of the specified percentage.</li>
         /// <li>If `SampleType` is `Time`, sampling will be performed at the specified time interval in seconds.</li>
         /// </summary>
-        [JsonProperty("SampleInterval")]
+        [Newtonsoft.Json.JsonProperty("SampleInterval")]
         public ulong? SampleInterval{ get; set; }
 
         /// <summary>
         /// Subimage row count of an image sprite.
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public ulong? RowCount{ get; set; }
 
         /// <summary>
         /// Subimage column count of an image sprite.
         /// </summary>
-        [JsonProperty("ColumnCount")]
+        [Newtonsoft.Json.JsonProperty("ColumnCount")]
         public ulong? ColumnCount{ get; set; }
 
         /// <summary>
@@ -91,19 +89,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>black: fill with black. This option retains the aspect ratio of the source video for the screenshot and fills the unmatched area with black color blocks.</li>
         /// Default value: black.
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
         /// Template description. Length limit: 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// The image format. Valid values: jpg, png, webp.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

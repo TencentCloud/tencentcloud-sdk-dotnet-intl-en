@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmDbAccountPrivilege : AbstractModel
+    public class DspmDbAccountPrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Use the default permission. 0: inactive; 1: read-only permission, that is, SELECT permission; 2: all permissions, that is, all permissions at the global level.
         /// </summary>
-        [JsonProperty("UseDefaultPrivilege")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultPrivilege")]
         public long? UseDefaultPrivilege{ get; set; }
 
         /// <summary>
         /// Global permission array.
         /// </summary>
-        [JsonProperty("GlobalPrivileges")]
+        [Newtonsoft.Json.JsonProperty("GlobalPrivileges")]
         public string[] GlobalPrivileges{ get; set; }
 
         /// <summary>
         /// Database permission array.
         /// </summary>
-        [JsonProperty("DatabasePrivilegesList")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivilegesList")]
         public DspmDatabasePrivilege[] DatabasePrivilegesList{ get; set; }
 
         /// <summary>
         /// Array of table permissions in the database.
         /// </summary>
-        [JsonProperty("TablePrivileges")]
+        [Newtonsoft.Json.JsonProperty("TablePrivileges")]
         public DspmTablePrivilege[] TablePrivileges{ get; set; }
 
         /// <summary>
         /// Column permission array in the database table.
         /// </summary>
-        [JsonProperty("ColumnPrivileges")]
+        [Newtonsoft.Json.JsonProperty("ColumnPrivileges")]
         public DspmColumnPrivilege[] ColumnPrivileges{ get; set; }
 
 

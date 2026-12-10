@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeQuotaItem : AbstractModel
+    public class InstanceTypeQuotaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Instance model.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance billing plan. Valid values: <br><li>POSTPAID_BY_HOUR: pay after use. You are billed for your traffic by the hour.<br><li>`CDHPAID`: [`CDH`](https://intl.cloud.tencent.com/document/product/416?from_cn_redirect=1) billing plan. Applicable to `CDH` only, not the instances on the host.
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// ENI type. For example, 25 represents an ENI of 25 GB.
         /// </summary>
-        [JsonProperty("NetworkCard")]
+        [Newtonsoft.Json.JsonProperty("NetworkCard")]
         public long? NetworkCard{ get; set; }
 
         /// <summary>
         /// Additional data.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Externals")]
+        [Newtonsoft.Json.JsonProperty("Externals")]
         public Externals Externals{ get; set; }
 
         /// <summary>
         /// Number of CPU cores of an instance model.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Instance memory capacity; unit: `GB`.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Instance model family.
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// List of local disk specifications. If the parameter returns null, it means that local disks cannot be created.
         /// </summary>
-        [JsonProperty("LocalDiskTypeList")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskTypeList")]
         public LocalDiskType[] LocalDiskTypeList{ get; set; }
 
         /// <summary>
         /// Whether an instance is for sale. Valid values:<br><li>SELL: The instance is available for purchase.<br></li>SOLD_OUT: The instance has been sold out.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Price of an instance model.
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public ItemPrice Price{ get; set; }
 
         /// <summary>
         /// Details of out-of-stock items
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("SoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("SoldOutReason")]
         public string SoldOutReason{ get; set; }
 
         /// <summary>
         /// Private network bandwidth, in Gbps.
         /// </summary>
-        [JsonProperty("InstanceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InstanceBandwidth")]
         public float? InstanceBandwidth{ get; set; }
 
         /// <summary>
         /// The max packet sending and receiving capability (in 10k PPS).
         /// </summary>
-        [JsonProperty("InstancePps")]
+        [Newtonsoft.Json.JsonProperty("InstancePps")]
         public long? InstancePps{ get; set; }
 
         /// <summary>
         /// Number of local storage blocks.
         /// </summary>
-        [JsonProperty("StorageBlockAmount")]
+        [Newtonsoft.Json.JsonProperty("StorageBlockAmount")]
         public long? StorageBlockAmount{ get; set; }
 
         /// <summary>
         /// CPU type.
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// Number of GPUs of the instance.
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public long? Gpu{ get; set; }
 
         /// <summary>
         /// Number of FPGAs of the instance.
         /// </summary>
-        [JsonProperty("Fpga")]
+        [Newtonsoft.Json.JsonProperty("Fpga")]
         public long? Fpga{ get; set; }
 
         /// <summary>
         /// Descriptive information of the instance.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("GpuCount")]
+        [Newtonsoft.Json.JsonProperty("GpuCount")]
         public float? GpuCount{ get; set; }
 
         /// <summary>
         /// CPU clock rate of the instance
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
@@ -166,7 +164,7 @@ namespace TencentCloud.Batch.V20170312.Models
         /// <li>WithoutStock: Inventory is already sold out.</li>
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("StatusCategory")]
+        [Newtonsoft.Json.JsonProperty("StatusCategory")]
         public string StatusCategory{ get; set; }
 
 

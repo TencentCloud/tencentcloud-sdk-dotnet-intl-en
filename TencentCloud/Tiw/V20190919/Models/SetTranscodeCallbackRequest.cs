@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTranscodeCallbackRequest : AbstractModel
+    public class SetTranscodeCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the customer
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Callback address for the document transcoding progress. If an empty string is passed in, the existing callback address will be deleted. The callback address only supports the HTTP or HTTPS protocol, so the callback address must start with `http://` or `https://`.
         /// For more information about the callback format, please [see here](https://www.tencentcloud.com/document/product/1176/55569).
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public string Callback{ get; set; }
 
 

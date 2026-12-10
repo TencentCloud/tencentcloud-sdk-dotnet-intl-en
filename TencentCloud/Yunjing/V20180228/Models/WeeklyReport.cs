@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeeklyReport : AbstractModel
+    public class WeeklyReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Weekly report start time.
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// Weekly report end time.
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaWhiteListItem : AbstractModel
+    public class DescribeCaptchaWhiteListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>No.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>Allowlist name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Bind captcha</p>
         /// </summary>
-        [JsonProperty("CaptchaAppid")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppid")]
         public long? CaptchaAppid{ get; set; }
 
         /// <summary>
         /// <p>ip address</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Status. 0: Ip allowlisted; 1: cancel allowlisting</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

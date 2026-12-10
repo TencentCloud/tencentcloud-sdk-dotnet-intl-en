@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskRecordItem : AbstractModel
+    public class ScanTaskRecordItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public string TaskID{ get; set; }
 
         /// <summary>
-        /// <p>Task status.</p>
+        /// <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Task progress</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// <p>Consumed quota.</p>
         /// </summary>
-        [JsonProperty("CostQuota")]
+        [Newtonsoft.Json.JsonProperty("CostQuota")]
         public ulong? CostQuota{ get; set; }
 
         /// <summary>
         /// <p>Task creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Task end time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Task source</p>
+        /// <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
         /// </summary>
-        [JsonProperty("TaskSource")]
+        [Newtonsoft.Json.JsonProperty("TaskSource")]
         public string TaskSource{ get; set; }
 
 

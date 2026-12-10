@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCreateComponentItem : AbstractModel
+    public class ClusterCreateComponentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster for which to install the component
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster region
         /// </summary>
-        [JsonProperty("ClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("ClusterRegion")]
         public string ClusterRegion{ get; set; }
 
 

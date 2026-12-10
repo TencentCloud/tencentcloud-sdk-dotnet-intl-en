@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupInfo : AbstractModel
+    public class BackupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Backup method.</p><ul><li>0: Automatic backup.</li><li>1: Manual backup.</li></ul>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public ulong? BackupType{ get; set; }
 
         /// <summary>
         /// <p>Backup file name.</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// <p>Backup task notes.</p>
         /// </summary>
-        [JsonProperty("BackupDesc")]
+        [Newtonsoft.Json.JsonProperty("BackupDesc")]
         public string BackupDesc{ get; set; }
 
         /// <summary>
         /// <p>Backup file size, in KB.</p>
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public ulong? BackupSize{ get; set; }
 
         /// <summary>
         /// <p>Backup start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Backup end time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Backup status.</p><ul><li>1: Backup in progress.</li><li>2: Backup successful.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Backup method.</p><ul><li>0: Logical backup.</li><li>1: Physical backup.</li><li>3: Snapshot backup.<br><strong>Description:</strong></li><li>The General Edition instance supports logical and physical backup. The Cloud Disk Edition instance supports physical and snapshot backup, but does not support logical backup currently.</li><li>If storage encryption is activated for the instance, physical backup is not supported.</li></ul>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public ulong? BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>Backup record ID.</p>
         /// </summary>
-        [JsonProperty("BackId")]
+        [Newtonsoft.Json.JsonProperty("BackId")]
         public long? BackId{ get; set; }
 
         /// <summary>
         /// <p>Backup deletion time.</p>
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
         /// <p>Backup region in a different location.</p>
         /// </summary>
-        [JsonProperty("BackupRegion")]
+        [Newtonsoft.Json.JsonProperty("BackupRegion")]
         public string BackupRegion{ get; set; }
 
         /// <summary>
         /// <p>Rollback time supported by the backup.</p>
         /// </summary>
-        [JsonProperty("RestoreTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreTime")]
         public string RestoreTime{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeReceiver : AbstractModel
+    public class NoticeReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Group - User group ID
         /// Other recipient types are not currently supported.
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// When ReceiverType is Uin, the value of ReceiverIds is the user uid. [Sub-user information query](https://www.tencentcloud.com/document/api/598/53486?from_cn_redirect=1)
         /// When ReceiverType is Group, ReceiverIds is the user Group id. [CAM User Group](https://www.tencentcloud.com/document/product/598/34589?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("ReceiverIds")]
+        [Newtonsoft.Json.JsonProperty("ReceiverIds")]
         public long?[] ReceiverIds{ get; set; }
 
         /// <summary>
@@ -48,25 +46,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -WeChat
         /// -Phone - phone
         /// </summary>
-        [JsonProperty("ReceiverChannels")]
+        [Newtonsoft.Json.JsonProperty("ReceiverChannels")]
         public string[] ReceiverChannels{ get; set; }
 
         /// <summary>
         /// Notification content template ID. Use Default-zh to refer to the Default template (Chinese). Use Default-en to refer to DefaultTemplate (English). Get the notification content template ID by searching the notification content template (https://www.tencentcloud.com/document/product/614/111714?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
         /// Start time to allow receipt of information. Format: `15:04:05`. Required.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Allow receipt of information end time. Format: `15:04:05`. Required
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Invalid when passed as an input parameter.
         /// -Valid at that time.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

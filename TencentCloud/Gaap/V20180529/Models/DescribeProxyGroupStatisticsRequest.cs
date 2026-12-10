@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxyGroupStatisticsRequest : AbstractModel
+    public class DescribeProxyGroupStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Statistical metric name list. Values: InBandwidth (inbound bandwidth); OutBandwidth (outbound bandwidth); Concurrent (concurrence); InPackets (inbound packets); OutPackets (outbound packets).
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Time range: ≤ 7 days. Supported minimum granularity: 3,600 seconds;
         /// Time range: ≤ 30 days. Supported minimum granularity: 86,400 seconds;
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
 

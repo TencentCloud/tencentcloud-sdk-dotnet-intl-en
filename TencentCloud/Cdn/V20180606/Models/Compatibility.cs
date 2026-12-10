@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Compatibility : AbstractModel
+    public class Compatibility : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compatibility flag status code.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
 

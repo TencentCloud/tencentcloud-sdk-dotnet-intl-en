@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirstPartConfig : AbstractModel
+    public class FirstPartConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Statistical period of the first segment packet, in seconds. This is the expected statistical period of the first segment packet. Default value: 5 seconds.
         /// </summary>
-        [JsonProperty("StatTime")]
+        [Newtonsoft.Json.JsonProperty("StatTime")]
         public ulong? StatTime{ get; set; }
 
 

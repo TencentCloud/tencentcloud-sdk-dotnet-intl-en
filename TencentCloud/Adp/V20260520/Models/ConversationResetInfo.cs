@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationResetInfo : AbstractModel
+    public class ConversationResetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Last reset millisecond-level timestamp</p>
         /// </summary>
-        [JsonProperty("ResetTime")]
+        [Newtonsoft.Json.JsonProperty("ResetTime")]
         public string ResetTime{ get; set; }
 
         /// <summary>
         /// <p>Last boundary reset; this record and earlier records are no longer used as dialogue context</p>
         /// </summary>
-        [JsonProperty("ResetThroughRecordId")]
+        [Newtonsoft.Json.JsonProperty("ResetThroughRecordId")]
         public string ResetThroughRecordId{ get; set; }
 
 

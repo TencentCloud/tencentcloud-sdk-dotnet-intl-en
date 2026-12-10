@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RolePermission : AbstractModel
+    public class RolePermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Module ID, which must be the module ID of a feature module (leaf node) activated for the current tenant (hierarchical encoded string, for example 101=quick start, 109=workflow, 116101103=workspace management_role permission). An illegal value returns InvalidParameterValue. Method for obtaining the module list: call the ListWorkspaceModules API to query the workspace module list, and take the returned Items[].ModuleId field (leaf nodes with IsLeaf set to true). You can also view it on the "Workspace settings-Role permission" page in the console.</p>
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// <p>Module access permission. Single value: R=read-only, RW=read-write, RWD=read and write delete, N=no permission</p>
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string Permissions{ get; set; }
 
 

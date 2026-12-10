@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillTriggerWorkflowRunsRequest : AbstractModel
+    public class KillTriggerWorkflowRunsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.	
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Specifies the workflow execution ID to be stopped.
         /// </summary>
-        [JsonProperty("WorkflowExecutionIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionIdList")]
         public string[] WorkflowExecutionIdList{ get; set; }
 
         /// <summary>
         /// When specifying an empty workflow run, whether all terminate running workflow execution.	
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// Whether to stop only waiting workflow runs when specifying empty workflow runs.
         /// </summary>
-        [JsonProperty("Pending")]
+        [Newtonsoft.Json.JsonProperty("Pending")]
         public bool? Pending{ get; set; }
 
 

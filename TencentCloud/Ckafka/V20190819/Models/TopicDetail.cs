@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicDetail : AbstractModel
+    public class TopicDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Topic Id.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Number of partitions
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// Number of topic replicas. valid values: 1, 3.
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Whether to enable IP authentication allowlist. true: yes, false: no
         /// </summary>
-        [JsonProperty("EnableWhiteList")]
+        [Newtonsoft.Json.JsonProperty("EnableWhiteList")]
         public bool? EnableWhiteList{ get; set; }
 
         /// <summary>
         /// Number of IPs in IP allowlist
         /// </summary>
-        [JsonProperty("IpWhiteListCount")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteListCount")]
         public long? IpWhiteListCount{ get; set; }
 
         /// <summary>
         /// Data backup cos bucket. specifies the bucket address for archiving to cos.
         /// </summary>
-        [JsonProperty("ForwardCosBucket")]
+        [Newtonsoft.Json.JsonProperty("ForwardCosBucket")]
         public string ForwardCosBucket{ get; set; }
 
         /// <summary>
         /// Status of data backup to COS. 1: not enabled, 0: enabled
         /// </summary>
-        [JsonProperty("ForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("ForwardStatus")]
         public long? ForwardStatus{ get; set; }
 
         /// <summary>
         /// Frequency of data backup to COS
         /// </summary>
-        [JsonProperty("ForwardInterval")]
+        [Newtonsoft.Json.JsonProperty("ForwardInterval")]
         public long? ForwardInterval{ get; set; }
 
         /// <summary>
         /// Advanced configuration.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public Config Config{ get; set; }
 
         /// <summary>
         /// Message retention period configuration (used for dynamic configuration change records).
         /// </summary>
-        [JsonProperty("RetentionTimeConfig")]
+        [Newtonsoft.Json.JsonProperty("RetentionTimeConfig")]
         public TopicRetentionTimeConfigRsp RetentionTimeConfig{ get; set; }
 
         /// <summary>
         /// 0: normal. 1: deleted. 2: deleting.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Tag list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

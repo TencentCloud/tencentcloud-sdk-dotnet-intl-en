@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolConfig : AbstractModel
+    public class ToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API tool configuration message.</p>
         /// </summary>
-        [JsonProperty("ApiToolConfig")]
+        [Newtonsoft.Json.JsonProperty("ApiToolConfig")]
         public ApiToolConfig ApiToolConfig{ get; set; }
 
         /// <summary>
         /// <p>Application configuration information</p>
         /// </summary>
-        [JsonProperty("AppToolConfig")]
+        [Newtonsoft.Json.JsonProperty("AppToolConfig")]
         public AppToolConfig AppToolConfig{ get; set; }
 
         /// <summary>
         /// <p>Code tool configuration message</p>
         /// </summary>
-        [JsonProperty("CodeToolConfig")]
+        [Newtonsoft.Json.JsonProperty("CodeToolConfig")]
         public CodeToolConfig CodeToolConfig{ get; set; }
 
         /// <summary>
         /// <p>Configuration information of the MCP tool</p>
         /// </summary>
-        [JsonProperty("MCPToolConfig")]
+        [Newtonsoft.Json.JsonProperty("MCPToolConfig")]
         public MCPToolConfig MCPToolConfig{ get; set; }
 
 

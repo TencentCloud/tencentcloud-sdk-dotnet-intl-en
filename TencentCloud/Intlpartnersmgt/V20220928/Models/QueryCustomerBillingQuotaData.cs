@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCustomerBillingQuotaData : AbstractModel
+    public class QueryCustomerBillingQuotaData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total credit limit (unit: usd), accurate down to two decimal places.
         /// </summary>
-        [JsonProperty("TotalCredit")]
+        [Newtonsoft.Json.JsonProperty("TotalCredit")]
         public float? TotalCredit{ get; set; }
 
         /// <summary>
         /// Remaining credit limit (unit: usd), accurate down to two decimal places.
         /// </summary>
-        [JsonProperty("RemainingCredit")]
+        [Newtonsoft.Json.JsonProperty("RemainingCredit")]
         public float? RemainingCredit{ get; set; }
 
         /// <summary>
         /// Remaining total voucher amount (unit: usd), accurate down to two decimal places.
         /// </summary>
-        [JsonProperty("RemainingVoucher")]
+        [Newtonsoft.Json.JsonProperty("RemainingVoucher")]
         public float? RemainingVoucher{ get; set; }
 
         /// <summary>
         /// Forced status.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public long? Force{ get; set; }
 
         /// <summary>
         /// Prepaid frozen amount.
         /// </summary>
-        [JsonProperty("PrepayFrozen")]
+        [Newtonsoft.Json.JsonProperty("PrepayFrozen")]
         public float? PrepayFrozen{ get; set; }
 
         /// <summary>
         /// Postpaid frozen amount.
         /// </summary>
-        [JsonProperty("PostpayFrozen")]
+        [Newtonsoft.Json.JsonProperty("PostpayFrozen")]
         public float? PostpayFrozen{ get; set; }
 
 

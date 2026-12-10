@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PacketFilterRule : AbstractModel
+    public class PacketFilterRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Action to perform after a match.</p><p>Valid values:</p><ul><li>drop: Drop the traffic.</li><li>allow: Allow the traffic.</li><li>drop_and_block: Drop the traffic and block the source.</li><li>forward: Continue protection, that is, continue to execute the next protection sub-policy instead of other rules in feature filtering.</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>Protocol type.</p><p>Valid values:</p><ul><li>tcp: TCP protocol.</li><li>udp: UDP protocol.</li><li>all: All protocols.</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>Packet length range.</p>
         /// </summary>
-        [JsonProperty("PacketSizeRange")]
+        [Newtonsoft.Json.JsonProperty("PacketSizeRange")]
         public SizeRange PacketSizeRange{ get; set; }
 
         /// <summary>
         /// <p>Source port range.</p>
         /// </summary>
-        [JsonProperty("SourcePortRange")]
+        [Newtonsoft.Json.JsonProperty("SourcePortRange")]
         public PortRange SourcePortRange{ get; set; }
 
         /// <summary>
         /// <p>Destination port range.</p>
         /// </summary>
-        [JsonProperty("DestinationPortRange")]
+        [Newtonsoft.Json.JsonProperty("DestinationPortRange")]
         public PortRange DestinationPortRange{ get; set; }
 
         /// <summary>
         /// <p>List of packet matching conditions.</p>
         /// </summary>
-        [JsonProperty("PacketFilterConditions")]
+        [Newtonsoft.Json.JsonProperty("PacketFilterConditions")]
         public PacketFilterCondition[] PacketFilterConditions{ get; set; }
 
 

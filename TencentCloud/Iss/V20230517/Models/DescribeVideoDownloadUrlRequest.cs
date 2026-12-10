@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoDownloadUrlRequest : AbstractModel
+    public class DescribeVideoDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Download start time in UTC seconds. The longest period between the start and end times is 60 minutes and cannot span across days.
         /// Note: The actual downloaded file duration may be longer than this period. You can obtain the actual download start time and end time by specifying the IsRespActualTime parameter. This is because downloads are aligned by TS segments to ensure data integrity and include the entire specified period.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// Download end time in UTC seconds. The longest period between the start and end times is 60 minutes and cannot span across days.
         /// Note: The actual downloaded file duration may be longer than this period. You can obtain the actual download start time and end time by specifying the IsRespActualTime parameter. This is because downloads are aligned by TS segments to ensure data integrity and include the entire specified period.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// File format. "mp4": MP4 format. "ts": TS file format.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// data carries the actual download video recording start time and end time required or not
         /// </summary>
-        [JsonProperty("IsRespActualTime")]
+        [Newtonsoft.Json.JsonProperty("IsRespActualTime")]
         public bool? IsRespActualTime{ get; set; }
 
         /// <summary>
         /// Whether to return the private network download URL. Default false: the public network download URL is returned. If true, the private network download URL is returned.
         /// </summary>
-        [JsonProperty("IsInternal")]
+        [Newtonsoft.Json.JsonProperty("IsInternal")]
         public bool? IsInternal{ get; set; }
 
         /// <summary>
         /// Set the valid period of the URL. The minimum value is 1 second and the maximum value is 86400 seconds. If not set, the default is 600 seconds.
         /// </summary>
-        [JsonProperty("Expires")]
+        [Newtonsoft.Json.JsonProperty("Expires")]
         public long? Expires{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Iss.V20230517.Models
         /// If the audio encoding in the cloud recording is G711 and IsSupportG711 is set to false, the downloaded MP4 does not support G711 audio encoding.
         /// This parameter is valid only when FileType is mp4. If left unset, it defaults to false.
         /// </summary>
-        [JsonProperty("IsSupportG711")]
+        [Newtonsoft.Json.JsonProperty("IsSupportG711")]
         public bool? IsSupportG711{ get; set; }
 
 

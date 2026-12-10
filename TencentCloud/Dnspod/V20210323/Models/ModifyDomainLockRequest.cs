@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainLockRequest : AbstractModel
+    public class ModifyDomainLockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Number of days to lock the domain. The maximum number of locked days can be obtained by calling the API for getting the permissions of a domain.
         /// </summary>
-        [JsonProperty("LockDays")]
+        [Newtonsoft.Json.JsonProperty("LockDays")]
         public ulong? LockDays{ get; set; }
 
         /// <summary>
         /// The domain ID. `DomainId` takes priority over `Domain`. If `DomainId` is passed in, `Domain` is ignored. You can view all `Domain` and `DomainId` values via the `DescribeDomainList` API.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
 

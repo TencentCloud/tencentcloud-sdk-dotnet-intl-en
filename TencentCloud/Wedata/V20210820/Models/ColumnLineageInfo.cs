@@ -17,165 +17,163 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnLineageInfo : AbstractModel
+    public class ColumnLineageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lineage ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Field NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// Field Chinese Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnNameCn")]
+        [Newtonsoft.Json.JsonProperty("ColumnNameCn")]
         public string ColumnNameCn{ get; set; }
 
         /// <summary>
         /// Field TypeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnType")]
+        [Newtonsoft.Json.JsonProperty("ColumnType")]
         public string ColumnType{ get; set; }
 
         /// <summary>
         /// Relationship Parameters
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RelationParams")]
+        [Newtonsoft.Json.JsonProperty("RelationParams")]
         public string RelationParams{ get; set; }
 
         /// <summary>
         /// ParameterNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// Parent ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// Metadata Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MetastoreType")]
+        [Newtonsoft.Json.JsonProperty("MetastoreType")]
         public string MetastoreType{ get; set; }
 
         /// <summary>
         /// Metadata Type Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MetastoreTypeName")]
+        [Newtonsoft.Json.JsonProperty("MetastoreTypeName")]
         public string MetastoreTypeName{ get; set; }
 
         /// <summary>
         /// Table Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Full Field Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("QualifiedName")]
+        [Newtonsoft.Json.JsonProperty("QualifiedName")]
         public string QualifiedName{ get; set; }
 
         /// <summary>
         /// Number of Downstream Nodes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DownStreamCount")]
+        [Newtonsoft.Json.JsonProperty("DownStreamCount")]
         public long? DownStreamCount{ get; set; }
 
         /// <summary>
         /// Number of Upstream Nodes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpStreamCount")]
+        [Newtonsoft.Json.JsonProperty("UpStreamCount")]
         public long? UpStreamCount{ get; set; }
 
         /// <summary>
         /// DescriptionNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Path Information Starting from the Central Node
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PrefixPath")]
+        [Newtonsoft.Json.JsonProperty("PrefixPath")]
         public string PrefixPath{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update timeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Task ID list
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public string[] Tasks{ get; set; }
 
         /// <summary>
         /// Parent Node List String
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentSet")]
+        [Newtonsoft.Json.JsonProperty("ParentSet")]
         public string ParentSet{ get; set; }
 
         /// <summary>
         /// Child Node List String
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ChildSet")]
+        [Newtonsoft.Json.JsonProperty("ChildSet")]
         public string ChildSet{ get; set; }
 
         /// <summary>
         /// Additional parameters
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtParams")]
+        [Newtonsoft.Json.JsonProperty("ExtParams")]
         public LineageParamRecord[] ExtParams{ get; set; }
 
         /// <summary>
         /// Table IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
 

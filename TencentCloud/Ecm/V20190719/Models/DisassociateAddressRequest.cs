@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateAddressRequest : AbstractModel
+    public class DisassociateAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM region
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// Unique EIP ID, such as `eip-11112222`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// You can specify this parameter only when you unbind an EIP from the primary private IP of the primary ENI.
         /// An account can reassign a general public IP after unbinding an EIP 10 times a day. More information can be obtained through the `DescribeAddressQuota` API.
         /// </summary>
-        [JsonProperty("ReallocateNormalPublicIp")]
+        [Newtonsoft.Json.JsonProperty("ReallocateNormalPublicIp")]
         public bool? ReallocateNormalPublicIp{ get; set; }
 
 

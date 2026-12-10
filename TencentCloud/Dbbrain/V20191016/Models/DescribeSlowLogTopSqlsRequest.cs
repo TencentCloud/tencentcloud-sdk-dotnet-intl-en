@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlowLogTopSqlsRequest : AbstractModel
+    public class DescribeSlowLogTopSqlsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time, such as "2019-09-10 12:13:14".
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time, such as "2019-09-10 12:13:14". The interval between the end time and the start time can be up to 7 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Sorting key. Valid values: QueryTime, ExecTimes, RowsSent, LockTime, RowsExamined.
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// Sorting order. Valid values: ASC (ascending), DESC (descending).
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Number of results to be returned. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Database name array.
         /// </summary>
-        [JsonProperty("SchemaList")]
+        [Newtonsoft.Json.JsonProperty("SchemaList")]
         public SchemaItem[] SchemaList{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TencentDB for CynosDB (compatible with MySQL)). Default value: `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

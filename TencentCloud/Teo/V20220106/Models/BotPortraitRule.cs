@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotPortraitRule : AbstractModel
+    public class BotPortraitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the rule being applied
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to verify requests by JavaScript challenge
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlgManagedIds")]
+        [Newtonsoft.Json.JsonProperty("AlgManagedIds")]
         public long?[] AlgManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to verify requests by CAPTCHA
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CapManagedIds")]
+        [Newtonsoft.Json.JsonProperty("CapManagedIds")]
         public long?[] CapManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to observe requests
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonManagedIds")]
+        [Newtonsoft.Json.JsonProperty("MonManagedIds")]
         public long?[] MonManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to block requests
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DropManagedIds")]
+        [Newtonsoft.Json.JsonProperty("DropManagedIds")]
         public long?[] DropManagedIds{ get; set; }
 
         /// <summary>
         /// Feature switch
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Authentication : AbstractModel
+    public class Authentication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Only one advanced configuration can be enabled. Set the rests to `null`.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -40,35 +38,35 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Default value: `md5`.
         /// Note: This field may return·`null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("AuthAlgorithm")]
         public string AuthAlgorithm{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection mode A configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TypeA")]
+        [Newtonsoft.Json.JsonProperty("TypeA")]
         public AuthenticationTypeA TypeA{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection mode B configuration (mode B is being upgraded and is currently not supported)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TypeB")]
+        [Newtonsoft.Json.JsonProperty("TypeB")]
         public AuthenticationTypeB TypeB{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection mode C configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TypeC")]
+        [Newtonsoft.Json.JsonProperty("TypeC")]
         public AuthenticationTypeC TypeC{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection mode D configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TypeD")]
+        [Newtonsoft.Json.JsonProperty("TypeD")]
         public AuthenticationTypeD TypeD{ get; set; }
 
 

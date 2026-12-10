@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlossaryItem : AbstractModel
+    public class GlossaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Termbase ID.
         /// </summary>
-        [JsonProperty("GlossaryId")]
+        [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
         /// <summary>
         /// Terminology repository name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Repository description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Source language code.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Target language code.
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

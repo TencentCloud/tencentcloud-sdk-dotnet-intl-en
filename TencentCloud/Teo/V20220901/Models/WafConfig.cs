@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafConfig : AbstractModel
+    public class WafConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Enable;</li>
         /// <li> off: disabled.</li>The switch only affects whether the configuration takes effect. Even if it is off, the configuration content can still be modified normally.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>stricter: ultra-strict;</li>
         /// <li> custom: Custom.</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> block: block (global blocking, but you can configure rules to observe);</li>
         /// <li> observe: observation (regardless of the detailed rule configuration, it is always observation).</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Detailed configuration of the managed rule. If null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("WafRule")]
+        [Newtonsoft.Json.JsonProperty("WafRule")]
         public WafRule WafRule{ get; set; }
 
         /// <summary>
         /// Protection configuration of the AI rule engine. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("AiRule")]
+        [Newtonsoft.Json.JsonProperty("AiRule")]
         public AiRule AiRule{ get; set; }
 
 

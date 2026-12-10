@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyFile : AbstractModel
+    public class KeyFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key file name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Key file extension
         /// </summary>
-        [JsonProperty("FileExtType")]
+        [Newtonsoft.Json.JsonProperty("FileExtType")]
         public string FileExtType{ get; set; }
 
         /// <summary>
         /// Key file content
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// Key file size
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventSettingsResp : AbstractModel
+    public class EventSettingsResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid values: `INPUT_SWITCH`, `TIMED_RECORD`, `SCTE35_TIME_SIGNAL`, `SCTE35_SPLICE_INSERT`, `SCTE35_RETURN_TO_NETWORK`, `STATIC_IMAGE_ACTIVATE`, `STATIC_IMAGE_DEACTIVATE`.
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// ID of the input attached, which is not empty if `EventType` is `INPUT_SWITCH`
         /// </summary>
-        [JsonProperty("InputAttachment")]
+        [Newtonsoft.Json.JsonProperty("InputAttachment")]
         public string InputAttachment{ get; set; }
 
         /// <summary>
         /// When the type is FIXED_PTS, it is mandatory and defaults to 0
         /// </summary>
-        [JsonProperty("PipelineId")]
+        [Newtonsoft.Json.JsonProperty("PipelineId")]
         public long? PipelineId{ get; set; }
 
         /// <summary>
         /// Name of the output group attached. This parameter is not empty if `EventType` is `TIMED_RECORD`.
         /// </summary>
-        [JsonProperty("OutputGroupName")]
+        [Newtonsoft.Json.JsonProperty("OutputGroupName")]
         public string OutputGroupName{ get; set; }
 
         /// <summary>
         /// Name of the manifest file for timed recording, which ends with `.m3u8` for HLS and `.mpd` for DASH. This parameter is not empty if `EventType` is `TIMED_RECORD`.
         /// </summary>
-        [JsonProperty("ManifestName")]
+        [Newtonsoft.Json.JsonProperty("ManifestName")]
         public string ManifestName{ get; set; }
 
         /// <summary>
         /// URL of the COS bucket where recording files are saved. This parameter is not empty if `EventType` is `TIMED_RECORD`. It may contain 1 or 2 URLs. The first URL corresponds to pipeline 0 and the second pipeline 1.
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public EventSettingsDestinationResp[] Destinations{ get; set; }
 
         /// <summary>
         /// SCTE-35 configuration information.
         /// </summary>
-        [JsonProperty("SCTE35SegmentationDescriptor")]
+        [Newtonsoft.Json.JsonProperty("SCTE35SegmentationDescriptor")]
         public SegmentationDescriptorRespInfo[] SCTE35SegmentationDescriptor{ get; set; }
 
         /// <summary>
         /// A 32-bit unique segmentation event identifier.Only one occurrence of a given segmentation_event_id value shall be active at any one time.
         /// </summary>
-        [JsonProperty("SpliceEventID")]
+        [Newtonsoft.Json.JsonProperty("SpliceEventID")]
         public ulong? SpliceEventID{ get; set; }
 
         /// <summary>
         /// The duration of the segment in 90kHz ticks.It used to  give the splicer an indication of when the break will be over and when the network In Point will occur. If not specifyed,the splice_insert will continue when enter a return_to_network to end the splice_insert at the appropriate time.
         /// </summary>
-        [JsonProperty("SpliceDuration")]
+        [Newtonsoft.Json.JsonProperty("SpliceDuration")]
         public string SpliceDuration{ get; set; }
 
         /// <summary>
         /// Meta information plan configuration.
         /// </summary>
-        [JsonProperty("TimedMetadataSetting")]
+        [Newtonsoft.Json.JsonProperty("TimedMetadataSetting")]
         public TimedMetadataInfo TimedMetadataSetting{ get; set; }
 
         /// <summary>
         /// Static image activate setting.
         /// </summary>
-        [JsonProperty("StaticImageActivateSetting")]
+        [Newtonsoft.Json.JsonProperty("StaticImageActivateSetting")]
         public StaticImageActivateSetting StaticImageActivateSetting{ get; set; }
 
         /// <summary>
         /// Static image deactivate setting.
         /// </summary>
-        [JsonProperty("StaticImageDeactivateSetting")]
+        [Newtonsoft.Json.JsonProperty("StaticImageDeactivateSetting")]
         public StaticImageDeactivateSetting StaticImageDeactivateSetting{ get; set; }
 
         /// <summary>
         /// Dynamic graphic overlay activate configuration.
         /// </summary>
-        [JsonProperty("MotionGraphicsActivateSetting")]
+        [Newtonsoft.Json.JsonProperty("MotionGraphicsActivateSetting")]
         public MotionGraphicsActivateSetting MotionGraphicsActivateSetting{ get; set; }
 
         /// <summary>
         /// Ad Settings
         /// </summary>
-        [JsonProperty("AdBreakSetting")]
+        [Newtonsoft.Json.JsonProperty("AdBreakSetting")]
         public AdBreakSetting AdBreakSetting{ get; set; }
 
 

@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OneOnCallForm : AbstractModel
+    public class OneOnCallForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Duty ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OnCallFormID")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormID")]
         public string OnCallFormID{ get; set; }
 
         /// <summary>
         /// On-call name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OnCallFormName")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormName")]
         public string OnCallFormName{ get; set; }
 
         /// <summary>
         /// Shift description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OnCallFormDesc")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormDesc")]
         public string OnCallFormDesc{ get; set; }
 
         /// <summary>
         /// On-duty personnel
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StaffInfos")]
+        [Newtonsoft.Json.JsonProperty("StaffInfos")]
         public StaffInfo[] StaffInfos{ get; set; }
 
         /// <summary>
         /// Rotation type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RotationType")]
+        [Newtonsoft.Json.JsonProperty("RotationType")]
         public string RotationType{ get; set; }
 
         /// <summary>
         /// Shift change time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShiftTime")]
+        [Newtonsoft.Json.JsonProperty("ShiftTime")]
         public string ShiftTime{ get; set; }
 
         /// <summary>
         /// Start time of the on-call validity period
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EffectiveStartTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveStartTime")]
         public long? EffectiveStartTime{ get; set; }
 
         /// <summary>
         /// End time of the on-call validity period
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EffectiveEndTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveEndTime")]
         public long? EffectiveEndTime{ get; set; }
 
         /// <summary>
         /// Time zone
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public float? TimeZone{ get; set; }
 
         /// <summary>
         /// Shift information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CoverStaffInfos")]
+        [Newtonsoft.Json.JsonProperty("CoverStaffInfos")]
         public CoverStaffInfo[] CoverStaffInfos{ get; set; }
 
         /// <summary>
         /// Tag bound to the template
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

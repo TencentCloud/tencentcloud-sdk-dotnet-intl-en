@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIAnalysisFileDownloadURLRequest : AbstractModel
+    public class DescribeAIAnalysisFileDownloadURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Original file download URL, up to 2048 characters. It can be obtained from the file information returned by the AI analysis streaming API.</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

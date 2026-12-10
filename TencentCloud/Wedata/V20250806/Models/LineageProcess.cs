@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageProcess : AbstractModel
+    public class LineageProcess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Original unique ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public string ProcessId{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///     DATA_SERVICE
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// WEDATA, THIRD;
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
@@ -68,20 +66,20 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///     INTEGRATED_OFFLINE;
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessSubType")]
+        [Newtonsoft.Json.JsonProperty("ProcessSubType")]
         public string ProcessSubType{ get; set; }
 
         /// <summary>
         /// Additional parameters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessProperties")]
+        [Newtonsoft.Json.JsonProperty("ProcessProperties")]
         public LineageProperty[] ProcessProperties{ get; set; }
 
         /// <summary>
         /// Unique node ID of the lineage task.
         /// </summary>
-        [JsonProperty("LineageNodeId")]
+        [Newtonsoft.Json.JsonProperty("LineageNodeId")]
         public string LineageNodeId{ get; set; }
 
 

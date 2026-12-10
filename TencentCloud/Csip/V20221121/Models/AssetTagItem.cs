@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetTagItem : AbstractModel
+    public class AssetTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Tag key</p>
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// <p>Tag value</p>
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Automatic tagging policy</p>
         /// </summary>
-        [JsonProperty("TaggingRule")]
+        [Newtonsoft.Json.JsonProperty("TaggingRule")]
         public string TaggingRule{ get; set; }
 
         /// <summary>
         /// <p>Tag color</p>
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// <p>Number of assets bound to a tag</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public ulong? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

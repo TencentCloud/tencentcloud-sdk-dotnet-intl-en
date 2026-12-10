@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNetworkInterfaceRequest : AbstractModel
+    public class DeleteNetworkInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ENI instance ID, such as `eni-m6dyj72l`.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// ECM region, such as `ap-xian-ecm`.
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

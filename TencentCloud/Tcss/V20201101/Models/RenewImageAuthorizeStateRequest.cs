@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewImageAuthorizeStateRequest : AbstractModel
+    public class RenewImageAuthorizeStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether all images are unlicensed
         /// </summary>
-        [JsonProperty("AllImages")]
+        [Newtonsoft.Json.JsonProperty("AllImages")]
         public bool? AllImages{ get; set; }
 
         /// <summary>
         /// Image IDs
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
 

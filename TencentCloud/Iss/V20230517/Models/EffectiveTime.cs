@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EffectiveTime : AbstractModel
+    public class EffectiveTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start time</p><p>Parameter format: hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>End time</p><p>Parameter format: hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Repetition cycle: 1-Monday 2-Tuesday 3-Wednesday 4-Thursday 5-Friday 6-Saturday 7-Sunday</p><p>Value range: [1, 7]</p>
         /// </summary>
-        [JsonProperty("WeekDay")]
+        [Newtonsoft.Json.JsonProperty("WeekDay")]
         public long? WeekDay{ get; set; }
 
 

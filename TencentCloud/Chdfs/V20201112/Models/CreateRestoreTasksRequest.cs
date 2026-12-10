@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRestoreTasksRequest : AbstractModel
+    public class CreateRestoreTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File system ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Multiple restoration tasks (up to 10)
         /// </summary>
-        [JsonProperty("RestoreTasks")]
+        [Newtonsoft.Json.JsonProperty("RestoreTasks")]
         public RestoreTask[] RestoreTasks{ get; set; }
 
 

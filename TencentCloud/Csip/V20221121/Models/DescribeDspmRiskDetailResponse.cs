@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmRiskDetailResponse : AbstractModel
+    public class DescribeDspmRiskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Risk detection time
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// Asset instance ID.
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Public access address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Intranet access address
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// Account
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// Host address
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Identity ID
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// uin of the user belonging to the cloud account
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// User information to which it belongs
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// Risk name
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// Risk English name
         /// </summary>
-        [JsonProperty("RiskNameEn")]
+        [Newtonsoft.Json.JsonProperty("RiskNameEn")]
         public string RiskNameEn{ get; set; }
 
         /// <summary>
         /// Risk data.
         /// </summary>
-        [JsonProperty("RiskData")]
+        [Newtonsoft.Json.JsonProperty("RiskData")]
         public string RiskData{ get; set; }
 
         /// <summary>
         /// Baseline data
         /// </summary>
-        [JsonProperty("BaselineData")]
+        [Newtonsoft.Json.JsonProperty("BaselineData")]
         public string BaselineData{ get; set; }
 
         /// <summary>
         /// Risk id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// Policy type
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// Policy category
         /// </summary>
-        [JsonProperty("StrategyCategory")]
+        [Newtonsoft.Json.JsonProperty("StrategyCategory")]
         public string StrategyCategory{ get; set; }
 
         /// <summary>
         /// Account type.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// Risk status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Whether the user is an asset administrator
         /// </summary>
-        [JsonProperty("IsAssetManager")]
+        [Newtonsoft.Json.JsonProperty("IsAssetManager")]
         public long? IsAssetManager{ get; set; }
 
         /// <summary>
         /// Data start time
         /// </summary>
-        [JsonProperty("DataBeginTime")]
+        [Newtonsoft.Json.JsonProperty("DataBeginTime")]
         public string DataBeginTime{ get; set; }
 
         /// <summary>
         /// Data end time.
         /// </summary>
-        [JsonProperty("DataEndTime")]
+        [Newtonsoft.Json.JsonProperty("DataEndTime")]
         public string DataEndTime{ get; set; }
 
         /// <summary>
         /// Risk type. risk: Risk; alarm: Alarm.
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

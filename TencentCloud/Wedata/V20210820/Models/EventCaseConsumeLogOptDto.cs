@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCaseConsumeLogOptDto : AbstractModel
+    public class EventCaseConsumeLogOptDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer ID\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ConsumeLogId")]
+        [Newtonsoft.Json.JsonProperty("ConsumeLogId")]
         public string ConsumeLogId{ get; set; }
 
         /// <summary>
         /// Event Case ID\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventCaseId")]
+        [Newtonsoft.Json.JsonProperty("EventCaseId")]
         public string EventCaseId{ get; set; }
 
         /// <summary>
         /// Consumer ID\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// Consumption Timestamp\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreationTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreationTimestamp")]
         public string CreationTimestamp{ get; set; }
 
         /// <summary>
         /// Task DetailsNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerDetail")]
+        [Newtonsoft.Json.JsonProperty("ConsumerDetail")]
         public TaskOpsDto ConsumerDetail{ get; set; }
 
 

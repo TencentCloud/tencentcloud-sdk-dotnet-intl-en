@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTaskInstancesRequest : AbstractModel
+    public class ListTaskInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **Project ID**. specifies the project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **Page number. integer.**.
         /// Used in conjunction with pageSize and cannot be less than 1. default value: 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Specifies the number of items to display per page. default: 10. value range: 1-100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Task name or task ID.
         /// Supports fuzzy search filtering. multiple values are separated by commas.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// **Time zone** timeZone, specifies the time zone of the passed in time string. default UTC+8.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 2 - Non-cyclic (non-scheduled) instance
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
@@ -87,13 +85,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// COMPLETED: Succeeded
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Task type Id.
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
@@ -115,70 +113,70 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// CRONTAB_CYCLE: Crontab expression-based
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Task owner id.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Folder id
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Workflow id of the task.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// **Execution resource group Id**.
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// **Instance Scheduled Time Filter Condition** specifies the filter start time in the time format yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("ScheduleTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeFrom")]
         public string ScheduleTimeFrom{ get; set; }
 
         /// <summary>
         /// **Instance Scheduled Time Filter Condition** specifies the cutoff time in the format of yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("ScheduleTimeTo")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeTo")]
         public string ScheduleTimeTo{ get; set; }
 
         /// <summary>
         /// **Instance Execution Start Time Filter Condition** specifies the start time for filtering. time format: yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("StartTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("StartTimeFrom")]
         public string StartTimeFrom{ get; set; }
 
         /// <summary>
         /// **Instance Execution Start Time Filter Condition**.
         /// Expiration time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("StartTimeTo")]
+        [Newtonsoft.Json.JsonProperty("StartTimeTo")]
         public string StartTimeTo{ get; set; }
 
         /// <summary>
         /// **Instance Last Update Time Filter Condition**.
         /// Expiration time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("LastUpdateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimeFrom")]
         public string LastUpdateTimeFrom{ get; set; }
 
         /// <summary>
         /// **Instance Last Update Time Filter Condition**.
         /// Expiration time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("LastUpdateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimeTo")]
         public string LastUpdateTimeTo{ get; set; }
 
         /// <summary>
@@ -192,7 +190,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// COST_TIME: Sort by execution duration
         /// </summary>
-        [JsonProperty("SortColumn")]
+        [Newtonsoft.Json.JsonProperty("SortColumn")]
         public string SortColumn{ get; set; }
 
         /// <summary>
@@ -201,7 +199,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - ASC 
         /// - DESC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
 

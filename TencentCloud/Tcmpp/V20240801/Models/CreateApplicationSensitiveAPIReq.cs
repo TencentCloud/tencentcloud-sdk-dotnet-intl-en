@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationSensitiveAPIReq : AbstractModel
+    public class CreateApplicationSensitiveAPIReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIName")]
+        [Newtonsoft.Json.JsonProperty("APIName")]
         public string APIName{ get; set; }
 
         /// <summary>
         /// API description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
         /// <summary>
         /// API type. 1: System; 2: Custom
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
 

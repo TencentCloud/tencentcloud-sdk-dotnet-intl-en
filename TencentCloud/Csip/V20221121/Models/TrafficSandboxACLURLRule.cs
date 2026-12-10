@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLURLRule : AbstractModel
+    public class TrafficSandboxACLURLRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL list
         /// Input parameter limits: each item supports domain name wildcards, such as *.example.com, api.*.example.com, example.com/api/*
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string[] URL{ get; set; }
 
         /// <summary>
         /// Excluded URL list
         /// Input parameter limits: same format as the URL.
         /// </summary>
-        [JsonProperty("URLExcept")]
+        [Newtonsoft.Json.JsonProperty("URLExcept")]
         public string[] URLExcept{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// http: HTTP protocol
         /// https: HTTPS protocol
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string[] Protocol{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OPTIONS
         /// PATCH
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string[] Method{ get; set; }
 
 

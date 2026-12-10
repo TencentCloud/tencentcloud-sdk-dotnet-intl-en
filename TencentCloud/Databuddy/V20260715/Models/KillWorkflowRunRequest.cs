@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillWorkflowRunRequest : AbstractModel
+    public class KillWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+        /// <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
-        /// <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+        /// <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
         /// </summary>
-        [JsonProperty("WorkflowRunIds")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunIds")]
         public string[] WorkflowRunIds{ get; set; }
 
         /// <summary>
-        /// <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+        /// <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
         /// </summary>
-        [JsonProperty("KillAllRuns")]
+        [Newtonsoft.Json.JsonProperty("KillAllRuns")]
         public bool? KillAllRuns{ get; set; }
 
         /// <summary>
-        /// <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+        /// <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
         /// </summary>
-        [JsonProperty("OnlyKillPendingRuns")]
+        [Newtonsoft.Json.JsonProperty("OnlyKillPendingRuns")]
         public bool? OnlyKillPendingRuns{ get; set; }
 
 

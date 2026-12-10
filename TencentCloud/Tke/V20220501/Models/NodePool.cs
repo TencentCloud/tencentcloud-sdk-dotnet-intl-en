@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodePool : AbstractModel
+    public class NodePool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Node pool ID
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// Node tags
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagSpecification[] Tags{ get; set; }
 
         /// <summary>
@@ -48,59 +46,59 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// Whether to enable deletion protection
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// Whether the node is unschedulable
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Unschedulable")]
+        [Newtonsoft.Json.JsonProperty("Unschedulable")]
         public bool? Unschedulable{ get; set; }
 
         /// <summary>
         /// Node pool type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Node Labels
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// Node pool status
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Node pool name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Native node pool parameters
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Native")]
+        [Newtonsoft.Json.JsonProperty("Native")]
         public NativeNodePoolInfo Native{ get; set; }
 
         /// <summary>
@@ -108,28 +106,28 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public Annotation[] Annotations{ get; set; }
 
         /// <summary>
         /// Super node pool parameter, which has a value only when Type equals Super
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Super")]
+        [Newtonsoft.Json.JsonProperty("Super")]
         public SuperNodePoolInfo Super{ get; set; }
 
         /// <summary>
         /// General node pool parameter, which has a value only when Type equals Regular
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Regular")]
+        [Newtonsoft.Json.JsonProperty("Regular")]
         public RegularNodePoolInfo Regular{ get; set; }
 
         /// <summary>
         /// Third-party node pool parameter, which has a value only when Type equals External
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("External")]
+        [Newtonsoft.Json.JsonProperty("External")]
         public ExternalNodePoolInfo External{ get; set; }
 
 

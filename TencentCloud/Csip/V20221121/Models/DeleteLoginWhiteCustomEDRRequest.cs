@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLoginWhiteCustomEDRRequest : AbstractModel
+    public class DeleteLoginWhiteCustomEDRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>List of explicitly selected rule IDs, up to 1,000; mutually exclusive with SelectAll</p>
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// <p>Select all across pages: true - Delete all rules that meet Filters (Filters is required at this point). false - Delete only Ids</p>
         /// </summary>
-        [JsonProperty("SelectAll")]
+        [Newtonsoft.Json.JsonProperty("SelectAll")]
         public bool? SelectAll{ get; set; }
 
         /// <summary>
         /// <p>List of target account AppIds for multi-account, up to 1000; being empty indicates only the current account; returns InvalidParameter when input but no permissions at all</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
         /// <summary>
         /// <p>List of excluded rule IDs, up to 1000</p>
         /// </summary>
-        [JsonProperty("ExcludeIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIds")]
         public long?[] ExcludeIds{ get; set; }
 
         /// <summary>
         /// <p>Filtering criteria under select all</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilter[] Filters{ get; set; }
 
 

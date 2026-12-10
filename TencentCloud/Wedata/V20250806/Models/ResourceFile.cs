@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceFile : AbstractModel
+    public class ResourceFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Resource file ID.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource file name.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Source file path.
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// Specifies the COS storage path of the resource object.
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// Specifies the resource file type.
         /// </summary>
-        [JsonProperty("FileExtensionType")]
+        [Newtonsoft.Json.JsonProperty("FileExtensionType")]
         public string FileExtensionType{ get; set; }
 
         /// <summary>
         /// Resource size
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// Creator user ID 
         /// </summary>
-        [JsonProperty("CreatorUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUserUin")]
         public string CreatorUserUin{ get; set; }
 
         /// <summary>
         /// Creator name
         /// </summary>
-        [JsonProperty("CreatorUserName")]
+        [Newtonsoft.Json.JsonProperty("CreatorUserName")]
         public string CreatorUserName{ get; set; }
 
         /// <summary>
         /// Last updated username.
         /// </summary>
-        [JsonProperty("UpdateUserName")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserName")]
         public string UpdateUserName{ get; set; }
 
         /// <summary>
         /// Last updated user ID.
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// COS bucket.
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// COS region
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// Specifies the resource source mode.
         /// </summary>
-        [JsonProperty("ResourceSourceMode")]
+        [Newtonsoft.Json.JsonProperty("ResourceSourceMode")]
         public string ResourceSourceMode{ get; set; }
 
         /// <summary>
         /// Local project ID.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Local project information.
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
 

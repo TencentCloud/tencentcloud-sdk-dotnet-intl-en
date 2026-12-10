@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorPageRule : AbstractModel
+    public class ErrorPageRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status code
         /// Supports 400, 403, 404, 500.
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// Redirect status code settings
         /// Supports 301 or 302.
         /// </summary>
-        [JsonProperty("RedirectCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectCode")]
         public long? RedirectCode{ get; set; }
 
         /// <summary>
         /// Redirect URL
         /// Requires a full redirect path, such as `https://www.test.com/error.html`.
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
 

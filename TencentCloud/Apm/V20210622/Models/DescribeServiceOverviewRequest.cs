@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceOverviewRequest : AbstractModel
+    public class DescribeServiceOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric list.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public QueryMetricItem[] Metrics{ get; set; }
 
         /// <summary>
         /// Business system id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Aggregation dimension.
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// Start time (unit: sec).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End time (unit: seconds).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Filter criteria.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
@@ -67,19 +65,19 @@ namespace TencentCloud.Apm.V20210622.Models
         /// -Asc: sorts query metrics in ascending order.
         /// - desc: sort query metrics in descending order.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public OrderBy OrderBy{ get; set; }
 
         /// <summary>
         /// Page size.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Paging starting point.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

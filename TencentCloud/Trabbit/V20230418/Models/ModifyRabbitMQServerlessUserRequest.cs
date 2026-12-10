@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQServerlessUserRequest : AbstractModel
+    public class ModifyRabbitMQServerlessUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Password. specifies the password.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Description. if not provided, no modification will be made.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// User tag. specifies to determine the access permission scope of this user to RabbitMQ Management. if it is not passed in, no modification will be made.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of connections for this user. if not provided, it will not be modified.
         /// </summary>
-        [JsonProperty("MaxConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxConnections")]
         public long? MaxConnections{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of channels for this user. if not provided, it will not be modified.
         /// </summary>
-        [JsonProperty("MaxChannels")]
+        [Newtonsoft.Json.JsonProperty("MaxChannels")]
         public long? MaxChannels{ get; set; }
 
 

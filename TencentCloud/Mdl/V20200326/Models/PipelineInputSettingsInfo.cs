@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineInputSettingsInfo : AbstractModel
+    public class PipelineInputSettingsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pipeline disaster recovery configuration. Value: PIPELINE_FAILOVER (mutual disaster recovery for channels if unable), PIPELINE_FILLING (channel fill automatically).
         /// Default value: PIPELINE_FAILOVER. If failover between channels fails, auto-execute PIPELINE_FILLING. Specific content is specified by InputLossBehavior.
         /// </summary>
-        [JsonProperty("FaultBehavior")]
+        [Newtonsoft.Json.JsonProperty("FaultBehavior")]
         public string FaultBehavior{ get; set; }
 
 

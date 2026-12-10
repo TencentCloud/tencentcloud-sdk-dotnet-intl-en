@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDBInstancePrimaryRequest : AbstractModel
+    public class SwitchDBInstancePrimaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Whether to force a switch. forced switching initiates a switch as long as the secondary node is accessible, regardless of the primary/secondary delay. only when SwitchTag is 0 can you use switch immediately.
         /// <Li>Default: false</li>.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
         /// <summary>
@@ -44,19 +42,19 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// <Li>2: switch during maintenance time window.</li>.
         /// Default value: 0  
         /// </summary>
-        [JsonProperty("SwitchTag")]
+        [Newtonsoft.Json.JsonProperty("SwitchTag")]
         public ulong? SwitchTag{ get; set; }
 
         /// <summary>
         /// The earliest time to start a switch in the format of "HH:MM:SS", such as "01:00:00". This parameter is invalid when `SwitchTag` is `0` or `2`.
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// The latest time to start a switch in the format of "HH:MM:SS", such as "01:30:00". This parameter is invalid when `SwitchTag` is `0` or `2`. The difference between `SwitchStartTime` and `SwitchEndTime` cannot be less than 30 minutes.
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
 

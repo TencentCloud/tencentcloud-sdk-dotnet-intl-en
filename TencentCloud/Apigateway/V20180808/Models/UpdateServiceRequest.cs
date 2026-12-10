@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateServiceRequest : AbstractModel
+    public class UpdateServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the service to be switch.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Name of the environment to be switched to. Valid values: test (test environment), prepub (pre-release environment), release (release environment).
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// Number of the version to be switched to.
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// Switch description.
         /// </summary>
-        [JsonProperty("UpdateDesc")]
+        [Newtonsoft.Json.JsonProperty("UpdateDesc")]
         public string UpdateDesc{ get; set; }
 
 

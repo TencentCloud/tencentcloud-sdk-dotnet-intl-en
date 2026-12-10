@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTargetsForPolicyNode : AbstractModel
+    public class ListTargetsForPolicyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SCP account UIN or node ID.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Association type. 1: node association; 2: user association.
         /// </summary>
-        [JsonProperty("RelatedType")]
+        [Newtonsoft.Json.JsonProperty("RelatedType")]
         public ulong? RelatedType{ get; set; }
 
         /// <summary>
         /// Account or node name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Binding time.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceGroupRequest : AbstractModel
+    public class CreateResourceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource group name. specifies the name of a general resource group. it must start with a letter, may include letters, numbers, and underscores (_), and can contain up to 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Opened resource group information.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ResourceType Type{ get; set; }
 
         /// <summary>
         /// Whether to perform auto-renewal.
         /// </summary>
-        [JsonProperty("AutoRenewEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewEnabled")]
         public bool? AutoRenewEnabled{ get; set; }
 
         /// <summary>
         /// Purchase duration, in unit month.
         /// </summary>
-        [JsonProperty("PurchasePeriod")]
+        [Newtonsoft.Json.JsonProperty("PurchasePeriod")]
         public long? PurchasePeriod{ get; set; }
 
         /// <summary>
         /// vpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet
         /// </summary>
-        [JsonProperty("SubNet")]
+        [Newtonsoft.Json.JsonProperty("SubNet")]
         public string SubNet{ get; set; }
 
         /// <summary>
         /// Resource purchase region.
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Project id of the associated project space.
         /// </summary>
-        [JsonProperty("AssociatedProjectId")]
+        [Newtonsoft.Json.JsonProperty("AssociatedProjectId")]
         public string AssociatedProjectId{ get; set; }
 
         /// <summary>
         /// Resource group description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

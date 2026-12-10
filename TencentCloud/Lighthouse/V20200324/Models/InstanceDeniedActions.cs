@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDeniedActions : AbstractModel
+    public class InstanceDeniedActions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of operation limits.
         /// </summary>
-        [JsonProperty("DeniedActions")]
+        [Newtonsoft.Json.JsonProperty("DeniedActions")]
         public DeniedAction[] DeniedActions{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageSSAIChannelRequest : AbstractModel
+    public class DescribeStreamPackageSSAIChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ad insertion configuration ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
 

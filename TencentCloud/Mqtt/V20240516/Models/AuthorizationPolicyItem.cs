@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizationPolicyItem : AbstractModel
+    public class AuthorizationPolicyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy rule ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// MQTT cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the policy rule name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Rule syntax version. currently only support 1. defaults to 1.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// Policy priority. a smaller priority ID indicates the policy takes effect with higher priority. see [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// deny: denies access requests to the device that override the policy.
         /// Refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Effect")]
+        [Newtonsoft.Json.JsonProperty("Effect")]
         public string Effect{ get; set; }
 
         /// <summary>
@@ -70,37 +68,37 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// Sub. specifies the subscription to mqtt messages.
         /// Refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public string Actions{ get; set; }
 
         /// <summary>
         /// Resource. see the data plane authorization policy description (https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public string Resources{ get; set; }
 
         /// <summary>
         /// Specifies the device ID for connection. refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Condition - username. refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Specifies the client IP address. see the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Condition - service quality. see the data plane authorization policy description (https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public string Qos{ get; set; }
 
         /// <summary>
@@ -109,25 +107,25 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 2: indicates non-retain messages.
         /// 3: indicates matching retain and non-retain messages.
         /// </summary>
-        [JsonProperty("Retain")]
+        [Newtonsoft.Json.JsonProperty("Retain")]
         public long? Retain{ get; set; }
 
         /// <summary>
         /// Specifies the remark with length not exceeding 128 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time. millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// Update time. millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

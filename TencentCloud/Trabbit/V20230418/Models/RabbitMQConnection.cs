@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQConnection : AbstractModel
+    public class RabbitMQConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection name.
         /// </summary>
-        [JsonProperty("ConnectionName")]
+        [Newtonsoft.Json.JsonProperty("ConnectionName")]
         public string ConnectionName{ get; set; }
 
         /// <summary>
         /// Client IP
         /// </summary>
-        [JsonProperty("PeerHost")]
+        [Newtonsoft.Json.JsonProperty("PeerHost")]
         public string PeerHost{ get; set; }
 
         /// <summary>
         /// Specifies the connection status, including starting, tuning, opening, running, flow, blocking, blocked, closing, and closed.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// User that who has created this connection.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Whether ssl is enabled.
         /// </summary>
-        [JsonProperty("SSL")]
+        [Newtonsoft.Json.JsonProperty("SSL")]
         public bool? SSL{ get; set; }
 
         /// <summary>
         /// Connection protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Specifies the number of channels under the connection.
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public long? Channels{ get; set; }
 
         /// <summary>
         /// Inbound traffic volume in bytes
         /// </summary>
-        [JsonProperty("IncomingBytes")]
+        [Newtonsoft.Json.JsonProperty("IncomingBytes")]
         public float? IncomingBytes{ get; set; }
 
         /// <summary>
         /// Outbound traffic volume in bytes
         /// </summary>
-        [JsonProperty("OutgoingBytes")]
+        [Newtonsoft.Json.JsonProperty("OutgoingBytes")]
         public float? OutgoingBytes{ get; set; }
 
         /// <summary>
         /// Heartbeat interval. Default 60s.
         /// </summary>
-        [JsonProperty("Heartbeat")]
+        [Newtonsoft.Json.JsonProperty("Heartbeat")]
         public ulong? Heartbeat{ get; set; }
 
         /// <summary>
         /// Maximum number of channels per link. Default 1024.
         /// </summary>
-        [JsonProperty("MaxChannel")]
+        [Newtonsoft.Json.JsonProperty("MaxChannel")]
         public ulong? MaxChannel{ get; set; }
 
         /// <summary>
         /// Idle time point
         /// </summary>
-        [JsonProperty("IdleSince")]
+        [Newtonsoft.Json.JsonProperty("IdleSince")]
         public string IdleSince{ get; set; }
 
 

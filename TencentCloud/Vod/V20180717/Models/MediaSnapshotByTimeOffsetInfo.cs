@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSnapshotByTimeOffsetInfo : AbstractModel
+    public class MediaSnapshotByTimeOffsetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Collection of screenshot information at the specified time point for a specific specification. Currently, each specification can have only one set of screenshots.
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetSet")]
         public MediaSnapshotByTimeOffsetItem[] SnapshotByTimeOffsetSet{ get; set; }
 
 

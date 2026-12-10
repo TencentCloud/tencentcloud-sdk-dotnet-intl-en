@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterAsGroupAttribute : AbstractModel
+    public class ClusterAsGroupAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scaling group ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("AutoScalingGroupEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupEnabled")]
         public bool? AutoScalingGroupEnabled{ get; set; }
 
         /// <summary>
         /// Maximum and minimum number of pods in a scaling group
         /// </summary>
-        [JsonProperty("AutoScalingGroupRange")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupRange")]
         public AutoScalingGroupRange AutoScalingGroupRange{ get; set; }
 
 

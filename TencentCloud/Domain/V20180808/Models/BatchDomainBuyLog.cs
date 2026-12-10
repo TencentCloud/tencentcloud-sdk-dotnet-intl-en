@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDomainBuyLog : AbstractModel
+    public class BatchDomainBuyLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The log ID.
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public long? LogId{ get; set; }
 
         /// <summary>
         /// The bulk operation type. Valid values: `new` (register domains), `batch_transfer_prohibition_on` (enable transfer prohibition), `batch_transfer_prohibition_off` (disable transfer prohibition), `batch_update_prohibition_on` (enable update prohibition), `batch_update_prohibition_off` (disable update prohibition).
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// The quantity.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public long? Number{ get; set; }
 
         /// <summary>
         /// The execution status. Valid values: `doing`, `done`
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The submission time.
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
 

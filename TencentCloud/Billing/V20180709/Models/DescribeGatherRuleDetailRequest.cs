@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatherRuleDetailRequest : AbstractModel
+    public class DescribeGatherRuleDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the ID of the queried collection rule.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Month, the current month by default if not provided.
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
 

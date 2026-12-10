@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrafanaIntegrationConfig : AbstractModel
+    public class GrafanaIntegrationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Integration ID
         /// </summary>
-        [JsonProperty("IntegrationId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationId")]
         public string IntegrationId{ get; set; }
 
         /// <summary>
         /// Integration type
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Integration content
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Integration description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Grafana redirection address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GrafanaURL")]
+        [Newtonsoft.Json.JsonProperty("GrafanaURL")]
         public string GrafanaURL{ get; set; }
 
 

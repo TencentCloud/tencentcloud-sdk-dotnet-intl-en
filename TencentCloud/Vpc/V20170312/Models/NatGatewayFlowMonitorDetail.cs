@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatGatewayFlowMonitorDetail : AbstractModel
+    public class NatGatewayFlowMonitorDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source `IP` address.
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// Number of inbound packets.
         /// </summary>
-        [JsonProperty("InPkg")]
+        [Newtonsoft.Json.JsonProperty("InPkg")]
         public ulong? InPkg{ get; set; }
 
         /// <summary>
         /// Number of outbound packets.
         /// </summary>
-        [JsonProperty("OutPkg")]
+        [Newtonsoft.Json.JsonProperty("OutPkg")]
         public ulong? OutPkg{ get; set; }
 
         /// <summary>
         /// Inbound traffic. Unit: `bytes`.
         /// </summary>
-        [JsonProperty("InTraffic")]
+        [Newtonsoft.Json.JsonProperty("InTraffic")]
         public ulong? InTraffic{ get; set; }
 
         /// <summary>
         /// Outbound traffic. Unit: `bytes`.
         /// </summary>
-        [JsonProperty("OutTraffic")]
+        [Newtonsoft.Json.JsonProperty("OutTraffic")]
         public ulong? OutTraffic{ get; set; }
 
         /// <summary>
         /// Number of concurrent connections. Only standard NAT gateways support this parameter.
         /// </summary>
-        [JsonProperty("ConcurrentConnectionCount")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentConnectionCount")]
         public ulong? ConcurrentConnectionCount{ get; set; }
 
         /// <summary>
         /// New connection rate. Only standard NAT gateways support this parameter.
         /// </summary>
-        [JsonProperty("NewConnectionRate")]
+        [Newtonsoft.Json.JsonProperty("NewConnectionRate")]
         public ulong? NewConnectionRate{ get; set; }
 
 

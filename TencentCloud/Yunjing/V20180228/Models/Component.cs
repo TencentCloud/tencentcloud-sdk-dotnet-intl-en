@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Component : AbstractModel
+    public class Component : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// CWP agent `Uuid`.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Private IP of server.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Server name.
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Component version number.
         /// </summary>
-        [JsonProperty("ComponentVersion")]
+        [Newtonsoft.Json.JsonProperty("ComponentVersion")]
         public string ComponentVersion{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>SYSTEM: system component</li>
         /// <li>WEB: web component</li>
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
         /// Component name.
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// Component detection update time.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

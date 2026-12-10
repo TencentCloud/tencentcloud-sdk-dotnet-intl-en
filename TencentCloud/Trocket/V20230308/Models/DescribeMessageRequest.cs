@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMessageRequest : AbstractModel
+    public class DescribeMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TDMQ RocketMQ instance ID. It can be obtained from the API [DescribeFusionInstanceList](https://www.tencentcloud.com/document/api/1493/106745?from_cn_redirect=1) or the console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Topic name. It can be obtained from [TopicItem](https://www.tencentcloud.com/document/api/1493/96031?from_cn_redirect=1#TopicItem) returned by the API [DescribeTopicList](https://www.tencentcloud.com/document/api/1493/96030?from_cn_redirect=1) or from the console.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Message ID. It can be obtained from the API [DescribeMessageList](https://www.tencentcloud.com/document/api/1493/114593?from_cn_redirect=1) or workload logs.
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// Starting position of the query. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of queried results. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Whether the message is dead letter message. Default value: false.
         /// </summary>
-        [JsonProperty("QueryDeadLetterMessage")]
+        [Newtonsoft.Json.JsonProperty("QueryDeadLetterMessage")]
         public bool? QueryDeadLetterMessage{ get; set; }
 
         /// <summary>
         /// Whether the message is delayed. Default value: false.
         /// </summary>
-        [JsonProperty("QueryDelayMessage")]
+        [Newtonsoft.Json.JsonProperty("QueryDelayMessage")]
         public bool? QueryDelayMessage{ get; set; }
 
 

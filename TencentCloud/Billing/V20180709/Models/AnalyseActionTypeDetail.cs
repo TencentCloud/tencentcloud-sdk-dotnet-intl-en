@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseActionTypeDetail : AbstractModel
+    public class AnalyseActionTypeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Transaction type code
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Transaction type Name
         /// </summary>
-        [JsonProperty("ActionTypeName")]
+        [Newtonsoft.Json.JsonProperty("ActionTypeName")]
         public string ActionTypeName{ get; set; }
 
 

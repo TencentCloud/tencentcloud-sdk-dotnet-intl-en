@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPersonGroupInfoRequest : AbstractModel
+    public class ModifyPersonGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group ID, which is the `GroupId` in the `CreateGroup` API.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Person ID, which is the `PersonId` in the `CreatePerson` API.
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// Custom description field of the person to be modified, which is a `key-value` pair.
         /// </summary>
-        [JsonProperty("PersonExDescriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("PersonExDescriptionInfos")]
         public PersonExDescriptionInfo[] PersonExDescriptionInfos{ get; set; }
 
 

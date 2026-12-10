@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpTableRule : AbstractModel
+    public class IpTableRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> trans: release;</li>
         /// <li>monitor: observation.</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ua: match the User-Agent request header;</li>
         /// <li>url: Request URL for matching.</li>
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string MatchFrom{ get; set; }
 
         /// <summary>
@@ -60,19 +58,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> is_emty: The configuration content is empty, suitable for MatchFrom being ua or referer;</li>
         /// <li> not_exists: The configuration content does not exist. This is applicable when MatchFrom is ua or referer.</li>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Rule id. Output only.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Update time. For output usage only.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -81,13 +79,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> off: Disabled.</li>
         /// If the input parameter is not specified, the value defaults to `on`.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Rule name.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -96,7 +94,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>When MatchFrom is ua, multi-value input is not supported;</li>
         /// <li>When Operator is is_empty or not_exists, the input value of this field is invalid.</li>
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
 

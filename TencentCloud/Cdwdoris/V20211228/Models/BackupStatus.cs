@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupStatus : AbstractModel
+    public class BackupStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// Snapshot name
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Backup object
         /// </summary>
-        [JsonProperty("BackupObjects")]
+        [Newtonsoft.Json.JsonProperty("BackupObjects")]
         public string BackupObjects{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Snapshot end time
         /// </summary>
-        [JsonProperty("SnapshotFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFinishedTime")]
         public string SnapshotFinishedTime{ get; set; }
 
         /// <summary>
         /// Upload end time
         /// </summary>
-        [JsonProperty("UploadFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("UploadFinishedTime")]
         public string UploadFinishedTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// Unfinished tasks
         /// </summary>
-        [JsonProperty("UnfinishedTasks")]
+        [Newtonsoft.Json.JsonProperty("UnfinishedTasks")]
         public string UnfinishedTasks{ get; set; }
 
         /// <summary>
         /// Progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("TaskErrMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskErrMsg")]
         public string TaskErrMsg{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Timeout information
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Backup instance ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupJobId")]
+        [Newtonsoft.Json.JsonProperty("BackupJobId")]
         public long? BackupJobId{ get; set; }
 
         /// <summary>
         /// The ID of the snapshoit corresponding to the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

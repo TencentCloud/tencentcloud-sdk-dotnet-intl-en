@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBinlogConfigRequest : AbstractModel
+    public class ModifyBinlogConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Binlog configuration message
         /// </summary>
-        [JsonProperty("BinlogConfig")]
+        [Newtonsoft.Json.JsonProperty("BinlogConfig")]
         public BinlogConfigInfo BinlogConfig{ get; set; }
 
 

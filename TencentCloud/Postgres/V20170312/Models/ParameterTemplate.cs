@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParameterTemplate : AbstractModel
+    public class ParameterTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Parameter template name
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Database version applicable to a parameter template
         /// </summary>
-        [JsonProperty("DBMajorVersion")]
+        [Newtonsoft.Json.JsonProperty("DBMajorVersion")]
         public string DBMajorVersion{ get; set; }
 
         /// <summary>
         /// Database engine applicable to a parameter template
         /// </summary>
-        [JsonProperty("DBEngine")]
+        [Newtonsoft.Json.JsonProperty("DBEngine")]
         public string DBEngine{ get; set; }
 
         /// <summary>
         /// Parameter template description
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
 

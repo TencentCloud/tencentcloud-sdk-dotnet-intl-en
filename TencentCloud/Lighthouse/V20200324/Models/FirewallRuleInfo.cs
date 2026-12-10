@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirewallRuleInfo : AbstractModel
+    public class FirewallRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application type. Valid values: custom, HTTP (80), HTTPS (443), Linux login (22), Windows login (3389), MySQL (3306), SQL Server (1433), all TCP ports, all UDP ports, Ping-ICMP, ALL.
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Protocol. Valid values: TCP, UDP, ICMP, ALL.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port. Valid values: ALL, one single port, multiple ports separated by commas, or port range indicated by a minus sign
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// IP range or IP (mutually exclusive). Default value: 0.0.0.0/0, which indicates all sources.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Valid values: ACCEPT, DROP. Default value: ACCEPT.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Firewall rule description.
         /// </summary>
-        [JsonProperty("FirewallRuleDescription")]
+        [Newtonsoft.Json.JsonProperty("FirewallRuleDescription")]
         public string FirewallRuleDescription{ get; set; }
 
 

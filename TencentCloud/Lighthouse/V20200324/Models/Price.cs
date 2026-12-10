@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance price.
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public InstancePrice InstancePrice{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceLogFileRequest : AbstractModel
+    public class DescribeInstanceLogFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Instance data time
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// Executor IP
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// Log file name
         /// </summary>
-        [JsonProperty("OriginFileName")]
+        [Newtonsoft.Json.JsonProperty("OriginFileName")]
         public string OriginFileName{ get; set; }
 
 

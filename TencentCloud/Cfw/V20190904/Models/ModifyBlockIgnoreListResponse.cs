@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIgnoreListResponse : AbstractModel
+    public class ModifyBlockIgnoreListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Return message
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// Error code. 0: success; non-0: failed
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public ulong? ReturnCode{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

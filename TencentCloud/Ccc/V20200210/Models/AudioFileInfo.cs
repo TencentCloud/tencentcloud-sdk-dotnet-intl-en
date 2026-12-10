@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioFileInfo : AbstractModel
+    public class AudioFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File id.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public ulong? FileId{ get; set; }
 
         /// <summary>
         /// File alias.
         /// </summary>
-        [JsonProperty("CustomFileName")]
+        [Newtonsoft.Json.JsonProperty("CustomFileName")]
         public string CustomFileName{ get; set; }
 
         /// <summary>
         /// Filename.
         /// </summary>
-        [JsonProperty("AudioFileName")]
+        [Newtonsoft.Json.JsonProperty("AudioFileName")]
         public string AudioFileName{ get; set; }
 
         /// <summary>
         /// Review status: 0 - unreviewed, 1 - approved, 2 - rejected.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

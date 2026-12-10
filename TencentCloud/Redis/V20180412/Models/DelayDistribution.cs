@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DelayDistribution : AbstractModel
+    public class DelayDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The delay distribution. The mapping between delay range and `Ladder` value is as follows:  - `1`: [0ms,1ms]. - `5`: [1ms,5ms]. - `10`: [5ms,10ms]. - `50`: [10ms,50ms]. - `200`:  [50ms,200ms]. - `-1`: [200ms,∞].
         /// </summary>
-        [JsonProperty("Ladder")]
+        [Newtonsoft.Json.JsonProperty("Ladder")]
         public long? Ladder{ get; set; }
 
         /// <summary>
         /// The number of commands with delay falling within the current delay range -
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("Updatetime")]
+        [Newtonsoft.Json.JsonProperty("Updatetime")]
         public long? Updatetime{ get; set; }
 
 

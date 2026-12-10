@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQVirtualHostRequest : AbstractModel
+    public class ModifyRabbitMQVirtualHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as amqp-xxxxxxxx. specifies the effective InstanceId that can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// VirtualHost name, such as testvhost. effective VirtualHost names can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1), clicking Vhost in the left sidebar, and finding the Vhost name in the Vhost list.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Describes the Virtual Host.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Message trace flag. Valid values: `true` (Enabled), `false` (Disabled).
         /// </summary>
-        [JsonProperty("TraceFlag")]
+        [Newtonsoft.Json.JsonProperty("TraceFlag")]
         public bool? TraceFlag{ get; set; }
 
 

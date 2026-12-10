@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenameRestoreDatabase : AbstractModel
+    public class RenameRestoreDatabase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name. If the `OldName` database does not exist, a failure will be returned.
         /// It can be left empty in offline migration tasks.
         /// </summary>
-        [JsonProperty("OldName")]
+        [Newtonsoft.Json.JsonProperty("OldName")]
         public string OldName{ get; set; }
 
         /// <summary>
         /// New database name. In offline migration, `OldName` will be used if `NewName` is left empty (`OldName` and `NewName` cannot be both empty). In database cloning, `OldName` and `NewName` must be both specified and cannot have the same value.
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVoucherEligibilityRequest : AbstractModel
+    public class DescribeVoucherEligibilityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Activity ID.
         /// </summary>
-        [JsonProperty("ActivityID")]
+        [Newtonsoft.Json.JsonProperty("ActivityID")]
         public long? ActivityID{ get; set; }
 
         /// <summary>
         /// Voucher batch ID.
         /// </summary>
-        [JsonProperty("ActID")]
+        [Newtonsoft.Json.JsonProperty("ActID")]
         public long? ActID{ get; set; }
 
 

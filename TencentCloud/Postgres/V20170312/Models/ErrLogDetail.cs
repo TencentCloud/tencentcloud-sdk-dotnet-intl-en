@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrLogDetail : AbstractModel
+    public class ErrLogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>userName</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Database name</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>Error occurrence time</p>
         /// </summary>
-        [JsonProperty("ErrTime")]
+        [Newtonsoft.Json.JsonProperty("ErrTime")]
         public string ErrTime{ get; set; }
 
         /// <summary>
         /// <p>Error message</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>Process ID</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// <p>client address</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// <p>Session ID</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Session start time</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionStartTime")]
+        [Newtonsoft.Json.JsonProperty("SessionStartTime")]
         public string SessionStartTime{ get; set; }
 
         /// <summary>
         /// <p>Virtual transaction ID</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VirtualTransactionId")]
+        [Newtonsoft.Json.JsonProperty("VirtualTransactionId")]
         public string VirtualTransactionId{ get; set; }
 
         /// <summary>
         /// <p>SQLSTATE error code</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlStateCode")]
+        [Newtonsoft.Json.JsonProperty("SqlStateCode")]
         public string SqlStateCode{ get; set; }
 
         /// <summary>
         /// <p>client application name</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

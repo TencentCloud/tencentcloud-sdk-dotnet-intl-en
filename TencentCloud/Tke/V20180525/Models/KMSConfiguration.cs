@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KMSConfiguration : AbstractModel
+    public class KMSConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// KMS ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// KMS region
         /// </summary>
-        [JsonProperty("KmsRegion")]
+        [Newtonsoft.Json.JsonProperty("KmsRegion")]
         public string KmsRegion{ get; set; }
 
 

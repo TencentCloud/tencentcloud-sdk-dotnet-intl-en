@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatFwSwitchRequest : AbstractModel
+    public class ModifyNatFwSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status. 0: off; 1: on
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// List of firewall instance IDs. Only one of CfwInsIdList, SubnetIdList, and RouteTableIdList can be passed.
         /// </summary>
-        [JsonProperty("CfwInsIdList")]
+        [Newtonsoft.Json.JsonProperty("CfwInsIdList")]
         public string[] CfwInsIdList{ get; set; }
 
         /// <summary>
         /// List of subnet IDs. Only one of CfwInsIdList, SubnetIdList, and RouteTableIdList can be passed.
         /// </summary>
-        [JsonProperty("SubnetIdList")]
+        [Newtonsoft.Json.JsonProperty("SubnetIdList")]
         public string[] SubnetIdList{ get; set; }
 
         /// <summary>
         /// List of route table IDs. Only one of CfwInsIdList, SubnetIdList, and RouteTableIdList can be passed.
         /// </summary>
-        [JsonProperty("RouteTableIdList")]
+        [Newtonsoft.Json.JsonProperty("RouteTableIdList")]
         public string[] RouteTableIdList{ get; set; }
 
 

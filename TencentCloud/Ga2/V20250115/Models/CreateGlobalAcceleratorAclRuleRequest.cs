@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlobalAcceleratorAclRuleRequest : AbstractModel
+    public class CreateGlobalAcceleratorAclRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global acceleration instance ID.
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// Security policy ID
         /// </summary>
-        [JsonProperty("GlobalAcceleratorAclPolicyId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorAclPolicyId")]
         public string GlobalAcceleratorAclPolicyId{ get; set; }
 
         /// <summary>
         /// Acl information.
         /// </summary>
-        [JsonProperty("AclEntries")]
+        [Newtonsoft.Json.JsonProperty("AclEntries")]
         public AclEntries[] AclEntries{ get; set; }
 
 

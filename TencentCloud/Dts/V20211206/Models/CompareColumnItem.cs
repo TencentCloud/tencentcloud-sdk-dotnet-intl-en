@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareColumnItem : AbstractModel
+    public class CompareColumnItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Column nameNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
 

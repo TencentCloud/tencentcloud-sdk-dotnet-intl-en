@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionInfo : AbstractModel
+    public class ExecutionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Execution ID</p>
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public string ExecutionId{ get; set; }
 
         /// <summary>
         /// <p>Agent ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Session ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Trigger type: manual / cron / webhook</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Status: pending/running/completed/failed/timeout/cancelled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Execution Abstract</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// <p>Execution time (ms)</p>
         /// </summary>
-        [JsonProperty("DurationMs")]
+        [Newtonsoft.Json.JsonProperty("DurationMs")]
         public long? DurationMs{ get; set; }
 
 

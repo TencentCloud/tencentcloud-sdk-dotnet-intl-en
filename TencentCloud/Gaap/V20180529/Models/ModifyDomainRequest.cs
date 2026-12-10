@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainRequest : AbstractModel
+    public class ModifyDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer-7 listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Original domain name information
         /// </summary>
-        [JsonProperty("OldDomain")]
+        [Newtonsoft.Json.JsonProperty("OldDomain")]
         public string OldDomain{ get; set; }
 
         /// <summary>
         /// New domain name information
         /// </summary>
-        [JsonProperty("NewDomain")]
+        [Newtonsoft.Json.JsonProperty("NewDomain")]
         public string NewDomain{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// If this field is passed in, and CertificateId=default, the listener certificate will be used;
         /// For other cases, the certificate specified by CertificateId will be used.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// If this field is passed in, and ClientCertificateId=default, the listener certificate will be used;
         /// For other cases, the certificate specified by ClientCertificateId will be used.
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// If this field is included, and ClientCertificateId=default, then the listener certificate will be used;
         /// In other cases, the certificate specified by `ClientCertificateId` or `PolyClientCertificateIds` will be used.
         /// </summary>
-        [JsonProperty("PolyClientCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateIds")]
         public string[] PolyClientCertificateIds{ get; set; }
 
 

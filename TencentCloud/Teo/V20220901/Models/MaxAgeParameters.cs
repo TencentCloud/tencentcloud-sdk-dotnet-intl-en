@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAgeParameters : AbstractModel
+    public class MaxAgeParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: follow the origin site and ignore the CacheTime setting;</li>
         /// <li>off: Do not follow the origin site. Use the CacheTime time setting.</li>
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
         /// <summary>
         /// Custom cache time value in seconds. Value range: 0–315360000.<br>Note: When FollowOrigin is off, it means not to follow the origin site and use CacheTime to set the cache time. Otherwise, this field is ineffective.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionComponentBinding : AbstractModel
+    public class FunctionComponentBinding : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bound component type. Valid values:
         /// <li>kv_namespace: KV namespace.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Variable name for binding. It can contain 1-50 characters, including letters, digits, and underscores. It cannot start with a digit. In edge function code, access the bound component through this variable name. Usage varies based on the value of Type as follows:
         /// <li>When Type is kv_namespace: In code, you can access the KV namespace through this variable name. For example, when setting it to "MY_KV", you can perform read-write operations through MY_KV.get("key").</li>
         /// </summary>
-        [JsonProperty("VariableName")]
+        [Newtonsoft.Json.JsonProperty("VariableName")]
         public string VariableName{ get; set; }
 
         /// <summary>
         /// KV namespace configuration parameter. Used to specify the bound KV namespace details. Required when Type is kv_namespace.
         /// 
         /// </summary>
-        [JsonProperty("KVNamespaceParameters")]
+        [Newtonsoft.Json.JsonProperty("KVNamespaceParameters")]
         public KVNamespaceParameters KVNamespaceParameters{ get; set; }
 
 

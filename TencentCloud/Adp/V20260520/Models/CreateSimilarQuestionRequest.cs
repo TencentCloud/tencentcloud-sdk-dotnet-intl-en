@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSimilarQuestionRequest : AbstractModel
+    public class CreateSimilarQuestionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the knowledge base it belongs to</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Query</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>Answer</p>
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNotifyHistoriesRequest : AbstractModel
+    public class DescribeAlarmNotifyHistoriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Monitoring type
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// Start time, used as a Unix timestamp in seconds.
         /// </summary>
-        [JsonProperty("QueryBaseTime")]
+        [Newtonsoft.Json.JsonProperty("QueryBaseTime")]
         public long? QueryBaseTime{ get; set; }
 
         /// <summary>
         /// Period to query before QueryBaseTime, in seconds.
         /// </summary>
-        [JsonProperty("QueryBeforeSeconds")]
+        [Newtonsoft.Json.JsonProperty("QueryBeforeSeconds")]
         public long? QueryBeforeSeconds{ get; set; }
 
         /// <summary>
         /// Pagination parameter.
         /// </summary>
-        [JsonProperty("PageParams")]
+        [Newtonsoft.Json.JsonProperty("PageParams")]
         public PageByNoParams PageParams{ get; set; }
 
         /// <summary>
         /// Fill in when the monitoring type is MT_QCE. Namespace of the affiliation.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Fill in when the monitoring type is MT_QCE. Alarm policy type
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Query the notification history of a policy
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatahubTopicRequest : AbstractModel
+    public class ModifyDatahubTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Elastic topic name</p><p>For reference: <a href="https://www.tencentcloud.com/document/api/597/86863?from_cn_redirect=1">DescribeDatahubTopics</a></p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Message retention period in milliseconds. Current min value is 60000 ms.</p>
         /// </summary>
-        [JsonProperty("RetentionMs")]
+        [Newtonsoft.Json.JsonProperty("RetentionMs")]
         public long? RetentionMs{ get; set; }
 
         /// <summary>
         /// <p>Topic remark</p><p>Input parameter limit: no more than 64 characters</p>
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// <p>Tag list</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

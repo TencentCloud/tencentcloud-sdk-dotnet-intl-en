@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionRateControl : AbstractModel
+    public class SessionRateControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether session rate and periodic feature verification are enabled. Valid values: <li>on: enable</li><li>off: disable</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Session rate and periodic feature verification for high-risk executed actions. The Name parameter of SecurityAction supports the following values: <li>Deny: block, with Stall configuration supported in DenyActionParameters;</li><li>Monitor: observe;</li><li>Allow: respond after waiting, where AllowActionParameters requires MinDelayTime and MaxDelayTime configuration.</li>
         /// </summary>
-        [JsonProperty("HighRateSessionAction")]
+        [Newtonsoft.Json.JsonProperty("HighRateSessionAction")]
         public SecurityAction HighRateSessionAction{ get; set; }
 
         /// <summary>
         /// Execution action for medium-risk session rate and periodic feature verification. Supported values of SecurityAction Name: <li>Deny: block, where DenyActionParameters supports Stall configuration;</li><li>Monitor: observe;</li><li>Allow: respond after waiting, where AllowActionParameters requires MinDelayTime and MaxDelayTime configuration.</li>
         /// </summary>
-        [JsonProperty("MidRateSessionAction")]
+        [Newtonsoft.Json.JsonProperty("MidRateSessionAction")]
         public SecurityAction MidRateSessionAction{ get; set; }
 
         /// <summary>
         /// Session rate and periodic feature verification are low-risk execution actions. The Name parameter of SecurityAction supports: <li>Deny: block, where DenyActionParameters supports Stall configuration;</li><li>Monitor: observe;</li><li>Allow: wait then respond, where AllowActionParameters requires MinDelayTime and MaxDelayTime configuration.</li>
         /// </summary>
-        [JsonProperty("LowRateSessionAction")]
+        [Newtonsoft.Json.JsonProperty("LowRateSessionAction")]
         public SecurityAction LowRateSessionAction{ get; set; }
 
 

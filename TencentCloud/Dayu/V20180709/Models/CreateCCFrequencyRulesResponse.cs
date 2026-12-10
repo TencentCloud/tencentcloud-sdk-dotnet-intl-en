@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCCFrequencyRulesResponse : AbstractModel
+    public class CreateCCFrequencyRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access frequency control rule ID for CC protection
         /// </summary>
-        [JsonProperty("CCFrequencyRuleId")]
+        [Newtonsoft.Json.JsonProperty("CCFrequencyRuleId")]
         public string CCFrequencyRuleId{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAllPublicIPSwitchStatusRequest : AbstractModel
+    public class ModifyAllPublicIPSwitchStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status. 0: off; 1: on
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// ID of the selected firewall toggle
         /// </summary>
-        [JsonProperty("FireWallPublicIPs")]
+        [Newtonsoft.Json.JsonProperty("FireWallPublicIPs")]
         public string[] FireWallPublicIPs{ get; set; }
 
 

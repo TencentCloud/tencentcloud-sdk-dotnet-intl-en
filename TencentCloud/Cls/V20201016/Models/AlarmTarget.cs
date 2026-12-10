@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmTarget : AbstractModel
+    public class AlarmTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic ID. Obtain the log topic ID through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Query statement.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Alarm object SN. It starts from 1 and increments.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public long? Number{ get; set; }
 
         /// <summary>
         /// Offset of the start time of the query time range from alarm execution time, in minutes. The value cannot be positive. Maximum value: 0. Minimum value: -1,440.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public long? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// Offset of the end time of the query time range from alarm execution time, in minutes. The value cannot be positive and should be greater than StartTimeOffset. Maximum value: 0. Minimum value: -1440.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public long? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// Logset ID. Obtain the logset ID through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 0: Lucene syntax; 1: CQL syntax.
         /// For detailed explanation, refer to <a href="https://www.tencentcloud.com/document/product/614/47044?from_cn_redirect=1#RetrievesConditionalRules" target="_blank">Retrieve Syntax Rules</a>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
 

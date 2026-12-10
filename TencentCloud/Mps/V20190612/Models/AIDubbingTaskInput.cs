@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIDubbingTaskInput : AbstractModel
+    public class AIDubbingTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI dubbing template id.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Custom AI dubbing parameter. It takes effect when Definition is set to 0. This parameter is used in highly customized scenarios. We recommend that you use Definition to specify dubbing parameters.</p>
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public RawAIDubbingParameter RawParameter{ get; set; }
 
         /// <summary>
         /// <p>Custom parameters for AI dubbing. Valid when Definition is not 0. If you fill in some dubbing parameters in this structure, the filled parameters will be used to override the parameters in the AI dubbing template. This parameter is used for highly customized scenarios. We recommend you use only Definition to specify dubbing parameters.</p>
         /// </summary>
-        [JsonProperty("OverrideParameter")]
+        [Newtonsoft.Json.JsonProperty("OverrideParameter")]
         public OverrideAIDubbingParameter OverrideParameter{ get; set; }
 
         /// <summary>
         /// <p>Target storage for the file. If not specified, it inherits the upper-level OutputStorage value.</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>External source subtitle file information.</p>
         /// </summary>
-        [JsonProperty("SrcSubtitleInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcSubtitleInfo")]
         public MediaInputInfo SrcSubtitleInfo{ get; set; }
 
         /// <summary>
         /// <p>External subtitle file info, translated subtitles.</p>
         /// </summary>
-        [JsonProperty("DstSubtitleInfos")]
+        [Newtonsoft.Json.JsonProperty("DstSubtitleInfos")]
         public DstSubtitleInput[] DstSubtitleInfos{ get; set; }
 
         /// <summary>
         /// <p>Output path of the file, which can be a relative or absolute path.<br>To define the output path, the path must end with <code>.{format}</code>. For variable names, see <a href="https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1">File Name Variable Description</a>.<br>Relative path example:</p><li>File name_{variable name}.{format}</li><li>File name.{format}</li>Absolute path example:<li>/custom path/file name_{variable name}.{format}</li><p><strong>Note</strong>: The <code>BatchProcessMedia</code> API is currently not supported.</p>
         /// </summary>
-        [JsonProperty("OutputObjectPath")]
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }
 
         /// <summary>
         /// <p>AI dubbing extension parameter, serialized json string.</p>
         /// </summary>
-        [JsonProperty("ExtendedParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtendedParameter")]
         public string ExtendedParameter{ get; set; }
 
         /// <summary>
         /// <p>Associated drama series ID.<br>Note: This value takes effect when the dubbing mode is intelligent dubbing by role.</p>
         /// </summary>
-        [JsonProperty("DramaId")]
+        [Newtonsoft.Json.JsonProperty("DramaId")]
         public string DramaId{ get; set; }
 
 

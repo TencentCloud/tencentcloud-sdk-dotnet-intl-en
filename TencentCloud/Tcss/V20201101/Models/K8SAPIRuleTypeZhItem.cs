@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8SAPIRuleTypeZhItem : AbstractModel
+    public class K8SAPIRuleTypeZhItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule type.</p><p>Enumeration values:</p><ul><li>&quot;rule_type&quot;: &quot;ABNORMAL_CREATE_POD&quot;,: suspicious container creation</li></ul>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>Description of the rule type.</p>
         /// </summary>
-        [JsonProperty("RuleTypeZh")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeZh")]
         public string RuleTypeZh{ get; set; }
 
 

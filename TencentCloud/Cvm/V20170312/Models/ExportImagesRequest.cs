@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportImagesRequest : AbstractModel
+    public class ExportImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS bucket name
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// List of image IDs
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// Format of the exported image file. Valid values: `RAW`, `QCOW2`, `VHD` and `VMDK`. Default value: `RAW`.
         /// </summary>
-        [JsonProperty("ExportFormat")]
+        [Newtonsoft.Json.JsonProperty("ExportFormat")]
         public string ExportFormat{ get; set; }
 
         /// <summary>
         /// Prefix list of the name of exported files
         /// </summary>
-        [JsonProperty("FileNamePrefixList")]
+        [Newtonsoft.Json.JsonProperty("FileNamePrefixList")]
         public string[] FileNamePrefixList{ get; set; }
 
         /// <summary>
         /// Whether to export only the system disk
         /// </summary>
-        [JsonProperty("OnlyExportRootDisk")]
+        [Newtonsoft.Json.JsonProperty("OnlyExportRootDisk")]
         public bool? OnlyExportRootDisk{ get; set; }
 
         /// <summary>
         /// Check whether the image can be exported
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Role name (Default: `CVM_QcsRole`). Before exporting the images, make sure the role exists, and it has write permission to COS.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

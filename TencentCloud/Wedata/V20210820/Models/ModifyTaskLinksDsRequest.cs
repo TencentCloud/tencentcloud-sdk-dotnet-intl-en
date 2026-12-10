@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskLinksDsRequest : AbstractModel
+    public class ModifyTaskLinksDsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Parent Task ID
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// Subtask ID
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// Subtask Workflow
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Parent task Workflow
         /// </summary>
-        [JsonProperty("RealFromWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("RealFromWorkflowId")]
         public string RealFromWorkflowId{ get; set; }
 
         /// <summary>
         /// Request source, WEB frontend; CLIENT CLIENT.
         /// </summary>
-        [JsonProperty("RequestFromSource")]
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
         public string RequestFromSource{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// non-normal dependent on parent task, any one.
         /// Specifies a non-normal task that depends on the parent task.
         /// </summary>
-        [JsonProperty("LinkDependencyType")]
+        [Newtonsoft.Json.JsonProperty("LinkDependencyType")]
         public string LinkDependencyType{ get; set; }
 
         /// <summary>
         /// Additional attribute information such as branch node and merge node information.
         /// </summary>
-        [JsonProperty("LinkExt")]
+        [Newtonsoft.Json.JsonProperty("LinkExt")]
         public string LinkExt{ get; set; }
 
 

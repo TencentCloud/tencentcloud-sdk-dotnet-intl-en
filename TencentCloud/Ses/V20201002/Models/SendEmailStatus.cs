@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendEmailStatus : AbstractModel
+    public class SendEmailStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `MessageId` field returned by the `SendEmail` API
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Recipient email address
         /// </summary>
-        [JsonProperty("ToEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("ToEmailAddress")]
         public string ToEmailAddress{ get; set; }
 
         /// <summary>
         /// Sender email address
         /// </summary>
-        [JsonProperty("FromEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("FromEmailAddress")]
         public string FromEmailAddress{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ses.V20201002.Models
         /// 3030: Email sending is restricted temporarily due to a high bounce rate.
         /// 3033: The account has insufficient balance or overdue payment.
         /// </summary>
-        [JsonProperty("SendStatus")]
+        [Newtonsoft.Json.JsonProperty("SendStatus")]
         public long? SendStatus{ get; set; }
 
         /// <summary>
@@ -80,56 +78,56 @@ namespace TencentCloud.Ses.V20201002.Models
         /// 3: The recipient's ESP rejects the email, probably because the email address does not exist or due to other reasons.
         /// 8: The email is delayed by the ESP. `DeliverMessage` indicates the reason for delay.
         /// </summary>
-        [JsonProperty("DeliverStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliverStatus")]
         public long? DeliverStatus{ get; set; }
 
         /// <summary>
         /// Description of the recipient processing status
         /// </summary>
-        [JsonProperty("DeliverMessage")]
+        [Newtonsoft.Json.JsonProperty("DeliverMessage")]
         public string DeliverMessage{ get; set; }
 
         /// <summary>
         /// Timestamp when the request arrives at Tencent Cloud
         /// </summary>
-        [JsonProperty("RequestTime")]
+        [Newtonsoft.Json.JsonProperty("RequestTime")]
         public long? RequestTime{ get; set; }
 
         /// <summary>
         /// Timestamp when Tencent Cloud delivers the email
         /// </summary>
-        [JsonProperty("DeliverTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverTime")]
         public long? DeliverTime{ get; set; }
 
         /// <summary>
         /// Whether the recipient has opened the email
         /// </summary>
-        [JsonProperty("UserOpened")]
+        [Newtonsoft.Json.JsonProperty("UserOpened")]
         public bool? UserOpened{ get; set; }
 
         /// <summary>
         /// Whether the recipient has clicked the links in the email
         /// </summary>
-        [JsonProperty("UserClicked")]
+        [Newtonsoft.Json.JsonProperty("UserClicked")]
         public bool? UserClicked{ get; set; }
 
         /// <summary>
         /// Whether the recipient has unsubscribed from the email sent by the sender
         /// </summary>
-        [JsonProperty("UserUnsubscribed")]
+        [Newtonsoft.Json.JsonProperty("UserUnsubscribed")]
         public bool? UserUnsubscribed{ get; set; }
 
         /// <summary>
         /// Whether the recipient has reported the sender
         /// </summary>
-        [JsonProperty("UserComplainted")]
+        [Newtonsoft.Json.JsonProperty("UserComplainted")]
         [System.Obsolete]
         public bool? UserComplainted{ get; set; }
 
         /// <summary>
         /// Whether the user reports the sender.
         /// </summary>
-        [JsonProperty("UserComplained")]
+        [Newtonsoft.Json.JsonProperty("UserComplained")]
         public bool? UserComplained{ get; set; }
 
 

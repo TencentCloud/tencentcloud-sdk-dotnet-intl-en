@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointService : AbstractModel
+    public class EndpointService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,75 +27,75 @@ namespace TencentCloud.Privatedns.V20201028.Models
         /// CLB: Specifies that the forwarding IP is the private CLB VIP.
         /// CCN: Specifies forwarding IP through CCN routing.
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding target IP address.
         /// </summary>
-        [JsonProperty("Pip")]
+        [Newtonsoft.Json.JsonProperty("Pip")]
         public string Pip{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding IP port number.
         /// </summary>
-        [JsonProperty("Pport")]
+        [Newtonsoft.Json.JsonProperty("Pport")]
         public long? Pport{ get; set; }
 
         /// <summary>
         /// Specifies the unique VPC ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding target IP proxy IP.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding target IP proxy port.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding target IP protocol.
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// Specifies the unique subnet ID.
         /// Required if the access type is CCN.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// ccn id
         /// Required if the access type is CCN.
         /// </summary>
-        [JsonProperty("AccessGatewayId")]
+        [Newtonsoft.Json.JsonProperty("AccessGatewayId")]
         public string AccessGatewayId{ get; set; }
 
         /// <summary>
         /// The SNAT CIDR block of the outbound endpoint.
         /// </summary>
-        [JsonProperty("SnatVipCidr")]
+        [Newtonsoft.Json.JsonProperty("SnatVipCidr")]
         public string SnatVipCidr{ get; set; }
 
         /// <summary>
         /// The SNAT IP list of the outbound endpoint.
         /// </summary>
-        [JsonProperty("SnatVipSet")]
+        [Newtonsoft.Json.JsonProperty("SnatVipSet")]
         public string SnatVipSet{ get; set; }
 
         /// <summary>
         /// The region of the outbound endpoint service.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

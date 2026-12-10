@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileExportUserJobRequest : AbstractModel
+    public class CreateFileExportUserJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User directory ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **NDJSON** </li>  New-line Delimited JSON
         /// <li> **CSV** </li>  Comma-Separated Values
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **condition** </li>	Values = Query condition, which can be user ID, username, mobile number, or email address.
         /// <li> **userGroupId** </li>	Values = User group ID
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Attributes and mapping names included in the exported user information. If this parameter is empty, all attributes will be included.
         /// </summary>
-        [JsonProperty("ExportPropertyMaps")]
+        [Newtonsoft.Json.JsonProperty("ExportPropertyMaps")]
         public ExportPropertyMap[] ExportPropertyMaps{ get; set; }
 
 

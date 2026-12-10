@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskTemplatesRequest : AbstractModel
+    public class DescribeTaskTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of task template IDs. It cannot be specified together with `Filters`.
         /// </summary>
-        [JsonProperty("TaskTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateIds")]
         public string[] TaskTemplateIds{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Batch.V20170312.Models
         /// <li> `tag:tag-key` - String - Optional - Tag key-value pair. The tag-key should be replaced by a specified tag key.</li>
         /// It cannot be specified together with `TaskTemplateIds`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of returned items
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

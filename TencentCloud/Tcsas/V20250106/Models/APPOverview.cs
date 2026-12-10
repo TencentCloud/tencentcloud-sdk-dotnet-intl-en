@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APPOverview : AbstractModel
+    public class APPOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// No description available.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BaseData")]
+        [Newtonsoft.Json.JsonProperty("BaseData")]
         public APPOverviewData BaseData{ get; set; }
 
         /// <summary>
         /// Superapp overview summary data.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Overview")]
+        [Newtonsoft.Json.JsonProperty("Overview")]
         public APPOverviewData Overview{ get; set; }
 
         /// <summary>
         /// No description available.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PageData")]
+        [Newtonsoft.Json.JsonProperty("PageData")]
         public APPOverviewData PageData{ get; set; }
 
         /// <summary>
         /// No description available.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Payment")]
+        [Newtonsoft.Json.JsonProperty("Payment")]
         public APPOverviewData Payment{ get; set; }
 
 

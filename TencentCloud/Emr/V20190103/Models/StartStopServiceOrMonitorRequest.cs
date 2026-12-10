@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartStopServiceOrMonitorRequest : AbstractModel
+    public class StartStopServiceOrMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -38,31 +36,31 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>StopMonitor: Enter maintenance.</li>
         /// <li>RestartService: Restart the service. If RestartService is selected as the operation type, StrategyConfig (operation policy) is required.</li>
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// Operation scope.
         /// </summary>
-        [JsonProperty("OpScope")]
+        [Newtonsoft.Json.JsonProperty("OpScope")]
         public OpScope OpScope{ get; set; }
 
         /// <summary>
         /// Operation policy.
         /// </summary>
-        [JsonProperty("StrategyConfig")]
+        [Newtonsoft.Json.JsonProperty("StrategyConfig")]
         public StrategyConfig StrategyConfig{ get; set; }
 
         /// <summary>
         /// Parameters used for suspending services.
         /// </summary>
-        [JsonProperty("StopParams")]
+        [Newtonsoft.Json.JsonProperty("StopParams")]
         public StopParams StopParams{ get; set; }
 
         /// <summary>
         /// This parameter is available only when OpType is <li>StopMonitor</li>. true indicates that the system enters the maintenance mode but still monitors processes without starting them.
         /// </summary>
-        [JsonProperty("KeepMonitorButNotRecoverProcess")]
+        [Newtonsoft.Json.JsonProperty("KeepMonitorButNotRecoverProcess")]
         public bool? KeepMonitorButNotRecoverProcess{ get; set; }
 
 

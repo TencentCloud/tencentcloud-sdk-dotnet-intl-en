@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConflictQARequest : AbstractModel
+    public class ModifyConflictQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Conflict group ID (optional if ignored globally)</p>
         /// </summary>
-        [JsonProperty("ConflictGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConflictGroupId")]
         public string ConflictGroupId{ get; set; }
 
         /// <summary>
         /// <p>Whether to ignore globally (ignore all pending conflict issues under the current KB)</p>
         /// </summary>
-        [JsonProperty("IsIgnoreAll")]
+        [Newtonsoft.Json.JsonProperty("IsIgnoreAll")]
         public bool? IsIgnoreAll{ get; set; }
 
         /// <summary>
         /// <p>QA ID list involved in decision-making (required for KEEP and DELETE)</p>
         /// </summary>
-        [JsonProperty("QaIdList")]
+        [Newtonsoft.Json.JsonProperty("QaIdList")]
         public string[] QaIdList{ get; set; }
 
         /// <summary>
         /// <p>Conflict resolution policy: 1=reserve, 2=ignore, 3=delete (can be omitted when ignored globally)<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>CONFLICT_RESOLUTION_UNKNOWN</td><td>0</td><td>-</td></tr><tr><td>CONFLICT_RESOLUTION_KEEP</td><td>1</td><td>Reserve</td></tr><tr><td>CONFLICT_RESOLUTION_IGNORE</td><td>2</td><td>Ignore</td></tr><tr><td>CONFLICT_RESOLUTION_DELETE</td><td>3</td><td>Delete</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public long? Resolution{ get; set; }
 
 

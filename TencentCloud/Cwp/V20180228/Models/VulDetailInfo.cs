@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDetailInfo : AbstractModel
+    public class VulDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// 1: web-cms vulnerabilities; 2: application vulnerabilities; 4: Linux software vulnerabilities; 5: Windows system vulnerabilities; 0: emergency vulnerabilities
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// Vulnerability description
         /// </summary>
-        [JsonProperty("Descript")]
+        [Newtonsoft.Json.JsonProperty("Descript")]
         public string Descript{ get; set; }
 
         /// <summary>
         /// Fixing suggestion
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// Reference link
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
         /// CVSS details
         /// </summary>
-        [JsonProperty("Cvss")]
+        [Newtonsoft.Json.JsonProperty("Cvss")]
         public string Cvss{ get; set; }
 
         /// <summary>
         /// Release time
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
 

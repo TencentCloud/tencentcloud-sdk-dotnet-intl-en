@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveTranscodeRulesRequest : AbstractModel
+    public class DescribeLiveTranscodeRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// An array of template IDs to be filtered.
         /// </summary>
-        [JsonProperty("TemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TemplateIds")]
         public long?[] TemplateIds{ get; set; }
 
         /// <summary>
         /// An array of domain names to be filtered.
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string[] DomainNames{ get; set; }
 
 

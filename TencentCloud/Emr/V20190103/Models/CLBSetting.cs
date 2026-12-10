@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLBSetting : AbstractModel
+    public class CLBSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB type. Valid values: PUBLIC_IP (supports public network CLB) and INTERNAL_IP (supports private network CLB).
         /// </summary>
-        [JsonProperty("CLBType")]
+        [Newtonsoft.Json.JsonProperty("CLBType")]
         public string CLBType{ get; set; }
 
         /// <summary>
         /// Settings for VPC and subnet information.
         /// </summary>
-        [JsonProperty("VPCSettings")]
+        [Newtonsoft.Json.JsonProperty("VPCSettings")]
         public VPCSettings VPCSettings{ get; set; }
 
 

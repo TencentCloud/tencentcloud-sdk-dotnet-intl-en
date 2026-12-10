@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConsumerGroupsRequest : AbstractModel
+    public class DescribeConsumerGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Logset ID (the logset to which a log topic belongs).
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// topic list
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public string[] Topics{ get; set; }
 
 

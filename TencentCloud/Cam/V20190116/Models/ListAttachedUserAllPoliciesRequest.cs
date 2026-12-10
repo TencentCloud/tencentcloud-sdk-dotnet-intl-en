@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAttachedUserAllPoliciesRequest : AbstractModel
+    public class ListAttachedUserAllPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target user ID.
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
         /// The number of policies displayed on each page. Value range: 1-200.
         /// </summary>
-        [JsonProperty("Rp")]
+        [Newtonsoft.Json.JsonProperty("Rp")]
         public ulong? Rp{ get; set; }
 
         /// <summary>
         /// Page number. Value range: 1-200.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// `0`: return policies that are directly associated and inherited from the user group; `1`: return policies that are directly associated; `2`: return policies inherited from the user group.
         /// </summary>
-        [JsonProperty("AttachType")]
+        [Newtonsoft.Json.JsonProperty("AttachType")]
         public ulong? AttachType{ get; set; }
 
         /// <summary>
         /// Policy type.
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public ulong? StrategyType{ get; set; }
 
         /// <summary>
         /// Keyword for searching.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoFrameInterpolationInfo : AbstractModel
+    public class VideoFrameInterpolationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable intelligent frame interpolation</li>
         /// <li>OFF: Disable intelligent frame interpolation.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Intelligent frame interpolation frame rate. Value range: (0, 100]. Valid only when the intelligent frame interpolation control switch is ON. Default: match the source file frame rate.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotIntelligence : AbstractModel
+    public class BotIntelligence : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// on: enable;
         /// off: Disable.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Rule ID of Bot intelligent analysis, returned only as an output parameter.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Based on the client and request features, divide the request source into human requests, valid Bot requests, suspected Bot requests, and high-risk Bot requests, and provide request handling options.
         /// </summary>
-        [JsonProperty("BotRatings")]
+        [Newtonsoft.Json.JsonProperty("BotRatings")]
         public BotRatings BotRatings{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinearAssemblyChannelInfo : AbstractModel
+    public class LinearAssemblyChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Linear assembly channel name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Define the characteristics of the channel. Standard supports live broadcast and on-demand sources, while Basic only supports on-demand source arrangement.
         /// </summary>
-        [JsonProperty("Tier")]
+        [Newtonsoft.Json.JsonProperty("Tier")]
         public string Tier{ get; set; }
 
         /// <summary>
         /// The source switching mode in the channel is divided into Linear and Loop. Live broadcast only supports Linear.
         /// </summary>
-        [JsonProperty("PlaybackMode")]
+        [Newtonsoft.Json.JsonProperty("PlaybackMode")]
         public string PlaybackMode{ get; set; }
 
         /// <summary>
         /// Time shift configuration, vod is valid.
         /// </summary>
-        [JsonProperty("TimeShiftConf")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftConf")]
         public TimeShiftInfo TimeShiftConf{ get; set; }
 
         /// <summary>
         /// Spacer configuration.
         /// </summary>
-        [JsonProperty("SlateConf")]
+        [Newtonsoft.Json.JsonProperty("SlateConf")]
         public SlateInfo SlateConf{ get; set; }
 
         /// <summary>
         /// output information.
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public OutputInfo[] Outputs{ get; set; }
 
         /// <summary>
         /// List of programs bound to this channel.
         /// </summary>
-        [JsonProperty("AttachedPrograms")]
+        [Newtonsoft.Json.JsonProperty("AttachedPrograms")]
         public string[] AttachedPrograms{ get; set; }
 
         /// <summary>
         /// program information.
         /// </summary>
-        [JsonProperty("ProgramSchedules")]
+        [Newtonsoft.Json.JsonProperty("ProgramSchedules")]
         public ProgramScheduleInfo[] ProgramSchedules{ get; set; }
 
         /// <summary>
         /// ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// State.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Time shift on switch.
         /// </summary>
-        [JsonProperty("TimeShiftEnable")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftEnable")]
         public bool? TimeShiftEnable{ get; set; }
 
         /// <summary>
         /// Channel creation time, unix seconds timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

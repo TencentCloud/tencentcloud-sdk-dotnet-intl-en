@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadStatus : AbstractModel
+    public class WorkloadStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of current instances.
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// Number of updated instances.
         /// </summary>
-        [JsonProperty("UpdatedReplicas")]
+        [Newtonsoft.Json.JsonProperty("UpdatedReplicas")]
         public long? UpdatedReplicas{ get; set; }
 
         /// <summary>
         /// Number of ready instances.
         /// </summary>
-        [JsonProperty("ReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("ReadyReplicas")]
         public long? ReadyReplicas{ get; set; }
 
         /// <summary>
         /// Number of available instances.
         /// </summary>
-        [JsonProperty("AvailableReplicas")]
+        [Newtonsoft.Json.JsonProperty("AvailableReplicas")]
         public long? AvailableReplicas{ get; set; }
 
         /// <summary>
         /// Number of unavailable instances.
         /// </summary>
-        [JsonProperty("UnavailableReplicas")]
+        [Newtonsoft.Json.JsonProperty("UnavailableReplicas")]
         public long? UnavailableReplicas{ get; set; }
 
         /// <summary>
         /// Normal: running.Abnormal: service abnormalities, such as container startup failure.Waiting: service waiting, such as container image pulling.Stopped: stopped.Pending: starting.Stopping: stopping.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Workload status information.
         /// </summary>
-        [JsonProperty("StatefulSetCondition")]
+        [Newtonsoft.Json.JsonProperty("StatefulSetCondition")]
         [System.Obsolete]
         public StatefulSetCondition[] StatefulSetCondition{ get; set; }
 
         /// <summary>
         /// Status information of workload history.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public StatefulSetCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// Display the reason when the status is abnormal.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralTaskParam : AbstractModel
+    public class GeneralTaskParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Common Task Parameter Type, for example: SPARK_SQL
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Common Task Parameter Content, parameters that directly apply to the task. Separate different parameters with;
         /// Split
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

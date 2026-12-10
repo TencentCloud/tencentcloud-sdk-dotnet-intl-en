@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenPlanListItem : AbstractModel
+    public class TokenPlanListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Package ID.</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// <p>Package type. Values: enterprise (Enterprise Professional package), enterprise-auto (Enterprise Light package)</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>Package name. Maximum 128 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Account APP ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Main account UIN.</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Package status. Valid values: enable, disable.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Reason for package disablement. Value: NORMAL, ISOLATED, FROZEN, EXHAUSTED, DESTROYED</p>
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of API Keys that can be created.</p>
         /// </summary>
-        [JsonProperty("ApiKeyMax")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyMax")]
         public long? ApiKeyMax{ get; set; }
 
         /// <summary>
         /// <p>Number of API Keys currently created</p>
         /// </summary>
-        [JsonProperty("ApiKeyCount")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyCount")]
         public long? ApiKeyCount{ get; set; }
 
         /// <summary>
         /// <p>Cloud billing prepaid resource package ID.</p>
         /// </summary>
-        [JsonProperty("PrepayResourceID")]
+        [Newtonsoft.Json.JsonProperty("PrepayResourceID")]
         public string PrepayResourceID{ get; set; }
 
         /// <summary>
         /// <p>Creator. If the package is created by a sub-account, this value is the sub-account UIN.</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>Basic information of the package.</p>
         /// </summary>
-        [JsonProperty("PackageInfo")]
+        [Newtonsoft.Json.JsonProperty("PackageInfo")]
         public TokenPlanPackageInfo PackageInfo{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable auto-renewal. Value: 0 (not enabled), 1 (enabled)</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
 

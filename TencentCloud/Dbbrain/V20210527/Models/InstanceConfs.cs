@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfs : AbstractModel
+    public class InstanceConfs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable database inspection. Valid values: Yes, No.
         /// </summary>
-        [JsonProperty("DailyInspection")]
+        [Newtonsoft.Json.JsonProperty("DailyInspection")]
         public string DailyInspection{ get; set; }
 
         /// <summary>
         /// Whether to enable instance overview. Valid values: Yes, No.
         /// </summary>
-        [JsonProperty("OverviewDisplay")]
+        [Newtonsoft.Json.JsonProperty("OverviewDisplay")]
         public string OverviewDisplay{ get; set; }
 
         /// <summary>
         /// Custom big key analysis separator for Redis only
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyDelimiters")]
+        [Newtonsoft.Json.JsonProperty("KeyDelimiters")]
         public string[] KeyDelimiters{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public string ShardNum{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AnalysisTopKey")]
+        [Newtonsoft.Json.JsonProperty("AnalysisTopKey")]
         public string AnalysisTopKey{ get; set; }
 
 

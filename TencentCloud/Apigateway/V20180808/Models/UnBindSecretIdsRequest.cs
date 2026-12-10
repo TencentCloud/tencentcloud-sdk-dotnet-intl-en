@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindSecretIdsRequest : AbstractModel
+    public class UnBindSecretIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the usage plan to be unbound.
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// Array of IDs of the keys to be unbound.
         /// </summary>
-        [JsonProperty("AccessKeyIds")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyIds")]
         public string[] AccessKeyIds{ get; set; }
 
 

@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskDnsEvent : AbstractModel
+    public class RiskDnsEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Type of hit policy [-1: unknown|0: system|1: user]
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// Name of hit policy
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Protection level [0: basic edition|1: professional edition|2: ultimate edition]
         /// </summary>
-        [JsonProperty("ProtectLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectLevel")]
         public long? ProtectLevel{ get; set; }
 
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Host IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// Client ID
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// Access domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Tag Features
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Access count
         /// </summary>
-        [JsonProperty("AccessCount")]
+        [Newtonsoft.Json.JsonProperty("AccessCount")]
         public long? AccessCount{ get; set; }
 
         /// <summary>
         /// Threat description
         /// </summary>
-        [JsonProperty("ThreatDesc")]
+        [Newtonsoft.Json.JsonProperty("ThreatDesc")]
         public string ThreatDesc{ get; set; }
 
         /// <summary>
         /// Fixing solution
         /// </summary>
-        [JsonProperty("SuggestSolution")]
+        [Newtonsoft.Json.JsonProperty("SuggestSolution")]
         public string SuggestSolution{ get; set; }
 
         /// <summary>
         /// Reference link
         /// </summary>
-        [JsonProperty("ReferenceLink")]
+        [Newtonsoft.Json.JsonProperty("ReferenceLink")]
         public string ReferenceLink{ get; set; }
 
         /// <summary>
         /// Processing status [0: pending|2: allowlisted|3: untrusted status|4: processed|5: ignored|6: blocked]
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// Process ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process MD5
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// Command line
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// First access time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Last access Time
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// Host online status [OFFLINE: offline|ONLINE: online|UNKNOWN: unknown]
         /// </summary>
-        [JsonProperty("HostStatus")]
+        [Newtonsoft.Json.JsonProperty("HostStatus")]
         public string HostStatus{ get; set; }
 
         /// <summary>
         /// Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// [1:CentOS|2:Debian|3:Gentoo|4:Redhat|5:Ubuntu|6:Windows|7:TencentOS|8:CoreOS|9:FreeBSD|10:SUSE]
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
 

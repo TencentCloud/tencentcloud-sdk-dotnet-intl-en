@@ -17,359 +17,357 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertDetail : AbstractModel
+    public class EdrAlertDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Primary key ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>Tenant ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Alarm unique ID</p>
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
         /// </summary>
-        [JsonProperty("AlertCategory")]
+        [Newtonsoft.Json.JsonProperty("AlertCategory")]
         public string AlertCategory{ get; set; }
 
         /// <summary>
         /// <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
         /// </summary>
-        [JsonProperty("AlertSubType")]
+        [Newtonsoft.Json.JsonProperty("AlertSubType")]
         public string AlertSubType{ get; set; }
 
         /// <summary>
         /// <p>Associated rule ID</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Rule type: 0 - system rule; 1 - user-customized</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>ATT&amp;CK attack stages</p>
         /// </summary>
-        [JsonProperty("AttackStage")]
+        [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
         /// <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
         /// </summary>
-        [JsonProperty("DetectMode")]
+        [Newtonsoft.Json.JsonProperty("DetectMode")]
         public string DetectMode{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Host UUID</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Number of aggregations</p>
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a paid edition</p>
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public long? IsProVersion{ get; set; }
 
         /// <summary>
         /// <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
         /// </summary>
-        [JsonProperty("AlertSource")]
+        [Newtonsoft.Json.JsonProperty("AlertSource")]
         public string AlertSource{ get; set; }
 
         /// <summary>
         /// <p>Container image ID (reserved field, always an empty string).</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Container ID (reserved field, always an empty string)</p>
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID (reserved field, always an empty string)</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>First discovery time</p>
         /// </summary>
-        [JsonProperty("FirstDetectTime")]
+        [Newtonsoft.Json.JsonProperty("FirstDetectTime")]
         public string FirstDetectTime{ get; set; }
 
         /// <summary>
         /// <p>Most recent discovery time</p>
         /// </summary>
-        [JsonProperty("LatestDetectTime")]
+        [Newtonsoft.Json.JsonProperty("LatestDetectTime")]
         public string LatestDetectTime{ get; set; }
 
         /// <summary>
         /// <p>Rule name (rule enrichment)</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Content type: md5/cmdline/dns/ip_inbound/ip_outbound/custom_file/process_network</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>Instance name (asset enrichment)</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Public IP address (asset enrichment)</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>Private IP address (asset enrichment)</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>Alarm name (Chinese and English name of the sub-type)</p>
         /// </summary>
-        [JsonProperty("AlertName")]
+        [Newtonsoft.Json.JsonProperty("AlertName")]
         public string AlertName{ get; set; }
 
         /// <summary>
         /// <p>Security center tag</p>
         /// </summary>
-        [JsonProperty("CSIPTags")]
+        [Newtonsoft.Json.JsonProperty("CSIPTags")]
         public CSIPTag[] CSIPTags{ get; set; }
 
         /// <summary>
         /// <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
         /// </summary>
-        [JsonProperty("HarmDesc")]
+        [Newtonsoft.Json.JsonProperty("HarmDesc")]
         public string HarmDesc{ get; set; }
 
         /// <summary>
         /// <p>Repair advice (unified field)</p>
         /// </summary>
-        [JsonProperty("SuggestScheme")]
+        [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
 
         /// <summary>
         /// <p>Data source: vuldb/vdc/intel/default</p>
         /// </summary>
-        [JsonProperty("HarmDescSource")]
+        [Newtonsoft.Json.JsonProperty("HarmDescSource")]
         public string HarmDescSource{ get; set; }
 
         /// <summary>
         /// <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
         /// </summary>
-        [JsonProperty("ThreatTags")]
+        [Newtonsoft.Json.JsonProperty("ThreatTags")]
         public string[] ThreatTags{ get; set; }
 
         /// <summary>
         /// <p>Base64-decoded command (unique to high-risk command sub-type)</p>
         /// </summary>
-        [JsonProperty("BashCmdDecoded")]
+        [Newtonsoft.Json.JsonProperty("BashCmdDecoded")]
         public string BashCmdDecoded{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability name (unique to network attack sub-type)</p>
         /// </summary>
-        [JsonProperty("NetVulName")]
+        [Newtonsoft.Json.JsonProperty("NetVulName")]
         public string NetVulName{ get; set; }
 
         /// <summary>
         /// <p>CVE ID (unique to network attack sub-type)</p>
         /// </summary>
-        [JsonProperty("NetCVEId")]
+        [Newtonsoft.Json.JsonProperty("NetCVEId")]
         public string NetCVEId{ get; set; }
 
         /// <summary>
         /// <p>Exception behavior (unique to network attack sub-type)</p>
         /// </summary>
-        [JsonProperty("NetAbnormalAction")]
+        [Newtonsoft.Json.JsonProperty("NetAbnormalAction")]
         public string NetAbnormalAction{ get; set; }
 
         /// <summary>
         /// <p>IP intelligence information (do not return if empty)</p>
         /// </summary>
-        [JsonProperty("IPIntel")]
+        [Newtonsoft.Json.JsonProperty("IPIntel")]
         public IPIntelInfo IPIntel{ get; set; }
 
         /// <summary>
         /// <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
         /// </summary>
-        [JsonProperty("MultiBehaviorDetectionMode")]
+        [Newtonsoft.Json.JsonProperty("MultiBehaviorDetectionMode")]
         public string MultiBehaviorDetectionMode{ get; set; }
 
         /// <summary>
         /// <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// <p>Time parameter format to process: 2026-05-26 19:45:48</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
         /// </summary>
-        [JsonProperty("IntelSource")]
+        [Newtonsoft.Json.JsonProperty("IntelSource")]
         public string IntelSource{ get; set; }
 
         /// <summary>
         /// <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
         /// </summary>
-        [JsonProperty("Verdict")]
+        [Newtonsoft.Json.JsonProperty("Verdict")]
         public string Verdict{ get; set; }
 
         /// <summary>
         /// <p>Analysis basis</p>
         /// </summary>
-        [JsonProperty("VerdictBasis")]
+        [Newtonsoft.Json.JsonProperty("VerdictBasis")]
         public string VerdictBasis{ get; set; }
 
         /// <summary>
         /// <p>Virus name</p>
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// <p>Virus family</p>
         /// </summary>
-        [JsonProperty("VirusFamily")]
+        [Newtonsoft.Json.JsonProperty("VirusFamily")]
         public string VirusFamily{ get; set; }
 
         /// <summary>
         /// <p>NetResponsePayload response packet (base64 encoded string)</p>
         /// </summary>
-        [JsonProperty("NetResponsePayload")]
+        [Newtonsoft.Json.JsonProperty("NetResponsePayload")]
         public string NetResponsePayload{ get; set; }
 
         /// <summary>
         /// <p>Service process information (JSON string after base64 encoding)</p>
         /// </summary>
-        [JsonProperty("NetSvcPs")]
+        [Newtonsoft.Json.JsonProperty("NetSvcPs")]
         public string NetSvcPs{ get; set; }
 
         /// <summary>
         /// <p>Container name</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// <p>Container image name</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>POD Name</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>POD IP</p>
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// <p>Namespace.</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>POD workload type</p>
         /// </summary>
-        [JsonProperty("PodWorkloadType")]
+        [Newtonsoft.Json.JsonProperty("PodWorkloadType")]
         public string PodWorkloadType{ get; set; }
 
         /// <summary>
         /// <p>Cluster ca cert md5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>POD Unique id</p>
         /// </summary>
-        [JsonProperty("PodUniqueId")]
+        [Newtonsoft.Json.JsonProperty("PodUniqueId")]
         public string PodUniqueId{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrData : AbstractModel
+    public class AsrData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User side.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Message content.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         [System.Obsolete]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Sentence start time, unix millisecond timestamp.
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// Sentence end time, unix millisecond timestamp.
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaVideoStreamItem : AbstractModel
+    public class MediaVideoStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bitrate of the video stream. Unit: bps.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// Height of the video stream. Unit: px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Video stream width. Unit: px.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Video stream encoding format, for example, h264.
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Frame rate. Measurement unit: hz.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// Colorspace.
         /// </summary>
-        [JsonProperty("ColorPrimaries")]
+        [Newtonsoft.Json.JsonProperty("ColorPrimaries")]
         public string ColorPrimaries{ get; set; }
 
         /// <summary>
         /// Colorspace.
         /// </summary>
-        [JsonProperty("ColorSpace")]
+        [Newtonsoft.Json.JsonProperty("ColorSpace")]
         public string ColorSpace{ get; set; }
 
         /// <summary>
         /// Colorspace.
         /// </summary>
-        [JsonProperty("ColorTransfer")]
+        [Newtonsoft.Json.JsonProperty("ColorTransfer")]
         public string ColorTransfer{ get; set; }
 
         /// <summary>
         /// HDR type.
         /// </summary>
-        [JsonProperty("HdrType")]
+        [Newtonsoft.Json.JsonProperty("HdrType")]
         public string HdrType{ get; set; }
 
         /// <summary>
         /// Video Codecs.
         /// </summary>
-        [JsonProperty("Codecs")]
+        [Newtonsoft.Json.JsonProperty("Codecs")]
         public string Codecs{ get; set; }
 
         /// <summary>
         /// Numerator of the frame rate.
         /// </summary>
-        [JsonProperty("FpsNumerator")]
+        [Newtonsoft.Json.JsonProperty("FpsNumerator")]
         public long? FpsNumerator{ get; set; }
 
         /// <summary>
         /// Denominator of the frame rate.
         /// </summary>
-        [JsonProperty("FpsDenominator")]
+        [Newtonsoft.Json.JsonProperty("FpsDenominator")]
         public long? FpsDenominator{ get; set; }
 
 

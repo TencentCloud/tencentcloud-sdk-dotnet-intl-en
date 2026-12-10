@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheck : AbstractModel
+    public class HealthCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,32 +27,32 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// It is enabled by default.
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// Health check response timeout, in seconds. Value range: 2–60. Default value: 2. The response timeout should be less than the check interval.
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
         /// <summary>
         /// Health check interval, in seconds. Default value: 5. Value range: 2–300 for IPv4 CLB instances and 5–300 for IPv6 CLB instances.
         /// Note: The value range is 5–300 for some IPv4 CLB instances of early versions.
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// Healthy threshold. Default: 3, indicating that if a forwarding is found healthy three consecutive times, it is considered to be normal. Value range: 2-10. Unit: times.
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// Unhealthy threshold. Default: 3, indicating that if a forwarding is found unhealthy three consecutive times, it is considered to be exceptional. Value range: 2-10. Unit: times.
         /// </summary>
-        [JsonProperty("UnHealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnHealthNum")]
         public long? UnHealthNum{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 1: return 1xx after the check (healthy); 2: return 2xx after the check (healthy); 4: return 3xx after the check (healthy); 8: return 4xx after the check (healthy); 16: return 5xx after the check (healthy). If you expect that multiple codes represent a healthy real server, set the value to the sum of the corresponding values.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpCode")]
+        [Newtonsoft.Json.JsonProperty("HttpCode")]
         public long? HttpCode{ get; set; }
 
         /// <summary>
@@ -70,14 +68,14 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckPath")]
         public string HttpCheckPath{ get; set; }
 
         /// <summary>
         /// Health check domain name, which will be contained in a Host header field of the HTTP protocol. (This parameter applies only to HTTP/HTTPS listeners and the HTTP health check method of TCP listeners. For TCP listeners, this parameter is required if the HTTP health check method is used.)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpCheckDomain")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckDomain")]
         public string HttpCheckDomain{ get; set; }
 
         /// <summary>
@@ -85,14 +83,14 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpCheckMethod")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckMethod")]
         public string HttpCheckMethod{ get; set; }
 
         /// <summary>
         /// Custom check parameters. health check port, defaults to the port of the backend service unless you want to specify a specific port, otherwise leave it blank. pass the parameter value -1 to restore default settings. (applicable only to TCP/UDP listener).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CheckPort")]
+        [Newtonsoft.Json.JsonProperty("CheckPort")]
         public long? CheckPort{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContextType")]
+        [Newtonsoft.Json.JsonProperty("ContextType")]
         public string ContextType{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SendContext")]
+        [Newtonsoft.Json.JsonProperty("SendContext")]
         public string SendContext{ get; set; }
 
         /// <summary>
@@ -116,33 +114,33 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecvContext")]
+        [Newtonsoft.Json.JsonProperty("RecvContext")]
         public string RecvContext{ get; set; }
 
         /// <summary>
         /// Protocol used for health checks. Valid values: TCP (for TCP listeners, TCP_SSL listeners, and QUIC listeners), HTTP (for TCP listeners, TCP_SSL listeners, QUIC listeners, HTTP rules, and HTTPS rules), HTTPS (for HTTPS rules), GRPC (for HTTP rules and HTTPS rules), PING (for UDP listeners), and CUSTOM (for UDP listeners and TCP listeners). The default value is HTTP for HTTP listeners, TCP for TCP, TCP_SSL, and QUIC listeners, and PING for UDP listeners. For HTTPS listeners, the protocol is the same as the backend forwarding protocol.
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// HTTP version. This field indicates the HTTP version of real servers and is required if the value of CheckType is HTTP. Valid values: HTTP/1.0 and HTTP/1.1. (This field applies only to TCP listeners.)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpVersion")]
         public string HttpVersion{ get; set; }
 
         /// <summary>
         /// Source IP address type for health checks. 0: use the LB VIP as the source IP address; 1: use an IP address in the 100.64 range as the source IP address.
         /// </summary>
-        [JsonProperty("SourceIpType")]
+        [Newtonsoft.Json.JsonProperty("SourceIpType")]
         public long? SourceIpType{ get; set; }
 
         /// <summary>
         /// Health check status code when the protocol is GRPC. (This parameter applies only to rules with the backend forwarding protocol of GRPC.) Default value: 12. You can enter a single numerical value, multiple numerical values, or a range. For example, 20, 20,25, or 0-99.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtendedCode")]
+        [Newtonsoft.Json.JsonProperty("ExtendedCode")]
         public string ExtendedCode{ get; set; }
 
 

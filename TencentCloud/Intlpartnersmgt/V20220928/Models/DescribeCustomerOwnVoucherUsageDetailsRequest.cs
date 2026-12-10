@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerOwnVoucherUsageDetailsRequest : AbstractModel
+    public class DescribeCustomerOwnVoucherUsageDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number, starting from 1
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// Number of items per page, range 1-100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Voucher ID
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public long? VoucherId{ get; set; }
 
         /// <summary>
         /// Voucher usage month
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
 

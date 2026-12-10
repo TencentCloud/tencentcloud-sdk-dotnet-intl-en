@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationResourceArtifact : AbstractModel
+    public class ConversationResourceArtifact : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("App")]
+        [Newtonsoft.Json.JsonProperty("App")]
         public ConversationAppArtifact App{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Workflow")]
+        [Newtonsoft.Json.JsonProperty("Workflow")]
         public ConversationWorkflowArtifact Workflow{ get; set; }
 
 

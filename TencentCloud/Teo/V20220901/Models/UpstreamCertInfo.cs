@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamCertInfo : AbstractModel
+    public class UpstreamCertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// In the origin-pull mutual authentication scenario, this field represents the certificate (including the public and private keys) carried during EO node origin-pull, which is deployed in the EO node for the origin server to authenticate the EO node. When used as an input parameter, it is left blank to indicate retaining the original configuration.
         /// </summary>
-        [JsonProperty("UpstreamMutualTLS")]
+        [Newtonsoft.Json.JsonProperty("UpstreamMutualTLS")]
         public MutualTLS UpstreamMutualTLS{ get; set; }
 
         /// <summary>
         /// In the origin certificate verification scenario, this field is the CA certificate used by the EO node to verify the origin. It is deployed in the EO node and used for the EO node to authenticate the server certificate. As an input parameter, leave it blank to indicate retaining the original configuration.
         /// </summary>
-        [JsonProperty("UpstreamCertificateVerify")]
+        [Newtonsoft.Json.JsonProperty("UpstreamCertificateVerify")]
         public OriginCertificateVerify UpstreamCertificateVerify{ get; set; }
 
 

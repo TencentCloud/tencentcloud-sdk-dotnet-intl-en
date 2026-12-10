@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicDataSourceFS : AbstractModel
+    public class PublicDataSourceFS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source ID.
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// Relative subpath to the data source.
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
 

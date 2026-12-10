@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageResource : AbstractModel
+    public class LineageResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Original unique ID of the entity.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceUniqueId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueId")]
         public string ResourceUniqueId{ get; set; }
 
         /// <summary>
         /// Service name: database name.table name | metric name | model name | field name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
@@ -43,21 +41,21 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// TABLE|METRIC|MODEL|SERVICE|COLUMN
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Unique identifier of the node lineage symbol.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LineageNodeId")]
+        [Newtonsoft.Json.JsonProperty("LineageNodeId")]
         public string LineageNodeId{ get; set; }
 
         /// <summary>
         /// Description: table type | metric description | model description | field description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Default wedata.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
@@ -74,21 +72,21 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// resource additional parameters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceProperties")]
+        [Newtonsoft.Json.JsonProperty("ResourceProperties")]
         public LineageProperty[] ResourceProperties{ get; set; }
 
 

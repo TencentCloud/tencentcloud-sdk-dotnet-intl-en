@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GoodsPrice : AbstractModel
+    public class GoodsPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance price
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public TradePrice InstancePrice{ get; set; }
 
         /// <summary>
         /// Storage price
         /// </summary>
-        [JsonProperty("StoragePrice")]
+        [Newtonsoft.Json.JsonProperty("StoragePrice")]
         public TradePrice StoragePrice{ get; set; }
 
         /// <summary>
         /// Product specification
         /// </summary>
-        [JsonProperty("GoodsSpec")]
+        [Newtonsoft.Json.JsonProperty("GoodsSpec")]
         public GoodsSpec GoodsSpec{ get; set; }
 
 

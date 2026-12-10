@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextDetectionResult : AbstractModel
+    public class TextDetectionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The recognized text line content.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// This field is deprecated and will always return an empty array. Usage is not recommended.
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         [System.Obsolete]
         public Coord[] Polygon{ get; set; }
 

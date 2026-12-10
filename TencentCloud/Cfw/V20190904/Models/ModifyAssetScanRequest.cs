@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetScanRequest : AbstractModel
+    public class ModifyAssetScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scan range. 1: port; 2: port + vulnerability scan
         /// </summary>
-        [JsonProperty("ScanRange")]
+        [Newtonsoft.Json.JsonProperty("ScanRange")]
         public long? ScanRange{ get; set; }
 
         /// <summary>
         /// Scan mode: 'heavy', 'medium', 'light'
         /// </summary>
-        [JsonProperty("ScanDeep")]
+        [Newtonsoft.Json.JsonProperty("ScanDeep")]
         public string ScanDeep{ get; set; }
 
         /// <summary>
         /// Scan type. 1: scan now; 2: periodic scan
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public long? RangeType{ get; set; }
 
         /// <summary>
         /// Scheduled task time, required when RangeType is 2
         /// </summary>
-        [JsonProperty("ScanPeriod")]
+        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
         public string ScanPeriod{ get; set; }
 
         /// <summary>
         /// Scans this field now and passes the filtered IPs
         /// </summary>
-        [JsonProperty("ScanFilterIp")]
+        [Newtonsoft.Json.JsonProperty("ScanFilterIp")]
         public string[] ScanFilterIp{ get; set; }
 
         /// <summary>
         /// 1: all; 2: single
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public long? ScanType{ get; set; }
 
 

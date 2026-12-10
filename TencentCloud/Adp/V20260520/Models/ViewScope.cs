@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewScope : AbstractModel
+    public class ViewScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>View type; enumeration values: VIEW_TYPE_CORP(1) corporate view, VIEW_TYPE_SPACE(2) space view, VIEW_TYPE_APP(3) application view</p><table><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>VIEW_TYPE_UNSPECIFIED</td><td>0</td><td>Not specified (invalid value, do not pass in requests)</td></tr><tr><td>VIEW_TYPE_CORP</td><td>1</td><td>Corporate view</td></tr><tr><td>VIEW_TYPE_SPACE</td><td>2</td><td>Space view</td></tr><tr><td>VIEW_TYPE_APP</td><td>3</td><td>Application view</td></tr></table>
         /// </summary>
-        [JsonProperty("ViewType")]
+        [Newtonsoft.Json.JsonProperty("ViewType")]
         public long? ViewType{ get; set; }
 
         /// <summary>
         /// <p>View scope ID; leave empty for VIEW_TYPE_CORP; enter space_id for VIEW_TYPE_SPACE; enter app_id for VIEW_TYPE_APP (decimal string of uint64 snowflake ID)</p>
         /// </summary>
-        [JsonProperty("ScopeId")]
+        [Newtonsoft.Json.JsonProperty("ScopeId")]
         public string ScopeId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatGatewayAddress : AbstractModel
+    public class NatGatewayAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the Elastic IP (EIP), such as `eip-11112222`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// The public IP address, such as `123.121.34.33`.
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// The block status of the resource. `true` indicates the EIP is blocked. `false` indicates that the EIP is not blocked.
         /// </summary>
-        [JsonProperty("IsBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsBlocked")]
         public bool? IsBlocked{ get; set; }
 
 

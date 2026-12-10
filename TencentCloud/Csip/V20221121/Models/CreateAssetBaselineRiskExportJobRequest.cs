@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetBaselineRiskExportJobRequest : AbstractModel
+    public class CreateAssetBaselineRiskExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique asset identifier (UUID), used with AssetType to locate a specific asset.</p>
         /// </summary>
-        [JsonProperty("AssetUniqueID")]
+        [Newtonsoft.Json.JsonProperty("AssetUniqueID")]
         public string AssetUniqueID{ get; set; }
 
         /// <summary>
         /// <p>Asset type. Parameter Value: HOST (host), CLUSTER (cluster).</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>appid of asset ownership</p>
         /// </summary>
-        [JsonProperty("AssetAppID")]
+        [Newtonsoft.Json.JsonProperty("AssetAppID")]
         public ulong? AssetAppID{ get; set; }
 
         /// <summary>
         /// <p>Export task name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Universal Filter Criteria. Supported fields: ItemName (detection item name, blurry), PolicyName (baseline name, blurry), InstanceName (host name, blurry), InstanceID (instance ID, exact), IP (IP, blurry). Different Names are in an AND relationship with each other, while multiple Values under the same Name are in an OR relationship.</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

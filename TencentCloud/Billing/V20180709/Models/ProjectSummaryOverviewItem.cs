@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectSummaryOverviewItem : AbstractModel
+    public class ProjectSummaryOverviewItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project name: The project to which a resource belongs, which is user-designated. If a resource has not been assigned to a project, it will automatically belong to the default project.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Cost ratio, to two decimal points
         /// </summary>
-        [JsonProperty("RealTotalCostRatio")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCostRatio")]
         public string RealTotalCostRatio{ get; set; }
 
         /// <summary>
         /// Total amount after discount
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Cash credit: The amount paid from the user’s cash account
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Free credit: The amount paid with the user’s free credit
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Voucher payment: The voucher deduction amount
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Commission credit: The amount paid with the user’s commission credit.
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// Billing month, e.g. `2019-08`
         /// </summary>
-        [JsonProperty("BillMonth")]
+        [Newtonsoft.Json.JsonProperty("BillMonth")]
         public string BillMonth{ get; set; }
 
         /// <summary>
         /// The original cost in USD. This parameter has become valid since v3.0 bills took effect in May 2021, and before that `-` was returned for this parameter. If a customer uses a contract price different from the published price, `-` will also be returned for this parameter.
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
 

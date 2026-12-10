@@ -17,151 +17,149 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeInfo : AbstractModel
+    public class SubscribeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data subscription instance ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// Data subscription instance name
         /// </summary>
-        [JsonProperty("SubscribeName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeName")]
         public string SubscribeName{ get; set; }
 
         /// <summary>
         /// Kafka topic for data sent by the subscription instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Subscription instance type. Currently, cynosdbmysql, mariadb, mongodb, mysql, percona, tdpg, tdsqlpercona are supported.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// The subscribed database instance ID (if the subscription is a cloud database). If the instance is not on Tencent Cloud, this value is empty.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Cloud database status: running, isolated, offline. If it is not on the cloud, this value is empty.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Data subscription lifecycle status. Valid values: normal (normal), isolating (isolating), isolated (isolated), offlining (offlining), post2PrePayIng (changing from pay-as-you-go to yearly/monthly subscription).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Data subscription status. Valid values: notStarted, checking, checkNotPass, checkPass, starting, running, error.
         /// </summary>
-        [JsonProperty("SubsStatus")]
+        [Newtonsoft.Json.JsonProperty("SubsStatus")]
         public string SubsStatus{ get; set; }
 
         /// <summary>
         /// Last modification time, the format is: Y-m-d h:m:s.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Creation time, the format is: Y-m-d h:m:s.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Isolation time, the format is: Y-m-d h:m:s. Default time: 0000-00-00 00:00:00.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// Expiration time for yearly/monthly subscription tasks, the format is: Y-m-d h:m:s. Default time: 0000-00-00 00:00:00.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Offline time, the format is: Y-m-d h:m:s. Default time: 0000-00-00 00:00:00.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// Billing mode. 1: pay-as-you-go
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public long? PayType{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. It is meaningful only when PayType=0. Valid values: 0 (auto-renewal disabled); 1 (auto-renewal enabled).
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Data subscription instance region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Access type. Valid values: extranet (public network); vpncloud (VPN access); dcg (Direct Connect); ccn (CCN); cdb (database); cvm (self-build on CVM); intranet (intranet); vpc (VPC).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// Database node information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Endpoints")]
+        [Newtonsoft.Json.JsonProperty("Endpoints")]
         public EndpointItem[] Endpoints{ get; set; }
 
         /// <summary>
         /// Data subscription version, only Kafka version is currently supported.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubscribeVersion")]
+        [Newtonsoft.Json.JsonProperty("SubscribeVersion")]
         public string SubscribeVersion{ get; set; }
 
         /// <summary>
         /// TagNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Task error messageNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public SubsErr[] Errors{ get; set; }
 
         /// <summary>
         /// Subscribe to instance specifications
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
         /// Routing Phase for the New Version of Subscription Consumption
         /// </summary>
-        [JsonProperty("ConsumerRoutePhase")]
+        [Newtonsoft.Json.JsonProperty("ConsumerRoutePhase")]
         public string ConsumerRoutePhase{ get; set; }
 
 

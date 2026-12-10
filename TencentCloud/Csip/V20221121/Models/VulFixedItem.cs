@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixedItem : AbstractModel
+    public class VulFixedItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Vulnerability ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability name</p>
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability level<br>Enumeration values:<br>LOW: Low risk<br>MEDIUM: Medium risk<br>HIGH: High risk<br>CRITICAL: Critical</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>VPR rating information (including rating result, description, and staged score), consistent with DescribeHostVulRiskList</p>
         /// </summary>
-        [JsonProperty("VRPRatingInfo")]
+        [Newtonsoft.Json.JsonProperty("VRPRatingInfo")]
         public VPRRatingInfo VRPRatingInfo{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability type<br>Enumeration values:<br>LINUX: Linux software vulnerability<br>WINDOWS: Windows system patch vulnerability<br>WEB_CMS: Web-CMS vulnerability<br>APPLICATION: Application vulnerability<br>EMERGENCY: Urgent vulnerability</p>
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string VulCategory{ get; set; }
 
         /// <summary>
         /// <p>CVE id</p>
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// <p>Repair host name</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>Repair host instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Associated component &amp; number of paths</p>
         /// </summary>
-        [JsonProperty("ComponentCount")]
+        [Newtonsoft.Json.JsonProperty("ComponentCount")]
         public long? ComponentCount{ get; set; }
 
         /// <summary>
         /// <p>Associated component &amp; path list</p>
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string[] Components{ get; set; }
 
         /// <summary>
         /// <p>Last repair time<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)</p>
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// <p>VPR rating basis</p>
         /// </summary>
-        [JsonProperty("VPRExplainInfo")]
+        [Newtonsoft.Json.JsonProperty("VPRExplainInfo")]
         public VPRExplainInfo VPRExplainInfo{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOnCallFormsRequest : AbstractModel
+    public class DeleteOnCallFormsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The fixed value is monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// ID of the on-call schedule to be deleted.
         /// </summary>
-        [JsonProperty("OnCallFormIDs")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormIDs")]
         public string[] OnCallFormIDs{ get; set; }
 
 

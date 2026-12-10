@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigGroupRuleEngineItem : AbstractModel
+    public class ConfigGroupRuleEngineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule name. The name must be no more than 255 characters.</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Rule note. Multiple notes can be filled.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string[] Description{ get; set; }
 
         /// <summary>
         /// <p>Sub-rule branch. This list currently only supports filling in one rule. Additional entries are invalid.</p>
         /// </summary>
-        [JsonProperty("Branches")]
+        [Newtonsoft.Json.JsonProperty("Branches")]
         public RuleBranch[] Branches{ get; set; }
 
 

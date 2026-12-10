@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPackage : AbstractModel
+    public class TrafficPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic package ID.
         /// </summary>
-        [JsonProperty("TrafficPackageId")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageId")]
         public string TrafficPackageId{ get; set; }
 
         /// <summary>
         /// Used traffic in bytes during traffic package validity period.
         /// </summary>
-        [JsonProperty("TrafficUsed")]
+        [Newtonsoft.Json.JsonProperty("TrafficUsed")]
         public long? TrafficUsed{ get; set; }
 
         /// <summary>
         /// Total traffic in bytes during traffic package validity period.
         /// </summary>
-        [JsonProperty("TrafficPackageTotal")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageTotal")]
         public long? TrafficPackageTotal{ get; set; }
 
         /// <summary>
         /// Remaining traffic in bytes during traffic package validity period.
         /// </summary>
-        [JsonProperty("TrafficPackageRemaining")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageRemaining")]
         public long? TrafficPackageRemaining{ get; set; }
 
         /// <summary>
         /// Traffic exceeding package amount in bytes during traffic package validity period.
         /// </summary>
-        [JsonProperty("TrafficOverflow")]
+        [Newtonsoft.Json.JsonProperty("TrafficOverflow")]
         public long? TrafficOverflow{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>NETWORK_NORMAL: normal</li>
         /// <li>OVERDUE_NETWORK_DISABLED: the network is disconnected due to overdue payments</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

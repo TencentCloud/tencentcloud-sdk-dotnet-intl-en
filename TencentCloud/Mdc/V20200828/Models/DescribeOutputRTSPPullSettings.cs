@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutputRTSPPullSettings : AbstractModel
+    public class DescribeOutputRTSPPullSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of RTSP pull addresses.
         /// </summary>
-        [JsonProperty("ServerUrls")]
+        [Newtonsoft.Json.JsonProperty("ServerUrls")]
         public DescribeOutputRTSPPullServerUrl[] ServerUrls{ get; set; }
 
 

@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Topic : AbstractModel
+    public class Topic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Average size of the messages published in the last interval in bytes.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AverageMsgSize")]
+        [Newtonsoft.Json.JsonProperty("AverageMsgSize")]
         public string AverageMsgSize{ get; set; }
 
         /// <summary>
         /// The number of consumers.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerCount")]
+        [Newtonsoft.Json.JsonProperty("ConsumerCount")]
         public string ConsumerCount{ get; set; }
 
         /// <summary>
         /// The total number of recorded messages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastConfirmedEntry")]
+        [Newtonsoft.Json.JsonProperty("LastConfirmedEntry")]
         public string LastConfirmedEntry{ get; set; }
 
         /// <summary>
         /// Time when the last ledger was created.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastLedgerCreatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastLedgerCreatedTimestamp")]
         public string LastLedgerCreatedTimestamp{ get; set; }
 
         /// <summary>
         /// The number of messages published by local and replicated publishers per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgRateIn")]
+        [Newtonsoft.Json.JsonProperty("MsgRateIn")]
         public string MsgRateIn{ get; set; }
 
         /// <summary>
         /// The total number of messages delivered by local and replicated consumers per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgRateOut")]
+        [Newtonsoft.Json.JsonProperty("MsgRateOut")]
         public string MsgRateOut{ get; set; }
 
         /// <summary>
         /// The size (in bytes) of messages published by local and replicated publishers per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgThroughputIn")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputIn")]
         public string MsgThroughputIn{ get; set; }
 
         /// <summary>
         /// The size (in bytes) of messages delivered by local and replicated consumers per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgThroughputOut")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputOut")]
         public string MsgThroughputOut{ get; set; }
 
         /// <summary>
         /// The total number of recorded messages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NumberOfEntries")]
+        [Newtonsoft.Json.JsonProperty("NumberOfEntries")]
         public string NumberOfEntries{ get; set; }
 
         /// <summary>
         /// Partition count ≤ 0: there are no subpartitions in the topic.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public long? Partitions{ get; set; }
 
         /// <summary>
         /// The number of producers.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProducerCount")]
+        [Newtonsoft.Json.JsonProperty("ProducerCount")]
         public string ProducerCount{ get; set; }
 
         /// <summary>
         /// The size of all stored messages in bytes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public string TotalSize{ get; set; }
 
         /// <summary>
         /// Subpartitions in a partitioned topic.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubTopicSets")]
+        [Newtonsoft.Json.JsonProperty("SubTopicSets")]
         public PartitionsTopic[] SubTopicSets{ get; set; }
 
         /// <summary>
@@ -125,56 +123,56 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 5: Transaction message.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public ulong? TopicType{ get; set; }
 
         /// <summary>
         /// Environment (namespace) name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// The maximum number of producers.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProducerLimit")]
+        [Newtonsoft.Json.JsonProperty("ProducerLimit")]
         public string ProducerLimit{ get; set; }
 
         /// <summary>
         /// The maximum number of consumers.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerLimit")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLimit")]
         public string ConsumerLimit{ get; set; }
 
         /// <summary>
@@ -184,7 +182,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// `3`: Persistent and partitioned
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PulsarTopicType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicType")]
         public long? PulsarTopicType{ get; set; }
 
         /// <summary>
@@ -192,49 +190,49 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public ulong? MsgTTL{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Tenant alias customized by users. if there is no, reuse the professional cluster ID.
         /// </summary>
-        [JsonProperty("Tenant")]
+        [Newtonsoft.Json.JsonProperty("Tenant")]
         public string Tenant{ get; set; }
 
         /// <summary>
         /// Whether exception consumer isolation is enabled.
         /// </summary>
-        [JsonProperty("IsolateConsumerEnable")]
+        [Newtonsoft.Json.JsonProperty("IsolateConsumerEnable")]
         public bool? IsolateConsumerEnable{ get; set; }
 
         /// <summary>
         /// Specifies the consumer Ack timeout period in seconds.
         /// </summary>
-        [JsonProperty("AckTimeOut")]
+        [Newtonsoft.Json.JsonProperty("AckTimeOut")]
         public long? AckTimeOut{ get; set; }
 
         /// <summary>
         /// Pulsar topic message Type 0: composite message 1: regular message 2: delayed message
         /// </summary>
-        [JsonProperty("PulsarTopicMessageType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicMessageType")]
         public long? PulsarTopicMessageType{ get; set; }
 
         /// <summary>
         /// Theme tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// defaultPolicy/timingwheelPolicy defaults to the community edition delayed message delivery policy if not passed
         /// </summary>
-        [JsonProperty("DelayMessagePolicy")]
+        [Newtonsoft.Json.JsonProperty("DelayMessagePolicy")]
         public string DelayMessagePolicy{ get; set; }
 
 

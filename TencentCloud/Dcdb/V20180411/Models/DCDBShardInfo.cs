@@ -17,164 +17,162 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DCDBShardInfo : AbstractModel
+    public class DCDBShardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Shard SQL passthrough ID, which is used to pass through SQL statements to the specified shard for execution.
         /// </summary>
-        [JsonProperty("ShardSerialId")]
+        [Newtonsoft.Json.JsonProperty("ShardSerialId")]
         public string ShardSerialId{ get; set; }
 
         /// <summary>
         /// Globally unique shard ID
         /// </summary>
-        [JsonProperty("ShardInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceId")]
         public string ShardInstanceId{ get; set; }
 
         /// <summary>
         /// Status. 0: creating; 1: processing; 2: running; 3: shard not initialized.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Status description
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// VPC ID in string format
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID in string format
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// AZ
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Memory size in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Storage capacity in GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// Number of nodes. 2: one source and one replica; 3: one source and two replicas
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Storage utilization in %
         /// </summary>
-        [JsonProperty("StorageUsage")]
+        [Newtonsoft.Json.JsonProperty("StorageUsage")]
         public float? StorageUsage{ get; set; }
 
         /// <summary>
         /// Memory utilization in %
         /// </summary>
-        [JsonProperty("MemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsage")]
         public float? MemoryUsage{ get; set; }
 
         /// <summary>
         /// Numeric shard ID (this field is obsolete and should not be depended on)
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public long? ShardId{ get; set; }
 
         /// <summary>
         /// Product ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Proxy version
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// Billing mode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Paymode")]
+        [Newtonsoft.Json.JsonProperty("Paymode")]
         public string Paymode{ get; set; }
 
         /// <summary>
         /// Source AZ of the shard
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShardMasterZone")]
+        [Newtonsoft.Json.JsonProperty("ShardMasterZone")]
         public string ShardMasterZone{ get; set; }
 
         /// <summary>
         /// List of replica AZs of the shard
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShardSlaveZones")]
+        [Newtonsoft.Json.JsonProperty("ShardSlaveZones")]
         public string[] ShardSlaveZones{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// The value range of shardkey, which includes 64 hash values, such as 0-31 or 32-63.
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public string Range{ get; set; }
 
 

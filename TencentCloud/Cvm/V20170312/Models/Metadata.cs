@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Metadata : AbstractModel
+    public class Metadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A list of custom metadata key-value pairs.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public MetadataItem[] Items{ get; set; }
 
 

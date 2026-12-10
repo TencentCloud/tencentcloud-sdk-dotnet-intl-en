@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimingL4DataRequest : AbstractModel
+    public class DescribeTimingL4DataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time. The query time range (`EndTime` - `StartTime`) must be up to 31 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -47,20 +45,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>**l4Flow_newConnectionsRate**: Rate of new connections, unit: connections/second, metric value type: Float, rounded to two decimal places.</li></ul>**Note**:<ul><li>Metrics of the <code>Integer</code> value type will return corresponding time series data from <code>Data.N.TypeValue</code>;</li>
         /// <li>Metrics of the <code>Float</code> value type return corresponding time series data from <code>Data.N.FloatTypeValue</code>.</li></ul>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// Site ID. This parameter will change from selectable to required after May 30, 2024. For details, see the announcement: [Tencent Cloud EdgeOne Cloud API Change Notification](https://www.tencentcloud.com/document/product/1552/104902?from_cn_redirect=1).
         /// Import up to 100 site IDs. To query data of all sites under the Tencent Cloud root account, use `*` instead. To query account-level data, you must have permissions for all site resources of this interface.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Layer-4 instance list. If not specified, it means select all instances.
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>**hour**: 1 hour;</li>
         /// <li>**day**: 1 day.</li></ul>If this parameter is not input, the granularity will be automatically calculated based on the interval between the start time and end time. Specifically, data will be queried with a granularity of <code>min</code>, <code>5min</code>, <code>hour</code>, and <code>day</code> respectively when the period is no more than 1 hour, no more than 2 days, no more than 7 days, and over 7 days.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
@@ -78,13 +76,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <ul><li>**ruleId**: Filter by forwarding rule ID.</li>
         /// <li>**proxyId**: filter by L4 proxy instance ID.</li></ul>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryCondition[] Filters{ get; set; }
 
         /// <summary>
         /// Data ownership region. Deprecated. Filter data by client region in Filters.country.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         [System.Obsolete]
         public string Area{ get; set; }
 

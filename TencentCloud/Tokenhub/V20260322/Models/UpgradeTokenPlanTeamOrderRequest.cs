@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeTokenPlanTeamOrderRequest : AbstractModel
+    public class UpgradeTokenPlanTeamOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package ID. You can obtain it through the DescribeTokenPlanList API.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Limit of the new specification after upgrade. For the enterprise package type, it refers to the point limit. For the enterprise-auto package type, it refers to the Token count. Must be greater than the current limit.
         /// </summary>
-        [JsonProperty("NewCreditOrToken")]
+        [Newtonsoft.Json.JsonProperty("NewCreditOrToken")]
         public long? NewCreditOrToken{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BooleanInfo : AbstractModel
+    public class BooleanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bool type response object
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
 

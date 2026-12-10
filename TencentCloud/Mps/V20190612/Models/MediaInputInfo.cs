@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaInputInfo : AbstractModel
+    public class MediaInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li> AWS-S3: AWS source, currently only support transcoding task </li>
         /// <li> VOD: VOD Pro Edition </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Required when Type is COS. It refers to the COS object information for media processing.
         /// </summary>
-        [JsonProperty("CosInputInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInputInfo")]
         public CosInputInfo CosInputInfo{ get; set; }
 
         /// <summary>
         /// Valid when Type is URL. This item is required and refers to media processing URL object information.
         /// </summary>
-        [JsonProperty("UrlInputInfo")]
+        [Newtonsoft.Json.JsonProperty("UrlInputInfo")]
         public UrlInputInfo UrlInputInfo{ get; set; }
 
         /// <summary>
         /// Valid when Type is AWS-S3. This item is required and refers to the AWS S3 object information for media processing.
         /// </summary>
-        [JsonProperty("S3InputInfo")]
+        [Newtonsoft.Json.JsonProperty("S3InputInfo")]
         public S3InputInfo S3InputInfo{ get; set; }
 
         /// <summary>
         /// Required when `Type` is `VOD`. It represents the object information of MPS on-demand pro edition.
         /// </summary>
-        [JsonProperty("VODInputInfo")]
+        [Newtonsoft.Json.JsonProperty("VODInputInfo")]
         public VODInputInfo VODInputInfo{ get; set; }
 
 

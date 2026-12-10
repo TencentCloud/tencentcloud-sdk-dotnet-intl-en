@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTaskNum : AbstractModel
+    public class TranscodeTaskNum : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time of query.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// The bitrate.
         /// </summary>
-        [JsonProperty("CodeRate")]
+        [Newtonsoft.Json.JsonProperty("CodeRate")]
         public ulong? CodeRate{ get; set; }
 
         /// <summary>
         /// The number of tasks.
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
 

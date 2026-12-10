@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OAuth : AbstractModel
+    public class OAuth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// False: disabled.
         /// Disabled by default.
         /// </summary>
-        [JsonProperty("OAuthEnable")]
+        [Newtonsoft.Json.JsonProperty("OAuthEnable")]
         public bool? OAuthEnable{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// REJECT.
         /// Defaults to BYPASS.
         /// </summary>
-        [JsonProperty("OAuthFailureStatus")]
+        [Newtonsoft.Json.JsonProperty("OAuthFailureStatus")]
         public string OAuthFailureStatus{ get; set; }
 
 

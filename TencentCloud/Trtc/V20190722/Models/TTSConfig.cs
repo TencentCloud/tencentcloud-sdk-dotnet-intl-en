@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TTSConfig : AbstractModel
+    public class TTSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Voice type ID.
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// TTS model: flow_01_turbo is selected by default. options: [flow_01_turbo, flow_01_ex].
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// Speaking rate. value range: 0.5-2.0. default: 1.0.
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public float? Speed{ get; set; }
 
         /// <summary>
         /// Value range: (0, 10]. default value: 1.0.
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public float? Volume{ get; set; }
 
 

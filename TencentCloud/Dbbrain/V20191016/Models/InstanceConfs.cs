@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfs : AbstractModel
+    public class InstanceConfs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable database inspection. Valid values: Yes/No.
         /// </summary>
-        [JsonProperty("DailyInspection")]
+        [Newtonsoft.Json.JsonProperty("DailyInspection")]
         public string DailyInspection{ get; set; }
 
         /// <summary>
         /// Whether to enable instance overview. Valid values: Yes/No.
         /// </summary>
-        [JsonProperty("OverviewDisplay")]
+        [Newtonsoft.Json.JsonProperty("OverviewDisplay")]
         public string OverviewDisplay{ get; set; }
 
 

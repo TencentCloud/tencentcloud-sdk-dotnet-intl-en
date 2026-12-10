@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfo : AbstractModel
+    public class RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name. It supports [a-zA-Z0-9-\.]*.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Rule description
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("RuleDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleDesc")]
         public string RuleDesc{ get; set; }
 
         /// <summary>
         /// Rule script
         /// </summary>
-        [JsonProperty("RuleScript")]
+        [Newtonsoft.Json.JsonProperty("RuleScript")]
         public string RuleScript{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public StringKV[] Tags{ get; set; }
 
         /// <summary>
         /// The associated match
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchCodeList")]
+        [Newtonsoft.Json.JsonProperty("MatchCodeList")]
         public StringKV[] MatchCodeList{ get; set; }
 
         /// <summary>
         /// RuleCode
         /// </summary>
-        [JsonProperty("RuleCode")]
+        [Newtonsoft.Json.JsonProperty("RuleCode")]
         public string RuleCode{ get; set; }
 
         /// <summary>
         /// Region
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// User AppId
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User UIN
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// User OwnerUin
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
 

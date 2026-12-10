@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationOverviewTotal : AbstractModel
+    public class AllocationOverviewTotal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total fees: Total Fees (Cash) + Total Fees (Royalty Amount) + Total Fees (Free Credit) + Total Fees (Voucher)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Cash: Total fees of cash
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Free credit: Total fees of free credit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Voucher: Total fees of voucher
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Royalty amount: Total fees of royalty amount
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// Pre-tax price after discount
         /// </summary>
-        [JsonProperty("CostBeforeTax")]
+        [Newtonsoft.Json.JsonProperty("CostBeforeTax")]
         public string CostBeforeTax{ get; set; }
 
         /// <summary>
         /// Tax
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
 

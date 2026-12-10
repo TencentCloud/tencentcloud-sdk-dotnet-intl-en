@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTeamDomainListInfoResp : AbstractModel
+    public class DescribeTeamDomainListInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public long? DomainId{ get; set; }
 
         /// <summary>
         /// Mini program ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// Domain name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainUrl")]
+        [Newtonsoft.Json.JsonProperty("DomainUrl")]
         public string DomainUrl{ get; set; }
 
         /// <summary>
         /// Type 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
         /// <summary>
         /// Domain name status. 1: Normal; 2: Disabled
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Creator
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

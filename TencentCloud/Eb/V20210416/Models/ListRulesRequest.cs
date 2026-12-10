@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRulesRequest : AbstractModel
+    public class ListRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event bus ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// Indicates by which field to sort the returned results. Valid values: AddTime (creation time), ModTime (modification time)
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Indicates whether the returned results are sorted in ascending or descending order. Valid values: ASC (ascending order), DESC (descending order)
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

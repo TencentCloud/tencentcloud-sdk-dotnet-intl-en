@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedClusterOrdersRequest : AbstractModel
+    public class DescribeDedicatedClusterOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter by CDC id.
         /// </summary>
-        [JsonProperty("DedicatedClusterIds")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterIds")]
         public string[] DedicatedClusterIds{ get; set; }
 
         /// <summary>
         /// Filter by CDC order id.
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderIds")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderIds")]
         public string DedicatedClusterOrderIds{ get; set; }
 
         /// <summary>
         /// Offset, 0 by default For further information on Offset, please refer to relevant sections in API [Overview] (https://intl.cloud.tencent.com/document/api/213/15688?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned pieces, 20 by default and can be up to 100. For further information on Limit, please refer to relevant sections in API [Overview] (https://intl.cloud.tencent.com/document/api/213/15688?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// The order status is the filter condition: PENDING INCONSTRUCTION DELIVERING DELIVERED EXPIRED CANCELLED OFFLINE
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The order type is the filter condition: CREATE EXTEND
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("OrderTypes")]
+        [Newtonsoft.Json.JsonProperty("OrderTypes")]
         public string[] OrderTypes{ get; set; }
 
 

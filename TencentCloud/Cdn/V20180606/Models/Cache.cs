@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cache : AbstractModel
+    public class Cache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Basic cache expiration time configuration
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SimpleCache")]
+        [Newtonsoft.Json.JsonProperty("SimpleCache")]
         public SimpleCache SimpleCache{ get; set; }
 
         /// <summary>
         /// (Disused) Advanced cache validity configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AdvancedCache")]
+        [Newtonsoft.Json.JsonProperty("AdvancedCache")]
         public AdvancedCache AdvancedCache{ get; set; }
 
         /// <summary>
         /// Advanced path cache configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleCache")]
+        [Newtonsoft.Json.JsonProperty("RuleCache")]
         public RuleCache[] RuleCache{ get; set; }
 
 

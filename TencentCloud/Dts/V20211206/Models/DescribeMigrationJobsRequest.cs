@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationJobsRequest : AbstractModel
+    public class DescribeMigrationJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task ID such as `dts-amm1jw5q`
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Data migration task name
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Data migration task status. Valid values: `created`, `checking`, `checkPass`, `checkNotPass`, `readyRun`, `running`, `readyComplete`, `success`, `failed`, `stopping`, `completing`.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// Source instance ID in the format of `cdb-c1nl9rpv`
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// Source instance region, such as `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("SrcRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcRegion")]
         public string SrcRegion{ get; set; }
 
         /// <summary>
         /// Source database type, such as `sqlserver`, `mysql`, `mongodb`, `redis`, `tendis`, `keewidb`, `clickhouse`, `cynosdbmysql`, `percona`, `tdsqlpercona`, `mariadb`, `tdsqlmysql`, `postgresql.
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string[] SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// Source instance access type. Valid values: `extranet` (public network); `vpncloud` (VPN access); `dcg` (Direct Connect); `ccn` (CCN); `cdb` (Database); `cvm` (self-build on CVM).
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string[] SrcAccessType{ get; set; }
 
         /// <summary>
         /// Target instance ID in the format of `cdb-c1nl9rpv`
         /// </summary>
-        [JsonProperty("DstInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceId")]
         public string DstInstanceId{ get; set; }
 
         /// <summary>
         /// Target instance region, such as `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// Target database type, such as `sqlserver`, `mysql`, `mongodb`, `redis`, `tendis`, `keewidb`, `clickhouse`, `cynosdbmysql`, `percona`, `tdsqlpercona`, `mariadb`, `tdsqlmysql`, `postgresql.
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string[] DstDatabaseType{ get; set; }
 
         /// <summary>
         /// Target instance access type. Valid values: `extranet` (public network); `vpncloud` (VPN access); `dcg` (Direct Connect); `ccn` (CCN); `cdb` (Database); `cvm` (self-build on CVM).
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string[] DstAccessType{ get; set; }
 
         /// <summary>
         /// Task running mode. Valid values: `immediate`, `timed`.
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// Sorting order. Valid values: `asc`, `desc`. Default value: `desc` by creation time.
         /// </summary>
-        [JsonProperty("OrderSeq")]
+        [Newtonsoft.Json.JsonProperty("OrderSeq")]
         public string OrderSeq{ get; set; }
 
         /// <summary>
         /// Number of instances to be returned. Value range: [1,100]. Default value: `20`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Tag filter
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

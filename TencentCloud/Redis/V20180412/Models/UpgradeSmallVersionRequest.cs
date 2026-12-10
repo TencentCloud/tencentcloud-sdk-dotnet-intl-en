@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeSmallVersionRequest : AbstractModel
+    public class UpgradeSmallVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Current Redis minor version. For minor version information, please see Upgrade Instance Version (https://www.tencentcloud.com/document/product/239/46457?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("CurrentRedisVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentRedisVersion")]
         public string CurrentRedisVersion{ get; set; }
 
         /// <summary>
         /// Redis minor version upgrade. For minor version information, please refer to upgrade instance version (https://www.tencentcloud.com/document/product/239/46457?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("UpgradeRedisVersion")]
+        [Newtonsoft.Json.JsonProperty("UpgradeRedisVersion")]
         public string UpgradeRedisVersion{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1: Upgrade immediately.
         /// - 0: Upgrade during the maintenance window.
         /// </summary>
-        [JsonProperty("InstanceTypeUpgradeNow")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeUpgradeNow")]
         public long? InstanceTypeUpgradeNow{ get; set; }
 
 

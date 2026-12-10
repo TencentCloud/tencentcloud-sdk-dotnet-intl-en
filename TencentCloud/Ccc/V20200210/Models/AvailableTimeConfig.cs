@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableTimeConfig : AbstractModel
+    public class AvailableTimeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DayType")]
+        [Newtonsoft.Json.JsonProperty("DayType")]
         public string DayType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DaysOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DaysOfWeek")]
         public string[] DaysOfWeek{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TimeRanges")]
+        [Newtonsoft.Json.JsonProperty("TimeRanges")]
         public TimeRange[] TimeRanges{ get; set; }
 
 

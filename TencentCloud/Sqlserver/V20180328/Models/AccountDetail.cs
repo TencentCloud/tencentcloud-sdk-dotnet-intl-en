@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountDetail : AbstractModel
+    public class AccountDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Account remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Account creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Account status. 1: creating, 2: normal, 3: modifying, 4: resetting password, -1: deleting
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Account update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Password update time
         /// </summary>
-        [JsonProperty("PassTime")]
+        [Newtonsoft.Json.JsonProperty("PassTime")]
         public string PassTime{ get; set; }
 
         /// <summary>
         /// Internal account status, which should be `enable` normally
         /// </summary>
-        [JsonProperty("InternalStatus")]
+        [Newtonsoft.Json.JsonProperty("InternalStatus")]
         public string InternalStatus{ get; set; }
 
         /// <summary>
         /// Information of read and write permissions of this account on relevant databases
         /// </summary>
-        [JsonProperty("Dbs")]
+        [Newtonsoft.Json.JsonProperty("Dbs")]
         public DBPrivilege[] Dbs{ get; set; }
 
         /// <summary>
         /// Whether it is an admin account
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
         /// <summary>
         /// Whether it is a CAM managed account
         /// </summary>
-        [JsonProperty("IsCam")]
+        [Newtonsoft.Json.JsonProperty("IsCam")]
         public bool? IsCam{ get; set; }
 
         /// <summary>
         /// Valid values: `win-windows authentication`, `sql-sqlserver authentication`.
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public string Authentication{ get; set; }
 
         /// <summary>
         /// The host required for `win-windows authentication` account
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Account type. Valid values: `L0` (admin account, only for basic edition), `L1` (privileged account), `L2` (designated account), `L3` (standard account).
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
 

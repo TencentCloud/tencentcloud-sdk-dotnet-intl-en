@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadInfo : AbstractModel
+    public class BackupDownloadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup file name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Backup file size in bytes. If the parameter value is `0`, the backup file size is unknown.
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// Address (valid for six hours) used to download the backup file over the public network
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// Address (valid for six hours) used to download the backup file over the private network
         /// </summary>
-        [JsonProperty("InnerDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("InnerDownloadUrl")]
         public string InnerDownloadUrl{ get; set; }
 
 

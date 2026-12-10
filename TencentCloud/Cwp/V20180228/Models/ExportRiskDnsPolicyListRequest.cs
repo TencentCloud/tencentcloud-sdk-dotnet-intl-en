@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRiskDnsPolicyListRequest : AbstractModel
+    public class ExportRiskDnsPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>PolicyAction- int - whether required: no - policy action</li>
         /// <li>IsEnabled - int - whether required: no - whether effective</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting Method: [ASC: Ascending Order, DESC: Descending Order]
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Optional sorting column: [PolicyName|HostType]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

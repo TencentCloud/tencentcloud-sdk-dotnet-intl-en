@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashManifestInfo : AbstractModel
+    public class DashManifestInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The total duration of each manifest in seconds. [30, 3600], type: integer, default value 60.
         /// </summary>
-        [JsonProperty("Windows")]
+        [Newtonsoft.Json.JsonProperty("Windows")]
         public long? Windows{ get; set; }
 
         /// <summary>
         /// The minimum cache time (in seconds) that the player keeps in the buffer. [2, 60], type: integer, default value 30.
         /// </summary>
-        [JsonProperty("MinBufferTime")]
+        [Newtonsoft.Json.JsonProperty("MinBufferTime")]
         public long? MinBufferTime{ get; set; }
 
         /// <summary>
         /// The minimum time (in seconds) that the player should wait before requesting an update to the manifest. [2, 60], type: integer, default value 2.
         /// </summary>
-        [JsonProperty("MinUpdatePeriod")]
+        [Newtonsoft.Json.JsonProperty("MinUpdatePeriod")]
         public long? MinUpdatePeriod{ get; set; }
 
         /// <summary>
         /// The time from the latest live broadcast time point when the player starts broadcasting is a rollback amount (in seconds). [2, 60], type: integer, default value 10.
         /// </summary>
-        [JsonProperty("SuggestedPresentationDelay")]
+        [Newtonsoft.Json.JsonProperty("SuggestedPresentationDelay")]
         public long? SuggestedPresentationDelay{ get; set; }
 
 

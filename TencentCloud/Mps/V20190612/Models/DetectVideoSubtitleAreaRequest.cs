@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectVideoSubtitleAreaRequest : AbstractModel
+    public class DetectVideoSubtitleAreaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input information, which supports only URL and COS.</p>
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// <p>Video language. If you know the language of the video, you can specify this parameter to improve the recognition accuracy.</p><p>Enumeration values:</p><ul><li>zh_en: Chinese and English</li><li>en: English</li><li>ja: Japanese</li><li>ko: Korean</li></ul>
         /// </summary>
-        [JsonProperty("VideoLanguage")]
+        [Newtonsoft.Json.JsonProperty("VideoLanguage")]
         public string VideoLanguage{ get; set; }
 
         /// <summary>
         /// <p>Extended parameter. This is left empty by default.</p>
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
 

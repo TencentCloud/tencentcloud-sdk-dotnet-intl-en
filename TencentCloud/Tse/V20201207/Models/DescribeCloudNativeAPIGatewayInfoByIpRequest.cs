@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayInfoByIpRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayInfoByIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public ip address of the cloud-native gateway
         /// </summary>
-        [JsonProperty("PublicNetworkIP")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkIP")]
         public string PublicNetworkIP{ get; set; }
 
 

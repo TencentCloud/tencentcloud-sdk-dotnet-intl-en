@@ -17,204 +17,202 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterInfo : AbstractModel
+    public class RabbitMQClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Creation time in milliseconds. unix timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Cluster description information
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public VpcEndpointInfo[] Vpcs{ get; set; }
 
         /// <summary>
         /// AZ information
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("VirtualHostNumber")]
+        [Newtonsoft.Json.JsonProperty("VirtualHostNumber")]
         public long? VirtualHostNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("QueueNumber")]
+        [Newtonsoft.Json.JsonProperty("QueueNumber")]
         public long? QueueNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MessagePublishRate")]
+        [Newtonsoft.Json.JsonProperty("MessagePublishRate")]
         public float? MessagePublishRate{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MessageStackNumber")]
+        [Newtonsoft.Json.JsonProperty("MessageStackNumber")]
         public long? MessageStackNumber{ get; set; }
 
         /// <summary>
         /// Specifies the instance expiration time in milliseconds as a unix timestamp. the value is 0 for pay-as-you-go resources.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ChannelNumber")]
+        [Newtonsoft.Json.JsonProperty("ChannelNumber")]
         public long? ChannelNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConnectionNumber")]
+        [Newtonsoft.Json.JsonProperty("ConnectionNumber")]
         public long? ConnectionNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConsumerNumber")]
+        [Newtonsoft.Json.JsonProperty("ConsumerNumber")]
         public long? ConsumerNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ExchangeNumber")]
+        [Newtonsoft.Json.JsonProperty("ExchangeNumber")]
         public long? ExchangeNumber{ get; set; }
 
         /// <summary>
         /// Cluster exception information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExceptionInformation")]
+        [Newtonsoft.Json.JsonProperty("ExceptionInformation")]
         public string ExceptionInformation{ get; set; }
 
         /// <summary>
         /// Instance status. 0: creating; 1: normal; 2: isolating; 3: terminated; 4: abnormal; 5: delivery failed.
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. 0 indicates the default status (If the default status is not configured, manual renewal is enabled), 1 indicates auto-renewal, and 2 indicates explicitly no auto-renewal (configured by the user).
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Whether the image queue policy is enabled. 1: enabled; 0: disabled.
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public long? MirrorQueuePolicyFlag{ get; set; }
 
         /// <summary>
         /// Number of messages consumed per second. Unit: messages/second.
         /// </summary>
-        [JsonProperty("MessageConsumeRate")]
+        [Newtonsoft.Json.JsonProperty("MessageConsumeRate")]
         public float? MessageConsumeRate{ get; set; }
 
         /// <summary>
         /// Cluster version information.
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// Billing mode. 0: postpaid; 1: prepaid.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// Instance type. 0: Exclusive Edition; 1: Serverless Edition.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// Specifies the isolation time started. unix timestamp.
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public long? IsolatedTime{ get; set; }
 
         /// <summary>
         /// Whether it is a container instance. default true.
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public bool? Container{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Whether deletion protection is enabled.
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
         /// <summary>
         /// Whether there is a risk of vhost without mirror queue enabled
         /// </summary>
-        [JsonProperty("MirroredQueueRisk")]
+        [Newtonsoft.Json.JsonProperty("MirroredQueueRisk")]
         public bool? MirroredQueueRisk{ get; set; }
 
         /// <summary>
         /// whether to indicate risk
         /// </summary>
-        [JsonProperty("EnableRiskWarning")]
+        [Newtonsoft.Json.JsonProperty("EnableRiskWarning")]
         public bool? EnableRiskWarning{ get; set; }
 
         /// <summary>
         /// Timeout period for consumption
         /// </summary>
-        [JsonProperty("ConsumeTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConsumeTimeout")]
         public ulong? ConsumeTimeout{ get; set; }
 
         /// <summary>
         /// Maximum number of channels
         /// </summary>
-        [JsonProperty("ChannelMax")]
+        [Newtonsoft.Json.JsonProperty("ChannelMax")]
         public ulong? ChannelMax{ get; set; }
 
 

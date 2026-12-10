@@ -17,213 +17,211 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterContainerDetailResponse : AbstractModel
+    public class DescribeClusterContainerDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Primary Account AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>Container ID</p>
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// <p>Container startup CMD</p>
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// <p>Container creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Running state</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>Isolation status</p>
         /// </summary>
-        [JsonProperty("IsolateStatus")]
+        [Newtonsoft.Json.JsonProperty("IsolateStatus")]
         public string IsolateStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of critical risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         [System.Obsolete]
         public long? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of high-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         [System.Obsolete]
         public long? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>Number of medium-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         [System.Obsolete]
         public long? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         [System.Obsolete]
         public long? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>Image name.</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Image size.</p>
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public string ImageSize{ get; set; }
 
         /// <summary>
         /// <p>Image creation time</p>
         /// </summary>
-        [JsonProperty("ImageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ImageCreateTime")]
         public string ImageCreateTime{ get; set; }
 
         /// <summary>
         /// <p>Node name.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>Node private network IP</p>
         /// </summary>
-        [JsonProperty("NodeInternalIP")]
+        [Newtonsoft.Json.JsonProperty("NodeInternalIP")]
         public string NodeInternalIP{ get; set; }
 
         /// <summary>
         /// <p>Node running status</p>
         /// </summary>
-        [JsonProperty("NodeRunStatus")]
+        [Newtonsoft.Json.JsonProperty("NodeRunStatus")]
         public string NodeRunStatus{ get; set; }
 
         /// <summary>
         /// <p>Mount information list</p>
         /// </summary>
-        [JsonProperty("Mounts")]
+        [Newtonsoft.Json.JsonProperty("Mounts")]
         public ContainerMountItem[] Mounts{ get; set; }
 
         /// <summary>
         /// <p>Network name</p>
         /// </summary>
-        [JsonProperty("NetworkName")]
+        [Newtonsoft.Json.JsonProperty("NetworkName")]
         public string NetworkName{ get; set; }
 
         /// <summary>
         /// <p>Network mode</p>
         /// </summary>
-        [JsonProperty("NetworkMode")]
+        [Newtonsoft.Json.JsonProperty("NetworkMode")]
         public string NetworkMode{ get; set; }
 
         /// <summary>
         /// <p>Network ID</p>
         /// </summary>
-        [JsonProperty("NetworkId")]
+        [Newtonsoft.Json.JsonProperty("NetworkId")]
         public string NetworkId{ get; set; }
 
         /// <summary>
         /// <p>Endpoint ID</p>
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// <p>Gateway address</p>
         /// </summary>
-        [JsonProperty("Gateway")]
+        [Newtonsoft.Json.JsonProperty("Gateway")]
         public string Gateway{ get; set; }
 
         /// <summary>
         /// <p>IPv4 address</p>
         /// </summary>
-        [JsonProperty("IPv4")]
+        [Newtonsoft.Json.JsonProperty("IPv4")]
         public string IPv4{ get; set; }
 
         /// <summary>
         /// <p>IPv6 address</p>
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public string IPv6{ get; set; }
 
         /// <summary>
         /// <p>MAC address</p>
         /// </summary>
-        [JsonProperty("MAC")]
+        [Newtonsoft.Json.JsonProperty("MAC")]
         public string MAC{ get; set; }
 
         /// <summary>
         /// <p>Container name</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// <p>Node instance ID</p>
         /// </summary>
-        [JsonProperty("NodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NodeInstanceId")]
         public string NodeInstanceId{ get; set; }
 
         /// <summary>
         /// <p>Node type of the container associated node</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>Unique ID of the node associated with the container</p>
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// <p>md5 value of the cluster ca certificate of the associated cluster and unique identifier of the cluster</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>Whether the container image can be associated with records in the mirror repository</p>
         /// </summary>
-        [JsonProperty("EnableLinkImage")]
+        [Newtonsoft.Json.JsonProperty("EnableLinkImage")]
         public bool? EnableLinkImage{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

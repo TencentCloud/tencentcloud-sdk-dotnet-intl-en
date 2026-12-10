@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareFaceResponse : AbstractModel
+    public class CompareFaceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The 0.1%, 0.01%, and 0.001% FARs on v2.0 correspond to scores of 70, 80, and 90, respectively. Generally, if the score is above 80, it can be judged that they are the same person. 
         /// If you need to verify whether the faces in the two images are the same person, we recommend using the `VerifyFace` API.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// Algorithm model version used for face recognition.
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

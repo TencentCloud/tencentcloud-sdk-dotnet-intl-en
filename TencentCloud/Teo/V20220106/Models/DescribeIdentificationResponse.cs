@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdentificationResponse : AbstractModel
+    public class DescribeIdentificationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,38 +33,38 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `pending`: Verifying
         /// - `finished`: The site is verified.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Subdomain")]
+        [Newtonsoft.Json.JsonProperty("Subdomain")]
         public string Subdomain{ get; set; }
 
         /// <summary>
         /// Record type
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// Record value
         /// </summary>
-        [JsonProperty("RecordValue")]
+        [Newtonsoft.Json.JsonProperty("RecordValue")]
         public string RecordValue{ get; set; }
 
         /// <summary>
         /// NS records of the domain name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

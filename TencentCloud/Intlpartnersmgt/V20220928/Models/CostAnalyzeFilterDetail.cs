@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostAnalyzeFilterDetail : AbstractModel
+    public class CostAnalyzeFilterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Product key-value pair.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public BillQueryFilterMsg[] Business{ get; set; }
 
         /// <summary>
         /// <p>Region key-value pair</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public BillQueryFilterMsg[] Region{ get; set; }
 
         /// <summary>
         /// <p>Availability zone key-value pair</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public BillQueryFilterMsg[] Zone{ get; set; }
 
         /// <summary>
         /// <p>Transaction type key-value pair</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public BillQueryFilterMsg[] ActionType{ get; set; }
 
         /// <summary>
         /// <p>Key-value pair of payment mode</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public BillQueryFilterMsg[] PayMode{ get; set; }
 
         /// <summary>
         /// <p>Project key-value pair</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public BillQueryFilterMsg[] Project{ get; set; }
 
         /// <summary>
         /// <p>Payer uin information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public BillQueryFilterMsg[] PayerUin{ get; set; }
 
         /// <summary>
         /// <p>Sub-account uin information</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public BillQueryFilterMsg[] OwnerUin{ get; set; }
 
 

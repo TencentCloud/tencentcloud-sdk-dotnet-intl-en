@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveRecordRequest : AbstractModel
+    public class CreateLiveRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Push path, which is the same as the `AppName` in push and playback addresses and is `live` by default.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Push domain name. This parameter must be set for multi-domain name push.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Recording start time, which is China standard time and should be URL-encoded (RFC3986). For example, the encoding of 2017-01-01 10:10:01 is 2017-01-01+10%3a10%3a01.
         /// In scheduled recording mode, this field must be set; in real-time video recording mode, this field is ignored.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Recording end time, which is China standard time and should be URL-encoded (RFC3986). For example, the encoding of 2017-01-01 10:30:01 is 2017-01-01+10%3a30%3a01.
         /// In scheduled recording mode, this field must be set; in real-time video recording mode, this field is optional. If the recording is set to real-time video recording mode through the `Highlight` parameter, the set end time should not be more than 30 minutes after the current time. If the set end time is more than 30 minutes after the current time, earlier than the current time, or left empty, the actual end time will be 30 minutes after the current time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// "audio": audio recording.
         /// In both scheduled and real-time video recording modes, this parameter is valid and is not case sensitive.
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// "flv" **(default)**, "hls", "mp4", "aac", "mp3".
         /// In both scheduled and real-time video recording modes, this parameter is valid and is not case sensitive.
         /// </summary>
-        [JsonProperty("FileFormat")]
+        [Newtonsoft.Json.JsonProperty("FileFormat")]
         public string FileFormat{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: Real-time video recording mode is not enabled, i.e., the scheduled recording mode is used **(default)**. See [Sample 1](#.E7.A4.BA.E4.BE.8B1-.E5.88.9B.E5.BB.BA.E5.AE.9A.E6.97.B6.E5.BD.95.E5.88.B6.E4.BB.BB.E5.8A.A1).
         /// 1: Real-time video recording mode is enabled. See [Sample 2](#.E7.A4.BA.E4.BE.8B2-.E5.88.9B.E5.BB.BA.E5.AE.9E.E6.97.B6.E5.BD.95.E5.88.B6.E4.BB.BB.E5.8A.A1).
         /// </summary>
-        [JsonProperty("Highlight")]
+        [Newtonsoft.Json.JsonProperty("Highlight")]
         public long? Highlight{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1: A+B=C mixed stream recording is enabled.
         /// In both scheduled and real-time video recording modes, this parameter is valid.
         /// </summary>
-        [JsonProperty("MixStream")]
+        [Newtonsoft.Json.JsonProperty("MixStream")]
         public long? MixStream{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Note: the parameter needs to be URL-encoded.
         /// In both scheduled and real-time video recording modes, this parameter is valid.
         /// </summary>
-        [JsonProperty("StreamParam")]
+        [Newtonsoft.Json.JsonProperty("StreamParam")]
         public string StreamParam{ get; set; }
 
 

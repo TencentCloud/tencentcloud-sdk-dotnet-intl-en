@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWordSampleRequest : AbstractModel
+    public class ModifyWordSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Keyword. Length limit: 128 characters.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 6. Review: ASR- and OCR-based inappropriate information recognition; equivalent to 3+4
         /// 7. All: equivalent to 1+2+3+4
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// Tag operation information.
         /// </summary>
-        [JsonProperty("TagOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("TagOperationInfo")]
         public AiSampleTagOperation TagOperationInfo{ get; set; }
 
 

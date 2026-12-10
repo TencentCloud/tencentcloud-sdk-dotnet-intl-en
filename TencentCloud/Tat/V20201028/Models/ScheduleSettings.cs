@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleSettings : AbstractModel
+    public class ScheduleSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - ONCE: one-time execution.
         /// - RECURRENCE: execute periodically.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Trigger the crontab expression. This field is required if `Policy` is `RECURRENCE`. The crontab expression is parsed in UTC+8.
         /// </summary>
-        [JsonProperty("Recurrence")]
+        [Newtonsoft.Json.JsonProperty("Recurrence")]
         public string Recurrence{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// The time format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("InvokeTime")]
+        [Newtonsoft.Json.JsonProperty("InvokeTime")]
         public string InvokeTime{ get; set; }
 
 

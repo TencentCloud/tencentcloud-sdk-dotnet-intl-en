@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorMetricItem : AbstractModel
+    public class MonitorMetricItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+        /// Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
 
         /// <summary>
-        /// Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+        /// Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
         /// </summary>
-        [JsonProperty("WarningThreshold")]
+        [Newtonsoft.Json.JsonProperty("WarningThreshold")]
         public string WarningThreshold{ get; set; }
 
         /// <summary>
-        /// Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+        /// Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
         /// </summary>
-        [JsonProperty("TimeoutThreshold")]
+        [Newtonsoft.Json.JsonProperty("TimeoutThreshold")]
         public string TimeoutThreshold{ get; set; }
 
 

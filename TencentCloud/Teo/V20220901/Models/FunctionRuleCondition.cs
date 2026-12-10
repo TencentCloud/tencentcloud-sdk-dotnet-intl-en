@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionRuleCondition : AbstractModel
+    public class FunctionRuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Condition of a trigger rule for an edge function. This condition is considered met if all items in the list are met.
         /// </summary>
-        [JsonProperty("RuleConditions")]
+        [Newtonsoft.Json.JsonProperty("RuleConditions")]
         public RuleCondition[] RuleConditions{ get; set; }
 
 

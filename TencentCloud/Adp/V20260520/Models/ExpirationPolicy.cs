@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpirationPolicy : AbstractModel
+    public class ExpirationPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Validity time</p>
         /// </summary>
-        [JsonProperty("EffectivePeriod")]
+        [Newtonsoft.Json.JsonProperty("EffectivePeriod")]
         public EffectivePeriod EffectivePeriod{ get; set; }
 
         /// <summary>
         /// <p>Behavior after the validity period expires: 1=NOT_RETRIEVABLE cannot be retrieved, 2=RETRIEVABLE can still be retrieved; meaningless for permanent validity<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>EXPIRE_BEHAVIOR_UNKNOWN</td><td>0</td><td>Unspecified (server uses the default process)</td></tr><tr><td>EXPIRE_BEHAVIOR_NOT_RETRIEVABLE</td><td>1</td><td>Cannot be retrieved (removed upon expiration)</td></tr><tr><td>EXPIRE_BEHAVIOR_RETRIEVABLE</td><td>2</td><td>Can still be retrieved (not removed upon expiration, only the validity period is tagged)</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("ExpireBehavior")]
+        [Newtonsoft.Json.JsonProperty("ExpireBehavior")]
         public long? ExpireBehavior{ get; set; }
 
 

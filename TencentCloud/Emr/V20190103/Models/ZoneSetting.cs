@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneSetting : AbstractModel
+    public class ZoneSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ name.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// AZ VPC and subnet.
         /// </summary>
-        [JsonProperty("VPCSettings")]
+        [Newtonsoft.Json.JsonProperty("VPCSettings")]
         public VPCSettings VPCSettings{ get; set; }
 
         /// <summary>
         /// Number of AZ nodes.
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
 

@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetSummaryResponse : AbstractModel
+    public class DescribeAssetSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of applications
         /// </summary>
-        [JsonProperty("AppCnt")]
+        [Newtonsoft.Json.JsonProperty("AppCnt")]
         public ulong? AppCnt{ get; set; }
 
         /// <summary>
         /// Number of containers
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// Number of paused containers
         /// </summary>
-        [JsonProperty("ContainerPause")]
+        [Newtonsoft.Json.JsonProperty("ContainerPause")]
         public ulong? ContainerPause{ get; set; }
 
         /// <summary>
         /// Number of running containers
         /// </summary>
-        [JsonProperty("ContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("ContainerRunning")]
         public ulong? ContainerRunning{ get; set; }
 
         /// <summary>
         /// Number of stopped containers
         /// </summary>
-        [JsonProperty("ContainerStop")]
+        [Newtonsoft.Json.JsonProperty("ContainerStop")]
         public ulong? ContainerStop{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Number of databases
         /// </summary>
-        [JsonProperty("DbCnt")]
+        [Newtonsoft.Json.JsonProperty("DbCnt")]
         public ulong? DbCnt{ get; set; }
 
         /// <summary>
         /// Number of images
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// Number of online servers
         /// </summary>
-        [JsonProperty("HostOnline")]
+        [Newtonsoft.Json.JsonProperty("HostOnline")]
         public ulong? HostOnline{ get; set; }
 
         /// <summary>
         /// Number of servers
         /// </summary>
-        [JsonProperty("HostCnt")]
+        [Newtonsoft.Json.JsonProperty("HostCnt")]
         public ulong? HostCnt{ get; set; }
 
         /// <summary>
         /// Number of images at risk
         /// </summary>
-        [JsonProperty("ImageHasRiskInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageHasRiskInfoCnt")]
         public ulong? ImageHasRiskInfoCnt{ get; set; }
 
         /// <summary>
         /// Number of images with viruses
         /// </summary>
-        [JsonProperty("ImageHasVirusCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageHasVirusCnt")]
         public ulong? ImageHasVirusCnt{ get; set; }
 
         /// <summary>
         /// Number of images with vulnerabilities
         /// </summary>
-        [JsonProperty("ImageHasVulsCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageHasVulsCnt")]
         public ulong? ImageHasVulsCnt{ get; set; }
 
         /// <summary>
         /// Number of untrusted images
         /// </summary>
-        [JsonProperty("ImageUntrustCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageUntrustCnt")]
         public ulong? ImageUntrustCnt{ get; set; }
 
         /// <summary>
         /// Number of listened ports
         /// </summary>
-        [JsonProperty("ListenPortCnt")]
+        [Newtonsoft.Json.JsonProperty("ListenPortCnt")]
         public ulong? ListenPortCnt{ get; set; }
 
         /// <summary>
         /// Number of processes
         /// </summary>
-        [JsonProperty("ProcessCnt")]
+        [Newtonsoft.Json.JsonProperty("ProcessCnt")]
         public ulong? ProcessCnt{ get; set; }
 
         /// <summary>
         /// Number of web services
         /// </summary>
-        [JsonProperty("WebServiceCnt")]
+        [Newtonsoft.Json.JsonProperty("WebServiceCnt")]
         public ulong? WebServiceCnt{ get; set; }
 
         /// <summary>
         /// Last image scan time
         /// </summary>
-        [JsonProperty("LatestImageScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestImageScanTime")]
         public string LatestImageScanTime{ get; set; }
 
         /// <summary>
         /// Number of images at risk
         /// </summary>
-        [JsonProperty("ImageUnsafeCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageUnsafeCnt")]
         public ulong? ImageUnsafeCnt{ get; set; }
 
         /// <summary>
         /// Number of servers not installed with the agent
         /// </summary>
-        [JsonProperty("HostUnInstallCnt")]
+        [Newtonsoft.Json.JsonProperty("HostUnInstallCnt")]
         public ulong? HostUnInstallCnt{ get; set; }
 
         /// <summary>
         /// Number of super nodes
         /// </summary>
-        [JsonProperty("SuperNodeCnt")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCnt")]
         public ulong? SuperNodeCnt{ get; set; }
 
         /// <summary>
         /// Number of running super nodes
         /// </summary>
-        [JsonProperty("SuperNodeRunningCnt")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeRunningCnt")]
         public ulong? SuperNodeRunningCnt{ get; set; }
 
         /// <summary>
         /// New image count added today
         /// </summary>
-        [JsonProperty("TodayNewImageCnt")]
+        [Newtonsoft.Json.JsonProperty("TodayNewImageCnt")]
         public ulong? TodayNewImageCnt{ get; set; }
 
         /// <summary>
         /// New unsafe image count added today
         /// </summary>
-        [JsonProperty("TodayUnsafeImageCnt")]
+        [Newtonsoft.Json.JsonProperty("TodayUnsafeImageCnt")]
         public ulong? TodayUnsafeImageCnt{ get; set; }
 
         /// <summary>
         /// The count of image should be fixed
         /// </summary>
-        [JsonProperty("RecommendedFixImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RecommendedFixImageCnt")]
         public ulong? RecommendedFixImageCnt{ get; set; }
 
         /// <summary>
         /// The count of image scanned
         /// </summary>
-        [JsonProperty("ScannedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ScannedImageCnt")]
         public ulong? ScannedImageCnt{ get; set; }
 
         /// <summary>
         /// Number of Images to Be Scanned
         /// </summary>
-        [JsonProperty("UnScannedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("UnScannedImageCnt")]
         public ulong? UnScannedImageCnt{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

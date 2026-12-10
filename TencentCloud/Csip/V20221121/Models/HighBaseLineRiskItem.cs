@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighBaseLineRiskItem : AbstractModel
+    public class HighBaseLineRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Account ID
         /// </summary>
-        [JsonProperty("CloudAccountID")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountID")]
         public string CloudAccountID{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("AssetID")]
+        [Newtonsoft.Json.JsonProperty("AssetID")]
         public string AssetID{ get; set; }
 
         /// <summary>
         /// Instance status
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Risk name
         /// </summary>
-        [JsonProperty("RiskName")]
+        [Newtonsoft.Json.JsonProperty("RiskName")]
         public string RiskName{ get; set; }
 
         /// <summary>
         /// Risk classification
         /// </summary>
-        [JsonProperty("RiskCategory")]
+        [Newtonsoft.Json.JsonProperty("RiskCategory")]
         public string RiskCategory{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Risk description
         /// </summary>
-        [JsonProperty("RiskDesc")]
+        [Newtonsoft.Json.JsonProperty("RiskDesc")]
         public string RiskDesc{ get; set; }
 
         /// <summary>
         /// Risk result
         /// </summary>
-        [JsonProperty("RiskResult")]
+        [Newtonsoft.Json.JsonProperty("RiskResult")]
         public string RiskResult{ get; set; }
 
         /// <summary>
         /// Fixing suggestion
         /// </summary>
-        [JsonProperty("FixAdvice")]
+        [Newtonsoft.Json.JsonProperty("FixAdvice")]
         public string FixAdvice{ get; set; }
 
         /// <summary>
         /// Linux vulnerability
         /// </summary>
-        [JsonProperty("RiskCategoryName")]
+        [Newtonsoft.Json.JsonProperty("RiskCategoryName")]
         public string RiskCategoryName{ get; set; }
 
         /// <summary>
         /// Risk level name
         /// </summary>
-        [JsonProperty("RiskLevelName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelName")]
         public string RiskLevelName{ get; set; }
 
         /// <summary>
         /// Instance status
         /// </summary>
-        [JsonProperty("InstanceStatusName")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusName")]
         public string InstanceStatusName{ get; set; }
 
         /// <summary>
         /// First detection time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last discovery time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRedisClustersRequest : AbstractModel
+    public class DescribeRedisClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dedicated Redis cluster ID. Log in to the [CDC console](https://console.cloud.tencent.com/cdc/dedicatedcluster/index?rid=1),
         /// switch to the **Cloud Service Management** page, select **TencentDB for Redis** from the drop-down list, and obtain the dedicated cluster ID.
         /// </summary>
-        [JsonProperty("RedisClusterIds")]
+        [Newtonsoft.Json.JsonProperty("RedisClusterIds")]
         public string[] RedisClusterIds{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 2: running.
         /// - 3: isolated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long?[] Status{ get; set; }
 
         /// <summary>
         /// Project ID array. Log in to the [project management](https://console.tencentcloud.com/project) page and copy the project ID in **Project Name**.
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
@@ -52,38 +50,38 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1: automatic renewal.
         /// - 2: no automatic renewal.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long?[] AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Dedicated Redis cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Search keyword. Valid values: cluster ID and cluster name.
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// Limit on the number of records returned in pagination mode. If this parameter is not specified, the value 20 will be used by default.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset, which is an integer multiple of Limit.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// CDC ID. Log in to the [CDC console](https://console.cloud.tencent.com/cdc/dedicatedcluster/index?rid=1)
         /// and obtain the cluster ID in the instance list.
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
 

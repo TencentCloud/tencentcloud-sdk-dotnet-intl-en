@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageTaskRequest : AbstractModel
+    public class ManageTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>For other task types, only tasks whose task status is `WAITING` can be terminated.</li></ul>
         /// </li></ul>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// Video processing task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

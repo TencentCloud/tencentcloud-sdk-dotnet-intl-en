@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardInfo : AbstractModel
+    public class DashboardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dashboard ID
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
         /// Dashboard name
         /// </summary>
-        [JsonProperty("DashboardName")]
+        [Newtonsoft.Json.JsonProperty("DashboardName")]
         public string DashboardName{ get; set; }
 
         /// <summary>
         /// Dashboard data
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// Time when the dashboard was created. Format: YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// If AssumerUin is not empty, it indicates the UIN of the service party that created the log topic.
         /// </summary>
-        [JsonProperty("AssumerUin")]
+        [Newtonsoft.Json.JsonProperty("AssumerUin")]
         public ulong? AssumerUin{ get; set; }
 
         /// <summary>
         /// If RoleName is not empty, it indicates the role of the service provider creating the log set.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// If AssumerName is not empty, it indicates the name of the service provider creating the log topic.
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// Information of tag bound to log topic
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Dashboard region: For compatibility with old regions.
         /// </summary>
-        [JsonProperty("DashboardRegion")]
+        [Newtonsoft.Json.JsonProperty("DashboardRegion")]
         public string DashboardRegion{ get; set; }
 
         /// <summary>
         /// Modify dashboard time. Format: YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Topic-related information corresponding to the dashboard
         /// </summary>
-        [JsonProperty("DashboardTopicInfos")]
+        [Newtonsoft.Json.JsonProperty("DashboardTopicInfos")]
         public DashboardTopicInfo[] DashboardTopicInfos{ get; set; }
 
 

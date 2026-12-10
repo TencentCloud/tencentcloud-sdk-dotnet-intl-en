@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Extraction : AbstractModel
+    public class Extraction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// JsonPath, which will be `$.` by default if not specified
         /// </summary>
-        [JsonProperty("ExtractionInputPath")]
+        [Newtonsoft.Json.JsonProperty("ExtractionInputPath")]
         public string ExtractionInputPath{ get; set; }
 
         /// <summary>
         /// Valid values: TEXT/JSON
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Only required for `Text`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TextParams")]
+        [Newtonsoft.Json.JsonProperty("TextParams")]
         public TextParams TextParams{ get; set; }
 
 

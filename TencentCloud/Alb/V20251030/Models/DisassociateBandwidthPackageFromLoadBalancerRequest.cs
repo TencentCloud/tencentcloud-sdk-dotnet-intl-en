@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateBandwidthPackageFromLoadBalancerRequest : AbstractModel
+    public class DisassociateBandwidthPackageFromLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bandwidth package ID.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// CLB instance ID. The format is alb- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// > If not specified, the system automatically uses the **RequestId** of the API request as the **ClientToken** ID. The **RequestId** of each API request may not be the same.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: Send a check request without removing the Bandwidth Package from the load balancing instance. Check items include whether required parameters are filled in, request format, and service limits. If the check fails, return the corresponding error. If the check passes, return the error code `DryRunOperation`.
         /// - **false** (default value): Send a normal request, return HTTP 2xx status code after check, and directly perform the operation.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

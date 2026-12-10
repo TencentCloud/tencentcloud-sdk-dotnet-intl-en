@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDiskExtraPerformanceRequest : AbstractModel
+    public class ModifyDiskExtraPerformanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the hard disk performance of the additional CBS purchase in MiB/s.
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public ulong? ThroughputPerformance{ get; set; }
 
         /// <summary>
         /// The CLOUD disk ID for which extra performance needs to be purchased. it can be queried via the [DescribeDisks](https://www.tencentcloud.com/document/product/362/16315?from_cn_redirect=1) api. extra performance is only supported for enhanced SSD (CLOUD_HSSD) and ultra-fast SSD (CLOUD_TSSD) CBS disks exceeding 460GiB in size.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreMediaTask : AbstractModel
+    public class RestoreMediaTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Original storage type of the file.
         /// </summary>
-        [JsonProperty("OriginalStorageClass")]
+        [Newtonsoft.Json.JsonProperty("OriginalStorageClass")]
         public string OriginalStorageClass{ get; set; }
 
         /// <summary>
         /// Target storage type of the file. For temporary retrieval, the target storage class is the same as the original storage class.
         /// </summary>
-        [JsonProperty("TargetStorageClass")]
+        [Newtonsoft.Json.JsonProperty("TargetStorageClass")]
         public string TargetStorageClass{ get; set; }
 
         /// <summary>
@@ -48,26 +46,26 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Standard: standard mode</li>
         /// <li>Bulk: batch mode</li>
         /// </summary>
-        [JsonProperty("RestoreTier")]
+        [Newtonsoft.Json.JsonProperty("RestoreTier")]
         public string RestoreTier{ get; set; }
 
         /// <summary>
         /// Temporary retrieval replica validity period in days. For permanent retrieval, the value is 0.
         /// </summary>
-        [JsonProperty("RestoreDay")]
+        [Newtonsoft.Json.JsonProperty("RestoreDay")]
         public long? RestoreDay{ get; set; }
 
         /// <summary>
         /// Deprecated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         [System.Obsolete]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Deprecated.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         [System.Obsolete]
         public string Message{ get; set; }
 

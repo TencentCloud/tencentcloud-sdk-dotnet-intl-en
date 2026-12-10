@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SharedCNAMEInfo : AbstractModel
+    public class SharedCNAMEInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Shared CNAME type: value range as follows:</p><li>custom: user-created custom shared CNAME</li><li>ip-ssl: IP SSL shared CNAME</li><li>zero-rating: zero-rating shared CNAME</li><li>preset: pre-configured resource shared CNAME</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Shared CNAME name.</p>
         /// </summary>
-        [JsonProperty("SharedCNAME")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAME")]
         public string SharedCNAME{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>When type is ip-ssl, show the IP SSL configuration message associated with the shared CNAME.</p>
         /// </summary>
-        [JsonProperty("IPSSLConfig")]
+        [Newtonsoft.Json.JsonProperty("IPSSLConfig")]
         public IPSSLConfig IPSSLConfig{ get; set; }
 
         /// <summary>
         /// <p>Number of acceleration domain names bound to the shared CNAME.</p>
         /// </summary>
-        [JsonProperty("BindDomainCount")]
+        [Newtonsoft.Json.JsonProperty("BindDomainCount")]
         public long? BindDomainCount{ get; set; }
 
         /// <summary>
         /// <p>List of acceleration domain names added to the shared CNAME. When the number of added domains exceeds 100, only return the first 100 acceleration domain names.</p>
         /// </summary>
-        [JsonProperty("AccelerationDomains")]
+        [Newtonsoft.Json.JsonProperty("AccelerationDomains")]
         public ReferenceHolder[] AccelerationDomains{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveWorkspaceGroupsRequest : AbstractModel
+    public class RemoveWorkspaceGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User Group ID List, which can be obtained through the ListWorkspaceGroups API</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>Workspace ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReadOnlyGroupNetworkAccessRequest : AbstractModel
+    public class DeleteReadOnlyGroupNetworkAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ROGroupId specifies the read-only group ID in the format of pgrogrp-4t9c6g7k. it can be obtained through the DescribeReadOnlyGroups api (https://www.tencentcloud.com/document/api/409/52599?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// Unified VPC ID. If you want to delete the classic network, set the parameter to `0`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID. If you want to delete the classic network, set the parameter to `0`.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Target VIP.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

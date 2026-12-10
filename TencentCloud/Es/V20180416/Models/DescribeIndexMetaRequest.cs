@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIndexMetaRequest : AbstractModel
+    public class DescribeIndexMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Index type. auto: autonomous index; normal: general index
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
         /// <summary>
         /// Index name. If this parameter is left empty, all indexes are obtained.
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// Cluster access username.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Cluster access password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

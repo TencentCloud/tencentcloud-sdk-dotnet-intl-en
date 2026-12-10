@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseBindTaskDetail : AbstractModel
+    public class LicenseBindTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>UUID of the CVM instance</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Error information.</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>0 in execution, 1 successful, 2 failed</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Repair advice</p>
         /// </summary>
-        [JsonProperty("FixMessage")]
+        [Newtonsoft.Json.JsonProperty("FixMessage")]
         public string FixMessage{ get; set; }
 
         /// <summary>
         /// <p>Additional information of machine</p>
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAge : AbstractModel
+    public class MaxAge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MaxAge rule.
         /// </summary>
-        [JsonProperty("MaxAgeRules")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeRules")]
         public MaxAgeRule[] MaxAgeRules{ get; set; }
 
 

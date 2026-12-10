@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixTranscodeParams : AbstractModel
+    public class MixTranscodeParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The video transcoding parameters for recording. If you set this parameter, you must specify all its fields. If you do not set it, the default will be used.
         /// </summary>
-        [JsonProperty("VideoParams")]
+        [Newtonsoft.Json.JsonProperty("VideoParams")]
         public VideoParams VideoParams{ get; set; }
 
         /// <summary>
         /// The audio transcoding parameters for recording. If you set this parameter, you must specify all its fields. If you do not set it, the default will be used.
         /// </summary>
-        [JsonProperty("AudioParams")]
+        [Newtonsoft.Json.JsonProperty("AudioParams")]
         public AudioParams AudioParams{ get; set; }
 
 

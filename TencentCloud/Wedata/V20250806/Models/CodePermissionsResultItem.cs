@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodePermissionsResultItem : AbstractModel
+    public class CodePermissionsResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string Item{ get; set; }
 
         /// <summary>
         /// Whether the operation is successful for the resource permission.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// Specify the reason for the failure in the case of creation failure.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

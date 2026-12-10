@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GAAPListenerDetail : AbstractModel
+    public class GAAPListenerDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener status
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public string ListenerStatus{ get; set; }
 
         /// <summary>
         /// listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// listener name
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// Mismatched domain name list
         /// </summary>
-        [JsonProperty("NoMatchDomains")]
+        [Newtonsoft.Json.JsonProperty("NoMatchDomains")]
         public string[] NoMatchDomains{ get; set; }
 
         /// <summary>
         /// Certificate list associated with CVM instances	
         /// </summary>
-        [JsonProperty("CertIdList")]
+        [Newtonsoft.Json.JsonProperty("CertIdList")]
         public string[] CertIdList{ get; set; }
 
         /// <summary>
         /// Listener protocol
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

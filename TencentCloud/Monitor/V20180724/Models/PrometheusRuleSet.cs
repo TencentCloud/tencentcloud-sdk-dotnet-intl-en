@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusRuleSet : AbstractModel
+    public class PrometheusRuleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule status code
         /// </summary>
-        [JsonProperty("RuleState")]
+        [Newtonsoft.Json.JsonProperty("RuleState")]
         public long? RuleState{ get; set; }
 
         /// <summary>
         /// Rule category
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// List of rule tags
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public PrometheusRuleKV[] Labels{ get; set; }
 
         /// <summary>
         /// List of rule annotations
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public PrometheusRuleKV[] Annotations{ get; set; }
 
         /// <summary>
         /// Rule expression
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Expr")]
+        [Newtonsoft.Json.JsonProperty("Expr")]
         public string Expr{ get; set; }
 
         /// <summary>
         /// Rule alert duration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// List of alert recipient groups
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
@@ -91,21 +89,21 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>ok: Running</li>
         /// <li>err: Error</li>
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public string Health{ get; set; }
 
         /// <summary>
         /// Rule creation time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Rule update time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

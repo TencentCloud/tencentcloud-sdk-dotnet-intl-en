@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmqDeadLetterSource : AbstractModel
+    public class CmqDeadLetterSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message queue ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public string QueueId{ get; set; }
 
         /// <summary>
         /// Message queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

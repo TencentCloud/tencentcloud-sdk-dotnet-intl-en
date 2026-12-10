@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetServiceLinkedRoleDeletionStatusRequest : AbstractModel
+    public class GetServiceLinkedRoleDeletionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Deletion task ID
         /// </summary>
-        [JsonProperty("DeletionTaskId")]
+        [Newtonsoft.Json.JsonProperty("DeletionTaskId")]
         public string DeletionTaskId{ get; set; }
 
 

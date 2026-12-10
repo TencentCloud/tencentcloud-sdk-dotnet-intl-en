@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupDBInstanceRequest : AbstractModel
+    public class CreateBackupDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. For example, cmgo-p8vn****. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/MongoDB) and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// 1. The General Edition instance supports logical and physical backup. The Cloud Disk Edition instance supports physical and snapshot backup, but does not support logical backup currently.
         /// 2. Physical backup is not supported when storage encryption is enabled for the instance.
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public long? BackupMethod{ get; set; }
 
         /// <summary>
         /// Backup remarks information.
         /// </summary>
-        [JsonProperty("BackupRemark")]
+        [Newtonsoft.Json.JsonProperty("BackupRemark")]
         public string BackupRemark{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewPriceDetail : AbstractModel
+    public class RenewPriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billable item name.
         /// </summary>
-        [JsonProperty("BillingName")]
+        [Newtonsoft.Json.JsonProperty("BillingName")]
         public string BillingName{ get; set; }
 
         /// <summary>
         /// Discount.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public float? Policy{ get; set; }
 
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public long? Quantity{ get; set; }
 
         /// <summary>
         /// Original price.
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public float? OriginalCost{ get; set; }
 
         /// <summary>
         /// Discounted price.
         /// </summary>
-        [JsonProperty("DiscountCost")]
+        [Newtonsoft.Json.JsonProperty("DiscountCost")]
         public float? DiscountCost{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnInstanceList : AbstractModel
+    public class CdnInstanceList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The total number of CDN domains in this region.	
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// CDN domain name details.	
         /// </summary>
-        [JsonProperty("InstanceList")]
+        [Newtonsoft.Json.JsonProperty("InstanceList")]
         public CdnInstanceDetail[] InstanceList{ get; set; }
 
         /// <summary>
         /// Whether to query exceptions.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

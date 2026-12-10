@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleTask : AbstractModel
+    public class ScheduleTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Orchestration task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -35,37 +33,37 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>PROCESSING: Processing;</li>
         /// <li>FINISH: completed</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// An error code other than 0 is returned in case of a source exception. Use the error code of the specific task when a value of 0 is returned.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// The corresponding exception message is returned in case of a source exception. If no source exception occurs, use the message of each specific task.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Information about the target file for media processing.
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// Metadata of the original video.
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// Output of the orchestration task.
         /// </summary>
-        [JsonProperty("ActivityResultSet")]
+        [Newtonsoft.Json.JsonProperty("ActivityResultSet")]
         public ActivityResult[] ActivityResultSet{ get; set; }
 
 

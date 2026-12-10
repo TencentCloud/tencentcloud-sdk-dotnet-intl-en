@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseAmountDetail : AbstractModel
+    public class AnalyseAmountDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fee type
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Indicates whether to display
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public long? Display{ get; set; }
 
 

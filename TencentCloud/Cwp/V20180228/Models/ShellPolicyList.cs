@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShellPolicyList : AbstractModel
+    public class ShellPolicyList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 0: system policy, 1: custom policy.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public ulong? PolicyType{ get; set; }
 
         /// <summary>
         /// Policy description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyDesc")]
+        [Newtonsoft.Json.JsonProperty("PolicyDesc")]
         public string PolicyDesc{ get; set; }
 
         /// <summary>
         /// Policy action [0: alarm; 1: allow; 2:intercept + alarm]
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyAction")]
+        [Newtonsoft.Json.JsonProperty("PolicyAction")]
         public ulong? PolicyAction{ get; set; }
 
         /// <summary>
         /// 0: enabled, 1: disabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public ulong? IsEnabled{ get; set; }
 
         /// <summary>
         /// Update time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Host range. [0: a group of QUuids, 1: all Pro edition hosts, 2: Premium edition, 3: all hosts.]
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HostScope")]
+        [Newtonsoft.Json.JsonProperty("HostScope")]
         public ulong? HostScope{ get; set; }
 
 

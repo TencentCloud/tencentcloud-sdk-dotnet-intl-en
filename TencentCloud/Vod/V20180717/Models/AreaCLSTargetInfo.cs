@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AreaCLSTargetInfo : AbstractModel
+    public class AreaCLSTargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,19 +32,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ap-shanghai: Shanghai;</li>
         /// <li>ap-singapore: Singapore.</li>
         /// </summary>
-        [JsonProperty("CLSRegion")]
+        [Newtonsoft.Json.JsonProperty("CLSRegion")]
         public string CLSRegion{ get; set; }
 
         /// <summary>
         /// ID of the destination topic for delivery.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// ID of the target set for submission.
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// ON: enabled.
         /// OFF: disabled.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

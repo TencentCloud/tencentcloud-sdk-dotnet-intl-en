@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVaultRequest : AbstractModel
+    public class CreateVaultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Safe name. The length must be greater than 0.
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// Backup retention period in seconds. It must be greater than 0.
         /// </summary>
-        [JsonProperty("BackupSaveSeconds")]
+        [Newtonsoft.Json.JsonProperty("BackupSaveSeconds")]
         public long? BackupSaveSeconds{ get; set; }
 
         /// <summary>
         /// Description of the safe
         /// </summary>
-        [JsonProperty("VaultDescribe")]
+        [Newtonsoft.Json.JsonProperty("VaultDescribe")]
         public string VaultDescribe{ get; set; }
 
         /// <summary>
         /// KMS key ID, 0-36 characters in length
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Key type. Available values: cloud (cloud-managed key), custom (custom key)
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// Region of the key, 0–32 characters in length
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
         /// <summary>
         /// Lock time. Format: YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("LockedTime")]
+        [Newtonsoft.Json.JsonProperty("LockedTime")]
         public string LockedTime{ get; set; }
 
 

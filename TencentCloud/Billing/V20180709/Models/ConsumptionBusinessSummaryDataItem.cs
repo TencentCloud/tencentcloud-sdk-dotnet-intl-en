@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumptionBusinessSummaryDataItem : AbstractModel
+    public class ConsumptionBusinessSummaryDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// Discounted total price
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Cost trend
         /// </summary>
-        [JsonProperty("Trend")]
+        [Newtonsoft.Json.JsonProperty("Trend")]
         public ConsumptionSummaryTrend Trend{ get; set; }
 
         /// <summary>
         /// Cash
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Bonus
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Voucher
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Royalty amount
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// Cash payment (pre-tax)
         /// </summary>
-        [JsonProperty("AmountBeforeTax")]
+        [Newtonsoft.Json.JsonProperty("AmountBeforeTax")]
         public string AmountBeforeTax{ get; set; }
 
         /// <summary>
         /// Tax
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// Region name (only shown in regional summary)
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

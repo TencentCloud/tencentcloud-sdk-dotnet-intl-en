@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoliticalAsrReviewTemplateInfo : AbstractModel
+    public class PoliticalAsrReviewTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable the ASR-based recognition task involving inappropriate information;</li>
         /// <li>OFF: Disable the task involving ASR-based recognition of inappropriate information.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Threshold score for determining whether manual review is required for violations. When the audio/video moderation score reaches or exceeds this threshold, manual review is deemed necessary. If not specified, it defaults to 75 points. Value range: 0–100.
         /// </summary>
-        [JsonProperty("ReviewConfidence")]
+        [Newtonsoft.Json.JsonProperty("ReviewConfidence")]
         public long? ReviewConfidence{ get; set; }
 
         /// <summary>
         /// Threshold score for determining suspected violations. When the audio/video moderation score reaches or exceeds this threshold, it is considered a suspected violation. If not specified, it defaults to 100 points. Value range: 0–100.
         /// </summary>
-        [JsonProperty("BlockConfidence")]
+        [Newtonsoft.Json.JsonProperty("BlockConfidence")]
         public long? BlockConfidence{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosAttackSourceEvent : AbstractModel
+    public class DDosAttackSourceEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attack source IP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackSourceIp")]
+        [Newtonsoft.Json.JsonProperty("AttackSourceIp")]
         public string AttackSourceIp{ get; set; }
 
         /// <summary>
         /// Country/Region
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackRegion")]
+        [Newtonsoft.Json.JsonProperty("AttackRegion")]
         public string AttackRegion{ get; set; }
 
         /// <summary>
         /// Accumulative attack traffic
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackFlow")]
+        [Newtonsoft.Json.JsonProperty("AttackFlow")]
         public ulong? AttackFlow{ get; set; }
 
         /// <summary>
         /// Accumulative number of attack packets
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackPacketNum")]
+        [Newtonsoft.Json.JsonProperty("AttackPacketNum")]
         public ulong? AttackPacketNum{ get; set; }
 
 

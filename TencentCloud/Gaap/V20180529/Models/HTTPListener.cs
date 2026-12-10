@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPListener : AbstractModel
+    public class HTTPListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Listener name
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// Listener port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Listener creation time; using UNIX timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Listener protocol. Valid values: HTTP, HTTPS. The value `HTTP` is used for this structure
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -62,21 +60,21 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 3: adjusting origin server;
         /// 4: modifying configuration.
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public ulong? ListenerStatus{ get; set; }
 
         /// <summary>
         /// Connection ID of the listener. A null value is returned if the listener is associated with the connection group.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Connection group ID of the listener. A null value is returned if the listener is associated with a specific connection.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifeCycleRule : AbstractModel
+    public class LifeCycleRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle rule ID
         /// </summary>
-        [JsonProperty("LifeCycleRuleId")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleRuleId")]
         public ulong? LifeCycleRuleId{ get; set; }
 
         /// <summary>
         /// Lifecycle rule name
         /// </summary>
-        [JsonProperty("LifeCycleRuleName")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleRuleName")]
         public string LifeCycleRuleName{ get; set; }
 
         /// <summary>
         /// Lifecycle rule path (directory or file)
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// List of lifecycle rule transitions
         /// </summary>
-        [JsonProperty("Transitions")]
+        [Newtonsoft.Json.JsonProperty("Transitions")]
         public Transition[] Transitions{ get; set; }
 
         /// <summary>
         /// Lifecycle rule status (1: enabled; 2: disabled)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Detailed storage usage of the current lifecycle rule path
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public Summary Summary{ get; set; }
 
         /// <summary>
         /// Update time of `Summary`
         /// </summary>
-        [JsonProperty("LastSummaryTime")]
+        [Newtonsoft.Json.JsonProperty("LastSummaryTime")]
         public string LastSummaryTime{ get; set; }
 
 

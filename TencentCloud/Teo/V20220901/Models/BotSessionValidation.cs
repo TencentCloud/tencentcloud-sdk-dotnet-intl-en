@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotSessionValidation : AbstractModel
+    public class BotSessionValidation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to update the Cookie and verify. Valid values: <li>on: update the Cookie and verify;</li><li>off: verify only.</li>
         /// </summary>
-        [JsonProperty("IssueNewBotSessionCookie")]
+        [Newtonsoft.Json.JsonProperty("IssueNewBotSessionCookie")]
         public string IssueNewBotSessionCookie{ get; set; }
 
         /// <summary>
         /// Update threshold for cookie update and validation. Valid only when IssueNewBotSessionCookie is on.
         /// </summary>
-        [JsonProperty("MaxNewSessionTriggerConfig")]
+        [Newtonsoft.Json.JsonProperty("MaxNewSessionTriggerConfig")]
         public MaxNewSessionTriggerConfig MaxNewSessionTriggerConfig{ get; set; }
 
         /// <summary>
         /// Execution action without a Cookie or with an expired Cookie. Supported Name values for SecurityAction: <li>Deny: block. DenyActionParameters supports Stall configuration.</li><li>Monitor: observe.</li><li>Allow: respond after waiting. AllowActionParameters requires MinDelayTime and MaxDelayTime configuration.</li>
         /// </summary>
-        [JsonProperty("SessionExpiredAction")]
+        [Newtonsoft.Json.JsonProperty("SessionExpiredAction")]
         public SecurityAction SessionExpiredAction{ get; set; }
 
         /// <summary>
         /// Execution action for invalid Cookie. The Name parameter of SecurityAction supports the following values: <li>Deny: block. DenyActionParameters supports the Stall configuration.</li><li>Monitor: observe.</li><li>Allow: respond after waiting. AllowActionParameters requires the MinDelayTime and MaxDelayTime configurations.</li>
         /// </summary>
-        [JsonProperty("SessionInvalidAction")]
+        [Newtonsoft.Json.JsonProperty("SessionInvalidAction")]
         public SecurityAction SessionInvalidAction{ get; set; }
 
         /// <summary>
         /// Specific configuration for session rate and periodic feature verification.
         /// </summary>
-        [JsonProperty("SessionRateControl")]
+        [Newtonsoft.Json.JsonProperty("SessionRateControl")]
         public SessionRateControl SessionRateControl{ get; set; }
 
 

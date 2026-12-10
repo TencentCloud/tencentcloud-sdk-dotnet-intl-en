@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationOpsDto : AbstractModel
+    public class OperationOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation Success
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// Operation Result Details
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResultMsg")]
+        [Newtonsoft.Json.JsonProperty("ResultMsg")]
         public string ResultMsg{ get; set; }
 
         /// <summary>
         /// Operation Failure Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorId")]
+        [Newtonsoft.Json.JsonProperty("ErrorId")]
         public string ErrorId{ get; set; }
 
         /// <summary>
         /// Operation Failure Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
 

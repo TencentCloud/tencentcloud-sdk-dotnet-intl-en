@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAliasDomainRequest : AbstractModel
+    public class DeleteAliasDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Alias domain name pending deletion. If it is empty, no deletion operation is performed.
         /// </summary>
-        [JsonProperty("AliasNames")]
+        [Newtonsoft.Json.JsonProperty("AliasNames")]
         public string[] AliasNames{ get; set; }
 
 

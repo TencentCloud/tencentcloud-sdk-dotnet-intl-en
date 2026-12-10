@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Region.V20220627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -68,67 +66,67 @@ namespace TencentCloud.Region.V20220627.Models
         /// <li> ap-nanjing-1 </li>
         /// <li> ap-nanjing-2 </li>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Availability zone description, such as Guangzhou Zone 3.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// AZ ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Availability zone status, including AVAILABLE and UNAVAILABLE. AVAILABLE indicates available, and UNAVAILABLE indicates unavailable.
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public string ZoneState{ get; set; }
 
         /// <summary>
         /// Parent zone.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParentZone")]
+        [Newtonsoft.Json.JsonProperty("ParentZone")]
         public string ParentZone{ get; set; }
 
         /// <summary>
         /// Parent availability zone ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParentZoneId")]
+        [Newtonsoft.Json.JsonProperty("ParentZoneId")]
         public string ParentZoneId{ get; set; }
 
         /// <summary>
         /// Describes the parent availability zone.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParentZoneName")]
+        [Newtonsoft.Json.JsonProperty("ParentZoneName")]
         public string ParentZoneName{ get; set; }
 
         /// <summary>
         /// zone type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneType")]
+        [Newtonsoft.Json.JsonProperty("ZoneType")]
         public string ZoneType{ get; set; }
 
         /// <summary>
         /// Console type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MachineRoomTypeMC")]
+        [Newtonsoft.Json.JsonProperty("MachineRoomTypeMC")]
         public string MachineRoomTypeMC{ get; set; }
 
         /// <summary>
         /// Same as ZoneId. suitable for console invocation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneIdMC")]
+        [Newtonsoft.Json.JsonProperty("ZoneIdMC")]
         public string ZoneIdMC{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrTranslateConfigureInfoForUpdate : AbstractModel
+    public class AsrTranslateConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enabled</li>
         /// <li>OFF: disabled.</li><font color=red>Note:</font> The voice translation recognition task itself will return the ASR full text recognition result. To avoid duplicate charges, do not enable the voice translation recognition and ASR full text recognition feature items simultaneously.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>hi: Hindi;</li>
         /// <li>fr: French.</li>
         /// </summary>
-        [JsonProperty("SrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("SrcLanguage")]
         public string SrcLanguage{ get; set; }
 
         /// <summary>
@@ -137,19 +135,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ru: Russian;</li>
         /// <li>pt: Portuguese.</li>
         /// </summary>
-        [JsonProperty("DstLanguage")]
+        [Newtonsoft.Json.JsonProperty("DstLanguage")]
         public string DstLanguage{ get; set; }
 
         /// <summary>
         /// Subtitle format list operation information.
         /// </summary>
-        [JsonProperty("SubtitleFormatsOperation")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormatsOperation")]
         public SubtitleFormatsOperation SubtitleFormatsOperation{ get; set; }
 
         /// <summary>
         /// Specify subtitle name, length limited to 64 characters. This value will be used for player display.
         /// </summary>
-        [JsonProperty("SubtitleName")]
+        [Newtonsoft.Json.JsonProperty("SubtitleName")]
         public string SubtitleName{ get; set; }
 
 

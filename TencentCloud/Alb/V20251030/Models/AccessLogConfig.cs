@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessLogConfig : AbstractModel
+    public class AccessLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log set ID of Cloud Log Service (CLS) for CLB
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// Log topic ID of Cloud Log Service (CLS) for CLB
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
 

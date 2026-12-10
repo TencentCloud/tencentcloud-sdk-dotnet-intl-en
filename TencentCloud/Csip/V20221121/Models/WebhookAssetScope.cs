@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookAssetScope : AbstractModel
+    public class WebhookAssetScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,32 +29,32 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2: Specified hosts
         /// 3: Select by tag
         /// </summary>
-        [JsonProperty("AssetRange")]
+        [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
         /// quuid list of selected hosts. It takes effect only when AssetRange=2.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
         /// </summary>
-        [JsonProperty("ExcludedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludedInstanceIds")]
         public string[] ExcludedInstanceIds{ get; set; }
 
         /// <summary>
         /// Security center tag ID list. It takes effect only when AssetRange is 3.
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public long?[] TagIds{ get; set; }
 
         /// <summary>
         /// List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
         /// Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public string[] CloudTags{ get; set; }
 
 

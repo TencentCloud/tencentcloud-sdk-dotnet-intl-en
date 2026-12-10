@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessVirtualHostRequest : AbstractModel
+    public class DescribeRabbitMQServerlessVirtualHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the vhost name. if it is not provided, query all.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// search-virtual-host: specifies fuzzy name search of vhost names. earlier, it supported both prefix and suffix matching.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter Filters{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Trabbit.V20230418.Models
         /// MessageRateIn specifies the production rate.
         /// MessageRateOut specifies the consumption rate.
         /// </summary>
-        [JsonProperty("SortElement")]
+        [Newtonsoft.Json.JsonProperty("SortElement")]
         public string SortElement{ get; set; }
 
         /// <summary>
         /// Sort order. valid values: ascend or descend.
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
 

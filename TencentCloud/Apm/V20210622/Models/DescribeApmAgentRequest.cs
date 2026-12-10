@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApmAgentRequest : AbstractModel
+    public class DescribeApmAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Access method: currently supports access and reporting via skywalking, ot, and ebpf methods. if not specified, ot is used by default.
         /// </summary>
-        [JsonProperty("AgentType")]
+        [Newtonsoft.Json.JsonProperty("AgentType")]
         public string AgentType{ get; set; }
 
         /// <summary>
         /// Reporting environment: currently supports pl (private network reporting), public (public network), and inner (self-developed vpc) environment reporting. if not specified, the default is public.
         /// </summary>
-        [JsonProperty("NetworkMode")]
+        [Newtonsoft.Json.JsonProperty("NetworkMode")]
         public string NetworkMode{ get; set; }
 
         /// <summary>
         /// Language reporting is now supported for java, golang, php, python, dotnet, nodejs. if not specified, golang is used by default.
         /// </summary>
-        [JsonProperty("LanguageEnvironment")]
+        [Newtonsoft.Json.JsonProperty("LanguageEnvironment")]
         public string LanguageEnvironment{ get; set; }
 
         /// <summary>
         /// Reporting method, deprecated.
         /// </summary>
-        [JsonProperty("ReportMethod")]
+        [Newtonsoft.Json.JsonProperty("ReportMethod")]
         public string ReportMethod{ get; set; }
 
 

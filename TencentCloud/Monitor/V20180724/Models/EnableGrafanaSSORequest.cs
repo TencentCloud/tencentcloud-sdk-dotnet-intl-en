@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableGrafanaSSORequest : AbstractModel
+    public class EnableGrafanaSSORequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable SSO (`true`: Yes; `false`: No)
         /// </summary>
-        [JsonProperty("EnableSSO")]
+        [Newtonsoft.Json.JsonProperty("EnableSSO")]
         public bool? EnableSSO{ get; set; }
 
         /// <summary>
         /// TCMG instance ID, such as “grafana-abcdefgh”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

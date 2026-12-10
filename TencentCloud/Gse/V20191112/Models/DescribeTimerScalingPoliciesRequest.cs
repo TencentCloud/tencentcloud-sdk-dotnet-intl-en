@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimerScalingPoliciesRequest : AbstractModel
+    public class DescribeTimerScalingPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the fleet to be bound with the policy
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Scheduled scaling policy name
         /// </summary>
-        [JsonProperty("TimerName")]
+        [Newtonsoft.Json.JsonProperty("TimerName")]
         public string TimerName{ get; set; }
 
         /// <summary>
         /// Start time of the scheduled scaling policy
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time of the scheduled scaling policy
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

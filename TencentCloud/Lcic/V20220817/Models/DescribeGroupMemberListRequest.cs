@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupMemberListRequest : AbstractModel
+    public class DescribeGroupMemberListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The page to return records from. The default value is 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// The maximum number of records per page. The value of this parameter cannot exceed 1000 and is 20 by default.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

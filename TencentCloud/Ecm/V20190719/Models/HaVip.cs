@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HaVip : AbstractModel
+    public class HaVip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique HAVIP ID.
         /// </summary>
-        [JsonProperty("HaVipId")]
+        [Newtonsoft.Json.JsonProperty("HaVipId")]
         public string HaVipId{ get; set; }
 
         /// <summary>
         /// HAVIP name.
         /// </summary>
-        [JsonProperty("HaVipName")]
+        [Newtonsoft.Json.JsonProperty("HaVipName")]
         public string HaVipName{ get; set; }
 
         /// <summary>
         /// Virtual IP address.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// VPC ID of the HAVIP.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID of the HAVIP.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// ID of the ENI associated with the HAVIP.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// ID of the bound instance.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Bound EIP.
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// AVAILABLE: running.
         /// UNBIND: unbound.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// ID of businesses that use HAVIP.
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
 

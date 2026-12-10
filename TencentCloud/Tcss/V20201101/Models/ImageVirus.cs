@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVirus : AbstractModel
+    public class ImageVirus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Path.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// category
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Virus name
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// File type
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// File path
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File md5
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// Size
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// First detection time
         /// </summary>
-        [JsonProperty("FirstScanTime")]
+        [Newtonsoft.Json.JsonProperty("FirstScanTime")]
         public string FirstScanTime{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
 

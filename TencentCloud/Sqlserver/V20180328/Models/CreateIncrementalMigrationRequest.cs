@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIncrementalMigrationRequest : AbstractModel
+    public class CreateIncrementalMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of imported target instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backup import task ID, which is returned through the API CreateBackupMigration.
         /// </summary>
-        [JsonProperty("BackupMigrationId")]
+        [Newtonsoft.Json.JsonProperty("BackupMigrationId")]
         public string BackupMigrationId{ get; set; }
 
         /// <summary>
         /// Incremental backup file. If the UploadType of a full backup file is COS_URL, fill in URL here. If the UploadType is COS_UPLOAD, fill in the name of the backup file here. Only 1 backup file is supported, but a backup file can involve multiple databases.
         /// </summary>
-        [JsonProperty("BackupFiles")]
+        [Newtonsoft.Json.JsonProperty("BackupFiles")]
         public string[] BackupFiles{ get; set; }
 
         /// <summary>
         /// Whether restoration is required. No: not required. Yes: required. Not required by default.
         /// </summary>
-        [JsonProperty("IsRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsRecovery")]
         public string IsRecovery{ get; set; }
 
 

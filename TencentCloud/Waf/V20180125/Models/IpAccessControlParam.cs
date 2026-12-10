@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpAccessControlParam : AbstractModel
+    public class IpAccessControlParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP list.
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// valid_ts indicates a valid date. Its value is a second-level timestamp, such as 1680570420, which indicates 2023-04-04 09:07:00.
         /// </summary>
-        [JsonProperty("ValidTs")]
+        [Newtonsoft.Json.JsonProperty("ValidTs")]
         public ulong? ValidTs{ get; set; }
 
         /// <summary>
         /// 42: blocklist; 40: allowlist.
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public long? ActionType{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

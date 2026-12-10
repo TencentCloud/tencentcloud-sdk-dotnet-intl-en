@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RejectedQuestion : AbstractModel
+    public class RejectedQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Reject question ID.
         /// </summary>
-        [JsonProperty("RejectedBizId")]
+        [Newtonsoft.Json.JsonProperty("RejectedBizId")]
         public string RejectedBizId{ get; set; }
 
         /// <summary>
         /// The question that has been rejected.
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Status description.
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether editing is allowed.
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
         /// Whether deletion is allowed.
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
 

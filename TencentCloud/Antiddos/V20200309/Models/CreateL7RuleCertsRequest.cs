@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL7RuleCertsRequest : AbstractModel
+    public class CreateL7RuleCertsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SSL certificate ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// List of Layer-7 domain name forwarding rules
         /// </summary>
-        [JsonProperty("L7Rules")]
+        [Newtonsoft.Json.JsonProperty("L7Rules")]
         public InsL7Rules[] L7Rules{ get; set; }
 
 

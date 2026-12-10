@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConvertPreToPostClusterRequest : AbstractModel
+    public class ConvertPreToPostClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Non-reentrant identifier (5-minute window). Order identifier.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceMemInfo : AbstractModel
+    public class DeviceMemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total memory size in KB, which is the value of `total` in the `Mem:` in the `free` command
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long?[] Total{ get; set; }
 
         /// <summary>
         /// Used memory size in KB, which is the value of `used` in the `Mem:` row in the `free` command
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public long?[] Used{ get; set; }
 
 

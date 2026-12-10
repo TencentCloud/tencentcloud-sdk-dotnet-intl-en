@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLog : AbstractModel
+    public class InstanceLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance unique id.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// 
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Specifies the code content to run.
         /// </summary>
-        [JsonProperty("CodeContent")]
+        [Newtonsoft.Json.JsonProperty("CodeContent")]
         public string CodeContent{ get; set; }
 
         /// <summary>
         /// log information
         /// </summary>
-        [JsonProperty("LogInfo")]
+        [Newtonsoft.Json.JsonProperty("LogInfo")]
         public string LogInfo{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// For subsequent queries, use the NextCursor value returned from the previous query.
         /// </summary>
-        [JsonProperty("NextCursor")]
+        [Newtonsoft.Json.JsonProperty("NextCursor")]
         public string NextCursor{ get; set; }
 
 

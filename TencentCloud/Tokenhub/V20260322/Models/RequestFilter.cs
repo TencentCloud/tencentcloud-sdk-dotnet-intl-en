@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestFilter : AbstractModel
+    public class RequestFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter field name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Filter operator. Values: EXACT (exact match), FUZZY (fuzzy matching), NOT (exclusion).
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// Filter value list. Supports up to 10.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

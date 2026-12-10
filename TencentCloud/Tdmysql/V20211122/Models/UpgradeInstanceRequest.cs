@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceRequest : AbstractModel
+    public class UpgradeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance specification code</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>Node disk capacity (unit: GB)</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>CPU cores of the storage node</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Storage node memory size</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Disk Type. Pass this parameter when the disk type needs to be modified.</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
 

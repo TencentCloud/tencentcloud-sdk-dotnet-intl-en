@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowAttackDefense : AbstractModel
+    public class SlowAttackDefense : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether slow attack protection is enabled. Valid values: <li>on: enabled;</li><li>off: disabled.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Rule ID of slow attack protection, returned only as an output parameter.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Handling method for slow attack protection. This field is required when Enabled is on. Supported values for SecurityAction Name: <li>Monitor: observe;</li><li>Deny: block;</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public SecurityAction Action{ get; set; }
 
         /// <summary>
         /// Specific configuration of the minimum body transfer rate threshold. Required when Enabled is on.
         /// </summary>
-        [JsonProperty("MinimalRequestBodyTransferRate")]
+        [Newtonsoft.Json.JsonProperty("MinimalRequestBodyTransferRate")]
         public MinimalRequestBodyTransferRate MinimalRequestBodyTransferRate{ get; set; }
 
         /// <summary>
         /// Specific configuration of the body transfer timeout duration. Required if Enabled is on.
         /// </summary>
-        [JsonProperty("RequestBodyTransferTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestBodyTransferTimeout")]
         public RequestBodyTransferTimeout RequestBodyTransferTimeout{ get; set; }
 
 

@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotTemplateInfo : AbstractModel
+    public class SnapshotTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Screencapturing interval. Value range: 5-300s.
         /// </summary>
-        [JsonProperty("SnapshotInterval")]
+        [Newtonsoft.Json.JsonProperty("SnapshotInterval")]
         public long? SnapshotInterval{ get; set; }
 
         /// <summary>
         /// Screenshot width. Value range: 0-3000. 
         /// 0: original width and fit to the original ratio.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Screenshot height. Value range: 0-2000.
         /// 0: original height and fit to the original ratio.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Whether to enable porn detection. 0: no, 1: yes.
         /// </summary>
-        [JsonProperty("PornFlag")]
+        [Newtonsoft.Json.JsonProperty("PornFlag")]
         public long? PornFlag{ get; set; }
 
         /// <summary>
         /// COS application ID.
         /// </summary>
-        [JsonProperty("CosAppId")]
+        [Newtonsoft.Json.JsonProperty("CosAppId")]
         public long? CosAppId{ get; set; }
 
         /// <summary>
         /// COS bucket name.
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// COS region.
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// Template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// COS bucket folder prefix.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CosPrefix")]
+        [Newtonsoft.Json.JsonProperty("CosPrefix")]
         public string CosPrefix{ get; set; }
 
         /// <summary>
         /// COS filename.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvertTrendChart : AbstractModel
+    public class AdvertTrendChart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of ad clicks.</p>
         /// </summary>
-        [JsonProperty("ClicksNumber")]
+        [Newtonsoft.Json.JsonProperty("ClicksNumber")]
         public AnalysisDataData[] ClicksNumber{ get; set; }
 
         /// <summary>
         /// <p>Effective cost per mille (eCPM), which is the estimated earnings per 1,000 ad impressions.</p>
         /// </summary>
-        [JsonProperty("ECPM")]
+        [Newtonsoft.Json.JsonProperty("ECPM")]
         public AnalysisDataData[] ECPM{ get; set; }
 
         /// <summary>
         /// <p>Estimated earnings.</p>
         /// </summary>
-        [JsonProperty("EstimatedEarnings")]
+        [Newtonsoft.Json.JsonProperty("EstimatedEarnings")]
         public AnalysisDataData[] EstimatedEarnings{ get; set; }
 
         /// <summary>
         /// <p>Number of ad impressions.</p>
         /// </summary>
-        [JsonProperty("Impressions")]
+        [Newtonsoft.Json.JsonProperty("Impressions")]
         public AnalysisDataData[] Impressions{ get; set; }
 
         /// <summary>
         /// <p>Number of ad requests.</p>
         /// </summary>
-        [JsonProperty("RequestsNumber")]
+        [Newtonsoft.Json.JsonProperty("RequestsNumber")]
         public AnalysisDataData[] RequestsNumber{ get; set; }
 
 

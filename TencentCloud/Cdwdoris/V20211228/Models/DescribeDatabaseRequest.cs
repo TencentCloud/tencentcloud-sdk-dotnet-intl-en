@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseRequest : AbstractModel
+    public class DescribeDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID, which is the TCHouse-D resource ID used for table creation.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Use the user who has corresponding permissions for operations. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password corresponding to the user. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// Query the data source where the database is located. If it is not filled in, the internal data source (internal) will be used by default.
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// The database information to be queried. If this parameter and FilterDbName are not filled in, all database information of the current data source will be queried by default.
         /// </summary>
-        [JsonProperty("DbNames")]
+        [Newtonsoft.Json.JsonProperty("DbNames")]
         public string[] DbNames{ get; set; }
 
         /// <summary>
         /// Display the filtered database information. For example, %infor indicates database names ending with infor. This parameter only supports scenarios where CatalogName is internal.
         /// </summary>
-        [JsonProperty("FilterDbName")]
+        [Newtonsoft.Json.JsonProperty("FilterDbName")]
         public string FilterDbName{ get; set; }
 
 

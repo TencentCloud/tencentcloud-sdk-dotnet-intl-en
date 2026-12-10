@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneInfo : AbstractModel
+    public class SceneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Gme.V20180711.Models
         /// VoiceMessage: Voice Message; 
         /// GMECloudApi: GME Cloud API; 
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// Switch state, true for on, false for off.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// callback URL
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
 

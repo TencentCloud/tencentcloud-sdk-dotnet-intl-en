@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAssetInfo : AbstractModel
+    public class CosAssetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>cos bucket name</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>cos region name</p>
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// <p>Region code value</p>
         /// </summary>
-        [JsonProperty("BucketRegionCode")]
+        [Newtonsoft.Json.JsonProperty("BucketRegionCode")]
         public string BucketRegionCode{ get; set; }
 
         /// <summary>
         /// <p>cos bucket remark</p>
         /// </summary>
-        [JsonProperty("BucketMarker")]
+        [Newtonsoft.Json.JsonProperty("BucketMarker")]
         public string BucketMarker{ get; set; }
 
         /// <summary>
         /// <p>Owner of the cos bucket root account</p>
         /// </summary>
-        [JsonProperty("BucketOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("BucketOwnerUin")]
         public string BucketOwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Nickname of the cos root account owner</p>
         /// </summary>
-        [JsonProperty("BucketOwnerNickName")]
+        [Newtonsoft.Json.JsonProperty("BucketOwnerNickName")]
         public string BucketOwnerNickName{ get; set; }
 
         /// <summary>
         /// <p>cos bucket tag detail</p>
         /// </summary>
-        [JsonProperty("BucketTagInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketTagInfo")]
         public string BucketTagInfo{ get; set; }
 
         /// <summary>
         /// <p>Security advice<br>1 No abnormality detected<br>2 Hardening recommended<br>3 Process now</p>
         /// </summary>
-        [JsonProperty("BucketSecuritySuggestion")]
+        [Newtonsoft.Json.JsonProperty("BucketSecuritySuggestion")]
         public long? BucketSecuritySuggestion{ get; set; }
 
         /// <summary>
         /// <p>alarm list</p>
         /// </summary>
-        [JsonProperty("BucketAlarmList")]
+        [Newtonsoft.Json.JsonProperty("BucketAlarmList")]
         public CosRiskAlarmInfo[] BucketAlarmList{ get; set; }
 
         /// <summary>
         /// <p>Risk list</p>
         /// </summary>
-        [JsonProperty("BucketRiskList")]
+        [Newtonsoft.Json.JsonProperty("BucketRiskList")]
         public CosRiskAlarmInfo[] BucketRiskList{ get; set; }
 
         /// <summary>
         /// <p>Number of source IPs for calls</p>
         /// </summary>
-        [JsonProperty("BucketInvokeSourceIpCount")]
+        [Newtonsoft.Json.JsonProperty("BucketInvokeSourceIpCount")]
         public long? BucketInvokeSourceIpCount{ get; set; }
 
         /// <summary>
         /// <p>Access policy</p>
         /// </summary>
-        [JsonProperty("BucketAccessWay")]
+        [Newtonsoft.Json.JsonProperty("BucketAccessWay")]
         public CosBucketAccessWay BucketAccessWay{ get; set; }
 
         /// <summary>
         /// <p>Creation time Unix timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Last access time in Unix timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public long? LastAccessTime{ get; set; }
 
         /// <summary>
         /// <p>Bucket id</p>
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public ulong? BucketId{ get; set; }
 
         /// <summary>
         /// <p>0 Off<br>1 On</p>
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public ulong? MonitorStatus{ get; set; }
 
         /// <summary>
         /// <p>Data identification scan information.</p>
         /// </summary>
-        [JsonProperty("DataScanInfo")]
+        [Newtonsoft.Json.JsonProperty("DataScanInfo")]
         public CosAssetDataScanDetail DataScanInfo{ get; set; }
 
         /// <summary>
         /// <p>Bucket Az type</p><p>Enumeration values:</p><ul><li>MAZ: Multi-Az</li><li>SAZ: Single-Az</li></ul>
         /// </summary>
-        [JsonProperty("BucketAzType")]
+        [Newtonsoft.Json.JsonProperty("BucketAzType")]
         public string BucketAzType{ get; set; }
 
         /// <summary>
         /// <p>Bucket storage size</p><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("BucketStorageSize")]
+        [Newtonsoft.Json.JsonProperty("BucketStorageSize")]
         public long? BucketStorageSize{ get; set; }
 
         /// <summary>
         /// <p>Bucket object count</p><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("BucketObjectCount")]
+        [Newtonsoft.Json.JsonProperty("BucketObjectCount")]
         public long? BucketObjectCount{ get; set; }
 
         /// <summary>
         /// <p>Bucket sensitive identification sampling rate</p><p>Value range: [0, 1]</p><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("IdentifySampleRate")]
+        [Newtonsoft.Json.JsonProperty("IdentifySampleRate")]
         public float? IdentifySampleRate{ get; set; }
 
 

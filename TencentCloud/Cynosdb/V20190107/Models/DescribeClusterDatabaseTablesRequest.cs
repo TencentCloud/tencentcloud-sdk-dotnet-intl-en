@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterDatabaseTablesRequest : AbstractModel
+    public class DescribeClusterDatabaseTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Table type.
         /// "view" means only return views, "base_table" means only return basic tables, and "all" means return both views and tables. Default value: all.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
 

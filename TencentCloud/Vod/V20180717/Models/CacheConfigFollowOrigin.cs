@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheConfigFollowOrigin : AbstractModel
+    public class CacheConfigFollowOrigin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Heuristic cache configuration.
         /// </summary>
-        [JsonProperty("HeuristicCache")]
+        [Newtonsoft.Json.JsonProperty("HeuristicCache")]
         public HeuristicCache HeuristicCache{ get; set; }
 
 

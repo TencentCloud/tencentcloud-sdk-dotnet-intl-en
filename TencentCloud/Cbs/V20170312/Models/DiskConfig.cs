@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskConfig : AbstractModel
+    public class DiskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the configuration is available.
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// Payment mode. valid values: <br><li>PREPAID: PREPAID, i.e. monthly subscription</li><br><li>POSTPAID_BY_HOUR: POSTPAID, i.e. pay-as-you-go.</li>.
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// The [Availability Region](https://intl.cloud.tencent.com/document/product/213/15753?from_cn_redirect=1#ZoneInfo) of the cloud drive.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Instance model series. For more information, please see [Instance Models](https://intl.cloud.tencent.com/document/product/213/11518?from_cn_redirect=1)
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
@@ -58,51 +56,51 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// CLOUD_HSSD: indicates the enhanced SSD CLOUD disk.
         /// CLOUD_TSSD: indicates ultra-fast ssd cbs.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Specifies the minimum step size for disk size change in GiB.
         /// </summary>
-        [JsonProperty("StepSize")]
+        [Newtonsoft.Json.JsonProperty("StepSize")]
         public ulong? StepSize{ get; set; }
 
         /// <summary>
         /// Additional performance range.
         /// Note: This field might return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtraPerformanceRange")]
+        [Newtonsoft.Json.JsonProperty("ExtraPerformanceRange")]
         public long?[] ExtraPerformanceRange{ get; set; }
 
         /// <summary>
         /// Instance model.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("DeviceClass")]
+        [Newtonsoft.Json.JsonProperty("DeviceClass")]
         public string DeviceClass{ get; set; }
 
         /// <summary>
         /// Cloud DISK type. valid values:<br><li>SYSTEM_DISK: SYSTEM DISK</li><br><li>DATA_DISK: DATA DISK.</li>.
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Specifies the minimum configurable cloud disk size in GiB.
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public ulong? MinDiskSize{ get; set; }
 
         /// <summary>
         /// Specifies the maximum configurable cloud disk size in GiB.
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public ulong? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// Price of a prepaid or postpaid cloud disk.
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public Price Price{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartOpsTasksRequest : AbstractModel
+    public class StartOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task Id list.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Whether to supplement intermediate instances from the last pause to the current time at startup. default false indicates no supplement.
         /// </summary>
-        [JsonProperty("EnableDataBackfill")]
+        [Newtonsoft.Json.JsonProperty("EnableDataBackfill")]
         public bool? EnableDataBackfill{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkflowRunRequest : AbstractModel
+    public class GetWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces. Required</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Workflow running ID, which can be obtained through ListWorkflowRuns. Required</p>
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
 

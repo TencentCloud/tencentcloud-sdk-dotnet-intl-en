@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartCLSDeliveryRequest : AbstractModel
+    public class StartCLSDeliveryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// id of the enabled log topic
         /// </summary>
-        [JsonProperty("CLSTopicIds")]
+        [Newtonsoft.Json.JsonProperty("CLSTopicIds")]
         public string[] CLSTopicIds{ get; set; }
 
         /// <summary>
         /// Log type
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// Whether it is running during the maintenance time
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
 

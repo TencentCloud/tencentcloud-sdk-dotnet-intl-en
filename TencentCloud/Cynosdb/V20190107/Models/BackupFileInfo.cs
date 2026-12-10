@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupFileInfo : AbstractModel
+    public class BackupFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Snapshot file ID. This field is abandoned. Please use BackupId.</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public ulong? SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>Backup file name</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>Backup file size</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// <p>Backup start time</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Backup completion time</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>Backup type: snapshot, snapshot backup; logic, logical backup</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// <p>Backup method: auto, automatic backup; manual, manual backup</p>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>Backup file status: success: backup successful; fail: backup failed; creating: backup file being created; deleting: backup file being deleted</p>
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public string BackupStatus{ get; set; }
 
         /// <summary>
         /// <p>Backup file time</p>
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// <p>Backup ID</p>
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// <p>Snapshot type. Available values: full (full); increment (incremental)</p>
         /// </summary>
-        [JsonProperty("SnapShotType")]
+        [Newtonsoft.Json.JsonProperty("SnapShotType")]
         public string SnapShotType{ get; set; }
 
         /// <summary>
         /// <p>Backup file remarks</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// <p>Region where backup files are located</p>
         /// </summary>
-        [JsonProperty("ExistRegions")]
+        [Newtonsoft.Json.JsonProperty("ExistRegions")]
         public BackupRegionAndIds[] ExistRegions{ get; set; }
 
         /// <summary>
         /// <p>Delivery status</p>
         /// </summary>
-        [JsonProperty("CopyStatus")]
+        [Newtonsoft.Json.JsonProperty("CopyStatus")]
         public string CopyStatus{ get; set; }
 
         /// <summary>
         /// <p>Secret key id.</p>
         /// </summary>
-        [JsonProperty("EncryptKeyId")]
+        [Newtonsoft.Json.JsonProperty("EncryptKeyId")]
         public string EncryptKeyId{ get; set; }
 
         /// <summary>
         /// <p>Key region</p>
         /// </summary>
-        [JsonProperty("EncryptRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptRegion")]
         public string EncryptRegion{ get; set; }
 
         /// <summary>
         /// <p>Safe information.</p>
         /// </summary>
-        [JsonProperty("VaultInfos")]
+        [Newtonsoft.Json.JsonProperty("VaultInfos")]
         public VaultInfo[] VaultInfos{ get; set; }
 
         /// <summary>
         /// <p>Backup periodic policy</p>
         /// </summary>
-        [JsonProperty("BackupPeriodStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodStrategy")]
         public string BackupPeriodStrategy{ get; set; }
 
 

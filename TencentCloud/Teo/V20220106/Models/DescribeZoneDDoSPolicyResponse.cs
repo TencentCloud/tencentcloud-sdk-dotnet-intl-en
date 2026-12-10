@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZoneDDoSPolicyResponse : AbstractModel
+    public class DescribeZoneDDoSPolicyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// DDoS mitigation configuration
         /// </summary>
-        [JsonProperty("ShieldAreas")]
+        [Newtonsoft.Json.JsonProperty("ShieldAreas")]
         public ShieldArea[] ShieldAreas{ get; set; }
 
         /// <summary>
         /// Includes the details of all subdomain names
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public DDoSApplication[] Domains{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

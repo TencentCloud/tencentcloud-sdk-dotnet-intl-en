@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserThirdPartyAccountInfoRequest : AbstractModel
+    public class DescribeUserThirdPartyAccountInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Username. You need to specify at least `Username` or `UserId`. If both are specified, `Username` will be used first.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// User ID. You need to specify at least `Username` or `UserId`. If both are specified, `Username` will be used first.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

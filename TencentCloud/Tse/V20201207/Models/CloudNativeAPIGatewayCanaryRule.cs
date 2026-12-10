@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayCanaryRule : AbstractModel
+    public class CloudNativeAPIGatewayCanaryRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Priority, with a range of 0 to 100. A larger value indicates a higher priority. Priorities must be unique across different rules.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Whether the rule is enabled.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Match condition parameter
         /// </summary>
-        [JsonProperty("ConditionList")]
+        [Newtonsoft.Json.JsonProperty("ConditionList")]
         public CloudNativeAPIGatewayCanaryRuleCondition[] ConditionList{ get; set; }
 
         /// <summary>
         /// Traffic percentage configuration of the service
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BalancedServiceList")]
+        [Newtonsoft.Json.JsonProperty("BalancedServiceList")]
         public CloudNativeAPIGatewayBalancedService[] BalancedServiceList{ get; set; }
 
         /// <summary>
         /// service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Service name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Grayscale rule type
         /// Standard｜Lane
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Full-link grayscale policy match mode between multiple conditions: AND, OR
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// Lane group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Lane group name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Lane ID
         /// </summary>
-        [JsonProperty("LaneId")]
+        [Newtonsoft.Json.JsonProperty("LaneId")]
         public string LaneId{ get; set; }
 
         /// <summary>
         /// swimlane name
         /// </summary>
-        [JsonProperty("LaneName")]
+        [Newtonsoft.Json.JsonProperty("LaneName")]
         public string LaneName{ get; set; }
 
         /// <summary>
         /// Lane match rule: STRICT | PERMISSIVE
         /// </summary>
-        [JsonProperty("MatchMode")]
+        [Newtonsoft.Json.JsonProperty("MatchMode")]
         public string MatchMode{ get; set; }
 
         /// <summary>
         /// Lane tag
         /// </summary>
-        [JsonProperty("LaneTag")]
+        [Newtonsoft.Json.JsonProperty("LaneTag")]
         public string LaneTag{ get; set; }
 
 

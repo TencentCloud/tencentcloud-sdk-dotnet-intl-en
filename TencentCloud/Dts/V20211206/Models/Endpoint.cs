@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Endpoint : AbstractModel
+    public class Endpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Region English name, for example: ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Node type. proxy means the node type is host, set means the node type is node. proxy type must be the first item in the array. Source/target configuration for tdsqlmysql type is required.</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>Database kernel type, used in tdsql to differentiate between different kernels: percona, mariadb, mysql. Note that tdsql-C mysql and tdsql PostgreSQL do not need to fill in this field.</p>
         /// </summary>
-        [JsonProperty("DbKernel")]
+        [Newtonsoft.Json.JsonProperty("DbKernel")]
         public string DbKernel{ get; set; }
 
         /// <summary>
         /// <p>Database instance ID, in the format of: cdb-powiqx8q</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>IP address of the instance. This item is required when the access type is not cdb.</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Instance port. This item is required when the access type is not cdb.</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>User name, required for accessing instances that need username and password authentication.</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>Password is required for accessing instances that need username and password authentication.</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Database name, required when the database is cdwpg</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>Private network ID. This item is required for private network, Direct Connect, and VPN access methods, in the format of vpc-92jblxto.</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID under the private network. This item is required for private network, Direct Connect, and VPN access methods, in the format of subnet-3paxmkdz.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>CVM instance short ID, in the format of: ins-olgl39y8, is identical to the instance ID displayed on the cloud server console page. If it is a CVM self-created instance, this field is required.</p>
         /// </summary>
-        [JsonProperty("CvmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }
 
         /// <summary>
         /// <p>Direct Connect gateway ID. This item is required for dedicated access type, in the format of: dcg-0rxtqqxb</p>
         /// </summary>
-        [JsonProperty("UniqDcgId")]
+        [Newtonsoft.Json.JsonProperty("UniqDcgId")]
         public string UniqDcgId{ get; set; }
 
         /// <summary>
         /// <p>VPN Gateway ID. This item is required for VPN access type, in the format of vpngw-9ghexg7q.</p>
         /// </summary>
-        [JsonProperty("UniqVpnGwId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpnGwId")]
         public string UniqVpnGwId{ get; set; }
 
         /// <summary>
         /// <p>Cloud Connect Network ID. This item is required for the CCN access type, for example: ccn-afp6kltc</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>Cloud vendor type. For RDS instances, fill in aliyun. In other cases, fill in others. Default is others.</p>
         /// </summary>
-        [JsonProperty("Supplier")]
+        [Newtonsoft.Json.JsonProperty("Supplier")]
         public string Supplier{ get; set; }
 
         /// <summary>
         /// <p>Database version. Valid only for RDS instances, ignored for other instances, in the format of 5.6 or 5.7, defaults to 5.6.</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>Account of the instance. This item is required if it is a cross-account instance.</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// <p>Associated account is empty, self (means resources within this account), or other (means cross-account resources).</p>
         /// </summary>
-        [JsonProperty("AccountMode")]
+        [Newtonsoft.Json.JsonProperty("AccountMode")]
         public string AccountMode{ get; set; }
 
         /// <summary>
         /// <p>Role for cross-account sync, only allow [a-zA-Z0-9-_]+. This item is required if it is a cross-account instance.</p>
         /// </summary>
-        [JsonProperty("AccountRole")]
+        [Newtonsoft.Json.JsonProperty("AccountRole")]
         public string AccountRole{ get; set; }
 
         /// <summary>
         /// <p>External role id</p>
         /// </summary>
-        [JsonProperty("RoleExternalId")]
+        [Newtonsoft.Json.JsonProperty("RoleExternalId")]
         public string RoleExternalId{ get; set; }
 
         /// <summary>
         /// <p>Temporary key Id can be obtained by applying for role assumption temporary access credentials https://www.tencentcloud.com/document/product/1312/48197.?from_cn_redirect=1 Among them, the definition of the role resource RoleArn can be found in the DTS cross-account sync document (https://www.tencentcloud.com/document/product/571/68729?from_cn_redirect=1) Section 4 about role-based definition.</p>
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// <p>Temporary key Id can be obtained by applying for role assumption temporary access credentials at https://www.tencentcloud.com/document/product/1312/48197.?from_cn_redirect=1 Among them, the definition of the role resource RoleArn can be found in the DTS cross-account sync document (https://www.tencentcloud.com/document/product/571/68729?from_cn_redirect=1) Section 4 about role definition.</p>
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
         /// <summary>
         /// <p>Temporary key Id can be obtained by applying for role assumption temporary access credentials https://www.tencentcloud.com/document/product/1312/48197.?from_cn_redirect=1 Among them, the definition of the role resource RoleArn can be found in the DTS cross-account sync document (https://www.tencentcloud.com/document/product/571/68729?from_cn_redirect=1) Section 4 about role-based definition.</p>
         /// </summary>
-        [JsonProperty("TmpToken")]
+        [Newtonsoft.Json.JsonProperty("TmpToken")]
         public string TmpToken{ get; set; }
 
         /// <summary>
         /// <p>Whether to use encrypted transmission. UnEncrypted means no encrypted transmission, Encrypted means encrypted transmission. Default: UnEncrypted</p>
         /// </summary>
-        [JsonProperty("EncryptConn")]
+        [Newtonsoft.Json.JsonProperty("EncryptConn")]
         public string EncryptConn{ get; set; }
 
         /// <summary>
         /// <p>Network environment of the database. Required when AccessType is Cloud Connect Network (ccn). UserIDC refers to User IDC, and TencentVPC refers to Tencent Cloud VPC.</p>
         /// </summary>
-        [JsonProperty("DatabaseNetEnv")]
+        [Newtonsoft.Json.JsonProperty("DatabaseNetEnv")]
         public string DatabaseNetEnv{ get; set; }
 
         /// <summary>
         /// <p>When the database is an instance of cross-account cloud networking, it refers to the main account to which the CCN belongs.</p>
         /// </summary>
-        [JsonProperty("CcnOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("CcnOwnerUin")]
         public string CcnOwnerUin{ get; set; }
 
         /// <summary>
         /// <p>When the database is cynos and it is a sub-database instance within the cynos cluster, this parameter is the ID of the sub-instance.</p>
         /// </summary>
-        [JsonProperty("ChildInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ChildInstanceId")]
         public string ChildInstanceId{ get; set; }
 
         /// <summary>
         /// <p>When the database is cynos and it is a sub-database instance within the cynos cluster, this parameter is the type of the sub-instance, for example: pass ro for a read-only instance, pass rw for a read-write instance.</p>
         /// </summary>
-        [JsonProperty("ChildInstanceType")]
+        [Newtonsoft.Json.JsonProperty("ChildInstanceType")]
         public string ChildInstanceType{ get; set; }
 
         /// <summary>
         /// <p>Shard id of tdsql. Required if the node type is set.</p>
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public string SetId{ get; set; }
 
 

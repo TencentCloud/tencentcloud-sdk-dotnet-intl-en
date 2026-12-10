@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewClustersRequest : AbstractModel
+    public class RenewClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Renewal duration
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public float? TimeSpan{ get; set; }
 
         /// <summary>
         /// Time unit. y: year. m: month. d: day. h: hour. i: minute. s: second.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Transaction mode 0-Place order and pay 1-Place order
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
 

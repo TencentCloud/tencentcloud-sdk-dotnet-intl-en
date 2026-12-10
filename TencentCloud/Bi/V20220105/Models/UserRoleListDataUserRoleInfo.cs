@@ -17,175 +17,173 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserRoleListDataUserRoleInfo : AbstractModel
+    public class UserRoleListDataUserRoleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// This API is used to obtain the role list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleList")]
+        [Newtonsoft.Json.JsonProperty("RoleList")]
         public UserRoleListDataRoleInfo[] RoleList{ get; set; }
 
         /// <summary>
         /// Role ID list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleIdList")]
+        [Newtonsoft.Json.JsonProperty("RoleIdList")]
         public ulong?[] RoleIdList{ get; set; }
 
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Enterprise ID.
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public string CorpId{ get; set; }
 
         /// <summary>
         /// Email.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Creator.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedUser")]
+        [Newtonsoft.Json.JsonProperty("CreatedUser")]
         public string CreatedUser{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Updater.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedUser")]
+        [Newtonsoft.Json.JsonProperty("UpdatedUser")]
         public string UpdatedUser{ get; set; }
 
         /// <summary>
         /// Update time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// Last login time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastLogin")]
+        [Newtonsoft.Json.JsonProperty("LastLogin")]
         public string LastLogin{ get; set; }
 
         /// <summary>
         /// Account status.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Mobile number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Telephone country code.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AreaCode")]
+        [Newtonsoft.Json.JsonProperty("AreaCode")]
         public string AreaCode{ get; set; }
 
         /// <summary>
         /// Whether it is the root account.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RootAccount")]
+        [Newtonsoft.Json.JsonProperty("RootAccount")]
         public bool? RootAccount{ get; set; }
 
         /// <summary>
         /// Whether it is an enterprise administrator.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CorpAdmin")]
+        [Newtonsoft.Json.JsonProperty("CorpAdmin")]
         public bool? CorpAdmin{ get; set; }
 
         /// <summary>
         /// WeCom user ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppUserId")]
+        [Newtonsoft.Json.JsonProperty("AppUserId")]
         public string AppUserId{ get; set; }
 
         /// <summary>
         /// Nickname.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppUserAliasName")]
+        [Newtonsoft.Json.JsonProperty("AppUserAliasName")]
         public string AppUserAliasName{ get; set; }
 
         /// <summary>
         /// Application username.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppUserName")]
+        [Newtonsoft.Json.JsonProperty("AppUserName")]
         public string AppUserName{ get; set; }
 
         /// <summary>
         /// Whether it is within the visible range.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InValidateAppRange")]
+        [Newtonsoft.Json.JsonProperty("InValidateAppRange")]
         public bool? InValidateAppRange{ get; set; }
 
         /// <summary>
         /// User openID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppOpenUserId")]
+        [Newtonsoft.Json.JsonProperty("AppOpenUserId")]
         public string AppOpenUserId{ get; set; }
 
         /// <summary>
         /// Activation status of email.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EmailActivationStatus")]
+        [Newtonsoft.Json.JsonProperty("EmailActivationStatus")]
         public long? EmailActivationStatus{ get; set; }
 
         /// <summary>
         /// User group information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserGroupList")]
+        [Newtonsoft.Json.JsonProperty("UserGroupList")]
         public UserGroupDTO[] UserGroupList{ get; set; }
 
 

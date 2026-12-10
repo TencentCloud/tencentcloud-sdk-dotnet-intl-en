@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamLinkRegionInfo : AbstractModel
+    public class StreamLinkRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of region information for media direct transmission.
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public RegionInfo[] Regions{ get; set; }
 
 

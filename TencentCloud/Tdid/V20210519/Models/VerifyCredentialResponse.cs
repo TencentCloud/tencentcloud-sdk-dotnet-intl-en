@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyCredentialResponse : AbstractModel
+    public class VerifyCredentialResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the verification is successful.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// The verification code.
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public ulong? VerifyCode{ get; set; }
 
         /// <summary>
         /// The verification message.
         /// </summary>
-        [JsonProperty("VerifyMessage")]
+        [Newtonsoft.Json.JsonProperty("VerifyMessage")]
         public string VerifyMessage{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

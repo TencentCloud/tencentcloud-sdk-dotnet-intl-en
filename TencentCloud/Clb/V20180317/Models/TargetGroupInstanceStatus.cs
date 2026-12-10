@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstanceStatus : AbstractModel
+    public class TargetGroupInstanceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP of backend RS
         /// </summary>
-        [JsonProperty("InstanceIp")]
+        [Newtonsoft.Json.JsonProperty("InstanceIp")]
         public string InstanceIp{ get; set; }
 
         /// <summary>
@@ -37,26 +35,26 @@ namespace TencentCloud.Clb.V20180317.Models
         /// ● Health: Indicates healthy.
         /// ● unhealth: indicates being abnormal.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// NIC ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EniId")]
+        [Newtonsoft.Json.JsonProperty("EniId")]
         public string EniId{ get; set; }
 
 

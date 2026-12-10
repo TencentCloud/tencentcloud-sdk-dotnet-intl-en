@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCrossBackupStrategyRequest : AbstractModel
+    public class ModifyCrossBackupStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cross-region backup switch (data backup & log backup). enable - enabled; disable - disabled.
         /// </summary>
-        [JsonProperty("CrossBackupEnabled")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupEnabled")]
         public string CrossBackupEnabled{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance ID list.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Retention days for cross-region backups. Value range: 7-1830. The default value is 7.
         /// </summary>
-        [JsonProperty("CrossBackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupSaveDays")]
         public ulong? CrossBackupSaveDays{ get; set; }
 
         /// <summary>
         /// Target region ID for cross-region backups, with a maximum of two and a minimum of one.
         /// </summary>
-        [JsonProperty("CrossBackupRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupRegion")]
         public string[] CrossBackupRegion{ get; set; }
 
         /// <summary>
         /// Whether to clean up cross-region backups (data backups & log backups) immediately. This parameter is only valid when the value of BackupEnabled is disabled. 1 - yes; 0 - no. The default value is 0.
         /// </summary>
-        [JsonProperty("CleanUpCrossBackup")]
+        [Newtonsoft.Json.JsonProperty("CleanUpCrossBackup")]
         public ulong? CleanUpCrossBackup{ get; set; }
 
 

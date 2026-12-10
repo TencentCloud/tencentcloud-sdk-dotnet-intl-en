@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Group name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Group type
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// Number of domains in the group
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
 

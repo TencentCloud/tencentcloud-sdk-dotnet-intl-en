@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameRateConfig : AbstractModel
+    public class FrameRateConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>OFF: disabled</li>
         /// Default value: ON.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: 0.
         /// Note: For transcoding, this parameter overrides the internal Fps in VideoTemplate.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
 

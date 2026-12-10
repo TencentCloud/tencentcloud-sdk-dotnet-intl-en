@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAcRuleRequest : AbstractModel
+    public class ModifyAcRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of rules
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public RuleInfoData[] Data{ get; set; }
 
         /// <summary>
         /// EdgeId value
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// Access rule status
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// NAT region
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

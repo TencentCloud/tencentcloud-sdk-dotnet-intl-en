@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterSuperNodeInfoRequest : AbstractModel
+    public class DescribeClusterSuperNodeInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique ID of the super node (corresponds to unique_id in the cluster node table).<br>Value reference: obtained from the UniqueID field returned by the DescribeClusterNodeList API (nodes with node type SUPER)</p>
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

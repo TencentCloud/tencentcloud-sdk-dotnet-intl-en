@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupExecStrategy : AbstractModel
+    public class RuleGroupExecStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Group ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// Monitoring Type 1. Not configured, 2. Associated with production scheduling, 3. Offline cycle detection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public ulong? MonitorType{ get; set; }
 
         /// <summary>
         /// Calculation Queue
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecQueue")]
+        [Newtonsoft.Json.JsonProperty("ExecQueue")]
         public string ExecQueue{ get; set; }
 
         /// <summary>
         /// Execution Resource Group ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// Execution Resource Group Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupName")]
         public string ExecutorGroupName{ get; set; }
 
         /// <summary>
         /// Associated Production Scheduling Task List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ProdSchedulerTask[] Tasks{ get; set; }
 
         /// <summary>
         /// Cycle Start Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Cycle End Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Scheduling Cycle Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Delayed Scheduling Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public ulong? DelayTime{ get; set; }
 
         /// <summary>
         /// Interval
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public ulong? CycleStep{ get; set; }
 
         /// <summary>
         /// Time Specification
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// Execution engine to run, if not provided, the default execution engine for this data source will be requested
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecEngineType")]
+        [Newtonsoft.Json.JsonProperty("ExecEngineType")]
         public string ExecEngineType{ get; set; }
 
         /// <summary>
         /// Execution planNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecPlan")]
+        [Newtonsoft.Json.JsonProperty("ExecPlan")]
         public string ExecPlan{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Rule nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Trigger Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TriggerTypes")]
+        [Newtonsoft.Json.JsonProperty("TriggerTypes")]
         public string[] TriggerTypes{ get; set; }
 
 

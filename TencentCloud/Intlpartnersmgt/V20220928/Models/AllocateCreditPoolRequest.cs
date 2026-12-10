@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateCreditPoolRequest : AbstractModel
+    public class AllocateCreditPoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Second-level reseller UIN.
         /// </summary>
-        [JsonProperty("SubAgentUin")]
+        [Newtonsoft.Json.JsonProperty("SubAgentUin")]
         public long? SubAgentUin{ get; set; }
 
         /// <summary>
         /// Allocated amount.
         /// </summary>
-        [JsonProperty("Credit")]
+        [Newtonsoft.Json.JsonProperty("Credit")]
         public float? Credit{ get; set; }
 
 

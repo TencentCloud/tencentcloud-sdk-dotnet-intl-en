@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppDeviceRankingRequest : AbstractModel
+    public class DescribeAppDeviceRankingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Superapp ID.</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>Start date of the data to query.</p><p>Format is YYYYMMDD</p>
         /// </summary>
-        [JsonProperty("TimeBegin")]
+        [Newtonsoft.Json.JsonProperty("TimeBegin")]
         public long? TimeBegin{ get; set; }
 
         /// <summary>
         /// <p>End date of the data to query.</p><p>Format: YYYYMMDD.</p>
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public long? TimeEnd{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game type.</p><p>Valid values:</p><ul><li>0: Mini program</li><li>1: Mini game</li><li>100: All.</li></ul>
         /// </summary>
-        [JsonProperty("MNPEngineType")]
+        [Newtonsoft.Json.JsonProperty("MNPEngineType")]
         public long? MNPEngineType{ get; set; }
 
         /// <summary>
         /// <p>Data type.</p><p>Valid values:</p><ul><li>1: Production data</li><li>0: Non-production data.</li></ul>
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

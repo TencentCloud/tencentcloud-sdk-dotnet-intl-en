@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetCheckModeRequest : AbstractModel
+    public class SetCheckModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of cluster IDs to be set
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
         /// <summary>
         /// Cluster check mode. Valid values: `Cluster_Normal` (normal mode); `Cluster_Actived` (proactive mode); `Cluster_Unset` (not set).
         /// </summary>
-        [JsonProperty("ClusterCheckMode")]
+        [Newtonsoft.Json.JsonProperty("ClusterCheckMode")]
         public string ClusterCheckMode{ get; set; }
 
         /// <summary>
         /// Valid values: `0` (not set); `1` (on); `2` (off).
         /// </summary>
-        [JsonProperty("ClusterAutoCheck")]
+        [Newtonsoft.Json.JsonProperty("ClusterAutoCheck")]
         public ulong? ClusterAutoCheck{ get; set; }
 
 

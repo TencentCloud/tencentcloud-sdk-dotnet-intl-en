@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCcnRegionBandwidthLimitsRequest : AbstractModel
+    public class GetCcnRegionBandwidthLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CCN instance ID, such as `ccn-f49l6u0z`.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>sregion - String - (Filter condition) Filter by the source region, such as 'ap-guangzhou'.</li>
         /// <li>dregion - String - (Filter condition) Filter by the destination region, such as 'ap-shanghai-bm'.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The sorting condition. Valid values: `BandwidthLimit` and `ExpireTime`.
         /// </summary>
-        [JsonProperty("SortedBy")]
+        [Newtonsoft.Json.JsonProperty("SortedBy")]
         public string SortedBy{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Quantity of returned items
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// In ascending or descending order. Valid values: 'ASC' and 'DESC'.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamLiveInputRequest : AbstractModel
+    public class DeleteStreamLiveInputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

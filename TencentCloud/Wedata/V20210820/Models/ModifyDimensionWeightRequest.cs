@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDimensionWeightRequest : AbstractModel
+    public class ModifyDimensionWeightRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Weight Information List
         /// </summary>
-        [JsonProperty("WeightInfoList")]
+        [Newtonsoft.Json.JsonProperty("WeightInfoList")]
         public WeightInfo[] WeightInfoList{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Whether to Refresh Historical Data
         /// </summary>
-        [JsonProperty("Refresh")]
+        [Newtonsoft.Json.JsonProperty("Refresh")]
         public bool? Refresh{ get; set; }
 
 

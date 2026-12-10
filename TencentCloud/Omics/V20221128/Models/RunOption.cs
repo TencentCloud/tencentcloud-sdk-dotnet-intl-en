@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunOption : AbstractModel
+    public class RunOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,33 +27,33 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - ContinueWhilePossible
         /// - NoNewCalls
         /// </summary>
-        [JsonProperty("FailureMode")]
+        [Newtonsoft.Json.JsonProperty("FailureMode")]
         public string FailureMode{ get; set; }
 
         /// <summary>
         /// Whether to use the Call-Caching feature.
         /// </summary>
-        [JsonProperty("UseCallCache")]
+        [Newtonsoft.Json.JsonProperty("UseCallCache")]
         public bool? UseCallCache{ get; set; }
 
         /// <summary>
         /// Whether to use the error suspension feature.
         /// </summary>
-        [JsonProperty("UseErrorOnHold")]
+        [Newtonsoft.Json.JsonProperty("UseErrorOnHold")]
         public bool? UseErrorOnHold{ get; set; }
 
         /// <summary>
         /// Output archive COS path
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FinalWorkflowOutputsDir")]
+        [Newtonsoft.Json.JsonProperty("FinalWorkflowOutputsDir")]
         public string FinalWorkflowOutputsDir{ get; set; }
 
         /// <summary>
         /// Whether to use the relative directory archive output.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UseRelativeOutputPaths")]
+        [Newtonsoft.Json.JsonProperty("UseRelativeOutputPaths")]
         public bool? UseRelativeOutputPaths{ get; set; }
 
 

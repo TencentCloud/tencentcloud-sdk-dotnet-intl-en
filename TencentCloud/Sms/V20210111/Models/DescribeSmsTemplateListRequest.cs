@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsTemplateListRequest : AbstractModel
+    public class DescribeSmsTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,28 +27,28 @@ namespace TencentCloud.Sms.V20210111.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// Array of template IDs. If the array is empty, the template list information will be queried by default. You need to use the `Limit` and `Offset` fields to set the query range.
         /// <dx-alert infotype="notice" title="Note">The max array length is 100 by default.</dx-alert>
         /// </summary>
-        [JsonProperty("TemplateIdSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateIdSet")]
         public ulong?[] TemplateIdSet{ get; set; }
 
         /// <summary>
         /// Upper limit. Maximum value: 100.
         /// Note: it is 0 by default and is enabled when `TemplateIdSet` is empty.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// Note: it is 0 by default and is enabled when `TemplateIdSet` is empty.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

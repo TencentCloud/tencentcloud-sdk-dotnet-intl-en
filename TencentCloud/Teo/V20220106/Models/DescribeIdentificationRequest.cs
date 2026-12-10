@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdentificationRequest : AbstractModel
+    public class DescribeIdentificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

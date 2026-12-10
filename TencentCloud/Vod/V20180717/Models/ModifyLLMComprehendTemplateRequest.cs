@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLLMComprehendTemplateRequest : AbstractModel
+    public class ModifyLLMComprehendTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique identifier of the Large Model Understanding template</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled with the app ID to access resources in on-demand applications (whether the default application or a newly created application).</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Large model parsing template name. Length limit: 64 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Large model parsing template description. Length limit: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Parsing model. Available values are:</p><ul><li>Basic: Base Model</li><li>Pro: optimization model</li></ul>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>Segment summary parsing configuration</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public LLMComprehendSummaryForUpdate Summary{ get; set; }
 
         /// <summary>
         /// <p>Text transcription parsing configuration</p>
         /// </summary>
-        [JsonProperty("Asr")]
+        [Newtonsoft.Json.JsonProperty("Asr")]
         public LLMComprehendAsrForUpdate Asr{ get; set; }
 
         /// <summary>
         /// <p>Face recognition configuration</p>
         /// </summary>
-        [JsonProperty("FaceRecognition")]
+        [Newtonsoft.Json.JsonProperty("FaceRecognition")]
         public LLMComprehendFaceRecognitionForUpdate FaceRecognition{ get; set; }
 
 

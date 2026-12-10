@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySmsTemplateRequest : AbstractModel
+    public class ModifySmsTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of template to be modified.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// New template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// New template content.
         /// </summary>
-        [JsonProperty("TemplateContent")]
+        [Newtonsoft.Json.JsonProperty("TemplateContent")]
         public string TemplateContent{ get; set; }
 
         /// <summary>
         /// SMS type. 0: ordinary SMS, 1: marketing SMS.
         /// </summary>
-        [JsonProperty("SmsType")]
+        [Newtonsoft.Json.JsonProperty("SmsType")]
         public ulong? SmsType{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// Template remarks, such as reason for application and use case.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

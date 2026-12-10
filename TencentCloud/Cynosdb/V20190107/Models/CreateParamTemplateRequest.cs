@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateParamTemplateRequest : AbstractModel
+    public class CreateParamTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// mysql version number
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// Template description
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// Optional parameter. ID of the template to replicate.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// Database type. Available values: NORMAL (default), SERVERLESS
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// Parameter list
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamItem[] ParamList{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserTagInfo : AbstractModel
+    public class UserTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tag ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Tag name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Tag value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Managed or not
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsExternalManage")]
+        [Newtonsoft.Json.JsonProperty("IsExternalManage")]
         public bool? IsExternalManage{ get; set; }
 
         /// <summary>
         /// Tag hosting platform
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ManagePlatform")]
+        [Newtonsoft.Json.JsonProperty("ManagePlatform")]
         public string ManagePlatform{ get; set; }
 
         /// <summary>
         /// Import type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
 

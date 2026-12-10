@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmBackupLogListRequest : AbstractModel
+    public class DescribeDspmBackupLogListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number limit.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Sorting method (desc = descending order, asc = ascending order)</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>Sorting field (supports 'StartTime')</p>
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Backup log status. 0: incomplete; 1: backup file; 2: recovering; 3: restored; 4: deleted; -1: full query.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Database type, for example: cdb, mariadb</p>
         /// </summary>
-        [JsonProperty("DbTypes")]
+        [Newtonsoft.Json.JsonProperty("DbTypes")]
         public string[] DbTypes{ get; set; }
 
 

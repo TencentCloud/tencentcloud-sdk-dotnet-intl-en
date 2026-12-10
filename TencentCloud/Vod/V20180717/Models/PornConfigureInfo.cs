@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PornConfigureInfo : AbstractModel
+    public class PornConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image recognition involves control parameters for offensive information.
         /// </summary>
-        [JsonProperty("ImgReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("ImgReviewInfo")]
         public PornImgReviewTemplateInfo ImgReviewInfo{ get; set; }
 
         /// <summary>
         /// Control parameters for offensive information involved in ASR-based recognition.
         /// </summary>
-        [JsonProperty("AsrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("AsrReviewInfo")]
         public PornAsrReviewTemplateInfo AsrReviewInfo{ get; set; }
 
         /// <summary>
         /// Control parameters for text recognition involving offensive information.
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public PornOcrReviewTemplateInfo OcrReviewInfo{ get; set; }
 
 

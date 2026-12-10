@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSyncProgress : AbstractModel
+    public class UpdateSyncProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Region result list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateSyncProgressRegions")]
+        [Newtonsoft.Json.JsonProperty("UpdateSyncProgressRegions")]
         public UpdateSyncProgressRegion[] UpdateSyncProgressRegions{ get; set; }
 
         /// <summary>
         /// Asynchronous update progress status: 0, pending, 1 processed, 3 processing.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

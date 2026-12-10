@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLicenseOrderRequest : AbstractModel
+    public class CreateLicenseOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag array. Leaving it blank indicates no tags need to be bound.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Authorization type. 0: Pro Edition-pay-as-you-go; 1: Pro Edition-yearly/monthly subscription; 2 - Ultimate Edition-yearly/monthly subscription default is 0.
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// Authorization quantity: the number of units that need to be purchased
         /// The default is 1.
         /// </summary>
-        [JsonProperty("LicenseNum")]
+        [Newtonsoft.Json.JsonProperty("LicenseNum")]
         public ulong? LicenseNum{ get; set; }
 
         /// <summary>
         /// Region of purchase order. In this case, only 1 - Guangzhou and 9 - Singapore are supported. Guangzhou is recommended. Singapore region is reserved for allowlisted users.
         /// The default is 1.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// The default is 0.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Purchase duration, with a default value of 1. The optional values are 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, and 36
         /// This parameter is only valid for monthly subscription.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// Whether to auto-renew. The default is not to auto-renew.
         /// This parameter is only valid for yearly/monthly subscription.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public bool? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// This field is deprecated.
         /// </summary>
-        [JsonProperty("AutoProtectOpenConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoProtectOpenConfig")]
         public string AutoProtectOpenConfig{ get; set; }
 
         /// <summary>
         /// Reconfiguration Parameters
         /// </summary>
-        [JsonProperty("ModifyConfig")]
+        [Newtonsoft.Json.JsonProperty("ModifyConfig")]
         public OrderModifyObject ModifyConfig{ get; set; }
 
 

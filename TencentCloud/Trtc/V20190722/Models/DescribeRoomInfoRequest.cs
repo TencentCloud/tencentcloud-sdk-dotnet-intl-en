@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoomInfoRequest : AbstractModel
+    public class DescribeRoomInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The application ID, such as `1400xxxxxx`.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The start time, which is a Unix timestamp (seconds) in local time, such as `1590065777`.
         /// Note: Only data in the last 14 days can be queried.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// The end time, which is a Unix timestamp (seconds) in local time, such as `1590065877`.
         /// Note: The end and start time cannot be more than 24 hours apart.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// The room ID, such as `223`.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// The page number. The default is 0.
         /// Note: If `PageNumber` or `PageSize` is not specified, 10 records will be returned.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// The number of records per page. The default is `10`.
         /// Value range: 1-100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

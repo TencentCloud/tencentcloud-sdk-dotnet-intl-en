@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordBackupTemplateData : AbstractModel
+    public class DescribeRecordBackupTemplateData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template ID</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Template name</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>Cloud Upload Time Period (settings can be done by week, support setting multiple time periods per day, each time period not less than 10 minutes)</p>
         /// </summary>
-        [JsonProperty("TimeSections")]
+        [Newtonsoft.Json.JsonProperty("TimeSections")]
         public RecordTemplateTimeSections[] TimeSections{ get; set; }
 
         /// <summary>
         /// <p>Recording time period (settings can be done by week. You can set multiple time periods each day, each not less than 10 minutes)</p>
         /// </summary>
-        [JsonProperty("DevTimeSections")]
+        [Newtonsoft.Json.JsonProperty("DevTimeSections")]
         public RecordTemplateTimeSections[] DevTimeSections{ get; set; }
 
         /// <summary>
         /// <p>Speed multiplication for cloud migration (supports 1x, 2x, and 4x)</p>
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateAt")]
+        [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public string UpdateAt{ get; set; }
 
         /// <summary>
         /// <p>Cycle offset. Default value: 1. It means to pull yesterday's video recording from the device. 0 means to pull today's video recording from the device. 3 means to pull the video recording from the day before yesterday from the device.</p>
         /// </summary>
-        [JsonProperty("DayOffset")]
+        [Newtonsoft.Json.JsonProperty("DayOffset")]
         public long? DayOffset{ get; set; }
 
 

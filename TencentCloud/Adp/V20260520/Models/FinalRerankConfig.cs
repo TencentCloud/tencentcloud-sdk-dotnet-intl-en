@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinalRerankConfig : AbstractModel
+    public class FinalRerankConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Model name</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

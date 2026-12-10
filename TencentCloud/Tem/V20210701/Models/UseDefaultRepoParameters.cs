@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UseDefaultRepoParameters : AbstractModel
+    public class UseDefaultRepoParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCR Enterprise instance name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnterpriseInstanceName")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseInstanceName")]
         public string EnterpriseInstanceName{ get; set; }
 
         /// <summary>
         /// TCR Enterprise billing mode. `0`: Pay-as-you-go 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnterpriseInstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseInstanceChargeType")]
         public long? EnterpriseInstanceChargeType{ get; set; }
 
         /// <summary>
         /// Edition of the TCR Enterprise. Values: `basic`, `standard`, `premium` (Advanced edition)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnterpriseInstanceType")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseInstanceType")]
         public string EnterpriseInstanceType{ get; set; }
 
 

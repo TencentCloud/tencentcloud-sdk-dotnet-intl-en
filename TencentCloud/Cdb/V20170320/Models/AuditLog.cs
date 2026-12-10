@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of affected rows
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// The error code
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// Audit policy name, which will be unavailable soon.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// Client address
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Execution time (μs)
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// Time
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// Number of returned rows
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// Thread ID
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public long? ThreadId{ get; set; }
 
         /// <summary>
         /// Number of scanned rows.
         /// </summary>
-        [JsonProperty("CheckRows")]
+        [Newtonsoft.Json.JsonProperty("CheckRows")]
         public long? CheckRows{ get; set; }
 
         /// <summary>
         /// cpu execution time, µs.
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public float? CpuTime{ get; set; }
 
         /// <summary>
         /// IO wait time, µs.
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public ulong? IoWaitTime{ get; set; }
 
         /// <summary>
         /// Lock waiting time (unit: microsecond).
         /// </summary>
-        [JsonProperty("LockWaitTime")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTime")]
         public ulong? LockWaitTime{ get; set; }
 
         /// <summary>
         /// Start time, which combines with timestamp to form a time accurate to nanoseconds.
         /// </summary>
-        [JsonProperty("NsTime")]
+        [Newtonsoft.Json.JsonProperty("NsTime")]
         public ulong? NsTime{ get; set; }
 
         /// <summary>
         /// Transaction duration, µs.
         /// </summary>
-        [JsonProperty("TrxLivingTime")]
+        [Newtonsoft.Json.JsonProperty("TrxLivingTime")]
         public ulong? TrxLivingTime{ get; set; }
 
         /// <summary>
         /// Basic info of the log hit rule template
         /// </summary>
-        [JsonProperty("TemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TemplateInfo")]
         public LogRuleTemplateInfo[] TemplateInfo{ get; set; }
 
         /// <summary>
         /// Transaction ID
         /// </summary>
-        [JsonProperty("TrxId")]
+        [Newtonsoft.Json.JsonProperty("TrxId")]
         public long? TrxId{ get; set; }
 
         /// <summary>
         /// Port.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
 

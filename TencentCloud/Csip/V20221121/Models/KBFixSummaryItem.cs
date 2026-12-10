@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBFixSummaryItem : AbstractModel
+    public class KBFixSummaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// KB patch ID
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
         /// <summary>
         /// KB patch name
         /// </summary>
-        [JsonProperty("KBName")]
+        [Newtonsoft.Json.JsonProperty("KBName")]
         public string KBName{ get; set; }
 
         /// <summary>
         /// KB No. (for example, KB5001234)
         /// </summary>
-        [JsonProperty("KBNo")]
+        [Newtonsoft.Json.JsonProperty("KBNo")]
         public string KBNo{ get; set; }
 
         /// <summary>
         /// Number of related vulnerabilities
         /// </summary>
-        [JsonProperty("RelatedVulCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedVulCount")]
         public long? RelatedVulCount{ get; set; }
 
         /// <summary>
         /// Number of affected hosts
         /// </summary>
-        [JsonProperty("AffectedCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedCount")]
         public long? AffectedCount{ get; set; }
 
         /// <summary>
         /// Whether a system restart is required after the repair
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public bool? NeedReboot{ get; set; }
 
         /// <summary>
         /// Prerequisite dependency patches (comma-separated list of KB numbers)
         /// </summary>
-        [JsonProperty("KBPreCondition")]
+        [Newtonsoft.Json.JsonProperty("KBPreCondition")]
         public string KBPreCondition{ get; set; }
 
 

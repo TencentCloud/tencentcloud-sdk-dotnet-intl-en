@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOriginParameters : AbstractModel
+    public class ModifyOriginParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>COS: Tencent Cloud COS origin server;</li>
         /// <li>AWSS3: supports all COS origin servers using the AWS S3 protocol.</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>When OriginType = OriginGroup, fill in the origin server group ID. As an output parameter, if an origin server group from another site is referenced, the format is {origin server group ID}@{ZoneID}. For example: og-testorigin@zone-38moq1z10wwwy;</li>
         /// <li>When OriginType = LoadBalance, specify the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. As an output parameter, if a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy.</li>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
@@ -52,19 +50,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>https: Use HTTPS protocol;</li>
         /// <li>follow: follow protocol.</li>
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP origin-pull port, value ranges from 1 to 65535. This parameter is required when the origin-pull protocol OriginProtocol is http or follow.
         /// </summary>
-        [JsonProperty("HTTPOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HTTPOriginPort")]
         public long? HTTPOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS origin-pull port, value range: 1–65535. This parameter is required when OriginProtocol is https or follow.
         /// </summary>
-        [JsonProperty("HTTPSOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HTTPSOriginPort")]
         public long? HTTPSOriginPort{ get; set; }
 
         /// <summary>
@@ -72,13 +70,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Enable private authentication;</li>
         /// <li>off: Disable private authentication. </li>
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// Private authentication parameter. This parameter is valid only when OriginType = AWSS3 and PrivateAccess = on.
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public OriginPrivateParameters PrivateParameters{ get; set; }
 
 

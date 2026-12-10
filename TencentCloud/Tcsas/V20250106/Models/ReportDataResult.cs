@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportDataResult : AbstractModel
+    public class ReportDataResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Base64-encoded result data.</p>
         /// </summary>
-        [JsonProperty("DataResult")]
+        [Newtonsoft.Json.JsonProperty("DataResult")]
         public string DataResult{ get; set; }
 
         /// <summary>
         /// <p>Executed SQL statement.</p>
         /// </summary>
-        [JsonProperty("ExecSql")]
+        [Newtonsoft.Json.JsonProperty("ExecSql")]
         public string ExecSql{ get; set; }
 
         /// <summary>
         /// <p>Execution duration, in milliseconds.</p>
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// <p>Metric ID.</p>
         /// </summary>
-        [JsonProperty("IndexId")]
+        [Newtonsoft.Json.JsonProperty("IndexId")]
         public string IndexId{ get; set; }
 
 

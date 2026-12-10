@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamOcrWordsRecognitionResult : AbstractModel
+    public class LiveStreamOcrWordsRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text keyword.
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// Start PTS time of a recognized segment, in seconds.
         /// </summary>
-        [JsonProperty("StartPtsTime")]
+        [Newtonsoft.Json.JsonProperty("StartPtsTime")]
         public float? StartPtsTime{ get; set; }
 
         /// <summary>
         /// End PTS time of a recognized segment, in seconds.
         /// </summary>
-        [JsonProperty("EndPtsTime")]
+        [Newtonsoft.Json.JsonProperty("EndPtsTime")]
         public float? EndPtsTime{ get; set; }
 
         /// <summary>
         /// Confidence of a recognized segment. Value range: 0-100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Zone coordinates of the recognition result. An array contains four elements: [x1, y1, x2, y2], representing the horizontal and vertical coordinates of the top-left and bottom-right corners, respectively.
         /// </summary>
-        [JsonProperty("AreaCoords")]
+        [Newtonsoft.Json.JsonProperty("AreaCoords")]
         public long?[] AreaCoords{ get; set; }
 
 

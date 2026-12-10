@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VisitData : AbstractModel
+    public class VisitData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of visits.
         /// </summary>
-        [JsonProperty("VisitCount")]
+        [Newtonsoft.Json.JsonProperty("VisitCount")]
         public long? VisitCount{ get; set; }
 
         /// <summary>
         /// Average pages viewed per device. Calculated as: visit_page_count / active_device_num.
         /// </summary>
-        [JsonProperty("AvgDeviceVisitDeep")]
+        [Newtonsoft.Json.JsonProperty("AvgDeviceVisitDeep")]
         public string AvgDeviceVisitDeep{ get; set; }
 
         /// <summary>
         /// Average pages viewed per session. Calculated as: visit_page_count / miniapp_open_num.
         /// </summary>
-        [JsonProperty("AvgCountVisitDeep")]
+        [Newtonsoft.Json.JsonProperty("AvgCountVisitDeep")]
         public string AvgCountVisitDeep{ get; set; }
 
         /// <summary>
         /// Average page visit duration. Calculated as: miniapp_total_duration / visit_page_count.
         /// </summary>
-        [JsonProperty("AvgPageVisitDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgPageVisitDuration")]
         public string AvgPageVisitDuration{ get; set; }
 
         /// <summary>
         /// Average visit duration per session. Calculated as: miniapp_total_duration / miniapp_open_num.
         /// </summary>
-        [JsonProperty("AvgCountVisitDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgCountVisitDuration")]
         public string AvgCountVisitDuration{ get; set; }
 
         /// <summary>
         /// Refresh time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public long? DataTime{ get; set; }
 
 

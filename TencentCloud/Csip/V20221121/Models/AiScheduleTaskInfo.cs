@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiScheduleTaskInfo : AbstractModel
+    public class AiScheduleTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>ID of the AI scheduled task it belongs to.</p>
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
         /// <summary>
         /// <p>ID of the trigger that triggers the task.</p>
         /// </summary>
-        [JsonProperty("TriggerId")]
+        [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
         /// <summary>
         /// <p>Unique conversation ID of the Agent call.</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Execution status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Agent output result or error detail.</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>Planned trigger time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("ScheduledTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public long? ScheduledTime{ get; set; }
 
         /// <summary>
         /// <p>Actual start execution time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>Execution completion time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Creation time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Scheduled task name</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Scheduled task prompt</p>
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
 

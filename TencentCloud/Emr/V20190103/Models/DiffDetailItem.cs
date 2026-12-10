@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiffDetailItem : AbstractModel
+    public class DiffDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attribute.
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public string Attribute{ get; set; }
 
         /// <summary>
         /// Effective item.
         /// </summary>
-        [JsonProperty("InEffect")]
+        [Newtonsoft.Json.JsonProperty("InEffect")]
         public string InEffect{ get; set; }
 
         /// <summary>
         /// Pending effective.
         /// </summary>
-        [JsonProperty("PendingEffectiveness")]
+        [Newtonsoft.Json.JsonProperty("PendingEffectiveness")]
         public string PendingEffectiveness{ get; set; }
 
         /// <summary>
         /// Operation.
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Queue.
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// Configuration set.
         /// </summary>
-        [JsonProperty("ConfigSet")]
+        [Newtonsoft.Json.JsonProperty("ConfigSet")]
         public string ConfigSet{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// Current position.
         /// </summary>
-        [JsonProperty("InEffectIndex")]
+        [Newtonsoft.Json.JsonProperty("InEffectIndex")]
         public string InEffectIndex{ get; set; }
 
         /// <summary>
         /// Position to be effective.
         /// </summary>
-        [JsonProperty("PendingEffectIndex")]
+        [Newtonsoft.Json.JsonProperty("PendingEffectIndex")]
         public string PendingEffectIndex{ get; set; }
 
         /// <summary>
         /// Plan mode name.
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Placement rule.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

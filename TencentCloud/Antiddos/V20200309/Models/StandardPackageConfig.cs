@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandardPackageConfig : AbstractModel
+    public class StandardPackageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the purchase region of the anti-ddos pro package.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Specifies the number of protected ips.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProtectIpCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectIpCount")]
         public ulong? ProtectIpCount{ get; set; }
 
         /// <summary>
         /// Specifies the protection business bandwidth of 50Mbps.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// The default is false. disable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBandwidthFlag")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidthFlag")]
         public bool? ElasticBandwidthFlag{ get; set; }
 
 

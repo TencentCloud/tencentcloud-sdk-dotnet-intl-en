@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSPolicyDropOption : AbstractModel
+    public class DDoSPolicyDropOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Blocks all TCP traffic. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("DropTcp")]
+        [Newtonsoft.Json.JsonProperty("DropTcp")]
         public ulong? DropTcp{ get; set; }
 
         /// <summary>
         /// Blocks all UDP traffic. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("DropUdp")]
+        [Newtonsoft.Json.JsonProperty("DropUdp")]
         public ulong? DropUdp{ get; set; }
 
         /// <summary>
         /// Blocks all ICMP traffic. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("DropIcmp")]
+        [Newtonsoft.Json.JsonProperty("DropIcmp")]
         public ulong? DropIcmp{ get; set; }
 
         /// <summary>
         /// Blocks traffic of other protocols. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("DropOther")]
+        [Newtonsoft.Json.JsonProperty("DropOther")]
         public ulong? DropOther{ get; set; }
 
         /// <summary>
         /// Rejects traffic from outside Mainland China. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("DropAbroad")]
+        [Newtonsoft.Json.JsonProperty("DropAbroad")]
         public ulong? DropAbroad{ get; set; }
 
         /// <summary>
         /// Null session protection. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("CheckSyncConn")]
+        [Newtonsoft.Json.JsonProperty("CheckSyncConn")]
         public ulong? CheckSyncConn{ get; set; }
 
         /// <summary>
         /// New connection suppression based on source IP and destination IP. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("SdNewLimit")]
+        [Newtonsoft.Json.JsonProperty("SdNewLimit")]
         public ulong? SdNewLimit{ get; set; }
 
         /// <summary>
         /// New connection suppression based on destination IP. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("DstNewLimit")]
+        [Newtonsoft.Json.JsonProperty("DstNewLimit")]
         public ulong? DstNewLimit{ get; set; }
 
         /// <summary>
         /// Concurrent connection suppression based on source IP and destination IP. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("SdConnLimit")]
+        [Newtonsoft.Json.JsonProperty("SdConnLimit")]
         public ulong? SdConnLimit{ get; set; }
 
         /// <summary>
         /// Concurrent connection suppression based on destination IP. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("DstConnLimit")]
+        [Newtonsoft.Json.JsonProperty("DstConnLimit")]
         public ulong? DstConnLimit{ get; set; }
 
         /// <summary>
         /// Threshold for triggering connection suppression. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("BadConnThreshold")]
+        [Newtonsoft.Json.JsonProperty("BadConnThreshold")]
         public ulong? BadConnThreshold{ get; set; }
 
         /// <summary>
         /// Exceptional connection detection condition: null session protection status. Valid values: [0,1]
         /// </summary>
-        [JsonProperty("NullConnEnable")]
+        [Newtonsoft.Json.JsonProperty("NullConnEnable")]
         public ulong? NullConnEnable{ get; set; }
 
         /// <summary>
         /// Exceptional connection detection condition: connection timeout. Valid values: [0,65535]
         /// </summary>
-        [JsonProperty("ConnTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnTimeout")]
         public ulong? ConnTimeout{ get; set; }
 
         /// <summary>
         /// Exceptional connection detection condition: percentage of SYN out of ACK. Valid values: [0,100]
         /// </summary>
-        [JsonProperty("SynRate")]
+        [Newtonsoft.Json.JsonProperty("SynRate")]
         public ulong? SynRate{ get; set; }
 
         /// <summary>
         /// Exceptional connection detection condition: SYN threshold. Valid values: [0,100]
         /// </summary>
-        [JsonProperty("SynLimit")]
+        [Newtonsoft.Json.JsonProperty("SynLimit")]
         public ulong? SynLimit{ get; set; }
 
         /// <summary>
         /// TCP speed limit. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("DTcpMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DTcpMbpsLimit")]
         public ulong? DTcpMbpsLimit{ get; set; }
 
         /// <summary>
         /// UDP speed limit. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("DUdpMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DUdpMbpsLimit")]
         public ulong? DUdpMbpsLimit{ get; set; }
 
         /// <summary>
         /// ICMP speed limit. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("DIcmpMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DIcmpMbpsLimit")]
         public ulong? DIcmpMbpsLimit{ get; set; }
 
         /// <summary>
         /// Other protocol speed limit. Value range: [0,4294967295]
         /// </summary>
-        [JsonProperty("DOtherMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DOtherMbpsLimit")]
         public ulong? DOtherMbpsLimit{ get; set; }
 
 

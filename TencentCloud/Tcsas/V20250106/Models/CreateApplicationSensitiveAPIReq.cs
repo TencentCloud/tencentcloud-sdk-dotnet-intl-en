@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationSensitiveAPIReq : AbstractModel
+    public class CreateApplicationSensitiveAPIReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API name.</p>
         /// </summary>
-        [JsonProperty("APIName")]
+        [Newtonsoft.Json.JsonProperty("APIName")]
         public string APIName{ get; set; }
 
         /// <summary>
         /// <p>API description.</p>
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
         /// <summary>
         /// <p>API type. Valid values: 1: System; 2: Custom.</p>
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
         /// <summary>
         /// <p>Applicable scope: Valid values: 0: Mini program; 1: Mini game; 100: Both.</p>
         /// </summary>
-        [JsonProperty("UseScope")]
+        [Newtonsoft.Json.JsonProperty("UseScope")]
         public ulong? UseScope{ get; set; }
 
 

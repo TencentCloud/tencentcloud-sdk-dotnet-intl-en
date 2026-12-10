@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentReleasePreview : AbstractModel
+    public class AgentReleasePreview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AgentID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Agent Name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Update time, unix timestamp in seconds (s)</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Status, status value: 1: Add new, 2: Modify, 3: Delete</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// <p>Action description.</p>
         /// </summary>
-        [JsonProperty("ActionDescription")]
+        [Newtonsoft.Json.JsonProperty("ActionDescription")]
         public string ActionDescription{ get; set; }
 
         /// <summary>
         /// <p>Publish a message</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>Release detail</p>
         /// </summary>
-        [JsonProperty("ReleaseList")]
+        [Newtonsoft.Json.JsonProperty("ReleaseList")]
         public AgentRelease[] ReleaseList{ get; set; }
 
 

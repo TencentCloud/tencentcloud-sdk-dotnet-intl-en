@@ -17,134 +17,132 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemPrice : AbstractModel
+    public class ItemPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Original price of subsequent total costs, postpaid billing mode usage, unit: usd. <li>if other time interval items are returned, such as UnitPriceSecondStep, this item represents the time interval (0, 96) hr. if no other time interval items are returned, this item represents the full period (0, ∞) hr.
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// Billing unit for pay-as-you-go mode. valid values: <br><li>HOUR: billed on an hourly basis. it's used for hourly POSTPAID instances (`POSTPAID_BY_HOUR`). <br><li>GB: bill BY TRAFFIC in GB. it's used for POSTPAID products that are billed BY the hourly TRAFFIC (`TRAFFIC_POSTPAID_BY_HOUR`).
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// Original price of total prepaid costs. measurement unit: usd.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// Discount price of total prepaid costs. unit: usd.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// Discount, such as 20.0 representing 80% off.
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// Discounted price of subsequent total cost, postpaid billing mode usage, unit: usd <li>if other time interval items are returned, such as UnitPriceDiscountSecondStep, this item represents the time interval (0, 96) hr; if no other time interval items are returned, this item represents the full period (0, ∞) hr.
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// Original price of subsequent total costs for usage time range (96, 360) hr in postpaid billing mode. unit: usd.
         /// </summary>
-        [JsonProperty("UnitPriceSecondStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceSecondStep")]
         public float? UnitPriceSecondStep{ get; set; }
 
         /// <summary>
         /// Discounted price of subsequent total cost for usage time interval (96, 360) hr in postpaid billing mode. unit: usd.
         /// </summary>
-        [JsonProperty("UnitPriceDiscountSecondStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountSecondStep")]
         public float? UnitPriceDiscountSecondStep{ get; set; }
 
         /// <summary>
         /// Specifies the original price of subsequent total costs with a usage time interval exceeding 360 hr in postpaid billing mode. measurement unit: usd.
         /// </summary>
-        [JsonProperty("UnitPriceThirdStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceThirdStep")]
         public float? UnitPriceThirdStep{ get; set; }
 
         /// <summary>
         /// Discounted price of subsequent total cost for usage time interval exceeding 360 hr in postpaid billing mode. measurement unit: usd.
         /// </summary>
-        [JsonProperty("UnitPriceDiscountThirdStep")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountThirdStep")]
         public float? UnitPriceDiscountThirdStep{ get; set; }
 
         /// <summary>
         /// Specifies the original price of total 3-year prepaid costs in prepaid billing mode. measurement unit: usd.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("OriginalPriceThreeYear")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceThreeYear")]
         public float? OriginalPriceThreeYear{ get; set; }
 
         /// <summary>
         /// Specifies the discount price for an advance payment of the total fee for three years, prepaid mode usage, measurement unit: usd.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DiscountPriceThreeYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceThreeYear")]
         public float? DiscountPriceThreeYear{ get; set; }
 
         /// <summary>
         /// Specifies the discount for a 3-year advance payment, for example 20.0 represents 80% off.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DiscountThreeYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountThreeYear")]
         public float? DiscountThreeYear{ get; set; }
 
         /// <summary>
         /// Specifies the original price of the 5-year total cost with advance payment, using prepaid billing mode. measurement unit: usd.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("OriginalPriceFiveYear")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceFiveYear")]
         public float? OriginalPriceFiveYear{ get; set; }
 
         /// <summary>
         /// Prepaid 5-year total cost discount price, prepaid billing mode usage. unit: usd.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DiscountPriceFiveYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceFiveYear")]
         public float? DiscountPriceFiveYear{ get; set; }
 
         /// <summary>
         /// Specifies the discount for 5-year advance payment, such as 20.0 for 80% off.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DiscountFiveYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountFiveYear")]
         public float? DiscountFiveYear{ get; set; }
 
         /// <summary>
         /// Original price of one-year advance payment total cost. prepaid mode usage. unit: usd.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("OriginalPriceOneYear")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceOneYear")]
         public float? OriginalPriceOneYear{ get; set; }
 
         /// <summary>
         /// Discount price for total advance payment for one year. specifies prepaid mode usage. measurement unit: usd.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DiscountPriceOneYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceOneYear")]
         public float? DiscountPriceOneYear{ get; set; }
 
         /// <summary>
         /// Specifies the discount for a one-year advance payment, such as 20.0 for 80% off.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DiscountOneYear")]
+        [Newtonsoft.Json.JsonProperty("DiscountOneYear")]
         public float? DiscountOneYear{ get; set; }
 
 

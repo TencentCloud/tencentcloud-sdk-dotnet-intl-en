@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCLog : AbstractModel
+    public class CCLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attack time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackTime")]
+        [Newtonsoft.Json.JsonProperty("AttackTime")]
         public ulong? AttackTime{ get; set; }
 
         /// <summary>
         /// Attack source IP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackSip")]
+        [Newtonsoft.Json.JsonProperty("AttackSip")]
         public string AttackSip{ get; set; }
 
         /// <summary>
         /// Attack domain name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackDomain")]
+        [Newtonsoft.Json.JsonProperty("AttackDomain")]
         public string AttackDomain{ get; set; }
 
         /// <summary>
         /// Request URI
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestUri")]
+        [Newtonsoft.Json.JsonProperty("RequestUri")]
         public string RequestUri{ get; set; }
 
         /// <summary>
         /// Number of hits
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public ulong? HitCount{ get; set; }
 
         /// <summary>
         /// IP country/region
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SipCountryCode")]
+        [Newtonsoft.Json.JsonProperty("SipCountryCode")]
         public string SipCountryCode{ get; set; }
 
         /// <summary>
         /// Event ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Processing method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DisposalMethod")]
+        [Newtonsoft.Json.JsonProperty("DisposalMethod")]
         public string DisposalMethod{ get; set; }
 
         /// <summary>
         /// http_log
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpLog")]
+        [Newtonsoft.Json.JsonProperty("HttpLog")]
         public string HttpLog{ get; set; }
 
         /// <summary>
         /// Rule number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Risk grade
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
 

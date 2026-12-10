@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillScanItem : AbstractModel
+    public class SkillScanItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sub-engine type: AI (AI analysis) / STATIC (static analysis)</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// <p>List of rules hit by this engine</p>
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public SkillScanRuleHit[] RuleList{ get; set; }
 
 

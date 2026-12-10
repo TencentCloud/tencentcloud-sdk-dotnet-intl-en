@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceShardsRequest : AbstractModel
+    public class DescribeInstanceShardsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a specified instance,  such as  "crs-xjhsdj****" Log in to the [Redis console](https://console.cloud.tencent.com/redis) and copy the instance ID in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - true: filter out secondary nodes.
         /// - false: filtering not required. The default value is false.
         /// </summary>
-        [JsonProperty("FilterSlave")]
+        [Newtonsoft.Json.JsonProperty("FilterSlave")]
         public bool? FilterSlave{ get; set; }
 
 

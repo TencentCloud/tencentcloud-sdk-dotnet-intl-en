@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogUser : AbstractModel
+    public class SlowLogUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Percentage of the number of slow logs from this source username to the total number of slow logs
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float? Ratio{ get; set; }
 
         /// <summary>
         /// Number of slow logs from this source username
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

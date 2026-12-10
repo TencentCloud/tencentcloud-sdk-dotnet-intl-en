@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalGateway : AbstractModel
+    public class LocalGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC instance ID
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// VPC instance ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Local gateway instance ID
         /// </summary>
-        [JsonProperty("UniqLocalGwId")]
+        [Newtonsoft.Json.JsonProperty("UniqLocalGwId")]
         public string UniqLocalGwId{ get; set; }
 
         /// <summary>
         /// Local gateway name
         /// </summary>
-        [JsonProperty("LocalGatewayName")]
+        [Newtonsoft.Json.JsonProperty("LocalGatewayName")]
         public string LocalGatewayName{ get; set; }
 
         /// <summary>
         /// Local gateway IP
         /// </summary>
-        [JsonProperty("LocalGwIp")]
+        [Newtonsoft.Json.JsonProperty("LocalGwIp")]
         public string LocalGwIp{ get; set; }
 
         /// <summary>
         /// Creation time of the local gateway
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

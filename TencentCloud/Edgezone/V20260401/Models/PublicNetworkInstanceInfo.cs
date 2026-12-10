@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicNetworkInstanceInfo : AbstractModel
+    public class PublicNetworkInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public network instance ID
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// Availability zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Public network instance name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
         /// <summary>
         /// Bandwidth, Unit: Mbps
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Line information
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public string Line{ get; set; }
 
         /// <summary>
         /// Routing mode, enumeration value: STATIC, BGP, OSPF
         /// </summary>
-        [JsonProperty("RouteMode")]
+        [Newtonsoft.Json.JsonProperty("RouteMode")]
         public string RouteMode{ get; set; }
 
         /// <summary>
         /// Number of Associated Physical Servers
         /// </summary>
-        [JsonProperty("ServerCount")]
+        [Newtonsoft.Json.JsonProperty("ServerCount")]
         public long? ServerCount{ get; set; }
 
         /// <summary>
         /// Applied Ipv4 quantity
         /// </summary>
-        [JsonProperty("Ipv4Count")]
+        [Newtonsoft.Json.JsonProperty("Ipv4Count")]
         public long? Ipv4Count{ get; set; }
 
         /// <summary>
         /// Number of applied Ipv6 addresses
         /// </summary>
-        [JsonProperty("Ipv6Count")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Count")]
         public long? Ipv6Count{ get; set; }
 
         /// <summary>
         /// Associated Ipv4 subnet
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ipv4CidrSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv4CidrSet")]
         public PublicNetworkSegment[] Ipv4CidrSet{ get; set; }
 
         /// <summary>
         /// Associated Ipv6 segment
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6CidrSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrSet")]
         public PublicNetworkSegment[] Ipv6CidrSet{ get; set; }
 
         /// <summary>
         /// Public network instance creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Public network instance last modified
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

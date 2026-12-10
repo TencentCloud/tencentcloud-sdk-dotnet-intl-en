@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocToVideoRegenerateInput : AbstractModel
+    public class DocToVideoRegenerateInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Regeneration scope.</p><p>Enumeration values:</p><ul><li>full: Full regeneration at this stage (for example, modifying the overall number of scenarios)</li><li>scenes: Partial regeneration by scenario (for example, modifying the specific content of a scenario)</li></ul>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// <p>Prompt content for regeneration.</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>Target page ID array for partial regeneration by page. Required only when Scope=scenes. Not repeatable. Up to 5 pages can be regenerated at a time.</p>
         /// </summary>
-        [JsonProperty("SceneIds")]
+        [Newtonsoft.Json.JsonProperty("SceneIds")]
         public string[] SceneIds{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeSubtitleStyle : AbstractModel
+    public class ComposeSubtitleStyle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with px, it specifies the height in pixels. For example, `100px` means that the height is 100 pixels. </li>
         /// The default value is the value of `FontSize`.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with px, it specifies the margin in pixels. For example, `100px` means that the margin is 100 pixels. </li>
         /// Default value: `0px`.
         /// </summary>
-        [JsonProperty("MarginBottom")]
+        [Newtonsoft.Json.JsonProperty("MarginBottom")]
         public string MarginBottom{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`SimHei`(default): Chinese font Heiti. </li>
         /// <Li>`SimSun`: Chinese font Songti. </li>
         /// </summary>
-        [JsonProperty("FontType")]
+        [Newtonsoft.Json.JsonProperty("FontType")]
         public string FontType{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with px, it specifies the size in pixels. For example, `100px` means that the size is 100 pixels. </li>
         /// Default value: `2%`.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public string FontSize{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`0` (default): No. </li>
         /// <li>`1`: Yes. </li>
         /// </summary>
-        [JsonProperty("FontBold")]
+        [Newtonsoft.Json.JsonProperty("FontBold")]
         public long? FontBold{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`0` (default): No. </li>
         /// <li>`1`: Yes. </li>
         /// </summary>
-        [JsonProperty("FontItalic")]
+        [Newtonsoft.Json.JsonProperty("FontItalic")]
         public long? FontItalic{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: `0x000000FF` (black).  
         /// Note: `AA` in the color notation defines the opacity of the color. It's optional.
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`Left` </li>
         /// <li>`Right` </li>
         /// </summary>
-        [JsonProperty("FontAlign")]
+        [Newtonsoft.Json.JsonProperty("FontAlign")]
         public string FontAlign{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with %, it specifies the margin as a percentage of the canvas width. For example, `10%` means that the margin is 10% of the canvas width. </li>
         /// u200c<li>If the value ends with px, it specifies the margin in pixels. For example, `100px` means that the margin is 100 pixels. </li>
         /// </summary>
-        [JsonProperty("FontAlignMargin")]
+        [Newtonsoft.Json.JsonProperty("FontAlignMargin")]
         public string FontAlignMargin{ get; set; }
 
         /// <summary>
@@ -109,20 +107,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with px, it specifies the width in pixels. For example, `100px` means that the width is 100 pixels. </li>
         /// The default value is `0`, which means the subtitles will have no borders.
         /// </summary>
-        [JsonProperty("BorderWidth")]
+        [Newtonsoft.Json.JsonProperty("BorderWidth")]
         public string BorderWidth{ get; set; }
 
         /// <summary>
         /// The border color, whose format is the same as that for `FontColor`. This parameter is valid if `BorderWidth` is not `0`.
         /// </summary>
-        [JsonProperty("BorderColor")]
+        [Newtonsoft.Json.JsonProperty("BorderColor")]
         public string BorderColor{ get; set; }
 
         /// <summary>
         /// The text background color, whose format is the same as that for `FontColor`.  
         /// The default value is an empty string, which means the subtitles will not have a background color.
         /// </summary>
-        [JsonProperty("BottomColor")]
+        [Newtonsoft.Json.JsonProperty("BottomColor")]
         public string BottomColor{ get; set; }
 
 

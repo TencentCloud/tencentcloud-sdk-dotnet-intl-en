@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkConnection : AbstractModel
+    public class NetworkConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network configuration ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Unique identifier of network configuration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AssociateId")]
+        [Newtonsoft.Json.JsonProperty("AssociateId")]
         public string AssociateId{ get; set; }
 
         /// <summary>
         /// Computing engine ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HouseId")]
+        [Newtonsoft.Json.JsonProperty("HouseId")]
         public string HouseId{ get; set; }
 
         /// <summary>
         /// Data source ID (discarded)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionId")]
         public string DatasourceConnectionId{ get; set; }
 
         /// <summary>
         /// Network configuration status (0 - initializing; 1 - normal)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Create user Appid.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public long? Appid{ get; set; }
 
         /// <summary>
         /// Computing engine name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HouseName")]
+        [Newtonsoft.Json.JsonProperty("HouseName")]
         public string HouseName{ get; set; }
 
         /// <summary>
         /// Network configuration name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// Network configuration type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkConnectionType")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionType")]
         public long? NetworkConnectionType{ get; set; }
 
         /// <summary>
         /// Create user UIN.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Create user SubAccountUin.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// Network configuration description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionDesc")]
         public string NetworkConnectionDesc{ get; set; }
 
         /// <summary>
         /// Data source vpcid
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionVpcId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionVpcId")]
         public string DatasourceConnectionVpcId{ get; set; }
 
         /// <summary>
         /// Data source SubnetId
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionSubnetId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionSubnetId")]
         public string DatasourceConnectionSubnetId{ get; set; }
 
         /// <summary>
         /// Data source SubnetId
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionCidrBlock")]
         public string DatasourceConnectionCidrBlock{ get; set; }
 
         /// <summary>
         /// Data source SubnetCidrBlock
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionSubnetCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionSubnetCidrBlock")]
         public string DatasourceConnectionSubnetCidrBlock{ get; set; }
 
 

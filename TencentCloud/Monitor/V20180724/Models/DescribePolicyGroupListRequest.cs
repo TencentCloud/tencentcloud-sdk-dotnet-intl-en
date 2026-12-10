@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupListRequest : AbstractModel
+    public class DescribePolicyGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Number of parameters that can be returned on each page. Value range: 1 - 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Parameter offset on each page. The value starts from 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Search by policy name.
         /// </summary>
-        [JsonProperty("Like")]
+        [Newtonsoft.Json.JsonProperty("Like")]
         public string Like{ get; set; }
 
         /// <summary>
         /// Instance group ID.
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// Sort by update time. Valid values: asc and desc.
         /// </summary>
-        [JsonProperty("UpdateTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeOrder")]
         public string UpdateTimeOrder{ get; set; }
 
         /// <summary>
         /// Project ID list.
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// List of alarm policy types.
         /// </summary>
-        [JsonProperty("ViewNames")]
+        [Newtonsoft.Json.JsonProperty("ViewNames")]
         public string[] ViewNames{ get; set; }
 
         /// <summary>
         /// Whether to filter policy groups without recipients. The value 1 indicates that policy groups without recipients will be filtered. The value 0 indicates that policy groups without recipients will not be filtered.
         /// </summary>
-        [JsonProperty("FilterUnuseReceiver")]
+        [Newtonsoft.Json.JsonProperty("FilterUnuseReceiver")]
         public long? FilterUnuseReceiver{ get; set; }
 
         /// <summary>
         /// Filter by recipient group.
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
         /// Filter by recipient.
         /// </summary>
-        [JsonProperty("ReceiverUserList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserList")]
         public string[] ReceiverUserList{ get; set; }
 
         /// <summary>
         /// Dimension set field (json string), for example, [[{"name":"unInstanceId","value":"ins-6e4b2aaa"}]].
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// Template-based policy group IDs, which are separated by commas.
         /// </summary>
-        [JsonProperty("ConditionTempGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTempGroupId")]
         public string ConditionTempGroupId{ get; set; }
 
         /// <summary>
         /// Filter by recipient or recipient group. The value 'user' indicates by recipient. The value 'group' indicates by recipient group.
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// Filter conditions. Whether the alarm policy has been enabled or disabled
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public bool? IsOpen{ get; set; }
 
 

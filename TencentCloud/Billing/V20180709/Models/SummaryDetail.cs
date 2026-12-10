@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryDetail : AbstractModel
+    public class SummaryDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bill dimension code
         /// </summary>
-        [JsonProperty("GroupKey")]
+        [Newtonsoft.Json.JsonProperty("GroupKey")]
         public string GroupKey{ get; set; }
 
         /// <summary>
         /// Billing dimension value
         /// </summary>
-        [JsonProperty("GroupValue")]
+        [Newtonsoft.Json.JsonProperty("GroupValue")]
         public string GroupValue{ get; set; }
 
         /// <summary>
         /// Original cost in USD. This parameter has become valid since Bill 3.0 took effect in May 2021, and before that `-` was returned for this parameter. If a customer has applied for a contract price different from the prices listed on the official website, `-` will also be returned for this parameter.
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// Total amount after discount
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Cash credit: The amount paid from the user’s cash account
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Free credit: The amount paid with the user’s free credit
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Voucher payment: The voucher deduction amount
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Royalty account expenditure: The amount paid through the royalty account
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// Product summary information
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public BusinessSummaryInfo[] Business{ get; set; }
 
 

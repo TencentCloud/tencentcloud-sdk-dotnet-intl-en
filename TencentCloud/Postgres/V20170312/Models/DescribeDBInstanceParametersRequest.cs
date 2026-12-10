@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceParametersRequest : AbstractModel
+    public class DescribeDBInstanceParametersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Name of the parameter to be queried. If `ParamName` is left empty or not passed in, the list of all parameters will be returned.
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
 

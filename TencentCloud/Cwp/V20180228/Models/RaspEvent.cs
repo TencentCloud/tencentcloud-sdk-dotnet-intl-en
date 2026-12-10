@@ -17,240 +17,238 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspEvent : AbstractModel
+    public class RaspEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability Event ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Machine UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Machine QUuid.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// host name
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Private IP address
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// Attack source IP address
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// City of the attack source IP address
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// Port under attack
         /// </summary>
-        [JsonProperty("AttackPort")]
+        [Newtonsoft.Json.JsonProperty("AttackPort")]
         public ulong? AttackPort{ get; set; }
 
         /// <summary>
         /// First Attack Time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last attack time
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// Attack count
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Status 0: pending 1: defended 2: processed 3: ignored 4: deleted 5: allowlisted
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Application attack type
         /// </summary>
-        [JsonProperty("AttackTypeName")]
+        [Newtonsoft.Json.JsonProperty("AttackTypeName")]
         public string AttackTypeName{ get; set; }
 
         /// <summary>
         /// Application Attack Type id
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public long? AttackType{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// container id
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// Container running status
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// Container isolation status
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Image Name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// podip
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Event details, including poc
         /// </summary>
-        [JsonProperty("RaspDetail")]
+        [Newtonsoft.Json.JsonProperty("RaspDetail")]
         public string RaspDetail{ get; set; }
 
         /// <summary>
         /// regular node: NORMAL
         /// Super node: SUPER
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Event Type 1: Attack Time 2: Successful Defense
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// Unique id of a super node
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// poc id
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// Request URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// malicious feature
         /// </summary>
-        [JsonProperty("Poc")]
+        [Newtonsoft.Json.JsonProperty("Poc")]
         public string Poc{ get; set; }
 
 

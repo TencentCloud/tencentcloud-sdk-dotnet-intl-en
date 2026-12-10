@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindCmqDeadLetterRequest : AbstractModel
+    public class UnbindCmqDeadLetterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source queue name of dead letter policy. Calling this API will clear the dead letter queue policy of this queue.
         /// </summary>
-        [JsonProperty("SourceQueueName")]
+        [Newtonsoft.Json.JsonProperty("SourceQueueName")]
         public string SourceQueueName{ get; set; }
 
 

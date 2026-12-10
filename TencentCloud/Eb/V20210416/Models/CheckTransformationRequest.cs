@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckTransformationRequest : AbstractModel
+    public class CheckTransformationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// JSON string to be processed
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// Transformation rule list
         /// </summary>
-        [JsonProperty("Transformations")]
+        [Newtonsoft.Json.JsonProperty("Transformations")]
         public Transformation[] Transformations{ get; set; }
 
 

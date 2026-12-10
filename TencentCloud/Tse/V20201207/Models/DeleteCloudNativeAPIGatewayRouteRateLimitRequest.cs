@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayRouteRateLimitRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayRouteRateLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Route Id or routing name.
         /// "Unnamed" is not supported.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

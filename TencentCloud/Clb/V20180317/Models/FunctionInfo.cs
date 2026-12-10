@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionInfo : AbstractModel
+    public class FunctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function namespace
         /// </summary>
-        [JsonProperty("FunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("FunctionNamespace")]
         public string FunctionNamespace{ get; set; }
 
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Function version name or alias
         /// </summary>
-        [JsonProperty("FunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("FunctionQualifier")]
         public string FunctionQualifier{ get; set; }
 
         /// <summary>
         /// Function qualifier type. Values: `VERSION`, `ALIAS`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FunctionQualifierType")]
+        [Newtonsoft.Json.JsonProperty("FunctionQualifierType")]
         public string FunctionQualifierType{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDataEngineRequest : AbstractModel
+    public class UpdateDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource size
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Minimum CU resource
         /// </summary>
-        [JsonProperty("MinClusters")]
+        [Newtonsoft.Json.JsonProperty("MinClusters")]
         public long? MinClusters{ get; set; }
 
         /// <summary>
         /// Maximum CU resource
         /// </summary>
-        [JsonProperty("MaxClusters")]
+        [Newtonsoft.Json.JsonProperty("MaxClusters")]
         public long? MaxClusters{ get; set; }
 
         /// <summary>
         /// Enable the auto-refresh. True means that it is enabled while false means that it is disabled (by default).
         /// </summary>
-        [JsonProperty("AutoResume")]
+        [Newtonsoft.Json.JsonProperty("AutoResume")]
         public bool? AutoResume{ get; set; }
 
         /// <summary>
         /// Data engine name
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Related information
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Whether to automatically suspend the cluster. False means no (by default) while true means yes.
         /// </summary>
-        [JsonProperty("AutoSuspend")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspend")]
         public bool? AutoSuspend{ get; set; }
 
         /// <summary>
         /// Scheduling policy of starting and ending the cluster: 0 (by default) indicates disabling the scheduling policy; 1 indicates enabling the scheduling policy. (Note: The scheduling policy and the automatic suspension policy are mutually exclusive.)
         /// </summary>
-        [JsonProperty("CrontabResumeSuspend")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspend")]
         public long? CrontabResumeSuspend{ get; set; }
 
         /// <summary>
         /// Scheduling policy for the start and end; the complex type includes start and end time and the cluster suspension policy.
         /// </summary>
-        [JsonProperty("CrontabResumeSuspendStrategy")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspendStrategy")]
         public CrontabResumeSuspendStrategy CrontabResumeSuspendStrategy{ get; set; }
 
         /// <summary>
         /// The maximum number of concurrent tasks for a single cluster, which is 5 by default.
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// Tolerable queuing time, and it is 0 by default. When the queuing time for tasks exceeds the tolerable time, it may trigger scale-out. If this parameter is 0, it means that scale-out may be triggered immediately once tasks start queuing.
         /// </summary>
-        [JsonProperty("TolerableQueueTime")]
+        [Newtonsoft.Json.JsonProperty("TolerableQueueTime")]
         public long? TolerableQueueTime{ get; set; }
 
         /// <summary>
         /// Cluster automatic suspension time
         /// </summary>
-        [JsonProperty("AutoSuspendTime")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspendTime")]
         public long? AutoSuspendTime{ get; set; }
 
         /// <summary>
         /// Whether the AS of the spark jar monthly subscription cluster is enabled
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public bool? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// Upper limit of the spark jar monthly subscription cluster elastic scaling
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public long? ElasticLimit{ get; set; }
 
         /// <summary>
         /// Session resource configuration template of Spark batch job clusters
         /// </summary>
-        [JsonProperty("SessionResourceTemplate")]
+        [Newtonsoft.Json.JsonProperty("SessionResourceTemplate")]
         public SessionResourceTemplate SessionResourceTemplate{ get; set; }
 
 

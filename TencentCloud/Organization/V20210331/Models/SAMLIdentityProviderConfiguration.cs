@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SAMLIdentityProviderConfiguration : AbstractModel
+    public class SAMLIdentityProviderConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IdP identifier.
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// SSO enabling status. Valid values: Enabled, Disabled (default).
         /// </summary>
-        [JsonProperty("SSOStatus")]
+        [Newtonsoft.Json.JsonProperty("SSOStatus")]
         public string SSOStatus{ get; set; }
 
         /// <summary>
         /// IdP metadata document (Base64 encoded).
         /// </summary>
-        [JsonProperty("EncodedMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("EncodedMetadataDocument")]
         public string EncodedMetadataDocument{ get; set; }
 
         /// <summary>
         /// X509 certificate ID.
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
         /// IdP login URL.
         /// </summary>
-        [JsonProperty("LoginUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginUrl")]
         public string LoginUrl{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TechnicalMetadata : AbstractModel
+    public class TechnicalMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Responsible person.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Data table location.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Storage size
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
 

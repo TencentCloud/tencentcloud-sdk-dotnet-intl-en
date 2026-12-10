@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectionDescription : AbstractModel
+    public class ConnectionDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Six-Segment QCS resource description. For more information, see [Resource Description Method](https://intl.cloud.tencent.com/document/product/598/10606?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("ResourceDescription")]
+        [Newtonsoft.Json.JsonProperty("ResourceDescription")]
         public string ResourceDescription{ get; set; }
 
         /// <summary>
         /// API Gateway parameters
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIGWParams")]
+        [Newtonsoft.Json.JsonProperty("APIGWParams")]
         public APIGWParams APIGWParams{ get; set; }
 
         /// <summary>
         /// CKafka parameters
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CkafkaParams")]
+        [Newtonsoft.Json.JsonProperty("CkafkaParams")]
         public CkafkaParams CkafkaParams{ get; set; }
 
         /// <summary>
         /// Data Transfer Service (DTS) connector information
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DTSParams")]
+        [Newtonsoft.Json.JsonProperty("DTSParams")]
         public DTSParams DTSParams{ get; set; }
 
 

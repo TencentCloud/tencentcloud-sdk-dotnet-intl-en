@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Person : AbstractModel
+    public class Person : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Full name (either this or LastName is required). If FullName is filled, FirstName/MiddleName/LastName cannot be filled</p>
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// <p>name (either this or FullName is required)</p>
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// <p>First name (optional)</p>
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// <p>Middle name (optional)</p>
         /// </summary>
-        [JsonProperty("MiddleName")]
+        [Newtonsoft.Json.JsonProperty("MiddleName")]
         public string MiddleName{ get; set; }
 
         /// <summary>
         /// <p>ID number (Option)</p>
         /// </summary>
-        [JsonProperty("IdentityNumber")]
+        [Newtonsoft.Json.JsonProperty("IdentityNumber")]
         public string IdentityNumber{ get; set; }
 
         /// <summary>
         /// <p>Date of birth, format: YYYY-MM-DD, YYYY-MM, YYYY (Year-Month-Day separated by -)</p><p>Parameter format: YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("DateOfBirth")]
+        [Newtonsoft.Json.JsonProperty("DateOfBirth")]
         public string DateOfBirth{ get; set; }
 
         /// <summary>
         /// <p>Gender: MALE / FEMALE / OTHER / NOT_KNOWN</p><p>Enumeration values:</p><ul><li>MALE: male</li><li>FEMALE: female</li><li>OTHER: OTHER</li><li>NOT_KNOWN: NOT_KNOWN</li></ul>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>Address</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>Nationality, ISO 3166-1 alpha-2 country code (Option)</p>
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// <p>Country of residence, ISO 3166-1 alpha-2 country code (optional)</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
 

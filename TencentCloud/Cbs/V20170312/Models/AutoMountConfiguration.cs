@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoMountConfiguration : AbstractModel
+    public class AutoMountConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the instance to which the cloud disk is attached.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string[] InstanceId{ get; set; }
 
         /// <summary>
         /// Mount point in the instance.
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string[] MountPoint{ get; set; }
 
         /// <summary>
         /// File system type. Valid values: `ext4`, `xfs`.
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
 

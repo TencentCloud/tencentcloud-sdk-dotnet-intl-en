@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaptionSelector : AbstractModel
+    public class CaptionSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Digits, uppercase and lowercase letters, underscore, length 1-32.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Supports only `SCTE-128`.
         /// </summary>
-        [JsonProperty("CaptionSourceType")]
+        [Newtonsoft.Json.JsonProperty("CaptionSourceType")]
         public string CaptionSourceType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioCodecDetail : AbstractModel
+    public class AudioCodecDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sound track configuration. Available values: MONO, STEREO, 5.1.
         /// </summary>
-        [JsonProperty("ChannelMode")]
+        [Newtonsoft.Json.JsonProperty("ChannelMode")]
         public string ChannelMode{ get; set; }
 
         /// <summary>
         /// Level in aac, available values: "LC", "HE-aac", "HE-AACV2".
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
 

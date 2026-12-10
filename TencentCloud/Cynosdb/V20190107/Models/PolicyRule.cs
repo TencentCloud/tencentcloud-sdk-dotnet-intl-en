@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyRule : AbstractModel
+    public class PolicyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy. Valid values: ACCEPT and DROP.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Source Ip or Ip range, for example, 192.168.0.0/16
         /// </summary>
-        [JsonProperty("CidrIp")]
+        [Newtonsoft.Json.JsonProperty("CidrIp")]
         public string CidrIp{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("PortRange")]
+        [Newtonsoft.Json.JsonProperty("PortRange")]
         public string PortRange{ get; set; }
 
         /// <summary>
         /// Network protocol. Supports udp and tcp.
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
         /// Protocol port ID or protocol port group ID.
         /// </summary>
-        [JsonProperty("ServiceModule")]
+        [Newtonsoft.Json.JsonProperty("ServiceModule")]
         public string ServiceModule{ get; set; }
 
         /// <summary>
         /// IP address ID or IP address group ID
         /// </summary>
-        [JsonProperty("AddressModule")]
+        [Newtonsoft.Json.JsonProperty("AddressModule")]
         public string AddressModule{ get; set; }
 
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

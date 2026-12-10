@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceEventsRequest : AbstractModel
+    public class DescribeInstanceEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start date for querying the event execution plan, with a maximum query span of 30 days.
         /// </summary>
-        [JsonProperty("ExecutionStartDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartDate")]
         public string ExecutionStartDate{ get; set; }
 
         /// <summary>
         /// End date for querying the event execution plan, with a maximum query span of 30 days.
         /// </summary>
-        [JsonProperty("ExecutionEndDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndDate")]
         public string ExecutionEndDate{ get; set; }
 
         /// <summary>
         /// Specifies the instance ID. Example: crs-xjhsdj****. Log in to the [TencentDB for Redis console](https://console.cloud.tencent.com/redis) and copy the instance ID in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Default value: 10.
         /// - Value range: [1, 100].
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
@@ -55,25 +53,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Default value: 1.
         /// - Value range: positive integers greater than 0.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// Current status of the event.- Waiting: The event is waiting for execution on the execution date or during the operations period.- Running: The event is being executed during the operations period.- Finished: Execution of the event is completed.- Canceled: Execution of the event is canceled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// Event type. Currently, the type can only be related to instance migration, resource movement, and IDC deletion. This parameter can be set only to **InstanceMigration**.
         /// </summary>
-        [JsonProperty("EventTypes")]
+        [Newtonsoft.Json.JsonProperty("EventTypes")]
         public string[] EventTypes{ get; set; }
 
         /// <summary>
         /// Configures the level of the queried event. Events are divided into Critical, High, Medium, and Low events according to the severity and urgency.- Critical- High- Medium- Low
         /// </summary>
-        [JsonProperty("Grades")]
+        [Newtonsoft.Json.JsonProperty("Grades")]
         public string[] Grades{ get; set; }
 
 

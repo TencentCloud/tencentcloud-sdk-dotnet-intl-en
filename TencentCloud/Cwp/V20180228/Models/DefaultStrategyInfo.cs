@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultStrategyInfo : AbstractModel
+    public class DefaultStrategyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
 

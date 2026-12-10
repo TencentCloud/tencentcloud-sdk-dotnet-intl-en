@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopInstancesRequest : AbstractModel
+    public class StopInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the instances to be shut down. You can request up to 100 instances in a region at a time.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Whether to force shut down the instance after it failed to be shut down normally. Default value: false: no.
         /// </summary>
-        [JsonProperty("ForceStop")]
+        [Newtonsoft.Json.JsonProperty("ForceStop")]
         public bool? ForceStop{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// SOFT: Soft shutdown;
         /// Default value: SOFT.
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public string StopType{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentProcedure : AbstractModel
+    public class AgentProcedure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Index.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
         /// English name of the execution process.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Chinese name for display.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Status constant: processing; success; failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Icon.
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// Agent debugging information.
         /// </summary>
-        [JsonProperty("Debugging")]
+        [Newtonsoft.Json.JsonProperty("Debugging")]
         public AgentProcedureDebugging Debugging{ get; set; }
 
         /// <summary>
         /// Whether to switch to Agent. The value can be "main" or "workflow". Leave it blank for no switch.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Current request execution time, in milliseconds.
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public ulong? Elapsed{ get; set; }
 
         /// <summary>
         /// Workflow node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Used to display in which reply bubble the thoughts are placed.
         /// </summary>
-        [JsonProperty("ReplyIndex")]
+        [Newtonsoft.Json.JsonProperty("ReplyIndex")]
         public ulong? ReplyIndex{ get; set; }
 
         /// <summary>
         /// Main agent.
         /// </summary>
-        [JsonProperty("SourceAgentName")]
+        [Newtonsoft.Json.JsonProperty("SourceAgentName")]
         public string SourceAgentName{ get; set; }
 
         /// <summary>
         /// Registration agent.
         /// </summary>
-        [JsonProperty("TargetAgentName")]
+        [Newtonsoft.Json.JsonProperty("TargetAgentName")]
         public string TargetAgentName{ get; set; }
 
         /// <summary>
         /// Icon of Agent.
         /// </summary>
-        [JsonProperty("AgentIcon")]
+        [Newtonsoft.Json.JsonProperty("AgentIcon")]
         public string AgentIcon{ get; set; }
 
 

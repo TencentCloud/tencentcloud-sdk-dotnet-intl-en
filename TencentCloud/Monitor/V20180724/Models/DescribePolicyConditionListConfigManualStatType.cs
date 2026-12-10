@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManualStatType : AbstractModel
+    public class DescribePolicyConditionListConfigManualStatType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data aggregation method in a period of 5 seconds.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P5")]
+        [Newtonsoft.Json.JsonProperty("P5")]
         public string P5{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 10 seconds.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P10")]
+        [Newtonsoft.Json.JsonProperty("P10")]
         public string P10{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 1 minute.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P60")]
+        [Newtonsoft.Json.JsonProperty("P60")]
         public string P60{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 5 minutes.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P300")]
+        [Newtonsoft.Json.JsonProperty("P300")]
         public string P300{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 10 minutes.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P600")]
+        [Newtonsoft.Json.JsonProperty("P600")]
         public string P600{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 30 minutes.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P1800")]
+        [Newtonsoft.Json.JsonProperty("P1800")]
         public string P1800{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 1 hour.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P3600")]
+        [Newtonsoft.Json.JsonProperty("P3600")]
         public string P3600{ get; set; }
 
         /// <summary>
         /// Data aggregation method in a period of 1 day.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("P86400")]
+        [Newtonsoft.Json.JsonProperty("P86400")]
         public string P86400{ get; set; }
 
 

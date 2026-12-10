@@ -18,25 +18,22 @@
 namespace TencentCloud.Ip.V20210409
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Ip.V20210409.Models;
 
-   public class IpClient : AbstractClient{
+   public class IpClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "ip.intl.tencentcloudapi.com";
        private const string version = "2021-04-09";
-       private const string sdkVersion = "SDK_NET_3.0.1164";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public IpClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public IpClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Ip.V20210409
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public IpClient(Credential credential, string region, ClientProfile profile)
+        public IpClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

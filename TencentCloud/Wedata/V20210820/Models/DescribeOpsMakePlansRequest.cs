@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOpsMakePlansRequest : AbstractModel
+    public class DescribeOpsMakePlansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Pagination number, default value: 1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Page size, default value 10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Supplemental Plan ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Supplemental Plan Name
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Supplementary Task Name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Supplementary Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Supplementary Plan Creator
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Minimum Creation Time of Supplementary Plan
         /// </summary>
-        [JsonProperty("MinCreateTime")]
+        [Newtonsoft.Json.JsonProperty("MinCreateTime")]
         public string MinCreateTime{ get; set; }
 
         /// <summary>
         /// Maximum Creation Time of Supplementary Plan
         /// </summary>
-        [JsonProperty("MaxCreateTime")]
+        [Newtonsoft.Json.JsonProperty("MaxCreateTime")]
         public string MaxCreateTime{ get; set; }
 
 

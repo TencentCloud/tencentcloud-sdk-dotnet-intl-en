@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBDetail : AbstractModel
+    public class DBDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Character set
         /// </summary>
-        [JsonProperty("Charset")]
+        [Newtonsoft.Json.JsonProperty("Charset")]
         public string Charset{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Database creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Database status. 1: creating, 2: running, 3: modifying, -1: dropping
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Database account permission information
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public AccountPrivilege[] Accounts{ get; set; }
 
         /// <summary>
         /// Internal status. ONLINE: running
         /// </summary>
-        [JsonProperty("InternalStatus")]
+        [Newtonsoft.Json.JsonProperty("InternalStatus")]
         public string InternalStatus{ get; set; }
 
         /// <summary>
         /// TDE status. Valid values: `enable` (enabled), `disable` (disabled).
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
 

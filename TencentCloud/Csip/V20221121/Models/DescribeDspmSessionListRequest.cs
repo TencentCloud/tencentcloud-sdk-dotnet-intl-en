@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmSessionListRequest : AbstractModel
+    public class DescribeDspmSessionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Number limit.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Login status</p><p>Enumeration values:</p><ul><li>0: all</li><li>1: successful</li><li>2: failed</li></ul>
         /// </summary>
-        [JsonProperty("LoginType")]
+        [Newtonsoft.Json.JsonProperty("LoginType")]
         public long? LoginType{ get; set; }
 
         /// <summary>
         /// <p>Database port</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>Database name</p>
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public long? DbPort{ get; set; }
 
         /// <summary>
         /// <p>Database IP</p>
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// <p>Asset ID.</p>
         /// </summary>
-        [JsonProperty("AssetsId")]
+        [Newtonsoft.Json.JsonProperty("AssetsId")]
         public long? AssetsId{ get; set; }
 
         /// <summary>
         /// <p>Conversation ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Client IP</p>
         /// </summary>
-        [JsonProperty("ClientSideIp")]
+        [Newtonsoft.Json.JsonProperty("ClientSideIp")]
         public string ClientSideIp{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>End time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>Traffic source. Value: Agent/Proxy/empty. If Agent is passed, agent logs will be returned. If Proxy is passed, proxy logs will be returned. If both or neither is passed, all logs will be returned.</p>
         /// </summary>
-        [JsonProperty("SourceTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceTypes")]
         public string[] SourceTypes{ get; set; }
 
         /// <summary>
         /// <p>[&quot;MySQL&quot;]</p>
         /// </summary>
-        [JsonProperty("DbTypes")]
+        [Newtonsoft.Json.JsonProperty("DbTypes")]
         public string[] DbTypes{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessControlRule : AbstractModel
+    public class AccessControlRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// url: access control over access URL
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Blocked content
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public string RuleContent{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off: exact match
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
         /// <summary>
         /// This parameter is required only if `RuleType` is `requestHeader`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleHeader")]
+        [Newtonsoft.Json.JsonProperty("RuleHeader")]
         public string RuleHeader{ get; set; }
 
 

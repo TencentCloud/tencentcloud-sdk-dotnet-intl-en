@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAuthorizedApplicationsToUserGroupRequest : AbstractModel
+    public class ListAuthorizedApplicationsToUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User group ID.
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
 

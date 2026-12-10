@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceResource : AbstractModel
+    public class PriceResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Required specifications.
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// Hard disk type.
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public ulong? StorageType{ get; set; }
 
         /// <summary>
         /// Hard disk type.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// System disk size.
         /// </summary>
-        [JsonProperty("RootSize")]
+        [Newtonsoft.Json.JsonProperty("RootSize")]
         public long? RootSize{ get; set; }
 
         /// <summary>
         /// Memory size.
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// Number of cores.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Hard disk size.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Cloud disk list.
         /// </summary>
-        [JsonProperty("MultiDisks")]
+        [Newtonsoft.Json.JsonProperty("MultiDisks")]
         public MultiDisk[] MultiDisks{ get; set; }
 
         /// <summary>
         /// Number of disks.
         /// </summary>
-        [JsonProperty("DiskCnt")]
+        [Newtonsoft.Json.JsonProperty("DiskCnt")]
         public long? DiskCnt{ get; set; }
 
         /// <summary>
         /// Specifications.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Number of disks.
         /// </summary>
-        [JsonProperty("DiskNum")]
+        [Newtonsoft.Json.JsonProperty("DiskNum")]
         public long? DiskNum{ get; set; }
 
         /// <summary>
         /// Number of local disks.
         /// </summary>
-        [JsonProperty("LocalDiskNum")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskNum")]
         public long? LocalDiskNum{ get; set; }
 
         /// <summary>
         /// GPU information.
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
 

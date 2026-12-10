@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstanceTenantUsage : AbstractModel
+    public class PrometheusInstanceTenantUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Billing cycle
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CalcDate")]
+        [Newtonsoft.Json.JsonProperty("CalcDate")]
         public string CalcDate{ get; set; }
 
         /// <summary>
         /// Total usage
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public float? Total{ get; set; }
 
         /// <summary>
         /// Usage of basic (free) metrics
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Basic")]
+        [Newtonsoft.Json.JsonProperty("Basic")]
         public float? Basic{ get; set; }
 
         /// <summary>
         /// Usage of paid metrics
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Fee")]
+        [Newtonsoft.Json.JsonProperty("Fee")]
         public float? Fee{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertDomainsRequest : AbstractModel
+    public class DescribeCertDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64-encoded string of certificate in PEM format
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// Managed certificate ID. Cert and CertId cannot both be empty. if both are filled in, CertId takes precedence.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Product of the domain name, either `cdn` (default) or `ecdn`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

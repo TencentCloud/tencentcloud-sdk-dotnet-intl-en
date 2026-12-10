@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstalledPluginsRequest : AbstractModel
+    public class DescribeInstalledPluginsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCMG instance ID, such as “grafana-kleu3gt0”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Filter by plugin ID such as “grafana-piechart-panel”. You can view the IDs of installed plugins through the `DescribeInstalledPlugins` API.
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
 

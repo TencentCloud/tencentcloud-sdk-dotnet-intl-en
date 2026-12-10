@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Discount unit price of a pay-as-you-go cloud disk, in USD.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// Discounted price of a monthly-subscribed cloud disk, in USD.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// Original unit price of a pay-as-you-go cloud disk, in USD.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// Original unit price of a pay-as-you-go cloud disk, in USD, with six decimal places.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceHigh")]
         public string UnitPriceHigh{ get; set; }
 
         /// <summary>
         /// Original payment of a monthly-subscribed cloud disk, in USD, with six decimal places.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginalPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceHigh")]
         public string OriginalPriceHigh{ get; set; }
 
         /// <summary>
         /// Original price of a monthly-subscribed cloud disk, in USD.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// Discounted payment price of a monthly-subscribed cloud disk, in USD, with six decimal places.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiscountPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceHigh")]
         public string DiscountPriceHigh{ get; set; }
 
         /// <summary>
         /// Discounted unit price of a pay-as-you-go cloud disk, in USD, with six decimal places.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPriceDiscountHigh")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountHigh")]
         public string UnitPriceDiscountHigh{ get; set; }
 
         /// <summary>
         /// Billing unit for postpaid cloud disk. valid values:<br><li>HOUR: the billing unit for postpaid cloud disk is calculated hourly.</li>.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
 

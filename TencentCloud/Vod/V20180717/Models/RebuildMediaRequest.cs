@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebuildMediaRequest : AbstractModel
+    public class RebuildMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Start offset time, in seconds. Not filled indicates cutting from the beginning of the video.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// End offset time, in seconds. Not filled indicates cutting to the end of the video.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// Image quality restoration control parameters.
         /// </summary>
-        [JsonProperty("RepairInfo")]
+        [Newtonsoft.Json.JsonProperty("RepairInfo")]
         public RepairInfo RepairInfo{ get; set; }
 
         /// <summary>
         /// Intelligent frame interpolation control parameters.
         /// </summary>
-        [JsonProperty("VideoFrameInterpolationInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoFrameInterpolationInfo")]
         public VideoFrameInterpolationInfo VideoFrameInterpolationInfo{ get; set; }
 
         /// <summary>
         /// Image super-resolution control parameters.
         /// </summary>
-        [JsonProperty("SuperResolutionInfo")]
+        [Newtonsoft.Json.JsonProperty("SuperResolutionInfo")]
         public SuperResolutionInfo SuperResolutionInfo{ get; set; }
 
         /// <summary>
         /// High dynamic range type control parameter.
         /// </summary>
-        [JsonProperty("HDRInfo")]
+        [Newtonsoft.Json.JsonProperty("HDRInfo")]
         public HDRInfo HDRInfo{ get; set; }
 
         /// <summary>
         /// Video noise reduction control parameters.
         /// </summary>
-        [JsonProperty("VideoDenoiseInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoDenoiseInfo")]
         public VideoDenoiseInfo VideoDenoiseInfo{ get; set; }
 
         /// <summary>
         /// Audio noise reduction control parameters.
         /// </summary>
-        [JsonProperty("AudioDenoiseInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioDenoiseInfo")]
         public AudioDenoiseInfo AudioDenoiseInfo{ get; set; }
 
         /// <summary>
         /// Color enhancement control parameters.
         /// </summary>
-        [JsonProperty("ColorInfo")]
+        [Newtonsoft.Json.JsonProperty("ColorInfo")]
         public ColorEnhanceInfo ColorInfo{ get; set; }
 
         /// <summary>
         /// Detail enhancement control parameters.
         /// </summary>
-        [JsonProperty("SharpInfo")]
+        [Newtonsoft.Json.JsonProperty("SharpInfo")]
         public SharpEnhanceInfo SharpInfo{ get; set; }
 
         /// <summary>
         /// Face enhancement control parameters.
         /// </summary>
-        [JsonProperty("FaceInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceInfo")]
         public FaceEnhanceInfo FaceInfo{ get; set; }
 
         /// <summary>
         /// Low-light control parameters.
         /// </summary>
-        [JsonProperty("LowLightInfo")]
+        [Newtonsoft.Json.JsonProperty("LowLightInfo")]
         public LowLightEnhanceInfo LowLightInfo{ get; set; }
 
         /// <summary>
         /// Scratch removal control parameter.
         /// </summary>
-        [JsonProperty("ScratchRepairInfo")]
+        [Newtonsoft.Json.JsonProperty("ScratchRepairInfo")]
         public ScratchRepairInfo ScratchRepairInfo{ get; set; }
 
         /// <summary>
         /// Artifact (burr) removal control parameter.
         /// </summary>
-        [JsonProperty("ArtifactRepairInfo")]
+        [Newtonsoft.Json.JsonProperty("ArtifactRepairInfo")]
         public ArtifactRepairInfo ArtifactRepairInfo{ get; set; }
 
         /// <summary>
         /// Audio-visual quality rebirth output target parameters.
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public RebuildMediaTargetInfo TargetInfo{ get; set; }
 
         /// <summary>
         /// Identifier for deduplication. If a request with the same identifier has been sent within the past three days, an error is returned for the current request. The maximum length is 50 characters. If this is not specified or left empty, deduplication is not performed.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Source context, which is used to pass through the user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// Priority of the task. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
         /// </summary>
-        [JsonProperty("TasksPriority")]
+        [Newtonsoft.Json.JsonProperty("TasksPriority")]
         public long? TasksPriority{ get; set; }
 
         /// <summary>
         /// Reserved field, used for special purposes.
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

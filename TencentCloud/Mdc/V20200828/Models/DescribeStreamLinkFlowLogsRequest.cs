@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkFlowLogsRequest : AbstractModel
+    public class DescribeStreamLinkFlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Transport stream Id.</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>Start time for statistics, defaults to the last hour, supports querying up to the last 7 days.<br>UTC time, for example, '2020-01-01T12:00:00Z'.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time for statistics, defaulting to one hour after StartTime, with support for querying up to 24 hours of data.<br>UTC time, for example, '2020-01-01T12:00:00Z'.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Input or output type. Valid values: `input`, `output`.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// <p>Primary or backup channel. Option [0|1].</p>
         /// </summary>
-        [JsonProperty("Pipeline")]
+        [Newtonsoft.Json.JsonProperty("Pipeline")]
         public string[] Pipeline{ get; set; }
 
         /// <summary>
         /// <p>Size per page. Default value: 100. Value range: [1, 1000].</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Sort by Timestamp in ascending or descending order. The default is descending order. Options: [desc|asc].</p>
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// <p>Page number. Default value: 1. Value range: [1, 1000].</p>
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
 

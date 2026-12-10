@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTagsRequest : AbstractModel
+    public class DescribeTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>LH: indicates Tencent Cloud Lighthouse</li>
         /// <li>Other: indicates hybrid CVMs</li>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Region where the machine is located, such as ap-guangzhou.
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Os - String - required: no - operating system (DescribeMachineOsList API value)</li>
         /// Each filtering criterion supports only one value; queries of multiple values with OR relationship are not supported.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

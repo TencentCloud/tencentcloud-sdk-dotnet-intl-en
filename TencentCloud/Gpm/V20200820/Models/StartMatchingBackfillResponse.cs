@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartMatchingBackfillResponse : AbstractModel
+    public class StartMatchingBackfillResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchTicket
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchTicket")]
+        [Newtonsoft.Json.JsonProperty("MatchTicket")]
         public MatchTicket MatchTicket{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

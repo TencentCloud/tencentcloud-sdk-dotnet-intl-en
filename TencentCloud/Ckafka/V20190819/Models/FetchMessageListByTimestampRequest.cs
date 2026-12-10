@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FetchMessageListByTimestampRequest : AbstractModel
+    public class FetchMessageListByTimestampRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ckafka cluster instance Id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Partition ID
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// Query start time, a timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Maximum number of query results. default: 20. value range: 1-20.
         /// </summary>
-        [JsonProperty("SinglePartitionRecordNumber")]
+        [Newtonsoft.Json.JsonProperty("SinglePartitionRecordNumber")]
         public long? SinglePartitionRecordNumber{ get; set; }
 
 

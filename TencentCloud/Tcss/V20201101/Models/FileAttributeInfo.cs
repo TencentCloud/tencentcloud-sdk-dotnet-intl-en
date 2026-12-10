@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileAttributeInfo : AbstractModel
+    public class FileAttributeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filename
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File type
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// File size in bytes
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// File path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// File creation time
         /// </summary>
-        [JsonProperty("FileCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FileCreateTime")]
         public string FileCreateTime{ get; set; }
 
         /// <summary>
         /// Time when the file is last tampered with
         /// </summary>
-        [JsonProperty("LatestTamperedFileMTime")]
+        [Newtonsoft.Json.JsonProperty("LatestTamperedFileMTime")]
         public string LatestTamperedFileMTime{ get; set; }
 
         /// <summary>
         /// Content of the new file
         /// </summary>
-        [JsonProperty("NewFile")]
+        [Newtonsoft.Json.JsonProperty("NewFile")]
         public string NewFile{ get; set; }
 
         /// <summary>
         /// Differences between old and new files
         /// </summary>
-        [JsonProperty("FileDiff")]
+        [Newtonsoft.Json.JsonProperty("FileDiff")]
         public string FileDiff{ get; set; }
 
 

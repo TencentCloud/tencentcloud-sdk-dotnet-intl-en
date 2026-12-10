@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfig : AbstractModel
+    public class InstanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance dimension
         /// </summary>
-        [JsonProperty("InstanceDimension")]
+        [Newtonsoft.Json.JsonProperty("InstanceDimension")]
         public string[] InstanceDimension{ get; set; }
 
         /// <summary>
         /// Instance value
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public Instance[] Instances{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAggregatorRequest : AbstractModel
+    public class UpdateAggregatorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Account group name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Account group description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Account group type.</p><p>Valid value:</p><ul><li>RD: global account group</li><li>CUSTOM: custom account group</li></ul>
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>Account group creator ID.</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Account group member list, up to 100 entries.</p>
         /// </summary>
-        [JsonProperty("AggregatorAccounts")]
+        [Newtonsoft.Json.JsonProperty("AggregatorAccounts")]
         public AggregatorAccount[] AggregatorAccounts{ get; set; }
 
 

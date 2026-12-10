@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiscountDetail : AbstractModel
+    public class DiscountDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <P>Billing duration.</p>.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <P>Time unit.<br>value is:</p><ul><li>m - month</li><li>d - day</li></ul>.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <P>Total price.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public float? TotalCost{ get; set; }
 
         /// <summary>
         /// <P>Discounted total price.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public float? RealTotalCost{ get; set; }
 
         /// <summary>
         /// <p>Discount.</p>.
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// <P>Specific discount details.</p>.
         /// </summary>
-        [JsonProperty("PolicyDetail")]
+        [Newtonsoft.Json.JsonProperty("PolicyDetail")]
         public PolicyDetail PolicyDetail{ get; set; }
 
 

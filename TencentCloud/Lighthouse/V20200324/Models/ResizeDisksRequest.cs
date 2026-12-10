@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResizeDisksRequest : AbstractModel
+    public class ResizeDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk ID list, which can be queried via the [DescribeDisks](https://www.tencentcloud.com/document/api/1207/66093?from_cn_redirect=1) API. The maximum length of the list is 15.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Size of the cloud disk after scale-out, in GB. The value range of the Premium Disk size is [10, 4000], and that of the Cloud SSD size is [20, 4000]. The cloud disk size after scale-out must be greater than the current disk size.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

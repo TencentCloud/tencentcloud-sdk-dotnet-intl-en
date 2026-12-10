@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackUpSchedulesRequest : AbstractModel
+    public class DescribeBackUpSchedulesRequest : TencentCloud.Common.AbstractModel
     {
         
 

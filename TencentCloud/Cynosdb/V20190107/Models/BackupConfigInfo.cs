@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupConfigInfo : AbstractModel
+    public class BackupConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>System automation time</p>
         /// </summary>
-        [JsonProperty("BackupCustomAutoTime")]
+        [Newtonsoft.Json.JsonProperty("BackupCustomAutoTime")]
         public bool? BackupCustomAutoTime{ get; set; }
 
         /// <summary>
         /// <p>Refers to the full backup start time, [0-24*3600], for example, 0:00, 1:00, 2:00 are 0, 3600, 7200 respectively</p>
         /// </summary>
-        [JsonProperty("BackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeBeg")]
         public ulong? BackupTimeBeg{ get; set; }
 
         /// <summary>
         /// <p>Indicates the full backup end time, [0-24*3600], for example, 0:00, 1:00, 2:00 are 0, 3600, 7200 respectively</p>
         /// </summary>
-        [JsonProperty("BackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeEnd")]
         public ulong? BackupTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>Currently this parameter cannot be modified and no need to specify. Backup frequency is an array of length 7, corresponding to the backup method from Sunday to Saturday, full-full backup, increment-incremental backup.</p>
         /// </summary>
-        [JsonProperty("BackupWeekDays")]
+        [Newtonsoft.Json.JsonProperty("BackupWeekDays")]
         public string[] BackupWeekDays{ get; set; }
 
         /// <summary>
         /// <p>Interval</p>
         /// </summary>
-        [JsonProperty("BackupIntervalTime")]
+        [Newtonsoft.Json.JsonProperty("BackupIntervalTime")]
         public long? BackupIntervalTime{ get; set; }
 
         /// <summary>
         /// <p>Indicates the backup retention period in seconds. Data will be cleaned up after this time. Seven days is represented as 3600*24*7=604800, with a maximum of 158112000.</p>
         /// </summary>
-        [JsonProperty("ReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("ReserveDuration")]
         public ulong? ReserveDuration{ get; set; }
 
         /// <summary>
         /// <p>Cross-region backup enabled<br>yes-enabled<br>no-disabled</p>
         /// </summary>
-        [JsonProperty("CrossRegionsEnable")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionsEnable")]
         public string CrossRegionsEnable{ get; set; }
 
         /// <summary>
         /// <p>Cross-regional backup region</p>
         /// </summary>
-        [JsonProperty("CrossRegions")]
+        [Newtonsoft.Json.JsonProperty("CrossRegions")]
         public string[] CrossRegions{ get; set; }
 
         /// <summary>
         /// <p>Cross-region backup retention period</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("CrossRegionSaveDays")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionSaveDays")]
         public long? CrossRegionSaveDays{ get; set; }
 
         /// <summary>
         /// <p>Automatic data backup trigger policy, periodically: automatic periodic backup, frequent: high frequency backup</p>
         /// </summary>
-        [JsonProperty("BackupTriggerStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupTriggerStrategy")]
         public string BackupTriggerStrategy{ get; set; }
 
         /// <summary>
         /// <p>Backup delivery relationship</p>
         /// </summary>
-        [JsonProperty("AutoCopyVaults")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyVaults")]
         public CreateBackupVaultItem[] AutoCopyVaults{ get; set; }
 
 

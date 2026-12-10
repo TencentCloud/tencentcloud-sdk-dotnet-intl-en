@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocRequest : AbstractModel
+    public class ModifyDocRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// Whether to reference a link.
         /// </summary>
-        [JsonProperty("IsRefer")]
+        [Newtonsoft.Json.JsonProperty("IsRefer")]
         public bool? IsRefer{ get; set; }
 
         /// <summary>
         /// Applicable scope of labels: 1: all; 2: by condition.
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public ulong? AttrRange{ get; set; }
 
         /// <summary>
         /// Login to user's root account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// Associated labels.
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabelRefer[] AttrLabels{ get; set; }
 
         /// <summary>
         /// Web page (or custom link) address.
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
         /// External reference link type: 0: system link 1: custom link.
         /// When the value is 1, the weburl field cannot be empty; otherwise, it will not take effect.
         /// </summary>
-        [JsonProperty("ReferUrlType")]
+        [Newtonsoft.Json.JsonProperty("ReferUrlType")]
         public ulong? ReferUrlType{ get; set; }
 
         /// <summary>
         /// Effective start time, unix timestamp.
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// Effective end time, unix timestamp. 0 indicates permanent validity.
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCdnDataRequest : AbstractModel
+    public class DescribeCdnDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// The specified start time will be rounded down based on the granularity parameter `Interval`. For example, if you set the start time to 2018-09-04 10:40:00 with 1-hour granularity, the time will be rounded down to 2018-09-04 10:00:00.
         /// The period between the start time and end time can be up to 90 days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// The specified end time will be rounded down based on the granularity parameter `Interval`. For example, if you set the end time to 2018-09-04 10:40:00 with 1-hour granularity, the time will be rounded down to 2018-09-04 10:00:00.
         /// The period between the start time and end time can be up to 90 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `5xx`: Returns the aggregate list of 5xx status codes and the data for status codes starting with 5 (in entries)
         /// Specifies the status code to query. The return will be empty if the status code has never been generated.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
@@ -69,14 +67,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Up to 30 domain names can be queried in one request.
         /// If this parameter is not specified, it means to query all domain names under the current account.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Specifies the project ID to be queried. [Check project ID in the console](https://console.cloud.tencent.com/project)
         /// Note that `Project` will be ignored if `Domains` is specified.
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public long? Project{ get; set; }
 
         /// <summary>
@@ -86,14 +84,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `hour`: Return data with 1-hour granularity. It’s available when the query period is within 31 days.
         /// `day`: Return data with 1-day granularity. It’s available when the query period is longer than 31 days.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
         /// Queries multiple domain names and returns aggregated data by default (false).
         /// Specifies as required to be true, returns detailed data for each Domain (statusCode, 2xx, 3xx, 4xx, 5xx metrics not currently supported).
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public bool? Detail{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// To view ISP codes, see [ISP Code Mappings](https://intl.cloud.tencent.com/document/product/228/6316?from_cn_redirect=1#.E5.8C.BA.E5.9F.9F-.2F-.E8.BF.90.E8.90.A5.E5.95.86.E6.98.A0.E5.B0.84.E8.A1.A8)
         /// Note that only one of `District`, `Isp` and `IpProtocol` can be specified.
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public long? Isp{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// To view codes of provinces or countries/regions, see [Province Code Mappings](https://intl.cloud.tencent.com/document/product/228/6316?from_cn_redirect=1#.E5.8C.BA.E5.9F.9F-.2F-.E8.BF.90.E8.90.A5.E5.95.86.E6.98.A0.E5.B0.84.E8.A1.A8).
         /// When `Area` is `mainland`, you can query by the province. Note that only one of `District`, `Isp` and `IpProtocol` can be specified.
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public long? District{ get; set; }
 
         /// <summary>
@@ -119,13 +117,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `http`: Query HTTP data
         /// `https`: Query HTTPS data
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Specifies the data source to be queried. It’s only open to beta users now. 
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
@@ -136,7 +134,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If `IpProtocol` is specified, `District` parameter can not be specified at the same time.
         /// Note: `ipv4` and `ipv6` are only available to beta users. 
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
@@ -144,7 +142,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `mainland`: Query CDN data in the Chinese mainland.
         /// `overseas`: Query CDN data outside the Chinese mainland.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -152,19 +150,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `server`: Query by the location of server (Tencent Cloud CDN nodes)
         /// `client`: Query by the location of the client (where the request devices are located)
         /// </summary>
-        [JsonProperty("AreaType")]
+        [Newtonsoft.Json.JsonProperty("AreaType")]
         public string AreaType{ get; set; }
 
         /// <summary>
         /// Specifies the product to query, either `cdn` (default) or `ecdn`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Specifies a time zone to query. The default time zone is UTC+08:00.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

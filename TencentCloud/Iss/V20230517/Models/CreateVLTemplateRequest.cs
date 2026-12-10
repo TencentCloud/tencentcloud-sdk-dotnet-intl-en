@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVLTemplateRequest : AbstractModel
+    public class CreateVLTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI model</p><p>Enumeration values:</p><ul><li>ivc-vl-1.0: View large model</li></ul>
         /// </summary>
-        [JsonProperty("AIModel")]
+        [Newtonsoft.Json.JsonProperty("AIModel")]
         public string AIModel{ get; set; }
 
         /// <summary>
         /// <p>Template name. Supports only Chinese, English, digits, _, and -, with a maximum length of 32 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Prompt content, maximum 2MB</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>Analysis mode</p><p>Enumeration values:</p><ul><li>image: image mode</li><li>video: video mode</li></ul>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>List of effective periods, up to 100 entries</p>
         /// </summary>
-        [JsonProperty("Times")]
+        [Newtonsoft.Json.JsonProperty("Times")]
         public EffectiveTime[] Times{ get; set; }
 
         /// <summary>
         /// <p>Template description. Maximum length: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>Image scenario configuration (required when AnalysisMode=image)</p>
         /// </summary>
-        [JsonProperty("ImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public ImageSceneInfo ImageConfig{ get; set; }
 
 

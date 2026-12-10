@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateInstanceRequest : AbstractModel
+    public class TerminateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>ID of the terminated node. This parameter is reserved and does not need to be configured.</p>
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// <p>The type can be ComputeResource, EMR, or a default value. The default value is EMR. When the type is EMR, InstanceId takes effect; when the type is ComputeResource, ComputeResourceId is used for identification.</p>
         /// </summary>
-        [JsonProperty("ResourceBaseType")]
+        [Newtonsoft.Json.JsonProperty("ResourceBaseType")]
         public string ResourceBaseType{ get; set; }
 
         /// <summary>
         /// <p>Computing resource ID.</p>
         /// </summary>
-        [JsonProperty("ComputeResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
         /// <summary>
         /// <p>Retain the TKE cluster associated with the computing resource.</p>
         /// </summary>
-        [JsonProperty("RetainTkeCluster")]
+        [Newtonsoft.Json.JsonProperty("RetainTkeCluster")]
         public bool? RetainTkeCluster{ get; set; }
 
 

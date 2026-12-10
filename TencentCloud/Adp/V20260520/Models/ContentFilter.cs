@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentFilter : AbstractModel
+    public class ContentFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Minimum image height (pixel). Images with a height less than this value will be filtered; &lt;=0 means not enabled</p>
         /// </summary>
-        [JsonProperty("ImageMinHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageMinHeight")]
         public long? ImageMinHeight{ get; set; }
 
         /// <summary>
         /// <p>Minimum image width (pixel). Images with a smaller width will be filtered; &lt;=0 means not enabled</p>
         /// </summary>
-        [JsonProperty("ImageMinWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageMinWidth")]
         public long? ImageMinWidth{ get; set; }
 
         /// <summary>
         /// <p>Image name filter rule (multiple regular expressions separated by semicolons &#39;;&#39;, for example &#39;icon;notice;warning;info.*&#39;)</p>
         /// </summary>
-        [JsonProperty("ImageNamePatterns")]
+        [Newtonsoft.Json.JsonProperty("ImageNamePatterns")]
         public string ImageNamePatterns{ get; set; }
 
 

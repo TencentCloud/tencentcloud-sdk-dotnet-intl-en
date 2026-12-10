@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClearCmqSubscriptionFilterTagsRequest : AbstractModel
+    public class ClearCmqSubscriptionFilterTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic name, which must be unique under the same account in a single region. The name is a string of no more than 64 characters, starting with a letter, and the remaining part may include letters, numbers, and hyphens (-).
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Subscription name, which must be unique under the same account and same topic in a single region. the name is a string of no more than 64 characters, beginning with a letter, and the remaining part may contain letters, numbers, and hyphens (-).
         /// </summary>
-        [JsonProperty("SubscriptionName")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionName")]
         public string SubscriptionName{ get; set; }
 
 

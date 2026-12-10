@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBAuditLogsRequest : AbstractModel
+    public class DescribeDBAuditLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Service product type. Currently, Cloud API only supports: dcdb, mariadb (cdb and cynosdb have been migrated to the central platform).</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>Start time, format yyyy-MM-dd HH:mm:ss.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time, format: yyyy-MM-dd HH:mm:ss.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Instance ID, required. In dcdb and mariadb scenarios, query audit logs by instance dimension.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Log type: Proxy log, DB database log, All.</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>Sorting field. Default: Timestamp.</p>
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// <p>Sorting method: ASC for ascending order, DESC for descending order. Default: DESC.</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>Offset. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Number of returned results. Default: 20. Maximum: 100.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>SQL start time (millisecond-level timestamp), used when performing a join query by QueryId.</p>
         /// </summary>
-        [JsonProperty("SqlStartTime")]
+        [Newtonsoft.Json.JsonProperty("SqlStartTime")]
         public long? SqlStartTime{ get; set; }
 
         /// <summary>
         /// <p>A collection of query filter criteria for audit logs.</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AuditLogQueryFilter Filter{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID. Query audit logs for the dcdb product at the cluster level</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

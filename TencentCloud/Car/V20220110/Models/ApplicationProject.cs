@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationProject : AbstractModel
+    public class ApplicationProject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Project ID.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Project name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Project description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Concurrency type required for project operation.<br>S1: Small-scale cloud application rendering concurrency<br>M1: Medium cloud application rendering concurrency<br>L1: Large cloud application rendering concurrency<br>L2: Large cloud application rendering concurrency<br>XL2: Ultra-large cloud application rendering concurrency<br>MM1_HD: Performance Cloud ARM concurrency - high-definition<br>MM1_FHD: Performance Cloud ARM concurrency - ultra-high-definition</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Cloud Application ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>Pre-launch</p>
         /// </summary>
-        [JsonProperty("IsPreload")]
+        [Newtonsoft.Json.JsonProperty("IsPreload")]
         public bool? IsPreload{ get; set; }
 
         /// <summary>
         /// <p>Configured concurrency</p>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public long? Amount{ get; set; }
 
         /// <summary>
         /// <p>Number of concurrencies in use</p>
         /// </summary>
-        [JsonProperty("Using")]
+        [Newtonsoft.Json.JsonProperty("Using")]
         public long? Using{ get; set; }
 
         /// <summary>
         /// <p>Application status: NoConcurrent - no concurrency package configured, Online - launched, other statuses are cloud application status: applicationCreating - creating, applicationCreateFail - creation failed, applicationDeleting - deleting, applicationNoConfigured - startup parameter not configured</p>
         /// </summary>
-        [JsonProperty("ApplicationStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationStatus")]
         public string ApplicationStatus{ get; set; }
 
         /// <summary>
         /// <p>Application startup parameter</p>
         /// </summary>
-        [JsonProperty("ApplicationParams")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParams")]
         public string ApplicationParams{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Application name</p>
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// <p>Resolution, format as "width x height", for example 1920x1080</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>Project type.<br>SHARED: Shared by all applications<br>EXCLUSIVE (default value): Dedicated for one application</p>
         /// </summary>
-        [JsonProperty("ProjectType")]
+        [Newtonsoft.Json.JsonProperty("ProjectType")]
         public string ProjectType{ get; set; }
 
         /// <summary>
         /// <p>Purpose.<br>EXPERIENCE: Experience</p>
         /// </summary>
-        [JsonProperty("Purpose")]
+        [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
         /// <summary>
         /// <p>Application distribution area (Standard zone: ap-chinese-mainland: Chinese mainland, na-north-america: North America, eu-frankfurt: Frankfurt, ap-mumbai: Mumbai, ap-tokyo: Tokyo, ap-seoul: Seoul, ap-singapore: Singapore, ap-bangkok: Bangkok, ap-hongkong: Hong Kong (China). Fusion region: me-middle-east-fusion: Middle East, na-north-america-fusion: North America, sa-south-america-fusion: South America, ap-tokyo-fusion: Tokyo, ap-seoul-fusion: Seoul, eu-frankfurt-fusion: Frankfurt, ap-singapore-fusion: Singapore, ap-hongkong-fusion: Hong Kong (China))</p>
         /// </summary>
-        [JsonProperty("ApplicationRegions")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRegions")]
         public string[] ApplicationRegions{ get; set; }
 
         /// <summary>
         /// <p>Concurrent region (Standard zone: ap-chinese-mainland: Chinese mainland, na-north-america: North America, eu-frankfurt: Frankfurt, ap-mumbai: Mumbai, ap-tokyo: Tokyo, ap-seoul: Seoul, ap-singapore: Singapore, ap-bangkok: Bangkok, ap-hongkong: Hong Kong (China), Fusion region: me-middle-east-fusion: Middle East, na-north-america-fusion: North America, sa-south-america-fusion: South America, ap-tokyo-fusion: Tokyo, ap-seoul-fusion: Seoul, eu-frankfurt-fusion: Frankfurt, ap-singapore-fusion: Singapore, ap-hongkong-fusion: Hong Kong (China))</p>
         /// </summary>
-        [JsonProperty("ConcurrentRegions")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentRegions")]
         public string[] ConcurrentRegions{ get; set; }
 
         /// <summary>
         /// <p>Project category.<br>DESKTOP: On PC, default value<br>MOBILE: Mobile terminal</p>
         /// </summary>
-        [JsonProperty("ProjectCategory")]
+        [Newtonsoft.Json.JsonProperty("ProjectCategory")]
         public string ProjectCategory{ get; set; }
 
 

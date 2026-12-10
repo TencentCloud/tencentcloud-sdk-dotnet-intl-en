@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibrariesRequest : AbstractModel
+    public class DescribeLibrariesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies one or more media library ids for querying, with a maximum of 100 per request.
         /// </summary>
-        [JsonProperty("LibraryIds")]
+        [Newtonsoft.Json.JsonProperty("LibraryIds")]
         public string[] LibraryIds{ get; set; }
 
         /// <summary>
         /// Page number, int, used in conjunction with PageSize. default value is 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page, integer, used in conjunction with PageNumber. default value is 20. maximum value is 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InviteOrganizationMemberRequest : AbstractModel
+    public class InviteOrganizationMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UIN of an invited account.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Member name, which contains up to 25 characters, including English letters, digits, and symbols `+@&._[]-:,`.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Relationship policy. Valid value: `Financial`.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// List of member financial permission ids. valid values: 1: view bills. 2: view balance. 3: transfer funds (contact your business manager to enable internal fund transfer permission if required). 4: consolidate bills. 5: issue invoice. 6: inherit discounts. 7: pay on behalf. 8: analyze costs. 9: manage budget. 10: set credit limit (contact your business manager to enable internal credit limit setting privilege if required). 1 and 2 are required by default.
         /// </summary>
-        [JsonProperty("PermissionIds")]
+        [Newtonsoft.Json.JsonProperty("PermissionIds")]
         public ulong?[] PermissionIds{ get; set; }
 
         /// <summary>
         /// Node ID of the member's department, which can be obtained through [DescribeOrganizationNodes](https://intl.cloud.tencent.com/document/product/850/82926?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether to allow a member to exit. Valid values: Allow, Denied.
         /// </summary>
-        [JsonProperty("IsAllowQuit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowQuit")]
         public string IsAllowQuit{ get; set; }
 
         /// <summary>
         /// Payer UIN, which is required when pay-on-behalf mode is used.
         /// </summary>
-        [JsonProperty("PayUin")]
+        [Newtonsoft.Json.JsonProperty("PayUin")]
         public string PayUin{ get; set; }
 
         /// <summary>
         /// Name of a mutual trust real-name entity.
         /// </summary>
-        [JsonProperty("RelationAuthName")]
+        [Newtonsoft.Json.JsonProperty("RelationAuthName")]
         public string RelationAuthName{ get; set; }
 
         /// <summary>
         /// List of proof files of a mutual trust entity.
         /// </summary>
-        [JsonProperty("AuthFile")]
+        [Newtonsoft.Json.JsonProperty("AuthFile")]
         public AuthRelationFile[] AuthFile{ get; set; }
 
         /// <summary>
         /// Member tag list, with a maximum of 10.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

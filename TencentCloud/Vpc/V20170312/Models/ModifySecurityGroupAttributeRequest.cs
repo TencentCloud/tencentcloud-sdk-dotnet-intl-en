@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityGroupAttributeRequest : AbstractModel
+    public class ModifySecurityGroupAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The security group instance ID, such as `sg-33ocnj9n`. This can be obtained through DescribeSecurityGroups.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Security group can be named freely, but cannot exceed 60 characters.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The remarks for the security group. The maximum length is 100 characters.
         /// </summary>
-        [JsonProperty("GroupDescription")]
+        [Newtonsoft.Json.JsonProperty("GroupDescription")]
         public string GroupDescription{ get; set; }
 
 

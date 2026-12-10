@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApiKeyRequest : AbstractModel
+    public class UpdateApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the key to be changed.
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// Key to be updated, which is required when a custom key is updated. It can contain 10-50 letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("AccessKeySecret")]
+        [Newtonsoft.Json.JsonProperty("AccessKeySecret")]
         public string AccessKeySecret{ get; set; }
 
 

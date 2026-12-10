@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgRecord : AbstractModel
+    public class MsgRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Answer.
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Category ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Intent.
         /// </summary>
-        [JsonProperty("Intent")]
+        [Newtonsoft.Json.JsonProperty("Intent")]
         public string Intent{ get; set; }
 
         /// <summary>
         /// Intent category
         /// </summary>
-        [JsonProperty("IntentCategory")]
+        [Newtonsoft.Json.JsonProperty("IntentCategory")]
         public string IntentCategory{ get; set; }
 
         /// <summary>
         /// Whether it is intelligent categorization
         /// </summary>
-        [JsonProperty("IsSmart")]
+        [Newtonsoft.Json.JsonProperty("IsSmart")]
         public bool? IsSmart{ get; set; }
 
         /// <summary>
         /// Issue
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Record ID
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// method. Enumerates ReplyMethod: 0=not specified, 1=direct reply by large model, 2=conservative reply, 3=refuse to answer, 4=sensitive reply, 5=Q&A pair prioritized reply, 6=welcome message, 7=concurrency limit exceeded, 8=global intervention knowledge, 9=task flow process reply, 10=task flow answer, 11=search engine, 12=knowledge polish, 13=image understanding, 14=real-time document, 15=clarification confirmation, 16=workflow reply, 17=workflow completion, 18=Intelligent Agent reply, 19=multiple intents, 20=interruption, 21=Intelligent Agent plan preview, 22=Intelligent Agent plan result, 23=Intelligent Agent structured output.
         /// </summary>
-        [JsonProperty("ReplyMethod")]
+        [Newtonsoft.Json.JsonProperty("ReplyMethod")]
         public long? ReplyMethod{ get; set; }
 
         /// <summary>
         /// Returned result
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public MsgRecordResult Result{ get; set; }
 
         /// <summary>
         /// Score
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// Session ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Source.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public MsgRecordSource Source{ get; set; }
 
         /// <summary>
         /// trace_id
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
 

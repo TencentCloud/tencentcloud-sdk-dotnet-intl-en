@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportRecord : AbstractModel
+    public class ImportRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status value. 0 - Initializing, 1 - Running, 2 - Operation successful, 3 - Operation failure.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Status value. Task exception when the value is negative.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// Execution time, unit: seconds.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backend task ID
         /// </summary>
-        [JsonProperty("WorkId")]
+        [Newtonsoft.Json.JsonProperty("WorkId")]
         public string WorkId{ get; set; }
 
         /// <summary>
         /// Name of the file to be imported
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Execution progress, measurement unit: percentage.
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public long? Process{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// File size, unit: byte.
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// Task execution information
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// Name of the table to be imported
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Async task request ID
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public string AsyncRequestId{ get; set; }
 
 

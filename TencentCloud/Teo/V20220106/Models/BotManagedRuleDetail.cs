@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotManagedRuleDetail : AbstractModel
+    public class BotManagedRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the rule
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Rule type
         /// </summary>
-        [JsonProperty("RuleTypeName")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeName")]
         public string RuleTypeName{ get; set; }
 
         /// <summary>
         /// Whether the rule is enabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

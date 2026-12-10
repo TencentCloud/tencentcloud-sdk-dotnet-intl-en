@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLiveChannelAlertsRequest : AbstractModel
+    public class DescribeStreamLiveChannelAlertsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindApiInfo : AbstractModel
+    public class BindApiInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique API ID.
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// Unique ID of the service
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// API name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// Service name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Bound At
         /// </summary>
-        [JsonProperty("BindTime")]
+        [Newtonsoft.Json.JsonProperty("BindTime")]
         public string BindTime{ get; set; }
 
 

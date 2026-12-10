@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTKEEdgeScriptRequest : AbstractModel
+    public class DescribeTKEEdgeScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Network Card Name, specifies the network card used by the kubelet on edge nodes to register with the apiserver.
         /// </summary>
-        [JsonProperty("Interface")]
+        [Newtonsoft.Json.JsonProperty("Interface")]
         public string Interface{ get; set; }
 
         /// <summary>
         /// Name of the name
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Node configuration in JSON format 
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// A legacy version of edgectl script can be downloaded. The latest version is downloaded by default. The version information can be checked in the script.
         /// </summary>
-        [JsonProperty("ScriptVersion")]
+        [Newtonsoft.Json.JsonProperty("ScriptVersion")]
         public string ScriptVersion{ get; set; }
 
 

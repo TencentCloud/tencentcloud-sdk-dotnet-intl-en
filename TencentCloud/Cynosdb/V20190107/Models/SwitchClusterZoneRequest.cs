@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchClusterZoneRequest : AbstractModel
+    public class SwitchClusterZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster Id.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Current availability zone</p>
         /// </summary>
-        [JsonProperty("OldZone")]
+        [Newtonsoft.Json.JsonProperty("OldZone")]
         public string OldZone{ get; set; }
 
         /// <summary>
         /// <p>Availability zone to switch to</p>
         /// </summary>
-        [JsonProperty("NewZone")]
+        [Newtonsoft.Json.JsonProperty("NewZone")]
         public string NewZone{ get; set; }
 
         /// <summary>
         /// <p>Execute during the maintenance period - yes, immediate execution - no</p>
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
 

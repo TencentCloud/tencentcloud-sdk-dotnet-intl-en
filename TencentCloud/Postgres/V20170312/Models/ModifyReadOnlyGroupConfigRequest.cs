@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReadOnlyGroupConfigRequest : AbstractModel
+    public class ModifyReadOnlyGroupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Read-Only group ID.
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// Read-Only group name. only supports chinese, english, digits, "_", or "-" with length less than 60.
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// Whether to remove a read-only replica from an RO group if the delay between the read-only replica and the primary instance exceeds the threshold. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("ReplayLagEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLagEliminate")]
         public ulong? ReplayLagEliminate{ get; set; }
 
         /// <summary>
         /// Whether to remove a read-only replica from an RO group if the sync log size difference between the read-only replica and the primary instance exceeds the threshold. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("ReplayLatencyEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLatencyEliminate")]
         public ulong? ReplayLatencyEliminate{ get; set; }
 
         /// <summary>
         /// Delay log size threshold in MB. specifies a positive integer when enabling the delay log size configuration.
         /// </summary>
-        [JsonProperty("MaxReplayLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLatency")]
         public ulong? MaxReplayLatency{ get; set; }
 
         /// <summary>
         /// Delay time size threshold, unit: s. when enabling the delay time configuration, manually input a positive integer.
         /// </summary>
-        [JsonProperty("MaxReplayLag")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLag")]
         public ulong? MaxReplayLag{ get; set; }
 
         /// <summary>
         /// Whether to enable automatic load balancing. Valid values: `0` (disable), `1` (enable).
         /// </summary>
-        [JsonProperty("Rebalance")]
+        [Newtonsoft.Json.JsonProperty("Rebalance")]
         public ulong? Rebalance{ get; set; }
 
         /// <summary>
         /// Specifies the minimum number of instances to retain with delay removal. value range [0,100].
         /// </summary>
-        [JsonProperty("MinDelayEliminateReserve")]
+        [Newtonsoft.Json.JsonProperty("MinDelayEliminateReserve")]
         public ulong? MinDelayEliminateReserve{ get; set; }
 
 

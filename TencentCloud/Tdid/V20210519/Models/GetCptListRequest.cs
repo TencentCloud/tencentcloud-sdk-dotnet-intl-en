@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCptListRequest : AbstractModel
+    public class GetCptListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The start.
         /// </summary>
-        [JsonProperty("DisplayStart")]
+        [Newtonsoft.Json.JsonProperty("DisplayStart")]
         public ulong? DisplayStart{ get; set; }
 
         /// <summary>
         /// The maximum number of records to return.
         /// </summary>
-        [JsonProperty("DisplayLength")]
+        [Newtonsoft.Json.JsonProperty("DisplayLength")]
         public ulong? DisplayLength{ get; set; }
 
         /// <summary>
         /// The type. `0`: All CPTs; `1`: System CPTs; `2`: Authorization CPTs; `3`: General CPTs
         /// </summary>
-        [JsonProperty("CptType")]
+        [Newtonsoft.Json.JsonProperty("CptType")]
         public ulong? CptType{ get; set; }
 
 

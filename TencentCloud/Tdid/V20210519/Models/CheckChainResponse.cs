@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckChainResponse : AbstractModel
+    public class CheckChainResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether you are the owner of the consortium. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public long? RoleType{ get; set; }
 
         /// <summary>
         /// The chain ID.
         /// </summary>
-        [JsonProperty("ChainId")]
+        [Newtonsoft.Json.JsonProperty("ChainId")]
         public string ChainId{ get; set; }
 
         /// <summary>
         /// The application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

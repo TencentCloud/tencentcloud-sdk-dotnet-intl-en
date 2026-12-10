@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEDRManualScanRequest : AbstractModel
+    public class CreateEDRManualScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Asset selection method: all - all assets/tag - select by tag (hosts only)/direct - direct selection</p>
         /// </summary>
-        [JsonProperty("AssetSelectionType")]
+        [Newtonsoft.Json.JsonProperty("AssetSelectionType")]
         public string AssetSelectionType{ get; set; }
 
         /// <summary>
         /// <p>Detection mode: full - full-disk detection / quick - rapid detection / include - detect specified paths only / exclude - exclude specified paths</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Directly selected host list (used when AssetSelectionType=direct or all)</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Host list for removal (used when AssetSelectionType=all)</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Tag ID corresponding to the host</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public ulong?[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>Cluster list for direct selection</p>
         /// </summary>
-        [JsonProperty("ClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDsWithAppId")]
         public ClusterWithAppIdItem[] ClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Cluster list for removal (used when AssetSelectionType=all)</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDsWithAppId")]
         public ClusterWithAppIdItem[] ExcludeClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Selected path list (required when ScanType is include or exclude, up to 100 entries)</p>
         /// </summary>
-        [JsonProperty("CustomPaths")]
+        [Newtonsoft.Json.JsonProperty("CustomPaths")]
         public string[] CustomPaths{ get; set; }
 
         /// <summary>
         /// <p>Timeout period in seconds, upper limit 7200</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Whether deep detection is enabled: 0-No/1-Yes</p>
         /// </summary>
-        [JsonProperty("EnableMemShellScan")]
+        [Newtonsoft.Json.JsonProperty("EnableMemShellScan")]
         public long? EnableMemShellScan{ get; set; }
 
 

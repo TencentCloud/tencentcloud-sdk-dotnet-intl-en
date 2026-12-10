@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDspmInfo : AbstractModel
+    public class UserDspmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APPID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Account nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Number of database assets under the account
         /// </summary>
-        [JsonProperty("AssetNum")]
+        [Newtonsoft.Json.JsonProperty("AssetNum")]
         public long? AssetNum{ get; set; }
 
         /// <summary>
         /// Number of security analysis database assets enabled under the account
         /// </summary>
-        [JsonProperty("UsedAssetNum")]
+        [Newtonsoft.Json.JsonProperty("UsedAssetNum")]
         public long? UsedAssetNum{ get; set; }
 
         /// <summary>
         /// Whether it is shared. 1: shared; 2: not shared
         /// </summary>
-        [JsonProperty("IsShared")]
+        [Newtonsoft.Json.JsonProperty("IsShared")]
         public long? IsShared{ get; set; }
 
         /// <summary>
         /// Whether to purchase separately. 1: separate purchase; 2: not purchased separately
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// Quota source account
         /// </summary>
-        [JsonProperty("ShareFromAppID")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public long? ShareFromAppID{ get; set; }
 
         /// <summary>
         /// Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// Whether the account is isolated
         /// </summary>
-        [JsonProperty("IsIsolating")]
+        [Newtonsoft.Json.JsonProperty("IsIsolating")]
         public bool? IsIsolating{ get; set; }
 
         /// <summary>
         /// Whether data clearing is underway
         /// </summary>
-        [JsonProperty("IsDataCleaning")]
+        [Newtonsoft.Json.JsonProperty("IsDataCleaning")]
         public bool? IsDataCleaning{ get; set; }
 
 

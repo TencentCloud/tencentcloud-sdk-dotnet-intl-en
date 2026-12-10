@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAggregateConfigRuleRequest : AbstractModel
+    public class DescribeAggregateConfigRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Account group
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
 

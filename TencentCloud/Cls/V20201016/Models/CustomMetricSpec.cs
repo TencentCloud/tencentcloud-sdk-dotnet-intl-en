@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomMetricSpec : AbstractModel
+    public class CustomMetricSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Port. Value range: [1,65535].
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Metric address. Verification format: ^/[a-zA-Z0-9-_./]*$.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -namespace must be unique
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Namespaces")]
+        [Newtonsoft.Json.JsonProperty("Namespaces")]
         public string[] Namespaces{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PodLabel")]
+        [Newtonsoft.Json.JsonProperty("PodLabel")]
         public Label[] PodLabel{ get; set; }
 
 

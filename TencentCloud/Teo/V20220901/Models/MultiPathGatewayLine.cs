@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayLine : AbstractModel
+    public class MultiPathGatewayLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> line-1: EdgeOne Layer 4 proxy line. Supports modifying instances and rules. Deletion is not supported;</li>
         /// <li> line-2 and above: EdgeOne Layer 4 proxy lines or custom lines, supports modifying and deletion of instances and rules.</li>
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
@@ -39,25 +37,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>proxy: EdgeOne Layer 4 proxy route. Supports editing and modifying instances and rules. Deletion is not supported;</li>
         /// <li>custom: Custom lines, support editing and deletion.</li>
         /// </summary>
-        [JsonProperty("LineType")]
+        [Newtonsoft.Json.JsonProperty("LineType")]
         public string LineType{ get; set; }
 
         /// <summary>
         /// Line address in the format of host:port.
         /// </summary>
-        [JsonProperty("LineAddress")]
+        [Newtonsoft.Json.JsonProperty("LineAddress")]
         public string LineAddress{ get; set; }
 
         /// <summary>
         /// Layer 4 proxy instance ID, returned when the line type `LineType` is `proxy` (EdgeOne Layer 4 proxy).
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Forwarding rule ID, returned when the line type `LineType` is `proxy` (EdgeOne Layer 4 proxy).
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

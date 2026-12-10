@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubscribeRequest : AbstractModel
+    public class CreateSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscription database type. Currently, cynosdbmysql, mariadb, mongodb, mysql, percona, tdpg, and tdsqlpercona are supported.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Payment method. Valid values: 0 (yearly/monthly subscription); 1 (pay-as-you-go).
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public long? PayType{ get; set; }
 
         /// <summary>
         /// Purchase duration. This field needs to be filled in when the payType is yearly/monthly subscription. The unit is month. Value range: 1-120. Default value: 1.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Whether to renew automatically. This field needs to be filled in when the payType is yearly/monthly subscription. Valid values: 0 (auto-renewal disabled); 1 (auto-renewal enabled). Automatic renewal is not performed by default. This flag is invalid for pay-as-you-go.
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// Quantity. Default value: 1. Maximum value: 10.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Instance resource tags
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Custom task name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// For the data subscription version, Kafka and KafkaPro (Professional Edition) are currently supported; if left blank, it defaults to KafkaPro.
         /// </summary>
-        [JsonProperty("SubscribeVersion")]
+        [Newtonsoft.Json.JsonProperty("SubscribeVersion")]
         public string SubscribeVersion{ get; set; }
 
         /// <summary>
         /// For subscription instance specifications, only 'small', 'medium', and 'large' are currently supported.
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
 

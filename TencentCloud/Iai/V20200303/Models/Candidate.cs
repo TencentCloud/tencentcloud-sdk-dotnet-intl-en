@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Candidate : AbstractModel
+    public class Candidate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Person ID.
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// -Valid only in the API response of SearchFaces/SearchFacesReturnsByGroup.
         /// -Person search class interfaces use the fusion feature method for retrieval. This field is meaningless.
         /// </summary>
-        [JsonProperty("FaceId")]
+        [Newtonsoft.Json.JsonProperty("FaceId")]
         public string FaceId{ get; set; }
 
         /// <summary>
@@ -45,25 +43,25 @@ namespace TencentCloud.Iai.V20200303.Models
         /// -With a face base library of 300,000, a false acceptance rate of 1% corresponds to a score of 85, and a false acceptance rate of 0.1% corresponds to a score of 95.
         /// -Generally, a score of around 80 applies to most scenarios. It is advisable not to exceed 90. You can choose a suitable score according to the actual situation.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// Person name.
         /// </summary>
-        [JsonProperty("PersonName")]
+        [Newtonsoft.Json.JsonProperty("PersonName")]
         public string PersonName{ get; set; }
 
         /// <summary>
         /// Gender of personnel.
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// List of person libraries containing this person and the content of the description field.
         /// </summary>
-        [JsonProperty("PersonGroupInfos")]
+        [Newtonsoft.Json.JsonProperty("PersonGroupInfos")]
         public PersonGroupInfo[] PersonGroupInfos{ get; set; }
 
 

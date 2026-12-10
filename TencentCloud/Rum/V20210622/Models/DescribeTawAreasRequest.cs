@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTawAreasRequest : AbstractModel
+    public class DescribeTawAreasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("AreaIds")]
+        [Newtonsoft.Json.JsonProperty("AreaIds")]
         public long?[] AreaIds{ get; set; }
 
         /// <summary>
         /// Region key
         /// </summary>
-        [JsonProperty("AreaKeys")]
+        [Newtonsoft.Json.JsonProperty("AreaKeys")]
         public string[] AreaKeys{ get; set; }
 
         /// <summary>
         /// Pagination limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Region status (1: valid; 2: invalid)
         /// </summary>
-        [JsonProperty("AreaStatuses")]
+        [Newtonsoft.Json.JsonProperty("AreaStatuses")]
         public long?[] AreaStatuses{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

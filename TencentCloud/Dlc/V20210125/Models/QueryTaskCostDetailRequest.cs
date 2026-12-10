@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryTaskCostDetailRequest : AbstractModel
+    public class QueryTaskCostDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,37 +29,37 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// task-sql-keyword - String - (fuzzy filtering of the keywords of SQL statements); the example of the value is DROP TABLE.
         /// task-operator- string (filtering sub-UIN)
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Start time, and the format is yyyy-mm-dd HH:MM:SS. It is the current moment 45 days ago by default.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time, and the format is yyyy-mm-dd HH:MM:SS. The time span is longer than 0 day but shorter than or equal to 30 days. Data within the recent 45 days can be queried. It is the current moment by default.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Data engine name, used for selecting
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Identifier on the next page
         /// </summary>
-        [JsonProperty("SearchAfter")]
+        [Newtonsoft.Json.JsonProperty("SearchAfter")]
         public string SearchAfter{ get; set; }
 
         /// <summary>
         /// Size of each page
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

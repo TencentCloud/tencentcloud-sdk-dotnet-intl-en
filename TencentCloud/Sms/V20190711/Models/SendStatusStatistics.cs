@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendStatusStatistics : AbstractModel
+    public class SendStatusStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billable SMS message quantity; for example, in 100 successfully submitted SMS messages, if 20 are long messages (over 80 characters) and split into two messages each, then the billable quantity will be 80 * 1 + 20 * 2 = 120.
         /// </summary>
-        [JsonProperty("FeeCount")]
+        [Newtonsoft.Json.JsonProperty("FeeCount")]
         public ulong? FeeCount{ get; set; }
 
         /// <summary>
         /// Submitted SMS messages.
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// Successfully submitted SMS messages.
         /// </summary>
-        [JsonProperty("RequestSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("RequestSuccessCount")]
         public ulong? RequestSuccessCount{ get; set; }
 
 

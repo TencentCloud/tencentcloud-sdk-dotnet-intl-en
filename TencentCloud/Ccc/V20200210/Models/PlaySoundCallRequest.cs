@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlaySoundCallRequest : AbstractModel
+    public class PlaySoundCallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// App ID (required). you can view it at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Session ID.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Audio file ID. please refer to the management console - telephone customer service - audio file management.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public long? FileId{ get; set; }
 
         /// <summary>
         /// Number of playbacks. default 1.
         /// </summary>
-        [JsonProperty("PlayTimes")]
+        [Newtonsoft.Json.JsonProperty("PlayTimes")]
         public long? PlayTimes{ get; set; }
 
 

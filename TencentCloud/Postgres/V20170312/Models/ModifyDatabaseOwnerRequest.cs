@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseOwnerRequest : AbstractModel
+    public class ModifyDatabaseOwnerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Database name. obtain through the api [DescribeDatabases](https://www.tencentcloud.com/document/product/409/37118).
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// New owner of the database. obtain through the api [DescribeAccounts](https://www.tencentcloud.com/document/product/409/18109).
         /// </summary>
-        [JsonProperty("DatabaseOwner")]
+        [Newtonsoft.Json.JsonProperty("DatabaseOwner")]
         public string DatabaseOwner{ get; set; }
 
 

@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocResponse : AbstractModel
+    public class DescribeDocResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// File name.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File type.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// COS path.
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Document status : 1: not generated; 2: generating; 3: generation successful; 4: generation failed; 5: deleting; 6: deleted successfully; 7: under review; 8: review failed; 9: review successful; 10: pending release; 11: releasing; 12: released; 13: learning; 14: learning failed; 15: updating; 16: update failed; 17: parsing; 18: parsing failed; 19: import failed; 20: expired; 21: excessive invalid; 22: excessive invalid recovered.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Document status description.
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Reason for generation failure.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Whether to refer in the answer.
         /// </summary>
-        [JsonProperty("IsRefer")]
+        [Newtonsoft.Json.JsonProperty("IsRefer")]
         public bool? IsRefer{ get; set; }
 
         /// <summary>
         /// Number of Q&A pairs.
         /// </summary>
-        [JsonProperty("QaNum")]
+        [Newtonsoft.Json.JsonProperty("QaNum")]
         public long? QaNum{ get; set; }
 
         /// <summary>
         /// Whether to delete.
         /// </summary>
-        [JsonProperty("IsDeleted")]
+        [Newtonsoft.Json.JsonProperty("IsDeleted")]
         public bool? IsDeleted{ get; set; }
 
         /// <summary>
         /// Document source.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// Document source description.
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// Whether regeneration is allowed.
         /// </summary>
-        [JsonProperty("IsAllowRestart")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRestart")]
         public bool? IsAllowRestart{ get; set; }
 
         /// <summary>
         /// Whether Q&A has been deleted.
         /// </summary>
-        [JsonProperty("IsDeletedQa")]
+        [Newtonsoft.Json.JsonProperty("IsDeletedQa")]
         public bool? IsDeletedQa{ get; set; }
 
         /// <summary>
         /// Whether Q&A is being generated.
         /// </summary>
-        [JsonProperty("IsCreatingQa")]
+        [Newtonsoft.Json.JsonProperty("IsCreatingQa")]
         public bool? IsCreatingQa{ get; set; }
 
         /// <summary>
         /// Whether deletion is allowed.
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
         /// <summary>
         /// Whether to allow operation reference switch.
         /// </summary>
-        [JsonProperty("IsAllowRefer")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRefer")]
         public bool? IsAllowRefer{ get; set; }
 
         /// <summary>
         /// Whether Q&A has been generated.
         /// </summary>
-        [JsonProperty("IsCreatedQa")]
+        [Newtonsoft.Json.JsonProperty("IsCreatedQa")]
         public bool? IsCreatedQa{ get; set; }
 
         /// <summary>
         /// Document character count.
         /// </summary>
-        [JsonProperty("DocCharSize")]
+        [Newtonsoft.Json.JsonProperty("DocCharSize")]
         public string DocCharSize{ get; set; }
 
         /// <summary>
         /// Whether editing is allowed.
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
         /// Applicable scope of labels 1: all, 2: by condition range.
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public long? AttrRange{ get; set; }
 
         /// <summary>
         /// Label.
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabel[] AttrLabels{ get; set; }
 
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

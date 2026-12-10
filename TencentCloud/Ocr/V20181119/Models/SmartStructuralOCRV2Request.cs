@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartStructuralOCRV2Request : AbstractModel
+    public class SmartStructuralOCRV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// We recommend that you store the image in Tencent Cloud for higher download speed and stability.
         /// The download speed and stability of non-Tencent Cloud URLs may be low.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
         /// Either `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageUrl` is used.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// Whether to enable PDF recognition. Default value: `false`. If you enable this feature, both images and PDF files can be recognized.
         /// </summary>
-        [JsonProperty("IsPdf")]
+        [Newtonsoft.Json.JsonProperty("IsPdf")]
         public bool? IsPdf{ get; set; }
 
         /// <summary>
         /// The number of the PDF page that needs to be recognized. Only one single PDF page can be recognized. This parameter is valid if the uploaded file is a PDF and the value of `IsPdf` is `true`. Default value: `1`.
         /// </summary>
-        [JsonProperty("PdfPageNumber")]
+        [Newtonsoft.Json.JsonProperty("PdfPageNumber")]
         public ulong? PdfPageNumber{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// For example, if you want to return only the recognition result of the "Name" and "Gender" fields, set this parameter as follows:
         /// ItemNames=["Name","Gender"]
         /// </summary>
-        [JsonProperty("ItemNames")]
+        [Newtonsoft.Json.JsonProperty("ItemNames")]
         public string[] ItemNames{ get; set; }
 
         /// <summary>
         /// Whether to enable recognition of all fields.
         /// </summary>
-        [JsonProperty("ReturnFullText")]
+        [Newtonsoft.Json.JsonProperty("ReturnFullText")]
         public bool? ReturnFullText{ get; set; }
 
 

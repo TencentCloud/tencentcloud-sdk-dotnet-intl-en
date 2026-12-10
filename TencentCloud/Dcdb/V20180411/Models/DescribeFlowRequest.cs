@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowRequest : AbstractModel
+    public class DescribeFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID returned by an async request API.
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
 

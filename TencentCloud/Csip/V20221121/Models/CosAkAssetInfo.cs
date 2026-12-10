@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAkAssetInfo : AbstractModel
+    public class CosAkAssetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// ak id
         /// </summary>
-        [JsonProperty("AkId")]
+        [Newtonsoft.Json.JsonProperty("AkId")]
         public string AkId{ get; set; }
 
         /// <summary>
         /// ak name
         /// </summary>
-        [JsonProperty("AkName")]
+        [Newtonsoft.Json.JsonProperty("AkName")]
         public string AkName{ get; set; }
 
         /// <summary>
         /// ak remark
         /// </summary>
-        [JsonProperty("AkRemark")]
+        [Newtonsoft.Json.JsonProperty("AkRemark")]
         public string AkRemark{ get; set; }
 
         /// <summary>
         /// uin associated with the ak
         /// </summary>
-        [JsonProperty("AkOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("AkOwnerUin")]
         public string AkOwnerUin{ get; set; }
 
         /// <summary>
         /// ak type. 1: primary. 2: sub
         /// </summary>
-        [JsonProperty("AkOwnerType")]
+        [Newtonsoft.Json.JsonProperty("AkOwnerType")]
         public long? AkOwnerType{ get; set; }
 
         /// <summary>
         /// ak account name
         /// </summary>
-        [JsonProperty("AkOwnerName")]
+        [Newtonsoft.Json.JsonProperty("AkOwnerName")]
         public string AkOwnerName{ get; set; }
 
         /// <summary>
         /// ak main account name
         /// </summary>
-        [JsonProperty("AkMainOwnerName")]
+        [Newtonsoft.Json.JsonProperty("AkMainOwnerName")]
         public string AkMainOwnerName{ get; set; }
 
         /// <summary>
         /// ak-associated bucket collection
         /// </summary>
-        [JsonProperty("AkRelBucketSet")]
+        [Newtonsoft.Json.JsonProperty("AkRelBucketSet")]
         public string[] AkRelBucketSet{ get; set; }
 
         /// <summary>
         /// ak associated alarm collection
         /// </summary>
-        [JsonProperty("AkRelAlarmSet")]
+        [Newtonsoft.Json.JsonProperty("AkRelAlarmSet")]
         public CosRiskInfo[] AkRelAlarmSet{ get; set; }
 
         /// <summary>
         /// Number of IPs associated with Ak
         /// </summary>
-        [JsonProperty("AkRelIpCount")]
+        [Newtonsoft.Json.JsonProperty("AkRelIpCount")]
         public ulong? AkRelIpCount{ get; set; }
 
         /// <summary>
         /// ak status. 0: disabled. 1: enabled.
         /// </summary>
-        [JsonProperty("AkStatus")]
+        [Newtonsoft.Json.JsonProperty("AkStatus")]
         public long? AkStatus{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimestamp")]
         public ulong? CreateTimestamp{ get; set; }
 
         /// <summary>
         /// Last access time
         /// </summary>
-        [JsonProperty("LastAccessTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTimestamp")]
         public ulong? LastAccessTimestamp{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCallRecord : AbstractModel
+    public class UserCallRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source IP of the api call
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
         /// <summary>
@@ -35,68 +33,68 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: Console invocation
         /// 1:API
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// Number of calls.
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public long? CallCount{ get; set; }
 
         /// <summary>
         /// Call error code
         /// 0: Successful
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// First call time
         /// </summary>
-        [JsonProperty("FirstCallTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCallTime")]
         public string FirstCallTime{ get; set; }
 
         /// <summary>
         /// Last call time
         /// </summary>
-        [JsonProperty("LastCallTime")]
+        [Newtonsoft.Json.JsonProperty("LastCallTime")]
         public string LastCallTime{ get; set; }
 
         /// <summary>
         /// Remark on source IP of the api call
         /// </summary>
-        [JsonProperty("SourceIPRemark")]
+        [Newtonsoft.Json.JsonProperty("SourceIPRemark")]
         public string SourceIPRemark{ get; set; }
 
         /// <summary>
         /// Region of the source IP of the api call
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// User/role name
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Aggregation date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// Internet service provider.
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeObject : AbstractModel
+    public class SubscribeObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscription data type. Valid values: database; table (if DatabaseType is mongodb, it means a collection).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// Subscribed database name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Name of the table in the subscribed database. If DatabaseType is mongodb, fill in the collection name. MongoDB only supports subscribing to a single database or a single collection.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public string[] Tables{ get; set; }
 
 

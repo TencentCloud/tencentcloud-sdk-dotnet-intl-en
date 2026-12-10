@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestSummary : AbstractModel
+    public class RequestSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Request URL.
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// Request method.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Number of requests.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Average request response time (seconds).
         /// </summary>
-        [JsonProperty("Average")]
+        [Newtonsoft.Json.JsonProperty("Average")]
         public float? Average{ get; set; }
 
         /// <summary>
         /// Request p90 latency (seconds).
         /// </summary>
-        [JsonProperty("P90")]
+        [Newtonsoft.Json.JsonProperty("P90")]
         public float? P90{ get; set; }
 
         /// <summary>
         /// Request p95 latency (seconds).
         /// </summary>
-        [JsonProperty("P95")]
+        [Newtonsoft.Json.JsonProperty("P95")]
         public float? P95{ get; set; }
 
         /// <summary>
         /// Minimum request latency (seconds).
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// Maximum request latency (seconds).
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// Request error rate.
         /// </summary>
-        [JsonProperty("ErrorPercentage")]
+        [Newtonsoft.Json.JsonProperty("ErrorPercentage")]
         public float? ErrorPercentage{ get; set; }
 
         /// <summary>
         /// Request p99 latency (seconds).
         /// </summary>
-        [JsonProperty("P99")]
+        [Newtonsoft.Json.JsonProperty("P99")]
         public float? P99{ get; set; }
 
         /// <summary>
         /// Response status code.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Response details.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// Request per seconds, unit req/s.
         /// </summary>
-        [JsonProperty("RPS")]
+        [Newtonsoft.Json.JsonProperty("RPS")]
         public float? RPS{ get; set; }
 
 

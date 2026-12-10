@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespacePage : AbstractModel
+    public class NamespacePage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Records
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public TemNamespaceInfo[] Records{ get; set; }
 
         /// <summary>
         /// Total number
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Number of items
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Number of pages
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public long? Pages{ get; set; }
 
 

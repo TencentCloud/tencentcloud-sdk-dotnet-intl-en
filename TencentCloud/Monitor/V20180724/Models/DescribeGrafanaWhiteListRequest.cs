@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGrafanaWhiteListRequest : AbstractModel
+    public class DescribeGrafanaWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCMG instance ID, such as “grafana-abcdefgh”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

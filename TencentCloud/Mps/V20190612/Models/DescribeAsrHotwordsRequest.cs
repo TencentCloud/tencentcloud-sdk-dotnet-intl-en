@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsrHotwordsRequest : AbstractModel
+    public class DescribeAsrHotwordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the hotword lexicon to be queried.
         /// **Note: Either HotwordsId or Name should be specified. If both are specified, HotwordsId has a higher priority than Name.**
         /// </summary>
-        [JsonProperty("HotwordsId")]
+        [Newtonsoft.Json.JsonProperty("HotwordsId")]
         public string HotwordsId{ get; set; }
 
         /// <summary>
         /// Hotword lexicon name.
         /// **Note: Either HotwordsId or Name should be specified. If both are specified, HotwordsId has a higher priority than Name.**
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Weight: Sort by the weight.
         /// - Lexical: Sort by the first letter of hotwords.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Hotword sorting order. 0: ascending (default); 1: descending.
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public ulong? OrderType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OsVersion : AbstractModel
+    public class OsVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operating system type
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Supported operating system versions
         /// </summary>
-        [JsonProperty("OsVersions")]
+        [Newtonsoft.Json.JsonProperty("OsVersions")]
         public string[] OsVersions{ get; set; }
 
         /// <summary>
         /// Supported operating system architecture
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string[] Architecture{ get; set; }
 
 

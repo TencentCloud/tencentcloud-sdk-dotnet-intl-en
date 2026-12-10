@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupDownloadUserRestrictionRequest : AbstractModel
+    public class ModifyBackupDownloadUserRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Download limit type. NoLimit: unlimited. LimitOnlyIntranet: restricted to private network. Customize: custom.
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// This parameter only supports In, which means the vpc specified by LimitVpc can be downloaded. The default is In.
         /// </summary>
-        [JsonProperty("VpcComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
         /// In: download allowed for the specified ip; NotIn: download not allowed for the specified ip
         /// </summary>
-        [JsonProperty("IpComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
         /// vpc settings for download restriction
         /// </summary>
-        [JsonProperty("LimitVpcs")]
+        [Newtonsoft.Json.JsonProperty("LimitVpcs")]
         public BackupLimitVpcItem[] LimitVpcs{ get; set; }
 
         /// <summary>
         /// ip settings for download restrictions
         /// </summary>
-        [JsonProperty("LimitIps")]
+        [Newtonsoft.Json.JsonProperty("LimitIps")]
         public string[] LimitIps{ get; set; }
 
 

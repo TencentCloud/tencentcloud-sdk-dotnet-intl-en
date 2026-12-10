@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSelectiveCredentialRequest : AbstractModel
+    public class CreateSelectiveCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A parameter set.
         /// </summary>
-        [JsonProperty("FunctionArg")]
+        [Newtonsoft.Json.JsonProperty("FunctionArg")]
         public VerifyFunctionArg FunctionArg{ get; set; }
 
         /// <summary>
         /// The disclosure policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
 

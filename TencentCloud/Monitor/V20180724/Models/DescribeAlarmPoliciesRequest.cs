@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmPoliciesRequest : AbstractModel
+    public class DescribeAlarmPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value fixed at "monitor"
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Page number starting from 1. Default value: 1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Value range: 1–100. Default value: 20
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Fuzzy search by policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Filter by monitor type. Valid values: MT_QCE (Tencent Cloud service monitoring). If this parameter is left empty, all will be queried by default
         /// </summary>
-        [JsonProperty("MonitorTypes")]
+        [Newtonsoft.Json.JsonProperty("MonitorTypes")]
         public string[] MonitorTypes{ get; set; }
 
         /// <summary>
         /// Filter by namespace. For the values of different policy types, please see:
         /// [Policy Type List](https://intl.cloud.tencent.com/document/product/248/50397?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("Namespaces")]
+        [Newtonsoft.Json.JsonProperty("Namespaces")]
         public string[] Namespaces{ get; set; }
 
         /// <summary>
@@ -70,123 +68,123 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// 
         /// Note: If `1` is passed in for `NeedCorrespondence`, the relationship between a policy and an instance needs to be returned. You can pass in up to 20 alarm object dimensions to avoid request timeout.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// Search by recipient. You can get the user list with the API [ListUsers](https://intl.cloud.tencent.com/document/product/598/34587?from_cn_redirect=1) in “Cloud Access Management” or query the sub-user information with the API [GetUser](https://intl.cloud.tencent.com/document/product/598/34590?from_cn_redirect=1). The `Uid` field in the returned result should be entered here.
         /// </summary>
-        [JsonProperty("ReceiverUids")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUids")]
         public long?[] ReceiverUids{ get; set; }
 
         /// <summary>
         /// Search by recipient group. You can get the user group list with the API [ListGroups](https://intl.cloud.tencent.com/document/product/598/34589?from_cn_redirect=1) in “Cloud Access Management” or query the user group list where a sub-user is in with the API [ListGroupsForUser](https://intl.cloud.tencent.com/document/product/598/34588?from_cn_redirect=1). The `GroupId` field in the returned result should be entered here.
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public long?[] ReceiverGroups{ get; set; }
 
         /// <summary>
         /// Filter by default policy. Valid values: DEFAULT (display default policy), NOT_DEFAULT (display non-default policies). If this parameter is left empty, all policies will be displayed
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string[] PolicyType{ get; set; }
 
         /// <summary>
         /// Sort by field. For example, to sort by the last modification time, use Field: "UpdateTime".
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// Sort order. Valid values: ASC (ascending), DESC (descending)
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// ID array of the policy project, which can be viewed on the following page:
         /// [Project Management](https://console.cloud.tencent.com/project)
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// List of the notification template IDs, which can be obtained by querying the notification template list.
         /// It can be queried with the API [DescribeAlarmNotices](https://intl.cloud.tencent.com/document/product/248/51280?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// Filter by trigger condition. Valid values: STATIC (display policies with static threshold), DYNAMIC (display policies with dynamic threshold). If this parameter is left empty, all policies will be displayed
         /// </summary>
-        [JsonProperty("RuleTypes")]
+        [Newtonsoft.Json.JsonProperty("RuleTypes")]
         public string[] RuleTypes{ get; set; }
 
         /// <summary>
         /// Filter by alarm status. Valid values: [1]: enabled; [0]: disabled; [0, 1]: all
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long?[] Enable{ get; set; }
 
         /// <summary>
         /// If `1` is passed in, alarm policies with no notification rules configured are queried. If it is left empty or other values are passed in, all alarm policies are queried.
         /// </summary>
-        [JsonProperty("NotBindingNoticeRule")]
+        [Newtonsoft.Json.JsonProperty("NotBindingNoticeRule")]
         public long? NotBindingNoticeRule{ get; set; }
 
         /// <summary>
         /// Instance group ID.
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// Whether the relationship between a policy and the input parameter filter dimension is required. `1`: Yes. `0`: No. Default value: `0`.
         /// </summary>
-        [JsonProperty("NeedCorrespondence")]
+        [Newtonsoft.Json.JsonProperty("NeedCorrespondence")]
         public long? NeedCorrespondence{ get; set; }
 
         /// <summary>
         /// Filter alarm policy by triggered task (such as auto scaling task). Up to 10 tasks can be specified.
         /// </summary>
-        [JsonProperty("TriggerTasks")]
+        [Newtonsoft.Json.JsonProperty("TriggerTasks")]
         public AlarmPolicyTriggerTask[] TriggerTasks{ get; set; }
 
         /// <summary>
         /// Filter by quick alarm policy. If this parameter is left empty, all policies are displayed. `ONECLICK`: Display quick alarm policies; `NOT_ONECLICK`: Display non-quick alarm policies.
         /// </summary>
-        [JsonProperty("OneClickPolicyType")]
+        [Newtonsoft.Json.JsonProperty("OneClickPolicyType")]
         public string[] OneClickPolicyType{ get; set; }
 
         /// <summary>
         /// Whether the returned result needs to filter policies associated with all objects. Valid values: `1` (Yes), `0` (No).
         /// </summary>
-        [JsonProperty("NotBindAll")]
+        [Newtonsoft.Json.JsonProperty("NotBindAll")]
         public long? NotBindAll{ get; set; }
 
         /// <summary>
         /// Whether the returned result needs to filter policies associated with instance groups. Valid values: `1` (Yes), `0` (No).
         /// </summary>
-        [JsonProperty("NotInstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("NotInstanceGroup")]
         public long? NotInstanceGroup{ get; set; }
 
         /// <summary>
         /// Filter policies by tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// ID of the TencentCloud Managed Service for Prometheus instance, which is used for customizing a metric policy.
         /// </summary>
-        [JsonProperty("PromInsId")]
+        [Newtonsoft.Json.JsonProperty("PromInsId")]
         public string PromInsId{ get; set; }
 
         /// <summary>
         /// Search by schedule
         /// </summary>
-        [JsonProperty("ReceiverOnCallFormIDs")]
+        [Newtonsoft.Json.JsonProperty("ReceiverOnCallFormIDs")]
         public string[] ReceiverOnCallFormIDs{ get; set; }
 
 

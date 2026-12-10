@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSharedCNAMERequest : AbstractModel
+    public class DeleteSharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site associated with the shared CNAME.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Shared CNAME that needs to be deleted.
         /// </summary>
-        [JsonProperty("SharedCNAME")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAME")]
         public string SharedCNAME{ get; set; }
 
 

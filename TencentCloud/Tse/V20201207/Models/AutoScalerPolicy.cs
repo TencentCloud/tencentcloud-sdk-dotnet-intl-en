@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalerPolicy : AbstractModel
+    public class AutoScalerPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type, Pods
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// Expansion cycle
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PatchEffectHostList : AbstractModel
+    public class PatchEffectHostList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version information: 0-Basic Version 1-Pro Edition 2-Flagship Edition 3-Lite Edition
         /// </summary>
-        [JsonProperty("HostVersion")]
+        [Newtonsoft.Json.JsonProperty("HostVersion")]
         public ulong? HostVersion{ get; set; }
 
         /// <summary>
         /// Instance status: "PENDING"-creating "LAUNCH_FAILED"-creation failed "RUNNING"-running "STOPPED"-shutdown "STARTING"-starting "STOPPING"-indicates shutdown in progress "REBOOTING"-restarting "SHUTDOWN"-indicate shutdown and pending termination "TERMINATING"-indicates terminating in progress
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// First scan time
         /// </summary>
-        [JsonProperty("FirstScanTime")]
+        [Newtonsoft.Json.JsonProperty("FirstScanTime")]
         public string FirstScanTime{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// Remediation status: 0-not remediated; 1-in remediation; 2-FIX_FAILURE; 3-repair successful; 4-timeout
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public ulong? FixStatus{ get; set; }
 
         /// <summary>
         /// Host basic information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Host Security Uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Unique Uuid of a CVM or BM machine
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Status: 0: pending 1: ignored 3: fixed 5: detecting 6: in remediation 7: rolling back 8: FIX_FAILURE
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Fixing time
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// KB id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// Whether restart is required 0: not required 1: required
         /// </summary>
-        [JsonProperty("RestartRequired")]
+        [Newtonsoft.Json.JsonProperty("RestartRequired")]
         public ulong? RestartRequired{ get; set; }
 
         /// <summary>
         /// Availability zone ID.	
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Machine type info
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Whether to create a snapshot for the fix task: 0: not created; other: created.
         /// </summary>
-        [JsonProperty("HasSnapshot")]
+        [Newtonsoft.Json.JsonProperty("HasSnapshot")]
         public ulong? HasSnapshot{ get; set; }
 
 

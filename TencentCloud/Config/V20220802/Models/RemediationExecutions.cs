@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemediationExecutions : AbstractModel
+    public class RemediationExecutions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Remediation status. Valid values: 1 (running), 2 (successful), and 3 (failed).
         /// </summary>
-        [JsonProperty("ExecutionStatus")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatus")]
         public ulong? ExecutionStatus{ get; set; }
 
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("ExecutionResourceType")]
+        [Newtonsoft.Json.JsonProperty("ExecutionResourceType")]
         public string ExecutionResourceType{ get; set; }
 
         /// <summary>
         /// Fixing time
         /// </summary>
-        [JsonProperty("ExecutionCreateDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionCreateDate")]
         public string ExecutionCreateDate{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("ExecutionStatusMessage")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatusMessage")]
         public string ExecutionStatusMessage{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ExecutionResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ExecutionResourceIds")]
         public string ExecutionResourceIds{ get; set; }
 
 

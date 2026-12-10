@@ -17,251 +17,249 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanTaskInfoList : AbstractModel
+    public class ScanTaskInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Task start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Cron Format
         /// </summary>
-        [JsonProperty("ScanPlanContent")]
+        [Newtonsoft.Json.JsonProperty("ScanPlanContent")]
         public string ScanPlanContent{ get; set; }
 
         /// <summary>
         /// 0-Periodic Task; 1-Scan Now; 2-Scheduled Scan; 3-Custom.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Custom Specified Scan Asset Information
         /// </summary>
-        [JsonProperty("SelfDefiningAssets")]
+        [Newtonsoft.Json.JsonProperty("SelfDefiningAssets")]
         public string[] SelfDefiningAssets{ get; set; }
 
         /// <summary>
         /// Estimated Time
         /// </summary>
-        [JsonProperty("PredictTime")]
+        [Newtonsoft.Json.JsonProperty("PredictTime")]
         public long? PredictTime{ get; set; }
 
         /// <summary>
         /// Estimated Completion Time
         /// </summary>
-        [JsonProperty("PredictEndTime")]
+        [Newtonsoft.Json.JsonProperty("PredictEndTime")]
         public string PredictEndTime{ get; set; }
 
         /// <summary>
         /// Report Count
         /// </summary>
-        [JsonProperty("ReportNumber")]
+        [Newtonsoft.Json.JsonProperty("ReportNumber")]
         public long? ReportNumber{ get; set; }
 
         /// <summary>
         /// Number of assets
         /// </summary>
-        [JsonProperty("AssetNumber")]
+        [Newtonsoft.Json.JsonProperty("AssetNumber")]
         public long? AssetNumber{ get; set; }
 
         /// <summary>
         /// Scan Status. 0-Initial Value; 1-Scanning; 2-Scan Completed; 3-Scan Error; 4-Scan Stopped.
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public long? ScanStatus{ get; set; }
 
         /// <summary>
         /// Task progress
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
         /// port/poc/weakpass/webcontent/configrisk
         /// </summary>
-        [JsonProperty("ScanItem")]
+        [Newtonsoft.Json.JsonProperty("ScanItem")]
         public string ScanItem{ get; set; }
 
         /// <summary>
         /// 0-Full Scan; 1-Specified Asset Scan; 2-Excluded Asset Scan; 3-Custom Specified Asset Scan.
         /// </summary>
-        [JsonProperty("ScanAssetType")]
+        [Newtonsoft.Json.JsonProperty("ScanAssetType")]
         public long? ScanAssetType{ get; set; }
 
         /// <summary>
         /// VSS Subtask ID
         /// </summary>
-        [JsonProperty("VSSTaskId")]
+        [Newtonsoft.Json.JsonProperty("VSSTaskId")]
         public string VSSTaskId{ get; set; }
 
         /// <summary>
         /// CSPM Subtask ID
         /// </summary>
-        [JsonProperty("CSPMTaskId")]
+        [Newtonsoft.Json.JsonProperty("CSPMTaskId")]
         public string CSPMTaskId{ get; set; }
 
         /// <summary>
         /// Host Vulnerability Scan Subtask ID
         /// </summary>
-        [JsonProperty("CWPPOCId")]
+        [Newtonsoft.Json.JsonProperty("CWPPOCId")]
         public string CWPPOCId{ get; set; }
 
         /// <summary>
         /// Host Baseline Subtask ID
         /// </summary>
-        [JsonProperty("CWPBlId")]
+        [Newtonsoft.Json.JsonProperty("CWPBlId")]
         public string CWPBlId{ get; set; }
 
         /// <summary>
         /// VSS Subtask Progress
         /// </summary>
-        [JsonProperty("VSSTaskProcess")]
+        [Newtonsoft.Json.JsonProperty("VSSTaskProcess")]
         public long? VSSTaskProcess{ get; set; }
 
         /// <summary>
         /// CSPM Subtask Progress
         /// </summary>
-        [JsonProperty("CSPMTaskProcess")]
+        [Newtonsoft.Json.JsonProperty("CSPMTaskProcess")]
         public ulong? CSPMTaskProcess{ get; set; }
 
         /// <summary>
         /// Host Vulnerability Scan Subtask Progress
         /// </summary>
-        [JsonProperty("CWPPOCProcess")]
+        [Newtonsoft.Json.JsonProperty("CWPPOCProcess")]
         public long? CWPPOCProcess{ get; set; }
 
         /// <summary>
         /// Host Baseline Subtask Progress
         /// </summary>
-        [JsonProperty("CWPBlProcess")]
+        [Newtonsoft.Json.JsonProperty("CWPBlProcess")]
         public ulong? CWPBlProcess{ get; set; }
 
         /// <summary>
         /// Exception status code
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Exception message
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// Number of Days for Periodic Task to Start
         /// </summary>
-        [JsonProperty("StartDay")]
+        [Newtonsoft.Json.JsonProperty("StartDay")]
         public long? StartDay{ get; set; }
 
         /// <summary>
         /// Scanning Frequency, in Days. 1-Daily; 7-Weekly; 30-Monthly; 0-Scan Once.
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
         /// Completion Count
         /// </summary>
-        [JsonProperty("CompleteNumber")]
+        [Newtonsoft.Json.JsonProperty("CompleteNumber")]
         public long? CompleteNumber{ get; set; }
 
         /// <summary>
         /// Completed Asset Count
         /// </summary>
-        [JsonProperty("CompleteAssetNumber")]
+        [Newtonsoft.Json.JsonProperty("CompleteAssetNumber")]
         public long? CompleteAssetNumber{ get; set; }
 
         /// <summary>
         /// Risk count
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// Asset
         /// </summary>
-        [JsonProperty("Assets")]
+        [Newtonsoft.Json.JsonProperty("Assets")]
         public TaskAssetObject[] Assets{ get; set; }
 
         /// <summary>
         /// User Appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User Host Account ID
         /// </summary>
-        [JsonProperty("UIN")]
+        [Newtonsoft.Json.JsonProperty("UIN")]
         public string UIN{ get; set; }
 
         /// <summary>
         /// User name
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Checkup Mode. 0-Standard Mode; 1-Quick Mode; 2-Advanced Mode.
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public long? TaskMode{ get; set; }
 
         /// <summary>
         /// Scan Source
         /// </summary>
-        [JsonProperty("ScanFrom")]
+        [Newtonsoft.Json.JsonProperty("ScanFrom")]
         public string ScanFrom{ get; set; }
 
         /// <summary>
         /// Whether health checkup is limited or exempted. 0-No; 1-Yes.
         /// </summary>
-        [JsonProperty("IsFree")]
+        [Newtonsoft.Json.JsonProperty("IsFree")]
         public long? IsFree{ get; set; }
 
         /// <summary>
         /// Whether it can be deleted. 1-Yes; 0-No. For use with multi-account management.
         /// </summary>
-        [JsonProperty("IsDelete")]
+        [Newtonsoft.Json.JsonProperty("IsDelete")]
         public long? IsDelete{ get; set; }
 
         /// <summary>
         /// Task Source Type. 0: Default; 1: Assistant; 2: Health Checkup Items.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
 

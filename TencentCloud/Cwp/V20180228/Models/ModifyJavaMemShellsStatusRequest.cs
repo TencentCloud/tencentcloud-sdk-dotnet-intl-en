@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyJavaMemShellsStatusRequest : AbstractModel
+    public class ModifyJavaMemShellsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target Processing Status: 0 - Pending, 1 - Allowlisted, 2 - Deleted, 3 - Ignored, 4 - Manually Processed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Event ID Array
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// Whether to update all statuses. This parameter takes effect only when the statuses are Ignored, Processed, and Deleted.
         /// </summary>
-        [JsonProperty("UpdateAll")]
+        [Newtonsoft.Json.JsonProperty("UpdateAll")]
         public bool? UpdateAll{ get; set; }
 
 

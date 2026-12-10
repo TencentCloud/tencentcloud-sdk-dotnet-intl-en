@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PacketFilterConfig : AbstractModel
+    public class PacketFilterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol. Valid values: `tcp`, `udp`, `icmp`, `all`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Start source port. Value range: 0–65535.
         /// </summary>
-        [JsonProperty("SportStart")]
+        [Newtonsoft.Json.JsonProperty("SportStart")]
         public long? SportStart{ get; set; }
 
         /// <summary>
         /// End source port. Value range: 0–65535. The value also should be greater than or equal to that of the start source port.
         /// </summary>
-        [JsonProperty("SportEnd")]
+        [Newtonsoft.Json.JsonProperty("SportEnd")]
         public long? SportEnd{ get; set; }
 
         /// <summary>
         /// Start destination port
         /// </summary>
-        [JsonProperty("DportStart")]
+        [Newtonsoft.Json.JsonProperty("DportStart")]
         public long? DportStart{ get; set; }
 
         /// <summary>
         /// End destination port. Value range: 1–65535. The value also should be greater than or equal to that of the start source port.
         /// </summary>
-        [JsonProperty("DportEnd")]
+        [Newtonsoft.Json.JsonProperty("DportEnd")]
         public long? DportEnd{ get; set; }
 
         /// <summary>
         /// Minimum message length. Value range: 1–1500.
         /// </summary>
-        [JsonProperty("PktlenMin")]
+        [Newtonsoft.Json.JsonProperty("PktlenMin")]
         public long? PktlenMin{ get; set; }
 
         /// <summary>
         /// Maximum message length. Value range: 1–1500. The value also should be greater than or equal to that of the minimum message length.
         /// </summary>
-        [JsonProperty("PktlenMax")]
+        [Newtonsoft.Json.JsonProperty("PktlenMax")]
         public long? PktlenMax{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `forward`: continues protection.
         /// ]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `no_match`: no match
         /// ]
         /// </summary>
-        [JsonProperty("MatchBegin")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin")]
         public string MatchBegin{ get; set; }
 
         /// <summary>
@@ -96,7 +94,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `pcre`: regular expression
         /// ]
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
@@ -105,19 +103,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// When the `MatchType` is `pcre`, enter a regular expression.
         /// ]
         /// </summary>
-        [JsonProperty("Str")]
+        [Newtonsoft.Json.JsonProperty("Str")]
         public string Str{ get; set; }
 
         /// <summary>
         /// Detection depth starting from the detection position. Value range: [0, 1500].
         /// </summary>
-        [JsonProperty("Depth")]
+        [Newtonsoft.Json.JsonProperty("Depth")]
         public long? Depth{ get; set; }
 
         /// <summary>
         /// Offset starting from the detection position. Value range: [0, Depth].
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `1`: excluded
         /// ]
         /// </summary>
-        [JsonProperty("IsNot")]
+        [Newtonsoft.Json.JsonProperty("IsNot")]
         public long? IsNot{ get; set; }
 
         /// <summary>
@@ -135,7 +133,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `none`: under only the first detection condition
         /// ]
         /// </summary>
-        [JsonProperty("MatchLogic")]
+        [Newtonsoft.Json.JsonProperty("MatchLogic")]
         public string MatchLogic{ get; set; }
 
         /// <summary>
@@ -144,7 +142,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `no_match`: no match
         /// ]
         /// </summary>
-        [JsonProperty("MatchBegin2")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin2")]
         public string MatchBegin2{ get; set; }
 
         /// <summary>
@@ -153,7 +151,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `pcre`: regular expression
         /// ]
         /// </summary>
-        [JsonProperty("MatchType2")]
+        [Newtonsoft.Json.JsonProperty("MatchType2")]
         public string MatchType2{ get; set; }
 
         /// <summary>
@@ -162,19 +160,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// When the `MatchType` is `pcre`, enter a regular expression.
         /// ]
         /// </summary>
-        [JsonProperty("Str2")]
+        [Newtonsoft.Json.JsonProperty("Str2")]
         public string Str2{ get; set; }
 
         /// <summary>
         /// Detection depth starting from the second detection position. Value range: [0, 1500].
         /// </summary>
-        [JsonProperty("Depth2")]
+        [Newtonsoft.Json.JsonProperty("Depth2")]
         public long? Depth2{ get; set; }
 
         /// <summary>
         /// Offset starting from the second detection position. Value range: [0, Depth2].
         /// </summary>
-        [JsonProperty("Offset2")]
+        [Newtonsoft.Json.JsonProperty("Offset2")]
         public long? Offset2{ get; set; }
 
         /// <summary>
@@ -183,19 +181,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `1`: excluded
         /// ]
         /// </summary>
-        [JsonProperty("IsNot2")]
+        [Newtonsoft.Json.JsonProperty("IsNot2")]
         public long? IsNot2{ get; set; }
 
         /// <summary>
         /// A rule ID is generated after a feature filtering configuration is added successfully. Leave this field empty when adding a new feature filtering configuration.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Byte threshold of the packet. Packets larger than the specified size are not returned. It must be an integer larger than 1.
         /// </summary>
-        [JsonProperty("PktLenGT")]
+        [Newtonsoft.Json.JsonProperty("PktLenGT")]
         public long? PktLenGT{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceleratorAreas : AbstractModel
+    public class AcceleratorAreas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Acceleration region.</p>
         /// </summary>
-        [JsonProperty("AccelerateRegion")]
+        [Newtonsoft.Json.JsonProperty("AccelerateRegion")]
         public string AccelerateRegion{ get; set; }
 
         /// <summary>
         /// <p>Bandwidth.</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>Supports &#39;BGP&#39;, &#39;QUALITY_BGP&#39;, and &#39;STATIC_IP&#39;. Default: BGP.</p><p>Enumeration values:</p><ul><li>BGP: BGP</li><li>STATIC_IP: triple-network</li><li>QUALITY_BGP: dedicated BGP</li></ul>
         /// </summary>
-        [JsonProperty("IspType")]
+        [Newtonsoft.Json.JsonProperty("IspType")]
         public string IspType{ get; set; }
 
         /// <summary>
         /// <p>Only IPv4 is supported, and IPv4 is selected by default.</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// <p>Acceleration region ID.</p>
         /// </summary>
-        [JsonProperty("AcceleratorAreaId")]
+        [Newtonsoft.Json.JsonProperty("AcceleratorAreaId")]
         public string AcceleratorAreaId{ get; set; }
 
         /// <summary>
         /// <p>IP.</p>
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string[] IpAddress{ get; set; }
 
         /// <summary>
         /// <p>IP information.</p>
         /// </summary>
-        [JsonProperty("IpAddressInfoSet")]
+        [Newtonsoft.Json.JsonProperty("IpAddressInfoSet")]
         public IpAddressInfoSet[] IpAddressInfoSet{ get; set; }
 
 

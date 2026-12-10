@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficMirrorFilter : AbstractModel
+    public class TrafficMirrorFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source network segment of the filter rule.
         /// </summary>
-        [JsonProperty("SrcNet")]
+        [Newtonsoft.Json.JsonProperty("SrcNet")]
         public string SrcNet{ get; set; }
 
         /// <summary>
         /// Destination network segment of the filter rule.
         /// </summary>
-        [JsonProperty("DstNet")]
+        [Newtonsoft.Json.JsonProperty("DstNet")]
         public string DstNet{ get; set; }
 
         /// <summary>
         /// Protocol of the filter rule.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Source port of the filter rule. Default value: 1–65535.
         /// </summary>
-        [JsonProperty("SrcPort")]
+        [Newtonsoft.Json.JsonProperty("SrcPort")]
         public string SrcPort{ get; set; }
 
         /// <summary>
         /// Destination port of the filter rule. Default value: 1–65535.
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public string DstPort{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionDetailRequest : AbstractModel
+    public class DescribeSessionDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>App ID (required). can check https://console.cloud.tencent.com/ccc</p>.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <P>Call session id</p>.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Start timestamp, Unix second-level timestamp, supports up to the last 180 days.</p>.
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// <p>End timestamp, Unix second-level timestamp. the interval range between end time and start time is less than 90 days.</p>.
         /// </summary>
-        [JsonProperty("EndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimestamp")]
         public long? EndTimestamp{ get; set; }
 
 

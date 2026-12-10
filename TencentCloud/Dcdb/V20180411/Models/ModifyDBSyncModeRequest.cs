@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBSyncModeRequest : AbstractModel
+    public class ModifyDBSyncModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the instance for which to modify the sync mode. The ID is in the format of dcdbt-ow728lmc.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Sync mode. Valid values: `0` (async), `1` (strong sync), `2` (downgradable strong sync).
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public long? SyncMode{ get; set; }
 
 

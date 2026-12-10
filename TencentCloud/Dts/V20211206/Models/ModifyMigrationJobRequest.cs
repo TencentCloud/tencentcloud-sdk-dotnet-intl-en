@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrationJobRequest : AbstractModel
+    public class ModifyMigrationJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Running mode. Valid values: `immediate`, `timed`.
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// Migration task configuration options, which describe how the task performs migration. The `RateLimitOption` option cannot be configured. To modify the speed limit settings of the task, use the `ModifyMigrateRateLimit` API after the task starts running.
         /// </summary>
-        [JsonProperty("MigrateOption")]
+        [Newtonsoft.Json.JsonProperty("MigrateOption")]
         public MigrateOption MigrateOption{ get; set; }
 
         /// <summary>
         /// Source instance information
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public DBEndpointInfo SrcInfo{ get; set; }
 
         /// <summary>
         /// Target instance information
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public DBEndpointInfo DstInfo{ get; set; }
 
         /// <summary>
         /// Migration task name, which can contain up to 128 characters.
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Expected start time in the format of "2006-01-02 15:04:05", which is required if `RunMode` is `timed`.
         /// </summary>
-        [JsonProperty("ExpectRunTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectRunTime")]
         public string ExpectRunTime{ get; set; }
 
         /// <summary>
         /// Tag information
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Automatic retry time, which can be set to 5-720 minutes. 0 indicates that retry is disabled.
         /// </summary>
-        [JsonProperty("AutoRetryTimeRangeMinutes")]
+        [Newtonsoft.Json.JsonProperty("AutoRetryTimeRangeMinutes")]
         public long? AutoRetryTimeRangeMinutes{ get; set; }
 
 

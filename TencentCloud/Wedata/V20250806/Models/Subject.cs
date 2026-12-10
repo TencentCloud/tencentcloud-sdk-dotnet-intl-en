@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subject : AbstractModel
+    public class Subject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("SubjectType")]
+        [Newtonsoft.Json.JsonProperty("SubjectType")]
         public string SubjectType{ get; set; }
 
         /// <summary>
         /// Subject list.
         /// </summary>
-        [JsonProperty("SubjectValues")]
+        [Newtonsoft.Json.JsonProperty("SubjectValues")]
         public string[] SubjectValues{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpandCfwVerticalRequest : AbstractModel
+    public class ExpandCfwVerticalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// nat: NAT firewall, ew: east-west firewall
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
 
         /// <summary>
         /// Bandwidth value
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Firewall instance ID
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
 

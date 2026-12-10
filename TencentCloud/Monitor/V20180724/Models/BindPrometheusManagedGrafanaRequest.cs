@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindPrometheusManagedGrafanaRequest : AbstractModel
+    public class BindPrometheusManagedGrafanaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Grafana instance ID
         /// </summary>
-        [JsonProperty("GrafanaId")]
+        [Newtonsoft.Json.JsonProperty("GrafanaId")]
         public string GrafanaId{ get; set; }
 
 

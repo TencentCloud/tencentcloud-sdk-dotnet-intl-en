@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAigcQuotaRequest : AbstractModel
+    public class DeleteAigcQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><strong>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</strong></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image generation task</li><li>Video: AIGC video generation task</li><li>Text: AIGC text generation task</li></ul>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// <p>Valid only when QuotaType=Text. It is used to select the ApiToken that needs to be subject to quota limit.</p>
         /// </summary>
-        [JsonProperty("ApiToken")]
+        [Newtonsoft.Json.JsonProperty("ApiToken")]
         public string ApiToken{ get; set; }
 
 

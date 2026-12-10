@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPSSLConfig : AbstractModel
+    public class IPSSLConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the site associated with the IP SSL domain name. If the Status value is unbound, this field is empty.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>The domain name associated with the IP SSL. If the Status value is unbound, this field is empty.</p>
         /// </summary>
-        [JsonProperty("AssociatedDomain")]
+        [Newtonsoft.Json.JsonProperty("AssociatedDomain")]
         public string AssociatedDomain{ get; set; }
 
         /// <summary>
         /// <p>Association status. Values as follows:</p><li>bound: IP SSL configuration bound</li><li>binding: IP SSL configuration binding</li><li>unbinding: IP SSL configuration unbinding</li><li>unbound: IP SSL configuration not bound</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

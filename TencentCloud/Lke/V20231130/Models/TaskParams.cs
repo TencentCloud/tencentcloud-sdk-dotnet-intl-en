@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskParams : AbstractModel
+    public class TaskParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Download address. Download through the COS bucket temporary key.
         /// </summary>
-        [JsonProperty("CosPath")]
+        [Newtonsoft.Json.JsonProperty("CosPath")]
         public string CosPath{ get; set; }
 
 

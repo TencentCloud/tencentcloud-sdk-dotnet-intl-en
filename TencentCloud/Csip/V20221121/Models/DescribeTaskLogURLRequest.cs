@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskLogURLRequest : AbstractModel
+    public class DescribeTaskLogURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: Preview; 1: Download
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Task Report ID List
         /// </summary>
-        [JsonProperty("ReportItemKeyList")]
+        [Newtonsoft.Json.JsonProperty("ReportItemKeyList")]
         public ReportItemKey[] ReportItemKeyList{ get; set; }
 
         /// <summary>
         /// List of Task IDs in the Report
         /// </summary>
-        [JsonProperty("ReportTaskIdList")]
+        [Newtonsoft.Json.JsonProperty("ReportTaskIdList")]
         public ReportTaskIdList[] ReportTaskIdList{ get; set; }
 
 

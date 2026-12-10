@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunTasksByMultiWorkflowRequest : AbstractModel
+    public class RunTasksByMultiWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID List
         /// </summary>
-        [JsonProperty("WorkflowIds")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIds")]
         public string[] WorkflowIds{ get; set; }
 
         /// <summary>
         /// Whether to supplement intermediate instances 0. Do not supplement 1. Supplement instance
         /// </summary>
-        [JsonProperty("EnableMakeUp")]
+        [Newtonsoft.Json.JsonProperty("EnableMakeUp")]
         public ulong? EnableMakeUp{ get; set; }
 
 

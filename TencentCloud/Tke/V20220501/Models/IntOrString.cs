@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntOrString : AbstractModel
+    public class IntOrString : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Numerical type, 0: int, 1: string
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Integer
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntVal")]
+        [Newtonsoft.Json.JsonProperty("IntVal")]
         public long? IntVal{ get; set; }
 
         /// <summary>
         /// String
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StrVal")]
+        [Newtonsoft.Json.JsonProperty("StrVal")]
         public string StrVal{ get; set; }
 
 

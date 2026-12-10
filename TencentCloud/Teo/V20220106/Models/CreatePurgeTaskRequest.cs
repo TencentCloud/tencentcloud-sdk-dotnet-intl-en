@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePurgeTaskRequest : AbstractModel
+    public class CreatePurgeTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `purge_host`: Purge by the Hostname
         /// - `purge_all`: Purge all cached contents
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -51,14 +49,14 @@ namespace TencentCloud.Teo.V20220106.Models
         /// 4. When `Type = purge_all`: All types of resources are purged.
         /// `Targets` is not a required field.
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public string[] Targets{ get; set; }
 
         /// <summary>
         /// Specifies whether to transcode non-ASCII URLs according to RFC3986.
         /// Note that if it’s enabled, the purging is based on the converted URLs.
         /// </summary>
-        [JsonProperty("EncodeUrl")]
+        [Newtonsoft.Json.JsonProperty("EncodeUrl")]
         public bool? EncodeUrl{ get; set; }
 
 

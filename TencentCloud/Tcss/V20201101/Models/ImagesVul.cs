@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImagesVul : AbstractModel
+    public class ImagesVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Component
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Category
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Category 2
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Des")]
+        [Newtonsoft.Json.JsonProperty("Des")]
         public string Des{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("OfficialSolution")]
+        [Newtonsoft.Json.JsonProperty("OfficialSolution")]
         public string OfficialSolution{ get; set; }
 
         /// <summary>
         /// Reference
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// Defense solution
         /// </summary>
-        [JsonProperty("DefenseSolution")]
+        [Newtonsoft.Json.JsonProperty("DefenseSolution")]
         public string DefenseSolution{ get; set; }
 
         /// <summary>
         /// Submission time
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// CVSS V3 score
         /// </summary>
-        [JsonProperty("CVSSV3Score")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Score")]
         public float? CVSSV3Score{ get; set; }
 
         /// <summary>
         /// CVSS V3 description
         /// </summary>
-        [JsonProperty("CVSSV3Desc")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Desc")]
         public string CVSSV3Desc{ get; set; }
 
         /// <summary>
         /// Whether it is of high priority. Valid values: `true` (yes); `false` (no).
         /// </summary>
-        [JsonProperty("IsSuggest")]
+        [Newtonsoft.Json.JsonProperty("IsSuggest")]
         public bool? IsSuggest{ get; set; }
 
         /// <summary>
         /// Repair Version Number
         /// </summary>
-        [JsonProperty("FixedVersions")]
+        [Newtonsoft.Json.JsonProperty("FixedVersions")]
         public string FixedVersions{ get; set; }
 
         /// <summary>
         /// Vulnerability Tag: "CanBeFixed", "DynamicLevelPoc", and "DynamicLevelExp"
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// Attack Heat
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public long? AttackLevel{ get; set; }
 
 

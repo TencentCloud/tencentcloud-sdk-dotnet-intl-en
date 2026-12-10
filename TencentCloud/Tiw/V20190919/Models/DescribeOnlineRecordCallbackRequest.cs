@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOnlineRecordCallbackRequest : AbstractModel
+    public class DescribeOnlineRecordCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the application
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
 

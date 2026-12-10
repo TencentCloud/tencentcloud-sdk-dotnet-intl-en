@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerrorismConfigureInfo : AbstractModel
+    public class TerrorismConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task control parameter for image recognition involving unsafe information.
         /// </summary>
-        [JsonProperty("ImgReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("ImgReviewInfo")]
         public TerrorismImgReviewTemplateInfo ImgReviewInfo{ get; set; }
 
         /// <summary>
         /// Task control parameter for text identification involving unsafe information.
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public TerrorismOcrReviewTemplateInfo OcrReviewInfo{ get; set; }
 
 

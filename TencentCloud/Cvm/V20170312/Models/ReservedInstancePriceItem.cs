@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedInstancePriceItem : AbstractModel
+    public class ReservedInstancePriceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Payment method. Valid values: All Upfront, Partial Upfront, and No Upfront.
         /// </summary>
-        [JsonProperty("OfferingType")]
+        [Newtonsoft.Json.JsonProperty("OfferingType")]
         public string OfferingType{ get; set; }
 
         /// <summary>
         /// Upfront payment, in USD.
         /// </summary>
-        [JsonProperty("FixedPrice")]
+        [Newtonsoft.Json.JsonProperty("FixedPrice")]
         public float? FixedPrice{ get; set; }
 
         /// <summary>
         /// Subsequent unit price, in USD/hr.
         /// </summary>
-        [JsonProperty("UsagePrice")]
+        [Newtonsoft.Json.JsonProperty("UsagePrice")]
         public float? UsagePrice{ get; set; }
 
         /// <summary>
         /// The ID of the reserved instance offering.
         /// </summary>
-        [JsonProperty("ReservedInstancesOfferingId")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstancesOfferingId")]
         public string ReservedInstancesOfferingId{ get; set; }
 
         /// <summary>
         /// The availability zone in which the reserved instance can be purchased.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The **validity** of the reserved instance in seconds, which is the purchased usage period. For example, `31536000`.
         /// Unit: second
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// The operating system of the reserved instance, such as `Linux`.
         /// Valid value: `Linux`.
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
         /// Discount price for subsequent total cost, in USD/hr.
         /// </summary>
-        [JsonProperty("DiscountUsagePrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountUsagePrice")]
         public float? DiscountUsagePrice{ get; set; }
 
         /// <summary>
         /// Discount price for upfront total cost, in USD.
         /// </summary>
-        [JsonProperty("DiscountFixedPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountFixedPrice")]
         public float? DiscountFixedPrice{ get; set; }
 
 

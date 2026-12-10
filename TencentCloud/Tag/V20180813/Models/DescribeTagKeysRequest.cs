@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTagKeysRequest : AbstractModel
+    public class DescribeTagKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creator `Uin`. If not specified, `Uin` is only used as the query condition.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// Data offset. The default value is 0. Must be an integral multiple of the `Limit` parameter.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Default: 15; maximum: 1,000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Whether to show project
         /// </summary>
-        [JsonProperty("ShowProject")]
+        [Newtonsoft.Json.JsonProperty("ShowProject")]
         public ulong? ShowProject{ get; set; }
 
         /// <summary>
         /// Tag type. Valid values: Custom: custom tag; System: system tag; All: all tags. Default value: All.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

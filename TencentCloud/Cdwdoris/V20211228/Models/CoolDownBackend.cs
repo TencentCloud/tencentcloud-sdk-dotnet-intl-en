@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoolDownBackend : AbstractModel
+    public class CoolDownBackend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field: Host
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Field: DataUsedCapacity
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataUsedCapacity")]
+        [Newtonsoft.Json.JsonProperty("DataUsedCapacity")]
         public string DataUsedCapacity{ get; set; }
 
         /// <summary>
         /// Field: TotalCapacity
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCapacity")]
+        [Newtonsoft.Json.JsonProperty("TotalCapacity")]
         public string TotalCapacity{ get; set; }
 
         /// <summary>
         /// Field: RemoteUsedCapacity
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RemoteUsedCapacity")]
+        [Newtonsoft.Json.JsonProperty("RemoteUsedCapacity")]
         public string RemoteUsedCapacity{ get; set; }
 
 

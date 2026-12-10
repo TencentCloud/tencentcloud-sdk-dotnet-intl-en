@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrometheusClusterAgentRequest : AbstractModel
+    public class DeletePrometheusClusterAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent list
         /// </summary>
-        [JsonProperty("Agents")]
+        [Newtonsoft.Json.JsonProperty("Agents")]
         public PrometheusAgentInfo[] Agents{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

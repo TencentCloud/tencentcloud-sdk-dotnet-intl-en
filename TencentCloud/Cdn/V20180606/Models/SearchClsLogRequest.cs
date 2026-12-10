@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchClsLogRequest : AbstractModel
+    public class SearchClsLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of logset to be queried
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// List of IDs of log topics to be queried, separated by commas
         /// </summary>
-        [JsonProperty("TopicIds")]
+        [Newtonsoft.Json.JsonProperty("TopicIds")]
         public string TopicIds{ get; set; }
 
         /// <summary>
         /// Query start time in the format of YYYY-mm-dd HH:MM:SS
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Query end time in the format of YYYY-mm-dd HH:MM:SS
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Number of logs to be returned at a time. Maximum value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Specifies whether to access CDN or ECDN. Valid values: `cdn` (default) and `ecdn`.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// Query statement. For more details, see [Syntax Rules](https://www.tencentcloud.com/document/product/614/37803).
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// This field is used when loading more results. Pass through the last `context` value returned to get more log content. Up to 10,000 logs can be obtained through the cursor. Please narrow down the time range as much as possible.
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// Sorting by log time. Valid values: asc (ascending), desc (descending). Default value: desc
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
 

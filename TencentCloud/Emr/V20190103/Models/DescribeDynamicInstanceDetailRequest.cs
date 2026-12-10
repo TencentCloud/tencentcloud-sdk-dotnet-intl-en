@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDynamicInstanceDetailRequest : AbstractModel
+    public class DescribeDynamicInstanceDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR cluster ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Ray cluster ID.</p>
         /// </summary>
-        [JsonProperty("RayClusterId")]
+        [Newtonsoft.Json.JsonProperty("RayClusterId")]
         public long? RayClusterId{ get; set; }
 
 

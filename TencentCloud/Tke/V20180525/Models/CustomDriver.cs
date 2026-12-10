@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomDriver : AbstractModel
+    public class CustomDriver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL of custom GPU driver address
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
 

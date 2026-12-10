@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScenarioWithJobs : AbstractModel
+    public class ScenarioWithJobs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Scenario")]
+        [Newtonsoft.Json.JsonProperty("Scenario")]
         public Scenario Scenario{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Jobs")]
+        [Newtonsoft.Json.JsonProperty("Jobs")]
         public Job[] Jobs{ get; set; }
 
 

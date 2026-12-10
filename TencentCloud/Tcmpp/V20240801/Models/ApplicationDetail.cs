@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationDetail : AbstractModel
+    public class ApplicationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationID")]
+        [Newtonsoft.Json.JsonProperty("ApplicationID")]
         public string ApplicationID{ get; set; }
 
         /// <summary>
         /// Product ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppIdentityID")]
+        [Newtonsoft.Json.JsonProperty("AppIdentityID")]
         public long? AppIdentityID{ get; set; }
 
         /// <summary>
         /// The application name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// English name of the application (this field is not used yet)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationEnglishName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationEnglishName")]
         public string ApplicationEnglishName{ get; set; }
 
         /// <summary>
         /// Application icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Remarks
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Android package name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AndroidAppKey")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppKey")]
         public string AndroidAppKey{ get; set; }
 
         /// <summary>
         /// iOS bundleId
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IosAppKey")]
+        [Newtonsoft.Json.JsonProperty("IosAppKey")]
         public string IosAppKey{ get; set; }
 
         /// <summary>
         /// Creator
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Updated by
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateUser")]
+        [Newtonsoft.Json.JsonProperty("UpdateUser")]
         public string UpdateUser{ get; set; }
 
         /// <summary>
         /// Update date
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Number of bound mini programs
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindMNPCount")]
+        [Newtonsoft.Json.JsonProperty("BindMNPCount")]
         public long? BindMNPCount{ get; set; }
 
         /// <summary>
         /// Information of bound mini programs
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindMNPList")]
+        [Newtonsoft.Json.JsonProperty("BindMNPList")]
         public ApplicationMNPRelInfoResp[] BindMNPList{ get; set; }
 
         /// <summary>
         /// Application description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Intro")]
+        [Newtonsoft.Json.JsonProperty("Intro")]
         public string Intro{ get; set; }
 
         /// <summary>
         /// Android App download address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AndroidAppUrl")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppUrl")]
         public string AndroidAppUrl{ get; set; }
 
         /// <summary>
         /// iOS App download address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IosAppUrl")]
+        [Newtonsoft.Json.JsonProperty("IosAppUrl")]
         public string IosAppUrl{ get; set; }
 
         /// <summary>
         /// Team ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Quantity of sensitive APIs
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SensitiveApiCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveApiCount")]
         public long? SensitiveApiCount{ get; set; }
 
         /// <summary>
         /// Application type. 1: Test; 2: Formal
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
 

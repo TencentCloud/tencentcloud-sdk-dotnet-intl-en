@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClientRemarkRequest : AbstractModel
+    public class ModifyClientRemarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public string ClientUin{ get; set; }
 
         /// <summary>
         /// New customer remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

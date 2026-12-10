@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelAlertResp : AbstractModel
+    public class ChannelAlertResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Program alarm aggregation information.
         /// </summary>
-        [JsonProperty("ProgramAlertCounts")]
+        [Newtonsoft.Json.JsonProperty("ProgramAlertCounts")]
         public ProgramAlertCounts[] ProgramAlertCounts{ get; set; }
 
         /// <summary>
         /// Program alarm details.
         /// </summary>
-        [JsonProperty("ProgramAlertInfos")]
+        [Newtonsoft.Json.JsonProperty("ProgramAlertInfos")]
         public ProgramAlertInfos[] ProgramAlertInfos{ get; set; }
 
 

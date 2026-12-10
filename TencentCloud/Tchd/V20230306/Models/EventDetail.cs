@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tchd.V20230306.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDetail : AbstractModel
+    public class EventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product ID.
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// Product name.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Region ID.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Region name.
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Event start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Event end time. If the event is still ongoing and has not ended, the end time will be empty.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Current status: Normally, Informational, Degradation.
         /// </summary>
-        [JsonProperty("CurrentStatus")]
+        [Newtonsoft.Json.JsonProperty("CurrentStatus")]
         public string CurrentStatus{ get; set; }
 
 

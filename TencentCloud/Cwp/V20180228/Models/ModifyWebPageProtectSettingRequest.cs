@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebPageProtectSettingRequest : AbstractModel
+    public class ModifyWebPageProtectSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation type required 1. Directory name 2. Protected file types
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public ulong? ModifyType{ get; set; }
 
         /// <summary>
         /// Submitted value
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Corresponding protect_path configuration
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

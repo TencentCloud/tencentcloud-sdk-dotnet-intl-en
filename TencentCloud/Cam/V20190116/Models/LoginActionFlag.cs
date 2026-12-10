@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginActionFlag : AbstractModel
+    public class LoginActionFlag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Phone
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public ulong? Phone{ get; set; }
 
         /// <summary>
         /// Hard token
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public ulong? Token{ get; set; }
 
         /// <summary>
         /// Soft token
         /// </summary>
-        [JsonProperty("Stoken")]
+        [Newtonsoft.Json.JsonProperty("Stoken")]
         public ulong? Stoken{ get; set; }
 
         /// <summary>
         /// WeChat
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public ulong? Wechat{ get; set; }
 
         /// <summary>
         /// Custom
         /// </summary>
-        [JsonProperty("Custom")]
+        [Newtonsoft.Json.JsonProperty("Custom")]
         public ulong? Custom{ get; set; }
 
         /// <summary>
         /// Mail
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public ulong? Mail{ get; set; }
 
         /// <summary>
         /// U2F token
         /// </summary>
-        [JsonProperty("U2FToken")]
+        [Newtonsoft.Json.JsonProperty("U2FToken")]
         public ulong? U2FToken{ get; set; }
 
 

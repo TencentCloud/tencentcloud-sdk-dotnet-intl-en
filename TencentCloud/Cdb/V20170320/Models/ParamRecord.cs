@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamRecord : AbstractModel
+    public class ParamRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Parameter name
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// Parameter value before modification
         /// </summary>
-        [JsonProperty("OldValue")]
+        [Newtonsoft.Json.JsonProperty("OldValue")]
         public string OldValue{ get; set; }
 
         /// <summary>
         /// Parameter value after modification
         /// </summary>
-        [JsonProperty("NewValue")]
+        [Newtonsoft.Json.JsonProperty("NewValue")]
         public string NewValue{ get; set; }
 
         /// <summary>
         /// Whether the parameter is modified successfully
         /// </summary>
-        [JsonProperty("IsSucess")]
+        [Newtonsoft.Json.JsonProperty("IsSucess")]
         [System.Obsolete]
         public bool? IsSucess{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Indicates whether the parameter is modified successfully.
         /// </summary>
-        [JsonProperty("IsSuccess")]
+        [Newtonsoft.Json.JsonProperty("IsSuccess")]
         public bool? IsSuccess{ get; set; }
 
 

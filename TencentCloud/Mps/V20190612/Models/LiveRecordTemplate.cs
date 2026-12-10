@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveRecordTemplate : AbstractModel
+    public class LiveRecordTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the recording template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// HLS configuration parameters
         /// </summary>
-        [JsonProperty("HLSConfigure")]
+        [Newtonsoft.Json.JsonProperty("HLSConfigure")]
         public HLSConfigureInfo HLSConfigure{ get; set; }
 
         /// <summary>
         /// MP4 configuration parameter.
         /// </summary>
-        [JsonProperty("MP4Configure")]
+        [Newtonsoft.Json.JsonProperty("MP4Configure")]
         public MP4ConfigureInfo MP4Configure{ get; set; }
 
         /// <summary>
         /// Recording template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description information.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -59,25 +57,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Preset: system preset template;</li>
         /// <li>Custom: user-defined template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Template creation time in [ISO datetime format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modification time of the template in [ISO datetime format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Recording type. Valid values: video: audio and video recording; audio: audio recording; auto: automatic detection.
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
 

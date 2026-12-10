@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchIpAccessControlRequest : AbstractModel
+    public class DescribeBatchIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter criteria: supports ActionType 40/42, IP: IP address, Domain: Three types of domains
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FiltersItemNew[] Filters{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("OffSet")]
+        [Newtonsoft.Json.JsonProperty("OffSet")]
         public ulong? OffSet{ get; set; }
 
         /// <summary>
         /// Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Sort parameters
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
 

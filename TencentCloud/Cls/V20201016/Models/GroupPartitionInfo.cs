@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupPartitionInfo : AbstractModel
+    public class GroupPartitionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Partition ID
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public long? PartitionId{ get; set; }
 
         /// <summary>
         /// Latest data timestamp of the partition, unit: s
         /// </summary>
-        [JsonProperty("CommitTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CommitTimestamp")]
         public long? CommitTimestamp{ get; set; }
 
         /// <summary>
         /// consumer
         /// </summary>
-        [JsonProperty("Consumer")]
+        [Newtonsoft.Json.JsonProperty("Consumer")]
         public string Consumer{ get; set; }
 
 

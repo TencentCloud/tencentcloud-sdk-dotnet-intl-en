@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileConfig : AbstractModel
+    public class FileConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+        /// <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
-        /// <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+        /// <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// <p>Default catalog</p>
+        /// <p>Default catalog.</p>
         /// </summary>
-        [JsonProperty("DefaultCatalog")]
+        [Newtonsoft.Json.JsonProperty("DefaultCatalog")]
         public string DefaultCatalog{ get; set; }
 
         /// <summary>
-        /// <p>Default schema</p>
+        /// <p>Default schema.</p>
         /// </summary>
-        [JsonProperty("DefaultSchema")]
+        [Newtonsoft.Json.JsonProperty("DefaultSchema")]
         public string DefaultSchema{ get; set; }
 
         /// <summary>
-        /// <p>Advanced configuration, JSON string</p>
+        /// <p>Advanced configuration, in the format of a JSON string.</p>
         /// </summary>
-        [JsonProperty("AdvanceConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvanceConfig")]
         public string AdvanceConfig{ get; set; }
 
         /// <summary>
-        /// <p>Extended parameter, JSON string</p>
+        /// <p>Extended parameters, in the format of a JSON string.</p>
         /// </summary>
-        [JsonProperty("ExtraParams")]
+        [Newtonsoft.Json.JsonProperty("ExtraParams")]
         public string ExtraParams{ get; set; }
 
         /// <summary>
-        /// <p>Notebook interactive control definition, JSON string</p>
+        /// <p>Notebook interactive widget definition, in the format of a JSON string.</p>
         /// </summary>
-        [JsonProperty("Widgets")]
+        [Newtonsoft.Json.JsonProperty("Widgets")]
         public string Widgets{ get; set; }
 
         /// <summary>
-        /// <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+        /// <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
         /// </summary>
-        [JsonProperty("OutputConf")]
+        [Newtonsoft.Json.JsonProperty("OutputConf")]
         public FileOutputConf[] OutputConf{ get; set; }
 
         /// <summary>
-        /// <p>SQL script grammar tag</p>
+        /// <p>SQL script syntax marker.</p>
         /// </summary>
-        [JsonProperty("SqlSyntax")]
+        [Newtonsoft.Json.JsonProperty("SqlSyntax")]
         public string SqlSyntax{ get; set; }
 
         /// <summary>
-        /// <p>Platform cluster id</p>
+        /// <p>Platform cluster id.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+        /// <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
         /// </summary>
-        [JsonProperty("DefaultCatalogSource")]
+        [Newtonsoft.Json.JsonProperty("DefaultCatalogSource")]
         public string DefaultCatalogSource{ get; set; }
 
 

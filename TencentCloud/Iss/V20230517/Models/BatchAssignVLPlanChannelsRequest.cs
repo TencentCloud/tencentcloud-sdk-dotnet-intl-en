@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchAssignVLPlanChannelsRequest : AbstractModel
+    public class BatchAssignVLPlanChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plan ID</p>
         /// </summary>
-        [JsonProperty("VLPlanId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanId")]
         public string VLPlanId{ get; set; }
 
         /// <summary>
         /// <p>Operation command: 1=associate, 2=unbind</p>
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public long? Cmd{ get; set; }
 
         /// <summary>
         /// <p>Channel ID list, up to 500; pass at least one of this parameter and OrganizationIds (when Cmd=1)</p>
         /// </summary>
-        [JsonProperty("ChannelIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
         public string[] ChannelIds{ get; set; }
 
         /// <summary>
         /// <p>List of organization IDs (valid only when Cmd=1; does not allow input when Cmd=2); unfold all channels under the organization to participate in association, and take the union with ChannelIds and remove duplicates</p>
         /// </summary>
-        [JsonProperty("OrganizationIds")]
+        [Newtonsoft.Json.JsonProperty("OrganizationIds")]
         public string[] OrganizationIds{ get; set; }
 
 

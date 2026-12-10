@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossBackupStatisticalRequest : AbstractModel
+    public class DescribeCrossBackupStatisticalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination number.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Pagination size.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Instance ID list.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Instance name list.
         /// </summary>
-        [JsonProperty("InstanceNameSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSet")]
         public string[] InstanceNameSet{ get; set; }
 
         /// <summary>
         /// Cross-region backup status. enable: enabled; disable: disabled.
         /// </summary>
-        [JsonProperty("CrossBackupStatus")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupStatus")]
         public string CrossBackupStatus{ get; set; }
 
         /// <summary>
         /// Target region for cross-region backups.
         /// </summary>
-        [JsonProperty("CrossRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossRegion")]
         public string CrossRegion{ get; set; }
 
         /// <summary>
         /// Sorting field. The default value is default, which indicates sorting by backup space in descending order. data - sort by data backup; log - sort by log backup.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Collation rule (desc - descending order; asc - ascending order). The default value is desc.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDirectCustomersCreditData : AbstractModel
+    public class QueryDirectCustomersCreditData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Total credit
         /// </summary>
-        [JsonProperty("TotalCredit")]
+        [Newtonsoft.Json.JsonProperty("TotalCredit")]
         public float? TotalCredit{ get; set; }
 
         /// <summary>
         /// Remaining credit
         /// </summary>
-        [JsonProperty("RemainingCredit")]
+        [Newtonsoft.Json.JsonProperty("RemainingCredit")]
         public float? RemainingCredit{ get; set; }
 
 

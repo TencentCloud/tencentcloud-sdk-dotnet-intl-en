@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowSchedulerConfigurationInfo : AbstractModel
+    public class WorkflowSchedulerConfigurationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the time zone.
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
@@ -42,50 +40,50 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// MINUTE_CYCLE: specifies the minute cycle.
         /// CRONTAB_CYCLE: specifies the crontab expression type
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Self-Dependent. Valid values: parallel, serial, orderly. Default value: serial. 
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public string SelfDepend{ get; set; }
 
         /// <summary>
         /// Effective Start Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Effective End Time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Cron expression
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// Workflow dependency. Valid values: yes or no.
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
         /// <summary>
         /// 0: Do not modify
         /// 1: Reset the task's upstream dependency configuration to the default value
         /// </summary>
-        [JsonProperty("ModifyCycleValue")]
+        [Newtonsoft.Json.JsonProperty("ModifyCycleValue")]
         public string ModifyCycleValue{ get; set; }
 
         /// <summary>
         /// The workflow contains cross-workflow dependencies and uses a cron expression for scheduling. If unified scheduling is saved, unsupported dependencies will be disconnected.
         /// </summary>
-        [JsonProperty("ClearLink")]
+        [Newtonsoft.Json.JsonProperty("ClearLink")]
         public bool? ClearLink{ get; set; }
 
         /// <summary>
@@ -106,7 +104,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// https://capi.woa.com/object/detail?product=wedata&env=api_dev&version=2025-08-06&name=WorkflowSchedulerConfigurationInfo
         /// </summary>
-        [JsonProperty("MainCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("MainCyclicConfig")]
         public string MainCyclicConfig{ get; set; }
 
         /// <summary>
@@ -137,31 +135,31 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// https://capi.woa.com/object/detail?product=wedata&env=api_dev&version=2025-08-06&name=WorkflowSchedulerConfigurationInfo
         /// </summary>
-        [JsonProperty("SubordinateCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("SubordinateCyclicConfig")]
         public string SubordinateCyclicConfig{ get; set; }
 
         /// <summary>
         /// Execution time left closed interval, for example: 00:00. only required when the CycleType is MINUTE_CYCLE.
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// Execution time right closed interval, for example: 23:59. only required when the CycleType is MINUTE_CYCLE.
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// Whether calendar scheduling is enabled. Valid values: 1 (enabled), 0 (disabled).
         /// </summary>
-        [JsonProperty("CalendarOpen")]
+        [Newtonsoft.Json.JsonProperty("CalendarOpen")]
         public string CalendarOpen{ get; set; }
 
         /// <summary>
         /// Calendar id.
         /// </summary>
-        [JsonProperty("CalendarId")]
+        [Newtonsoft.Json.JsonProperty("CalendarId")]
         public string CalendarId{ get; set; }
 
 

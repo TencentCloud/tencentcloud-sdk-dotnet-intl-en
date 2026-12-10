@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAgentFilter : AbstractModel
+    public class UserAgentFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// List of effective UserAgent blocklist/allowlist rules.
         /// </summary>
-        [JsonProperty("FilterRules")]
+        [Newtonsoft.Json.JsonProperty("FilterRules")]
         public UserAgentFilterRule[] FilterRules{ get; set; }
 
 

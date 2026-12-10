@@ -17,47 +17,45 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeLaunchConfigurationRequest : AbstractModel
+    public class UpgradeLaunchConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Launch configuration ID.
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// [Image](https://intl.cloud.tencent.com/document/product/213/4940?from_cn_redirect=1) ID in the format of `img-xxx`. There are three types of images: <br/><li>Public images </li><li>Custom images </li><li>Shared images </li><br/>You can obtain the image IDs in the [CVM console](https://console.cloud.tencent.com/cvm/image?rid=1&imageType=PUBLIC_IMAGE).</li><li>You can also use the [DescribeImages](https://intl.cloud.tencent.com/document/api/213/15715?from_cn_redirect=1) and look for `ImageId` in the response.</li>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// List of instance models. Different instance models specify different resource specifications. Up to 5 instance models can be supported.
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// Display name of the launch configuration, which can contain letters, digits, underscores and hyphens (-), and dots. Up to of 60 bytes allowed..
         /// </summary>
-        [JsonProperty("LaunchConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationName")]
         public string LaunchConfigurationName{ get; set; }
 
         /// <summary>
         /// Information of the instance's data disk configuration. If this parameter is not specified, no data disk is purchased by default. Up to 11 data disks can be supported.
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// Enhanced services. You can use this parameter to specify whether to enable services such as Cloud Security and Cloud Monitor. If this parameter is not specified, Cloud Monitor and Cloud Security will be enabled by default.
         /// </summary>
-        [JsonProperty("EnhancedService")]
+        [Newtonsoft.Json.JsonProperty("EnhancedService")]
         public EnhancedService EnhancedService{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <br><li>POSTPAID_BY_HOUR: Pay-as-you-go on an hourly basis
         /// <br><li>SPOTPAID: Bidding
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// Market options of the instance, such as parameters related to spot instances. This parameter is required for spot instances.
         /// </summary>
-        [JsonProperty("InstanceMarketOptions")]
+        [Newtonsoft.Json.JsonProperty("InstanceMarketOptions")]
         public InstanceMarketOptionsRequest InstanceMarketOptions{ get; set; }
 
         /// <summary>
@@ -82,73 +80,73 @@ namespace TencentCloud.As.V20180419.Models
         /// Common reasons why an instance type is unavailable include stock-out of the instance type or the corresponding cloud disk.
         /// If a model in InstanceTypes does not exist or has been discontinued, a verification error will be reported regardless of the value of InstanceTypesCheckPolicy.
         /// </summary>
-        [JsonProperty("InstanceTypesCheckPolicy")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypesCheckPolicy")]
         public string InstanceTypesCheckPolicy{ get; set; }
 
         /// <summary>
         /// Configuration of public network bandwidth. If this parameter is not specified, 0 Mbps will be used by default.
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public InternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// This parameter is now invalid and should not be used. Upgrading the launch configuration API does not allow modification or overwriting of the LoginSettings parameter. LoginSettings will not change after upgrade.
         /// </summary>
-        [JsonProperty("LoginSettings")]
+        [Newtonsoft.Json.JsonProperty("LoginSettings")]
         public LoginSettings LoginSettings{ get; set; }
 
         /// <summary>
         /// Project ID of the instance. Leave it blank as the default.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// The security group to which the instance belongs. This parameter can be obtained by calling the `SecurityGroupId` field in the returned value of [DescribeSecurityGroups](https://intl.cloud.tencent.com/document/api/215/15808?from_cn_redirect=1). If this parameter is not specified, no security group will be bound by default.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// System disk configuration of the instance. If this parameter is not specified, the default value will be used.
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// Base64-encoded custom data of up to 16 KB.
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// List of tags. This parameter is used to bind up to 10 tags to newly added instances.
         /// </summary>
-        [JsonProperty("InstanceTags")]
+        [Newtonsoft.Json.JsonProperty("InstanceTags")]
         public InstanceTag[] InstanceTags{ get; set; }
 
         /// <summary>
         /// CAM role name, which can be obtained from the roleName field in the return value of the DescribeRoleList API.
         /// </summary>
-        [JsonProperty("CamRoleName")]
+        [Newtonsoft.Json.JsonProperty("CamRoleName")]
         public string CamRoleName{ get; set; }
 
         /// <summary>
         /// CVM hostname settings.
         /// </summary>
-        [JsonProperty("HostNameSettings")]
+        [Newtonsoft.Json.JsonProperty("HostNameSettings")]
         public HostNameSettings HostNameSettings{ get; set; }
 
         /// <summary>
         /// Settings of CVM instance names
         /// </summary>
-        [JsonProperty("InstanceNameSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSettings")]
         public InstanceNameSettings InstanceNameSettings{ get; set; }
 
         /// <summary>
         /// Details of the monthly subscription, including the purchase period, auto-renewal. It is required if the `InstanceChargeType` is `PREPAID`.
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
@@ -156,13 +154,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <br><li>ORIGINAL: uses the configured cloud disk type
         /// <br><li>AUTOMATIC: automatically chooses an available cloud disk type
         /// </summary>
-        [JsonProperty("DiskTypePolicy")]
+        [Newtonsoft.Json.JsonProperty("DiskTypePolicy")]
         public string DiskTypePolicy{ get; set; }
 
         /// <summary>
         /// IPv6 public network bandwidth configuration. If the IPv6 address is available in the new instance, public network bandwidth can be allocated to the IPv6 address. This parameter is invalid if `Ipv6AddressCount` of the scaling group associated with the launch configuration is 0.
         /// </summary>
-        [JsonProperty("IPv6InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("IPv6InternetAccessible")]
         public IPv6InternetAccessible IPv6InternetAccessible{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceRequest : AbstractModel
+    public class ModifyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tencent cloud MQTT instance ID, obtained from the [DescribeInstanceList](https://www.tencentcloud.com/document/api/1778/111029?from_cn_redirect=1) api or console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the instance name to be modified, cannot be empty, 3-64 characters, only comprised of digits, letters, "-", and "_".
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Specifies the remark information to be modified, with a maximum of 128 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Specifies the configuration specification to be changed.
         /// Basic version and professional edition clusters cannot be upgraded to platinum version specifications. platinum edition clusters cannot be downgraded to basic version and enhanced specifications.
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
@@ -54,27 +52,27 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// JITP: automatically register.
         /// API: register manually through api.
         /// </summary>
-        [JsonProperty("DeviceCertificateProvisionType")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateProvisionType")]
         [System.Obsolete]
         public string DeviceCertificateProvisionType{ get; set; }
 
         /// <summary>
         /// Specifies whether to automatically activate the cert after automatic registration.
         /// </summary>
-        [JsonProperty("AutomaticActivation")]
+        [Newtonsoft.Json.JsonProperty("AutomaticActivation")]
         [System.Obsolete]
         public bool? AutomaticActivation{ get; set; }
 
         /// <summary>
         /// Authorization policy switch.
         /// </summary>
-        [JsonProperty("AuthorizationPolicy")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationPolicy")]
         public bool? AuthorizationPolicy{ get; set; }
 
         /// <summary>
         /// Specifies whether to use the default server certificate.
         /// </summary>
-        [JsonProperty("UseDefaultServerCert")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultServerCert")]
         public bool? UseDefaultServerCert{ get; set; }
 
         /// <summary>
@@ -82,13 +80,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// mTLS. specifies mutual authentication.
         /// BYOC: one device, one certificate.
         /// </summary>
-        [JsonProperty("X509Mode")]
+        [Newtonsoft.Json.JsonProperty("X509Mode")]
         public string X509Mode{ get; set; }
 
         /// <summary>
         /// Specifies the speed limit unit for client message send and receive in messages per second.
         /// </summary>
-        [JsonProperty("MessageRate")]
+        [Newtonsoft.Json.JsonProperty("MessageRate")]
         public long? MessageRate{ get; set; }
 
 

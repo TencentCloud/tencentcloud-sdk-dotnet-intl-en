@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantAccountPrivilegesRequest : AbstractModel
+    public class GrantAccountPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Account information
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public InputAccount Account{ get; set; }
 
         /// <summary>
         /// Array of database table permission codes
         /// </summary>
-        [JsonProperty("DbTablePrivileges")]
+        [Newtonsoft.Json.JsonProperty("DbTablePrivileges")]
         public string[] DbTablePrivileges{ get; set; }
 
         /// <summary>
         /// Database table information
         /// </summary>
-        [JsonProperty("DbTables")]
+        [Newtonsoft.Json.JsonProperty("DbTables")]
         public DbTable[] DbTables{ get; set; }
 
 

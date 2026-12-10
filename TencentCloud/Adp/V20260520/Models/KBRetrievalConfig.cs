@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBRetrievalConfig : AbstractModel
+    public class KBRetrievalConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Database search configuration</p>
         /// </summary>
-        [JsonProperty("DbRetrievalConfig")]
+        [Newtonsoft.Json.JsonProperty("DbRetrievalConfig")]
         public DBRetrievalConfig DbRetrievalConfig{ get; set; }
 
         /// <summary>
         /// <p>Document retrieval configuration.</p>
         /// </summary>
-        [JsonProperty("DocRetrievalConfig")]
+        [Newtonsoft.Json.JsonProperty("DocRetrievalConfig")]
         public DocRetrievalConfig DocRetrievalConfig{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Retrieval optional configuration</p>
         /// </summary>
-        [JsonProperty("OptionConfig")]
+        [Newtonsoft.Json.JsonProperty("OptionConfig")]
         public RetrievalOption OptionConfig{ get; set; }
 
         /// <summary>
         /// <p>QA search configuration</p>
         /// </summary>
-        [JsonProperty("QaRetrievalConfig")]
+        [Newtonsoft.Json.JsonProperty("QaRetrievalConfig")]
         public QARetrievalConfig QaRetrievalConfig{ get; set; }
 
         /// <summary>
         /// <p>ReRank configuration</p>
         /// </summary>
-        [JsonProperty("RerankConfig")]
+        [Newtonsoft.Json.JsonProperty("RerankConfig")]
         public RerankConfig RerankConfig{ get; set; }
 
         /// <summary>
         /// <p>Search filter configuration</p>
         /// </summary>
-        [JsonProperty("SearchFilterConfig")]
+        [Newtonsoft.Json.JsonProperty("SearchFilterConfig")]
         public SearchFilterConfig SearchFilterConfig{ get; set; }
 
         /// <summary>
         /// <p>Retrieval strategy: 1=hybrid, 2=semantic, 3=keyword, 4=none<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>Hybrid retrieval</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>Semantic retrieval</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>Keyword retrieval</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>No semantic/vector retrieval</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// <p>Text2SQL model</p>
         /// </summary>
-        [JsonProperty("TextToSqlModel")]
+        [Newtonsoft.Json.JsonProperty("TextToSqlModel")]
         public ModelDetailInfo TextToSqlModel{ get; set; }
 
 

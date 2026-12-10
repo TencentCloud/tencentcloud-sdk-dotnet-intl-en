@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDBInstanceMasterSlaveRequest : AbstractModel
+    public class SwitchDBInstanceMasterSlaveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the replica server to switched to. Valid values: `first` (the first replica server), `second` (the second replica server). Default value: `first`. `second` is valid only for a multi-AZ instance.
         /// </summary>
-        [JsonProperty("DstSlave")]
+        [Newtonsoft.Json.JsonProperty("DstSlave")]
         public string DstSlave{ get; set; }
 
         /// <summary>
         /// Whether to force the switch. Valid values: `True`, `False` (default). If this parameter is set to `True`, instance data may be lost during the switch.
         /// </summary>
-        [JsonProperty("ForceSwitch")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitch")]
         public bool? ForceSwitch{ get; set; }
 
         /// <summary>
         /// Whether to perform the switch during a time window. Valid values: `True`, `False` (default). If `ForceSwitch` is set to `True`, this parameter is invalid.
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public bool? WaitSwitch{ get; set; }
 
         /// <summary>
         /// Trigger primary-secondary switch for the designated node ID of the cluster edition instance.
         /// </summary>
-        [JsonProperty("DstNodeId")]
+        [Newtonsoft.Json.JsonProperty("DstNodeId")]
         public string DstNodeId{ get; set; }
 
 

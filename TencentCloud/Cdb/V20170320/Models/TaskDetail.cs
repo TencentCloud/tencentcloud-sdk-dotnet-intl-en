@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDetail : AbstractModel
+    public class TaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error code. `0` indicates success. Other values correspond to different error scenarios.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// ID of an instance task.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// Instance task progress.
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// "PAUSED" - paused.
         /// "WAITING" - waiting (which can be canceled)
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
@@ -78,37 +76,37 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// "DROP TABLES" - dropping a TencentDB table;
         /// "SWITCH DR TO MASTER" - promoting a disaster recovery instance.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Instance task start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Instance task end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// ID of the associated instance.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Async task request ID.
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public string AsyncRequestId{ get; set; }
 
         /// <summary>
         /// Additional information of the task.
         /// </summary>
-        [JsonProperty("TaskAttachInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskAttachInfo")]
         public TaskAttachInfo[] TaskAttachInfo{ get; set; }
 
 

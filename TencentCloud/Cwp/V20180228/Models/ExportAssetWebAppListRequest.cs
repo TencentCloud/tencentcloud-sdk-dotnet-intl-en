@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportAssetWebAppListRequest : AbstractModel
+    public class ExportAssetWebAppListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query the information on the host with the specified QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 9:Tengine</li>
         /// <li>OsType - String - required: no - Windows/Linux</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting method: asc for ascending order or desc for descending order
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting method: [FirstTime|PluginCount]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDataRetrievalRequest : AbstractModel
+    public class DeleteDataRetrievalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data retrieval ID, which can be obtained through the DescribeDataRetrieval API.</p>
         /// </summary>
-        [JsonProperty("DataRetrievalId")]
+        [Newtonsoft.Json.JsonProperty("DataRetrievalId")]
         public string DataRetrievalId{ get; set; }
 
 

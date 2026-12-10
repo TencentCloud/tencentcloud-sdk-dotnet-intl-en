@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseStreamingManifestRequest : AbstractModel
+    public class ParseStreamingManifestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Index file content to be parsed.</p>
         /// </summary>
-        [JsonProperty("MediaManifestContent")]
+        [Newtonsoft.Json.JsonProperty("MediaManifestContent")]
         public string MediaManifestContent{ get; set; }
 
         /// <summary>
         /// <p>Video index file format. Default format: m3u8.</p><li>m3u8</li><li>mpd</li>
         /// </summary>
-        [JsonProperty("ManifestType")]
+        [Newtonsoft.Json.JsonProperty("ManifestType")]
         public string ManifestType{ get; set; }
 
 

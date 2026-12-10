@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicIdAndRegion : AbstractModel
+    public class TopicIdAndRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 72, Jakarta, ap-jakarta
         /// -74, São Paulo, sa-saopaulo
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
 

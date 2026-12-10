@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcCustomVoiceInput : AbstractModel
+    public class CreateAigcCustomVoiceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Timbre name.</p>
         /// </summary>
-        [JsonProperty("VoiceName")]
+        [Newtonsoft.Json.JsonProperty("VoiceName")]
         public string VoiceName{ get; set; }
 
         /// <summary>
         /// <p>Link to obtain the timbre data file.</p>
         /// </summary>
-        [JsonProperty("VoiceUrl")]
+        [Newtonsoft.Json.JsonProperty("VoiceUrl")]
         public string VoiceUrl{ get; set; }
 
         /// <summary>
         /// <p>Historic work ID, which can provide audio material by referring to historic works.</p>
         /// </summary>
-        [JsonProperty("VideoId")]
+        [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }
 
 

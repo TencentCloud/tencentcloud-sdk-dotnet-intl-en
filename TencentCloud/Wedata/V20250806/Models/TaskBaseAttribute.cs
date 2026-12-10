@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskBaseAttribute : AbstractModel
+    public class TaskBaseAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -61,38 +59,38 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// * 137:For-each
         /// * 138:Setats SQL
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Last save version number.
         /// </summary>
-        [JsonProperty("TaskLatestVersionNo")]
+        [Newtonsoft.Json.JsonProperty("TaskLatestVersionNo")]
         public string TaskLatestVersionNo{ get; set; }
 
         /// <summary>
         /// Last submit version number.
         /// </summary>
-        [JsonProperty("TaskLatestSubmitVersionNo")]
+        [Newtonsoft.Json.JsonProperty("TaskLatestSubmitVersionNo")]
         public string TaskLatestSubmitVersionNo{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// 
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
@@ -105,67 +103,67 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// * T: Offlining (in the process of being taken offline)
         /// * INVALID: Invalid
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Latest submission status of the task. Specifies whether it has been submitted: true/false.
         /// </summary>
-        [JsonProperty("Submit")]
+        [Newtonsoft.Json.JsonProperty("Submit")]
         public bool? Submit{ get; set; }
 
         /// <summary>
         /// Task creation time. example: 2022-02-12 11:13:41.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last update time. example: 2025-08-13 16:34:06.
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// Last Updated By (Name).
         /// </summary>
-        [JsonProperty("LastUpdateUserName")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateUserName")]
         public string LastUpdateUserName{ get; set; }
 
         /// <summary>
         /// Last operation time.
         /// </summary>
-        [JsonProperty("LastOpsTime")]
+        [Newtonsoft.Json.JsonProperty("LastOpsTime")]
         public string LastOpsTime{ get; set; }
 
         /// <summary>
         /// Last operator name.
         /// </summary>
-        [JsonProperty("LastOpsUserName")]
+        [Newtonsoft.Json.JsonProperty("LastOpsUserName")]
         public string LastOpsUserName{ get; set; }
 
         /// <summary>
         /// Task owner ID.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Task description
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// Last Updated User ID
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// Created By User ID
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
@@ -176,7 +174,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -If the tf_01 folder does not exist, first create this folder (use the CreateTaskFolder api) for a successful operation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderPath")]
         public string TaskFolderPath{ get; set; }
 
 

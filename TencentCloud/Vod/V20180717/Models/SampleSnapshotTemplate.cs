@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SampleSnapshotTemplate : AbstractModel
+    public class SampleSnapshotTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the sampling screenshot template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Preset: system-preset template;</li>
         /// <li>Custom: custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Sample screenshot template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description information.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -78,37 +76,37 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
         /// Default value: open.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
         /// Image format.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Sampling screenshot type.
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
         /// Sampling interval.
         /// </summary>
-        [JsonProperty("SampleInterval")]
+        [Newtonsoft.Json.JsonProperty("SampleInterval")]
         public ulong? SampleInterval{ get; set; }
 
         /// <summary>
         /// Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>gauss: Gaussian blur, maintain video aspect ratio, and apply Gaussian blur to the remaining edge part.</li>
         /// Default value: black.
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
 

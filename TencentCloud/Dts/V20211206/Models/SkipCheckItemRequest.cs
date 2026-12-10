@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipCheckItemRequest : AbstractModel
+    public class SkipCheckItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// ID of the check step to be skipped, which is obtained in the `StepInfo[i].StepId` field returned by the `DescribeMigrationCheckJob` API, such as "OptimizeCheck".
         /// </summary>
-        [JsonProperty("StepIds")]
+        [Newtonsoft.Json.JsonProperty("StepIds")]
         public string[] StepIds{ get; set; }
 
         /// <summary>
         /// When the check fails due to foreign key dependency, you can use this field to specify whether to migrate the foreign key dependency. The foreign key dependency won’t be migrated when `StepIds` contains `ConstraintCheck` and the value of this field is `shield`, and will be migrated when `StepIds` contains `ConstraintCheck` and the value of this field is `migrate`.
         /// </summary>
-        [JsonProperty("ForeignKeyFlag")]
+        [Newtonsoft.Json.JsonProperty("ForeignKeyFlag")]
         public string ForeignKeyFlag{ get; set; }
 
 

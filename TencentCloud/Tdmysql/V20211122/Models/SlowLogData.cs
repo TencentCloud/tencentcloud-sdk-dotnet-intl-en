@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogData : AbstractModel
+    public class SlowLogData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sql execution time</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>Sql execution duration (seconds)</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// <p>Sql statement</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// <p>Client IP address</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserHost")]
+        [Newtonsoft.Json.JsonProperty("UserHost")]
         public string UserHost{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Database name.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>Lock duration (seconds)</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
         /// <p>Number of scanned rows</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RowsExamined")]
+        [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public ulong? RowsExamined{ get; set; }
 
         /// <summary>
         /// <p>Result set row count</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RowsSent")]
+        [Newtonsoft.Json.JsonProperty("RowsSent")]
         public ulong? RowsSent{ get; set; }
 
         /// <summary>
         /// <p>Transaction ID</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// <p>rpc duration</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RpcTime")]
+        [Newtonsoft.Json.JsonProperty("RpcTime")]
         public float? RpcTime{ get; set; }
 
         /// <summary>
         /// <p>rpc duration for node interaction with storage</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageRpcTime")]
+        [Newtonsoft.Json.JsonProperty("StorageRpcTime")]
         public float? StorageRpcTime{ get; set; }
 
         /// <summary>
         /// <p>rpc retry latency</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RpcRetryDelayTime")]
+        [Newtonsoft.Json.JsonProperty("RpcRetryDelayTime")]
         public float? RpcRetryDelayTime{ get; set; }
 
         /// <summary>
         /// <p>node Name</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>rpc link tracing</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RpcTrace")]
+        [Newtonsoft.Json.JsonProperty("RpcTrace")]
         public string RpcTrace{ get; set; }
 
         /// <summary>
         /// <p>TDStore lock duration</p><p>Unit: seconds</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TDStoreLockTime")]
+        [Newtonsoft.Json.JsonProperty("TDStoreLockTime")]
         public float? TDStoreLockTime{ get; set; }
 
         /// <summary>
         /// <p>Global ID</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// <p>Execution plan</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Explain")]
+        [Newtonsoft.Json.JsonProperty("Explain")]
         public Explain[] Explain{ get; set; }
 
 

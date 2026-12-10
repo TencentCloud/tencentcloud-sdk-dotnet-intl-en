@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateAliasInfo : AbstractModel
+    public class CertificateAliasInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate ID.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Certificate alias.
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
 

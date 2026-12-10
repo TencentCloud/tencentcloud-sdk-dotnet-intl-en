@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNamespaceRequest : AbstractModel
+    public class DeleteNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityBroadcastInfoRequest : AbstractModel
+    public class DescribeSecurityBroadcastInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Article ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQTopicRequest : AbstractModel
+    public class CreateRocketMQTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic name, which can contain 3–64 letters, digits, hyphens, and underscores
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Namespace of the topic. The common Cluster Namespace for 4.x is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("Namespaces")]
+        [Newtonsoft.Json.JsonProperty("Namespaces")]
         public string[] Namespaces{ get; set; }
 
         /// <summary>
         /// Topic type. Valid values: Normal, GlobalOrder, PartitionedOrder, Transaction, and DelayScheduled. Transaction is only supported in the Exclusive Edition.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Topic remarks (up to 128 characters)
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Number of partitions, which doesn't take effect for globally sequential messages
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupAssociationStatistics : AbstractModel
+    public class SecurityGroupAssociationStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group instance ID.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Number of CVM instances.
         /// </summary>
-        [JsonProperty("CVM")]
+        [Newtonsoft.Json.JsonProperty("CVM")]
         public ulong? CVM{ get; set; }
 
         /// <summary>
         /// Number of TencentDB for MySQL instances
         /// </summary>
-        [JsonProperty("CDB")]
+        [Newtonsoft.Json.JsonProperty("CDB")]
         public ulong? CDB{ get; set; }
 
         /// <summary>
         /// Number of ENI instances.
         /// </summary>
-        [JsonProperty("ENI")]
+        [Newtonsoft.Json.JsonProperty("ENI")]
         public ulong? ENI{ get; set; }
 
         /// <summary>
         /// Number of times a security group is referenced by other security groups
         /// </summary>
-        [JsonProperty("SG")]
+        [Newtonsoft.Json.JsonProperty("SG")]
         public ulong? SG{ get; set; }
 
         /// <summary>
         /// Number of load balancer instances.
         /// </summary>
-        [JsonProperty("CLB")]
+        [Newtonsoft.Json.JsonProperty("CLB")]
         public ulong? CLB{ get; set; }
 
         /// <summary>
         /// The binding statistics for all instances.
         /// </summary>
-        [JsonProperty("InstanceStatistics")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatistics")]
         public InstanceStatistic[] InstanceStatistics{ get; set; }
 
         /// <summary>
         /// Total count of all resources (excluding resources referenced by security groups).
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

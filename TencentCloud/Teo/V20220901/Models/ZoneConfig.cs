@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneConfig : AbstractModel
+    public class ZoneConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Intelligent acceleration configuration.</p>
         /// </summary>
-        [JsonProperty("SmartRouting")]
+        [Newtonsoft.Json.JsonProperty("SmartRouting")]
         public SmartRoutingParameters SmartRouting{ get; set; }
 
         /// <summary>
         /// <p>Cache expiration time configuration.</p>
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public CacheConfigParameters Cache{ get; set; }
 
         /// <summary>
         /// <p>Browser cache configuration.</p>
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAgeParameters MaxAge{ get; set; }
 
         /// <summary>
         /// <p>Node cache key configuration.</p>
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKeyConfigParameters CacheKey{ get; set; }
 
         /// <summary>
         /// <p>Cache prefresh configuration.</p>
         /// </summary>
-        [JsonProperty("CachePrefresh")]
+        [Newtonsoft.Json.JsonProperty("CachePrefresh")]
         public CachePrefreshParameters CachePrefresh{ get; set; }
 
         /// <summary>
         /// <p>Offline cache configuration.</p>
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCacheParameters OfflineCache{ get; set; }
 
         /// <summary>
         /// <p>Intelligent compression configuration.</p>
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public CompressionParameters Compression{ get; set; }
 
         /// <summary>
         /// <p>Forced HTTPS redirect configuration for access protocols.</p>
         /// </summary>
-        [JsonProperty("ForceRedirectHTTPS")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirectHTTPS")]
         public ForceRedirectHTTPSParameters ForceRedirectHTTPS{ get; set; }
 
         /// <summary>
         /// <p>HSTS-related configuration.</p>
         /// </summary>
-        [JsonProperty("HSTS")]
+        [Newtonsoft.Json.JsonProperty("HSTS")]
         public HSTSParameters HSTS{ get; set; }
 
         /// <summary>
         /// <p>TLS-related configuration.</p>
         /// </summary>
-        [JsonProperty("TLSConfig")]
+        [Newtonsoft.Json.JsonProperty("TLSConfig")]
         public TLSConfigParameters TLSConfig{ get; set; }
 
         /// <summary>
         /// <p>OCSP stapling configuration.</p>
         /// </summary>
-        [JsonProperty("OCSPStapling")]
+        [Newtonsoft.Json.JsonProperty("OCSPStapling")]
         public OCSPStaplingParameters OCSPStapling{ get; set; }
 
         /// <summary>
         /// <p>HTTP/2-related configuration.</p>
         /// </summary>
-        [JsonProperty("HTTP2")]
+        [Newtonsoft.Json.JsonProperty("HTTP2")]
         public HTTP2Parameters HTTP2{ get; set; }
 
         /// <summary>
         /// <p>QUIC access configuration.</p>
         /// </summary>
-        [JsonProperty("QUIC")]
+        [Newtonsoft.Json.JsonProperty("QUIC")]
         public QUICParameters QUIC{ get; set; }
 
         /// <summary>
         /// <p>HTTP/2 origin-pull configuration.</p>
         /// </summary>
-        [JsonProperty("UpstreamHTTP2")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHTTP2")]
         public UpstreamHTTP2Parameters UpstreamHTTP2{ get; set; }
 
         /// <summary>
         /// <p>IPv6 access configuration.</p>
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public IPv6Parameters IPv6{ get; set; }
 
         /// <summary>
         /// <p>WebSocket configuration.</p>
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocketParameters WebSocket{ get; set; }
 
         /// <summary>
         /// <p>POST request transmission configuration.</p>
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostMaxSizeParameters PostMaxSize{ get; set; }
 
         /// <summary>
         /// <p>Client IP origin-pull request header configuration.</p>
         /// </summary>
-        [JsonProperty("ClientIPHeader")]
+        [Newtonsoft.Json.JsonProperty("ClientIPHeader")]
         public ClientIPHeaderParameters ClientIPHeader{ get; set; }
 
         /// <summary>
         /// <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
         /// </summary>
-        [JsonProperty("ClientIPCountry")]
+        [Newtonsoft.Json.JsonProperty("ClientIPCountry")]
         public ClientIPCountryParameters ClientIPCountry{ get; set; }
 
         /// <summary>
         /// <p>gRPC protocol support configuration.</p>
         /// </summary>
-        [JsonProperty("Grpc")]
+        [Newtonsoft.Json.JsonProperty("Grpc")]
         public GrpcParameters Grpc{ get; set; }
 
         /// <summary>
         /// <p>Network error logging configuration.</p>
         /// </summary>
-        [JsonProperty("NetworkErrorLogging")]
+        [Newtonsoft.Json.JsonProperty("NetworkErrorLogging")]
         public NetworkErrorLoggingParameters NetworkErrorLogging{ get; set; }
 
         /// <summary>
         /// <p>Acceleration optimization configuration for the Chinese mainland.</p>
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainlandParameters AccelerateMainland{ get; set; }
 
         /// <summary>
         /// <p>Standard Debug configuration.</p>
         /// </summary>
-        [JsonProperty("StandardDebug")]
+        [Newtonsoft.Json.JsonProperty("StandardDebug")]
         public StandardDebugParameters StandardDebug{ get; set; }
 
         /// <summary>
         /// <p>URL normalization configuration.</p>
         /// </summary>
-        [JsonProperty("URLNormalization")]
+        [Newtonsoft.Json.JsonProperty("URLNormalization")]
         public URLNormalizationParameters URLNormalization{ get; set; }
 
 

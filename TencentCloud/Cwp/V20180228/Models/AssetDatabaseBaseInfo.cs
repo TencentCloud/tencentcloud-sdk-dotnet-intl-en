@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetDatabaseBaseInfo : AbstractModel
+    public class AssetDatabaseBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host private IP address
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Host public IP address
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Operating System Information
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// Host business group ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Host tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public MachineTag[] Tag{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Listening port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Protocol
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
         /// Running user
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Bound IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Configuration file path
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
         /// <summary>
         /// Log file path
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
         /// Data path
         /// </summary>
-        [JsonProperty("DataPath")]
+        [Newtonsoft.Json.JsonProperty("DataPath")]
         public string DataPath{ get; set; }
 
         /// <summary>
         /// Running permission
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
         /// Error log path
         /// </summary>
-        [JsonProperty("ErrorLogPath")]
+        [Newtonsoft.Json.JsonProperty("ErrorLogPath")]
         public string ErrorLogPath{ get; set; }
 
         /// <summary>
         /// Plugin path
         /// </summary>
-        [JsonProperty("PlugInPath")]
+        [Newtonsoft.Json.JsonProperty("PlugInPath")]
         public string PlugInPath{ get; set; }
 
         /// <summary>
         /// Binary path
         /// </summary>
-        [JsonProperty("BinPath")]
+        [Newtonsoft.Json.JsonProperty("BinPath")]
         public string BinPath{ get; set; }
 
         /// <summary>
         /// Startup parameter
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// Database ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Data update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// First collection time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Whether newly added [0: no|1: yes]
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         ///  Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

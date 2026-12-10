@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTagRetentionExecutionTaskRequest : AbstractModel
+    public class DescribeTagRetentionExecutionTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// Rule execution ID
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public long? ExecutionId{ get; set; }
 
         /// <summary>
         /// Page offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// `PageSize` for pagination
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

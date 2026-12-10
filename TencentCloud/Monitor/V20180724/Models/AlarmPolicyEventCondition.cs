@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmPolicyEventCondition : AbstractModel
+    public class AlarmPolicyEventCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm trigger condition list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public AlarmPolicyRule[] Rules{ get; set; }
 
 

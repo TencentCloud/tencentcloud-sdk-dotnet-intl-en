@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLiveChannelRequest : AbstractModel
+    public class CreateStreamLiveChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel name, limited to lowercase letters, digits, and underscores, length [1, 32], unique in each Region.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Associated media input, limit on the number [1, 5].
         /// </summary>
-        [JsonProperty("AttachedInputs")]
+        [Newtonsoft.Json.JsonProperty("AttachedInputs")]
         public AttachedInput[] AttachedInputs{ get; set; }
 
         /// <summary>
         /// Configuration message of the output group for the channel. Limit on the number [1, 10].
         /// </summary>
-        [JsonProperty("OutputGroups")]
+        [Newtonsoft.Json.JsonProperty("OutputGroups")]
         public StreamLiveOutputGroupsInfo[] OutputGroups{ get; set; }
 
         /// <summary>
         /// Audio transcoding template array, with the maximum number of [1, 20].
         /// </summary>
-        [JsonProperty("AudioTemplates")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplates")]
         public AudioTemplateInfo[] AudioTemplates{ get; set; }
 
         /// <summary>
         /// Video transcoding template array, with the maximum number of [1, 10].
         /// </summary>
-        [JsonProperty("VideoTemplates")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplates")]
         public VideoTemplateInfo[] VideoTemplates{ get; set; }
 
         /// <summary>
         /// Audio and video transcoding template array, with a limit on the number between 1 and 10.
         /// </summary>
-        [JsonProperty("AVTemplates")]
+        [Newtonsoft.Json.JsonProperty("AVTemplates")]
         public AVTemplate[] AVTemplates{ get; set; }
 
         /// <summary>
         /// Subtitle template configuration is only valid for joint transcoding template.
         /// </summary>
-        [JsonProperty("CaptionTemplates")]
+        [Newtonsoft.Json.JsonProperty("CaptionTemplates")]
         public SubtitleConf[] CaptionTemplates{ get; set; }
 
         /// <summary>
         /// Configuration message of the scheduled task.
         /// </summary>
-        [JsonProperty("PlanSettings")]
+        [Newtonsoft.Json.JsonProperty("PlanSettings")]
         public PlanSettings PlanSettings{ get; set; }
 
         /// <summary>
         /// Callback configuration information.
         /// </summary>
-        [JsonProperty("EventNotifySettings")]
+        [Newtonsoft.Json.JsonProperty("EventNotifySettings")]
         public EventNotifySetting EventNotifySettings{ get; set; }
 
         /// <summary>
         /// Complement the last video frame settings.
         /// </summary>
-        [JsonProperty("InputLossBehavior")]
+        [Newtonsoft.Json.JsonProperty("InputLossBehavior")]
         public InputLossBehaviorInfo InputLossBehavior{ get; set; }
 
         /// <summary>
         /// Pipeline configuration.
         /// </summary>
-        [JsonProperty("PipelineInputSettings")]
+        [Newtonsoft.Json.JsonProperty("PipelineInputSettings")]
         public PipelineInputSettingsInfo PipelineInputSettings{ get; set; }
 
         /// <summary>
         /// Input content identification configuration.
         /// </summary>
-        [JsonProperty("InputAnalysisSettings")]
+        [Newtonsoft.Json.JsonProperty("InputAnalysisSettings")]
         public InputAnalysisInfo InputAnalysisSettings{ get; set; }
 
         /// <summary>
         /// Console tag list
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// chart template
         /// </summary>
-        [JsonProperty("FrameCaptureTemplates")]
+        [Newtonsoft.Json.JsonProperty("FrameCaptureTemplates")]
         public FrameCaptureTemplate[] FrameCaptureTemplates{ get; set; }
 
         /// <summary>
         /// Common configuration.
         /// </summary>
-        [JsonProperty("GeneralSettings")]
+        [Newtonsoft.Json.JsonProperty("GeneralSettings")]
         public GeneralSetting GeneralSettings{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditRuleTemplateInfo : AbstractModel
+    public class AuditRuleTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule template ID.
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public string RuleTemplateId{ get; set; }
 
         /// <summary>
         /// Rule template name.
         /// </summary>
-        [JsonProperty("RuleTemplateName")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateName")]
         public string RuleTemplateName{ get; set; }
 
         /// <summary>
         /// Filter criteria of the rule template
         /// </summary>
-        [JsonProperty("RuleFilters")]
+        [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public RuleFilters[] RuleFilters{ get; set; }
 
         /// <summary>
         /// Rule template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Rule template creation time.
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// Rule template modification time.
         /// </summary>
-        [JsonProperty("UpdateAt")]
+        [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public string UpdateAt{ get; set; }
 
         /// <summary>
         /// Alarm level. Valid values: 1 - Low risk, 2 - Medium risk, 3 - High risk.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Alarm policy. Valid values: 0 - Alarm disabled, 1 - Alarm enabled.
         /// </summary>
-        [JsonProperty("AlarmPolicy")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public ulong? AlarmPolicy{ get; set; }
 
         /// <summary>
         /// Template status. Valid values: 0 - No task, 1 - modifying.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Instances to which this rule template is applied.
         /// </summary>
-        [JsonProperty("AffectedInstances")]
+        [Newtonsoft.Json.JsonProperty("AffectedInstances")]
         public string[] AffectedInstances{ get; set; }
 
 

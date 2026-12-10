@@ -18,25 +18,22 @@
 namespace TencentCloud.Makers.V20261113
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Makers.V20261113.Models;
 
-   public class MakersClient : AbstractClient{
+   public class MakersClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "makers.intl.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1429";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public MakersClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public MakersClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,10 +44,94 @@ namespace TencentCloud.Makers.V20261113
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public MakersClient(Credential credential, string region, ClientProfile profile)
+        public MakersClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
+        }
+
+        /// <summary>
+        /// This API is used to bind a READY database to a project in the same site. In the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
+        /// </summary>
+        /// <param name="req"><see cref="BindDatabaseRequest"/></param>
+        /// <returns><see cref="BindDatabaseResponse"/></returns>
+        public Task<BindDatabaseResponse> BindDatabase(BindDatabaseRequest req)
+        {
+            return InternalRequestAsync<BindDatabaseResponse>(req, "BindDatabase");
+        }
+
+        /// <summary>
+        /// This API is used to bind a READY database to a project in the same site. In the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
+        /// </summary>
+        /// <param name="req"><see cref="BindDatabaseRequest"/></param>
+        /// <returns><see cref="BindDatabaseResponse"/></returns>
+        public BindDatabaseResponse BindDatabaseSync(BindDatabaseRequest req)
+        {
+            return InternalRequestAsync<BindDatabaseResponse>(req, "BindDatabase")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to ban or unban projects and domains under the specified site of the current account. Status supports Ban or Normal.
+        /// </summary>
+        /// <param name="req"><see cref="BlockProjectRequest"/></param>
+        /// <returns><see cref="BlockProjectResponse"/></returns>
+        public Task<BlockProjectResponse> BlockProject(BlockProjectRequest req)
+        {
+            return InternalRequestAsync<BlockProjectResponse>(req, "BlockProject");
+        }
+
+        /// <summary>
+        /// This API is used to ban or unban projects and domains under the specified site of the current account. Status supports Ban or Normal.
+        /// </summary>
+        /// <param name="req"><see cref="BlockProjectRequest"/></param>
+        /// <returns><see cref="BlockProjectResponse"/></returns>
+        public BlockProjectResponse BlockProjectSync(BlockProjectRequest req)
+        {
+            return InternalRequestAsync<BlockProjectResponse>(req, "BlockProject")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to cancel a deployment in the Pending or Process state.
+        /// </summary>
+        /// <param name="req"><see cref="CancelDeploymentRequest"/></param>
+        /// <returns><see cref="CancelDeploymentResponse"/></returns>
+        public Task<CancelDeploymentResponse> CancelDeployment(CancelDeploymentRequest req)
+        {
+            return InternalRequestAsync<CancelDeploymentResponse>(req, "CancelDeployment");
+        }
+
+        /// <summary>
+        /// This API is used to cancel a deployment in the Pending or Process state.
+        /// </summary>
+        /// <param name="req"><see cref="CancelDeploymentRequest"/></param>
+        /// <returns><see cref="CancelDeploymentResponse"/></returns>
+        public CancelDeploymentResponse CancelDeploymentSync(CancelDeploymentRequest req)
+        {
+            return InternalRequestAsync<CancelDeploymentResponse>(req, "CancelDeployment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to create a platform-managed PostgreSQL database. It is synchronous, and Status is READY when successful. Use DatabaseRegion for the database region instead of the common Region parameter. You can optionally bind it to a project after it is ready.
+        /// </summary>
+        /// <param name="req"><see cref="CreateDatabaseRequest"/></param>
+        /// <returns><see cref="CreateDatabaseResponse"/></returns>
+        public Task<CreateDatabaseResponse> CreateDatabase(CreateDatabaseRequest req)
+        {
+            return InternalRequestAsync<CreateDatabaseResponse>(req, "CreateDatabase");
+        }
+
+        /// <summary>
+        /// This API is used to create a platform-managed PostgreSQL database. It is synchronous, and Status is READY when successful. Use DatabaseRegion for the database region instead of the common Region parameter. You can optionally bind it to a project after it is ready.
+        /// </summary>
+        /// <param name="req"><see cref="CreateDatabaseRequest"/></param>
+        /// <returns><see cref="CreateDatabaseResponse"/></returns>
+        public CreateDatabaseResponse CreateDatabaseSync(CreateDatabaseRequest req)
+        {
+            return InternalRequestAsync<CreateDatabaseResponse>(req, "CreateDatabase")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
         /// <summary>
@@ -75,7 +156,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a project. When uploading an artifact, pass Upload for Provider and Custom for Channel.
+        /// This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
         /// </summary>
         /// <param name="req"><see cref="CreateProjectRequest"/></param>
         /// <returns><see cref="CreateProjectResponse"/></returns>
@@ -85,13 +166,34 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// This API is used to create a project. When uploading an artifact, pass Upload for Provider and Custom for Channel.
+        /// This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
         /// </summary>
         /// <param name="req"><see cref="CreateProjectRequest"/></param>
         /// <returns><see cref="CreateProjectResponse"/></returns>
         public CreateProjectResponse CreateProjectSync(CreateProjectRequest req)
         {
             return InternalRequestAsync<CreateProjectResponse>(req, "CreateProject")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to issue a sub-API token for a tenant (Type is tenant). A sub-token can only access projects with the same TenantId. A tenant can have only one sub-token. Issuing it again renews the same token with the new Expired value and returns the same token. You can delete it by TenantId using the DeleteTokens API.
+        /// </summary>
+        /// <param name="req"><see cref="CreateTenantTokenRequest"/></param>
+        /// <returns><see cref="CreateTenantTokenResponse"/></returns>
+        public Task<CreateTenantTokenResponse> CreateTenantToken(CreateTenantTokenRequest req)
+        {
+            return InternalRequestAsync<CreateTenantTokenResponse>(req, "CreateTenantToken");
+        }
+
+        /// <summary>
+        /// This API is used to issue a sub-API token for a tenant (Type is tenant). A sub-token can only access projects with the same TenantId. A tenant can have only one sub-token. Issuing it again renews the same token with the new Expired value and returns the same token. You can delete it by TenantId using the DeleteTokens API.
+        /// </summary>
+        /// <param name="req"><see cref="CreateTenantTokenRequest"/></param>
+        /// <returns><see cref="CreateTenantTokenResponse"/></returns>
+        public CreateTenantTokenResponse CreateTenantTokenSync(CreateTenantTokenRequest req)
+        {
+            return InternalRequestAsync<CreateTenantTokenResponse>(req, "CreateTenantToken")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -113,6 +215,27 @@ namespace TencentCloud.Makers.V20261113
         public CreateZoneCustomDomainResponse CreateZoneCustomDomainSync(CreateZoneCustomDomainRequest req)
         {
             return InternalRequestAsync<CreateZoneCustomDomainResponse>(req, "CreateZoneCustomDomain")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the API returns success directly. If the database is in the MIGRATING state, the API rejects the request.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteDatabaseRequest"/></param>
+        /// <returns><see cref="DeleteDatabaseResponse"/></returns>
+        public Task<DeleteDatabaseResponse> DeleteDatabase(DeleteDatabaseRequest req)
+        {
+            return InternalRequestAsync<DeleteDatabaseResponse>(req, "DeleteDatabase");
+        }
+
+        /// <summary>
+        /// This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the API returns success directly. If the database is in the MIGRATING state, the API rejects the request.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteDatabaseRequest"/></param>
+        /// <returns><see cref="DeleteDatabaseResponse"/></returns>
+        public DeleteDatabaseResponse DeleteDatabaseSync(DeleteDatabaseRequest req)
+        {
+            return InternalRequestAsync<DeleteDatabaseResponse>(req, "DeleteDatabase")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -180,6 +303,111 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to delete an API token by TokenId, or invalidate all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteTokensRequest"/></param>
+        /// <returns><see cref="DeleteTokensResponse"/></returns>
+        public Task<DeleteTokensResponse> DeleteTokens(DeleteTokensRequest req)
+        {
+            return InternalRequestAsync<DeleteTokensResponse>(req, "DeleteTokens");
+        }
+
+        /// <summary>
+        /// This API is used to delete an API token by TokenId, or invalidate all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DeleteTokensRequest"/></param>
+        /// <returns><see cref="DeleteTokensResponse"/></returns>
+        public DeleteTokensResponse DeleteTokensSync(DeleteTokensRequest req)
+        {
+            return InternalRequestAsync<DeleteTokensResponse>(req, "DeleteTokens")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMetricsByZoneRequest"/></param>
+        /// <returns><see cref="DescribeAgentMetricsByZoneResponse"/></returns>
+        public Task<DescribeAgentMetricsByZoneResponse> DescribeAgentMetricsByZone(DescribeAgentMetricsByZoneRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMetricsByZoneResponse>(req, "DescribeAgentMetricsByZone");
+        }
+
+        /// <summary>
+        /// This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentMetricsByZoneRequest"/></param>
+        /// <returns><see cref="DescribeAgentMetricsByZoneResponse"/></returns>
+        public DescribeAgentMetricsByZoneResponse DescribeAgentMetricsByZoneSync(DescribeAgentMetricsByZoneRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentMetricsByZoneResponse>(req, "DescribeAgentMetricsByZone")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBlobStatsRequest"/></param>
+        /// <returns><see cref="DescribeBlobStatsResponse"/></returns>
+        public Task<DescribeBlobStatsResponse> DescribeBlobStats(DescribeBlobStatsRequest req)
+        {
+            return InternalRequestAsync<DescribeBlobStatsResponse>(req, "DescribeBlobStats");
+        }
+
+        /// <summary>
+        /// This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBlobStatsRequest"/></param>
+        /// <returns><see cref="DescribeBlobStatsResponse"/></returns>
+        public DescribeBlobStatsResponse DescribeBlobStatsSync(DescribeBlobStatsRequest req)
+        {
+            return InternalRequestAsync<DescribeBlobStatsResponse>(req, "DescribeBlobStats")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionMetricsRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionMetricsResponse"/></returns>
+        public Task<DescribeCloudFunctionMetricsResponse> DescribeCloudFunctionMetrics(DescribeCloudFunctionMetricsRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionMetricsResponse>(req, "DescribeCloudFunctionMetrics");
+        }
+
+        /// <summary>
+        /// This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionMetricsRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionMetricsResponse"/></returns>
+        public DescribeCloudFunctionMetricsResponse DescribeCloudFunctionMetricsSync(DescribeCloudFunctionMetricsRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionMetricsResponse>(req, "DescribeCloudFunctionMetrics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the total number of cloud function or Agent requests for each project under a site within a specified time range, and return up to 1,000 projects in descending order by request count.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionProjectRequestCountRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionProjectRequestCountResponse"/></returns>
+        public Task<DescribeCloudFunctionProjectRequestCountResponse> DescribeCloudFunctionProjectRequestCount(DescribeCloudFunctionProjectRequestCountRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionProjectRequestCountResponse>(req, "DescribeCloudFunctionProjectRequestCount");
+        }
+
+        /// <summary>
+        /// This API is used to query the total number of cloud function or Agent requests for each project under a site within a specified time range, and return up to 1,000 projects in descending order by request count.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudFunctionProjectRequestCountRequest"/></param>
+        /// <returns><see cref="DescribeCloudFunctionProjectRequestCountResponse"/></returns>
+        public DescribeCloudFunctionProjectRequestCountResponse DescribeCloudFunctionProjectRequestCountSync(DescribeCloudFunctionProjectRequestCountRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudFunctionProjectRequestCountResponse>(req, "DescribeCloudFunctionProjectRequestCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Get the COS bucket, region, target path, and temporary key for uploading artifacts.
         /// </summary>
         /// <param name="req"><see cref="DescribeCosTempTokenRequest"/></param>
@@ -197,6 +425,111 @@ namespace TencentCloud.Makers.V20261113
         public DescribeCosTempTokenResponse DescribeCosTempTokenSync(DescribeCosTempTokenRequest req)
         {
             return InternalRequestAsync<DescribeCosTempTokenResponse>(req, "DescribeCosTempToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to list the projects bound to a database in descending order by binding time.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseBindingsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseBindingsResponse"/></returns>
+        public Task<DescribeDatabaseBindingsResponse> DescribeDatabaseBindings(DescribeDatabaseBindingsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseBindingsResponse>(req, "DescribeDatabaseBindings");
+        }
+
+        /// <summary>
+        /// This API is used to list the projects bound to a database in descending order by binding time.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseBindingsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseBindingsResponse"/></returns>
+        public DescribeDatabaseBindingsResponse DescribeDatabaseBindingsSync(DescribeDatabaseBindingsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseBindingsResponse>(req, "DescribeDatabaseBindings")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query a single platform-managed PostgreSQL. If it does not exist or does not belong to the current account, InvalidParameter is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseDetailRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseDetailResponse"/></returns>
+        public Task<DescribeDatabaseDetailResponse> DescribeDatabaseDetail(DescribeDatabaseDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseDetailResponse>(req, "DescribeDatabaseDetail");
+        }
+
+        /// <summary>
+        /// This API is used to query a single platform-managed PostgreSQL. If it does not exist or does not belong to the current account, InvalidParameter is returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseDetailRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseDetailResponse"/></returns>
+        public DescribeDatabaseDetailResponse DescribeDatabaseDetailSync(DescribeDatabaseDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseDetailResponse>(req, "DescribeDatabaseDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to list tables and views under the public schema. The database must be in the READY state.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseObjectsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseObjectsResponse"/></returns>
+        public Task<DescribeDatabaseObjectsResponse> DescribeDatabaseObjects(DescribeDatabaseObjectsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseObjectsResponse>(req, "DescribeDatabaseObjects");
+        }
+
+        /// <summary>
+        /// This API is used to list tables and views under the public schema. The database must be in the READY state.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseObjectsRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseObjectsResponse"/></returns>
+        public DescribeDatabaseObjectsResponse DescribeDatabaseObjectsSync(DescribeDatabaseObjectsRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseObjectsResponse>(req, "DescribeDatabaseObjects")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the account database quota. Used counts the undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseQuotaRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseQuotaResponse"/></returns>
+        public Task<DescribeDatabaseQuotaResponse> DescribeDatabaseQuota(DescribeDatabaseQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseQuotaResponse>(req, "DescribeDatabaseQuota");
+        }
+
+        /// <summary>
+        /// This API is used to query the account database quota. Used counts the undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabaseQuotaRequest"/></param>
+        /// <returns><see cref="DescribeDatabaseQuotaResponse"/></returns>
+        public DescribeDatabaseQuotaResponse DescribeDatabaseQuotaSync(DescribeDatabaseQuotaRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabaseQuotaResponse>(req, "DescribeDatabaseQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to list the undeleted databases under the specified AppId in descending order by creation time. If PageSize is not specified, all databases are returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeDatabasesResponse"/></returns>
+        public Task<DescribeDatabasesResponse> DescribeDatabases(DescribeDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabasesResponse>(req, "DescribeDatabases");
+        }
+
+        /// <summary>
+        /// This API is used to list the undeleted databases under the specified AppId in descending order by creation time. If PageSize is not specified, all databases are returned.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeDatabasesResponse"/></returns>
+        public DescribeDatabasesResponse DescribeDatabasesSync(DescribeDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeDatabasesResponse>(req, "DescribeDatabases")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -264,6 +597,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeProjectDatabasesResponse"/></returns>
+        public Task<DescribeProjectDatabasesResponse> DescribeProjectDatabases(DescribeProjectDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeProjectDatabasesResponse>(req, "DescribeProjectDatabases");
+        }
+
+        /// <summary>
+        /// This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeProjectDatabasesResponse"/></returns>
+        public DescribeProjectDatabasesResponse DescribeProjectDatabasesSync(DescribeProjectDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeProjectDatabasesResponse>(req, "DescribeProjectDatabases")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Query project environment variables. If Env is not specified, return all application scopes.
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectEnvsRequest"/></param>
@@ -306,6 +660,69 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionAnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionAnalysisDataResponse"/></returns>
+        public Task<DescribeTimingFunctionAnalysisDataResponse> DescribeTimingFunctionAnalysisData(DescribeTimingFunctionAnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionAnalysisDataResponse>(req, "DescribeTimingFunctionAnalysisData");
+        }
+
+        /// <summary>
+        /// This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionAnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionAnalysisDataResponse"/></returns>
+        public DescribeTimingFunctionAnalysisDataResponse DescribeTimingFunctionAnalysisDataSync(DescribeTimingFunctionAnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionAnalysisDataResponse>(req, "DescribeTimingFunctionAnalysisData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the three time series curves of total requests, successful executions, and abnormal executions of edge functions under a site or project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionRequestCountDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionRequestCountDataResponse"/></returns>
+        public Task<DescribeTimingFunctionRequestCountDataResponse> DescribeTimingFunctionRequestCountData(DescribeTimingFunctionRequestCountDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionRequestCountDataResponse>(req, "DescribeTimingFunctionRequestCountData");
+        }
+
+        /// <summary>
+        /// This API is used to query the three time series curves of total requests, successful executions, and abnormal executions of edge functions under a site or project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingFunctionRequestCountDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingFunctionRequestCountDataResponse"/></returns>
+        public DescribeTimingFunctionRequestCountDataResponse DescribeTimingFunctionRequestCountDataSync(DescribeTimingFunctionRequestCountDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingFunctionRequestCountDataResponse>(req, "DescribeTimingFunctionRequestCountData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the time series curves of L7 status code request counts for the five categories 1XX, 2XX, 3XX, 4XX, and 5XX under a site or a specified project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingL7StatusCategoryDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingL7StatusCategoryDataResponse"/></returns>
+        public Task<DescribeTimingL7StatusCategoryDataResponse> DescribeTimingL7StatusCategoryData(DescribeTimingL7StatusCategoryDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingL7StatusCategoryDataResponse>(req, "DescribeTimingL7StatusCategoryData");
+        }
+
+        /// <summary>
+        /// This API is used to query the time series curves of L7 status code request counts for the five categories 1XX, 2XX, 3XX, 4XX, and 5XX under a site or a specified project.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTimingL7StatusCategoryDataRequest"/></param>
+        /// <returns><see cref="DescribeTimingL7StatusCategoryDataResponse"/></returns>
+        public DescribeTimingL7StatusCategoryDataResponse DescribeTimingL7StatusCategoryDataSync(DescribeTimingL7StatusCategoryDataRequest req)
+        {
+            return InternalRequestAsync<DescribeTimingL7StatusCategoryDataResponse>(req, "DescribeTimingL7StatusCategoryData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Queries the custom and preset domain names of a project under a site.
         /// </summary>
         /// <param name="req"><see cref="DescribeZoneCustomDomainsRequest"/></param>
@@ -327,7 +744,70 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Modify the project name and build configuration. Fields not passed retain their original values.
+        /// This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeZoneL7AnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeZoneL7AnalysisDataResponse"/></returns>
+        public Task<DescribeZoneL7AnalysisDataResponse> DescribeZoneL7AnalysisData(DescribeZoneL7AnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeZoneL7AnalysisDataResponse>(req, "DescribeZoneL7AnalysisData");
+        }
+
+        /// <summary>
+        /// This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeZoneL7AnalysisDataRequest"/></param>
+        /// <returns><see cref="DescribeZoneL7AnalysisDataResponse"/></returns>
+        public DescribeZoneL7AnalysisDataResponse DescribeZoneL7AnalysisDataSync(DescribeZoneL7AnalysisDataRequest req)
+        {
+            return InternalRequestAsync<DescribeZoneL7AnalysisDataResponse>(req, "DescribeZoneL7AnalysisData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to perform PostgreSQL database management operations through the customer's own admin account.
+        /// </summary>
+        /// <param name="req"><see cref="ExecuteDatabaseStatementRequest"/></param>
+        /// <returns><see cref="ExecuteDatabaseStatementResponse"/></returns>
+        public Task<ExecuteDatabaseStatementResponse> ExecuteDatabaseStatement(ExecuteDatabaseStatementRequest req)
+        {
+            return InternalRequestAsync<ExecuteDatabaseStatementResponse>(req, "ExecuteDatabaseStatement");
+        }
+
+        /// <summary>
+        /// This API is used to perform PostgreSQL database management operations through the customer's own admin account.
+        /// </summary>
+        /// <param name="req"><see cref="ExecuteDatabaseStatementRequest"/></param>
+        /// <returns><see cref="ExecuteDatabaseStatementResponse"/></returns>
+        public ExecuteDatabaseStatementResponse ExecuteDatabaseStatementSync(ExecuteDatabaseStatementRequest req)
+        {
+            return InternalRequestAsync<ExecuteDatabaseStatementResponse>(req, "ExecuteDatabaseStatement")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, ResourceNotFound is returned.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDatabaseBindingRequest"/></param>
+        /// <returns><see cref="ModifyDatabaseBindingResponse"/></returns>
+        public Task<ModifyDatabaseBindingResponse> ModifyDatabaseBinding(ModifyDatabaseBindingRequest req)
+        {
+            return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding");
+        }
+
+        /// <summary>
+        /// This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, ResourceNotFound is returned.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDatabaseBindingRequest"/></param>
+        /// <returns><see cref="ModifyDatabaseBindingResponse"/></returns>
+        public ModifyDatabaseBindingResponse ModifyDatabaseBindingSync(ModifyDatabaseBindingRequest req)
+        {
+            return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the project name and build configuration. Fields that are not passed retain their original values.
         /// </summary>
         /// <param name="req"><see cref="ModifyProjectRequest"/></param>
         /// <returns><see cref="ModifyProjectResponse"/></returns>
@@ -337,7 +817,7 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
-        /// Modify the project name and build configuration. Fields not passed retain their original values.
+        /// This API is used to modify the project name and build configuration. Fields that are not passed retain their original values.
         /// </summary>
         /// <param name="req"><see cref="ModifyProjectRequest"/></param>
         /// <returns><see cref="ModifyProjectResponse"/></returns>
@@ -386,6 +866,90 @@ namespace TencentCloud.Makers.V20261113
         public ModifyZoneCustomDomainEnvResponse ModifyZoneCustomDomainEnvSync(ModifyZoneCustomDomainEnvRequest req)
         {
             return InternalRequestAsync<ModifyZoneCustomDomainEnvResponse>(req, "ModifyZoneCustomDomainEnv")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
+        /// </summary>
+        /// <param name="req"><see cref="RevealDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RevealDatabaseCredentialResponse"/></returns>
+        public Task<RevealDatabaseCredentialResponse> RevealDatabaseCredential(RevealDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RevealDatabaseCredentialResponse>(req, "RevealDatabaseCredential");
+        }
+
+        /// <summary>
+        /// This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
+        /// </summary>
+        /// <param name="req"><see cref="RevealDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RevealDatabaseCredentialResponse"/></returns>
+        public RevealDatabaseCredentialResponse RevealDatabaseCredentialSync(RevealDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RevealDatabaseCredentialResponse>(req, "RevealDatabaseCredential")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to switch the production environment to a specified historical deployment. The default domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
+        /// </summary>
+        /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
+        /// <returns><see cref="RevertDeploymentResponse"/></returns>
+        public Task<RevertDeploymentResponse> RevertDeployment(RevertDeploymentRequest req)
+        {
+            return InternalRequestAsync<RevertDeploymentResponse>(req, "RevertDeployment");
+        }
+
+        /// <summary>
+        /// This API is used to switch the production environment to a specified historical deployment. The default domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
+        /// </summary>
+        /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
+        /// <returns><see cref="RevertDeploymentResponse"/></returns>
+        public RevertDeploymentResponse RevertDeploymentSync(RevertDeploymentRequest req)
+        {
+            return InternalRequestAsync<RevertDeploymentResponse>(req, "RevertDeployment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to update the key information PUBLISHABLE_KEY and SECRET_KEY. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
+        /// </summary>
+        /// <param name="req"><see cref="RotateDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RotateDatabaseCredentialResponse"/></returns>
+        public Task<RotateDatabaseCredentialResponse> RotateDatabaseCredential(RotateDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RotateDatabaseCredentialResponse>(req, "RotateDatabaseCredential");
+        }
+
+        /// <summary>
+        /// This API is used to update the key information PUBLISHABLE_KEY and SECRET_KEY. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
+        /// </summary>
+        /// <param name="req"><see cref="RotateDatabaseCredentialRequest"/></param>
+        /// <returns><see cref="RotateDatabaseCredentialResponse"/></returns>
+        public RotateDatabaseCredentialResponse RotateDatabaseCredentialSync(RotateDatabaseCredentialRequest req)
+        {
+            return InternalRequestAsync<RotateDatabaseCredentialResponse>(req, "RotateDatabaseCredential")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to delete a binding between a database and a project. It does not delete the database or the project. If the binding does not exist, ResourceNotFound is returned.
+        /// </summary>
+        /// <param name="req"><see cref="UnbindDatabaseRequest"/></param>
+        /// <returns><see cref="UnbindDatabaseResponse"/></returns>
+        public Task<UnbindDatabaseResponse> UnbindDatabase(UnbindDatabaseRequest req)
+        {
+            return InternalRequestAsync<UnbindDatabaseResponse>(req, "UnbindDatabase");
+        }
+
+        /// <summary>
+        /// This API is used to delete a binding between a database and a project. It does not delete the database or the project. If the binding does not exist, ResourceNotFound is returned.
+        /// </summary>
+        /// <param name="req"><see cref="UnbindDatabaseRequest"/></param>
+        /// <returns><see cref="UnbindDatabaseResponse"/></returns>
+        public UnbindDatabaseResponse UnbindDatabaseSync(UnbindDatabaseRequest req)
+        {
+            return InternalRequestAsync<UnbindDatabaseResponse>(req, "UnbindDatabase")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

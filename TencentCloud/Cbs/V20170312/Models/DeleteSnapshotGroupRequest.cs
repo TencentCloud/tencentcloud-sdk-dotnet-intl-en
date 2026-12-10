@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSnapshotGroupRequest : AbstractModel
+    public class DeleteSnapshotGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the snapshot group ID.
         /// </summary>
-        [JsonProperty("SnapshotGroupId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupId")]
         public string SnapshotGroupId{ get; set; }
 
         /// <summary>
         /// List of snapshot group ids. this parameter and the snapshot group ID must provide at least one. if both are provided, they will be merged with the snapshot group ID.
         /// </summary>
-        [JsonProperty("SnapshotGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupIds")]
         public string[] SnapshotGroupIds{ get; set; }
 
         /// <summary>
         /// Specifies whether to delete the image associated with the snapshot group at the same time. valid values: set to false (not delete the image bound to the snapshot group; at this point, if the snapshot group has bound images, deletion will fail) or set to true (delete the image bound to the snapshot group simultaneously). default value is false.
         /// </summary>
-        [JsonProperty("DeleteBindImages")]
+        [Newtonsoft.Json.JsonProperty("DeleteBindImages")]
         public bool? DeleteBindImages{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiStoryboardConfig : AbstractModel
+    public class AiStoryboardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Capability configuration switch. Available values: ON: Enable; OFF: Disable. Default value: ON.</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Specify the serial number of the storyboard image to extract. Counting begins from 0. If not specified, return all storyboard images.</p>
         /// </summary>
-        [JsonProperty("ProcessIndex")]
+        [Newtonsoft.Json.JsonProperty("ProcessIndex")]
         public long? ProcessIndex{ get; set; }
 
 

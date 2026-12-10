@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskDnsList : AbstractModel
+    public class RiskDnsList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// External access domain name
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Access count
         /// </summary>
-        [JsonProperty("AccessCount")]
+        [Newtonsoft.Json.JsonProperty("AccessCount")]
         public ulong? AccessCount{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process MD5
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// Whether the rule is global. 0: no; 1: yes.
         /// </summary>
-        [JsonProperty("GlobalRuleId")]
+        [Newtonsoft.Json.JsonProperty("GlobalRuleId")]
         public ulong? GlobalRuleId{ get; set; }
 
         /// <summary>
         /// User rule ID
         /// </summary>
-        [JsonProperty("UserRuleId")]
+        [Newtonsoft.Json.JsonProperty("UserRuleId")]
         public ulong? UserRuleId{ get; set; }
 
         /// <summary>
         /// Status. 0: pending; 2: added to allowlist; 3: untrusted; 4: processed; 5: ignored.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// First access time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last access Time
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// Unique QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Alias
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Reference
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// Command line
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Process ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Recommended solution
         /// </summary>
-        [JsonProperty("SuggestScheme")]
+        [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
 
         /// <summary>
         /// Tag Features
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Host online status [OFFLINE: offline|ONLINE: online|UNKNOWN: unknown]
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
 

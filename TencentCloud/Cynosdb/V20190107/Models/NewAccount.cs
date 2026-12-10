@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NewAccount : AbstractModel
+    public class NewAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Account name, contains letters, digits, and underscores, starts with a letter, ending with a letter or digit, length 1-30</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>Host (% or ipv4 address)</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>Password. The password length range is 8 to 64 characters.</p>
         /// </summary>
-        [JsonProperty("AccountPassword")]
+        [Newtonsoft.Json.JsonProperty("AccountPassword")]
         public string AccountPassword{ get; set; }
 
         /// <summary>
         /// <p>Whether password rotation is enabled (0: turn off; 1: turn on)</p>
         /// </summary>
-        [JsonProperty("PasswordRotation")]
+        [Newtonsoft.Json.JsonProperty("PasswordRotation")]
         public long? PasswordRotation{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Maximum user connections, cannot be greater than 10240</p>
         /// </summary>
-        [JsonProperty("MaxUserConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxUserConnections")]
         public long? MaxUserConnections{ get; set; }
 
 

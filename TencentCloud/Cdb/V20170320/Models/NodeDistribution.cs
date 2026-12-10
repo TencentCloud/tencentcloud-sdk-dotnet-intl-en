@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeDistribution : AbstractModel
+    public class NodeDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host ID of the Master node of the primary instance or host ID of the read-only instance
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// Host ID where the first Slave node of the primary instance resides
         /// </summary>
-        [JsonProperty("SlaveNodeOne")]
+        [Newtonsoft.Json.JsonProperty("SlaveNodeOne")]
         public string SlaveNodeOne{ get; set; }
 
         /// <summary>
         /// Host ID where the second Slave node of the primary instance resides
         /// </summary>
-        [JsonProperty("SlaveNodeTwo")]
+        [Newtonsoft.Json.JsonProperty("SlaveNodeTwo")]
         public string SlaveNodeTwo{ get; set; }
 
 

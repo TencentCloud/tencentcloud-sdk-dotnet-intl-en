@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Quota.V20241204.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Sort : AbstractModel
+    public class Sort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ascending Descending Order
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Field
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
 

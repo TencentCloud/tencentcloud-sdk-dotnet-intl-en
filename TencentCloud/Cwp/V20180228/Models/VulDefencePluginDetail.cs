@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefencePluginDetail : AbstractModel
+    public class VulDefencePluginDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the injected process
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Main class name of the injected process
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// Plugin status. 0: injecting; 1: injection successful; 2: plugin timed out, 3: plugin exited; 4: injection failed; 5: logically deleted.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Error log
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string ErrorLog{ get; set; }
 
         /// <summary>
         /// Injection log
         /// </summary>
-        [JsonProperty("InjectLog")]
+        [Newtonsoft.Json.JsonProperty("InjectLog")]
         public string InjectLog{ get; set; }
 
 

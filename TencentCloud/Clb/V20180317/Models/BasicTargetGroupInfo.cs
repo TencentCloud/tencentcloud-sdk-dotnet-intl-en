@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BasicTargetGroupInfo : AbstractModel
+    public class BasicTargetGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group ID
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// Target group name
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// Specifies the weight of the target group.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

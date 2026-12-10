@@ -17,210 +17,208 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataEngineRequest : AbstractModel
+    public class CreateDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The engine type. Valid values: `spark` and `presto`.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// The name of the virtual cluster.
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// The cluster type. Valid values: `spark_private`, `presto_private`, `presto_cu`, and `spark_cu`.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// The billing mode. Valid values: `0` (shared engine), `1` (pay-as-you-go), and `2` (monthly subscription).
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// Whether to automatically start the clusters.
         /// </summary>
-        [JsonProperty("AutoResume")]
+        [Newtonsoft.Json.JsonProperty("AutoResume")]
         public bool? AutoResume{ get; set; }
 
         /// <summary>
         /// The minimum number of clusters.
         /// </summary>
-        [JsonProperty("MinClusters")]
+        [Newtonsoft.Json.JsonProperty("MinClusters")]
         public long? MinClusters{ get; set; }
 
         /// <summary>
         /// The maximum number of clusters.
         /// </summary>
-        [JsonProperty("MaxClusters")]
+        [Newtonsoft.Json.JsonProperty("MaxClusters")]
         public long? MaxClusters{ get; set; }
 
         /// <summary>
         /// Whether the cluster is the default one.
         /// </summary>
-        [JsonProperty("DefaultDataEngine")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataEngine")]
         [System.Obsolete]
         public bool? DefaultDataEngine{ get; set; }
 
         /// <summary>
         /// The VPC CIDR block.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// The description.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// The cluster size.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// The pay mode. Valid value: `0` (postpaid, default) and `1` (prepaid) (currently not available).
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// The usage duration of the resource. Postpaid: Fill in 3,600 as a fixed figure; prepaid: fill in a figure equal to or bigger than 1 which means purchasing resources for one month. The maximum figure is not bigger than 120. The default value is 1.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// The unit of the resource period. Valid values: `s` (default) for the postpaid mode and `m` for the prepaid mode.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// The auto-renewal status of the resource. For the postpaid mode, no renewal is required, and the value is fixed to `0`. For the prepaid mode, valid values are `0` (manual), `1` (auto), and `2` (no renewal). If this parameter is set to `0` for a key account in the prepaid mode, auto-renewal applies. It defaults to `0`.
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// The tags to be set for the resource being created.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Whether to automatically suspend clusters. Valid values: `false` (default, no) and `true` (yes).
         /// </summary>
-        [JsonProperty("AutoSuspend")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspend")]
         public bool? AutoSuspend{ get; set; }
 
         /// <summary>
         /// Whether to enable scheduled start and suspension of clusters. Valid values: `0` (disable) and `1` (enable). Note: This policy and the auto-suspension policy are mutually exclusive.
         /// </summary>
-        [JsonProperty("CrontabResumeSuspend")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspend")]
         public long? CrontabResumeSuspend{ get; set; }
 
         /// <summary>
         /// The complex policy for scheduled start and suspension, including the start/suspension time and suspension policy.
         /// </summary>
-        [JsonProperty("CrontabResumeSuspendStrategy")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspendStrategy")]
         public CrontabResumeSuspendStrategy CrontabResumeSuspendStrategy{ get; set; }
 
         /// <summary>
         /// The type of tasks to be executed by the engine, which defaults to SQL. Valid values: `SQL` and `BATCH`.
         /// </summary>
-        [JsonProperty("EngineExecType")]
+        [Newtonsoft.Json.JsonProperty("EngineExecType")]
         public string EngineExecType{ get; set; }
 
         /// <summary>
         /// The max task concurrency of a cluster, which defaults to 5.
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// The task queue time limit, which defaults to 0. When the actual queue time exceeds the value set here, scale-out may be triggered. Setting this parameter to 0 represents that scale-out may be triggered immediately after a task queues up.
         /// </summary>
-        [JsonProperty("TolerableQueueTime")]
+        [Newtonsoft.Json.JsonProperty("TolerableQueueTime")]
         public long? TolerableQueueTime{ get; set; }
 
         /// <summary>
         /// The cluster auto-suspension time, which defaults to 10 min.
         /// </summary>
-        [JsonProperty("AutoSuspendTime")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspendTime")]
         public long? AutoSuspendTime{ get; set; }
 
         /// <summary>
         /// The resource type. Valid values: `Standard_CU` (standard) and `Memory_CU` (memory).
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// The advanced configurations of clusters.
         /// </summary>
-        [JsonProperty("DataEngineConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigPairs")]
         public DataEngineConfigPair[] DataEngineConfigPairs{ get; set; }
 
         /// <summary>
         /// The version name of cluster image, such as SuperSQL-P 1.1 and SuperSQL-S 3.2. If no value is passed in, a cluster is created using the latest image version.
         /// </summary>
-        [JsonProperty("ImageVersionName")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionName")]
         public string ImageVersionName{ get; set; }
 
         /// <summary>
         /// The primary cluster, which is specified when a failover cluster is created.
         /// </summary>
-        [JsonProperty("MainClusterName")]
+        [Newtonsoft.Json.JsonProperty("MainClusterName")]
         public string MainClusterName{ get; set; }
 
         /// <summary>
         /// Whether to enable the scaling feature for a monthly subscribed Spark job cluster.
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public bool? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// The upper limit (in CUs) for scaling of the monthly subscribed Spark job cluster.
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public long? ElasticLimit{ get; set; }
 
         /// <summary>
         /// The session resource configuration template for a Spark job cluster.
         /// </summary>
-        [JsonProperty("SessionResourceTemplate")]
+        [Newtonsoft.Json.JsonProperty("SessionResourceTemplate")]
         public SessionResourceTemplate SessionResourceTemplate{ get; set; }
 
         /// <summary>
         /// Automatically grant permissions
         /// </summary>
-        [JsonProperty("AutoAuthorization")]
+        [Newtonsoft.Json.JsonProperty("AutoAuthorization")]
         public bool? AutoAuthorization{ get; set; }
 
         /// <summary>
         /// Engine network ID
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// Generation of the engine. SuperSQL means the supersql engine while Native means the standard engine. It is SuperSQL by default.
         /// </summary>
-        [JsonProperty("EngineGeneration")]
+        [Newtonsoft.Json.JsonProperty("EngineGeneration")]
         public string EngineGeneration{ get; set; }
 
 

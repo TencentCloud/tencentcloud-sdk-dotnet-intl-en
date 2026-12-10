@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostInfo : AbstractModel
+    public class HostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host ID.</p>
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// <p>Host IP address, which is the private IP address.</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// <p>Business group.</p>
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// <p>Docker version.</p>
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// <p>Docker file system type.</p>
         /// </summary>
-        [JsonProperty("DockerFileSystemDriver")]
+        [Newtonsoft.Json.JsonProperty("DockerFileSystemDriver")]
         public string DockerFileSystemDriver{ get; set; }
 
         /// <summary>
         /// <p>Number of images.</p>
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of containers.</p>
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// <p>Agent running status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Whether it is containerd.</p>
         /// </summary>
-        [JsonProperty("IsContainerd")]
+        [Newtonsoft.Json.JsonProperty("IsContainerd")]
         public bool? IsContainerd{ get; set; }
 
         /// <summary>
         /// <p>Server source: one of ["CVM", "ECM", "LH", "BM"] is a Tencent Cloud server; one of ["Other"] is a non-Tencent Cloud server;</p>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>Public IP address.</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>Host UUID.</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>Host instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Region ID.</p>
         /// </summary>
-        [JsonProperty("RegionID")]
+        [Newtonsoft.Json.JsonProperty("RegionID")]
         public long? RegionID{ get; set; }
 
         /// <summary>
         /// <p>Project.</p>
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public ProjectInfo Project{ get; set; }
 
         /// <summary>
         /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Cluster access status.</p>
         /// </summary>
-        [JsonProperty("ClusterAccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedStatus")]
         public string ClusterAccessedStatus{ get; set; }
 
         /// <summary>
         /// <p>Cluster access sub-status.</p><p>Enumeration values:</p><ul><li>AccessedSubNone: none</li><li>AccessedSubUninstallException: uninstallation exception</li><li>AccessedSubTimeout: access timeout</li><li>AccessedSubUninstallTimeout: uninstallation timeout</li><li>AccessedSubResourceException: cluster component check exception, including Deployment and DaemonSet</li><li>AccessedSubCAMPermissionDenied: insufficient CAM permissions</li></ul>
         /// </summary>
-        [JsonProperty("ClusterAccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedSubStatus")]
         public string ClusterAccessedSubStatus{ get; set; }
 
         /// <summary>
         /// <p>Detailed description of the failure reason.</p>
         /// </summary>
-        [JsonProperty("ClusterAccessedErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedErrorReason")]
         public string ClusterAccessedErrorReason{ get; set; }
 
         /// <summary>
         /// <p>Billable cores.</p>
         /// </summary>
-        [JsonProperty("ChargeCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("ChargeCoresCnt")]
         public ulong? ChargeCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Protection status:<br>Defended<br>Undefended</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of cores.</p>
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Last online time.</p>
         /// </summary>
-        [JsonProperty("LastOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTime")]
         public string LastOnlineTime{ get; set; }
 
 

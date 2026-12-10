@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSessionRequest : AbstractModel
+    public class DeleteSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// clb-waf or sparta-waf
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// SessionID to be deleted
         /// </summary>
-        [JsonProperty("SessionID")]
+        [Newtonsoft.Json.JsonProperty("SessionID")]
         public long? SessionID{ get; set; }
 
 

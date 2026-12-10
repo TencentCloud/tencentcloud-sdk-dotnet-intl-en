@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongTarget : AbstractModel
+    public class KongTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Weight
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Health status.
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public string Health{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Source of the Target
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// CVM instance ID
         /// </summary>
-        [JsonProperty("CvmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }
 
         /// <summary>
         /// CVM instance name.
         /// </summary>
-        [JsonProperty("CvmInstanceName")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceName")]
         public string CvmInstanceName{ get; set; }
 
         /// <summary>
         /// target tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

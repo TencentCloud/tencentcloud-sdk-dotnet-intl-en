@@ -17,234 +17,232 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceInfo : AbstractModel
+    public class DataSourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// If the data source list is bound to a database, then it is the database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Data source description informationNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Instance ID of the data source engine, e.g., CDB Instance IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// Data Source Name, cannot be empty under the same SpaceNameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Region to which the data source engine belongs
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Data Source Type: enumerated valuesNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Cluster ID to which the data source belongs
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Application ID AppId
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Configuration Information Extension of Business Data SourceNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BizParams")]
+        [Newtonsoft.Json.JsonProperty("BizParams")]
         public string BizParams{ get; set; }
 
         /// <summary>
         /// Data Source Category: Binding Engine, Binding DatabaseNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Data Source Display Name, for visual inspectionNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public string Display{ get; set; }
 
         /// <summary>
         /// Data Source Responsible Person Account ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccount")]
         public string OwnerAccount{ get; set; }
 
         /// <summary>
         /// Data source configuration information, stored as JSON KV. The KV storage information varies according to the data source typeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// Visibility of the data source, where 1 is visible and 0 is not visible. Default is 1Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Data source owner account name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// Cluster NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Project IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerProjectId")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectId")]
         public string OwnerProjectId{ get; set; }
 
         /// <summary>
         /// Project NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerProjectName")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectName")]
         public string OwnerProjectName{ get; set; }
 
         /// <summary>
         /// Belonging project identifier
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectIdent")]
         public string OwnerProjectIdent{ get; set; }
 
         /// <summary>
         /// Authorized project
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AuthorityProjectName")]
+        [Newtonsoft.Json.JsonProperty("AuthorityProjectName")]
         public string AuthorityProjectName{ get; set; }
 
         /// <summary>
         /// Authorized user
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AuthorityUserName")]
+        [Newtonsoft.Json.JsonProperty("AuthorityUserName")]
         public string AuthorityUserName{ get; set; }
 
         /// <summary>
         /// Edit permissions available
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Edit")]
+        [Newtonsoft.Json.JsonProperty("Edit")]
         public bool? Edit{ get; set; }
 
         /// <summary>
         /// Authorization permissions available
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public bool? Author{ get; set; }
 
         /// <summary>
         /// Transfer permissions available
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public bool? Deliver{ get; set; }
 
         /// <summary>
         /// Data source status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DataSourceStatus")]
+        [Newtonsoft.Json.JsonProperty("DataSourceStatus")]
         public string DataSourceStatus{ get; set; }
 
         /// <summary>
         /// TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Params JSON string
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParamsString")]
+        [Newtonsoft.Json.JsonProperty("ParamsString")]
         public string ParamsString{ get; set; }
 
         /// <summary>
         /// BizParams JSON string
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BizParamsString")]
+        [Newtonsoft.Json.JsonProperty("BizParamsString")]
         public string BizParamsString{ get; set; }
 
         /// <summary>
         /// Modification TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
         /// Data source display type, corresponding to Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ShowType")]
+        [Newtonsoft.Json.JsonProperty("ShowType")]
         public string ShowType{ get; set; }
 
         /// <summary>
         /// Current data source production source Id
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public ulong? ProductId{ get; set; }
 
         /// <summary>
         /// Current data source development source Id
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DevelopmentId")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentId")]
         public ulong? DevelopmentId{ get; set; }
 
         /// <summary>
         /// Same as params, content is the data for the development data source
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DevelopmentParams")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentParams")]
         public string DevelopmentParams{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterKubeconfigRequest : AbstractModel
+    public class DescribeClusterKubeconfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Defaults to `false`, which means to obtain the kubeconfig of private network
         /// </summary>
-        [JsonProperty("IsExtranet")]
+        [Newtonsoft.Json.JsonProperty("IsExtranet")]
         public bool? IsExtranet{ get; set; }
 
 

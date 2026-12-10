@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataFlowRequest : AbstractModel
+    public class ModifyDataFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data flow management ID, obtained through the data flow query API.
         /// </summary>
-        [JsonProperty("DataFlowId")]
+        [Newtonsoft.Json.JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
         /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("DataFlowName")]
+        [Newtonsoft.Json.JsonProperty("DataFlowName")]
         public string DataFlowName{ get; set; }
 
         /// <summary>
         /// Secret ID.
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// Secret key.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Topic Parameter used by KafkaConsumer during consumption
         /// </summary>
-        [JsonProperty("UserKafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopic")]
         public string UserKafkaTopic{ get; set; }
 
         /// <summary>
         /// Service address
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// name
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Kafka consumer password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Metadata incremental update switch. 1: Enable; 0: Disable.
         /// </summary>
-        [JsonProperty("AutoRefresh")]
+        [Newtonsoft.Json.JsonProperty("AutoRefresh")]
         public ulong? AutoRefresh{ get; set; }
 
 

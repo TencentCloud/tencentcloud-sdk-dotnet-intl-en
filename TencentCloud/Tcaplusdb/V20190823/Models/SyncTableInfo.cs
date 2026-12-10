@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncTableInfo : AbstractModel
+    public class SyncTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sharded table quantity of the target cache table
         /// </summary>
-        [JsonProperty("TargetTableSplitNum")]
+        [Newtonsoft.Json.JsonProperty("TargetTableSplitNum")]
         public ulong? TargetTableSplitNum{ get; set; }
 
         /// <summary>
         /// Prefix of the target cache table name
         /// </summary>
-        [JsonProperty("TargetTableNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("TargetTableNamePrefix")]
         public string[] TargetTableNamePrefix{ get; set; }
 
         /// <summary>
         /// Instance ID of the cache database
         /// </summary>
-        [JsonProperty("TargetSyncDBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetSyncDBInstanceId")]
         public string TargetSyncDBInstanceId{ get; set; }
 
         /// <summary>
         /// Name of the database where the cache table resides
         /// </summary>
-        [JsonProperty("TargetDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseName")]
         public string TargetDatabaseName{ get; set; }
 
         /// <summary>
         /// Caching status. Valid values: `0` (creating), `1` (caching), `2` (disabled), `-1` (deleted).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// ID of cluster where the table resides
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The ID of the table group where the table resides
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public ulong? TableGroupId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Mapping from the primary key field of the TcaplusDB table to the field of the target cache table
         /// </summary>
-        [JsonProperty("KeyFieldMapping")]
+        [Newtonsoft.Json.JsonProperty("KeyFieldMapping")]
         public SyncTableField[] KeyFieldMapping{ get; set; }
 
         /// <summary>
         /// Mapping of TcaplusDB table field to target cache table field
         /// </summary>
-        [JsonProperty("ValueFieldMapping")]
+        [Newtonsoft.Json.JsonProperty("ValueFieldMapping")]
         public SyncTableField[] ValueFieldMapping{ get; set; }
 
 

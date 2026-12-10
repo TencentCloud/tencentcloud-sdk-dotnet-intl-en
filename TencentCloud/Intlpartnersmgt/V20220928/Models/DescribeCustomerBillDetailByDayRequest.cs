@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerBillDetailByDayRequest : AbstractModel
+    public class DescribeCustomerBillDetailByDayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-account UIN.
         /// Such as "10000000001"
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public long? CustomerUin{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// Such as" 2025-06-25".
         /// Please note: Historical daily bill dated before "2025-06-01",cannot be queried.
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerWorkflowDetail : AbstractModel
+    public class TriggerWorkflowDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workflow name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Responsible person ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Creator ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Workflow parameter array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowParams")]
+        [Newtonsoft.Json.JsonProperty("WorkflowParams")]
         public ParamInfo[] WorkflowParams{ get; set; }
 
         /// <summary>
         /// Unify scheduling parameters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerWorkflowSchedulerConfigurations")]
+        [Newtonsoft.Json.JsonProperty("TriggerWorkflowSchedulerConfigurations")]
         public WorkflowTriggerConfig[] TriggerWorkflowSchedulerConfigurations{ get; set; }
 
         /// <summary>
         /// Workflow description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDesc")]
         public string WorkflowDesc{ get; set; }
 
         /// <summary>
         /// Workflow path.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// BundleId item.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// BundleInfo item.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// General parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GeneralTaskParams")]
+        [Newtonsoft.Json.JsonProperty("GeneralTaskParams")]
         public WorkflowGeneralTaskParam[] GeneralTaskParams{ get; set; }
 
         /// <summary>
         /// Trigger status: ACTIVE (start), PAUSED (suspend).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SchedulerStatus")]
+        [Newtonsoft.Json.JsonProperty("SchedulerStatus")]
         public string SchedulerStatus{ get; set; }
 
 

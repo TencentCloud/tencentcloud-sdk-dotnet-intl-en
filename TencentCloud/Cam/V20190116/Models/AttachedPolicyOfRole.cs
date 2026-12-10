@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachedPolicyOfRole : AbstractModel
+    public class AttachedPolicyOfRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Time of association
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Policy type. `User` indicates custom policy; `QCS` indicates preset policy
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// Policy creation method. 1: indicates the policy was created based on product function or item permission; other values indicate the policy was created based on the policy syntax
         /// </summary>
-        [JsonProperty("CreateMode")]
+        [Newtonsoft.Json.JsonProperty("CreateMode")]
         public ulong? CreateMode{ get; set; }
 
         /// <summary>
         /// Whether the product has been deprecated (0: no; 1: yes)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Deactived")]
+        [Newtonsoft.Json.JsonProperty("Deactived")]
         public ulong? Deactived{ get; set; }
 
         /// <summary>
         /// List of deprecated products
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeactivedDetail")]
+        [Newtonsoft.Json.JsonProperty("DeactivedDetail")]
         public string[] DeactivedDetail{ get; set; }
 
         /// <summary>
         /// Policy description
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

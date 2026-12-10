@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostItem : AbstractModel
+    public class HostItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDH instance location. This parameter is used to specify the AZ, project, and other attributes of the instance.
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// CDH instance ID
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// CDH instance type
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// CDH instance name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// CDH instance billing mode
         /// </summary>
-        [JsonProperty("HostChargeType")]
+        [Newtonsoft.Json.JsonProperty("HostChargeType")]
         public string HostChargeType{ get; set; }
 
         /// <summary>
         /// CDH instance renewal flag
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// CDH instance creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// CDH instance expiry time
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// List of IDs of CVMs created on a CDH instance
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// CDH instance status
         /// </summary>
-        [JsonProperty("HostState")]
+        [Newtonsoft.Json.JsonProperty("HostState")]
         public string HostState{ get; set; }
 
         /// <summary>
         /// CDH instance IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// CDH instance resource information
         /// </summary>
-        [JsonProperty("HostResource")]
+        [Newtonsoft.Json.JsonProperty("HostResource")]
         public HostResource HostResource{ get; set; }
 
         /// <summary>
         /// Cage ID of the CDH instance. This parameter is only valid for CDH instances in the cages of finance availability zones.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("CageId")]
+        [Newtonsoft.Json.JsonProperty("CageId")]
         public string CageId{ get; set; }
 
 

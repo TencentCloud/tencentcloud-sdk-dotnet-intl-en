@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetDescription : AbstractModel
+    public class TargetDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Six-Segment QCS resource description. For more information, see [Resource Description Method](https://intl.cloud.tencent.com/document/product/598/10606?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("ResourceDescription")]
+        [Newtonsoft.Json.JsonProperty("ResourceDescription")]
         public string ResourceDescription{ get; set; }
 
         /// <summary>
         /// SCF parameter
         /// </summary>
-        [JsonProperty("SCFParams")]
+        [Newtonsoft.Json.JsonProperty("SCFParams")]
         public SCFParams SCFParams{ get; set; }
 
         /// <summary>
         /// CKafka parameters
         /// </summary>
-        [JsonProperty("CkafkaTargetParams")]
+        [Newtonsoft.Json.JsonProperty("CkafkaTargetParams")]
         public CkafkaTargetParams CkafkaTargetParams{ get; set; }
 
         /// <summary>
         /// ElasticSearch parameters
         /// </summary>
-        [JsonProperty("ESTargetParams")]
+        [Newtonsoft.Json.JsonProperty("ESTargetParams")]
         public ESTargetParams ESTargetParams{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigRuleResourceEvaluationResult : AbstractModel
+    public class ConfigRuleResourceEvaluationResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleIdentifier")]
+        [Newtonsoft.Json.JsonProperty("RuleIdentifier")]
         public string RuleIdentifier{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleDescription")]
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
         public string RuleDescription{ get; set; }
 
         /// <summary>
         /// Account to which the rule belongs.
         /// </summary>
-        [JsonProperty("RuleOwnerId")]
+        [Newtonsoft.Json.JsonProperty("RuleOwnerId")]
         public long? RuleOwnerId{ get; set; }
 
         /// <summary>
         /// Rule risk level.
         /// </summary>
-        [JsonProperty("RuleRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleRiskLevel")]
         public long? RuleRiskLevel{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource name
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Resource region
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Resource tag
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// Compliance details
         /// </summary>
-        [JsonProperty("Annotation")]
+        [Newtonsoft.Json.JsonProperty("Annotation")]
         public Annotation Annotation{ get; set; }
 
 

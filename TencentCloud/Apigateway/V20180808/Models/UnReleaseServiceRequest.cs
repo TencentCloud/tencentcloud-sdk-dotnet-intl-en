@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnReleaseServiceRequest : AbstractModel
+    public class UnReleaseServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the service to be deactivated.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Name of the environment to be deactivated. Valid values: test (test environment), prepub (pre-release environment), release (release environment).
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// List of APIs to be deactivated, which is a reserved field.
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
 

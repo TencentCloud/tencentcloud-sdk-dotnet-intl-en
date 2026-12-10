@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimerScalingPoliciesResponse : AbstractModel
+    public class DescribeTimerScalingPoliciesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration of the scheduled scaling policy
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TimerScalingPolicies")]
+        [Newtonsoft.Json.JsonProperty("TimerScalingPolicies")]
         public TimerScalingPolicy[] TimerScalingPolicies{ get; set; }
 
         /// <summary>
         /// Total number of scheduled scaling policies
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

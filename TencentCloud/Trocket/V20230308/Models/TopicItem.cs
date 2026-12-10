@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicItem : AbstractModel
+    public class TopicItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
@@ -43,59 +41,59 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// DELAY: delayed message.
         /// TRANSACTION message.
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// Number of queues
         /// </summary>
-        [JsonProperty("QueueNum")]
+        [Newtonsoft.Json.JsonProperty("QueueNum")]
         public long? QueueNum{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Cluster id of version 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterIdV4")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdV4")]
         public string ClusterIdV4{ get; set; }
 
         /// <summary>
         /// Namespace of 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("NamespaceV4")]
         public string NamespaceV4{ get; set; }
 
         /// <summary>
         /// Topic name for version 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicV4")]
+        [Newtonsoft.Json.JsonProperty("TopicV4")]
         public string TopicV4{ get; set; }
 
         /// <summary>
         /// Complete namespace for 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FullNamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("FullNamespaceV4")]
         public string FullNamespaceV4{ get; set; }
 
         /// <summary>
         /// Message retention time.
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public long? MsgTTL{ get; set; }
 
         /// <summary>
         /// List of bound tags
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

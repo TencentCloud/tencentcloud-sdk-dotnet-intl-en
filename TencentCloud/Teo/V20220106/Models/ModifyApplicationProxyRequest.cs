@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationProxyRequest : AbstractModel
+    public class ModifyApplicationProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// ID of the proxy
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Teo.V20220106.Models
         /// Domain name or subdomain name when `ProxyType=hostname`
         /// Instance name when `ProxyType=instance`
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
         /// This parameter is disused.
         /// </summary>
-        [JsonProperty("ForwardClientIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardClientIp")]
         public string ForwardClientIp{ get; set; }
 
         /// <summary>
         /// This parameter is disused.
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public bool? SessionPersist{ get; set; }
 
         /// <summary>
         /// Session persistence time. Value range: 30-3600 (in seconds).
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `hostname`: Create by subdomain name
         /// `instance`: Create by instance
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
 

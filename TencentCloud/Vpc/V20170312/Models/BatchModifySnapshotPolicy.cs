@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifySnapshotPolicy : AbstractModel
+    public class BatchModifySnapshotPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot policy IDs
         /// </summary>
-        [JsonProperty("SnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyId")]
         public string SnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// Snapshot policy name
         /// </summary>
-        [JsonProperty("SnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyName")]
         public string SnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// Backup policy
         /// </summary>
-        [JsonProperty("BackupPolicies")]
+        [Newtonsoft.Json.JsonProperty("BackupPolicies")]
         public BackupPolicy[] BackupPolicies{ get; set; }
 
         /// <summary>
         /// Snapshot retention period. Range: 1 to 365 days
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
 

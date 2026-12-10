@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomErrorPageRequest : AbstractModel
+    public class CreateCustomErrorPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Subdomain name of the site
         /// </summary>
-        [JsonProperty("Entity")]
+        [Newtonsoft.Json.JsonProperty("Entity")]
         public string Entity{ get; set; }
 
         /// <summary>
         /// Name of the file specified to be returned
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Content of the custom page
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

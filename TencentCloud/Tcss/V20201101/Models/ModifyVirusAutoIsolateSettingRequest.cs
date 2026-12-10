@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVirusAutoIsolateSettingRequest : AbstractModel
+    public class ModifyVirusAutoIsolateSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Automatic isolation switch. Valid values: `true` (on); `false` (off).
         /// </summary>
-        [JsonProperty("AutoIsolateSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoIsolateSwitch")]
         public bool? AutoIsolateSwitch{ get; set; }
 
         /// <summary>
         /// Whether to interrupt the process associated with the isolated file. Valid values: `true` (yes); `false` (no).
         /// </summary>
-        [JsonProperty("IsKillProgress")]
+        [Newtonsoft.Json.JsonProperty("IsKillProgress")]
         public bool? IsKillProgress{ get; set; }
 
         /// <summary>
         /// Enabling status customized by the user.
         /// </summary>
-        [JsonProperty("UserAutoIsolateKillSwitch")]
+        [Newtonsoft.Json.JsonProperty("UserAutoIsolateKillSwitch")]
         public bool? UserAutoIsolateKillSwitch{ get; set; }
 
 

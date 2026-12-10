@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLicenseOrderRequest : AbstractModel
+    public class ModifyLicenseOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Expected value. If the current value is 10, fill in a larger value for scale-out, a smaller value for scale-down (the expected value must be no less than the usage value during scale-down), or the same value for no change.
         /// </summary>
-        [JsonProperty("InquireNum")]
+        [Newtonsoft.Json.JsonProperty("InquireNum")]
         public ulong? InquireNum{ get; set; }
 
         /// <summary>
         /// Project ID. Fill in the original value for no change.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Resource alias. Fill in the original value for no change.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorWhiteTask : AbstractModel
+    public class MonitorWhiteTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configure the allowlist corresponding to the workflow/project id.
         /// </summary>
-        [JsonProperty("MonitorObjectId")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectId")]
         public string MonitorObjectId{ get; set; }
 
         /// <summary>
         /// Allowlist task list.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhanceConfigForUpdate : AbstractModel
+    public class EnhanceConfigForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video enhancement configuration.
         /// </summary>
-        [JsonProperty("VideoEnhance")]
+        [Newtonsoft.Json.JsonProperty("VideoEnhance")]
         public VideoEnhanceConfig VideoEnhance{ get; set; }
 
         /// <summary>
         /// Audio enhancement configuration.
         /// </summary>
-        [JsonProperty("AudioEnhance")]
+        [Newtonsoft.Json.JsonProperty("AudioEnhance")]
         public AudioEnhanceConfig AudioEnhance{ get; set; }
 
 

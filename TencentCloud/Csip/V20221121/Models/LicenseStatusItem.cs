@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseStatusItem : AbstractModel
+    public class LicenseStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Resource ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>Authorization type (ENTERPRISE_HP=flagship edition/ADVANCED_HP=pro edition/RASP)</p>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// <p>Authorization name (flagship edition/pro edition/RASP)</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Authorization type. 0: host authorization. 1: RASP authorization.</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public long? Category{ get; set; }
 
         /// <summary>
         /// <p>Total.</p>
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public long? TotalNum{ get; set; }
 
         /// <summary>
         /// <p>Used</p>
         /// </summary>
-        [JsonProperty("UsedNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNum")]
         public long? UsedNum{ get; set; }
 
         /// <summary>
         /// <p>Remaining</p>
         /// </summary>
-        [JsonProperty("RemainNum")]
+        [Newtonsoft.Json.JsonProperty("RemainNum")]
         public long? RemainNum{ get; set; }
 
         /// <summary>
         /// <p>Earliest start time (format: 2006-01-02 15:04:05)</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>Latest expiration time (format: 2006-01-02 15:04:05)</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

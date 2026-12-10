@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GameServerSessionPlacement : AbstractModel
+    public class GameServerSessionPlacement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Deployment ID
         /// </summary>
-        [JsonProperty("PlacementId")]
+        [Newtonsoft.Json.JsonProperty("PlacementId")]
         public string PlacementId{ get; set; }
 
         /// <summary>
         /// Service deployment group name
         /// </summary>
-        [JsonProperty("GameServerSessionQueueName")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionQueueName")]
         public string GameServerSessionQueueName{ get; set; }
 
         /// <summary>
         /// Player latency
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PlayerLatencies")]
+        [Newtonsoft.Json.JsonProperty("PlayerLatencies")]
         public PlayerLatency[] PlayerLatencies{ get; set; }
 
         /// <summary>
         /// Service deployment status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// DNS ID assigned to the instance where the game session is running
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DnsName")]
+        [Newtonsoft.Json.JsonProperty("DnsName")]
         public string DnsName{ get; set; }
 
         /// <summary>
         /// Game session ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
         /// <summary>
         /// Game session name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GameServerSessionName")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionName")]
         public string GameServerSessionName{ get; set; }
 
         /// <summary>
         /// Service deployment region
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GameServerSessionRegion")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionRegion")]
         public string GameServerSessionRegion{ get; set; }
 
         /// <summary>
         /// Game attributes
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GameProperties")]
+        [Newtonsoft.Json.JsonProperty("GameProperties")]
         public GameProperty[] GameProperties{ get; set; }
 
         /// <summary>
         /// The maximum number of players that can be connected simultaneously to the game session. It should a value between 1 to the maximum number of player sessions.
         /// </summary>
-        [JsonProperty("MaximumPlayerSessionCount")]
+        [Newtonsoft.Json.JsonProperty("MaximumPlayerSessionCount")]
         public ulong? MaximumPlayerSessionCount{ get; set; }
 
         /// <summary>
         /// Game session data
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GameServerSessionData")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionData")]
         public string GameServerSessionData{ get; set; }
 
         /// <summary>
         /// IP address of the instance where the game session is running
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// Port number of the instance where the game session is running
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Game match data
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchmakerData")]
+        [Newtonsoft.Json.JsonProperty("MatchmakerData")]
         public string MatchmakerData{ get; set; }
 
         /// <summary>
         /// Deployed player game data
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PlacedPlayerSessions")]
+        [Newtonsoft.Json.JsonProperty("PlacedPlayerSessions")]
         public PlacedPlayerSession[] PlacedPlayerSessions{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

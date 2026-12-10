@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSAIAnalysisConfigureInfo : AbstractModel
+    public class MPSAIAnalysisConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Intelligent classification task switch. Available values: <li>ON: Enable the intelligent classification task;</li> <li>OFF: Disable the intelligent classification task.</li></p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

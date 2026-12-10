@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySiteInfoRequest : AbstractModel
+    public class ModifySiteInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Equipment room ID
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
         /// <summary>
         /// Site name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Site description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Note
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// Country where the site is located
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// Province where the site is located
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// City where the site is located
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// Postal code of the site area
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// Detailed address of the site
         /// </summary>
-        [JsonProperty("AddressLine")]
+        [Newtonsoft.Json.JsonProperty("AddressLine")]
         public string AddressLine{ get; set; }
 
 

@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaveDocRequest : AbstractModel
+    public class SaveDocRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// File name.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File type (md|txt|docx|pdf|xlsx).
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// The cos path of the platform, consistent with the UploadPath parameter queried by the DescribeStorageCredential api.
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// ETag, short for entity tag, is an information tag that identifies the content of an object when it is created and can be used to check whether the content of the object has changed.
         /// </summary>
-        [JsonProperty("ETag")]
+        [Newtonsoft.Json.JsonProperty("ETag")]
         public string ETag{ get; set; }
 
         /// <summary>
         /// Verify the consistency of the uploaded file on the cloud and the local file by validating the crc64 encoding in the cos_hash x-cos-hash-crc64ecma header.<br> After the COS is successfully uploaded, obtain it from the response header.
         /// </summary>
-        [JsonProperty("CosHash")]
+        [Newtonsoft.Json.JsonProperty("CosHash")]
         public string CosHash{ get; set; }
 
         /// <summary>
         /// File size.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// Applicable scope of labels: 1: all; 2: by conditional range.
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public ulong? AttrRange{ get; set; }
 
         /// <summary>
         /// Source (0: source file import; 1: web page import).
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// Web page (or custom link) address.
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
         /// Label reference.
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabelRefer[] AttrLabels{ get; set; }
 
         /// <summary>
         /// External reference link type: 0: system link; 1: custom link.
         /// When the value is 1, the weburl field cannot be empty; otherwise, it will not take effect.
         /// </summary>
-        [JsonProperty("ReferUrlType")]
+        [Newtonsoft.Json.JsonProperty("ReferUrlType")]
         public ulong? ReferUrlType{ get; set; }
 
         /// <summary>
         /// Effective start time, unix timestamp.
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// Effective end time, unix timestamp. 0 indicates permanent validity.
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// Whether to reference a link.
         /// </summary>
-        [JsonProperty("IsRefer")]
+        [Newtonsoft.Json.JsonProperty("IsRefer")]
         public bool? IsRefer{ get; set; }
 
         /// <summary>
         /// Document operation type: 1: batch import (import Q&A pairs in batches); 2: document import (normally import a single document). The default value is 1.<br>Please note that when opt = 1, please download the Excel template from the Tencent Cloud Agent Development Platform/ADP page.
         /// </summary>
-        [JsonProperty("Opt")]
+        [Newtonsoft.Json.JsonProperty("Opt")]
         public ulong? Opt{ get; set; }
 
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// Downloadable or not. This parameter is only valid when `IsRefer` is **true** and `ReferUrlType` is 0.
         /// </summary>
-        [JsonProperty("IsDownload")]
+        [Newtonsoft.Json.JsonProperty("IsDownload")]
         public bool? IsDownload{ get; set; }
 
         /// <summary>
         /// Duplicate document processing method; match the first eligible method in sequence for processing.
         /// </summary>
-        [JsonProperty("DuplicateFileHandles")]
+        [Newtonsoft.Json.JsonProperty("DuplicateFileHandles")]
         public DuplicateFileHandle[] DuplicateFileHandles{ get; set; }
 
         /// <summary>
@@ -215,13 +213,13 @@ namespace TencentCloud.Lke.V20231130.Models
         /// |------------|------|-------------|
         /// | `table_style` | String | Specifies the output format of table content. Available values:<br> `"html"`: Return as HTML table, suitable for web page display.<br> `"md"`: Return as Markdown table syntax, suitable for documents and Markdown rendering environments. |
         /// </summary>
-        [JsonProperty("SplitRule")]
+        [Newtonsoft.Json.JsonProperty("SplitRule")]
         public string SplitRule{ get; set; }
 
         /// <summary>
         /// Document update frequency. Default value 0 means no update.
         /// </summary>
-        [JsonProperty("UpdatePeriodInfo")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriodInfo")]
         public UpdatePeriodInfo UpdatePeriodInfo{ get; set; }
 
         /// <summary>
@@ -233,7 +231,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// Default value: The default knowledge base within the application is 2, and the shared knowledge base is 4.
         /// </summary>
-        [JsonProperty("EnableScope")]
+        [Newtonsoft.Json.JsonProperty("EnableScope")]
         public long? EnableScope{ get; set; }
 
 

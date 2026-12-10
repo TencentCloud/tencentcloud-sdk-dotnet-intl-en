@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociatedInstanceInfo : AbstractModel
+    public class AssociatedInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance type. 3: CVM instance; 4: CLB instance; 5: ENI instance; 6: Cloud database
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Public IP
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Private IP
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// The number of associated security groups
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("SecurityGroupCount")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupCount")]
         public ulong? SecurityGroupCount{ get; set; }
 
 

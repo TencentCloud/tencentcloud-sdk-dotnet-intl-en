@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Vpc : AbstractModel
+    public class Vpc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subnet (supports only 32-bit)
         /// </summary>
-        [JsonProperty("Subnet")]
+        [Newtonsoft.Json.JsonProperty("Subnet")]
         public ulong? Subnet{ get; set; }
 
         /// <summary>
         /// Interconnected VPC (supports only 32-bit)
         /// </summary>
-        [JsonProperty("ConnectedVpc")]
+        [Newtonsoft.Json.JsonProperty("ConnectedVpc")]
         public ulong? ConnectedVpc{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// CVM (supports only 32-bit)
         /// </summary>
-        [JsonProperty("CVM")]
+        [Newtonsoft.Json.JsonProperty("CVM")]
         public ulong? CVM{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// DNS Domain
         /// </summary>
-        [JsonProperty("DNS")]
+        [Newtonsoft.Json.JsonProperty("DNS")]
         public string[] DNS{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// CIDR Network Segmentation
         /// </summary>
-        [JsonProperty("CIDR")]
+        [Newtonsoft.Json.JsonProperty("CIDR")]
         public string CIDR{ get; set; }
 
         /// <summary>
         /// Asset creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// New Asset or Not. 1: New
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// Whether it is a core asset. 1-Yes, 2-No.
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoleListData : AbstractModel
+    public class DescribeRoleListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public long? RoleId{ get; set; }
 
         /// <summary>
         /// Role name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Team name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Role type 1-Preset role 2-Custom role
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public long? RoleType{ get; set; }
 
 

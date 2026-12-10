@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationHistoryMessage : AbstractModel
+    public class VoiceConversationHistoryMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The Conversation role, for example, "user", "assistant", "system".</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>Conversation content.</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

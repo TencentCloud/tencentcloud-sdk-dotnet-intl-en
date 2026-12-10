@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogDeliveryKafkaSettingRequest : AbstractModel
+    public class ModifySecLogDeliveryKafkaSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// List of log types
         /// </summary>
-        [JsonProperty("LogTypeList")]
+        [Newtonsoft.Json.JsonProperty("LogTypeList")]
         public SecLogDeliveryKafkaSettingInfo[] LogTypeList{ get; set; }
 
         /// <summary>
         /// Access type
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
         /// Kafka version number
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionID")]
+        [Newtonsoft.Json.JsonProperty("RegionID")]
         public string RegionID{ get; set; }
 
 

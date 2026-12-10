@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePublishSubscribeRequest : AbstractModel
+    public class CreatePublishSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Publishing instance ID. For example, mssql-j8kv137v.
         /// </summary>
-        [JsonProperty("PublishInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceId")]
         public string PublishInstanceId{ get; set; }
 
         /// <summary>
         /// Subscription instance ID. For example, mssql-j8kv137v.
         /// </summary>
-        [JsonProperty("SubscribeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceId")]
         public string SubscribeInstanceId{ get; set; }
 
         /// <summary>
         /// Publish/subscribe relationship collection of the database.
         /// </summary>
-        [JsonProperty("DatabaseTupleSet")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTupleSet")]
         public DatabaseTuple[] DatabaseTupleSet{ get; set; }
 
         /// <summary>
         /// Publish/subscribe name. The default value is default_name.
         /// </summary>
-        [JsonProperty("PublishSubscribeName")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeName")]
         public string PublishSubscribeName{ get; set; }
 
 

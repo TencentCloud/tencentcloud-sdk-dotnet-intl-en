@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillScanUploadData : AbstractModel
+    public class SkillScanUploadData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SHA256 Hash of the file, used for polling query APIs.</p>
         /// </summary>
-        [JsonProperty("ContentHash")]
+        [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }
 
         /// <summary>
         /// <p>Fixed value: scanning. Indicates that the task has been received.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Readable description of the operation result.</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

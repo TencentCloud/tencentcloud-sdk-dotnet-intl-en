@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNormalLogsRequest : AbstractModel
+    public class DescribeNormalLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Scenario ID.
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// Job ID.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Context is used when loading more logs. Pass through the Context value returned last time to retrieve subsequent log content. The expiration time is 1 hour.
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// Log start time.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// Log end time.
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public string To{ get; set; }
 
         /// <summary>
         /// Log level, valid values are debug, info, error.
         /// </summary>
-        [JsonProperty("SeverityText")]
+        [Newtonsoft.Json.JsonProperty("SeverityText")]
         public string SeverityText{ get; set; }
 
         /// <summary>
         /// IP of pressure engine instance.
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// Region of pressure engine instance, such as ap-shanghai, ap-guangzhou.
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// Type of log, in which 'console' represents user output, 'engine' represents engine output.
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// Number of returned logs, maximum 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

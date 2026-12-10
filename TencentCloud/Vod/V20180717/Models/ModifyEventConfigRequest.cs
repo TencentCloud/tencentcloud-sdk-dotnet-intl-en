@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEventConfigRequest : AbstractModel
+    public class ModifyEventConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate VOD services on or after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be filled with the application ID.</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Method of receiving event notifications.</p><li>PUSH: [HTTP callback notification](https://www.tencentcloud.com/document/product/266/33779?from_cn_redirect=1);</li><li>PULL: [Reliable Notification Based on Message Queue](https://www.tencentcloud.com/document/product/266/33779?from_cn_redirect=1).</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>Address for receiving 3.0 format callbacks when using <a href="https://www.tencentcloud.com/document/product/266/33779?from_cn_redirect=1">HTTP callback notification</a> as the receiving channel.<br>Note: If the NotificationUrl parameter is included and its value is an empty string, the 3.0 format callback address will be cleared.</p>
         /// </summary>
-        [JsonProperty("NotificationUrl")]
+        [Newtonsoft.Json.JsonProperty("NotificationUrl")]
         public string NotificationUrl{ get; set; }
 
         /// <summary>
         /// <p>Whether to receive <a href="https://www.tencentcloud.com/document/product/266/7830?from_cn_redirect=1">video upload completed</a> event notifications. Default "OFF" means the event notification is ignored, and "ON" means event notifications are received.</p>
         /// </summary>
-        [JsonProperty("UploadMediaCompleteEventSwitch")]
+        [Newtonsoft.Json.JsonProperty("UploadMediaCompleteEventSwitch")]
         public string UploadMediaCompleteEventSwitch{ get; set; }
 
         /// <summary>
         /// <p>Whether to receive <a href="https://www.tencentcloud.com/document/product/266/13434?from_cn_redirect=1">video deletion completed</a> event notifications. Default "OFF" ignores the event notification, and "ON" receives event notifications.</p>
         /// </summary>
-        [JsonProperty("DeleteMediaCompleteEventSwitch")]
+        [Newtonsoft.Json.JsonProperty("DeleteMediaCompleteEventSwitch")]
         public string DeleteMediaCompleteEventSwitch{ get; set; }
 
         /// <summary>
         /// <p>Whether to receive event notifications for clip solidification completion. Default "OFF" means the event notification is ignored, and "ON" means it is received.</p>
         /// </summary>
-        [JsonProperty("PersistenceCompleteEventSwitch")]
+        [Newtonsoft.Json.JsonProperty("PersistenceCompleteEventSwitch")]
         public string PersistenceCompleteEventSwitch{ get; set; }
 
         /// <summary>
         /// <p>Callback key, consisting of upper- and lower-case letters and numbers, up to 32 characters. After configuration, the <code>Sign</code> and <code>T</code> fields will be sent in callbacks for authentication.</p><ul><li><code>Sign</code>: string type. Event notification security signature Sign = MD5 (SignKey + T). Description: Tencent Cloud concatenates the encrypted SignKey and T, calculates the Sign value through MD5, and places it in the notification message. Upon receiving the notification message, your backend server can verify whether Sign is correct based on the same algorithm, and furthermore confirm whether the message indeed comes from Tencent Cloud Backend.</li><li><code>T</code>: int64 type. Expiration time, UNIX timestamp of event notification signature expiration. The default expiration time for message notifications from Tencent is 10 minutes. If the time specified by the T value in a message notification has expired, the notification can be deemed invalid, thereby preventing network replay attacks. T is in decimal UNIX timestamp format, i.e., the seconds elapsed since January 1, 1970 (midnight UTC/GMT).</li></ul>
         /// </summary>
-        [JsonProperty("SignKey")]
+        [Newtonsoft.Json.JsonProperty("SignKey")]
         public string SignKey{ get; set; }
 
 

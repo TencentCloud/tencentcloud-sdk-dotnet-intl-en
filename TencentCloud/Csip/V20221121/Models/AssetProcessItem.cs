@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetProcessItem : AbstractModel
+    public class AssetProcessItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Account ID
         /// </summary>
-        [JsonProperty("CloudAccountID")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountID")]
         public string CloudAccountID{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// Cloud account name
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Private IP address
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// Process ID
         /// </summary>
-        [JsonProperty("ProcessID")]
+        [Newtonsoft.Json.JsonProperty("ProcessID")]
         public string ProcessID{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Command line
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Listening port list
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
 

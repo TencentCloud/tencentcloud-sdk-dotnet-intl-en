@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticInfo : AbstractModel
+    public class StaticInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// Port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Address
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("InsID")]
+        [Newtonsoft.Json.JsonProperty("InsID")]
         public string InsID{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("InsName")]
+        [Newtonsoft.Json.JsonProperty("InsName")]
         public string InsName{ get; set; }
 
 

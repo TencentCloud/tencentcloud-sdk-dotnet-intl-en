@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroup : AbstractModel
+    public class TaskGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task action ID
         /// </summary>
-        [JsonProperty("TaskGroupId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupId")]
         public long? TaskGroupId{ get; set; }
 
         /// <summary>
         /// Group name
         /// </summary>
-        [JsonProperty("TaskGroupTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupTitle")]
         public string TaskGroupTitle{ get; set; }
 
         /// <summary>
         /// Group description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupDescription")]
         public string TaskGroupDescription{ get; set; }
 
         /// <summary>
         /// Task group order
         /// </summary>
-        [JsonProperty("TaskGroupOrder")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupOrder")]
         public long? TaskGroupOrder{ get; set; }
 
         /// <summary>
         /// Object type ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// Task group creation time
         /// </summary>
-        [JsonProperty("TaskGroupCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupCreateTime")]
         public string TaskGroupCreateTime{ get; set; }
 
         /// <summary>
         /// Task group update time
         /// </summary>
-        [JsonProperty("TaskGroupUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupUpdateTime")]
         public string TaskGroupUpdateTime{ get; set; }
 
         /// <summary>
         /// List of actions in the group
         /// </summary>
-        [JsonProperty("TaskGroupActions")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActions")]
         public TaskGroupAction[] TaskGroupActions{ get; set; }
 
         /// <summary>
         /// Instance list
         /// </summary>
-        [JsonProperty("TaskGroupInstanceList")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceList")]
         public string[] TaskGroupInstanceList{ get; set; }
 
         /// <summary>
         /// Execution mode. 1: sequential execution; 2: execution by stage.
         /// </summary>
-        [JsonProperty("TaskGroupMode")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupMode")]
         public long? TaskGroupMode{ get; set; }
 
         /// <summary>
         /// List of instances not involved in the experiment
         /// </summary>
-        [JsonProperty("TaskGroupDiscardInstanceList")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupDiscardInstanceList")]
         public string[] TaskGroupDiscardInstanceList{ get; set; }
 
         /// <summary>
         /// List of instances involved in the experiment
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupSelectedInstanceList")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupSelectedInstanceList")]
         public string[] TaskGroupSelectedInstanceList{ get; set; }
 
         /// <summary>
         /// Machine selection rule
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecuteRule")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecuteRule")]
         public TaskGroupInstancesExecuteRules[] TaskGroupInstancesExecuteRule{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrazilIDCardInfo : AbstractModel
+    public class BrazilIDCardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("Nome")]
+        [Newtonsoft.Json.JsonProperty("Nome")]
         public string Nome{ get; set; }
 
         /// <summary>
         /// Parent information.
         /// </summary>
-        [JsonProperty("MemberShip")]
+        [Newtonsoft.Json.JsonProperty("MemberShip")]
         public string MemberShip{ get; set; }
 
         /// <summary>
         /// Date of birth.
         /// </summary>
-        [JsonProperty("DataNascimento")]
+        [Newtonsoft.Json.JsonProperty("DataNascimento")]
         public string DataNascimento{ get; set; }
 
         /// <summary>
         /// Issuing organization.
         /// </summary>
-        [JsonProperty("IssuingAgency")]
+        [Newtonsoft.Json.JsonProperty("IssuingAgency")]
         public string IssuingAgency{ get; set; }
 
         /// <summary>
         /// Specifies the blood type.
         /// </summary>
-        [JsonProperty("Fatorrh")]
+        [Newtonsoft.Json.JsonProperty("Fatorrh")]
         public string Fatorrh{ get; set; }
 
         /// <summary>
         /// Birthplace.
         /// </summary>
-        [JsonProperty("NaturalIDade")]
+        [Newtonsoft.Json.JsonProperty("NaturalIDade")]
         public string NaturalIDade{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Observations")]
+        [Newtonsoft.Json.JsonProperty("Observations")]
         public string Observations{ get; set; }
 
         /// <summary>
         /// CPF Type
         /// </summary>
-        [JsonProperty("CPF")]
+        [Newtonsoft.Json.JsonProperty("CPF")]
         public string CPF{ get; set; }
 
         /// <summary>
         /// DNI Type
         /// </summary>
-        [JsonProperty("DNI")]
+        [Newtonsoft.Json.JsonProperty("DNI")]
         public string DNI{ get; set; }
 
         /// <summary>
         /// Common registration.
         /// </summary>
-        [JsonProperty("RegistroGeral")]
+        [Newtonsoft.Json.JsonProperty("RegistroGeral")]
         public string RegistroGeral{ get; set; }
 
         /// <summary>
         /// Issue date. valid values: dd/mm/yyyy.
         /// </summary>
-        [JsonProperty("DispatchDate")]
+        [Newtonsoft.Json.JsonProperty("DispatchDate")]
         public string DispatchDate{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Registro")]
+        [Newtonsoft.Json.JsonProperty("Registro")]
         public string Registro{ get; set; }
 
         /// <summary>
         /// Specifies the avatar in Base64 format of the id card.
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
         /// <summary>
         /// Original identity information.
         /// </summary>
-        [JsonProperty("DocOrigem")]
+        [Newtonsoft.Json.JsonProperty("DocOrigem")]
         public string DocOrigem{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsistencyParams : AbstractModel
+    public class ConsistencyParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data content check parameter, which refers to the proportion of the rows selected for data comparison in all the rows of the table. Value: an integer between 1 and 100.
         /// </summary>
-        [JsonProperty("SelectRowsPerTable")]
+        [Newtonsoft.Json.JsonProperty("SelectRowsPerTable")]
         public long? SelectRowsPerTable{ get; set; }
 
         /// <summary>
         /// Data content check parameter, which refers to the proportion of the tables selected for data detection in all the tables. Value: an integer between 1 and 100.
         /// </summary>
-        [JsonProperty("TablesSelectAll")]
+        [Newtonsoft.Json.JsonProperty("TablesSelectAll")]
         public long? TablesSelectAll{ get; set; }
 
         /// <summary>
         /// Data quantity check parameter, which checks whether the numbers of rows are identical. It refers to the proportion of the tables selected for quantity check in all the tables. Value: an integer between 1 and 100.
         /// </summary>
-        [JsonProperty("TablesSelectCount")]
+        [Newtonsoft.Json.JsonProperty("TablesSelectCount")]
         public long? TablesSelectCount{ get; set; }
 
 

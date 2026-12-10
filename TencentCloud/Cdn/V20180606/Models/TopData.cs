@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopData : AbstractModel
+    public class TopData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Project ID: This displays the ID of the specifically queried project
         /// all: This indicates the details at the account level
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Detailed sorting results
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TopDetailData[] DetailData{ get; set; }
 
 

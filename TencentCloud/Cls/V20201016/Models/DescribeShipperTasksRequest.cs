@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShipperTasksRequest : AbstractModel
+    public class DescribeShipperTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -Obtain the ShipperId by [obtaining the shipping task list](https://www.tencentcloud.com/document/product/614/58745?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ShipperId")]
+        [Newtonsoft.Json.JsonProperty("ShipperId")]
         public string ShipperId{ get; set; }
 
         /// <summary>
         /// Start timestamp for the query. Supports queries within the most recent 3 days in ms.
         /// StartTime must be less than EndTime
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Query end timestamp, in ms.
         /// StartTime must be less than EndTime
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

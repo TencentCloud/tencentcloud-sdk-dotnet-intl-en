@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwaspRuleType : AbstractModel
+    public class OwaspRuleType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type ID
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public ulong? TypeId{ get; set; }
 
         /// <summary>
         /// Type name
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Type description.
         /// 
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Data type category.
         /// </summary>
-        [JsonProperty("Classification")]
+        [Newtonsoft.Json.JsonProperty("Classification")]
         public string Classification{ get; set; }
 
         /// <summary>
         /// Protection mode of the rule type. valid values: 0 (observation), 1 (intercept).
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// Protection level of the rule type. valid values: 100 (loose), 200 (normal), 300 (strict), 400 (ultra-strict).
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// The switch status of the rule type. valid values: 0 (disabled), 1 (enabled).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Specifies all rules under the rule type. always.
         /// </summary>
-        [JsonProperty("TotalRule")]
+        [Newtonsoft.Json.JsonProperty("TotalRule")]
         public ulong? TotalRule{ get; set; }
 
         /// <summary>
         /// Indicates the total number of rules enabled under the rule type.
         /// </summary>
-        [JsonProperty("ActiveRule")]
+        [Newtonsoft.Json.JsonProperty("ActiveRule")]
         public ulong? ActiveRule{ get; set; }
 
 

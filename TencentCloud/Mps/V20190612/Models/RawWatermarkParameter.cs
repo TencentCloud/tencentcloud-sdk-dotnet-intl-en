@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawWatermarkParameter : AbstractModel
+    public class RawWatermarkParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark type. Valid values:
         /// <li>image: image watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>BottomRight: indicates that the coordinate origin is at the bottom right corner of the video image and the watermark origin is at the bottom right corner of the image or text.</li>
         /// Default value: TopLeft.
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If a string ends with px, it means the watermark XPos is specified in pixels. For example, 100px means XPos is 100 pixels.</li>
         /// Default value: 0px.
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If a string ends with px, it means the watermark YPos is specified in pixels. For example, 100px means YPos is 100 pixels.</li>
         /// Default value: 0px.
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
         /// Image watermark template. This field is required when Type is image. This field is invalid when Type is text.
         /// </summary>
-        [JsonProperty("ImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ImageTemplate")]
         public RawImageWatermarkInput ImageTemplate{ get; set; }
 
 

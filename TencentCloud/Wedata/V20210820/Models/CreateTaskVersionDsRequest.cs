@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskVersionDsRequest : AbstractModel
+    public class CreateTaskVersionDsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public BatchCreateTaskVersionDTO Task{ get; set; }
 
         /// <summary>
         /// Whether to verify that the parent task has been submitted for scheduling
         /// </summary>
-        [JsonProperty("NeedCheckParentSubmitted")]
+        [Newtonsoft.Json.JsonProperty("NeedCheckParentSubmitted")]
         public bool? NeedCheckParentSubmitted{ get; set; }
 
         /// <summary>
         /// Automatic Execution
         /// </summary>
-        [JsonProperty("AutoRun")]
+        [Newtonsoft.Json.JsonProperty("AutoRun")]
         public bool? AutoRun{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Request Source, WEB frontend; CLIENT client
         /// </summary>
-        [JsonProperty("RequestFromSource")]
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
         public string RequestFromSource{ get; set; }
 
         /// <summary>
         /// Alert Method: email-Email; sms-SMS; wecom-WeCom
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string AlarmWays{ get; set; }
 
         /// <summary>
         /// Alert Object: 1-Project Administrator, 2-Task Owner
         /// </summary>
-        [JsonProperty("AlarmRecipientTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientTypes")]
         public string AlarmRecipientTypes{ get; set; }
 
         /// <summary>
         /// Whether to verify circular dependencies, default is true. If false is passed after successful validation using CheckTaskCycleLink and CheckTaskCycleConfiguration interfaces, the back-end server will not perform validation
         /// </summary>
-        [JsonProperty("EnableCheckTaskCycleLink")]
+        [Newtonsoft.Json.JsonProperty("EnableCheckTaskCycleLink")]
         public bool? EnableCheckTaskCycleLink{ get; set; }
 
 

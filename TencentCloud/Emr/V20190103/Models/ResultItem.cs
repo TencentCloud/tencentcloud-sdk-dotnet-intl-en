@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultItem : AbstractModel
+    public class ResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User group name.
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string Item{ get; set; }
 
         /// <summary>
         /// Whether the user group is created successfully.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// If the creation fails, specify the reason for the failure.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

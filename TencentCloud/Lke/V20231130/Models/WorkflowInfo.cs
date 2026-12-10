@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowInfo : AbstractModel
+    public class WorkflowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workflow ID</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>Workflow name.</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>Workflow run ID</p>
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>Tab</p>
         /// </summary>
-        [JsonProperty("OptionCards")]
+        [Newtonsoft.Json.JsonProperty("OptionCards")]
         public string[] OptionCards{ get; set; }
 
         /// <summary>
         /// <p>Output result of multiple bubbles</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public string[] Outputs{ get; set; }
 
         /// <summary>
         /// <p>Workflow release time, unix timestamp.</p>
         /// </summary>
-        [JsonProperty("WorkflowReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("WorkflowReleaseTime")]
         public string WorkflowReleaseTime{ get; set; }
 
         /// <summary>
         /// <p>Workflow multi-bubble output</p>
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public Content[] Contents{ get; set; }
 
         /// <summary>
         /// <p>Flag indicating whether the tab is single-selection or dual-selection</p><p>Enumeration values:</p><ul><li>0: single selection</li><li>1: multiple selection</li></ul>
         /// </summary>
-        [JsonProperty("OptionMode")]
+        [Newtonsoft.Json.JsonProperty("OptionMode")]
         public long? OptionMode{ get; set; }
 
 

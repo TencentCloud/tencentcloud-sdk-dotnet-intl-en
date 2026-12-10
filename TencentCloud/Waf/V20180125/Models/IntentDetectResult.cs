@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentDetectResult : AbstractModel
+    public class IntentDetectResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether the intent is malicious.</p><p>Valid values:</p><ul><li>1: Malicious</li><li>0: Normal</li></ul>
         /// </summary>
-        [JsonProperty("IsUnSafe")]
+        [Newtonsoft.Json.JsonProperty("IsUnSafe")]
         public ulong? IsUnSafe{ get; set; }
 
         /// <summary>
         /// <p>Detection category</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

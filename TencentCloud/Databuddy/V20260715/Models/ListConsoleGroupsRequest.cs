@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListConsoleGroupsRequest : AbstractModel
+    public class ListConsoleGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Page number. Value range: starts from 1. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Batch query by user group ID; the user group ID can be obtained through the ListConsoleGroups API.</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>Fuzzy matching by user group name</p>
         /// </summary>
-        [JsonProperty("GroupKeyword")]
+        [Newtonsoft.Json.JsonProperty("GroupKeyword")]
         public string GroupKeyword{ get; set; }
 
         /// <summary>
         /// <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}, {Name: 'UserName', Direction: 'Asc'}]. By default, sort by creation time in descending order.</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

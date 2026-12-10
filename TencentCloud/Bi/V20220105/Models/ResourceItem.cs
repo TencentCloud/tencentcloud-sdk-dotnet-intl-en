@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceItem : AbstractModel
+    public class ResourceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// resource value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceValue")]
+        [Newtonsoft.Json.JsonProperty("ResourceValue")]
         public bool? ResourceValue{ get; set; }
 
         /// <summary>
         /// Changeable
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CanChange")]
+        [Newtonsoft.Json.JsonProperty("CanChange")]
         public bool? CanChange{ get; set; }
 
         /// <summary>
         /// Prompt message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
 

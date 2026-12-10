@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyZoneRequest : AbstractModel
+    public class ModifyZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID, which is used to identify the site.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `full`: Connect via the name server.
         /// - `partial`: Connect via the CNAME.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Custom site information
         /// </summary>
-        [JsonProperty("VanityNameServers")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServers")]
         public VanityNameServers VanityNameServers{ get; set; }
 
 

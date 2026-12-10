@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SDMCDrmKeyProviderInfo : AbstractModel
+    public class SDMCDrmKeyProviderInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID assigned by SDMC, which contains up to 128 characters.
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// User secret ID assigned by Huaxida, which contains up to 128 characters.
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// User key content assigned by Huaxida. Maximum length: 128 characters.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// FairPlay certificate address assigned by SDMC. This address uses the HTTPS protocol and has a maximum length of 1024 characters.
         /// </summary>
-        [JsonProperty("FairPlayCertificateUrl")]
+        [Newtonsoft.Json.JsonProperty("FairPlayCertificateUrl")]
         public string FairPlayCertificateUrl{ get; set; }
 
 

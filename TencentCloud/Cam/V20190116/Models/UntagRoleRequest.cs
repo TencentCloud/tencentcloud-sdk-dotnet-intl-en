@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UntagRoleRequest : AbstractModel
+    public class UntagRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key.
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
         /// <summary>
         /// Role name. Specify either the role name or role ID.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Role ID. Specify either the role ID or role name.
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
 

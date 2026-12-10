@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateOutput : AbstractModel
+    public class CertificateOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authentication type. Value range: UNIDIRECTIONAL (unidirectional authentication), MUTUAL (mutual authentication)
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// Specifies whether client certificate verification is enabled. this parameter is valid only when mutual authentication is enabled.
         /// </summary>
-        [JsonProperty("SSLVerifyClient")]
+        [Newtonsoft.Json.JsonProperty("SSLVerifyClient")]
         public string SSLVerifyClient{ get; set; }
 
         /// <summary>
         /// Server certificate ID.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Client certificate ID.
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// Specifies the server certificate ID for multi-server certificate scenario expansion.
         /// </summary>
-        [JsonProperty("ExtCertIds")]
+        [Newtonsoft.Json.JsonProperty("ExtCertIds")]
         public string[] ExtCertIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiSampleFaceOperation : AbstractModel
+    public class AiSampleFaceOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Operation type. Available values: add, delete, reset. The reset operation will clear the existing face data of the person and add the face data specified by FaceContents.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Human face ID set. This field is required when Type is delete.</p>
         /// </summary>
-        [JsonProperty("FaceIds")]
+        [Newtonsoft.Json.JsonProperty("FaceIds")]
         public string[] FaceIds{ get; set; }
 
         /// <summary>
         /// <p>Collection of strings after the face image is <a href="https://tools.ietf.org/html/rfc4648">Base64</a>-encoded. Only jpeg and png image formats are supported.</p><li>This field is required when Type is add or reset.</li><li>Array length limit: 5 images.</li>Note: The image must be a relatively clear photo of a single person's front face, with pixels not less than 200*200.
         /// </summary>
-        [JsonProperty("FaceContents")]
+        [Newtonsoft.Json.JsonProperty("FaceContents")]
         public string[] FaceContents{ get; set; }
 
 

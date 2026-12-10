@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanResp : AbstractModel
+    public class PlanResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event name
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Event trigger time settings
         /// </summary>
-        [JsonProperty("TimingSettings")]
+        [Newtonsoft.Json.JsonProperty("TimingSettings")]
         public TimingSettingsResp TimingSettings{ get; set; }
 
         /// <summary>
         /// Event configuration
         /// </summary>
-        [JsonProperty("EventSettings")]
+        [Newtonsoft.Json.JsonProperty("EventSettings")]
         public EventSettingsResp EventSettings{ get; set; }
 
 

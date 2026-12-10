@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCSRRequest : AbstractModel
+    public class ModifyCSRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CSR ID.	
         /// </summary>
-        [JsonProperty("CSRId")]
+        [Newtonsoft.Json.JsonProperty("CSRId")]
         public long? CSRId{ get; set; }
 
         /// <summary>
         /// Whether to generate the CSR content. Once the CSR content is generated, the CSR record cannot be modified.
         /// </summary>
-        [JsonProperty("Generate")]
+        [Newtonsoft.Json.JsonProperty("Generate")]
         public bool? Generate{ get; set; }
 
         /// <summary>
         /// The domain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The organization name.
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         public string Organization{ get; set; }
 
         /// <summary>
         /// The department.
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
         /// <summary>
         /// The email address.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// The province.
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// The city.
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// The country or region.
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// The encryption algorithm. RSA and ECC are supported.	
         /// </summary>
-        [JsonProperty("EncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgo")]
         public string EncryptAlgo{ get; set; }
 
         /// <summary>
         /// The key pair parameter. For RSA, only the 2048-bit and 4096-bit key pairs are supported. For ECC, only prime256v1 is supported.
         /// </summary>
-        [JsonProperty("KeyParameter")]
+        [Newtonsoft.Json.JsonProperty("KeyParameter")]
         public string KeyParameter{ get; set; }
 
         /// <summary>
         /// The remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// The password of the private key.
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
 

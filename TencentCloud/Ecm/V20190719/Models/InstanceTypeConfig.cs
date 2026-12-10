@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeConfig : AbstractModel
+    public class InstanceTypeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model family configuration information
         /// </summary>
-        [JsonProperty("InstanceFamilyConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyConfig")]
         public InstanceFamilyConfig InstanceFamilyConfig{ get; set; }
 
         /// <summary>
         /// Model
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Vcpu")]
+        [Newtonsoft.Json.JsonProperty("Vcpu")]
         public long? Vcpu{ get; set; }
 
         /// <summary>
         /// Memory size
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Clock rate
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// CPU model
         /// </summary>
-        [JsonProperty("CpuModelName")]
+        [Newtonsoft.Json.JsonProperty("CpuModelName")]
         public string CpuModelName{ get; set; }
 
         /// <summary>
         /// Instance family type configuration information
         /// </summary>
-        [JsonProperty("InstanceFamilyTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyTypeConfig")]
         public InstanceFamilyTypeConfig InstanceFamilyTypeConfig{ get; set; }
 
         /// <summary>
         /// Extra model information, which is a JSON string in the format of `{"dataDiskSize":3200,"systemDiskSize":60, "systemDiskSizeShow":"default system disk size:60 GB","dataDiskSizeShow":"local NVMe SSD: 3200 GB"}`. It indicates a special model if it exists
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// Number of GPU cards
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Vgpu")]
+        [Newtonsoft.Json.JsonProperty("Vgpu")]
         public float? Vgpu{ get; set; }
 
         /// <summary>
         /// GPU model
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GpuModelName")]
+        [Newtonsoft.Json.JsonProperty("GpuModelName")]
         public string GpuModelName{ get; set; }
 
 

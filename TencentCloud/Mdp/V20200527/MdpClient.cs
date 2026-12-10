@@ -18,25 +18,22 @@
 namespace TencentCloud.Mdp.V20200527
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Mdp.V20200527.Models;
 
-   public class MdpClient : AbstractClient{
+   public class MdpClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "mdp.intl.tencentcloudapi.com";
        private const string version = "2020-05-27";
-       private const string sdkVersion = "SDK_NET_3.0.1384";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public MdpClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public MdpClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Mdp.V20200527
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public MdpClient(Credential credential, string region, ClientProfile profile)
+        public MdpClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

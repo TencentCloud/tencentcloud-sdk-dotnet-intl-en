@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BruteAttackRuleList : AbstractModel
+    public class BruteAttackRuleList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timeframe of the brute force cracking event (unit: second)
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// Number of failed attempts during the brute force cracking event
         /// </summary>
-        [JsonProperty("LoginFailTimes")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimes")]
         public ulong? LoginFailTimes{ get; set; }
 
         /// <summary>
         /// Whether the rule is empty. If yes, fill in the default rule.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Occurrence time range of brute force cracking events, in seconds (default rule)
         /// </summary>
-        [JsonProperty("TimeRangeDefault")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeDefault")]
         public ulong? TimeRangeDefault{ get; set; }
 
         /// <summary>
         /// Number of failed brute force cracking events (default rule)
         /// </summary>
-        [JsonProperty("LoginFailTimesDefault")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimesDefault")]
         public ulong? LoginFailTimesDefault{ get; set; }
 
 

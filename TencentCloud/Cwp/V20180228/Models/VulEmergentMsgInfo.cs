@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulEmergentMsgInfo : AbstractModel
+    public class VulEmergentMsgInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability disclosure time
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Vulnerability name, English description
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// Is auto-repair supported 0: not supported >0: supported
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public long? SupportFix{ get; set; }
 
         /// <summary>
         /// Whether automatic defense is supported 0: no support 1: support
         /// </summary>
-        [JsonProperty("SupportDefense")]
+        [Newtonsoft.Json.JsonProperty("SupportDefense")]
         public long? SupportDefense{ get; set; }
 
         /// <summary>
         /// KB ID
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// KB number
         /// </summary>
-        [JsonProperty("KbNumber")]
+        [Newtonsoft.Json.JsonProperty("KbNumber")]
         public string KbNumber{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEKYCWebhookRequest : AbstractModel
+    public class CreateEKYCWebhookRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Webhook name displayed in the console. It can contain up to 50 characters.</p>
         /// </summary>
-        [JsonProperty("WebhookName")]
+        [Newtonsoft.Json.JsonProperty("WebhookName")]
         public string WebhookName{ get; set; }
 
         /// <summary>
         /// <p>Callback URL. It must use the HTTPS protocol and can contain up to 256 characters.</p>
         /// </summary>
-        [JsonProperty("WebhookURL")]
+        [Newtonsoft.Json.JsonProperty("WebhookURL")]
         public string WebhookURL{ get; set; }
 
         /// <summary>
         /// <p>Business scenario. If not specified, the default value is AML_SCREENING_RESULT_CHANGE. For valid values, see the following enums.</p><p>Valid values:</p><ul><li>AML_SCREENING_RESULT_CHANGE: AML anti-money laundering screening result change notification (default value)    </li><li>NONDOC_VERIFICATION_RESULT: NonDoc verification result notification</li></ul>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// <p>Callback signature key. It can contain up to 128 characters. It is used for HMAC-SHA256 signature verification of subsequent callback messages. If not specified, signature verification is not enabled. We recommend using OpenSSL random bytes to generate the key. Recommended command: openssl rand -base64 32</p><blockquote><p>We use the <code>SignatureKey</code> you configured to calculate an HMAC-SHA256 signature over "timestamp (<code>X-Webhook-Timestamp</code>) + <code>.</code> + request body". The result is placed in the request header <code>X-Webhook-Signature</code> in hexadecimal format. The message itself is not encrypted and is transmitted over HTTPS. Use the same key to recalculate and compare the signature using the same rules to confirm that the notification source is trustworthy and the content has not been tampered with.</p></blockquote>
         /// </summary>
-        [JsonProperty("SignatureKey")]
+        [Newtonsoft.Json.JsonProperty("SignatureKey")]
         public string SignatureKey{ get; set; }
 
 

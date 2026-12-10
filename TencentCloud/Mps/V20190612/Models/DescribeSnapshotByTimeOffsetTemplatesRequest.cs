@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotByTimeOffsetTemplatesRequest : AbstractModel
+    public class DescribeSnapshotByTimeOffsetTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID filter of time point screencapturing templates. Array length limit: 100.
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public ulong?[] Definitions{ get; set; }
 
         /// <summary>
         /// Paging offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Preset: Preset template;</li>
         /// <li>Custom: Custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Filter condition for time point screenshot template identifiers, with a length limit of 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAggregateCompliancePacksRequest : AbstractModel
+    public class ListAggregateCompliancePacksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Quantity.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Account group ID.</p>
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>Compliance package name.</p>
         /// </summary>
-        [JsonProperty("CompliancePackName")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackName")]
         public string CompliancePackName{ get; set; }
 
         /// <summary>
         /// <p>Risk level. Valid values:<br>1: high-risk<br>2: medium-risk<br>3: low risk</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong?[] RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Compliance package status. Valid values: ACTIVE (active) and NO_ACTIVE (inactive).</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Evaluation status. Valid values: &#39;COMPLIANT&#39 (compliant)<br>&#39;NON_COMPLIANT&#39 (non-compliant)</p>
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string[] ComplianceResult{ get; set; }
 
         /// <summary>
         /// <p>Sorting type. Valid values: desc (descending) and asc (ascending).</p>
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// <p>Compliance package result inclusion definition</p><p>Valid values:</p><ul><li>NO: excluded</li></ul><p>Default value: empty</p><p>This field is newly added. Therefore, leaving it unpassed or passing YES will default to returning compliance result data, and other valid values will be enriched later as appropriate.</p>
         /// </summary>
-        [JsonProperty("IncludeCompliancePackRuleResult")]
+        [Newtonsoft.Json.JsonProperty("IncludeCompliancePackRuleResult")]
         public string IncludeCompliancePackRuleResult{ get; set; }
 
 

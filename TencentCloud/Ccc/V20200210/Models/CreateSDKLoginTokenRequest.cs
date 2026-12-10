@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSDKLoginTokenRequest : AbstractModel
+    public class CreateSDKLoginTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Agent account.
         /// </summary>
-        [JsonProperty("SeatUserId")]
+        [Newtonsoft.Json.JsonProperty("SeatUserId")]
         public string SeatUserId{ get; set; }
 
         /// <summary>
         /// Whether the generated token is for one-time verification?.
         /// </summary>
-        [JsonProperty("OnlyOnce")]
+        [Newtonsoft.Json.JsonProperty("OnlyOnce")]
         public bool? OnlyOnce{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRuleInfo : AbstractModel
+    public class FileTamperRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Rule Type. 0: System Rule; 1: User Rule
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
         /// <summary>
         /// Number of affected hosts
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Status. 0: Enabled; 1: Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Rule ID, which is set to 0 for system rules
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Whether global 0: no; 1: yes
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// Risk Level. 0: None; 1: High-Risk; 2: Medium-Risk; 3: Low-Risk
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Number of write entries for a subrule.
         /// </summary>
-        [JsonProperty("WriteRuleCount")]
+        [Newtonsoft.Json.JsonProperty("WriteRuleCount")]
         public ulong? WriteRuleCount{ get; set; }
 
         /// <summary>
         /// Number of read entries for a subrule.
         /// </summary>
-        [JsonProperty("ReadRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ReadRuleCount")]
         public ulong? ReadRuleCount{ get; set; }
 
         /// <summary>
         /// Number of read and write entries for a subrule.
         /// </summary>
-        [JsonProperty("ReadWriteRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteRuleCount")]
         public ulong? ReadWriteRuleCount{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>write: modify file</li>
         /// <li>read-write: read and modify file</li>
         /// </summary>
-        [JsonProperty("FileAction")]
+        [Newtonsoft.Json.JsonProperty("FileAction")]
         public string FileAction{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>cur: add only the current item to an allowlist</li>
         /// <li>all: add all objects that meet the conditions to the allowlist</li>
         /// </summary>
-        [JsonProperty("AddWhiteType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteType")]
         public string AddWhiteType{ get; set; }
 
 

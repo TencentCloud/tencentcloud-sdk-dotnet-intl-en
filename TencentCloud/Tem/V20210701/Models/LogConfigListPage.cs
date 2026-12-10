@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogConfigListPage : AbstractModel
+    public class LogConfigListPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public LogConfig[] Records{ get; set; }
 
         /// <summary>
         /// Paging cursor
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContinueToken")]
+        [Newtonsoft.Json.JsonProperty("ContinueToken")]
         public string ContinueToken{ get; set; }
 
 

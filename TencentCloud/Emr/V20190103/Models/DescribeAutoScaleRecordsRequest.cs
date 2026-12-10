@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAutoScaleRecordsRequest : AbstractModel
+    public class DescribeAutoScaleRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Emr.V20190103.Models
         /// ActionStatus: 0 (INITED), 1 (SUCCESS), 2 (FAILED), 3 (LIMITED_SUCCESSED), 4 (IN_PROCESS), and 5 (IN_RETRY).
         /// ScaleAction: 1 (scale-out) and 2 (scale-in).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public KeyValue[] Filters{ get; set; }
 
         /// <summary>
         /// Pagination parameter.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Whether it is an auto scaling (0) or managed scaling (1) operation.
         /// </summary>
-        [JsonProperty("RecordSource")]
+        [Newtonsoft.Json.JsonProperty("RecordSource")]
         public long? RecordSource{ get; set; }
 
         /// <summary>
         /// Whether to sort data in ascending order. Valid values: 1 (yes) and 0 (no).
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public long? Asc{ get; set; }
 
 

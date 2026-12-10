@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDedicatedDCDBInstanceRequest : AbstractModel
+    public class UpgradeDedicatedDCDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Upgrade type. Valid values: `ADD` (add a shard), `SPLIT` (split a shard), and `EXPAND` (Vertically expand a shard).
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// Instance ID, such as dcdbt-mlfjm74h.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// A parameter for adding shards when `UpgradeType` is `ADD`.
         /// </summary>
-        [JsonProperty("AddShardConfig")]
+        [Newtonsoft.Json.JsonProperty("AddShardConfig")]
         public AddShardConfig AddShardConfig{ get; set; }
 
         /// <summary>
         /// A parameter for vertically expand a shard when `UpgradeType` is `EXPAND`.
         /// </summary>
-        [JsonProperty("ExpandShardConfig")]
+        [Newtonsoft.Json.JsonProperty("ExpandShardConfig")]
         public ExpandShardConfig ExpandShardConfig{ get; set; }
 
         /// <summary>
         /// A parameter for splitting a shard when `UpgradeType` is `SPLIT`.
         /// </summary>
-        [JsonProperty("SplitShardConfig")]
+        [Newtonsoft.Json.JsonProperty("SplitShardConfig")]
         public SplitShardConfig SplitShardConfig{ get; set; }
 
         /// <summary>
         /// Whether to automatically retry once when missing the switch time window. Valid values: `0` (No), `1` (Yes).
         /// </summary>
-        [JsonProperty("SwitchAutoRetry")]
+        [Newtonsoft.Json.JsonProperty("SwitchAutoRetry")]
         public long? SwitchAutoRetry{ get; set; }
 
         /// <summary>
         /// Switch start time
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// Switch end time
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
 

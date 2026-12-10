@@ -17,130 +17,128 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotLog : AbstractModel
+    public class BotLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attack time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackTime")]
+        [Newtonsoft.Json.JsonProperty("AttackTime")]
         public ulong? AttackTime{ get; set; }
 
         /// <summary>
         /// Attack IP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackIp")]
+        [Newtonsoft.Json.JsonProperty("AttackIp")]
         public string AttackIp{ get; set; }
 
         /// <summary>
         /// Domain name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Request URI
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestUri")]
+        [Newtonsoft.Json.JsonProperty("RequestUri")]
         public string RequestUri{ get; set; }
 
         /// <summary>
         /// Attack type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// Request method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestMethod")]
+        [Newtonsoft.Json.JsonProperty("RequestMethod")]
         public string RequestMethod{ get; set; }
 
         /// <summary>
         /// Attack content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackContent")]
+        [Newtonsoft.Json.JsonProperty("AttackContent")]
         public string AttackContent{ get; set; }
 
         /// <summary>
         /// Risk grade
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Rule number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// IP country/region
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SipCountryCode")]
+        [Newtonsoft.Json.JsonProperty("SipCountryCode")]
         public string SipCountryCode{ get; set; }
 
         /// <summary>
         /// Event ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Processing method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DisposalMethod")]
+        [Newtonsoft.Json.JsonProperty("DisposalMethod")]
         public string DisposalMethod{ get; set; }
 
         /// <summary>
         /// http_log
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpLog")]
+        [Newtonsoft.Json.JsonProperty("HttpLog")]
         public string HttpLog{ get; set; }
 
         /// <summary>
         /// user agent
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ua")]
+        [Newtonsoft.Json.JsonProperty("Ua")]
         public string Ua{ get; set; }
 
         /// <summary>
         /// Detection method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DetectionMethod")]
+        [Newtonsoft.Json.JsonProperty("DetectionMethod")]
         public string DetectionMethod{ get; set; }
 
         /// <summary>
         /// Confidence
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public string Confidence{ get; set; }
 
         /// <summary>
         /// Maliciousness
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Maliciousness")]
+        [Newtonsoft.Json.JsonProperty("Maliciousness")]
         public string Maliciousness{ get; set; }
 
 

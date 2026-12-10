@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchImageAutoAuthorizedRuleRequest : AbstractModel
+    public class SwitchImageAutoAuthorizedRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the rule takes effect. Valid values: `0` (no); `1` (yes).
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPublicNetworkParam : AbstractModel
+    public class InquiryPublicNetworkParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public network bandwidth billing mode (`BANDWIDTH_PREPAID`: Yearly/monthly subscription; `BANDWIDTH_POSTPAID_BY_HOUR`: Bill-by-hour)
         /// </summary>
-        [JsonProperty("PublicNetworkChargeType")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkChargeType")]
         public string PublicNetworkChargeType{ get; set; }
 
         /// <summary>
         /// Public network bandwidth, in MB. value must be 0 or a multiple of 3.
         /// </summary>
-        [JsonProperty("PublicNetworkMonthly")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkMonthly")]
         public long? PublicNetworkMonthly{ get; set; }
 
 

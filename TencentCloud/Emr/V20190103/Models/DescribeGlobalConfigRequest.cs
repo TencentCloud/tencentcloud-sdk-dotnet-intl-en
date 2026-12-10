@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGlobalConfigRequest : AbstractModel
+    public class DescribeGlobalConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// English ID of the EMR cluster.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

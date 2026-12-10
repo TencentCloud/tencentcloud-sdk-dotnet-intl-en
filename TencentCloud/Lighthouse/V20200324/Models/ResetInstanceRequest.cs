@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstanceRequest : AbstractModel
+    public class ResetInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained from the `InstanceId` returned by the [DescribeInstances](https://intl.cloud.tencent.com/document/api/1207/47573?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Image ID, which can be obtained from the `BlueprintId` returned by the [DescribeBlueprints](https://intl.cloud.tencent.com/document/product/1207/47689?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public DockerContainerConfiguration[] Containers{ get; set; }
 
 

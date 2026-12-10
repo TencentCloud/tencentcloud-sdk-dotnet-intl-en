@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProtectionSetting : AbstractModel
+    public class ModifyProtectionSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique asset ID.
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// Master switch. Valid values: 0 (disabled) and 1 (enabled).
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// Vulnerability defense switch. Valid values: 0 (disabled) and 1 (enabled).
         /// </summary>
-        [JsonProperty("VulDefEnable")]
+        [Newtonsoft.Json.JsonProperty("VulDefEnable")]
         public ulong? VulDefEnable{ get; set; }
 
         /// <summary>
         /// Vulnerability defense mode. Valid values: 0 (standard) and 1 (major event protection).
         /// </summary>
-        [JsonProperty("VulDefMode")]
+        [Newtonsoft.Json.JsonProperty("VulDefMode")]
         public ulong? VulDefMode{ get; set; }
 
         /// <summary>
         /// Vulnerability defense action. Valid values: 0 (detection only) and 1 (detection and prevention).
         /// </summary>
-        [JsonProperty("VulDefAction")]
+        [Newtonsoft.Json.JsonProperty("VulDefAction")]
         public ulong? VulDefAction{ get; set; }
 
         /// <summary>
         /// In-memory webshell defense switch. Valid values: 0 (disabled) and 1 (enabled).
         /// </summary>
-        [JsonProperty("MemShellDefEnable")]
+        [Newtonsoft.Json.JsonProperty("MemShellDefEnable")]
         public ulong? MemShellDefEnable{ get; set; }
 
         /// <summary>
         /// Performance limit switch. Valid values: 0 (disabled) and 1 (enabled).
         /// </summary>
-        [JsonProperty("PerformanceLimit")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimit")]
         public ulong? PerformanceLimit{ get; set; }
 
         /// <summary>
         /// CPU threshold. Value range: 1–99.
         /// </summary>
-        [JsonProperty("PerformanceLimitCpu")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitCpu")]
         public ulong? PerformanceLimitCpu{ get; set; }
 
         /// <summary>
         /// Memory threshold. Value range: 1–99.
         /// </summary>
-        [JsonProperty("PerformanceLimitMem")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitMem")]
         public ulong? PerformanceLimitMem{ get; set; }
 
         /// <summary>
         /// Remaining memory threshold.
         /// </summary>
-        [JsonProperty("PerformanceLimitMemAmount")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitMemAmount")]
         public ulong? PerformanceLimitMemAmount{ get; set; }
 
         /// <summary>
         /// Additional protection. Valid values: 0 (do not inject into processes that will restart) and 1 (inject into processes that will restart).
         /// </summary>
-        [JsonProperty("SafeInject")]
+        [Newtonsoft.Json.JsonProperty("SafeInject")]
         public ulong? SafeInject{ get; set; }
 
 

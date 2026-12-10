@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLivePullStreamTasksRequest : AbstractModel
+    public class DescribeLivePullStreamTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,20 +27,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// A task ID is returned by the `CreateLivePullStreamTask` API.
         /// If you do not pass this parameter, all tasks will be returned, sorted by last updated time in descending order.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The number of page to start from. Default value: 1.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// The maximum number of records per page. Default value: 10.
         /// Valid values: Any integer between 1 and 20.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

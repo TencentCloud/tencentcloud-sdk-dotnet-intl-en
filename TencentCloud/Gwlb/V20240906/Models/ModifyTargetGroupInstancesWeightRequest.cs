@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetGroupInstancesWeightRequest : AbstractModel
+    public class ModifyTargetGroupInstancesWeightRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group ID.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// Instance binding configuration array.
         /// </summary>
-        [JsonProperty("TargetGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupInstances")]
         public TargetGroupInstance[] TargetGroupInstances{ get; set; }
 
 

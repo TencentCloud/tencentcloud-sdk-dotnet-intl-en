@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region `Ap-code`
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Region abbreviation
         /// </summary>
-        [JsonProperty("RegionAbbr")]
+        [Newtonsoft.Json.JsonProperty("RegionAbbr")]
         public string RegionAbbr{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Whether to support IPv6 address access. Valid values: 0 (support), 1 (not support)
         /// </summary>
-        [JsonProperty("Ipv6Enable")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Enable")]
         public ulong? Ipv6Enable{ get; set; }
 
 

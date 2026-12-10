@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PauseOpsTasksAsyncRequest : AbstractModel
+    public class PauseOpsTasksAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task Id list. specifies the list of task ids.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Whether required to terminate the generated instance.
         /// </summary>
-        [JsonProperty("KillInstance")]
+        [Newtonsoft.Json.JsonProperty("KillInstance")]
         public bool? KillInstance{ get; set; }
 
 

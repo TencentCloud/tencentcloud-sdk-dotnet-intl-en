@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrdersRequest : AbstractModel
+    public class DescribeOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order array. The order name will be returned upon shipping, which can be used to call the `DescribeOrders` API to query shipment status
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
 

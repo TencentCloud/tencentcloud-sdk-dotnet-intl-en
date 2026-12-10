@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamAudioInfo : AbstractModel
+    public class StreamAudioInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio `Pid`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Audio codec.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Audio frame rate.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// Audio bitrate.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public long? Rate{ get; set; }
 
         /// <summary>
         /// Audio sample rate.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
 

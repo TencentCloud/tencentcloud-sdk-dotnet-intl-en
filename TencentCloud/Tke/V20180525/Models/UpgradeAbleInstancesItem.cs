@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeAbleInstancesItem : AbstractModel
+    public class UpgradeAbleInstancesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The current version of the node
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// The latest minor version of the current version
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LatestVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestVersion")]
         public string LatestVersion{ get; set; }
 
         /// <summary>
         /// RuntimeVersion
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// RuntimeLatestVersion
         /// </summary>
-        [JsonProperty("RuntimeLatestVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeLatestVersion")]
         public string RuntimeLatestVersion{ get; set; }
 
 

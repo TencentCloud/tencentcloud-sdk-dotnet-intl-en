@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ims.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectDetail : AbstractModel
+    public class ObjectDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This parameter is used to return the ID of the recognized object for easier recognition and distinction.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the hit object tag.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the value or content of the object tag; for example, when the tag is *QR code (QrCode)*, this field will be the URL of the recognized QR code.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the hit score of the object tag. Valid values: **0–100**; for example, *QrCode 99* indicates that it is highly likely that the recognized content will hit the QR code tag.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// This field is used to return the coordinate position (X and Y coordinates of the top-left corner, length, width, and rotation angle) of the object detection frame for quick location of the object information.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Location Location{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the hit object subtag.
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
 

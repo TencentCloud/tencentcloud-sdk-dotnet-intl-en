@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelBackupJobRequest : AbstractModel
+    public class CancelBackupJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backup instance ID to be canceled
         /// </summary>
-        [JsonProperty("BackUpJobId")]
+        [Newtonsoft.Json.JsonProperty("BackUpJobId")]
         public long? BackUpJobId{ get; set; }
 
 

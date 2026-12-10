@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoliticalImageResult : AbstractModel
+    public class PoliticalImageResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authentication involves scoring inappropriate information, with a score from 0 to 100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review;</li>
         /// <li>block.</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Involves inappropriate information and violative icon names.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Coordinates of the area where inappropriate information or violation icons appear (pixel level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
 

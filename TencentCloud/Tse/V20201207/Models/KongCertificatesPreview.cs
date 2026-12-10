@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongCertificatesPreview : AbstractModel
+    public class KongCertificatesPreview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// certificate name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Bound domain name
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         public string[] BindDomains{ get; set; }
 
         /// <summary>
         /// Certificate status: expired.
         /// active
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Certificate in pem format
         /// </summary>
-        [JsonProperty("Crt")]
+        [Newtonsoft.Json.JsonProperty("Crt")]
         public string Crt{ get; set; }
 
         /// <summary>
         /// Certificate Private Key
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// certificate expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Certificate upload time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Certificate issuance time
         /// </summary>
-        [JsonProperty("IssueTime")]
+        [Newtonsoft.Json.JsonProperty("IssueTime")]
         public string IssueTime{ get; set; }
 
         /// <summary>
         /// Certificate source: native (kong custom certificate)
         /// ssl (platform cert)
         /// </summary>
-        [JsonProperty("CertSource")]
+        [Newtonsoft.Json.JsonProperty("CertSource")]
         public string CertSource{ get; set; }
 
         /// <summary>
         /// ssl Platform Certificate Id
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
 

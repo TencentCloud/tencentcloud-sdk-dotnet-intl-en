@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationSensitiveAPIListData : AbstractModel
+    public class DescribeApplicationSensitiveAPIListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APIID
         /// </summary>
-        [JsonProperty("APIId")]
+        [Newtonsoft.Json.JsonProperty("APIId")]
         public string APIId{ get; set; }
 
         /// <summary>
         /// API name
         /// </summary>
-        [JsonProperty("APIName")]
+        [Newtonsoft.Json.JsonProperty("APIName")]
         public string APIName{ get; set; }
 
         /// <summary>
         /// API request method
         /// </summary>
-        [JsonProperty("APIMethod")]
+        [Newtonsoft.Json.JsonProperty("APIMethod")]
         public string APIMethod{ get; set; }
 
         /// <summary>
         /// API description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Updater
         /// </summary>
-        [JsonProperty("UpdateUser")]
+        [Newtonsoft.Json.JsonProperty("UpdateUser")]
         public string UpdateUser{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Team ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Application icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationLogo")]
+        [Newtonsoft.Json.JsonProperty("ApplicationLogo")]
         public string ApplicationLogo{ get; set; }
 
         /// <summary>
         /// API type. 1: System; 2: Custom
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
         /// <summary>
         /// API status. 0: Public; 1: Restricted
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

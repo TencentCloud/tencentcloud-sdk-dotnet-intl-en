@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIncrementalMigrationStrategyRequest : AbstractModel
+    public class ModifyIncrementalMigrationStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Bucket ID for policy enforcement.
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// Incremental migration policy ID.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// Policy Name. If not filled or filled with an empty string, do not modify.
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// HTTP origin server configuration, unchanged by default if left blank.
         /// </summary>
-        [JsonProperty("HttpOriginConfig")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginConfig")]
         public IncrementalMigrationHttpOriginConfig HttpOriginConfig{ get; set; }
 
 

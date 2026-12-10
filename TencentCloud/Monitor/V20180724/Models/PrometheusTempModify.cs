@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusTempModify : AbstractModel
+    public class PrometheusTempModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// List of ServiceMonitor rules in the template.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceMonitors")]
+        [Newtonsoft.Json.JsonProperty("ServiceMonitors")]
         public PrometheusConfigItem[] ServiceMonitors{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// List of PodMonitor rules in the template.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PodMonitors")]
+        [Newtonsoft.Json.JsonProperty("PodMonitors")]
         public PrometheusConfigItem[] PodMonitors{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// List of RawJob rules in the template.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RawJobs")]
+        [Newtonsoft.Json.JsonProperty("RawJobs")]
         public PrometheusConfigItem[] RawJobs{ get; set; }
 
         /// <summary>
@@ -66,14 +64,14 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// List of recording rules in the template
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecordRules")]
+        [Newtonsoft.Json.JsonProperty("RecordRules")]
         public PrometheusConfigItem[] RecordRules{ get; set; }
 
         /// <summary>
         /// Modification content, which is valid only if template type is `Alert`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertDetailRules")]
+        [Newtonsoft.Json.JsonProperty("AlertDetailRules")]
         public PrometheusAlertPolicyItem[] AlertDetailRules{ get; set; }
 
 

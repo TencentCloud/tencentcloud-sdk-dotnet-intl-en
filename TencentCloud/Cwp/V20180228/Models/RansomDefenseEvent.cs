@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseEvent : AbstractModel
+    public class RansomDefenseEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// cvm uuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Event Status: 0-Pending, 1-Processed, 2-Trusted, 3-In Process, 4-Backup Resumed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Tampered File Path
         /// </summary>
-        [JsonProperty("BaitFilePath")]
+        [Newtonsoft.Json.JsonProperty("BaitFilePath")]
         public string BaitFilePath{ get; set; }
 
         /// <summary>
         /// Malicious File Path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// Malicious Process ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// Malicious Process Parameters
         /// </summary>
-        [JsonProperty("PidParam")]
+        [Newtonsoft.Json.JsonProperty("PidParam")]
         public string PidParam{ get; set; }
 
         /// <summary>
         /// Malicious File Size
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
         /// Malicious File MD5
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// Event Type: 0 Encrypted Ransom, 1 File Tampering
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Event Sending Time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// CVM Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Event Modification Event
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// Host public IP address
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Host Intranet IP
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// Process Tree Base64 Json
         /// </summary>
-        [JsonProperty("PsTree")]
+        [Newtonsoft.Json.JsonProperty("PsTree")]
         public string PsTree{ get; set; }
 
         /// <summary>
         /// Process startup time
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public string ProcessStartTime{ get; set; }
 
         /// <summary>
         /// Number of Snapshot Backups Owned by the Host
         /// </summary>
-        [JsonProperty("SnapshotNum")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNum")]
         public ulong? SnapshotNum{ get; set; }
 
 

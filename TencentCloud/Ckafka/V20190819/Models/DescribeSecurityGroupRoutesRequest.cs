@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityGroupRoutesRequest : AbstractModel
+    public class DescribeSecurityGroupRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the routing information.
         /// </summary>
-        [JsonProperty("InstanceRoute")]
+        [Newtonsoft.Json.JsonProperty("InstanceRoute")]
         public InstanceRoute InstanceRoute{ get; set; }
 
         /// <summary>
         /// Filter.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RouteFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Specifies the pagination Offset. default is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination Limit. default: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Keyword. specifies fuzzy search by instance id, instance name, or vip.
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
 

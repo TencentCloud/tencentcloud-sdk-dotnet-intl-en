@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordBackupPlanRequest : AbstractModel
+    public class AddRecordBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recording template ID (template ID associated with the recording schedule, obtained from the ListRecordBackupTemplates API for querying the video cloud template list)
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Recording schedule name (supports Chinese, English, digits, _ and -. The length cannot exceed 32 characters. The plan name must be globally unique and cannot be empty or duplicated.)
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Video recording plan description (only supports Chinese, English, digits, _, -, length not exceeding 128 characters)
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Lifecycle (video recording file lifecycle settings, the time when cold and hot storage is managed for files)
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public LifeCycleData LifeCycle{ get; set; }
 
         /// <summary>
         /// Channel and the device to which the channel belongs (channel information of the device to which a video recording is added. Add no more than 5,000 channels at a time, including the number of channels under the organizational unit directory).
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public ChannelInfo[] Channels{ get; set; }
 
         /// <summary>
         /// Add all device channels under the organizational unit directory (Json array, can be empty, total number of channels no more than 5000, including the number of Channel fields)
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string[] OrganizationId{ get; set; }
 
 

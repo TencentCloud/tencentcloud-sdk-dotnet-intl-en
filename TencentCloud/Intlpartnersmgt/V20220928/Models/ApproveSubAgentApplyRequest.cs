@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApproveSubAgentApplyRequest : AbstractModel
+    public class ApproveSubAgentApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Second-level reseller UIN.
         /// </summary>
-        [JsonProperty("SubAgentUin")]
+        [Newtonsoft.Json.JsonProperty("SubAgentUin")]
         public long? SubAgentUin{ get; set; }
 
         /// <summary>
         /// Approval type. Only pass and reject are supported.
         /// </summary>
-        [JsonProperty("ApproveType")]
+        [Newtonsoft.Json.JsonProperty("ApproveType")]
         public string ApproveType{ get; set; }
 
         /// <summary>
         /// Reason for rejection. Fill in only when ApproveType is reject.
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
 

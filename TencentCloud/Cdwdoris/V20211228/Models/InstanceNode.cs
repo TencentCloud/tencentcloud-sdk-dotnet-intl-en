@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNode : AbstractModel
+    public class InstanceNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Model, such as S1
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Core")]
+        [Newtonsoft.Json.JsonProperty("Core")]
         public long? Core{ get; set; }
 
         /// <summary>
         /// Memory size
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Disk type
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Disk size
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// The name of the clickhouse cluster to which it belongs.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// Status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// rip
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Rip")]
+        [Newtonsoft.Json.JsonProperty("Rip")]
         public string Rip{ get; set; }
 
         /// <summary>
         /// FE node role
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FeRole")]
+        [Newtonsoft.Json.JsonProperty("FeRole")]
         public string FeRole{ get; set; }
 
         /// <summary>
         /// UUID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
 

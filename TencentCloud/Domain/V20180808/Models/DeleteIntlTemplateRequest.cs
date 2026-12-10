@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIntlTemplateRequest : AbstractModel
+    public class DeleteIntlTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the target registrant profile.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

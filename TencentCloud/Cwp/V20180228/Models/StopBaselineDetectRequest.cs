@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopBaselineDetectRequest : AbstractModel
+    public class StopBaselineDetectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cancel task ID collection
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public long?[] TaskIds{ get; set; }
 
 

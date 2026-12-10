@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyBindingGroupInfo : AbstractModel
+    public class CloudNativeAPIGatewayStrategyBindingGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Node configuration
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// Binding time
         /// </summary>
-        [JsonProperty("BindTime")]
+        [Newtonsoft.Json.JsonProperty("BindTime")]
         public string BindTime{ get; set; }
 
         /// <summary>
         /// gateway group name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Binding status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

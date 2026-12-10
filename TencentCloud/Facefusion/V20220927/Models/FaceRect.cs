@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceRect : AbstractModel
+    public class FaceRect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Top-left X-axis coordinate of the face box
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// Top-left Y-axis coordinate of the face box
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// Face box width
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Face box height
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

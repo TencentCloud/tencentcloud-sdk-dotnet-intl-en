@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InTaskParameter : AbstractModel
+    public class InTaskParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Parameter name</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamKey")]
+        [Newtonsoft.Json.JsonProperty("ParamKey")]
         public string ParamKey{ get; set; }
 
         /// <summary>
         /// <p>Parameter description: Format is project ID.task name.parameter name; for example: project_wedata_1.sh_250820_104107.pp_out</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamDesc")]
+        [Newtonsoft.Json.JsonProperty("ParamDesc")]
         public string ParamDesc{ get; set; }
 
         /// <summary>
         /// <p>Parent task ID.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FromTaskId")]
+        [Newtonsoft.Json.JsonProperty("FromTaskId")]
         public string FromTaskId{ get; set; }
 
         /// <summary>
         /// <p>Parent task parameter key</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FromParamKey")]
+        [Newtonsoft.Json.JsonProperty("FromParamKey")]
         public string FromParamKey{ get; set; }
 
         /// <summary>
         /// <p>Task input type, by default uses TASK.</p><p>Enumeration value:</p><ul><li>TASK: Source is the parent task.</li><li>CONSTANT: Constant value, currently only supported by for-each node.</li></ul>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

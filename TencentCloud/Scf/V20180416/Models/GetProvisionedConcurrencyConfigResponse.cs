@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetProvisionedConcurrencyConfigResponse : AbstractModel
+    public class GetProvisionedConcurrencyConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unallocated provisioned concurrency amount of function.
         /// </summary>
-        [JsonProperty("UnallocatedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("UnallocatedConcurrencyNum")]
         public ulong? UnallocatedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// Allocated provisioned concurrency amount of function.
         /// </summary>
-        [JsonProperty("Allocated")]
+        [Newtonsoft.Json.JsonProperty("Allocated")]
         public VersionProvisionedConcurrencyInfo[] Allocated{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

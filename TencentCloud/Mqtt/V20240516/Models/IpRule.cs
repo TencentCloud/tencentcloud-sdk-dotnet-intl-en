@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpRule : AbstractModel
+    public class IpRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP address.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Currently only support allowed by default.
         /// </summary>
-        [JsonProperty("Allow")]
+        [Newtonsoft.Json.JsonProperty("Allow")]
         public bool? Allow{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

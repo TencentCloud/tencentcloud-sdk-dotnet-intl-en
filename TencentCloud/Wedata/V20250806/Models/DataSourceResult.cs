@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceResult : AbstractModel
+    public class DataSourceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the operation is successful
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// Data source ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public long? DataSourceId{ get; set; }
 
 

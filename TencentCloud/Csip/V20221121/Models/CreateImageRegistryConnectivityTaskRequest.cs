@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRegistryConnectivityTaskRequest : AbstractModel
+    public class CreateImageRegistryConnectivityTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository name.</p>
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
         /// <summary>
         /// <p>region where the mirror repository is located</p>
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// <p>Image repository type</p>
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository API version</p>
         /// </summary>
-        [JsonProperty("ApiVersion")]
+        [Newtonsoft.Json.JsonProperty("ApiVersion")]
         public string ApiVersion{ get; set; }
 
         /// <summary>
         /// <p>Account</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Mirror repository url.</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>Link check parameters</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ImageRegistryDetectionHostParam[] Params{ get; set; }
 
         /// <summary>
         /// <p>Repository id</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public ulong? RegistryId{ get; set; }
 
         /// <summary>
         /// <p>Repository instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

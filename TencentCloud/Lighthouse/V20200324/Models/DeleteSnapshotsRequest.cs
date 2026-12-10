@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSnapshotsRequest : AbstractModel
+    public class DeleteSnapshotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of snapshots to be deleted, which can be queried through `DescribeSnapshots`.
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string[] SnapshotIds{ get; set; }
 
 

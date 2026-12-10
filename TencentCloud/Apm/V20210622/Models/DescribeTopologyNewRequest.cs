@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopologyNewRequest : AbstractModel
+    public class DescribeTopologyNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Querying start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Query end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Upstream level.
         /// </summary>
-        [JsonProperty("UpLevel")]
+        [Newtonsoft.Json.JsonProperty("UpLevel")]
         public long? UpLevel{ get; set; }
 
         /// <summary>
         /// Application instance information.
         /// </summary>
-        [JsonProperty("ServiceInstance")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstance")]
         public string ServiceInstance{ get; set; }
 
         /// <summary>
         /// downstream hierarchy
         /// </summary>
-        [JsonProperty("DownLevel")]
+        [Newtonsoft.Json.JsonProperty("DownLevel")]
         public long? DownLevel{ get; set; }
 
         /// <summary>
         /// perspective
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
         /// Filter.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Represents topic (for MQ topology)
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// View filtering list.
         /// </summary>
-        [JsonProperty("Selectors")]
+        [Newtonsoft.Json.JsonProperty("Selectors")]
         public Selectors Selectors{ get; set; }
 
         /// <summary>
         /// View ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// TraceID
         /// </summary>
-        [JsonProperty("TraceID")]
+        [Newtonsoft.Json.JsonProperty("TraceID")]
         public string TraceID{ get; set; }
 
         /// <summary>
         /// Specifies the top 5 slow response nodes query.
         /// </summary>
-        [JsonProperty("IsSlowTopFive")]
+        [Newtonsoft.Json.JsonProperty("IsSlowTopFive")]
         public bool? IsSlowTopFive{ get; set; }
 
         /// <summary>
         /// Whether the resource layer information is obtained.
         /// </summary>
-        [JsonProperty("GetResource")]
+        [Newtonsoft.Json.JsonProperty("GetResource")]
         public bool? GetResource{ get; set; }
 
         /// <summary>
         /// Filters by application tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// Node type not displayed.
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public Selectors Hidden{ get; set; }
 
 

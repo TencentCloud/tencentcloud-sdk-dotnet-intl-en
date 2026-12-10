@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoTrackItem : AbstractModel
+    public class VideoTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Download URL of other media files.</li>
         /// Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public string SourceMedia{ get; set; }
 
         /// <summary>
         /// Start time of the video clip in the material file, in seconds. Default value: 0.
         /// </summary>
-        [JsonProperty("SourceMediaStartTime")]
+        [Newtonsoft.Json.JsonProperty("SourceMediaStartTime")]
         public float? SourceMediaStartTime{ get; set; }
 
         /// <summary>
         /// Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
         /// <li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
         /// </summary>
-        [JsonProperty("TargetDuration")]
+        [Newtonsoft.Json.JsonProperty("TargetDuration")]
         public float? TargetDuration{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
         /// Default value: Center.
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
         /// Default value: 0px.
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
         /// Default value: 0px.
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
         /// <li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -98,19 +96,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
         /// <li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// Perform operations on audio, such as muting.
         /// </summary>
-        [JsonProperty("AudioOperations")]
+        [Newtonsoft.Json.JsonProperty("AudioOperations")]
         public AudioTransform[] AudioOperations{ get; set; }
 
         /// <summary>
         /// Operation performed on the image, such as image rotation.
         /// </summary>
-        [JsonProperty("ImageOperations")]
+        [Newtonsoft.Json.JsonProperty("ImageOperations")]
         public ImageTransform[] ImageOperations{ get; set; }
 
 

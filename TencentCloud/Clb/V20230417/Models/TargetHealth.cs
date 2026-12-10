@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetHealth : AbstractModel
+    public class TargetHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private network IP of target
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Port bound to the target
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Detailed information of the current health status. For example: Alive, Dead, Unknown, Close. Alive status is healthy, Dead state is abnormal, Unknown status includes not started, checking, unknown status, Close means health check disabled or listener status stop.
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public bool? HealthStatus{ get; set; }
 
         /// <summary>
         /// Target instance ID, such as ins-12345678
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// Detailed information about the current health status. Alive: Healthy; Dead: Exceptional; Unknown: Check not started/Checking/Unknown status.
         /// </summary>
-        [JsonProperty("HealthStatusDetail")]
+        [Newtonsoft.Json.JsonProperty("HealthStatusDetail")]
         public string HealthStatusDetail{ get; set; }
 
         /// <summary>
         /// Target group unique ID.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// Weight of the Target
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

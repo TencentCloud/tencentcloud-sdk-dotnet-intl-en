@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOpsAlarmRulesRequest : AbstractModel
+    public class ListOpsAlarmRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Page number for pagination. defaults to 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items to display per page, defaults to 20, minimum value 1, maximum value 200.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Project-level Monitoring - Monitors overall task fluctuations within a project:
         /// 7 = Project fluctuation monitoring alarm
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public long? MonitorObjectType{ get; set; }
 
         /// <summary>
         /// Based on task id, queries Alarm rules.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -85,56 +83,56 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// reconciliationMismatch: Alarm when the number of mismatched records in reconciliation exceeds the threshold
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// Queries Alarm rules configured with corresponding Alarm levels.
         /// Valid values: 1. ordinary, 2. important, 3. critical.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Query the alarm rules associated with the configured alarm recipients.
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// Queries the corresponding Alarm rule based on Alarm rule id or rule name.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Specifies the creator filter for Alarm rule creation.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Start time of the Alarm rule create time range, in the format of 2025-08-17 00:00:00.
         /// </summary>
-        [JsonProperty("CreateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeFrom")]
         public string CreateTimeFrom{ get; set; }
 
         /// <summary>
         /// End time of the Alarm rule creation time range, in the format of "2025-08-26 23:59:59".
         /// </summary>
-        [JsonProperty("CreateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeTo")]
         public string CreateTimeTo{ get; set; }
 
         /// <summary>
         /// Filters Alarm rules by last update time, in the format of "2025-08-26 00:00:00".
         /// </summary>
-        [JsonProperty("UpdateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeFrom")]
         public string UpdateTimeFrom{ get; set; }
 
         /// <summary>
         /// Filters Alarm rules by last update time in the format of "2025-08-26 23:59:59".
         /// </summary>
-        [JsonProperty("UpdateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeTo")]
         public string UpdateTimeTo{ get; set; }
 
 

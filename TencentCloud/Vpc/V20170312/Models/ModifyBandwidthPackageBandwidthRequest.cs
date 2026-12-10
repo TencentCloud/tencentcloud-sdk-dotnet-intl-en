@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBandwidthPackageBandwidthRequest : AbstractModel
+    public class ModifyBandwidthPackageBandwidthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum bandwidth. Unit: Mbps. 
         /// </summary>
-        [JsonProperty("InternetMaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidth")]
         public long? InternetMaxBandwidth{ get; set; }
 
         /// <summary>
         /// Bandwidth package ID.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserDataEngineConfigRequest : AbstractModel
+    public class UpdateUserDataEngineConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// Collection of user-defined engine configuration items. This parameter needs to input all the configuration items users should add. For example, if there is a configuration item named k1:v1 while k2:v2 needs to be added, [k1:v1,k2:v2] should be passed.
         /// </summary>
-        [JsonProperty("DataEngineConfigPairs")]
+        [Newtonsoft.Json.JsonProperty("DataEngineConfigPairs")]
         public DataEngineConfigPair[] DataEngineConfigPairs{ get; set; }
 
         /// <summary>
         /// Template of the resource configuration of the job engine
         /// </summary>
-        [JsonProperty("SessionResourceTemplate")]
+        [Newtonsoft.Json.JsonProperty("SessionResourceTemplate")]
         public SessionResourceTemplate SessionResourceTemplate{ get; set; }
 
 

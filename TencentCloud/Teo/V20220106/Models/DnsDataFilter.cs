@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DnsDataFilter : AbstractModel
+    public class DnsDataFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `code`: DNS response code
         /// `area`: Region of the resolution server
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `NotImp`: Request type not supported.
         /// `Refused`: The name server refuses to perform the requested operation for policy reasons.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `NotImp`: Request type not supported.
         /// `Refused`: The name server refuses to perform the requested operation for policy reasons.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

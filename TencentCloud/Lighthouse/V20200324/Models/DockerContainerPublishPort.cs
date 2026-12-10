@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerContainerPublishPort : AbstractModel
+    public class DockerContainerPublishPort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host port
         /// </summary>
-        [JsonProperty("HostPort")]
+        [Newtonsoft.Json.JsonProperty("HostPort")]
         public long? HostPort{ get; set; }
 
         /// <summary>
         /// Container port
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public long? ContainerPort{ get; set; }
 
         /// <summary>
         /// External IP. It defaults to 0.0.0.0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// The protocol defaults to `tcp`. Valid values: `tcp`, `udp` and `sctp`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

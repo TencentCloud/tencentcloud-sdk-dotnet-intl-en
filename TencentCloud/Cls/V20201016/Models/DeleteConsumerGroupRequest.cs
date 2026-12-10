@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteConsumerGroupRequest : AbstractModel
+    public class DeleteConsumerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer group flag to be deleted.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Logset id
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
 

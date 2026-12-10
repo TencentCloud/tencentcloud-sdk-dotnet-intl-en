@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDataInfo : AbstractModel
+    public class EventDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The room ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// The ID of the user to whom the event occurred.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User device type. 0: Unknown; 1: Windows; 2: macOS; 3: Android; 4: iOS; 5: Web; 6: Mobile webpage; 7: Wechat Mini Program.
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public ulong? Device{ get; set; }
 
         /// <summary>
         /// Recording time. Unit: seconds
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// Recorded file size
         /// </summary>
-        [JsonProperty("RecordSize")]
+        [Newtonsoft.Json.JsonProperty("RecordSize")]
         public ulong? RecordSize{ get; set; }
 
         /// <summary>
         /// Recording url
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
 

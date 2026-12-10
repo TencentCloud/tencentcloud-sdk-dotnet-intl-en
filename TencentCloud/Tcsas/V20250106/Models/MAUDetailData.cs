@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MAUDetailData : AbstractModel
+    public class MAUDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
         /// <summary>
         /// Mini program name.
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// Mini program category.
         /// </summary>
-        [JsonProperty("MNPType")]
+        [Newtonsoft.Json.JsonProperty("MNPType")]
         public string MNPType{ get; set; }
 
         /// <summary>
         /// Estimated revenue.
         /// </summary>
-        [JsonProperty("EstimatedEarnings")]
+        [Newtonsoft.Json.JsonProperty("EstimatedEarnings")]
         public string EstimatedEarnings{ get; set; }
 
         /// <summary>
         /// Number of requests.
         /// </summary>
-        [JsonProperty("RequestsNumber")]
+        [Newtonsoft.Json.JsonProperty("RequestsNumber")]
         public long? RequestsNumber{ get; set; }
 
         /// <summary>
         /// Number of impressions.
         /// </summary>
-        [JsonProperty("Impressions")]
+        [Newtonsoft.Json.JsonProperty("Impressions")]
         public long? Impressions{ get; set; }
 
         /// <summary>
         /// eCPM (effective cost per mille).
         /// </summary>
-        [JsonProperty("ECPM")]
+        [Newtonsoft.Json.JsonProperty("ECPM")]
         public string ECPM{ get; set; }
 
         /// <summary>
         /// Number of taps.
         /// </summary>
-        [JsonProperty("ClicksNumber")]
+        [Newtonsoft.Json.JsonProperty("ClicksNumber")]
         public long? ClicksNumber{ get; set; }
 
 

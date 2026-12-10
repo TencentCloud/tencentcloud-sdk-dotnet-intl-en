@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIndexRequest : AbstractModel
+    public class DeleteIndexRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ES cluster ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Deleted index type. auto: autonomous index; normal: general index</p>
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
         /// <summary>
         /// <p>Name of the deleted index</p>
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>Cluster access username.</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>Cluster access password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Backing index name</p>
         /// </summary>
-        [JsonProperty("BackingIndexName")]
+        [Newtonsoft.Json.JsonProperty("BackingIndexName")]
         public string BackingIndexName{ get; set; }
 
         /// <summary>
         /// <p>Index life cycle</p>
         /// </summary>
-        [JsonProperty("IndexPhrase")]
+        [Newtonsoft.Json.JsonProperty("IndexPhrase")]
         public string IndexPhrase{ get; set; }
 
 

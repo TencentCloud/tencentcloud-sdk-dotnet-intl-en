@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KickOutClientRequest : AbstractModel
+    public class KickOutClientRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Client ID.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
 

@@ -17,164 +17,162 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicAlarmListAlarms : AbstractModel
+    public class DescribeBasicAlarmListAlarms : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Project name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Alarm status ID. Valid values: 0 (not resolved), 1 (resolved), 2/3/5 (insufficient data), 4 (expired)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Alarm status. Valid values: ALARM (not resolved), OK (resolved), NO_DATA (insufficient data), NO_CONF (expired)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public string AlarmStatus{ get; set; }
 
         /// <summary>
         /// Policy group ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Policy group name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Occurrence time.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("FirstOccurTime")]
+        [Newtonsoft.Json.JsonProperty("FirstOccurTime")]
         public string FirstOccurTime{ get; set; }
 
         /// <summary>
         /// Duration in seconds.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// End time.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("LastOccurTime")]
+        [Newtonsoft.Json.JsonProperty("LastOccurTime")]
         public string LastOccurTime{ get; set; }
 
         /// <summary>
         /// Alarm content.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Alarm object.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ObjName")]
+        [Newtonsoft.Json.JsonProperty("ObjName")]
         public string ObjName{ get; set; }
 
         /// <summary>
         /// Alarm object ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ObjId")]
+        [Newtonsoft.Json.JsonProperty("ObjId")]
         public string ObjId{ get; set; }
 
         /// <summary>
         /// Policy type.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// VPC, which is unique to CVM.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// Metric ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// Metric name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Alarm type. The value 0 indicates metric alarms. The value 2 indicates product event alarms. The value 3 indicates platform event alarms.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public long? AlarmType{ get; set; }
 
         /// <summary>
         /// Region.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Dimensions of an alarm object.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// Notification method.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// Instance group information.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroup")]
         public InstanceGroup[] InstanceGroup{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRemediationRequest : AbstractModel
+    public class UpdateRemediationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Remediation setting ID.
         /// </summary>
-        [JsonProperty("RemediationId")]
+        [Newtonsoft.Json.JsonProperty("RemediationId")]
         public string RemediationId{ get; set; }
 
         /// <summary>
         /// Remediation type. Valid values: SCF (function compute, custom remediation).
         /// </summary>
-        [JsonProperty("RemediationType")]
+        [Newtonsoft.Json.JsonProperty("RemediationType")]
         public string RemediationType{ get; set; }
 
         /// <summary>
         /// Remediation template ID.
         /// </summary>
-        [JsonProperty("RemediationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RemediationTemplateId")]
         public string RemediationTemplateId{ get; set; }
 
         /// <summary>
         /// Remediation execution mode. Valid values: NON_EXECUTION (no execution), AUTO_EXECUTION (automatic execution), MANUAL_EXECUTION (manual execution), and NOT_CONFIG (not configured).
         /// </summary>
-        [JsonProperty("InvokeType")]
+        [Newtonsoft.Json.JsonProperty("InvokeType")]
         public string InvokeType{ get; set; }
 
         /// <summary>
         /// Remediation execution source.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
 

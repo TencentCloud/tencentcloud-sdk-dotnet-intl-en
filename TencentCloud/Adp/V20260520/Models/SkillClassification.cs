@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillClassification : AbstractModel
+    public class SkillClassification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 0 | Free |
         /// | 1 | payment |
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | SkillHub |
         /// | 99 | Other |
         /// </summary>
-        [JsonProperty("BuiltinSource")]
+        [Newtonsoft.Json.JsonProperty("BuiltinSource")]
         public long? BuiltinSource{ get; set; }
 
         /// <summary>
         /// Skill category
         /// </summary>
-        [JsonProperty("CategoryKey")]
+        [Newtonsoft.Json.JsonProperty("CategoryKey")]
         public string CategoryKey{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | AIGC generation |
         /// | 99 | Built-in Skill |
         /// </summary>
-        [JsonProperty("CreateType")]
+        [Newtonsoft.Json.JsonProperty("CreateType")]
         public long? CreateType{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | Custom |
         /// | 4 | Custom enterprise-level sharing |
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public long? ProviderType{ get; set; }
 
         /// <summary>
         /// Skill source link
         /// </summary>
-        [JsonProperty("SourceLink")]
+        [Newtonsoft.Json.JsonProperty("SourceLink")]
         public string SourceLink{ get; set; }
 
 

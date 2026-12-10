@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamPushInfoListResponse : AbstractModel
+    public class DescribeLiveStreamPushInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Live stream statistics list.
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public PushDataInfo[] DataInfoList{ get; set; }
 
         /// <summary>
         /// Total number of live streams.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// Total number of pages.
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// Page number where the current data resides.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Number of live streams per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

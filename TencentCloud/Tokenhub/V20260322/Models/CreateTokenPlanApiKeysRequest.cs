@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTokenPlanApiKeysRequest : AbstractModel
+    public class CreateTokenPlanApiKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package ID. You can obtain it through the DescribeTokenPlanList API.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).
         /// </summary>
-        [JsonProperty("ApiKeyName")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyName")]
         public string ApiKeyName{ get; set; }
 
         /// <summary>
         /// Number of creations. Value range: 1–10.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// List of available models. If the package type is the enterprise edition professional package, you can specify a model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If not provided, it indicates the API Key does not support any models, thereby impacting normal use of the API Key. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.
         /// </summary>
-        [JsonProperty("AllowedModels")]
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
         public string[] AllowedModels{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type is professional, unit value is points;
         /// -Package type is lite package, and the measurement unit is token.
         /// </summary>
-        [JsonProperty("ExclusiveQuota")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveQuota")]
         public long? ExclusiveQuota{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type is professional, unit value is points;
         /// -Package type is lite package, and the measurement unit is token.
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.
         /// </summary>
-        [JsonProperty("TPM")]
+        [Newtonsoft.Json.JsonProperty("TPM")]
         public long? TPM{ get; set; }
 
 

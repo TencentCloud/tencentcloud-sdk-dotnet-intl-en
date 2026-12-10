@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixStream : AbstractModel
+    public class MixStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether stream mixing is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Whether audio stream mixing is disabled
         /// </summary>
-        [JsonProperty("DisableAudio")]
+        [Newtonsoft.Json.JsonProperty("DisableAudio")]
         public bool? DisableAudio{ get; set; }
 
         /// <summary>
         /// ID of the embedded mixed stream layout template. Valid values: 1 and 2. For more information on the differences of both values, see the sample embedded mixed stream layout template.
         /// If the Custom field is not specified, ModelId is required.
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public long? ModelId{ get; set; }
 
         /// <summary>
@@ -48,14 +46,14 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// This field is valid only when ModelId is specified.
         /// If you specify TeacherID for a user, the user's video stream will be displayed in the first image of the embedded template.
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
         /// <summary>
         /// Custom mixed stream layout parameter
         /// If this parameter is available, the ModelId and TeacherId fields will be ignored.
         /// </summary>
-        [JsonProperty("Custom")]
+        [Newtonsoft.Json.JsonProperty("Custom")]
         public CustomLayout Custom{ get; set; }
 
 

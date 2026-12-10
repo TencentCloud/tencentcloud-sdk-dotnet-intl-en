@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRoleAccessInfo : AbstractModel
+    public class CosRoleAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role ID
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// Role name.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Role description
         /// </summary>
-        [JsonProperty("RoleDescription")]
+        [Newtonsoft.Json.JsonProperty("RoleDescription")]
         public string RoleDescription{ get; set; }
 
         /// <summary>
         /// Accessible permission count
         /// </summary>
-        [JsonProperty("PermissionCount")]
+        [Newtonsoft.Json.JsonProperty("PermissionCount")]
         public ulong? PermissionCount{ get; set; }
 
         /// <summary>
         /// Policy creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

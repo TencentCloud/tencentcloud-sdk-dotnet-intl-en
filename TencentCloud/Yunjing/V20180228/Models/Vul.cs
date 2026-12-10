@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Vul : AbstractModel
+    public class Vul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability category ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// LOW: low
         /// NOTICE: notice
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public string VulLevel{ get; set; }
 
         /// <summary>
         /// Last scanned time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Number of affected servers
         /// </summary>
-        [JsonProperty("ImpactedHostNum")]
+        [Newtonsoft.Json.JsonProperty("ImpactedHostNum")]
         public ulong? ImpactedHostNum{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// * UN_OPERATED: to be processed
         /// * FIXED: fixed
         /// </summary>
-        [JsonProperty("VulStatus")]
+        [Newtonsoft.Json.JsonProperty("VulStatus")]
         public string VulStatus{ get; set; }
 
 

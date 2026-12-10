@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHTTPSListenerAttributeRequest : AbstractModel
+    public class ModifyHTTPSListenerAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Connection ID. This field is required if using a single connection listener.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// New listener name
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// Type of the protocol used in the forwarding from connections to origin servers
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// New listener server certificate ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// New listener client certificate ID
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
         /// Client certificate ID of the listener after modification, which is a new field.
         /// </summary>
-        [JsonProperty("PolyClientCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateIds")]
         public string[] PolyClientCertificateIds{ get; set; }
 
 

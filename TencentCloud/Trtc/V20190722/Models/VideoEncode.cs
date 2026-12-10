@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEncode : AbstractModel
+    public class VideoEncode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The width of the output stream (pixels). This parameter is required if audio and video are relayed. Value range: [0, 1920].
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Output stream is high and required for audio and video output. value ranges from 0 to 1920. unit: pixel value.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// The frame rate (fps) of the output stream. This parameter is required if audio and video are relayed. Value range: [0, 60].
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
         /// <summary>
         /// The bitrate (Kbps) of the output stream. This parameter is required if audio and video are relayed. Value range: [0, 10000].
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public ulong? BitRate{ get; set; }
 
         /// <summary>
         /// The GOP (seconds) of the output stream. This parameter is required if audio and video are relayed. Value range: [1, 5].
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public ulong? Gop{ get; set; }
 
 

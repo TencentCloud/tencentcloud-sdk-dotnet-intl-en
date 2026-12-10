@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The elements in each line.
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public LineInfo[] Groups{ get; set; }
 
 

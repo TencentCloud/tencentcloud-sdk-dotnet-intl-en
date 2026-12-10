@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCredential : AbstractModel
+    public class ClusterCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CA root certificate
         /// </summary>
-        [JsonProperty("CACert")]
+        [Newtonsoft.Json.JsonProperty("CACert")]
         public string CACert{ get; set; }
 
         /// <summary>
         /// Token for authentication
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

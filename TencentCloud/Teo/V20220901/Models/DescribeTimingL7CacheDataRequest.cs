@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimingL7CacheDataRequest : AbstractModel
+    public class DescribeTimingL7CacheDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>l7Cache_request: number of response requests;</li>
         /// <li> l7Cache_outBandwidth: response bandwidth.</li>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// Site ID set. This parameter is required.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>tagKey<br>   Filter by [<strong>tag key</strong>].<br>   Type: String<br>   Required: No</li>
         /// <li>tagValue<br>?? Filter by [<strong>tag value</strong>].<br>?? Type: String<br>?? Required: No</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryCondition[] Filters{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>hour: 1-hour time granularity;</li>
         /// <li>day: 1-day time granularity.</li>If this parameter is not input, the granularity will be automatically calculated based on the interval between the start time and end time. Specifically, data will be queried with a granularity of min, 5min, hour, and day respectively when the period is no more than 1 hour, no more than 2 days, no more than 7 days, and over 7 days.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>mainland: Chinese mainland data;</li>
         /// <li>global: global data.</li>If this parameter is not input, the default value `global` is used.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

@@ -17,206 +17,204 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Project : AbstractModel
+    public class Project : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Project logo.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Project name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Background color of the logo.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ColorCode")]
+        [Newtonsoft.Json.JsonProperty("ColorCode")]
         public string ColorCode{ get; set; }
 
         /// <summary>
         /// Creator.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedUser")]
+        [Newtonsoft.Json.JsonProperty("CreatedUser")]
         public string CreatedUser{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Number of members.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// Number of pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public long? PageCount{ get; set; }
 
         /// <summary>
         /// Last modified report and dashboard names.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastModifyName")]
+        [Newtonsoft.Json.JsonProperty("LastModifyName")]
         public string LastModifyName{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Apply")]
+        [Newtonsoft.Json.JsonProperty("Apply")]
         public bool? Apply{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedUser")]
+        [Newtonsoft.Json.JsonProperty("UpdatedUser")]
         public string UpdatedUser{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public string CorpId{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// ""
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public string Seed{ get; set; }
 
         /// <summary>
         /// Permission list in the project.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthList")]
+        [Newtonsoft.Json.JsonProperty("AuthList")]
         public string[] AuthList{ get; set; }
 
         /// <summary>
         /// Default dashboard.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PanelScope")]
+        [Newtonsoft.Json.JsonProperty("PanelScope")]
         public string PanelScope{ get; set; }
 
         /// <summary>
         /// Whether it is managed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsExternalManage")]
+        [Newtonsoft.Json.JsonProperty("IsExternalManage")]
         public bool? IsExternalManage{ get; set; }
 
         /// <summary>
         /// Management platform name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ManagePlatform")]
+        [Newtonsoft.Json.JsonProperty("ManagePlatform")]
         public string ManagePlatform{ get; set; }
 
         /// <summary>
         /// Customization parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConfigList")]
+        [Newtonsoft.Json.JsonProperty("ConfigList")]
         public ProjectConfigList[] ConfigList{ get; set; }
 
         /// <summary>
         /// Creator.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedUserName")]
+        [Newtonsoft.Json.JsonProperty("CreatedUserName")]
         public string CreatedUserName{ get; set; }
 
         /// <summary>
         /// Associated person ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Associated person.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// Number of dashboard pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NormalCount")]
+        [Newtonsoft.Json.JsonProperty("NormalCount")]
         public long? NormalCount{ get; set; }
 
         /// <summary>
         /// Number of free canvas pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FreeCount")]
+        [Newtonsoft.Json.JsonProperty("FreeCount")]
         public long? FreeCount{ get; set; }
 
         /// <summary>
         /// Number of ad-hoc analysis pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdhocCount")]
+        [Newtonsoft.Json.JsonProperty("AdhocCount")]
         public long? AdhocCount{ get; set; }
 
         /// <summary>
         /// Number of pages in the briefing
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BriefingCount")]
+        [Newtonsoft.Json.JsonProperty("BriefingCount")]
         public long? BriefingCount{ get; set; }
 
 

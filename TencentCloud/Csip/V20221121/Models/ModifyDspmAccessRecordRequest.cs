@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmAccessRecordRequest : AbstractModel
+    public class ModifyDspmAccessRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Source IP
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public DspmAccessRecordId[] Id{ get; set; }
 
         /// <summary>
         /// View. ip or instance.
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
         /// Read tag. 1 - Read
         /// </summary>
-        [JsonProperty("Noted")]
+        [Newtonsoft.Json.JsonProperty("Noted")]
         public long? Noted{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchCloudInstanceHARequest : AbstractModel
+    public class SwitchCloudInstanceHARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Switch execution method. 0 - execute immediately; 1 - execute within the time window. The default value is 0.
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public ulong? WaitSwitch{ get; set; }
 
 

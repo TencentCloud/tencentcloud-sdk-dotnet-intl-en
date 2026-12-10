@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocParseConfig : AbstractModel
+    public class DocParseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Content filtering configuration</p>
         /// </summary>
-        [JsonProperty("ContentFilter")]
+        [Newtonsoft.Json.JsonProperty("ContentFilter")]
         public ContentFilter ContentFilter{ get; set; }
 
         /// <summary>
         /// <p>Split rule</p>
         /// </summary>
-        [JsonProperty("SplitRule")]
+        [Newtonsoft.Json.JsonProperty("SplitRule")]
         public string SplitRule{ get; set; }
 
 

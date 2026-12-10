@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllStreamPlayInfoListResponse : AbstractModel
+    public class DescribeAllStreamPlayInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time point queried, whose format is the same as that of the corresponding request parameter.
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public string QueryTime{ get; set; }
 
         /// <summary>
         /// The playback data.
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public MonitorStreamPlayInfo[] DataInfoList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

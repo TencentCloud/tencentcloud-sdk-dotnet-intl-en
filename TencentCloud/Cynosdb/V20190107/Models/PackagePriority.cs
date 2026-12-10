@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackagePriority : AbstractModel
+    public class PackagePriority : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource pack with a custom deduction priority
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Custom deduction priority
         /// </summary>
-        [JsonProperty("DeductionPriority")]
+        [Newtonsoft.Json.JsonProperty("DeductionPriority")]
         public long? DeductionPriority{ get; set; }
 
 

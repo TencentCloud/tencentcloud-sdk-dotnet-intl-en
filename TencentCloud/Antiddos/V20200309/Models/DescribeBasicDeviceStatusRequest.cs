@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicDeviceStatusRequest : AbstractModel
+    public class DescribeBasicDeviceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IP resources.
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// List of domain asset IDs.
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
         /// <summary>
         /// Region name for filtering.
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public ulong? FilterRegion{ get; set; }
 
         /// <summary>
         /// List of CNAME WAF resource IDs.
         /// </summary>
-        [JsonProperty("CnameWafIdList")]
+        [Newtonsoft.Json.JsonProperty("CnameWafIdList")]
         public string[] CnameWafIdList{ get; set; }
 
 

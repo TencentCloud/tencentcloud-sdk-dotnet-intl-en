@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalAccessInfoWrapper : AbstractModel
+    public class ExternalAccessInfoWrapper : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of IP allowlist access rules</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>IP allowlist</p>
         /// </summary>
-        [JsonProperty("IpWhitelist")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public IpWhitelistDTO[] IpWhitelist{ get; set; }
 
 

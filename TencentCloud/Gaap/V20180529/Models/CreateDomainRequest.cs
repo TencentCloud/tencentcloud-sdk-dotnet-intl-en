@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainRequest : AbstractModel
+    public class CreateDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Domain name to be created. Each listener supports up to 100 domain names.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Server certificate, which is used for the HTTPS interaction between client and GAAP.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Client CA certificate, which is used for the HTTPS interaction between client and GAAP.
         /// This field is required only when the mutual authentication method is adopted.
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
         /// Client CA certificate, which is used for the HTTPS interaction between the client and GAAP.
         /// This field or the `ClientCertificateId` field is required for mutual authentication only.
         /// </summary>
-        [JsonProperty("PolyClientCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateIds")]
         public string[] PolyClientCertificateIds{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `1`: enable HTTP3.
         /// HTTP3 is not enabled by default. You can enable it with this field SetDomainHttp3.
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
 

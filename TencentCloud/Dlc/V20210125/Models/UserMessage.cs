@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserMessage : AbstractModel
+    public class UserMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User Id which matches the sub-user UIN on the CAM side
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User description
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("UserDescription")]
+        [Newtonsoft.Json.JsonProperty("UserDescription")]
         public string UserDescription{ get; set; }
 
         /// <summary>
         /// The creator of the current user
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// The creation time of the current user, e.g. 16:19:32, July 28, 2021
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// User alias
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
 

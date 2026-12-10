@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSProtection : AbstractModel
+    public class DDoSProtection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> protect_all_domains: exclusive DDoS protection takes effect for all domains in the site. Newly added domain names automatically enable exclusive DDoS protection. When the input parameter is protect_all_domains, the input parameter DomainDDoSProtections will not be processed;</li>
         /// <li> protect_specified_domains: only applicable to specified domains. The specific scope can be specified via the DomainDDoSProtection parameter.</li>
         /// </summary>
-        [JsonProperty("ProtectionOption")]
+        [Newtonsoft.Json.JsonProperty("ProtectionOption")]
         public string ProtectionOption{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> When ProtectionOption remains protect_specified_domains: domains not filled in keep their exclusive DDoS protection configuration unchanged, and explicitly specified domains are updated based on the input parameter;</li>
         /// <li> When ProtectionOption is switched from protect_all_domains to protect_specified_domains: if DomainDDoSProtections is empty, exclusive DDoS protection is disabled for all domain names under the site; if DomainDDoSProtections is not empty, exclusive DDoS protection is disabled or retained for the specified domain names in the parameter, and exclusive DDoS protection is disabled for the rest of the unlisted domain names.</li>
         /// </summary>
-        [JsonProperty("DomainDDoSProtections")]
+        [Newtonsoft.Json.JsonProperty("DomainDDoSProtections")]
         public DomainDDoSProtection[] DomainDDoSProtections{ get; set; }
 
         /// <summary>
         /// Configuration of exclusive DDoS protection with a shared CNAME. Used only as an output parameter.
         /// </summary>
-        [JsonProperty("SharedCNAMEDDoSProtections")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAMEDDoSProtections")]
         public DomainDDoSProtection[] SharedCNAMEDDoSProtections{ get; set; }
 
 

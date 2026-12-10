@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyFaceRequest : AbstractModel
+    public class VerifyFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the person to be verified. For more information on `PersonId`, please see the group management APIs.
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// If there are multiple faces in the image, only the face with the largest size will be selected.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// If there are multiple faces in the image, only the face with the largest size will be selected.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Default value: 0. 
         /// If the image quality does not meet the requirement, the returned result will prompt that the detected image quality is unsatisfactory.
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
         /// Whether to enable the support for rotated image recognition. 0: no; 1: yes. Default value: 0. When the face in the image is rotated and the image has no EXIF information, if this parameter is not enabled, the face in the image cannot be correctly detected and recognized. If you are sure that the input image contains EXIF information or the face in the image will not be rotated, do not enable this parameter, as the overall time consumption may increase by hundreds of milliseconds after it is enabled.
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
 

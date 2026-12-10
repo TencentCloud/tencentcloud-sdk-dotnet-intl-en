@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinedGroups : AbstractModel
+    public class JoinedGroups : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// User group description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// User group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Organization.V20210331.Models
         /// Manual: manually created.
         /// Synchronized: externally synchronized.
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// Time of joining the user group.
         /// </summary>
-        [JsonProperty("JoinTime")]
+        [Newtonsoft.Json.JsonProperty("JoinTime")]
         public string JoinTime{ get; set; }
 
 

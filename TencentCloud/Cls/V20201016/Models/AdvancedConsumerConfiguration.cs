@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedConsumerConfiguration : AbstractModel
+    public class AdvancedConsumerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -true: Enable sending messages with equal field Hash values to the same Kafka partition.
         /// -false: Disable sending messages with equivalent field Hash values to the same kafka partition.
         /// </summary>
-        [JsonProperty("PartitionHashStatus")]
+        [Newtonsoft.Json.JsonProperty("PartitionHashStatus")]
         public bool? PartitionHashStatus{ get; set; }
 
         /// <summary>
         /// Field list to calculate hash. Supports a maximum of 5 fields.
         /// </summary>
-        [JsonProperty("PartitionFields")]
+        [Newtonsoft.Json.JsonProperty("PartitionFields")]
         public string[] PartitionFields{ get; set; }
 
 

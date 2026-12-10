@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SAMLIdPCertificate : AbstractModel
+    public class SAMLIdPCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate serial number.
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// Certificate issuer.
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// Certificate version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// Certificate ID.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Public key certificate in PEM format (Base64 encoded).
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// Signature algorithm of the certificate.
         /// </summary>
-        [JsonProperty("SignatureAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SignatureAlgorithm")]
         public string SignatureAlgorithm{ get; set; }
 
         /// <summary>
         /// Expiration time of the certificate.
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public string NotAfter{ get; set; }
 
         /// <summary>
         /// Creation time of the certificate.
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public string NotBefore{ get; set; }
 
         /// <summary>
         /// Certificate subject.
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// X509 certificate in PEM format.
         /// </summary>
-        [JsonProperty("X509Certificate")]
+        [Newtonsoft.Json.JsonProperty("X509Certificate")]
         public string X509Certificate{ get; set; }
 
 

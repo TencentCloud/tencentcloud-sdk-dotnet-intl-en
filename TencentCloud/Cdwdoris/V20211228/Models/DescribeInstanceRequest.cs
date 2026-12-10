@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceRequest : AbstractModel
+    public class DescribeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

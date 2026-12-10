@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerWebhookConfig : AbstractModel
+    public class AppTriggerWebhookConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Trigger webhook parameter configuration</p>
         /// </summary>
-        [JsonProperty("ParamSchemaConfig")]
+        [Newtonsoft.Json.JsonProperty("ParamSchemaConfig")]
         public AppTriggerWebhookParamSchemaConfig ParamSchemaConfig{ get; set; }
 
         /// <summary>
         /// <p>key of the webhook</p>
         /// </summary>
-        [JsonProperty("WebhookKey")]
+        [Newtonsoft.Json.JsonProperty("WebhookKey")]
         public string WebhookKey{ get; set; }
 
         /// <summary>
         /// <p>webhook key</p>
         /// </summary>
-        [JsonProperty("WebhookToken")]
+        [Newtonsoft.Json.JsonProperty("WebhookToken")]
         public string WebhookToken{ get; set; }
 
         /// <summary>
         /// <p>webhook domain name or IP address</p>
         /// </summary>
-        [JsonProperty("WebhookUrl")]
+        [Newtonsoft.Json.JsonProperty("WebhookUrl")]
         public string WebhookUrl{ get; set; }
 
 

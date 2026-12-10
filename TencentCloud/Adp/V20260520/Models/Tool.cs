@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tool : AbstractModel
+    public class Tool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tool billing information</p>
         /// </summary>
-        [JsonProperty("Billing")]
+        [Newtonsoft.Json.JsonProperty("Billing")]
         public ToolBilling Billing{ get; set; }
 
         /// <summary>
         /// <p>Tool call count</p><p>Unit: count</p>
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public ulong? CallCount{ get; set; }
 
         /// <summary>
         /// <p>Tool description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Tool name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Plug-in ID</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>TOOL_ACCESS_MODE_UNKNOWN</td><td>0</td><td>Not specified</td></tr><tr><td>TOOL_ACCESS_MODE_READ_ONLY</td><td>1</td><td>Read-only</td></tr><tr><td>TOOL_ACCESS_MODE_WRITE_DELETE</td><td>2</td><td>Write/Delete</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("ToolAccessMode")]
+        [Newtonsoft.Json.JsonProperty("ToolAccessMode")]
         public long? ToolAccessMode{ get; set; }
 
         /// <summary>
         /// <p>Tool configuration info</p>
         /// </summary>
-        [JsonProperty("ToolConfig")]
+        [Newtonsoft.Json.JsonProperty("ToolConfig")]
         public ToolConfig ToolConfig{ get; set; }
 
         /// <summary>
         /// <p>Tool ID</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
 

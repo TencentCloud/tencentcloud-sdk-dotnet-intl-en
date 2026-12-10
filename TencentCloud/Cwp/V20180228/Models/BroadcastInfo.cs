@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BroadcastInfo : AbstractModel
+    public class BroadcastInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// article name
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Redirection location: 0: no redirection; 1: malicious file scan; 2: vulnerability scanning; 3: security baseline
         /// </summary>
-        [JsonProperty("GotoType")]
+        [Newtonsoft.Json.JsonProperty("GotoType")]
         public ulong? GotoType{ get; set; }
 
         /// <summary>
         /// Subtitle
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public string Subtitle{ get; set; }
 
         /// <summary>
         /// Release time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Rich text content information
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Article unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Type: 0: emergency notification; 1: feature update; 2: industry honor; 3: version release
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

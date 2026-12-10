@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Employee information</p>
         /// </summary>
-        [JsonProperty("AccountInfo")]
+        [Newtonsoft.Json.JsonProperty("AccountInfo")]
         public AccountInfo AccountInfo{ get; set; }
 
         /// <summary>
         /// <p>Application business id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Application name</p><p>Name when the operation log is triggered</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Operation time</p><p>Parameter format: timestamp in seconds</p>
         /// </summary>
-        [JsonProperty("OperateTime")]
+        [Newtonsoft.Json.JsonProperty("OperateTime")]
         public string OperateTime{ get; set; }
 
         /// <summary>
         /// <p>Operation type.</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>Operation object.</p>
         /// </summary>
-        [JsonProperty("Biz")]
+        [Newtonsoft.Json.JsonProperty("Biz")]
         public string Biz{ get; set; }
 
         /// <summary>
         /// <p>Operation content</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>Unique ID for the operation.</p>
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
 

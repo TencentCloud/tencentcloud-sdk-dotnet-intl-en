@@ -17,165 +17,163 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceInfo : AbstractModel
+    public class DeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device name
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Whether the device is online. `0`: offline; `1`: online
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public ulong? Online{ get; set; }
 
         /// <summary>
         /// Device login time
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public ulong? LoginTime{ get; set; }
 
         /// <summary>
         /// Device version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Device certificate, which is returned for devices that use certificates for authentication
         /// </summary>
-        [JsonProperty("DeviceCert")]
+        [Newtonsoft.Json.JsonProperty("DeviceCert")]
         public string DeviceCert{ get; set; }
 
         /// <summary>
         /// Device key, which is returned for devices that use keys for authentication
         /// </summary>
-        [JsonProperty("DevicePsk")]
+        [Newtonsoft.Json.JsonProperty("DevicePsk")]
         public string DevicePsk{ get; set; }
 
         /// <summary>
         /// Device attribute
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public DeviceTag[] Tags{ get; set; }
 
         /// <summary>
         /// Device type
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public ulong? DeviceType{ get; set; }
 
         /// <summary>
         /// International Mobile Equipment Identity (IMEI)
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// ISP
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public ulong? Isp{ get; set; }
 
         /// <summary>
         /// Device ID at the NB-IoT ISP
         /// </summary>
-        [JsonProperty("NbiotDeviceID")]
+        [Newtonsoft.Json.JsonProperty("NbiotDeviceID")]
         [System.Obsolete]
         public string NbiotDeviceID{ get; set; }
 
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("ConnIP")]
+        [Newtonsoft.Json.JsonProperty("ConnIP")]
         public ulong? ConnIP{ get; set; }
 
         /// <summary>
         /// Last updated time of the device
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public ulong? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// DevEUI of a LoRa device
         /// </summary>
-        [JsonProperty("LoraDevEui")]
+        [Newtonsoft.Json.JsonProperty("LoraDevEui")]
         public string LoraDevEui{ get; set; }
 
         /// <summary>
         /// MoteType of a LoRa device
         /// </summary>
-        [JsonProperty("LoraMoteType")]
+        [Newtonsoft.Json.JsonProperty("LoraMoteType")]
         public ulong? LoraMoteType{ get; set; }
 
         /// <summary>
         /// The first time when the device went online
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("FirstOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("FirstOnlineTime")]
         public ulong? FirstOnlineTime{ get; set; }
 
         /// <summary>
         /// The last time when the device went offline
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LastOfflineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOfflineTime")]
         public ulong? LastOfflineTime{ get; set; }
 
         /// <summary>
         /// Device creation time
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Device log level
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public ulong? LogLevel{ get; set; }
 
         /// <summary>
         /// Whether the device certificate has been obtained. `0`: no; `1`: yes
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CertState")]
+        [Newtonsoft.Json.JsonProperty("CertState")]
         public ulong? CertState{ get; set; }
 
         /// <summary>
         /// Whether the device is enabled. `0`: disabled; `1`: enabled
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EnableState")]
+        [Newtonsoft.Json.JsonProperty("EnableState")]
         public ulong? EnableState{ get; set; }
 
         /// <summary>
         /// Device tags
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public DeviceLabel[] Labels{ get; set; }
 
         /// <summary>
         /// IP address of the MQTT client
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// Time of last OTA update
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("FirmwareUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("FirmwareUpdateTime")]
         public ulong? FirmwareUpdateTime{ get; set; }
 
 

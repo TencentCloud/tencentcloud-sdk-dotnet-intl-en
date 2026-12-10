@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkspaceUserInfo : AbstractModel
+    public class WorkspaceUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User UIN.</p>
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Nickname</p>
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// <p>List of characters.</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public RoleBasicInfo[] Roles{ get; set; }
 
         /// <summary>
         /// <p>User source. group: user group, user: user</p>
         /// </summary>
-        [JsonProperty("UserSource")]
+        [Newtonsoft.Json.JsonProperty("UserSource")]
         public string UserSource{ get; set; }
 
         /// <summary>
         /// <p>Creation time. Millisecond timestamp</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time. Millisecond timestamp</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Root account or not</p>
         /// </summary>
-        [JsonProperty("IsOwner")]
+        [Newtonsoft.Json.JsonProperty("IsOwner")]
         public bool? IsOwner{ get; set; }
 
         /// <summary>
         /// <p>0: general user 1: entraId user</p>
         /// </summary>
-        [JsonProperty("UserTag")]
+        [Newtonsoft.Json.JsonProperty("UserTag")]
         public long? UserTag{ get; set; }
 
         /// <summary>
         /// <p>Whether the sub-account has admin permission</p>
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
         /// <summary>
         /// <p>Tags after merge (directly bound to user + inherited from user group)</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public UserTagInfo[] Tags{ get; set; }
 
 

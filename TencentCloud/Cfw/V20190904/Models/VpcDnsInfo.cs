@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcDnsInfo : AbstractModel
+    public class VpcDnsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// NAT firewall mode. 0: Create new; 1: Use existing
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// VPC IPv4 CIDR block (Classless Inter-Domain Routing)
         /// </summary>
-        [JsonProperty("VpcIpv4Cidr")]
+        [Newtonsoft.Json.JsonProperty("VpcIpv4Cidr")]
         public string VpcIpv4Cidr{ get; set; }
 
         /// <summary>
         /// Public EIP, which is the firewall DNS resolution address
         /// </summary>
-        [JsonProperty("DNSEip")]
+        [Newtonsoft.Json.JsonProperty("DNSEip")]
         public string DNSEip{ get; set; }
 
         /// <summary>
         /// NAT gateway ID
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
         /// NAT gateway name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NatInsName")]
+        [Newtonsoft.Json.JsonProperty("NatInsName")]
         public string NatInsName{ get; set; }
 
         /// <summary>
         /// 0: off; 1: on
         /// </summary>
-        [JsonProperty("SwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("SwitchStatus")]
         public long? SwitchStatus{ get; set; }
 
 

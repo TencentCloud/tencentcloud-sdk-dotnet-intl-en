@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayerLatency : AbstractModel
+    public class PlayerLatency : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PlayerId")]
+        [Newtonsoft.Json.JsonProperty("PlayerId")]
         public string PlayerId{ get; set; }
 
         /// <summary>
         /// Name of region corresponding to latency
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionIdentifier")]
+        [Newtonsoft.Json.JsonProperty("RegionIdentifier")]
         public string RegionIdentifier{ get; set; }
 
         /// <summary>
         /// Latency in milliseconds
         /// </summary>
-        [JsonProperty("LatencyInMilliseconds")]
+        [Newtonsoft.Json.JsonProperty("LatencyInMilliseconds")]
         public ulong? LatencyInMilliseconds{ get; set; }
 
 

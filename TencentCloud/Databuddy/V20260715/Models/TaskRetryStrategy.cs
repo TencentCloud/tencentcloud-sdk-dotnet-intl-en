@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskRetryStrategy : AbstractModel
+    public class TaskRetryStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Maximum retry count. Default value: 3.
+        /// Maximum number of retries. Default value: 3.
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
-        /// Waiting time between retries. Default value: 5
+        /// Waiting time between retries. Default value: 5.
         /// </summary>
-        [JsonProperty("RetryBetweenWaitTime")]
+        [Newtonsoft.Json.JsonProperty("RetryBetweenWaitTime")]
         public long? RetryBetweenWaitTime{ get; set; }
 
         /// <summary>
-        /// Time unit to wait between retries
-        /// ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+        /// Unit of the waiting time between retries
+        /// Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
         /// </summary>
-        [JsonProperty("RetryBetweenWaitTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("RetryBetweenWaitTimeUnit")]
         public string RetryBetweenWaitTimeUnit{ get; set; }
 
         /// <summary>
-        /// Retry switch when task running fails. true by default.
+        /// Retry switch when a task fails. Default value: true.
         /// </summary>
-        [JsonProperty("TaskRunFailureRetrySwitch")]
+        [Newtonsoft.Json.JsonProperty("TaskRunFailureRetrySwitch")]
         public bool? TaskRunFailureRetrySwitch{ get; set; }
 
         /// <summary>
-        /// Retry switch for task timeout, false by default
+        /// Retry switch when a task times out. Default value: false.
         /// </summary>
-        [JsonProperty("TaskRunTimeoutRetrySwitch")]
+        [Newtonsoft.Json.JsonProperty("TaskRunTimeoutRetrySwitch")]
         public bool? TaskRunTimeoutRetrySwitch{ get; set; }
 
 

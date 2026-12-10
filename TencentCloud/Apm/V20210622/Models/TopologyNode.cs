@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyNode : AbstractModel
+    public class TopologyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error rate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrRate")]
+        [Newtonsoft.Json.JsonProperty("ErrRate")]
         public float? ErrRate{ get; set; }
 
         /// <summary>
         /// Node type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Node name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Node weight
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
         /// <summary>
         /// Node color
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// response time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// throughput
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public float? Qps{ get; set; }
 
         /// <summary>
         /// Node type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Node size
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// Indicate whether the node is a component
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsModule")]
+        [Newtonsoft.Json.JsonProperty("IsModule")]
         public bool? IsModule{ get; set; }
 
         /// <summary>
         /// Node location information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public Position Position{ get; set; }
 
         /// <summary>
         /// Node tags
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// Whether the node supports drill-down.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CanDrillDown")]
+        [Newtonsoft.Json.JsonProperty("CanDrillDown")]
         public bool? CanDrillDown{ get; set; }
 
         /// <summary>
         /// Resource layer information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public Resource Resource{ get; set; }
 
         /// <summary>
         /// Name of the topology node view.
         /// </summary>
-        [JsonProperty("NodeView")]
+        [Newtonsoft.Json.JsonProperty("NodeView")]
         public string NodeView{ get; set; }
 
         /// <summary>
         /// Message consumption time of the MQ consumer, in ms.
         /// </summary>
-        [JsonProperty("ConsumerDuration")]
+        [Newtonsoft.Json.JsonProperty("ConsumerDuration")]
         public float? ConsumerDuration{ get; set; }
 
         /// <summary>
         /// Error rate of the MQ consumers, in %.
         /// </summary>
-        [JsonProperty("ConsumerErrRate")]
+        [Newtonsoft.Json.JsonProperty("ConsumerErrRate")]
         public float? ConsumerErrRate{ get; set; }
 
         /// <summary>
         /// Throughput of the message queue (MQ) consumer.
         /// </summary>
-        [JsonProperty("ConsumerQps")]
+        [Newtonsoft.Json.JsonProperty("ConsumerQps")]
         public float? ConsumerQps{ get; set; }
 
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
 

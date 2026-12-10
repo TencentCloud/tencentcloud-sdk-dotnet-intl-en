@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoTaskOutput : AbstractModel
+    public class AigcVideoTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Output file information of the AIGC video generation task.</p>
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcVideoTaskOutputFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
         /// </summary>
-        [JsonProperty("ProcedureTaskIds")]
+        [Newtonsoft.Json.JsonProperty("ProcedureTaskIds")]
         public string[] ProcedureTaskIds{ get; set; }
 
         /// <summary>
         /// <p>Input video duration.</p>
         /// </summary>
-        [JsonProperty("TotalInputVideoDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalInputVideoDuration")]
         public ulong? TotalInputVideoDuration{ get; set; }
 
         /// <summary>
         /// <p>Usage information of AIGC video tasks.</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public AigcVideoTaskUsage Usage{ get; set; }
 
 

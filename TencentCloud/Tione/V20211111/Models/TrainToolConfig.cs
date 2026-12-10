@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainToolConfig : AbstractModel
+    public class TrainToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("EnableHangMonitor")]
+        [Newtonsoft.Json.JsonProperty("EnableHangMonitor")]
         public bool? EnableHangMonitor{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("HangMonitorNodes")]
+        [Newtonsoft.Json.JsonProperty("HangMonitorNodes")]
         public string[] HangMonitorNodes{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("LogHangTimeoutInMinute")]
+        [Newtonsoft.Json.JsonProperty("LogHangTimeoutInMinute")]
         public ulong? LogHangTimeoutInMinute{ get; set; }
 
 

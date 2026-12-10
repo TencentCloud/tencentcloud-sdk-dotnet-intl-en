@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of affected rows
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public ulong? AffectRows{ get; set; }
 
         /// <summary>
         /// Operation type. For example: grantRolesToRole, dropRole.
         /// </summary>
-        [JsonProperty("Atype")]
+        [Newtonsoft.Json.JsonProperty("Atype")]
         public string Atype{ get; set; }
 
         /// <summary>
         /// Execution time. Unit: ms.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// Client IP address.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Operation parameter. Includes operation parameter information.
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// Execution result. 0 indicates success, non-0 indicates failure.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// User role list. Format: role@db,role@db.
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public string Roles{ get; set; }
 
         /// <summary>
         /// Operation timestamp. Format: YYYY-MM-DD HH:mm:ss.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// Username. Format: user@db.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

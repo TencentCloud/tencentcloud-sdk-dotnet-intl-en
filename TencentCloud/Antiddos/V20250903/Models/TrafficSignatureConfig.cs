@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSignatureConfig : AbstractModel
+    public class TrafficSignatureConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Switch for traffic signature configuration.</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Traffic signature key.</p>
         /// </summary>
-        [JsonProperty("TrafficSignatureKeys")]
+        [Newtonsoft.Json.JsonProperty("TrafficSignatureKeys")]
         public string[] TrafficSignatureKeys{ get; set; }
 
         /// <summary>
         /// <p>Port range for UDP protocol verification. Multiple ports or port ranges are supported.</p>
         /// </summary>
-        [JsonProperty("UdpCheckPortRanges")]
+        [Newtonsoft.Json.JsonProperty("UdpCheckPortRanges")]
         public PortRange[] UdpCheckPortRanges{ get; set; }
 
         /// <summary>
         /// <p>Port range for TCP protocol verification. Multiple ports or port ranges are supported.</p>
         /// </summary>
-        [JsonProperty("TcpCheckPortRanges")]
+        [Newtonsoft.Json.JsonProperty("TcpCheckPortRanges")]
         public PortRange[] TcpCheckPortRanges{ get; set; }
 
         /// <summary>
         /// <p>Start offset of the signature in the packet payload for the UDP protocol. The offset ranges from 0 to 100 bytes. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("UdpTrafficSignatureOffset")]
+        [Newtonsoft.Json.JsonProperty("UdpTrafficSignatureOffset")]
         public ulong? UdpTrafficSignatureOffset{ get; set; }
 
         /// <summary>
         /// <p>Start offset of the signature in the packet payload for the TCP protocol. The offset ranges from 0 to 100 bytes. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("TcpTrafficSignatureOffset")]
+        [Newtonsoft.Json.JsonProperty("TcpTrafficSignatureOffset")]
         public long? TcpTrafficSignatureOffset{ get; set; }
 
 

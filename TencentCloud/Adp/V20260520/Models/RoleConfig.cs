@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleConfig : AbstractModel
+    public class RoleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role description.
         /// </summary>
-        [JsonProperty("RoleDescription")]
+        [Newtonsoft.Json.JsonProperty("RoleDescription")]
         public string RoleDescription{ get; set; }
 
 

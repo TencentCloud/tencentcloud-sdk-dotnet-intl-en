@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListVLTemplatesRequest : AbstractModel
+    public class ListVLTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template name, exact match</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Analysis mode filter, image / video</p>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>Screenshot type filter (this parameter is valid only when AnalysisMode=image): realtime/low</p>
         /// </summary>
-        [JsonProperty("CaptureType")]
+        [Newtonsoft.Json.JsonProperty("CaptureType")]
         public string CaptureType{ get; set; }
 
         /// <summary>
         /// <p>Page number, which is 1 by default.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of items per page. Default value: 20. Maximum value: 200.</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

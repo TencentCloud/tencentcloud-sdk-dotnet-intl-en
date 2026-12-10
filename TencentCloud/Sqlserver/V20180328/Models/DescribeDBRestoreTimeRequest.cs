@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBRestoreTimeRequest : AbstractModel
+    public class DescribeDBRestoreTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Original instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID of the target instance for rollback. If this parameter is left unspecified, roll back to the original instance by default.
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// Queries databases that can be rolled back by time point, with the time format of YYYY-MM-DD HH:MM:SS. Either BackupId or Time should be specified, as they cannot be empty simultaneously.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Queries databases that can be rolled back by backup set ID, which can be obtained through the DescribeBackups API. Either BackupId or Time should be specified, as they cannot be empty simultaneously.
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
 

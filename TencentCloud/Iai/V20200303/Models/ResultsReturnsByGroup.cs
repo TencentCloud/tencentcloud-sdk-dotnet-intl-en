@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultsReturnsByGroup : AbstractModel
+    public class ResultsReturnsByGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Position of detected face frame
         /// </summary>
-        [JsonProperty("FaceRect")]
+        [Newtonsoft.Json.JsonProperty("FaceRect")]
         public FaceRect FaceRect{ get; set; }
 
         /// <summary>
         /// Recognition result.
         /// </summary>
-        [JsonProperty("GroupCandidates")]
+        [Newtonsoft.Json.JsonProperty("GroupCandidates")]
         public GroupCandidate[] GroupCandidates{ get; set; }
 
         /// <summary>
         /// Status return code of detected face image. 0: normal. 
         /// -1601: the image quality control requirement is not met; in this case, `Candidate` is empty.
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
 

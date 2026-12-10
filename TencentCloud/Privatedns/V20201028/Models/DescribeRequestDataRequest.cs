@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRequestDataRequest : AbstractModel
+    public class DescribeRequestDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Request volume statistics start time in the format of 2020-11-22 00:00:00
         /// </summary>
-        [JsonProperty("TimeRangeBegin")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeBegin")]
         public string TimeRangeBegin{ get; set; }
 
         /// <summary>
         /// Filter parameter:
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Request volume statistics end time in the format of 2020-11-22 23:59:59
         /// </summary>
-        [JsonProperty("TimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeEnd")]
         public string TimeRangeEnd{ get; set; }
 
 

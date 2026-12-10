@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPReportDataLineChartRequest : AbstractModel
+    public class DescribeMNPReportDataLineChartRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Fixed value: mnp_data_analysis.
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Tcsas.V20250106.Models
         /// avg_device_open_duration: Average duration per user
         /// avg_count_open_duration: Average duration per session.
         /// </summary>
-        [JsonProperty("IndexId")]
+        [Newtonsoft.Json.JsonProperty("IndexId")]
         public string IndexId{ get; set; }
 
         /// <summary>
         /// Input parameter base64 string: {"DataType":"1","Platform":0,"BeginDate":20251118,"EndDate":20251124}.
         /// </summary>
-        [JsonProperty("QueryData")]
+        [Newtonsoft.Json.JsonProperty("QueryData")]
         public string QueryData{ get; set; }
 
 

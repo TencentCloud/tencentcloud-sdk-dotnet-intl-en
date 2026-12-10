@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookReceiver : AbstractModel
+    public class WebHookReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Receiver name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// webhook URL
         /// </summary>
-        [JsonProperty("Addr")]
+        [Newtonsoft.Json.JsonProperty("Addr")]
         public string Addr{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// target region
         /// </summary>
-        [JsonProperty("SCFRegion")]
+        [Newtonsoft.Json.JsonProperty("SCFRegion")]
         public string SCFRegion{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// Alias
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductEventListOverView : AbstractModel
+    public class DescribeProductEventListOverView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of events whose statuses have changed.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StatusChangeAmount")]
+        [Newtonsoft.Json.JsonProperty("StatusChangeAmount")]
         public long? StatusChangeAmount{ get; set; }
 
         /// <summary>
         /// Number of events whose alarm statuses are not configured.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UnConfigAlarmAmount")]
+        [Newtonsoft.Json.JsonProperty("UnConfigAlarmAmount")]
         public long? UnConfigAlarmAmount{ get; set; }
 
         /// <summary>
         /// Number of events with exceptions.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UnNormalEventAmount")]
+        [Newtonsoft.Json.JsonProperty("UnNormalEventAmount")]
         public long? UnNormalEventAmount{ get; set; }
 
         /// <summary>
         /// Number of events that have not been recovered.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UnRecoverAmount")]
+        [Newtonsoft.Json.JsonProperty("UnRecoverAmount")]
         public long? UnRecoverAmount{ get; set; }
 
 

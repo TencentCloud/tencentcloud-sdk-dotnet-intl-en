@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPIPInstanceSpecification : AbstractModel
+    public class BGPIPInstanceSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base protection bandwidth (in Mbps)
         /// </summary>
-        [JsonProperty("ProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ProtectBandwidth")]
         public ulong? ProtectBandwidth{ get; set; }
 
         /// <summary>
         /// CC protection bandwidth (in QPS)
         /// </summary>
-        [JsonProperty("ProtectCCQPS")]
+        [Newtonsoft.Json.JsonProperty("ProtectCCQPS")]
         public ulong? ProtectCCQPS{ get; set; }
 
         /// <summary>
         /// Normal application bandwidth (in Mbps)
         /// </summary>
-        [JsonProperty("NormalBandwidth")]
+        [Newtonsoft.Json.JsonProperty("NormalBandwidth")]
         public ulong? NormalBandwidth{ get; set; }
 
         /// <summary>
         /// Number of forwarding rules
         /// </summary>
-        [JsonProperty("ForwardRulesLimit")]
+        [Newtonsoft.Json.JsonProperty("ForwardRulesLimit")]
         public ulong? ForwardRulesLimit{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `1`: enabled
         /// ]
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `99`: third-party line
         /// ]
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong? Line{ get; set; }
 
         /// <summary>
         /// Elastic protection bandwidth (in Mbps)
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public ulong? ElasticBandwidth{ get; set; }
 
 

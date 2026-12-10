@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoordsItem : AbstractModel
+    public class CoordsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Coordinates of four points in the image.
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Polygon Polygon{ get; set; }
 
         /// <summary>
         /// Coordinates of two points in the image.
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public ItemCoord Coords{ get; set; }
 
 

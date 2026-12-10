@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetConfiguration : AbstractModel
+    public class TargetConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ratio of reserved server session resource 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetValue")]
+        [Newtonsoft.Json.JsonProperty("TargetValue")]
         public ulong? TargetValue{ get; set; }
 
 

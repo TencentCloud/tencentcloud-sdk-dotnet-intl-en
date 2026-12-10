@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillGroupInfoListRequest : AbstractModel
+    public class DescribeSkillGroupInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Page size, upper limit 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <Page number starting from 0.>.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Using skill group id when querying a single skill group.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// Used when querying skill groups with a modified time greater or equal to modifiedtime.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
         /// Skill group name.
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
 

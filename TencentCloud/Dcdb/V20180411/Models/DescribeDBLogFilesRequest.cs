@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBLogFilesRequest : AbstractModel
+    public class DescribeDBLogFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of dcdbt-ow7t8lmc.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Shard ID in the format of shard-7noic7tv
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
         /// Requested log type. Valid values: 1 (binlog); 2 (cold backup); 3 (errlog); 4 (slowlog).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

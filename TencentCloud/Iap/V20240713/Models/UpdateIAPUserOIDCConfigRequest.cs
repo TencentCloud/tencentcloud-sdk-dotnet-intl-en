@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iap.V20240713.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateIAPUserOIDCConfigRequest : AbstractModel
+    public class UpdateIAPUserOIDCConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OpenID Connect IdP URL. It corresponds to the value of the "issuer" field in the Openid-configuration provided by the enterprise IdP.
         /// </summary>
-        [JsonProperty("IdentityUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
         /// Client ID registered with the OpenID Connect IdP.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// OpenID Connect IdP authorization endpoint. It corresponds to the value of the "authorization_endpoint" field in the Openid-configuration provided by the enterprise IdP.
         /// </summary>
-        [JsonProperty("AuthorizationEndpoint")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEndpoint")]
         public string AuthorizationEndpoint{ get; set; }
 
         /// <summary>
         /// Authorization response type, which is always id_token.
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// Authorization response mode. Valid values: form_post (recommended); fragment.
         /// </summary>
-        [JsonProperty("ResponseMode")]
+        [Newtonsoft.Json.JsonProperty("ResponseMode")]
         public string ResponseMode{ get; set; }
 
         /// <summary>
         /// Mapping field name. It indicates which field in the id_token of the IdP is mapped to the username of a sub-user. It is usually the sub or name field.
         /// </summary>
-        [JsonProperty("MappingFiled")]
+        [Newtonsoft.Json.JsonProperty("MappingFiled")]
         public string MappingFiled{ get; set; }
 
         /// <summary>
         /// RSA signature public key in the JWKS format, which is used to verify the OpenID Connect IdP's ID token and must be Base64-encoded. For the security of your account, we recommend you rotate it regularly.
         /// </summary>
-        [JsonProperty("IdentityKey")]
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
         public string IdentityKey{ get; set; }
 
         /// <summary>
         /// Authorization information scope. Valid values: openid (default); email; profile.
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string[] Scope{ get; set; }
 
         /// <summary>
         /// Description, with a length of 1 to 255 English or Chinese characters. It is empty by default.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

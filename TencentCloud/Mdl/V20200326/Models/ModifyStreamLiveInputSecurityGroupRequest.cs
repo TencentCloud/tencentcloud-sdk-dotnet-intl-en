@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamLiveInputSecurityGroupRequest : AbstractModel
+    public class ModifyStreamLiveInputSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input security group ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Input security group name, which can contain 1-32 case-sensitive letters, digits, and underscores and must be unique at the region level
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Allowlist entries (max: 10)
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
 

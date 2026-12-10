@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContinueMigrateJobRequest : AbstractModel
+    public class ContinueMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteListenersResponse : AbstractModel
+    public class DeleteListenersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID list of listeners failed to be deleted
         /// </summary>
-        [JsonProperty("OperationFailedListenerSet")]
+        [Newtonsoft.Json.JsonProperty("OperationFailedListenerSet")]
         public string[] OperationFailedListenerSet{ get; set; }
 
         /// <summary>
         /// ID list of listeners deleted successfully
         /// </summary>
-        [JsonProperty("OperationSucceedListenerSet")]
+        [Newtonsoft.Json.JsonProperty("OperationSucceedListenerSet")]
         public string[] OperationSucceedListenerSet{ get; set; }
 
         /// <summary>
         /// ID list of invalid listeners. For example: the listener does not exist, or the instance corresponding to the listener does not match.
         /// </summary>
-        [JsonProperty("InvalidStatusListenerSet")]
+        [Newtonsoft.Json.JsonProperty("InvalidStatusListenerSet")]
         public string[] InvalidStatusListenerSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

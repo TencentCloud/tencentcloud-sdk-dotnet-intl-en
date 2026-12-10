@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSchemasRsp : AbstractModel
+    public class ListSchemasRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// schema list
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Schema[] Items{ get; set; }
 
         /// <summary>
-        /// Next page pagination token
+        /// Pagination token for the next page
         /// </summary>
-        [JsonProperty("NextPageToken")]
+        [Newtonsoft.Json.JsonProperty("NextPageToken")]
         public string NextPageToken{ get; set; }
 
 

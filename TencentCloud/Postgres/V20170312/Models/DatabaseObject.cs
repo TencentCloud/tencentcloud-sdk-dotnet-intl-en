@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseObject : AbstractModel
+    public class DatabaseObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the supported object types in the database: account, database, schema, sequence, procedure, type, function, table, view, matview, column.
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// Specifies the database object name.
         /// </summary>
-        [JsonProperty("ObjectName")]
+        [Newtonsoft.Json.JsonProperty("ObjectName")]
         public string ObjectName{ get; set; }
 
         /// <summary>
         /// Describes the database object and the database name it belongs to. this parameter is required when the description object type is not database.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Specifies the schema name of the database object to describe. this parameter is required when the description object is not database or schema.
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// Specifies the database object to describe and the table name it belongs to. this parameter is required when the object type is column.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
 

@@ -17,330 +17,328 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Public network status. Possible returned values: 0 - External network not enabled; 1 - Public network enabled; 2 - Public network disabled</p>
         /// </summary>
-        [JsonProperty("WanStatus")]
+        [Newtonsoft.Json.JsonProperty("WanStatus")]
         public long? WanStatus{ get; set; }
 
         /// <summary>
         /// <p>AZ information</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Initialization flag. Possible returned values: 0 - uninitialized; 1 - initialized.</p>
         /// </summary>
-        [JsonProperty("InitFlag")]
+        [Newtonsoft.Json.JsonProperty("InitFlag")]
         public long? InitFlag{ get; set; }
 
         /// <summary>
         /// <p>Read-only vip information. This field is available only for read-only instances with separate instance access enabled.</p>
         /// </summary>
-        [JsonProperty("RoVipInfo")]
+        [Newtonsoft.Json.JsonProperty("RoVipInfo")]
         public RoVipInfo RoVipInfo{ get; set; }
 
         /// <summary>
         /// <p>Memory capacity, in MB.</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>Instance status. Valid values: 0: creating; 1: running; 4: isolation operation in progress; 5: isolated.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>VPC ID, for example: 51102</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// <p>Secondary server information</p>
         /// </summary>
-        [JsonProperty("SlaveInfo")]
+        [Newtonsoft.Json.JsonProperty("SlaveInfo")]
         public SlaveInfo SlaveInfo{ get; set; }
 
         /// <summary>
         /// <p>Instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Disk capacity, in GB.</p>
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
         /// <summary>
         /// <p>Auto-renewal flag. Possible returned values: 0 - auto-renewal is not enabled; 1 - auto-renewal is enabled; 2 - automatic renewal is disabled.</p>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>Data replication mode. 0 - async replication; 1 - semi-sync replication; 2 - strong sync replication</p>
         /// </summary>
-        [JsonProperty("ProtectMode")]
+        [Newtonsoft.Json.JsonProperty("ProtectMode")]
         public long? ProtectMode{ get; set; }
 
         /// <summary>
         /// <p>Read-only group detailed information</p>
         /// </summary>
-        [JsonProperty("RoGroups")]
+        [Newtonsoft.Json.JsonProperty("RoGroups")]
         public RoGroup[] RoGroups{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID, for example: 2333</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Instance type. Possible returned values: 1 - Primary instance; 2 - Disaster recovery instance; 3 - Read-only instance.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Regional information</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Instance expiration time</p>
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// <p>Availability Zone Deployment method. Valid values: 0 - single availability zone; 1 - multi-availability zone.</p>
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public long? DeployMode{ get; set; }
 
         /// <summary>
         /// <p>Instance task status. 0 - No tasks, 1 - Upgrading, 2 - Data import, 3 - Opening Slave, 4 - Public network access enabling, 5 - Batch operation executing, 6 - Rolling back, 7 - Public network access disabling, 8 - Password modification, 9 - Renaming instance, 10 - Restarting, 12 - Self-built migration, 13 - Database deletion, 14 - Disaster recovery instance creation sync, 15 - Upgrade pending switch, 16 - Upgrade and switch, 17 - Upgrade and switch completed</p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>Detailed information about the primary instance.</p>
         /// </summary>
-        [JsonProperty("MasterInfo")]
+        [Newtonsoft.Json.JsonProperty("MasterInfo")]
         public MasterInfo MasterInfo{ get; set; }
 
         /// <summary>
         /// <p>Instance type</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>Kernel version</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>Instance name</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Disaster recovery instance details</p>
         /// </summary>
-        [JsonProperty("DrInfo")]
+        [Newtonsoft.Json.JsonProperty("DrInfo")]
         public DrInfo[] DrInfo{ get; set; }
 
         /// <summary>
         /// <p>public network domain name</p>
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// <p>Public network port number</p>
         /// </summary>
-        [JsonProperty("WanPort")]
+        [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
         /// Billing type
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public long? PayType{ get; set; }
 
         /// <summary>
         /// <p>Instance creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Instance IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>Port number</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>Whether disk write is locked (data write volume of the instance exceeds disk quota). 0 - Unlocked 1 - Locked</p>
         /// </summary>
-        [JsonProperty("CdbError")]
+        [Newtonsoft.Json.JsonProperty("CdbError")]
         public long? CdbError{ get; set; }
 
         /// <summary>
         /// <p>Private network descriptor, for example: "vpc-5v8wn9mg"</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet descriptor, such as "subnet-1typ0s7d"</p>
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>Physical ID</p>
         /// </summary>
-        [JsonProperty("PhysicalId")]
+        [Newtonsoft.Json.JsonProperty("PhysicalId")]
         public string PhysicalId{ get; set; }
 
         /// <summary>
         /// <p>Core count</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Queries per second.</p>
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
         /// <p>Chinese Name of Availability Zone</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>Physical machine model</p>
         /// </summary>
-        [JsonProperty("DeviceClass")]
+        [Newtonsoft.Json.JsonProperty("DeviceClass")]
         public string DeviceClass{ get; set; }
 
         /// <summary>
         /// <p>Placement group ID</p>
         /// </summary>
-        [JsonProperty("DeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupId")]
         public string DeployGroupId{ get; set; }
 
         /// <summary>
         /// <p>Availability zone ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Number of nodes</p>
         /// </summary>
-        [JsonProperty("InstanceNodes")]
+        [Newtonsoft.Json.JsonProperty("InstanceNodes")]
         public long? InstanceNodes{ get; set; }
 
         /// <summary>
         /// <p>Tag list</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagInfoItem[] TagList{ get; set; }
 
         /// <summary>
         /// <p>Engine type</p>
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// <p>Maximum delay threshold</p>
         /// </summary>
-        [JsonProperty("MaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("MaxDelayTime")]
         public long? MaxDelayTime{ get; set; }
 
         /// <summary>
         /// <p>Instance disk type. Only CLOUD disk edition and single-node (CLOUD disk) instances will return a valid value.<br>Description:</p><ol><li>If "DiskType": "CLOUD_HSSD" is returned, it indicates that the instance disk type is enhanced SSD CLOUD disk.</li><li>If "DiskType": "CLOUD_SSD" is returned, it indicates that the instance disk type is SSD CLOUD Block Storage.</li><li>If "DiskType": "" is returned and the DeviceType parameter value is UNIVERSAL or EXCLUSIVE, it means that the instance uses local SSD.</li></ol>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>Current number of CPU cores for scale-out.</p>
         /// </summary>
-        [JsonProperty("ExpandCpu")]
+        [Newtonsoft.Json.JsonProperty("ExpandCpu")]
         public long? ExpandCpu{ get; set; }
 
         /// <summary>
         /// <p>Cloud Disk Edition instance node information</p>
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public ClusterInfo[] ClusterInfo{ get; set; }
 
         /// <summary>
         /// <p>Analysis engine node list</p>
         /// </summary>
-        [JsonProperty("AnalysisNodeInfos")]
+        [Newtonsoft.Json.JsonProperty("AnalysisNodeInfos")]
         public AnalysisNodeInfo[] AnalysisNodeInfos{ get; set; }
 
         /// <summary>
         /// <p>Device bandwidth, in G. This parameter is valid only when DeviceClass is not empty. For example, 25 means the current device bandwidth is 25G; 10 means the current device bandwidth is 10G.</p>
         /// </summary>
-        [JsonProperty("DeviceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("DeviceBandwidth")]
         public ulong? DeviceBandwidth{ get; set; }
 
         /// <summary>
         /// <p>Instance termination protection status. on indicates enabled; otherwise, the protection is disabled.</p>
         /// </summary>
-        [JsonProperty("DestroyProtect")]
+        [Newtonsoft.Json.JsonProperty("DestroyProtect")]
         public string DestroyProtect{ get; set; }
 
         /// <summary>
         /// <p>TDSQL engine parameters</p>
         /// </summary>
-        [JsonProperty("CpuModel")]
+        [Newtonsoft.Json.JsonProperty("CpuModel")]
         public string CpuModel{ get; set; }
 
         /// <summary>
         /// <p>Analysis engine instance version upgrade information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AnalysisUpgradeVersionInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisUpgradeVersionInfo")]
         public UpgradeAnalysisInstanceVersionInfo AnalysisUpgradeVersionInfo{ get; set; }
 
 

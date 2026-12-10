@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceNetworkRequest : AbstractModel
+    public class ModifyDBInstanceNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID of the new VPC.
         /// </summary>
-        [JsonProperty("NewVpcId")]
+        [Newtonsoft.Json.JsonProperty("NewVpcId")]
         public string NewVpcId{ get; set; }
 
         /// <summary>
         /// ID of the new subnet.
         /// </summary>
-        [JsonProperty("NewSubnetId")]
+        [Newtonsoft.Json.JsonProperty("NewSubnetId")]
         public string NewSubnetId{ get; set; }
 
         /// <summary>
         /// Retention period (in hours) of the original VIP. Value range: `0-168`. Default value: `0`, indicating the original VIP is released immediately.
         /// </summary>
-        [JsonProperty("OldIpRetainTime")]
+        [Newtonsoft.Json.JsonProperty("OldIpRetainTime")]
         public long? OldIpRetainTime{ get; set; }
 
         /// <summary>
         /// New VIP.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Target node. 0 - modify the primary node network; 1 - modify the secondary node network. The default value is 0.
         /// </summary>
-        [JsonProperty("DRNetwork")]
+        [Newtonsoft.Json.JsonProperty("DRNetwork")]
         public ulong? DRNetwork{ get; set; }
 
         /// <summary>
         /// Secondary server resource ID. It is required when DRNetwork = 1.
         /// </summary>
-        [JsonProperty("DrInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DrInstanceId")]
         public string DrInstanceId{ get; set; }
 
 

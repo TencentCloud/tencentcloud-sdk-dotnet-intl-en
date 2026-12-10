@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPolicyManagedRulesIdRequest : AbstractModel
+    public class DescribeSecurityPolicyManagedRulesIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of rule IDs
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long?[] RuleId{ get; set; }
 
 

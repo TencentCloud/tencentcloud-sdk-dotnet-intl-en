@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropPageDetail : AbstractModel
+    public class DropPageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique Id of the interception page. The system includes a built-in interception page by default, with Id 0.
         /// The Id can be obtained by uploading via the blocking page creation interface. If 0 is passed in, the system default blocking page is used. This parameter is deprecated.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public long? PageId{ get; set; }
 
         /// <summary>
         /// HTTP status code of the interception page. Value range: 100–600. 3xx status codes are not supported. Default for managed rule interception page: 566. Default for security protection (excluding managed rules) interception page: 567.
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// Page file name or url.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Page type, with values:
         /// <li>page: Specified page.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Id. You can obtain this Id through the API for querying the custom error page list. The default value is `default`, which uses the system default page. This field is required and cannot be empty when Type is `page`.
         /// </summary>
-        [JsonProperty("CustomResponseId")]
+        [Newtonsoft.Json.JsonProperty("CustomResponseId")]
         public string CustomResponseId{ get; set; }
 
 

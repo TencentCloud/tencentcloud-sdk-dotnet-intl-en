@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListReleaseItem : AbstractModel
+    public class ListReleaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version ID.
         /// </summary>
-        [JsonProperty("ReleaseBizId")]
+        [Newtonsoft.Json.JsonProperty("ReleaseBizId")]
         public string ReleaseBizId{ get; set; }
 
         /// <summary>
         /// Releaser.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Release description.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Release status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Release status description.
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Reason for failure.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Number of successful releases.
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Number of failed releases.
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GdnTaskInfo : AbstractModel
+    public class GdnTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global database unique ID
         /// </summary>
-        [JsonProperty("GdnId")]
+        [Newtonsoft.Json.JsonProperty("GdnId")]
         public string GdnId{ get; set; }
 
         /// <summary>
         /// Unique alias of the global database
         /// </summary>
-        [JsonProperty("GdnName")]
+        [Newtonsoft.Json.JsonProperty("GdnName")]
         public string GdnName{ get; set; }
 
         /// <summary>
         /// Primary cluster ID
         /// </summary>
-        [JsonProperty("PrimaryClusterId")]
+        [Newtonsoft.Json.JsonProperty("PrimaryClusterId")]
         public string PrimaryClusterId{ get; set; }
 
         /// <summary>
         /// Region of the primary cluster
         /// </summary>
-        [JsonProperty("PrimaryClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("PrimaryClusterRegion")]
         public string PrimaryClusterRegion{ get; set; }
 
         /// <summary>
         /// From the cluster region
         /// </summary>
-        [JsonProperty("StandbyClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("StandbyClusterRegion")]
         public string StandbyClusterRegion{ get; set; }
 
         /// <summary>
         /// Slave cluster ID
         /// </summary>
-        [JsonProperty("StandbyClusterId")]
+        [Newtonsoft.Json.JsonProperty("StandbyClusterId")]
         public string StandbyClusterId{ get; set; }
 
         /// <summary>
         /// From the cluster name
         /// </summary>
-        [JsonProperty("StandbyClusterName")]
+        [Newtonsoft.Json.JsonProperty("StandbyClusterName")]
         public string StandbyClusterName{ get; set; }
 
         /// <summary>
         /// Whether a forced switchover has been performed
         /// </summary>
-        [JsonProperty("ForceSwitchGdn")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitchGdn")]
         public string ForceSwitchGdn{ get; set; }
 
         /// <summary>
         /// code
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// Prompt message
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Whether forced switchover is supported
         /// </summary>
-        [JsonProperty("IsSupportForce")]
+        [Newtonsoft.Json.JsonProperty("IsSupportForce")]
         public string IsSupportForce{ get; set; }
 
 

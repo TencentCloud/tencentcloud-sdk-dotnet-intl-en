@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisInstanceEvent : AbstractModel
+    public class RedisInstanceEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Event type. Currently, the type can only be related to instance migration, resource movement, and IDC deletion. This parameter can be set only to **InstanceMigration**.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -55,31 +53,31 @@ namespace TencentCloud.Redis.V20180412.Models
         ///  - Middle: medium.
         ///  - Low.
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// Scheduled event execution date.
         /// </summary>
-        [JsonProperty("ExecutionDate")]
+        [Newtonsoft.Json.JsonProperty("ExecutionDate")]
         public string ExecutionDate{ get; set; }
 
         /// <summary>
         /// Start date of scheduled event execution.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End date of scheduled event execution.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Latest execution date of the Ops event. The event should be completed before this date. Otherwise, the business may be affected.
         /// </summary>
-        [JsonProperty("LatestExecutionDate")]
+        [Newtonsoft.Json.JsonProperty("LatestExecutionDate")]
         public string LatestExecutionDate{ get; set; }
 
         /// <summary>
@@ -89,25 +87,25 @@ namespace TencentCloud.Redis.V20180412.Models
         ///  - Finished: event with maintenance completed.
         /// - Canceled: Execution of the event is canceled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Completion time of the event execution task.
         /// </summary>
-        [JsonProperty("TaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskEndTime")]
         public string TaskEndTime{ get; set; }
 
         /// <summary>
         /// Event impact information.
         /// </summary>
-        [JsonProperty("EffectInfo")]
+        [Newtonsoft.Json.JsonProperty("EffectInfo")]
         public string EffectInfo{ get; set; }
 
         /// <summary>
         /// Initial scheduled event execution date.
         /// </summary>
-        [JsonProperty("InitialExecutionDate")]
+        [Newtonsoft.Json.JsonProperty("InitialExecutionDate")]
         public string InitialExecutionDate{ get; set; }
 
 

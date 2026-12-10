@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamCreateDTO : AbstractModel
+    public class ParamCreateDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// Default value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// Parameter type, string/datetime/number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// Format type, yyyy-MM-dd HH:mm:ss.SSS (only time required)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FormatRule")]
+        [Newtonsoft.Json.JsonProperty("FormatRule")]
         public string FormatRule{ get; set; }
 
         /// <summary>
         /// Complex type, another format expression, such as YYYY-MM
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ComplexType")]
+        [Newtonsoft.Json.JsonProperty("ComplexType")]
         public string ComplexType{ get; set; }
 
         /// <summary>
         /// Application scope
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
 

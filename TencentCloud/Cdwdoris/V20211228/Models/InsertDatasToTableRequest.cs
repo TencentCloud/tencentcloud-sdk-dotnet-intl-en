@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InsertDatasToTableRequest : AbstractModel
+    public class InsertDatasToTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// Array of column names
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public string[] Columns{ get; set; }
 
         /// <summary>
         /// Data line
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public Rows[] Rows{ get; set; }
 
         /// <summary>
         /// Array of column types
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// InstanceId
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to use the strict mode
         /// </summary>
-        [JsonProperty("Strict")]
+        [Newtonsoft.Json.JsonProperty("Strict")]
         public bool? Strict{ get; set; }
 
         /// <summary>
         /// Maximum filtration ratio, ranging from 0 to 1.0
         /// </summary>
-        [JsonProperty("MaxFilterRatio")]
+        [Newtonsoft.Json.JsonProperty("MaxFilterRatio")]
         public float? MaxFilterRatio{ get; set; }
 
         /// <summary>
         /// Tags for inserting data
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Use the user who has corresponding permissions for operations. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password corresponding to the user. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// Catalog name, defaults to 'internal' if not specified.
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
 

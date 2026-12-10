@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Detail : AbstractModel
+    public class Detail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The total execution time (in ms) of all slow query statements during the specified period of time
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public float? TotalTime{ get; set; }
 
         /// <summary>
         /// The total number of all slow query statements during the specified period of time
         /// </summary>
-        [JsonProperty("TotalCallNum")]
+        [Newtonsoft.Json.JsonProperty("TotalCallNum")]
         public ulong? TotalCallNum{ get; set; }
 
         /// <summary>
         /// List of slow SQL statistical analysis.
         /// </summary>
-        [JsonProperty("AnalysisItems")]
+        [Newtonsoft.Json.JsonProperty("AnalysisItems")]
         public AnalysisItems[] AnalysisItems{ get; set; }
 
 

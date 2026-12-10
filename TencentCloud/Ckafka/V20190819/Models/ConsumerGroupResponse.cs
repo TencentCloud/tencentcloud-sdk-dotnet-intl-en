@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerGroupResponse : AbstractModel
+    public class ConsumerGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of eligible consumer groups
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Topic list.
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public ConsumerGroupTopic[] TopicList{ get; set; }
 
         /// <summary>
         /// Specifies the consumption group List.
         /// </summary>
-        [JsonProperty("GroupList")]
+        [Newtonsoft.Json.JsonProperty("GroupList")]
         public ConsumerGroup[] GroupList{ get; set; }
 
         /// <summary>
         /// Total number of partitions.
         /// </summary>
-        [JsonProperty("TotalPartition")]
+        [Newtonsoft.Json.JsonProperty("TotalPartition")]
         public long? TotalPartition{ get; set; }
 
         /// <summary>
         /// Monitored partition list.
         /// </summary>
-        [JsonProperty("PartitionListForMonitor")]
+        [Newtonsoft.Json.JsonProperty("PartitionListForMonitor")]
         public Partition[] PartitionListForMonitor{ get; set; }
 
         /// <summary>
         /// Total number of topics.
         /// </summary>
-        [JsonProperty("TotalTopic")]
+        [Newtonsoft.Json.JsonProperty("TotalTopic")]
         public long? TotalTopic{ get; set; }
 
         /// <summary>
         /// Monitored topic list.
         /// </summary>
-        [JsonProperty("TopicListForMonitor")]
+        [Newtonsoft.Json.JsonProperty("TopicListForMonitor")]
         public ConsumerGroupTopic[] TopicListForMonitor{ get; set; }
 
         /// <summary>
         /// Monitored group list.
         /// </summary>
-        [JsonProperty("GroupListForMonitor")]
+        [Newtonsoft.Json.JsonProperty("GroupListForMonitor")]
         public Group[] GroupListForMonitor{ get; set; }
 
 

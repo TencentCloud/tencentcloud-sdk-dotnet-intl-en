@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOrModifyVirusWhiteListRuleRequest : AbstractModel
+    public class AddOrModifyVirusWhiteListRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MD5 list.</p>
         /// </summary>
-        [JsonProperty("Md5List")]
+        [Newtonsoft.Json.JsonProperty("Md5List")]
         public string[] Md5List{ get; set; }
 
         /// <summary>
         /// <p>Scope: 1 indicates all images, and 0 indicates selected images.</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Rule ID. Presence of rule ID values indicates modification, and absence of rule ID values indicates addition.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Image ID list, maximum 1,000. Required when Scope is 0 (selected images).</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>Rule remarks, with a maximum of 256 characters.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Event ID.</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

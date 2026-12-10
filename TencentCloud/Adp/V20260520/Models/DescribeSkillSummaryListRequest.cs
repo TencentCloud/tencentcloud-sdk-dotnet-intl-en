@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillSummaryListRequest : AbstractModel
+    public class DescribeSkillSummaryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID. Required.
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// Query only the Skills favorited by the current user
         /// </summary>
-        [JsonProperty("FavoriteOnly")]
+        [Newtonsoft.Json.JsonProperty("FavoriteOnly")]
         public bool? FavoriteOnly{ get; set; }
 
         /// <summary>
@@ -56,25 +54,25 @@ namespace TencentCloud.Adp.V20260520.Models
         /// Currently, only the placeholder "$self" is supported, which means only Skills created by the current caller are returned.
         /// To scale to a specified identity subsequently, add the agreement here if needed.
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// Page number, starting from 0
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page. Maximum value: 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Fuzzy search by name/display name
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

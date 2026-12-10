@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableVpcCniNetworkTypeRequest : AbstractModel
+    public class EnableVpcCniNetworkTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The VPC-CNI mode. `tke-route-eni`: Multi-IP ENI, `tke-direct-eni`: Independent ENI
         /// </summary>
-        [JsonProperty("VpcCniType")]
+        [Newtonsoft.Json.JsonProperty("VpcCniType")]
         public string VpcCniType{ get; set; }
 
         /// <summary>
         /// Whether to enable static IP address
         /// </summary>
-        [JsonProperty("EnableStaticIp")]
+        [Newtonsoft.Json.JsonProperty("EnableStaticIp")]
         public bool? EnableStaticIp{ get; set; }
 
         /// <summary>
         /// The container subnet being used
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public string[] Subnets{ get; set; }
 
         /// <summary>
         /// Specifies when to release the IP after the Pod termination in static IP mode. It must be longer than 300 seconds. If this parameter is left empty, the IP address will never be released.
         /// </summary>
-        [JsonProperty("ExpiredSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSeconds")]
         public ulong? ExpiredSeconds{ get; set; }
 
         /// <summary>
         /// Whether to skip adding the VPC IP range to `NonMasqueradeCIDRs` field of `ip-masq-agent-config`. Default value: `false`
         /// </summary>
-        [JsonProperty("SkipAddingNonMasqueradeCIDRs")]
+        [Newtonsoft.Json.JsonProperty("SkipAddingNonMasqueradeCIDRs")]
         public bool? SkipAddingNonMasqueradeCIDRs{ get; set; }
 
 

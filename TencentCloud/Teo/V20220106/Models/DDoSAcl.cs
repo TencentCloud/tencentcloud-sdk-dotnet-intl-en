@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSAcl : AbstractModel
+    public class DDoSAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Destination port used as the end port
         /// </summary>
-        [JsonProperty("DportEnd")]
+        [Newtonsoft.Json.JsonProperty("DportEnd")]
         public long? DportEnd{ get; set; }
 
         /// <summary>
         /// Destination port used as the start port
         /// </summary>
-        [JsonProperty("DportStart")]
+        [Newtonsoft.Json.JsonProperty("DportStart")]
         public long? DportStart{ get; set; }
 
         /// <summary>
         /// Source port used as the end port
         /// </summary>
-        [JsonProperty("SportEnd")]
+        [Newtonsoft.Json.JsonProperty("SportEnd")]
         public long? SportEnd{ get; set; }
 
         /// <summary>
         /// Source port used as the start port
         /// </summary>
-        [JsonProperty("SportStart")]
+        [Newtonsoft.Json.JsonProperty("SportStart")]
         public long? SportStart{ get; set; }
 
         /// <summary>
         /// Protocol. Values: `tcp`, `udp`, and `all`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Action. Values: `drop` (Drop the request); `transmit` (Allow the request); `forward` (Continue to offer protection).
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Whether it is a system configuration. Values: `0` (manual configuration); `1` (system configuration).
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public long? Default{ get; set; }
 
 

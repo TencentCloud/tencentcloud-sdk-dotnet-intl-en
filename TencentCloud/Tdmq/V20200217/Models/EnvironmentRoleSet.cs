@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvironmentRoleSet : AbstractModel
+    public class EnvironmentRoleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The IDs of the bound namespaces cannot be delicate and the namespaces must contain resources
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
 

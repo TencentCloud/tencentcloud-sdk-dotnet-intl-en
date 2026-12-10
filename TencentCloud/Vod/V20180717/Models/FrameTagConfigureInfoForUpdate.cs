@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameTagConfigureInfoForUpdate : AbstractModel
+    public class FrameTagConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable intelligent frame-specific tagging task;</li>
         /// <li>OFF: Disable the intelligent frame-specific tagging task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Frame interception interval in seconds. Minimum value: 0.5 seconds.
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
 

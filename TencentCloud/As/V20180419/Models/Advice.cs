@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Advice : AbstractModel
+    public class Advice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Problem Description
         /// </summary>
-        [JsonProperty("Problem")]
+        [Newtonsoft.Json.JsonProperty("Problem")]
         public string Problem{ get; set; }
 
         /// <summary>
         /// Problem Details
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// Recommended resolutions
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>WARNING: warning.</li>
         /// <li>CRITICAL: critical.</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
 

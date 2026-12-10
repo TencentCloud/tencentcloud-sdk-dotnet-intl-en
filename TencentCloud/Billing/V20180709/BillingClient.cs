@@ -18,25 +18,22 @@
 namespace TencentCloud.Billing.V20180709
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Billing.V20180709.Models;
 
-   public class BillingClient : AbstractClient{
+   public class BillingClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "billing.intl.tencentcloudapi.com";
        private const string version = "2018-07-09";
-       private const string sdkVersion = "SDK_NET_3.0.1360";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public BillingClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public BillingClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Billing.V20180709
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public BillingClient(Credential credential, string region, ClientProfile profile)
+        public BillingClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -1229,7 +1226,7 @@ namespace TencentCloud.Billing.V20180709
         }
 
         /// <summary>
-        /// This API is used to query vouchers.
+        /// This API is used to query voucher information for the past two years.
         /// </summary>
         /// <param name="req"><see cref="DescribeVoucherInfoRequest"/></param>
         /// <returns><see cref="DescribeVoucherInfoResponse"/></returns>
@@ -1239,7 +1236,7 @@ namespace TencentCloud.Billing.V20180709
         }
 
         /// <summary>
-        /// This API is used to query vouchers.
+        /// This API is used to query voucher information for the past two years.
         /// </summary>
         /// <param name="req"><see cref="DescribeVoucherInfoRequest"/></param>
         /// <returns><see cref="DescribeVoucherInfoResponse"/></returns>
@@ -1250,7 +1247,7 @@ namespace TencentCloud.Billing.V20180709
         }
 
         /// <summary>
-        /// This API is used to query voucher usage details.
+        /// This API is used to query voucher usage records for the past two years.
         /// </summary>
         /// <param name="req"><see cref="DescribeVoucherUsageDetailsRequest"/></param>
         /// <returns><see cref="DescribeVoucherUsageDetailsResponse"/></returns>
@@ -1260,7 +1257,7 @@ namespace TencentCloud.Billing.V20180709
         }
 
         /// <summary>
-        /// This API is used to query voucher usage details.
+        /// This API is used to query voucher usage records for the past two years.
         /// </summary>
         /// <param name="req"><see cref="DescribeVoucherUsageDetailsRequest"/></param>
         /// <returns><see cref="DescribeVoucherUsageDetailsResponse"/></returns>

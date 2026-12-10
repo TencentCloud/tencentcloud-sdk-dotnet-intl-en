@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrafanaNotificationChannel : AbstractModel
+    public class GrafanaNotificationChannel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Channel name
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// Array of notification channel template IDs
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// Default valid organization. This parameter has been deprecated. Please use `OrganizationIds` instead.
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public string OrgId{ get; set; }
 
         /// <summary>
         /// Extra valid organization. This parameter has been deprecated. Please use `OrganizationIds` instead.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtraOrgIds")]
+        [Newtonsoft.Json.JsonProperty("ExtraOrgIds")]
         public string[] ExtraOrgIds{ get; set; }
 
         /// <summary>
         /// Valid organization. This parameter has been deprecated. Please use `OrganizationIds` instead.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgIds")]
+        [Newtonsoft.Json.JsonProperty("OrgIds")]
         public string OrgIds{ get; set; }
 
         /// <summary>
         /// All valid organizations in an alert channel
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationIds")]
+        [Newtonsoft.Json.JsonProperty("OrganizationIds")]
         public string OrganizationIds{ get; set; }
 
 

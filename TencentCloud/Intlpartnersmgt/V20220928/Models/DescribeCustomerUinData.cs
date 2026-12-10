@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerUinData : AbstractModel
+    public class DescribeCustomerUinData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer UIN Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public string CustomerUin{ get; set; }
 
 

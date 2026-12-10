@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelInfo : AbstractModel
+    public class ChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Channel name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Channel protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Channel input and output.
         /// </summary>
-        [JsonProperty("Points")]
+        [Newtonsoft.Json.JsonProperty("Points")]
         public PointInfo Points{ get; set; }
 
         /// <summary>
         /// Cache configuration
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CacheInfo")]
+        [Newtonsoft.Json.JsonProperty("CacheInfo")]
         [System.Obsolete]
         public CacheInfo CacheInfo{ get; set; }
 

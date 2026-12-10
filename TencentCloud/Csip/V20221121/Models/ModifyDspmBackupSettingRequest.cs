@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmBackupSettingRequest : AbstractModel
+    public class ModifyDspmBackupSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Backup log retention duration</p>
         /// </summary>
-        [JsonProperty("BackupLogSaveTime")]
+        [Newtonsoft.Json.JsonProperty("BackupLogSaveTime")]
         public long? BackupLogSaveTime{ get; set; }
 
         /// <summary>
         /// <p>Recovery log retention duration</p>
         /// </summary>
-        [JsonProperty("RestoreLogSaveTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreLogSaveTime")]
         public long? RestoreLogSaveTime{ get; set; }
 
         /// <summary>
         /// <p>Maximum lifecycle limit for logs</p>
         /// </summary>
-        [JsonProperty("LogMaxSaveTime")]
+        [Newtonsoft.Json.JsonProperty("LogMaxSaveTime")]
         public long? LogMaxSaveTime{ get; set; }
 
         /// <summary>
         /// <p>Maximum days limit for online logs</p>
         /// </summary>
-        [JsonProperty("OnlineLogMaxSaveTime")]
+        [Newtonsoft.Json.JsonProperty("OnlineLogMaxSaveTime")]
         public long? OnlineLogMaxSaveTime{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDependDto : AbstractModel
+    public class TaskDependDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Workflow id.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -69,13 +67,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// I* NVALID: Invalid
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Task type id.
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
@@ -112,31 +110,31 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///  - 137 :  For-each
         /// -10000 : custom business common.
         /// </summary>
-        [JsonProperty("TaskTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeDesc")]
         public string TaskTypeDesc{ get; set; }
 
         /// <summary>
         /// Specifies scheduling plan display description information.
         /// </summary>
-        [JsonProperty("ScheduleDesc")]
+        [Newtonsoft.Json.JsonProperty("ScheduleDesc")]
         public string ScheduleDesc{ get; set; }
 
         /// <summary>
         /// Task start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Delay time.
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public ulong? DelayTime{ get; set; }
 
         /// <summary>
@@ -158,31 +156,31 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// * C: Crontab expression type
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Owner ID
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Elastic cycle configuration.
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// Initialization strategy for scheduling.
         /// </summary>
-        [JsonProperty("InitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InitStrategy")]
         public string InitStrategy{ get; set; }
 
         /// <summary>
         /// crontab expression.
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
 

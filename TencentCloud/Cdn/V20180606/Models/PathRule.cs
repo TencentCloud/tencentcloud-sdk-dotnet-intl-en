@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathRule : AbstractModel
+    public class PathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,28 +28,28 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `true`: enabled
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public bool? Regex{ get; set; }
 
         /// <summary>
         /// Matched URL. Only URLs are supported, while parameters are not. The exact match is used by default. If wildcard match is enabled, up to 5 wildcards are supported. The URL can contain up to 1,024 characters.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Origin server when the path matches. COS origin with private read/write is not supported. The default origin server will be used by default when this field is left empty.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// Origin server host header when the path matches. The default `ServerName` will be used by default when this field is left empty.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
@@ -61,21 +59,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Default value: `CN`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginArea")]
+        [Newtonsoft.Json.JsonProperty("OriginArea")]
         public string OriginArea{ get; set; }
 
         /// <summary>
         /// Origin server URI path when the path matches, starting with `/` and excluding parameters. The path can contain up to 1,024 characters. The wildcards in the match path can be respectively captured using `$1`, `$2`, `$3`, `$4`, and `$5`. Up to 10 values can be captured.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ForwardUri")]
+        [Newtonsoft.Json.JsonProperty("ForwardUri")]
         public string ForwardUri{ get; set; }
 
         /// <summary>
         /// Origin-pull header setting when the path matches.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RequestHeaders")]
+        [Newtonsoft.Json.JsonProperty("RequestHeaders")]
         public HttpHeaderRule[] RequestHeaders{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `true`: enabled
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FullMatch")]
+        [Newtonsoft.Json.JsonProperty("FullMatch")]
         public bool? FullMatch{ get; set; }
 
 

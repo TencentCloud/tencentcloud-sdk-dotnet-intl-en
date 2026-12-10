@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublicProxyInstallCommandRequest : AbstractModel
+    public class DescribePublicProxyInstallCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of Nginx host IP addresses, separated by commas
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
 

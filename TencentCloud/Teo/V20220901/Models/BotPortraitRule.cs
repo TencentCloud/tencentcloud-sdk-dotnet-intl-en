@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotPortraitRule : AbstractModel
+    public class BotPortraitRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,37 +27,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Rule ID. Output only.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Rule ID of the JS challenge. All rules have no JS challenge configured by default.
         /// </summary>
-        [JsonProperty("AlgManagedIds")]
+        [Newtonsoft.Json.JsonProperty("AlgManagedIds")]
         public long?[] AlgManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID of the digit verification code. By default, no digit verification code is configured for all rules.
         /// </summary>
-        [JsonProperty("CapManagedIds")]
+        [Newtonsoft.Json.JsonProperty("CapManagedIds")]
         public long?[] CapManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID for observation. By default, no rule is configured for observation.
         /// </summary>
-        [JsonProperty("MonManagedIds")]
+        [Newtonsoft.Json.JsonProperty("MonManagedIds")]
         public long?[] MonManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID for interception. By default, no interception is configured for all rules.
         /// </summary>
-        [JsonProperty("DropManagedIds")]
+        [Newtonsoft.Json.JsonProperty("DropManagedIds")]
         public long?[] DropManagedIds{ get; set; }
 
 

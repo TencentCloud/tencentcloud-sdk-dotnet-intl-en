@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachedInput : AbstractModel
+    public class AttachedInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Audio selector for the input. There can be 0 to 20 audio selectors.
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AudioSelectors")]
+        [Newtonsoft.Json.JsonProperty("AudioSelectors")]
         public AudioSelectorInfo[] AudioSelectors{ get; set; }
 
         /// <summary>
         /// Pull mode. If the input type is `HLS_PULL` or `MP4_PULL`, you can set this parameter to `LOOP` or `ONCE`. `LOOP` is the default value.
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PullBehavior")]
+        [Newtonsoft.Json.JsonProperty("PullBehavior")]
         public string PullBehavior{ get; set; }
 
         /// <summary>
         /// Input failover configuration
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("FailOverSettings")]
+        [Newtonsoft.Json.JsonProperty("FailOverSettings")]
         public FailOverSettings FailOverSettings{ get; set; }
 
         /// <summary>
         /// Subtitle selector.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CaptionSelectors")]
+        [Newtonsoft.Json.JsonProperty("CaptionSelectors")]
         public CaptionSelector[] CaptionSelectors{ get; set; }
 
 

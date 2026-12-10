@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexMetaField : AbstractModel
+    public class IndexMetaField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Index type
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
         /// <summary>
         /// Index name
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// JSON-formatted index metadata
         /// </summary>
-        [JsonProperty("IndexMetaJson")]
+        [Newtonsoft.Json.JsonProperty("IndexMetaJson")]
         public string IndexMetaJson{ get; set; }
 
         /// <summary>
         /// Index status
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// Index storage size in bytes
         /// </summary>
-        [JsonProperty("IndexStorage")]
+        [Newtonsoft.Json.JsonProperty("IndexStorage")]
         public long? IndexStorage{ get; set; }
 
         /// <summary>
         /// Index creation time
         /// </summary>
-        [JsonProperty("IndexCreateTime")]
+        [Newtonsoft.Json.JsonProperty("IndexCreateTime")]
         public string IndexCreateTime{ get; set; }
 
         /// <summary>
         /// Backup index
         /// </summary>
-        [JsonProperty("BackingIndices")]
+        [Newtonsoft.Json.JsonProperty("BackingIndices")]
         public BackingIndexMetaField[] BackingIndices{ get; set; }
 
         /// <summary>
         /// Cluster ID of the index
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name of the index
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Version number of the cluster to which the index belongs
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// Index lifecycle field
         /// </summary>
-        [JsonProperty("IndexPolicyField")]
+        [Newtonsoft.Json.JsonProperty("IndexPolicyField")]
         public IndexPolicyField IndexPolicyField{ get; set; }
 
         /// <summary>
         /// Index autonomous field
         /// </summary>
-        [JsonProperty("IndexOptionsField")]
+        [Newtonsoft.Json.JsonProperty("IndexOptionsField")]
         public IndexOptionsField IndexOptionsField{ get; set; }
 
         /// <summary>
         /// Index configuration field
         /// </summary>
-        [JsonProperty("IndexSettingsField")]
+        [Newtonsoft.Json.JsonProperty("IndexSettingsField")]
         public IndexSettingsField IndexSettingsField{ get; set; }
 
         /// <summary>
         /// Index alias field
         /// </summary>
-        [JsonProperty("IndexAliasesField")]
+        [Newtonsoft.Json.JsonProperty("IndexAliasesField")]
         public string[] IndexAliasesField{ get; set; }
 
         /// <summary>
         /// APP ID of the cluster to which the index belongs
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Number of indexed documents
         /// </summary>
-        [JsonProperty("IndexDocs")]
+        [Newtonsoft.Json.JsonProperty("IndexDocs")]
         public ulong? IndexDocs{ get; set; }
 
 

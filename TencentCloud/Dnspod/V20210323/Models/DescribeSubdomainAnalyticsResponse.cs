@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubdomainAnalyticsResponse : AbstractModel
+    public class DescribeSubdomainAnalyticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DNS query volume in the current statistical dimension
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public DomainAnalyticsDetail[] Data{ get; set; }
 
         /// <summary>
         /// Statistics on the DNS query volume of a subdomain
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public SubdomainAnalyticsInfo Info{ get; set; }
 
         /// <summary>
         /// DNS query volume of the subdomain alias
         /// </summary>
-        [JsonProperty("AliasData")]
+        [Newtonsoft.Json.JsonProperty("AliasData")]
         public SubdomainAliasAnalyticsItem[] AliasData{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

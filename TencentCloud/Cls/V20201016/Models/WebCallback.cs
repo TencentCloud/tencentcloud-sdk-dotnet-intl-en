@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebCallback : AbstractModel
+    public class WebCallback : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,20 +29,20 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -DingTalk
         /// -Lark
         /// </summary>
-        [JsonProperty("CallbackType")]
+        [Newtonsoft.Json.JsonProperty("CallbackType")]
         public string CallbackType{ get; set; }
 
         /// <summary>
         /// Callback URL, supports a maximum of 1024 bytes.
         /// You can also use WebCallbackId to refer to the URL in the integration configuration. At this point, please enter an empty string for this field.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Integration configuration ID. Obtain the integration configuration ID by searching the alarm channel callback configuration list (https://www.tencentcloud.com/document/product/614/115229?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("WebCallbackId")]
+        [Newtonsoft.Json.JsonProperty("WebCallbackId")]
         public string WebCallbackId{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Note:
         /// -Required when CallbackType is Http. No need to specify for other callback methods.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Notification content template ID. When Default-zh is used, DefaultTemplate (Chinese) is referenced. When Default-en is used, DefaultTemplate (English) is referenced.
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
@@ -69,25 +67,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 0: No reminder; 1: Specified individual; 2: Everyone
         /// </summary>
-        [JsonProperty("RemindType")]
+        [Newtonsoft.Json.JsonProperty("RemindType")]
         public ulong? RemindType{ get; set; }
 
         /// <summary>
         /// Mobile phone list.
         /// </summary>
-        [JsonProperty("Mobiles")]
+        [Newtonsoft.Json.JsonProperty("Mobiles")]
         public string[] Mobiles{ get; set; }
 
         /// <summary>
         /// User ID list.
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// This parameter is deprecated. Please use NoticeContentId.
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         [System.Obsolete]
         public string[] Headers{ get; set; }
 
@@ -95,7 +93,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// This parameter is deprecated. Please use NoticeContentId.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         [System.Obsolete]
         public string Body{ get; set; }
 
@@ -104,7 +102,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Invalid input parameter.
         /// -Output parameter is valid.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

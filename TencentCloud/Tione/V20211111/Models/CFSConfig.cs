@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFSConfig : AbstractModel
+    public class CFSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CFS instance ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Storage path.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Mounting type of CFS. Valid values: STORAGE and SOURCE, which respectively indicate the storage expansion mode and the data source mode. The default value is STORAGE.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MountType")]
+        [Newtonsoft.Json.JsonProperty("MountType")]
         public string MountType{ get; set; }
 
         /// <summary>
         /// Protocol. Valid values: NFS and TURBO.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

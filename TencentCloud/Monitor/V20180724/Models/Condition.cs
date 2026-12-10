@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Condition : AbstractModel
+    public class Condition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm notification frequency.
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public long? AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// Predefined repeated notification policy. `0`: One-time alarm; `1`: exponential alarm; `2`: consecutive alarm.
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public long? AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// Detection method.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public string CalcType{ get; set; }
 
         /// <summary>
         /// Detection value.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public string CalcValue{ get; set; }
 
         /// <summary>
         /// Duration in seconds.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContinueTime")]
+        [Newtonsoft.Json.JsonProperty("ContinueTime")]
         public string ContinueTime{ get; set; }
 
         /// <summary>
         /// Metric ID.
         /// </summary>
-        [JsonProperty("MetricID")]
+        [Newtonsoft.Json.JsonProperty("MetricID")]
         public long? MetricID{ get; set; }
 
         /// <summary>
         /// Displayed metric name.
         /// </summary>
-        [JsonProperty("MetricDisplayName")]
+        [Newtonsoft.Json.JsonProperty("MetricDisplayName")]
         public string MetricDisplayName{ get; set; }
 
         /// <summary>
         /// Statistical period.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Metric unit.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Whether it is an advanced metric. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("IsAdvanced")]
+        [Newtonsoft.Json.JsonProperty("IsAdvanced")]
         public long? IsAdvanced{ get; set; }
 
         /// <summary>
         /// Whether the advance metric feature is enabled. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public long? IsOpen{ get; set; }
 
         /// <summary>
         /// Product ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
 

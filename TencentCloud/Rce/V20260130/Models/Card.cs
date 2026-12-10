@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Card : AbstractModel
+    public class Card : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Bank identification number.The first six or eight digits of the card number</p><p>Parameter format: Compliant with the ISO 13616-1 standard</p>
         /// </summary>
-        [JsonProperty("CardBin")]
+        [Newtonsoft.Json.JsonProperty("CardBin")]
         public string CardBin{ get; set; }
 
         /// <summary>
         /// <p>The last four digits of the card number</p><p>Parameter format: Compliant with ISO 13616-1 standard</p>
         /// </summary>
-        [JsonProperty("LastFourDigits")]
+        [Newtonsoft.Json.JsonProperty("LastFourDigits")]
         public string LastFourDigits{ get; set; }
 
         /// <summary>
         /// <p>The country where the card issued</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>The bank that issued card</p>
         /// </summary>
-        [JsonProperty("Bank")]
+        [Newtonsoft.Json.JsonProperty("Bank")]
         public string Bank{ get; set; }
 
         /// <summary>
         /// <p>the type of the card</p><p>Enumeration value:</p><ul><li>credit: Credit card</li><li>debit: Debit card</li><li>charge: Charge card</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>The brand of the card</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>The level of the card that the bank defined</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>The full name of the person who hold the card</p>
         /// </summary>
-        [JsonProperty("HolderName")]
+        [Newtonsoft.Json.JsonProperty("HolderName")]
         public string HolderName{ get; set; }
 
         /// <summary>
         /// <p>The expiration date of the card</p><p>Parameter format: YYYY-MM-DD.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

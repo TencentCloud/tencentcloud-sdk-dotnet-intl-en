@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumptionClassification : AbstractModel
+    public class ConsumptionClassification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Consumption scenario (such as reasoning/training/evaluation)</p>
         /// </summary>
-        [JsonProperty("ConsumptionScene")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionScene")]
         public string ConsumptionScene{ get; set; }
 
         /// <summary>
         /// <p>Consumption target (for example, specific model name/plug-in name/platform feature name)</p>
         /// </summary>
-        [JsonProperty("ConsumptionTarget")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionTarget")]
         public string ConsumptionTarget{ get; set; }
 
         /// <summary>
         /// <p>Consumption type. The set of values is defined by the business side (for example, model/plugin/platform)</p>
         /// </summary>
-        [JsonProperty("ConsumptionType")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionType")]
         public string ConsumptionType{ get; set; }
 
         /// <summary>
         /// <p>Package name</p>
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIPv6AddressesRequest : AbstractModel
+    public class DescribeIPv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: `IPv6AddressIds` and `Filters` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("IPv6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressIds")]
         public string[] IPv6AddressIds{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// - tag-value - String - Required: No - (Filter condition) Filter by the tag value.
         /// - tag:tag-key - String - Required: No - (Filter condition) Filter by the tag-key - value pair. Replace tag-key with a specific tag key.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Indicates whether to query the traditional IPv6 address information.
         /// </summary>
-        [JsonProperty("Traditional")]
+        [Newtonsoft.Json.JsonProperty("Traditional")]
         public bool? Traditional{ get; set; }
 
         /// <summary>
         /// Offset. Default: 0. For more information on Offset, see the relevant section in the API [Introduction](https://www.tencentcloud.com/document/api/213/15688).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default: 20. Maximum: 100. For more information on Limit, see the relevant section in the API [Introduction](https://www.tencentcloud.com/document/api/213/15688).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeOnCallUsersInfo : AbstractModel
+    public class NoticeOnCallUsersInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Notification template id</p><p>Parameter format: notice-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("NoticeId")]
+        [Newtonsoft.Json.JsonProperty("NoticeId")]
         public string NoticeId{ get; set; }
 
         /// <summary>
         /// <p>Send group information, corresponding to each configuration in the notification template</p>
         /// </summary>
-        [JsonProperty("SendGroups")]
+        [Newtonsoft.Json.JsonProperty("SendGroups")]
         public NoticeSendGroup[] SendGroups{ get; set; }
 
 

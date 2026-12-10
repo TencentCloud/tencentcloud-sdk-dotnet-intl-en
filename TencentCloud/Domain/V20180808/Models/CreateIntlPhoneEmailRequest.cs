@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntlPhoneEmailRequest : AbstractModel
+    public class CreateIntlPhoneEmailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The type. Valid values: `1` (mobile number), `2` (email address).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// The mobile number or email address.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// The verification code.
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public string VerifyCode{ get; set; }
 
 

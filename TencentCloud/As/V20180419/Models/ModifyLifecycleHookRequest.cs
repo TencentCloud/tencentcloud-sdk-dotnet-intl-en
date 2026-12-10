@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLifecycleHookRequest : AbstractModel
+    public class ModifyLifecycleHookRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle hook ID. you can get the lifecycle hook ID by calling the api [DescribeLifecycleHooks](https://intl.cloud.tencent.com/document/api/377/34452?from_cn_redirect=1) and retrieving the LifecycleHookId from the returned information.
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
         /// Lifecycle hook name. Name only supports chinese, english, digits, underscore (_), hyphen (-), decimal point (.), maximum length cannot exceed 128.
         /// </summary>
-        [JsonProperty("LifecycleHookName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookName")]
         public string LifecycleHookName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.As.V20180419.Models
         /// `INSTANCE_LAUNCHING`: the lifecycle hook is being scaled out.
         /// `INSTANCE_TERMINATING`: the lifecycle hook is being scaled in.
         /// </summary>
-        [JsonProperty("LifecycleTransition")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransition")]
         public string LifecycleTransition{ get; set; }
 
         /// <summary>
@@ -49,37 +47,37 @@ namespace TencentCloud.As.V20180419.Models
         /// Default value means CONTINUE to execute capacity expansion or reduction.
         /// * ABANDON: for scale-out hooks, cvms that time out or fail to execute LifecycleCommand are released directly or removed. for scale-in hooks, scale-in activities continue.
         /// </summary>
-        [JsonProperty("DefaultResult")]
+        [Newtonsoft.Json.JsonProperty("DefaultResult")]
         public string DefaultResult{ get; set; }
 
         /// <summary>
         /// The maximum length of time (in seconds) that can elapse before the lifecycle hook times out. Value range: 30 - 7,200 seconds.
         /// </summary>
-        [JsonProperty("HeartbeatTimeout")]
+        [Newtonsoft.Json.JsonProperty("HeartbeatTimeout")]
         public ulong? HeartbeatTimeout{ get; set; }
 
         /// <summary>
         /// Specifies the additional information sent by auto scaling to the notification target. NotificationMetadata and LifecycleCommand are mutually exclusive. the two cannot be specified simultaneously.
         /// </summary>
-        [JsonProperty("NotificationMetadata")]
+        [Newtonsoft.Json.JsonProperty("NotificationMetadata")]
         public string NotificationMetadata{ get; set; }
 
         /// <summary>
         /// The scenario where the lifecycle hook is applied. `EXTENSION`: The lifecycle hook will be triggered when `AttachInstances`, `DetachInstances` or `RemoveInstances` is called. `NORMAL`: The lifecycle hook is not triggered by the above APIs.
         /// </summary>
-        [JsonProperty("LifecycleTransitionType")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransitionType")]
         public string LifecycleTransitionType{ get; set; }
 
         /// <summary>
         /// Notify the target information. NotificationTarget and LifecycleCommand are mutually exclusive. the two cannot be specified simultaneously.
         /// </summary>
-        [JsonProperty("NotificationTarget")]
+        [Newtonsoft.Json.JsonProperty("NotificationTarget")]
         public NotificationTarget NotificationTarget{ get; set; }
 
         /// <summary>
         /// Remote command execution object. `NotificationMetadata`, `NotificationTarget`, and `LifecycleCommand` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("LifecycleCommand")]
+        [Newtonsoft.Json.JsonProperty("LifecycleCommand")]
         public LifecycleCommand LifecycleCommand{ get; set; }
 
 

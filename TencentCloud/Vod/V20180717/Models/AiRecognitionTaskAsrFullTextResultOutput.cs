@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskAsrFullTextResultOutput : AbstractModel
+    public class AiRecognitionTaskAsrFullTextResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of segments for full speech recognition.
         /// <font color=red>Note</font>: This list only shows the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public AiRecognitionTaskAsrFullTextSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// URL of the speech full text recognition Segment List File. The content of the file is in JSON format, and its data structure is consistent with the fields of SegmentSet. (The file is not retained permanently. It will be deleted after reaching the SegmentSetFileUrlExpireTime time point.)
         /// </summary>
-        [JsonProperty("SegmentSetFileUrl")]
+        [Newtonsoft.Json.JsonProperty("SegmentSetFileUrl")]
         public string SegmentSetFileUrl{ get; set; }
 
         /// <summary>
         /// Expiration time of the full speech recognition segment list file URL, using the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("SegmentSetFileUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SegmentSetFileUrlExpireTime")]
         public string SegmentSetFileUrlExpireTime{ get; set; }
 
         /// <summary>
         /// Generated subtitle list, corresponding to SubtitleFormats in speech full-text recognition task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#AsrFullTextConfigureInfo).
         /// </summary>
-        [JsonProperty("SubtitleSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public AiRecognitionTaskAsrFullTextResultOutputSubtitleItem[] SubtitleSet{ get; set; }
 
         /// <summary>
         /// Generated subtitle file Url, corresponding to SubtitleFormat in speech full-text recognition task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#AsrFullTextConfigureInfo).
         /// </summary>
-        [JsonProperty("SubtitleUrl")]
+        [Newtonsoft.Json.JsonProperty("SubtitleUrl")]
         public string SubtitleUrl{ get; set; }
 
 

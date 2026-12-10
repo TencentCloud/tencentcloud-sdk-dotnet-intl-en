@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerContent : AbstractModel
+    public class ConsumerContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to deliver TAG information.<br>When EnableTag is true, it means to deliver TAG metadata.</p>
         /// </summary>
-        [JsonProperty("EnableTag")]
+        [Newtonsoft.Json.JsonProperty("EnableTag")]
         public bool? EnableTag{ get; set; }
 
         /// <summary>
         /// <p>List of metadata to be shipped, currently only support: __SOURCE__, __FILENAME__, __TIMESTAMP__, __HOSTNAME__, and __PKGID__</p>
         /// </summary>
-        [JsonProperty("MetaFields")]
+        [Newtonsoft.Json.JsonProperty("MetaFields")]
         public string[] MetaFields{ get; set; }
 
         /// <summary>
         /// <p>When EnableTag is true, the TagJsonNotTiled field must be filled.<br>TagJsonNotTiled indicates whether tag information is json tiled.</p><p>When TagJsonNotTiled is true, it is not tiled. Example:<br>tag information: <code>{"__tag__":{"fieldA":200,"fieldB":"text"}}</code><br>Not Tiled: <code>{"__tag__":{"fieldA":200,"fieldB":"text"}}</code></p><p>When TagJsonNotTiled is false, tiling is applied. Example:<br>tag information: <code>{"__tag__":{"fieldA":200,"fieldB":"text"}}</code><br>Tiled: <code>{"__tag__.fieldA":200,"__tag__.fieldB":"text"}</code></p>
         /// </summary>
-        [JsonProperty("TagJsonNotTiled")]
+        [Newtonsoft.Json.JsonProperty("TagJsonNotTiled")]
         public bool? TagJsonNotTiled{ get; set; }
 
         /// <summary>
         /// <p>Delivery timestamp precision, options [1: second; 2: millisecond], 1 is selected by default.</p>
         /// </summary>
-        [JsonProperty("TimestampAccuracy")]
+        [Newtonsoft.Json.JsonProperty("TimestampAccuracy")]
         public long? TimestampAccuracy{ get; set; }
 
         /// <summary>
         /// <p>Deliver in Json format.</p><p>Enumeration value:</p><ul><li>0: Escape. Example:<br>Original log: <code>{&quot;a&quot;:&quot;aa&quot;, &quot;b&quot;:{&quot;b1&quot;:&quot;b1b1&quot;, &quot;c1&quot;:&quot;c1c1&quot;}}</code><br>Deliver to Ckafka: <code>{&quot;a&quot;:&quot;aa&quot;,&quot;b&quot;:&quot;{\&quot;b1\&quot;:\&quot;b1b1\&quot;, \&quot;c1\&quot;:\&quot;c1c1\&quot;}&quot;}</code></li><li>1: Consistent with original log, non-escaping. Example:<br>Original log: <code>{&quot;a&quot;:&quot;aa&quot;, &quot;b&quot;:{&quot;b1&quot;:&quot;b1b1&quot;, &quot;c1&quot;:&quot;c1c1&quot;}}</code><br>Deliver to Ckafka: <code>{&quot;a&quot;:&quot;aa&quot;, &quot;b&quot;:{&quot;b1&quot;:&quot;b1b1&quot;, &quot;c1&quot;:&quot;c1c1&quot;}}</code></li></ul>
         /// </summary>
-        [JsonProperty("JsonType")]
+        [Newtonsoft.Json.JsonProperty("JsonType")]
         public long? JsonType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeAnalysisResult : AbstractModel
+    public class KnowledgeAnalysisResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Processing task type</p><p>Enumeration values:</p><ul><li>AiAnalysis.DescriptionTask: intelligent summary task</li><li>AiAnalysis.VideoComprehensionTask: video understanding task</li><li>SmartSubtitle.AsrFullTextTask: intelligent speech full-text recognition task</li></ul>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>Task output file collection</p>
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public MPSOutputFileInfo File{ get; set; }
 
 

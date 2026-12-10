@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterAdvancedSettings : AbstractModel
+    public class ClusterAdvancedSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether IPVS is enabled
         /// </summary>
-        [JsonProperty("IPVS")]
+        [Newtonsoft.Json.JsonProperty("IPVS")]
         public bool? IPVS{ get; set; }
 
         /// <summary>
         /// Whether auto-scaling is enabled for nodes in the cluster (Enabling this function is not supported when you create a cluster)
         /// </summary>
-        [JsonProperty("AsEnabled")]
+        [Newtonsoft.Json.JsonProperty("AsEnabled")]
         public bool? AsEnabled{ get; set; }
 
         /// <summary>
         /// Type of runtime component used by the cluster. The types include "docker" and "containerd". Default value: docker
         /// </summary>
-        [JsonProperty("ContainerRuntime")]
+        [Newtonsoft.Json.JsonProperty("ContainerRuntime")]
         public string ContainerRuntime{ get; set; }
 
         /// <summary>
         /// NodeName type for a node in a cluster (This includes the two forms of **hostname** and **lan-ip**, with the default as **lan-ip**. If **hostname** is used, you need to set the HostName parameter when creating a node, and the InstanceName needs to be the same as the HostName.)
         /// </summary>
-        [JsonProperty("NodeNameType")]
+        [Newtonsoft.Json.JsonProperty("NodeNameType")]
         public string NodeNameType{ get; set; }
 
         /// <summary>
         /// Cluster custom parameter
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public ClusterExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// Cluster network type, which can be GR (Global Router) or VPC-CNI. The default value is GR.
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// Whether a cluster in VPC-CNI mode uses dynamic IP addresses. The default value is FALSE, which indicates that static IP addresses are used.
         /// </summary>
-        [JsonProperty("IsNonStaticIpMode")]
+        [Newtonsoft.Json.JsonProperty("IsNonStaticIpMode")]
         public bool? IsNonStaticIpMode{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable cluster deletion protection.
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
@@ -81,67 +79,67 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 1. The cluster version must be v1.14 or later.
         /// 2. The system image must be Tencent Linux 2.4.
         /// </summary>
-        [JsonProperty("KubeProxyMode")]
+        [Newtonsoft.Json.JsonProperty("KubeProxyMode")]
         public string KubeProxyMode{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable auditing
         /// </summary>
-        [JsonProperty("AuditEnabled")]
+        [Newtonsoft.Json.JsonProperty("AuditEnabled")]
         public bool? AuditEnabled{ get; set; }
 
         /// <summary>
         /// Specifies the ID of logset to which the audit logs are uploaded.
         /// </summary>
-        [JsonProperty("AuditLogsetId")]
+        [Newtonsoft.Json.JsonProperty("AuditLogsetId")]
         public string AuditLogsetId{ get; set; }
 
         /// <summary>
         /// Specifies the ID of topic to which the audit logs are uploaded.
         /// </summary>
-        [JsonProperty("AuditLogTopicId")]
+        [Newtonsoft.Json.JsonProperty("AuditLogTopicId")]
         public string AuditLogTopicId{ get; set; }
 
         /// <summary>
         /// Specifies the ENI type. Values: `tke-route-eni` (multi-IP shared ENI); `tke-direct-eni` (independent ENI). It defaults to `tke-route-eni`.
         /// </summary>
-        [JsonProperty("VpcCniType")]
+        [Newtonsoft.Json.JsonProperty("VpcCniType")]
         public string VpcCniType{ get; set; }
 
         /// <summary>
         /// Runtime version
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable the custom mode for the node’s pod CIDR range
         /// </summary>
-        [JsonProperty("EnableCustomizedPodCIDR")]
+        [Newtonsoft.Json.JsonProperty("EnableCustomizedPodCIDR")]
         public bool? EnableCustomizedPodCIDR{ get; set; }
 
         /// <summary>
         /// The basic number of Pods in custom mode
         /// </summary>
-        [JsonProperty("BasePodNumber")]
+        [Newtonsoft.Json.JsonProperty("BasePodNumber")]
         public long? BasePodNumber{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable Cilium. If it’s left empty, Cilium is not enabled. If `clusterIP` is passed in, it means to enable Cilium to support the clusterIP service type.
         /// </summary>
-        [JsonProperty("CiliumMode")]
+        [Newtonsoft.Json.JsonProperty("CiliumMode")]
         public string CiliumMode{ get; set; }
 
         /// <summary>
         /// Whether it is a dual-stack cluster in VPC-CNI mode. Default value: `false`, which indicates it is not a dual-stack cluster.
         /// </summary>
-        [JsonProperty("IsDualStack")]
+        [Newtonsoft.Json.JsonProperty("IsDualStack")]
         public bool? IsDualStack{ get; set; }
 
         /// <summary>
         /// Whether to enable qGPU Sharing
         /// </summary>
-        [JsonProperty("QGPUShareEnable")]
+        [Newtonsoft.Json.JsonProperty("QGPUShareEnable")]
         public bool? QGPUShareEnable{ get; set; }
 
 

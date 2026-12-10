@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSDefendStatusResponse : AbstractModel
+    public class DescribeDDoSDefendStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protection status. 0: disabled, 1: enabled
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public ulong? DefendStatus{ get; set; }
 
         /// <summary>
         /// Expiration time of temporary protection disablement. This field is empty if the protection is in enabled status;
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UndefendExpire")]
+        [Newtonsoft.Json.JsonProperty("UndefendExpire")]
         public string UndefendExpire{ get; set; }
 
         /// <summary>
         /// Console feature display field. 1: displays console features, 0: hides console features
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowFlag")]
+        [Newtonsoft.Json.JsonProperty("ShowFlag")]
         public ulong? ShowFlag{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

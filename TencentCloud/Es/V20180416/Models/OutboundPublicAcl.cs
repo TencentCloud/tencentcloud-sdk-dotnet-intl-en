@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutboundPublicAcl : AbstractModel
+    public class OutboundPublicAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node types with permission for node outbound access
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Allowlist for outbound access from nodes
         /// </summary>
-        [JsonProperty("WhiteHostList")]
+        [Newtonsoft.Json.JsonProperty("WhiteHostList")]
         public string[] WhiteHostList{ get; set; }
 
 

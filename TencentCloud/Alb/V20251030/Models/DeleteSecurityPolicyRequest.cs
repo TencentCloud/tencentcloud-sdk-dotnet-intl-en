@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityPolicyRequest : AbstractModel
+    public class DeleteSecurityPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security policy ID list. ID format: tls- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("SecurityPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyIds")]
         public string[] SecurityPolicyIds{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: Execute only the preflight request without actually deleting a resource. The preflight request will verify the parameter format, permission, and whether the security policy is referenced, helping you identify potential issues before proceeding with any operations.
         /// - **false** (default): Execute a normal request. After the precheck is passed, delete the security policy directly.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

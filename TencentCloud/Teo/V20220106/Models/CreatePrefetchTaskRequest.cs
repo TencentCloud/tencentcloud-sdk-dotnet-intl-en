@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrefetchTaskRequest : AbstractModel
+    public class CreatePrefetchTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// List of resources to be pre-warmed, for example:
         /// http://www.example.com/example.txt
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public string[] Targets{ get; set; }
 
         /// <summary>
         /// Specifies whether to encode the URL
         /// Note that if it’s enabled, the purging is based on the converted URLs.
         /// </summary>
-        [JsonProperty("EncodeUrl")]
+        [Newtonsoft.Json.JsonProperty("EncodeUrl")]
         public bool? EncodeUrl{ get; set; }
 
         /// <summary>
         /// HTTP header information
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public Header[] Headers{ get; set; }
 
 

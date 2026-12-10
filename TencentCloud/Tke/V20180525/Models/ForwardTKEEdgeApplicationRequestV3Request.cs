@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardTKEEdgeApplicationRequestV3Request : AbstractModel
+    public class ForwardTKEEdgeApplicationRequestV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access to request the cluster add-on
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Path to request the cluster add-on
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Data format allowed to receive the requested cluster add-on
         /// </summary>
-        [JsonProperty("Accept")]
+        [Newtonsoft.Json.JsonProperty("Accept")]
         public string Accept{ get; set; }
 
         /// <summary>
         /// Data format for requesting the cluster add-on
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// Data sent to request the cluster add-on
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// Cluster name (for example, `cls-1234abcd`)
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Whether to encode the request content
         /// </summary>
-        [JsonProperty("EncodedBody")]
+        [Newtonsoft.Json.JsonProperty("EncodedBody")]
         public string EncodedBody{ get; set; }
 
 

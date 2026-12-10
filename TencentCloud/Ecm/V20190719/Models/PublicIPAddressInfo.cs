@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicIPAddressInfo : AbstractModel
+    public class PublicIPAddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing mode.
         /// </summary>
-        [JsonProperty("ChargeMode")]
+        [Newtonsoft.Json.JsonProperty("ChargeMode")]
         public string ChargeMode{ get; set; }
 
         /// <summary>
         /// Public IP of the instance.
         /// </summary>
-        [JsonProperty("PublicIPAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIPAddress")]
         public string PublicIPAddress{ get; set; }
 
         /// <summary>
         /// Public IP ISP of the instance.
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public ISP ISP{ get; set; }
 
         /// <summary>
         /// Outbound bandwidth cap of the instance in Mbps.
         /// </summary>
-        [JsonProperty("MaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthOut")]
         public long? MaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Inbound bandwidth cap of the instance in Mbps.
         /// </summary>
-        [JsonProperty("MaxBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthIn")]
         public long? MaxBandwidthIn{ get; set; }
 
 

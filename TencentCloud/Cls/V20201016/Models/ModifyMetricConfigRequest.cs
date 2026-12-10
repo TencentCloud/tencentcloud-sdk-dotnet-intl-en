@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMetricConfigRequest : AbstractModel
+    public class ModifyMetricConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - Get the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1). Note: BizType 0: log topic (default value), 1: metric topic.
         /// - Obtain the log topic Id through [Create Log Topic](https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1). Note that BizType 0: log topic (default value), 1: metric topic.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Metric collection configuration ID.
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
@@ -43,43 +41,43 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Self-built k8s
         /// - 1:TKE
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// Machine group ID.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// Operation status. Valid values: 0: applied; 1: paused.
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public ulong? Operate{ get; set; }
 
         /// <summary>
         /// Collection object. This parameter is valid only when Flag is 0.
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public MetricSpec Spec{ get; set; }
 
         /// <summary>
         /// Label processing. This parameter is valid only when Flag is 0.
         /// </summary>
-        [JsonProperty("MetricRelabels")]
+        [Newtonsoft.Json.JsonProperty("MetricRelabels")]
         public Relabeling[] MetricRelabels{ get; set; }
 
         /// <summary>
         /// Custom metadata. This parameter is valid only when Flag is 0.
         /// </summary>
-        [JsonProperty("MetricLabel")]
+        [Newtonsoft.Json.JsonProperty("MetricLabel")]
         public MetricConfigLabel MetricLabel{ get; set; }
 
         /// <summary>
         /// Communication protocol. Valid values: HTTP and HTTPS. This parameter is valid only when Flag is 0.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
@@ -87,14 +85,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Check format: `^(((\d+)y)?((\d+)w)?((\d+)d)?((\d+)h)?((\d+)m)?((\d+)s)?((\d+)ms)?|0)$`
         /// -Default: 60s
         /// </summary>
-        [JsonProperty("ScrapeInterval")]
+        [Newtonsoft.Json.JsonProperty("ScrapeInterval")]
         public string ScrapeInterval{ get; set; }
 
         /// <summary>
         /// Collection timeout. This parameter is valid only when Flag=0.
         /// -Check format: `^(((\d+)y)?((\d+)w)?((\d+)d)?((\d+)h)?((\d+)m)?((\d+)s)?((\d+)ms)?|0)$`
         /// </summary>
-        [JsonProperty("ScrapeTimeout")]
+        [Newtonsoft.Json.JsonProperty("ScrapeTimeout")]
         public string ScrapeTimeout{ get; set; }
 
         /// <summary>
@@ -102,13 +100,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -`false`: Rename conflicting tags in configuration data
         /// -`true`: Ignore server-side tag conflicts
         /// </summary>
-        [JsonProperty("HonorLabels")]
+        [Newtonsoft.Json.JsonProperty("HonorLabels")]
         public bool? HonorLabels{ get; set; }
 
         /// <summary>
         /// Collection configuration, which is a string in YAML format. It is required when Flag is 1.
         /// </summary>
-        [JsonProperty("YamlSpec")]
+        [Newtonsoft.Json.JsonProperty("YamlSpec")]
         public MetricYamlSpec YamlSpec{ get; set; }
 
 

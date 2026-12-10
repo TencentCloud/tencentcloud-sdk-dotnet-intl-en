@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WSParams : AbstractModel
+    public class WSParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Idle timeout in seconds. Default value: 15s. Configurable range: 1-1800s.
         /// </summary>
-        [JsonProperty("IdleTimeOut")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeOut")]
         public ulong? IdleTimeOut{ get; set; }
 
 

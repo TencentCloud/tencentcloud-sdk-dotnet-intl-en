@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{CD6C0EA8-5241-363A-BC4F-E9BB21A8E370}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1436</VersionPrefix>
+    <VersionPrefix>3.0.1444</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -846,8 +846,6 @@
     <Compile Include="V20210820\Models\DescribeDependTaskListsResponse.cs" />
     <Compile Include="V20210820\Models\DescribeDimensionScoreRequest.cs" />
     <Compile Include="V20210820\Models\DescribeDimensionScoreResponse.cs" />
-    <Compile Include="V20210820\Models\DescribeDrInstancePageRequest.cs" />
-    <Compile Include="V20210820\Models\DescribeDrInstancePageResponse.cs" />
     <Compile Include="V20210820\Models\DescribeDsFolderTreeRequest.cs" />
     <Compile Include="V20210820\Models\DescribeDsFolderTreeResponse.cs" />
     <Compile Include="V20210820\Models\DescribeDsParentFolderTreeRequest.cs" />
@@ -1005,8 +1003,6 @@
     <Compile Include="V20210820\Models\DescribeTableScoreTrendResponse.cs" />
     <Compile Include="V20210820\Models\DescribeTaskAlarmRegulationsRequest.cs" />
     <Compile Include="V20210820\Models\DescribeTaskAlarmRegulationsResponse.cs" />
-    <Compile Include="V20210820\Models\DescribeTaskByCycleReportRequest.cs" />
-    <Compile Include="V20210820\Models\DescribeTaskByCycleReportResponse.cs" />
     <Compile Include="V20210820\Models\DescribeTaskByCycleRequest.cs" />
     <Compile Include="V20210820\Models\DescribeTaskByCycleResponse.cs" />
     <Compile Include="V20210820\Models\DescribeTaskByStatusReportRequest.cs" />
@@ -1046,8 +1042,6 @@
     <Compile Include="V20210820\Models\DlcMergeManifestsInfo.cs" />
     <Compile Include="V20210820\Models\DlcRemoveOrphanFilesInfo.cs" />
     <Compile Include="V20210820\Models\DlcRewriteDataInfo.cs" />
-    <Compile Include="V20210820\Models\DrInstanceOpsDto.cs" />
-    <Compile Include="V20210820\Models\DrInstanceOpsDtoPage.cs" />
     <Compile Include="V20210820\Models\DryRunDIOfflineTaskRequest.cs" />
     <Compile Include="V20210820\Models\DryRunDIOfflineTaskResponse.cs" />
     <Compile Include="V20210820\Models\EngineTaskInfo.cs" />
@@ -1132,6 +1126,7 @@
     <Compile Include="V20210820\Models\LockIntegrationTaskResponse.cs" />
     <Compile Include="V20210820\Models\LogContent.cs" />
     <Compile Include="V20210820\Models\LogContentInfo.cs" />
+    <Compile Include="V20210820\Models\LogDiagnosisRules.cs" />
     <Compile Include="V20210820\Models\MakePlanInstanceOpsDtoCollection.cs" />
     <Compile Include="V20210820\Models\MakePlanOpsDto.cs" />
     <Compile Include="V20210820\Models\MakePlanOpsDtoCollection.cs" />

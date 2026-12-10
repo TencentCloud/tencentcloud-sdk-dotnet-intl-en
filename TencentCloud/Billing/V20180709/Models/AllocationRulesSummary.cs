@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationRulesSummary : AbstractModel
+    public class AllocationRulesSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Add new sharing rule name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 2 - proportional allocation.
         /// 3 - allocation by proportion.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Sharing rule expression.
         /// </summary>
-        [JsonProperty("RuleDetail")]
+        [Newtonsoft.Json.JsonProperty("RuleDetail")]
         public AllocationRuleExpression RuleDetail{ get; set; }
 
         /// <summary>
         /// Sharing proportion expression, allocation by proportion not passed.
         /// </summary>
-        [JsonProperty("RatioDetail")]
+        [Newtonsoft.Json.JsonProperty("RatioDetail")]
         public AllocationRationExpression[] RatioDetail{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveSnapshotTemplateRequest : AbstractModel
+    public class ModifyLiveSnapshotTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// The COS application ID.
         /// **Please note that this parameter is required now**.
         /// </summary>
-        [JsonProperty("CosAppId")]
+        [Newtonsoft.Json.JsonProperty("CosAppId")]
         public long? CosAppId{ get; set; }
 
         /// <summary>
@@ -42,47 +40,47 @@ namespace TencentCloud.Live.V20180801.Models
         /// Note: Do not include the `-[appid]` part in the value of `CosBucket`.
         /// **Please note that this parameter is required now**.
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// The COS region.
         /// **Please note that this parameter is required now**.
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// Template name.
         /// Maximum length: 255 bytes.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Description.
         /// Maximum length: 1,024 bytes.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Screencapturing interval in seconds. Default value: 10s.
         /// Value range: 5-300s.
         /// </summary>
-        [JsonProperty("SnapshotInterval")]
+        [Newtonsoft.Json.JsonProperty("SnapshotInterval")]
         public long? SnapshotInterval{ get; set; }
 
         /// <summary>
         /// Screenshot width. Default value: 0 (original width).
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Screenshot height. Default value: 0 (original height).
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
@@ -90,19 +88,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: do not enable.
         /// 1: enable.
         /// </summary>
-        [JsonProperty("PornFlag")]
+        [Newtonsoft.Json.JsonProperty("PornFlag")]
         public long? PornFlag{ get; set; }
 
         /// <summary>
         /// COS bucket folder prefix.
         /// </summary>
-        [JsonProperty("CosPrefix")]
+        [Newtonsoft.Json.JsonProperty("CosPrefix")]
         public string CosPrefix{ get; set; }
 
         /// <summary>
         /// COS filename.
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
 

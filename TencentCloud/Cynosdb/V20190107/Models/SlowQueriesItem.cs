@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowQueriesItem : AbstractModel
+    public class SlowQueriesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution timestamp
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Execution duration in seconds.
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// sql statement
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// Client host
         /// </summary>
-        [JsonProperty("UserHost")]
+        [Newtonsoft.Json.JsonProperty("UserHost")]
         public string UserHost{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Lock duration in seconds.
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
         /// Number of scanned rows.
         /// </summary>
-        [JsonProperty("RowsExamined")]
+        [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public long? RowsExamined{ get; set; }
 
         /// <summary>
         /// Rows returned
         /// </summary>
-        [JsonProperty("RowsSent")]
+        [Newtonsoft.Json.JsonProperty("RowsSent")]
         public long? RowsSent{ get; set; }
 
         /// <summary>
         /// sql template
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// md5 of the sql statement
         /// </summary>
-        [JsonProperty("SqlMd5")]
+        [Newtonsoft.Json.JsonProperty("SqlMd5")]
         public string SqlMd5{ get; set; }
 
         /// <summary>
         /// Remote reading count
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("SyncReadCountRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncReadCountRemote")]
         public long? SyncReadCountRemote{ get; set; }
 
         /// <summary>
         /// Number of remote read bytes
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("SyncReadBytesRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncReadBytesRemote")]
         public long? SyncReadBytesRemote{ get; set; }
 
         /// <summary>
         /// Time spent on remote reads (µs)
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("SyncReadTimeRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncReadTimeRemote")]
         public long? SyncReadTimeRemote{ get; set; }
 
         /// <summary>
         /// Remote write count
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("SyncWriteCountRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncWriteCountRemote")]
         public long? SyncWriteCountRemote{ get; set; }
 
         /// <summary>
         /// Number of remote written bytes.
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("SyncWriteBytesRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncWriteBytesRemote")]
         public long? SyncWriteBytesRemote{ get; set; }
 
         /// <summary>
         /// Time spent on remote writing (µs).
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("SyncWriteTimeRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncWriteTimeRemote")]
         public long? SyncWriteTimeRemote{ get; set; }
 
         /// <summary>
         /// Transaction submission delay (µs)
         /// Database kernel version above 3.1.12
         /// </summary>
-        [JsonProperty("TrxCommitDelay")]
+        [Newtonsoft.Json.JsonProperty("TrxCommitDelay")]
         public long? TrxCommitDelay{ get; set; }
 
 

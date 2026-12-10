@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicaGroup : AbstractModel
+    public class ReplicaGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Node group name, which is empty for the master node
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Node AZ ID, such as ap-guangzhou-1
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Node group type. master: primary node; replica: replica node.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// List of nodes in the node group
         /// </summary>
-        [JsonProperty("RedisNodes")]
+        [Newtonsoft.Json.JsonProperty("RedisNodes")]
         public RedisNode[] RedisNodes{ get; set; }
 
 

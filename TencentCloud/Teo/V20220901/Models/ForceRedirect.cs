@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceRedirect : AbstractModel
+    public class ForceRedirect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>301: 301 redirect;</li>
         /// <li>302: 302 redirection.</li>
         /// </summary>
-        [JsonProperty("RedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectStatusCode")]
         public long? RedirectStatusCode{ get; set; }
 
 

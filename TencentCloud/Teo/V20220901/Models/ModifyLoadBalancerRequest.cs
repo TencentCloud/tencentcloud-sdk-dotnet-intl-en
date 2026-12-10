@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerRequest : AbstractModel
+    public class ModifyLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// CLB instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// LoadBalancer name, which can contain 1 to 200 characters, including a-z, A-Z, 0-9, underscores (_), and hyphens (-). The original configuration applies if this field is not specified.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// List of origin server groups and their corresponding disaster recovery scheduling priorities. For details, refer to Sample Scenario in [Quickly Create Load Balancers](https://www.tencentcloud.com/document/product/1552/104223?from_cn_redirect=1). The original configuration applies if this field is not specified.
         /// </summary>
-        [JsonProperty("OriginGroups")]
+        [Newtonsoft.Json.JsonProperty("OriginGroups")]
         public OriginGroupInLoadBalancer[] OriginGroups{ get; set; }
 
         /// <summary>
         /// Health check policy. For details, refer to [Health Check Policies](https://www.tencentcloud.com/document/product/1552/104228?from_cn_redirect=1). The original configuration applies if this field is not specified.
         /// </summary>
-        [JsonProperty("HealthChecker")]
+        [Newtonsoft.Json.JsonProperty("HealthChecker")]
         public HealthChecker HealthChecker{ get; set; }
 
         /// <summary>
         /// Traffic scheduling policy among origin server groups. Valid values:
         /// <li>Priority: Perform failover according to priority.</li> The original configuration applies if this field is not specified.
         /// </summary>
-        [JsonProperty("SteeringPolicy")]
+        [Newtonsoft.Json.JsonProperty("SteeringPolicy")]
         public string SteeringPolicy{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>OtherOriginGroup: After a single request fails, retry with another origin server within the next lower priority origin server group.</li>
         /// <li>OtherRecordInOriginGroup: After a single request fails, retry with another origin server within the same origin server group.</li> The original configuration applies if not specified.
         /// </summary>
-        [JsonProperty("FailoverPolicy")]
+        [Newtonsoft.Json.JsonProperty("FailoverPolicy")]
         public string FailoverPolicy{ get; set; }
 
 

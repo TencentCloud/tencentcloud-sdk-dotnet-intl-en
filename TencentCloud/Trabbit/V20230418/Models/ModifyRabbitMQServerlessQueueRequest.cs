@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQServerlessQueueRequest : AbstractModel
+    public class ModifyRabbitMQServerlessQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost parameter.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Newly modified remark.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// MessageTTL parameter in milliseconds, dedicated to classic event type	
         /// </summary>
-        [JsonProperty("MessageTTL")]
+        [Newtonsoft.Json.JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
         /// DeadLetterExchange parameter. It specifies that expired or rejected messages can be delivered to the specified dead letter exchange.
         /// </summary>
-        [JsonProperty("DeadLetterExchange")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
         /// DeadLetterRoutingKey parameter. The value can only contain letters, digits, periods (.), hyphens (-), at signs (@), and underscores (_).
         /// </summary>
-        [JsonProperty("DeadLetterRoutingKey")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
 

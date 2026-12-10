@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefundResourcePackageRequest : AbstractModel
+    public class RefundResourcePackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the resource package
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
 

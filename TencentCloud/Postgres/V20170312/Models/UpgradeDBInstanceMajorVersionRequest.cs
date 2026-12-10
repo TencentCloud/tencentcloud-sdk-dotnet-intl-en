@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDBInstanceMajorVersionRequest : AbstractModel
+    public class UpgradeDBInstanceMajorVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the target kernel version number, where upgradeable target kernel version numbers can be obtained through API [DescribeDBVersions](https://www.tencentcloud.com/document/product/409/89018?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TargetDBKernelVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetDBKernelVersion")]
         public string TargetDBKernelVersion{ get; set; }
 
         /// <summary>
         /// Whether it is verification mode: if UpgradeCheck is True, it means only kernel version compatibility check will be conducted, without actual upgrade operations, and there will be no affect on the original instance. The check results can be viewed through the upgrade logs.
         /// </summary>
-        [JsonProperty("UpgradeCheck")]
+        [Newtonsoft.Json.JsonProperty("UpgradeCheck")]
         public bool? UpgradeCheck{ get; set; }
 
         /// <summary>
         /// Pre-upgrade backup option: True means a full backup is required before upgrade, and False means a full backup is not required before upgrade. If there is an existing backup set that can restore the instance to its pre-upgrade state, False can be selected; otherwise, True should be specified. This parameter is invalid when UpgradeCheck is True.
         /// </summary>
-        [JsonProperty("BackupBeforeUpgrade")]
+        [Newtonsoft.Json.JsonProperty("BackupBeforeUpgrade")]
         public bool? BackupBeforeUpgrade{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 3: Collect statistics after instance recovery write.
         /// This parameter is invalid when UpgradeCheck is True.
         /// </summary>
-        [JsonProperty("StatisticsRefreshOption")]
+        [Newtonsoft.Json.JsonProperty("StatisticsRefreshOption")]
         public long? StatisticsRefreshOption{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 2: Upgrade plugins after recovery write.
         /// This parameter is invalid when UpgradeCheck is True.
         /// </summary>
-        [JsonProperty("ExtensionUpgradeOption")]
+        [Newtonsoft.Json.JsonProperty("ExtensionUpgradeOption")]
         public long? ExtensionUpgradeOption{ get; set; }
 
         /// <summary>
@@ -75,21 +73,21 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 2: Execute during the instance operation and maintenance time window.
         /// This parameter is invalid when UpgradeCheck is True.
         /// </summary>
-        [JsonProperty("UpgradeTimeOption")]
+        [Newtonsoft.Json.JsonProperty("UpgradeTimeOption")]
         public long? UpgradeTimeOption{ get; set; }
 
         /// <summary>
         /// Upgrade window start time, and the time format is HH:MM:SS, for example: 01:00:00. This parameter is valid when UpgradeTimeOption is set to `1`.
         /// This parameter is invalid when UpgradeCheck is True.
         /// </summary>
-        [JsonProperty("UpgradeTimeBegin")]
+        [Newtonsoft.Json.JsonProperty("UpgradeTimeBegin")]
         public string UpgradeTimeBegin{ get; set; }
 
         /// <summary>
         /// Upgrade window end time, and the time format is HH:MM:SS, for example: 2:00:00 AM. This parameter is valid when UpgradeTimeOption is set to `1`.
         /// This parameter is invalid when UpgradeCheck is True.
         /// </summary>
-        [JsonProperty("UpgradeTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("UpgradeTimeEnd")]
         public string UpgradeTimeEnd{ get; set; }
 
 

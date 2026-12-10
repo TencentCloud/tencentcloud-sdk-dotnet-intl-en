@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskHeadTailOutput : AbstractModel
+    public class AiAnalysisTaskHeadTailOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Opening pts.
         /// </summary>
-        [JsonProperty("HeadTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("HeadTimeOffset")]
         public float? HeadTimeOffset{ get; set; }
 
         /// <summary>
         /// Outro pts.
         /// </summary>
-        [JsonProperty("TailTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TailTimeOffset")]
         public float? TailTimeOffset{ get; set; }
 
 

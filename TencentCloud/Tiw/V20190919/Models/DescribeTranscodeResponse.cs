@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeResponse : AbstractModel
+    public class DescribeTranscodeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of document pages
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public long? Pages{ get; set; }
 
         /// <summary>
         /// Transcoding progress. Value range: 0 to 100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// Document resolution
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// Static transcoding: URL prefix of the image transcoded for each document page. For example, if the URL prefix is `http://example.com/g0jb42ps49vtebjshilb/`, the image URL of the first page is
         /// `http://example.com/g0jb42ps49vtebjshilb/1.jpg`, and so on.
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - PROCESSING: transcoding is in progress
         /// - FINISHED: transcoded
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Unique ID of the transcoding task
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Document name
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
@@ -78,60 +76,60 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If the document transcoding request carries the ThumbnailResolution parameter and the transcoding type is dynamic transcoding, this parameter is not null. In other cases, this parameter is null.
         /// </summary>
-        [JsonProperty("ThumbnailUrl")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailUrl")]
         public string ThumbnailUrl{ get; set; }
 
         /// <summary>
         /// Resolution of the thumbnail generated for dynamic transcoding
         /// </summary>
-        [JsonProperty("ThumbnailResolution")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailResolution")]
         public string ThumbnailResolution{ get; set; }
 
         /// <summary>
         /// URL for downloading the transcoded and compressed file. If `CompressFileType` carried in the document transcoding request is null or is not a supported compression format, this parameter is null.
         /// </summary>
-        [JsonProperty("CompressFileUrl")]
+        [Newtonsoft.Json.JsonProperty("CompressFileUrl")]
         public string CompressFileUrl{ get; set; }
 
         /// <summary>
         /// Download URL (for trial) of the resource list.
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceListUrl")]
+        [Newtonsoft.Json.JsonProperty("ResourceListUrl")]
         public string ResourceListUrl{ get; set; }
 
         /// <summary>
         /// Document generation mode (for trial).
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public string Ext{ get; set; }
 
         /// <summary>
         /// Document transcoding task creation time, unit: seconds.
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Document transcoding task assignment time, unit: seconds.
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AssignTime")]
+        [Newtonsoft.Json.JsonProperty("AssignTime")]
         public ulong? AssignTime{ get; set; }
 
         /// <summary>
         /// Document transcoding task finished time, unit: seconds.
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public ulong? FinishedTime{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineEffectHostListRequest : AbstractModel
+    public class DescribeBaselineEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination parameters (The maximum number is 100.)
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Baseline ID
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public ulong? BaselineId{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>AliasName - String - host alias</li>
         /// <li>Status- Uint: 1 - passed; 0 - failed; 5 - under detection</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// Host UUID array
         /// </summary>
-        [JsonProperty("UuidList")]
+        [Newtonsoft.Json.JsonProperty("UuidList")]
         public string[] UuidList{ get; set; }
 
 

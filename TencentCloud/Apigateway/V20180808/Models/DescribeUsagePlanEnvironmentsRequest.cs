@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsagePlanEnvironmentsRequest : AbstractModel
+    public class DescribeUsagePlanEnvironmentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the usage plan to be queried.
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// Binding type. Valid values: API, SERVICE. Default value: SERVICE.
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
         /// Number of results to be returned. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

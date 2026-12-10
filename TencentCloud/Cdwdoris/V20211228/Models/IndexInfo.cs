@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexInfo : AbstractModel
+    public class IndexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Index name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdxName")]
+        [Newtonsoft.Json.JsonProperty("IdxName")]
         public string IdxName{ get; set; }
 
         /// <summary>
         /// Column name for creating the index
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
@@ -45,21 +43,21 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdxType")]
+        [Newtonsoft.Json.JsonProperty("IdxType")]
         public string IdxType{ get; set; }
 
         /// <summary>
         /// Index attributes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdxProperties")]
+        [Newtonsoft.Json.JsonProperty("IdxProperties")]
         public Property[] IdxProperties{ get; set; }
 
         /// <summary>
         /// Index description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdxComment")]
+        [Newtonsoft.Json.JsonProperty("IdxComment")]
         public string IdxComment{ get; set; }
 
 

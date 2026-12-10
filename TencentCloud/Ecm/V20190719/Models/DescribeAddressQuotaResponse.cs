@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressQuotaResponse : AbstractModel
+    public class DescribeAddressQuotaResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota information of EIPs in the account.
         /// </summary>
-        [JsonProperty("QuotaSet")]
+        [Newtonsoft.Json.JsonProperty("QuotaSet")]
         public EipQuota[] QuotaSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

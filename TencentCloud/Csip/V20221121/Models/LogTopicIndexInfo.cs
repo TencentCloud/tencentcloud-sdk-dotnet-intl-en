@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogTopicIndexInfo : AbstractModel
+    public class LogTopicIndexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Topic</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>Rule</p>
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public LogIndexRuleInfo Rule{ get; set; }
 
         /// <summary>
         /// <p>Modification time.</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>Whether it contains</p>
         /// </summary>
-        [JsonProperty("IncludeInternalFields")]
+        [Newtonsoft.Json.JsonProperty("IncludeInternalFields")]
         public bool? IncludeInternalFields{ get; set; }
 
         /// <summary>
         /// <p>Metadata tag</p>
         /// </summary>
-        [JsonProperty("MetadataFlag")]
+        [Newtonsoft.Json.JsonProperty("MetadataFlag")]
         public long? MetadataFlag{ get; set; }
 
 

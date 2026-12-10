@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginActionMfaFlag : AbstractModel
+    public class LoginActionMfaFlag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mobile phone
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public ulong? Phone{ get; set; }
 
         /// <summary>
         /// Soft token
         /// </summary>
-        [JsonProperty("Stoken")]
+        [Newtonsoft.Json.JsonProperty("Stoken")]
         public ulong? Stoken{ get; set; }
 
         /// <summary>
         /// WeChat
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public ulong? Wechat{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestBodyTransferTimeout : AbstractModel
+    public class RequestBodyTransferTimeout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Body transfer timeout duration. Value range: 5–120. Unit: seconds (s) only.
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public string IdleTimeout{ get; set; }
 
         /// <summary>
         /// Whether body transfer timeout duration is enabled. Valid values: <li>on: enabled;</li><li>off: disabled.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

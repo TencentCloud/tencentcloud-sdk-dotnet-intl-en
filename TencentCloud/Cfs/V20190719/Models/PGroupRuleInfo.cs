@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PGroupRuleInfo : AbstractModel
+    public class PGroupRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Accessible Client IP
         /// </summary>
-        [JsonProperty("AuthClientIp")]
+        [Newtonsoft.Json.JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
         /// Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
         /// </summary>
-        [JsonProperty("RWPermission")]
+        [Newtonsoft.Json.JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Cfs.V20190719.Models
         /// root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
         /// no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
         /// </summary>
-        [JsonProperty("UserPermission")]
+        [Newtonsoft.Json.JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
         /// Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

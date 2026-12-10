@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAutoSnapshotPolicyRequest : AbstractModel
+    public class DeleteAutoSnapshotPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot policy ID, which can be obtained through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlayerSessionsResponse : AbstractModel
+    public class DescribePlayerSessionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player session list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PlayerSessions")]
+        [Newtonsoft.Json.JsonProperty("PlayerSessions")]
         public PlayerSession[] PlayerSessions{ get; set; }
 
         /// <summary>
         /// Pagination offset, which is used for querying the next page. It should contain 1 to 1024 ASCII characters.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

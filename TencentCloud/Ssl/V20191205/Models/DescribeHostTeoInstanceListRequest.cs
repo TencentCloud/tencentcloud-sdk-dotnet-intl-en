@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHostTeoInstanceListRequest : AbstractModel
+    public class DescribeHostTeoInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the certificate to be deployed.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// The type of resource for certificate deployment.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         [System.Obsolete]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Whether to query the cached results. Valid values: `1` (yes) and `0` (no). By default, the cached results within 30 minutes are queried.
         /// </summary>
-        [JsonProperty("IsCache")]
+        [Newtonsoft.Json.JsonProperty("IsCache")]
         public ulong? IsCache{ get; set; }
 
         /// <summary>
         /// The list of filter parameters. FilterKey: domainMatch (query the list of instances with matching or non-matching domains). FilterValue: `1` (default; query the list of instances with matching domains) or `0` (query the list of instances with non-matching domains).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The ID of the deployed certificate.
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// Paging offset. default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of items per page. default: 10. maximum value: 200.	
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Asynchronous or not. 1 means yes, 0 means no. default: 0.
         /// </summary>
-        [JsonProperty("AsyncCache")]
+        [Newtonsoft.Json.JsonProperty("AsyncCache")]
         public long? AsyncCache{ get; set; }
 
 

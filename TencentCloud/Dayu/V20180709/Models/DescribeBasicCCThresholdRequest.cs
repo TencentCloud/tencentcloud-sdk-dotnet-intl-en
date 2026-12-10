@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicCCThresholdRequest : AbstractModel
+    public class DescribeBasicCCThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queried IP address, such as 1.1.1.1
         /// </summary>
-        [JsonProperty("BasicIp")]
+        [Newtonsoft.Json.JsonProperty("BasicIp")]
         public string BasicIp{ get; set; }
 
         /// <summary>
         /// IP region. Valid values: region abbreviations such as gz, bj, sh, and hk
         /// </summary>
-        [JsonProperty("BasicRegion")]
+        [Newtonsoft.Json.JsonProperty("BasicRegion")]
         public string BasicRegion{ get; set; }
 
         /// <summary>
         /// Zone type. Valid values: public (public cloud zone), bm (BM zone), nat (NAT server zone), channel (internet channel).
         /// </summary>
-        [JsonProperty("BasicBizType")]
+        [Newtonsoft.Json.JsonProperty("BasicBizType")]
         public string BasicBizType{ get; set; }
 
         /// <summary>
         /// Device type. Valid values: cvm (CVM), clb (public CLB), lb (BM CLB), nat (NAT server), channel (internet channel).
         /// </summary>
-        [JsonProperty("BasicDeviceType")]
+        [Newtonsoft.Json.JsonProperty("BasicDeviceType")]
         public string BasicDeviceType{ get; set; }
 
         /// <summary>
         /// IPInstance Nat gateway, which is optional. (If the device type to be queried is a NAT server, this parameter is required, which can be obtained through the NAT resource query API)
         /// </summary>
-        [JsonProperty("BasicIpInstance")]
+        [Newtonsoft.Json.JsonProperty("BasicIpInstance")]
         public string BasicIpInstance{ get; set; }
 
         /// <summary>
         /// ISP line, which is optional. (If the device type to be queried is a NAT server, this parameter should be 5)
         /// </summary>
-        [JsonProperty("BasicIspCode")]
+        [Newtonsoft.Json.JsonProperty("BasicIspCode")]
         public ulong? BasicIspCode{ get; set; }
 
 

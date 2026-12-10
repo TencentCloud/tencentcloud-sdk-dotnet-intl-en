@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Range : AbstractModel
+    public class Range : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public string Min{ get; set; }
 
         /// <summary>
         /// Maximum value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public string Max{ get; set; }
 
 

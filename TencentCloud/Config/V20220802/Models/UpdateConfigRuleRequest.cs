@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConfigRuleRequest : AbstractModel
+    public class UpdateConfigRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Trigger types, supporting up to two types.</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public TriggerType[] TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Risk level. Valid values:<br>1: high-risk<br>2: medium-risk<br>3: low risk</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Rule ID.</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>rule name</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Input parameters.</p>
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameter[] InputParameter{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Rule evaluation region scope. The rule only applies to resources in specified regions. Supported regions are those returned by config:ListResourceRegions.</p>
         /// </summary>
-        [JsonProperty("RegionsScope")]
+        [Newtonsoft.Json.JsonProperty("RegionsScope")]
         public string[] RegionsScope{ get; set; }
 
         /// <summary>
         /// <p>Rule evaluation tag scope. The rule only applies to resources bound with specified tags.</p>
         /// </summary>
-        [JsonProperty("TagsScope")]
+        [Newtonsoft.Json.JsonProperty("TagsScope")]
         public Tag[] TagsScope{ get; set; }
 
         /// <summary>
         /// <p>The rule is invalid for the specified resource ID, meaning that evaluation will not be performed on this resource.</p>
         /// </summary>
-        [JsonProperty("ExcludeResourceIdsScope")]
+        [Newtonsoft.Json.JsonProperty("ExcludeResourceIdsScope")]
         public string[] ExcludeResourceIdsScope{ get; set; }
 
 

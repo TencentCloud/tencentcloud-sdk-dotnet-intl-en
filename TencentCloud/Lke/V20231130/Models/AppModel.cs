@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppModel : AbstractModel
+    public class AppModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Model description.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// The round referenced by the context.
         /// </summary>
-        [JsonProperty("ContextLimit")]
+        [Newtonsoft.Json.JsonProperty("ContextLimit")]
         public ulong? ContextLimit{ get; set; }
 
         /// <summary>
         /// Model alias.
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// Remaining token quota.
         /// </summary>
-        [JsonProperty("TokenBalance")]
+        [Newtonsoft.Json.JsonProperty("TokenBalance")]
         public float? TokenBalance{ get; set; }
 
         /// <summary>
         /// Whether to use the round referenced by the context.
         /// </summary>
-        [JsonProperty("IsUseContext")]
+        [Newtonsoft.Json.JsonProperty("IsUseContext")]
         public bool? IsUseContext{ get; set; }
 
         /// <summary>
         /// The number of context memory rounds.
         /// </summary>
-        [JsonProperty("HistoryLimit")]
+        [Newtonsoft.Json.JsonProperty("HistoryLimit")]
         public ulong? HistoryLimit{ get; set; }
 
         /// <summary>
         /// Usage type.
         /// </summary>
-        [JsonProperty("UsageType")]
+        [Newtonsoft.Json.JsonProperty("UsageType")]
         public string UsageType{ get; set; }
 
         /// <summary>
         /// Model temperature.
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public string Temperature{ get; set; }
 
         /// <summary>
         /// Model TopP.
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public string TopP{ get; set; }
 
         /// <summary>
         /// Model resource status: 1: available; 2: exhausted.
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
 

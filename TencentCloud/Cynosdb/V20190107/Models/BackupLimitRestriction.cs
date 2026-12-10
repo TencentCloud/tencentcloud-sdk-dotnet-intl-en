@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLimitRestriction : AbstractModel
+    public class BackupLimitRestriction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Restriction type
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// This parameter only supports In, which means the vpc specified by LimitVpc can be downloaded. The default is In.
         /// </summary>
-        [JsonProperty("VpcComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
         /// In: Download is allowed from the specified ip; NotIn: Download is not allowed from the specified ip
         /// </summary>
-        [JsonProperty("IpComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
         /// Limit download vpc settings
         /// </summary>
-        [JsonProperty("LimitVpcs")]
+        [Newtonsoft.Json.JsonProperty("LimitVpcs")]
         public BackupLimitVpcItem[] LimitVpcs{ get; set; }
 
         /// <summary>
         /// Limit download ip settings
         /// </summary>
-        [JsonProperty("LimitIps")]
+        [Newtonsoft.Json.JsonProperty("LimitIps")]
         public string[] LimitIps{ get; set; }
 
 

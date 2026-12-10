@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimerPushConfig : AbstractModel
+    public class TimerPushConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Enumeration values:<br>| uint | Description |<br>| --- | --- |<br>| 0 |  |<br>| 1 | Do not push |<br>| 2 | WeChat official account |<br>| 3 | WeCom AI chatbot |</p>
         /// </summary>
-        [JsonProperty("PushChannel")]
+        [Newtonsoft.Json.JsonProperty("PushChannel")]
         public long? PushChannel{ get; set; }
 
         /// <summary>
         /// <p>Push session ID</p>
         /// </summary>
-        [JsonProperty("PushTargetId")]
+        [Newtonsoft.Json.JsonProperty("PushTargetId")]
         public string PushTargetId{ get; set; }
 
         /// <summary>
         /// <p>Enumeration values:<br>| uint | Description |<br>| --- | --- |<br>| 0 |  |<br>| 1 | User (WeChat official account openid) |<br>| 2 | Group chat (WeCom chatbot chat_id) |</p>
         /// </summary>
-        [JsonProperty("PushTargetType")]
+        [Newtonsoft.Json.JsonProperty("PushTargetType")]
         public long? PushTargetType{ get; set; }
 
         /// <summary>
         /// <p>url for pushing webhook</p>
         /// </summary>
-        [JsonProperty("PushWebhookUrl")]
+        [Newtonsoft.Json.JsonProperty("PushWebhookUrl")]
         public string PushWebhookUrl{ get; set; }
 
 

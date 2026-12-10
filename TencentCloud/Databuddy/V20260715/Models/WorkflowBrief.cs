@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowBrief : AbstractModel
+    public class WorkflowBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Workflow name</p>
+        /// <p>Workflow name.</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
-        /// <p>Workflow ID</p>
+        /// <p>Workflow ID.</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>Creator UIN</p>
+        /// <p>Creator UIN.</p>
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
-        /// <p>Workflow owner userName</p>
+        /// <p>Username of the workflow owner.</p>
         /// </summary>
-        [JsonProperty("OwnerUserName")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserName")]
         public string OwnerUserName{ get; set; }
 
         /// <summary>
-        /// <p>Workflow owner UIN</p>
+        /// <p>Workflow owner UIN.</p>
         /// </summary>
-        [JsonProperty("OwnerUserUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserUin")]
         public string OwnerUserUin{ get; set; }
 
         /// <summary>
-        /// <p>Display name of the workflow owner</p>
+        /// <p>Display name of the workflow owner.</p>
         /// </summary>
-        [JsonProperty("OwnerDisplayName")]
+        [Newtonsoft.Json.JsonProperty("OwnerDisplayName")]
         public string OwnerDisplayName{ get; set; }
 
         /// <summary>
-        /// <p>Creation time. Unit: millisecond timestamp</p>
+        /// <p>Creation time, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// <p>Last update time. Unit: timestamp in milliseconds</p>
+        /// <p>Update time, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
         /// <p>Workflow scheduling configuration.</p>
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTriggerConfiguration[] Trigger{ get; set; }
 
         /// <summary>
-        /// <p>Workflow runner UIN</p>
+        /// <p>Workflow runner UIN.</p>
         /// </summary>
-        [JsonProperty("RunUserUin")]
+        [Newtonsoft.Json.JsonProperty("RunUserUin")]
         public string RunUserUin{ get; set; }
 
         /// <summary>
-        /// <p>Workflow runner userName</p>
+        /// <p>Username of the workflow runner.</p>
         /// </summary>
-        [JsonProperty("RunUserName")]
+        [Newtonsoft.Json.JsonProperty("RunUserName")]
         public string RunUserName{ get; set; }
 
         /// <summary>
-        /// <p>Workflow task node list</p>
+        /// <p>List of workflow task nodes.</p>
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public WorkflowTaskNodeBrief[] TaskList{ get; set; }
 
         /// <summary>
-        /// <p>Workflow running status list</p>
+        /// <p>List of workflow runs.</p>
         /// </summary>
-        [JsonProperty("WorkflowRunList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunList")]
         public WorkflowRunBrief[] WorkflowRunList{ get; set; }
 
         /// <summary>
-        /// <p>Resource group information list.</p>
+        /// <p>List of resource group information.</p>
         /// </summary>
-        [JsonProperty("ResourceGroupInfoList")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInfoList")]
         public ResourceGroupInfo[] ResourceGroupInfoList{ get; set; }
 
         /// <summary>
-        /// <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+        /// <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
-        /// <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+        /// <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
-        /// <p>Bundle information</p>
+        /// <p>Bundle information.</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>Git configuration ID.</p>
         /// </summary>
-        [JsonProperty("GitConfigId")]
+        [Newtonsoft.Json.JsonProperty("GitConfigId")]
         public string GitConfigId{ get; set; }
 
         /// <summary>
         /// <p>Git branch information.</p>
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
 

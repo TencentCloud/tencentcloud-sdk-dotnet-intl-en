@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableTeamDomainRequest : AbstractModel
+    public class DisableTeamDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain Name ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public long? DomainId{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

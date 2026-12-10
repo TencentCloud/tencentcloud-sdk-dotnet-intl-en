@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShowCaseRelAppInfo : AbstractModel
+    public class ShowCaseRelAppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Android URL
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationAndUrl")]
+        [Newtonsoft.Json.JsonProperty("ApplicationAndUrl")]
         public string ApplicationAndUrl{ get; set; }
 
         /// <summary>
         /// iOS URL
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationIOSUrl")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIOSUrl")]
         public string ApplicationIOSUrl{ get; set; }
 
         /// <summary>
         /// Application icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationIcon")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIcon")]
         public string ApplicationIcon{ get; set; }
 
 

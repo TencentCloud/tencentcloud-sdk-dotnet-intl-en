@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductEventListEventsDimensions : AbstractModel
+    public class DescribeProductEventListEventsDimensions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dimension name in English.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Dimension name in Chinese.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Dimension value.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

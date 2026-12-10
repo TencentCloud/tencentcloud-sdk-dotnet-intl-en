@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteQAListRequest : AbstractModel
+    public class DeleteQAListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the knowledge base it belongs to</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>List of QA IDs to be deleted (quantity: 1-20)</p>
         /// </summary>
-        [JsonProperty("QaIdList")]
+        [Newtonsoft.Json.JsonProperty("QaIdList")]
         public string[] QaIdList{ get; set; }
 
 

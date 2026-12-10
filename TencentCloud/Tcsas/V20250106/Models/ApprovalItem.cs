@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApprovalItem : AbstractModel
+    public class ApprovalItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Approval result. Valid value: 2: Rejected; 3: Approved.
         /// </summary>
-        [JsonProperty("ApprovalResult")]
+        [Newtonsoft.Json.JsonProperty("ApprovalResult")]
         public long? ApprovalResult{ get; set; }
 
         /// <summary>
         /// Approval notes. It is required when the request is rejected.
         /// </summary>
-        [JsonProperty("ApprovalNote")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNote")]
         public string ApprovalNote{ get; set; }
 
 

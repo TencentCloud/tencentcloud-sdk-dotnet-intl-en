@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewImageRequest : AbstractModel
+    public class ReviewImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image content review template ID. Valid values:
         /// <li>10: Pre-set template. Supported violation labels for detection include Porn, Terror, and Polity.</li>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Media file ID, which is the globally unique identifier of the file in VOD. This interface requires that the media file must be in an image format.
         /// Either FileId or MediaStoragePath must be provided.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// Only sub-apps in [FileID + Path mode](https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1) can initiate tasks through MediaStoragePath.
         /// Either FileId or MediaStoragePath must be provided.
         /// </summary>
-        [JsonProperty("MediaStoragePath")]
+        [Newtonsoft.Json.JsonProperty("MediaStoragePath")]
         public string MediaStoragePath{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

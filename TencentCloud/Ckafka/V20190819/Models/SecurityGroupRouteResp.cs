@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupRouteResp : AbstractModel
+    public class SecurityGroupRouteResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of eligible security group routes.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Eligible security group route information list.
         /// </summary>
-        [JsonProperty("SecurityGroupRoutes")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupRoutes")]
         public SecurityGroupRoute[] SecurityGroupRoutes{ get; set; }
 
 

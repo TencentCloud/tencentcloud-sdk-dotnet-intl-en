@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Task description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Associated Agent ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Prompt Template</p>
         /// </summary>
-        [JsonProperty("PromptTemplate")]
+        [Newtonsoft.Json.JsonProperty("PromptTemplate")]
         public string PromptTemplate{ get; set; }
 
         /// <summary>
         /// <p>Output format: markdown / json</p>
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// <p>Trigger type: manual / cron / webhook</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Cron expression</p>
         /// </summary>
-        [JsonProperty("CronExpr")]
+        [Newtonsoft.Json.JsonProperty("CronExpr")]
         public string CronExpr{ get; set; }
 
         /// <summary>
         /// <p>Cron time zone</p>
         /// </summary>
-        [JsonProperty("CronTimezone")]
+        [Newtonsoft.Json.JsonProperty("CronTimezone")]
         public string CronTimezone{ get; set; }
 
         /// <summary>
         /// <p>List of associated skill IDs.</p>
         /// </summary>
-        [JsonProperty("SkillIds")]
+        [Newtonsoft.Json.JsonProperty("SkillIds")]
         public string[] SkillIds{ get; set; }
 
         /// <summary>
         /// <p>Associated MCP endpoint ID list</p>
         /// </summary>
-        [JsonProperty("McpEndpointIds")]
+        [Newtonsoft.Json.JsonProperty("McpEndpointIds")]
         public string[] McpEndpointIds{ get; set; }
 
         /// <summary>
         /// <p>Timeout (seconds)</p>
         /// </summary>
-        [JsonProperty("TimeoutSec")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSec")]
         public long? TimeoutSec{ get; set; }
 
         /// <summary>
         /// <p>Retry count</p>
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public long? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>Notification id</p>
         /// </summary>
-        [JsonProperty("NotifyIds")]
+        [Newtonsoft.Json.JsonProperty("NotifyIds")]
         public string[] NotifyIds{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

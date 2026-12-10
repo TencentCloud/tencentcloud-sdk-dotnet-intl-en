@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListReceiverDetailsRequest : AbstractModel
+    public class ListReceiverDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recipient list ID. specifies the value returned during API creation of a recipient list via the CreateReceiver api.
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
         /// <summary>
         /// Offset, int, starts from 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number limit, int, no more than 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Recipient address. length: 0-50. example: xxx@te.com. fuzzy query is supported.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Find start time.
         /// </summary>
-        [JsonProperty("CreateTimeBegin")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeBegin")]
         public string CreateTimeBegin{ get; set; }
 
         /// <summary>
         /// Search end time.
         /// </summary>
-        [JsonProperty("CreateTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeEnd")]
         public string CreateTimeEnd{ get; set; }
 
         /// <summary>
         /// 1: valid; 2: invalid.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

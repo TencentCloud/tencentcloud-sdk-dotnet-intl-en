@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Usage : AbstractModel
+    public class Usage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of document pages.
         /// </summary>
-        [JsonProperty("TotalPages")]
+        [Newtonsoft.Json.JsonProperty("TotalPages")]
         public long? TotalPages{ get; set; }
 
         /// <summary>
         /// Number of input tokens.
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public long? InputTokens{ get; set; }
 
         /// <summary>
         /// Number of output tokens.
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public long? OutputTokens{ get; set; }
 
         /// <summary>
         /// Total number of tokens.
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
 

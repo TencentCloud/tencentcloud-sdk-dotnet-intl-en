@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedAuthenticationTypeB : AbstractModel
+    public class AdvancedAuthenticationTypeB : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alpha key name
         /// </summary>
-        [JsonProperty("KeyAlpha")]
+        [Newtonsoft.Json.JsonProperty("KeyAlpha")]
         public string KeyAlpha{ get; set; }
 
         /// <summary>
         /// Beta key name
         /// </summary>
-        [JsonProperty("KeyBeta")]
+        [Newtonsoft.Json.JsonProperty("KeyBeta")]
         public string KeyBeta{ get; set; }
 
         /// <summary>
         /// Gamma key name
         /// </summary>
-        [JsonProperty("KeyGamma")]
+        [Newtonsoft.Json.JsonProperty("KeyGamma")]
         public string KeyGamma{ get; set; }
 
         /// <summary>
         /// Signature field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("SignParam")]
+        [Newtonsoft.Json.JsonProperty("SignParam")]
         public string SignParam{ get; set; }
 
         /// <summary>
         /// Time field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("TimeParam")]
+        [Newtonsoft.Json.JsonProperty("TimeParam")]
         public string TimeParam{ get; set; }
 
         /// <summary>
         /// Expiration time in seconds
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// Time format. Valid values: dec (decimal), hex (hexadecimal).
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// Status code returned when the authentication failed
         /// </summary>
-        [JsonProperty("FailCode")]
+        [Newtonsoft.Json.JsonProperty("FailCode")]
         public long? FailCode{ get; set; }
 
         /// <summary>
         /// Status code returned when the URL expired
         /// </summary>
-        [JsonProperty("ExpireCode")]
+        [Newtonsoft.Json.JsonProperty("ExpireCode")]
         public long? ExpireCode{ get; set; }
 
         /// <summary>
         /// List of URLs to be authenticated
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

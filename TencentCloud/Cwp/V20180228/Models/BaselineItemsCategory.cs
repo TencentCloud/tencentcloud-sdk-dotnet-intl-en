@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItemsCategory : AbstractModel
+    public class BaselineItemsCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parent category ID of a baseline detection item.
         /// </summary>
-        [JsonProperty("ParentCategoryId")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryId")]
         public long? ParentCategoryId{ get; set; }
 
         /// <summary>
         /// Parent category name of a baseline detection item.
         /// </summary>
-        [JsonProperty("ParentCategoryName")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryName")]
         public string ParentCategoryName{ get; set; }
 
         /// <summary>
         /// Number of baseline detection item subcategories.
         /// </summary>
-        [JsonProperty("CategoryCount")]
+        [Newtonsoft.Json.JsonProperty("CategoryCount")]
         public long? CategoryCount{ get; set; }
 
         /// <summary>
         /// Baseline detection item subcategory list.
         /// </summary>
-        [JsonProperty("CategoryLists")]
+        [Newtonsoft.Json.JsonProperty("CategoryLists")]
         public BaselineCategory[] CategoryLists{ get; set; }
 
 

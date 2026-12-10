@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserListData : AbstractModel
+    public class DescribeUserListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User ID.</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>User account.</p>
         /// </summary>
-        [JsonProperty("UserAccount")]
+        [Newtonsoft.Json.JsonProperty("UserAccount")]
         public string UserAccount{ get; set; }
 
         /// <summary>
         /// User account type. Valid values: 1: Super admin; 2: Platform admin; 3: Regular member.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// <p>User name.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Status. Valid values: 1: Active; 2: Disabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
 

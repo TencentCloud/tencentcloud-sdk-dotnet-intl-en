@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProductResponse : AbstractModel
+    public class CreateProductResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Product ID, the globally unique ID assigned by Tencent Cloud.
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// Product properties
         /// </summary>
-        [JsonProperty("ProductProperties")]
+        [Newtonsoft.Json.JsonProperty("ProductProperties")]
         public ProductProperties ProductProperties{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

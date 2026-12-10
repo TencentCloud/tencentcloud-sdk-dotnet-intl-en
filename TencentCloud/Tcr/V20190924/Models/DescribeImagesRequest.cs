@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImagesRequest : AbstractModel
+    public class DescribeImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// Image repository name
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// Image tag specified for fuzzy search
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// Number of entries per page, which is used for pagination. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Page number. Default value: 1.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Image digest specified for search
         /// </summary>
-        [JsonProperty("Digest")]
+        [Newtonsoft.Json.JsonProperty("Digest")]
         public string Digest{ get; set; }
 
         /// <summary>
         /// Whether to use exact matching. Valid values: `true` (exact matching), `null` (fuzzy matching).
         /// </summary>
-        [JsonProperty("ExactMatch")]
+        [Newtonsoft.Json.JsonProperty("ExactMatch")]
         public bool? ExactMatch{ get; set; }
 
 

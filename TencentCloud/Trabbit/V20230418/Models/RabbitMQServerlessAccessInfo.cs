@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQServerlessAccessInfo : AbstractModel
+    public class RabbitMQServerlessAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public network domain.
         /// </summary>
-        [JsonProperty("PublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// Public network status.
         /// </summary>
-        [JsonProperty("PublicDataStreamStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamStatus")]
         public string PublicDataStreamStatus{ get; set; }
 
         /// <summary>
         /// Public network CLB instance ID
         /// </summary>
-        [JsonProperty("PublicClbId")]
+        [Newtonsoft.Json.JsonProperty("PublicClbId")]
         public string PublicClbId{ get; set; }
 
 

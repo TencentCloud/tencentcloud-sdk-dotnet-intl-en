@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSmartSubtitleTemplateRequest : AbstractModel
+    public class DeleteSmartSubtitleTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the smart subtitle template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

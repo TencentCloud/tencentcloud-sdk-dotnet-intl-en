@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceKeyValConfigsRequest : AbstractModel
+    public class ModifyInstanceKeyValConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// File name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Add configuration list
         /// </summary>
-        [JsonProperty("AddItems")]
+        [Newtonsoft.Json.JsonProperty("AddItems")]
         public InstanceConfigItem[] AddItems{ get; set; }
 
         /// <summary>
         /// Update configuration list
         /// </summary>
-        [JsonProperty("UpdateItems")]
+        [Newtonsoft.Json.JsonProperty("UpdateItems")]
         public InstanceConfigItem[] UpdateItems{ get; set; }
 
         /// <summary>
         /// Delete configuration list
         /// </summary>
-        [JsonProperty("DelItems")]
+        [Newtonsoft.Json.JsonProperty("DelItems")]
         public InstanceConfigItem[] DelItems{ get; set; }
 
         /// <summary>
         /// Remarks (within 50 words)
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Hot update list
         /// </summary>
-        [JsonProperty("HotUpdateItems")]
+        [Newtonsoft.Json.JsonProperty("HotUpdateItems")]
         public InstanceConfigItem[] HotUpdateItems{ get; set; }
 
         /// <summary>
         /// Delete configuration list
         /// </summary>
-        [JsonProperty("DeleteItems")]
+        [Newtonsoft.Json.JsonProperty("DeleteItems")]
         public InstanceConfigItem DeleteItems{ get; set; }
 
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("IPAddress")]
+        [Newtonsoft.Json.JsonProperty("IPAddress")]
         public string IPAddress{ get; set; }
 
 

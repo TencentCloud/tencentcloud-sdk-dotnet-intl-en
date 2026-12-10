@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchOperateTaskPage : AbstractModel
+    public class DescribeBatchOperateTaskPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total Number of Pages
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public ulong? PageCount{ get; set; }
 
         /// <summary>
         /// ContentNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeBatchOperateTaskDTO[] Items{ get; set; }
 
         /// <summary>
         /// Total count
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

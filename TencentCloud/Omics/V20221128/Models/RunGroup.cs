@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunGroup : AbstractModel
+    public class RunGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Run group ID
         /// </summary>
-        [JsonProperty("RunGroupId")]
+        [Newtonsoft.Json.JsonProperty("RunGroupId")]
         public string RunGroupId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project name
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Application type
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// Environment ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Environment name
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// Table ID. Null for running in singleton mode.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Run name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Run description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Run status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Run input
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// WDL running option
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public RunOption Option{ get; set; }
 
         /// <summary>
         /// Nextflow running option
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
         /// <summary>
         /// Total number of runs
         /// </summary>
-        [JsonProperty("TotalRun")]
+        [Newtonsoft.Json.JsonProperty("TotalRun")]
         public ulong? TotalRun{ get; set; }
 
         /// <summary>
         /// Number of runs in various status
         /// </summary>
-        [JsonProperty("RunStatusCounts")]
+        [Newtonsoft.Json.JsonProperty("RunStatusCounts")]
         public RunStatusCount[] RunStatusCounts{ get; set; }
 
         /// <summary>
         /// Execution time
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public ExecutionTime ExecutionTime{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Creator
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Creator ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// Running result notification method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultNotify")]
+        [Newtonsoft.Json.JsonProperty("ResultNotify")]
         public string ResultNotify{ get; set; }
 
         /// <summary>
         /// Application version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationVersion")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersion")]
         public ApplicationVersion ApplicationVersion{ get; set; }
 
 

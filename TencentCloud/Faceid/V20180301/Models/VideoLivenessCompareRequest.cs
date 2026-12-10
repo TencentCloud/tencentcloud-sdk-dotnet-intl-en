@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoLivenessCompareRequest : AbstractModel
+    public class VideoLivenessCompareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 
         /// The image must be stored in a COS bucket in the region where the FaceID service resides to ensure a higher download speed and better stability. You can generate an image URL by using `CreateUploadUrl` or purchase the COS service.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// The 32-bit MD5 checksum of the image for comparison
         /// </summary>
-        [JsonProperty("ImageMd5")]
+        [Newtonsoft.Json.JsonProperty("ImageMd5")]
         public string ImageMd5{ get; set; }
 
         /// <summary>
@@ -43,20 +41,20 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 
         /// The video must be stored in a COS bucket in the region where the FaceID service resides to ensure a higher download speed and better stability. You can generate a video URL by using `CreateUploadUrl` or purchase the COS service.
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// The 32-bit MD5 checksum of the video
         /// </summary>
-        [JsonProperty("VideoMd5")]
+        [Newtonsoft.Json.JsonProperty("VideoMd5")]
         public string VideoMd5{ get; set; }
 
         /// <summary>
         /// The liveness detection type. Valid values: `LIP`, `ACTION`, and `SILENT`.
         /// `LIP`: Numeric mode; `ACTION`: Motion mode; `SILENT`: silent mode. Select one of them.
         /// </summary>
-        [JsonProperty("LivenessType")]
+        [Newtonsoft.Json.JsonProperty("LivenessType")]
         public string LivenessType{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// ACTION parameter: Pass in a custom action sequence (`2,1` or `1,2`).
         /// SILENT parameter: Null.
         /// </summary>
-        [JsonProperty("ValidateData")]
+        [Newtonsoft.Json.JsonProperty("ValidateData")]
         public string ValidateData{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssociatedInstanceListRequest : AbstractModel
+    public class DescribeAssociatedInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of records per page
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Region code (e.g. ap-guangzhou). All Tencent Cloud regions are supported.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Additional search criteria (JSON string)
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
         /// <summary>
         /// Sorting field
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// Sort order. asc: ascending; desc: descending
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Security group ID
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Instance type. '3': CVM instance; '4': CLB instance; '5': ENI instance; '6': Cloud database
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPolicyRegionsRequest : AbstractModel
+    public class DescribeSecurityPolicyRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

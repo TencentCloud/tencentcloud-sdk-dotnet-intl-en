@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Audit : AbstractModel
+    public class Audit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creator. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Creation Timestamp
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastModifier")]
+        [Newtonsoft.Json.JsonProperty("LastModifier")]
         public string LastModifier{ get; set; }
 
         /// <summary>
         /// Last modification timestamp
         /// </summary>
-        [JsonProperty("LastModifiedAt")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedAt")]
         public string LastModifiedAt{ get; set; }
 
         /// <summary>
         /// Creator name.
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// Name of the last modifier
         /// </summary>
-        [JsonProperty("LastModifierName")]
+        [Newtonsoft.Json.JsonProperty("LastModifierName")]
         public string LastModifierName{ get; set; }
 
 

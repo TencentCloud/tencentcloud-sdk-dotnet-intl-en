@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogInfo : AbstractModel
+    public class SlowLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup filename
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Backup file size in bytes
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Backup snapshot time. Time format: 2016-03-17.
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// Download address on the private network
         /// </summary>
-        [JsonProperty("IntranetUrl")]
+        [Newtonsoft.Json.JsonProperty("IntranetUrl")]
         public string IntranetUrl{ get; set; }
 
         /// <summary>
         /// Download address on the public network
         /// </summary>
-        [JsonProperty("InternetUrl")]
+        [Newtonsoft.Json.JsonProperty("InternetUrl")]
         public string InternetUrl{ get; set; }
 
         /// <summary>
         /// Log type. Value range: slowlog (slow log)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

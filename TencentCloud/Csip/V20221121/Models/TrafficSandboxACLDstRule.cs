@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLDstRule : AbstractModel
+    public class TrafficSandboxACLDstRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target IP list
         /// Input parameter limit: each item supports three formats: single IP address (for example, 10.0.0.1), CIDR block (for example, 10.0.0.1/24), and IP range (for example, 10.0.0.1-10.0.2.0).
         /// </summary>
-        [JsonProperty("DstIP")]
+        [Newtonsoft.Json.JsonProperty("DstIP")]
         public string[] DstIP{ get; set; }
 
         /// <summary>
         /// List of excluded target IPs
         /// Input parameter limitations: The format is the same as that of DstIP.
         /// </summary>
-        [JsonProperty("DstIPExcept")]
+        [Newtonsoft.Json.JsonProperty("DstIPExcept")]
         public string[] DstIPExcept{ get; set; }
 
         /// <summary>
         /// Target port or port range
         /// Input parameter limit: single port, for example, 80; port range, for example, 8000-9000.
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public string[] DstPort{ get; set; }
 
         /// <summary>
         /// Excluded target port list
         /// Input parameter limitations: The format is the same as that of DstPort.
         /// </summary>
-        [JsonProperty("DstPortExcept")]
+        [Newtonsoft.Json.JsonProperty("DstPortExcept")]
         public string[] DstPortExcept{ get; set; }
 
 

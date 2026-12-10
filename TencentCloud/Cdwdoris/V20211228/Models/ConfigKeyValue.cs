@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigKeyValue : AbstractModel
+    public class ConfigKeyValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// key
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// Value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Notes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 1 indicates read-only, 2 indicates editable but undeletable, and 3 indicates deletable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public long? Display{ get; set; }
 
         /// <summary>
         /// 0 means not supported, and 1 means hot update is supported.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportHotUpdate")]
+        [Newtonsoft.Json.JsonProperty("SupportHotUpdate")]
         public long? SupportHotUpdate{ get; set; }
 
 

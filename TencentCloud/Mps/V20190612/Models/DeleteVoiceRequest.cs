@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVoiceRequest : AbstractModel
+    public class DeleteVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Extended parameters in the format of a JSON string.</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

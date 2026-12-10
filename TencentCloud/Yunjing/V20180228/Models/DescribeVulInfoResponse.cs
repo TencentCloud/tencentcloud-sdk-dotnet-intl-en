@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulInfoResponse : AbstractModel
+    public class DescribeVulInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability category ID.
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability name.
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Vulnerability level.
         /// </summary>
-        [JsonProperty("VulLevel")]
+        [Newtonsoft.Json.JsonProperty("VulLevel")]
         public string VulLevel{ get; set; }
 
         /// <summary>
         /// Vulnerability type.
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// Vulnerability description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Repair plan.
         /// </summary>
-        [JsonProperty("RepairPlan")]
+        [Newtonsoft.Json.JsonProperty("RepairPlan")]
         public string RepairPlan{ get; set; }
 
         /// <summary>
         /// Vulnerability CVE.
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// Reference link.
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

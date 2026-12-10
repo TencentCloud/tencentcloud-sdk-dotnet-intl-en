@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrStaffItem : AbstractModel
+    public class ErrStaffItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent email address.
         /// </summary>
-        [JsonProperty("StaffEmail")]
+        [Newtonsoft.Json.JsonProperty("StaffEmail")]
         public string StaffEmail{ get; set; }
 
         /// <summary>
         /// Error code.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// Error description.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

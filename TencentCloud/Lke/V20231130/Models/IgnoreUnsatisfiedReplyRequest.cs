@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IgnoreUnsatisfiedReplyRequest : AbstractModel
+    public class IgnoreUnsatisfiedReplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Dissatisfied response ID.
         /// </summary>
-        [JsonProperty("ReplyBizIds")]
+        [Newtonsoft.Json.JsonProperty("ReplyBizIds")]
         public string[] ReplyBizIds{ get; set; }
 
         /// <summary>
         /// Login to user's root account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamPushInfoListRequest : AbstractModel
+    public class DescribeLiveStreamPushInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// Push path, which is the same as the `AppName` in push and playback addresses and is `live` by default.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Value range: [1,10000],
         /// Default value: 1.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Value range: [1,1000],
         /// Default value: 200.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

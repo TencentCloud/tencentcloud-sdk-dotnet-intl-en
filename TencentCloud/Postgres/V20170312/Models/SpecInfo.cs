@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecInfo : AbstractModel
+    public class SpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region abbreviation, which corresponds to the `Region` field of `RegionSet`
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// AZ abbreviate, which corresponds to the `Zone` field of `ZoneSet`
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Specification details list
         /// </summary>
-        [JsonProperty("SpecItemInfoList")]
+        [Newtonsoft.Json.JsonProperty("SpecItemInfoList")]
         public SpecItemInfo[] SpecItemInfoList{ get; set; }
 
         /// <summary>
         /// Specifies the region that supports KMS.
         /// </summary>
-        [JsonProperty("SupportKMSRegions")]
+        [Newtonsoft.Json.JsonProperty("SupportKMSRegions")]
         public string[] SupportKMSRegions{ get; set; }
 
 

@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResultInfo : AbstractModel
+    public class TaskResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Name of the default selected data source when the current job is executed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// Name of the default selected database when the current job is executed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// The currently executed SQL statement. Each task contains one SQL statement.
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// Type of the executed task. Valid values: `DDL`, `DML`, `DQL`.
         /// </summary>
-        [JsonProperty("SQLType")]
+        [Newtonsoft.Json.JsonProperty("SQLType")]
         public string SQLType{ get; set; }
 
         /// <summary>
         /// u200cThe current task status. Valid values: `0` (initializing), `1` (executing), `2` (executed), `3` (writing data), `4` (queuing), u200c`-1` (failed), and `-3` (canceled). Only when the task is successfully executed, a task execution result will be returned.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// Amount of the data scanned in bytes
         /// </summary>
-        [JsonProperty("DataAmount")]
+        [Newtonsoft.Json.JsonProperty("DataAmount")]
         public long? DataAmount{ get; set; }
 
         /// <summary>
         /// The compute time in ms.
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public long? UsedTime{ get; set; }
 
         /// <summary>
         /// Address of the COS bucket for storing the task result
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
         /// <summary>
         /// Task creation timestamp
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Task execution information. `success` will be returned if the task succeeds; otherwise, the failure cause will be returned.
         /// </summary>
-        [JsonProperty("OutputMessage")]
+        [Newtonsoft.Json.JsonProperty("OutputMessage")]
         public string OutputMessage{ get; set; }
 
         /// <summary>
         /// Number of affected rows
         /// </summary>
-        [JsonProperty("RowAffectInfo")]
+        [Newtonsoft.Json.JsonProperty("RowAffectInfo")]
         public string RowAffectInfo{ get; set; }
 
         /// <summary>
         /// Schema information of the result
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultSchema")]
+        [Newtonsoft.Json.JsonProperty("ResultSchema")]
         public Column[] ResultSchema{ get; set; }
 
         /// <summary>
         /// Result information. After it is unescaped, each element of the outer array is a data row.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public string ResultSet{ get; set; }
 
         /// <summary>
         /// Pagination information. If there is no more result data, `nextToken` will be empty.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// Task progress (%)
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public long? Percentage{ get; set; }
 
         /// <summary>
         /// Task progress details
         /// </summary>
-        [JsonProperty("ProgressDetail")]
+        [Newtonsoft.Json.JsonProperty("ProgressDetail")]
         public string ProgressDetail{ get; set; }
 
         /// <summary>
         /// Console display format. Valid values: `table`, `text`.
         /// </summary>
-        [JsonProperty("DisplayFormat")]
+        [Newtonsoft.Json.JsonProperty("DisplayFormat")]
         public string DisplayFormat{ get; set; }
 
         /// <summary>
         /// The task time in ms.
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// Time consumed to get results
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueryResultTime")]
+        [Newtonsoft.Json.JsonProperty("QueryResultTime")]
         public float? QueryResultTime{ get; set; }
 
 

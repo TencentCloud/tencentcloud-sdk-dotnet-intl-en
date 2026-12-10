@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheConfigCache : AbstractModel
+    public class CacheConfigCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Cache expiration time settings. Unit: second. The maximum value is 365 days.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public ulong? CacheTime{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("CompareMaxAge")]
+        [Newtonsoft.Json.JsonProperty("CompareMaxAge")]
         public string CompareMaxAge{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("IgnoreCacheControl")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCacheControl")]
         public string IgnoreCacheControl{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>on: Enable. Do not cache the header or body;</li>
         /// <li>`off`: disabled, following user-defined node cache rules.</li>
         /// </summary>
-        [JsonProperty("IgnoreSetCookie")]
+        [Newtonsoft.Json.JsonProperty("IgnoreSetCookie")]
         public string IgnoreSetCookie{ get; set; }
 
 

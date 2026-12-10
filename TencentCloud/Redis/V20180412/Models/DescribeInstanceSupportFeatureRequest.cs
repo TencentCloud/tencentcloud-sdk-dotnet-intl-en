@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceSupportFeatureRequest : AbstractModel
+    public class DescribeInstanceSupportFeatureRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID. Log in to the [Redis console](https://console.cloud.tencent.com/redis#/), and copy it from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - multi-account: multi-account management.
         /// - auto-failback: fault recovery scenario, such as whether automatic failback is enabled for the primary node.
         /// </summary>
-        [JsonProperty("FeatureName")]
+        [Newtonsoft.Json.JsonProperty("FeatureName")]
         public string FeatureName{ get; set; }
 
 

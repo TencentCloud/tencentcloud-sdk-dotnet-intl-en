@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseCode : AbstractModel
+    public class ResponseCode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// If successful, return a success; if failed, return Cloud API Defined Error Codes
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// If successful, return a success; if failed, return the secondary error code of WAF Definition
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

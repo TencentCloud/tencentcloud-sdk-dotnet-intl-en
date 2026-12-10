@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaInfoListInternationalRequest : AbstractModel
+    public class DescribeCaptchaInfoListInternationalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Pagination parameter - page number</p>
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// <p>Pagination parameters - number of records per page</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Query parameter - Behavior verification type</p><p>Enumeration values:</p><ul><li>1: Invisible verification</li><li>2: Slide verification</li><li>8: Graphical verification</li><li>9: Voice verification</li></ul>
         /// </summary>
-        [JsonProperty("UserSetCapTypeArr")]
+        [Newtonsoft.Json.JsonProperty("UserSetCapTypeArr")]
         public string[] UserSetCapTypeArr{ get; set; }
 
         /// <summary>
         /// <p>Query parameter - risk control level</p><p>Enumeration values:</p><ul><li>1: Experience-oriented</li><li>2: Balanced</li><li>3: Security-focused</li></ul>
         /// </summary>
-        [JsonProperty("VerifyRankArr")]
+        [Newtonsoft.Json.JsonProperty("VerifyRankArr")]
         public string[] VerifyRankArr{ get; set; }
 
         /// <summary>
         /// <p>Query parameter - client multiple selection</p><p>Enumeration values:</p><ul><li>web:</li><li>ios </li><li>android</li></ul>
         /// </summary>
-        [JsonProperty("ChannelInfoArr")]
+        [Newtonsoft.Json.JsonProperty("ChannelInfoArr")]
         public string[] ChannelInfoArr{ get; set; }
 
         /// <summary>
         /// <p>Query parameter -Captcha appid</p>
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public string CaptchaAppId{ get; set; }
 
         /// <summary>
         /// <p>Query parameter - Captcha name</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Sorting parameter</p><p>Input limits: desc: in descending order by creation time; asc: in ascending order by creation time</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public OrderByInternational OrderBy{ get; set; }
 
 

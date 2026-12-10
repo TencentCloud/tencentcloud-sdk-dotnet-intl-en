@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagResourcesRequest : AbstractModel
+    public class TagResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud resource to be bound, represented in the standard six-segment resource format. For the correct format, see [Resource Description Method](https://intl.cloud.tencent.com/document/product/598/10606?from_cn_redirect=1).
         /// Value range of N: 0-9.
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public string[] ResourceList{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Tag.V20180813.Models
         /// Non-existent tags will be automatically created.
         /// Value range of N: 0-9
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

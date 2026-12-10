@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetSecurityGroupForLoadbalancersRequest : AbstractModel
+    public class SetSecurityGroupForLoadbalancersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group ID, such as sg-12345678. can be obtained through the API [DescribeSecurityGroups](https://www.tencentcloud.com/document/product/215/15808?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
 
         /// <summary>
         /// ADD: bind a security group;
         /// DEL: unbind a security group
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// ID array of the clb instance. you can call the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/1108/48459?from_cn_redirect=1) API to query the ID.
         /// Specifies the maximum length supported by the list is 20.
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
 

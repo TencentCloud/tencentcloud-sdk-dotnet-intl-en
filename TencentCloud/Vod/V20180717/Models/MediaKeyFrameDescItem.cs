@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaKeyFrameDescItem : AbstractModel
+    public class MediaKeyFrameDescItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video offset time of the timestamp, in seconds.
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public float? TimeOffset{ get; set; }
 
         /// <summary>
         /// Content string for marking points. Limited to 1-128 characters.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

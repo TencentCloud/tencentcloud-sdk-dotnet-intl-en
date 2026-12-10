@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleBizEnumBrief : AbstractModel
+    public class ScheduleBizEnumBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Enumerate tag keys
+        /// Enumeration tag key
         /// </summary>
-        [JsonProperty("LabelKey")]
+        [Newtonsoft.Json.JsonProperty("LabelKey")]
         public string LabelKey{ get; set; }
 
         /// <summary>
-        /// Enumerate tag values.
+        /// Enumeration tag value
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
         /// <summary>
-        /// Statistical quantity of enumeration items
+        /// Number of enumeration item statistics
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

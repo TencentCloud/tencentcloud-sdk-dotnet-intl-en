@@ -17,222 +17,220 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspMemShellEvent : AbstractModel
+    public class RaspMemShellEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Server QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Server IP address
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Memory Trojan Type. 0: Filter Type; 1: Listener Type; 2: Servlet Type; 3: Interceptors Type; 4: Agent Type; 5: Other
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// First detection time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last detection time
         /// </summary>
-        [JsonProperty("RecentFoundTime")]
+        [Newtonsoft.Json.JsonProperty("RecentFoundTime")]
         public string RecentFoundTime{ get; set; }
 
         /// <summary>
         /// Processing Status. 0 - Pending; 1 - Allowlisted; 2 - Deleted; 3 - Ignored; 4 - Manually Processed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Class file md5
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// Class name
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// Parent class name
         /// </summary>
-        [JsonProperty("SuperClassName")]
+        [Newtonsoft.Json.JsonProperty("SuperClassName")]
         public string SuperClassName{ get; set; }
 
         /// <summary>
         /// Inherited API
         /// </summary>
-        [JsonProperty("Interfaces")]
+        [Newtonsoft.Json.JsonProperty("Interfaces")]
         public string Interfaces{ get; set; }
 
         /// <summary>
         /// Annotation
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public string Annotations{ get; set; }
 
         /// <summary>
         /// Associated class loader.
         /// </summary>
-        [JsonProperty("LoaderClassName")]
+        [Newtonsoft.Json.JsonProperty("LoaderClassName")]
         public string LoaderClassName{ get; set; }
 
         /// <summary>
         /// Process ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Java Process Path
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// Java process command line parameters
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// container id
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// Container running status
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// Container isolation status
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// podip
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Same as the node id, the frontend can leave this unused.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Private ip address of the server
         /// </summary>
-        [JsonProperty("HostInnerIP")]
+        [Newtonsoft.Json.JsonProperty("HostInnerIP")]
         public string HostInnerIP{ get; set; }
 
         /// <summary>
         /// Public ip of the server
         /// </summary>
-        [JsonProperty("HostPublicIP")]
+        [Newtonsoft.Json.JsonProperty("HostPublicIP")]
         public string HostPublicIP{ get; set; }
 
         /// <summary>
         /// Regular node: NORMAL
         /// Super node: SUPER
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Super Node Unique ID
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
 

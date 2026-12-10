@@ -17,207 +17,205 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmqQueue : AbstractModel
+    public class CmqQueue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message queue ID.
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public string QueueId{ get; set; }
 
         /// <summary>
         /// Message queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Limit on the number of messages produced per second. The size of consumed messages is 1.1 times this value.
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// Bandwidth limit.
         /// </summary>
-        [JsonProperty("Bps")]
+        [Newtonsoft.Json.JsonProperty("Bps")]
         public ulong? Bps{ get; set; }
 
         /// <summary>
         /// Specifies the maximum retention time for in-flight messages, which must be less than the message retention period.
         /// </summary>
-        [JsonProperty("MaxDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxDelaySeconds")]
         public ulong? MaxDelaySeconds{ get; set; }
 
         /// <summary>
         /// Maximum number of heaped messages. The value range is 1,000,000–10,000,000 during the beta test and can be 1,000,000–1,000,000,000 after the product is officially released. The default value is 10,000,000 during the beta test and will be 100,000,000 after the product is officially released.
         /// </summary>
-        [JsonProperty("MaxMsgHeapNum")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgHeapNum")]
         public ulong? MaxMsgHeapNum{ get; set; }
 
         /// <summary>
         /// Long polling waiting time for message receipt. Value range 0-30 seconds, default value 0.
         /// </summary>
-        [JsonProperty("PollingWaitSeconds")]
+        [Newtonsoft.Json.JsonProperty("PollingWaitSeconds")]
         public ulong? PollingWaitSeconds{ get; set; }
 
         /// <summary>
         /// Message retention period. The value range is 60-1,296,000 seconds (1 min-15 days), with a default value of 345,600 seconds (4 days).
         /// </summary>
-        [JsonProperty("MsgRetentionSeconds")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionSeconds")]
         public ulong? MsgRetentionSeconds{ get; set; }
 
         /// <summary>
         /// Message visibility timeout period. The value range is 1-43,200 seconds (within 12 hours), with a default value of 30.
         /// </summary>
-        [JsonProperty("VisibilityTimeout")]
+        [Newtonsoft.Json.JsonProperty("VisibilityTimeout")]
         public ulong? VisibilityTimeout{ get; set; }
 
         /// <summary>
         /// Maximum message length. Range: 1,024-1,048,576 bytes (i.e., 1K-1,024K). Default value is 65,536.
         /// </summary>
-        [JsonProperty("MaxMsgSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgSize")]
         public ulong? MaxMsgSize{ get; set; }
 
         /// <summary>
         /// Maximum message backtracking time for backtracking queues, range 0-43,200 seconds. 0 means message backtracking is not enabled.
         /// </summary>
-        [JsonProperty("RewindSeconds")]
+        [Newtonsoft.Json.JsonProperty("RewindSeconds")]
         public ulong? RewindSeconds{ get; set; }
 
         /// <summary>
         /// Creation time of queues. Returns a Unix timestamp, accurate to milliseconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// The last time the queue attribute was modified. Returns a Unix timestamp, accurate to milliseconds.
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public ulong? LastModifyTime{ get; set; }
 
         /// <summary>
         /// Total number of active messages (not being consumed) in queue, an approximate value.
         /// </summary>
-        [JsonProperty("ActiveMsgNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveMsgNum")]
         public ulong? ActiveMsgNum{ get; set; }
 
         /// <summary>
         /// Total number of inactive messages (being consumed) in queue, an approximate value.
         /// </summary>
-        [JsonProperty("InactiveMsgNum")]
+        [Newtonsoft.Json.JsonProperty("InactiveMsgNum")]
         public ulong? InactiveMsgNum{ get; set; }
 
         /// <summary>
         /// Number of delayed messages.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DelayMsgNum")]
+        [Newtonsoft.Json.JsonProperty("DelayMsgNum")]
         public ulong? DelayMsgNum{ get; set; }
 
         /// <summary>
         /// Number of retained messages which have been deleted by the `DelMsg` API but are still within their rewind time range.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RewindMsgNum")]
+        [Newtonsoft.Json.JsonProperty("RewindMsgNum")]
         public ulong? RewindMsgNum{ get; set; }
 
         /// <summary>
         /// Minimum unconsumed time of message in seconds.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinMsgTime")]
+        [Newtonsoft.Json.JsonProperty("MinMsgTime")]
         public ulong? MinMsgTime{ get; set; }
 
         /// <summary>
         /// Transaction message queue. true: transaction message type; false: other message types.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Transaction")]
+        [Newtonsoft.Json.JsonProperty("Transaction")]
         public bool? Transaction{ get; set; }
 
         /// <summary>
         /// Dead letter queue.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterSource")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterSource")]
         public CmqDeadLetterSource[] DeadLetterSource{ get; set; }
 
         /// <summary>
         /// Dead letter queue policy.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterPolicy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterPolicy")]
         public CmqDeadLetterPolicy DeadLetterPolicy{ get; set; }
 
         /// <summary>
         /// Transaction message policy.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TransactionPolicy")]
+        [Newtonsoft.Json.JsonProperty("TransactionPolicy")]
         public CmqTransactionPolicy TransactionPolicy{ get; set; }
 
         /// <summary>
         /// Creator `Uin`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// Associated tag.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Message trace. true: enabled; false: not enabled
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Trace")]
+        [Newtonsoft.Json.JsonProperty("Trace")]
         public bool? Trace{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// Specifies the namespace name.
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// Cluster status. 0: Creating, 1: Normal, 2: Deleting, 3: Deleted, 4: Isolating, 5: Creation failed, 6: Deletion failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Maximum Number of Unacknowledged Messages
         /// </summary>
-        [JsonProperty("MaxUnackedMsgNum")]
+        [Newtonsoft.Json.JsonProperty("MaxUnackedMsgNum")]
         public long? MaxUnackedMsgNum{ get; set; }
 
         /// <summary>
         /// Maximum Message Backlog Size (bytes)
         /// </summary>
-        [JsonProperty("MaxMsgBacklogSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgBacklogSize")]
         public long? MaxMsgBacklogSize{ get; set; }
 
         /// <summary>
         /// Queue retrospective storage space. Value range: 1024 MB to 10240 MB. 0 indicates disabled.
         /// </summary>
-        [JsonProperty("RetentionSizeInMB")]
+        [Newtonsoft.Json.JsonProperty("RetentionSizeInMB")]
         public ulong? RetentionSizeInMB{ get; set; }
 
 

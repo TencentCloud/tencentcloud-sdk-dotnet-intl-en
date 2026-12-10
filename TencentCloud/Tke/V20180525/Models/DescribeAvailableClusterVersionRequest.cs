@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAvailableClusterVersionRequest : AbstractModel
+    public class DescribeAvailableClusterVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID. If you need to query the upgradable version of a specific cluster, this field is required.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster ID list. If you need to query the upgradable versions of multiple clusters, this field is required.
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
 

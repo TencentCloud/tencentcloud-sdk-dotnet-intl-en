@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterNodesRequest : AbstractModel
+    public class DescribeClusterNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID, such as emr-xxxxxxxx.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -43,50 +41,50 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>renew: indicates retrieving information of all nodes pending renewal, including CDB information. Auto-renewed nodes will not be returned.</li>
         /// Note: Only the values above are supported currently. Entering other values will result in an error.
         /// </summary>
-        [JsonProperty("NodeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodeFlag")]
         public string NodeFlag{ get; set; }
 
         /// <summary>
         /// Whether to carry CDB information when all node information is exported in CSV format.
         /// </summary>
-        [JsonProperty("ExportDb")]
+        [Newtonsoft.Json.JsonProperty("ExportDb")]
         public bool? ExportDb{ get; set; }
 
         /// <summary>
         /// Page number. The default value is 0, indicating the first page.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of items returned per page. Default value: 100. Maximum value: 100.
         /// If both offset and limit are not set, or both are set to 0, all data will be returned.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Resource type. Valid values: all (default), host, and pod.
         /// </summary>
-        [JsonProperty("HardwareResourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
 
         /// <summary>
         /// Searchable fields.
         /// </summary>
-        [JsonProperty("SearchFields")]
+        [Newtonsoft.Json.JsonProperty("SearchFields")]
         public SearchItem[] SearchFields{ get; set; }
 
         /// <summary>
         /// Sorting field.
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// Whether to sort data in ascending order. Valid values: 1 (yes) and 0 (no).
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public long? Asc{ get; set; }
 
 

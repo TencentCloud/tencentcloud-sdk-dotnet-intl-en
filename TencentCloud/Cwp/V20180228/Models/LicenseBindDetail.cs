@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseBindDetail : AbstractModel
+    public class LicenseBindDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine Alias
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Machine Public IP address
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Machine Private IP address
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// CVM UUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// CWPP client UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Tag information
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// CWPP client status: OFFLINE, ONLINE, and UNINSTALL.
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// Whether unbinding is allowed: false - unbinding is not allowed.
         /// </summary>
-        [JsonProperty("IsUnBind")]
+        [Newtonsoft.Json.JsonProperty("IsUnBind")]
         public bool? IsUnBind{ get; set; }
 
         /// <summary>
         /// Whether rebinding is allowed: false - rebinding is not allowed.
         /// </summary>
-        [JsonProperty("IsSwitchBind")]
+        [Newtonsoft.Json.JsonProperty("IsSwitchBind")]
         public bool? IsSwitchBind{ get; set; }
 
         /// <summary>
         /// Host Additional Information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>STOPPED: Shut down</li>
         /// <li> EXPIRED To be recycled</li>
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>OFFLINE: Under protection</li>
         /// <li>UNINSTALLED Client not installed</li>
         /// </summary>
-        [JsonProperty("AgentState")]
+        [Newtonsoft.Json.JsonProperty("AgentState")]
         public string AgentState{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageScale : AbstractModel
+    public class ImageScale : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,31 +30,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ShortEdgeFirst: Specify the short edge of the image as ShortEdge, with long edge proportional scaling.</li>
         /// <li>Force: Ignore the aspect ratio of the original image, specify the image width as Width and height as Height, and forcefully scale the image, which may cause the target image to deform.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Height of the output image. Unit: pixel. This field is valid when Type is HeightFirst or Force.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// Width of the output image in pixels. This field is valid when Type is WidthFirst or Force.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Long side length of the output image in pixels. This field is valid when Type is LongEdgeFirst.
         /// </summary>
-        [JsonProperty("LongEdge")]
+        [Newtonsoft.Json.JsonProperty("LongEdge")]
         public ulong? LongEdge{ get; set; }
 
         /// <summary>
         /// Short side length of the output image, unit: pixel. This field is valid when Type value is ShortEdgeFirst.
         /// </summary>
-        [JsonProperty("ShortEdge")]
+        [Newtonsoft.Json.JsonProperty("ShortEdge")]
         public ulong? ShortEdge{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerSummary : AbstractModel
+    public class AppTriggerSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>APP_TRIGGER_EXECUTE_TYPE_UNSPECIFIED</td><td>0</td><td>Unspecified</td></tr><tr><td>APP_TRIGGER_EXECUTE_TYPE_PROMPT</td><td>1</td><td>Command execution</td></tr><tr><td>APP_TRIGGER_EXECUTE_TYPE_WORKFLOW</td><td>2</td><td>Workflow execution</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("ExecuteType")]
+        [Newtonsoft.Json.JsonProperty("ExecuteType")]
         public long? ExecuteType{ get; set; }
 
         /// <summary>
         /// <p>Number of failures</p>
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public string FailedCount{ get; set; }
 
         /// <summary>
         /// <p>Last session id</p>
         /// </summary>
-        [JsonProperty("LastSessionId")]
+        [Newtonsoft.Json.JsonProperty("LastSessionId")]
         public string LastSessionId{ get; set; }
 
         /// <summary>
         /// <table> <tbody> <tr> <td>Enumeration item</td> <td>Enumeration value</td> <td>Description</td> </tr> <tr> <td>APP_TRIGGER_SCOPE_UNSPECIFIED</td> <td>0</td> <td>Unspecified</td> </tr> <tr> <td>APP_TRIGGER_SCOPE_APP</td> <td>1</td> <td>B-end admin</td> </tr> <tr> <td>APP_TRIGGER_SCOPE_USER</td> <td>2</td> <td>C-end visitor</td> </tr> </tbody> </table> <p>Value range: [0, 2]</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <table> <tbody> <tr> <td>Enumeration item</td> <td>Enumeration value</td> <td>Description</td> </tr> <tr> <td>APP_TRIGGER_STATUS_UNSPECIFIED</td> <td>0</td> <td>Unspecified</td> </tr> <tr> <td>APP_TRIGGER_STATUS_ENABLED</td> <td>1</td> <td>Enablement</td> </tr> <tr> <td>APP_TRIGGER_STATUS_PAUSED</td> <td>2</td> <td>Suspension</td> </tr> <tr> <td>APP_TRIGGER_STATUS_DELETED</td> <td>3</td> <td>Deleted</td> </tr> </tbody> </table>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Number of successes</p>
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public string SuccessCount{ get; set; }
 
         /// <summary>
         /// <p>Trigger id.</p>
         /// </summary>
-        [JsonProperty("TriggerId")]
+        [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
         /// <summary>
         /// <p>Trigger name</p>
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// <p>Trigger execution status</p>
         /// </summary>
-        [JsonProperty("TriggerStatus")]
+        [Newtonsoft.Json.JsonProperty("TriggerStatus")]
         public TriggerStatus TriggerStatus{ get; set; }
 
         /// <summary>
         /// <table> <tbody> <tr> <td>Enumeration item</td> <td>Enumeration value</td> <td>Description</td> </tr> <tr> <td>APP_TRIGGER_TYPE_UNSPECIFIED</td> <td>0</td> <td>Unspecified</td> </tr> <tr> <td>APP_TRIGGER_TYPE_SCHEDULED</td> <td>1</td> <td>Scheduled trigger</td> </tr> <tr> <td>APP_TRIGGER_TYPE_WEBHOOK</td> <td>2</td> <td>Webhook trigger</td> </tr> </tbody> </table>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public long? TriggerType{ get; set; }
 
         /// <summary>
         /// <p>The number of unread logs</p>
         /// </summary>
-        [JsonProperty("UnreadRunLogCount")]
+        [Newtonsoft.Json.JsonProperty("UnreadRunLogCount")]
         public string UnreadRunLogCount{ get; set; }
 
         /// <summary>
         /// <p>Visitor ID.</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

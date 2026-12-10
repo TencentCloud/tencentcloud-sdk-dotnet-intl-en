@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrentSummaryRequest : AbstractModel
+    public class DescribeConcurrentSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
 

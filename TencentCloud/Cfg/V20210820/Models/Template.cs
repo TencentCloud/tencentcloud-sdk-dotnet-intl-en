@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Template : AbstractModel
+    public class Template : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template library ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// Template library name
         /// </summary>
-        [JsonProperty("TemplateTitle")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitle")]
         public string TemplateTitle{ get; set; }
 
         /// <summary>
         /// Template library description
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// Custom tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TemplateTag")]
+        [Newtonsoft.Json.JsonProperty("TemplateTag")]
         public string TemplateTag{ get; set; }
 
         /// <summary>
         /// Usage status. 1: in use; 2: not in use.
         /// </summary>
-        [JsonProperty("TemplateIsUsed")]
+        [Newtonsoft.Json.JsonProperty("TemplateIsUsed")]
         public long? TemplateIsUsed{ get; set; }
 
         /// <summary>
         /// Template library creation time
         /// </summary>
-        [JsonProperty("TemplateCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateCreateTime")]
         public string TemplateCreateTime{ get; set; }
 
         /// <summary>
         /// Template library update time
         /// </summary>
-        [JsonProperty("TemplateUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateUpdateTime")]
         public string TemplateUpdateTime{ get; set; }
 
         /// <summary>
         /// Template library mode. 1: manual execution; 2: automatic execution.
         /// </summary>
-        [JsonProperty("TemplateMode")]
+        [Newtonsoft.Json.JsonProperty("TemplateMode")]
         public long? TemplateMode{ get; set; }
 
         /// <summary>
         /// Automatic pause duration. Unit: minutes.
         /// </summary>
-        [JsonProperty("TemplatePauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TemplatePauseDuration")]
         public long? TemplatePauseDuration{ get; set; }
 
         /// <summary>
         /// Main account that creates the experiment
         /// </summary>
-        [JsonProperty("TemplateOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("TemplateOwnerUin")]
         public string TemplateOwnerUin{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("TemplateRegionId")]
+        [Newtonsoft.Json.JsonProperty("TemplateRegionId")]
         public long? TemplateRegionId{ get; set; }
 
         /// <summary>
         /// Action group
         /// </summary>
-        [JsonProperty("TemplateGroups")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroups")]
         public TemplateGroup[] TemplateGroups{ get; set; }
 
         /// <summary>
         /// Monitoring metrics
         /// </summary>
-        [JsonProperty("TemplateMonitors")]
+        [Newtonsoft.Json.JsonProperty("TemplateMonitors")]
         public TemplateMonitor[] TemplateMonitors{ get; set; }
 
         /// <summary>
         /// Guardrail monitoring
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TemplatePolicy")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicy")]
         public TemplatePolicy TemplatePolicy{ get; set; }
 
         /// <summary>
         /// Tag list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// Template library source. 0: self-built; 1: recommended by experts.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TemplateSource")]
+        [Newtonsoft.Json.JsonProperty("TemplateSource")]
         public long? TemplateSource{ get; set; }
 
         /// <summary>
         /// Application information on Application Performance Monitoring
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApmServiceList")]
+        [Newtonsoft.Json.JsonProperty("ApmServiceList")]
         public ApmServiceInfo[] ApmServiceList{ get; set; }
 
         /// <summary>
         /// Alarm metrics
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmPolicy")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public string[] AlarmPolicy{ get; set; }
 
         /// <summary>
         /// Guardrail processing method. 1: roll back sequentially; 2: pause experiment.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("PolicyDealType")]
         public long? PolicyDealType{ get; set; }
 
 

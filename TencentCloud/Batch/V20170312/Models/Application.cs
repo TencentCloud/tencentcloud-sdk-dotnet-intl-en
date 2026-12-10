@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Application : AbstractModel
+    public class Application : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Delivery form of the application. Values: `PACKAGE` (package stored in a remote location), `LOCAL` (local computer).
         /// </summary>
-        [JsonProperty("DeliveryForm")]
+        [Newtonsoft.Json.JsonProperty("DeliveryForm")]
         public string DeliveryForm{ get; set; }
 
         /// <summary>
         /// Task execution command
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Remote storage path of the application package
         /// </summary>
-        [JsonProperty("PackagePath")]
+        [Newtonsoft.Json.JsonProperty("PackagePath")]
         public string PackagePath{ get; set; }
 
         /// <summary>
         /// Relevant configuration of the Docker used by the application. In case that the Docker configuration is used, "LOCAL" DeliveryForm means that the application software inside the Docker image is used directly and run in Docker mode; "PACKAGE" DeliveryForm means that the remote application package is run in Docker mode after being injected into the Docker image. To avoid compatibility issues with different versions of Docker, the Docker installation package and relevant dependencies are taken care of by BatchCompute. For custom images where Docker has already been installed, uninstall Docker first and then use the Docker feature.
         /// </summary>
-        [JsonProperty("Docker")]
+        [Newtonsoft.Json.JsonProperty("Docker")]
         public Docker Docker{ get; set; }
 
 

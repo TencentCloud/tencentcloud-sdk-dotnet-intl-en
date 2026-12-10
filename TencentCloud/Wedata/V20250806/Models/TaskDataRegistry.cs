@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDataRegistry : AbstractModel
+    public class TaskDataRegistry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source ID.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Partition name
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
@@ -55,46 +53,46 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Output stream:
         ///   DOWNSTREAM;.
         /// </summary>
-        [JsonProperty("DataFlowType")]
+        [Newtonsoft.Json.JsonProperty("DataFlowType")]
         public string DataFlowType{ get; set; }
 
         /// <summary>
         /// Physical unique ID..
         /// </summary>
-        [JsonProperty("TablePhysicalId")]
+        [Newtonsoft.Json.JsonProperty("TablePhysicalId")]
         public string TablePhysicalId{ get; set; }
 
         /// <summary>
         /// Database unique id..
         /// </summary>
-        [JsonProperty("DbGuid")]
+        [Newtonsoft.Json.JsonProperty("DbGuid")]
         public string DbGuid{ get; set; }
 
         /// <summary>
         /// Unique id of the table.
         /// </summary>
-        [JsonProperty("TableGuid")]
+        [Newtonsoft.Json.JsonProperty("TableGuid")]
         public string TableGuid{ get; set; }
 
         /// <summary>
         /// Catalog name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// Data source name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Catalog (if any).Database (if any).Table name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QualifiedName")]
+        [Newtonsoft.Json.JsonProperty("QualifiedName")]
         public string QualifiedName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetRequest : AbstractModel
+    public class ModifyAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Synchronizes all regular nodes.
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// List of UUIDs of hosts to be synchronized. 
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// Synchronizes all super nodes.
         /// </summary>
-        [JsonProperty("AllSuperHost")]
+        [Newtonsoft.Json.JsonProperty("AllSuperHost")]
         public bool? AllSuperHost{ get; set; }
 
         /// <summary>
         /// Unique IDs of super nodes to be synchronized.
         /// </summary>
-        [JsonProperty("NodeUniqueIds")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueIds")]
         public string[] NodeUniqueIds{ get; set; }
 
         /// <summary>
         /// Timeout (in seconds). Minimum value: 3600.
         /// </summary>
-        [JsonProperty("TimeoutSec")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSec")]
         public ulong? TimeoutSec{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllocationSummaryByResourceRequest : AbstractModel
+    public class DescribeAllocationSummaryByResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity, with the maximum value of 1,000
         /// 
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset. If Offset is 0, it indicates the first page. If Limit is 100, then Offset is 100, and it indicates the second page. If Offset is 200, it indicates the third page, and so on.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Bill month, in the format of 2024-02, which is the current month by default if not provided
         /// 
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// month - Month
         /// day - Day
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public string PeriodType{ get; set; }
 
         /// <summary>
         /// Unique identifier of a billing unit, used for filtering
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeys")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeys")]
         public string[] TreeNodeUniqKeys{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// TransferPayAmount - Royalty amount
         /// Cost - Original price of a component
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
@@ -77,85 +75,85 @@ namespace TencentCloud.Billing.V20180709.Models
         /// asc - Ascending
         /// desc - Descending
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// Date, used for filtering
         /// </summary>
-        [JsonProperty("BillDates")]
+        [Newtonsoft.Json.JsonProperty("BillDates")]
         public string[] BillDates{ get; set; }
 
         /// <summary>
         /// Product code, used for filtering
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string[] BusinessCodes{ get; set; }
 
         /// <summary>
         /// User UIN, used for filtering
         /// </summary>
-        [JsonProperty("OwnerUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUins")]
         public string[] OwnerUins{ get; set; }
 
         /// <summary>
         /// Operator UIN, used for filtering
         /// </summary>
-        [JsonProperty("OperateUins")]
+        [Newtonsoft.Json.JsonProperty("OperateUins")]
         public string[] OperateUins{ get; set; }
 
         /// <summary>
         /// Billing mode code, used for filtering
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string[] PayModes{ get; set; }
 
         /// <summary>
         /// Transaction type code, used for filtering
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string[] ActionTypes{ get; set; }
 
         /// <summary>
         /// Subproduct code, used for filtering
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
         /// Region ID, used for filtering
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string[] RegionIds{ get; set; }
 
         /// <summary>
         /// Availability zone (AZ) ID, used for filtering
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Instance type code, used for filtering
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// Tag, used for filtering
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// Fuzzy search: supports tag, resource ID, and resource alias
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// Project ID, used for filtering
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public ulong?[] ProjectIds{ get; set; }
 
         /// <summary>
@@ -164,7 +162,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 1 - Collection 
         /// -1 - Unallocated
         /// </summary>
-        [JsonProperty("AllocationType")]
+        [Newtonsoft.Json.JsonProperty("AllocationType")]
         public long?[] AllocationType{ get; set; }
 
 

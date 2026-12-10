@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetsInTargetGroupRequest : AbstractModel
+    public class ModifyTargetsInTargetGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group ID in the format of lbtg- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// List of backend services to be modified.
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public TargetToModify[] Targets{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false** (default): Send a normal request and directly modify the backend service information. 
         /// - **true**: Send a preview request to check whether the modified backend service parameters, format, and service limits meet the requirements.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

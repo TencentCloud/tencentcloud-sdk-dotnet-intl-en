@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessEventInfo : AbstractModel
+    public class AbnormalProcessEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Process directory.</p>
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// <p>Event type. MALICE_PROCESS_START: malicious process startup.</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>Hit rule name. PROXY_TOOL: proxy software; TRANSFER_CONTROL: lateral movement; ATTACK_CMD: malicious command; REVERSE_SHELL: reverse shell; FILELESS: fileless execution; RISK_CMD: high-risk command; ABNORMAL_CHILD_PROC: abnormal child process startup of sensitive service; USER_DEFINED_RULE: user-defined rule</p>
         /// </summary>
-        [JsonProperty("MatchRuleName")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleName")]
         public string MatchRuleName{ get; set; }
 
         /// <summary>
         /// <p>Generation time.</p>
         /// </summary>
-        [JsonProperty("FoundTime")]
+        [Newtonsoft.Json.JsonProperty("FoundTime")]
         public string FoundTime{ get; set; }
 
         /// <summary>
         /// <p>Container name.</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// <p>Image name.</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>Action execution result: BEHAVIOR_NONE: none<br>BEHAVIOR_ALERT: alarm<br>BEHAVIOR_RELEASE: allow<br>BEHAVIOR_HOLDUP_FAILED: block failed<br>BEHAVIOR_HOLDUP_SUCCESSED: block succeeded</p>
         /// </summary>
-        [JsonProperty("Behavior")]
+        [Newtonsoft.Json.JsonProperty("Behavior")]
         public string Behavior{ get; set; }
 
         /// <summary>
         /// <p>Status: EVENT_UNDEAL: event unhandled<br>    EVENT_DEALED: event handled<br>    EVENT_INGNORE: event ignored</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Unique ID of the event record.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Image ID, used for redirection.</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Container ID, used for redirection.</p>
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// <p>Event solution.</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>Event detailed description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Hit policy ID.</p>
         /// </summary>
-        [JsonProperty("MatchRuleId")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleId")]
         public string MatchRuleId{ get; set; }
 
         /// <summary>
         /// <p>Hit rule action:<br>RULE_MODE_RELEASE: allow<br>RULE_MODE_ALERT: alarm<br>RULE_MODE_HOLDUP: block</p>
         /// </summary>
-        [JsonProperty("MatchAction")]
+        [Newtonsoft.Json.JsonProperty("MatchAction")]
         public string MatchAction{ get; set; }
 
         /// <summary>
         /// <p>Hit rule process information.</p>
         /// </summary>
-        [JsonProperty("MatchProcessPath")]
+        [Newtonsoft.Json.JsonProperty("MatchProcessPath")]
         public string MatchProcessPath{ get; set; }
 
         /// <summary>
         /// <p>Whether the rule exists.</p>
         /// </summary>
-        [JsonProperty("RuleExist")]
+        [Newtonsoft.Json.JsonProperty("RuleExist")]
         public bool? RuleExist{ get; set; }
 
         /// <summary>
         /// <p>Number of events.</p>
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// <p>Last generation time.</p>
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// <p>Rule group ID.</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Hit policy name: SYSTEM_DEFINED_RULE (system policy) or user-defined policy name.</p>
         /// </summary>
-        [JsonProperty("MatchGroupName")]
+        [Newtonsoft.Json.JsonProperty("MatchGroupName")]
         public string MatchGroupName{ get; set; }
 
         /// <summary>
         /// <p>Hit rule level: HIGH, MIDDLE, and LOW.</p>
         /// </summary>
-        [JsonProperty("MatchRuleLevel")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleLevel")]
         public string MatchRuleLevel{ get; set; }
 
         /// <summary>
         /// <p>Network status<br>Not isolated: NORMAL<br>Isolated: ISOLATED<br>Isolating: ISOLATING<br>Isolation failed: ISOLATE_FAILED<br>Restoring: RESTORING<br>Restoring failed: RESTORE_FAILED</p>
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
         /// <p>Container sub-status.<br>&quot;AGENT_OFFLINE&quot;       //Agent offline<br>&quot;NODE_DESTROYED&quot;      //Node destroyed<br>&quot;CONTAINER_EXITED&quot;    //Container exited<br>&quot;CONTAINER_DESTROYED&quot; //Container destroyed<br>&quot;SHARED_HOST&quot;         //Container and host sharing the network<br>&quot;RESOURCE_LIMIT&quot;      //Resource limit exceeded for the isolation operation<br>&quot;UNKNOW&quot;              //Unknown reason</p>
         /// </summary>
-        [JsonProperty("ContainerNetSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetSubStatus")]
         public string ContainerNetSubStatus{ get; set; }
 
         /// <summary>
         /// <p>Source of container isolation operation.</p>
         /// </summary>
-        [JsonProperty("ContainerIsolateOperationSrc")]
+        [Newtonsoft.Json.JsonProperty("ContainerIsolateOperationSrc")]
         public string ContainerIsolateOperationSrc{ get; set; }
 
         /// <summary>
         /// <p>Container status.<br>RUNNING<br>PAUSED<br>STOPPED<br>CREATED<br>DESTROYED<br>RESTARTING<br>REMOVING</p>
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>Node type: NORMAL (normal node) and SUPER (super node).</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>Pod name.</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>pod ip</p>
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// <p>Node public IP address.</p>
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// <p>Node name.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>Node ID.</p>
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// <p>uuid</p>
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// <p>Node private IP address.</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Command line parameters.</p>
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSessionRequest : AbstractModel
+    public class CreateSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique user ID, which is customized by you and is not parsed by CAR. Based on your needs, you can either define unique IDs for users or use timestamps to generate random IDs. Make sure the same ID is used when a user reconnects to your application.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Public IP address of the user's client, which is used for nearby scheduling.
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// Client-side session information, which is obtained from the SDK. If `RunMode` is `RunWithoutClient`, this parameter can be empty.
         /// </summary>
-        [JsonProperty("ClientSession")]
+        [Newtonsoft.Json.JsonProperty("ClientSession")]
         public string ClientSession{ get; set; }
 
         /// <summary>
         /// On-cloud running mode.RunWithoutClient: Keeps the application running on the cloud even when there are no client connections.Empty string (default): Keeps the application running on the cloud only when there are client connections.
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// Note: When this parameter is effective, it will be appended to the startup parameters of application or project configuration in the console.
         /// For example, for a single-application project with prelaunch disabled, if its startup parameter `bar` is `0` for project configuration in the console and the `ApplicationParameters` parameter `foo` is `1`, the actual application startup parameters will be `bar=0 and foo=1`.
         /// </summary>
-        [JsonProperty("ApplicationParameters")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParameters")]
         public string ApplicationParameters{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// If the user is the homeowner, HostUserID must be the same as UserID.
         /// If the user is not the homeowner, HostUserID must be the homeowner's HostUserID.
         /// </summary>
-        [JsonProperty("HostUserId")]
+        [Newtonsoft.Json.JsonProperty("HostUserId")]
         public string HostUserId{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Car.V20220110.Models
         /// Player: a user who can operate the application via keyboard, mouse, etc.
         /// Viewer: a user who can only watch the video in the room but cannot operate the application.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnRegionBandwidthLimitsRequest : AbstractModel
+    public class DescribeCcnRegionBandwidthLimitsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CCN instance ID in the format of `ccn-f49l6u0z`.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
 

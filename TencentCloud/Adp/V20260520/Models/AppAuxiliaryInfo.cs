@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppAuxiliaryInfo : AbstractModel
+    public class AppAuxiliaryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Appeal information.
         /// </summary>
-        [JsonProperty("Appeal")]
+        [Newtonsoft.Json.JsonProperty("Appeal")]
         public AppAppeal Appeal{ get; set; }
 
         /// <summary>
         /// Search for resource status
         /// </summary>
-        [JsonProperty("SearchResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("SearchResourceStatus")]
         public SearchResourceStatusInfo SearchResourceStatus{ get; set; }
 
         /// <summary>
         /// Special status information
         /// </summary>
-        [JsonProperty("SpecialStatusInfo")]
+        [Newtonsoft.Json.JsonProperty("SpecialStatusInfo")]
         public SpecialStatusInfo SpecialStatusInfo{ get; set; }
 
         /// <summary>
         /// Sub-status information.
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public AppSubStatusInfo SubStatus{ get; set; }
 
 

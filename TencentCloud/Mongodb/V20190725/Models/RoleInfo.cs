@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleInfo : AbstractModel
+    public class RoleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Role name.</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>Character's Belonging Database</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>Role type: builtin_database - built-in database role, builtin_cluster - built-in cluster role, custom - custom role</p>
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public string RoleType{ get; set; }
 
         /// <summary>
         /// <p>Grant permission</p>
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public RolePrivilege[] Privileges{ get; set; }
 
         /// <summary>
         /// <p>Inheritable role.</p>
         /// </summary>
-        [JsonProperty("InheritedRoles")]
+        [Newtonsoft.Json.JsonProperty("InheritedRoles")]
         public Role[] InheritedRoles{ get; set; }
 
 

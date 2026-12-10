@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInfo : AbstractModel
+    public class NetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// The number of available IP addresses in the current subnet
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetIpNum")]
+        [Newtonsoft.Json.JsonProperty("SubnetIpNum")]
         public long? SubnetIpNum{ get; set; }
 
 

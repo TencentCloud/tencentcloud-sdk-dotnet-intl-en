@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamDesc : AbstractModel
+    public class ParamDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// Current parameter value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// The configured value is the same as the value once the parameter takes effect.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SetValue")]
+        [Newtonsoft.Json.JsonProperty("SetValue")]
         public string SetValue{ get; set; }
 
         /// <summary>
         /// System default value.
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// Parameter limits.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Constraint")]
+        [Newtonsoft.Json.JsonProperty("Constraint")]
         public ParamConstraint Constraint{ get; set; }
 
         /// <summary>
         /// Whether a value has been set. false: not set. true: has set.
         /// </summary>
-        [JsonProperty("HaveSetValue")]
+        [Newtonsoft.Json.JsonProperty("HaveSetValue")]
         public bool? HaveSetValue{ get; set; }
 
         /// <summary>
         /// true: restart required.
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// Parameter description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

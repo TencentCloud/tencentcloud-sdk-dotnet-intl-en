@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoUpgradeOptions : AbstractModel
+    public class AutoUpgradeOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Automatic upgrade start time
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoUpgradeStartTime")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeStartTime")]
         public string AutoUpgradeStartTime{ get; set; }
 
         /// <summary>
         /// Automatic upgrade duration
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// Ops date
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WeeklyPeriod")]
+        [Newtonsoft.Json.JsonProperty("WeeklyPeriod")]
         public string[] WeeklyPeriod{ get; set; }
 
 

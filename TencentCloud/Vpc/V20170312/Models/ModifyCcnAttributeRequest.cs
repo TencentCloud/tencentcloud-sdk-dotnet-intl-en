@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCcnAttributeRequest : AbstractModel
+    public class ModifyCcnAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CCN instance ID, such as `ccn-f49l6u0z`.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// The name of CCN instance. Up to 60 characters allowed. It can contain up to 60 bytes. Either `CcnName` or `CcnDescription` must be specified.
         /// </summary>
-        [JsonProperty("CcnName")]
+        [Newtonsoft.Json.JsonProperty("CcnName")]
         public string CcnName{ get; set; }
 
         /// <summary>
         /// The description of CCN instance. Up to 100 characters allowed. It can contain up to 60 bytes. Either `CcnName` or `CcnDescription` must be specified.
         /// </summary>
-        [JsonProperty("CcnDescription")]
+        [Newtonsoft.Json.JsonProperty("CcnDescription")]
         public string CcnDescription{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceHAConfigRequest : AbstractModel
+    public class ModifyDBInstanceHAConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// <Li>Semi-Sync: semi-sync</li>.
         /// <Li>Async: asynchronous</li>.
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public string SyncMode{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// <Li>Unit: byte.</li>.
         /// <Li>Value range: [1073741824, 322122547200]</li>.
         /// </summary>
-        [JsonProperty("MaxStandbyLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxStandbyLatency")]
         public ulong? MaxStandbyLatency{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// <Li>Unit: s.</li>.
         /// <Li>Value range: [5, 10]</li>.
         /// </summary>
-        [JsonProperty("MaxStandbyLag")]
+        [Newtonsoft.Json.JsonProperty("MaxStandbyLag")]
         public ulong? MaxStandbyLag{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// When the semi-sync replication mode of the instance is not allowed to downgrade to async replication, `MaxSyncStandbyLatency` and `MaxSyncStandbyLag` are not required.
         /// When the semi-sync instance is allowed to downgrade to async replication, `MaxSyncStandbyLatency` is required and `MaxSyncStandbyLag` must be left empty for PostgreSQL 9; `MaxSyncStandbyLatency` and MaxSyncStandbyLag` are required for PostgreSQL 10 and later.
         /// </summary>
-        [JsonProperty("MaxSyncStandbyLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxSyncStandbyLatency")]
         public ulong? MaxSyncStandbyLatency{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// When the semi-sync replication mode of the instance is not allowed to downgrade to async replication, `MaxSyncStandbyLatency` and `MaxSyncStandbyLag` are not required.
         /// When the semi-sync instance is allowed to downgrade to async replication, `MaxSyncStandbyLatency` is required and `MaxSyncStandbyLag` must be left empty for PostgreSQL 9; `MaxSyncStandbyLatency` and MaxSyncStandbyLag` are required for PostgreSQL 10 and later.
         /// </summary>
-        [JsonProperty("MaxSyncStandbyLag")]
+        [Newtonsoft.Json.JsonProperty("MaxSyncStandbyLag")]
         public ulong? MaxSyncStandbyLag{ get; set; }
 
 

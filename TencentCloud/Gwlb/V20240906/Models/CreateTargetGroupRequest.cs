@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTargetGroupRequest : AbstractModel
+    public class CreateTargetGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group name, limited to 60 characters.
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// VPCID attribute of target group. If this parameter is left blank, the default VPC will be used.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Default port of the target group, which can be used when servers are added later. Either 'Port' or 'TargetGroupInstances.N.port' must be filled in.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Real server bound to a target group
         /// </summary>
-        [JsonProperty("TargetGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupInstances")]
         public TargetGroupInstance[] TargetGroupInstances{ get; set; }
 
         /// <summary>
@@ -54,32 +52,32 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// 
         /// - AWS_GENEVE: GENEVE compatibility protocol (a ticket is required for allowlisting)
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Health check settings.
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public TargetGroupHealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// Load balancing algorithm.
         /// - IP_HASH_3_ELASTIC: elastic hashing
         /// </summary>
-        [JsonProperty("ScheduleAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("ScheduleAlgorithm")]
         public string ScheduleAlgorithm{ get; set; }
 
         /// <summary>
         /// Whether "All Dead, All Alive" is supported. It is supported by default.
         /// </summary>
-        [JsonProperty("AllDeadToAlive")]
+        [Newtonsoft.Json.JsonProperty("AllDeadToAlive")]
         public bool? AllDeadToAlive{ get; set; }
 
         /// <summary>
         /// Tags
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
@@ -89,31 +87,31 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// <li>STATEFUL: Stateful</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("ForwardingMode")]
+        [Newtonsoft.Json.JsonProperty("ForwardingMode")]
         public string ForwardingMode{ get; set; }
 
         /// <summary>
         /// <p>Switch for unbinding backend services in the rescheduling function. When enabled, unbinding backend services will trigger rescheduling.</p>
         /// </summary>
-        [JsonProperty("RescheduleUnbindRs")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRs")]
         public bool? RescheduleUnbindRs{ get; set; }
 
         /// <summary>
         /// <p>The time to enable rescheduling after unbinding RS, configurable from 0s to 3600s, with a default value of 0s</p>
         /// </summary>
-        [JsonProperty("RescheduleUnbindRsStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRsStartTime")]
         public long? RescheduleUnbindRsStartTime{ get; set; }
 
         /// <summary>
         /// <p>Switch for backend service health detection exception in the rescheduling function. When enabled, abnormal health checks of backend services will trigger rescheduling.</p>
         /// </summary>
-        [JsonProperty("RescheduleUnhealthy")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthy")]
         public bool? RescheduleUnhealthy{ get; set; }
 
         /// <summary>
         /// <p>The waiting time to enable rescheduling after abnormal health detection of backend services, configurable from 0s to 3600s, default is 0s</p>
         /// </summary>
-        [JsonProperty("RescheduleUnhealthyStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthyStartTime")]
         public long? RescheduleUnhealthyStartTime{ get; set; }
 
 

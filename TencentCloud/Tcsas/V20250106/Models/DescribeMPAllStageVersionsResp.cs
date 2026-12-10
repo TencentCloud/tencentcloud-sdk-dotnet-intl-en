@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMPAllStageVersionsResp : AbstractModel
+    public class DescribeMPAllStageVersionsResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Mini program version primary key ID.</p>
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// <p>Mini program name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini program icon.</p>
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// <p>Mini program category.</p>
         /// </summary>
-        [JsonProperty("MNPType")]
+        [Newtonsoft.Json.JsonProperty("MNPType")]
         public string MNPType{ get; set; }
 
         /// <summary>
         /// <p>Mini program introduction.</p>
         /// </summary>
-        [JsonProperty("MNPIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPIntro")]
         public string MNPIntro{ get; set; }
 
         /// <summary>
         /// <p>Mini program description.</p>
         /// </summary>
-        [JsonProperty("MNPDesc")]
+        [Newtonsoft.Json.JsonProperty("MNPDesc")]
         public string MNPDesc{ get; set; }
 
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Mini program version.</p>
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// <p>Version introduction.</p>
         /// </summary>
-        [JsonProperty("MNPVersionIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionIntro")]
         public string MNPVersionIntro{ get; set; }
 
         /// <summary>
         /// <p>Phase:  Valid values: Develop; Platform; Online.</p>
         /// </summary>
-        [JsonProperty("Phase")]
+        [Newtonsoft.Json.JsonProperty("Phase")]
         public string Phase{ get; set; }
 
         /// <summary>
         /// <p>Approval status. Valid values: 0: Pending; 1: Processing; 2: Rejected; 3: Approved; 4: Cancelled.</p>
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// <p>Approval number.</p>
         /// </summary>
-        [JsonProperty("ApprovalNo")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNo")]
         public string ApprovalNo{ get; set; }
 
         /// <summary>
         /// <p>Whether this is a preview. Valid values: 0: No; 1: Yes.</p>
         /// </summary>
-        [JsonProperty("ShowCase")]
+        [Newtonsoft.Json.JsonProperty("ShowCase")]
         public long? ShowCase{ get; set; }
 
         /// <summary>
         /// <p>Rollback version number.</p>
         /// </summary>
-        [JsonProperty("RollbackVersion")]
+        [Newtonsoft.Json.JsonProperty("RollbackVersion")]
         public long? RollbackVersion{ get; set; }
 
         /// <summary>
         /// <p>Available status. Valid value: 0: All; 1 Available; 2: In canary release.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Current version approval status. Valid values: 0: Pending; 1: Processing; 2: Rejected; 3: Approved; 4: Cancelled.</p>
         /// </summary>
-        [JsonProperty("VersionCurrentStatus")]
+        [Newtonsoft.Json.JsonProperty("VersionCurrentStatus")]
         public long? VersionCurrentStatus{ get; set; }
 
         /// <summary>
         /// <p>Age rating information.</p>
         /// </summary>
-        [JsonProperty("AgeRatings")]
+        [Newtonsoft.Json.JsonProperty("AgeRatings")]
         public AgeRatingItem[] AgeRatings{ get; set; }
 
 

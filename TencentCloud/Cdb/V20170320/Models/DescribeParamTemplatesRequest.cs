@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeParamTemplatesRequest : AbstractModel
+    public class DescribeParamTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine version. Query all if default. Valid values: 5.5, 5.6, 5.7, 8.0.
         /// </summary>
-        [JsonProperty("EngineVersions")]
+        [Newtonsoft.Json.JsonProperty("EngineVersions")]
         public string[] EngineVersions{ get; set; }
 
         /// <summary>
         /// Engine type. Query all if default. Valid values: InnoDB, RocksDB. Case-insensitive.
         /// </summary>
-        [JsonProperty("EngineTypes")]
+        [Newtonsoft.Json.JsonProperty("EngineTypes")]
         public string[] EngineTypes{ get; set; }
 
         /// <summary>
         /// Template name. Query all if default. Support fuzzy matching.
         /// </summary>
-        [JsonProperty("TemplateNames")]
+        [Newtonsoft.Json.JsonProperty("TemplateNames")]
         public string[] TemplateNames{ get; set; }
 
         /// <summary>
         /// Template ID. Query all if default.
         /// </summary>
-        [JsonProperty("TemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TemplateIds")]
         public long?[] TemplateIds{ get; set; }
 
 

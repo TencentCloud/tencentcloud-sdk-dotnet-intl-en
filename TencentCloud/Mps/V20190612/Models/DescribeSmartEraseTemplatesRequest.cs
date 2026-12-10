@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmartEraseTemplatesRequest : AbstractModel
+    public class DescribeSmartEraseTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filtering condition for the unique identifier of the smart erasing template. Length limit of the array: 100.
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public long?[] Definitions{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// * Preset: system preset template.
         /// * Custom: user-defined template.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - watermark: watermark removal.
         /// - privacy: privacy protection.
         /// </summary>
-        [JsonProperty("EraseType")]
+        [Newtonsoft.Json.JsonProperty("EraseType")]
         public string EraseType{ get; set; }
 
         /// <summary>
         /// Filtering condition for the smart erasing template name. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

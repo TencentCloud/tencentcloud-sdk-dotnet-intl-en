@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceCreateRequest : AbstractModel
+    public class InquirePriceCreateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AZ. Best practice provided by each region</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Number of compute nodes to purchase</p>
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// <p>Instance purchase type. Available values are: PREPAID, POSTPAID, SERVERLESS</p>
         /// </summary>
-        [JsonProperty("InstancePayMode")]
+        [Newtonsoft.Json.JsonProperty("InstancePayMode")]
         public string InstancePayMode{ get; set; }
 
         /// <summary>
         /// <p>Storage purchase type. Available values are: PREPAID, POSTPAID</p>
         /// </summary>
-        [JsonProperty("StoragePayMode")]
+        [Newtonsoft.Json.JsonProperty("StoragePayMode")]
         public string StoragePayMode{ get; set; }
 
         /// <summary>
         /// <p>Instance device type. Supported values are as follows:</p><ul><li>common: universal type</li><li>exclusive: dedicated</li></ul>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>Number of CPU cores. Required for PREPAID and POSTPAID instance types.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Memory size in GB. Required for PREPAID and POSTPAID instance types.</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>Ccu size, required for serverless type</p>
         /// </summary>
-        [JsonProperty("Ccu")]
+        [Newtonsoft.Json.JsonProperty("Ccu")]
         public float? Ccu{ get; set; }
 
         /// <summary>
         /// <p>Storage size. Required for PREPAID storage type.</p>
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// <p>Purchase period. Required when the purchase type is PREPAID.</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>Duration unit. Available values are: m, d. Required for PREPAID purchase type</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>Storage architecture type. Enumeration values: 1.0/2.0 Default value: 1.0</p>
         /// </summary>
-        [JsonProperty("StorageVersion")]
+        [Newtonsoft.Json.JsonProperty("StorageVersion")]
         public string StorageVersion{ get; set; }
 
         /// <summary>
         /// <p>Whether the storage is cross-AZ. Valid for storage architecture 2.0.</p>
         /// </summary>
-        [JsonProperty("IsMultiAz")]
+        [Newtonsoft.Json.JsonProperty("IsMultiAz")]
         public bool? IsMultiAz{ get; set; }
 
 

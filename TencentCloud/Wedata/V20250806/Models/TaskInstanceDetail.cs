@@ -17,76 +17,74 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceDetail : AbstractModel
+    public class TaskInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the project id.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// **Instance unique id**.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// Folder ID.
         /// 
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Specifies the folder name.
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// 
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Task ID
         /// 
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// 
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Specifies the id corresponding to taskType.
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public long? TaskTypeId{ get; set; }
 
         /// <summary>
         /// Task type
         /// 
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
@@ -108,13 +106,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// * CRONTAB_CYCLE: Crontab expression-based
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Specifies the instance data time.
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
@@ -128,7 +126,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -EXPIRED: indicates a failure.
         /// -COMPLETED: success.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
@@ -138,80 +136,80 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -Indicates a periodic instance.
         /// -2 indicates a non-periodic instance.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// owner uin list.
         /// 
         /// </summary>
-        [JsonProperty("OwnerUinList")]
+        [Newtonsoft.Json.JsonProperty("OwnerUinList")]
         public string[] OwnerUinList{ get; set; }
 
         /// <summary>
         /// Cumulative running times.
         /// </summary>
-        [JsonProperty("TotalRunNum")]
+        [Newtonsoft.Json.JsonProperty("TotalRunNum")]
         public ulong? TotalRunNum{ get; set; }
 
         /// <summary>
         /// Retry count limit when execution fails each time.
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public ulong? TryLimit{ get; set; }
 
         /// <summary>
         /// **Failure Retry Count** - The number of retry attempts after a failure. When the instance is triggered again through methods such as manual rerun or backfill, this counter is reset to 0 and starts counting again.
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// Time spent, in milliseconds.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Operation completion time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Scheduled dispatch time.
         /// </summary>
-        [JsonProperty("SchedulerTime")]
+        [Newtonsoft.Json.JsonProperty("SchedulerTime")]
         public string SchedulerTime{ get; set; }
 
         /// <summary>
         /// Latest update time of the instance. format: yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// Execution resource group ID.
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// Resource group name.
         /// </summary>
-        [JsonProperty("ExecutorGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupName")]
         public string ExecutorGroupName{ get; set; }
 
         /// <summary>
         /// Brief task failure information.
         /// </summary>
-        [JsonProperty("JobErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("JobErrorMsg")]
         public string JobErrorMsg{ get; set; }
 
 

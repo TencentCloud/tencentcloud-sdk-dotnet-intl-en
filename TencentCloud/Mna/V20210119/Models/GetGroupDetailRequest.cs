@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGroupDetailRequest : AbstractModel
+    public class GetGroupDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Display per page number of records. When PageSize and PageNumber are -1, match all devices by 1 page with no limit entries.	
         /// Example value: 1.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Number of records displayed per page. When PageSize and PageNumber are both -1, match all devices by 1 page with no limit entries.	
         /// Example value: 10.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Search Keywords
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
 

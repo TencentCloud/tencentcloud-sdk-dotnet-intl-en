@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDataFlowRequest : AbstractModel
+    public class DeleteDataFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data flow management ID
         /// </summary>
-        [JsonProperty("DataFlowId")]
+        [Newtonsoft.Json.JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
         /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

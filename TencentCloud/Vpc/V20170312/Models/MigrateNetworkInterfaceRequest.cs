@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateNetworkInterfaceRequest : AbstractModel
+    public class MigrateNetworkInterfaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the ENI instance, such as `eni-m6dyj72l`.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// The ID of the CVM bound to the ENI, such as `ins-r8hr2upy`.
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
         /// <summary>
         /// ID of the destination CVM instance to be migrated.
         /// </summary>
-        [JsonProperty("DestinationInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DestinationInstanceId")]
         public string DestinationInstanceId{ get; set; }
 
         /// <summary>
         /// ENI mount method. Valid values: 0: standard; 1: extension; default value: 0
         /// </summary>
-        [JsonProperty("AttachType")]
+        [Newtonsoft.Json.JsonProperty("AttachType")]
         public ulong? AttachType{ get; set; }
 
 

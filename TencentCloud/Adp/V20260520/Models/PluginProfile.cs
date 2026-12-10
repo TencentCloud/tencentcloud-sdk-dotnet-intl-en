@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginProfile : AbstractModel
+    public class PluginProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plug-in author
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// Plugin description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Plug-in icon url
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// Plugin name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Plug-in product type</p><p>Enumeration values:</p><ul><li>0: ordinary plug-in</li><li>1: connector plug-in</li></ul>
         /// </summary>
-        [JsonProperty("PluginClass")]
+        [Newtonsoft.Json.JsonProperty("PluginClass")]
         public long? PluginClass{ get; set; }
 
         /// <summary>
         /// <p>Plugin type</p><p>Enumeration values:</p><ul><li>0: API</li><li>1: Code</li><li>2: MCP</li><li>3: Application</li></ul>
         /// </summary>
-        [JsonProperty("PluginKind")]
+        [Newtonsoft.Json.JsonProperty("PluginKind")]
         public long? PluginKind{ get; set; }
 
         /// <summary>
         /// <p>Plug-in source</p><p>Enumeration values:</p><ul><li>0: custom plugin</li><li>1: official plug-in</li><li>2: third-party plugin</li></ul>
         /// </summary>
-        [JsonProperty("PluginSource")]
+        [Newtonsoft.Json.JsonProperty("PluginSource")]
         public long? PluginSource{ get; set; }
 
 

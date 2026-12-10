@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamHealthChecker : AbstractModel
+    public class UpstreamHealthChecker : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies whether to enable active health check
         /// </summary>
-        [JsonProperty("EnableActiveCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableActiveCheck")]
         public bool? EnableActiveCheck{ get; set; }
 
         /// <summary>
         /// Specifies whether the enable passive health check
         /// </summary>
-        [JsonProperty("EnablePassiveCheck")]
+        [Newtonsoft.Json.JsonProperty("EnablePassiveCheck")]
         public bool? EnablePassiveCheck{ get; set; }
 
         /// <summary>
         /// The HTTP status code that indicates that the upstream is healthy
         /// </summary>
-        [JsonProperty("HealthyHttpStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthyHttpStatus")]
         public string HealthyHttpStatus{ get; set; }
 
         /// <summary>
         /// The HTTP status code that indicates that the upstream is unhealthy
         /// </summary>
-        [JsonProperty("UnhealthyHttpStatus")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyHttpStatus")]
         public string UnhealthyHttpStatus{ get; set; }
 
         /// <summary>
         /// The threshold on consecutive TCP errors. Range: [0, 254]. `0` indicates not to check TCP.
         /// </summary>
-        [JsonProperty("TcpFailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("TcpFailureThreshold")]
         public ulong? TcpFailureThreshold{ get; set; }
 
         /// <summary>
         /// The threshold on consecutive timeouts. Range: [0, 254]. `0` indicates not to check TCP.
         /// </summary>
-        [JsonProperty("TimeoutThreshold")]
+        [Newtonsoft.Json.JsonProperty("TimeoutThreshold")]
         public ulong? TimeoutThreshold{ get; set; }
 
         /// <summary>
         /// The threshold on consecutive HTTP errors. Range: [0, 254]. `0` indicates not to check HTTP.
         /// </summary>
-        [JsonProperty("HttpFailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("HttpFailureThreshold")]
         public ulong? HttpFailureThreshold{ get; set; }
 
         /// <summary>
         /// The path for active health check. It defaults to `/`.
         /// </summary>
-        [JsonProperty("ActiveCheckHttpPath")]
+        [Newtonsoft.Json.JsonProperty("ActiveCheckHttpPath")]
         public string ActiveCheckHttpPath{ get; set; }
 
         /// <summary>
         /// The timeout period for active health check in seconds. Default: `5`. 
         /// </summary>
-        [JsonProperty("ActiveCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("ActiveCheckTimeout")]
         public ulong? ActiveCheckTimeout{ get; set; }
 
         /// <summary>
         /// The interval for active health check in seconds. Default: `5`. 
         /// </summary>
-        [JsonProperty("ActiveCheckInterval")]
+        [Newtonsoft.Json.JsonProperty("ActiveCheckInterval")]
         public ulong? ActiveCheckInterval{ get; set; }
 
         /// <summary>
         /// Header of the active health check request
         /// </summary>
-        [JsonProperty("ActiveRequestHeader")]
+        [Newtonsoft.Json.JsonProperty("ActiveRequestHeader")]
         public UpstreamHealthCheckerReqHeaders[] ActiveRequestHeader{ get; set; }
 
         /// <summary>
         /// The period for an abnormal to recover automatically in seconds. If only the passive health check is enabled, it must be greater than 0. Otherwise the abnormal nodes can not recovered automatically. The default value is 30 seconds. 
         /// </summary>
-        [JsonProperty("UnhealthyTimeout")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyTimeout")]
         public ulong? UnhealthyTimeout{ get; set; }
 
 

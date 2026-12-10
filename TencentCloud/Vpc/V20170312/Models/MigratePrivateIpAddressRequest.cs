@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigratePrivateIpAddressRequest : AbstractModel
+    public class MigratePrivateIpAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the ENI instance bound with the private IP, such as `eni-m6dyj72l`.
         /// </summary>
-        [JsonProperty("SourceNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("SourceNetworkInterfaceId")]
         public string SourceNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// ID of the destination ENI instance to be migrated.
         /// </summary>
-        [JsonProperty("DestinationNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("DestinationNetworkInterfaceId")]
         public string DestinationNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// The private IP to be migrated, such as 10.0.0.6.
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
 

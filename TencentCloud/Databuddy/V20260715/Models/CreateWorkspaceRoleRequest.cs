@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkspaceRoleRequest : AbstractModel
+    public class CreateWorkspaceRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace id</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Role basic info</p>
         /// </summary>
-        [JsonProperty("BasicInfo")]
+        [Newtonsoft.Json.JsonProperty("BasicInfo")]
         public RoleBasicInfo BasicInfo{ get; set; }
 
         /// <summary>
         /// <p>Role permission</p>
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public RolePermission[] Permissions{ get; set; }
 
 

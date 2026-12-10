@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIAnalysisTemplateRequest : AbstractModel
+    public class ModifyAIAnalysisTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio and video content analysis template unique identifier.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Audio and video content analysis template name, with a length limit of 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Audio and video content analysis template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Intelligent classification task control parameters.
         /// </summary>
-        [JsonProperty("ClassificationConfigure")]
+        [Newtonsoft.Json.JsonProperty("ClassificationConfigure")]
         public ClassificationConfigureInfoForUpdate ClassificationConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of an intelligent tag task.
         /// </summary>
-        [JsonProperty("TagConfigure")]
+        [Newtonsoft.Json.JsonProperty("TagConfigure")]
         public TagConfigureInfoForUpdate TagConfigure{ get; set; }
 
         /// <summary>
         /// Intelligent cover task control parameters.
         /// </summary>
-        [JsonProperty("CoverConfigure")]
+        [Newtonsoft.Json.JsonProperty("CoverConfigure")]
         public CoverConfigureInfoForUpdate CoverConfigure{ get; set; }
 
         /// <summary>
         /// Task control parameter for intelligent frame tagging.
         /// </summary>
-        [JsonProperty("FrameTagConfigure")]
+        [Newtonsoft.Json.JsonProperty("FrameTagConfigure")]
         public FrameTagConfigureInfoForUpdate FrameTagConfigure{ get; set; }
 
         /// <summary>
         /// Control parameters for the intelligent highlights compilation task.
         /// </summary>
-        [JsonProperty("HighlightConfigure")]
+        [Newtonsoft.Json.JsonProperty("HighlightConfigure")]
         public HighlightsConfigureInfoForUpdate HighlightConfigure{ get; set; }
 
 

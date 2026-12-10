@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyObjectRequest : AbstractModel
+    public class ModifyObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Modifies the object identifier
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// Action type. Status: change enabling status; InstanceId: bind to an instance; Proxy: set the proxy status.
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// New WAF switch status, considered successful if identical to existing status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// New instance ID: considered a successful modification if identical to an already bound instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to enable proxy. 0: do not enable; 1: use the first IP address in XFF as the client IP address; 2: use remote_addr as the client IP address; 3: obtain the client IP address from the specified header field that is given in IpHeaders. (This value is effective when OpType is set to Status or Proxy.)
         /// </summary>
-        [JsonProperty("Proxy")]
+        [Newtonsoft.Json.JsonProperty("Proxy")]
         public ulong? Proxy{ get; set; }
 
         /// <summary>
         /// This parameter indicates a custom header and is required when IsCdn is set to 3. (The value is effective when OpType is set to Status or Proxy.)
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenInterCommunicationRequest : AbstractModel
+    public class OpenInterCommunicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of instances with interwoking group enabled
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
 

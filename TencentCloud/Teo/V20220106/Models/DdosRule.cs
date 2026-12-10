@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DdosRule : AbstractModel
+    public class DdosRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS mitigation level
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosStatusInfo")]
+        [Newtonsoft.Json.JsonProperty("DdosStatusInfo")]
         public DDoSStatusInfo DdosStatusInfo{ get; set; }
 
         /// <summary>
         /// DDoS regional blocking
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosGeoIp")]
+        [Newtonsoft.Json.JsonProperty("DdosGeoIp")]
         public DDoSGeoIp DdosGeoIp{ get; set; }
 
         /// <summary>
         /// DDoS blocklist/allowlist
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosAllowBlock")]
+        [Newtonsoft.Json.JsonProperty("DdosAllowBlock")]
         public DdosAllowBlock DdosAllowBlock{ get; set; }
 
         /// <summary>
         /// Protocol blocking and null session protection
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosAntiPly")]
+        [Newtonsoft.Json.JsonProperty("DdosAntiPly")]
         public DDoSAntiPly DdosAntiPly{ get; set; }
 
         /// <summary>
         /// DDoS feature filtering
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosPacketFilter")]
+        [Newtonsoft.Json.JsonProperty("DdosPacketFilter")]
         public DdosPacketFilter DdosPacketFilter{ get; set; }
 
         /// <summary>
         /// DDoS port filtering
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosAcl")]
+        [Newtonsoft.Json.JsonProperty("DdosAcl")]
         public DdosAcls DdosAcl{ get; set; }
 
         /// <summary>
         /// DDoS mitigation switch. `on`: Enable; `off`: Disable.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Whether to enable UDP fragmentation. `on`: Enable; `off`: Disable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UdpShardOpen")]
+        [Newtonsoft.Json.JsonProperty("UdpShardOpen")]
         public string UdpShardOpen{ get; set; }
 
 

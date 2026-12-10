@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainCertInfo : AbstractModel
+    public class DomainCertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate ID.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public long? CertId{ get; set; }
 
         /// <summary>
         /// Certificate name.
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// The creation time in UTC format.
         /// Note: Beijing time (UTC+8) is used.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Certificate content.
         /// </summary>
-        [JsonProperty("HttpsCrt")]
+        [Newtonsoft.Json.JsonProperty("HttpsCrt")]
         public string HttpsCrt{ get; set; }
 
         /// <summary>
@@ -60,26 +58,26 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: user-added certificate
         /// 1: Tencent Cloud-hosted certificate.
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// The certificate expiration time in UTC format.
         /// Note: Beijing time (UTC+8) is used.
         /// </summary>
-        [JsonProperty("CertExpireTime")]
+        [Newtonsoft.Json.JsonProperty("CertExpireTime")]
         public string CertExpireTime{ get; set; }
 
         /// <summary>
         /// Domain name that uses this certificate.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Certificate status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -87,14 +85,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// ["*.x.com"] for example.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertDomains")]
+        [Newtonsoft.Json.JsonProperty("CertDomains")]
         public string[] CertDomains{ get; set; }
 
         /// <summary>
         /// Tencent Cloud SSL certificate ID.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloudCertId")]
+        [Newtonsoft.Json.JsonProperty("CloudCertId")]
         public string CloudCertId{ get; set; }
 
 

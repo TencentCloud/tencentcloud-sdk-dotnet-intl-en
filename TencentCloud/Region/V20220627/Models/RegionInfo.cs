@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Region.V20220627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInfo : AbstractModel
+    public class RegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region name, such as ap-guangzhou.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Region description, for example, South China (Guangzhou).
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Whether the region is in an available state.
         /// </summary>
-        [JsonProperty("RegionState")]
+        [Newtonsoft.Json.JsonProperty("RegionState")]
         public string RegionState{ get; set; }
 
         /// <summary>
         /// Console type. defaults to null when called via api.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionTypeMC")]
+        [Newtonsoft.Json.JsonProperty("RegionTypeMC")]
         public long? RegionTypeMC{ get; set; }
 
         /// <summary>
         /// Region for different languages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LocationMC")]
+        [Newtonsoft.Json.JsonProperty("LocationMC")]
         public string LocationMC{ get; set; }
 
         /// <summary>
         /// Region description on console display.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionNameMC")]
+        [Newtonsoft.Json.JsonProperty("RegionNameMC")]
         public string RegionNameMC{ get; set; }
 
         /// <summary>
         /// 1
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionIdMC")]
+        [Newtonsoft.Json.JsonProperty("RegionIdMC")]
         public string RegionIdMC{ get; set; }
 
 

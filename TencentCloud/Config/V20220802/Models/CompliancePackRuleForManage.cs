@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompliancePackRuleForManage : AbstractModel
+    public class CompliancePackRuleForManage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique rule ID.</p>
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// <p>rule name</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Risk level.</p><p>Valid values: 1 (high risk), 2 (medium risk), and 3 (low risk).</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Compliance package rules.</p>
         /// </summary>
-        [JsonProperty("CompliancePackRules")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackRules")]
         public CompliancePackRules[] CompliancePackRules{ get; set; }
 
         /// <summary>
         /// <p>Rule number information.</p>
         /// </summary>
-        [JsonProperty("Control")]
+        [Newtonsoft.Json.JsonProperty("Control")]
         public Control[] Control{ get; set; }
 
         /// <summary>
         /// <p>Resource type.</p>
         /// </summary>
-        [JsonProperty("ResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypes")]
         public string[] ResourceTypes{ get; set; }
 
 

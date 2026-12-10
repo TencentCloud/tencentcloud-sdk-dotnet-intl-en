@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEdgeNodeServiceRequest : AbstractModel
+    public class CreateEdgeNodeServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone code, such as ap-guangzhou-1.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

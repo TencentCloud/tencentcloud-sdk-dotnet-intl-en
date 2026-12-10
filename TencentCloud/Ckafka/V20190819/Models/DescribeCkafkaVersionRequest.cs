@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCkafkaVersionRequest : AbstractModel
+    public class DescribeCkafkaVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ckafka cluster instance Id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

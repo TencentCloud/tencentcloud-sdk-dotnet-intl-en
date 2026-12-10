@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PasswordPolicy : AbstractModel
+    public class PasswordPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable the instance-level password complexity policy.</p><ul><li>true: Enable. ALL password changes (create/reset) must pass the complexity verification defined below.</li><li>false: Disable. No complexity filtering is performed.</li></ul><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of uppercase and lowercase letters.</p><ul><li>Value ranges from 1 to 16.</li><li>Default value: 1.</li></ul>
         /// </summary>
-        [JsonProperty("MinLetterCount")]
+        [Newtonsoft.Json.JsonProperty("MinLetterCount")]
         public long? MinLetterCount{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of numeric characters.</p><ul><li>Value ranges from 1 to 16.</li><li>Default value: 1.</li></ul>
         /// </summary>
-        [JsonProperty("MinDigitCount")]
+        [Newtonsoft.Json.JsonProperty("MinDigitCount")]
         public long? MinDigitCount{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of special characters.</p><ul><li>Value ranges from 1 to 16.</li><li>Default value: 1.</li></ul>
         /// </summary>
-        [JsonProperty("MinSpecialCount")]
+        [Newtonsoft.Json.JsonProperty("MinSpecialCount")]
         public long? MinSpecialCount{ get; set; }
 
         /// <summary>
         /// <p>Minimum total length of the password (number of characters).</p><ul><li>Value ranges from 8 to 64.</li><li>Default value: 8.</li><li>Constraints and limitations: The minimum total length of the password must be at least the sum of three parameters: MinLetterCount, MinDigitCount, and MinSpecialCount.</li></ul>
         /// </summary>
-        [JsonProperty("MinLength")]
+        [Newtonsoft.Json.JsonProperty("MinLength")]
         public long? MinLength{ get; set; }
 
 

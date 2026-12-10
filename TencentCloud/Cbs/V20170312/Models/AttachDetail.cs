@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachDetail : AbstractModel
+    public class AttachDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The number of instances mounted to data disk.
         /// </summary>
-        [JsonProperty("AttachedDiskCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedDiskCount")]
         public ulong? AttachedDiskCount{ get; set; }
 
         /// <summary>
         /// The maximum number of instances that can be mounted to data disk.
         /// </summary>
-        [JsonProperty("MaxAttachCount")]
+        [Newtonsoft.Json.JsonProperty("MaxAttachCount")]
         public ulong? MaxAttachCount{ get; set; }
 
 

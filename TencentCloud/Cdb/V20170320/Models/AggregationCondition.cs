@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregationCondition : AbstractModel
+    public class AggregationCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Aggregation field. Valid values: `host` (source IP), `user` （username), `dbName` (database name), `sqlType` (SQL type).
         /// </summary>
-        [JsonProperty("AggregationField")]
+        [Newtonsoft.Json.JsonProperty("AggregationField")]
         public string AggregationField{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of buckets returned under this field. Maximum value: `100`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

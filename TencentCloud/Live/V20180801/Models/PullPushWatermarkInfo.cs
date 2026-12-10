@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullPushWatermarkInfo : AbstractModel
+    public class PullPushWatermarkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Live.V20180801.Models
         /// Characters not allowed:
         /// ;(){}$>`#"'|
         /// </summary>
-        [JsonProperty("PictureUrl")]
+        [Newtonsoft.Json.JsonProperty("PictureUrl")]
         public string PictureUrl{ get; set; }
 
         /// <summary>
         /// The horizontal offset (%) of the watermark. The default value is 0.
         /// </summary>
-        [JsonProperty("XPosition")]
+        [Newtonsoft.Json.JsonProperty("XPosition")]
         public long? XPosition{ get; set; }
 
         /// <summary>
         /// The vertical offset (%) of the watermark. The default value is 0.
         /// </summary>
-        [JsonProperty("YPosition")]
+        [Newtonsoft.Json.JsonProperty("YPosition")]
         public long? YPosition{ get; set; }
 
         /// <summary>
         /// The watermark width as a percentage of the video width. To avoid distorted images, we recommend you specify only the width or height so that the other side can be scaled proportionally. By default, the original width of the watermark image is used.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// The watermark height as a percentage of the video height. To avoid distorted images, we recommend you specify only the width or height so that the other side can be scaled proportionally. By default, the original height of the watermark image is used.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2: Bottom right corner
         /// 3: Bottom left corner
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public long? Location{ get; set; }
 
 

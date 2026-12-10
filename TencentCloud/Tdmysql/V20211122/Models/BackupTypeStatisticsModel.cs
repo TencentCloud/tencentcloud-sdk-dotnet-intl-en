@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupTypeStatisticsModel : AbstractModel
+    public class BackupTypeStatisticsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Backup size of data, in Byte</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataBackupSize")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSize")]
         public long?[] DataBackupSize{ get; set; }
 
         /// <summary>
         /// <p>Log backup size in Byte</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogBackupSize")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSize")]
         public long?[] LogBackupSize{ get; set; }
 
 

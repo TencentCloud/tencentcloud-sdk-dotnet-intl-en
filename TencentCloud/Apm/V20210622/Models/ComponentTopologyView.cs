@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentTopologyView : AbstractModel
+    public class ComponentTopologyView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of nodes at the service level.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public long? Service{ get; set; }
 
         /// <summary>
         /// Node count of the database.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public long? Database{ get; set; }
 
         /// <summary>
         /// Node count of the message queue.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MQ")]
+        [Newtonsoft.Json.JsonProperty("MQ")]
         public long? MQ{ get; set; }
 
 

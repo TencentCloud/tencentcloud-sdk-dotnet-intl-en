@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcEndPointRequest : AbstractModel
+    public class DescribeVpcEndPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li> end-point-id - String - (Filter condition) Endpoint instance ID.</li>
         /// <li> vpc-id - String - (Filter condition) VPC instance ID.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of results per page; default value: 20; maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Endpoint ID list
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string[] EndPointId{ get; set; }
 
 

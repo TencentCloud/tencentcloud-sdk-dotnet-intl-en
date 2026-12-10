@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleTemplate : AbstractModel
+    public class SubtitleTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subtitle file URL to be suppressed into the video.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// -Note: StreamIndex must match the subtitle track index in the source file. For example, if the subtitle track in the source file is stream#0:3, StreamIndex should be 3. Otherwise, task processing may fail.
         /// 
         /// </summary>
-        [JsonProperty("StreamIndex")]
+        [Newtonsoft.Json.JsonProperty("StreamIndex")]
         public long? StreamIndex{ get; set; }
 
         /// <summary>
         /// Input information on the subtitle file to be embedded into the video. Currently, only subtitle files stored in COS are supported.
         /// </summary>
-        [JsonProperty("SubtitleFileInput")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFileInput")]
         public MediaInputInfo SubtitleFileInput{ get; set; }
 
         /// <summary>
         /// Input information for suppressing subtitle font files. Currently only support url and cos. If both are filled, url takes precedence over cos. If FontFileInput is filled, FontFileInput takes precedence over FontType.
         /// </summary>
-        [JsonProperty("FontFileInput")]
+        [Newtonsoft.Json.JsonProperty("FontFileInput")]
         public MediaInputInfo FontFileInput{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>kai.ttf is recommended for SimKai.</li>
         /// <li>FontFileInput takes precedence when specified.</li>
         /// </summary>
-        [JsonProperty("FontType")]
+        [Newtonsoft.Json.JsonProperty("FontType")]
         public string FontType{ get; set; }
 
         /// <summary>
@@ -101,13 +99,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// The default size is 5% of the source video height if this parameter is not specified or the font size is not configured in the subtitle file.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public string FontSize{ get; set; }
 
         /// <summary>
         /// Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
@@ -116,7 +114,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>1: completely opaque.</li>
         /// Default value: 1.
         /// </summary>
-        [JsonProperty("FontAlpha")]
+        [Newtonsoft.Json.JsonProperty("FontAlpha")]
         public float? FontAlpha{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: The origin of the coordinate axes is at the bottom of the central axis of the source video, and the subtitle reference position is at the bottom of the central axis of the subtitles, as shown in the figure below.
         /// ![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
@@ -142,7 +140,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: The origin of the coordinate axes is at the bottom of the central axis of the source video, and the reference position of the subtitle background base plate is at the bottom of its central axis, as shown in the figure below.
         /// ![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
         /// </summary>
-        [JsonProperty("BoardY")]
+        [Newtonsoft.Json.JsonProperty("BoardY")]
         public string BoardY{ get; set; }
 
         /// <summary>
@@ -151,7 +149,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for percentages: [0, 100].
         /// If background is enabled and this parameter is not specified, the default width is 90% of the source video width.
         /// </summary>
-        [JsonProperty("BoardWidth")]
+        [Newtonsoft.Json.JsonProperty("BoardWidth")]
         public long? BoardWidth{ get; set; }
 
         /// <summary>
@@ -160,14 +158,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for percentages: [0, 100].
         /// If background is enabled and this parameter is not specified, the default height is 15% of the source video height.
         /// </summary>
-        [JsonProperty("BoardHeight")]
+        [Newtonsoft.Json.JsonProperty("BoardHeight")]
         public long? BoardHeight{ get; set; }
 
         /// <summary>
         /// Board color. Format: 0xRRGGBB.
         /// Default value: 0x000000 (black).
         /// </summary>
-        [JsonProperty("BoardColor")]
+        [Newtonsoft.Json.JsonProperty("BoardColor")]
         public string BoardColor{ get; set; }
 
         /// <summary>
@@ -176,7 +174,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>1: completely opaque.</li>
         /// Default value: 0.8.
         /// </summary>
-        [JsonProperty("BoardAlpha")]
+        [Newtonsoft.Json.JsonProperty("BoardAlpha")]
         public float? BoardAlpha{ get; set; }
 
         /// <summary>
@@ -185,19 +183,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for percentages: [0, 100].
         /// If this is not specified, the default width is 0.3% of the source video height.
         /// </summary>
-        [JsonProperty("OutlineWidth")]
+        [Newtonsoft.Json.JsonProperty("OutlineWidth")]
         public float? OutlineWidth{ get; set; }
 
         /// <summary>
         /// Border color. 6-digit hexadecimal RGB. Black by default if left blank.
         /// </summary>
-        [JsonProperty("OutlineColor")]
+        [Newtonsoft.Json.JsonProperty("OutlineColor")]
         public string OutlineColor{ get; set; }
 
         /// <summary>
         /// Stroke transparency. The value should be a positive floating-point number in the range of (0, 1]. If this is not specified, the default value is 1, which means completely opaque.
         /// </summary>
-        [JsonProperty("OutlineAlpha")]
+        [Newtonsoft.Json.JsonProperty("OutlineAlpha")]
         public float? OutlineAlpha{ get; set; }
 
         /// <summary>
@@ -206,19 +204,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for percentages: [0, 100].
         /// If this is not specified, no shadow is applied by default.
         /// </summary>
-        [JsonProperty("ShadowWidth")]
+        [Newtonsoft.Json.JsonProperty("ShadowWidth")]
         public float? ShadowWidth{ get; set; }
 
         /// <summary>
         /// Shadow color. 6-bit base-16 RGB. Black by default if left blank (when shadow has been set).
         /// </summary>
-        [JsonProperty("ShadowColor")]
+        [Newtonsoft.Json.JsonProperty("ShadowColor")]
         public string ShadowColor{ get; set; }
 
         /// <summary>
         /// Shadow transparency. The value should be a positive floating-point number in the range of (0, 1]. If not specified, the default value is 1, which means completely opaque (with shadow configured).
         /// </summary>
-        [JsonProperty("ShadowAlpha")]
+        [Newtonsoft.Json.JsonProperty("ShadowAlpha")]
         public float? ShadowAlpha{ get; set; }
 
         /// <summary>
@@ -226,43 +224,43 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for pixels: [0, 1000].
         /// - Value range for percentages: [0, 100]. If this is not specified, the default value is 0.
         /// </summary>
-        [JsonProperty("LineSpacing")]
+        [Newtonsoft.Json.JsonProperty("LineSpacing")]
         public long? LineSpacing{ get; set; }
 
         /// <summary>
         /// Alignment mode. Valid values: top: The top position of the subtitle is fixed, while the bottom position changes according to the number of lines. bottom: The bottom position of the subtitle is fixed, while the top position changes according to the number of lines. If this is not specified, bottom alignment is used by default.
         /// </summary>
-        [JsonProperty("Alignment")]
+        [Newtonsoft.Json.JsonProperty("Alignment")]
         public string Alignment{ get; set; }
 
         /// <summary>
         /// Default value is 0. If this is set to 1, the value of BoardWidth is a percentage based on the video width.
         /// </summary>
-        [JsonProperty("BoardWidthUnit")]
+        [Newtonsoft.Json.JsonProperty("BoardWidthUnit")]
         public long? BoardWidthUnit{ get; set; }
 
         /// <summary>
         /// Default value is 0. If this is set to 1, the value of BoardHeight is a percentage based on the video height.
         /// </summary>
-        [JsonProperty("BoardHeightUnit")]
+        [Newtonsoft.Json.JsonProperty("BoardHeightUnit")]
         public long? BoardHeightUnit{ get; set; }
 
         /// <summary>
         /// Default value is 0. If this is set to 1, the value of OutlineWidth is a percentage based on the video height.
         /// </summary>
-        [JsonProperty("OutlineWidthUnit")]
+        [Newtonsoft.Json.JsonProperty("OutlineWidthUnit")]
         public long? OutlineWidthUnit{ get; set; }
 
         /// <summary>
         /// Default value is 0. If this is set to 1, the value of ShadowWidth is a percentage based on the video height.
         /// </summary>
-        [JsonProperty("ShadowWidthUnit")]
+        [Newtonsoft.Json.JsonProperty("ShadowWidthUnit")]
         public long? ShadowWidthUnit{ get; set; }
 
         /// <summary>
         /// Default value is 0. If this is set to 1, the value of LineSpacing is a percentage based on the video height.
         /// </summary>
-        [JsonProperty("LineSpacingUnit")]
+        [Newtonsoft.Json.JsonProperty("LineSpacingUnit")]
         public long? LineSpacingUnit{ get; set; }
 
 

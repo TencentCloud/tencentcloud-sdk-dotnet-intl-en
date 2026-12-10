@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConcurrencyLimitDetail : AbstractModel
+    public class ConcurrencyLimitDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Call source (subject_type determines the meaning of subject_id/subject_name. For example, for APP, subject_id=app_id and subject_name=app_name)</p>
         /// </summary>
-        [JsonProperty("CallSource")]
+        [Newtonsoft.Json.JsonProperty("CallSource")]
         public CallSource CallSource{ get; set; }
 
         /// <summary>
         /// <p>Time when the limit was exceeded (Unix seconds)</p>
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// <p>Model name</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>Request content (the original query text of the user request)</p>
         /// </summary>
-        [JsonProperty("RequestQuery")]
+        [Newtonsoft.Json.JsonProperty("RequestQuery")]
         public string RequestQuery{ get; set; }
 
         /// <summary>
         /// <p>Space ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

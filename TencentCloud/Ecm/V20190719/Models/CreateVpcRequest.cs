@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcRequest : AbstractModel
+    public class CreateVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC name, which can contain up to 60 bytes.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPC CIDR block, which must fall within the following private network IP ranges: 10.*.0.0/16, 172.[16-31].0.0/16, and 192.168.0.0/16.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// ECM region
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// Whether multicast is enabled. true: enabled; false: disabled. This parameter is not supported currently
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public string EnableMulticast{ get; set; }
 
         /// <summary>
         /// DNS address (not supported currently). Up to 4 addresses can be supported.
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public string[] DnsServers{ get; set; }
 
         /// <summary>
         /// Domain name. This parameter is not supported currently
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// List of bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

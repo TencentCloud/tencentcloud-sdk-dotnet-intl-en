@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HMTPermit : AbstractModel
+    public class HMTPermit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("EnglishName")]
+        [Newtonsoft.Json.JsonProperty("EnglishName")]
         public string EnglishName{ get; set; }
 
         /// <summary>
         /// ID number
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Validity period.
         /// </summary>
-        [JsonProperty("ValidDate")]
+        [Newtonsoft.Json.JsonProperty("ValidDate")]
         public string ValidDate{ get; set; }
 
         /// <summary>
         /// Issuing authority
         /// </summary>
-        [JsonProperty("IssueAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssueAuthority")]
         public string IssueAuthority{ get; set; }
 
         /// <summary>
         /// Issuing place
         /// </summary>
-        [JsonProperty("IssueAddress")]
+        [Newtonsoft.Json.JsonProperty("IssueAddress")]
         public string IssueAddress{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
 

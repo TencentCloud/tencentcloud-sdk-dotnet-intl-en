@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDocumentToRoomRequest : AbstractModel
+    public class BindDocumentToRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Room ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// Document ID
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string DocumentId{ get; set; }
 
         /// <summary>
         /// Binding type. The default value is `0`. The backend passes through this parameter to clients so that the clients can implement business logic based on this parameter.
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public ulong? BindType{ get; set; }
 
 

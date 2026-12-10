@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQGroupRequest : AbstractModel
+    public class CreateRocketMQGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group name (8–64 characters)
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Namespace of the consumption group. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("Namespaces")]
+        [Newtonsoft.Json.JsonProperty("Namespaces")]
         public string[] Namespaces{ get; set; }
 
         /// <summary>
         /// Whether to enable consumption
         /// </summary>
-        [JsonProperty("ReadEnable")]
+        [Newtonsoft.Json.JsonProperty("ReadEnable")]
         public bool? ReadEnable{ get; set; }
 
         /// <summary>
         /// Whether to enable broadcast consumption
         /// </summary>
-        [JsonProperty("BroadcastEnable")]
+        [Newtonsoft.Json.JsonProperty("BroadcastEnable")]
         public bool? BroadcastEnable{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters)
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Group type (`TCP`, `HTTP`)
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// The maximum number of retries for a group
         /// </summary>
-        [JsonProperty("RetryMaxTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryMaxTimes")]
         public ulong? RetryMaxTimes{ get; set; }
 
 

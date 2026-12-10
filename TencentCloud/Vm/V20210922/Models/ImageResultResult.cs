@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageResultResult : AbstractModel
+    public class ImageResultResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vm.V20210922.Models
         /// `Ad`: Advertising
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vm.V20210922.Models
         /// `1`: Yes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
@@ -54,49 +52,49 @@ namespace TencentCloud.Vm.V20210922.Models
         /// `Block`: You’re suggested to block the non-compliant video.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Subtag under the current tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// Score
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// If the hit video contains political content, the list of politicians will be returned; otherwise a null value is returned.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
         /// <summary>
         /// OCR-recognized text in the image
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Other details
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public ImageResultsResultDetail[] Details{ get; set; }
 
 

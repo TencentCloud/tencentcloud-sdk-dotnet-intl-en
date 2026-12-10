@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpHeaderParam : AbstractModel
+    public class HttpHeaderParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP header name
         /// </summary>
-        [JsonProperty("HeaderName")]
+        [Newtonsoft.Json.JsonProperty("HeaderName")]
         public string HeaderName{ get; set; }
 
         /// <summary>
         /// HTTP header value
         /// </summary>
-        [JsonProperty("HeaderValue")]
+        [Newtonsoft.Json.JsonProperty("HeaderValue")]
         public string HeaderValue{ get; set; }
 
 

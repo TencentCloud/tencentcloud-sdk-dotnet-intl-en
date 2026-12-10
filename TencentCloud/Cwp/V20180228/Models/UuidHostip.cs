@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UuidHostip : AbstractModel
+    public class UuidHostip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Server IP address
         /// </summary>
-        [JsonProperty("Hostip")]
+        [Newtonsoft.Json.JsonProperty("Hostip")]
         public string Hostip{ get; set; }
 
 

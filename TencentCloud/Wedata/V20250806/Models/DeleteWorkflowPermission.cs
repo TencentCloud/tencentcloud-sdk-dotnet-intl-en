@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkflowPermission : AbstractModel
+    public class DeleteWorkflowPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target type to delete (user: user, role: role, group: group).
         /// </summary>
-        [JsonProperty("PermissionTargetType")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetType")]
         public string PermissionTargetType{ get; set; }
 
         /// <summary>
         /// Authorization target id (userId/roleId) to delete.
         /// </summary>
-        [JsonProperty("PermissionTargetId")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetId")]
         public string PermissionTargetId{ get; set; }
 
         /// <summary>
         /// Type array of authorization permissions to delete (CAN_VIEW/CAN_RUN/CAN_EDIT/CAN_MANAGE, currently only support CAN_MANAGE).
         /// </summary>
-        [JsonProperty("PermissionTypeList")]
+        [Newtonsoft.Json.JsonProperty("PermissionTypeList")]
         public string[] PermissionTypeList{ get; set; }
 
 

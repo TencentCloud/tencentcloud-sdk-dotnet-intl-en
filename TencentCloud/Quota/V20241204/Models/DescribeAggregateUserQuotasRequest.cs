@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Quota.V20241204.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAggregateUserQuotasRequest : AbstractModel
+    public class DescribeAggregateUserQuotasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member account. Can be empty. If empty, query the current account list.
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Filter
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter[] Filter{ get; set; }
 
         /// <summary>
         /// sort
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public Sort[] Sort{ get; set; }
 
         /// <summary>
         /// Product ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// Quota dimension
         /// </summary>
-        [JsonProperty("QuotaDimensions")]
+        [Newtonsoft.Json.JsonProperty("QuotaDimensions")]
         public QuotaDimension[] QuotaDimensions{ get; set; }
 
 

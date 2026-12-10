@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindRuleRealServersRequest : AbstractModel
+    public class BindRuleRealServersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// If this field is empty, it indicates unbinding all origin servers of this rule.
         /// If the origin server scheduling policy type of this rule is weighted round robin, you need to enter `RealServerWeight`, i.e., the origin server weight. If this field is left empty or for other scheduling types, the default origin server weight is 1.
         /// </summary>
-        [JsonProperty("RealServerBindSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerBindSet")]
         public RealServerBindSetReq[] RealServerBindSet{ get; set; }
 
 

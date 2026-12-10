@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOcrVerificationResultRequest : AbstractModel
+    public class GetOcrVerificationResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Token that identifies an SDK verification process. It is valid for 10 minutes. After the process completes, use this token to obtain the verification result information.
         /// </summary>
-        [JsonProperty("SdkToken")]
+        [Newtonsoft.Json.JsonProperty("SdkToken")]
         public string SdkToken{ get; set; }
 
 

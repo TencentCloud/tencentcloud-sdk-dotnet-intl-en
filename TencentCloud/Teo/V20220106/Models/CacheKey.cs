@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheKey : AbstractModel
+    public class CacheKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,21 +28,21 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `off`: Disable full-path cache (i.e., enable Ignore Query String)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FullUrlCache")]
+        [Newtonsoft.Json.JsonProperty("FullUrlCache")]
         public string FullUrlCache{ get; set; }
 
         /// <summary>
         /// Specifies whether the cache key is case sensitive
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public string IgnoreCase{ get; set; }
 
         /// <summary>
         /// Request parameter contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public QueryString QueryString{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateKeyPairRequest : AbstractModel
+    public class CreateKeyPairRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key pair name, which can contain up to 25 digits, letters, and underscores.
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspLicenseList : AbstractModel
+    public class RaspLicenseList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine unique ID
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// Private IP address
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// Cloud Tag Information
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -Container Security - Pro Edition
         /// -CWP - Flagship Edition
         /// </summary>
-        [JsonProperty("ProtectionVersion")]
+        [Newtonsoft.Json.JsonProperty("ProtectionVersion")]
         public string[] ProtectionVersion{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 unconfigured
         /// -Configured
         /// </summary>
-        [JsonProperty("ConfigurationSetting")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationSetting")]
         public ulong? ConfigurationSetting{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Not enabled
         /// - 1: enabled.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Not enabled
         /// - 1: enabled.
         /// </summary>
-        [JsonProperty("VulDefEnable")]
+        [Newtonsoft.Json.JsonProperty("VulDefEnable")]
         public ulong? VulDefEnable{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Standard
         /// -1. Major Event Support
         /// </summary>
-        [JsonProperty("VulDefMode")]
+        [Newtonsoft.Json.JsonProperty("VulDefMode")]
         public ulong? VulDefMode{ get; set; }
 
         /// <summary>
@@ -106,7 +104,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Detect only
         /// -Detect + defend
         /// </summary>
-        [JsonProperty("VulDefAction")]
+        [Newtonsoft.Json.JsonProperty("VulDefAction")]
         public ulong? VulDefAction{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Not enabled
         /// - 1: enabled.
         /// </summary>
-        [JsonProperty("MemShellDefEnable")]
+        [Newtonsoft.Json.JsonProperty("MemShellDefEnable")]
         public ulong? MemShellDefEnable{ get; set; }
 
         /// <summary>
@@ -122,7 +120,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Do not inject processes that will restart 
         /// -Inject a process that will restart
         /// </summary>
-        [JsonProperty("SafeInject")]
+        [Newtonsoft.Json.JsonProperty("SafeInject")]
         public ulong? SafeInject{ get; set; }
 
         /// <summary>
@@ -130,25 +128,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -0 Not enabled
         /// - 1: enabled.
         /// </summary>
-        [JsonProperty("PerformanceLimit")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimit")]
         public ulong? PerformanceLimit{ get; set; }
 
         /// <summary>
         /// CPU threshold, Value 1-99
         /// </summary>
-        [JsonProperty("PerformanceLimitCpu")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitCpu")]
         public ulong? PerformanceLimitCpu{ get; set; }
 
         /// <summary>
         /// Memory threshold, value 1-99
         /// </summary>
-        [JsonProperty("PerformanceLimitMem")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitMem")]
         public ulong? PerformanceLimitMem{ get; set; }
 
         /// <summary>
         /// Memory remaining threshold
         /// </summary>
-        [JsonProperty("PerformanceLimitMemAmount")]
+        [Newtonsoft.Json.JsonProperty("PerformanceLimitMemAmount")]
         public ulong? PerformanceLimitMemAmount{ get; set; }
 
         /// <summary>
@@ -157,49 +155,49 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// -1: Existence of anomalies
         /// -2 inactive
         /// </summary>
-        [JsonProperty("RaspException")]
+        [Newtonsoft.Json.JsonProperty("RaspException")]
         public ulong? RaspException{ get; set; }
 
         /// <summary>
         /// Latest update time
         /// </summary>
-        [JsonProperty("LatestUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LatestUpdateTime")]
         public string LatestUpdateTime{ get; set; }
 
         /// <summary>
         /// Cluster ID, only valid for container assets
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster name, only container assets have values
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Order information
         /// </summary>
-        [JsonProperty("OrderDetail")]
+        [Newtonsoft.Json.JsonProperty("OrderDetail")]
         public OrderDetail OrderDetail{ get; set; }
 
         /// <summary>
         /// Whether unbinding is allowed: false - not allowed, true - allowed.
         /// </summary>
-        [JsonProperty("IsUnBind")]
+        [Newtonsoft.Json.JsonProperty("IsUnBind")]
         public bool? IsUnBind{ get; set; }
 
         /// <summary>
         /// uuid. Unique ID of the machine. Only valid when AssetType = CWP.
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// No injection/Failure reason of injection
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

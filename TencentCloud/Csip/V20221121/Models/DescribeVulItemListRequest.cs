@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulItemListRequest : AbstractModel
+    public class DescribeVulItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

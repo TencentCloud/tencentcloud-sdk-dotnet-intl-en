@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpAssetListVO : AbstractModel
+    public class IpAssetListVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset Name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Cloud Defense Status
         /// </summary>
-        [JsonProperty("CFWStatus")]
+        [Newtonsoft.Json.JsonProperty("CFWStatus")]
         public ulong? CFWStatus{ get; set; }
 
         /// <summary>
         /// Asset creation time.
         /// </summary>
-        [JsonProperty("AssetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AssetCreateTime")]
         public string AssetCreateTime{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Public IP Type
         /// </summary>
-        [JsonProperty("PublicIpType")]
+        [Newtonsoft.Json.JsonProperty("PublicIpType")]
         public ulong? PublicIpType{ get; set; }
 
         /// <summary>
         /// vpc
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC Name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Core
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// On-Cloud
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public ulong? IsCloud{ get; set; }
 
         /// <summary>
         /// Network attack
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// Network access
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// Network Interception
         /// </summary>
-        [JsonProperty("Intercept")]
+        [Newtonsoft.Json.JsonProperty("Intercept")]
         public ulong? Intercept{ get; set; }
 
         /// <summary>
         /// Inbound bandwidth
         /// </summary>
-        [JsonProperty("InBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InBandwidth")]
         public string InBandwidth{ get; set; }
 
         /// <summary>
         /// Outbound bandwidth
         /// </summary>
-        [JsonProperty("OutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutBandwidth")]
         public string OutBandwidth{ get; set; }
 
         /// <summary>
         /// Inbound traffic
         /// </summary>
-        [JsonProperty("InFlow")]
+        [Newtonsoft.Json.JsonProperty("InFlow")]
         public string InFlow{ get; set; }
 
         /// <summary>
         /// Outbound traffic
         /// </summary>
-        [JsonProperty("OutFlow")]
+        [Newtonsoft.Json.JsonProperty("OutFlow")]
         public string OutFlow{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Port risk
         /// </summary>
-        [JsonProperty("PortRisk")]
+        [Newtonsoft.Json.JsonProperty("PortRisk")]
         public ulong? PortRisk{ get; set; }
 
         /// <summary>
         /// Vulnerability risk
         /// </summary>
-        [JsonProperty("VulnerabilityRisk")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityRisk")]
         public ulong? VulnerabilityRisk{ get; set; }
 
         /// <summary>
         /// Configuration risk
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         public ulong? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// Scan Task
         /// </summary>
-        [JsonProperty("ScanTask")]
+        [Newtonsoft.Json.JsonProperty("ScanTask")]
         public ulong? ScanTask{ get; set; }
 
         /// <summary>
         /// Weak password
         /// </summary>
-        [JsonProperty("WeakPassword")]
+        [Newtonsoft.Json.JsonProperty("WeakPassword")]
         public ulong? WeakPassword{ get; set; }
 
         /// <summary>
         /// Content risk
         /// </summary>
-        [JsonProperty("WebContentRisk")]
+        [Newtonsoft.Json.JsonProperty("WebContentRisk")]
         public ulong? WebContentRisk{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// EIP Primary Key
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// MemberId information
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// Risk service exposure
         /// </summary>
-        [JsonProperty("RiskExposure")]
+        [Newtonsoft.Json.JsonProperty("RiskExposure")]
         public long? RiskExposure{ get; set; }
 
         /// <summary>
         /// New Asset or Not. 1: New
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// Asset Authentication Status. 0-Pending Authentication; 1-Authentication Succeeded; 2-Authentication in Progress; 3+-Authentication Failed.
         /// </summary>
-        [JsonProperty("VerifyStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifyStatus")]
         public long? VerifyStatus{ get; set; }
 
 

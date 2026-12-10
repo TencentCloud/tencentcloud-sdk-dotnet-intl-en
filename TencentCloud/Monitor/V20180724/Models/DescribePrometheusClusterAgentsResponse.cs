@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusClusterAgentsResponse : AbstractModel
+    public class DescribePrometheusClusterAgentsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information of the associated cluster
         /// </summary>
-        [JsonProperty("Agents")]
+        [Newtonsoft.Json.JsonProperty("Agents")]
         public PrometheusAgentOverview[] Agents{ get; set; }
 
         /// <summary>
         /// The total number of the associated clusters
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// Whether the TMP instance is associated with the cluster for the first time. If so, you need to configure recording rules for it. This also applies if it has no default recording rule.
         /// </summary>
-        [JsonProperty("IsFirstBind")]
+        [Newtonsoft.Json.JsonProperty("IsFirstBind")]
         public bool? IsFirstBind{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportSnapshotsRequest : AbstractModel
+    public class ImportSnapshotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the cluster where the original table (from which the snapshot was created) resides
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The information of the snapshot to import
         /// </summary>
-        [JsonProperty("Snapshots")]
+        [Newtonsoft.Json.JsonProperty("Snapshots")]
         public SnapshotInfo Snapshots{ get; set; }
 
         /// <summary>
         /// Whether to import partial data of the snapshot. Valid values: `TRUE` (import partial data), `FALSE` (import all data).
         /// </summary>
-        [JsonProperty("ImportSpecialKey")]
+        [Newtonsoft.Json.JsonProperty("ImportSpecialKey")]
         public string ImportSpecialKey{ get; set; }
 
         /// <summary>
         /// Whether to import to the original table. Valid values: `TRUE` (import to the original table), `FALSE` (import to a new table).
         /// </summary>
-        [JsonProperty("ImportOriginTable")]
+        [Newtonsoft.Json.JsonProperty("ImportOriginTable")]
         public string ImportOriginTable{ get; set; }
 
         /// <summary>
         /// The file of the keys of the partial data
         /// </summary>
-        [JsonProperty("KeyFile")]
+        [Newtonsoft.Json.JsonProperty("KeyFile")]
         public KeyFile KeyFile{ get; set; }
 
         /// <summary>
         /// The ID of the table group where the new table resides, which is valid only when `ImportOriginTable` is set to `FALSE`
         /// </summary>
-        [JsonProperty("NewTableGroupId")]
+        [Newtonsoft.Json.JsonProperty("NewTableGroupId")]
         public string NewTableGroupId{ get; set; }
 
         /// <summary>
         /// The name of the new table, which is valid only when `ImportOriginTable` is set to `FALSE`. TcaplusDB will automatically create a table named `NewTableName` of the same structure as that of the original table.
         /// </summary>
-        [JsonProperty("NewTableName")]
+        [Newtonsoft.Json.JsonProperty("NewTableName")]
         public string NewTableName{ get; set; }
 
 

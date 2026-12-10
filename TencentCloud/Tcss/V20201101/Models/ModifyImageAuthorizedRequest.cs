@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageAuthorizedRequest : AbstractModel
+    public class ModifyImageAuthorizedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to license all local images, which has a higher priority than licensing by local image ID. When it is `true`, `UpdatedLocalImageCnt` should be greater than `0`.
         /// </summary>
-        [JsonProperty("AllLocalImages")]
+        [Newtonsoft.Json.JsonProperty("AllLocalImages")]
         public bool? AllLocalImages{ get; set; }
 
         /// <summary>
         /// Whether to license all repository images, with a higher priority than licensing by image ID. When it is `true`, `UpdatedRegistryImageCnt` should be greater than `0`.
         /// </summary>
-        [JsonProperty("AllRegistryImages")]
+        [Newtonsoft.Json.JsonProperty("AllRegistryImages")]
         public bool? AllRegistryImages{ get; set; }
 
         /// <summary>
         /// Specified number of local images to be licensed, with the highest priority. Any difference between this number and the actual number will be randomly ignored.
         /// </summary>
-        [JsonProperty("UpdatedLocalImageCnt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedLocalImageCnt")]
         public ulong? UpdatedLocalImageCnt{ get; set; }
 
         /// <summary>
         /// Specified number of repository images to be licensed, with the highest priority. Any difference between this number and the actual number will be randomly ignored.
         /// </summary>
-        [JsonProperty("UpdatedRegistryImageCnt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedRegistryImageCnt")]
         public ulong? UpdatedRegistryImageCnt{ get; set; }
 
         /// <summary>
         /// Licensing by eligible local images. Valid values of local image source: `ASSETIMAGE` (local image list); `IMAGEALL` (local image sync). This parameter is required when `AllLocalImages` is `false`, `LocalImageIds` is empty, and `UpdatedLocalImageCnt` is greater than `0`.
         /// </summary>
-        [JsonProperty("ImageSourceType")]
+        [Newtonsoft.Json.JsonProperty("ImageSourceType")]
         public string ImageSourceType{ get; set; }
 
         /// <summary>
         /// Licensing by eligible local images. This parameter is required when `AllLocalImages` is `false`, `LocalImageIds` is empty, and `UpdatedLocalImageCnt` is greater than `0`.
         /// </summary>
-        [JsonProperty("LocalImageFilter")]
+        [Newtonsoft.Json.JsonProperty("LocalImageFilter")]
         public AssetFilters[] LocalImageFilter{ get; set; }
 
         /// <summary>
         /// Licensing by eligible repository images. This parameter is required when `AllRegistryImages` is `false`, `RegistryImageIds` is empty, and `UpdatedRegistryImageCnt` is greater than `0`.
         /// </summary>
-        [JsonProperty("RegistryImageFilter")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageFilter")]
         public AssetFilters[] RegistryImageFilter{ get; set; }
 
         /// <summary>
         /// Licensing by eligible images, excluding specified local image IDs
         /// </summary>
-        [JsonProperty("ExcludeLocalImageIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeLocalImageIds")]
         public string[] ExcludeLocalImageIds{ get; set; }
 
         /// <summary>
         /// Licensing by eligible images, excluding specified repository image IDs
         /// </summary>
-        [JsonProperty("ExcludeRegistryImageIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeRegistryImageIds")]
         public string[] ExcludeRegistryImageIds{ get; set; }
 
         /// <summary>
         /// Licensing by local image ID. This parameter has a higher priority than licensing by eligible images. It is required when `AllLocalImages` is `false`, `LocalImageFilter` is empty, and `UpdatedLocalImageCnt` is greater than `0`.
         /// </summary>
-        [JsonProperty("LocalImageIds")]
+        [Newtonsoft.Json.JsonProperty("LocalImageIds")]
         public string[] LocalImageIds{ get; set; }
 
         /// <summary>
         /// Licensing by repository image ID. This parameter has a higher priority than licensing by eligible images. It is required when `AllRegistryImages` is `false`, `RegistryImageFilter` is empty, and `UpdatedRegistryImageCnt` is greater than `0`.
         /// </summary>
-        [JsonProperty("RegistryImageIds")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageIds")]
         public string[] RegistryImageIds{ get; set; }
 
         /// <summary>
         /// Whether to only include latest images. This parameter is required for repository images when `RegistryImageFilter` is not empty and `UpdatedRegistryImageCnt` is greater than `0`.
         /// </summary>
-        [JsonProperty("OnlyShowLatest")]
+        [Newtonsoft.Json.JsonProperty("OnlyShowLatest")]
         public bool? OnlyShowLatest{ get; set; }
 
 

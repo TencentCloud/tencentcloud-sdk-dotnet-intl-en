@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetLoadBalancerStartStatusRequest : AbstractModel
+    public class SetLoadBalancerStartStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation type. Start: Start the instance; Stop: Stop the instance.
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// ID of the cloud load balancer instance. you can call the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/1108/48459?from_cn_redirect=1) API to query the ID.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Listener ID. If this field is empty, it indicates operating the CLB instance; if not empty, it indicates operating the listener.
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
 

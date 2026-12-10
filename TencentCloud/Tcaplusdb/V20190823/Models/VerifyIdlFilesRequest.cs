@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyIdlFilesRequest : AbstractModel
+    public class VerifyIdlFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster where to create a table
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// ID of the table group where to create a table
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// List of information of uploaded IDL files. Either this parameter or `NewIdlFiles` must be present
         /// </summary>
-        [JsonProperty("ExistingIdlFiles")]
+        [Newtonsoft.Json.JsonProperty("ExistingIdlFiles")]
         public IdlFileInfo[] ExistingIdlFiles{ get; set; }
 
         /// <summary>
         /// List of information of IDL files to be uploaded. Either this parameter or `ExistingIdlFiles` must be present
         /// </summary>
-        [JsonProperty("NewIdlFiles")]
+        [Newtonsoft.Json.JsonProperty("NewIdlFiles")]
         public IdlFileInfo[] NewIdlFiles{ get; set; }
 
 

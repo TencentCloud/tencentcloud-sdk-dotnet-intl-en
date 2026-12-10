@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleConfig : AbstractModel
+    public class LifecycleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom script before node initialization
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PreInit")]
+        [Newtonsoft.Json.JsonProperty("PreInit")]
         public string PreInit{ get; set; }
 
         /// <summary>
         /// Custom script after node initialization
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PostInit")]
+        [Newtonsoft.Json.JsonProperty("PostInit")]
         public string PostInit{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCertificateRequest : AbstractModel
+    public class CreateCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `3`: Origin server CA certificate;
         /// `4`: Connection SSL certificate.
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public long? CertificateType{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// If the certificate type is basic authentication, enter username/password pair for this parameter. Format: “username:password”, for example, root:FSGdT. The password is `htpasswd` or `openssl`, for example, openssl passwd -crypt 123456.
         /// When the certificate type is CA/SSL certificate, enter the certificate content for this parameter in the format of ‘pem’.
         /// </summary>
-        [JsonProperty("CertificateContent")]
+        [Newtonsoft.Json.JsonProperty("CertificateContent")]
         public string CertificateContent{ get; set; }
 
         /// <summary>
         /// Certificate name
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
         /// <summary>
         /// URL-encoded key content. This parameter is required only when the certificate type is SSL certificate. Its format is `PEM`.
         /// </summary>
-        [JsonProperty("CertificateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificateKey")]
         public string CertificateKey{ get; set; }
 
 

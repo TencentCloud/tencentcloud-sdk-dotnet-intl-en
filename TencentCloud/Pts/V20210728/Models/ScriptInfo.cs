@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScriptInfo : AbstractModel
+    public class ScriptInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("EncodedContent")]
+        [Newtonsoft.Json.JsonProperty("EncodedContent")]
         public string EncodedContent{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("EncodedHttpArchive")]
+        [Newtonsoft.Json.JsonProperty("EncodedHttpArchive")]
         public string EncodedHttpArchive{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("LoadWeight")]
+        [Newtonsoft.Json.JsonProperty("LoadWeight")]
         public long? LoadWeight{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

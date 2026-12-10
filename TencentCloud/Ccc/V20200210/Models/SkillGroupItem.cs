@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillGroupItem : AbstractModel
+    public class SkillGroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Skill group id.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// Skill group name.
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// Priority.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Type: im, tel, all (full media).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

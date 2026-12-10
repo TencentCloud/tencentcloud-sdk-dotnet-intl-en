@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallInMetricsRequest : AbstractModel
+    public class DescribeCallInMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Whether to return skill group dimension information or not (the default is "yes").
         /// </summary>
-        [JsonProperty("EnabledSkillGroup")]
+        [Newtonsoft.Json.JsonProperty("EnabledSkillGroup")]
         public bool? EnabledSkillGroup{ get; set; }
 
         /// <summary>
         /// Whether to return line dimension information or not (the default is "no").
         /// </summary>
-        [JsonProperty("EnabledNumber")]
+        [Newtonsoft.Json.JsonProperty("EnabledNumber")]
         public bool? EnabledNumber{ get; set; }
 
         /// <summary>
         /// Filter skill group list.
         /// </summary>
-        [JsonProperty("GroupIdList")]
+        [Newtonsoft.Json.JsonProperty("GroupIdList")]
         public long?[] GroupIdList{ get; set; }
 
 

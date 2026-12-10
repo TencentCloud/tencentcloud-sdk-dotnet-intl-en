@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixUserInfo : AbstractModel
+    public class MixUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// If a dynamic layout is used, the value of this parameter should be the ID of the main room. If a custom layout is used, the value of this parameter should be the same as the room ID in `MixLayoutList`.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// Room id type. 0 indicates integer room number. 1 indicates string room number.
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
 

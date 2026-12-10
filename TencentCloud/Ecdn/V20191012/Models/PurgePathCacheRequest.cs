@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgePathCacheRequest : AbstractModel
+    public class PurgePathCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of directories to be purged. The protocol header must be included.
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
         /// Purge type. flush: purges updated resources, delete: purges all resources.
         /// </summary>
-        [JsonProperty("FlushType")]
+        [Newtonsoft.Json.JsonProperty("FlushType")]
         public string FlushType{ get; set; }
 
 

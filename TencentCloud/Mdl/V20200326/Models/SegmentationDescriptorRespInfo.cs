@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentationDescriptorRespInfo : AbstractModel
+    public class SegmentationDescriptorRespInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A 32-bit unique segmentation event identifier. Only one occurrence of a given segmentation_event_id value shall be active at any one time.
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public ulong? EventID{ get; set; }
 
         /// <summary>
         /// Indicates that a previously sent segmentation event, identified by segmentation_event_id, has been cancelled.
         /// </summary>
-        [JsonProperty("EventCancelIndicator")]
+        [Newtonsoft.Json.JsonProperty("EventCancelIndicator")]
         public ulong? EventCancelIndicator{ get; set; }
 
         /// <summary>
         /// Distribution configuration.
         /// </summary>
-        [JsonProperty("DeliveryRestrictions")]
+        [Newtonsoft.Json.JsonProperty("DeliveryRestrictions")]
         public DeliveryRestrictionsInfo DeliveryRestrictions{ get; set; }
 
         /// <summary>
         /// The duration of the segment in 90kHz ticks. indicat when the segment will be over and when the next segmentation message will occur.Shall be 0 for end messages.the time signal will continue until insert a cancellation message when not specify the duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 segmentation_upid_type parameter.
         /// </summary>
-        [JsonProperty("UPIDType")]
+        [Newtonsoft.Json.JsonProperty("UPIDType")]
         public ulong? UPIDType{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 segmentation_upid. 
         /// </summary>
-        [JsonProperty("UPID")]
+        [Newtonsoft.Json.JsonProperty("UPID")]
         public string UPID{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 segmentation_type_id.
         /// </summary>
-        [JsonProperty("TypeID")]
+        [Newtonsoft.Json.JsonProperty("TypeID")]
         public ulong? TypeID{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 segment_num. This field provides support for numbering segments within a given collection of segments.
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 segment_expected.This field provides a count of the expected number of individual segments within a collection of segments.
         /// </summary>
-        [JsonProperty("Expected")]
+        [Newtonsoft.Json.JsonProperty("Expected")]
         public ulong? Expected{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 sub_segment_num.This field provides identification for a specific sub-segment within a collection of sub-segments.
         /// </summary>
-        [JsonProperty("SubSegmentNum")]
+        [Newtonsoft.Json.JsonProperty("SubSegmentNum")]
         public ulong? SubSegmentNum{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 sub_segments_expected.This field provides a count of the expected number of individual sub-segments within the collection of sub-segments.
         /// </summary>
-        [JsonProperty("SubSegmentsExpected")]
+        [Newtonsoft.Json.JsonProperty("SubSegmentsExpected")]
         public ulong? SubSegmentsExpected{ get; set; }
 
 

@@ -17,157 +17,155 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQVipInstance : AbstractModel
+    public class RabbitMQVipInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance name</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Instance version</p>
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Node count</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>Instance configuration specification name</p>
         /// </summary>
-        [JsonProperty("ConfigDisplay")]
+        [Newtonsoft.Json.JsonProperty("ConfigDisplay")]
         public string ConfigDisplay{ get; set; }
 
         /// <summary>
         /// <p>Peak TPS</p>
         /// </summary>
-        [JsonProperty("MaxTps")]
+        [Newtonsoft.Json.JsonProperty("MaxTps")]
         public ulong? MaxTps{ get; set; }
 
         /// <summary>
         /// <p>Peak bandwidth in Mbps</p>
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public ulong? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// <p>Storage capacity in GB</p>
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// <p>Instance expiration time. The value is 0 for pay-as-you-go instances, in milliseconds. unix timestamp.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Auto-renewal flag. 0 means default state (not set by the user, i.e., initial state is manual renewal), 1 means auto-renew, 2 means explicitly no auto-renew (set by the user)</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>1 indicates prepaid mode, 0 indicates postpaid</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>Remark information</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Node specification of the cluster with corresponding flag:<br>2C8G: rabbit-vip-profession-2c8g<br>4C16G: rabbit-vip-profession-4c16g<br>8C32G: rabbit-vip-profession-8c32g<br>16C32G: rabbit-vip-basic-4<br>16C64G: rabbit-vip-profession-16c64g<br>2C4G: rabbit-vip-basic-5<br>4C8G: rabbit-vip-basic-1<br>8C16G (sold out): rabbit-vip-basic-2<br>Defaults to 4C8G: rabbit-vip-basic-1 if not specified</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>Cluster exception information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExceptionInformation")]
+        [Newtonsoft.Json.JsonProperty("ExceptionInformation")]
         public string ExceptionInformation{ get; set; }
 
         /// <summary>
         /// <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed<br>To separate from the billing area, enable an additional status bit for display.</p>
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// <p>public network access point</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>VPC access point list</p>
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public VpcEndpointInfo[] Vpcs{ get; set; }
 
         /// <summary>
         /// <p>Creation time in milliseconds. unix timestamp</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Instance type</p><p>Enumeration value:</p><ul><li>0: Managed version instance</li></ul>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Isolation time in milliseconds. unix timestamp</p>
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public ulong? IsolatedTime{ get; set; }
 
         /// <summary>
         /// <p>Whether deletion protection is enabled</p>
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>Tag list</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>public data stream Stream access point</p>
         /// </summary>
-        [JsonProperty("PublicStreamAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicStreamAccessEndpoint")]
         public string PublicStreamAccessEndpoint{ get; set; }
 
 

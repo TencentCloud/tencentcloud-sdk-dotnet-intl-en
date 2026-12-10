@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadIvrAudioFailedInfo : AbstractModel
+    public class UploadIvrAudioFailedInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filename.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Reason for failure.
         /// </summary>
-        [JsonProperty("FailedMsg")]
+        [Newtonsoft.Json.JsonProperty("FailedMsg")]
         public string FailedMsg{ get; set; }
 
 

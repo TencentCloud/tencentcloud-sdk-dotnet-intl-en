@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcTaskListItem : AbstractModel
+    public class AigcTaskListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task type</p><p>Enumeration values:</p><ul><li>VideoRedraw: Video redraw task</li><li>AIDrama: AI drama task</li></ul>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>Task status</p><p>Enumeration values: </p><ul><li>PENDING: Task waiting for scheduling</li><li>RUNNING: Task running</li><li>FINISHED: Task executed successfully</li><li>STOP: Task termination</li><li>FAILED: Task failure</li><li>TIMEOUT: Task timeout</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>Task creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Task start scheduling time</p>
         /// </summary>
-        [JsonProperty("ScheduledTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public string ScheduledTime{ get; set; }
 
         /// <summary>
         /// <p>Task end time</p>
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// <p>Task result Url.</p>
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// <p>Task execution error code</p>
         /// </summary>
-        [JsonProperty("TaskResultCode")]
+        [Newtonsoft.Json.JsonProperty("TaskResultCode")]
         public long? TaskResultCode{ get; set; }
 
         /// <summary>
         /// <p>Task execution error message</p>
         /// </summary>
-        [JsonProperty("TaskResultMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskResultMsg")]
         public string TaskResultMsg{ get; set; }
 
         /// <summary>
         /// <p>Resolution of the output video</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>Aspect ratio of the output video</p>
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public string Ratio{ get; set; }
 
         /// <summary>
         /// <p>Task request packet</p>
         /// </summary>
-        [JsonProperty("RequestBody")]
+        [Newtonsoft.Json.JsonProperty("RequestBody")]
         public string RequestBody{ get; set; }
 
         /// <summary>
         /// <p>Other task information.</p>
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public string TaskInfo{ get; set; }
 
         /// <summary>
         /// <p>Task sub-status.</p>
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
 

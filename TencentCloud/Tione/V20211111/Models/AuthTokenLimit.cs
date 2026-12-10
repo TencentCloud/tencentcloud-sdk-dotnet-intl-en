@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthTokenLimit : AbstractModel
+    public class AuthTokenLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Frequency limit policy. Valid values: PerMinute (frequency limit per minute) and PerDay (daily frequency limit).
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public string Strategy{ get; set; }
 
         /// <summary>
         /// Upper limit.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public ulong? Max{ get; set; }
 
 

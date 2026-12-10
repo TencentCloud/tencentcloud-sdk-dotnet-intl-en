@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSkillShareRequest : AbstractModel
+    public class DeleteSkillShareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application remarks, required (pop-up "Application Remarks")</p>
         /// </summary>
-        [JsonProperty("ApplyRemark")]
+        [Newtonsoft.Json.JsonProperty("ApplyRemark")]
         public string ApplyRemark{ get; set; }
 
         /// <summary>
         /// <p>Original Skill ID, required (frontend does not need to detect the _shared suffix)</p>
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>Space ID, required</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>Original version ID, required (identical to the version_id passed when publishing via CreateSkillShare)</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQuotasRequest : AbstractModel
+    public class DescribeQuotasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - COMMAND: COMMAND.
         /// -REGISTER_CODE: managed instance registration code.
         /// </summary>
-        [JsonProperty("ResourceNames")]
+        [Newtonsoft.Json.JsonProperty("ResourceNames")]
         public string[] ResourceNames{ get; set; }
 
 

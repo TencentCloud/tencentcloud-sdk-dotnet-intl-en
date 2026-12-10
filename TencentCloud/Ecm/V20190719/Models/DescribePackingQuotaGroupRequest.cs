@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePackingQuotaGroupRequest : AbstractModel
+    public class DescribePackingQuotaGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter. Zone: AZ; InstanceType: instance type; DataDiskSize: data disk size.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

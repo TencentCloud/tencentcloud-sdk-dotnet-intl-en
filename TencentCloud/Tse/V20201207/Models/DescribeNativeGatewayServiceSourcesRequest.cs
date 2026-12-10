@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNativeGatewayServiceSourcesRequest : AbstractModel
+    public class DescribeNativeGatewayServiceSourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway instance ID
         /// </summary>
-        [JsonProperty("GatewayID")]
+        [Newtonsoft.Json.JsonProperty("GatewayID")]
         public string GatewayID{ get; set; }
 
         /// <summary>
         /// Items per page. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Service Source ID
         /// </summary>
-        [JsonProperty("SourceID")]
+        [Newtonsoft.Json.JsonProperty("SourceID")]
         public string SourceID{ get; set; }
 
         /// <summary>
         /// Service Source Instance Name, Fuzzy Search
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// Microservice engine type: TSE-Nacos｜TSE-Consul｜TSE-PolarisMesh｜Customer-Nacos｜Customer-Consul｜Customer-PolarisMesh
         /// </summary>
-        [JsonProperty("SourceTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceTypes")]
         public string[] SourceTypes{ get; set; }
 
         /// <summary>
         /// Sorting field data type, currently only support SourceName
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// Sorting type, AES/DESC
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
 

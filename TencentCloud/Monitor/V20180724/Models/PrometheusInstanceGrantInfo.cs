@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstanceGrantInfo : AbstractModel
+    public class PrometheusInstanceGrantInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether there is permission to operate on the billing information. Valid values: 1 (yes), 2 (no).
         /// </summary>
-        [JsonProperty("HasChargeOperation")]
+        [Newtonsoft.Json.JsonProperty("HasChargeOperation")]
         public long? HasChargeOperation{ get; set; }
 
         /// <summary>
         /// Whether there is permission to display the VPC information. Valid values: 1 (yes), 2 (no).
         /// </summary>
-        [JsonProperty("HasVpcDisplay")]
+        [Newtonsoft.Json.JsonProperty("HasVpcDisplay")]
         public long? HasVpcDisplay{ get; set; }
 
         /// <summary>
         /// Whether there is permission to change the Grafana status. Valid values: 1 (yes), 2 (no).
         /// </summary>
-        [JsonProperty("HasGrafanaStatusChange")]
+        [Newtonsoft.Json.JsonProperty("HasGrafanaStatusChange")]
         public long? HasGrafanaStatusChange{ get; set; }
 
         /// <summary>
         /// Whether there is permission to manage agents. Valid values: 1 (yes), 2 (no).
         /// </summary>
-        [JsonProperty("HasAgentManage")]
+        [Newtonsoft.Json.JsonProperty("HasAgentManage")]
         public long? HasAgentManage{ get; set; }
 
         /// <summary>
         /// Whether there is permission to manage TKE integrations. Valid values: 1 (yes), 2 (no).
         /// </summary>
-        [JsonProperty("HasTkeManage")]
+        [Newtonsoft.Json.JsonProperty("HasTkeManage")]
         public long? HasTkeManage{ get; set; }
 
         /// <summary>
         /// Whether there is permission to display the API information. Valid values: 1 (yes), 2 (no).
         /// </summary>
-        [JsonProperty("HasApiOperation")]
+        [Newtonsoft.Json.JsonProperty("HasApiOperation")]
         public long? HasApiOperation{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPExpireInfo : AbstractModel
+    public class IPExpireInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduled expiration time, following the ISO 8601 date and time format. For example, "2022-01-01T00:00:00+08:00".
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// IP list. Only IPs and IP ranges are supported.
         /// </summary>
-        [JsonProperty("IPList")]
+        [Newtonsoft.Json.JsonProperty("IPList")]
         public string[] IPList{ get; set; }
 
 

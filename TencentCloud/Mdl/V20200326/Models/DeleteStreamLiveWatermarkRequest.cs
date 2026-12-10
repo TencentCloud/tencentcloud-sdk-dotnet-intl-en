@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamLiveWatermarkRequest : AbstractModel
+    public class DeleteStreamLiveWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

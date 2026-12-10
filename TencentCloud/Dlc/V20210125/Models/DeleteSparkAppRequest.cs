@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSparkAppRequest : AbstractModel
+    public class DeleteSparkAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Spark job name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
 

@@ -17,210 +17,214 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRun : AbstractModel
+    public class WorkflowRun : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Root account ID</p>
+        /// <p>Main account ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Workflow name</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>Workflow ID</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
-        /// <p>Workflow running ID</p>
+        /// <p>Workflow run ID</p>
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>Workspace ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+        /// <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
-        /// <p>Start time in milliseconds.</p>
+        /// <p>Run start time, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
-        /// <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+        /// <p>Start time of the pending state, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("PendingStartTime")]
+        [Newtonsoft.Json.JsonProperty("PendingStartTime")]
         public string PendingStartTime{ get; set; }
 
         /// <summary>
-        /// <p>queue status start time, unit: timestamp in milliseconds</p>
+        /// <p>Start time of the queue state, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("QueueStartTime")]
+        [Newtonsoft.Json.JsonProperty("QueueStartTime")]
         public string QueueStartTime{ get; set; }
 
         /// <summary>
-        /// <p>Running end time, unit: timestamp in milliseconds</p>
+        /// <p>Run end time, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
         /// <summary>
-        /// <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+        /// <p>Time when the run enters the final state, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>Running time, unit: seconds</p>
+        /// <p>Run duration, in seconds.</p>
         /// </summary>
-        [JsonProperty("RunCostTime")]
+        [Newtonsoft.Json.JsonProperty("RunCostTime")]
         public string RunCostTime{ get; set; }
 
         /// <summary>
-        /// <p>Concurrency queue time, in seconds</p>
+        /// <p>Time spent in concurrent queue, in seconds.</p>
         /// </summary>
-        [JsonProperty("QueueCostTime")]
+        [Newtonsoft.Json.JsonProperty("QueueCostTime")]
         public string QueueCostTime{ get; set; }
 
         /// <summary>
-        /// <p>Time spent waiting for resources, in seconds</p>
+        /// <p>Time spent waiting for resources, in seconds.</p>
         /// </summary>
-        [JsonProperty("PendingCostTime")]
+        [Newtonsoft.Json.JsonProperty("PendingCostTime")]
         public string PendingCostTime{ get; set; }
 
         /// <summary>
-        /// <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+        /// <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
-        /// <p>Computational resource (resource group ID set of the task)</p>
+        /// <p>Compute resources (set of resource group IDs for the task).</p>
         /// </summary>
-        [JsonProperty("ResourceGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupIds")]
         public string[] ResourceGroupIds{ get; set; }
 
         /// <summary>
-        /// <p>Running user UIN</p>
+        /// <p>UIN of the user who runs the task.</p>
         /// </summary>
-        [JsonProperty("RunUserUin")]
+        [Newtonsoft.Json.JsonProperty("RunUserUin")]
         public string RunUserUin{ get; set; }
 
         /// <summary>
-        /// <p>Username for operation</p>
+        /// <p>Name of the user who runs the task.</p>
         /// </summary>
-        [JsonProperty("RunUserName")]
+        [Newtonsoft.Json.JsonProperty("RunUserName")]
         public string RunUserName{ get; set; }
 
         /// <summary>
-        /// <p>Error code</p>
+        /// <p>Error code.</p>
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
         /// <summary>
-        /// <p>Running parameter</p>
+        /// <p>Run parameters.</p>
         /// </summary>
-        [JsonProperty("WorkflowParams")]
+        [Newtonsoft.Json.JsonProperty("WorkflowParams")]
         public string WorkflowParams{ get; set; }
 
         /// <summary>
-        /// <p>Workflow version ID</p>
+        /// <p>Workflow version ID.</p>
         /// </summary>
-        [JsonProperty("WorkflowVersionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowVersionId")]
         public string WorkflowVersionId{ get; set; }
 
         /// <summary>
-        /// <p>Whether rerunning is supported for the current workflow</p>
+        /// <p>Indicates whether the current workflow supports rerun.</p>
         /// </summary>
-        [JsonProperty("SupportRerun")]
+        [Newtonsoft.Json.JsonProperty("SupportRerun")]
         public bool? SupportRerun{ get; set; }
 
         /// <summary>
-        /// <p>Workflow run creation time. Unit: millisecond timestamp</p>
+        /// <p>Creation time of the workflow run, in milliseconds timestamp.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of reruns.</p>
         /// </summary>
-        [JsonProperty("RerunTimes")]
+        [Newtonsoft.Json.JsonProperty("RerunTimes")]
         public long? RerunTimes{ get; set; }
 
         /// <summary>
-        /// <p>Task scope in operation, Task ID list</p>
+        /// <p>Task scope of the run, which is a list of task IDs.</p>
         /// </summary>
-        [JsonProperty("SelectedTaskIds")]
+        [Newtonsoft.Json.JsonProperty("SelectedTaskIds")]
         public string[] SelectedTaskIds{ get; set; }
 
         /// <summary>
-        /// <p>Resource group information list.</p>
+        /// <p>List of resource group information.</p>
         /// </summary>
-        [JsonProperty("ResourceGroupInfoList")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInfoList")]
         public ResourceGroupInfo[] ResourceGroupInfoList{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
-        /// <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+        /// <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
         /// </summary>
-        [JsonProperty("ParentWorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("ParentWorkflowRunId")]
         public string ParentWorkflowRunId{ get; set; }
 
         /// <summary>
-        /// <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+        /// <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
         /// </summary>
-        [JsonProperty("ParentWorkflowTaskRunId")]
+        [Newtonsoft.Json.JsonProperty("ParentWorkflowTaskRunId")]
         public string ParentWorkflowTaskRunId{ get; set; }
 
         /// <summary>
-        /// <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+        /// <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
         /// </summary>
-        [JsonProperty("ParentWorkflowTaskRunName")]
+        [Newtonsoft.Json.JsonProperty("ParentWorkflowTaskRunName")]
         public string ParentWorkflowTaskRunName{ get; set; }
 
         /// <summary>
-        /// <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+        /// <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
         /// <summary>
-        /// <p>Parameters filled in by the user during advanced execution of the workflow</p>
+        /// <p>Parameters entered by the user during advanced workflow runtime.</p>
         /// </summary>
-        [JsonProperty("AdvancedParameters")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParameters")]
         public AdvancedParameter[] AdvancedParameters{ get; set; }
 
         /// <summary>
-        /// <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+        /// <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
         /// </summary>
-        [JsonProperty("ScheduledTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public string ScheduledTime{ get; set; }
+
+        /// <summary>
+        /// <p>Configuration of the file arrival method for workflow scheduling.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FileArrivalConfig")]
+        public FileArrivalConfig FileArrivalConfig{ get; set; }
 
 
         /// <summary>
@@ -261,6 +265,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "Permission", this.Permission);
             this.SetParamArrayObj(map, prefix + "AdvancedParameters.", this.AdvancedParameters);
             this.SetParamSimple(map, prefix + "ScheduledTime", this.ScheduledTime);
+            this.SetParamObj(map, prefix + "FileArrivalConfig.", this.FileArrivalConfig);
         }
     }
 }

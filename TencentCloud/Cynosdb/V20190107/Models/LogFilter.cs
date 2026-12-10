@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogFilter : AbstractModel
+    public class LogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter items.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Filter criteria. The following conditions are supported: WINC - contains (segment dimension), WEXC - excludes (segment dimension), INC - contains, EXC - excludes, EQS - equals, NEQ - not equals, RA - range.
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
         /// <summary>
         /// Filtered value. In reverse query, multiple values have an AND relationship. In forward query, multiple values have an OR relationship.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
 

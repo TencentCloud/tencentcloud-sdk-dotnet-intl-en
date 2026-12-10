@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateKafkaRechargeRequest : AbstractModel
+    public class CreateKafkaRechargeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,76 +27,76 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// - Obtain the log topic Id through [Create Log Topic](https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Kafka data import configuration name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Kafka type. Valid values: 0 (Tencent Cloud CKafka) and 1 (customer's Kafka).
         /// </summary>
-        [JsonProperty("KafkaType")]
+        [Newtonsoft.Json.JsonProperty("KafkaType")]
         public ulong? KafkaType{ get; set; }
 
         /// <summary>
         /// List of Kafka topics to import data from. Separate multiple topics with commas (,).
         /// </summary>
-        [JsonProperty("UserKafkaTopics")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopics")]
         public string UserKafkaTopics{ get; set; }
 
         /// <summary>
         /// Position for data import. Valid values: -2 (earliest, default) and -1 (latest).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Log Import Rules.
         /// </summary>
-        [JsonProperty("LogRechargeRule")]
+        [Newtonsoft.Json.JsonProperty("LogRechargeRule")]
         public LogRechargeRuleInfo LogRechargeRule{ get; set; }
 
         /// <summary>
         /// Tencent Cloud CKafka instance ID. Required when KafkaType is 0.
         /// -Obtain the instance id through [Get Instance List Information](https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("KafkaInstance")]
+        [Newtonsoft.Json.JsonProperty("KafkaInstance")]
         public string KafkaInstance{ get; set; }
 
         /// <summary>
         /// Service address, which is required when KafkaType is 1.
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// Whether ServerAddr is an encrypted connection. Required when KafkaType is 1.
         /// </summary>
-        [JsonProperty("IsEncryptionAddr")]
+        [Newtonsoft.Json.JsonProperty("IsEncryptionAddr")]
         public bool? IsEncryptionAddr{ get; set; }
 
         /// <summary>
         /// Encrypted Access Protocol.
         /// When KafkaType is 1 and IsEncryptionAddr is true, Protocol is required.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public KafkaProtocolInfo Protocol{ get; set; }
 
         /// <summary>
         /// User Kafka consumer group name.
         /// -A consumption group is a scalable and fault-tolerant consumer mechanism provided by Kafka. Multiple consumers exist in a consumption group, and all consumers in the group consume subscribed messages of the Topic. A consumer can consume multiple partitions simultaneously, but one Partition can only be consumed by one consumer in the group.
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// User kafka extended information
         /// </summary>
-        [JsonProperty("UserKafkaMeta")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaMeta")]
         public UserKafkaMeta UserKafkaMeta{ get; set; }
 
 

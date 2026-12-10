@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinearAssemblyProgramInfo : AbstractModel
+    public class LinearAssemblyProgramInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel linear assembly program information.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The type of the arrangement target source, divided into live broadcast and on-demand.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// The associated source location id.
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// SourceId, uniquely identifies a source.
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// The associated live broadcast or on-demand broadcast, source name, and location are globally unique.
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// The bound channel.
         /// </summary>
-        [JsonProperty("AttachedChannel")]
+        [Newtonsoft.Json.JsonProperty("AttachedChannel")]
         public string AttachedChannel{ get; set; }
 
         /// <summary>
         /// Play configuration.
         /// </summary>
-        [JsonProperty("PlaybackConf")]
+        [Newtonsoft.Json.JsonProperty("PlaybackConf")]
         public PlaybackInfo PlaybackConf{ get; set; }
 
         /// <summary>
         /// AdBreaks.
         /// </summary>
-        [JsonProperty("AdBreaks")]
+        [Newtonsoft.Json.JsonProperty("AdBreaks")]
         public AdBreakInfo[] AdBreaks{ get; set; }
 
         /// <summary>
         /// ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// SourceLocation name.
         /// </summary>
-        [JsonProperty("SourceLocationName")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationName")]
         public string SourceLocationName{ get; set; }
 
         /// <summary>
         /// VOD acquisition methods, supporting PreCaching and DynamicUpdating, with PreCaching as the default, and only Linear channels are supported
         /// </summary>
-        [JsonProperty("VodAcquisitionMethod")]
+        [Newtonsoft.Json.JsonProperty("VodAcquisitionMethod")]
         public string VodAcquisitionMethod{ get; set; }
 
 

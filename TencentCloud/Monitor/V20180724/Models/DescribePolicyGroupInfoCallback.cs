@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupInfoCallback : AbstractModel
+    public class DescribePolicyGroupInfoCallback : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL of the user callback API.
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// Status of the user callback API. The value 0 indicates that the API is not verified. The value 1 indicates that the API is verified. The value 2 indicates that a URL exists but the API fails to be verified.
         /// </summary>
-        [JsonProperty("ValidFlag")]
+        [Newtonsoft.Json.JsonProperty("ValidFlag")]
         public long? ValidFlag{ get; set; }
 
         /// <summary>
         /// Verification code of the user callback API.
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public string VerifyCode{ get; set; }
 
 

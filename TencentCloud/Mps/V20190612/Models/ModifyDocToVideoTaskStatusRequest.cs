@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocToVideoTaskStatusRequest : AbstractModel
+    public class ModifyDocToVideoTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input for modifying the status of an AIGC document-to-video task</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public ModifyDocToVideoTaskStatusInput Input{ get; set; }
 
 

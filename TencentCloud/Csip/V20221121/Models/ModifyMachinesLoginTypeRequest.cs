@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMachinesLoginTypeRequest : AbstractModel
+    public class ModifyMachinesLoginTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Login method: 0 - original method, 1 - scan code for password-free log-in</p>
         /// </summary>
-        [JsonProperty("LoginType")]
+        [Newtonsoft.Json.JsonProperty("LoginType")]
         public ulong? LoginType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>instance_id list (at least one of instance_ids and quuids must be specified)</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Host quuid list (fill in at least one of instance_ids and quuids)</p>
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// <p>Excluded quuid set</p>
         /// </summary>
-        [JsonProperty("ExcludeQuuid")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuid")]
         public string[] ExcludeQuuid{ get; set; }
 
         /// <summary>
         /// <p>Enable scope: 0 - selected host, 1 - all hosts</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Operation source:<br>0 Host Page<br>1 Client Settings page<br>2 Security Center page<br>3 LightHouse purchase page<br>4 LightHouse console</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public ulong? From{ get; set; }
 
         /// <summary>
         /// <p>Request version 0   Original version 1   Policy-based request</p>
         /// </summary>
-        [JsonProperty("RequestVersion")]
+        [Newtonsoft.Json.JsonProperty("RequestVersion")]
         public long? RequestVersion{ get; set; }
 
 

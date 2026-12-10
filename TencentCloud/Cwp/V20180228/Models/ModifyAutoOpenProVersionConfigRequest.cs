@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAutoOpenProVersionConfigRequest : AbstractModel
+    public class ModifyAutoOpenProVersionConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>CLOSE: off</li>
         /// <li>OPEN: on</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -38,43 +36,43 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// PROVERSION_PREPAY Professional Edition - Subscription
         /// FLAGSHIP_PREPAY Flagship Edition - Subscription
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// Automatic purchase/expansion authorization switch, 1 by default, 0 for OFF, 1 for ON.
         /// </summary>
-        [JsonProperty("AutoRepurchaseSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseSwitch")]
         public ulong? AutoRepurchaseSwitch{ get; set; }
 
         /// <summary>
         /// Auto-renewal or not for auto-purchased orders, 0 by default, 0 for OFF, 1 for ON
         /// </summary>
-        [JsonProperty("AutoRepurchaseRenewSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseRenewSwitch")]
         public ulong? AutoRepurchaseRenewSwitch{ get; set; }
 
         /// <summary>
         /// Whether the manually purchased order is automatically renewed (defaults to 0): 0 - off; 1 - on
         /// </summary>
-        [JsonProperty("RepurchaseRenewSwitch")]
+        [Newtonsoft.Json.JsonProperty("RepurchaseRenewSwitch")]
         public ulong? RepurchaseRenewSwitch{ get; set; }
 
         /// <summary>
         /// Automatically add machines and bind rasp. 0: Turn off. 1: Turn on.
         /// </summary>
-        [JsonProperty("AutoBindRaspSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoBindRaspSwitch")]
         public ulong? AutoBindRaspSwitch{ get; set; }
 
         /// <summary>
         /// Automatically add machines with rasp protection enabled, off by default. 0: Off, 1: On
         /// </summary>
-        [JsonProperty("AutoOpenRaspSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoOpenRaspSwitch")]
         public ulong? AutoOpenRaspSwitch{ get; set; }
 
         /// <summary>
         /// Automatic scaling down switch, 0 for off and 1 for on
         /// </summary>
-        [JsonProperty("AutoDowngradeSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoDowngradeSwitch")]
         public ulong? AutoDowngradeSwitch{ get; set; }
 
 

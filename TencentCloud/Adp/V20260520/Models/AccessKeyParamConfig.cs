@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyParamConfig : AbstractModel
+    public class AccessKeyParamConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access Key field type. 1: AccessKeyId, 2: AccessKeySecret, 3: SessionToken</p>
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public long? FieldType{ get; set; }
 
         /// <summary>
         /// <p>Required or not</p>
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// <p>header/query field name</p>
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// <p>Default value of the AccessKey, which can be empty.</p>
         /// </summary>
-        [JsonProperty("ParamValue")]
+        [Newtonsoft.Json.JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
 

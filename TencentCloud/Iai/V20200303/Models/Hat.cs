@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hat : AbstractModel
+    public class Hat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hat wearing status information.
         /// The `Type` values of the `AttributeItem` include: 0: no hat; 1: general hat; 2: helmet; 3: security guard hat.
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public AttributeItem Style{ get; set; }
 
         /// <summary>
         /// Hat color.
         /// The `Type` values of the `AttributeItem` include: 0: no hat; 1: red; 2: yellow; 3: blue; 4: black; 5: gray; 6: mixed colors.
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public AttributeItem Color{ get; set; }
 
 

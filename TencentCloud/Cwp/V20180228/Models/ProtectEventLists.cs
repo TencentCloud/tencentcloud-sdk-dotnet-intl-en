@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectEventLists : AbstractModel
+    public class ProtectEventLists : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Server IP address
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Event address
         /// </summary>
-        [JsonProperty("EventDir")]
+        [Newtonsoft.Json.JsonProperty("EventDir")]
         public string EventDir{ get; set; }
 
         /// <summary>
         /// Event type. 0: Content Modification Recovery; 1: Permission Modification Recovery; 2: Ownership Modification Recovery; 3: Deletion Recovery; 4: Newly-added Deletion
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public ulong? EventType{ get; set; }
 
         /// <summary>
         /// Event status. 1: restored. 0: unrecovered
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public ulong? EventStatus{ get; set; }
 
         /// <summary>
         /// Detection time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Recovery time
         /// </summary>
-        [JsonProperty("RestoreTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreTime")]
         public string RestoreTime{ get; set; }
 
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// File type. 0: normal file; 1: directory; 2: soft link
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public ulong? FileType{ get; set; }
 
         /// <summary>
         /// Host Additional Information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Machine instance UUID.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

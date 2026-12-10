@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGameServerSessionRequest : AbstractModel
+    public class CreateGameServerSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The maximum number of players, which cannot be less than 0.
         /// </summary>
-        [JsonProperty("MaximumPlayerSessionCount")]
+        [Newtonsoft.Json.JsonProperty("MaximumPlayerSessionCount")]
         public ulong? MaximumPlayerSessionCount{ get; set; }
 
         /// <summary>
         /// Alias ID. You need to specify an alias ID or fleet ID for each request. If both of them are specified, the fleet ID shall prevail.
         /// </summary>
-        [JsonProperty("AliasId")]
+        [Newtonsoft.Json.JsonProperty("AliasId")]
         public string AliasId{ get; set; }
 
         /// <summary>
         /// Creator ID. Up to 1024 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// Fleet ID. You need to specify an alias ID or fleet ID for each request. If both of them are specified, the fleet ID shall prevail.
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Game attributes. Up to 16 groups of attributes are allowed.
         /// </summary>
-        [JsonProperty("GameProperties")]
+        [Newtonsoft.Json.JsonProperty("GameProperties")]
         public GameProperty[] GameProperties{ get; set; }
 
         /// <summary>
         /// The attribute details of game server session. Up to 4096 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("GameServerSessionData")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionData")]
         public string GameServerSessionData{ get; set; }
 
         /// <summary>
         /// The custom ID of game server session. Up to 4096 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
         /// <summary>
         /// Idempotency token. Up to 48 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("IdempotencyToken")]
+        [Newtonsoft.Json.JsonProperty("IdempotencyToken")]
         public string IdempotencyToken{ get; set; }
 
         /// <summary>
         /// The name of game server session. Up to 1024 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

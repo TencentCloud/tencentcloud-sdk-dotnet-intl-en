@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteConflictsResponse : AbstractModel
+    public class DescribeRouteConflictsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of routing policy conflicts.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RouteConflictSet")]
+        [Newtonsoft.Json.JsonProperty("RouteConflictSet")]
         public RouteConflict[] RouteConflictSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

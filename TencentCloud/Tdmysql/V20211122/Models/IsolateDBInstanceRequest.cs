@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateDBInstanceRequest : AbstractModel
+    public class IsolateDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of isolated instance ids required.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

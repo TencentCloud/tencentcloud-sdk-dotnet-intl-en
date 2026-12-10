@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulDefenceEventRequest : AbstractModel
+    public class ExportVulDefenceEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filtering criteria: Keywords for IP or host name; VulKeywords vulnerability name or CveId for fuzzy query; Quuid, VulId, EventType, Status for precise match; CreateBeginTime, CreateEndTime for time period query
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Export fields and export all by default.
         /// </summary>
-        [JsonProperty("Where")]
+        [Newtonsoft.Json.JsonProperty("Where")]
         public string[] Where{ get; set; }
 
 

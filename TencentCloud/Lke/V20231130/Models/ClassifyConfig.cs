@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassifyConfig : AbstractModel
+    public class ClassifyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model configuration.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModel Model{ get; set; }
 
         /// <summary>
         /// Label list.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public ClassifyLabel[] Labels{ get; set; }
 
         /// <summary>
         /// Welcome words, within 200 characters.
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public string Greeting{ get; set; }
 
 

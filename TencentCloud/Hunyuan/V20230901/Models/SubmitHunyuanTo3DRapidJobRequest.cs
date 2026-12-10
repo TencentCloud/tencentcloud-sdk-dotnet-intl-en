@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DRapidJobRequest : AbstractModel
+    public class SubmitHunyuanTo3DRapidJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Supports up to 200 utf-8 characters
         /// Either ImageBase64, ImageUrl, or Prompt is required, and Prompt cannot coexist with ImageBase64/ImageUrl
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// jpg, png, jpeg, webp
         /// Imagebase64, imageurl, and Prompt are required, but Prompt and imagebase64/imageurl cannot coexist
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Format: jpg, png, jpeg, webp
         /// Imagebase64, imageurl, and Prompt are required, and Prompt cannot coexist with imagebase64/imageurl	
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Recommended input models below 50W, may timeout when selecting USDZ, MP4, or GIF format
         /// Example value: STL
         /// </summary>
-        [JsonProperty("ResultFormat")]
+        [Newtonsoft.Json.JsonProperty("ResultFormat")]
         public string ResultFormat{ get; set; }
 
         /// <summary>
         /// Specifies whether PBR material generation is enabled, false by default.	
         /// </summary>
-        [JsonProperty("EnablePBR")]
+        [Newtonsoft.Json.JsonProperty("EnablePBR")]
         public bool? EnablePBR{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// When enabled, the generative model does not support OBJ format
         /// Default model file format is GLB
         /// </summary>
-        [JsonProperty("EnableGeometry")]
+        [Newtonsoft.Json.JsonProperty("EnableGeometry")]
         public bool? EnableGeometry{ get; set; }
 
 

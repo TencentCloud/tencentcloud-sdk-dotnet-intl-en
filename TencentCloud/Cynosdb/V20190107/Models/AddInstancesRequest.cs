@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddInstancesRequest : AbstractModel
+    public class AddInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Number of Cpu cores.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Memory in GB</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>Number of newly-added read-only instances, value range (0,15]</p>
         /// </summary>
-        [JsonProperty("ReadOnlyCount")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyCount")]
         public long? ReadOnlyCount{ get; set; }
 
         /// <summary>
         /// <p>Instance Machine Type. Supported values are as follows:</p><ul><li>common: universal type</li><li>exclusive: dedicated</li></ul>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>This field has been deprecated. The current version no longer transmits this value.</p>
         /// </summary>
-        [JsonProperty("InstanceGrpId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGrpId")]
         [System.Obsolete]
         public string InstanceGrpId{ get; set; }
 
         /// <summary>
         /// <p>ID of the VPC network it belongs to.</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID. If VpcId is set up, SubnetId is required.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Port used when adding new RO groups, value range [0,65535)</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>Instance name, string length range [0,64), value range uppercase and lowercase letters, digits 0-9, '_', '-', '.'</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Whether to automatically select a voucher. 1: Yes; 0: No. Default is 0.</p>
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// <p>Database type. Value range: </p><li> MYSQL </li>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>Order source, string length range [0,64)</p>
         /// </summary>
-        [JsonProperty("OrderSource")]
+        [Newtonsoft.Json.JsonProperty("OrderSource")]
         public string OrderSource{ get; set; }
 
         /// <summary>
         /// <p>Transaction mode 0-Place order and pay 1-Place order</p>
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
         /// <summary>
         /// <p>Parameter template ID.</p>
         /// </summary>
-        [JsonProperty("ParamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public long? ParamTemplateId{ get; set; }
 
         /// <summary>
         /// <p>Parameter list. InstanceParams is valid only when ParamTemplateId is passed in.</p>
         /// </summary>
-        [JsonProperty("InstanceParams")]
+        [Newtonsoft.Json.JsonProperty("InstanceParams")]
         public ModifyParamItem[] InstanceParams{ get; set; }
 
         /// <summary>
         /// <p>Security group ID. You can specify security groups when creating a read-only instance.</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>Upgrade proxy synchronously</p>
         /// </summary>
-        [JsonProperty("UpgradeProxy")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProxy")]
         public UpgradeProxy UpgradeProxy{ get; set; }
 
 

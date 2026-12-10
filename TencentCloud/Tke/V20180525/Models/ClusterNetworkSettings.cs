@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterNetworkSettings : AbstractModel
+    public class ClusterNetworkSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CIDR used to assign container and service IPs for the cluster. It cannot conflict with the VPC's CIDR or the CIDRs of other clusters in the same VPC.
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// Whether to ignore ClusterCIDR conflict errors. It defaults to not ignore.
         /// </summary>
-        [JsonProperty("IgnoreClusterCIDRConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreClusterCIDRConflict")]
         public bool? IgnoreClusterCIDRConflict{ get; set; }
 
         /// <summary>
         /// Maximum number of pods on each node in the cluster. Default value: 256
         /// </summary>
-        [JsonProperty("MaxNodePodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePodNum")]
         public ulong? MaxNodePodNum{ get; set; }
 
         /// <summary>
         /// Maximum number of cluster services. Default value: 256
         /// </summary>
-        [JsonProperty("MaxClusterServiceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxClusterServiceNum")]
         public ulong? MaxClusterServiceNum{ get; set; }
 
         /// <summary>
         /// Whether IPVS is enabled. Default value: disabled
         /// </summary>
-        [JsonProperty("Ipvs")]
+        [Newtonsoft.Json.JsonProperty("Ipvs")]
         public bool? Ipvs{ get; set; }
 
         /// <summary>
         /// Cluster VPC ID, which is required when you create an empty cluster; otherwise, it is automatically set to be consistent with that of the nodes in the cluster
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Whether CNI is enabled for network plugin(s). Default value: enabled
         /// </summary>
-        [JsonProperty("Cni")]
+        [Newtonsoft.Json.JsonProperty("Cni")]
         public bool? Cni{ get; set; }
 
         /// <summary>
         /// The network mode of service. This parameter is only applicable to ipvs+bpf mode.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("KubeProxyMode")]
+        [Newtonsoft.Json.JsonProperty("KubeProxyMode")]
         public string KubeProxyMode{ get; set; }
 
         /// <summary>
         /// The IP range for service assignment. It cannot conflict with the VPC’s CIDR block nor the CIDR blocks of other clusters in the same VPC.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
         /// <summary>
         /// The container subnet associated with the cluster
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public string[] Subnets{ get; set; }
 
         /// <summary>
         /// Whether to ignore ServiceCIDR conflict errors. It is only valid in VPC-CNI mode. Default value: `false`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreServiceCIDRConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreServiceCIDRConflict")]
         public bool? IgnoreServiceCIDRConflict{ get; set; }
 
         /// <summary>
         /// Whether it is a dual-stack cluster in VPC-CNI mode. Default value: `false`, which indicates it is not a dual-stack cluster.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IsDualStack")]
+        [Newtonsoft.Json.JsonProperty("IsDualStack")]
         public bool? IsDualStack{ get; set; }
 
         /// <summary>
         /// It is used to automatically assign the IP ranges for the service.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("Ipv6ServiceCIDR")]
         public string Ipv6ServiceCIDR{ get; set; }
 
         /// <summary>
@@ -113,7 +111,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - clusterIP
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CiliumMode")]
+        [Newtonsoft.Json.JsonProperty("CiliumMode")]
         public string CiliumMode{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrtcRoomUsageRequest : AbstractModel
+    public class DescribeTrtcRoomUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `SDKAppID` of the room.
         /// </summary>
-        [JsonProperty("SdkAppid")]
+        [Newtonsoft.Json.JsonProperty("SdkAppid")]
         public ulong? SdkAppid{ get; set; }
 
         /// <summary>
         /// The start time in the format of `YYYY-MM-DD HH:MM` (accurate to the minute).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// The end time in the format of `YYYY-MM-DD HH:MM`. The start and end time cannot be more than 24 hours apart.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

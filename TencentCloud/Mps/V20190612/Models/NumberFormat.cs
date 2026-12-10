@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NumberFormat : AbstractModel
+    public class NumberFormat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The starting value of the `{number}` variable. Default value: 0.
         /// </summary>
-        [JsonProperty("InitialValue")]
+        [Newtonsoft.Json.JsonProperty("InitialValue")]
         public ulong? InitialValue{ get; set; }
 
         /// <summary>
         /// The increase step length of the `{number}` variable. Default value: 1.
         /// </summary>
-        [JsonProperty("Increment")]
+        [Newtonsoft.Json.JsonProperty("Increment")]
         public ulong? Increment{ get; set; }
 
         /// <summary>
         /// Minimum length of the `{number}` variable. Placeholder is used if the length is not sufficient. Default value: 1.
         /// </summary>
-        [JsonProperty("MinLength")]
+        [Newtonsoft.Json.JsonProperty("MinLength")]
         public ulong? MinLength{ get; set; }
 
         /// <summary>
         /// Placeholder to add when the length of the `{number}` variable is not sufficient. Default value: "0".
         /// </summary>
-        [JsonProperty("PlaceHolder")]
+        [Newtonsoft.Json.JsonProperty("PlaceHolder")]
         public string PlaceHolder{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetClusterLevelPriceRequest : AbstractModel
+    public class GetClusterLevelPriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The cluster model. It’s used for price query.
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
 

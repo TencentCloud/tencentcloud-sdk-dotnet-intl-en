@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFirewallRuleDescriptionRequest : AbstractModel
+    public class ModifyFirewallRuleDescriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Firewall rule.
         /// </summary>
-        [JsonProperty("FirewallRule")]
+        [Newtonsoft.Json.JsonProperty("FirewallRule")]
         public FirewallRule FirewallRule{ get; set; }
 
         /// <summary>
         /// Current firewall version number. Every time you update the firewall rule version, it will be automatically increased by 1 to prevent the rule from expiring. If it is left empty, conflicts will not be considered.
         /// </summary>
-        [JsonProperty("FirewallVersion")]
+        [Newtonsoft.Json.JsonProperty("FirewallVersion")]
         public ulong? FirewallVersion{ get; set; }
 
 

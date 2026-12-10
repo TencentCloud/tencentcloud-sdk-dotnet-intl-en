@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecInfo : AbstractModel
+    public class SpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance specification ID. The `SpecId` returned by `DescribeZones` together with the purchasable specification information returned by `DescribeProductConfig` can be used to find out what specifications can be purchased in a specified AZ
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public long? SpecId{ get; set; }
 
         /// <summary>
         /// Model ID
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Model name
         /// </summary>
-        [JsonProperty("MachineTypeName")]
+        [Newtonsoft.Json.JsonProperty("MachineTypeName")]
         public string MachineTypeName{ get; set; }
 
         /// <summary>
         /// Database version information. Valid values: 2008R2 (SQL Server 2008 Enterprise), 2012SP3 (SQL Server 2012 Enterprise), 2016SP1 (SQL Server 2016 Enterprise), 201602 (SQL Server 2016 Standard), 2017 (SQL Server 2017 Enterprise)
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Version name corresponding to the `Version` field
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// Memory size in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public long? CPU{ get; set; }
 
         /// <summary>
         /// Minimum disk size under this specification in GB
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public long? MinStorage{ get; set; }
 
         /// <summary>
         /// Maximum disk size under this specification in GB
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
         /// QPS of this specification
         /// </summary>
-        [JsonProperty("QPS")]
+        [Newtonsoft.Json.JsonProperty("QPS")]
         public long? QPS{ get; set; }
 
         /// <summary>
         /// Description of this specification
         /// </summary>
-        [JsonProperty("SuitInfo")]
+        [Newtonsoft.Json.JsonProperty("SuitInfo")]
         public string SuitInfo{ get; set; }
 
         /// <summary>
         /// Pid of this specification
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Pay-as-you-go Pid list corresponding to this specification
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PostPid")]
+        [Newtonsoft.Json.JsonProperty("PostPid")]
         public long?[] PostPid{ get; set; }
 
         /// <summary>
         /// Billing mode under this specification. POST: pay-as-you-go
         /// </summary>
-        [JsonProperty("PayModeStatus")]
+        [Newtonsoft.Json.JsonProperty("PayModeStatus")]
         public string PayModeStatus{ get; set; }
 
         /// <summary>
         /// Instance type. Valid values: HA (High-Availability Edition, including dual-server high availability and AlwaysOn cluster), RO (read-only replica), SI (Basic Edition)
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Whether multi-AZ deployment is supported. Valid values: MultiZones (only multi-AZ deployment is supported), SameZones (only single-AZ deployment is supported), ALL (both deployments are supported)
         /// </summary>
-        [JsonProperty("MultiZonesStatus")]
+        [Newtonsoft.Json.JsonProperty("MultiZonesStatus")]
         public string MultiZonesStatus{ get; set; }
 
 

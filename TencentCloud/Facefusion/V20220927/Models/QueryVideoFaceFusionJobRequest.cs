@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryVideoFaceFusionJobRequest : AbstractModel
+    public class QueryVideoFaceFusionJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job ID of the video face fusion task
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

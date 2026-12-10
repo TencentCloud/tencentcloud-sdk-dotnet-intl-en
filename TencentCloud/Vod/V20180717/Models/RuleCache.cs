@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCache : AbstractModel
+    public class RuleCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>directory: specify the path to take effect;</li>
         /// <li>path: The absolute path takes effect.</li>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For directory, fill in the path, such as /xxx/test/;</li>
         /// <li>For path, fill in the absolute path, such as /xxx/test.html.</li>
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
         /// Cache configuration.
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public RuleCacheConfig CacheConfig{ get; set; }
 
 

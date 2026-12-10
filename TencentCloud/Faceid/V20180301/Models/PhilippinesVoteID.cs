@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhilippinesVoteID : AbstractModel
+    public class PhilippinesVoteID : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VIN of Philippines VoteID
         /// </summary>
-        [JsonProperty("VIN")]
+        [Newtonsoft.Json.JsonProperty("VIN")]
         public string VIN{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Marital status
         /// </summary>
-        [JsonProperty("CivilStatus")]
+        [Newtonsoft.Json.JsonProperty("CivilStatus")]
         public string CivilStatus{ get; set; }
 
         /// <summary>
         /// Nationality
         /// </summary>
-        [JsonProperty("Citizenship")]
+        [Newtonsoft.Json.JsonProperty("Citizenship")]
         public string Citizenship{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("PrecinctNo")]
+        [Newtonsoft.Json.JsonProperty("PrecinctNo")]
         public string PrecinctNo{ get; set; }
 
 

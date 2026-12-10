@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User group ID.
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// Policy type.
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
 

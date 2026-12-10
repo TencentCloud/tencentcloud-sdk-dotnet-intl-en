@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventListenerDTO : AbstractModel
+    public class EventListenerDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Keyword, generally the task id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// REST_API,KAFKA
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreationTs")]
+        [Newtonsoft.Json.JsonProperty("CreationTs")]
         public string CreationTs{ get; set; }
 
         /// <summary>
@@ -51,28 +49,28 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PropertiesList")]
+        [Newtonsoft.Json.JsonProperty("PropertiesList")]
         public ParamInfoDs[] PropertiesList{ get; set; }
 
         /// <summary>
         /// Event name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Listener task information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public EventListenerTaskInfo TaskInfo{ get; set; }
 
         /// <summary>
         /// Project id to which the event belongs.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventProjectId")]
+        [Newtonsoft.Json.JsonProperty("EventProjectId")]
         public string EventProjectId{ get; set; }
 
 

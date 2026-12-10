@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitCustomFunctionRequest : AbstractModel
+    public class SubmitCustomFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function Unique Identifier
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// Cluster Instance ID
         /// </summary>
-        [JsonProperty("ClusterIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdentifier")]
         public string ClusterIdentifier{ get; set; }
 
         /// <summary>
         /// Remark Information
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

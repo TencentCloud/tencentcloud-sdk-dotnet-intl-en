@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HstsConfig : AbstractModel
+    public class HstsConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>on or off</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Valid period in seconds.</p>
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
         /// <p>on or off</p>
         /// </summary>
-        [JsonProperty("IncludeSubDomains")]
+        [Newtonsoft.Json.JsonProperty("IncludeSubDomains")]
         public string IncludeSubDomains{ get; set; }
 
         /// <summary>
         /// <p>on or off</p>
         /// </summary>
-        [JsonProperty("Preload")]
+        [Newtonsoft.Json.JsonProperty("Preload")]
         public string Preload{ get; set; }
 
 

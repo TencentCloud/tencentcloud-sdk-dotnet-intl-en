@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineDetail : AbstractModel
+    public class BaselineDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Baseline description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Severity level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// package name
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// Parent id
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public ulong? ParentId{ get; set; }
 
         /// <summary>
         /// Baseline name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CkafkaRouteInfo : AbstractModel
+    public class CkafkaRouteInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Routing ID
         /// </summary>
-        [JsonProperty("RouteID")]
+        [Newtonsoft.Json.JsonProperty("RouteID")]
         public long? RouteID{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Domain Port
         /// </summary>
-        [JsonProperty("DomainPort")]
+        [Newtonsoft.Json.JsonProperty("DomainPort")]
         public ulong? DomainPort{ get; set; }
 
         /// <summary>
         /// Virtual IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Virtual IP Type
         /// </summary>
-        [JsonProperty("VipType")]
+        [Newtonsoft.Json.JsonProperty("VipType")]
         public long? VipType{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 	2: SSL (SSL encrypted communication, no user information included, supported by older versions and community edition)
         /// 	3: SASL_SSL (SSL encrypted communication. Authenticate the login with SASL when data transmission starts. Only supported by community version)
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
 

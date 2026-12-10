@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicNetworkSegment : AbstractModel
+    public class PublicNetworkSegment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cidr of the subnet
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// Gateway Ip
         /// </summary>
-        [JsonProperty("Gateway")]
+        [Newtonsoft.Json.JsonProperty("Gateway")]
         public string Gateway{ get; set; }
 
 

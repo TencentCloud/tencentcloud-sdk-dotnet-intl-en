@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDiagDBInstancesRequest : AbstractModel
+    public class DescribeDiagDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is an instance supported by DBbrain. It is fixed to `true`.
         /// </summary>
-        [JsonProperty("IsSupported")]
+        [Newtonsoft.Json.JsonProperty("IsSupported")]
         public bool? IsSupported{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: mysql (TencentDB for MySQL), cynosdb (TDSQL-C for MySQL). Default value: mysql.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Pagination parameter indicating the offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination parameter. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Query by instance name.
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// Query by instance ID.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Query by region.
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string[] Regions{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySplunkDeliverRequest : AbstractModel
+    public class ModifySplunkDeliverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>log topic id</p><ul><li>Obtain the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">Get Log Topic List</a>.</li></ul>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>The delivery task name has the following restrictions: - Cannot be empty - Length not greater than 256 - Can only contain aA-zZ, underscore, -, 0-9</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Task enable status. Valid values: 0: disabled; 1: enabled.</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>splunk delivery task - target configuration</p>
         /// </summary>
-        [JsonProperty("NetInfo")]
+        [Newtonsoft.Json.JsonProperty("NetInfo")]
         public NetInfo NetInfo{ get; set; }
 
         /// <summary>
         /// <p>splunk delivery task meta information</p>
         /// </summary>
-        [JsonProperty("MetadataInfo")]
+        [Newtonsoft.Json.JsonProperty("MetadataInfo")]
         public MetadataInfo MetadataInfo{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the service log; 1: Disabled; 2: Enabled</p>
         /// </summary>
-        [JsonProperty("HasServiceLog")]
+        [Newtonsoft.Json.JsonProperty("HasServiceLog")]
         public long? HasServiceLog{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Whether to enable the indexer;<br>1 - Disable; 2 - Enable; Default: 1</p>
         /// </summary>
-        [JsonProperty("IndexAck")]
+        [Newtonsoft.Json.JsonProperty("IndexAck")]
         public long? IndexAck{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - data source; no more than 64 characters</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - data source type; no more than 64 characters</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Indexes written to Splunk; no more than 64 characters</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Channel.<br>To meet the limitation: If the indexer is enabled, the value cannot be empty.</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// <p>Pre-filtering process - filter out original data before writing to Splunk</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Cross-account delivery user role authorization information</p><p>For reference: <a href="https://console.cloud.tencent.com/cam/role/create?payloadType=account">Create custom role</a></p>
         /// </summary>
-        [JsonProperty("ExternalRole")]
+        [Newtonsoft.Json.JsonProperty("ExternalRole")]
         public ExternalRole ExternalRole{ get; set; }
 
 

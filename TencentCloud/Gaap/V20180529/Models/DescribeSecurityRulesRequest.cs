@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityRulesRequest : AbstractModel
+    public class DescribeSecurityRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of security rule IDs. Up to 20 security rules are supported.
         /// </summary>
-        [JsonProperty("SecurityRuleIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityRuleIds")]
         public string[] SecurityRuleIds{ get; set; }
 
 

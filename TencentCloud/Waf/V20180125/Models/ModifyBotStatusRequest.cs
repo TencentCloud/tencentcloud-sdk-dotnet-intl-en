@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBotStatusRequest : AbstractModel
+    public class ModifyBotStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Category
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Whether it is the bot 4.0 version
         /// </summary>
-        [JsonProperty("IsVersionFour")]
+        [Newtonsoft.Json.JsonProperty("IsVersionFour")]
         public bool? IsVersionFour{ get; set; }
 
         /// <summary>
         /// Enter the bot version number, scenario-based version: 4.1.0
         /// </summary>
-        [JsonProperty("BotVersion")]
+        [Newtonsoft.Json.JsonProperty("BotVersion")]
         public string BotVersion{ get; set; }
 
         /// <summary>
         /// List of domain names on which bot detection is to be enabled or disabled in batch
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscriptionData : AbstractModel
+    public class SubscriptionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Topic type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
@@ -52,14 +50,14 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicQueueNum")]
+        [Newtonsoft.Json.JsonProperty("TopicQueueNum")]
         public long? TopicQueueNum{ get; set; }
 
         /// <summary>
         /// Specifies the consumer group name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsOnline")]
+        [Newtonsoft.Json.JsonProperty("IsOnline")]
         public bool? IsOnline{ get; set; }
 
         /// <summary>
@@ -78,21 +76,21 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -POP: specifies the pop consumption type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumeType")]
+        [Newtonsoft.Json.JsonProperty("ConsumeType")]
         public string ConsumeType{ get; set; }
 
         /// <summary>
         /// Subscription rule.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubString")]
+        [Newtonsoft.Json.JsonProperty("SubString")]
         public string SubString{ get; set; }
 
         /// <summary>
         /// Filter type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpressionType")]
+        [Newtonsoft.Json.JsonProperty("ExpressionType")]
         public string ExpressionType{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -Subscription inconsistency.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Consistency")]
+        [Newtonsoft.Json.JsonProperty("Consistency")]
         public long? Consistency{ get; set; }
 
         /// <summary>
@@ -110,21 +108,21 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLag")]
         public long? ConsumerLag{ get; set; }
 
         /// <summary>
         /// Last consumption progress update time. **It is a Unix timestamp (ms).**
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// Maximum number of retries.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
@@ -132,7 +130,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumeMessageOrderly")]
+        [Newtonsoft.Json.JsonProperty("ConsumeMessageOrderly")]
         public bool? ConsumeMessageOrderly{ get; set; }
 
         /// <summary>
@@ -141,14 +139,14 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// CLUSTERING: cluster mode.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageModel")]
+        [Newtonsoft.Json.JsonProperty("MessageModel")]
         public string MessageModel{ get; set; }
 
         /// <summary>
         /// List of clients with inconsistent subscriptions.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientSubscriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("ClientSubscriptionInfos")]
         public ClientSubscriptionInfo[] ClientSubscriptionInfos{ get; set; }
 
 

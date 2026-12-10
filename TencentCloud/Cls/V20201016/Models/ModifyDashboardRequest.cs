@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDashboardRequest : AbstractModel
+    public class ModifyDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dashboard id.
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
         /// Dashboard name
         /// </summary>
-        [JsonProperty("DashboardName")]
+        [Newtonsoft.Json.JsonProperty("DashboardName")]
         public string DashboardName{ get; set; }
 
         /// <summary>
         /// Dashboard configuration data
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// List of tag descriptions. When you specify this parameter, tags can be bound to the corresponding log topic at the same time. It supports up to 10 tag key-value pairs, and one resource can only be bound to one tag key.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

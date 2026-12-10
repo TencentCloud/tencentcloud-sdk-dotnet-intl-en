@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerAction : AbstractModel
+    public class TriggerAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduled action name
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// Target provisioned concurrency of the scheduled scaling action 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("TriggerProvisionedConcurrencyNum")]
         public ulong? TriggerProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// Trigger time of the scheduled action in Cron expression. Seven fields are required and should be separated with a space.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerCronConfig")]
+        [Newtonsoft.Json.JsonProperty("TriggerCronConfig")]
         public string TriggerCronConfig{ get; set; }
 
         /// <summary>
         /// The provision type. Value: `Default`
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("ProvisionedType")]
+        [Newtonsoft.Json.JsonProperty("ProvisionedType")]
         public string ProvisionedType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyIntlDomainInfoRequest : AbstractModel
+    public class BatchModifyIntlDomainInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domains whose information is to be modified.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// The profile ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Whether to enable the 60-day inter-registrar transfer lock.
         /// </summary>
-        [JsonProperty("LockTransfer")]
+        [Newtonsoft.Json.JsonProperty("LockTransfer")]
         public bool? LockTransfer{ get; set; }
 
 

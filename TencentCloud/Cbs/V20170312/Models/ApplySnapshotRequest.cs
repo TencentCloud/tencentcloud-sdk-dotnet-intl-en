@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplySnapshotRequest : AbstractModel
+    public class ApplySnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot ID, which can be queried via [DescribeSnapshots](https://intl.cloud.tencent.com/document/product/362/15647?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// ID of the original cloud disk corresponding to the snapshot, which can be queried via the API [DescribeDisks](https://intl.cloud.tencent.com/document/product/362/16315?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Specifies whether to perform automatic shutdown before rolling back. only supports rolling back snapshots to mounted cbs.
         /// Specifies whether AutoStartInstance can be set to true when this parameter is true.
         /// </summary>
-        [JsonProperty("AutoStopInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStopInstance")]
         public bool? AutoStopInstance{ get; set; }
 
         /// <summary>
         /// Specifies whether to automatically start after completion. only supports rolling back snapshots to mounted cbs. this parameter requires simultaneous parameter passing of AutoStopInstance.
         /// </summary>
-        [JsonProperty("AutoStartInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStartInstance")]
         public bool? AutoStartInstance{ get; set; }
 
 

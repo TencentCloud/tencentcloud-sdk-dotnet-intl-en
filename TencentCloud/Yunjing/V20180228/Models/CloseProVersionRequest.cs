@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseProVersionRequest : AbstractModel
+    public class CloseProVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server `Uuid`.
         /// `InstanceId` for BM or `Uuid` for CVM
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

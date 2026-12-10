@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSharedCNAMERequest : AbstractModel
+    public class DescribeSharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID associated with the shared CNAME.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>type<br>        Filter by [<strong>shared canme type</strong>].<br>        Type: String<br>        Required: No</li>
         /// <li>description<br> Filter by <strong>description</strong>.<br> Type: String<br> Required: No</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AdvancedFilter[] Filters{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>asc: ascending order;</li>
         /// <li>desc: descending order.</li>Default value: asc.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>all: return the shared CNAME that matches all query conditions;</li>
         /// <li>any: return the shared CNAME that matches any query condition.</li>The default value is all.
         /// </summary>
-        [JsonProperty("Match")]
+        [Newtonsoft.Json.JsonProperty("Match")]
         public string Match{ get; set; }
 
         /// <summary>
@@ -60,19 +58,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>create-time: creation time;</li>
         /// <li>shared-cname: Shared CNAME.</li>Sorted by the shared-cname attribute by default.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Offset of paginated query. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number limit of paginated query. Default value: 20. Maximum value: 200.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

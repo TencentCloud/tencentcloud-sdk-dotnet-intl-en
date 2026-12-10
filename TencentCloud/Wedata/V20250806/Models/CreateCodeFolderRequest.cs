@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodeFolderRequest : AbstractModel
+    public class CreateCodeFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Folder name.
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// Parent folder path, such as /aaa/bbb/ccc. the path must start with a slash. use / for the root directory.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
 

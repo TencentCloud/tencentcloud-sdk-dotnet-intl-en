@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageNodeSpec : AbstractModel
+    public class StorageNodeSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specification code</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>CPU cores of the storage node</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Storage node memory size</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Maximum quantity of storage nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeMaxNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMaxNum")]
         public long? StorageNodeMaxNum{ get; set; }
 
         /// <summary>
         /// <p>Node disk size capacity limit</p>
         /// </summary>
-        [JsonProperty("StorageNodeMaxDisk")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMaxDisk")]
         public long? StorageNodeMaxDisk{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of storage nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeMinNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMinNum")]
         public long? StorageNodeMinNum{ get; set; }
 
         /// <summary>
         /// <p>Node disk size minimum</p>
         /// </summary>
-        [JsonProperty("StorageNodeMinDisk")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMinDisk")]
         public long? StorageNodeMinDisk{ get; set; }
 
         /// <summary>
         /// <p>Disk Type, CLOUD_HSSD enhanced SSD, CLOUD_TCS local SSD disk</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Default disk size of storage node for frontend display</p>
         /// </summary>
-        [JsonProperty("StorageNodeDefaultDisk")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeDefaultDisk")]
         public long? StorageNodeDefaultDisk{ get; set; }
 
         /// <summary>
         /// <p>Specification support billing mode list</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string[] InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>Disk Type CLOUD_DISK: cloud disk LOCAL_DISK: local disk</p>
         /// </summary>
-        [JsonProperty("DiskTypeCategory")]
+        [Newtonsoft.Json.JsonProperty("DiskTypeCategory")]
         public string DiskTypeCategory{ get; set; }
 
 

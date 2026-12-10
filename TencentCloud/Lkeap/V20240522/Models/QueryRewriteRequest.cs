@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryRewriteRequest : AbstractModel
+    public class QueryRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The multi-round historical conversation that needs to be rewritten. Each round of historical conversation should include paired inputs of user (question) and assistant (answer). Due to the character limit of the model, a maximum of 4 rounds of conversations can be provided. The last round of conversation will be rewritten.
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public Message[] Messages{ get; set; }
 
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
 

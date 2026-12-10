@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRepoRegistryInfo : AbstractModel
+    public class ImageRepoRegistryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Repository ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public ulong? RegistryId{ get; set; }
 
         /// <summary>
         /// Repository Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Repository type, list: harbor, tcr
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Warehouse url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Network type, list: public
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Region, list: default
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// warehouse version
         /// </summary>
-        [JsonProperty("RegistryVersion")]
+        [Newtonsoft.Json.JsonProperty("RegistryVersion")]
         public string RegistryVersion{ get; set; }
 
         /// <summary>
         /// Repository connection error message (to be deprecated). Use ConnDetectException.
         /// </summary>
-        [JsonProperty("ConnectMsg")]
+        [Newtonsoft.Json.JsonProperty("ConnectMsg")]
         public string ConnectMsg{ get; set; }
 
         /// <summary>
         /// Connectivity Check Method
         /// </summary>
-        [JsonProperty("ConnDetectType")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectType")]
         public string ConnDetectType{ get; set; }
 
         /// <summary>
         /// Connectivity Check Host Count
         /// </summary>
-        [JsonProperty("ConnDetectHostCount")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectHostCount")]
         public ulong? ConnDetectHostCount{ get; set; }
 
         /// <summary>
         /// Connectivity Check Details
         /// </summary>
-        [JsonProperty("ConnDetectDetail")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectDetail")]
         public RegistryConnDetectResult[] ConnDetectDetail{ get; set; }
 
         /// <summary>
         /// Instance ID in TCR Scenario
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Most Recent Time for Successful Synchronization
         /// </summary>
-        [JsonProperty("LatestSyncTime")]
+        [Newtonsoft.Json.JsonProperty("LatestSyncTime")]
         public string LatestSyncTime{ get; set; }
 
         /// <summary>
         /// Synchronization status
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public string SyncStatus{ get; set; }
 
         /// <summary>
         /// Synchronization Failure Reason
         /// </summary>
-        [JsonProperty("SyncFailReason")]
+        [Newtonsoft.Json.JsonProperty("SyncFailReason")]
         public string SyncFailReason{ get; set; }
 
         /// <summary>
         /// Synchronization Failure Solution
         /// </summary>
-        [JsonProperty("SyncSolution")]
+        [Newtonsoft.Json.JsonProperty("SyncSolution")]
         public string SyncSolution{ get; set; }
 
         /// <summary>
         /// Synchronization Failure Information
         /// </summary>
-        [JsonProperty("SyncMessage")]
+        [Newtonsoft.Json.JsonProperty("SyncMessage")]
         public string SyncMessage{ get; set; }
 
         /// <summary>
         /// Synchronization method. 0: full synchronization; 1: incremental synchronization.	
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public ulong? SyncMode{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerParamSchema : AbstractModel
+    public class AppTriggerParamSchema : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Parameter name</p>
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>PARAM_TYPE_STRING</td><td>0</td><td>String</td></tr><tr><td>PARAM_TYPE_INT</td><td>1</td><td>Integer</td></tr><tr><td>PARAM_TYPE_FLOAT</td><td>2</td><td>Floating-point number</td></tr><tr><td>PARAM_TYPE_BOOL</td><td>3</td><td>Boolean value</td></tr><tr><td>PARAM_TYPE_OBJECT</td><td>4</td><td>Object</td></tr><tr><td>PARAM_TYPE_ARRAY_STRING</td><td>5</td><td>String array</td></tr><tr><td>PARAM_TYPE_ARRAY_INT</td><td>6</td><td>Integer array</td></tr><tr><td>PARAM_TYPE_ARRAY_FLOAT</td><td>7</td><td>Floating-point number array</td></tr><tr><td>PARAM_TYPE_ARRAY_BOOL</td><td>8</td><td>Boolean value array</td></tr><tr><td>PARAM_TYPE_ARRAY_OBJECT</td><td>9</td><td>Object array</td></tr><tr><td>PARAM_TYPE_ARRAY_ARRAY</td><td>20</td><td>Nested array</td></tr><tr><td>PARAM_TYPE_NULL</td><td>99</td><td>Null</td></tr><tr><td>PARAM_TYPE_UNSPECIFIED</td><td>100</td><td>Unspecified type, used for OneOf and AnyOf scenarios</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public long? ParamType{ get; set; }
 
         /// <summary>
         /// <p>Required or optional</p>
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// <p>Sub-parameter list</p>
         /// </summary>
-        [JsonProperty("SubParamList")]
+        [Newtonsoft.Json.JsonProperty("SubParamList")]
         public AppTriggerParamSchema[] SubParamList{ get; set; }
 
 

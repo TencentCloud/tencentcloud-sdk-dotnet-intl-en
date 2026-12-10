@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTranscodeCallbackKeyRequest : AbstractModel
+    public class SetTranscodeCallbackKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the application
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Authentication key for the document transcoding callback. It is a string that can have up to 64 characters. If an empty string is passed in, the existing callback authentication key will be deleted. For more information about callback authentication, please [see here](https://www.tencentcloud.com/document/product/1176/55569).
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
 

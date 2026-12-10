@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountCreateInfo : AbstractModel
+    public class AccountCreateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Instance password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// List of database permissions
         /// </summary>
-        [JsonProperty("DBPrivileges")]
+        [Newtonsoft.Json.JsonProperty("DBPrivileges")]
         public DBPrivilege[] DBPrivileges{ get; set; }
 
         /// <summary>
         /// Account remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether it is an admin account. Valid values: true (it is an admin account when the instance is a single-node type and AccountType is L0; when the instance is a two-node type and AccountType is L1), false (it is a standard account when AccountType is L3)
         /// </summary>
-        [JsonProperty("IsAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsAdmin")]
         public bool? IsAdmin{ get; set; }
 
         /// <summary>
         /// Valid values: `win-windows authentication`, `sql-sqlserver authentication`. Default value: `sql-sqlserver authentication`
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public string Authentication{ get; set; }
 
         /// <summary>
         /// Account type, which is an extension field of `IsAdmin`. Valid values: `L0` (admin account, only for basic edition), `L1` (privileged account), `L2` (designated account), `L3` (standard account, default)
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// Whether CAM authentication is enabled.
         /// </summary>
-        [JsonProperty("IsCam")]
+        [Newtonsoft.Json.JsonProperty("IsCam")]
         public bool? IsCam{ get; set; }
 
         /// <summary>
         /// Encryption key version number. 0: disable encryption.
         /// </summary>
-        [JsonProperty("EncryptedVersion")]
+        [Newtonsoft.Json.JsonProperty("EncryptedVersion")]
         public long? EncryptedVersion{ get; set; }
 
 

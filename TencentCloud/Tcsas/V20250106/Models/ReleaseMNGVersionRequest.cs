@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseMNGVersionRequest : AbstractModel
+    public class ReleaseMNGVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini game version ID.</p>
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

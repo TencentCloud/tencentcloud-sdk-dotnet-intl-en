@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserRequest : AbstractModel
+    public class CreateUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-user UIN that needs to be granted permissions. It can be checked through the upper right corner of Tencent Cloud Console → Account Information → Account ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User description, which can make it easy to identify different users.
         /// </summary>
-        [JsonProperty("UserDescription")]
+        [Newtonsoft.Json.JsonProperty("UserDescription")]
         public string UserDescription{ get; set; }
 
         /// <summary>
         /// Collections of permissions bound to users
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public Policy[] PolicySet{ get; set; }
 
         /// <summary>
         /// Types of users. ADMIN: administrators; COMMON: general users. When the type of user is administrator, the collections of permissions and bound working groups cannot be set. Administrators own all the permissions by default. If the parameter is not filled in, it will be COMMON by default.
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// Collection of IDs of working groups bound to users
         /// </summary>
-        [JsonProperty("WorkGroupIds")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupIds")]
         public long?[] WorkGroupIds{ get; set; }
 
         /// <summary>
         /// User alias, and its characters are less than 50.
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
 

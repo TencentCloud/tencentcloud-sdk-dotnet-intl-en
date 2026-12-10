@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayResult : AbstractModel
+    public class DescribeCloudNativeAPIGatewayResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Native API Gateway ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -53,159 +51,159 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - 2.4.1
         /// - 2.5.1
         /// </summary>
-        [JsonProperty("GatewayVersion")]
+        [Newtonsoft.Json.JsonProperty("GatewayVersion")]
         public string GatewayVersion{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway node information.
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway vpc configuration.
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public CloudNativeAPIGatewayVpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time of the cloud native API gateway.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Tag information of the instance
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public InstanceTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Is cls log enabled?
         /// </summary>
-        [JsonProperty("EnableCls")]
+        [Newtonsoft.Json.JsonProperty("EnableCls")]
         public bool? EnableCls{ get; set; }
 
         /// <summary>
         /// Payment mode. 0 indicates postpaid, and 1 indicates prepaid.
         /// </summary>
-        [JsonProperty("TradeType")]
+        [Newtonsoft.Json.JsonProperty("TradeType")]
         public long? TradeType{ get; set; }
 
         /// <summary>
         /// Instance version. Currently supported: development edition, standard version, and professional version [TRIAL, STANDARD, PROFESSIONAL].
         /// </summary>
-        [JsonProperty("FeatureVersion")]
+        [Newtonsoft.Json.JsonProperty("FeatureVersion")]
         public string FeatureVersion{ get; set; }
 
         /// <summary>
         /// Public network outbound traffic bandwidth, [1,2048]Mbps
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. 0 means the default state (not set by the user, that is, the initial state).
         /// 1 means auto-renew, 2 means no automatic renewal (set by the user). If the business has no renewal concept or no need for auto-renewal, set it to 0.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Expiry time, used when prepaid
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
         /// <summary>
         /// Isolation time. Used when an instance is isolated.
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// Is client public network enabled?
         /// </summary>
-        [JsonProperty("EnableInternet")]
+        [Newtonsoft.Json.JsonProperty("EnableInternet")]
         public bool? EnableInternet{ get; set; }
 
         /// <summary>
         /// Actual regional information of the instance
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// Ingress class name
         /// </summary>
-        [JsonProperty("IngressClassName")]
+        [Newtonsoft.Json.JsonProperty("IngressClassName")]
         public string IngressClassName{ get; set; }
 
         /// <summary>
         /// Public network billing method. Selectable values: BANDWIDTH | TRAFFIC, representing billing by bandwidth and by traffic.
         /// </summary>
-        [JsonProperty("InternetPayMode")]
+        [Newtonsoft.Json.JsonProperty("InternetPayMode")]
         public string InternetPayMode{ get; set; }
 
         /// <summary>
         /// Cloud Native API Gateway minor version number
         /// </summary>
-        [JsonProperty("GatewayMinorVersion")]
+        [Newtonsoft.Json.JsonProperty("GatewayMinorVersion")]
         public string GatewayMinorVersion{ get; set; }
 
         /// <summary>
         /// Ports monitored by the instance
         /// </summary>
-        [JsonProperty("InstancePort")]
+        [Newtonsoft.Json.JsonProperty("InstancePort")]
         public InstancePort InstancePort{ get; set; }
 
         /// <summary>
         /// Public network CLB default type
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// Public IP address list
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// Whether to enable deletion protection
         /// </summary>
-        [JsonProperty("DeleteProtect")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtect")]
         public bool? DeleteProtect{ get; set; }
 
         /// <summary>
         /// Version number that can be upgraded
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableVersions")]
+        [Newtonsoft.Json.JsonProperty("AvailableVersions")]
         public string[] AvailableVersions{ get; set; }
 
         /// <summary>
         /// Version list for gateway upgrade
         /// </summary>
-        [JsonProperty("AvailableUpgradeVersions")]
+        [Newtonsoft.Json.JsonProperty("AvailableUpgradeVersions")]
         public string[] AvailableUpgradeVersions{ get; set; }
 
         /// <summary>
         /// Whether to prompt for upgrade
         /// </summary>
-        [JsonProperty("AvailableUpgrade")]
+        [Newtonsoft.Json.JsonProperty("AvailableUpgrade")]
         public bool? AvailableUpgrade{ get; set; }
 
         /// <summary>
         /// Rollback version
         /// </summary>
-        [JsonProperty("AvailableRollbackVersion")]
+        [Newtonsoft.Json.JsonProperty("AvailableRollbackVersion")]
         public string AvailableRollbackVersion{ get; set; }
 
 

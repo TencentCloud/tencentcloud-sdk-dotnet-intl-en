@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartInstanceRequest : AbstractModel
+    public class RestartInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Whether to force restart<li>true: force restart</li><li>false: do not force restart</li>Default value: false</p>
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// <p>Restart mode: 0 rolling restart; 1 full restart</p>
         /// </summary>
-        [JsonProperty("RestartMode")]
+        [Newtonsoft.Json.JsonProperty("RestartMode")]
         public long? RestartMode{ get; set; }
 
         /// <summary>
         /// <p>Select whether to upgrade the kernel patch version upon restart</p>
         /// </summary>
-        [JsonProperty("UpgradeKernel")]
+        [Newtonsoft.Json.JsonProperty("UpgradeKernel")]
         public bool? UpgradeKernel{ get; set; }
 
 

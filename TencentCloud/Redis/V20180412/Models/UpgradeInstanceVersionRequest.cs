@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceVersionRequest : AbstractModel
+    public class UpgradeInstanceVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// -Architecture upgrade from Redis 2.8 is not supported.
         /// -Downgrade from cluster architecture to standard architecture is not supported.
         /// </summary>
-        [JsonProperty("TargetInstanceType")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceType")]
         public string TargetInstanceType{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `1`: Switch in the maintenance time.
         /// - `2` (default value): Switch now.
         /// </summary>
-        [JsonProperty("SwitchOption")]
+        [Newtonsoft.Json.JsonProperty("SwitchOption")]
         public long? SwitchOption{ get; set; }
 
         /// <summary>
         /// ID of the specified instance, such as `crs-xjhsdj****`. Log in to the [Redis console](https://console.cloud.tencent.com/redis#/), and copy it in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

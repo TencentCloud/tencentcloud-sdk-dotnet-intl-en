@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MainlandIDCard : AbstractModel
+    public class MainlandIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Name</p>
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// <p>Gender</p>
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// <p>Ethnicity</p>
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// <p>Birthday</p>
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// <p>Address</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         [System.Obsolete]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>Identity card number</p>
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// <p>Address</p>
         /// </summary>
-        [JsonProperty("FormattedAddress")]
+        [Newtonsoft.Json.JsonProperty("FormattedAddress")]
         public string FormattedAddress{ get; set; }
 
         /// <summary>
         /// <p>Issuing authority</p>
         /// </summary>
-        [JsonProperty("Authority")]
+        [Newtonsoft.Json.JsonProperty("Authority")]
         public string Authority{ get; set; }
 
         /// <summary>
         /// <p>Validity period</p>
         /// </summary>
-        [JsonProperty("ValidDate")]
+        [Newtonsoft.Json.JsonProperty("ValidDate")]
         public string ValidDate{ get; set; }
 
 

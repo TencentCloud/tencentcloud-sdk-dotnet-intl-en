@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaBasicInfo : AbstractModel
+    public class MediaBasicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media file name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Media file description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Media file creation time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Latest update time of the media file (operations such as modifying video attributes and initiating video processing will trigger updates to the media file information), in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Expiry date of the media file in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). After expiry, the media file and its related resources (transcoding results, sprites) will be permanently deleted. "9999-12-31T23:59:59Z" means it never expires.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Category ID of the media file.
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
         /// <summary>
         /// Category name of the media file.
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// Category path of the media file. Categories are separated by "-", for example "new first-level category - new sub-category".
         /// </summary>
-        [JsonProperty("ClassPath")]
+        [Newtonsoft.Json.JsonProperty("ClassPath")]
         public string ClassPath{ get; set; }
 
         /// <summary>
         /// Thumbnail URL of the media file.
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// Muxing format of the media file, for example, mp4 and flv.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// URL address of the original media file.
         /// </summary>
-        [JsonProperty("MediaUrl")]
+        [Newtonsoft.Json.JsonProperty("MediaUrl")]
         public string MediaUrl{ get; set; }
 
         /// <summary>
         /// Source information of the media file.
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public MediaSourceData SourceInfo{ get; set; }
 
         /// <summary>
         /// Media file storage region, such as ap-chongqing. See region list (https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.B7.B2.E6.94.AF.E6.8C.81.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8).
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// Media storage path.
         /// </summary>
-        [JsonProperty("StoragePath")]
+        [Newtonsoft.Json.JsonProperty("StoragePath")]
         public string StoragePath{ get; set; }
 
         /// <summary>
         /// Tag information of the media file.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public string[] TagSet{ get; set; }
 
         /// <summary>
         /// Unique identifier of the live streaming recording file.
         /// </summary>
-        [JsonProperty("Vid")]
+        [Newtonsoft.Json.JsonProperty("Vid")]
         public string Vid{ get; set; }
 
         /// <summary>
@@ -126,13 +124,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Audio: audio file</li>
         /// <li>Image: image file</li>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// File status: Normal: normal, Forbidden: blocked.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -142,7 +140,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> ARCHIVE: Archive storage.</li>
         /// <li> DEEP_ARCHIVE: deep archive storage.</li>
         /// </summary>
-        [JsonProperty("StorageClass")]
+        [Newtonsoft.Json.JsonProperty("StorageClass")]
         public string StorageClass{ get; set; }
 
 

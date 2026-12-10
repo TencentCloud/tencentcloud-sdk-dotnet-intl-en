@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSplitDocumentFlowConfig : AbstractModel
+    public class CreateSplitDocumentFlowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - 0: returned as MD.
         /// - 1: returned as HTML.
         /// </summary>
-        [JsonProperty("TableResultType")]
+        [Newtonsoft.Json.JsonProperty("TableResultType")]
         [System.Obsolete]
         public string TableResultType{ get; set; }
 
@@ -42,20 +40,20 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - 4: returns full-text MD and MD of each page.
         /// The default value is 3 (returns the full-text MD and the original OCR Json of each page).
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         [System.Obsolete]
         public string ResultType{ get; set; }
 
         /// <summary>
         /// Whether to enable mllm.
         /// </summary>
-        [JsonProperty("EnableMllm")]
+        [Newtonsoft.Json.JsonProperty("EnableMllm")]
         public bool? EnableMllm{ get; set; }
 
         /// <summary>
         /// Max segment length.
         /// </summary>
-        [JsonProperty("MaxChunkSize")]
+        [Newtonsoft.Json.JsonProperty("MaxChunkSize")]
         public long? MaxChunkSize{ get; set; }
 
 

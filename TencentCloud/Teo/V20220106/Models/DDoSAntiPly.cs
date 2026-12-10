@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSAntiPly : AbstractModel
+    public class DDoSAntiPly : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enables TCP protocol blocking. `on` (enable); `off` (disable).
         /// </summary>
-        [JsonProperty("DropTcp")]
+        [Newtonsoft.Json.JsonProperty("DropTcp")]
         public string DropTcp{ get; set; }
 
         /// <summary>
         /// Enables UDP protocol blocking. `on` (enable); `off` (disable).
         /// </summary>
-        [JsonProperty("DropUdp")]
+        [Newtonsoft.Json.JsonProperty("DropUdp")]
         public string DropUdp{ get; set; }
 
         /// <summary>
         /// Enables ICMP protocol blocking. `on` (enable); `off` (disable).
         /// </summary>
-        [JsonProperty("DropIcmp")]
+        [Newtonsoft.Json.JsonProperty("DropIcmp")]
         public string DropIcmp{ get; set; }
 
         /// <summary>
         /// Enables blocking for other protocols. `on` (enable); `off` (disable).
         /// </summary>
-        [JsonProperty("DropOther")]
+        [Newtonsoft.Json.JsonProperty("DropOther")]
         public string DropOther{ get; set; }
 
         /// <summary>
         /// Number of new connections the source port can establish. Value range: 0-4294967295.
         /// </summary>
-        [JsonProperty("SourceCreateLimit")]
+        [Newtonsoft.Json.JsonProperty("SourceCreateLimit")]
         public long? SourceCreateLimit{ get; set; }
 
         /// <summary>
         /// Number of concurrent connections the source port can establish. Value range: 0-4294967295.
         /// </summary>
-        [JsonProperty("SourceConnectLimit")]
+        [Newtonsoft.Json.JsonProperty("SourceConnectLimit")]
         public long? SourceConnectLimit{ get; set; }
 
         /// <summary>
         /// Number of new connections the destination port can establish. Value range: 0-4294967295.
         /// </summary>
-        [JsonProperty("DestinationCreateLimit")]
+        [Newtonsoft.Json.JsonProperty("DestinationCreateLimit")]
         public long? DestinationCreateLimit{ get; set; }
 
         /// <summary>
         /// Number of concurrent connections the destination port can establish. Value range: 0-4294967295.
         /// </summary>
-        [JsonProperty("DestinationConnectLimit")]
+        [Newtonsoft.Json.JsonProperty("DestinationConnectLimit")]
         public long? DestinationConnectLimit{ get; set; }
 
         /// <summary>
         /// Number of abnormal connections allowed. Value range: 0-4294967295.
         /// </summary>
-        [JsonProperty("AbnormalConnectNum")]
+        [Newtonsoft.Json.JsonProperty("AbnormalConnectNum")]
         public long? AbnormalConnectNum{ get; set; }
 
         /// <summary>
         /// Specifies the ratio of SYN exceptions to trigger alerts. Value range: 0-100
         /// </summary>
-        [JsonProperty("AbnormalSynRatio")]
+        [Newtonsoft.Json.JsonProperty("AbnormalSynRatio")]
         public long? AbnormalSynRatio{ get; set; }
 
         /// <summary>
         /// Specifies a max number of SYN packets that triggers alarms. Value range: 0-65535
         /// </summary>
-        [JsonProperty("AbnormalSynNum")]
+        [Newtonsoft.Json.JsonProperty("AbnormalSynNum")]
         public long? AbnormalSynNum{ get; set; }
 
         /// <summary>
         /// Connection timeout period. Value range: 0-65535.
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public long? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// Whether to enable null session protection. `0`: Disable; `1`: Enable.
         /// </summary>
-        [JsonProperty("EmptyConnectProtect")]
+        [Newtonsoft.Json.JsonProperty("EmptyConnectProtect")]
         public string EmptyConnectProtect{ get; set; }
 
         /// <summary>
         /// Whether to enable UDP fragmentation. `off`: Disable; `on`: Enable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UdpShard")]
+        [Newtonsoft.Json.JsonProperty("UdpShard")]
         public string UdpShard{ get; set; }
 
 

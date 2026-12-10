@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationSnapshotRequest : AbstractModel
+    public class CreateApplicationSnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application download address (if the version is created by file upload, this parameter is an empty string).
         /// </summary>
-        [JsonProperty("ApplicationDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("ApplicationDownloadUrl")]
         public string ApplicationDownloadUrl{ get; set; }
 
 

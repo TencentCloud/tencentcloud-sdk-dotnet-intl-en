@@ -17,127 +17,125 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SensitiveApiAuditInfoResp : AbstractModel
+    public class SensitiveApiAuditInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval ticket ID
         /// </summary>
-        [JsonProperty("AuditNo")]
+        [Newtonsoft.Json.JsonProperty("AuditNo")]
         public string AuditNo{ get; set; }
 
         /// <summary>
         /// Approval ticket ID
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// API name
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API request method
         /// </summary>
-        [JsonProperty("ApiMethod")]
+        [Newtonsoft.Json.JsonProperty("ApiMethod")]
         public string ApiMethod{ get; set; }
 
         /// <summary>
         /// Mini program ID
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program name
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// Applicant
         /// </summary>
-        [JsonProperty("ApplyUser")]
+        [Newtonsoft.Json.JsonProperty("ApplyUser")]
         public string ApplyUser{ get; set; }
 
         /// <summary>
         /// Application time
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// Application notes
         /// </summary>
-        [JsonProperty("ApplyNote")]
+        [Newtonsoft.Json.JsonProperty("ApplyNote")]
         public string ApplyNote{ get; set; }
 
         /// <summary>
         /// Approval status
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// Approver
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditUser")]
+        [Newtonsoft.Json.JsonProperty("AuditUser")]
         public string AuditUser{ get; set; }
 
         /// <summary>
         /// Approval time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditTime")]
+        [Newtonsoft.Json.JsonProperty("AuditTime")]
         public string AuditTime{ get; set; }
 
         /// <summary>
         /// Approval notes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditNote")]
+        [Newtonsoft.Json.JsonProperty("AuditNote")]
         public string AuditNote{ get; set; }
 
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// The application name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Application icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationLogo")]
+        [Newtonsoft.Json.JsonProperty("ApplicationLogo")]
         public string ApplicationLogo{ get; set; }
 
         /// <summary>
         /// API type. 1: System; 2: Custom
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public long? ApiType{ get; set; }
 
         /// <summary>
         /// API function description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiDesc")]
         public string ApiDesc{ get; set; }
 
 

@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulIgnoreRule : AbstractModel
+    public class VulIgnoreRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability rule ID.
         /// </summary>
-        [JsonProperty("VulID")]
+        [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }
 
         /// <summary>
         /// <li>0: all hosts</li>
         /// <li>1: Optional host</li>
         /// </summary>
-        [JsonProperty("AssetScopeType")]
+        [Newtonsoft.Json.JsonProperty("AssetScopeType")]
         public ulong? AssetScopeType{ get; set; }
 
         /// <summary>
         /// List of QUUIDs for custom-selected hosts when custom hosts are used.
         /// </summary>
-        [JsonProperty("IncludeQuuidList")]
+        [Newtonsoft.Json.JsonProperty("IncludeQuuidList")]
         public string[] IncludeQuuidList{ get; set; }
 
         /// <summary>
         /// Hosts excluded when all hosts are selected.
         /// </summary>
-        [JsonProperty("ExcludeQuuidList")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuidList")]
         public string[] ExcludeQuuidList{ get; set; }
 
         /// <summary>
         /// Reason for ignoring.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Number of configured hosts.
         /// </summary>
-        [JsonProperty("ConfigHostCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigHostCount")]
         public ulong? ConfigHostCount{ get; set; }
 
         /// <summary>
         /// Number of hosts actually affected.
         /// </summary>
-        [JsonProperty("AffectedHostCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedHostCount")]
         public ulong? AffectedHostCount{ get; set; }
 
         /// <summary>
         /// Vulnerability name.
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Ignore rule ID.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// Latest update time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

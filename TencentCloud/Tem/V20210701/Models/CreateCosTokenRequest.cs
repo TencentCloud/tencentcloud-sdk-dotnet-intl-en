@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosTokenRequest : AbstractModel
+    public class CreateCosTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Package name
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
         /// Operation type. 1: upload; 2: query
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public long? OptType{ get; set; }
 
         /// <summary>
         /// Source channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// Input parameter of `deployVersion`
         /// </summary>
-        [JsonProperty("TimeVersion")]
+        [Newtonsoft.Json.JsonProperty("TimeVersion")]
         public string TimeVersion{ get; set; }
 
 

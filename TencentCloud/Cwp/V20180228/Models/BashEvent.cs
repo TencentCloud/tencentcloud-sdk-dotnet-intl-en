@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BashEvent : AbstractModel
+    public class BashEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// CWPP ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host private IP address
         /// </summary>
-        [JsonProperty("Hostip")]
+        [Newtonsoft.Json.JsonProperty("Hostip")]
         public string Hostip{ get; set; }
 
         /// <summary>
         /// Username for execution
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Platform type
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public ulong? Platform{ get; set; }
 
         /// <summary>
         /// Executed commands
         /// </summary>
-        [JsonProperty("BashCmd")]
+        [Newtonsoft.Json.JsonProperty("BashCmd")]
         public string BashCmd{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule level: 1 - high-risk 2 - medium-risk; 3 - low-risk
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public ulong? RuleLevel{ get; set; }
 
         /// <summary>
         /// Processing status: 0 - pending; 1 - processed; 2 - allowlisted; 3 - ignored
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Occurrence time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 0: bash log; 1: real-time monitoring (Thunder Edition)
         /// </summary>
-        [JsonProperty("DetectBy")]
+        [Newtonsoft.Json.JsonProperty("DetectBy")]
         public ulong? DetectBy{ get; set; }
 
         /// <summary>
         /// Process id
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// Processing time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Rule category. 0: system rule; 1: user rule
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
         /// <summary>
         /// Automatically generated regular expression
         /// </summary>
-        [JsonProperty("RegexBashCmd")]
+        [Newtonsoft.Json.JsonProperty("RegexBashCmd")]
         public string RegexBashCmd{ get; set; }
 
         /// <summary>
         /// Host name.
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
 

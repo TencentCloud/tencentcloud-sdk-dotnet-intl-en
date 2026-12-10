@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormalIndonesiaIDCard : AbstractModel
+    public class NormalIndonesiaIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID number
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Birthplace/Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Blood type
         /// </summary>
-        [JsonProperty("BloodType")]
+        [Newtonsoft.Json.JsonProperty("BloodType")]
         public string BloodType{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("FormattedAddress")]
+        [Newtonsoft.Json.JsonProperty("FormattedAddress")]
         public string FormattedAddress{ get; set; }
 
         /// <summary>
         /// Street
         /// </summary>
-        [JsonProperty("Street")]
+        [Newtonsoft.Json.JsonProperty("Street")]
         public string Street{ get; set; }
 
         /// <summary>
         /// Village
         /// </summary>
-        [JsonProperty("Village")]
+        [Newtonsoft.Json.JsonProperty("Village")]
         public string Village{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Religious belief
         /// </summary>
-        [JsonProperty("Religion")]
+        [Newtonsoft.Json.JsonProperty("Religion")]
         public string Religion{ get; set; }
 
         /// <summary>
         /// Marital status
         /// </summary>
-        [JsonProperty("MaritalStatus")]
+        [Newtonsoft.Json.JsonProperty("MaritalStatus")]
         public string MaritalStatus{ get; set; }
 
         /// <summary>
         /// Occupation
         /// </summary>
-        [JsonProperty("Occupation")]
+        [Newtonsoft.Json.JsonProperty("Occupation")]
         public string Occupation{ get; set; }
 
         /// <summary>
         /// Nationality
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Validity period of the ID card
         /// </summary>
-        [JsonProperty("DueDate")]
+        [Newtonsoft.Json.JsonProperty("DueDate")]
         public string DueDate{ get; set; }
 
         /// <summary>
         /// Issue date
         /// </summary>
-        [JsonProperty("IssuedDate")]
+        [Newtonsoft.Json.JsonProperty("IssuedDate")]
         public string IssuedDate{ get; set; }
 
         /// <summary>
         /// Province
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// city
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
 

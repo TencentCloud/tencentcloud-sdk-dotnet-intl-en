@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageSensitiveWhitelist : AbstractModel
+    public class ImageSensitiveWhitelist : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sensitive information allowlist id</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// <p>Allowlist associated account name</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>Account uin of the allowlist</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>appid of the account associated with the allowlist</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>Allowlisted sensitive information types</p><p>Enumeration values:</p><ul><li>1: root startup</li><li>2: code leakage</li><li>3: credential leakage</li></ul>
         /// </summary>
-        [JsonProperty("Behavior")]
+        [Newtonsoft.Json.JsonProperty("Behavior")]
         public ulong? Behavior{ get; set; }
 
         /// <summary>
         /// <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected image</li><li>1: All images</li></ul>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Allowlist effective mirror id</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public ulong?[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Effective status</p><p>Enumeration values:</p><ul><li>0: allowlist ineffective</li><li>1: allowlist effective</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Sensitive information allowlist name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

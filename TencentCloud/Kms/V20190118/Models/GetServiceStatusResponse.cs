@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetServiceStatusResponse : AbstractModel
+    public class GetServiceStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether the KMS service is enabled. true means enabled</p>
         /// </summary>
-        [JsonProperty("ServiceEnabled")]
+        [Newtonsoft.Json.JsonProperty("ServiceEnabled")]
         public bool? ServiceEnabled{ get; set; }
 
         /// <summary>
         /// <p>Service unavailability type: 0-not purchased, 1-normal, 2-service suspended due to overdue payments, 3-resource release</p>
         /// </summary>
-        [JsonProperty("InvalidType")]
+        [Newtonsoft.Json.JsonProperty("InvalidType")]
         public long? InvalidType{ get; set; }
 
         /// <summary>
         /// <p>0-Standard Edition, 1-Flagship Edition</p>
         /// </summary>
-        [JsonProperty("UserLevel")]
+        [Newtonsoft.Json.JsonProperty("UserLevel")]
         public ulong? UserLevel{ get; set; }
 
         /// <summary>
         /// <p>Expiry time of the flagship edition (Epoch Unix Timestamp).</p>
         /// </summary>
-        [JsonProperty("ProExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ProExpireTime")]
         public ulong? ProExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Whether the flagship edition is automatically renewed: 0-no auto-renewal, 1-auto-renewal</p>
         /// </summary>
-        [JsonProperty("ProRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("ProRenewFlag")]
         public ulong? ProRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Unique identifier of the flagship edition purchase record. If the flagship edition is not activated, the return value is empty.</p>
         /// </summary>
-        [JsonProperty("ProResourceId")]
+        [Newtonsoft.Json.JsonProperty("ProResourceId")]
         public string ProResourceId{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable managed by KMS</p>
         /// </summary>
-        [JsonProperty("ExclusiveVSMEnabled")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveVSMEnabled")]
         public bool? ExclusiveVSMEnabled{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable KMS exclusive edition</p>
         /// </summary>
-        [JsonProperty("ExclusiveHSMEnabled")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveHSMEnabled")]
         public bool? ExclusiveHSMEnabled{ get; set; }
 
         /// <summary>
         /// <p>KMS subscription information.</p>
         /// </summary>
-        [JsonProperty("SubscriptionInfo")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionInfo")]
         public string SubscriptionInfo{ get; set; }
 
         /// <summary>
         /// <p>Return the usage quantity of KMS user secret key</p>
         /// </summary>
-        [JsonProperty("CmkUserCount")]
+        [Newtonsoft.Json.JsonProperty("CmkUserCount")]
         public ulong? CmkUserCount{ get; set; }
 
         /// <summary>
         /// <p>Return the specification quantity of KMS user secret keys</p>
         /// </summary>
-        [JsonProperty("CmkLimit")]
+        [Newtonsoft.Json.JsonProperty("CmkLimit")]
         public ulong? CmkLimit{ get; set; }
 
         /// <summary>
         /// <p>Return the dedicated cluster group</p>
         /// </summary>
-        [JsonProperty("ExclusiveHSMList")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveHSMList")]
         public ExclusiveHSM[] ExclusiveHSMList{ get; set; }
 
         /// <summary>
         /// <p>Indicates whether data key management is supported. 1: supported. 0: not supported.</p>
         /// </summary>
-        [JsonProperty("IsAllowedDataKeyHosted")]
+        [Newtonsoft.Json.JsonProperty("IsAllowedDataKeyHosted")]
         public bool? IsAllowedDataKeyHosted{ get; set; }
 
         /// <summary>
         /// <p>Valid when IsAllowedDataKeyHosted is 1. Purchase quota of the data key</p>
         /// </summary>
-        [JsonProperty("DataKeyLimit")]
+        [Newtonsoft.Json.JsonProperty("DataKeyLimit")]
         public ulong? DataKeyLimit{ get; set; }
 
         /// <summary>
         /// <p>Valid at that time when IsAllowedDataKeyHosted is 1. Data key free quota.</p>
         /// </summary>
-        [JsonProperty("FreeDataKeyLimit")]
+        [Newtonsoft.Json.JsonProperty("FreeDataKeyLimit")]
         public ulong? FreeDataKeyLimit{ get; set; }
 
         /// <summary>
         /// <p>Valid when IsAllowedDataKeyHosted is 1. Number of used data keys.</p>
         /// </summary>
-        [JsonProperty("DataKeyUsedCount")]
+        [Newtonsoft.Json.JsonProperty("DataKeyUsedCount")]
         public ulong? DataKeyUsedCount{ get; set; }
 
         /// <summary>
         /// <p>Target region info of the sync task</p>
         /// </summary>
-        [JsonProperty("SyncTaskList")]
+        [Newtonsoft.Json.JsonProperty("SyncTaskList")]
         public DestinationSyncConfig[] SyncTaskList{ get; set; }
 
         /// <summary>
         /// <p>Whether sync task is supported. true: supported, false: unsupported.</p>
         /// </summary>
-        [JsonProperty("IsAllowedSync")]
+        [Newtonsoft.Json.JsonProperty("IsAllowedSync")]
         public bool? IsAllowedSync{ get; set; }
 
         /// <summary>
         /// <p>QPS in the region</p>
         /// </summary>
-        [JsonProperty("QpsLimit")]
+        [Newtonsoft.Json.JsonProperty("QpsLimit")]
         public ulong? QpsLimit{ get; set; }
 
         /// <summary>
         /// <p>Total QPS value</p>
         /// </summary>
-        [JsonProperty("QpsTotalLimit")]
+        [Newtonsoft.Json.JsonProperty("QpsTotalLimit")]
         public ulong? QpsTotalLimit{ get; set; }
 
         /// <summary>
         /// <p>QPS in the region</p>
         /// </summary>
-        [JsonProperty("RegionsQps")]
+        [Newtonsoft.Json.JsonProperty("RegionsQps")]
         public RegionQps[] RegionsQps{ get; set; }
 
         /// <summary>
         /// <p>Regional information of the resource</p>
         /// </summary>
-        [JsonProperty("ResourceZone")]
+        [Newtonsoft.Json.JsonProperty("ResourceZone")]
         public ulong? ResourceZone{ get; set; }
 
         /// <summary>
         /// <p>Regional availability zone info of the resource</p>
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public ulong? ResourceRegion{ get; set; }
 
         /// <summary>
         /// <p>Multi-account activation limit</p><p>Unit: count</p>
         /// </summary>
-        [JsonProperty("MultiAccountLimit")]
+        [Newtonsoft.Json.JsonProperty("MultiAccountLimit")]
         public ulong? MultiAccountLimit{ get; set; }
 
         /// <summary>
         /// <p>Multi-account enablement count</p><p>Unit: count</p>
         /// </summary>
-        [JsonProperty("MultiAccountUsedCount")]
+        [Newtonsoft.Json.JsonProperty("MultiAccountUsedCount")]
         public ulong? MultiAccountUsedCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

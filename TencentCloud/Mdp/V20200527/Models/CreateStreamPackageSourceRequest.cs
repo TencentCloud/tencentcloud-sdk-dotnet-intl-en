@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamPackageSourceRequest : AbstractModel
+    public class CreateStreamPackageSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The location id to which this source belongs is required and uniquely bound to one location.
         /// </summary>
-        [JsonProperty("AttachedLocation")]
+        [Newtonsoft.Json.JsonProperty("AttachedLocation")]
         public string AttachedLocation{ get; set; }
 
         /// <summary>
         /// Source name, globally unique under location.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Distinguish between live broadcast and on-demand VOD source types. Optional values: Live, VOD.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// source specific configuration.
         /// </summary>
-        [JsonProperty("PackageConfs")]
+        [Newtonsoft.Json.JsonProperty("PackageConfs")]
         public SourcePackageConf[] PackageConfs{ get; set; }
 
         /// <summary>
         /// The sourcetag allows ADS to deliver more precise ads based on the Source Tag information
         /// </summary>
-        [JsonProperty("SourceTags")]
+        [Newtonsoft.Json.JsonProperty("SourceTags")]
         public SourceTag[] SourceTags{ get; set; }
 
 

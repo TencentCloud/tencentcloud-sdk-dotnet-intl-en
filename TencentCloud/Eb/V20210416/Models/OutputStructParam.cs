@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputStructParam : AbstractModel
+    public class OutputStructParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key in the corresponding JSON output
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// You can enter a JsonPath, constant, or built-in date type
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Data type of `Value`. Valid values: STRING, NUMBER, BOOLEAN, NULL, SYS_VARIABLE, JSONPATH
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
 

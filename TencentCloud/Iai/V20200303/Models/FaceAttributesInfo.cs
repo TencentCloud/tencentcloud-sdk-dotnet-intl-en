@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceAttributesInfo : AbstractModel
+    public class FaceAttributesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gender. The gender is female for the value range [0,49] and male for the value range [50,100]. The closer the value to 0 or 100, the higher the confidence. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// Age. Value range: [0,100]. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public long? Age{ get; set; }
 
         /// <summary>
         /// Expression. Value range: [0 (normal)–50 (smile)–100 (laugh)]. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Expression")]
+        [Newtonsoft.Json.JsonProperty("Expression")]
         public long? Expression{ get; set; }
 
         /// <summary>
         /// Whether glasses are present. Valid values: true, false. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Glass")]
+        [Newtonsoft.Json.JsonProperty("Glass")]
         public bool? Glass{ get; set; }
 
         /// <summary>
         /// Vertical offset in degrees. Value range: [-30,30]. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless. 
         /// We recommend selecting images in the [-10,10] range for adding faces.
         /// </summary>
-        [JsonProperty("Pitch")]
+        [Newtonsoft.Json.JsonProperty("Pitch")]
         public long? Pitch{ get; set; }
 
         /// <summary>
         /// Horizontal offset in degrees. Value range: [-30,30]. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless. 
         /// We recommend selecting images in the [-10,10] range for adding faces.
         /// </summary>
-        [JsonProperty("Yaw")]
+        [Newtonsoft.Json.JsonProperty("Yaw")]
         public long? Yaw{ get; set; }
 
         /// <summary>
         /// Horizontal rotation in degrees. Value range: [-180,180]. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.  
         /// We recommend selecting images in the [-20,20] range for adding faces.
         /// </summary>
-        [JsonProperty("Roll")]
+        [Newtonsoft.Json.JsonProperty("Roll")]
         public long? Roll{ get; set; }
 
         /// <summary>
         /// Beauty. Value range: [0,100]. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Beauty")]
+        [Newtonsoft.Json.JsonProperty("Beauty")]
         public long? Beauty{ get; set; }
 
         /// <summary>
         /// Whether hat is present. Valid values: true, false. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Hat")]
+        [Newtonsoft.Json.JsonProperty("Hat")]
         public bool? Hat{ get; set; }
 
         /// <summary>
         /// Whether mask is present. Valid values: true, false. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Mask")]
+        [Newtonsoft.Json.JsonProperty("Mask")]
         public bool? Mask{ get; set; }
 
         /// <summary>
         /// Hair information, including length, bang, and color. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Hair")]
+        [Newtonsoft.Json.JsonProperty("Hair")]
         public FaceHairAttributesInfo Hair{ get; set; }
 
         /// <summary>
         /// Whether the eyes are open. Valid values: true, false. As long as there is more than one eye closed, `false` will be returned. If `NeedFaceAttributes` is not 1 or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EyeOpen")]
+        [Newtonsoft.Json.JsonProperty("EyeOpen")]
         public bool? EyeOpen{ get; set; }
 
 

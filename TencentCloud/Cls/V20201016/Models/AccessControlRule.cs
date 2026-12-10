@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessControlRule : AbstractModel
+    public class AccessControlRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Network segment or IP, support IPv4 or IPv6.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CidrBlocks")]
+        [Newtonsoft.Json.JsonProperty("CidrBlocks")]
         public string[] CidrBlocks{ get; set; }
 
         /// <summary>
         /// <p>ACCEPT or DROP.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>Access method: public - public network, internal - private network</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
 

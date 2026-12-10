@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractedFields : AbstractModel
+    public class ExtractedFields : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Title, such as &quot;Exit and Entry Record Query Result of the National Immigration Administration (Electronic Document)&quot;</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>Query number</p>
         /// </summary>
-        [JsonProperty("QueryNo")]
+        [Newtonsoft.Json.JsonProperty("QueryNo")]
         public string QueryNo{ get; set; }
 
         /// <summary>
         /// <p>Query date</p>
         /// </summary>
-        [JsonProperty("QueryDate")]
+        [Newtonsoft.Json.JsonProperty("QueryDate")]
         public string QueryDate{ get; set; }
 
         /// <summary>
         /// <p>Date of issue</p>
         /// </summary>
-        [JsonProperty("GenerateDate")]
+        [Newtonsoft.Json.JsonProperty("GenerateDate")]
         public string GenerateDate{ get; set; }
 
         /// <summary>
         /// <p>Information of the inquirer</p>
         /// </summary>
-        [JsonProperty("PersonInfo")]
+        [Newtonsoft.Json.JsonProperty("PersonInfo")]
         public PersonInfo PersonInfo{ get; set; }
 
         /// <summary>
         /// <p>List of entry and exit records</p>
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public Record[] Records{ get; set; }
 
         /// <summary>
         /// <p>Start time of the query range</p>
         /// </summary>
-        [JsonProperty("QueryPeriodStart")]
+        [Newtonsoft.Json.JsonProperty("QueryPeriodStart")]
         public string QueryPeriodStart{ get; set; }
 
         /// <summary>
         /// <p>End time of the query range</p>
         /// </summary>
-        [JsonProperty("QueryPeriodEnd")]
+        [Newtonsoft.Json.JsonProperty("QueryPeriodEnd")]
         public string QueryPeriodEnd{ get; set; }
 
 

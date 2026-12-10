@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DidServiceInfo : AbstractModel
+    public class DidServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The DID service ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// The application ID.
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// The account ID.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// The consortium ID.
         /// </summary>
-        [JsonProperty("ConsortiumId")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumId")]
         public long? ConsortiumId{ get; set; }
 
         /// <summary>
         /// The consortium name.
         /// </summary>
-        [JsonProperty("ConsortiumName")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumName")]
         public string ConsortiumName{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// The chain ID.
         /// </summary>
-        [JsonProperty("ChainId")]
+        [Newtonsoft.Json.JsonProperty("ChainId")]
         public string ChainId{ get; set; }
 
         /// <summary>
         /// Whether you are the owner of the consortium. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public ulong? RoleType{ get; set; }
 
         /// <summary>
         /// The organization DID.
         /// </summary>
-        [JsonProperty("AgencyDid")]
+        [Newtonsoft.Json.JsonProperty("AgencyDid")]
         public string AgencyDid{ get; set; }
 
         /// <summary>
         /// The organization name.
         /// </summary>
-        [JsonProperty("CreateOrg")]
+        [Newtonsoft.Json.JsonProperty("CreateOrg")]
         public string CreateOrg{ get; set; }
 
         /// <summary>
         /// The endpoint.
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The last updated time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// The group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

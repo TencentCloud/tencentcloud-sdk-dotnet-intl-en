@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQServerlessExchangeRequest : AbstractModel
+    public class ModifyRabbitMQServerlessExchangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the vhost parameter.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// exchange name.
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// standby switch
         /// </summary>
-        [JsonProperty("AlternateExchange")]
+        [Newtonsoft.Json.JsonProperty("AlternateExchange")]
         public string AlternateExchange{ get; set; }
 
 

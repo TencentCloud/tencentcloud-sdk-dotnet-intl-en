@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenDBInstanceEncryptionRequest : AbstractModel
+    public class OpenDBInstanceEncryptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud database instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Custom key ID, the unique identifier of CMK. If left empty, the automatically generated key KMS-CDB by using Tencent Cloud will be used.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Storage region of the custom key. For example: ap-guangzhou. This parameter is required when KeyId is not empty.
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
 

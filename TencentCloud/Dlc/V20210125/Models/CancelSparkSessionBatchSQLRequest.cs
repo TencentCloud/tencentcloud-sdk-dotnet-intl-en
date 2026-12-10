@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelSparkSessionBatchSQLRequest : AbstractModel
+    public class CancelSparkSessionBatchSQLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique identifier of a batch task.
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// User-defined primary key. If it is specified, the value should be used for querying.
         /// </summary>
-        [JsonProperty("CustomKey")]
+        [Newtonsoft.Json.JsonProperty("CustomKey")]
         public string CustomKey{ get; set; }
 
 

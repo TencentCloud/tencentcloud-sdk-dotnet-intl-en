@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginACLEntity : AbstractModel
+    public class OriginACLEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// - l7: layer-7 accelerated domain;
         /// - l4: layer-4 proxy instance.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// - When Type = l7, enter the layer-7 accelerated domain;
         /// - When Type = l4, enter the layer-4 proxy instance ID.
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public string[] Instances{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>enable: enable;</li>
         /// <li>disable: disable.</li>
         /// </summary>
-        [JsonProperty("OperationMode")]
+        [Newtonsoft.Json.JsonProperty("OperationMode")]
         public string OperationMode{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInputRTPSettings : AbstractModel
+    public class CreateInputRTPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Default value: "none". Available value: ['none'].
         /// </summary>
-        [JsonProperty("FEC")]
+        [Newtonsoft.Json.JsonProperty("FEC")]
         public string FEC{ get; set; }
 
         /// <summary>
         /// Idle timeout. Default value: 5000 ms. Range: [1000, 10000].
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public long? IdleTimeout{ get; set; }
 
 

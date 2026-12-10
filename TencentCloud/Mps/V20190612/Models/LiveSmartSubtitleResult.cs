@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveSmartSubtitleResult : AbstractModel
+    public class LiveSmartSubtitleResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recognized text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Start PTS time of a translated segment, in seconds.
         /// </summary>
-        [JsonProperty("StartPTSTime")]
+        [Newtonsoft.Json.JsonProperty("StartPTSTime")]
         public float? StartPTSTime{ get; set; }
 
         /// <summary>
         /// End PTS time of a translated segment, in seconds.
         /// </summary>
-        [JsonProperty("EndPTSTime")]
+        [Newtonsoft.Json.JsonProperty("EndPTSTime")]
         public float? EndPTSTime{ get; set; }
 
         /// <summary>
         /// Translated text.
         /// </summary>
-        [JsonProperty("Trans")]
+        [Newtonsoft.Json.JsonProperty("Trans")]
         public string Trans{ get; set; }
 
         /// <summary>
         /// Translation start UTC time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// UTC time when translation is completed.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Steady-state tag.
         /// </summary>
-        [JsonProperty("SteadyState")]
+        [Newtonsoft.Json.JsonProperty("SteadyState")]
         public bool? SteadyState{ get; set; }
 
         /// <summary>
         /// UserId for real-time translation over websocket and trtc
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

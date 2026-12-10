@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExtendEndpointRequest : AbstractModel
+    public class CreateExtendEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Outbound endpoint name.
         /// </summary>
-        [JsonProperty("EndpointName")]
+        [Newtonsoft.Json.JsonProperty("EndpointName")]
         public string EndpointName{ get; set; }
 
         /// <summary>
         /// The region of the outbound endpoint must be consistent with the region of the forwarding target VIP.
         /// </summary>
-        [JsonProperty("EndpointRegion")]
+        [Newtonsoft.Json.JsonProperty("EndpointRegion")]
         public string EndpointRegion{ get; set; }
 
         /// <summary>
         /// Forwarding target.
         /// </summary>
-        [JsonProperty("ForwardIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardIp")]
         public ForwardIp ForwardIp{ get; set; }
 
 

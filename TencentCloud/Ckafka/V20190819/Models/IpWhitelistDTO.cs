@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpWhitelistDTO : AbstractModel
+    public class IpWhitelistDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Allow IP or ranges</p>
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
 

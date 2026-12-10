@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrivateCABindedProductsResponse : AbstractModel
+    public class DescribePrivateCABindedProductsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of the products bound to the private CA certificate
         /// </summary>
-        [JsonProperty("Products")]
+        [Newtonsoft.Json.JsonProperty("Products")]
         public BindProductInfo[] Products{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPTeamMerchantInfoRes : AbstractModel
+    public class DescribeMNPTeamMerchantInfoRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Merchant ID.</p>
         /// </summary>
-        [JsonProperty("MerchantID")]
+        [Newtonsoft.Json.JsonProperty("MerchantID")]
         public string MerchantID{ get; set; }
 
         /// <summary>
         /// <p>Approval status. Valid values: 0: In progress; 10: Approved; 20: Rejected.</p>
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// <p>Merchant binding ID of the mini program team, used to unbind the merchant.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>Merchant name.</p>
         /// </summary>
-        [JsonProperty("MerchantName")]
+        [Newtonsoft.Json.JsonProperty("MerchantName")]
         public string MerchantName{ get; set; }
 
         /// <summary>
         /// <p>Payment currency.</p>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
 

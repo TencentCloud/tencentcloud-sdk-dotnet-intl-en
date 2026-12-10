@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputAudioStream : AbstractModel
+    public class OutputAudioStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>libfdk_aac: suitable for mp4 files.</li>
         /// Default value: libfdk_aac.
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// Unit: Hz.
         /// Default value: 16000.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
@@ -50,14 +48,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>2: stereo</li>
         /// Default value: 2.
         /// </summary>
-        [JsonProperty("AudioChannel")]
+        [Newtonsoft.Json.JsonProperty("AudioChannel")]
         public long? AudioChannel{ get; set; }
 
         /// <summary>
         /// Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
         /// When the value is 0, the audio bitrate is set automatically.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
 

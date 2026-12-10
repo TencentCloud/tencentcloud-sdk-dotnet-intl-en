@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReplicationInstanceRequest : AbstractModel
+    public class DeleteReplicationInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Replica instance ID
         /// </summary>
-        [JsonProperty("ReplicationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegistryId")]
         public string ReplicationRegistryId{ get; set; }
 
         /// <summary>
         /// Region ID of the replica instance
         /// </summary>
-        [JsonProperty("ReplicationRegionId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionId")]
         public ulong? ReplicationRegionId{ get; set; }
 
 

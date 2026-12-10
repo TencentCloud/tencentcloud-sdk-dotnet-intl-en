@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteKeyPairsRequest : AbstractModel
+    public class DeleteKeyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key pair ID list. Each request can contain up to 10 key pairs.
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryPendingClientsV2Request : AbstractModel
+    public class QueryPendingClientsV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number, starting from 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// Quantity. page size [1-100].
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

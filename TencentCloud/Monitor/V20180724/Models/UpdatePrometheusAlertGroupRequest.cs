@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePrometheusAlertGroupRequest : AbstractModel
+    public class UpdatePrometheusAlertGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// prometheus instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Alert group ID, such as alert-xxxx.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Alert group name. not allowed to have the same name as other alert groups.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
@@ -48,31 +46,31 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// 3 - disabled.
         /// Specifies the Alert rule status under the `Rules` field to be overwritten when not empty.
         /// </summary>
-        [JsonProperty("GroupState")]
+        [Newtonsoft.Json.JsonProperty("GroupState")]
         public long? GroupState{ get; set; }
 
         /// <summary>
         /// Alert notification template ID list of tencent cloud observability platform, such as Consumer-xxxx or notice-xxxx.
         /// </summary>
-        [JsonProperty("AMPReceivers")]
+        [Newtonsoft.Json.JsonProperty("AMPReceivers")]
         public string[] AMPReceivers{ get; set; }
 
         /// <summary>
         /// Specifies the custom Alert notification template.
         /// </summary>
-        [JsonProperty("CustomReceiver")]
+        [Newtonsoft.Json.JsonProperty("CustomReceiver")]
         public PrometheusAlertCustomReceiver CustomReceiver{ get; set; }
 
         /// <summary>
         /// Alert notification cycle (convergence time). defaults to 1h if left empty.
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// Specifies the Alert rule list to be created.
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PrometheusAlertGroupRuleSet[] Rules{ get; set; }
 
 

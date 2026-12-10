@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEsRechargeRequest : AbstractModel
+    public class CreateEsRechargeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,49 +27,49 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// -Obtain the log topic Id through [Create Log Topic](https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Name: Length not exceeding 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Index information. Different indexes can be separated by English commas and support wildcards.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// Elasticsearch Query Statement.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Cluster configuration.
         /// </summary>
-        [JsonProperty("EsInfo")]
+        [Newtonsoft.Json.JsonProperty("EsInfo")]
         public EsInfo EsInfo{ get; set; }
 
         /// <summary>
         /// es import information.
         /// </summary>
-        [JsonProperty("ImportInfo")]
+        [Newtonsoft.Json.JsonProperty("ImportInfo")]
         public EsImportInfo ImportInfo{ get; set; }
 
         /// <summary>
         /// Field information of es import time.
         /// </summary>
-        [JsonProperty("TimeInfo")]
+        [Newtonsoft.Json.JsonProperty("TimeInfo")]
         public EsTimeInfo TimeInfo{ get; set; }
 
         /// <summary>
         /// Whether to enable delivery service log. Valid values: 1: disable; 2: enable. Enabled by default.
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

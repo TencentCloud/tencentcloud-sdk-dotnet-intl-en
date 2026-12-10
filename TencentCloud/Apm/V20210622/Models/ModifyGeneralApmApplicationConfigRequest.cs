@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGeneralApmApplicationConfigRequest : AbstractModel
+    public class ModifyGeneralApmApplicationConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Apm.V20210622.Models
         /// .
         /// For specific fields, please refer to.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// Name of the application list that requires configuration modification.	
         /// </summary>
-        [JsonProperty("ServiceNames")]
+        [Newtonsoft.Json.JsonProperty("ServiceNames")]
         public string[] ServiceNames{ get; set; }
 
 

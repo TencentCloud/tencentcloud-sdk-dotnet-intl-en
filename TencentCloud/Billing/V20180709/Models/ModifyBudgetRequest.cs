@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBudgetRequest : AbstractModel
+    public class ModifyBudgetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Budget project id
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
         /// Budget Name
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// DAY, MONTH, QUARTER, YEAR
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Validity start time 2025-01-01
         /// </summary>
-        [JsonProperty("PeriodBegin")]
+        [Newtonsoft.Json.JsonProperty("PeriodBegin")]
         public string PeriodBegin{ get; set; }
 
         /// <summary>
         /// Validity End Time 2025-12-01
         /// </summary>
-        [JsonProperty("PeriodEnd")]
+        [Newtonsoft.Json.JsonProperty("PeriodEnd")]
         public string PeriodEnd{ get; set; }
 
         /// <summary>
         /// FIX fixed value, CYCLE different value
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
@@ -65,43 +63,43 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Set as a fixed value when the schedule type is fixed budget.
         /// When the schedule type is CYCLE (budget planning), pass [{"dateDesc":"2025-07","quota":"1000"},{"dateDesc":"2025-08","quota":"2000"}].
         /// </summary>
-        [JsonProperty("BudgetQuota")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
 
         /// <summary>
         /// BILL System bill, CONSUMPTION Consumption bill
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// COST Original price, REAL_COST Actual fee, CASH Cash, INCENTIVE Free credit, VOUCHER Voucher, TRANSFER Allocated fees (royalty amount), TAX Tax, AMOUNT_BEFORE_TAX Cash payment (pre-tax)
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// threshold alert
         /// </summary>
-        [JsonProperty("WarnJson")]
+        [Newtonsoft.Json.JsonProperty("WarnJson")]
         public BudgetWarn[] WarnJson{ get; set; }
 
         /// <summary>
         /// Budget remark
         /// </summary>
-        [JsonProperty("BudgetNote")]
+        [Newtonsoft.Json.JsonProperty("BudgetNote")]
         public string BudgetNote{ get; set; }
 
         /// <summary>
         /// Budget dimension range condition
         /// </summary>
-        [JsonProperty("DimensionsRange")]
+        [Newtonsoft.Json.JsonProperty("DimensionsRange")]
         public BudgetConditionsForm DimensionsRange{ get; set; }
 
         /// <summary>
         /// fluctuation alert
         /// </summary>
-        [JsonProperty("WaveThresholdJson")]
+        [Newtonsoft.Json.JsonProperty("WaveThresholdJson")]
         public WaveThresholdForm[] WaveThresholdJson{ get; set; }
 
 

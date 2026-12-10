@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneDBRequest : AbstractModel
+    public class CloneDBRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of mssql-j8kv137v
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Clone and rename the databases specified in `ReNameRestoreDatabase`. Please note that the clones must be renamed.
         /// </summary>
-        [JsonProperty("RenameRestore")]
+        [Newtonsoft.Json.JsonProperty("RenameRestore")]
         public RenameRestoreDatabase[] RenameRestore{ get; set; }
 
 

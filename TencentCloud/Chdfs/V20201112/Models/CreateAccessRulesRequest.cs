@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccessRulesRequest : AbstractModel
+    public class CreateAccessRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Multiple permission rules (up to 10)
         /// </summary>
-        [JsonProperty("AccessRules")]
+        [Newtonsoft.Json.JsonProperty("AccessRules")]
         public AccessRule[] AccessRules{ get; set; }
 
         /// <summary>
         /// Permission group ID
         /// </summary>
-        [JsonProperty("AccessGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccessGroupId")]
         public string AccessGroupId{ get; set; }
 
 

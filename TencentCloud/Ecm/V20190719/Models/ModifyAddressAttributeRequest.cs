@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAddressAttributeRequest : AbstractModel
+    public class ModifyAddressAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM region
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// Unique EIP ID, such as `eip-11112222`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// New EIP name, which can contain up to 20 characters.
         /// </summary>
-        [JsonProperty("AddressName")]
+        [Newtonsoft.Json.JsonProperty("AddressName")]
         public string AddressName{ get; set; }
 
         /// <summary>
         /// Whether "direct access" is enabled for the EIP. TRUE: yes. FALSE: no. Note that this parameter is available only to users who have activated the EIP direct access feature.
         /// </summary>
-        [JsonProperty("EipDirectConnection")]
+        [Newtonsoft.Json.JsonProperty("EipDirectConnection")]
         public string EipDirectConnection{ get; set; }
 
 

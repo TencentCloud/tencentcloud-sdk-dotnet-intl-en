@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StickySessionConfig : AbstractModel
+    public class StickySessionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: enabled.
         /// - **false**: not enabled.
         /// </summary>
-        [JsonProperty("StickySessionEnabled")]
+        [Newtonsoft.Json.JsonProperty("StickySessionEnabled")]
         public bool? StickySessionEnabled{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Length: 1-255 characters. It can only contain English letters and digits, and cannot be `tgw_l7_tg_route`. This field is a reserved field for the session persistence Cookie between target groups.
         /// >This parameter takes effect only when **StickySessionEnabled** is **true**.
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public string Cookie{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Default value: **1000**.
         /// >This parameter takes effect only when **StickySessionEnabled** is **true**.
         /// </summary>
-        [JsonProperty("CookieTimeout")]
+        [Newtonsoft.Json.JsonProperty("CookieTimeout")]
         public long? CookieTimeout{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Rewrite**: Rewrite the Cookie. Load balancing rewrites the user-defined Cookie. The next client request carries the Cookie, and load balancing forwards the request to the same backend service as the last request.
         /// >This parameter takes effect only when **StickySessionEnabled** is **true**.
         /// </summary>
-        [JsonProperty("StickySessionType")]
+        [Newtonsoft.Json.JsonProperty("StickySessionType")]
         public string StickySessionType{ get; set; }
 
 

@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetRiskItem : AbstractModel
+    public class AssetRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tenant ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Cloud service provider.</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>Cloud vendor name</p>
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// <p>Cloud account name</p>
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// <p>Cloud Account ID</p>
         /// </summary>
-        [JsonProperty("CloudAccountId")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountId")]
         public string CloudAccountId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>First discovery time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// <p>Risk status</p>
+        /// <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public long? RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>Risk name</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
-        /// <p>Check type</p>
+        /// <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
-        /// <p>Risk level.</p>
+        /// <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>Risk rule ID</p>
         /// </summary>
-        [JsonProperty("RiskRuleId")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleId")]
         public string RiskRuleId{ get; set; }
 
         /// <summary>
-        /// <p>Handling category</p>
+        /// <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public string Classify{ get; set; }
 
         /// <summary>
         /// <p>Cybersecurity classified protection compliance</p>
         /// </summary>
-        [JsonProperty("StandardTerms")]
+        [Newtonsoft.Json.JsonProperty("StandardTerms")]
         public StandardTerm[] StandardTerms{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Asset type icon</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
 

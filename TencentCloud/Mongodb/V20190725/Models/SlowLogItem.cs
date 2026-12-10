@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogItem : AbstractModel
+    public class SlowLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Slow log details.
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Queries the hash value.
         /// </summary>
-        [JsonProperty("QueryHash")]
+        [Newtonsoft.Json.JsonProperty("QueryHash")]
         public string QueryHash{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManual : AbstractModel
+    public class DescribePolicyConditionListConfigManual : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Check method.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public DescribePolicyConditionListConfigManualCalcType CalcType{ get; set; }
 
         /// <summary>
         /// Threshold.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public DescribePolicyConditionListConfigManualCalcValue CalcValue{ get; set; }
 
         /// <summary>
         /// Duration.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ContinueTime")]
+        [Newtonsoft.Json.JsonProperty("ContinueTime")]
         public DescribePolicyConditionListConfigManualContinueTime ContinueTime{ get; set; }
 
         /// <summary>
         /// Data period.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public DescribePolicyConditionListConfigManualPeriod Period{ get; set; }
 
         /// <summary>
         /// Number of periods.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PeriodNum")]
+        [Newtonsoft.Json.JsonProperty("PeriodNum")]
         public DescribePolicyConditionListConfigManualPeriodNum PeriodNum{ get; set; }
 
         /// <summary>
         /// Statistics method.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StatType")]
+        [Newtonsoft.Json.JsonProperty("StatType")]
         public DescribePolicyConditionListConfigManualStatType StatType{ get; set; }
 
 

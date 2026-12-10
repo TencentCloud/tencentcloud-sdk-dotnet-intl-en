@@ -17,152 +17,150 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainInfo : AbstractModel
+    public class DomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// Domain status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// DNS plan level
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// Domain group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// Whether the domain is starred
         /// </summary>
-        [JsonProperty("IsMark")]
+        [Newtonsoft.Json.JsonProperty("IsMark")]
         public string IsMark{ get; set; }
 
         /// <summary>
         /// TTL (DNS record cache time)
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// Whether CNAME flattening is enabled
         /// </summary>
-        [JsonProperty("CnameSpeedup")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedup")]
         public string CnameSpeedup{ get; set; }
 
         /// <summary>
         /// Domain remarks
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Domain Punycode
         /// </summary>
-        [JsonProperty("Punycode")]
+        [Newtonsoft.Json.JsonProperty("Punycode")]
         public string Punycode{ get; set; }
 
         /// <summary>
         /// DNS status of the domain
         /// </summary>
-        [JsonProperty("DnsStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsStatus")]
         public string DnsStatus{ get; set; }
 
         /// <summary>
         /// NS list of the domain
         /// </summary>
-        [JsonProperty("DnspodNsList")]
+        [Newtonsoft.Json.JsonProperty("DnspodNsList")]
         public string[] DnspodNsList{ get; set; }
 
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Domain level ID
         /// </summary>
-        [JsonProperty("GradeLevel")]
+        [Newtonsoft.Json.JsonProperty("GradeLevel")]
         public ulong? GradeLevel{ get; set; }
 
         /// <summary>
         /// Domain user ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public ulong? UserId{ get; set; }
 
         /// <summary>
         /// Whether the domain is a VIP domain
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public string IsVip{ get; set; }
 
         /// <summary>
         /// Domain owner account
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Domain level description
         /// </summary>
-        [JsonProperty("GradeTitle")]
+        [Newtonsoft.Json.JsonProperty("GradeTitle")]
         public string GradeTitle{ get; set; }
 
         /// <summary>
         /// Domain creation time
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// Last update time
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// Tencent Cloud account `Uin`
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// NS list actually used by the domain
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActualNsList")]
+        [Newtonsoft.Json.JsonProperty("ActualNsList")]
         public string[] ActualNsList{ get; set; }
 
         /// <summary>
         /// Number of domain records
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public ulong? RecordCount{ get; set; }
 
         /// <summary>
         /// Alias of the domain account owner
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OwnerNick")]
+        [Newtonsoft.Json.JsonProperty("OwnerNick")]
         public string OwnerNick{ get; set; }
 
 

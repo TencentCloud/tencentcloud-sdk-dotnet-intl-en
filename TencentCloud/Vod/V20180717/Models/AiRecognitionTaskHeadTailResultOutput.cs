@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskHeadTailResultOutput : AbstractModel
+    public class AiRecognitionTaskHeadTailResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Confidence of opening scene recognition. Value range: 0-100.
         /// </summary>
-        [JsonProperty("HeadConfidence")]
+        [Newtonsoft.Json.JsonProperty("HeadConfidence")]
         public float? HeadConfidence{ get; set; }
 
         /// <summary>
         /// End time point of the video intro, in seconds.
         /// </summary>
-        [JsonProperty("HeadTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("HeadTimeOffset")]
         public float? HeadTimeOffset{ get; set; }
 
         /// <summary>
         /// Recognition confidence of the ending scene. Value range: 0-100.
         /// </summary>
-        [JsonProperty("TailConfidence")]
+        [Newtonsoft.Json.JsonProperty("TailConfidence")]
         public float? TailConfidence{ get; set; }
 
         /// <summary>
         /// Start time point of the video ending scene. Unit: seconds.
         /// </summary>
-        [JsonProperty("TailTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TailTimeOffset")]
         public float? TailTimeOffset{ get; set; }
 
 

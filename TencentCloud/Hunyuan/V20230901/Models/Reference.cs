@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Reference : AbstractModel
+    public class Reference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Translate text type, enumerate "sentence" means sentence, "term" means terminology.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Original.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Translation.
         /// </summary>
-        [JsonProperty("Translation")]
+        [Newtonsoft.Json.JsonProperty("Translation")]
         public string Translation{ get; set; }
 
 

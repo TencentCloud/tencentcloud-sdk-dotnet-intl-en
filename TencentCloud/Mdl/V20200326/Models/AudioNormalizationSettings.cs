@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioNormalizationSettings : AbstractModel
+    public class AudioNormalizationSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable special configuration for audio transcoding: 1: Enable 0: Disable, the default value is 0.
         /// </summary>
-        [JsonProperty("AudioNormalizationEnabled")]
+        [Newtonsoft.Json.JsonProperty("AudioNormalizationEnabled")]
         public ulong? AudioNormalizationEnabled{ get; set; }
 
         /// <summary>
         /// Loudness value, floating-point number, rounded to one decimal place, range -5 to -70.
         /// </summary>
-        [JsonProperty("TargetLUFS")]
+        [Newtonsoft.Json.JsonProperty("TargetLUFS")]
         public float? TargetLUFS{ get; set; }
 
 

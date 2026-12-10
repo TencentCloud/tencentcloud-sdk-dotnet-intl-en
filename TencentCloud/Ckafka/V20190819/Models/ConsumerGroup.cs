@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerGroup : AbstractModel
+    public class ConsumerGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User group name
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// Subscribed message entity
         /// </summary>
-        [JsonProperty("SubscribedInfo")]
+        [Newtonsoft.Json.JsonProperty("SubscribedInfo")]
         public SubscribedInfo[] SubscribedInfo{ get; set; }
 
 

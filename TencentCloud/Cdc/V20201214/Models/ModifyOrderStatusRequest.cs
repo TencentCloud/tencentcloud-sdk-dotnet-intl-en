@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOrderStatusRequest : AbstractModel
+    public class ModifyOrderStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status to be updated
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Large order ID
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderId")]
         public string DedicatedClusterOrderId{ get; set; }
 
         /// <summary>
         /// Small order ID
         /// </summary>
-        [JsonProperty("SubOrderIds")]
+        [Newtonsoft.Json.JsonProperty("SubOrderIds")]
         public string[] SubOrderIds{ get; set; }
 
 

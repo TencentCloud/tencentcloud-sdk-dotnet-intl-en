@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableKeysRequest : AbstractModel
+    public class DisableKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the CMKs to be disabled in batches. Up to 100 CMKs are supported at a time
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
         /// Trusted service member account information. valid at that time when the current account is admin or delegated admin.
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

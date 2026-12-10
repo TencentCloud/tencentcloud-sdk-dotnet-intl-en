@@ -17,269 +17,267 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumptionResourceSummaryDataItem : AbstractModel
+    public class ConsumptionResourceSummaryDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource name
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Discounted total price
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Cash expenditure
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project name
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Region name
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Payment mode
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Payment mode name
         /// </summary>
-        [JsonProperty("PayModeName")]
+        [Newtonsoft.Json.JsonProperty("PayModeName")]
         public string PayModeName{ get; set; }
 
         /// <summary>
         /// Product name code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// Consumption type
         /// </summary>
-        [JsonProperty("ConsumptionTypeName")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionTypeName")]
         public string ConsumptionTypeName{ get; set; }
 
         /// <summary>
         /// Original price
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// Fee start time
         /// </summary>
-        [JsonProperty("FeeBeginTime")]
+        [Newtonsoft.Json.JsonProperty("FeeBeginTime")]
         public string FeeBeginTime{ get; set; }
 
         /// <summary>
         /// End time of fees
         /// </summary>
-        [JsonProperty("FeeEndTime")]
+        [Newtonsoft.Json.JsonProperty("FeeEndTime")]
         public string FeeEndTime{ get; set; }
 
         /// <summary>
         /// Days
         /// </summary>
-        [JsonProperty("DayDiff")]
+        [Newtonsoft.Json.JsonProperty("DayDiff")]
         public string DayDiff{ get; set; }
 
         /// <summary>
         /// Daily consumption
         /// </summary>
-        [JsonProperty("DailyTotalCost")]
+        [Newtonsoft.Json.JsonProperty("DailyTotalCost")]
         public string DailyTotalCost{ get; set; }
 
         /// <summary>
         /// Order ID
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// Voucher
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Bonus
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Royalty amount
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
         /// Tax
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// tax rate
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
         /// <summary>
         /// Cash payment (pre-tax)
         /// </summary>
-        [JsonProperty("AmountBeforeTax")]
+        [Newtonsoft.Json.JsonProperty("AmountBeforeTax")]
         public string AmountBeforeTax{ get; set; }
 
         /// <summary>
         /// Payer UIN: Account ID of the payer, which is the unique account identifier for the user in Tencent Cloud.
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// User UIN: Account ID of the actual resource user
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Operator UIN: Operator account ID (ID of the operator who places orders for prepaid resources or activates postpaid resource account, or role ID).
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Subproduct name: Product subdivision type purchased by the user, such as Cloud Virtual Machine (CVM)-Standard Type S1
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
         /// <summary>
         /// Region type
         /// </summary>
-        [JsonProperty("RegionType")]
+        [Newtonsoft.Json.JsonProperty("RegionType")]
         public string RegionType{ get; set; }
 
         /// <summary>
         /// Region type name.
         /// </summary>
-        [JsonProperty("RegionTypeName")]
+        [Newtonsoft.Json.JsonProperty("RegionTypeName")]
         public string RegionTypeName{ get; set; }
 
         /// <summary>
         /// Extension Field 1
         /// </summary>
-        [JsonProperty("Extend1")]
+        [Newtonsoft.Json.JsonProperty("Extend1")]
         public string Extend1{ get; set; }
 
         /// <summary>
         /// Extension Field 2
         /// </summary>
-        [JsonProperty("Extend2")]
+        [Newtonsoft.Json.JsonProperty("Extend2")]
         public string Extend2{ get; set; }
 
         /// <summary>
         /// Extension Field 3
         /// </summary>
-        [JsonProperty("Extend3")]
+        [Newtonsoft.Json.JsonProperty("Extend3")]
         public string Extend3{ get; set; }
 
         /// <summary>
         /// Extension Field 4
         /// </summary>
-        [JsonProperty("Extend4")]
+        [Newtonsoft.Json.JsonProperty("Extend4")]
         public string Extend4{ get; set; }
 
         /// <summary>
         /// Extension Field 5
         /// </summary>
-        [JsonProperty("Extend5")]
+        [Newtonsoft.Json.JsonProperty("Extend5")]
         public string Extend5{ get; set; }
 
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance Type Name
         /// </summary>
-        [JsonProperty("InstanceTypeName")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeName")]
         public string InstanceTypeName{ get; set; }
 
         /// <summary>
         /// Deduction time: Deduction time
         /// </summary>
-        [JsonProperty("PayTime")]
+        [Newtonsoft.Json.JsonProperty("PayTime")]
         public string PayTime{ get; set; }
 
         /// <summary>
         /// Availability zone: The availability zone where the resource is located, such as Guangzhou Zone 3.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Describing Configurations
         /// </summary>
-        [JsonProperty("ComponentConfig")]
+        [Newtonsoft.Json.JsonProperty("ComponentConfig")]
         public string ComponentConfig{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

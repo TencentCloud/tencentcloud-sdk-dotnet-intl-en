@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHiveTableRequest : AbstractModel
+    public class CreateHiveTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Base64-encoded Table Creation Statement
         /// </summary>
-        [JsonProperty("DDLSql")]
+        [Newtonsoft.Json.JsonProperty("DDLSql")]
         public string DDLSql{ get; set; }
 
         /// <summary>
         /// Table permissions, default is 0: Project share; 1: Individual and administrator only
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public long? Privilege{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// </summary>
-        [JsonProperty("Incharge")]
+        [Newtonsoft.Json.JsonProperty("Incharge")]
         public string Incharge{ get; set; }
 
 

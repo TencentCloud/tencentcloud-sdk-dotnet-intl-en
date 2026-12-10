@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionDetail : AbstractModel
+    public class PermissionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission list of the current user for this entity.
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
         /// <summary>
         /// Permission information of the catalog on the workspace (optional). Value: WORKSPACE_READONLY (read-only) or WORKSPACE_READWRITE (read-write).
         /// </summary>
-        [JsonProperty("CatalogWorkspacePrivilege")]
+        [Newtonsoft.Json.JsonProperty("CatalogWorkspacePrivilege")]
         public string CatalogWorkspacePrivilege{ get; set; }
 
         /// <summary>
         /// Total deny permission list (user deny ∪ role deny ∪ inherited deny, deduplicated and excluded from Permissions)
         /// </summary>
-        [JsonProperty("DenyPrivilegeList")]
+        [Newtonsoft.Json.JsonProperty("DenyPrivilegeList")]
         public string[] DenyPrivilegeList{ get; set; }
 
 

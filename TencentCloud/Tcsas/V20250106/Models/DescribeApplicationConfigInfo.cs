@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationConfigInfo : AbstractModel
+    public class DescribeApplicationConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Android configuration list.
         /// </summary>
-        [JsonProperty("AndroidConfig")]
+        [Newtonsoft.Json.JsonProperty("AndroidConfig")]
         public ApplicationConfigInfo[] AndroidConfig{ get; set; }
 
         /// <summary>
         /// iOS configuration list.
         /// </summary>
-        [JsonProperty("IosConfig")]
+        [Newtonsoft.Json.JsonProperty("IosConfig")]
         public ApplicationConfigInfo[] IosConfig{ get; set; }
 
 

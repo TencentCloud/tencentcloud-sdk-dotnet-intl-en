@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyKafkaConsumerRequest : AbstractModel
+    public class ModifyKafkaConsumerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log topic Id.</p><ul><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">getting the log topic list</a>.</li><li>Get the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1">creating a log topic</a>.</li></ul>
         /// </summary>
-        [JsonProperty("FromTopicId")]
+        [Newtonsoft.Json.JsonProperty("FromTopicId")]
         public string FromTopicId{ get; set; }
 
         /// <summary>
         /// <p>Compression method. 0: No compression; 2: Snappy compression; 3: LZ4 compression</p>
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public long? Compression{ get; set; }
 
         /// <summary>
         /// <p>kafka consumption data format</p>
         /// </summary>
-        [JsonProperty("ConsumerContent")]
+        [Newtonsoft.Json.JsonProperty("ConsumerContent")]
         public KafkaConsumerContent ConsumerContent{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable delivery service logs. 1: Disable, 2: Enable.</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>Public network consumption switch.</p>
         /// </summary>
-        [JsonProperty("EnableInternetConsume")]
+        [Newtonsoft.Json.JsonProperty("EnableInternetConsume")]
         public bool? EnableInternetConsume{ get; set; }
 
         /// <summary>
         /// <p>Private network consumption switch.</p>
         /// </summary>
-        [JsonProperty("EnableIntranetConsume")]
+        [Newtonsoft.Json.JsonProperty("EnableIntranetConsume")]
         public bool? EnableIntranetConsume{ get; set; }
 
         /// <summary>
         /// <p>Consumption scope type. 0: Latest, 1: Historical + latest</p>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public ulong? ScopeType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubPackageBalance : AbstractModel
+    public class SubPackageBalance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type: professional. Measurement unit: point.
         /// - Package type is lite package, and the measurement unit is token.
         /// </summary>
-        [JsonProperty("ExclusiveQuota")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveQuota")]
         public string ExclusiveQuota{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type: professional. Measurement unit: point.
         /// - Package type is lite package, and the measurement unit is token.
         /// </summary>
-        [JsonProperty("ExclusiveUsed")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveUsed")]
         public string ExclusiveUsed{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type: professional. Measurement unit: point.
         /// -Package type: lite package. Measurement unit: token.
         /// </summary>
-        [JsonProperty("ExclusiveRemain")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveRemain")]
         public string ExclusiveRemain{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type is professional package, measurement unit value is point;
         /// -Package type: lite package. Measurement unit: token.
         /// </summary>
-        [JsonProperty("SharedQuota")]
+        [Newtonsoft.Json.JsonProperty("SharedQuota")]
         public string SharedQuota{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type is professional package, measurement unit value is point;
         /// -Package type: lite package. Measurement unit: token.
         /// </summary>
-        [JsonProperty("SharedUsed")]
+        [Newtonsoft.Json.JsonProperty("SharedUsed")]
         public string SharedUsed{ get; set; }
 
         /// <summary>
@@ -69,13 +67,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type is professional package, measurement unit value is point;
         /// -Package type: lite package. Measurement unit: token.
         /// </summary>
-        [JsonProperty("SharedRemain")]
+        [Newtonsoft.Json.JsonProperty("SharedRemain")]
         public string SharedRemain{ get; set; }
 
         /// <summary>
         /// API Key package status. Valid values: 0 (normal), 1 (exhausted).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

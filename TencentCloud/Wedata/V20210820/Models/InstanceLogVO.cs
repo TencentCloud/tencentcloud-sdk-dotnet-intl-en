@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLogVO : AbstractModel
+    public class InstanceLogVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique id of an instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -[2] indicates a success.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public ulong? InstanceState{ get; set; }
 
         /// <summary>
@@ -70,28 +68,28 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -RERUN_MANUAL_TRIGGER indicates manual triggering - rerun.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// Start time of running.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Indicates the operation completion time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Run code content.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CodeInfo")]
+        [Newtonsoft.Json.JsonProperty("CodeInfo")]
         public string CodeInfo{ get; set; }
 
         /// <summary>
@@ -99,21 +97,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Unit: KB.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CodeFileSize")]
+        [Newtonsoft.Json.JsonProperty("CodeFileSize")]
         public string CodeFileSize{ get; set; }
 
         /// <summary>
         /// Log node information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// Log content.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogInfo")]
+        [Newtonsoft.Json.JsonProperty("LogInfo")]
         public string LogInfo{ get; set; }
 
         /// <summary>
@@ -121,14 +119,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// KB.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogFileSize")]
+        [Newtonsoft.Json.JsonProperty("LogFileSize")]
         public string LogFileSize{ get; set; }
 
         /// <summary>
         /// Row count of returned logs this time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public ulong? LineCount{ get; set; }
 
         /// <summary>
@@ -138,14 +136,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Specifies that you can use the field value of ExtInfo in the returned information from the previous query for the second and subsequent queries.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// Paging query for logs. indicates whether it is the last page.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public bool? IsEnd{ get; set; }
 
 

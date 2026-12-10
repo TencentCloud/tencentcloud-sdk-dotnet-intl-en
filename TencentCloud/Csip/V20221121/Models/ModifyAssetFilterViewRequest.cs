@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetFilterViewRequest : AbstractModel
+    public class ModifyAssetFilterViewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// View ID
         /// </summary>
-        [JsonProperty("ViewID")]
+        [Newtonsoft.Json.JsonProperty("ViewID")]
         public ulong? ViewID{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Asset search filter item
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

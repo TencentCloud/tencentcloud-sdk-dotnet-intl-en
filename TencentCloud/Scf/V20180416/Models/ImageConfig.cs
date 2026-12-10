@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageConfig : AbstractModel
+    public class ImageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image repository type, which can be `personal` or `enterprise`
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// {domain}/{namespace}/{imageName}:{tag}@{digest}
         /// </summary>
-        [JsonProperty("ImageUri")]
+        [Newtonsoft.Json.JsonProperty("ImageUri")]
         public string ImageUri{ get; set; }
 
         /// <summary>
         /// The temp token that a TCR Enterprise instance uses to obtain an image. It’s required when `ImageType` is `enterprise`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Disused
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EntryPoint")]
+        [Newtonsoft.Json.JsonProperty("EntryPoint")]
         public string EntryPoint{ get; set; }
 
         /// <summary>
         /// The command to start up the container, such as `python`. If it’s not specified, Entrypoint in Dockerfile is used.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// The parameters to start up the container. Separate parameters with spaces, such as `u app.py`. If it’s not specified, `CMD in Dockerfile is used.
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
         /// <summary>
         /// Whether to enable image acceleration. It defaults to `False`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContainerImageAccelerate")]
+        [Newtonsoft.Json.JsonProperty("ContainerImageAccelerate")]
         public bool? ContainerImageAccelerate{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// Others: Special ports
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImagePort")]
+        [Newtonsoft.Json.JsonProperty("ImagePort")]
         public long? ImagePort{ get; set; }
 
 

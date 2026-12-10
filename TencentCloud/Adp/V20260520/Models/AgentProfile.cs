@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentProfile : AbstractModel
+    public class AgentProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent Name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Icon URL</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>Agent role: 0=primary / 1=secondary</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public long? Role{ get; set; }
 
         /// <summary>
         /// <p>Agent description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Application name.</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Developer</p>
         /// </summary>
-        [JsonProperty("Developer")]
+        [Newtonsoft.Json.JsonProperty("Developer")]
         public string Developer{ get; set; }
 
         /// <summary>
         /// <p>Primary AgentId, read-only, cannot be updated through API modification</p>
         /// </summary>
-        [JsonProperty("ParentAgentId")]
+        [Newtonsoft.Json.JsonProperty("ParentAgentId")]
         public string ParentAgentId{ get; set; }
 
 

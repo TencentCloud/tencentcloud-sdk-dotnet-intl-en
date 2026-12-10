@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionSummaryOverviewItem : AbstractModel
+    public class RegionSummaryOverviewItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region id.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Region name.
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Actual total consumption, up to 8 decimal places.
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public string OriginalCost{ get; set; }
 
         /// <summary>
         /// Voucher payment amount, up to 8 decimal places.
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Total consumption, up to 8 decimal places.
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
 

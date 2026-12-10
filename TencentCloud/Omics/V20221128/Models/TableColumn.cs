@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableColumn : AbstractModel
+    public class TableColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Column name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public string Header{ get; set; }
 
         /// <summary>
         /// Column data type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
 

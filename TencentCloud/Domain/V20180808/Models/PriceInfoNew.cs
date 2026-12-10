@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceInfoNew : AbstractModel
+    public class PriceInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain suffix, such as `.com`.
         /// </summary>
-        [JsonProperty("Tld")]
+        [Newtonsoft.Json.JsonProperty("Tld")]
         public string Tld{ get; set; }
 
         /// <summary>
         /// The purchase years. Value range: [1-10]
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public ulong? Year{ get; set; }
 
         /// <summary>
         /// The original price of the domain.
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// The current price of the domain.
         /// </summary>
-        [JsonProperty("RealPrice")]
+        [Newtonsoft.Json.JsonProperty("RealPrice")]
         public float? RealPrice{ get; set; }
 
         /// <summary>
         /// The domain purchase type. Valid values: `new`, `renew`, `redem` (redeem), `tran` (transfer in).
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// The title.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

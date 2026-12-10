@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Tms.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailResults : AbstractModel
+    public class DetailResults : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Result of the moderation. <br>`Normal`: normal content; `Porn`: pornographic content; `Abuse`: abusive content; **Ad**: advertising content; `Custom`: custom violating content
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Recommended follow-up action. <br>`Block`: block it automatically; `Review`: review the content again in human; **Pass**: pass
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Returns the information of keywords hit in the text. When no value is returned and `Score` is not empty, it means the `Label` is determined by the semantic-based detection model.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// This field indicates the convincing level of the `Label`, ranging from `0` (lowest) to `100` (highest). 
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// It indicates the library type corresponding with the keyword. Valid values: `1` (blocklist/allowlist library) and `2` (custom keyword library). If no custom keyword library is configured, the default value is 1.
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("LibType")]
+        [Newtonsoft.Json.JsonProperty("LibType")]
         public long? LibType{ get; set; }
 
         /// <summary>
         /// This field is **only valid when `Label` is `Custom`. It returns the custom library ID to facilitate the library management and configuration.
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("LibId")]
+        [Newtonsoft.Json.JsonProperty("LibId")]
         public string LibId{ get; set; }
 
         /// <summary>
         /// This field is **only valid when `Label` is `Custom` (custom keyword)`. It returns the custom library name to facilitate the library management and configuration.
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("LibName")]
+        [Newtonsoft.Json.JsonProperty("LibName")]
         public string LibName{ get; set; }
 
         /// <summary>
         /// The field returns the second-level labels under the current label.
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// Returns the keywords, label, sub-label and the score.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

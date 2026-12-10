@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstancePort : AbstractModel
+    public class InstancePort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listen http port range.
         /// </summary>
-        [JsonProperty("HttpPort")]
+        [Newtonsoft.Json.JsonProperty("HttpPort")]
         public string HttpPort{ get; set; }
 
         /// <summary>
         /// Listen port range for https.
         /// </summary>
-        [JsonProperty("HttpsPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsPort")]
         public string HttpsPort{ get; set; }
 
         /// <summary>
         /// Listen port range for tcp.
         /// </summary>
-        [JsonProperty("TcpPort")]
+        [Newtonsoft.Json.JsonProperty("TcpPort")]
         public string TcpPort{ get; set; }
 
         /// <summary>
         /// Listen udp port range.
         /// </summary>
-        [JsonProperty("UdpPort")]
+        [Newtonsoft.Json.JsonProperty("UdpPort")]
         public string UdpPort{ get; set; }
 
 

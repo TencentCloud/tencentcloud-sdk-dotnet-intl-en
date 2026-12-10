@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQuotaRequest : AbstractModel
+    public class DescribeQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -52,19 +50,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// -alb_quota_securitygroup_rules_per_sg_num: Number of rule entries supported by one security group in one ALB instance.
         /// -alb_quota_security_policies_num: Number of custom security policies creatable per region.
         /// </summary>
-        [JsonProperty("QuotaTypes")]
+        [Newtonsoft.Json.JsonProperty("QuotaTypes")]
         public string[] QuotaTypes{ get; set; }
 
         /// <summary>
         /// Field display list used to control whether to additionally return usage information. Supports used and available: used means to return the currently used amount, and available means to return the current remaining available amount. QuotaType and Limit are always returned. ResourceId will be returned when ResourceIds are input in the request.
         /// </summary>
-        [JsonProperty("DisplayFields")]
+        [Newtonsoft.Json.JsonProperty("DisplayFields")]
         public string[] DisplayFields{ get; set; }
 
         /// <summary>
         /// Resource ID list. Used for querying the quota and amount at the specific resource dimension. If not specified, the default quota configuration at the account or region level is queried. The type of resource ID is determined by QuotaTypes. For example, for ALB instance-level quotas, fill in the ALB instance ID; for listener-level quotas, fill in the listener ID; for target group-level quotas, fill in the target group ID.
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
 

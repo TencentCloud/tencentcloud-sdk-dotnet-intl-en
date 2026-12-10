@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeShiftStreamListRequest : AbstractModel
+    public class DescribeTimeShiftStreamListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The start time, which must be a Unix timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// The end time, which must be a Unix timestamp.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// The stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// The push domain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The group the push domain belongs to.
         /// </summary>
-        [JsonProperty("DomainGroup")]
+        [Newtonsoft.Json.JsonProperty("DomainGroup")]
         public string DomainGroup{ get; set; }
 
         /// <summary>
         /// The maximum number of records to return. Value range: 0-100. If you do not specify this parameter or pass in `0`, 
         /// the default value `100` will be used. If you pass in a negative number or a value greater than 100, an error will be returned.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// The number of page to pull records from. If you do not specify this parameter, the default value `1` will be used.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
 

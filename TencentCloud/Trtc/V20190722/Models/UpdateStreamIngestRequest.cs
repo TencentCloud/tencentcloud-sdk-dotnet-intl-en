@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateStreamIngestRequest : AbstractModel
+    public class UpdateStreamIngestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The SDKAppId of TRTC should be the same as the SDKAppId corresponding to the task room.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The unique Id of the task, will return after successfully starting the task.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The new url of the media resource.
         /// </summary>
-        [JsonProperty("StreamUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamUrl")]
         public string StreamUrl{ get; set; }
 
         /// <summary>
         /// Volume. Valid value range: [0, 100], default value is 100, indicating the original volume.
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// Whether to pause, the default value of false indicates no pause. During the pause, the task is still in progress and is billed. If you want to terminate the task, please call the stop interface.
         /// </summary>
-        [JsonProperty("IsPause")]
+        [Newtonsoft.Json.JsonProperty("IsPause")]
         public bool? IsPause{ get; set; }
 
 

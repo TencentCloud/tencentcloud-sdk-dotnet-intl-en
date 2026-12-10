@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCaseAuditLogVOCollection : AbstractModel
+    public class EventCaseAuditLogVOCollection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of resultsNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Total PagesNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// Number of records on current page
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageCount")]
+        [Newtonsoft.Json.JsonProperty("PageCount")]
         public ulong? PageCount{ get; set; }
 
         /// <summary>
         /// Page NumberNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Page sizeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Pagination Data
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public EventCaseAuditLogOptDto[] Items{ get; set; }
 
 

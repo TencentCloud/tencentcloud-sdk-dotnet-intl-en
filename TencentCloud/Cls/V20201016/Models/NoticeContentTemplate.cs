@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContentTemplate : AbstractModel
+    public class NoticeContentTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notification content template ID.
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
         /// notification content template name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 0: Chinese
         /// 1: English
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Notification content template information.
         /// </summary>
-        [JsonProperty("NoticeContents")]
+        [Newtonsoft.Json.JsonProperty("NoticeContents")]
         public NoticeContent[] NoticeContents{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 0: user-customized
         /// 1: Built-in
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public ulong? Flag{ get; set; }
 
         /// <summary>
         /// Root account of a creator.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Sub-account of a creator or modifier.
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
         /// <summary>
         /// Creation time. A timestamp in seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Update time. A timestamp in seconds.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskEvent : AbstractModel
+    public class TaskEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The ID of the promotion</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>The name of the promotion</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>The description of the promotion</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>The ID of the inviter</p>
         /// </summary>
-        [JsonProperty("InviterUserId")]
+        [Newtonsoft.Json.JsonProperty("InviterUserId")]
         public string InviterUserId{ get; set; }
 
         /// <summary>
         /// <p>The ID of the task</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>The name of the task</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Task type, such as daily check-in, ad viewing, or step accumulation</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>Task completed duration</p><p>Measurement unit: ms</p>
         /// </summary>
-        [JsonProperty("TaskCostTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCostTime")]
         public long? TaskCostTime{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

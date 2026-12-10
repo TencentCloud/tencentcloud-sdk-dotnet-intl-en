@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoBitRateRequest : AbstractModel
+    public class DescribeVideoBitRateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID list
         /// </summary>
-        [JsonProperty("ChannelIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
         public string[] ChannelIds{ get; set; }
 
 

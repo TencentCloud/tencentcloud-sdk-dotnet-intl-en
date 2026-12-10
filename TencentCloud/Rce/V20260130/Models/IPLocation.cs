@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPLocation : AbstractModel
+    public class IPLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The country of the IP address</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>The region of the IP address</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>The city of the IP address</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>The district of the IP address</p>
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// <p>The longitude of the IP address</p>
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public string Longitude{ get; set; }
 
         /// <summary>
         /// <p>The latitude of the IP address</p>
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public string Latitude{ get; set; }
 
         /// <summary>
         /// <p>The timezone of the IP address</p>
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
         /// <summary>
         /// <p>The zip code of the IP address</p>
         /// </summary>
-        [JsonProperty("ZipCode")]
+        [Newtonsoft.Json.JsonProperty("ZipCode")]
         public string ZipCode{ get; set; }
 
 

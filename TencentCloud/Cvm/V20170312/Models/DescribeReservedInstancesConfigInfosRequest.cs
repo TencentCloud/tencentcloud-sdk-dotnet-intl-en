@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReservedInstancesConfigInfosRequest : AbstractModel
+    public class DescribeReservedInstancesConfigInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// Required: no
         /// Valid value: 31536000 (1 year)
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

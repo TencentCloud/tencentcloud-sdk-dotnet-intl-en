@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountInfo : AbstractModel
+    public class MountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>File system ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Mount target ID</p>
         /// </summary>
-        [JsonProperty("MountTargetId")]
+        [Newtonsoft.Json.JsonProperty("MountTargetId")]
         public string MountTargetId{ get; set; }
 
         /// <summary>
         /// <p>Mount target IP</p>
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// <p>Mount root directory</p>
         /// </summary>
-        [JsonProperty("FSID")]
+        [Newtonsoft.Json.JsonProperty("FSID")]
         public string FSID{ get; set; }
 
         /// <summary>
         /// <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
         /// </summary>
-        [JsonProperty("LifeCycleState")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleState")]
         public string LifeCycleState{ get; set; }
 
         /// <summary>
         /// <p>Network type. Valid values: VPC and CCN.</p>
         /// </summary>
-        [JsonProperty("NetworkInterface")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterface")]
         public string NetworkInterface{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>VPC name</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>Subnet Id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Subnet name.</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>CCN ID used by CFS Turbo</p>
         /// </summary>
-        [JsonProperty("CcnID")]
+        [Newtonsoft.Json.JsonProperty("CcnID")]
         public string CcnID{ get; set; }
 
         /// <summary>
         /// <p>Subnet used by CFS Turbo in CCN</p>
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// <p>List of occupied user IPs</p>
         /// </summary>
-        [JsonProperty("ServerList")]
+        [Newtonsoft.Json.JsonProperty("ServerList")]
         public string[] ServerList{ get; set; }
 
         /// <summary>
         /// <p>Whether more than 200 IPs are occupied</p>
         /// </summary>
-        [JsonProperty("ServerListTruncated")]
+        [Newtonsoft.Json.JsonProperty("ServerListTruncated")]
         public bool? ServerListTruncated{ get; set; }
 
 

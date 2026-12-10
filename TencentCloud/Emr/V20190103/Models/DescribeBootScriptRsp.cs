@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBootScriptRsp : AbstractModel
+    public class DescribeBootScriptRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom script file when resource initialization ends.
         /// </summary>
-        [JsonProperty("ResourceAfter")]
+        [Newtonsoft.Json.JsonProperty("ResourceAfter")]
         public PreExecuteFileSetting[] ResourceAfter{ get; set; }
 
         /// <summary>
         /// Custom script file before cluster startup.
         /// </summary>
-        [JsonProperty("ClusterBefore")]
+        [Newtonsoft.Json.JsonProperty("ClusterBefore")]
         public PreExecuteFileSetting[] ClusterBefore{ get; set; }
 
         /// <summary>
         /// Custom script file after cluster startup.
         /// </summary>
-        [JsonProperty("ClusterAfter")]
+        [Newtonsoft.Json.JsonProperty("ClusterAfter")]
         public PreExecuteFileSetting[] ClusterAfter{ get; set; }
 
         /// <summary>
         /// Custom script before service decommissioning.
         /// </summary>
-        [JsonProperty("ServiceBefore")]
+        [Newtonsoft.Json.JsonProperty("ServiceBefore")]
         public PreExecuteFileSetting[] ServiceBefore{ get; set; }
 
 

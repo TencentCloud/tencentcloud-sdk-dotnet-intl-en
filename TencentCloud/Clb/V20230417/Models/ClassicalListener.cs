@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassicalListener : AbstractModel
+    public class ClassicalListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// CLB listener port
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public long? ListenerPort{ get; set; }
 
         /// <summary>
         /// Listener backend forwarding port
         /// </summary>
-        [JsonProperty("InstancePort")]
+        [Newtonsoft.Json.JsonProperty("InstancePort")]
         public long? InstancePort{ get; set; }
 
         /// <summary>
         /// listener name
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// Listener protocol type
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Session hold time
         /// </summary>
-        [JsonProperty("SessionExpire")]
+        [Newtonsoft.Json.JsonProperty("SessionExpire")]
         public long? SessionExpire{ get; set; }
 
         /// <summary>
         /// Whether health check is enabled. 1: Enabled; 0: Disabled
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// Response timeout duration
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
         /// <summary>
         /// check interval
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// health threshold
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// unhealthy threshold
         /// </summary>
-        [JsonProperty("AbnormalNum")]
+        [Newtonsoft.Json.JsonProperty("AbnormalNum")]
         public long? AbnormalNum{ get; set; }
 
         /// <summary>
         /// Request balancing method for listeners of the classic public network CLB. An empty string or wrr indicates weighted round robin. ip_hash indicates consistent hashing based on the accessed source IP address. least_conn indicates least connections.
         /// </summary>
-        [JsonProperty("HttpHash")]
+        [Newtonsoft.Json.JsonProperty("HttpHash")]
         public string HttpHash{ get; set; }
 
         /// <summary>
         /// Health check return code for HTTP and HTTPS listeners of a public network Classic CLB instance. For more information, refer to the explanation of this field in the listener creation API.
         /// </summary>
-        [JsonProperty("HttpCode")]
+        [Newtonsoft.Json.JsonProperty("HttpCode")]
         public long? HttpCode{ get; set; }
 
         /// <summary>
         /// Health check path for HTTP and HTTPS listeners of a public network Classic CLB instance
         /// </summary>
-        [JsonProperty("HttpCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckPath")]
         public string HttpCheckPath{ get; set; }
 
         /// <summary>
         /// Authentication method for an HTTPS listener of a public network Classic CLB instance
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// Server certificate ID for an HTTPS listener of a public network Classic CLB instance
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Client certificate ID for an HTTPS listener of a public network Classic CLB instance
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// Listener status. 0: Creating; 1: Running
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

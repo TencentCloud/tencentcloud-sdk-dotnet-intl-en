@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskSettings : AbstractModel
+    public class TaskSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parameter value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Unique parameter identifier.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Whether it is editable. Valid values: true and false.
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public string Editable{ get; set; }
 
 

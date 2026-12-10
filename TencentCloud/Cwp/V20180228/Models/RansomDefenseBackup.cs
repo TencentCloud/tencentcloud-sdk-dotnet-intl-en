@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseBackup : AbstractModel
+    public class RansomDefenseBackup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup time
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// Ransom Status: 0 - No Alarm, 1 - Alarm Present
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public ulong? EventStatus{ get; set; }
 
         /// <summary>
         /// Backup status: 0 backup in progress, 1 normal, 2, 3 failure, 4 snapshot expired, 5 number of snapshots exceed the limit, 9 snapshot deleted.
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public ulong? BackupStatus{ get; set; }
 
         /// <summary>
         /// Number of backup disk
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public ulong? DiskCount{ get; set; }
 
         /// <summary>
         /// Hard Disk Information, separated by semicolons (;).
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public string Disks{ get; set; }
 
         /// <summary>
         /// Snapshot List, separated by semicolons (;)
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string SnapshotIds{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// Policy Status: 0 Disabled, 1 Enabled, 9 Deleted
         /// </summary>
-        [JsonProperty("StrategyStatus")]
+        [Newtonsoft.Json.JsonProperty("StrategyStatus")]
         public ulong? StrategyStatus{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
 

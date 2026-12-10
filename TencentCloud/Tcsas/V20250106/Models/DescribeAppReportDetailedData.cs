@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppReportDetailedData : AbstractModel
+    public class DescribeAppReportDetailedData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of active devices.</p>
         /// </summary>
-        [JsonProperty("ActiveDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveDeviceNum")]
         public long? ActiveDeviceNum{ get; set; }
 
         /// <summary>
         /// <p>Number of valid ad impressions.</p>
         /// </summary>
-        [JsonProperty("AdEffectiveShowNum")]
+        [Newtonsoft.Json.JsonProperty("AdEffectiveShowNum")]
         public string AdEffectiveShowNum{ get; set; }
 
         /// <summary>
         /// <p>Estimated ad earnings.</p>
         /// </summary>
-        [JsonProperty("AdEstimatedIncome")]
+        [Newtonsoft.Json.JsonProperty("AdEstimatedIncome")]
         public string AdEstimatedIncome{ get; set; }
 
         /// <summary>
         /// <p>Start date of the data to query.</p><p>Format: YYYYMMDD.</p>
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
         /// <summary>
         /// <p>Average usage duration per user of mini games.</p>
         /// </summary>
-        [JsonProperty("MNGAvgDuration")]
+        [Newtonsoft.Json.JsonProperty("MNGAvgDuration")]
         public string MNGAvgDuration{ get; set; }
 
         /// <summary>
         /// <p>Number of mini game launches.</p>
         /// </summary>
-        [JsonProperty("MNGOpenNum")]
+        [Newtonsoft.Json.JsonProperty("MNGOpenNum")]
         public long? MNGOpenNum{ get; set; }
 
         /// <summary>
         /// <p>Average usage duration per user of mini programs.</p>
         /// </summary>
-        [JsonProperty("MNPAvgDuration")]
+        [Newtonsoft.Json.JsonProperty("MNPAvgDuration")]
         public string MNPAvgDuration{ get; set; }
 
         /// <summary>
         /// <p>Number of mini program launches.</p>
         /// </summary>
-        [JsonProperty("MNPOpenNum")]
+        [Newtonsoft.Json.JsonProperty("MNPOpenNum")]
         public long? MNPOpenNum{ get; set; }
 
         /// <summary>
         /// <p>Number of new devices.</p>
         /// </summary>
-        [JsonProperty("NewDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("NewDeviceNum")]
         public long? NewDeviceNum{ get; set; }
 
 

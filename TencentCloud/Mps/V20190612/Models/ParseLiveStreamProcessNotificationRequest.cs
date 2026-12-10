@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseLiveStreamProcessNotificationRequest : AbstractModel
+    public class ParseLiveStreamProcessNotificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content of the live stream event notification obtained from CMQ.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLogKafkaDeliverTypeRequest : AbstractModel
+    public class ModifyLogKafkaDeliverTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security module type. 1: intrusion detection; 2: vulnerability management; 3: baseline management; 4: advanced defense; 5: client security; 6: asset fingerprint.
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public ulong? SecurityType{ get; set; }
 
         /// <summary>
         /// Log type of the security module
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public ulong?[] LogType{ get; set; }
 
         /// <summary>
         /// Shipping enabling status. 0: disabled; 1: enabled.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public ulong? Switch{ get; set; }
 
         /// <summary>
         /// kafka topic id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// kafka topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

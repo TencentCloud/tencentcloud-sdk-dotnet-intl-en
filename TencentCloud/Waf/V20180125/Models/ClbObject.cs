@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbObject : AbstractModel
+    public class ClbObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Object ID
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Precise Domain List
         /// </summary>
-        [JsonProperty("PreciseDomains")]
+        [Newtonsoft.Json.JsonProperty("PreciseDomains")]
         public string[] PreciseDomains{ get; set; }
 
         /// <summary>
         /// WAF Feature Switch Status, 0 Off 1 On
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// WAF Log Switch Status, 0 Off 1 On
         /// </summary>
-        [JsonProperty("ClsStatus")]
+        [Newtonsoft.Json.JsonProperty("ClsStatus")]
         public long? ClsStatus{ get; set; }
 
         /// <summary>
         /// Virtual Domain Name Corresponding to CLB Object
         /// </summary>
-        [JsonProperty("VirtualDomain")]
+        [Newtonsoft.Json.JsonProperty("VirtualDomain")]
         public string VirtualDomain{ get; set; }
 
         /// <summary>
         /// Object name
         /// </summary>
-        [JsonProperty("ObjectName")]
+        [Newtonsoft.Json.JsonProperty("ObjectName")]
         public string ObjectName{ get; set; }
 
         /// <summary>
         /// Public network address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string[] PublicIp{ get; set; }
 
         /// <summary>
         /// Private network address
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string[] PrivateIp{ get; set; }
 
         /// <summary>
         /// VPC name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// WAF instance level, if no instance is bound, it is 0
         /// </summary>
-        [JsonProperty("InstanceLevel")]
+        [Newtonsoft.Json.JsonProperty("InstanceLevel")]
         public long? InstanceLevel{ get; set; }
 
         /// <summary>
         /// CLB Shipping Switch
         /// </summary>
-        [JsonProperty("PostCLSStatus")]
+        [Newtonsoft.Json.JsonProperty("PostCLSStatus")]
         public long? PostCLSStatus{ get; set; }
 
         /// <summary>
         /// Kafka Shipping Switch
         /// </summary>
-        [JsonProperty("PostCKafkaStatus")]
+        [Newtonsoft.Json.JsonProperty("PostCKafkaStatus")]
         public long? PostCKafkaStatus{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -127,41 +125,41 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Proxy status. 0: disabled; 1: Use the first IP address in XFF as the client IP address; 2: Use remote_addr as the client IP address; 3: Obtain the client IP address from the specified header field. The field is given by the IpHeaders field.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Proxy")]
+        [Newtonsoft.Json.JsonProperty("Proxy")]
         public ulong? Proxy{ get; set; }
 
         /// <summary>
         /// List of header fields for obtaining the client IP. This parameter is effective when IsCdn is 3.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
         /// Bot protection switch
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BotStatus")]
+        [Newtonsoft.Json.JsonProperty("BotStatus")]
         public long? BotStatus{ get; set; }
 
         /// <summary>
         /// API protection switch
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiStatus")]
         public long? ApiStatus{ get; set; }
 
         /// <summary>
         /// Object access mode. 0: image mode; 1: cleaning mode; 2: examination mode. By default, the cleaning mode is used.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectFlowMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectFlowMode")]
         public long? ObjectFlowMode{ get; set; }
 
         /// <summary>
@@ -169,7 +167,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public long? NumericalVpcId{ get; set; }
 
 

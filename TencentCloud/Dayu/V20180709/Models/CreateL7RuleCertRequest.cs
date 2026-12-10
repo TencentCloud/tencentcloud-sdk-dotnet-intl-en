@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL7RuleCertRequest : AbstractModel
+    public class CreateL7RuleCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `net`: Anti-DDoS Ultimate
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// The resource instance ID, such as the ID of an Anti-DDoS Advanced instance or the ID of an Anti-DDoS Ultimate instance.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Certificate type, which is required if the protocol is HTTPS. Valid value: [2 (Tencent Cloud-hosted certificate)]
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public ulong? CertType{ get; set; }
 
         /// <summary>
         /// If the certificate is a Tencent Cloud-hosted certificate, this field must be entered with the hosted certificate ID.
         /// </summary>
-        [JsonProperty("SSLId")]
+        [Newtonsoft.Json.JsonProperty("SSLId")]
         public string SSLId{ get; set; }
 
         /// <summary>
         /// [Disused] If the certificate is an external certificate, this field must be entered with the certificate content. 
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// [Disused] If the certificate is an external certificate, this field must be entered with the certificate key. 
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
 

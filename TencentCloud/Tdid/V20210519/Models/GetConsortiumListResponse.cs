@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetConsortiumListResponse : AbstractModel
+    public class GetConsortiumListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A list of the consortiums.
         /// </summary>
-        [JsonProperty("ConsortiumList")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumList")]
         public ConsortiumItem[] ConsortiumList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

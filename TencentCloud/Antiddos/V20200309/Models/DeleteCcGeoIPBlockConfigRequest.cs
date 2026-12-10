@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCcGeoIPBlockConfigRequest : AbstractModel
+    public class DeleteCcGeoIPBlockConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Region blocking configuration. The configuration ID cannot be empty when you set this parameter.
         /// </summary>
-        [JsonProperty("CcGeoIPBlockConfig")]
+        [Newtonsoft.Json.JsonProperty("CcGeoIPBlockConfig")]
         public CcGeoIPBlockConfig CcGeoIPBlockConfig{ get; set; }
 
 

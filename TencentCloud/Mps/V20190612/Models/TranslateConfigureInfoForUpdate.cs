@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslateConfigureInfoForUpdate : AbstractModel
+    public class TranslateConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,26 +27,26 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON: Enable Intelligent Voice Translation task.</li>
         /// <li>OFF: Disables the intelligent voice translation task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Video source language.
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
         /// <summary>
         /// Target language.
         /// </summary>
-        [JsonProperty("DestinationLanguage")]
+        [Newtonsoft.Json.JsonProperty("DestinationLanguage")]
         public string DestinationLanguage{ get; set; }
 
         /// <summary>
         /// Generated subtitle file format. Leaving it as an empty string means no subtitle file will be generated. Available values:
         /// <li>vtt: Generate a WebVTT subtitle file.</li>
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionDetail : AbstractModel
+    public class RegionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Region name in Chinese or English
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Region where the data center locates
         /// </summary>
-        [JsonProperty("RegionArea")]
+        [Newtonsoft.Json.JsonProperty("RegionArea")]
         public string RegionArea{ get; set; }
 
         /// <summary>
         /// Name of the region where the data center locates
         /// </summary>
-        [JsonProperty("RegionAreaName")]
+        [Newtonsoft.Json.JsonProperty("RegionAreaName")]
         public string RegionAreaName{ get; set; }
 
         /// <summary>
         /// Data center type. `dc`: data center; `ec`: edge server.
         /// </summary>
-        [JsonProperty("IDCType")]
+        [Newtonsoft.Json.JsonProperty("IDCType")]
         public string IDCType{ get; set; }
 
         /// <summary>
@@ -68,14 +66,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 7th bit: QoS acceleration.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FeatureBitmap")]
+        [Newtonsoft.Json.JsonProperty("FeatureBitmap")]
         public ulong? FeatureBitmap{ get; set; }
 
         /// <summary>
         /// Network support 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportFeature")]
+        [Newtonsoft.Json.JsonProperty("SupportFeature")]
         public SupportFeature SupportFeature{ get; set; }
 
 

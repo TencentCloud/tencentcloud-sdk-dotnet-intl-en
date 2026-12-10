@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionLatency : AbstractModel
+    public class RegionLatency : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Gpm.V20200820.Models
         /// eu-moscow           Europe (Moscow)
         /// ap-tokyo           Asia Pacific (Tokyo)
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Delay time in ms. Value range: 0 - 999999
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public ulong? Latency{ get; set; }
 
 

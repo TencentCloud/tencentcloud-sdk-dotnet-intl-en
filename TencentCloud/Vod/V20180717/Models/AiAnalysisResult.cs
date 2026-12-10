@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisResult : AbstractModel
+    public class AiAnalysisResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,37 +30,37 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>FrameTag: intelligent frame-by-frame tagging.</li>
         /// <li>Highlight: intelligent highlights</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Query result of the video content analysis intelligent categorization task. Valid when the task type is `Classification`.
         /// </summary>
-        [JsonProperty("ClassificationTask")]
+        [Newtonsoft.Json.JsonProperty("ClassificationTask")]
         public AiAnalysisTaskClassificationResult ClassificationTask{ get; set; }
 
         /// <summary>
         /// Query result of the video content analysis Intelligent Cover Task. Valid when the task type is `Cover`.
         /// </summary>
-        [JsonProperty("CoverTask")]
+        [Newtonsoft.Json.JsonProperty("CoverTask")]
         public AiAnalysisTaskCoverResult CoverTask{ get; set; }
 
         /// <summary>
         /// Query result of the video content analysis intelligent tag task. Valid when the task type is `Tag`.
         /// </summary>
-        [JsonProperty("TagTask")]
+        [Newtonsoft.Json.JsonProperty("TagTask")]
         public AiAnalysisTaskTagResult TagTask{ get; set; }
 
         /// <summary>
         /// Query result of the intelligent frame-specific tagging task for video content analysis. Valid when TaskType is `FrameTag`.
         /// </summary>
-        [JsonProperty("FrameTagTask")]
+        [Newtonsoft.Json.JsonProperty("FrameTagTask")]
         public AiAnalysisTaskFrameTagResult FrameTagTask{ get; set; }
 
         /// <summary>
         /// Query result of the video content analysis intelligent highlight task. Valid when the task type is `Highlight`.
         /// </summary>
-        [JsonProperty("HighlightTask")]
+        [Newtonsoft.Json.JsonProperty("HighlightTask")]
         public AiAnalysisTaskHighlightResult HighlightTask{ get; set; }
 
 

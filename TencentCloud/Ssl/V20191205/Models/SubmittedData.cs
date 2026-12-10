@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmittedData : AbstractModel
+    public class SubmittedData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CSR type. `online`: CSR generated online; `parse`: CSR pasted
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CsrType")]
+        [Newtonsoft.Json.JsonProperty("CsrType")]
         public string CsrType{ get; set; }
 
         /// <summary>
         /// CSR content
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CsrContent")]
+        [Newtonsoft.Json.JsonProperty("CsrContent")]
         public string CsrContent{ get; set; }
 
         /// <summary>
         /// Domain name information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("CertificateDomain")]
         public string CertificateDomain{ get; set; }
 
         /// <summary>
         /// DNS information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// Password of the private key
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyPassword")]
+        [Newtonsoft.Json.JsonProperty("KeyPassword")]
         public string KeyPassword{ get; set; }
 
         /// <summary>
         /// Enterprise or unit name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// Division
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationDivision")]
+        [Newtonsoft.Json.JsonProperty("OrganizationDivision")]
         public string OrganizationDivision{ get; set; }
 
         /// <summary>
         /// Address
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationAddress")]
+        [Newtonsoft.Json.JsonProperty("OrganizationAddress")]
         public string OrganizationAddress{ get; set; }
 
         /// <summary>
         /// Country
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationCountry")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCountry")]
         public string OrganizationCountry{ get; set; }
 
         /// <summary>
         /// City
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationCity")]
+        [Newtonsoft.Json.JsonProperty("OrganizationCity")]
         public string OrganizationCity{ get; set; }
 
         /// <summary>
         /// Province
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrganizationRegion")]
+        [Newtonsoft.Json.JsonProperty("OrganizationRegion")]
         public string OrganizationRegion{ get; set; }
 
         /// <summary>
         /// Postal code
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// Area code of the fixed-line phone number
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneAreaCode")]
+        [Newtonsoft.Json.JsonProperty("PhoneAreaCode")]
         public string PhoneAreaCode{ get; set; }
 
         /// <summary>
         /// Fixed-line phone number
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// First name of the administrator
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminFirstName")]
+        [Newtonsoft.Json.JsonProperty("AdminFirstName")]
         public string AdminFirstName{ get; set; }
 
         /// <summary>
         /// Last name of the administrator
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminLastName")]
+        [Newtonsoft.Json.JsonProperty("AdminLastName")]
         public string AdminLastName{ get; set; }
 
         /// <summary>
         /// Phone number of the administrator
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminPhoneNum")]
+        [Newtonsoft.Json.JsonProperty("AdminPhoneNum")]
         public string AdminPhoneNum{ get; set; }
 
         /// <summary>
         /// Email of the administrator
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminEmail")]
+        [Newtonsoft.Json.JsonProperty("AdminEmail")]
         public string AdminEmail{ get; set; }
 
         /// <summary>
         /// Position of the administrator
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminPosition")]
+        [Newtonsoft.Json.JsonProperty("AdminPosition")]
         public string AdminPosition{ get; set; }
 
         /// <summary>
         /// First name of the contact
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContactFirstName")]
+        [Newtonsoft.Json.JsonProperty("ContactFirstName")]
         public string ContactFirstName{ get; set; }
 
         /// <summary>
         /// Last name of the contact
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContactLastName")]
+        [Newtonsoft.Json.JsonProperty("ContactLastName")]
         public string ContactLastName{ get; set; }
 
         /// <summary>
         /// Phone number of the contact
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContactNumber")]
+        [Newtonsoft.Json.JsonProperty("ContactNumber")]
         public string ContactNumber{ get; set; }
 
         /// <summary>
         /// Email of the contact
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContactEmail")]
+        [Newtonsoft.Json.JsonProperty("ContactEmail")]
         public string ContactEmail{ get; set; }
 
         /// <summary>
         /// Position of the contact
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContactPosition")]
+        [Newtonsoft.Json.JsonProperty("ContactPosition")]
         public string ContactPosition{ get; set; }
 
         /// <summary>
         /// Validation type
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoAuthorizedImageInfo : AbstractModel
+    public class AutoAuthorizedImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Licensing time
         /// </summary>
-        [JsonProperty("AuthorizedTime")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedTime")]
         public string AuthorizedTime{ get; set; }
 
         /// <summary>
         /// Licensing result. Valid values: `SUCCESS` (success); `REACH_LIMIT` (reaching the upper limit on licenses); `LICENSE_INSUFFICIENT` (insufficient licenses).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Whether it is licensed. Valid values: `1` (yes); `0` (no).
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public ulong? IsAuthorized{ get; set; }
 
 

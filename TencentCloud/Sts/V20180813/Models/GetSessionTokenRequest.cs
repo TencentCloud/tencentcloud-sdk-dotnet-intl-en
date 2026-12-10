@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSessionTokenRequest : AbstractModel
+    public class GetSessionTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MFA serial number, the identifier of the MFA device associated with the CAM user making the call. Format: qcs::CAM:uin/${ownerUin}::MFA/${mfaType}. mfaType supports softToken.
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// mfa identity verification code.
         /// </summary>
-        [JsonProperty("TokenCode")]
+        [Newtonsoft.Json.JsonProperty("TokenCode")]
         public string TokenCode{ get; set; }
 
         /// <summary>
         /// Validity period of the specified temporary certificate. Unit: second. Default value: 1800 seconds. The root account can set a validity period of up to 7200 seconds, and a sub-account can set a validity period of up to 129600 seconds.
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
 

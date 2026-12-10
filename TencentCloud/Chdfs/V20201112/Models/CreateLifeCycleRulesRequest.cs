@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLifeCycleRulesRequest : AbstractModel
+    public class CreateLifeCycleRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File system ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Multiple lifecycle rules (up to 10)
         /// </summary>
-        [JsonProperty("LifeCycleRules")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleRules")]
         public LifeCycleRule[] LifeCycleRules{ get; set; }
 
 

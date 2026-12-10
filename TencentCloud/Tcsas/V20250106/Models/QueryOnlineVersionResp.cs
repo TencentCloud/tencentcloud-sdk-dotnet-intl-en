@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryOnlineVersionResp : AbstractModel
+    public class QueryOnlineVersionResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Version number.
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// Version ID.
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// Version note.
         /// </summary>
-        [JsonProperty("MNPVersionNote")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionNote")]
         public string MNPVersionNote{ get; set; }
 
         /// <summary>
         /// Last modified time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

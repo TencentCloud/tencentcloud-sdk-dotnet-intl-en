@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookEventKv : AbstractModel
+    public class WebHookEventKv : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Event content
         /// </summary>
-        [JsonProperty("ControlBit")]
+        [Newtonsoft.Json.JsonProperty("ControlBit")]
         public string ControlBit{ get; set; }
 
 

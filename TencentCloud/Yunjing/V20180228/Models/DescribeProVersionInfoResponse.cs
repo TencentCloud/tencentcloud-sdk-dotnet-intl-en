@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProVersionInfoResponse : AbstractModel
+    public class DescribeProVersionInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fee on yesterday (pay-as-you-go)
         /// </summary>
-        [JsonProperty("PostPayCost")]
+        [Newtonsoft.Json.JsonProperty("PostPayCost")]
         public ulong? PostPayCost{ get; set; }
 
         /// <summary>
         /// Whether CWP Pro is activated for new servers
         /// </summary>
-        [JsonProperty("IsAutoOpenProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsAutoOpenProVersion")]
         public bool? IsAutoOpenProVersion{ get; set; }
 
         /// <summary>
         /// Number of servers on CWP Pro
         /// </summary>
-        [JsonProperty("ProVersionNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionNum")]
         public ulong? ProVersionNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

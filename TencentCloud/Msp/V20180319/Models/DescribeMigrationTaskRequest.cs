@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Msp.V20180319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationTaskRequest : AbstractModel
+    public class DescribeMigrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID, such as msp-jitoh33n
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

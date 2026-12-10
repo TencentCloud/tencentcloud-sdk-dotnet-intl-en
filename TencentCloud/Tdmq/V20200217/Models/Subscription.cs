@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subscription : AbstractModel
+    public class Subscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic name.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Environment (namespace) name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// The time when the consumer started connecting.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConnectedSince")]
+        [Newtonsoft.Json.JsonProperty("ConnectedSince")]
         public string ConnectedSince{ get; set; }
 
         /// <summary>
         /// Consumer address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerAddr")]
+        [Newtonsoft.Json.JsonProperty("ConsumerAddr")]
         public string ConsumerAddr{ get; set; }
 
         /// <summary>
         /// The number of consumers.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerCount")]
+        [Newtonsoft.Json.JsonProperty("ConsumerCount")]
         public string ConsumerCount{ get; set; }
 
         /// <summary>
         /// Consumer name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerName")]
         public string ConsumerName{ get; set; }
 
         /// <summary>
         /// The number of heaped messages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgBacklog")]
+        [Newtonsoft.Json.JsonProperty("MsgBacklog")]
         public string MsgBacklog{ get; set; }
 
         /// <summary>
         /// Percentage of messages under this subscription that were discarded but not sent after TTL.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgRateExpired")]
+        [Newtonsoft.Json.JsonProperty("MsgRateExpired")]
         public string MsgRateExpired{ get; set; }
 
         /// <summary>
         /// The total number of messages delivered by the consumer per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgRateOut")]
+        [Newtonsoft.Json.JsonProperty("MsgRateOut")]
         public string MsgRateOut{ get; set; }
 
         /// <summary>
         /// The size (in bytes) of messages consumed by the consumer per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgThroughputOut")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputOut")]
         public string MsgThroughputOut{ get; set; }
 
         /// <summary>
         /// Subscription name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubscriptionName")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionName")]
         public string SubscriptionName{ get; set; }
 
         /// <summary>
         /// Set of consumers.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerSets")]
+        [Newtonsoft.Json.JsonProperty("ConsumerSets")]
         public Consumer[] ConsumerSets{ get; set; }
 
         /// <summary>
         /// Whether the consumer is online.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsOnline")]
+        [Newtonsoft.Json.JsonProperty("IsOnline")]
         public bool? IsOnline{ get; set; }
 
         /// <summary>
         /// Set of consumption progress information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumersScheduleSets")]
+        [Newtonsoft.Json.JsonProperty("ConsumersScheduleSets")]
         public ConsumersSchedule[] ConsumersScheduleSets{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Subscription type. Valid values: `Exclusive`, `Shared`, `Failover`, and `Key_Shared`. An empty string or `NULL`: Unknown.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// Whether messages are blocked as the limit of unacknowledged messages has been reached.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BlockedSubscriptionOnUnackedMsgs")]
+        [Newtonsoft.Json.JsonProperty("BlockedSubscriptionOnUnackedMsgs")]
         public bool? BlockedSubscriptionOnUnackedMsgs{ get; set; }
 
         /// <summary>
         /// The maximum number of unacknowledged messages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxUnackedMsgNum")]
+        [Newtonsoft.Json.JsonProperty("MaxUnackedMsgNum")]
         public long? MaxUnackedMsgNum{ get; set; }
 
 

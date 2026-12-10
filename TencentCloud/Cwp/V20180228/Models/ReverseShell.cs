@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReverseShell : AbstractModel
+    public class ReverseShell : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID primary key
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// CWPP UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Server ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host private IP address
         /// </summary>
-        [JsonProperty("Hostip")]
+        [Newtonsoft.Json.JsonProperty("Hostip")]
         public string Hostip{ get; set; }
 
         /// <summary>
         /// Target IP
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// Target port
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("FullPath")]
+        [Newtonsoft.Json.JsonProperty("FullPath")]
         public string FullPath{ get; set; }
 
         /// <summary>
         /// Command details
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Executing user
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Executing user group
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// Parent process name
         /// </summary>
-        [JsonProperty("ParentProcName")]
+        [Newtonsoft.Json.JsonProperty("ParentProcName")]
         public string ParentProcName{ get; set; }
 
         /// <summary>
         /// Parent process user
         /// </summary>
-        [JsonProperty("ParentProcUser")]
+        [Newtonsoft.Json.JsonProperty("ParentProcUser")]
         public string ParentProcUser{ get; set; }
 
         /// <summary>
         /// Parent process user group
         /// </summary>
-        [JsonProperty("ParentProcGroup")]
+        [Newtonsoft.Json.JsonProperty("ParentProcGroup")]
         public string ParentProcGroup{ get; set; }
 
         /// <summary>
         /// Parent process path
         /// </summary>
-        [JsonProperty("ParentProcPath")]
+        [Newtonsoft.Json.JsonProperty("ParentProcPath")]
         public string ParentProcPath{ get; set; }
 
         /// <summary>
         /// Processing status. 0 - pending processing; 2 - allowlisted; 3 - processed; 4 - ignored; 6 - blocked.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Occurrence time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Process tree
         /// </summary>
-        [JsonProperty("ProcTree")]
+        [Newtonsoft.Json.JsonProperty("ProcTree")]
         public string ProcTree{ get; set; }
 
         /// <summary>
         /// Detection method: 0: behavior analysis; 1 command feature detection
         /// </summary>
-        [JsonProperty("DetectBy")]
+        [Newtonsoft.Json.JsonProperty("DetectBy")]
         public ulong? DetectBy{ get; set; }
 
         /// <summary>
         ///  Host Additional Information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Process id
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Threat level. 0: medium risk, 1: high risk.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// Escaped content of command details. It is used when regular expressions match allowlisted full strings.	
         /// </summary>
-        [JsonProperty("CmdLineQuote")]
+        [Newtonsoft.Json.JsonProperty("CmdLineQuote")]
         public string CmdLineQuote{ get; set; }
 
 

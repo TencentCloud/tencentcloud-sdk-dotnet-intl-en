@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDefenseSwitchResponse : AbstractModel
+    public class DescribeDefenseSwitchResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable the Basic Protection feature
         /// </summary>
-        [JsonProperty("BasicRuleSwitch")]
+        [Newtonsoft.Json.JsonProperty("BasicRuleSwitch")]
         public long? BasicRuleSwitch{ get; set; }
 
         /// <summary>
         /// Whether to enable the Security Baseline feature
         /// </summary>
-        [JsonProperty("BaselineAllSwitch")]
+        [Newtonsoft.Json.JsonProperty("BaselineAllSwitch")]
         public long? BaselineAllSwitch{ get; set; }
 
         /// <summary>
         /// Whether to enable the Treat Intelligence feature
         /// </summary>
-        [JsonProperty("TiSwitch")]
+        [Newtonsoft.Json.JsonProperty("TiSwitch")]
         public long? TiSwitch{ get; set; }
 
         /// <summary>
         /// Whether to enable the Virtual Patch feature
         /// </summary>
-        [JsonProperty("VirtualPatchSwitch")]
+        [Newtonsoft.Json.JsonProperty("VirtualPatchSwitch")]
         public long? VirtualPatchSwitch{ get; set; }
 
         /// <summary>
         /// Whether it has been enabled before
         /// </summary>
-        [JsonProperty("HistoryOpen")]
+        [Newtonsoft.Json.JsonProperty("HistoryOpen")]
         public long? HistoryOpen{ get; set; }
 
         /// <summary>
         /// Status code. `0`: Succeeded. Others: Failed
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
 
         /// <summary>
         /// Status message. `success` and `fail.
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCWPTaskDurationRequest : AbstractModel
+    public class DescribeCWPTaskDurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of Hosts that Require Performing Tasks
         /// </summary>
-        [JsonProperty("UuidCnt")]
+        [Newtonsoft.Json.JsonProperty("UuidCnt")]
         public ulong? UuidCnt{ get; set; }
 
         /// <summary>
         /// Whether to perform a scheduled scan
         /// </summary>
-        [JsonProperty("TimingScan")]
+        [Newtonsoft.Json.JsonProperty("TimingScan")]
         public bool? TimingScan{ get; set; }
 
 

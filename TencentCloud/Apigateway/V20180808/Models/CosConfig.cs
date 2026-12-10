@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosConfig : AbstractModel
+    public class CosConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,21 +31,21 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// DELETE： DeleteObject
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Backend COS bucket of the API
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Whether to enable the backend COS signature for the API. It defaults to `false`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public bool? Authorization{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// Default: `BackEndPath`
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PathMatchMode")]
+        [Newtonsoft.Json.JsonProperty("PathMatchMode")]
         public string PathMatchMode{ get; set; }
 
 

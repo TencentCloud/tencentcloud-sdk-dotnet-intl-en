@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskConfiguration : AbstractModel
+    public class TriggerTaskConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64 encoding of the code content.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CodeContent")]
+        [Newtonsoft.Json.JsonProperty("CodeContent")]
         public string CodeContent{ get; set; }
 
         /// <summary>
         /// Task extended attribute configuration list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskExtConfigurationList")]
+        [Newtonsoft.Json.JsonProperty("TaskExtConfigurationList")]
         public TaskExtParameter[] TaskExtConfigurationList{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataCluster")]
+        [Newtonsoft.Json.JsonProperty("DataCluster")]
         public string DataCluster{ get; set; }
 
         /// <summary>
         /// Specified running node.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// Resource pool queue name. need to pass through DescribeProjectClusterQueues to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("YarnQueue")]
+        [Newtonsoft.Json.JsonProperty("YarnQueue")]
         public string YarnQueue{ get; set; }
 
         /// <summary>
         /// Source data source ID, need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceServiceId")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceId")]
         public string SourceServiceId{ get; set; }
 
         /// <summary>
         /// Data source type, need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceServiceType")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceType")]
         public string SourceServiceType{ get; set; }
 
         /// <summary>
         /// Data source name, need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceServiceName")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceName")]
         public string SourceServiceName{ get; set; }
 
         /// <summary>
         /// Target data source ID. need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetServiceId")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceId")]
         public string TargetServiceId{ get; set; }
 
         /// <summary>
         /// Target data source type. need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetServiceType")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceType")]
         public string TargetServiceType{ get; set; }
 
         /// <summary>
         /// Target data source name. need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetServiceName")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceName")]
         public string TargetServiceName{ get; set; }
 
         /// <summary>
         /// Resource group ID: need to pass through DescribeNormalSchedulerExecutorGroups to obtain ExecutorGroupId.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// Resource group name: need to pass through DescribeNormalSchedulerExecutorGroups to obtain ExecutorGroupName.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// Scheduling parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskSchedulingParameterList")]
+        [Newtonsoft.Json.JsonProperty("TaskSchedulingParameterList")]
         public TaskSchedulingParameter[] TaskSchedulingParameterList{ get; set; }
 
         /// <summary>
         /// ID used by the Bundle.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Bundle info.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
 

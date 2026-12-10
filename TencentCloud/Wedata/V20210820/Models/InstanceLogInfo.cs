@@ -17,105 +17,103 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLogInfo : AbstractModel
+    public class InstanceLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Data TimestampNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// Number of trial runs
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public string Tries{ get; set; }
 
         /// <summary>
         /// Log Update Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastUpdate")]
+        [Newtonsoft.Json.JsonProperty("LastUpdate")]
         public string LastUpdate{ get; set; }
 
         /// <summary>
         /// Log Node
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// File sizeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public string FileSize{ get; set; }
 
         /// <summary>
         /// File Name including Full Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginFileName")]
+        [Newtonsoft.Json.JsonProperty("OriginFileName")]
         public string OriginFileName{ get; set; }
 
         /// <summary>
         /// Log Creation Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Instance Log Type, run: running; kill: termination
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceLogType")]
+        [Newtonsoft.Json.JsonProperty("InstanceLogType")]
         public string InstanceLogType{ get; set; }
 
         /// <summary>
         /// Task NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Runtime Duration
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public string CostTime{ get; set; }
 
         /// <summary>
         /// Instance Status COMPLETED completed FAILED failed retry EXPIRED failed RUNNING running
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Instance Code File, absence indicates the corresponding code file does not exist, possibly due to the executor not being upgraded/certain types of tasks having no code.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CodeFileName")]
+        [Newtonsoft.Json.JsonProperty("CodeFileName")]
         public string CodeFileName{ get; set; }
 
         /// <summary>
         /// Extended Attributes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtensionInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtensionInfo")]
         public AttributeItemDTO[] ExtensionInfo{ get; set; }
 
 

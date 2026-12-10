@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuntimeConfiguration : AbstractModel
+    public class RuntimeConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game session timeout. Value range: 1-600. Unit: second.
         /// </summary>
-        [JsonProperty("GameServerSessionActivationTimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionActivationTimeoutSeconds")]
         public ulong? GameServerSessionActivationTimeoutSeconds{ get; set; }
 
         /// <summary>
         /// Maximum number of game sessions. Value range: 1-2,147,483,647.
         /// </summary>
-        [JsonProperty("MaxConcurrentGameServerSessionActivations")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentGameServerSessionActivations")]
         public ulong? MaxConcurrentGameServerSessionActivations{ get; set; }
 
         /// <summary>
         /// Service process configuration. There must be at least one service configuration.
         /// </summary>
-        [JsonProperty("ServerProcesses")]
+        [Newtonsoft.Json.JsonProperty("ServerProcesses")]
         public ServerProcesse[] ServerProcesses{ get; set; }
 
 

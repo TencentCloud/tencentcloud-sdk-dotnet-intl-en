@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisClassificationItem : AbstractModel
+    public class MediaAiAnalysisClassificationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Category name for intelligent classification.
         /// </summary>
-        [JsonProperty("Classification")]
+        [Newtonsoft.Json.JsonProperty("Classification")]
         public string Classification{ get; set; }
 
         /// <summary>
         /// Confidence of the intelligent categorization, with a value range from 0 to 100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

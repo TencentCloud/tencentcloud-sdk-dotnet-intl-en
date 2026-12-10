@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TkeMeta : AbstractModel
+    public class TkeMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// workload
         /// </summary>
-        [JsonProperty("Deployment")]
+        [Newtonsoft.Json.JsonProperty("Deployment")]
         public string Deployment{ get; set; }
 
         /// <summary>
         /// pod ip
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// node ip
         /// </summary>
-        [JsonProperty("NodeIP")]
+        [Newtonsoft.Json.JsonProperty("NodeIP")]
         public string NodeIP{ get; set; }
 
 

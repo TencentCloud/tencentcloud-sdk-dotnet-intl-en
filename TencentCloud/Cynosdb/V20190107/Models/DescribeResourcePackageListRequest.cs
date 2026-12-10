@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourcePackageListRequest : AbstractModel
+    public class DescribeResourcePackageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the resource package
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string[] PackageId{ get; set; }
 
         /// <summary>
         /// Resource package name.
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string[] PackageName{ get; set; }
 
         /// <summary>
         /// Resource package type
         /// CCU: compute resource package. DISK: storage resource package.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string[] PackageType{ get; set; }
 
         /// <summary>
         /// Region of use for the resource package
         /// china: common in the Chinese mainland; overseas: common in Hong Kong (China), Macao (China), Taiwan (China), and overseas regions
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string[] PackageRegion{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// apply_refund: refund requested.
         /// refund: refunded.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
@@ -67,25 +65,25 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// expireTime: expiration time, packageUsedSpec: used capacity, packageTotalSpec: total storage capacity.
         /// Sequential arrangement by array.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string[] OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting method. `DESC`: descending order. `ASC`: ascending order.
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

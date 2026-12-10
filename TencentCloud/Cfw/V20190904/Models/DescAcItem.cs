@@ -17,184 +17,182 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescAcItem : AbstractModel
+    public class DescAcItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access source.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
         /// Access destination.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetContent")]
+        [Newtonsoft.Json.JsonProperty("TargetContent")]
         public string TargetContent{ get; set; }
 
         /// <summary>
         /// Protocol.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Action that Cloud Firewall performs on the traffic. Valid values: accept (allow), drop (reject), and log (monitor).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// Description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Number of rule matching times.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Rule sequence number.
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// Access source type. Valid values for an inbound rule: ip, net, template, and location; valid values for an outbound rule: ip, net, template, instance, group, and tag.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// Access destination type. Valid values for an inbound rule: ip, net, template, instance, group, and tag; valid values for an outbound rule: ip, net, domain, template, and location.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// Unique ID of the rule.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public ulong? Uuid{ get; set; }
 
         /// <summary>
         /// Rule validity.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Invalid")]
+        [Newtonsoft.Json.JsonProperty("Invalid")]
         public ulong? Invalid{ get; set; }
 
         /// <summary>
         /// Valid values: 0: common rules; 1: regional rules.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsRegion")]
+        [Newtonsoft.Json.JsonProperty("IsRegion")]
         public ulong? IsRegion{ get; set; }
 
         /// <summary>
         /// Country ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public ulong? CountryCode{ get; set; }
 
         /// <summary>
         /// City ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CityCode")]
+        [Newtonsoft.Json.JsonProperty("CityCode")]
         public ulong? CityCode{ get; set; }
 
         /// <summary>
         /// Country name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CountryName")]
+        [Newtonsoft.Json.JsonProperty("CountryName")]
         public string CountryName{ get; set; }
 
         /// <summary>
         /// City name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CityName")]
+        [Newtonsoft.Json.JsonProperty("CityName")]
         public string CityName{ get; set; }
 
         /// <summary>
         /// Cloud provider code.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloudCode")]
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
         public string CloudCode{ get; set; }
 
         /// <summary>
         /// Valid values: 0: common rules; 1: cloud provider rules.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public ulong? IsCloud{ get; set; }
 
         /// <summary>
         /// Rule status. Valid values: true: enabled; false: disabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
         /// <summary>
         /// Rule direction. Valid values: 1: inbound; 0: outbound.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// UUID for internal use. Generally, this field is not required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InternalUuid")]
+        [Newtonsoft.Json.JsonProperty("InternalUuid")]
         public long? InternalUuid{ get; set; }
 
         /// <summary>
         /// Rule status. This field is valid when you query rule matching details. Valid values: 0: new; 1: deleted; 2: edited and deleted.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Details of associated tasks
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BetaList")]
+        [Newtonsoft.Json.JsonProperty("BetaList")]
         public BetaInfoByACL[] BetaList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCache : AbstractModel
+    public class RuleCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `index`, enter a forward slash `/`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -45,14 +43,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `index`: homepage.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Cache configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public RuleCacheConfig CacheConfig{ get; set; }
 
 

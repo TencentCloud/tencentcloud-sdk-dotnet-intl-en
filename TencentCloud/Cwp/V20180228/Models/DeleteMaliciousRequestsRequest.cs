@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMaliciousRequestsRequest : AbstractModel
+    public class DeleteMaliciousRequestsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Malicious request record ID array (The maximum number of IDs is 100)
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// Whether to delete all.
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
 

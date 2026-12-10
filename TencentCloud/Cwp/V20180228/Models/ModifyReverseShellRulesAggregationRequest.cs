@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReverseShellRulesAggregationRequest : AbstractModel
+    public class ModifyReverseShellRulesAggregationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID (leave this parameter blank for addition)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Client ID array
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// Host IP address
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Target IP address
         /// </summary>
-        [JsonProperty("DestIp")]
+        [Newtonsoft.Json.JsonProperty("DestIp")]
         public string DestIp{ get; set; }
 
         /// <summary>
         /// Target port
         /// </summary>
-        [JsonProperty("DestPort")]
+        [Newtonsoft.Json.JsonProperty("DestPort")]
         public string DestPort{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Whether the rule is global (not global by default)
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// ID of the associated event when clicking Add to Allowlist on the event list and details page (leave this parameter blank for rule addition)
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// Allowlisting method. 0: regular allowlisting, 1: regular expression allowlisting.
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
         /// <summary>
         /// Regular expression
         /// </summary>
-        [JsonProperty("RuleRegexp")]
+        [Newtonsoft.Json.JsonProperty("RuleRegexp")]
         public string RuleRegexp{ get; set; }
 
         /// <summary>
         /// Whether to process historical events. 0: no, 1: yes.
         /// </summary>
-        [JsonProperty("HandleHistory")]
+        [Newtonsoft.Json.JsonProperty("HandleHistory")]
         public ulong? HandleHistory{ get; set; }
 
         /// <summary>
         /// Batch ID.
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
 

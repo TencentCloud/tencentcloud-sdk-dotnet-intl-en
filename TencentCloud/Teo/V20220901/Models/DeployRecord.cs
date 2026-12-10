@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployRecord : AbstractModel
+    public class DeployRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Detailed information of the released version.
         /// </summary>
-        [JsonProperty("ConfigGroupVersionInfos")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroupVersionInfos")]
         public ConfigGroupVersionInfo[] ConfigGroupVersionInfos{ get; set; }
 
         /// <summary>
         /// Release time, which adopts Coordinated Universal Time (UTC) and follows the date and time format of the ISO 8601 standard.
         /// </summary>
-        [JsonProperty("DeployTime")]
+        [Newtonsoft.Json.JsonProperty("DeployTime")]
         public string DeployTime{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>failure: release failure;</li>
         /// <li>success: Published successfully.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Publish result information.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Release record ID.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Change description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

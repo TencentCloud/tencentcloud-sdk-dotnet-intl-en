@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTriggerTaskBaseAttribute : AbstractModel
+    public class UpdateTriggerTaskBaseAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Task owner ID.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Task description
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -Do not fill in the task node type in the path. for example, in a workflow named wf01, under the "common" classification, if you want to create a new shell task under the tf_01 folder in this classification, just fill in /tf_01.
         /// -If the tf_01 folder does not exist, first create this folder (use the CreateTaskFolder api) for the operation to succeed.
         /// </summary>
-        [JsonProperty("TaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderPath")]
         public string TaskFolderPath{ get; set; }
 
 

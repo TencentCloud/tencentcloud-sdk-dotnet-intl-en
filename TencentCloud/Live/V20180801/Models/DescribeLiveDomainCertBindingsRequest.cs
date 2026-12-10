@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainCertBindingsRequest : AbstractModel
+    public class DescribeLiveDomainCertBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The keyword to use to search for domains.
         /// </summary>
-        [JsonProperty("DomainSearch")]
+        [Newtonsoft.Json.JsonProperty("DomainSearch")]
         public string DomainSearch{ get; set; }
 
         /// <summary>
         /// The number of records to skip before starting to return any results. 0 means to start from the first record and is the default.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The maximum number of records to return. The default is 50.
         /// If this parameter is not specified, up to 50 records will be returned.
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
         /// The name of a particular domain to query.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// ExpireTimeAsc: Sort the records by certificate expiration time in ascending order.
         /// ExpireTimeDesc: Sort the records by certificate expiration time in descending order.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
 

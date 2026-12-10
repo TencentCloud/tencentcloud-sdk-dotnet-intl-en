@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOnlineDDLJobRequest : AbstractModel
+    public class CreateOnlineDDLJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the DDL statement to be executed. Common online DDL refer to this API documentation example section.
         /// </summary>
-        [JsonProperty("Alter")]
+        [Newtonsoft.Json.JsonProperty("Alter")]
         public string Alter{ get; set; }
 
         /// <summary>
         /// Specifies the database to be modified.	
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Specifies the table to be modified.
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// Specifies the account to execute DDL. Ensure the account has ALTER, CREATE, INSERT, UPDATE, DROP, DELETE, INDEX, CREATE TEMPORARY TABLES, LOCK TABLES, TRIGGER, REPLICATION CLIENT, REPLICATION SLAVE permissions. If not specified, the system account will be used by default.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Specifies the password for the account.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Indicates that DDL will terminate if the number of running threads exceeds this value. Default is 58 if not specified.
         /// </summary>
-        [JsonProperty("CriticalLoad")]
+        [Newtonsoft.Json.JsonProperty("CriticalLoad")]
         public long? CriticalLoad{ get; set; }
 
         /// <summary>
         /// Specifies whether to check auto-increment fields. If set to 1, modification of auto-increment fields is not allowed; if set to 0 or left empty, no check is performed.
         /// </summary>
-        [JsonProperty("CheckAutoInc")]
+        [Newtonsoft.Json.JsonProperty("CheckAutoInc")]
         public long? CheckAutoInc{ get; set; }
 
         /// <summary>
         /// Allowed primary-secondary delay time (in seconds). If set to 0 or left empty, do not check delay.
         /// </summary>
-        [JsonProperty("MaxDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxDelay")]
         public long? MaxDelay{ get; set; }
 
         /// <summary>
         /// Indicates whether to use pt-osc tool for DDL.
         /// </summary>
-        [JsonProperty("UsePt")]
+        [Newtonsoft.Json.JsonProperty("UsePt")]
         public long? UsePt{ get; set; }
 
         /// <summary>
         /// Start Execution Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

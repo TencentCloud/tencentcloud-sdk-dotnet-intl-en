@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyLivenessTokenRequest : AbstractModel
+    public class ApplyLivenessTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 3 - light
         /// 4 - blinking + light (default)
         /// </summary>
-        [JsonProperty("SecureLevel")]
+        [Newtonsoft.Json.JsonProperty("SecureLevel")]
         public string SecureLevel{ get; set; }
 
 

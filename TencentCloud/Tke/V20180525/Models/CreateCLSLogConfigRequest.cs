@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCLSLogConfigRequest : AbstractModel
+    public class CreateCLSLogConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log collection configuration in json form
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public string LogConfig{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// CLS Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Current cluster types support tke, eks.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

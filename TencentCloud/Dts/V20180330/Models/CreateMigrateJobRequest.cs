@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrateJobRequest : AbstractModel
+    public class CreateMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task name
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Migration task configuration options
         /// </summary>
-        [JsonProperty("MigrateOption")]
+        [Newtonsoft.Json.JsonProperty("MigrateOption")]
         public MigrateOption MigrateOption{ get; set; }
 
         /// <summary>
         /// Source instance database type, which currently supports MySQL, Redis, MongoDB, PostgreSQL, MariaDB, Percona, and SQL Server. For more information on the supported types in a specific region, see the migration task creation page in the console.
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// Source instance access type. Valid values: extranet (public network), cvm (CVM-based self-created instance), dcg (Direct Connect-enabled instance), vpncloud (Tencent Cloud VPN-enabled instance), cdb (TencentDB instance), ccn (CCN instance)
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string SrcAccessType{ get; set; }
 
         /// <summary>
         /// Source instance information, which is correlated with the migration task type
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public SrcInfo SrcInfo{ get; set; }
 
         /// <summary>
         /// Target instance access type, which currently supports MySQL, Redis, MongoDB, PostgreSQL, MariaDB, and Percona, SQL Server, and TDSQL-C for MySQL. For more information on the supported types in a specific region, see the migration task creation page in the console.
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string DstDatabaseType{ get; set; }
 
         /// <summary>
         /// Target instance access type, which currently only supports cdb (TencentDB instance)
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string DstAccessType{ get; set; }
 
         /// <summary>
         /// Destination instance information
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public DstInfo DstInfo{ get; set; }
 
         /// <summary>
@@ -79,25 +77,25 @@ namespace TencentCloud.Dts.V20180330.Models
         /// For databases with a database-schema-table structure:
         /// [{"Database":"db1","Schema":"s1","Table":["table1","table2"]},{"Database":"db1","Schema":"s2","Table":["table1","table2"]},{"Database":"db2","Schema":"s1","Table":["table1","table2"]},{"Database":"db3"},{"Database":"db4","Schema":"s1"}]
         /// </summary>
-        [JsonProperty("DatabaseInfo")]
+        [Newtonsoft.Json.JsonProperty("DatabaseInfo")]
         public string DatabaseInfo{ get; set; }
 
         /// <summary>
         /// Tag of the instance to be migrated.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Source instance type. `simple`: Primary/Secondary node; `cluster`: Cluster node. If this field is left empty, the value defaults to primary/secondary node.
         /// </summary>
-        [JsonProperty("SrcNodeType")]
+        [Newtonsoft.Json.JsonProperty("SrcNodeType")]
         public string SrcNodeType{ get; set; }
 
         /// <summary>
         /// Source instance information, which is correlated with the migration task type.
         /// </summary>
-        [JsonProperty("SrcInfoMulti")]
+        [Newtonsoft.Json.JsonProperty("SrcInfoMulti")]
         public SrcInfo[] SrcInfoMulti{ get; set; }
 
 

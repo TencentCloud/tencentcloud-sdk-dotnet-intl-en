@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataTransformRequest : AbstractModel
+    public class ModifyDataTransformRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data processing task ID
         /// -Get the data processing task Id by [searching data processing task list basic information](https://www.tencentcloud.com/document/product/614/72182?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Cannot contain character '|'
         /// -Up to 255 characters
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -51,55 +49,55 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -[Create a processing task](https://www.tencentcloud.com/document/product/614/63940?from_cn_redirect=1) 
         /// -[Function overview](https://www.tencentcloud.com/document/product/614/70395?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: 1 (enabled) and 2 (disabled).
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// Destination topic ID and alias of the data processing task
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// Whether to discard log data after the limit is exceeded
         /// </summary>
-        [JsonProperty("BackupGiveUpData")]
+        [Newtonsoft.Json.JsonProperty("BackupGiveUpData")]
         public bool? BackupGiveUpData{ get; set; }
 
         /// <summary>
         /// Whether to enable delivery service log. 1 for disabled, 2 for enabled
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// Whether to keep the failure log status. Valid values: 1: no; 2: yes.
         /// </summary>
-        [JsonProperty("KeepFailureLog")]
+        [Newtonsoft.Json.JsonProperty("KeepFailureLog")]
         public ulong? KeepFailureLog{ get; set; }
 
         /// <summary>
         /// Field name of a failed log.
         /// </summary>
-        [JsonProperty("FailureLogKey")]
+        [Newtonsoft.Json.JsonProperty("FailureLogKey")]
         public string FailureLogKey{ get; set; }
 
         /// <summary>
         /// External data source information
         /// </summary>
-        [JsonProperty("DataTransformSqlDataSources")]
+        [Newtonsoft.Json.JsonProperty("DataTransformSqlDataSources")]
         public DataTransformSqlDataSource[] DataTransformSqlDataSources{ get; set; }
 
         /// <summary>
         /// Set environment variable
         /// </summary>
-        [JsonProperty("EnvInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvInfos")]
         public EnvInfo[] EnvInfos{ get; set; }
 
 

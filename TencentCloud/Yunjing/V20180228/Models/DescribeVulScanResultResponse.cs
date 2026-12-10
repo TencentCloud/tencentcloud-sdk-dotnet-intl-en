@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulScanResultResponse : AbstractModel
+    public class DescribeVulScanResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of vulnerabilities.
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public ulong? VulNum{ get; set; }
 
         /// <summary>
         /// Number of servers activated CWP Pro
         /// </summary>
-        [JsonProperty("ProVersionNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionNum")]
         public ulong? ProVersionNum{ get; set; }
 
         /// <summary>
         /// Number of affected activated CWP Pro.
         /// </summary>
-        [JsonProperty("ImpactedHostNum")]
+        [Newtonsoft.Json.JsonProperty("ImpactedHostNum")]
         public ulong? ImpactedHostNum{ get; set; }
 
         /// <summary>
         /// Total number of servers.
         /// </summary>
-        [JsonProperty("HostNum")]
+        [Newtonsoft.Json.JsonProperty("HostNum")]
         public ulong? HostNum{ get; set; }
 
         /// <summary>
         /// Number of servers on CWP Basic.
         /// </summary>
-        [JsonProperty("BasicVersionNum")]
+        [Newtonsoft.Json.JsonProperty("BasicVersionNum")]
         public ulong? BasicVersionNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

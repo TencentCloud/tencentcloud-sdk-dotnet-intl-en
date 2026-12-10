@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationStat : AbstractModel
+    public class AllocationStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Average cost information
         /// </summary>
-        [JsonProperty("Average")]
+        [Newtonsoft.Json.JsonProperty("Average")]
         public AllocationAverageData Average{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskFaceResultItem : AbstractModel
+    public class AiRecognitionTaskFaceResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identification ID of the person.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Default: default figure library;</li>
         /// <li>UserDefine: user-defined character library.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Figure name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Result set of segments where the person appears.
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public AiRecognitionTaskFaceSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
@@ -55,37 +53,37 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Male: man;</li>
         /// <li>Female: woman.</li>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// Date of birth of the person.
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Person's occupation or position.
         /// </summary>
-        [JsonProperty("Profession")]
+        [Newtonsoft.Json.JsonProperty("Profession")]
         public string Profession{ get; set; }
 
         /// <summary>
         /// University of the person
         /// </summary>
-        [JsonProperty("SchoolOfGraduation")]
+        [Newtonsoft.Json.JsonProperty("SchoolOfGraduation")]
         public string SchoolOfGraduation{ get; set; }
 
         /// <summary>
         /// Figure introduction.
         /// </summary>
-        [JsonProperty("Abstract")]
+        [Newtonsoft.Json.JsonProperty("Abstract")]
         public string Abstract{ get; set; }
 
         /// <summary>
         /// Birthplace or place of origin of the person.
         /// </summary>
-        [JsonProperty("PlaceOfBirth")]
+        [Newtonsoft.Json.JsonProperty("PlaceOfBirth")]
         public string PlaceOfBirth{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Politician: official.</li>
         /// <li>Artist: artist.</li>
         /// </summary>
-        [JsonProperty("PersonType")]
+        [Newtonsoft.Json.JsonProperty("PersonType")]
         public string PersonType{ get; set; }
 
         /// <summary>
@@ -101,13 +99,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Normal: The status is normal;</li>
         /// <li>Sensitive: sensitive.</li>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Screenshot link.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

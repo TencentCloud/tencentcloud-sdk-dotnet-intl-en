@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RulesProperties : AbstractModel
+    public class RulesProperties : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value of the parameter name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Minimum value of the numeric parameter. This item is meaningless for non-numeric parameters or when both Min and Max are 0.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// Available values of the parameter.
         /// Note: If the parameter value is user-customized, this array is an empty array.
         /// </summary>
-        [JsonProperty("ChoicesValue")]
+        [Newtonsoft.Json.JsonProperty("ChoicesValue")]
         public string[] ChoicesValue{ get; set; }
 
         /// <summary>
@@ -51,38 +49,38 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CUSTOM_NUM: user-customized parameter value, integer type;</li>
         /// <li>CUSTOM_STRING: The parameter value is user-customized, string type.</li>Note: When the parameter type is OBJECT, see [Example 2: Create with the parameter type OBJECT](https://www.tencentcloud.com/document/api/1145/50471#Example2-Changing-the-origin-server-type-to-IP-domain-name)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Maximum value of the numeric parameter. This item is meaningless for non-numeric parameters or when both Min and Max are 0.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// Whether the parameter value supports multiple selections or filling in multiple values.
         /// </summary>
-        [JsonProperty("IsMultiple")]
+        [Newtonsoft.Json.JsonProperty("IsMultiple")]
         public bool? IsMultiple{ get; set; }
 
         /// <summary>
         /// Allow Empty.
         /// </summary>
-        [JsonProperty("IsAllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEmpty")]
         public bool? IsAllowEmpty{ get; set; }
 
         /// <summary>
         /// The associated configuration parameter of this parameter is required for the API call.
         /// Note: If no new configuration parameters are added to the optional parameter, this array is an empty array.
         /// </summary>
-        [JsonProperty("ChoiceProperties")]
+        [Newtonsoft.Json.JsonProperty("ChoiceProperties")]
         public RuleChoicePropertiesItem[] ChoiceProperties{ get; set; }
 
         /// <summary>
         /// <li> NULL: no special parameter. Select NormalAction for RuleAction;</li>
         /// </summary>
-        [JsonProperty("ExtraParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtraParameter")]
         public RuleExtraParameter ExtraParameter{ get; set; }
 
 

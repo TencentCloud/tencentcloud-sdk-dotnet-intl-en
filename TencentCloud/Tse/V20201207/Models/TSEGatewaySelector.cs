@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TSEGatewaySelector : AbstractModel
+    public class TSEGatewaySelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway engine instance ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Gateway service
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string[] Services{ get; set; }
 
 

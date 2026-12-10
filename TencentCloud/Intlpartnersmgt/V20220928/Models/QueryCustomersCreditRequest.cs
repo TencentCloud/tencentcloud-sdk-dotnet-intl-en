@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCustomersCreditRequest : AbstractModel
+    public class QueryCustomersCreditRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Search condition type. You can only search by ClientUin, Name, Remark, or Email.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
         /// Search condition
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// A pagination parameter that specifies the current page number, with a value starting from 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// A pagination parameter that specifies the number of entries per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// A sort parameter that specifies the sort order. Valid values: `desc` (descending order), or `asc` (ascending order) based on `AssociationTime`. The value will be `desc` if left empty.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

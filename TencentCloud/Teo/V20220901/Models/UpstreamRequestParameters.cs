@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamRequestParameters : AbstractModel
+    public class UpstreamRequestParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// String configuration query. This is an optional configuration. No configuration is applied if this parameter is left empty.
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public UpstreamRequestQueryString QueryString{ get; set; }
 
         /// <summary>
         /// Cookie configuration. This is an optional configuration item. Leaving it blank means no configuration.
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public UpstreamRequestCookie Cookie{ get; set; }
 
 

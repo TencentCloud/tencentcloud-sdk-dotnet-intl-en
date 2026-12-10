@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputInfo : AbstractModel
+    public class InputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type. Values: `URL`, `COS`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// URL
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Bucket information. When `Type = COS`, this field is required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BucketInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketInfo")]
         public string BucketInfo{ get; set; }
 
 

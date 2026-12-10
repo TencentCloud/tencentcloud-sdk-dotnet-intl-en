@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMNGRequest : AbstractModel
+    public class ModifyMNGRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini game category.</p>
         /// </summary>
-        [JsonProperty("MNPType")]
+        [Newtonsoft.Json.JsonProperty("MNPType")]
         public string MNPType{ get; set; }
 
         /// <summary>
         /// <p>Mini game name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini game introduction.</p>
         /// </summary>
-        [JsonProperty("MNPIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPIntro")]
         public string MNPIntro{ get; set; }
 
         /// <summary>
         /// <p>Mini game description.</p>
         /// </summary>
-        [JsonProperty("MNPDesc")]
+        [Newtonsoft.Json.JsonProperty("MNPDesc")]
         public string MNPDesc{ get; set; }
 
         /// <summary>
         /// <p>Mini game appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>Mini game icon.</p>
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// <p>Mini game name and introduction in multiple languages.</p>
         /// </summary>
-        [JsonProperty("I18nList")]
+        [Newtonsoft.Json.JsonProperty("I18nList")]
         public MNPI18NSyncDto[] I18nList{ get; set; }
 
         /// <summary>
         /// <p>Age rating information.</p>
         /// </summary>
-        [JsonProperty("AgeRatings")]
+        [Newtonsoft.Json.JsonProperty("AgeRatings")]
         public AgeRatingItemReq[] AgeRatings{ get; set; }
 
 

@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleItem : AbstractModel
+    public class RoleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role name.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Whether to enable consumption.
         /// </summary>
-        [JsonProperty("PermRead")]
+        [Newtonsoft.Json.JsonProperty("PermRead")]
         public bool? PermRead{ get; set; }
 
         /// <summary>
         /// Whether to enable production
         /// </summary>
-        [JsonProperty("PermWrite")]
+        [Newtonsoft.Json.JsonProperty("PermWrite")]
         public bool? PermWrite{ get; set; }
 
         /// <summary>
         /// Access Key
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// Secret Key
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Role creation time. **It is a Unix timestamp (ms).**
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// Role update time. **It is a Unix timestamp (ms).**
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
         /// Specifies the types of permissions. the default is to authorize by Cluster (Cluster: at the Cluster level; TopicAndGroup: topic and consumer group level).
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
         /// Permission configuration in Topic and Group dimension.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DetailedRolePerms")]
+        [Newtonsoft.Json.JsonProperty("DetailedRolePerms")]
         public DetailedRolePerm[] DetailedRolePerms{ get; set; }
 
 

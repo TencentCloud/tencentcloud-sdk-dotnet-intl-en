@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUserToUserGroupResponse : AbstractModel
+    public class AddUserToUserGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the users failed to be added to the user group.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedItems")]
+        [Newtonsoft.Json.JsonProperty("FailedItems")]
         public string[] FailedItems{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

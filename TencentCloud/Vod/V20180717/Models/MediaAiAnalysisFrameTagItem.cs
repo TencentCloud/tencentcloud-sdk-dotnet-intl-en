@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisFrameTagItem : AbstractModel
+    public class MediaAiAnalysisFrameTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// By frame tag name.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
         /// For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
         /// </summary>
-        [JsonProperty("CategorySet")]
+        [Newtonsoft.Json.JsonProperty("CategorySet")]
         public string[] CategorySet{ get; set; }
 
         /// <summary>
         /// Confidence of the frame tagging, with a value range from 0 to 100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

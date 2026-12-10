@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRulesRequest : AbstractModel
+    public class DeleteRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID, in the format of lst- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// CLB instance ID. The format is alb- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// List of forwarding rule IDs. Each ID is in the format of `rule-` followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public string[] RuleIds{ get; set; }
 
         /// <summary>
         /// Whether it is pre-check only for this request.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

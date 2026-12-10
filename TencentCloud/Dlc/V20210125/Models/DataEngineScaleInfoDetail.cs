@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineScaleInfoDetail : AbstractModel
+    public class DataEngineScaleInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of counting in the format of yyyy-MM-dd HH:mm:ss
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of counting in the format of yyyy-MM-dd HH:mm:ss
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Current statistical time period and engine specifications
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CU")]
+        [Newtonsoft.Json.JsonProperty("CU")]
         public long? CU{ get; set; }
 
 

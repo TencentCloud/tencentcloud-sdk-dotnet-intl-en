@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ip.V20210409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryPartnerCreditRequest : AbstractModel
+    public class QueryPartnerCreditRequest : TencentCloud.Common.AbstractModel
     {
         
 

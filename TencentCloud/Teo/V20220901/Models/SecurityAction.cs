@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityAction : AbstractModel
+    public class SecurityAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specific actions for safe execution. Valid values:</p><ul><li>Deny: block, prevent requests from accessing site resources;</li><li>Monitor: observe, only record logs;</li><li>Redirect: redirect to URL;</li><li>Disabled: not enabled, disable the specified rule;</li><li>Allow: allow, skip the remaining rules of the current security module. Delay response when the AllowActionParameters parameter is configured;</li><li>Challenge: challenge, respond with challenge content;</li><li>BlockIP: to be deprecated, IP block;</li><li>ReturnCustomPage: to be deprecated, use a specified page for interception;</li><li>JSChallenge: to be deprecated, JavaScript challenge;</li><li>ManagedChallenge: to be deprecated, managed challenge.</li></ul>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Additional parameter when Name is Deny.</p>
         /// </summary>
-        [JsonProperty("DenyActionParameters")]
+        [Newtonsoft.Json.JsonProperty("DenyActionParameters")]
         public DenyActionParameters DenyActionParameters{ get; set; }
 
         /// <summary>
         /// <p>Additional parameter when Name is Redirect.</p>
         /// </summary>
-        [JsonProperty("RedirectActionParameters")]
+        [Newtonsoft.Json.JsonProperty("RedirectActionParameters")]
         public RedirectActionParameters RedirectActionParameters{ get; set; }
 
         /// <summary>
         /// <p>Additional parameter when Name is Allow.</p>
         /// </summary>
-        [JsonProperty("AllowActionParameters")]
+        [Newtonsoft.Json.JsonProperty("AllowActionParameters")]
         public AllowActionParameters AllowActionParameters{ get; set; }
 
         /// <summary>
         /// <p>Additional parameter when Name is Challenge.</p>
         /// </summary>
-        [JsonProperty("ChallengeActionParameters")]
+        [Newtonsoft.Json.JsonProperty("ChallengeActionParameters")]
         public ChallengeActionParameters ChallengeActionParameters{ get; set; }
 
         /// <summary>
         /// <p>To be deprecated. An additional parameter when Name is BlockIP.</p>
         /// </summary>
-        [JsonProperty("BlockIPActionParameters")]
+        [Newtonsoft.Json.JsonProperty("BlockIPActionParameters")]
         public BlockIPActionParameters BlockIPActionParameters{ get; set; }
 
         /// <summary>
         /// <p>To be deprecated. An additional parameter when Name is ReturnCustomPage.</p>
         /// </summary>
-        [JsonProperty("ReturnCustomPageActionParameters")]
+        [Newtonsoft.Json.JsonProperty("ReturnCustomPageActionParameters")]
         public ReturnCustomPageActionParameters ReturnCustomPageActionParameters{ get; set; }
 
 

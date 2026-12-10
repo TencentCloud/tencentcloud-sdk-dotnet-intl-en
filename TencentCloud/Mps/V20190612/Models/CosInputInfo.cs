@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosInputInfo : AbstractModel
+    public class CosInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the COS Bucket where the media processing object file is located, for example, TopRankVideo-125xxx88.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// Park where the COS Bucket of the media processing object file is located, for example, ap-chongqing.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Input path of the MPS object file, for example `/movie/201907/WildAnimal.mov`.
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
 

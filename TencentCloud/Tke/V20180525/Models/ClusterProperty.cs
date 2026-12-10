@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterProperty : AbstractModel
+    public class ClusterProperty : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node hostname naming pattern
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NodeNameType")]
+        [Newtonsoft.Json.JsonProperty("NodeNameType")]
         public string NodeNameType{ get; set; }
 
 

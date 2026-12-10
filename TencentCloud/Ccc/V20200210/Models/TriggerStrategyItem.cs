@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerStrategyItem : AbstractModel
+    public class TriggerStrategyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("InterfaceConfig")]
+        [Newtonsoft.Json.JsonProperty("InterfaceConfig")]
         public HttpCallbackConfig InterfaceConfig{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("HangupTypes")]
+        [Newtonsoft.Json.JsonProperty("HangupTypes")]
         public string[] HangupTypes{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CallTags")]
+        [Newtonsoft.Json.JsonProperty("CallTags")]
         public RetryTagItem[] CallTags{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
 

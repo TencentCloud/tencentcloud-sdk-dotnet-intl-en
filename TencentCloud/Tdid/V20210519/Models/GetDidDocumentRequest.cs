@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDidDocumentRequest : AbstractModel
+    public class GetDidDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The DID.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
 

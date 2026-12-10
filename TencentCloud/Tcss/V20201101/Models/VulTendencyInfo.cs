@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulTendencyInfo : AbstractModel
+    public class VulTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of vulnerability trends
         /// </summary>
-        [JsonProperty("VulSet")]
+        [Newtonsoft.Json.JsonProperty("VulSet")]
         public RunTimeTendencyInfo[] VulSet{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `LOCAL`: Local image.
         /// `REGISTRY`: Repository image.
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
 

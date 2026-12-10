@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPNetwork : AbstractModel
+    public class IPNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Internet service provider</p>
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// <p>Autonomous system number</p>
         /// </summary>
-        [JsonProperty("ASN")]
+        [Newtonsoft.Json.JsonProperty("ASN")]
         public string ASN{ get; set; }
 
         /// <summary>
         /// <p>IP registration organization name</p>
         /// </summary>
-        [JsonProperty("Organization")]
+        [Newtonsoft.Json.JsonProperty("Organization")]
         public string Organization{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a reserved IP address</p>
         /// </summary>
-        [JsonProperty("IsReserved")]
+        [Newtonsoft.Json.JsonProperty("IsReserved")]
         public bool? IsReserved{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a gateway IP address</p>
         /// </summary>
-        [JsonProperty("IsGateway")]
+        [Newtonsoft.Json.JsonProperty("IsGateway")]
         public bool? IsGateway{ get; set; }
 
         /// <summary>
         /// <p>Whether it belongs to an anycast network</p>
         /// </summary>
-        [JsonProperty("IsAnycast")]
+        [Newtonsoft.Json.JsonProperty("IsAnycast")]
         public bool? IsAnycast{ get; set; }
 
         /// <summary>
         /// <p>Whether it is from a mobile network</p>
         /// </summary>
-        [JsonProperty("IsMobile")]
+        [Newtonsoft.Json.JsonProperty("IsMobile")]
         public bool? IsMobile{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a dynamic IP address</p>
         /// </summary>
-        [JsonProperty("IsDynamic")]
+        [Newtonsoft.Json.JsonProperty("IsDynamic")]
         public bool? IsDynamic{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a network egress</p>
         /// </summary>
-        [JsonProperty("IsEgress")]
+        [Newtonsoft.Json.JsonProperty("IsEgress")]
         public bool? IsEgress{ get; set; }
 
         /// <summary>
         /// <p>Whether it is used for domain name resolution</p>
         /// </summary>
-        [JsonProperty("IsDNS")]
+        [Newtonsoft.Json.JsonProperty("IsDNS")]
         public bool? IsDNS{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an educational institution</p>
         /// </summary>
-        [JsonProperty("IsEducation")]
+        [Newtonsoft.Json.JsonProperty("IsEducation")]
         public bool? IsEducation{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an organization</p>
         /// </summary>
-        [JsonProperty("IsInstitution")]
+        [Newtonsoft.Json.JsonProperty("IsInstitution")]
         public bool? IsInstitution{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an enterprise dedicated line</p>
         /// </summary>
-        [JsonProperty("IsCompany")]
+        [Newtonsoft.Json.JsonProperty("IsCompany")]
         public bool? IsCompany{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a residence broadband connection</p>
         /// </summary>
-        [JsonProperty("IsResidence")]
+        [Newtonsoft.Json.JsonProperty("IsResidence")]
         public bool? IsResidence{ get; set; }
 
         /// <summary>
         /// <p>Whether it is cloud service</p>
         /// </summary>
-        [JsonProperty("IsCloudService")]
+        [Newtonsoft.Json.JsonProperty("IsCloudService")]
         public bool? IsCloudService{ get; set; }
 
         /// <summary>
         /// <p>Whether it is infrastructure</p>
         /// </summary>
-        [JsonProperty("IsInfrastructure")]
+        [Newtonsoft.Json.JsonProperty("IsInfrastructure")]
         public bool? IsInfrastructure{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an mail exchange service</p>
         /// </summary>
-        [JsonProperty("IsMXServer")]
+        [Newtonsoft.Json.JsonProperty("IsMXServer")]
         public bool? IsMXServer{ get; set; }
 
 

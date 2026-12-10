@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeAudioOperation : AbstractModel
+    public class ComposeAudioOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The operation type. Valid values:
         /// <li>`Volume`: Volume adjustment. </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the parameter value is `1`, the original volume will be kept. </li>
         /// <li>If the parameter value is greater than 1, the volume will be increased. </li>
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public float? Volume{ get; set; }
 
 

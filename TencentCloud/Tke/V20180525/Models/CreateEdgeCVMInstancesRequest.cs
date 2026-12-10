@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEdgeCVMInstancesRequest : AbstractModel
+    public class CreateEdgeCVMInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID. Edge clusters need to enable public network access before adding CVM nodes.
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Pass-through parameter for CVM creation in the format of a JSON string. To ensure the idempotency of requests for adding cluster nodes, you need to add the `ClientToken` field in this parameter. For more information, see the documentation for [RunInstances](https://intl.cloud.tencent.com/document/product/213/15730?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RunInstancePara")]
+        [Newtonsoft.Json.JsonProperty("RunInstancePara")]
         public string RunInstancePara{ get; set; }
 
         /// <summary>
         /// Region of the CVM instances to create
         /// </summary>
-        [JsonProperty("CvmRegion")]
+        [Newtonsoft.Json.JsonProperty("CvmRegion")]
         public string CvmRegion{ get; set; }
 
         /// <summary>
         /// Quantity of CVM instances to create
         /// </summary>
-        [JsonProperty("CvmCount")]
+        [Newtonsoft.Json.JsonProperty("CvmCount")]
         public long? CvmCount{ get; set; }
 
         /// <summary>
         /// Instance extension information
         /// </summary>
-        [JsonProperty("External")]
+        [Newtonsoft.Json.JsonProperty("External")]
         public string External{ get; set; }
 
         /// <summary>
         /// Custom script
         /// </summary>
-        [JsonProperty("UserScript")]
+        [Newtonsoft.Json.JsonProperty("UserScript")]
         public string UserScript{ get; set; }
 
         /// <summary>
         /// Whether to enable ENI
         /// </summary>
-        [JsonProperty("EnableEni")]
+        [Newtonsoft.Json.JsonProperty("EnableEni")]
         public bool? EnableEni{ get; set; }
 
 

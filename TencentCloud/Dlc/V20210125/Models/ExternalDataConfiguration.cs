@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalDataConfiguration : AbstractModel
+    public class ExternalDataConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metadata storage object
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Sds")]
+        [Newtonsoft.Json.JsonProperty("Sds")]
         public DMSSds Sds{ get; set; }
 
         /// <summary>
         /// View text
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ViewOriginalText")]
+        [Newtonsoft.Json.JsonProperty("ViewOriginalText")]
         public string ViewOriginalText{ get; set; }
 
         /// <summary>
         /// View text
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ViewExpandedText")]
+        [Newtonsoft.Json.JsonProperty("ViewExpandedText")]
         public string ViewExpandedText{ get; set; }
 
         /// <summary>
         /// Hive maintenance version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Retention")]
+        [Newtonsoft.Json.JsonProperty("Retention")]
         public long? Retention{ get; set; }
 
         /// <summary>
         /// Lifecycle
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LifeTime")]
+        [Newtonsoft.Json.JsonProperty("LifeTime")]
         public long? LifeTime{ get; set; }
 
         /// <summary>
         /// Partition
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public DMSPartition[] Partitions{ get; set; }
 
 

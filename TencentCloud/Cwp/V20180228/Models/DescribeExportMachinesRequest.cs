@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExportMachinesRequest : AbstractModel
+    public class DescribeExportMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>CVM: Represent a virtual machine</li>
         /// <li>BM: Represent a physical machine</li>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Machine region. Example: ap-guangzhou, ap-shanghai
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// Quantity of returns. It is 10 by default, and the maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Version - String - required: no - current protection version (PRO_VERSION: Pro Edition | BASIC_VERSION: Basic Edition)</li>
         /// Only one value is allowed for each filter criterion. Multiple values with the OR relationship are not supported for queries.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// ID List of Businesses to which machines belong
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public ulong?[] ProjectIds{ get; set; }
 
 

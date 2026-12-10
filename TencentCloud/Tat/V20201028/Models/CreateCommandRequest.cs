@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCommandRequest : AbstractModel
+    public class CreateCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Command name. The name can be up to 60 bytes, and contain [a-z], [A-Z], [0-9] and [_-.].
         /// </summary>
-        [JsonProperty("CommandName")]
+        [Newtonsoft.Json.JsonProperty("CommandName")]
         public string CommandName{ get; set; }
 
         /// <summary>
         /// Base64-encoded command. The maximum length is 64 KB.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Command description. The maximum length is 120 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Command type. currently supports SHELL, POWERSHELL, BAT. default: SHELL.
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// Command execution path. The default value is /root for `SHELL` commands and C:\Program Files\qcloud\tat_agent\workdir for `POWERSHELL` commands.
         /// </summary>
-        [JsonProperty("WorkingDirectory")]
+        [Newtonsoft.Json.JsonProperty("WorkingDirectory")]
         public string WorkingDirectory{ get; set; }
 
         /// <summary>
         /// Command timeout period. Default value: 60 seconds. Value range: [1, 86400].
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// This cannot be modified once created.
         /// Default value: `false`.
         /// </summary>
-        [JsonProperty("EnableParameter")]
+        [Newtonsoft.Json.JsonProperty("EnableParameter")]
         public bool? EnableParameter{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// Custom parameters can be up to 20.
         /// The custom parameter name must meet the following standard: the number of characters has a cap of 64, and the optional range is [a-zA-Z0-9-_].
         /// </summary>
-        [JsonProperty("DefaultParameters")]
+        [Newtonsoft.Json.JsonProperty("DefaultParameters")]
         public string DefaultParameters{ get; set; }
 
         /// <summary>
@@ -87,26 +85,26 @@ namespace TencentCloud.Tat.V20201028.Models
         /// Allow settings only when the EnableParameter parameter is true.
         /// Custom parameters can be up to 20.
         /// </summary>
-        [JsonProperty("DefaultParameterConfs")]
+        [Newtonsoft.Json.JsonProperty("DefaultParameterConfs")]
         public DefaultParameterConf[] DefaultParameterConfs{ get; set; }
 
         /// <summary>
         /// Tags bound to the command. At most 10 tags are allowed.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// The username used to execute the command on the CVM or Lighthouse instance.
         /// The principle of least privilege is the best practice for permission management. We recommend you execute TAT commands as a general user. By default, the root user is used to execute commands on Linux and the System user is used on Windows.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// The COS bucket URL for uploading logs. The URL must start with `https`, such as `https://BucketName-123454321.cos.ap-beijing.myqcloud.com`.
         /// </summary>
-        [JsonProperty("OutputCOSBucketUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSBucketUrl")]
         public string OutputCOSBucketUrl{ get; set; }
 
         /// <summary>
@@ -115,7 +113,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 2. Use a slash (/) to create a subdirectory.
         /// 3. Consecutive dots (.) and slashes (/) are not allowed. It can not start with a slash (/). 
         /// </summary>
-        [JsonProperty("OutputCOSKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSKeyPrefix")]
         public string OutputCOSKeyPrefix{ get; set; }
 
 

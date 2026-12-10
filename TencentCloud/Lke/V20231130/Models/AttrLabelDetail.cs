@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttrLabelDetail : AbstractModel
+    public class AttrLabelDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Label ID.
         /// </summary>
-        [JsonProperty("AttrBizId")]
+        [Newtonsoft.Json.JsonProperty("AttrBizId")]
         public string AttrBizId{ get; set; }
 
         /// <summary>
         /// Label identification.
         /// </summary>
-        [JsonProperty("AttrKey")]
+        [Newtonsoft.Json.JsonProperty("AttrKey")]
         [System.Obsolete]
         public string AttrKey{ get; set; }
 
         /// <summary>
         /// Label name.
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
         /// Label value name.
         /// </summary>
-        [JsonProperty("LabelNames")]
+        [Newtonsoft.Json.JsonProperty("LabelNames")]
         public string[] LabelNames{ get; set; }
 
         /// <summary>
         /// Whether the label is being updated.
         /// </summary>
-        [JsonProperty("IsUpdating")]
+        [Newtonsoft.Json.JsonProperty("IsUpdating")]
         public bool? IsUpdating{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Status description.
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Total number of label values.
         /// </summary>
-        [JsonProperty("LabelTotalCount")]
+        [Newtonsoft.Json.JsonProperty("LabelTotalCount")]
         public string LabelTotalCount{ get; set; }
 
 

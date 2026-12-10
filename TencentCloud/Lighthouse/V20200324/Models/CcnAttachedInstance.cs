@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnAttachedInstance : AbstractModel
+    public class CcnAttachedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CCN instance ID.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// CIDR block of associated instance.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string[] CidrBlock{ get; set; }
 
         /// <summary>
@@ -49,20 +47,20 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// •  DETACHING: unassociating
         /// •  DETACHFAILED: failed to unassociate (it will be asynchronously unassociated after 2 hours)
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Association time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachedTime")]
+        [Newtonsoft.Json.JsonProperty("AttachedTime")]
         public string AttachedTime{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

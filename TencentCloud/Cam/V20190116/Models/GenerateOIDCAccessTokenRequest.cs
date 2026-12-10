@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateOIDCAccessTokenRequest : AbstractModel
+    public class GenerateOIDCAccessTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Client ID</p>
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// <p>Resource ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

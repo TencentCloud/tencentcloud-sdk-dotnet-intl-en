@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetConcurrentPackagesRequest : AbstractModel
+    public class ResetConcurrentPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Concurrency pack ID array.
         /// </summary>
-        [JsonProperty("ConcurrentPackageIds")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentPackageIds")]
         public string[] ConcurrentPackageIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceNodePropertyRequest : AbstractModel
+    public class DescribeDBInstanceNodePropertyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), go to Node Management, and copy the node ID.
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
         /// <summary>
@@ -43,32 +41,32 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - READONLY: read-only node.
         /// - ARBITER: arbitration node.
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public string[] Roles{ get; set; }
 
         /// <summary>
         /// Whether the node is a hidden node. Default value: false.
         /// </summary>
-        [JsonProperty("OnlyHidden")]
+        [Newtonsoft.Json.JsonProperty("OnlyHidden")]
         public bool? OnlyHidden{ get; set; }
 
         /// <summary>
         /// Priority of the node for electing it as the new primary node. Value range: [0, 100]. A larger value indicates a higher priority.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Node voting right.- 1: The node has the right to vote.
         /// - 0: The node does not have the right to vote.
         /// </summary>
-        [JsonProperty("Votes")]
+        [Newtonsoft.Json.JsonProperty("Votes")]
         public long? Votes{ get; set; }
 
         /// <summary>
         /// Node tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public NodeTag[] Tags{ get; set; }
 
 

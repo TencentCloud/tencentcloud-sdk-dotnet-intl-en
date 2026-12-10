@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFaceResponse : AbstractModel
+    public class DeleteFaceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of successfully deleted faces
         /// </summary>
-        [JsonProperty("SucDeletedNum")]
+        [Newtonsoft.Json.JsonProperty("SucDeletedNum")]
         public ulong? SucDeletedNum{ get; set; }
 
         /// <summary>
         /// List of IDs of successfully deleted faces
         /// </summary>
-        [JsonProperty("SucFaceIds")]
+        [Newtonsoft.Json.JsonProperty("SucFaceIds")]
         public string[] SucFaceIds{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

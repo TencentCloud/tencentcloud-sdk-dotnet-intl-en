@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDefendStatusRequest : AbstractModel
+    public class ModifyDefendStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable protection.
         /// </summary>
-        [JsonProperty("SwitchOn")]
+        [Newtonsoft.Json.JsonProperty("SwitchOn")]
         public bool? SwitchOn{ get; set; }
 
         /// <summary>
         /// Instance type. Valid values:<li>Cluster;</li> <li>Node.</li>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Whether all instances are involved.
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
         /// <summary>
         /// Instance ID list
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpCallbackConfig : AbstractModel
+    public class HttpCallbackConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("HeaderParams")]
+        [Newtonsoft.Json.JsonProperty("HeaderParams")]
         public HeaderParams[] HeaderParams{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public HttpParams[] Params{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Returns")]
+        [Newtonsoft.Json.JsonProperty("Returns")]
         public ReturnKey[] Returns{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Async")]
+        [Newtonsoft.Json.JsonProperty("Async")]
         public bool? Async{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public BasicAuth BasicAuth{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("BearerAuth")]
+        [Newtonsoft.Json.JsonProperty("BearerAuth")]
         public BearerAuth BearerAuth{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CustomAuth")]
+        [Newtonsoft.Json.JsonProperty("CustomAuth")]
         public HttpParams CustomAuth{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Oauth2Auth")]
+        [Newtonsoft.Json.JsonProperty("Oauth2Auth")]
         public OauthConfig Oauth2Auth{ get; set; }
 
 

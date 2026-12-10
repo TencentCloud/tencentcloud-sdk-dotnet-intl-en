@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTIWDailyUsageRequest : AbstractModel
+    public class DescribeTIWDailyUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -39,19 +37,19 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// Note: Dynamic transcoding multiplies the number of pages of a document by eight times. Static transcoding does not change the number of pages of a document.
         /// </summary>
-        [JsonProperty("SubProduct")]
+        [Newtonsoft.Json.JsonProperty("SubProduct")]
         public string SubProduct{ get; set; }
 
         /// <summary>
         /// Start date in the format of YYYY-MM-DD. The start date is included in the query period.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End date in the format of YYYY-MM-DD. The end date is included in the query period. The period queried per request cannot be longer than 31 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceAvailabilityZonesRequest : AbstractModel
+    public class ModifyInstanceAvailabilityZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specify the instance ID.
         ///  For example: crs-xjhsdj****, please log in to the [Redis Console](https://console.tencentcloud.com/redis) and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1: Switch during the maintenance window.
         /// - 2: Switch immediately.
         /// </summary>
-        [JsonProperty("SwitchOption")]
+        [Newtonsoft.Json.JsonProperty("SwitchOption")]
         public long? SwitchOption{ get; set; }
 
         /// <summary>
         /// Node information of the instance, including node ID, node type, and node availability zone ID. For details, see [RedisNodeInfo](https://www.tencentcloud.com/document/product/239/20022?from_cn_redirect=1).
         /// For a single-AZ instance, no need to pass in NodeId. For a multi-AZ instance, NodeId is required.
         /// </summary>
-        [JsonProperty("NodeSet")]
+        [Newtonsoft.Json.JsonProperty("NodeSet")]
         public RedisNodeInfo[] NodeSet{ get; set; }
 
 

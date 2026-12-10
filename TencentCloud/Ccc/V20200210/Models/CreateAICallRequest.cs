@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAICallRequest : AbstractModel
+    public class CreateAICallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Called number.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// -Specifies the "Minimax" protocol.
         /// -Dify protocol: "dify".
         /// </summary>
-        [JsonProperty("LLMType")]
+        [Newtonsoft.Json.JsonProperty("LLMType")]
         public string LLMType{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 
         /// - Minimax:[Minimax](https://platform.minimaxi.com/document/Fast%20access?key=66701cf51d57f38758d581b2)
         /// </summary>
-        [JsonProperty("APIKey")]
+        [Newtonsoft.Json.JsonProperty("APIKey")]
         public string APIKey{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// - Minimax protocol
         /// "https://api.minimax.chat/v1"
         /// </summary>
-        [JsonProperty("APIUrl")]
+        [Newtonsoft.Json.JsonProperty("APIUrl")]
         public string APIUrl{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Ccc.V20200210.Models
         ///   - If user asks something you do not know, let them know you don't have the answer. Ask them if they have any other questions.
         ///   - If user do not have any questions, call function call_end to hang up.
         /// </summary>
-        [JsonProperty("SystemPrompt")]
+        [Newtonsoft.Json.JsonProperty("SystemPrompt")]
         public string SystemPrompt{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// - Minimax protocol
         /// "deepseek-chat".
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
@@ -162,38 +160,38 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// HoaiMy
         /// 
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public string VoiceType{ get; set; }
 
         /// <summary>
         /// Caller number list
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Used to set the AI Agent Welcome Message.
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
         /// <summary>
         /// 0: Use welcomeMessage (if empty, the callee speaks first; if not empty, the bot speaks first)
         /// 1:   Use AI to automatically generate welcomeMessage and speak first based on the prompt
         /// </summary>
-        [JsonProperty("WelcomeType")]
+        [Newtonsoft.Json.JsonProperty("WelcomeType")]
         public long? WelcomeType{ get; set; }
 
         /// <summary>
         /// 0: interruptible by default, 2: high priority non-interruptible.
         /// </summary>
-        [JsonProperty("WelcomeMessagePriority")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessagePriority")]
         public long? WelcomeMessagePriority{ get; set; }
 
         /// <summary>
         /// Maximum Waiting Duration (milliseconds), default is 60 seconds, if the user does not speak within this time, the call is automatically terminated
         /// </summary>
-        [JsonProperty("MaxDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxDuration")]
         public long? MaxDuration{ get; set; }
 
         /// <summary>
@@ -222,61 +220,61 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 19. Italian = "it" # Italian
         /// 20. Russian = "ru" # Russian
         /// </summary>
-        [JsonProperty("Languages")]
+        [Newtonsoft.Json.JsonProperty("Languages")]
         public string[] Languages{ get; set; }
 
         /// <summary>
         /// Interrupt ai speaking mode. default is 0. 0 indicates automatic interruption and 1 indicates no interruption.
         /// </summary>
-        [JsonProperty("InterruptMode")]
+        [Newtonsoft.Json.JsonProperty("InterruptMode")]
         public long? InterruptMode{ get; set; }
 
         /// <summary>
         /// Used when InterruptMode is 0, unit in milliseconds, default is 500ms. It means that the server-side detects ongoing vocal input for the InterruptSpeechDuration milliseconds and then interrupts.
         /// </summary>
-        [JsonProperty("InterruptSpeechDuration")]
+        [Newtonsoft.Json.JsonProperty("InterruptSpeechDuration")]
         public long? InterruptSpeechDuration{ get; set; }
 
         /// <summary>
         /// Whether the model supports (or enables) call_end function calling
         /// </summary>
-        [JsonProperty("EndFunctionEnable")]
+        [Newtonsoft.Json.JsonProperty("EndFunctionEnable")]
         public bool? EndFunctionEnable{ get; set; }
 
         /// <summary>
         /// Effective when EndFunctionEnable is true; the description of call_end function calling, default is "End the call when user has to leave (like says bye) or you are instructed to do so."
         /// </summary>
-        [JsonProperty("EndFunctionDesc")]
+        [Newtonsoft.Json.JsonProperty("EndFunctionDesc")]
         public string EndFunctionDesc{ get; set; }
 
         /// <summary>
         /// Whether the model supports (or enables) transfer_to_human function calling.
         /// </summary>
-        [JsonProperty("TransferFunctionEnable")]
+        [Newtonsoft.Json.JsonProperty("TransferFunctionEnable")]
         public bool? TransferFunctionEnable{ get; set; }
 
         /// <summary>
         /// Takes effect when transferfunctionenable is true: transfer to human configuration.
         /// </summary>
-        [JsonProperty("TransferItems")]
+        [Newtonsoft.Json.JsonProperty("TransferItems")]
         public AITransferItem[] TransferItems{ get; set; }
 
         /// <summary>
         /// The duration after which the user hasn't spoken to trigger a notification, minimum 10 seconds, default 10 seconds
         /// </summary>
-        [JsonProperty("NotifyDuration")]
+        [Newtonsoft.Json.JsonProperty("NotifyDuration")]
         public long? NotifyDuration{ get; set; }
 
         /// <summary>
         /// The AI prompt when NotifyDuration has passed without the user speaking, default is "Sorry, I didn't hear you clearly. Can you repeat that?"
         /// </summary>
-        [JsonProperty("NotifyMessage")]
+        [Newtonsoft.Json.JsonProperty("NotifyMessage")]
         public string NotifyMessage{ get; set; }
 
         /// <summary>
         /// Maximum number of times to trigger ai prompt sound, unlimited by default.
         /// </summary>
-        [JsonProperty("NotifyMaxCount")]
+        [Newtonsoft.Json.JsonProperty("NotifyMaxCount")]
         public ulong? NotifyMaxCount{ get; set; }
 
         /// <summary>
@@ -355,32 +353,32 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// </code></pre>
         /// </div>
         /// </summary>
-        [JsonProperty("CustomTTSConfig")]
+        [Newtonsoft.Json.JsonProperty("CustomTTSConfig")]
         public string CustomTTSConfig{ get; set; }
 
         /// <summary>
         /// Prompt word variable.
         /// </summary>
-        [JsonProperty("PromptVariables")]
+        [Newtonsoft.Json.JsonProperty("PromptVariables")]
         [System.Obsolete]
         public Variable[] PromptVariables{ get; set; }
 
         /// <summary>
         /// Automatic speech recognition vad time ranges from 240 to 2000, with a default of 1000, measured in milliseconds. smaller values will make automatic speech recognition segment faster.
         /// </summary>
-        [JsonProperty("VadSilenceTime")]
+        [Newtonsoft.Json.JsonProperty("VadSilenceTime")]
         public long? VadSilenceTime{ get; set; }
 
         /// <summary>
         /// Call content extraction configuration.
         /// </summary>
-        [JsonProperty("ExtractConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtractConfig")]
         public AICallExtractConfigElement[] ExtractConfig{ get; set; }
 
         /// <summary>
         /// Model temperature control.
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
@@ -390,25 +388,25 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 2. the dify-inputs-user specifies the user value for dify.
         /// 3. dify-inputs-conversation_id is the conversation_id value of dify.
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// Specifies the model topP.
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public float? TopP{ get; set; }
 
         /// <summary>
         /// The vad far-field voice suppression capacity (does not impact asr recognition performance). value range: [0, 3]. default is 0. recommended setting: 2 for better far-field voice suppression.
         /// </summary>
-        [JsonProperty("VadLevel")]
+        [Newtonsoft.Json.JsonProperty("VadLevel")]
         public ulong? VadLevel{ get; set; }
 
         /// <summary>
         /// Transition.
         /// </summary>
-        [JsonProperty("ToneWord")]
+        [Newtonsoft.Json.JsonProperty("ToneWord")]
         public ToneWordInfo ToneWord{ get; set; }
 
         /// <summary>
@@ -417,38 +415,38 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// Passing 'false' to this parameter disables the compliance prompt sound. passing 'false' signifies you have read and agree to the following agreement:.
         /// Our side fully acknowledges and understands that according to the laws and regulations specified in the "cybersecurity law" (https://www.cac.gov.cn/2016-11/07/c_1119867116.htm), "provision on administration of deep synthesis of internet-based information service" (https://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm), "interim measures for the management of generative artificial intelligence services" (https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm), and "measures for the identification of artificial intelligence-generated synthetic content" (https://www.gov.cn/zhengce/zhengceku/202503/content_7014286.htm), explicit and implicit identification should be added to ai-generated synthetic content. based on business requirements, we request tencent cloud not to add explicit identification to generated synthetic content. we commit to lawful and compliant use of generated synthetic content to avoid causing confusion or misunderstanding. if the generated synthetic content is used to provide services to the public or spread over networks, we will proactively add explicit identification that complies with legal provisions and national standards, and bear the legal obligation for identifying ai-generated synthetic content. our side will fully assume all related responsibilities if adverse consequences arise from failure to appropriately and reasonably fulfill the obligation of ai content identification, or if penalties are imposed by the competent department.
         /// </summary>
-        [JsonProperty("EnableComplianceAudio")]
+        [Newtonsoft.Json.JsonProperty("EnableComplianceAudio")]
         public bool? EnableComplianceAudio{ get; set; }
 
         /// <summary>
         /// Whether to enable voice mail recognition.
         /// </summary>
-        [JsonProperty("EnableVoicemailDetection")]
+        [Newtonsoft.Json.JsonProperty("EnableVoicemailDetection")]
         public bool? EnableVoicemailDetection{ get; set; }
 
         /// <summary>
         /// Detect behavior when the peer is voice mail. this parameter is valid only when EnableVoicemailDetection is True.
         /// 0: hang up the phone (default).
         /// </summary>
-        [JsonProperty("VoicemailAction")]
+        [Newtonsoft.Json.JsonProperty("VoicemailAction")]
         public ulong? VoicemailAction{ get; set; }
 
         /// <summary>
         /// Large model extended parameter, format is json string.
         /// </summary>
-        [JsonProperty("LLMExtraBody")]
+        [Newtonsoft.Json.JsonProperty("LLMExtraBody")]
         public string LLMExtraBody{ get; set; }
 
         /// <summary>
         /// Maximum call duration, default not limited. unit: milliseconds (ms).
         /// </summary>
-        [JsonProperty("MaxCallDurationMs")]
+        [Newtonsoft.Json.JsonProperty("MaxCallDurationMs")]
         public ulong? MaxCallDurationMs{ get; set; }
 
         /// <summary>
         /// Maximum ringing duration. auto hang up when the duration threshold is reached. **only own number supports current parameter.**.
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
         /// <summary>
@@ -456,13 +454,13 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// Coffee_shops: chat in the coffee shop communication environment with background.
         /// busy_office: customer service center.
         /// </summary>
-        [JsonProperty("AmbientSoundType")]
+        [Newtonsoft.Json.JsonProperty("AmbientSoundType")]
         public string AmbientSoundType{ get; set; }
 
         /// <summary>
         /// Ambient sound volume. if AmbientSoundType is empty, this field is left blank. value ranges from [0,2]. the lower the value, the softer the ambient sound; the higher the value, the louder the ambient sound. if not set, use the default value 1.
         /// </summary>
-        [JsonProperty("AmbientSoundVolume")]
+        [Newtonsoft.Json.JsonProperty("AmbientSoundVolume")]
         public float? AmbientSoundVolume{ get; set; }
 
 

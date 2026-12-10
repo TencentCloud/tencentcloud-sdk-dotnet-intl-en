@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RTMPAddressDestination : AbstractModel
+    public class RTMPAddressDestination : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Destination Url for RTMP repush, in the format of 'RTMP://domain/live'.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Target StreamKey for RTMP republishing, in the format of 'steamid?key=value'.
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

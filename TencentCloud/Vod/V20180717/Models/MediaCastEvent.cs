@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastEvent : AbstractModel
+    public class MediaCastEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media forwarding ID.
         /// </summary>
-        [JsonProperty("CastId")]
+        [Newtonsoft.Json.JsonProperty("CastId")]
         public string CastId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Stopped: relay stopped;</li>
         /// <li>Idle: idle.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

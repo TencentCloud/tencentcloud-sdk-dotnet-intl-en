@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClassRequest : AbstractModel
+    public class ModifyClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Category ID
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public ulong? ClassId{ get; set; }
 
         /// <summary>
         /// Category name. Length limited to 1-64 characters.
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD from December 25, 2023, this field must be filled in with the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

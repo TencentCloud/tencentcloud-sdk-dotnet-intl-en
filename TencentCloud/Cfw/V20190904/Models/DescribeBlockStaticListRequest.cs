@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlockStaticListRequest : AbstractModel
+    public class DescribeBlockStaticListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// List type. Valid values: port, address, or IP
         /// </summary>
-        [JsonProperty("QueryType")]
+        [Newtonsoft.Json.JsonProperty("QueryType")]
         public string QueryType{ get; set; }
 
         /// <summary>
         /// Number of top results returned
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public long? Top{ get; set; }
 
         /// <summary>
         /// Search criteria
         /// </summary>
-        [JsonProperty("SearchValue")]
+        [Newtonsoft.Json.JsonProperty("SearchValue")]
         public string SearchValue{ get; set; }
 
 

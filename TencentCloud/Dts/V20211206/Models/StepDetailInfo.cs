@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StepDetailInfo : AbstractModel
+    public class StepDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Step number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepNo")]
+        [Newtonsoft.Json.JsonProperty("StepNo")]
         public ulong? StepNo{ get; set; }
 
         /// <summary>
         /// Step name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// Step ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepId")]
+        [Newtonsoft.Json.JsonProperty("StepId")]
         public string StepId{ get; set; }
 
         /// <summary>
         /// Step status. Valid values: `success`, `failed`, `running`, `notStarted`. Default value: `notStarted`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Start time of the current step in the format of "yyyy-mm-dd hh:mm:ss". If this field does not exist or is empty, it is meaningless.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Step error message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepMessage")]
+        [Newtonsoft.Json.JsonProperty("StepMessage")]
         public string StepMessage{ get; set; }
 
         /// <summary>
         /// Execution progress
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// Error message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public ProcessStepTip[] Errors{ get; set; }
 
         /// <summary>
         /// Warning
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Warnings")]
+        [Newtonsoft.Json.JsonProperty("Warnings")]
         public ProcessStepTip[] Warnings{ get; set; }
 
 

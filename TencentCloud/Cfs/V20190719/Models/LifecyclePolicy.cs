@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecyclePolicy : AbstractModel
+    public class LifecyclePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Time when the lifecycle management policy was created.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle management policy ID.</p>
         /// </summary>
-        [JsonProperty("LifecyclePolicyID")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyID")]
         public string LifecyclePolicyID{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle management policy name.</p>
         /// </summary>
-        [JsonProperty("LifecyclePolicyName")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyName")]
         public string LifecyclePolicyName{ get; set; }
 
         /// <summary>
         /// <p>List of management rules associated with the lifecycle management policy.</p>
         /// </summary>
-        [JsonProperty("LifecycleRules")]
+        [Newtonsoft.Json.JsonProperty("LifecycleRules")]
         public LifecycleRule[] LifecycleRules{ get; set; }
 
         /// <summary>
         /// <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public PathInfo[] Paths{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskProcessEvent : AbstractModel
+    public class RiskProcessEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Host IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// Process ID
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public long? ProcessId{ get; set; }
 
         /// <summary>
         /// File path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// Executed commands
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Process startup time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Last detection time
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// Virus name
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// Trojan detection platform [1: Cloud search engine |2:TAV | 3: Binary Ai | 4: Abnormal behavior | 5: threat intelligence]
         /// </summary>
-        [JsonProperty("CheckPlatform")]
+        [Newtonsoft.Json.JsonProperty("CheckPlatform")]
         public string[] CheckPlatform{ get; set; }
 
         /// <summary>
         /// Virus tag
         /// </summary>
-        [JsonProperty("VirusTags")]
+        [Newtonsoft.Json.JsonProperty("VirusTags")]
         public string[] VirusTags{ get; set; }
 
         /// <summary>
         /// Threat description
         /// </summary>
-        [JsonProperty("ThreatDesc")]
+        [Newtonsoft.Json.JsonProperty("ThreatDesc")]
         public string ThreatDesc{ get; set; }
 
         /// <summary>
         /// Recommended solution
         /// </summary>
-        [JsonProperty("SuggestSolution")]
+        [Newtonsoft.Json.JsonProperty("SuggestSolution")]
         public string SuggestSolution{ get; set; }
 
         /// <summary>
         /// Reference link
         /// </summary>
-        [JsonProperty("ReferenceLink")]
+        [Newtonsoft.Json.JsonProperty("ReferenceLink")]
         public string ReferenceLink{ get; set; }
 
         /// <summary>
         /// Processing Status [0 Pending; 1 Processed; 2 Scanning; 3 Scanned; 4 Exited; 5 Ignore]
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// Host Online Status
         /// </summary>
-        [JsonProperty("OnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("OnlineStatus")]
         public long? OnlineStatus{ get; set; }
 
         /// <summary>
         /// Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// First time detection method 0 scan;1 real-time monitoring
         /// </summary>
-        [JsonProperty("FirstDetectionMethod")]
+        [Newtonsoft.Json.JsonProperty("FirstDetectionMethod")]
         public ulong? FirstDetectionMethod{ get; set; }
 
 

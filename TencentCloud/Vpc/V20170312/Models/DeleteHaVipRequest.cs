@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteHaVipRequest : AbstractModel
+    public class DeleteHaVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique `ID` of the `HAVIP`, such as `havip-9o233uri`.
         /// </summary>
-        [JsonProperty("HaVipId")]
+        [Newtonsoft.Json.JsonProperty("HaVipId")]
         public string HaVipId{ get; set; }
 
 

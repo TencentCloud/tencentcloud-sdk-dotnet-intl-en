@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcEndPointRequest : AbstractModel
+    public class CreateVpcEndPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID. obtain through the API [DescribeVpcs](https://www.tencentcloud.com/document/product/1108/43663?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet instance ID. can be obtained through the [DescribeSubnets](https://www.tencentcloud.com/document/product/215/15784?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Endpoint name. limited to 60 characters.
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// Endpoint service ID, which can be obtained through the [DescribeVpcEndPointService](https://www.tencentcloud.com/document/product/215/54678?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// Endpoint VIP. You can apply for a specified IP.
         /// </summary>
-        [JsonProperty("EndPointVip")]
+        [Newtonsoft.Json.JsonProperty("EndPointVip")]
         public string EndPointVip{ get; set; }
 
         /// <summary>
         /// Security group ID. can be obtained through the API [DescribeSecurityGroups](https://www.tencentcloud.com/document/product/215/15808?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// List of tags to be bound, for example, [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Protocol type. supports Ipv4 and Ipv6. default is Ipv4.
         /// </summary>
-        [JsonProperty("IpAddressType")]
+        [Newtonsoft.Json.JsonProperty("IpAddressType")]
         public string IpAddressType{ get; set; }
 
 

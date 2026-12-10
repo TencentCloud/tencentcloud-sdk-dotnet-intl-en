@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerLog : AbstractModel
+    public class ConsumerLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message ID.
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// Consumption group.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Consumer name.
         /// </summary>
-        [JsonProperty("ConsumerName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerName")]
         public string ConsumerName{ get; set; }
 
         /// <summary>
         /// Consumption time.
         /// </summary>
-        [JsonProperty("ConsumeTime")]
+        [Newtonsoft.Json.JsonProperty("ConsumeTime")]
         public string ConsumeTime{ get; set; }
 
         /// <summary>
         /// Consumer client address.
         /// </summary>
-        [JsonProperty("ConsumerAddr")]
+        [Newtonsoft.Json.JsonProperty("ConsumerAddr")]
         public string ConsumerAddr{ get; set; }
 
         /// <summary>
         /// Consumption time (milliseconds).
         /// </summary>
-        [JsonProperty("ConsumeUseTime")]
+        [Newtonsoft.Json.JsonProperty("ConsumeUseTime")]
         public ulong? ConsumeUseTime{ get; set; }
 
         /// <summary>
         /// Consumption status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

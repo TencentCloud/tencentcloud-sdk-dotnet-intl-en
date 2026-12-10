@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescModifyType : AbstractModel
+    public class DescModifyType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the renewal type.
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public long? ModifyType{ get; set; }
 
         /// <summary>
         /// Specifies whether to migrate.
         /// </summary>
-        [JsonProperty("MigrateFlag")]
+        [Newtonsoft.Json.JsonProperty("MigrateFlag")]
         public bool? MigrateFlag{ get; set; }
 
 

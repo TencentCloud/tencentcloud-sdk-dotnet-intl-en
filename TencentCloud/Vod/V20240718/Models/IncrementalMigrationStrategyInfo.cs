@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationStrategyInfo : AbstractModel
+    public class IncrementalMigrationStrategyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// Policy name.
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Bucket ID for policy enforcement.
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// Origin server configuration.
         /// </summary>
-        [JsonProperty("HttpOriginConfig")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginConfig")]
         public IncrementalMigrationHttpOriginConfig HttpOriginConfig{ get; set; }
 
 

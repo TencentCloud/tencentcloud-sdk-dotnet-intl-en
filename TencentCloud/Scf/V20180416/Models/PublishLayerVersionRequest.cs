@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishLayerVersionRequest : AbstractModel
+    public class PublishLayerVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer name, which can contain 1-64 English letters, digits, hyphens, and underscores, must begin with a letter, and cannot end with a hyphen or underscore
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// Runtimes compatible with layer. Multiple choices are allowed. The valid values of this parameter correspond to the valid values of the `Runtime` of the function.
         /// </summary>
-        [JsonProperty("CompatibleRuntimes")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntimes")]
         public string[] CompatibleRuntimes{ get; set; }
 
         /// <summary>
         /// Layer file source or content
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public Code Content{ get; set; }
 
         /// <summary>
         /// Layer version description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Software license of layer
         /// </summary>
-        [JsonProperty("LicenseInfo")]
+        [Newtonsoft.Json.JsonProperty("LicenseInfo")]
         public string LicenseInfo{ get; set; }
 
 

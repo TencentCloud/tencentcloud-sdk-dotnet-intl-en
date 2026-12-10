@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CronScaleJob : AbstractModel
+    public class CronScaleJob : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cron expression, which identifies the task execution time, and is accurate to minutes.
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public string Schedule{ get; set; }
 
         /// <summary>
         /// Scheduled task name.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Number of target instances.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public long? TargetReplicas{ get; set; }
 
         /// <summary>
         /// Minimum target.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// Maximum target.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// Exception periods, defined by Cron expressions, during which tasks are not executed. Up to 3 Cron expressions are supported.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExcludeDates")]
+        [Newtonsoft.Json.JsonProperty("ExcludeDates")]
         public string[] ExcludeDates{ get; set; }
 
 

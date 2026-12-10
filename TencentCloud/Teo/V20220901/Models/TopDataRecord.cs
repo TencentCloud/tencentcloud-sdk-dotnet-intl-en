@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopDataRecord : AbstractModel
+    public class TopDataRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dimension value to query.
         /// </summary>
-        [JsonProperty("TypeKey")]
+        [Newtonsoft.Json.JsonProperty("TypeKey")]
         public string TypeKey{ get; set; }
 
         /// <summary>
         /// top data ranking.
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TopDetailData[] DetailData{ get; set; }
 
 

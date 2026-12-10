@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmGroup : AbstractModel
+    public class AlarmGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+        /// <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
-        /// <p>Notification channel name, which can be a user group name or email address</p>
+        /// <p>Notification channel name, which can be a user group name or an email address.</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
-        /// <p>Whether to enable the email channel. Default value: false</p>
+        /// <p>Whether to enable the email channel. Default value: false.</p>
         /// </summary>
-        [JsonProperty("IsEmailChannel")]
+        [Newtonsoft.Json.JsonProperty("IsEmailChannel")]
         public bool? IsEmailChannel{ get; set; }
 
         /// <summary>
-        /// <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+        /// <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
         /// </summary>
-        [JsonProperty("AlarmConditions")]
+        [Newtonsoft.Json.JsonProperty("AlarmConditions")]
         public string[] AlarmConditions{ get; set; }
 
         /// <summary>
-        /// <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+        /// <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
         /// </summary>
-        [JsonProperty("ChannelType")]
+        [Newtonsoft.Json.JsonProperty("ChannelType")]
         public long? ChannelType{ get; set; }
 
 

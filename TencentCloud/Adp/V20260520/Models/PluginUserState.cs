@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginUserState : AbstractModel
+    public class PluginUserState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the plug-in has been bookmarked
         /// </summary>
-        [JsonProperty("IsFavorite")]
+        [Newtonsoft.Json.JsonProperty("IsFavorite")]
         public bool? IsFavorite{ get; set; }
 
         /// <summary>
         /// Whether it is in the plug-in allowlist
         /// </summary>
-        [JsonProperty("IsInWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IsInWhiteList")]
         public bool? IsInWhiteList{ get; set; }
 
         /// <summary>
         /// <p>Allowlist type, used to represent whether the current user can use this plug-in directly.</p><p>Enumeration values:</p><ul><li>0: Not on the allowlist, fully available</li><li>1: Current user in allowlist</li><li>2: Current user not in allowlist, submit an application</li></ul>
         /// </summary>
-        [JsonProperty("WhiteListType")]
+        [Newtonsoft.Json.JsonProperty("WhiteListType")]
         public long? WhiteListType{ get; set; }
 
 

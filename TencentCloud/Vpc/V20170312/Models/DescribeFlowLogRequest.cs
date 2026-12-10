@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowLogRequest : AbstractModel
+    public class DescribeFlowLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the VPC instance.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The unique ID of the flow log.
         /// </summary>
-        [JsonProperty("FlowLogId")]
+        [Newtonsoft.Json.JsonProperty("FlowLogId")]
         public string FlowLogId{ get; set; }
 
 

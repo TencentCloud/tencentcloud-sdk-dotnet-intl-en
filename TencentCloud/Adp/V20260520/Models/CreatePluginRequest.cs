@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePluginRequest : AbstractModel
+    public class CreatePluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Basic information of the plug-in.</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public PluginProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>Plug-in type configuration</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public PluginConfig Config{ get; set; }
 
         /// <summary>
         /// <p>Current workspace id</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>Tool list of the plug-in</p>
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public Tool[] ToolList{ get; set; }
 
         /// <summary>
         /// <p>User Main Account logged in (required in integrator mode)</p>
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// <p>User sub-account for login (required in integrator mode)</p>
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

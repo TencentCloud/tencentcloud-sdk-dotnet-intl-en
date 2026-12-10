@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStaffStatusMetricsRequest : AbstractModel
+    public class DescribeStaffStatusMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Filter agent list. by default, do not pass all returned agent information.
         /// </summary>
-        [JsonProperty("StaffList")]
+        [Newtonsoft.Json.JsonProperty("StaffList")]
         public string[] StaffList{ get; set; }
 
         /// <summary>
         /// Filter skill group id list.
         /// </summary>
-        [JsonProperty("GroupIdList")]
+        [Newtonsoft.Json.JsonProperty("GroupIdList")]
         public long?[] GroupIdList{ get; set; }
 
         /// <summary>
         /// Filter agent status list agent status free available | busy busy | rest on break | notready not ready | aftercallwork post-call adjustment | offline offline . 
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
 

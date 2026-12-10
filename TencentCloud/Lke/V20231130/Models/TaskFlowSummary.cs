@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFlowSummary : AbstractModel
+    public class TaskFlowSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task flow name.
         /// </summary>
-        [JsonProperty("IntentName")]
+        [Newtonsoft.Json.JsonProperty("IntentName")]
         public string IntentName{ get; set; }
 
         /// <summary>
         /// Entity list.
         /// </summary>
-        [JsonProperty("UpdatedSlotValues")]
+        [Newtonsoft.Json.JsonProperty("UpdatedSlotValues")]
         public ValueInfo[] UpdatedSlotValues{ get; set; }
 
         /// <summary>
         /// Node list.
         /// </summary>
-        [JsonProperty("RunNodes")]
+        [Newtonsoft.Json.JsonProperty("RunNodes")]
         public RunNodeInfo[] RunNodes{ get; set; }
 
         /// <summary>
         /// Intent determination.
         /// </summary>
-        [JsonProperty("Purposes")]
+        [Newtonsoft.Json.JsonProperty("Purposes")]
         public string[] Purposes{ get; set; }
 
 

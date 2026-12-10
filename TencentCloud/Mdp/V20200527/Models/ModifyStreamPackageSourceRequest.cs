@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamPackageSourceRequest : AbstractModel
+    public class ModifyStreamPackageSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source Id.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Modified name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Distinguish between live broadcast and on-demand VOD source types.
         /// Optional values: Live, VOD (on demand)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// source configuration.
         /// </summary>
-        [JsonProperty("PackageConfs")]
+        [Newtonsoft.Json.JsonProperty("PackageConfs")]
         public SourcePackageConf[] PackageConfs{ get; set; }
 
         /// <summary>
         /// ADS can return more precise advertisements based on Source Tag information.
         /// </summary>
-        [JsonProperty("SourceTags")]
+        [Newtonsoft.Json.JsonProperty("SourceTags")]
         public SourceTag[] SourceTags{ get; set; }
 
 

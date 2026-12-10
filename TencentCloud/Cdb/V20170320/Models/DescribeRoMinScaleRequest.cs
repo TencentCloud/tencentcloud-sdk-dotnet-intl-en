@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoMinScaleRequest : AbstractModel
+    public class DescribeRoMinScaleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Read-only instance ID in the format of "cdbro-c1nl9rpv". Its value is the same as the instance ID in the TencentDB Console. This parameter and the `MasterInstanceId` parameter cannot both be empty.
         /// </summary>
-        [JsonProperty("RoInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RoInstanceId")]
         public string RoInstanceId{ get; set; }
 
         /// <summary>
         /// Primary instance ID in the format of "cdbro-c1nl9rpv". Its value is the same as the instance ID in the TencentDB Console. This parameter and the `RoInstanceId` parameter cannot both be empty. Note: when the parameters are passed in with `RoInstanceId`, the return value refers to the minimum specification to which a read-only instance can be upgraded; when the parameters are passed in with `MasterInstanceId` but without `RoInstanceId`, the return value refers to the minimum purchasable specification for a read-only instance.
         /// </summary>
-        [JsonProperty("MasterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MasterInstanceId")]
         public string MasterInstanceId{ get; set; }
 
 

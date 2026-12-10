@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Users : AbstractModel
+    public class Users : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Collection of user information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserSet")]
+        [Newtonsoft.Json.JsonProperty("UserSet")]
         public UserMessage[] UserSet{ get; set; }
 
         /// <summary>
         /// Total users
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

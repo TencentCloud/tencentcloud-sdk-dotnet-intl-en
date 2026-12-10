@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMetricQuery : AbstractModel
+    public class InternalMetricQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Aggregation Function, optional value including Rate, Count, Avg, P90, P95, P99, Gauge.
         /// </summary>
-        [JsonProperty("Aggregation")]
+        [Newtonsoft.Json.JsonProperty("Aggregation")]
         public string Aggregation{ get; set; }
 
         /// <summary>
         /// Deprecated, please use 'Filters'.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// Use label filter rules to filter metrics. Rules include LabelName, LabelValue, and Operator (0 means equal, 1 means not equal).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Metric group.
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogFilter : AbstractModel
+    public class AuditLogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client IP address.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// Execution time. Unit: ms. Filter audit logs with execution time more than this value.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// Number of affected rows. Filter audit logs with affected rows more than this value.
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public ulong? AffectRows{ get; set; }
 
         /// <summary>
         /// Operation type.
         /// </summary>
-        [JsonProperty("Atype")]
+        [Newtonsoft.Json.JsonProperty("Atype")]
         public string[] Atype{ get; set; }
 
         /// <summary>
         /// Execution result.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string[] Result{ get; set; }
 
         /// <summary>
         /// Filter logs using this keyword
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string[] Param{ get; set; }
 
 

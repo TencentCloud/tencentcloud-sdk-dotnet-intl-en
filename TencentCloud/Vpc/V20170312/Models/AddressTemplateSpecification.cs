@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressTemplateSpecification : AbstractModel
+    public class AddressTemplateSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the IP address, such as `ipm-2uw6ujo6`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// The ID of the IP address group, such as `ipmg-2uw6ujo6`.
         /// </summary>
-        [JsonProperty("AddressGroupId")]
+        [Newtonsoft.Json.JsonProperty("AddressGroupId")]
         public string AddressGroupId{ get; set; }
 
 

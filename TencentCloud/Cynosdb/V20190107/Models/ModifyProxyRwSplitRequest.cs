@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProxyRwSplitRequest : AbstractModel
+    public class ModifyProxyRwSplitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID, for example, cynosdbmysql-asd123</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Database Proxy Group ID, for example, cynosdbmysql-proxy-qwe123</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>Consistency type; "eventual"-final consistency, "session"-session consistency, "global"-global consistency</p>
         /// </summary>
-        [JsonProperty("ConsistencyType")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyType")]
         public string ConsistencyType{ get; set; }
 
         /// <summary>
         /// <p>Consistency timeout. Value range: 0–1000000 (ms). If set to 0, requests will wait indefinitely when a read-only instance has a delay that causes the consistency policy to fail.</p>
         /// </summary>
-        [JsonProperty("ConsistencyTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyTimeOut")]
         public string ConsistencyTimeOut{ get; set; }
 
         /// <summary>
         /// <p>Read-write weight allocation mode; system auto-assignment: "system", custom: "custom"</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>Instance Read-Only Weight.</p>
         /// </summary>
-        [JsonProperty("InstanceWeights")]
+        [Newtonsoft.Json.JsonProperty("InstanceWeights")]
         public ProxyInstanceWeight[] InstanceWeights{ get; set; }
 
         /// <summary>
         /// <p>Whether failover is enabled. After a fault occurs on the proxy, the connection address will be routed to the primary instance. Value: "yes", "no"</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// <p>Whether to automatically add read-only instance. Parameter Value: "yes", "no"</p>
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public string AutoAddRo{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable read-write separation.<br>This parameter is deprecated. Set the read-write attribute through RwType.</p>
         /// </summary>
-        [JsonProperty("OpenRw")]
+        [Newtonsoft.Json.JsonProperty("OpenRw")]
         public string OpenRw{ get; set; }
 
         /// <summary>
         /// <p>Read-write type:<br>READWRITE,READONLY</p>
         /// </summary>
-        [JsonProperty("RwType")]
+        [Newtonsoft.Json.JsonProperty("RwType")]
         public string RwType{ get; set; }
 
         /// <summary>
         /// <p>Transaction split.<br>Split reads and writes in a transaction to different instances for execution.</p>
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// <p>Connection mode: <br>nearby, balance</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable connection pool: <br>yes,no</p>
         /// </summary>
-        [JsonProperty("OpenConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("OpenConnectionPool")]
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>Connection pool type: <br>SessionConnectionPool</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
         /// <summary>
         /// <p>Connection pool time.<br>Optional range: 0–300 (seconds)</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }
 
         /// <summary>
         /// <p>Whether to treat the libra node as an ordinary RO node</p>
         /// </summary>
-        [JsonProperty("ApNodeAsRoNode")]
+        [Newtonsoft.Json.JsonProperty("ApNodeAsRoNode")]
         public bool? ApNodeAsRoNode{ get; set; }
 
         /// <summary>
         /// <p>Whether to forward to other nodes when a libra node fault occurs</p>
         /// </summary>
-        [JsonProperty("ApQueryToOtherNode")]
+        [Newtonsoft.Json.JsonProperty("ApQueryToOtherNode")]
         public bool? ApQueryToOtherNode{ get; set; }
 
         /// <summary>
         /// <p>Load balancing mode</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
         /// </summary>
-        [JsonProperty("LoadBalanceMode")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceMode")]
         public string LoadBalanceMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable full transactional split. In a transaction, split the reads before and after the write to different instances for execution.</p>
         /// </summary>
-        [JsonProperty("TransAllSplit")]
+        [Newtonsoft.Json.JsonProperty("TransAllSplit")]
         public bool? TransAllSplit{ get; set; }
 
 

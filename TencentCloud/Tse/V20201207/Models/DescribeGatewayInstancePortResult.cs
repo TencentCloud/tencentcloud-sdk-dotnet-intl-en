@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayInstancePortResult : AbstractModel
+    public class DescribeGatewayInstancePortResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Native API Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Gateway instance protocol port list
         /// </summary>
-        [JsonProperty("GatewayInstancePortList")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstancePortList")]
         public GatewayInstanceSchemeAndPorts[] GatewayInstancePortList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisasterRecoverGroup : AbstractModel
+    public class DisasterRecoverGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a spread placement group.
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupId")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupId")]
         public string DisasterRecoverGroupId{ get; set; }
 
         /// <summary>
         /// Name of a spread placement group, which must be 1-60 characters long.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,45 +40,45 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// <li>SW: switch.<br></li>
         /// <li>RACK: rack.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The maximum number of CVMs that can be hosted in a spread placement group.
         /// </summary>
-        [JsonProperty("CvmQuotaTotal")]
+        [Newtonsoft.Json.JsonProperty("CvmQuotaTotal")]
         public long? CvmQuotaTotal{ get; set; }
 
         /// <summary>
         /// The current number of CVMs in a spread placement group.
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public long? CurrentNum{ get; set; }
 
         /// <summary>
         /// The list of CVM IDs in a spread placement group.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Creation time of a spread placement group.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// placement group affinity
         /// </summary>
-        [JsonProperty("Affinity")]
+        [Newtonsoft.Json.JsonProperty("Affinity")]
         public long? Affinity{ get; set; }
 
         /// <summary>
         /// List of tags associated with the placement group.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

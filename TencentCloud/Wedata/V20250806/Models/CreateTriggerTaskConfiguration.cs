@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTriggerTaskConfiguration : AbstractModel
+    public class CreateTriggerTaskConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource group ID: need to pass through DescribeNormalSchedulerExecutorGroups to obtain ExecutorGroupId.
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// Base64 encoding of the code content.
         /// </summary>
-        [JsonProperty("CodeContent")]
+        [Newtonsoft.Json.JsonProperty("CodeContent")]
         public string CodeContent{ get; set; }
 
         /// <summary>
         /// Task extended attribute configuration list.
         /// </summary>
-        [JsonProperty("TaskExtConfigurationList")]
+        [Newtonsoft.Json.JsonProperty("TaskExtConfigurationList")]
         public TaskExtParameter[] TaskExtConfigurationList{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("DataCluster")]
+        [Newtonsoft.Json.JsonProperty("DataCluster")]
         public string DataCluster{ get; set; }
 
         /// <summary>
         /// Specified running node.
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// Resource pool queue name. need to pass through DescribeProjectClusterQueues to obtain.
         /// </summary>
-        [JsonProperty("YarnQueue")]
+        [Newtonsoft.Json.JsonProperty("YarnQueue")]
         public string YarnQueue{ get; set; }
 
         /// <summary>
         /// Source data source ID, separated by semicolons, need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// </summary>
-        [JsonProperty("SourceServiceId")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceId")]
         public string SourceServiceId{ get; set; }
 
         /// <summary>
         /// Target data source ID, use ; to separate, need to pass through DescribeDataSourceWithoutInfo to obtain.
         /// </summary>
-        [JsonProperty("TargetServiceId")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceId")]
         public string TargetServiceId{ get; set; }
 
         /// <summary>
         /// Scheduling parameter.
         /// </summary>
-        [JsonProperty("TaskSchedulingParameterList")]
+        [Newtonsoft.Json.JsonProperty("TaskSchedulingParameterList")]
         public TaskSchedulingParameter[] TaskSchedulingParameterList{ get; set; }
 
         /// <summary>
         /// ID used by the Bundle.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Bundle info.
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
 

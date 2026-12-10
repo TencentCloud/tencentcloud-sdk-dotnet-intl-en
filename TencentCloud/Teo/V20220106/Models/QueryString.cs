@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryString : AbstractModel
+    public class QueryString : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to use `QueryString` as part of `CacheKey`. Valid values: `on` and `off`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `excludeCustom`: Exclude the specified query strings.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Array of query strings used/excluded
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
 

@@ -17,110 +17,108 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntegrateClusterRequest : AbstractModel
+    public class CreateIntegrateClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPC network ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Database version. Valid values: 
         /// <li> MYSQL available values: 5.7, 8.0 </li>
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Cluster name. The length must be less than 64 characters. Each character can be an uppercase or lowercase letter, digit, or special symbol (-, _, .).
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Account (8-64 characters, containing any three of the following: uppercase and lowercase letters, digits, and symbols ~!@#$%^&*_-+=`|\(){}[]:;'<>,.?/)
         /// </summary>
-        [JsonProperty("AdminPassword")]
+        [Newtonsoft.Json.JsonProperty("AdminPassword")]
         public string AdminPassword{ get; set; }
 
         /// <summary>
         /// Port. Default value: 3306. Value range: [0, 65535).
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Billing mode. Pay-as-you-go: 0; monthly subscription: 1. Default: pay-as-you-go.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Number of clusters to purchase. Range of optional values: [1,3]. Default value: 1
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Storage limit of a regular instance in GB
         /// When `DbType` is `MYSQL` and the storage billing mode is prepaid, this parameter cannot exceed the maximum storage specification corresponding to the cpu and memory.
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// Annual and monthly subscription duration.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// Unit of the annual and monthly subscription duration. Valid values: s, d, m, y.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Whether Annual/Monthly Subscription is auto-renewed. Default value: 0.
         /// 0: default renewal method. 1: auto-renew. 2: no auto-renewal.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Whether to automatically select a voucher. 1: Yes; 0: No. Default is 0.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// tag array information that needs to be bound for cluster creation
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
@@ -128,91 +126,91 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// When `DbType` is `MYSQL` and the cluster compute billing mode is pay-as-you-go (including when `DbMode` is `SERVERLESS`), the storage billing mode can only be pay-as-you-go.
         /// Rollback and clone do not support monthly subscription storage.
         /// </summary>
-        [JsonProperty("StoragePayMode")]
+        [Newtonsoft.Json.JsonProperty("StoragePayMode")]
         public long? StoragePayMode{ get; set; }
 
         /// <summary>
         /// Security group id array
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Alarm policy Id array
         /// </summary>
-        [JsonProperty("AlarmPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyIds")]
         public string[] AlarmPolicyIds{ get; set; }
 
         /// <summary>
         /// Parameter array. It temporarily supports `character_set_server` (utf8 | latin1 | gbk | utf8mb4) and `lower_case_table_names`. 1: not case-sensitive; 0: case-sensitive.
         /// </summary>
-        [JsonProperty("ClusterParams")]
+        [Newtonsoft.Json.JsonProperty("ClusterParams")]
         public ParamItem[] ClusterParams{ get; set; }
 
         /// <summary>
         /// Transaction mode. 0: Place order and pay. 1: Place order
         /// </summary>
-        [JsonProperty("DealMode")]
+        [Newtonsoft.Json.JsonProperty("DealMode")]
         public long? DealMode{ get; set; }
 
         /// <summary>
         /// Parameter template ID, which can be obtained by querying parameter template information through DescribeParamTemplates.
         /// </summary>
-        [JsonProperty("ParamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public long? ParamTemplateId{ get; set; }
 
         /// <summary>
         /// Multi-az address
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string SlaveZone{ get; set; }
 
         /// <summary>
         /// Instance initialization configuration information, primarily used for selecting different specification instances during cluster purchase.
         /// </summary>
-        [JsonProperty("InstanceInitInfos")]
+        [Newtonsoft.Json.JsonProperty("InstanceInitInfos")]
         public IntegrateInstanceInfo[] InstanceInitInfos{ get; set; }
 
         /// <summary>
         /// Global database unique ID
         /// </summary>
-        [JsonProperty("GdnId")]
+        [Newtonsoft.Json.JsonProperty("GdnId")]
         public string GdnId{ get; set; }
 
         /// <summary>
         /// Database proxy configuration
         /// </summary>
-        [JsonProperty("ProxyConfig")]
+        [Newtonsoft.Json.JsonProperty("ProxyConfig")]
         public ProxyConfigInfo ProxyConfig{ get; set; }
 
         /// <summary>
         /// Whether to automatically archive
         /// </summary>
-        [JsonProperty("AutoArchive")]
+        [Newtonsoft.Json.JsonProperty("AutoArchive")]
         public string AutoArchive{ get; set; }
 
         /// <summary>
         /// Archiving processing time after pausing
         /// </summary>
-        [JsonProperty("AutoArchiveDelayHours")]
+        [Newtonsoft.Json.JsonProperty("AutoArchiveDelayHours")]
         public long? AutoArchiveDelayHours{ get; set; }
 
         /// <summary>
         /// Encryption method (consists of the encryption algorithm and key pair version)
         /// </summary>
-        [JsonProperty("EncryptMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptMethod")]
         public string EncryptMethod{ get; set; }
 
         /// <summary>
         /// Integrated cluster configuration information
         /// </summary>
-        [JsonProperty("IntegrateCreateClusterConfig")]
+        [Newtonsoft.Json.JsonProperty("IntegrateCreateClusterConfig")]
         public IntegrateCreateClusterConfig IntegrateCreateClusterConfig{ get; set; }
 
         /// <summary>
         /// Storage architecture type. Enumeration values: 1.0/2.0. Default value: 1.0
         /// </summary>
-        [JsonProperty("StorageVersion")]
+        [Newtonsoft.Json.JsonProperty("StorageVersion")]
         public string StorageVersion{ get; set; }
 
 

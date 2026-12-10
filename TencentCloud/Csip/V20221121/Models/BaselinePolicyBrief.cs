@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselinePolicyBrief : AbstractModel
+    public class BaselinePolicyBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Baseline policy ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Baseline policy name.</p>
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a system built-in policy. true indicates yes, false indicates no (user-defined policy).</p>
         /// </summary>
-        [JsonProperty("IsSystem")]
+        [Newtonsoft.Json.JsonProperty("IsSystem")]
         public bool? IsSystem{ get; set; }
 
 

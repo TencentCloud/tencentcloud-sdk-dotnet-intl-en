@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDisksRequest : AbstractModel
+    public class CreateDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone. You can call [DescribeZones](https://intl.cloud.tencent.com/document/product/1207/57513?from_cn_redirect=1) and get the information in the `Zone` parameter re 
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Cloud disk size in GB.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Cloud disk media type. Valid values: "CLOUD_PREMIUM" (premium cloud disk), "CLOUD_SSD" (SSD cloud disk).
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Parameters of yearly/monthly subscribed cloud disks
         /// </summary>
-        [JsonProperty("DiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("DiskChargePrepaid")]
         public DiskChargePrepaid DiskChargePrepaid{ get; set; }
 
         /// <summary>
         /// Image name, which can contain up to 60 characters.
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
         /// <summary>
         /// Number of cloud disks. Range: [1, 30]. Default value: 1.
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
         /// <summary>
         /// Specify the quota of disk backups. No quota if it's left empty. Only one quota is allowed.
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public long? DiskBackupQuota{ get; set; }
 
         /// <summary>
         /// Whether to use the vouchers automatically. It defaults to No.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Automatically mount and initialize the data disk.
         /// </summary>
-        [JsonProperty("AutoMountConfiguration")]
+        [Newtonsoft.Json.JsonProperty("AutoMountConfiguration")]
         public AutoMountConfiguration AutoMountConfiguration{ get; set; }
 
         /// <summary>
         /// Tag key and tag value. If multiple tags are specified, they are created and bound to the specified resources at the same time. A tag key can have only one value on a given resource. If you attempt to add a tag with an existing key, its value is updated to the new value. Tags that do not exist are created automatically. The array supports a maximum of 10 elements.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

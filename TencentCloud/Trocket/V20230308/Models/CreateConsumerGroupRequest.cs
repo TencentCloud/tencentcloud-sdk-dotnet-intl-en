@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsumerGroupRequest : AbstractModel
+    public class CreateConsumerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TDMQ RocketMQ instance ID. It can be obtained from the API [DescribeFusionInstanceList](https://www.tencentcloud.com/document/api/1493/106745?from_cn_redirect=1) or the console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Maximum number of retries. Value range: 0 to 1000.
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// Whether to enable consumption.
         /// </summary>
-        [JsonProperty("ConsumeEnable")]
+        [Newtonsoft.Json.JsonProperty("ConsumeEnable")]
         public bool? ConsumeEnable{ get; set; }
 
         /// <summary>
         /// Specifies whether to use ordered delivery. valid values: true.
         /// Concurrent delivery: false.
         /// </summary>
-        [JsonProperty("ConsumeMessageOrderly")]
+        [Newtonsoft.Json.JsonProperty("ConsumeMessageOrderly")]
         public bool? ConsumeMessageOrderly{ get; set; }
 
         /// <summary>
         /// Consumer group name. It can be obtained from [ConsumeGroupItem](https://www.tencentcloud.com/document/api/1493/96031?from_cn_redirect=1#ConsumeGroupItem) returned by the API [DescribeConsumerGroupList](https://www.tencentcloud.com/document/api/1493/101535?from_cn_redirect=1) or from the console.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Remarks. Up to 128 characters are allowed.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

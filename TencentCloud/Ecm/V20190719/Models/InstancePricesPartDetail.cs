@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstancePricesPartDetail : AbstractModel
+    public class InstancePricesPartDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CPU price information
         /// </summary>
-        [JsonProperty("CpuPrice")]
+        [Newtonsoft.Json.JsonProperty("CpuPrice")]
         public PriceDetail CpuPrice{ get; set; }
 
         /// <summary>
         /// Memory price information
         /// </summary>
-        [JsonProperty("MemPrice")]
+        [Newtonsoft.Json.JsonProperty("MemPrice")]
         public PriceDetail MemPrice{ get; set; }
 
         /// <summary>
         /// Disk price information
         /// </summary>
-        [JsonProperty("DisksPrice")]
+        [Newtonsoft.Json.JsonProperty("DisksPrice")]
         public PriceDetail DisksPrice{ get; set; }
 
 

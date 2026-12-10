@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceParamTplRequest : AbstractModel
+    public class DescribeDBInstanceParamTplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template ID. Use the [DescribeDBInstanceParamTpl](https://www.tencentcloud.com/document/product/240/109155?from_cn_redirect=1) interface to obtain template ID.
         /// </summary>
-        [JsonProperty("TplIds")]
+        [Newtonsoft.Json.JsonProperty("TplIds")]
         public string[] TplIds{ get; set; }
 
         /// <summary>
         /// Specifies the template name for query.
         /// </summary>
-        [JsonProperty("TplNames")]
+        [Newtonsoft.Json.JsonProperty("TplNames")]
         public string[] TplNames{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT: version of the MongoDB 7.0 WiredTiger storage engine.
         /// - MONGO_80_WT: version of the MongoDB 8.0 WiredTiger storage engine.
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string[] MongoVersion{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// -DEFAULT: System default template.
         /// -CUSTOMIZE: custom template.
         /// </summary>
-        [JsonProperty("TplType")]
+        [Newtonsoft.Json.JsonProperty("TplType")]
         public string TplType{ get; set; }
 
 

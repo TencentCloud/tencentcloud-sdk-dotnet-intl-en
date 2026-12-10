@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVolumeContext : AbstractModel
+    public class HostVolumeContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Directory for mounting the host in the Pod. As the mount point of the host in the resource, a specified mount point corresponds to the host path and is used as the data storage directory in the Pod.
         /// </summary>
-        [JsonProperty("VolumePath")]
+        [Newtonsoft.Json.JsonProperty("VolumePath")]
         public string VolumePath{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificateBindResourceTaskResultRequest : AbstractModel
+    public class DescribeCertificateBindResourceTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The task IDs, which are used to query the results of associated cloud resources, 100 IDs at most.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
 

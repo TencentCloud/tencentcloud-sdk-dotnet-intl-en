@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceResponse : AbstractModel
+    public class InstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the list of instances meeting the conditions.
         /// </summary>
-        [JsonProperty("InstanceList")]
+        [Newtonsoft.Json.JsonProperty("InstanceList")]
         public Instance[] InstanceList{ get; set; }
 
         /// <summary>
         /// Total results that meet the conditions.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

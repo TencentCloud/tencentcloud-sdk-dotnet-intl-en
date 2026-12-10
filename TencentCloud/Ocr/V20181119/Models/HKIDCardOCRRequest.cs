@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HKIDCardOCRRequest : AbstractModel
+    public class HKIDCardOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to return identity photo.
         /// </summary>
-        [JsonProperty("ReturnHeadImage")]
+        [Newtonsoft.Json.JsonProperty("ReturnHeadImage")]
         public bool? ReturnHeadImage{ get; set; }
 
         /// <summary>
         /// Whether to check for authenticity.
         /// </summary>
-        [JsonProperty("DetectFake")]
+        [Newtonsoft.Json.JsonProperty("DetectFake")]
         [System.Obsolete]
         public bool? DetectFake{ get; set; }
 
@@ -42,7 +40,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image formats: PNG, JPG, JPEG. GIF is not supported yet.
         /// Supported image size: The downloaded image cannot exceed 7 MB after being Base64-encoded, and it cannot take longer than 3 seconds to download the image.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// We recommend you store the image in Tencent Cloud, as a Tencent Cloud URL can guarantee higher download speed and stability.
         /// The download speed and stability of non-Tencent Cloud URLs may be low.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

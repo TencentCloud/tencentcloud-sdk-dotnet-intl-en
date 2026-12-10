@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingleWorkflowConfig : AbstractModel
+    public class SingleWorkflowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable async workflow</p>
         /// </summary>
-        [JsonProperty("AsyncWorkflow")]
+        [Newtonsoft.Json.JsonProperty("AsyncWorkflow")]
         public bool? AsyncWorkflow{ get; set; }
 
         /// <summary>
         /// <p>Status Release status (UNPUBLISHED: to be released PUBLISHING: publishing PUBLISHED: released PUBLISHED_FAIL: release failure; DRAFT: to be debugged)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Workflow description</p>
         /// </summary>
-        [JsonProperty("WorkflowDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDescription")]
         public string WorkflowDescription{ get; set; }
 
         /// <summary>
         /// <p>Workflow Id</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>Workflow name.</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>Whether the workflow is enabled</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

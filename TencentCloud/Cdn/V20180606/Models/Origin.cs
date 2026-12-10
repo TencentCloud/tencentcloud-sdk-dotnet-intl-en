@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Origin : AbstractModel
+    public class Origin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// <font color=red>When modifying the origins, you need to specify `OriginType`.</font>
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// The IPv6 feature is now only available to beta users. Submit a ticket if you need it.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For a wildcard domain name, the sub-domain name during the access is used by default.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Note: To enable this configuration, you need to first grant CDN access to the private bucket. Values: `on` and `off`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CosPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("CosPrivateAccess")]
         public string CosPrivateAccess{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Https: enforce https origin-pull.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginPullProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginPullProtocol")]
         public string OriginPullProtocol{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// <font color=red>This field is used together with `BackupOriginType`.</font>
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupOrigins")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigins")]
         public string[] BackupOrigins{ get; set; }
 
         /// <summary>
@@ -112,49 +110,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// ip_ipv6_domain: specifies the origin server list containing multiple ipv4 addresses, ipv6 addresses, and domain names.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupOriginType")]
+        [Newtonsoft.Json.JsonProperty("BackupOriginType")]
         public string BackupOriginType{ get; set; }
 
         /// <summary>
         /// Host header used when accessing the backup origin server. If it is left empty, the `ServerName` of primary origin server will be used by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BackupServerName")]
+        [Newtonsoft.Json.JsonProperty("BackupServerName")]
         public string BackupServerName{ get; set; }
 
         /// <summary>
         /// Origin-pull path
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// Origin-pull path rewriting configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PathRules")]
+        [Newtonsoft.Json.JsonProperty("PathRules")]
         public PathRule[] PathRules{ get; set; }
 
         /// <summary>
         /// Path-based origin-pull configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PathBasedOrigin")]
+        [Newtonsoft.Json.JsonProperty("PathBasedOrigin")]
         public PathBasedOriginRule[] PathBasedOrigin{ get; set; }
 
         /// <summary>
         /// HTTPS origin-pull SNI
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Sni")]
+        [Newtonsoft.Json.JsonProperty("Sni")]
         public OriginSni Sni{ get; set; }
 
         /// <summary>
         /// HTTPS advanced origin-pull configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AdvanceHttps")]
+        [Newtonsoft.Json.JsonProperty("AdvanceHttps")]
         public AdvanceHttps AdvanceHttps{ get; set; }
 
         /// <summary>
@@ -168,7 +166,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `Others`: Other object storage service vendors. Only AWS signature-compatible object storage services are supported, such as Tencent Cloud COS for Finance Zone.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginCompany")]
+        [Newtonsoft.Json.JsonProperty("OriginCompany")]
         public string OriginCompany{ get; set; }
 
 

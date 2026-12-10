@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateInfoSubmitRequest : AbstractModel
+    public class CertificateInfoSubmitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Paid SSL certificate ID of materials to be submitted.	
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// -online: Tencent Cloud submits the filled parameter information to generate a CSR and private key, and by Tencent Cloud for encrypted storage.
         /// -parse: Generate CSR and private key manually, and apply for a certificate by uploading CSR.
         /// </summary>
-        [JsonProperty("GenCsrType")]
+        [Newtonsoft.Json.JsonProperty("GenCsrType")]
         public string GenCsrType{ get; set; }
 
         /// <summary>
         /// Common name for certificate binding. If an uploaded CSR is used, that domain name must match the common name resolved by the CSR.
         /// </summary>
-        [JsonProperty("CertCommonName")]
+        [Newtonsoft.Json.JsonProperty("CertCommonName")]
         public string CertCommonName{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 1 (Personal): Only DV-type certificates can be set to 1. For personal-type certificates, organization information fields (Org, Admin, Tech) can be omitted.
         /// 2 (Company): All types of certificates can be set to 2. Pass organization information fields as needed.
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public ulong? CompanyType{ get; set; }
 
         /// <summary>
         /// Company ID can be viewed in the [Tencent Cloud Console](https://console.cloud.tencent.com/ssl/info). If no company information is found, set this parameter to 0. If company information matching the current order exists, you can view the company ID via [DescribeCompanies](https://www.tencentcloud.com/document/product/400/90375?from_cn_redirect=1). If a company ID is provided, parameters starting with "Org" can be omitted.
         /// 
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public string CompanyId{ get; set; }
 
         /// <summary>
@@ -64,14 +62,14 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// TYDMZ (unified social credit code): This field is required only for CFCA certificates, not required for other types.
         /// OTHERS
         /// </summary>
-        [JsonProperty("OrgIdType")]
+        [Newtonsoft.Json.JsonProperty("OrgIdType")]
         public string OrgIdType{ get; set; }
 
         /// <summary>
         /// Company identification number, value ranges from...to...
         /// TYDMZ (unified social credit code): 11532xxxxxxxx24820
         /// </summary>
-        [JsonProperty("OrgIdNumber")]
+        [Newtonsoft.Json.JsonProperty("OrgIdNumber")]
         public string OrgIdNumber{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// SFZ (ID card): This field is required only for CFCA certs, not required for other types.
         /// HZ (passport): This field is required only for CFCA certs and not required for other types.
         /// </summary>
-        [JsonProperty("AdminIdType")]
+        [Newtonsoft.Json.JsonProperty("AdminIdType")]
         public string AdminIdType{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// ID card: 110000xxxxxxxx1242
         /// HZ (Passport): EFxxxxxxx
         /// </summary>
-        [JsonProperty("AdminIdNumber")]
+        [Newtonsoft.Json.JsonProperty("AdminIdNumber")]
         public string AdminIdNumber{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// SFZ (ID card): This field is required only for CFCA certs, not required for other types.
         /// HZ (passport): This field is required only for CFCA certs and not required for other types.
         /// </summary>
-        [JsonProperty("TechIdType")]
+        [Newtonsoft.Json.JsonProperty("TechIdType")]
         public string TechIdType{ get; set; }
 
         /// <summary>
@@ -103,75 +101,75 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// ID card: 110000xxxxxxxx1242
         /// HZ (Passport): EFxxxxxxx
         /// </summary>
-        [JsonProperty("TechIdNumber")]
+        [Newtonsoft.Json.JsonProperty("TechIdNumber")]
         public string TechIdNumber{ get; set; }
 
         /// <summary>
         /// Uploaded CSR content.
         /// If GenCsrType is parse, this field is required.
         /// </summary>
-        [JsonProperty("Csr")]
+        [Newtonsoft.Json.JsonProperty("Csr")]
         public string Csr{ get; set; }
 
         /// <summary>
         /// Other domains bound to the certificate. No need to provide for single domain or wildcard certificates. Required for multi-domain names and multiple wildcard certificates.
         /// </summary>
-        [JsonProperty("DnsNames")]
+        [Newtonsoft.Json.JsonProperty("DnsNames")]
         public string[] DnsNames{ get; set; }
 
         /// <summary>
         /// Private key password. Currently used only when generating certs in jks or pfx format; private key certificates in other formats are unencrypted.	
         /// </summary>
-        [JsonProperty("KeyPass")]
+        [Newtonsoft.Json.JsonProperty("KeyPass")]
         public string KeyPass{ get; set; }
 
         /// <summary>
         /// Company name. This field is required if CompanyId or ManagerId is not provided.
         /// </summary>
-        [JsonProperty("OrgOrganization")]
+        [Newtonsoft.Json.JsonProperty("OrgOrganization")]
         public string OrgOrganization{ get; set; }
 
         /// <summary>
         /// Department name. If not passing CompanyId or ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("OrgDivision")]
+        [Newtonsoft.Json.JsonProperty("OrgDivision")]
         public string OrgDivision{ get; set; }
 
         /// <summary>
         /// Company detailed address. If not pass CompanyId or ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("OrgAddress")]
+        [Newtonsoft.Json.JsonProperty("OrgAddress")]
         public string OrgAddress{ get; set; }
 
         /// <summary>
         /// Country/region name, for example China: CN. If not passing CompanyId or ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("OrgCountry")]
+        [Newtonsoft.Json.JsonProperty("OrgCountry")]
         public string OrgCountry{ get; set; }
 
         /// <summary>
         /// Located city. If not pass CompanyId or ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("OrgCity")]
+        [Newtonsoft.Json.JsonProperty("OrgCity")]
         public string OrgCity{ get; set; }
 
         /// <summary>
         /// Province where the company is located. If not passing CompanyId or ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("OrgRegion")]
+        [Newtonsoft.Json.JsonProperty("OrgRegion")]
         public string OrgRegion{ get; set; }
 
         /// <summary>
         /// Area code of the company. If not passing CompanyId or ManagerId, this field is required.
         /// For example: 021. Pass 86 as the mobile number.
         /// </summary>
-        [JsonProperty("OrgPhoneArea")]
+        [Newtonsoft.Json.JsonProperty("OrgPhoneArea")]
         public string OrgPhoneArea{ get; set; }
 
         /// <summary>
         /// Company number. If CompanyId or ManagerId is not provided, this field is required.
         /// </summary>
-        [JsonProperty("OrgPhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("OrgPhoneNumber")]
         public string OrgPhoneNumber{ get; set; }
 
         /// <summary>
@@ -179,121 +177,121 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// DNS: Manually add domain DNS validation. The user needs to manually add the verification value at the DNS service provider.
         /// FILE: Manual addition of domain name FILE verification. Users are advised to manually add a specified path FILE in the root directory of the domain site to perform FILE verification. Either http or https passing is sufficient. The domain site must be accessible by overseas certificate authorities. The specific access allowlist is: 64.78.193.238, 216.168.247.9, 216.168.249.9, 54.189.196.217.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// Manage name. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("AdminFirstName")]
+        [Newtonsoft.Json.JsonProperty("AdminFirstName")]
         public string AdminFirstName{ get; set; }
 
         /// <summary>
         /// Manager name. If not, this field is required when ManagerId is not passed.
         /// </summary>
-        [JsonProperty("AdminLastName")]
+        [Newtonsoft.Json.JsonProperty("AdminLastName")]
         public string AdminLastName{ get; set; }
 
         /// <summary>
         /// Manager mobile number. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("AdminPhone")]
+        [Newtonsoft.Json.JsonProperty("AdminPhone")]
         public string AdminPhone{ get; set; }
 
         /// <summary>
         /// Manager email address. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("AdminEmail")]
+        [Newtonsoft.Json.JsonProperty("AdminEmail")]
         public string AdminEmail{ get; set; }
 
         /// <summary>
         /// Manager position. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("AdminTitle")]
+        [Newtonsoft.Json.JsonProperty("AdminTitle")]
         public string AdminTitle{ get; set; }
 
         /// <summary>
         /// Contact name. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("TechFirstName")]
+        [Newtonsoft.Json.JsonProperty("TechFirstName")]
         public string TechFirstName{ get; set; }
 
         /// <summary>
         /// Last name of the contact. If not, this field is required when ManagerId is not passed.
         /// </summary>
-        [JsonProperty("TechLastName")]
+        [Newtonsoft.Json.JsonProperty("TechLastName")]
         public string TechLastName{ get; set; }
 
         /// <summary>
         /// Contact email address. This field is required when CompanyType is 1.
         /// </summary>
-        [JsonProperty("ContactEmail")]
+        [Newtonsoft.Json.JsonProperty("ContactEmail")]
         public string ContactEmail{ get; set; }
 
         /// <summary>
         /// Whether to enable auto-renewal: 0, not enabled; 1, enabled; defaults to 0.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Key pair parameters. RSA supports 2048 and 4096. ECC is only supported for prime256v1. This parameter is required when the CSR generation method is online.
         /// </summary>
-        [JsonProperty("CsrKeyParameter")]
+        [Newtonsoft.Json.JsonProperty("CsrKeyParameter")]
         public string CsrKeyParameter{ get; set; }
 
         /// <summary>
         /// Encryption algorithm, value is ECC or RSA, defaults to RSA. This parameter is required when CSR generation method is online.
         /// </summary>
-        [JsonProperty("CsrEncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("CsrEncryptAlgo")]
         public string CsrEncryptAlgo{ get; set; }
 
         /// <summary>
         /// Manager ID can be viewed in the [Tencent Cloud Console](https://console.cloud.tencent.com/ssl/info). If no administrator information is found, pass 0 for this parameter. If administrator information exists that meets the current order, the manager ID can be selected based on [DescribeManagers](https://www.tencentcloud.com/document/product/400/52672?from_cn_redirect=1). If the manager ID is passed, parameters beginning with Org, Admin, or Tech can be omitted. The manager ID includes company information.
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
         /// Contact phone. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("TechPhone")]
+        [Newtonsoft.Json.JsonProperty("TechPhone")]
         public string TechPhone{ get; set; }
 
         /// <summary>
         /// contact email
         /// </summary>
-        [JsonProperty("TechEmail")]
+        [Newtonsoft.Json.JsonProperty("TechEmail")]
         public string TechEmail{ get; set; }
 
         /// <summary>
         /// Contact person position. If not passing ManagerId, this field is required.
         /// </summary>
-        [JsonProperty("TechTitle")]
+        [Newtonsoft.Json.JsonProperty("TechTitle")]
         public string TechTitle{ get; set; }
 
         /// <summary>
         /// Certificate type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Valid only for Dnspod series certs. ca organization kind can be sectigo and digicert.
         /// </summary>
-        [JsonProperty("CaType")]
+        [Newtonsoft.Json.JsonProperty("CaType")]
         public string CaType{ get; set; }
 
         /// <summary>
         /// signature algorithm
         /// </summary>
-        [JsonProperty("SignAlgo")]
+        [Newtonsoft.Json.JsonProperty("SignAlgo")]
         public string SignAlgo{ get; set; }
 
         /// <summary>
         /// Whether to use intersect root certificate
         /// </summary>
-        [JsonProperty("UseCrossSignRoot")]
+        [Newtonsoft.Json.JsonProperty("UseCrossSignRoot")]
         public bool? UseCrossSignRoot{ get; set; }
 
 

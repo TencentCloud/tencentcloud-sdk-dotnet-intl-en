@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailPrice : AbstractModel
+    public class DetailPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Name of a billable item, current parameter.</p><li>"DiskSpace" represents the CBS space charge item.</li><li>"DiskBackupQuota" represents the data disk backup point quota charge item.</li><li>"Instance" represents the Instance charge item.</li><li>"SystemDiskBackupQuota" represents the system disk backup point quota charge item.</li>.
         /// </summary>
-        [JsonProperty("PriceName")]
+        [Newtonsoft.Json.JsonProperty("PriceName")]
         public string PriceName{ get; set; }
 
         /// <summary>
         /// <P>Unit price per billing item dimension.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("OriginUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginUnitPrice")]
         public float? OriginUnitPrice{ get; set; }
 
         /// <summary>
         /// <P>Total price of billing item dimension.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// <P>Dimensional discount for billing items.</p>.
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// <P>Discounted total price by billing item dimension.</p><p>unit: usd</p>.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

@@ -17,214 +17,212 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableInfoNew : AbstractModel
+    public class TableInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table instance ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// Table data structure type, such as `GENERIC` or `LIST`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Table data interface description language (IDL) type, such as `PROTO` or `TDR`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// ID of the cluster where a table resides
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Name of the cluster where a table resides
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// ID of the table group where a table resides
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Name of the table group where a table resides
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableGroupName")]
+        [Newtonsoft.Json.JsonProperty("TableGroupName")]
         public string TableGroupName{ get; set; }
 
         /// <summary>
         /// JSON string of table's primary key field structure
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyStruct")]
+        [Newtonsoft.Json.JsonProperty("KeyStruct")]
         public string KeyStruct{ get; set; }
 
         /// <summary>
         /// JSON string of table non-primary key field structure
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ValueStruct")]
+        [Newtonsoft.Json.JsonProperty("ValueStruct")]
         public string ValueStruct{ get; set; }
 
         /// <summary>
         /// Table shardkey set, which is valid for PROTO-type tables
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShardingKeySet")]
+        [Newtonsoft.Json.JsonProperty("ShardingKeySet")]
         public string ShardingKeySet{ get; set; }
 
         /// <summary>
         /// Table index key field set, which is valid for PROTO-type tables
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexStruct")]
+        [Newtonsoft.Json.JsonProperty("IndexStruct")]
         public string IndexStruct{ get; set; }
 
         /// <summary>
         /// Number of LIST-type table elements
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ListElementNum")]
+        [Newtonsoft.Json.JsonProperty("ListElementNum")]
         public ulong? ListElementNum{ get; set; }
 
         /// <summary>
         /// Information list of IDL files associated with table
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdlFiles")]
+        [Newtonsoft.Json.JsonProperty("IdlFiles")]
         public IdlFileInfo[] IdlFiles{ get; set; }
 
         /// <summary>
         /// Reserved table capacity in GB
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReservedVolume")]
+        [Newtonsoft.Json.JsonProperty("ReservedVolume")]
         public long? ReservedVolume{ get; set; }
 
         /// <summary>
         /// Reserved table read QPS
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReservedReadQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedReadQps")]
         public long? ReservedReadQps{ get; set; }
 
         /// <summary>
         /// Reserved table write QPS
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReservedWriteQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedWriteQps")]
         public long? ReservedWriteQps{ get; set; }
 
         /// <summary>
         /// Actual table data size in MB
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableSize")]
+        [Newtonsoft.Json.JsonProperty("TableSize")]
         public long? TableSize{ get; set; }
 
         /// <summary>
         /// Table status
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Table creation time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Table's last modified time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// Table remarks
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Memo")]
+        [Newtonsoft.Json.JsonProperty("Memo")]
         public string Memo{ get; set; }
 
         /// <summary>
         /// Error message
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK data access ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiAccessId")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessId")]
         public string ApiAccessId{ get; set; }
 
         /// <summary>
         /// Number of SORTLIST-type table sort fields
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SortFieldNum")]
+        [Newtonsoft.Json.JsonProperty("SortFieldNum")]
         public long? SortFieldNum{ get; set; }
 
         /// <summary>
         /// Sort order of SORTLIST-type tables
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SortRule")]
+        [Newtonsoft.Json.JsonProperty("SortRule")]
         public long? SortRule{ get; set; }
 
         /// <summary>
         /// Information about global indexes, table caching, or data subscription
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbClusterInfoStruct")]
+        [Newtonsoft.Json.JsonProperty("DbClusterInfoStruct")]
         public string DbClusterInfoStruct{ get; set; }
 
         /// <summary>
         /// The number of days after which the table Txh backup files will be expire and deleted.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TxhBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("TxhBackupExpireDay")]
         public ulong? TxhBackupExpireDay{ get; set; }
 
         /// <summary>
         /// Cached information of the table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SyncTableInfo")]
+        [Newtonsoft.Json.JsonProperty("SyncTableInfo")]
         public SyncTableInfo SyncTableInfo{ get; set; }
 
 

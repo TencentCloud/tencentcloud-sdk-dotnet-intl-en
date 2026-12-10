@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTKEEdgeClusterRequest : AbstractModel
+    public class CreateTKEEdgeClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k8s version number
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster Pod CIDR block
         /// </summary>
-        [JsonProperty("PodCIDR")]
+        [Newtonsoft.Json.JsonProperty("PodCIDR")]
         public string PodCIDR{ get; set; }
 
         /// <summary>
         /// Cluster service CIDR block
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
         /// <summary>
         /// Cluster description
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// Cluster advanced settings
         /// </summary>
-        [JsonProperty("ClusterAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterAdvancedSettings")]
         public EdgeClusterAdvancedSettings ClusterAdvancedSettings{ get; set; }
 
         /// <summary>
         /// Maximum number of Pods on the node
         /// </summary>
-        [JsonProperty("MaxNodePodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePodNum")]
         public long? MaxNodePodNum{ get; set; }
 
         /// <summary>
         /// Public LB of the TKE Edge cluster
         /// </summary>
-        [JsonProperty("PublicLB")]
+        [Newtonsoft.Json.JsonProperty("PublicLB")]
         public EdgeClusterPublicLB PublicLB{ get; set; }
 
         /// <summary>
         /// Cluster specification level
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// Whether auto upgrade is supported
         /// </summary>
-        [JsonProperty("AutoUpgradeClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgradeClusterLevel")]
         public bool? AutoUpgradeClusterLevel{ get; set; }
 
         /// <summary>
         /// Cluster billing mode
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// Edge cluster version. It is the set of versions of all cluster components.
         /// </summary>
-        [JsonProperty("EdgeVersion")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersion")]
         public string EdgeVersion{ get; set; }
 
         /// <summary>
         /// Prefix of the image registry of an edge component
         /// </summary>
-        [JsonProperty("RegistryPrefix")]
+        [Newtonsoft.Json.JsonProperty("RegistryPrefix")]
         public string RegistryPrefix{ get; set; }
 
         /// <summary>
         /// Tags bound with the cluster
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
 

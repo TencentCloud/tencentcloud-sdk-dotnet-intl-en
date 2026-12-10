@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveUserFromUserGroupRequest : AbstractModel
+    public class RemoveUserFromUserGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the users to be added to the user group.
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// User group ID, which is globally unique.
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
 

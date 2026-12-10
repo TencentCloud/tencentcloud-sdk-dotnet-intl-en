@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HeadTailParameter : AbstractModel
+    public class HeadTailParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of opening scenes.
         /// </summary>
-        [JsonProperty("HeadSet")]
+        [Newtonsoft.Json.JsonProperty("HeadSet")]
         public MediaInputInfo[] HeadSet{ get; set; }
 
         /// <summary>
         /// Ending list.
         /// </summary>
-        [JsonProperty("TailSet")]
+        [Newtonsoft.Json.JsonProperty("TailSet")]
         public MediaInputInfo[] TailSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowDetails : AbstractModel
+    public class FlowDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic data point
         /// </summary>
-        [JsonProperty("NetDetails")]
+        [Newtonsoft.Json.JsonProperty("NetDetails")]
         public NetDetails[] NetDetails{ get; set; }
 
         /// <summary>
         /// device ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Maximum value of traffic (measurement unit: bytes)
         /// </summary>
-        [JsonProperty("MaxValue")]
+        [Newtonsoft.Json.JsonProperty("MaxValue")]
         public float? MaxValue{ get; set; }
 
         /// <summary>
         /// Average traffic (unit: bytes)
         /// </summary>
-        [JsonProperty("AvgValue")]
+        [Newtonsoft.Json.JsonProperty("AvgValue")]
         public float? AvgValue{ get; set; }
 
         /// <summary>
         /// Total traffic (unit: bytes)
         /// </summary>
-        [JsonProperty("TotalValue")]
+        [Newtonsoft.Json.JsonProperty("TotalValue")]
         public float? TotalValue{ get; set; }
 
 

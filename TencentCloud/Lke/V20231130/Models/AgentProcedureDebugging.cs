@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentProcedureDebugging : AbstractModel
+    public class AgentProcedureDebugging : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model thinking content.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// The specific text content to be displayed.
         /// </summary>
-        [JsonProperty("DisplayContent")]
+        [Newtonsoft.Json.JsonProperty("DisplayContent")]
         public string DisplayContent{ get; set; }
 
         /// <summary>
         /// Display type.
         /// </summary>
-        [JsonProperty("DisplayType")]
+        [Newtonsoft.Json.JsonProperty("DisplayType")]
         public ulong? DisplayType{ get; set; }
 
         /// <summary>
         /// Index displayed by the search engine.
         /// </summary>
-        [JsonProperty("QuoteInfos")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfos")]
         public QuoteInfo[] QuoteInfos{ get; set; }
 
         /// <summary>
         /// Specific reference source.
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public AgentReference[] References{ get; set; }
 
         /// <summary>
         /// Display the ongoing status.
         /// </summary>
-        [JsonProperty("DisplayStatus")]
+        [Newtonsoft.Json.JsonProperty("DisplayStatus")]
         public string DisplayStatus{ get; set; }
 
         /// <summary>
         /// URL of cloud desktop.
         /// </summary>
-        [JsonProperty("SandboxUrl")]
+        [Newtonsoft.Json.JsonProperty("SandboxUrl")]
         public string SandboxUrl{ get; set; }
 
         /// <summary>
         /// URL opened through the browser in cloud desktop.
         /// </summary>
-        [JsonProperty("DisplayUrl")]
+        [Newtonsoft.Json.JsonProperty("DisplayUrl")]
         public string DisplayUrl{ get; set; }
 
 

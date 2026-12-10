@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPPluginConfig : AbstractModel
+    public class MCPPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MCP plug-in public access address</p>
         /// </summary>
-        [JsonProperty("ExternalMCPServerUrl")]
+        [Newtonsoft.Json.JsonProperty("ExternalMCPServerUrl")]
         public string ExternalMCPServerUrl{ get; set; }
 
         /// <summary>
         /// <p>MCP server address</p>
         /// </summary>
-        [JsonProperty("MCPServerUrl")]
+        [Newtonsoft.Json.JsonProperty("MCPServerUrl")]
         public string MCPServerUrl{ get; set; }
 
         /// <summary>
         /// <p>MCP transmission type: SSE/Streamable<br>Enumeration values:<br>| uint | Description |<br>| --- | --- |<br>| 0 | SSE + HTTP mode |<br>| 1 | Streamable HTTP mode |</p>
         /// </summary>
-        [JsonProperty("MCPTransport")]
+        [Newtonsoft.Json.JsonProperty("MCPTransport")]
         public long? MCPTransport{ get; set; }
 
         /// <summary>
         /// <p>header parameters of the MCP plug-in</p>
         /// </summary>
-        [JsonProperty("PluginHeader")]
+        [Newtonsoft.Json.JsonProperty("PluginHeader")]
         public PluginParam[] PluginHeader{ get; set; }
 
         /// <summary>
         /// <p>query parameter of the MCP plug-in</p>
         /// </summary>
-        [JsonProperty("PluginQuery")]
+        [Newtonsoft.Json.JsonProperty("PluginQuery")]
         public PluginParam[] PluginQuery{ get; set; }
 
         /// <summary>
         /// <p>SSE persistent connection timeout period, in seconds</p>
         /// </summary>
-        [JsonProperty("SSEReadTimeout")]
+        [Newtonsoft.Json.JsonProperty("SSEReadTimeout")]
         public long? SSEReadTimeout{ get; set; }
 
         /// <summary>
         /// <p>Request timeout period, in seconds</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Authorization information.</p>
         /// </summary>
-        [JsonProperty("AuthConfig")]
+        [Newtonsoft.Json.JsonProperty("AuthConfig")]
         public AuthConfig AuthConfig{ get; set; }
 
         /// <summary>
         /// <p>Whether the interactive interface (MCP Apps) and plug-in-level tags are supported. Default false</p>
         /// </summary>
-        [JsonProperty("SupportsApps")]
+        [Newtonsoft.Json.JsonProperty("SupportsApps")]
         public bool? SupportsApps{ get; set; }
 
 

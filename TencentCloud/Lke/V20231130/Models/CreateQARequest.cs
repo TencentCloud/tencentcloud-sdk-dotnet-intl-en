@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQARequest : AbstractModel
+    public class CreateQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Question.
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Answer.
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// Applicable scope of labels: 1. all; 2. by conditions.
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public ulong? AttrRange{ get; set; }
 
         /// <summary>
         /// Custom parameter.
         /// </summary>
-        [JsonProperty("CustomParam")]
+        [Newtonsoft.Json.JsonProperty("CustomParam")]
         public string CustomParam{ get; set; }
 
         /// <summary>
         /// Label reference.
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabelRefer[] AttrLabels{ get; set; }
 
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// Effective start time, unix timestamp.
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// Effective end time, unix timestamp. 0 indicates permanent validity.
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// Similar question content.
         /// </summary>
-        [JsonProperty("SimilarQuestions")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestions")]
         public string[] SimilarQuestions{ get; set; }
 
         /// <summary>
         /// Question description.
         /// </summary>
-        [JsonProperty("QuestionDesc")]
+        [Newtonsoft.Json.JsonProperty("QuestionDesc")]
         public string QuestionDesc{ get; set; }
 
 

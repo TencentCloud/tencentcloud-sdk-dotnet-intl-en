@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDataKeyNameRequest : AbstractModel
+    public class UpdateDataKeyNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a data key.
         /// </summary>
-        [JsonProperty("DataKeyId")]
+        [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
         /// Name of the data key.
         /// </summary>
-        [JsonProperty("DataKeyName")]
+        [Newtonsoft.Json.JsonProperty("DataKeyName")]
         public string DataKeyName{ get; set; }
 
         /// <summary>
         /// Trusted service member account information. valid at that time when the current account is admin or delegated admin.
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

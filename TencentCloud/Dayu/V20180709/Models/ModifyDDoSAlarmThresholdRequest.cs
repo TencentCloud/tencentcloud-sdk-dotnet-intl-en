@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSAlarmThresholdRequest : AbstractModel
+    public class ModifyDDoSAlarmThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type (`shield`: Chess Shield, `bgpip`: Anti-DDoS Advanced, `bgp`: Anti-DDoS Pro (single IP), `bgp-multip`: Anti-DDoS Pro (multi-IP), `net`: Anti-DDoS Ultimate)
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("RsId")]
+        [Newtonsoft.Json.JsonProperty("RsId")]
         public string RsId{ get; set; }
 
         /// <summary>
         /// Alarm threshold type. 0: not set, 1: inbound traffic, 2: cleansed traffic
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public ulong? AlarmType{ get; set; }
 
         /// <summary>
         /// Alarm threshold, which should be greater than 0 (currently scheduled value)
         /// </summary>
-        [JsonProperty("AlarmThreshold")]
+        [Newtonsoft.Json.JsonProperty("AlarmThreshold")]
         public ulong? AlarmThreshold{ get; set; }
 
         /// <summary>
         /// List of IPs associated with resource. If no Anti-DDoS Pro instance is bound, pass in an empty array. For Anti-DDoS Ultimate, pass in multiple IPs
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
 

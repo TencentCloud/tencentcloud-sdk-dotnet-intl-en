@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListEventMetric : AbstractModel
+    public class DescribePolicyConditionListEventMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// Event name.
         /// </summary>
-        [JsonProperty("EventShowName")]
+        [Newtonsoft.Json.JsonProperty("EventShowName")]
         public string EventShowName{ get; set; }
 
         /// <summary>
         /// Whether to recover.
         /// </summary>
-        [JsonProperty("NeedRecovered")]
+        [Newtonsoft.Json.JsonProperty("NeedRecovered")]
         public bool? NeedRecovered{ get; set; }
 
         /// <summary>
         /// Event type, which is a reserved field. Currently, it is fixed to 2.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

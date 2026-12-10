@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceServiceConfig : AbstractModel
+    public class InferenceServiceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Ports monitored by the model service.</p>
         /// </summary>
-        [JsonProperty("ListenPort")]
+        [Newtonsoft.Json.JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }
 
         /// <summary>
         /// <p>Request path list of the inference service.</p>
         /// </summary>
-        [JsonProperty("RequestPaths")]
+        [Newtonsoft.Json.JsonProperty("RequestPaths")]
         public string[] RequestPaths{ get; set; }
 
         /// <summary>
         /// <p>Container configuration for the inference service.</p>
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public InferenceContainerConfig[] Containers{ get; set; }
 
         /// <summary>
         /// <p>Resource configuration of the inference service.</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public InferenceResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>Inference service affinity configuration.</p>
         /// </summary>
-        [JsonProperty("AffinityConfig")]
+        [Newtonsoft.Json.JsonProperty("AffinityConfig")]
         public InferenceAffinityConfig AffinityConfig{ get; set; }
 
 

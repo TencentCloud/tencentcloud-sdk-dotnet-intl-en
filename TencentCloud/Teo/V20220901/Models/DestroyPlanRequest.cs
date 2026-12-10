@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyPlanRequest : AbstractModel
+    public class DestroyPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plan ID, in the format of edgeone-2wdo315m2y4c.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
 

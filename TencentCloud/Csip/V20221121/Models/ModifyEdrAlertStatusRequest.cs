@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdrAlertStatusRequest : AbstractModel
+    public class ModifyEdrAlertStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Target alarm information</p>
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public EdrAlertTarget[] Targets{ get; set; }
 
         /// <summary>
         /// <p>Target alarm status enumeration values: PROCESSED: processedWHITELISTED: whitelistedIGNORED: ignoredDELETED: deleted-soft deletion</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

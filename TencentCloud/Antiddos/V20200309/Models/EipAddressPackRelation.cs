@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipAddressPackRelation : AbstractModel
+    public class EipAddressPackRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of package IPs
         /// </summary>
-        [JsonProperty("IpCount")]
+        [Newtonsoft.Json.JsonProperty("IpCount")]
         public ulong? IpCount{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Current expiration time
         /// </summary>
-        [JsonProperty("CurDeadline")]
+        [Newtonsoft.Json.JsonProperty("CurDeadline")]
         public string CurDeadline{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rules : AbstractModel
+    public class Rules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Judgment condition id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Judgment condition configuration
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public RuleConditionItem[] Conditions{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - &&: logical AND
         /// - ||: logical OR
         /// </summary>
-        [JsonProperty("Linker")]
+        [Newtonsoft.Json.JsonProperty("Linker")]
         public string Linker{ get; set; }
 
         /// <summary>
         /// Indexes of the nodes to execute if the judgment conditions are met.
         /// </summary>
-        [JsonProperty("RearDriveIndexs")]
+        [Newtonsoft.Json.JsonProperty("RearDriveIndexs")]
         public long?[] RearDriveIndexs{ get; set; }
 
 

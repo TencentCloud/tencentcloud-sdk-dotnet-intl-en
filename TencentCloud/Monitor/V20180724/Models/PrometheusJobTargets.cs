@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusJobTargets : AbstractModel
+    public class PrometheusJobTargets : TencentCloud.Common.AbstractModel
     {
         
 

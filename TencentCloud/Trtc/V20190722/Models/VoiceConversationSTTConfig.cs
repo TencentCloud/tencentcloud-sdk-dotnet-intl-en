@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationSTTConfig : AbstractModel
+    public class VoiceConversationSTTConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ASR provider name: trtc (Tencent Self-developed) or third-party provider (for example, azure).</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>ASR manufacturer exclusive parameter. Fill in the JSON serialized string.</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
 

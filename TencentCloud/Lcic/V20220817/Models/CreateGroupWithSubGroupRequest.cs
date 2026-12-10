@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupWithSubGroupRequest : AbstractModel
+    public class CreateGroupWithSubGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The group name after merging.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The IDs of the groups to merge. Duplicate group IDs are not allowed. Array length limit: 40.
         /// </summary>
-        [JsonProperty("SubGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SubGroupIds")]
         public string[] SubGroupIds{ get; set; }
 
         /// <summary>
         /// The user ID of the teacher.
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
 

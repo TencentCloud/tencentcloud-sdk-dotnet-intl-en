@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductInfo : AbstractModel
+    public class ProductInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Product metadata
         /// </summary>
-        [JsonProperty("ProductMetadata")]
+        [Newtonsoft.Json.JsonProperty("ProductMetadata")]
         public ProductMetadata ProductMetadata{ get; set; }
 
         /// <summary>
         /// Product properties
         /// </summary>
-        [JsonProperty("ProductProperties")]
+        [Newtonsoft.Json.JsonProperty("ProductProperties")]
         public ProductProperties ProductProperties{ get; set; }
 
 

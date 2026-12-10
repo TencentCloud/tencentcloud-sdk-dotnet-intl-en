@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceRequest : AbstractModel
+    public class UpdateDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Device name.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// device Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Update device network info
         /// </summary>
-        [JsonProperty("UpdateNetInfo")]
+        [Newtonsoft.Json.JsonProperty("UpdateNetInfo")]
         public UpdateNetInfo[] UpdateNetInfo{ get; set; }
 
         /// <summary>
         /// No traffic processing method for the device. 0: pay-as-you-go, 1: truncate and accelerate
         /// </summary>
-        [JsonProperty("FlowTrunc")]
+        [Newtonsoft.Json.JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }
 
 

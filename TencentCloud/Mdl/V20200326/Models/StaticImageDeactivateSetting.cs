@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticImageDeactivateSetting : AbstractModel
+    public class StaticImageDeactivateSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The overlay level to be canceled, range 0-7, default value 0.
         /// </summary>
-        [JsonProperty("Layer")]
+        [Newtonsoft.Json.JsonProperty("Layer")]
         public long? Layer{ get; set; }
 
         /// <summary>
         /// Fade-out duration, in milliseconds, range 0-5000; default value 0, 0 means no fade-out effect.
         /// </summary>
-        [JsonProperty("FadeOut")]
+        [Newtonsoft.Json.JsonProperty("FadeOut")]
         public long? FadeOut{ get; set; }
 
 

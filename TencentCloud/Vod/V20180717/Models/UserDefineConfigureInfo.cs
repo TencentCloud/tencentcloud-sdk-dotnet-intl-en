@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDefineConfigureInfo : AbstractModel
+    public class UserDefineConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Control parameter for video moderation of user-defined characters.
         /// </summary>
-        [JsonProperty("FaceReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceReviewInfo")]
         public UserDefineFaceReviewTemplateInfo FaceReviewInfo{ get; set; }
 
         /// <summary>
         /// User-customized control parameters for voice audio and video moderation.
         /// </summary>
-        [JsonProperty("AsrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("AsrReviewInfo")]
         public UserDefineAsrTextReviewTemplateInfo AsrReviewInfo{ get; set; }
 
         /// <summary>
         /// User custom text audio/video moderation control parameter.
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public UserDefineOcrTextReviewTemplateInfo OcrReviewInfo{ get; set; }
 
 

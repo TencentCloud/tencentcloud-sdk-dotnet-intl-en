@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAuthoritiesListRequest : AbstractModel
+    public class GetAuthoritiesListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The page number, beginning from 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// The number of records per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// The DID.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// Whether to query certified or uncertified authorities. `1`: Certified; `2`: Uncertified.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

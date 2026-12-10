@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupRequest : AbstractModel
+    public class CreateGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group name, which is modifiable, must be unique, and can contain 1 to 60 characters.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Group ID, which is unmodifiable, must be unique, and can contain letters, digits, and special symbols (-%@#&_) of up to 64 B.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Iai.V20200303.Models
         /// then all the persons in the group will have description fields named "student ID", "employee ID", and "mobile number". 
         /// You can enter content in the corresponding field to register a person's student ID, employee ID, and mobile number.
         /// </summary>
-        [JsonProperty("GroupExDescriptions")]
+        [Newtonsoft.Json.JsonProperty("GroupExDescriptions")]
         public string[] GroupExDescriptions{ get; set; }
 
         /// <summary>
         /// Group remarks, which can contain 0 to 40 characters.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// 
         /// Different algorithm model versions correspond to different face recognition algorithms. The 3.0 version has a better overall effect than the legacy version and is recommended.
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSourceFieldListRequest : AbstractModel
+    public class DescribeSourceFieldListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// data source Id
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public long? DataSourceId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// sql content
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// whether
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// async transaction id
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
         /// <summary>
         /// 11
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamCreateDTO[] ParamList{ get; set; }
 
         /// <summary>
         /// DLC extension parameter
         /// </summary>
-        [JsonProperty("DlcExtInfo")]
+        [Newtonsoft.Json.JsonProperty("DlcExtInfo")]
         public string DlcExtInfo{ get; set; }
 
         /// <summary>
         /// Query database required or not
         /// </summary>
-        [JsonProperty("QueryDbData")]
+        [Newtonsoft.Json.JsonProperty("QueryDbData")]
         public string QueryDbData{ get; set; }
 
         /// <summary>
         /// Data table Id
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// The backend provides a dictionary: table type, 1. database table creation, 2. SQL table creation, 3. Excel upload, 4. API connection, 5. Tencent documentation, 6. cloud database, 7. manually enter, 8. join query.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public ulong? TableType{ get; set; }
 
 

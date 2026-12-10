@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAgentFilterRule : AbstractModel
+    public class UserAgentFilterRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UA allowlist/blocklist type: <li>whitelist: allowlist;</li> <li>blacklist: blocklist.</li>	
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
         /// UserAgent list.
         /// </summary>
-        [JsonProperty("UserAgents")]
+        [Newtonsoft.Json.JsonProperty("UserAgents")]
         public string[] UserAgents{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>directory: specify the path to take effect;</li>
         /// <li>path: The absolute path takes effect.</li>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For directory, fill in the path, such as /xxx/test/;</li>
         /// <li>For path, fill in the absolute path, such as /xxx/test.html.</li>
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

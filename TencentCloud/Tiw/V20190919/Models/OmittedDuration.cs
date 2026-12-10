@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OmittedDuration : AbstractModel
+    public class OmittedDuration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset of the paused time in the spliced video, in milliseconds
         /// </summary>
-        [JsonProperty("VideoTime")]
+        [Newtonsoft.Json.JsonProperty("VideoTime")]
         public long? VideoTime{ get; set; }
 
         /// <summary>
         /// Recording pause timestamp, in milliseconds
         /// </summary>
-        [JsonProperty("PauseTime")]
+        [Newtonsoft.Json.JsonProperty("PauseTime")]
         public long? PauseTime{ get; set; }
 
         /// <summary>
         /// Recording resumption timestamp, in milliseconds
         /// </summary>
-        [JsonProperty("ResumeTime")]
+        [Newtonsoft.Json.JsonProperty("ResumeTime")]
         public long? ResumeTime{ get; set; }
 
 

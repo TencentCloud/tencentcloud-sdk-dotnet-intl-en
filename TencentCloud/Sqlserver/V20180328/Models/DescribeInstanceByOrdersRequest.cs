@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceByOrdersRequest : AbstractModel
+    public class DescribeInstanceByOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order ID set
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
 

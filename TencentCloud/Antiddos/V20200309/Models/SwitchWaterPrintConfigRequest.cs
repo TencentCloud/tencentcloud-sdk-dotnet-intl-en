@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchWaterPrintConfigRequest : AbstractModel
+    public class SwitchWaterPrintConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Watermark status. `1`: enabled; `0`: disabled.
         /// </summary>
-        [JsonProperty("OpenStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenStatus")]
         public long? OpenStatus{ get; set; }
 
         /// <summary>
         /// Whether to enable proxy. Values: `1` (Enable proxy and ignore IP+port verification), `0` (Do not enable proxy and IP+port verification is required)
         /// </summary>
-        [JsonProperty("CloudSdkProxy")]
+        [Newtonsoft.Json.JsonProperty("CloudSdkProxy")]
         public long? CloudSdkProxy{ get; set; }
 
 

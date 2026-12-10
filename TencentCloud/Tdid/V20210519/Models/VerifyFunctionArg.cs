@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyFunctionArg : AbstractModel
+    public class VerifyFunctionArg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The claim protocol type (CPT) ID.
         /// </summary>
-        [JsonProperty("CptId")]
+        [Newtonsoft.Json.JsonProperty("CptId")]
         public ulong? CptId{ get; set; }
 
         /// <summary>
         /// The issuer DID.
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// The expiration time.
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public long? ExpirationDate{ get; set; }
 
         /// <summary>
         /// The claim.
         /// </summary>
-        [JsonProperty("ClaimJson")]
+        [Newtonsoft.Json.JsonProperty("ClaimJson")]
         public string ClaimJson{ get; set; }
 
         /// <summary>
         /// The time when the credential was issued.
         /// </summary>
-        [JsonProperty("IssuanceDate")]
+        [Newtonsoft.Json.JsonProperty("IssuanceDate")]
         public long? IssuanceDate{ get; set; }
 
         /// <summary>
         /// The context.
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// The ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// The signature.
         /// </summary>
-        [JsonProperty("Proof")]
+        [Newtonsoft.Json.JsonProperty("Proof")]
         public Proof Proof{ get; set; }
 
         /// <summary>
         /// The type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
 

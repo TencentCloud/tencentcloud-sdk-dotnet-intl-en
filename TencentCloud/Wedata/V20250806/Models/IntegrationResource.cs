@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationResource : AbstractModel
+    public class IntegrationResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// -i32c (real-time data sync - 16c64G).
         /// </summary>
-        [JsonProperty("RealTimeDataSync")]
+        [Newtonsoft.Json.JsonProperty("RealTimeDataSync")]
         public ResourceGroupSpecification RealTimeDataSync{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -integrated (offline data sync-8C16G).
         /// -i16 (offline data sync-8C32G).
         /// </summary>
-        [JsonProperty("OfflineDataSync")]
+        [Newtonsoft.Json.JsonProperty("OfflineDataSync")]
         public ResourceGroupSpecification OfflineDataSync{ get; set; }
 
 

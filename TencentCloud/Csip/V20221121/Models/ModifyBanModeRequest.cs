@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBanModeRequest : AbstractModel
+    public class ModifyBanModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Blocking mode. STANDARD_MODE: standard blocking; DEEP_MODE: deep blocking.</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Blocking time for standard blocking mode</p>
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public ulong? Ttl{ get; set; }
 
 

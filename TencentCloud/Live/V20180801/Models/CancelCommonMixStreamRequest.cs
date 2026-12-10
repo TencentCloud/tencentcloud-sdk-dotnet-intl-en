@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelCommonMixStreamRequest : AbstractModel
+    public class CancelCommonMixStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of stream mix session (from applying for stream mix to canceling stream mix).
         /// This value is the same as the `MixStreamSessionId` in `CreateCommonMixStream`.
         /// </summary>
-        [JsonProperty("MixStreamSessionId")]
+        [Newtonsoft.Json.JsonProperty("MixStreamSessionId")]
         public string MixStreamSessionId{ get; set; }
 
 

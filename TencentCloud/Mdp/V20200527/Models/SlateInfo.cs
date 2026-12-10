@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlateInfo : AbstractModel
+    public class SlateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the source location.
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// The corresponding vod shim content source name.
         /// </summary>
-        [JsonProperty("VodSourceName")]
+        [Newtonsoft.Json.JsonProperty("VodSourceName")]
         public string VodSourceName{ get; set; }
 
 

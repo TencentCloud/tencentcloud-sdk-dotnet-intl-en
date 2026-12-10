@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunNodeInfo : AbstractModel
+    public class WorkflowRunNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public ulong? NodeType{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Input..
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// Output.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// Task output.
         /// </summary>
-        [JsonProperty("TaskOutput")]
+        [Newtonsoft.Json.JsonProperty("TaskOutput")]
         public string TaskOutput{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// Time consumption.
         /// </summary>
-        [JsonProperty("CostMilliSeconds")]
+        [Newtonsoft.Json.JsonProperty("CostMilliSeconds")]
         public ulong? CostMilliSeconds{ get; set; }
 
         /// <summary>
         /// Large model output information.
         /// </summary>
-        [JsonProperty("StatisticInfos")]
+        [Newtonsoft.Json.JsonProperty("StatisticInfos")]
         public StatisticInfo[] StatisticInfos{ get; set; }
 
 

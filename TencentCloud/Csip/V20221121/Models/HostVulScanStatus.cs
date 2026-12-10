@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulScanStatus : AbstractModel
+    public class HostVulScanStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// true: Vulnerability scanning initiated
         /// false: vulnerability scanning not initiated
         /// </summary>
-        [JsonProperty("HasScanned")]
+        [Newtonsoft.Json.JsonProperty("HasScanned")]
         public bool? HasScanned{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// true: is in the first-time vulnerability scanning judgment scenario
         /// false: not in the first vulnerability scanning judgment scenario
         /// </summary>
-        [JsonProperty("IsFirstScan")]
+        [Newtonsoft.Json.JsonProperty("IsFirstScan")]
         public bool? IsFirstScan{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ALL_FAILED: All scans failed
         /// STOPPED: Stop scanning
         /// </summary>
-        [JsonProperty("ScanTaskStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanTaskStatus")]
         public string ScanTaskStatus{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// SCANNED_NO_FIXABLE_VUL: Not the first scan. Vulnerabilities exist but none can be fixed.
         /// SCANNED_NO_VUL: Not the first scan, no vulnerabilities
         /// </summary>
-        [JsonProperty("ScanScene")]
+        [Newtonsoft.Json.JsonProperty("ScanScene")]
         public string ScanScene{ get; set; }
 
         /// <summary>
@@ -75,42 +73,42 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// Returns an empty string if unscanned.
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// Current total count of pending vulnerabilities
         /// Contains common host vulnerabilities and pending risks of the latest Windows KB.
         /// </summary>
-        [JsonProperty("TotalVulCount")]
+        [Newtonsoft.Json.JsonProperty("TotalVulCount")]
         public long? TotalVulCount{ get; set; }
 
         /// <summary>
         /// Current number of fixable vulnerabilities
         /// Contains ordinary host vulnerabilities that support one-click repair and the latest pending Windows KB risks.
         /// </summary>
-        [JsonProperty("FixableVulCount")]
+        [Newtonsoft.Json.JsonProperty("FixableVulCount")]
         public long? FixableVulCount{ get; set; }
 
         /// <summary>
         /// Current number of repairable emergency vulnerabilities
         /// Urgent vulnerabilities are prioritized for categorization: urgent vulnerabilities are only counted into this field and no longer included in the Linux software vulnerability count.
         /// </summary>
-        [JsonProperty("FixableEmergencyCount")]
+        [Newtonsoft.Json.JsonProperty("FixableEmergencyCount")]
         public long? FixableEmergencyCount{ get; set; }
 
         /// <summary>
         /// Current number of repairable Linux software vulnerabilities
         /// Only non-emergency Linux software vulnerabilities are counted.
         /// </summary>
-        [JsonProperty("FixableLinuxVulCount")]
+        [Newtonsoft.Json.JsonProperty("FixableLinuxVulCount")]
         public long? FixableLinuxVulCount{ get; set; }
 
         /// <summary>
         /// Number of currently repairable patches for Windows systems
         /// Statistics of the latest pending Windows KB risks.
         /// </summary>
-        [JsonProperty("FixableWindowVulCount")]
+        [Newtonsoft.Json.JsonProperty("FixableWindowVulCount")]
         public long? FixableWindowVulCount{ get; set; }
 
 

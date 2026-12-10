@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrgNodeRequest : AbstractModel
+    public class CreateOrgNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization node name, which can contain up to 64 characters.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Parent organization node ID. If this parameter is left empty, the organization will be created under the root organization node by default.
         /// </summary>
-        [JsonProperty("ParentOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("ParentOrgNodeId")]
         public string ParentOrgNodeId{ get; set; }
 
         /// <summary>
         /// Organization node description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// External ID of the organization node, which is optional and customizable. If this parameter is specified, its uniqueness will be verified.
         /// </summary>
-        [JsonProperty("CustomizedOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("CustomizedOrgNodeId")]
         public string CustomizedOrgNodeId{ get; set; }
 
 

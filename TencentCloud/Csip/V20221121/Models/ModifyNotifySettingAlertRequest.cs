@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNotifySettingAlertRequest : AbstractModel
+    public class ModifyNotifySettingAlertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Notification configuration</p>
         /// </summary>
-        [JsonProperty("Settings")]
+        [Newtonsoft.Json.JsonProperty("Settings")]
         public NotifySetting[] Settings{ get; set; }
 
 

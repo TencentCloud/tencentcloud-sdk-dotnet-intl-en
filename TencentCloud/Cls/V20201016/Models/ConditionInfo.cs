@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConditionInfo : AbstractModel
+    public class ConditionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Condition attribute. Currently, only VpcID is supported.
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public string Attributes{ get; set; }
 
         /// <summary>
         /// Conditional rule. 1: equal to; 2: not equal to.
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ulong? Rule{ get; set; }
 
         /// <summary>
         /// Value corresponding to the condition attribute.
         /// </summary>
-        [JsonProperty("ConditionValue")]
+        [Newtonsoft.Json.JsonProperty("ConditionValue")]
         public string ConditionValue{ get; set; }
 
 

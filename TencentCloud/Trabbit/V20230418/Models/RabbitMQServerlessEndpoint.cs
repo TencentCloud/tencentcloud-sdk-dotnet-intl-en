@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQServerlessEndpoint : AbstractModel
+    public class RabbitMQServerlessEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// subnet id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Access address
         /// </summary>
-        [JsonProperty("VpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpoint")]
         public string VpcEndpoint{ get; set; }
 
         /// <summary>
         /// Access address status.
         /// </summary>
-        [JsonProperty("VpcDataStreamEndpointStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcDataStreamEndpointStatus")]
         public string VpcDataStreamEndpointStatus{ get; set; }
 
         /// <summary>
         /// Whether it is a public network.
         /// </summary>
-        [JsonProperty("PublicNetwork")]
+        [Newtonsoft.Json.JsonProperty("PublicNetwork")]
         public bool? PublicNetwork{ get; set; }
 
         /// <summary>
         /// Specifies the access policy.
         /// </summary>
-        [JsonProperty("AccessStrategy")]
+        [Newtonsoft.Json.JsonProperty("AccessStrategy")]
         public string AccessStrategy{ get; set; }
 
         /// <summary>
         /// Bandwidth
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
 

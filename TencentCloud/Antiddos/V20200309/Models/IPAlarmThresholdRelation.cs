@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPAlarmThresholdRelation : AbstractModel
+    public class IPAlarmThresholdRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `2`: alarm threshold for cleansing attack traffic
         /// ]
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public ulong? AlarmType{ get; set; }
 
         /// <summary>
         /// Alarm threshold (Mbps). The value should be greater than or equal to 0. Note that the alarm threshold configuration will be removed if you pass the parameter for input and set it to 0.
         /// </summary>
-        [JsonProperty("AlarmThreshold")]
+        [Newtonsoft.Json.JsonProperty("AlarmThreshold")]
         public ulong? AlarmThreshold{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance configured
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
 

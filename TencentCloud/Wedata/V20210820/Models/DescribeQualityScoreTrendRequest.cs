@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQualityScoreTrendRequest : AbstractModel
+    public class DescribeQualityScoreTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start Date of Statistics
         /// </summary>
-        [JsonProperty("StatisticsStartDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsStartDate")]
         public long? StatisticsStartDate{ get; set; }
 
         /// <summary>
         /// Statistics End Date
         /// </summary>
-        [JsonProperty("StatisticsEndDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsEndDate")]
         public long? StatisticsEndDate{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Data source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 1: Calculate by full dimension weight, 2: Calculate by configured dimension weight, 3: Do not calculate by dimension weight, default is 1
         /// </summary>
-        [JsonProperty("ScoreType")]
+        [Newtonsoft.Json.JsonProperty("ScoreType")]
         public string ScoreType{ get; set; }
 
         /// <summary>
         /// Ignore Query String
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

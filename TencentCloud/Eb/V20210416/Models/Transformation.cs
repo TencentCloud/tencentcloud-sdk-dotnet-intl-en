@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Transformation : AbstractModel
+    public class Transformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Describes how to extract data
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Extraction")]
+        [Newtonsoft.Json.JsonProperty("Extraction")]
         public Extraction Extraction{ get; set; }
 
         /// <summary>
         /// Describes how to filter data
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EtlFilter")]
+        [Newtonsoft.Json.JsonProperty("EtlFilter")]
         public EtlFilter EtlFilter{ get; set; }
 
         /// <summary>
         /// Describes how to transform data
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Transform")]
+        [Newtonsoft.Json.JsonProperty("Transform")]
         public Transform Transform{ get; set; }
 
 

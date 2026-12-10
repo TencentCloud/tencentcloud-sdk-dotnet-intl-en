@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpFilterPathRule : AbstractModel
+    public class IpFilterPathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>whitelist: allowlist;</li>
         /// <li>blocklist: Blocklist.</li>
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist list, supporting IPs in X.X.X.X format or network segments in /8, /16, or /24 format.
         /// You can fill up to 50 allowlist entries or 50 blocklist entries.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string[] Filters{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>directory: The specified path takes effect;</li>
         /// <li>path: The absolute path takes effect.</li>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For directory, fill in the path, such as /xxx/test/;</li>
         /// <li>For path, fill in the absolute path, such as /xxx/test.html.</li>
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

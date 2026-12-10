@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IssueTypeInfo : AbstractModel
+    public class IssueTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric categories. Valid values: `AVAILABILITY`, `MAINTAINABILITY`, `PERFORMANCE`, and `RELIABILITY`.
         /// </summary>
-        [JsonProperty("IssueType")]
+        [Newtonsoft.Json.JsonProperty("IssueType")]
         public string IssueType{ get; set; }
 
         /// <summary>
         /// Exception.
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public EventInfo[] Events{ get; set; }
 
         /// <summary>
         /// Total number of exceptions.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

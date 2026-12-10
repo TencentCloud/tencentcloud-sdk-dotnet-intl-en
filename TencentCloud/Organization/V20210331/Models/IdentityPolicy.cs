@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdentityPolicy : AbstractModel
+    public class IdentityPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CAM preset policy ID, which is valid and required when PolicyType is a preset policy.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// CAM preset policy name, which is valid and required when PolicyType is a preset policy.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy type. Valid values: 1: custom policy; 2: preset policy. The default value is 2.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public ulong? PolicyType{ get; set; }
 
         /// <summary>
         /// Custom policy content, which follows the CAM policy syntax. It is valid and mandatory when PolicyType is a custom policy.
         /// </summary>
-        [JsonProperty("PolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("PolicyDocument")]
         public string PolicyDocument{ get; set; }
 
 

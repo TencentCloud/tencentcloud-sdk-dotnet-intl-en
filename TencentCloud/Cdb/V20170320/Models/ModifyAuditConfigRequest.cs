@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAuditConfigRequest : AbstractModel
+    public class ModifyAuditConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Audit log retention period. Valid values:7 - One week;30 - One month;180 - Six months;365 - One year;1095 - Three years;1825 - Five years.
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// Whether to disable the audit service. Valid values: true - Disable; false - Do not disable. Default value: false.Notes:1. When the audit service is disabled, your audit logs and files will be deleted, and all audit policies for this instance will be removed.2. At least one of CloseAudit and LogExpireDay must be provided. If both are provided, CloseAudit takes priority.3. You can use this parameter to disable the audit service. Once disabled, the audit service cannot be re-enabled via this API.
         /// </summary>
-        [JsonProperty("CloseAudit")]
+        [Newtonsoft.Json.JsonProperty("CloseAudit")]
         public bool? CloseAudit{ get; set; }
 
         /// <summary>
         /// High-frequency audit log retention period. Valid values:7 - One week;30 - One month;180 - Six months;365 - One year;1095 - Three years;1825 - Five years.
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public long? HighLogExpireDay{ get; set; }
 
 

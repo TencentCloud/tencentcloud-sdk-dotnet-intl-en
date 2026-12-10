@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandSandboxFileRuleBase : AbstractModel
+    public class CommandSandboxFileRuleBase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>rule name</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Rule asset scope type</p><p>Enumeration values:</p><ul><li>HOST: Host</li><li>CONTAINER: Container</li></ul>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>Rule effective scope</p>
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
         /// <p>Rule behavior type</p><p>Enumeration values:</p><ul><li>RO: read-only</li><li>RW: read-write</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>Allowlist path</p>
         /// </summary>
-        [JsonProperty("PathWhitelist")]
+        [Newtonsoft.Json.JsonProperty("PathWhitelist")]
         public string[] PathWhitelist{ get; set; }
 
         /// <summary>
         /// <p>Rule status</p><p>Enumeration values: </p><ul><li>ON: Enablement</li><li>OFF: Disablement</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

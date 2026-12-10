@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcSubjectInput : AbstractModel
+    public class CreateAigcSubjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subject name.</p>
         /// </summary>
-        [JsonProperty("SubjectName")]
+        [Newtonsoft.Json.JsonProperty("SubjectName")]
         public string SubjectName{ get; set; }
 
         /// <summary>
         /// <p>Main image.</p>
         /// </summary>
-        [JsonProperty("SubjectImages")]
+        [Newtonsoft.Json.JsonProperty("SubjectImages")]
         public string[] SubjectImages{ get; set; }
 
         /// <summary>
         /// <p>Main video.</p>
         /// </summary>
-        [JsonProperty("SubjectVideos")]
+        [Newtonsoft.Json.JsonProperty("SubjectVideos")]
         public string[] SubjectVideos{ get; set; }
 
         /// <summary>
         /// <p>Main voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
 

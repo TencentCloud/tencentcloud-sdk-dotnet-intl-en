@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasourceInfoData : AbstractModel
+    public class DatasourceInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source details list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public DatasourceInfo[] List{ get; set; }
 
         /// <summary>
         /// Total number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Total number of pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalPages")]
+        [Newtonsoft.Json.JsonProperty("TotalPages")]
         public long? TotalPages{ get; set; }
 
 

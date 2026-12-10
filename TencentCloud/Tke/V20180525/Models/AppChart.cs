@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppChart : AbstractModel
+    public class AppChart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// chart name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Tag of the chart.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Version of the chart.
         /// </summary>
-        [JsonProperty("LatestVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestVersion")]
         public string LatestVersion{ get; set; }
 
 

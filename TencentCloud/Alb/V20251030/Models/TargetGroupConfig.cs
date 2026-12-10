@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupConfig : AbstractModel
+    public class TargetGroupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group list.
         /// </summary>
-        [JsonProperty("TargetGroups")]
+        [Newtonsoft.Json.JsonProperty("TargetGroups")]
         public TargetGroupTuple[] TargetGroups{ get; set; }
 
         /// <summary>
         /// Session persistence between target groups
         /// </summary>
-        [JsonProperty("TargetGroupStickySession")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupStickySession")]
         public TargetGroupStickySession TargetGroupStickySession{ get; set; }
 
 

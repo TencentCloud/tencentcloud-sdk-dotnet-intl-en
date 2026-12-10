@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetHeaderItem : AbstractModel
+    public class AssetHeaderItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Type.</p>
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public string ItemType{ get; set; }
 
         /// <summary>
         /// <p>Show</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>Support copying</p>
         /// </summary>
-        [JsonProperty("Copy")]
+        [Newtonsoft.Json.JsonProperty("Copy")]
         public ulong? Copy{ get; set; }
 
         /// <summary>
         /// <p>Value corresponding to the field key</p>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// <p>Redirect URL</p>
         /// </summary>
-        [JsonProperty("LinkURL")]
+        [Newtonsoft.Json.JsonProperty("LinkURL")]
         public string LinkURL{ get; set; }
 
         /// <summary>
         /// <p>Filter</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilterConfig[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Support sorting</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public ulong? Sort{ get; set; }
 
         /// <summary>
         /// <p>Field display style</p>
         /// </summary>
-        [JsonProperty("ValueStyle")]
+        [Newtonsoft.Json.JsonProperty("ValueStyle")]
         public string ValueStyle{ get; set; }
 
 

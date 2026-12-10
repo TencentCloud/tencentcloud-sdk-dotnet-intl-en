@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebPageRecordInfo : AbstractModel
+    public class WebPageRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Panoramic recording URL.
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
         /// <summary>
         /// Panoramic recording task ID.
         /// </summary>
-        [JsonProperty("RecordTaskId")]
+        [Newtonsoft.Json.JsonProperty("RecordTaskId")]
         public string RecordTaskId{ get; set; }
 
 

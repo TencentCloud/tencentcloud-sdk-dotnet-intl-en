@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreInfo : AbstractModel
+    public class ScoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// duration
         /// </summary>
-        [JsonProperty("StaticDuration")]
+        [Newtonsoft.Json.JsonProperty("StaticDuration")]
         public string StaticDuration{ get; set; }
 
         /// <summary>
         /// pv
         /// </summary>
-        [JsonProperty("PagePv")]
+        [Newtonsoft.Json.JsonProperty("PagePv")]
         public string PagePv{ get; set; }
 
         /// <summary>
         /// Failure
         /// </summary>
-        [JsonProperty("ApiFail")]
+        [Newtonsoft.Json.JsonProperty("ApiFail")]
         public string ApiFail{ get; set; }
 
         /// <summary>
         /// Request
         /// </summary>
-        [JsonProperty("ApiNum")]
+        [Newtonsoft.Json.JsonProperty("ApiNum")]
         public string ApiNum{ get; set; }
 
         /// <summary>
         /// fail
         /// </summary>
-        [JsonProperty("StaticFail")]
+        [Newtonsoft.Json.JsonProperty("StaticFail")]
         public string StaticFail{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// uv
         /// </summary>
-        [JsonProperty("PageUv")]
+        [Newtonsoft.Json.JsonProperty("PageUv")]
         public string PageUv{ get; set; }
 
         /// <summary>
         /// Number of requests
         /// </summary>
-        [JsonProperty("ApiDuration")]
+        [Newtonsoft.Json.JsonProperty("ApiDuration")]
         public string ApiDuration{ get; set; }
 
         /// <summary>
         /// Score
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public string Score{ get; set; }
 
         /// <summary>
         /// error
         /// </summary>
-        [JsonProperty("PageError")]
+        [Newtonsoft.Json.JsonProperty("PageError")]
         public string PageError{ get; set; }
 
         /// <summary>
         /// num
         /// </summary>
-        [JsonProperty("StaticNum")]
+        [Newtonsoft.Json.JsonProperty("StaticNum")]
         public string StaticNum{ get; set; }
 
         /// <summary>
         /// num
         /// </summary>
-        [JsonProperty("RecordNum")]
+        [Newtonsoft.Json.JsonProperty("RecordNum")]
         public long? RecordNum{ get; set; }
 
         /// <summary>
         /// Duration
         /// </summary>
-        [JsonProperty("PageDuration")]
+        [Newtonsoft.Json.JsonProperty("PageDuration")]
         public string PageDuration{ get; set; }
 
         /// <summary>
         /// Time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

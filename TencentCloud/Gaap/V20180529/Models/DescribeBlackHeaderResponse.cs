@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlackHeaderResponse : AbstractModel
+    public class DescribeBlackHeaderResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of blocked custom headers
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BlackHeaders")]
+        [Newtonsoft.Json.JsonProperty("BlackHeaders")]
         public string[] BlackHeaders{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JapanIDCard : AbstractModel
+    public class JapanIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Identity card
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Age
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// Birthday
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Expiration time.
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("FormattedAddress")]
+        [Newtonsoft.Json.JsonProperty("FormattedAddress")]
         public string FormattedAddress{ get; set; }
 
 

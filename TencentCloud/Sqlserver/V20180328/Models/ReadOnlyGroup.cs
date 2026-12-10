@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadOnlyGroup : AbstractModel
+    public class ReadOnlyGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Read-Only Group ID
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// Read-Only Group Name
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// Region ID of the Read-Only Group, same as the Primary Instance
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Read-Only Group's AZ ID, same as the Primary Instance
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Whether to enable the timeout culling feature; 0 - disabled, 1 - enabled
         /// </summary>
-        [JsonProperty("IsOfflineDelay")]
+        [Newtonsoft.Json.JsonProperty("IsOfflineDelay")]
         public long? IsOfflineDelay{ get; set; }
 
         /// <summary>
         /// Timeout threshold used after enabling the timeout culling feature
         /// </summary>
-        [JsonProperty("ReadOnlyMaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyMaxDelayTime")]
         public long? ReadOnlyMaxDelayTime{ get; set; }
 
         /// <summary>
         /// Minimum number of read-only replicas retained in the read-only group after enabling the timeout culling feature
         /// </summary>
-        [JsonProperty("MinReadOnlyInGroup")]
+        [Newtonsoft.Json.JsonProperty("MinReadOnlyInGroup")]
         public long? MinReadOnlyInGroup{ get; set; }
 
         /// <summary>
         /// Read-Only Group vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Read-Only Group vport
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Read-Only Group VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Read-Only Group VPC Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Read-Only Group Status: 1-Running, 5-Creating
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Primary instance ID, in the form of mssql-sgeshe3th
         /// </summary>
-        [JsonProperty("MasterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MasterInstanceId")]
         public string MasterInstanceId{ get; set; }
 
         /// <summary>
         /// Read-Only Instance Replica Set
         /// </summary>
-        [JsonProperty("ReadOnlyInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyInstanceSet")]
         public ReadOnlyInstance[] ReadOnlyInstanceSet{ get; set; }
 
         /// <summary>
         /// RO group's public network address domain name
         /// </summary>
-        [JsonProperty("DnsPodDomain")]
+        [Newtonsoft.Json.JsonProperty("DnsPodDomain")]
         public string DnsPodDomain{ get; set; }
 
         /// <summary>
         /// RO group's public network address port
         /// </summary>
-        [JsonProperty("TgwWanVPort")]
+        [Newtonsoft.Json.JsonProperty("TgwWanVPort")]
         public ulong? TgwWanVPort{ get; set; }
 
 

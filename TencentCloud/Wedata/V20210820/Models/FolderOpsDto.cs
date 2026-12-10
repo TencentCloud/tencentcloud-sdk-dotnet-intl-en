@@ -17,82 +17,80 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FolderOpsDto : AbstractModel
+    public class FolderOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Folder IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Folder NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Project ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Update timeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Parent Folder ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentsFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentsFolderId")]
         public string ParentsFolderId{ get; set; }
 
         /// <summary>
         /// Total Workflows
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Workflow ListNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Workflows")]
+        [Newtonsoft.Json.JsonProperty("Workflows")]
         public WorkflowCanvasOpsDto[] Workflows{ get; set; }
 
         /// <summary>
         /// Total Subfolders
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalFolders")]
+        [Newtonsoft.Json.JsonProperty("TotalFolders")]
         public long? TotalFolders{ get; set; }
 
         /// <summary>
         /// Subfolder List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FoldersList")]
+        [Newtonsoft.Json.JsonProperty("FoldersList")]
         public string FoldersList{ get; set; }
 
         /// <summary>
         /// Search typeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FindType")]
+        [Newtonsoft.Json.JsonProperty("FindType")]
         public string FindType{ get; set; }
 
 

@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Dedicated domain name. if the instance has no dedicated domain name, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Effective time.
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public string EffectiveTime{ get; set; }
 
         /// <summary>
         /// Expiration time. if the instance is pay-as-you-go or permanently valid, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Number of users. if the instance uses pay-as-you-go billing or has unlimited users, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserLimit")]
+        [Newtonsoft.Json.JsonProperty("UserLimit")]
         public ulong? UserLimit{ get; set; }
 
         /// <summary>
         /// Storage capacity in Bytes. this field is of String type due to precision limitations of numeric types. this property is null for pay-as-you-go instances or instances with unlimited storage capacity.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public string StorageLimit{ get; set; }
 
         /// <summary>
         /// Storage capacity in GB. if the instance uses pay-as-you-go billing or has unlimited storage capacity, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageLimitGB")]
+        [Newtonsoft.Json.JsonProperty("StorageLimitGB")]
         public ulong? StorageLimitGB{ get; set; }
 
         /// <summary>
         /// Is expired isolation.
         /// </summary>
-        [JsonProperty("Isolated")]
+        [Newtonsoft.Json.JsonProperty("Isolated")]
         public bool? Isolated{ get; set; }
 
         /// <summary>
         /// Renewal flag. 0: manual renewal; 1: automatic renewal; 2: non-renewal upon expiration.
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// Specifies the super administrator account. if no selection query is made for the instance-bound super administrator account or the current instance is not bound to a super administrator account, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SuperAdminAccount")]
+        [Newtonsoft.Json.JsonProperty("SuperAdminAccount")]
         public string SuperAdminAccount{ get; set; }
 
         /// <summary>
         /// In selected bucket mode, shows bucket usage.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// Specifies the log bucket usage in selected mode.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogBucket")]
+        [Newtonsoft.Json.JsonProperty("LogBucket")]
         public string LogBucket{ get; set; }
 
 

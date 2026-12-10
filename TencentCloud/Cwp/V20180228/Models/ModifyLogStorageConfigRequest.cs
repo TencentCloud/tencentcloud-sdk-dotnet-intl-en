@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLogStorageConfigRequest : AbstractModel
+    public class ModifyLogStorageConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to modify the validity period (deprecated).
         /// </summary>
-        [JsonProperty("IsModifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsModifyPeriod")]
         public bool? IsModifyPeriod{ get; set; }
 
         /// <summary>
         /// Storage type: string array
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// Log retention time. The value 3640 indicates that the time is unlimited.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Log storage duration unit: year/month/day
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
         /// <summary>
         /// Language type
         /// </summary>
-        [JsonProperty("MsgLanguage")]
+        [Newtonsoft.Json.JsonProperty("MsgLanguage")]
         public string MsgLanguage{ get; set; }
 
 

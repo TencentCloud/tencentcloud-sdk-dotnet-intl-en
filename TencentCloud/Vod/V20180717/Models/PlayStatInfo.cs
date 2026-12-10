@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayStatInfo : AbstractModel
+    public class PlayStatInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For hour-level data, 2019-08-22T00:00:00+08:00 refers to the stats from 0:00 to 1:00 on August 22, 2019.</li>
         /// <li>When representing day-level data, 2019-08-22T00:00:00+08:00 refers to the stats for 2019-08-22.</li>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Media file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Number of plays.
         /// </summary>
-        [JsonProperty("PlayTimes")]
+        [Newtonsoft.Json.JsonProperty("PlayTimes")]
         public ulong? PlayTimes{ get; set; }
 
         /// <summary>
         /// Playback traffic volume. Measurement unit: byte.
         /// </summary>
-        [JsonProperty("Traffic")]
+        [Newtonsoft.Json.JsonProperty("Traffic")]
         public ulong? Traffic{ get; set; }
 
 

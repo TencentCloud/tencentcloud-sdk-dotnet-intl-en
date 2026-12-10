@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateProjectRequest : AbstractModel
+    public class UpdateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Modify the project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project display name can be a chinese name and must be unique within the tenant scope.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Project leader id.
         /// </summary>
-        [JsonProperty("ProjectOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("ProjectOwnerUin")]
         public string ProjectOwnerUin{ get; set; }
 
 

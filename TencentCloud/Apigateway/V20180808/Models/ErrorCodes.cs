@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorCodes : AbstractModel
+    public class ErrorCodes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom response configuration error code.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// Custom response configuration error message.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// Custom response configuration error code remarks.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Custom error code conversion.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConvertedCode")]
+        [Newtonsoft.Json.JsonProperty("ConvertedCode")]
         public long? ConvertedCode{ get; set; }
 
         /// <summary>
         /// Whether to enable error code conversion.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NeedConvert")]
+        [Newtonsoft.Json.JsonProperty("NeedConvert")]
         public bool? NeedConvert{ get; set; }
 
 

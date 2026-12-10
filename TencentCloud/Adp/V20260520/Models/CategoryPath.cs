@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryPath : AbstractModel
+    public class CategoryPath : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Category ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>List of category IDs in the path from the root node</p>
         /// </summary>
-        [JsonProperty("CategoryIdPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryIdPath")]
         public string[] CategoryIdPath{ get; set; }
 
         /// <summary>
         /// <p>List of category names in the path from the root node</p>
         /// </summary>
-        [JsonProperty("CategoryNamePath")]
+        [Newtonsoft.Json.JsonProperty("CategoryNamePath")]
         public string[] CategoryNamePath{ get; set; }
 
 

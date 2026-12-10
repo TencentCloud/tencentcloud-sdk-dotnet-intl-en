@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrateJobSpecRequest : AbstractModel
+    public class ModifyMigrateJobSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// New instance specification. Valid values: `micro`, `small`, `medium`, `large`, `xlarge`, `2xlarge`.
         /// </summary>
-        [JsonProperty("NewInstanceClass")]
+        [Newtonsoft.Json.JsonProperty("NewInstanceClass")]
         public string NewInstanceClass{ get; set; }
 
 

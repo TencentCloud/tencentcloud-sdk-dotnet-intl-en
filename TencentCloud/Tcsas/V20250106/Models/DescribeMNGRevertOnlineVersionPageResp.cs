@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGRevertOnlineVersionPageResp : AbstractModel
+    public class DescribeMNGRevertOnlineVersionPageResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of entries.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>List data.</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public QueryMNGOnlineVersionResp[] DataList{ get; set; }
 
 

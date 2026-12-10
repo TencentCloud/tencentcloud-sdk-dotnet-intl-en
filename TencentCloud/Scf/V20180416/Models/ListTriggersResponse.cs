@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTriggersResponse : AbstractModel
+    public class ListTriggersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of triggers
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Trigger list
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public TriggerInfo[] Triggers{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

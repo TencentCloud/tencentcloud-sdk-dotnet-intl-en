@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptionalRuntimes : AbstractModel
+    public class OptionalRuntimes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Runtime type
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuntimeType")]
+        [Newtonsoft.Json.JsonProperty("RuntimeType")]
         public string RuntimeType{ get; set; }
 
         /// <summary>
         /// Runtime version list
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuntimeVersions")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersions")]
         public string[] RuntimeVersions{ get; set; }
 
         /// <summary>
         /// Default runtime version for this type
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersion")]
         public string DefaultVersion{ get; set; }
 
 

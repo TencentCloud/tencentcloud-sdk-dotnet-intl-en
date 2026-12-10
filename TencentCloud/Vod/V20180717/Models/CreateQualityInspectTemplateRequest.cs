@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateQualityInspectTemplateRequest : AbstractModel
+    public class CreateQualityInspectTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>On-demand <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Audio and video quality inspection template name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Audio and video quality inspection template description.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Audio and video quality detection configuration parameters.</p>
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public QualityInspectConfig[] Configs{ get; set; }
 
         /// <summary>
         /// <p>Spot check policy parameters for audio and video quality inspection.</p>
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public QualityInspectStrategy Strategy{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Frame interception interval in seconds. Minimum value: 1. If not specified, the default frame interval is 1 second.</p>
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame jitter and ghosting detection.</p>
         /// </summary>
-        [JsonProperty("JitterConfigure")]
+        [Newtonsoft.Json.JsonProperty("JitterConfigure")]
         public JitterConfigureInfo JitterConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs as an alternative.) Control parameters for video frame blur detection.</p>
         /// </summary>
-        [JsonProperty("BlurConfigure")]
+        [Newtonsoft.Json.JsonProperty("BlurConfigure")]
         public BlurConfigureInfo BlurConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for low-light and overexposure detection in video frames.</p>
         /// </summary>
-        [JsonProperty("AbnormalLightingConfigure")]
+        [Newtonsoft.Json.JsonProperty("AbnormalLightingConfigure")]
         public AbnormalLightingConfigureInfo AbnormalLightingConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for screen glitch detection in video footage.</p>
         /// </summary>
-        [JsonProperty("CrashScreenConfigure")]
+        [Newtonsoft.Json.JsonProperty("CrashScreenConfigure")]
         public CrashScreenConfigureInfo CrashScreenConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended, use Configs as an alternative) Control parameters for video picture black edge, white edge, black screen, and white screen detection.</p>
         /// </summary>
-        [JsonProperty("BlackWhiteEdgeConfigure")]
+        [Newtonsoft.Json.JsonProperty("BlackWhiteEdgeConfigure")]
         public BlackWhiteEdgeConfigureInfo BlackWhiteEdgeConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame noise detection.</p>
         /// </summary>
-        [JsonProperty("NoiseConfigure")]
+        [Newtonsoft.Json.JsonProperty("NoiseConfigure")]
         public NoiseConfigureInfo NoiseConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame mosaic detection.</p>
         /// </summary>
-        [JsonProperty("MosaicConfigure")]
+        [Newtonsoft.Json.JsonProperty("MosaicConfigure")]
         public MosaicConfigureInfo MosaicConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame QR code detection.</p>
         /// </summary>
-        [JsonProperty("QRCodeConfigure")]
+        [Newtonsoft.Json.JsonProperty("QRCodeConfigure")]
         public QRCodeConfigureInfo QRCodeConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs as an alternative) Control parameters for audio (mute, bass, pop) detection.</p>
         /// </summary>
-        [JsonProperty("VoiceConfigure")]
+        [Newtonsoft.Json.JsonProperty("VoiceConfigure")]
         public VoiceConfigureInfo VoiceConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame quality evaluation.</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationConfigure")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationConfigure")]
         public QualityEvaluationConfigureInfo QualityEvaluationConfigure{ get; set; }
 
 

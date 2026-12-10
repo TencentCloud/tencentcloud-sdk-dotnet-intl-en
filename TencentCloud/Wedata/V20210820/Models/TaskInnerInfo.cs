@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInnerInfo : AbstractModel
+    public class TaskInnerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task Name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Cycle Type 0: Crontab Type, 1: minutes, 2: Hour, 3: Days, 4: Weekly, 5: Month, 6: One-time, 7: User-driven, 10: Elastic Cycle (Week), 11: Elastic Cycle (Month), 12: Year, 13: Instant Trigger (Instant Type), isolated from normal cyclic scheduling tasks
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public long? CycleType{ get; set; }
 
         /// <summary>
         /// Virtual Task ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("VirtualTaskId")]
+        [Newtonsoft.Json.JsonProperty("VirtualTaskId")]
         public string VirtualTaskId{ get; set; }
 
         /// <summary>
         /// Virtual Task Marker
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("VirtualFlag")]
+        [Newtonsoft.Json.JsonProperty("VirtualFlag")]
         public bool? VirtualFlag{ get; set; }
 
         /// <summary>
         /// Real Task Workflow ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RealWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("RealWorkflowId")]
         public string RealWorkflowId{ get; set; }
 
 

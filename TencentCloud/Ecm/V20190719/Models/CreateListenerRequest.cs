@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateListenerRequest : AbstractModel
+    public class CreateListenerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Specifies for which ports to create listeners. Each port corresponds to a new listener
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public long?[] Ports{ get; set; }
 
         /// <summary>
         /// Listener protocol. Valid values: TCP, UDP
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// List of names of the listeners to be created. The array of names and array of ports are in one-to-one correspondence. If you do not want to name them now, you do not need to provide this parameter.
         /// </summary>
-        [JsonProperty("ListenerNames")]
+        [Newtonsoft.Json.JsonProperty("ListenerNames")]
         public string[] ListenerNames{ get; set; }
 
         /// <summary>
         /// Health check parameters
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public HealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// Session persistence time in seconds. Value range: 30–3600. The default value is 0, indicating that session persistence is not enabled. This parameter is applicable only to TCP/UDP listeners.
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// Forwarding method of the listener. Valid values: WRR, LEAST_CONN.
         /// They represent weighted round robin and least connections, respectively. Default value: WRR.
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// Session persistence type. Valid values: NORMAL: the default session persistence type; QUIC_CID: session persistence by QUIC connection ID. The `QUIC_CID` value can only be configured in UDP listeners. If this field is not specified, the default session persistence type will be used.
         /// </summary>
-        [JsonProperty("SessionType")]
+        [Newtonsoft.Json.JsonProperty("SessionType")]
         public string SessionType{ get; set; }
 
         /// <summary>
         /// End ports of port ranges, which must be the same as `Ports` in length.
         /// </summary>
-        [JsonProperty("EndPorts")]
+        [Newtonsoft.Json.JsonProperty("EndPorts")]
         public long?[] EndPorts{ get; set; }
 
 

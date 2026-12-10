@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawTranscodeParameter : AbstractModel
+    public class RawTranscodeParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Muxing format. Available values: mp4, flv, hls, mp3, flac, ogg, and m4a. Among them, mp3, flac, ogg, and m4a are for audio-only files.
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>1: Remove.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -45,43 +43,43 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>1: Remove.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
         /// <summary>
         /// Video stream configuration parameters. This field is required when RemoveVideo is 0.
         /// </summary>
-        [JsonProperty("VideoTemplate")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplate")]
         public VideoTemplateInfo VideoTemplate{ get; set; }
 
         /// <summary>
         /// Audio stream configuration parameters. This field is required when RemoveAudio is 0.
         /// </summary>
-        [JsonProperty("AudioTemplate")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplate")]
         public AudioTemplateInfo AudioTemplate{ get; set; }
 
         /// <summary>
         /// Top Speed Codec transcoding parameters.
         /// </summary>
-        [JsonProperty("TEHDConfig")]
+        [Newtonsoft.Json.JsonProperty("TEHDConfig")]
         public TEHDConfig TEHDConfig{ get; set; }
 
         /// <summary>
         /// Additional parameter, which is a serialized JSON string.
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
         /// <summary>
         /// Audio/Video enhancement configuration.
         /// </summary>
-        [JsonProperty("EnhanceConfig")]
+        [Newtonsoft.Json.JsonProperty("EnhanceConfig")]
         public EnhanceConfig EnhanceConfig{ get; set; }
 
         /// <summary>
         /// Subtitle parameters.
         /// </summary>
-        [JsonProperty("SubtitleTemplate")]
+        [Newtonsoft.Json.JsonProperty("SubtitleTemplate")]
         public SubtitleTemplate SubtitleTemplate{ get; set; }
 
 

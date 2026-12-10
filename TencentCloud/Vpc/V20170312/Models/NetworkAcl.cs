@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAcl : AbstractModel
+    public class NetworkAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `ID` of the `VPC` instance.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// `ID` of the network ACL instance.
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// Name of the network ACL. The maximum length is 60 bytes.
         /// </summary>
-        [JsonProperty("NetworkAclName")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclName")]
         public string NetworkAclName{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Array of subnets associated with the network ACL.
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public Subnet[] SubnetSet{ get; set; }
 
         /// <summary>
         /// Inbound rules of the network ACL.
         /// </summary>
-        [JsonProperty("IngressEntries")]
+        [Newtonsoft.Json.JsonProperty("IngressEntries")]
         public NetworkAclEntry[] IngressEntries{ get; set; }
 
         /// <summary>
         /// Outbound rules of the network ACL.
         /// </summary>
-        [JsonProperty("EgressEntries")]
+        [Newtonsoft.Json.JsonProperty("EgressEntries")]
         public NetworkAclEntry[] EgressEntries{ get; set; }
 
         /// <summary>
         /// Network ACL type. Valid values: `TRIPLE` and `QUINTUPLE`.
         /// </summary>
-        [JsonProperty("NetworkAclType")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclType")]
         public string NetworkAclType{ get; set; }
 
         /// <summary>
         /// Tag key-value pairs
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

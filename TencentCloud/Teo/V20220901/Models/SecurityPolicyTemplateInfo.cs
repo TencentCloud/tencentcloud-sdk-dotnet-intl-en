@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyTemplateInfo : AbstractModel
+    public class SecurityPolicyTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID of the policy template.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Policy template ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Policy template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Domain name info bound to the policy template.
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         public BindDomainInfo[] BindDomains{ get; set; }
 
 

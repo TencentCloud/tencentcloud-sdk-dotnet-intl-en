@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwCidrInfo : AbstractModel
+    public class FwCidrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The IP range type of the firewall. Values: `VpcSelf` (VPC IP range preferred); `Assis` (Secondary IP range preferred); `Custom` (Custom IP range)
         /// </summary>
-        [JsonProperty("FwCidrType")]
+        [Newtonsoft.Json.JsonProperty("FwCidrType")]
         public string FwCidrType{ get; set; }
 
         /// <summary>
         /// The IP segment assigned for each VPC.
         /// </summary>
-        [JsonProperty("FwCidrLst")]
+        [Newtonsoft.Json.JsonProperty("FwCidrLst")]
         public FwVpcCidr[] FwCidrLst{ get; set; }
 
         /// <summary>
         /// The IP segment used by other firewalls. Specify this if you want to assign a dedicated segment for the firewall.
         /// </summary>
-        [JsonProperty("ComFwCidr")]
+        [Newtonsoft.Json.JsonProperty("ComFwCidr")]
         public string ComFwCidr{ get; set; }
 
 

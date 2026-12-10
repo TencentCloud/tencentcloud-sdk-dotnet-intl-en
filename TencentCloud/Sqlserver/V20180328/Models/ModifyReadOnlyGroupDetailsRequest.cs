@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReadOnlyGroupDetailsRequest : AbstractModel
+    public class ModifyReadOnlyGroupDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary instance ID, in the format of mssql-3l3fgqn7.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Read-only group ID.
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// Read-only group name. The modification is not performed if this parameter is left unspecified.
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// Whether to enable the delayed read-only instance removal feature. 0 - disabled; 1 - enabled. The modification is not performed if this parameter is left unspecified.
         /// </summary>
-        [JsonProperty("IsOfflineDelay")]
+        [Newtonsoft.Json.JsonProperty("IsOfflineDelay")]
         public long? IsOfflineDelay{ get; set; }
 
         /// <summary>
         /// Timeout threshold used after the delayed read-only instance removal feature is enabled. The modification is not performed if this parameter is left unspecified.
         /// </summary>
-        [JsonProperty("ReadOnlyMaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyMaxDelayTime")]
         public long? ReadOnlyMaxDelayTime{ get; set; }
 
         /// <summary>
         /// Minimum number of retained read-only replicas in the read-only group, after the delayed read-only instance removal feature is enabled. The modification is not performed if this parameter is left unspecified.
         /// </summary>
-        [JsonProperty("MinReadOnlyInGroup")]
+        [Newtonsoft.Json.JsonProperty("MinReadOnlyInGroup")]
         public long? MinReadOnlyInGroup{ get; set; }
 
         /// <summary>
         /// Collection of read-only group instance weight modification. The modification is not performed if this parameter is left unspecified.
         /// </summary>
-        [JsonProperty("WeightPairs")]
+        [Newtonsoft.Json.JsonProperty("WeightPairs")]
         public ReadOnlyInstanceWeightPair[] WeightPairs{ get; set; }
 
         /// <summary>
         /// 0 - user-defined weight (adjust according to WeightPairs); 1 - automatically assigned weight by the system (invalid WeightPairs). The default value is 0.
         /// </summary>
-        [JsonProperty("AutoWeight")]
+        [Newtonsoft.Json.JsonProperty("AutoWeight")]
         public long? AutoWeight{ get; set; }
 
         /// <summary>
         /// 0 - not rebalance the load; 1 - rebalance the load. The default value is 0.
         /// </summary>
-        [JsonProperty("BalanceWeight")]
+        [Newtonsoft.Json.JsonProperty("BalanceWeight")]
         public long? BalanceWeight{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDomainConfigRequest : AbstractModel
+    public class UpdateDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Origin server configuration.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist configuration.
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public IpFilter IpFilter{ get; set; }
 
         /// <summary>
         /// IP access limit configuration.
         /// </summary>
-        [JsonProperty("IpFreqLimit")]
+        [Newtonsoft.Json.JsonProperty("IpFreqLimit")]
         public IpFreqLimit IpFreqLimit{ get; set; }
 
         /// <summary>
         /// Origin server response header configuration.
         /// </summary>
-        [JsonProperty("ResponseHeader")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeader")]
         public ResponseHeader ResponseHeader{ get; set; }
 
         /// <summary>
         /// Node caching configuration.
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// Caching rule configuration.
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public Cache Cache{ get; set; }
 
         /// <summary>
         /// HTTPS configuration.
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// Forced access protocol redirection configuration.
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Domain name acceleration region. Valid values: mainland (acceleration in Mainland China), overseas (acceleration outside Mainland China), global (global acceleration).
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// WebSocket configuration.
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
 

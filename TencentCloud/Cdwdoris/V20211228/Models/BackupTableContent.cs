@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupTableContent : AbstractModel
+    public class BackupTableContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// Total number of bytes in the table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalBytes")]
+        [Newtonsoft.Json.JsonProperty("TotalBytes")]
         public long? TotalBytes{ get; set; }
 
         /// <summary>
         /// Size of a single replica
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SingleReplicaBytes")]
+        [Newtonsoft.Json.JsonProperty("SingleReplicaBytes")]
         public string SingleReplicaBytes{ get; set; }
 
         /// <summary>
         /// Backup status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public long? BackupStatus{ get; set; }
 
         /// <summary>
         /// Error message of the backup
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("BackupErrorMsg")]
         public string BackupErrorMsg{ get; set; }
 
         /// <summary>
         /// Whether to bind the cold storage policy to the database and table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsOpenCoolDown")]
+        [Newtonsoft.Json.JsonProperty("IsOpenCoolDown")]
         public bool? IsOpenCoolDown{ get; set; }
 
 

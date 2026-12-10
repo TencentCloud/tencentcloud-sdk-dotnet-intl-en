@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrequencyConfig : AbstractModel
+    public class FrequencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cycle
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// Date
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Dates")]
+        [Newtonsoft.Json.JsonProperty("Dates")]
         public long?[] Dates{ get; set; }
 
         /// <summary>
         /// Time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Interval
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public ulong? IntervalTime{ get; set; }
 
         /// <summary>
         /// 1:SECOND,2:MINUTE,3:HOUR,4:DAY
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IntervalTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("IntervalTimeUnit")]
         public ulong? IntervalTimeUnit{ get; set; }
 
         /// <summary>
         /// hourly list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Hours")]
+        [Newtonsoft.Json.JsonProperty("Hours")]
         public long?[] Hours{ get; set; }
 
         /// <summary>
         /// Minute list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Minute")]
+        [Newtonsoft.Json.JsonProperty("Minute")]
         public long?[] Minute{ get; set; }
 
 

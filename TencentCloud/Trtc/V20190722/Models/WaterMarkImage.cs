@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkImage : AbstractModel
+    public class WaterMarkImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The download url address supports only jpg, png, and jpeg with a size limit of no more than 5M. note that the url must carry the format extension and supports only specific strings within the range of a-z, a-z, 0-9, '-', '.', '_', '~', ':', '/', '?', '#', '[', ']', '@', '!', '&', '(', ')', '*', '+', ',', '%', '='.
         /// </summary>
-        [JsonProperty("WaterMarkUrl")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkUrl")]
         public string WaterMarkUrl{ get; set; }
 
         /// <summary>
         /// The Y axis of the image's top-left corner. Value range: [0, 2560]. The value cannot be larger than the canvas height.
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public ulong? Top{ get; set; }
 
         /// <summary>
         /// The X axis of the image’s top-left corner. Value range: [0, 2560]. The value cannot be larger than the canvas width.
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public ulong? Left{ get; set; }
 
         /// <summary>
         /// The relative width of the image. Value range: [0, 2560]. The sum of the values of this parameter and `Left` cannot exceed the canvas width.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// The relative height of the image. Value range: [0, 2560]. The sum of the values of this parameter and `Top` cannot exceed the canvas height.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
 

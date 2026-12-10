@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExposeRisksRequest : AbstractModel
+    public class DescribeExposeRisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// Boundary asset ID
+        /// <p>Boundary asset ID.</p>
         /// </summary>
-        [JsonProperty("ExposureID")]
+        [Newtonsoft.Json.JsonProperty("ExposureID")]
         public ulong? ExposureID{ get; set; }
 
         /// <summary>
-        /// Filter criteria.
+        /// <p>Filter conditions.</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

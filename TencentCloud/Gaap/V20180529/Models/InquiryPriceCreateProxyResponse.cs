@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceCreateProxyResponse : AbstractModel
+    public class InquiryPriceCreateProxyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Basic price of connection in USD/day.
         /// </summary>
-        [JsonProperty("ProxyDailyPrice")]
+        [Newtonsoft.Json.JsonProperty("ProxyDailyPrice")]
         public float? ProxyDailyPrice{ get; set; }
 
         /// <summary>
         /// Tiered price of connection bandwidth.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BandwidthUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthUnitPrice")]
         public BandwidthPriceGradient[] BandwidthUnitPrice{ get; set; }
 
         /// <summary>
         /// Discounted basic price of connection in USD/day.
         /// </summary>
-        [JsonProperty("DiscountProxyDailyPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountProxyDailyPrice")]
         public float? DiscountProxyDailyPrice{ get; set; }
 
         /// <summary>
         /// Currency, which supports CNY, USD, etc.
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// Connection traffic price in USD/GB.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FlowUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("FlowUnitPrice")]
         public float? FlowUnitPrice{ get; set; }
 
         /// <summary>
         /// Discounted connection traffic price in USD/GB.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiscountFlowUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountFlowUnitPrice")]
         public float? DiscountFlowUnitPrice{ get; set; }
 
         /// <summary>
         /// Dedicated BGP bandwidth price. Unit: USD/Mbps/day
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Cn2BandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("Cn2BandwidthPrice")]
         public float? Cn2BandwidthPrice{ get; set; }
 
         /// <summary>
         /// Dedicated BGP bandwidth discount price. Unit: USD/Mbps/day
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Cn2BandwidthPriceWithDiscount")]
+        [Newtonsoft.Json.JsonProperty("Cn2BandwidthPriceWithDiscount")]
         public float? Cn2BandwidthPriceWithDiscount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

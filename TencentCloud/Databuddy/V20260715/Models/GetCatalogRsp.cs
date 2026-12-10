@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCatalogRsp : AbstractModel
+    public class GetCatalogRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// catalog description
+        /// catalog details
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public Catalog Catalog{ get; set; }
 
 

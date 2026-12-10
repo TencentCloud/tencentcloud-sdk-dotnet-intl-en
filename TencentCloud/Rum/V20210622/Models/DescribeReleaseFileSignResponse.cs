@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReleaseFileSignResponse : AbstractModel
+    public class DescribeReleaseFileSignResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Temporary key
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Temporary key ID
         /// </summary>
-        [JsonProperty("SecretID")]
+        [Newtonsoft.Json.JsonProperty("SecretID")]
         public string SecretID{ get; set; }
 
         /// <summary>
         /// Temporary key token
         /// </summary>
-        [JsonProperty("SessionToken")]
+        [Newtonsoft.Json.JsonProperty("SessionToken")]
         public string SessionToken{ get; set; }
 
         /// <summary>
         /// Start timestamp
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Expiration timestamp
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

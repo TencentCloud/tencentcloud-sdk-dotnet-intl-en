@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveDomainCertBindingsResponse : AbstractModel
+    public class ModifyLiveDomainCertBindingsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domains skipped due to certificate mismatch.
         /// </summary>
-        [JsonProperty("MismatchedDomainNames")]
+        [Newtonsoft.Json.JsonProperty("MismatchedDomainNames")]
         public string[] MismatchedDomainNames{ get; set; }
 
         /// <summary>
         /// The domains that the API failed to bind, including those in `MismatchedDomainNames`, and the error information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public BatchDomainOperateErrors[] Errors{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

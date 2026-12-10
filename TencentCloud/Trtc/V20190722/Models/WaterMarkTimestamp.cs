@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkTimestamp : AbstractModel
+    public class WaterMarkTimestamp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The position of the timestamp watermark. Valid values: `0` (top left), `1` (top right), `2` (bottom left), `3` (bottom right), `4` (top center), `5` (bottom center), `6` (center).
         /// </summary>
-        [JsonProperty("Pos")]
+        [Newtonsoft.Json.JsonProperty("Pos")]
         public ulong? Pos{ get; set; }
 
         /// <summary>
         /// The time zone. The default is UTC+8.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public ulong? TimeZone{ get; set; }
 
 

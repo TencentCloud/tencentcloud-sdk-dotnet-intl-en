@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAuthorityIssuerResponse : AbstractModel
+    public class GetAuthorityIssuerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The authority name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The blockchain network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The blockchain group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The DID of the authority.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// The registration time.
         /// </summary>
-        [JsonProperty("RegisterTime")]
+        [Newtonsoft.Json.JsonProperty("RegisterTime")]
         public string RegisterTime{ get; set; }
 
         /// <summary>
         /// The recognition time.
         /// </summary>
-        [JsonProperty("RecognizeTime")]
+        [Newtonsoft.Json.JsonProperty("RecognizeTime")]
         public string RecognizeTime{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGroupDomainConfigRequest : AbstractModel
+    public class ModifyGroupDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Default access IP or domain name of domain name resolution
         /// </summary>
-        [JsonProperty("DefaultDnsIp")]
+        [Newtonsoft.Json.JsonProperty("DefaultDnsIp")]
         public string DefaultDnsIp{ get; set; }
 
         /// <summary>
         /// Nearest access region configuration.
         /// </summary>
-        [JsonProperty("AccessRegionList")]
+        [Newtonsoft.Json.JsonProperty("AccessRegionList")]
         public AccessRegionDomainConf[] AccessRegionList{ get; set; }
 
 

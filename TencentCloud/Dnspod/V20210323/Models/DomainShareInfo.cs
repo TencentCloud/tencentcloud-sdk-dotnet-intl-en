@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainShareInfo : AbstractModel
+    public class DomainShareInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account with which the domain is shared
         /// </summary>
-        [JsonProperty("ShareTo")]
+        [Newtonsoft.Json.JsonProperty("ShareTo")]
         public string ShareTo{ get; set; }
 
         /// <summary>
         /// Sharing mode. Valid values: `rw` (read/write), `r` (read-only).
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Sharing status. Valid values: `enabled` (shared successfully); `pending` (the account shared to does not exist and is pending registration).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

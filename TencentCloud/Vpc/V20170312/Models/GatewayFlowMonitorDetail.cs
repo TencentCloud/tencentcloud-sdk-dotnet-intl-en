@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayFlowMonitorDetail : AbstractModel
+    public class GatewayFlowMonitorDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin `IP`.
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// Inbound packets.
         /// </summary>
-        [JsonProperty("InPkg")]
+        [Newtonsoft.Json.JsonProperty("InPkg")]
         public ulong? InPkg{ get; set; }
 
         /// <summary>
         /// Outbound packets.
         /// </summary>
-        [JsonProperty("OutPkg")]
+        [Newtonsoft.Json.JsonProperty("OutPkg")]
         public ulong? OutPkg{ get; set; }
 
         /// <summary>
         /// Inbound traffic, in Byte.
         /// </summary>
-        [JsonProperty("InTraffic")]
+        [Newtonsoft.Json.JsonProperty("InTraffic")]
         public ulong? InTraffic{ get; set; }
 
         /// <summary>
         /// Outbound traffic, in Byte.
         /// </summary>
-        [JsonProperty("OutTraffic")]
+        [Newtonsoft.Json.JsonProperty("OutTraffic")]
         public ulong? OutTraffic{ get; set; }
 
 

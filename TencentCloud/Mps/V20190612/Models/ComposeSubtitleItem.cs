@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeSubtitleItem : AbstractModel
+    public class ComposeSubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The subtitle style ID, which corresponds to the `Id` field of `ComposeStyles`.
         /// </summary>
-        [JsonProperty("StyleId")]
+        [Newtonsoft.Json.JsonProperty("StyleId")]
         public string StyleId{ get; set; }
 
         /// <summary>
         /// Subtitle text. note: long text may exceed the frame. recommend using \n for line breaks.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The time of the element in the timeline. If this is not specified, the element will follow the previous element.	
         /// </summary>
-        [JsonProperty("TrackTime")]
+        [Newtonsoft.Json.JsonProperty("TrackTime")]
         public ComposeTrackTime TrackTime{ get; set; }
 
 

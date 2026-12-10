@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Region.V20220627.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZonesRequest : AbstractModel
+    public class DescribeZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the product to be queried, such as cvm. for specific value, query the DescribeProducts api.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// No input or 0 means no query [optional business allowlist], 1 means query [optional business allowlist]. if this parameter is set to 1, the allowlist will only be queried when no result is found in the business allowlist.
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public long? Scene{ get; set; }
 
 

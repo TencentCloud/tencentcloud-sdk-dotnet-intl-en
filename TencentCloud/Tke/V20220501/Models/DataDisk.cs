@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataDisk : AbstractModel
+    public class DataDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk type
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public string FileSystem{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
@@ -52,14 +50,14 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoFormatAndMount")]
+        [Newtonsoft.Json.JsonProperty("AutoFormatAndMount")]
         public bool? AutoFormatAndMount{ get; set; }
 
         /// <summary>
         /// Mount device name or partition name
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DiskPartition")]
+        [Newtonsoft.Json.JsonProperty("DiskPartition")]
         public string DiskPartition{ get; set; }
 
         /// <summary>
@@ -67,35 +65,35 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MountTarget")]
+        [Newtonsoft.Json.JsonProperty("MountTarget")]
         public string MountTarget{ get; set; }
 
         /// <summary>
         /// This parameter is used to create an encrypted cloud disk, with the value fixed as ENCRYPT.
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public string Encrypt{ get; set; }
 
         /// <summary>
         /// Custom key for purchasing encrypted disks. When this parameter is input, the Encrypt input parameter cannot be left empty.
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// Snapshot ID. If it is input, a cloud disk will be created based on this snapshot. The snapshot must be a data disk snapshot.
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// Cloud disk performance (unit: MB/s), which can be used to purchase additional performance for cloud disks.
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public ulong? ThroughputPerformance{ get; set; }
 
 

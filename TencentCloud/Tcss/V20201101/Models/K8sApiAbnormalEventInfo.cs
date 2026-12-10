@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalEventInfo : AbstractModel
+    public class K8sApiAbnormalEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Hit rule name.</p>
         /// </summary>
-        [JsonProperty("MatchRuleName")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleName")]
         public string MatchRuleName{ get; set; }
 
         /// <summary>
         /// <p>Hit rule type.</p>
         /// </summary>
-        [JsonProperty("MatchRuleType")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleType")]
         public string MatchRuleType{ get; set; }
 
         /// <summary>
         /// <p>Alarm level.</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Cluster running status: CSR_RUNNING, CSR_EXCEPTION, and CSR_CREATING</p>
         /// </summary>
-        [JsonProperty("ClusterRunningStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterRunningStatus")]
         public string ClusterRunningStatus{ get; set; }
 
         /// <summary>
         /// <p>Initial generation time.</p>
         /// </summary>
-        [JsonProperty("FirstCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCreateTime")]
         public string FirstCreateTime{ get; set; }
 
         /// <summary>
         /// <p>Last generation time.</p>
         /// </summary>
-        [JsonProperty("LastCreateTime")]
+        [Newtonsoft.Json.JsonProperty("LastCreateTime")]
         public string LastCreateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of alarms.</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// <p>Status.<br>&quot;EVENT_UNDEAL&quot;: unhandled<br>&quot;EVENT_DEALED&quot;: handled<br>&quot;EVENT_IGNORE&quot;: ignored<br>&quot;EVENT_DEL&quot;: deleted<br>&quot;EVENT_ADD_WHITE&quot;: allowlisted</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Cluster master IP address.</p>
         /// </summary>
-        [JsonProperty("ClusterMasterIP")]
+        [Newtonsoft.Json.JsonProperty("ClusterMasterIP")]
         public string ClusterMasterIP{ get; set; }
 
         /// <summary>
         /// <p>K8s version.</p>
         /// </summary>
-        [JsonProperty("K8sVersion")]
+        [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
 
         /// <summary>
         /// <p>Runtime component.</p>
         /// </summary>
-        [JsonProperty("RunningComponent")]
+        [Newtonsoft.Json.JsonProperty("RunningComponent")]
         public string[] RunningComponent{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// <p>Suggestion.</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>Request information.</p>
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
         /// <summary>
         /// <p>Rule ID.</p>
         /// </summary>
-        [JsonProperty("MatchRuleID")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleID")]
         public string MatchRuleID{ get; set; }
 
         /// <summary>
         /// <p>Array of highlighted fields.</p>
         /// </summary>
-        [JsonProperty("HighLightFields")]
+        [Newtonsoft.Json.JsonProperty("HighLightFields")]
         public string[] HighLightFields{ get; set; }
 
         /// <summary>
         /// <p>Hit rule.</p>
         /// </summary>
-        [JsonProperty("MatchRule")]
+        [Newtonsoft.Json.JsonProperty("MatchRule")]
         public K8sApiAbnormalRuleScopeInfo MatchRule{ get; set; }
 
         /// <summary>
         /// <p>Hit rule content corresponding to highlighted fields (JSON string, such as {&quot;field1&quot;:&quot;value1&quot;,&quot;field2&quot;:&quot;value2&quot;})</p><p>Parameter format: {&quot;field1&quot;:&quot;value1&quot;,&quot;field2&quot;:&quot;value2&quot;}</p>
         /// </summary>
-        [JsonProperty("HighLightFieldsVal")]
+        [Newtonsoft.Json.JsonProperty("HighLightFieldsVal")]
         public string HighLightFieldsVal{ get; set; }
 
         /// <summary>
         /// <p>Rule type.</p>
         /// </summary>
-        [JsonProperty("RuleTypeZH")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeZH")]
         public string RuleTypeZH{ get; set; }
 
 

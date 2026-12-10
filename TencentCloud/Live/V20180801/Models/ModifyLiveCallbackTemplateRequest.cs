@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveCallbackTemplateRequest : AbstractModel
+    public class ModifyLiveCallbackTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID returned by the `DescribeLiveCallbackTemplates` API.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Stream starting callback URL.
         /// </summary>
-        [JsonProperty("StreamBeginNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamBeginNotifyUrl")]
         public string StreamBeginNotifyUrl{ get; set; }
 
         /// <summary>
         /// Interruption callback URL.
         /// </summary>
-        [JsonProperty("StreamEndNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamEndNotifyUrl")]
         public string StreamEndNotifyUrl{ get; set; }
 
         /// <summary>
         /// Recording callback URL.
         /// </summary>
-        [JsonProperty("RecordNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordNotifyUrl")]
         public string RecordNotifyUrl{ get; set; }
 
         /// <summary>
         /// Screencapturing callback URL.
         /// </summary>
-        [JsonProperty("SnapshotNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNotifyUrl")]
         public string SnapshotNotifyUrl{ get; set; }
 
         /// <summary>
         /// Porn detection callback URL.
         /// </summary>
-        [JsonProperty("PornCensorshipNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PornCensorshipNotifyUrl")]
         public string PornCensorshipNotifyUrl{ get; set; }
 
         /// <summary>
         /// Callback key. The callback URL is public. For the callback signature, please see the event message notification document.
         /// [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32744?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// The push error callback URL.
         /// </summary>
-        [JsonProperty("PushExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PushExceptionNotifyUrl")]
         public string PushExceptionNotifyUrl{ get; set; }
 
 

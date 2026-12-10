@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsReplyStatus : AbstractModel
+    public class PullSmsReplyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SMS code number extension, which is not activated by default. If you need to activate it, please contact [SMS Helper](https://intl.cloud.tencent.com/document/product/382/3773?from_cn_redirect=1#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81).
         /// </summary>
-        [JsonProperty("ExtendCode")]
+        [Newtonsoft.Json.JsonProperty("ExtendCode")]
         public string ExtendCode{ get; set; }
 
         /// <summary>
         /// Country (or region) code.
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// Mobile number in the E.164 standard (+[country/region code][mobile number]), such as +8613711112222, which has a + sign followed by 86 (country/region code) and then by 13711112222 (mobile number).
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// SMS signature name.
         /// </summary>
-        [JsonProperty("SignName")]
+        [Newtonsoft.Json.JsonProperty("SignName")]
         public string SignName{ get; set; }
 
         /// <summary>
         /// User reply.
         /// </summary>
-        [JsonProperty("ReplyContent")]
+        [Newtonsoft.Json.JsonProperty("ReplyContent")]
         public string ReplyContent{ get; set; }
 
         /// <summary>
         /// Reply time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("ReplyTime")]
+        [Newtonsoft.Json.JsonProperty("ReplyTime")]
         public ulong? ReplyTime{ get; set; }
 
         /// <summary>
         /// User's mobile number in a common format such as 13711112222.
         /// </summary>
-        [JsonProperty("SubscriberNumber")]
+        [Newtonsoft.Json.JsonProperty("SubscriberNumber")]
         public string SubscriberNumber{ get; set; }
 
 

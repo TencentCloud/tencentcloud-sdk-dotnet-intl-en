@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMaliciousRequestWhiteListRequest : AbstractModel
+    public class CreateMaliciousRequestWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Allowlisted domain names
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
 

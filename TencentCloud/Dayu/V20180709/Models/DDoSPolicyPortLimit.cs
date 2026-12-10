@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSPolicyPortLimit : AbstractModel
+    public class DDoSPolicyPortLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol. Valid values: [tcp, udp, all]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Start destination port. Value range: [0,65535]
         /// </summary>
-        [JsonProperty("DPortStart")]
+        [Newtonsoft.Json.JsonProperty("DPortStart")]
         public ulong? DPortStart{ get; set; }
 
         /// <summary>
         /// End destination port, which must be greater than or equal to the start destination port. Value range: [0,65535]
         /// </summary>
-        [JsonProperty("DPortEnd")]
+        [Newtonsoft.Json.JsonProperty("DPortEnd")]
         public ulong? DPortEnd{ get; set; }
 
         /// <summary>
         /// Start source port. Value range: [0,65535]
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SPortStart")]
+        [Newtonsoft.Json.JsonProperty("SPortStart")]
         public ulong? SPortStart{ get; set; }
 
         /// <summary>
         /// End source port, which must be greater than or equal to the start source port. Value range: [0,65535]
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SPortEnd")]
+        [Newtonsoft.Json.JsonProperty("SPortEnd")]
         public ulong? SPortEnd{ get; set; }
 
         /// <summary>
         /// Action to be executed. Valid values: [drop (discard) , transmit (forward)]
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Type of port to be disabled. Valid values: [0 (destination port range), 1 (source port range), 2 (destination port range and source port range)]
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
 

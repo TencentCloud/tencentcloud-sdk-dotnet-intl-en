@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableZone : AbstractModel
+    public class AvailableZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ name.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// AZ ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// AZ Chinese name.
         /// </summary>
-        [JsonProperty("ZoneCnName")]
+        [Newtonsoft.Json.JsonProperty("ZoneCnName")]
         public string ZoneCnName{ get; set; }
 
         /// <summary>
         /// Type Array
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public AvailableType[] Types{ get; set; }
 
         /// <summary>
         /// AZ name in Chinese and English.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
 

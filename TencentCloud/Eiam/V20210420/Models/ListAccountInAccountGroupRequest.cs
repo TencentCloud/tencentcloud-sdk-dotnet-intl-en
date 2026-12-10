@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAccountInAccountGroupRequest : AbstractModel
+    public class ListAccountInAccountGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account group ID.
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// Search criterion. You can combine multiple search criteria and search in multiple data ranges.
         /// </summary>
-        [JsonProperty("SearchCondition")]
+        [Newtonsoft.Json.JsonProperty("SearchCondition")]
         public AccountGroupSearchCriteria SearchCondition{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

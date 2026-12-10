@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskByStatusReportRequest : AbstractModel
+    public class DescribeTaskByStatusReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Time Type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Type Name
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Aggregation Unit, H Hours
         /// </summary>
-        [JsonProperty("AggregationUnit")]
+        [Newtonsoft.Json.JsonProperty("AggregationUnit")]
         public string AggregationUnit{ get; set; }
 
         /// <summary>
         /// Cycle
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
 

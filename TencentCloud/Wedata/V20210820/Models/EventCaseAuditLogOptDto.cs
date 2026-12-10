@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCaseAuditLogOptDto : AbstractModel
+    public class EventCaseAuditLogOptDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event Instance ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CaseId")]
+        [Newtonsoft.Json.JsonProperty("CaseId")]
         public string CaseId{ get; set; }
 
         /// <summary>
         /// Event nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Event typeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Event Split Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// Event Broadcast Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// Event Instance TTL
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// Event Instance TTL Unit
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Data Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// Event Instance Status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Event Instance Trigger Timestamp
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EventTriggerTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EventTriggerTimestamp")]
         public string EventTriggerTimestamp{ get; set; }
 
         /// <summary>
         /// Event Instance Consumption Timestamp
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LogTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LogTimestamp")]
         public string LogTimestamp{ get; set; }
 
         /// <summary>
         /// Event Instance Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

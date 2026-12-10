@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindRealServerInfo : AbstractModel
+    public class BindRealServerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server IP or domain name
         /// </summary>
-        [JsonProperty("RealServerIP")]
+        [Newtonsoft.Json.JsonProperty("RealServerIP")]
         public string RealServerIP{ get; set; }
 
         /// <summary>
         /// Origin server ID
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// Origin server name
         /// </summary>
-        [JsonProperty("RealServerName")]
+        [Newtonsoft.Json.JsonProperty("RealServerName")]
         public string RealServerName{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Tag list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
 

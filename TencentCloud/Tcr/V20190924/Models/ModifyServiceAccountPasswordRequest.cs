@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceAccountPasswordRequest : AbstractModel
+    public class ModifyServiceAccountPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Service level account name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether to randomly generate a password.
         /// </summary>
-        [JsonProperty("Random")]
+        [Newtonsoft.Json.JsonProperty("Random")]
         public bool? Random{ get; set; }
 
         /// <summary>
         /// Service level account password, 8 to 20 characters, contains at least one uppercase letter, one lowercase letter, and one number.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

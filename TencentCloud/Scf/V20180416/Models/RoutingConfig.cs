@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoutingConfig : AbstractModel
+    public class RoutingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Additional version with random weight-based routing
         /// </summary>
-        [JsonProperty("AdditionalVersionWeights")]
+        [Newtonsoft.Json.JsonProperty("AdditionalVersionWeights")]
         public VersionWeight[] AdditionalVersionWeights{ get; set; }
 
         /// <summary>
         /// Additional version with rule-based routing
         /// </summary>
-        [JsonProperty("AddtionVersionMatchs")]
+        [Newtonsoft.Json.JsonProperty("AddtionVersionMatchs")]
         public VersionMatch[] AddtionVersionMatchs{ get; set; }
 
 

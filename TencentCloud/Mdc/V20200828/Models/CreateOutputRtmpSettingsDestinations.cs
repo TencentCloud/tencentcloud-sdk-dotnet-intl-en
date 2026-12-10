@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputRtmpSettingsDestinations : AbstractModel
+    public class CreateOutputRtmpSettingsDestinations : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL for push forwarding, in the format of rtmp://domain/live.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// StreamKey for republishing, in the format of: stream?key=value.
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

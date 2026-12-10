@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopClientIpSumInfoListResponse : AbstractModel
+    public class DescribeTopClientIpSumInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number. Value range: [1,1000]. Default value: 1.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Value range: [1,1000]. Default value: 20.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Sorting metric. Valid values: "TotalRequest", "FailedRequest", "TotalFlux".
         /// </summary>
-        [JsonProperty("OrderParam")]
+        [Newtonsoft.Json.JsonProperty("OrderParam")]
         public string OrderParam{ get; set; }
 
         /// <summary>
         /// Total number of results.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// Total number of result pages.
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// Data content.
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public ClientIpPlaySumInfo[] DataInfoList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

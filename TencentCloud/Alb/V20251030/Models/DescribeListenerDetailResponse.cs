@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenerDetailResponse : AbstractModel
+    public class DescribeListenerDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of CA certificate IDs bound to the listener.</p>
         /// </summary>
-        [JsonProperty("CaCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CaCertificateIds")]
         public string[] CaCertificateIds{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable mutual authentication.</p>
         /// </summary>
-        [JsonProperty("CaEnabled")]
+        [Newtonsoft.Json.JsonProperty("CaEnabled")]
         public bool? CaEnabled{ get; set; }
 
         /// <summary>
         /// <p>List of server certificate IDs.</p>
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
         /// <p>Creation time of the listener instance. Format: ISO 8601 (for example, 2025-01-01T08:30:00+08:00)</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Action list of the rule.</p>
         /// </summary>
-        [JsonProperty("DefaultActions")]
+        [Newtonsoft.Json.JsonProperty("DefaultActions")]
         public DefaultAction[] DefaultActions{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable Gzip compression.</p>
         /// </summary>
-        [JsonProperty("GzipEnabled")]
+        [Newtonsoft.Json.JsonProperty("GzipEnabled")]
         public bool? GzipEnabled{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the HTTP/2 feature.</p>
         /// </summary>
-        [JsonProperty("Http2Enabled")]
+        [Newtonsoft.Json.JsonProperty("Http2Enabled")]
         public bool? Http2Enabled{ get; set; }
 
         /// <summary>
         /// <p>Specify the connection idle timeout period. Unit: seconds.</p>
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
         /// <summary>
         /// <p>Listener ID, in the format of lst- followed by 8 alphanumeric characters.</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Custom listener name.</p>
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// <p>Port used by the load balancing instance frontend.</p>
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public ulong? ListenerPort{ get; set; }
 
         /// <summary>
         /// <p>Listening protocol.</p>
         /// </summary>
-        [JsonProperty("ListenerProtocol")]
+        [Newtonsoft.Json.JsonProperty("ListenerProtocol")]
         public string ListenerProtocol{ get; set; }
 
         /// <summary>
         /// <p>Listener status. Value range:</p><ul><li><strong>Active</strong>: running.</li><li><strong>Provisioning</strong>: under creation.</li><li><strong>Configuring</strong>: changing.</li><li><strong>ProvisionFailed</strong>: creation failed</li></ul>
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public string ListenerStatus{ get; set; }
 
         /// <summary>
         /// <p>Cloud Load Balancer instance ID. The format is alb- followed by 8 alphanumeric characters.</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>Last change time of the listener instance. Format: ISO 8601 (for example, 2025-01-01T08:30:00+08:00)</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>Connection request timeout period. Unit: seconds.</p>
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// <p>Security policy ID, format: tls- followed by 8 alphanumeric characters.</p>
         /// </summary>
-        [JsonProperty("SecurityPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyId")]
         public string SecurityPolicyId{ get; set; }
 
         /// <summary>
         /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>XForwardedFor configuration.</p>
         /// </summary>
-        [JsonProperty("XForwardedForConfig")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForConfig")]
         public XForwardedForConfig XForwardedForConfig{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

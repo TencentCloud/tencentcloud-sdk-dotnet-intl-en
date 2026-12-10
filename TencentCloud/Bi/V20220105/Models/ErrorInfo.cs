@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorInfo : AbstractModel
+    public class ErrorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error description field.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorTip")]
+        [Newtonsoft.Json.JsonProperty("ErrorTip")]
         public string ErrorTip{ get; set; }
 
         /// <summary>
         /// Original exception message.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
@@ -45,28 +43,28 @@ namespace TencentCloud.Bi.V20220105.Models
         /// INFO
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorLevel")]
+        [Newtonsoft.Json.JsonProperty("ErrorLevel")]
         public string ErrorLevel{ get; set; }
 
         /// <summary>
         /// Documentation link.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DocLink")]
+        [Newtonsoft.Json.JsonProperty("DocLink")]
         public string DocLink{ get; set; }
 
         /// <summary>
         /// Quick start guide.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FAQ")]
+        [Newtonsoft.Json.JsonProperty("FAQ")]
         public string FAQ{ get; set; }
 
         /// <summary>
         /// Reserved field 1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReservedField")]
+        [Newtonsoft.Json.JsonProperty("ReservedField")]
         public string ReservedField{ get; set; }
 
 

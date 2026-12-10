@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigResponse : AbstractModel
+    public class DescribeConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Range of the network bandwidth disk size.
         /// </summary>
-        [JsonProperty("NetworkStorageRange")]
+        [Newtonsoft.Json.JsonProperty("NetworkStorageRange")]
         public NetworkStorageRange NetworkStorageRange{ get; set; }
 
         /// <summary>
         /// Image OS allowlist.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageWhiteSet")]
+        [Newtonsoft.Json.JsonProperty("ImageWhiteSet")]
         public string[] ImageWhiteSet{ get; set; }
 
         /// <summary>
         /// Network quota information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceNetworkLimitConfigs")]
+        [Newtonsoft.Json.JsonProperty("InstanceNetworkLimitConfigs")]
         public InstanceNetworkLimitConfig[] InstanceNetworkLimitConfigs{ get; set; }
 
         /// <summary>
         /// Image quota information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageLimits")]
+        [Newtonsoft.Json.JsonProperty("ImageLimits")]
         public ImageLimitConfig ImageLimits{ get; set; }
 
         /// <summary>
         /// Default IP direct access, used in scenarios with direct access parameters such as module creation and virtual machine purchase.
         /// </summary>
-        [JsonProperty("DefaultIPDirect")]
+        [Newtonsoft.Json.JsonProperty("DefaultIPDirect")]
         public bool? DefaultIPDirect{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

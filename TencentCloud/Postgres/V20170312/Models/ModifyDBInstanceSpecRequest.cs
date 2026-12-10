@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceSpecRequest : AbstractModel
+    public class ModifyDBInstanceSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID, such as postgres-6bwgamo3. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Instance memory size in GiB after modification.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Instance disk size after modification in GiB. specifies the step length for parameter settings as 10.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public ulong? Storage{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// <li>`1`: yes</li>
         /// Default value: 0
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public ulong? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Voucher ID list. Currently, you can specify only one voucher.
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// Campaign ID.
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public ulong? ActivityId{ get; set; }
 
         /// <summary>
@@ -70,25 +68,25 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// <li>2: Switch during maintenance time window</li>
         /// Default value: 0
         /// </summary>
-        [JsonProperty("SwitchTag")]
+        [Newtonsoft.Json.JsonProperty("SwitchTag")]
         public ulong? SwitchTag{ get; set; }
 
         /// <summary>
         /// Switch start time in the format of `HH:MM:SS`, such as 01:00:00. When `SwitchTag` is 0 or 2, this parameter becomes invalid.
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// Switch end time in the format of `HH:MM:SS`, such as 01:30:00. When `SwitchTag` is 0 or 2, this parameter becomes invalid.
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
         /// <summary>
         /// Instance CPU size in cores after modification. if this parameter is not specified, the CPU size is determined based on Memory by default. for example, if Memory is 2 and the supported specifications include 1 Core 2 GiB, the default CPU value is 1 when not imported.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
 

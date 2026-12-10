@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyNodeInfo : AbstractModel
+    public class ProxyNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Database proxy node ID</p>
         /// </summary>
-        [JsonProperty("ProxyNodeId")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeId")]
         public string ProxyNodeId{ get; set; }
 
         /// <summary>
         /// <p>Current connection number of nodes. This field is not returned by the DescribeProxyNodes API.</p>
         /// </summary>
-        [JsonProperty("ProxyNodeConnections")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodeConnections")]
         public long? ProxyNodeConnections{ get; set; }
 
         /// <summary>
         /// <p>Database proxy node cpu</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Database proxy node memory</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// <p>Database proxy node status</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Database Proxy Group ID</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>User AppID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>AZ.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Database proxy node name</p>
         /// </summary>
-        [JsonProperty("OssProxyNodeName")]
+        [Newtonsoft.Json.JsonProperty("OssProxyNodeName")]
         public string OssProxyNodeName{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

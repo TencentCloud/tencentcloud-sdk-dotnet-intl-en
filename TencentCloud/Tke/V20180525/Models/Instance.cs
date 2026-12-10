@@ -17,76 +17,74 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node role: MASTER, WORKER, ETCD, MASTER_ETCD, and ALL. Default value: WORKER
         /// </summary>
-        [JsonProperty("InstanceRole")]
+        [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
         /// Reason for instance exception (or initialization)
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// Instance status (running, initializing, or failed)
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Whether the instance is drained
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("DrainStatus")]
+        [Newtonsoft.Json.JsonProperty("DrainStatus")]
         public string DrainStatus{ get; set; }
 
         /// <summary>
         /// Node settings
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Node private IP
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LanIP")]
+        [Newtonsoft.Json.JsonProperty("LanIP")]
         public string LanIP{ get; set; }
 
         /// <summary>
         /// Resource pool ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// ID of the auto-scaling group
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoscalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupId")]
         public string AutoscalingGroupId{ get; set; }
 
 

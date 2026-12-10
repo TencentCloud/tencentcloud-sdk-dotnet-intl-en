@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewAudioVideoTaskInput : AbstractModel
+    public class ReviewAudioVideoTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Audio/Video moderation template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Media: original audio/video;</li>
         /// <li>Cover: cover.</li>
         /// </summary>
-        [JsonProperty("ReviewContents")]
+        [Newtonsoft.Json.JsonProperty("ReviewContents")]
         public string[] ReviewContents{ get; set; }
 
 

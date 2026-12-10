@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbeddingData : AbstractModel
+    public class EmbeddingData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// embedding content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Embedding")]
+        [Newtonsoft.Json.JsonProperty("Embedding")]
         public float?[] Embedding{ get; set; }
 
         /// <summary>
         /// Index serial number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAlarmMessagesRequest : AbstractModel
+    public class ListAlarmMessagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project id.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Page number for pagination, minimum value is 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Specifies the number of items displayed per page. maximum value: 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Starting Alarm time. format: yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Specifies the Alarm end time in the format yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Alarm level.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Alert recipient Id.
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// For incoming and returned filter time zone, default UTC+8.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

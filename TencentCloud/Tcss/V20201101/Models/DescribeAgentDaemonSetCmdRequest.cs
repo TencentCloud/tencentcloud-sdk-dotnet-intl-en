@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentDaemonSetCmdRequest : AbstractModel
+    public class DescribeAgentDaemonSetCmdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is from Tencent Cloud
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public bool? IsCloud{ get; set; }
 
         /// <summary>
         /// Network type. Valid values: `basic` (classic network); `private` (VPC); `public` (public network); `direct` (Direct Connect).
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Region, which is required when `NetType` is `direct`.
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// VpcId, which is required when `NetType` is `direct`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Command validity, which is required for non-Tencent Cloud instances.
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
         /// <summary>
         /// Custom parameters of the cluster
         /// </summary>
-        [JsonProperty("ClusterCustomParameters")]
+        [Newtonsoft.Json.JsonProperty("ClusterCustomParameters")]
         public ClusterCustomParameters[] ClusterCustomParameters{ get; set; }
 
 

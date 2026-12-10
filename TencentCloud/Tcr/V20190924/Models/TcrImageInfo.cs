@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TcrImageInfo : AbstractModel
+    public class TcrImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hash value
         /// </summary>
-        [JsonProperty("Digest")]
+        [Newtonsoft.Json.JsonProperty("Digest")]
         public string Digest{ get; set; }
 
         /// <summary>
         /// Image size in bytes
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Tag name
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Artifact type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// KMS signature information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KmsSignature")]
+        [Newtonsoft.Json.JsonProperty("KmsSignature")]
         public string KmsSignature{ get; set; }
 
 

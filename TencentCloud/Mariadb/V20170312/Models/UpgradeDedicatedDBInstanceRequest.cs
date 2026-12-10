@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDedicatedDBInstanceRequest : AbstractModel
+    public class UpgradeDedicatedDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the instance to be upgraded.  It is in the form of  `tdsql-ow728lmc`, which can be obtained by querying the instance details through the `DescribeDBInstances` API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Memory size in GB,  which can be obtained through the `DescribeFenceDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Storage space size in GB.  You can obtain the disk space limits by querying instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Whether to retry again when missing the switch time window. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("SwitchAutoRetry")]
+        [Newtonsoft.Json.JsonProperty("SwitchAutoRetry")]
         public long? SwitchAutoRetry{ get; set; }
 
         /// <summary>
         /// Switch start time
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// Switch end time
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
 

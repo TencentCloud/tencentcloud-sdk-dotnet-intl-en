@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserManagerUserBriefInfo : AbstractModel
+    public class UserManagerUserBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Group to which the user belongs.</p>
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// <p>Manager indicates an administrator, and NormalUser indicates a regular user.</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// <p>User creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Whether to download the keytab file of the corresponding user. This is only meaningful for clusters with Kerberos enabled.</p>
         /// </summary>
-        [JsonProperty("SupportDownLoadKeyTab")]
+        [Newtonsoft.Json.JsonProperty("SupportDownLoadKeyTab")]
         public bool? SupportDownLoadKeyTab{ get; set; }
 
         /// <summary>
         /// <p>Download URL of the keytab file.</p>
         /// </summary>
-        [JsonProperty("DownLoadKeyTabUrl")]
+        [Newtonsoft.Json.JsonProperty("DownLoadKeyTabUrl")]
         public string DownLoadKeyTabUrl{ get; set; }
 
         /// <summary>
         /// <p>User group.</p>
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public string[] Groups{ get; set; }
 
         /// <summary>
         /// <p>Customer UIN.</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>User status.</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>Whether to display the password update time.</p>
         /// </summary>
-        [JsonProperty("DisplayPasswdUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DisplayPasswdUpdateTime")]
         public bool? DisplayPasswdUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Latest password update time.</p>
         /// </summary>
-        [JsonProperty("PasswdUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("PasswdUpdateTime")]
         public string PasswdUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of days used.</p><p>Unit: days.</p>
         /// </summary>
-        [JsonProperty("PasswdUsedDay")]
+        [Newtonsoft.Json.JsonProperty("PasswdUsedDay")]
         public long? PasswdUsedDay{ get; set; }
 
         /// <summary>
         /// <p>Number of hours used.</p><p>Unit: hours.</p>
         /// </summary>
-        [JsonProperty("PasswdUsedHour")]
+        [Newtonsoft.Json.JsonProperty("PasswdUsedHour")]
         public long? PasswdUsedHour{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrowseEvent : AbstractModel
+    public class BrowseEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Current page type such as home page, search page</p>
         /// </summary>
-        [JsonProperty("PageType")]
+        [Newtonsoft.Json.JsonProperty("PageType")]
         public string PageType{ get; set; }
 
         /// <summary>
         /// <p>Currently page URL</p>
         /// </summary>
-        [JsonProperty("PageUrl")]
+        [Newtonsoft.Json.JsonProperty("PageUrl")]
         public string PageUrl{ get; set; }
 
         /// <summary>
         /// <p>Browsing duration</p><p>Measurement unit: ms</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>The type of the content in current page such as ad, video, article</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>The ID of the content in current page</p>
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// <p>Previous page type such as home page, search page</p>
         /// </summary>
-        [JsonProperty("ReferPageType")]
+        [Newtonsoft.Json.JsonProperty("ReferPageType")]
         public string ReferPageType{ get; set; }
 
         /// <summary>
         /// <p>Previous page URL</p>
         /// </summary>
-        [JsonProperty("ReferPageUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferPageUrl")]
         public string ReferPageUrl{ get; set; }
 
         /// <summary>
         /// <p>The ID of the user as guest</p>
         /// </summary>
-        [JsonProperty("GuestId")]
+        [Newtonsoft.Json.JsonProperty("GuestId")]
         public string GuestId{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

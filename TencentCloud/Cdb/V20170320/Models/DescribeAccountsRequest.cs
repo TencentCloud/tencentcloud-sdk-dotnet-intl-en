@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountsRequest : AbstractModel
+    public class DescribeAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of cdb-c1nl9rpv. It is the same as the instance ID displayed in the TencentDB console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Record offset. Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of results to be returned for a single request. Value range: 1-100. Default value: `20`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Regex for matching account names, which complies with the rules at MySQL's official website
         /// </summary>
-        [JsonProperty("AccountRegexp")]
+        [Newtonsoft.Json.JsonProperty("AccountRegexp")]
         public string AccountRegexp{ get; set; }
 
         /// <summary>
         /// Default none, support: ASC, DESC, asc, desc
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// Time field for sorting. Options: CreateTime (account creation time), ModifyTime (update time), ModifyPasswordTime (password modification time).
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Regular expression to match the account host address (Host). The rule is the same as that on the MySQL official website.
         /// </summary>
-        [JsonProperty("HostRegexp")]
+        [Newtonsoft.Json.JsonProperty("HostRegexp")]
         public string HostRegexp{ get; set; }
 
 

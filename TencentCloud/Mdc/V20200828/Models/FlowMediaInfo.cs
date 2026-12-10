@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowMediaInfo : AbstractModel
+    public class FlowMediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timestamp in seconds.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Total bandwidth.
         /// </summary>
-        [JsonProperty("Network")]
+        [Newtonsoft.Json.JsonProperty("Network")]
         public long? Network{ get; set; }
 
         /// <summary>
         /// Video data of the transport stream.
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public FlowMediaVideo[] Video{ get; set; }
 
         /// <summary>
         /// Audio data of the transport stream.
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public FlowMediaAudio[] Audio{ get; set; }
 
         /// <summary>
         /// Flag of the same push.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Client IP.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterNodeListRequest : AbstractModel
+    public class DescribeClusterNodeListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster asset id</p>
         /// </summary>
-        [JsonProperty("ClusterAssetId")]
+        [Newtonsoft.Json.JsonProperty("ClusterAssetId")]
         [System.Obsolete]
         public string ClusterAssetId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Common filter criteria list. Supported filter fields:<br>NodeName: node name, fuzzy matching.<br>NodeId: node ID, exact matching.<br>NodeUniqueID: node unique ID, exact matching (NodeAssetID is an equivalent alias).<br>NodeType: node type, exact matching. Values: SUPER (super node), MASTER (primary node), WORKER (work node).<br>RunStatus: node running status, exact matching.<br>InternalIP: private IP address, exact matching.<br>ClientStatus: client status, exact matching. Values: ONLINE (online), OFFLINE (offline), UNINSTALL (not installed).</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>Cluster ca certificate md5 value, the unique identifier of the cluster</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunNodeInfo : AbstractModel
+    public class RunNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node type, 0: unspecified; 1: start node; 2: api node; 3: inquiry node; 4: answer node.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public long? NodeType{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Requested API.
         /// </summary>
-        [JsonProperty("InvokeApi")]
+        [Newtonsoft.Json.JsonProperty("InvokeApi")]
         public InvokeAPI InvokeApi{ get; set; }
 
         /// <summary>
         /// Values of all slots of the current node, key: SlotID. Return an Null even if there is no value.
         /// </summary>
-        [JsonProperty("SlotValues")]
+        [Newtonsoft.Json.JsonProperty("SlotValues")]
         public ValueInfo[] SlotValues{ get; set; }
 
 

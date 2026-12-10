@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleHook : AbstractModel
+    public class LifecycleHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle hook ID
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
         /// Lifecycle hook name
         /// </summary>
-        [JsonProperty("LifecycleHookName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookName")]
         public string LifecycleHookName{ get; set; }
 
         /// <summary>
         /// Auto scaling group ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.As.V20180419.Models
         /// - CONTINUE execution by default means capacity expansion or reduction.
         /// - For scale-out hooks, cvms with hook timeout or failed LifecycleCommand execution will be released directly or removed; for scale-in hooks, scale-in activities will continue.
         /// </summary>
-        [JsonProperty("DefaultResult")]
+        [Newtonsoft.Json.JsonProperty("DefaultResult")]
         public string DefaultResult{ get; set; }
 
         /// <summary>
         /// Specifies the timeout waiting time of the lifecycle hook in seconds. value range: 30 to 7200.
         /// </summary>
-        [JsonProperty("HeartbeatTimeout")]
+        [Newtonsoft.Json.JsonProperty("HeartbeatTimeout")]
         public long? HeartbeatTimeout{ get; set; }
 
         /// <summary>
@@ -61,38 +59,38 @@ namespace TencentCloud.As.V20180419.Models
         /// - `INSTANCE_LAUNCHING`: the lifecycle hook is being scaled out.
         /// - `INSTANCE_TERMINATING`: scale-in lifecycle hook.
         /// </summary>
-        [JsonProperty("LifecycleTransition")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransition")]
         public string LifecycleTransition{ get; set; }
 
         /// <summary>
         /// Additional information for the notification target
         /// </summary>
-        [JsonProperty("NotificationMetadata")]
+        [Newtonsoft.Json.JsonProperty("NotificationMetadata")]
         public string NotificationMetadata{ get; set; }
 
         /// <summary>
         /// Creation time. uses UTC for timing.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Notification target
         /// </summary>
-        [JsonProperty("NotificationTarget")]
+        [Newtonsoft.Json.JsonProperty("NotificationTarget")]
         public NotificationTarget NotificationTarget{ get; set; }
 
         /// <summary>
         /// Specifies the scenario type for performing the lifecycle hook. valid values: NORMAL and EXTENSION. default value: NORMAL.
         /// Description: when set to `EXTENSION`, the lifecycle hook will be triggered during `AttachInstances`, `DetachInstances`, or `RemoveInstances` API calls. if set to `NORMAL`, the lifecycle hook will not be triggered by these apis.
         /// </summary>
-        [JsonProperty("LifecycleTransitionType")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransitionType")]
         public string LifecycleTransitionType{ get; set; }
 
         /// <summary>
         /// Remote command execution object.
         /// </summary>
-        [JsonProperty("LifecycleCommand")]
+        [Newtonsoft.Json.JsonProperty("LifecycleCommand")]
         public LifecycleCommand LifecycleCommand{ get; set; }
 
 

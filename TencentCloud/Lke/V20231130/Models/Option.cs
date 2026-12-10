@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Option : AbstractModel
+    public class Option : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Number of characters in a file.
         /// </summary>
-        [JsonProperty("CharSize")]
+        [Newtonsoft.Json.JsonProperty("CharSize")]
         public string CharSize{ get; set; }
 
         /// <summary>
         /// File type.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
 

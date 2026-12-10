@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainListItem : AbstractModel
+    public class DomainListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID assigned to the domain by the system
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
         /// <summary>
         /// Original format of the domain
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Domain status. Valid values: `ENABLE` (normal), `PAUSE` (suspended), `SPAM` (blocked).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Default TTL of the default DNS record of the domain
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// Whether CNAME flattening is enabled. Valid values: `ENABLE` (enabled); `DISABLE` (disabled).
         /// </summary>
-        [JsonProperty("CNAMESpeedup")]
+        [Newtonsoft.Json.JsonProperty("CNAMESpeedup")]
         public string CNAMESpeedup{ get; set; }
 
         /// <summary>
         /// DNS configuration status. Valid values: `DNSERROR` (error), an empty string (normal).
         /// </summary>
-        [JsonProperty("DNSStatus")]
+        [Newtonsoft.Json.JsonProperty("DNSStatus")]
         public string DNSStatus{ get; set; }
 
         /// <summary>
         /// Plan level code of the domain
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// Group ID of the domain
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// Whether search engine push optimization is enabled. Valid values: `YES` (yes), `NO` (no).
         /// </summary>
-        [JsonProperty("SearchEnginePush")]
+        [Newtonsoft.Json.JsonProperty("SearchEnginePush")]
         public string SearchEnginePush{ get; set; }
 
         /// <summary>
         /// Domain remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Punycode-encoded domain format
         /// </summary>
-        [JsonProperty("Punycode")]
+        [Newtonsoft.Json.JsonProperty("Punycode")]
         public string Punycode{ get; set; }
 
         /// <summary>
         /// Effective DNS assigned to the domain by the system
         /// </summary>
-        [JsonProperty("EffectiveDNS")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDNS")]
         public string[] EffectiveDNS{ get; set; }
 
         /// <summary>
         /// Number corresponding to the plan level of the domain
         /// </summary>
-        [JsonProperty("GradeLevel")]
+        [Newtonsoft.Json.JsonProperty("GradeLevel")]
         public ulong? GradeLevel{ get; set; }
 
         /// <summary>
         /// Plan name
         /// </summary>
-        [JsonProperty("GradeTitle")]
+        [Newtonsoft.Json.JsonProperty("GradeTitle")]
         public string GradeTitle{ get; set; }
 
         /// <summary>
         /// Whether it is a paid plan
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public string IsVip{ get; set; }
 
         /// <summary>
         /// Activation time of the paid plan
         /// </summary>
-        [JsonProperty("VipStartAt")]
+        [Newtonsoft.Json.JsonProperty("VipStartAt")]
         public string VipStartAt{ get; set; }
 
         /// <summary>
         /// Expiry time of the paid plan
         /// </summary>
-        [JsonProperty("VipEndAt")]
+        [Newtonsoft.Json.JsonProperty("VipEndAt")]
         public string VipEndAt{ get; set; }
 
         /// <summary>
         /// Whether VIP automatic renewal is enabled for the domain. Valid values: `YES` (yes); `NO` (no). Default value: `DEFAULT`.
         /// </summary>
-        [JsonProperty("VipAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("VipAutoRenew")]
         public string VipAutoRenew{ get; set; }
 
         /// <summary>
         /// Number of records under the domain
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public ulong? RecordCount{ get; set; }
 
         /// <summary>
         /// Domain adding time
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// Domain update time
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// Account of the domain
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
 

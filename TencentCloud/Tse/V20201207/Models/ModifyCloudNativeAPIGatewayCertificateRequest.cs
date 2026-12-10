@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayCertificateRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Certificate ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Certificate name, will already be deprecated
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         [System.Obsolete]
         public string Name{ get; set; }
 
         /// <summary>
         /// Certificate private key. Required when CertSource is native.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Certificate in pem format. Required when CertSource is native.
         /// </summary>
-        [JsonProperty("Crt")]
+        [Newtonsoft.Json.JsonProperty("Crt")]
         public string Crt{ get; set; }
 
         /// <summary>
         /// Bound domain names will already be deprecated
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         [System.Obsolete]
         public string[] BindDomains{ get; set; }
 
         /// <summary>
         /// ssl platform cert Id. Required when CertSource is ssl.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// -ssl (Platform Cert), default value
         /// -native (kong custom certificate) 
         /// </summary>
-        [JsonProperty("CertSource")]
+        [Newtonsoft.Json.JsonProperty("CertSource")]
         public string CertSource{ get; set; }
 
 

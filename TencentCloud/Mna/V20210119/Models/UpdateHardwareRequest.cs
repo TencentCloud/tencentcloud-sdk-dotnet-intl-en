@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateHardwareRequest : AbstractModel
+    public class UpdateHardwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hardware ID
         /// </summary>
-        [JsonProperty("HardwareId")]
+        [Newtonsoft.Json.JsonProperty("HardwareId")]
         public string HardwareId{ get; set; }
 
         /// <summary>
         /// Hardware Serial Number
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
         /// device Remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

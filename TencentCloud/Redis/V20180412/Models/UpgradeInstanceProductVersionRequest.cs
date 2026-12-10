@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceProductVersionRequest : AbstractModel
+    public class UpgradeInstanceProductVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Target product type for the update.</p><p>Enumeration values:</p><ul><li>localv2: General Type II</li></ul>
         /// </summary>
-        [JsonProperty("TargetProductVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetProductVersion")]
         public string TargetProductVersion{ get; set; }
 
         /// <summary>
         /// <p>Switch time.</p><ul><li>1: Switch during maintenance window.</li><li>2: Switch immediately.</li></ul>
         /// </summary>
-        [JsonProperty("SwitchOption")]
+        [Newtonsoft.Json.JsonProperty("SwitchOption")]
         public long? SwitchOption{ get; set; }
 
         /// <summary>
         /// <p>Specifies the instance ID. Example: crs-xjhsdj****. Log in to the <a href="https://console.cloud.tencent.com/redis#/">Redis console</a> and copy the instance ID from the instance list.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

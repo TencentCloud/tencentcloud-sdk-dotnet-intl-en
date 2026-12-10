@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkflowScheduleRequest : AbstractModel
+    public class ModifyWorkflowScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Delay time, in minutes
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public long? DelayTime{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public long? StartupTime{ get; set; }
 
         /// <summary>
         /// Self-Dependency Type  1: Sequential serial, one at a time, queued, 2: Unordered serial, one at a time, not queued, 3: Parallel, multiple at once
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public long? SelfDepend{ get; set; }
 
         /// <summary>
         /// "Cycle Type  0:crontab, 1:Minute,2:Hour,3:Day,4:Week,5:Month,6:One-time,7:User driven,10:Flexible cycle Week,11:Flexible cycle Month,12:Year,13:Immediate Trigger Instant type, isolated from normal cycle scheduling task logic
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public long? CycleType{ get; set; }
 
         /// <summary>
         /// Step Length, Interval Time, minimum of 1
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public long? CycleStep{ get; set; }
 
         /// <summary>
         /// Effective Start Time, format yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Effective End Time, format yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Scheduling Configuration - Elastic Cycle Configuration, applicable to Hourly/Weekly/Monthly/Yearly schedules. For hourly tasks scheduled at 0, 3, 4 o'clock, it would be '0,3,4'.
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// Cron Expression is required only for Cron Tab Scheduling
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// Execution Time Left Closed Interval, format: HH:mm. Applicable only to hourly scheduling. For example, for hourly tasks, it specifies the effective interval every day
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// Execution Time Right Closed Interval, format: HH:mm. Applicable only to hourly scheduling. For example, for hourly tasks, it specifies the effective interval every day
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// Workflow Dependency, yes or no
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
 

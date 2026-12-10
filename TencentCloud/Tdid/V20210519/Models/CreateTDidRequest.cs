@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTDidRequest : AbstractModel
+    public class CreateTDidRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Deployment mechanism: 1 for enabled, 0 for disabled
         /// </summary>
-        [JsonProperty("Relegation")]
+        [Newtonsoft.Json.JsonProperty("Relegation")]
         public ulong? Relegation{ get; set; }
 
 

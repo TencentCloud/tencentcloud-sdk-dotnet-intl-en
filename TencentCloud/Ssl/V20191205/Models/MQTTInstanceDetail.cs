@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTInstanceDetail : AbstractModel
+    public class MQTTInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance status
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Mismatched domain name list
         /// </summary>
-        [JsonProperty("NoMatchDomains")]
+        [Newtonsoft.Json.JsonProperty("NoMatchDomains")]
         public string[] NoMatchDomains{ get; set; }
 
         /// <summary>
         /// Server certificate list
         /// </summary>
-        [JsonProperty("ServerCertIdList")]
+        [Newtonsoft.Json.JsonProperty("ServerCertIdList")]
         public string[] ServerCertIdList{ get; set; }
 
         /// <summary>
         /// Certificate list
         /// </summary>
-        [JsonProperty("CaCertIdList")]
+        [Newtonsoft.Json.JsonProperty("CaCertIdList")]
         public string[] CaCertIdList{ get; set; }
 
 

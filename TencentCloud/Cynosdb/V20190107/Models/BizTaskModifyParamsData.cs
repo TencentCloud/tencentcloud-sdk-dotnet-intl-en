@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BizTaskModifyParamsData : AbstractModel
+    public class BizTaskModifyParamsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster parameter modification data
         /// </summary>
-        [JsonProperty("ClusterParamList")]
+        [Newtonsoft.Json.JsonProperty("ClusterParamList")]
         public ModifyParamItem[] ClusterParamList{ get; set; }
 
         /// <summary>
         /// Instance parameter modification data
         /// </summary>
-        [JsonProperty("ModifyInstanceParams")]
+        [Newtonsoft.Json.JsonProperty("ModifyInstanceParams")]
         public BizTaskModifyInstanceParam[] ModifyInstanceParams{ get; set; }
 
 

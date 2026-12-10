@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailPrice : AbstractModel
+    public class DetailPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of a billable item.
         /// </summary>
-        [JsonProperty("PriceTitle")]
+        [Newtonsoft.Json.JsonProperty("PriceTitle")]
         public string PriceTitle{ get; set; }
 
         /// <summary>
         /// Name of the billable item displayed in the console.
         /// </summary>
-        [JsonProperty("PriceName")]
+        [Newtonsoft.Json.JsonProperty("PriceName")]
         public string PriceName{ get; set; }
 
         /// <summary>
         /// Original price of a monthly subscribed cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// Discounted price of a monthly subscribed cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
         /// <summary>
         /// Original unit price of a pay-as-you-go cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public float? UnitPrice{ get; set; }
 
         /// <summary>
         /// Discount unit price of a pay-as-you-go cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public float? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// Billing unit for pay-as-you-go cloud disks. Valid value: `HOUR` (billed hourly).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// Original highly-precise price of a monthly subscribed cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginalPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("OriginalPriceHigh")]
         public string OriginalPriceHigh{ get; set; }
 
         /// <summary>
         /// Discounted highly-precise price of a monthly subscribed cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiscountPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("DiscountPriceHigh")]
         public string DiscountPriceHigh{ get; set; }
 
         /// <summary>
         /// Original highly-precise unit price of a pay-as-you-go cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPriceHigh")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceHigh")]
         public string UnitPriceHigh{ get; set; }
 
         /// <summary>
         /// Discounted highly-precise unit price of a pay-as-you-go cloud disk, in USD.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnitPriceDiscountHigh")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountHigh")]
         public string UnitPriceDiscountHigh{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRolesRequest : AbstractModel
+    public class DeleteRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of role names.
         /// </summary>
-        [JsonProperty("RoleNames")]
+        [Newtonsoft.Json.JsonProperty("RoleNames")]
         public string[] RoleNames{ get; set; }
 
         /// <summary>
         /// Cluster ID (required)
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

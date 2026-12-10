@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeWorkflowRunRequest : AbstractModel
+    public class ResumeWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Workflow operation instance ID</p>
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>User input</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>File information</p>
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public ConversationFileInfo[] FileList{ get; set; }
 
 

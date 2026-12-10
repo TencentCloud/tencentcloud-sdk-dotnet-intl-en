@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebCallbackRequest : AbstractModel
+    public class ModifyWebCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm channel callback configuration ID. Obtain the alarm channel callback configuration ID by searching the alarm channel callback configuration list (https://www.tencentcloud.com/document/api/614/115229?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("WebCallbackId")]
+        [Newtonsoft.Json.JsonProperty("WebCallbackId")]
         public string WebCallbackId{ get; set; }
 
         /// <summary>
         /// Alarm channel callback configuration name. Supports a maximum of 255 bytes.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// WeCom: WeCom; DingTalk: DingTalk; Lark: Lark; Http: Custom Callback;
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Callback URL.
         /// </summary>
-        [JsonProperty("Webhook")]
+        [Newtonsoft.Json.JsonProperty("Webhook")]
         public string Webhook{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Note: This parameter is required when Type is set to Http.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Secret key information. Supports a maximum of 1024 bytes.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

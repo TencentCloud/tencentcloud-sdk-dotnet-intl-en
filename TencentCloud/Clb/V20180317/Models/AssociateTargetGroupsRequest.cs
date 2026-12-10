@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateTargetGroupsRequest : AbstractModel
+    public class AssociateTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the binding relationship array. the target group type should be the same.
         /// Specifies the maximum number of requests supported in a single request is 20.
         /// </summary>
-        [JsonProperty("Associations")]
+        [Newtonsoft.Json.JsonProperty("Associations")]
         public TargetGroupAssociation[] Associations{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceIPAsset : AbstractModel
+    public class SourceIPAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source IP id
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Source IP
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// APPID of the account
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// IP region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: Console invocation
         /// 1:API
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
@@ -70,80 +68,80 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2: Within the account (remarked)
         /// 3: Outside the account   (Remarks added)
         /// </summary>
-        [JsonProperty("IPType")]
+        [Newtonsoft.Json.JsonProperty("IPType")]
         public long? IPType{ get; set; }
 
         /// <summary>
         /// Alarm information list.
         /// </summary>
-        [JsonProperty("AccessKeyAlarmList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyAlarmList")]
         public AccessKeyAlarmInfo[] AccessKeyAlarmList{ get; set; }
 
         /// <summary>
         /// ak information list
         /// </summary>
-        [JsonProperty("AKInfo")]
+        [Newtonsoft.Json.JsonProperty("AKInfo")]
         public AKInfo[] AKInfo{ get; set; }
 
         /// <summary>
         /// Number of API calls.
         /// </summary>
-        [JsonProperty("ActionCount")]
+        [Newtonsoft.Json.JsonProperty("ActionCount")]
         public long? ActionCount{ get; set; }
 
         /// <summary>
         /// Last access Time
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// Associated instance ID of the IP. If it is an empty string, the asset is not within the account.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// IP associated instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Uin of the account
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Display status.
         /// </summary>
-        [JsonProperty("ShowStatus")]
+        [Newtonsoft.Json.JsonProperty("ShowStatus")]
         public bool? ShowStatus{ get; set; }
 
         /// <summary>
         /// Carrier field
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// vpc information outside the account
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public SourceIPVpcInfo[] VpcInfo{ get; set; }
 
         /// <summary>
         /// Cloud type
         /// 0: Tencent Cloud
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

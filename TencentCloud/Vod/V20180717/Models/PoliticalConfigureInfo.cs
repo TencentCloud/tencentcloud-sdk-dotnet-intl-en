@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoliticalConfigureInfo : AbstractModel
+    public class PoliticalConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image recognition involves control parameters for inappropriate information.
         /// </summary>
-        [JsonProperty("ImgReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("ImgReviewInfo")]
         public PoliticalImgReviewTemplateInfo ImgReviewInfo{ get; set; }
 
         /// <summary>
         /// Control parameters for inappropriate information involved in ASR-based recognition.
         /// </summary>
-        [JsonProperty("AsrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("AsrReviewInfo")]
         public PoliticalAsrReviewTemplateInfo AsrReviewInfo{ get; set; }
 
         /// <summary>
         /// Control parameters for text recognition involving inappropriate information.
         /// </summary>
-        [JsonProperty("OcrReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("OcrReviewInfo")]
         public PoliticalOcrReviewTemplateInfo OcrReviewInfo{ get; set; }
 
 

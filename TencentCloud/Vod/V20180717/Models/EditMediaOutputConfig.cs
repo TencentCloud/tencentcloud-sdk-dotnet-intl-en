@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaOutputConfig : AbstractModel
+    public class EditMediaOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output filename, up to 64 characters. By default, the system generates the filename.
         /// </summary>
-        [JsonProperty("MediaName")]
+        [Newtonsoft.Json.JsonProperty("MediaName")]
         public string MediaName{ get; set; }
 
         /// <summary>
         /// Output file format. Available values: mp4, hls. mp4 is selected by default.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
         /// <li>Default value: 0, indicate other categories.</li>
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
         /// <summary>
         /// Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format is according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Output video information.
         /// </summary>
-        [JsonProperty("VideoStream")]
+        [Newtonsoft.Json.JsonProperty("VideoStream")]
         public EditMediaVideoStream VideoStream{ get; set; }
 
         /// <summary>
         /// TSC transcoding parameters.
         /// </summary>
-        [JsonProperty("TEHDConfig")]
+        [Newtonsoft.Json.JsonProperty("TEHDConfig")]
         public EditMediaTEHDConfig TEHDConfig{ get; set; }
 
 

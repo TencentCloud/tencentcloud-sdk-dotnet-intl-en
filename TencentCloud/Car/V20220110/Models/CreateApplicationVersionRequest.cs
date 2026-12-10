@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationVersionRequest : AbstractModel
+    public class CreateApplicationVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application file name (desktop applications should be files in zip/rar/7z format, and mobile applications should be files in apk format).
         /// </summary>
-        [JsonProperty("ApplicationFileName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationFileName")]
         public string ApplicationFileName{ get; set; }
 
         /// <summary>
         /// Region for application version distribution.
         /// </summary>
-        [JsonProperty("ApplicationVersionRegions")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionRegions")]
         public string[] ApplicationVersionRegions{ get; set; }
 
         /// <summary>
         /// Application update method.
         /// </summary>
-        [JsonProperty("ApplicationVersionUpdateMode")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionUpdateMode")]
         public string ApplicationVersionUpdateMode{ get; set; }
 
 

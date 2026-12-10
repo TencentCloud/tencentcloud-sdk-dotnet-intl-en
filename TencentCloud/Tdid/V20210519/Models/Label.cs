@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Label : AbstractModel
+    public class Label : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The label ID.
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public ulong? LabelId{ get; set; }
 
         /// <summary>
         /// The label name.
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// The number of DIDs.
         /// </summary>
-        [JsonProperty("DidCount")]
+        [Newtonsoft.Json.JsonProperty("DidCount")]
         public long? DidCount{ get; set; }
 
         /// <summary>
         /// The DID of the creator.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
 

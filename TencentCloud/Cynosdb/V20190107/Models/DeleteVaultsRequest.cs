@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVaultsRequest : AbstractModel
+    public class DeleteVaultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of backup safe IDs to be deleted. It cannot be empty. All files in the safe must be cleared.
         /// </summary>
-        [JsonProperty("VaultIds")]
+        [Newtonsoft.Json.JsonProperty("VaultIds")]
         public string[] VaultIds{ get; set; }
 
 

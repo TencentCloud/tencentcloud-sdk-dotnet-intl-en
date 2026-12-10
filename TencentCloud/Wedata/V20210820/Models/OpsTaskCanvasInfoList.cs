@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpsTaskCanvasInfoList : AbstractModel
+    public class OpsTaskCanvasInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Canvas Task Information
         /// </summary>
-        [JsonProperty("TasksList")]
+        [Newtonsoft.Json.JsonProperty("TasksList")]
         public OpsTaskCanvasDto[] TasksList{ get; set; }
 
         /// <summary>
         /// Canvas Task Link Information
         /// </summary>
-        [JsonProperty("LinksList")]
+        [Newtonsoft.Json.JsonProperty("LinksList")]
         public OpsTaskLinkInfoDto[] LinksList{ get; set; }
 
         /// <summary>
         /// Canvas Cyclic Dependency Task Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CirculateTaskList")]
+        [Newtonsoft.Json.JsonProperty("CirculateTaskList")]
         public OpsTaskCanvasDto[] CirculateTaskList{ get; set; }
 
 

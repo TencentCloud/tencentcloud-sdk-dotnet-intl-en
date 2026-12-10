@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConflictItem : AbstractModel
+    public class ConflictItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Conflict resource ID
         /// </summary>
-        [JsonProperty("ConfilctId")]
+        [Newtonsoft.Json.JsonProperty("ConfilctId")]
         public string ConfilctId{ get; set; }
 
         /// <summary>
         /// Conflict destination resource
         /// </summary>
-        [JsonProperty("DestinationItem")]
+        [Newtonsoft.Json.JsonProperty("DestinationItem")]
         public string DestinationItem{ get; set; }
 
 

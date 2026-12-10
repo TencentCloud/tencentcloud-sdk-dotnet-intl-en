@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceListRequest : AbstractModel
+    public class DescribeInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project/workspace ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// Number of items displayed per page
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Cycle List (e.g., daily, one-time), optional
         /// </summary>
-        [JsonProperty("CycleList")]
+        [Newtonsoft.Json.JsonProperty("CycleList")]
         public string[] CycleList{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// </summary>
-        [JsonProperty("OwnerList")]
+        [Newtonsoft.Json.JsonProperty("OwnerList")]
         public string[] OwnerList{ get; set; }
 
         /// <summary>
         /// Keep consistent with previous
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Sorting Order (asc, desc)
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// Sort Column (costTime Runtime duration, startTime Start Time, state Instance status, curRunDate Data Timestamp)
         /// </summary>
-        [JsonProperty("SortCol")]
+        [Newtonsoft.Json.JsonProperty("SortCol")]
         public string SortCol{ get; set; }
 
         /// <summary>
@@ -79,19 +77,19 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// shell task type:35
         /// sparksql task type:36 jdbcsql task type:21 dlc task type:32), optional
         /// </summary>
-        [JsonProperty("TaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeList")]
         public long?[] TaskTypeList{ get; set; }
 
         /// <summary>
         /// Status list (e.g., success 2, executing 1), optional
         /// </summary>
-        [JsonProperty("StateList")]
+        [Newtonsoft.Json.JsonProperty("StateList")]
         public long?[] StateList{ get; set; }
 
         /// <summary>
         /// Task Name
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUndoVulCountsRequest : AbstractModel
+    public class DescribeUndoVulCountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability category. 1: web-cms vulnerabilities; 2: application vulnerabilities; 4: Linux software vulnerabilities; 5: Windows system vulnerabilities
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// Whether to apply emergency vulnerability detection: YES - yes
         /// </summary>
-        [JsonProperty("IfEmergency")]
+        [Newtonsoft.Json.JsonProperty("IfEmergency")]
         public string IfEmergency{ get; set; }
 
 

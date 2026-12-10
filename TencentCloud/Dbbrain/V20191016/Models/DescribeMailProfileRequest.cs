@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMailProfileRequest : AbstractModel
+    public class DescribeMailProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration type. Valid values: "dbScan_mail_configuration" (email configuration of database inspection report), "scheduler_mail_configuration" (email configuration of scheduled task report).
         /// </summary>
-        [JsonProperty("ProfileType")]
+        [Newtonsoft.Json.JsonProperty("ProfileType")]
         public string ProfileType{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TDSQL-C for MySQL). Default value: `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The number of results per page in paginated queries. Maximum value: 50
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Query by the name of email configuration. The name of the regularly sent email configuration should be in the format of "scheduler_"+{instanceId}.
         /// </summary>
-        [JsonProperty("ProfileName")]
+        [Newtonsoft.Json.JsonProperty("ProfileName")]
         public string ProfileName{ get; set; }
 
 

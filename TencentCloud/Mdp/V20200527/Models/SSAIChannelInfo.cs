@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSAIChannelInfo : AbstractModel
+    public class SSAIChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SSAI configuration ID, globally unique identifier
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Configuration name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Content source stream prefix
         /// </summary>
-        [JsonProperty("ContentSource")]
+        [Newtonsoft.Json.JsonProperty("ContentSource")]
         public string ContentSource{ get; set; }
 
         /// <summary>
         /// Generated playback address prefix
         /// </summary>
-        [JsonProperty("PlaybackPrefix")]
+        [Newtonsoft.Json.JsonProperty("PlaybackPrefix")]
         public string PlaybackPrefix{ get; set; }
 
         /// <summary>
         /// SSAI configuration info
         /// </summary>
-        [JsonProperty("SSAIInfo")]
+        [Newtonsoft.Json.JsonProperty("SSAIInfo")]
         public SSAIConf SSAIInfo{ get; set; }
 
         /// <summary>
         /// Region info
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Used for clickthrough addresses
         /// </summary>
-        [JsonProperty("SessionInitPrefix")]
+        [Newtonsoft.Json.JsonProperty("SessionInitPrefix")]
         public string SessionInitPrefix{ get; set; }
 
 

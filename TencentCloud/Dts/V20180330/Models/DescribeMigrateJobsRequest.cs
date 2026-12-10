@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrateJobsRequest : AbstractModel
+    public class DescribeMigrateJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Data migration task name
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Sort by field. Value range: JobId, Status, JobName, MigrateType, RunMode, CreateTime
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting order. Value range: ASC (ascending), DESC (descending)
         /// </summary>
-        [JsonProperty("OrderSeq")]
+        [Newtonsoft.Json.JsonProperty("OrderSeq")]
         public string OrderSeq{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of the returned instances. Value range: [1, 100]. Default value: 20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Tag filter.
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

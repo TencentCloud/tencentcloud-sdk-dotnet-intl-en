@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineInfo : AbstractModel
+    public class MachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Machine instance ID.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Machine status. Valid values: `0`: exceptional; `1`: normal
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Machine offline time. Null indicates normal. Return a specific time in case of exceptions. Time format: YYYY-MM-DD HH:mm:ss.
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// Whether to enable automatic update for the machine. Valid values: `0`: no; `1`: yes
         /// </summary>
-        [JsonProperty("AutoUpdate")]
+        [Newtonsoft.Json.JsonProperty("AutoUpdate")]
         public long? AutoUpdate{ get; set; }
 
         /// <summary>
         /// Current machine version number
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Machine upgrade status. 0: Upgrade successful; 1: Upgrading; -1: Upgrade failed.
         /// </summary>
-        [JsonProperty("UpdateStatus")]
+        [Newtonsoft.Json.JsonProperty("UpdateStatus")]
         public long? UpdateStatus{ get; set; }
 
         /// <summary>
         /// Machine upgrade result identifier.0: Success; 1200: Upgrade successful; Other values indicate exceptions.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// Machine upgrade result information."ok": Success; "update success": Upgrade successful; Other values indicate the reason for failure.
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

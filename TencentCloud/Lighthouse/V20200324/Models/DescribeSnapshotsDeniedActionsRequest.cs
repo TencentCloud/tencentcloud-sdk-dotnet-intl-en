@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotsDeniedActionsRequest : AbstractModel
+    public class DescribeSnapshotsDeniedActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot ID list, which can be queried through `DescribeSnapshots`.
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string[] SnapshotIds{ get; set; }
 
 

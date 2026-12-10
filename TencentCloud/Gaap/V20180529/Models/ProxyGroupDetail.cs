@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupDetail : AbstractModel
+    public class ProxyGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Number of connections in connection group
         /// </summary>
-        [JsonProperty("ProxyNum")]
+        [Newtonsoft.Json.JsonProperty("ProxyNum")]
         public long? ProxyNum{ get; set; }
 
         /// <summary>
@@ -50,98 +48,98 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `11`: Migrating
         /// `12`: Deploying
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Owner UIN
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Creation UIN
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
         /// <summary>
         /// Connection name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Default IP of domain name resolution for connection groups
         /// </summary>
-        [JsonProperty("DnsDefaultIp")]
+        [Newtonsoft.Json.JsonProperty("DnsDefaultIp")]
         public string DnsDefaultIp{ get; set; }
 
         /// <summary>
         /// Connection group domain name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Target region
         /// </summary>
-        [JsonProperty("RealServerRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegionInfo")]
         public RegionDetail RealServerRegionInfo{ get; set; }
 
         /// <summary>
         /// Whether it is an old connection group, i.e., those created before August 3, 2018.
         /// </summary>
-        [JsonProperty("IsOldGroup")]
+        [Newtonsoft.Json.JsonProperty("IsOldGroup")]
         public bool? IsOldGroup{ get; set; }
 
         /// <summary>
         /// Connection group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Tag list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
         /// <summary>
         /// Security policy ID. This field exists if security policies are set.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Connection group version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Describes how the connection obtains client IPs. `0`: TOA; `1`: Proxy Protocol.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientIPMethod")]
+        [Newtonsoft.Json.JsonProperty("ClientIPMethod")]
         public long?[] ClientIPMethod{ get; set; }
 
         /// <summary>
         /// IP version. Valid values: `IPv4` (default), `IPv6`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// Package type of connection groups. Valid values: `Thunder` (general connection group), `Accelerator` (silver connection group), and `CrossBorder` (cross-MLC-border connection group).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
@@ -150,7 +148,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `1`: Enable
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
         /// <summary>
@@ -168,7 +166,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FeatureBitmap")]
+        [Newtonsoft.Json.JsonProperty("FeatureBitmap")]
         public long? FeatureBitmap{ get; set; }
 
 

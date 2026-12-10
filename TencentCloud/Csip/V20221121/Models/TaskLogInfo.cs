@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskLogInfo : AbstractModel
+    public class TaskLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Report Name
         /// </summary>
-        [JsonProperty("TaskLogName")]
+        [Newtonsoft.Json.JsonProperty("TaskLogName")]
         public string TaskLogName{ get; set; }
 
         /// <summary>
         /// Report ID
         /// </summary>
-        [JsonProperty("TaskLogId")]
+        [Newtonsoft.Json.JsonProperty("TaskLogId")]
         public string TaskLogId{ get; set; }
 
         /// <summary>
         /// Associated Asset Count
         /// </summary>
-        [JsonProperty("AssetsNumber")]
+        [Newtonsoft.Json.JsonProperty("AssetsNumber")]
         public long? AssetsNumber{ get; set; }
 
         /// <summary>
         /// Security Risk Count
         /// </summary>
-        [JsonProperty("RiskNumber")]
+        [Newtonsoft.Json.JsonProperty("RiskNumber")]
         public long? RiskNumber{ get; set; }
 
         /// <summary>
         /// Report generation time
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Task Status Code. 0-Initial Value; 1-Scanning; 2-Scan Completed; 3-Scan Error; 4-Stopped; 5-Halted; 6-Task Has Been Restarted.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Associated Task Name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Scan start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task Center Scan Task ID
         /// </summary>
-        [JsonProperty("TaskCenterTaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskCenterTaskId")]
         public string TaskCenterTaskId{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Host Account ID
         /// </summary>
-        [JsonProperty("UIN")]
+        [Newtonsoft.Json.JsonProperty("UIN")]
         public string UIN{ get; set; }
 
         /// <summary>
         /// User name
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Report Type. 1: Security Checkup; 2: Daily Report; 3: Weekly Report; 4: Monthly Report.
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// Report Template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
 

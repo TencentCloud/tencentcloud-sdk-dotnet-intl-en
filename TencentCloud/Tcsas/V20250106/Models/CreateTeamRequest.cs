@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTeamRequest : AbstractModel
+    public class CreateTeamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// <p>Administrator name.</p>
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// <p>Team role type. Valid values: 1: Mini program; 2: Superapp (only one type is currently supported).</p>
         /// </summary>
-        [JsonProperty("TeamRoleTypeList")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleTypeList")]
         public long?[] TeamRoleTypeList{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Platform ID, required for API call.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>Associated team ID.</p>
         /// </summary>
-        [JsonProperty("RelatedTeamId")]
+        [Newtonsoft.Json.JsonProperty("RelatedTeamId")]
         public string RelatedTeamId{ get; set; }
 
         /// <summary>
         /// <p>Team expiration time as a Unix timestamp in seconds. 0 indicates no expiration. This parameter takes effect only when creating a mini program team.</p>
         /// </summary>
-        [JsonProperty("ExpiryTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiryTime")]
         public long? ExpiryTime{ get; set; }
 
         /// <summary>
         /// <p>Administrator user IDs.</p>
         /// </summary>
-        [JsonProperty("AdminUserIds")]
+        [Newtonsoft.Json.JsonProperty("AdminUserIds")]
         public string[] AdminUserIds{ get; set; }
 
 

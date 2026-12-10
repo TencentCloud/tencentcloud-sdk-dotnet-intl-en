@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterEndpointStatusRequest : AbstractModel
+    public class DescribeClusterEndpointStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Whether public network access is enabled or not (True = public network access, FALSE = private network access, with the default value as FALSE).
         /// </summary>
-        [JsonProperty("IsExtranet")]
+        [Newtonsoft.Json.JsonProperty("IsExtranet")]
         public bool? IsExtranet{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrgMemberAccountBalanceData : AbstractModel
+    public class DescribeOrgMemberAccountBalanceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Member account Uin</p>
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public string MemberUin{ get; set; }
 
         /// <summary>
         /// <p>Member name</p>
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a credit account</p>
         /// </summary>
-        [JsonProperty("IsCreditAccount")]
+        [Newtonsoft.Json.JsonProperty("IsCreditAccount")]
         public bool? IsCreditAccount{ get; set; }
 
         /// <summary>
         /// <p>Current actual available balance</p><p>Unit: cent</p>
         /// </summary>
-        [JsonProperty("RealBalance")]
+        [Newtonsoft.Json.JsonProperty("RealBalance")]
         public float? RealBalance{ get; set; }
 
         /// <summary>
         /// <p>Cash account balance</p><p>Unit: cent</p>
         /// </summary>
-        [JsonProperty("CashAccountBalance")]
+        [Newtonsoft.Json.JsonProperty("CashAccountBalance")]
         public float? CashAccountBalance{ get; set; }
 
         /// <summary>
         /// <p>Credit limit</p><p>Unit: cent</p><p>Credit limit = Basic credit limit + Temporary credit limit</p>
         /// </summary>
-        [JsonProperty("CreditAmount")]
+        [Newtonsoft.Json.JsonProperty("CreditAmount")]
         public float? CreditAmount{ get; set; }
 
         /// <summary>
         /// <p>Temporary credit limit</p><p>Unit: cent</p>
         /// </summary>
-        [JsonProperty("TempCredit")]
+        [Newtonsoft.Json.JsonProperty("TempCredit")]
         public float? TempCredit{ get; set; }
 
         /// <summary>
         /// <p>Basic credit limit</p><p>Unit: cent</p>
         /// </summary>
-        [JsonProperty("BasicCreditAmount")]
+        [Newtonsoft.Json.JsonProperty("BasicCreditAmount")]
         public float? BasicCreditAmount{ get; set; }
 
         /// <summary>
         /// <p>Overdue payments</p><p>Unit: cent</p>
         /// </summary>
-        [JsonProperty("OweAmount")]
+        [Newtonsoft.Json.JsonProperty("OweAmount")]
         public float? OweAmount{ get; set; }
 
 

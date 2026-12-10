@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateTaskInstanceRequest : AbstractModel
+    public class TerminateTaskInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Task instance index
         /// </summary>
-        [JsonProperty("TaskInstanceIndex")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndex")]
         public long? TaskInstanceIndex{ get; set; }
 
 

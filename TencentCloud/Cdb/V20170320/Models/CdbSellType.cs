@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbSellType : AbstractModel
+    public class CdbSellType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// CLOUD_NATIVE_CLUSTER_EXCLUSIVE: Indicates the enhanced cloud disk edition.
         /// ECONOMICAL: Means economical.
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Engine version number
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string[] EngineVersion{ get; set; }
 
         /// <summary>
         /// Purchasable specifications ID
         /// </summary>
-        [JsonProperty("ConfigIds")]
+        [Newtonsoft.Json.JsonProperty("ConfigIds")]
         public long?[] ConfigIds{ get; set; }
 
 

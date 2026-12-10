@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRocketMQInstanceSpecRequest : AbstractModel
+    public class ModifyRocketMQInstanceSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Dedicated Instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance specification,<br>rocket-vip-basic-1 basic<br>rocket-vip-basic-2 standard type<br>rocket-vip-basic-3 higher-order type I<br>rocket-vip-basic-4 higher-order type II</p>
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// <p>Node count</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>Storage space in GB</p>
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public ulong? StorageSize{ get; set; }
 
         /// <summary>
         /// <p>Deploy availability zone list</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
 

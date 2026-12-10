@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SqlExpressionTable : AbstractModel
+    public class SqlExpressionTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQL expression table name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableExpression")]
+        [Newtonsoft.Json.JsonProperty("TableExpression")]
         public string TableExpression{ get; set; }
 
         /// <summary>
         /// SQL expression column name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnExpression")]
+        [Newtonsoft.Json.JsonProperty("ColumnExpression")]
         public string[] ColumnExpression{ get; set; }
 
 

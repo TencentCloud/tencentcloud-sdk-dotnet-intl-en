@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScenarioWithJobsRequest : AbstractModel
+    public class DescribeScenarioWithJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset. Default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returns. Default value is 20, maximum is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Array of Project ID.
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// Array of Scenario ID.
         /// </summary>
-        [JsonProperty("ScenarioIds")]
+        [Newtonsoft.Json.JsonProperty("ScenarioIds")]
         public string[] ScenarioIds{ get; set; }
 
         /// <summary>
         /// Scenario Name.
         /// </summary>
-        [JsonProperty("ScenarioName")]
+        [Newtonsoft.Json.JsonProperty("ScenarioName")]
         public string ScenarioName{ get; set; }
 
         /// <summary>
         /// Array of Scenario status.
         /// </summary>
-        [JsonProperty("ScenarioStatus")]
+        [Newtonsoft.Json.JsonProperty("ScenarioStatus")]
         public long? ScenarioStatus{ get; set; }
 
         /// <summary>
         /// Column for sorting.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Whether in ascending order.
         /// </summary>
-        [JsonProperty("Ascend")]
+        [Newtonsoft.Json.JsonProperty("Ascend")]
         public bool? Ascend{ get; set; }
 
         /// <summary>
         /// Parameters related to job.
         /// </summary>
-        [JsonProperty("ScenarioRelatedJobsParams")]
+        [Newtonsoft.Json.JsonProperty("ScenarioRelatedJobsParams")]
         public ScenarioRelatedJobsParams ScenarioRelatedJobsParams{ get; set; }
 
         /// <summary>
         /// Whether to return the test script content of the scenario.
         /// </summary>
-        [JsonProperty("IgnoreScript")]
+        [Newtonsoft.Json.JsonProperty("IgnoreScript")]
         public bool? IgnoreScript{ get; set; }
 
         /// <summary>
         /// Whether to return test data file information of the scenario.
         /// </summary>
-        [JsonProperty("IgnoreDataset")]
+        [Newtonsoft.Json.JsonProperty("IgnoreDataset")]
         public bool? IgnoreDataset{ get; set; }
 
         /// <summary>
         /// Scenario type, such as pts-http, pts-js, pts-jmeter.
         /// </summary>
-        [JsonProperty("ScenarioType")]
+        [Newtonsoft.Json.JsonProperty("ScenarioType")]
         public string ScenarioType{ get; set; }
 
         /// <summary>
         /// Creator.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulFixStatusRequest : AbstractModel
+    public class DescribeVulFixStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID. This parameter can be left blank if VulId is specified.
         /// </summary>
-        [JsonProperty("FixId")]
+        [Newtonsoft.Json.JsonProperty("FixId")]
         public ulong? FixId{ get; set; }
 
         /// <summary>
         /// Vulnerability ID. This parameter can be left blank if FixId is specified.
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Host QUUID. This parameter can be used together with VulId to query the details of the last fixing task on a specific host.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Patch id
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
 

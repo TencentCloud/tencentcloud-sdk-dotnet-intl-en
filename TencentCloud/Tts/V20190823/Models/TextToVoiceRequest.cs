@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tts.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextToVoiceRequest : AbstractModel
+    public class TextToVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The source text for synthesizing speech, which is encoded in UTF-8.
         /// It can contain up to 150 Chinese characters (a full-width punctuation as a Chinese character) or 500 letters ( a half-width punctuation as a letter).
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The `SessionId` of a request, which will be returned as-is. We recommend that you pass characters like uuid to prevent repetition.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Volume range: [0, 10], corresponding to 11 volume levels. 0 is the default value, indicating the normal volume. There is no mute option.
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public float? Volume{ get; set; }
 
         /// <summary>
         /// Speed range: [-2, 6], corresponding to different speeds<li>-2 for 0.6 times</li><li>-1 for 0.8 times</li><li>0 for 1.0 time (default)</li><li>1 for 1.2 times</li><li>2 for 1.5 times</li><li>6 for 2.5 times</li>To set finer-grained speed levels, keep one decimal place, such as 0.5, 1.1, and 1.8.<br>
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public float? Speed{ get; set; }
 
         /// <summary>
         /// Project ID, which defaults to 0 and can be customized.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Model type, with `1` for the default model.
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public long? ModelType{ get; set; }
 
         /// <summary>
@@ -68,55 +66,55 @@ namespace TencentCloud.Tts.V20190823.Models
         /// <li>101055-zhiyou (Chinese)</li>
         /// <li>101056-zhilin (Northeastern Mandarin)</li>
         /// </summary>
-        [JsonProperty("VoiceType")]
+        [Newtonsoft.Json.JsonProperty("VoiceType")]
         public long? VoiceType{ get; set; }
 
         /// <summary>
         /// Instant Voice Clone Voice ID. Required when using Instant Voice Clone voices.
         /// </summary>
-        [JsonProperty("FastVoiceType")]
+        [Newtonsoft.Json.JsonProperty("FastVoiceType")]
         public string FastVoiceType{ get; set; }
 
         /// <summary>
         /// Primary language type: <li>1 - Chinese (default)</li><li>2 - English</li>
         /// </summary>
-        [JsonProperty("PrimaryLanguage")]
+        [Newtonsoft.Json.JsonProperty("PrimaryLanguage")]
         public long? PrimaryLanguage{ get; set; }
 
         /// <summary>
         /// Audio sample rate: <li>16000: 16k (default)</li><li>8000: 8k</li>
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
         /// <summary>
         /// Format of returned audio. Valid values: WAV (default), MP3, and PCM.
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Whether to enable the timestamp feature. Default value: `false`.
         /// </summary>
-        [JsonProperty("EnableSubtitle")]
+        [Newtonsoft.Json.JsonProperty("EnableSubtitle")]
         public bool? EnableSubtitle{ get; set; }
 
         /// <summary>
         /// The threshold of speech segmentation sensibility, which can be `0` (default), `1`, or `2`. A larger value indicates fewer segments, and the model tends to only segment sentences based on punctuation marks. We recommend you not change this parameter to avoid adverse effect on speech synthesis.
         /// </summary>
-        [JsonProperty("SegmentRate")]
+        [Newtonsoft.Json.JsonProperty("SegmentRate")]
         public ulong? SegmentRate{ get; set; }
 
         /// <summary>
         /// Controls the emotion of synthesized speech. This parameter is supported only by multi-emotion voices. Valid values: neutral, sad, happy, angry, fear, news, story, radio, poetry, call, sajiao, disgusted, amaze, peaceful, exciting, aojiao, jieshuo. <br>Example value: neutral.
         /// </summary>
-        [JsonProperty("EmotionCategory")]
+        [Newtonsoft.Json.JsonProperty("EmotionCategory")]
         public string EmotionCategory{ get; set; }
 
         /// <summary>
         /// Controls the intensity of emotion in synthesized speech. Valid values: [50, 200]. Default: 100. Takes effect only when EmotionCategoryis specified.
         /// </summary>
-        [JsonProperty("EmotionIntensity")]
+        [Newtonsoft.Json.JsonProperty("EmotionIntensity")]
         public long? EmotionIntensity{ get; set; }
 
 

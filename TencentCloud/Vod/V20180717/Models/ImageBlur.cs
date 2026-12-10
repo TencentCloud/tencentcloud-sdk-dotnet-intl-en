@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageBlur : AbstractModel
+    public class ImageBlur : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation type for blurry images. Optional modes:
         /// <li>Gaussian: Gaussian blur.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Blur radius. Value range: 1-50. This field is valid when Type is Gaussian.
         /// </summary>
-        [JsonProperty("Radius")]
+        [Newtonsoft.Json.JsonProperty("Radius")]
         public long? Radius{ get; set; }
 
         /// <summary>
         /// Standard deviation of the normal distribution. Must be greater than 0. This field is valid when the value of Type is Gaussian.
         /// </summary>
-        [JsonProperty("Sigma")]
+        [Newtonsoft.Json.JsonProperty("Sigma")]
         public long? Sigma{ get; set; }
 
 

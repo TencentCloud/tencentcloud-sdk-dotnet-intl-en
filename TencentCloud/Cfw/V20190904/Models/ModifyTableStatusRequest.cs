@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTableStatusRequest : AbstractModel
+    public class ModifyTableStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Edge ID between two VPCs
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// Status value. 1: table locked; 2: table unlocked
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// NAT region
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 0: outbound; 1: inbound
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

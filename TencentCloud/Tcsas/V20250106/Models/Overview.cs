@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Overview : AbstractModel
+    public class Overview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of superapps.
         /// </summary>
-        [JsonProperty("AppNum")]
+        [Newtonsoft.Json.JsonProperty("AppNum")]
         public long? AppNum{ get; set; }
 
         /// <summary>
         /// Number of teams.
         /// </summary>
-        [JsonProperty("CorpNum")]
+        [Newtonsoft.Json.JsonProperty("CorpNum")]
         public long? CorpNum{ get; set; }
 
         /// <summary>
         /// Refresh timestamp.
         /// </summary>
-        [JsonProperty("FlushTime")]
+        [Newtonsoft.Json.JsonProperty("FlushTime")]
         public string FlushTime{ get; set; }
 
         /// <summary>
         /// Number of mini programs.
         /// </summary>
-        [JsonProperty("MiniAppNum")]
+        [Newtonsoft.Json.JsonProperty("MiniAppNum")]
         public long? MiniAppNum{ get; set; }
 
         /// <summary>
         /// Number of mini games.
         /// </summary>
-        [JsonProperty("MiniGameNum")]
+        [Newtonsoft.Json.JsonProperty("MiniGameNum")]
         public long? MiniGameNum{ get; set; }
 
         /// <summary>
         /// Number of mini game visits.
         /// </summary>
-        [JsonProperty("MiniGameVisitNum")]
+        [Newtonsoft.Json.JsonProperty("MiniGameVisitNum")]
         public long? MiniGameVisitNum{ get; set; }
 
         /// <summary>
         /// Number of mini program updates.
         /// </summary>
-        [JsonProperty("UpdateNum")]
+        [Newtonsoft.Json.JsonProperty("UpdateNum")]
         public long? UpdateNum{ get; set; }
 
         /// <summary>
         /// Number of mini program visits.
         /// </summary>
-        [JsonProperty("VisitNum")]
+        [Newtonsoft.Json.JsonProperty("VisitNum")]
         public long? VisitNum{ get; set; }
 
 

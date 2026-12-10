@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceHealthCheckConfig : AbstractModel
+    public class InferenceHealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Startup probe.</p><p>If not specified, no startup probe check is configured.</p>
         /// </summary>
-        [JsonProperty("StartupProbe")]
+        [Newtonsoft.Json.JsonProperty("StartupProbe")]
         public InferenceProbe StartupProbe{ get; set; }
 
         /// <summary>
         /// <p>Liveness probe.</p><p>If not specified, no liveness probe check is configured.</p>
         /// </summary>
-        [JsonProperty("LivenessProbe")]
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
         public InferenceProbe LivenessProbe{ get; set; }
 
         /// <summary>
         /// <p>Readiness probe.</p><p>If not specified, no readiness probe check is configured.</p>
         /// </summary>
-        [JsonProperty("ReadinessProbe")]
+        [Newtonsoft.Json.JsonProperty("ReadinessProbe")]
         public InferenceProbe ReadinessProbe{ get; set; }
 
 

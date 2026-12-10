@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeSetting : AbstractModel
+    public class VolumeSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>NEW_PVC indicates creating a PVC.</li>
         /// For the data volume types supported by component roles, see the EMR on TKE cluster deployment instructions: [Deployment Instructions](https://www.tencentcloud.com/document/product/589/94254?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("VolumeType")]
+        [Newtonsoft.Json.JsonProperty("VolumeType")]
         public string VolumeType{ get; set; }
 
         /// <summary>
         /// Host path information.
         /// </summary>
-        [JsonProperty("HostPath")]
+        [Newtonsoft.Json.JsonProperty("HostPath")]
         public HostPathVolumeSource HostPath{ get; set; }
 
 

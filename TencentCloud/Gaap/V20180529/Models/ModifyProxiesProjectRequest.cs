@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProxiesProjectRequest : AbstractModel
+    public class ModifyProxiesProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The target project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// ID of one or multiple connections to be operated; It’s an old parameter, please switch to ProxyIds.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// A unique string supplied by the client to ensure that the request is idempotent. Its maximum length is 64 ASCII characters. If this parameter is not specified, the idem-potency of the request cannot be guaranteed.
         /// For more information, please see How to Ensure Idempotence.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// ID of one or multiple connections to be operated; It’s a new parameter.
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQQueueDetailResponse : AbstractModel
+    public class DescribeRabbitMQQueueDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost parameter.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Queue type. Valid values: classic and quorum.
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
@@ -53,20 +51,20 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Consumers")]
+        [Newtonsoft.Json.JsonProperty("Consumers")]
         public long? Consumers{ get; set; }
 
         /// <summary>
         /// Durable queue flag.
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// Automatic cleanup.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
@@ -74,111 +72,111 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Messagettl parameter, specific to classic type.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageTTL")]
+        [Newtonsoft.Json.JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
         /// Autoexpire parameter.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoExpire")]
+        [Newtonsoft.Json.JsonProperty("AutoExpire")]
         public long? AutoExpire{ get; set; }
 
         /// <summary>
         /// The maxlength parameter specifies the maximum length.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxLength")]
+        [Newtonsoft.Json.JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
         /// The maxlengthbytes parameter specifies the maximum length in bytes.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxLengthBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxLengthBytes")]
         public long? MaxLengthBytes{ get; set; }
 
         /// <summary>
         /// The deliverylimit parameter is used for quorum type.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeliveryLimit")]
+        [Newtonsoft.Json.JsonProperty("DeliveryLimit")]
         public long? DeliveryLimit{ get; set; }
 
         /// <summary>
         /// The overflowbehaviour parameter specifies the behavior when overflow occurs. Valid values: drop-head, reject-publish, reject-publish-dlx.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OverflowBehaviour")]
+        [Newtonsoft.Json.JsonProperty("OverflowBehaviour")]
         public string OverflowBehaviour{ get; set; }
 
         /// <summary>
         /// The deadletterexchange parameter specifies the dead letter exchange.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterExchange")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
         /// The deadletterroutingkey parameter specifies the routing key for dead letters. Valid values: [value1, value2, value3].
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterRoutingKey")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
         /// <summary>
         /// The singleactiveconsumer parameter indicates whether only one consumer can be active at a time. Valid values: [true, false].
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SingleActiveConsumer")]
+        [Newtonsoft.Json.JsonProperty("SingleActiveConsumer")]
         public bool? SingleActiveConsumer{ get; set; }
 
         /// <summary>
         /// The maximumpriority parameter, for classic type only, specifies the maximum priority level. Value range: 1-30.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaximumPriority")]
+        [Newtonsoft.Json.JsonProperty("MaximumPriority")]
         public long? MaximumPriority{ get; set; }
 
         /// <summary>
         /// The lazymode parameter, for classic type only, indicates whether lazy mode is enabled. Valid values: [true, false].
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LazyMode")]
+        [Newtonsoft.Json.JsonProperty("LazyMode")]
         public bool? LazyMode{ get; set; }
 
         /// <summary>
         /// The masterlocator parameter, for classic type only, specifies the master locator strategy. Valid values: [strategy1, strategy2, strategy3].
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MasterLocator")]
+        [Newtonsoft.Json.JsonProperty("MasterLocator")]
         public string MasterLocator{ get; set; }
 
         /// <summary>
         /// The maxinmemorylength parameter, specific to quorum type.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxInMemoryLength")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryLength")]
         public long? MaxInMemoryLength{ get; set; }
 
         /// <summary>
         /// The maxinmemorybytes parameter, specific to quorum type.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxInMemoryBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryBytes")]
         public long? MaxInMemoryBytes{ get; set; }
 
         /// <summary>
         /// Creation timestamp. Unit: seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
@@ -186,65 +184,65 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// Quorum queue dead letter consistency policy.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterStrategy")]
         public string DeadLetterStrategy{ get; set; }
 
         /// <summary>
         /// Leader election policy for quorum queue.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueueLeaderLocator")]
+        [Newtonsoft.Json.JsonProperty("QueueLeaderLocator")]
         public string QueueLeaderLocator{ get; set; }
 
         /// <summary>
         /// Initial replica group size of arbitration queue.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QuorumInitialGroupSize")]
+        [Newtonsoft.Json.JsonProperty("QuorumInitialGroupSize")]
         public long? QuorumInitialGroupSize{ get; set; }
 
         /// <summary>
         /// Whether the queue is an exclusive queue.
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public bool? Exclusive{ get; set; }
 
         /// <summary>
         /// Effective policy name.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Extended parameters of the key-value type.
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
         /// <summary>
         /// Creation timestamp.
         /// </summary>
-        [JsonProperty("CreateTs")]
+        [Newtonsoft.Json.JsonProperty("CreateTs")]
         public ulong? CreateTs{ get; set; }
 
         /// <summary>
         /// Modification timestamp.
         /// </summary>
-        [JsonProperty("ModifyTs")]
+        [Newtonsoft.Json.JsonProperty("ModifyTs")]
         public ulong? ModifyTs{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

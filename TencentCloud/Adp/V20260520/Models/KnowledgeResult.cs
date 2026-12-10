@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeResult : AbstractModel
+    public class KnowledgeResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Confidence degree</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>Hit knowledge type: 1=QA, 2=document fragment, 3=database, 4=map<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_QA</td><td>1</td><td>QA</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_DOC</td><td>2</td><td>Document fragment</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_DB</td><td>3</td><td>Database</td></tr><tr><td>KNOWLEDGE_SOURCE_TYPE_GRAPH</td><td>4</td><td>Map</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
         /// <p>Recall type list</p>
         /// </summary>
-        [JsonProperty("RecallTypeList")]
+        [Newtonsoft.Json.JsonProperty("RecallTypeList")]
         public long?[] RecallTypeList{ get; set; }
 
         /// <summary>
         /// <p>Result payload</p>
         /// </summary>
-        [JsonProperty("ResultPayload")]
+        [Newtonsoft.Json.JsonProperty("ResultPayload")]
         public SearchResultPayload ResultPayload{ get; set; }
 
         /// <summary>
         /// <p>Result type<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>SEARCH_RESULT_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_RESULT_TYPE_RETRIEVAL</td><td>1</td><td>Standard search result</td></tr><tr><td>SEARCH_RESULT_TYPE_TEXT_TO_SQL</td><td>2</td><td>text2sql result</td></tr><tr><td>SEARCH_RESULT_TYPE_IMAGE_SEARCH_IMAGE</td><td>3</td><td></td></tr><tr><td>SEARCH_RESULT_TYPE_TEXT_SEARCH_IMAGE</td><td>4</td><td></td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public long? ResultType{ get; set; }
 
         /// <summary>
         /// <p>Additional information for similar questions.</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionExtra")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionExtra")]
         public SimilarQuestionExtra SimilarQuestionExtra{ get; set; }
 
         /// <summary>
         /// <p>Basic information of knowledge fragment</p>
         /// </summary>
-        [JsonProperty("SnippetProfile")]
+        [Newtonsoft.Json.JsonProperty("SnippetProfile")]
         public KnowledgeSnippetProfile SnippetProfile{ get; set; }
 
         /// <summary>
         /// <p>Knowledge source information</p>
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public KnowledgeSource SourceInfo{ get; set; }
 
 

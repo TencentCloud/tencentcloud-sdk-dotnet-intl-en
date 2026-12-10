@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntlContactInfo : AbstractModel
+    public class IntlContactInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The city name.
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// The country or region name.
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// The email address.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// The domain registrant.
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// The province or state name.
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// The name of the registrant.
         /// </summary>
-        [JsonProperty("RegistrantName")]
+        [Newtonsoft.Json.JsonProperty("RegistrantName")]
         public string RegistrantName{ get; set; }
 
         /// <summary>
         /// The registrant type. Valid values: `I` (individual), `E` (organization).
         /// </summary>
-        [JsonProperty("RegistrantType")]
+        [Newtonsoft.Json.JsonProperty("RegistrantType")]
         public string RegistrantType{ get; set; }
 
         /// <summary>
         /// The detailed address.
         /// </summary>
-        [JsonProperty("Street")]
+        [Newtonsoft.Json.JsonProperty("Street")]
         public string Street{ get; set; }
 
         /// <summary>
         /// The mobile number.
         /// </summary>
-        [JsonProperty("Telephone")]
+        [Newtonsoft.Json.JsonProperty("Telephone")]
         public string Telephone{ get; set; }
 
         /// <summary>
         /// The zip code.
         /// </summary>
-        [JsonProperty("ZipCode")]
+        [Newtonsoft.Json.JsonProperty("ZipCode")]
         public string ZipCode{ get; set; }
 
         /// <summary>
         /// The first name.
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// The last name.
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// The company name.
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
 

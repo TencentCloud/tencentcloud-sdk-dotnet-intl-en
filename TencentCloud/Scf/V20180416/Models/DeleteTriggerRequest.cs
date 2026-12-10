@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTriggerRequest : AbstractModel
+    public class DeleteTriggerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Trigger name to delete
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// Trigger type to delete. Currently only `timer`, `ckafka`, `apigw`, `cls`, `cos`, `cmq`, and `http` are supported.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Namespace of the function
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// If the trigger type to delete is COS trigger, this field must be specified, storing data in JSON format {"event":"cos:ObjectCreated:*"}. The data content is in the same format as this field in the SetTrigger API. If the trigger type to delete is scheduled trigger or CMQ trigger, this field can be unspecified.
         /// </summary>
-        [JsonProperty("TriggerDesc")]
+        [Newtonsoft.Json.JsonProperty("TriggerDesc")]
         public string TriggerDesc{ get; set; }
 
         /// <summary>
         /// The version or alias that the trigger to be deleted actually points to. Default value: $LATEST.
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
 

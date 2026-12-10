@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSTemplate : AbstractModel
+    public class MPSTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MPS template type. Valid values:
         /// <li>Transcode: transcoding template.</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Details of the MPS task template.
         /// </summary>
-        [JsonProperty("MPSTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("MPSTemplateInfo")]
         public string MPSTemplateInfo{ get; set; }
 
 

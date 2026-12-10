@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDiskConfigQuotaRequest : AbstractModel
+    public class DescribeDiskConfigQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// INQUIRY type. valid values:<br>INQUIRY_CBS_CONFIG: query the cloud disk configuration list<br>INQUIRY_CVM_CONFIG: query the configuration list of cloud disks with instances.
         /// </summary>
-        [JsonProperty("InquiryType")]
+        [Newtonsoft.Json.JsonProperty("InquiryType")]
         public string InquiryType{ get; set; }
 
         /// <summary>
         /// Billing mode. Value range: <br><li>POSTPAID_BY_HOUR: postpaid.
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// Filter by the instance model series, such as S1, I1 and M1. For more information, please see [Instance Types](https://intl.cloud.tencent.com/document/product/213/11518?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("InstanceFamilies")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilies")]
         public string[] InstanceFamilies{ get; set; }
 
         /// <summary>
         /// Hard disk media type. valid values: <br> CLOUD_BASIC: BASIC CLOUD disk <br> CLOUD_PREMIUM: high-performance CLOUD block storage <br> CLOUD_SSD: SSD CLOUD disk <br> CLOUD_HSSD: enhanced SSD CLOUD disk.
         /// </summary>
-        [JsonProperty("DiskTypes")]
+        [Newtonsoft.Json.JsonProperty("DiskTypes")]
         public string[] DiskTypes{ get; set; }
 
         /// <summary>
         /// Query configuration under one or more [availability zone](https://intl.cloud.tencent.com/document/product/213/15753?from_cn_redirect=1#ZoneInfo).
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Instance memory size in GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// SYSTEM DISK or DATA DISK. valid values:<br>SYSTEM_DISK: SYSTEM DISK<br>DATA_DISK: DATA DISK.
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Instance CPU cores.
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// Dedicated cluster ID.
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
 

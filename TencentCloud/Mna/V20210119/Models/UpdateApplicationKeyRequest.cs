@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApplicationKeyRequest : AbstractModel
+    public class UpdateApplicationKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// base64 key string of the application
         /// </summary>
-        [JsonProperty("MpApplicationKey")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationKey")]
         public string MpApplicationKey{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("MpApplicationId")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationId")]
         public string MpApplicationId{ get; set; }
 
 

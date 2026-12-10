@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppInfo : AbstractModel
+    public class AppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application type; knowledge_qa - knowledge Q&A management; summary - knowledge summary; classifys - knowledge label extraction.
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Application type description.
         /// </summary>
-        [JsonProperty("AppTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("AppTypeDesc")]
         public string AppTypeDesc{ get; set; }
 
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// Application name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Application avatar.
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// Application description.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Application status. 1: offline; 2: running; 3: disabled.
         /// </summary>
-        [JsonProperty("AppStatus")]
+        [Newtonsoft.Json.JsonProperty("AppStatus")]
         public ulong? AppStatus{ get; set; }
 
         /// <summary>
         /// Status description.
         /// </summary>
-        [JsonProperty("AppStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("AppStatusDesc")]
         public string AppStatusDesc{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Last modifier.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Alias of the generative model.
         /// </summary>
-        [JsonProperty("ModelAliasName")]
+        [Newtonsoft.Json.JsonProperty("ModelAliasName")]
         public string ModelAliasName{ get; set; }
 
         /// <summary>
         /// Application mode: standard; agent; single_workflow.
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// Alias of the thought model.
         /// </summary>
-        [JsonProperty("ThoughtModelAliasName")]
+        [Newtonsoft.Json.JsonProperty("ThoughtModelAliasName")]
         public string ThoughtModelAliasName{ get; set; }
 
 

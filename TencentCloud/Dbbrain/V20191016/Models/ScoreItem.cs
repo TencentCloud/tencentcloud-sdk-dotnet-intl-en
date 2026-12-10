@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreItem : AbstractModel
+    public class ScoreItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Exception diagnosis item name.
         /// </summary>
-        [JsonProperty("DiagItem")]
+        [Newtonsoft.Json.JsonProperty("DiagItem")]
         public string DiagItem{ get; set; }
 
         /// <summary>
         /// Diagnosis item types. Valid values: availability, maintainability, performance, and reliability.
         /// </summary>
-        [JsonProperty("IssueType")]
+        [Newtonsoft.Json.JsonProperty("IssueType")]
         public string IssueType{ get; set; }
 
         /// <summary>
         /// Health level. Valid values: information, reminder, alarm, serious, fatal.
         /// </summary>
-        [JsonProperty("TopSeverity")]
+        [Newtonsoft.Json.JsonProperty("TopSeverity")]
         public string TopSeverity{ get; set; }
 
         /// <summary>
         /// Number of occurrences of this exception diagnosis item.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Scores deducted.
         /// </summary>
-        [JsonProperty("ScoreLost")]
+        [Newtonsoft.Json.JsonProperty("ScoreLost")]
         public long? ScoreLost{ get; set; }
 
 

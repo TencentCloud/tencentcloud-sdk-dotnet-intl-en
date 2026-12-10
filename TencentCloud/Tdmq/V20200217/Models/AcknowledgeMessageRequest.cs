@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcknowledgeMessageRequest : AbstractModel
+    public class AcknowledgeMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID used to identify the message, which can be obtained from the returned value of `receiveMessage`.
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Topic name, which can be obtained from the returned value of `receiveMessage` and is better to be the full path of the topic, such as `tenant/namespace/topic`. If it is not specified, `public/default` will be used by default.
         /// </summary>
-        [JsonProperty("AckTopic")]
+        [Newtonsoft.Json.JsonProperty("AckTopic")]
         public string AckTopic{ get; set; }
 
         /// <summary>
         /// Subscriber name, which can be obtained from the returned value of `receiveMessage`. Make sure that it is the same as the subscriber name identified in `receiveMessage`; otherwise, the received message cannot be correctly acknowledged.
         /// </summary>
-        [JsonProperty("SubName")]
+        [Newtonsoft.Json.JsonProperty("SubName")]
         public string SubName{ get; set; }
 
 

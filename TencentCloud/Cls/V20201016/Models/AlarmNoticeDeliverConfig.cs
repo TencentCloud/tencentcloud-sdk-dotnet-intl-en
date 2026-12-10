@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmNoticeDeliverConfig : AbstractModel
+    public class AlarmNoticeDeliverConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log shipping configuration information of a notification channel.
         /// </summary>
-        [JsonProperty("DeliverConfig")]
+        [Newtonsoft.Json.JsonProperty("DeliverConfig")]
         public DeliverConfig DeliverConfig{ get; set; }
 
         /// <summary>
         /// Shipping failure reason.
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

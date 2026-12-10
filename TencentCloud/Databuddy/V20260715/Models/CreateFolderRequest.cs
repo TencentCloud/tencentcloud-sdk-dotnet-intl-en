@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFolderRequest : AbstractModel
+    public class CreateFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace name</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Folder name.</p>
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// <p>FOLDER type</p><p>Enumeration values:</p><ul><li>FOLDER: FOLDER</li><li>GIT_FOLDER: GIT FOLDER</li></ul>
         /// </summary>
-        [JsonProperty("FolderType")]
+        [Newtonsoft.Json.JsonProperty("FolderType")]
         public string FolderType{ get; set; }
 
         /// <summary>
         /// <p>Parent node</p>
         /// </summary>
-        [JsonProperty("ParentFolder")]
+        [Newtonsoft.Json.JsonProperty("ParentFolder")]
         public FolderLocator ParentFolder{ get; set; }
 
         /// <summary>
         /// <p>git configuration. Required when FolderType is git_FOLDER.</p>
         /// </summary>
-        [JsonProperty("GitConfig")]
+        [Newtonsoft.Json.JsonProperty("GitConfig")]
         public GitRepoConfig GitConfig{ get; set; }
 
 

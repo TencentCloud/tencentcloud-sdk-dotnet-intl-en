@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSQLExecutionPlanRequest : AbstractModel
+    public class DescribeSQLExecutionPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>SQL Template ID</p>
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public string TemplateID{ get; set; }
 
         /// <summary>
         /// <p>Plan detail serial number.</p>
         /// </summary>
-        [JsonProperty("PlanDetailId")]
+        [Newtonsoft.Json.JsonProperty("PlanDetailId")]
         public long? PlanDetailId{ get; set; }
 
 

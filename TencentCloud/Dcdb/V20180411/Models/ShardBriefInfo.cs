@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShardBriefInfo : AbstractModel
+    public class ShardBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shard serial ID
         /// </summary>
-        [JsonProperty("ShardSerialId")]
+        [Newtonsoft.Json.JsonProperty("ShardSerialId")]
         public string ShardSerialId{ get; set; }
 
         /// <summary>
         /// Shard ID, such as shard-7vg1o339.
         /// </summary>
-        [JsonProperty("ShardInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceId")]
         public string ShardInstanceId{ get; set; }
 
         /// <summary>
         /// Shard running status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Description of shard running status
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Shard creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Shard memory size in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Shard disk size in GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Log disk space size of a shard in GB
         /// </summary>
-        [JsonProperty("LogDisk")]
+        [Newtonsoft.Json.JsonProperty("LogDisk")]
         public long? LogDisk{ get; set; }
 
         /// <summary>
         /// Number of shard nodes
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Disk space utilization of a shard
         /// </summary>
-        [JsonProperty("StorageUsage")]
+        [Newtonsoft.Json.JsonProperty("StorageUsage")]
         public float? StorageUsage{ get; set; }
 
         /// <summary>
         /// Version information of the shard proxy
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// Source AZ of a shard
         /// </summary>
-        [JsonProperty("ShardMasterZone")]
+        [Newtonsoft.Json.JsonProperty("ShardMasterZone")]
         public string ShardMasterZone{ get; set; }
 
         /// <summary>
         /// Replica AZ of a shard
         /// </summary>
-        [JsonProperty("ShardSlaveZones")]
+        [Newtonsoft.Json.JsonProperty("ShardSlaveZones")]
         public string[] ShardSlaveZones{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Node information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodesInfo")]
+        [Newtonsoft.Json.JsonProperty("NodesInfo")]
         public NodeInfo[] NodesInfo{ get; set; }
 
 

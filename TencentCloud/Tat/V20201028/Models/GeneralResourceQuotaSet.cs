@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralResourceQuotaSet : AbstractModel
+    public class GeneralResourceQuotaSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,19 +30,19 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - COMMAND: COMMAND.
         /// - REGISTER_CODE: managed instance registration code.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Used credit limit.
         /// </summary>
-        [JsonProperty("ResourceQuotaUsed")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuotaUsed")]
         public long? ResourceQuotaUsed{ get; set; }
 
         /// <summary>
         /// Total quota.
         /// </summary>
-        [JsonProperty("ResourceQuotaTotal")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuotaTotal")]
         public long? ResourceQuotaTotal{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBuyBindTaskRequest : AbstractModel
+    public class CreateBuyBindTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order Number
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// Optional parameters. 1: Pro Edition-yearly/monthly subscription; 2: Ultimate Edition-yearly/monthly subscription
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// Machine list
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// Whether to select all machines
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
 

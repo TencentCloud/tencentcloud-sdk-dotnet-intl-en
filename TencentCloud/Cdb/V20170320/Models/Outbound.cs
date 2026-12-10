@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Outbound : AbstractModel
+    public class Outbound : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy, which can be ACCEPT or DROP
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Destination IP or IP range, such as 172.16.0.0/12
         /// </summary>
-        [JsonProperty("CidrIp")]
+        [Newtonsoft.Json.JsonProperty("CidrIp")]
         public string CidrIp{ get; set; }
 
         /// <summary>
         /// Port or port range
         /// </summary>
-        [JsonProperty("PortRange")]
+        [Newtonsoft.Json.JsonProperty("PortRange")]
         public string PortRange{ get; set; }
 
         /// <summary>
         /// Network protocol. UDP and TCP are supported
         /// </summary>
-        [JsonProperty("IpProtocol")]
+        [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
         /// The direction of the rule, which is OUTPUT for inbound rules
         /// </summary>
-        [JsonProperty("Dir")]
+        [Newtonsoft.Json.JsonProperty("Dir")]
         public string Dir{ get; set; }
 
         /// <summary>
         /// Address module
         /// </summary>
-        [JsonProperty("AddressModule")]
+        [Newtonsoft.Json.JsonProperty("AddressModule")]
         public string AddressModule{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

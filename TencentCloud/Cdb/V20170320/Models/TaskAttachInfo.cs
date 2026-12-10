@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskAttachInfo : AbstractModel
+    public class TaskAttachInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Upgrade task
         /// "FastUpgradeStatus": Indicates the upgrade type. 1 - in-place upgrade; 0 - normal upgrade.
         /// </summary>
-        [JsonProperty("AttachKey")]
+        [Newtonsoft.Json.JsonProperty("AttachKey")]
         public string AttachKey{ get; set; }
 
         /// <summary>
         /// Upgrade task
         /// "FastUpgradeStatus": Indicates the upgrade type. 1 - In-place upgrade; 0 - Normal upgrade.
         /// </summary>
-        [JsonProperty("AttachValue")]
+        [Newtonsoft.Json.JsonProperty("AttachValue")]
         public string AttachValue{ get; set; }
 
 

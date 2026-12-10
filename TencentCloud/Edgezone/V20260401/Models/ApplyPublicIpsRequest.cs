@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyPublicIpsRequest : AbstractModel
+    public class ApplyPublicIpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public network instance ID (route publishing mode must be STATIC)
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// Apply for an Ip quantity, minimum is 1
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Applied Ip type, enumeration value: ipv4, ipv6
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

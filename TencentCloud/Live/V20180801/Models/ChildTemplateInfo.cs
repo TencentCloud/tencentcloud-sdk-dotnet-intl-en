@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChildTemplateInfo : AbstractModel
+    public class ChildTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Adaptive bitrate transcoding template, sub-template Id.<br>When used as an input parameter, fill in this field to update a sub-template; Otherwise, a new sub-template will be created.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Sub-template name.</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>Video codec: h264/h265/origin. Default value: origin.</p><p>origin: Keep the original codec.</p>
         /// </summary>
-        [JsonProperty("Vcodec")]
+        [Newtonsoft.Json.JsonProperty("Vcodec")]
         public string Vcodec{ get; set; }
 
         /// <summary>
         /// <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
         /// </summary>
-        [JsonProperty("VideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("VideoBitrate")]
         public long? VideoBitrate{ get; set; }
 
         /// <summary>
         /// <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>Frame rate. Default value: 0.<br>Range: 0-60fps.</p>
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Value range: 2-6.<br>All sub-templates under the same parent template must have the same gop, and gop is required.</p>
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public long? Gop{ get; set; }
 
         /// <summary>
         /// <p>Whether to keep the video. 0: No; 1: Yes. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("NeedVideo")]
+        [Newtonsoft.Json.JsonProperty("NeedVideo")]
         public long? NeedVideo{ get; set; }
 
         /// <summary>
         /// <p>Whether to keep the audio. 0: No; 1: Yes. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("NeedAudio")]
+        [Newtonsoft.Json.JsonProperty("NeedAudio")]
         public long? NeedAudio{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("BitrateToOrig")]
+        [Newtonsoft.Json.JsonProperty("BitrateToOrig")]
         public long? BitrateToOrig{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("HeightToOrig")]
+        [Newtonsoft.Json.JsonProperty("HeightToOrig")]
         public long? HeightToOrig{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("FpsToOrig")]
+        [Newtonsoft.Json.JsonProperty("FpsToOrig")]
         public long? FpsToOrig{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("ShortEdgeAsHeight")]
+        [Newtonsoft.Json.JsonProperty("ShortEdgeAsHeight")]
         public long? ShortEdgeAsHeight{ get; set; }
 
         /// <summary>
         /// <p>HLS segment type.<br>Valid values: ts and fmp4.<br>Note: This parameter takes effect only when the encoding method is H.265.</p>
         /// </summary>
-        [JsonProperty("HlsContainerFormat")]
+        [Newtonsoft.Json.JsonProperty("HlsContainerFormat")]
         public string HlsContainerFormat{ get; set; }
 
         /// <summary>
         /// <p>Encoding tag.<br>Valid values: hvc1 and hev1.<br>Note: This parameter takes effect only when the HLS segment type is fmp4.</p>
         /// </summary>
-        [JsonProperty("HlsMp4VideoCodecTag")]
+        [Newtonsoft.Json.JsonProperty("HlsMp4VideoCodecTag")]
         public string HlsMp4VideoCodecTag{ get; set; }
 
         /// <summary>
         /// <p>Substream audio coding type. Default value: Auto.</p>
         /// </summary>
-        [JsonProperty("Acodec")]
+        [Newtonsoft.Json.JsonProperty("Acodec")]
         public string Acodec{ get; set; }
 
         /// <summary>
         /// <p>Substream audio bitrate</p><p>Unit: Kbps</p>
         /// </summary>
-        [JsonProperty("AudioBitrate")]
+        [Newtonsoft.Json.JsonProperty("AudioBitrate")]
         public long? AudioBitrate{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListVideoDownloadTaskData : AbstractModel
+    public class ListVideoDownloadTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task list
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public VideoDownloadTask[] List{ get; set; }
 
         /// <summary>
         /// Total number of tasks
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManualCalcType : AbstractModel
+    public class DescribePolicyConditionListConfigManualCalcType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value of CalcType.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long?[] Keys{ get; set; }
 
         /// <summary>
         /// Required or not.
         /// </summary>
-        [JsonProperty("Need")]
+        [Newtonsoft.Json.JsonProperty("Need")]
         public bool? Need{ get; set; }
 
 

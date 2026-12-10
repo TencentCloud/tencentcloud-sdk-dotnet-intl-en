@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineLicenseDetail : AbstractModel
+    public class MachineLicenseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Billing mode. 0: pay-as-you-go; 1: prepaid.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Authorization type
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// Order type. 0: default billing order; 1: trial order; 2: gift; 3: experience.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// This field has been deprecated.
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. 0: default (no automatic payment); 1: automatic payment; 2: set manually (non-renewal).
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Expiry time. This value is empty for pay-as-you-go.
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// Time of purchase
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// Number of authorizations
         /// </summary>
-        [JsonProperty("LicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("LicenseCnt")]
         public ulong? LicenseCnt{ get; set; }
 
 

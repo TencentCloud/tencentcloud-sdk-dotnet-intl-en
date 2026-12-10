@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGlossaryEntriesRequest : AbstractModel
+    public class DescribeGlossaryEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Termbase ID. Obtain through the API DescribeGlossaries.
         /// </summary>
-        [JsonProperty("GlossaryId")]
+        [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
         /// <summary>
         /// Page number. Default is 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// Size per page. The default value is 20, and the maximum value is 200.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

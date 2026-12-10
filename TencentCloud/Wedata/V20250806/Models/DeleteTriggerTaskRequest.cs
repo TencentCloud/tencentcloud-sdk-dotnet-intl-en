@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTriggerTaskRequest : AbstractModel
+    public class DeleteTriggerTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task ID.
         /// Specifies either VirtualTaskId or the other parameter.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// false: do not notify.
         /// Default false if not passed.
         /// </summary>
-        [JsonProperty("OperateInform")]
+        [Newtonsoft.Json.JsonProperty("OperateInform")]
         public bool? OperateInform{ get; set; }
 
         /// <summary>
         /// This parameter does not take effect. currently, deleting an upstream task does not force failure on downstream task instances.
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
 

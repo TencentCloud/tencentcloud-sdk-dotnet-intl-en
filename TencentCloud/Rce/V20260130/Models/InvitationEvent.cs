@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvitationEvent : AbstractModel
+    public class InvitationEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The ID of the invitee</p>
         /// </summary>
-        [JsonProperty("InviteeUserId")]
+        [Newtonsoft.Json.JsonProperty("InviteeUserId")]
         public string InviteeUserId{ get; set; }
 
         /// <summary>
         /// <p>The ID of the promotion</p>
         /// </summary>
-        [JsonProperty("PromotionId")]
+        [Newtonsoft.Json.JsonProperty("PromotionId")]
         public string PromotionId{ get; set; }
 
         /// <summary>
         /// <p>The name of the promotion</p>
         /// </summary>
-        [JsonProperty("PromotionName")]
+        [Newtonsoft.Json.JsonProperty("PromotionName")]
         public string PromotionName{ get; set; }
 
         /// <summary>
         /// <p>The description of the promotion</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>The phone number of the invitee</p><p>Parameter format: Complies with the E.164 standard format, which includes "+", region code, and number.</p>
         /// </summary>
-        [JsonProperty("InviteePhone")]
+        [Newtonsoft.Json.JsonProperty("InviteePhone")]
         public string InviteePhone{ get; set; }
 
         /// <summary>
         /// <p>The code that the inviter sent to the user</p>
         /// </summary>
-        [JsonProperty("InvitationCode")]
+        [Newtonsoft.Json.JsonProperty("InvitationCode")]
         public string InvitationCode{ get; set; }
 
         /// <summary>
         /// <p>The url that the inviter sent to the user</p>
         /// </summary>
-        [JsonProperty("InvitationUrl")]
+        [Newtonsoft.Json.JsonProperty("InvitationUrl")]
         public string InvitationUrl{ get; set; }
 
         /// <summary>
         /// <p>The channel that inviter used to invite the user </p>
         /// </summary>
-        [JsonProperty("InvitationChannel")]
+        [Newtonsoft.Json.JsonProperty("InvitationChannel")]
         public string InvitationChannel{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

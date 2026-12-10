@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileTamperRuleRequest : AbstractModel
+    public class ModifyFileTamperRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Rule content
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public FileTamperRule[] Rules{ get; set; }
 
         /// <summary>
         /// Whether the rule is global (not global by default). 0: no; 1: yes. If the value is 1, Uuids can be left blank.
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// Enabling status. 0: enabled; 1: disabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Rule ID. If this parameter is left blank or set to 0, the rule is to be added.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// UUID array of affected hosts
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// Risk Level. 0: None; 1: High-Risk; 2: Medium-Risk; 3: Low-Risk
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>cur: add the current items to the allowlist</li>
         /// <li>all: add all objects that meet the conditions to the allowlist</li>
         /// </summary>
-        [JsonProperty("AddWhiteType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteType")]
         public string AddWhiteType{ get; set; }
 
 

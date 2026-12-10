@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApproveListRequest : AbstractModel
+    public class DescribeApproveListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval Category Key
         /// </summary>
-        [JsonProperty("ApproveClassification")]
+        [Newtonsoft.Json.JsonProperty("ApproveClassification")]
         public string ApproveClassification{ get; set; }
 
         /// <summary>
         /// Page size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Pagination Number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Custom Definition condition query
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterOptional[] Filters{ get; set; }
 
         /// <summary>
         /// Sort Fields
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderFieldOptional[] OrderFields{ get; set; }
 
 

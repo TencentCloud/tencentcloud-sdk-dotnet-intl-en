@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSpuSet : AbstractModel
+    public class ResourceSpuSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quoted subproduct (Chinese)
         /// </summary>
-        [JsonProperty("SpuNameZh")]
+        [Newtonsoft.Json.JsonProperty("SpuNameZh")]
         public string SpuNameZh{ get; set; }
 
         /// <summary>
         /// Quoted subproduct (English)
         /// </summary>
-        [JsonProperty("SpuNameEn")]
+        [Newtonsoft.Json.JsonProperty("SpuNameEn")]
         public string SpuNameEn{ get; set; }
 
         /// <summary>
         /// Quoted product (Chinese)
         /// </summary>
-        [JsonProperty("CategoryNameZh")]
+        [Newtonsoft.Json.JsonProperty("CategoryNameZh")]
         public string CategoryNameZh{ get; set; }
 
         /// <summary>
         /// Quoted product (English)
         /// </summary>
-        [JsonProperty("CategoryNameEn")]
+        [Newtonsoft.Json.JsonProperty("CategoryNameEn")]
         public string CategoryNameEn{ get; set; }
 
         /// <summary>
         /// Product code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Product name (Chinese)
         /// </summary>
-        [JsonProperty("BusinessNameZh")]
+        [Newtonsoft.Json.JsonProperty("BusinessNameZh")]
         public string BusinessNameZh{ get; set; }
 
         /// <summary>
         /// Product name (English)
         /// </summary>
-        [JsonProperty("BusinessNameEn")]
+        [Newtonsoft.Json.JsonProperty("BusinessNameEn")]
         public string BusinessNameEn{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Subproduct name (Chinese)
         /// </summary>
-        [JsonProperty("ProductNameZh")]
+        [Newtonsoft.Json.JsonProperty("ProductNameZh")]
         public string ProductNameZh{ get; set; }
 
         /// <summary>
         /// Subproduct name (English)
         /// </summary>
-        [JsonProperty("ProductNameEn")]
+        [Newtonsoft.Json.JsonProperty("ProductNameEn")]
         public string ProductNameEn{ get; set; }
 
         /// <summary>
         /// Component type code
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// Component type name (Chinese)
         /// </summary>
-        [JsonProperty("ComponentNameZh")]
+        [Newtonsoft.Json.JsonProperty("ComponentNameZh")]
         public string ComponentNameZh{ get; set; }
 
         /// <summary>
         /// Component type name (English)
         /// </summary>
-        [JsonProperty("ComponentNameEn")]
+        [Newtonsoft.Json.JsonProperty("ComponentNameEn")]
         public string ComponentNameEn{ get; set; }
 
         /// <summary>
         /// Component code
         /// </summary>
-        [JsonProperty("ItemCode")]
+        [Newtonsoft.Json.JsonProperty("ItemCode")]
         public string ItemCode{ get; set; }
 
         /// <summary>
         /// Component name (Chinese)
         /// </summary>
-        [JsonProperty("ItemNameZh")]
+        [Newtonsoft.Json.JsonProperty("ItemNameZh")]
         public string ItemNameZh{ get; set; }
 
         /// <summary>
         /// Component name (English)
         /// </summary>
-        [JsonProperty("ItemNameEn")]
+        [Newtonsoft.Json.JsonProperty("ItemNameEn")]
         public string ItemNameEn{ get; set; }
 
 

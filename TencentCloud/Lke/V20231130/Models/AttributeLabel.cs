@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributeLabel : AbstractModel
+    public class AttributeLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Standard word ID.
         /// </summary>
-        [JsonProperty("LabelBizId")]
+        [Newtonsoft.Json.JsonProperty("LabelBizId")]
         public string LabelBizId{ get; set; }
 
         /// <summary>
         /// Standard word name.
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// Synonym name.
         /// </summary>
-        [JsonProperty("SimilarLabels")]
+        [Newtonsoft.Json.JsonProperty("SimilarLabels")]
         public string[] SimilarLabels{ get; set; }
 
 

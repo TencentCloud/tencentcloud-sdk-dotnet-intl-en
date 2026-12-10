@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HaVipAssociateAddressIpRequest : AbstractModel
+    public class HaVipAssociateAddressIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique `ID` of the `HAVIP`, such as `havip-9o233uri`. This must be a `HAVIP` that has not been bound to an `EIP`
         /// </summary>
-        [JsonProperty("HaVipId")]
+        [Newtonsoft.Json.JsonProperty("HaVipId")]
         public string HaVipId{ get; set; }
 
         /// <summary>
         /// The Elastic `IP`. This must be an `EIP` that has not been bound to a `HAVIP`
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
 

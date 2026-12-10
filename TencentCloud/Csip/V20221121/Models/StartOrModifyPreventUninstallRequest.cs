@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartOrModifyPreventUninstallRequest : AbstractModel
+    public class StartOrModifyPreventUninstallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Operation source 0   Host Page 1   Client Settings Page</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public ulong? From{ get; set; }
 
         /// <summary>
         /// <p>Enable scope: 0 - selected host; 1 - all hosts</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Selected quuid set</p>
         /// </summary>
-        [JsonProperty("IncludeQuuid")]
+        [Newtonsoft.Json.JsonProperty("IncludeQuuid")]
         public string[] IncludeQuuid{ get; set; }
 
         /// <summary>
         /// <p>Excluded quuid set</p>
         /// </summary>
-        [JsonProperty("ExcludeQuuid")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQuuid")]
         public string[] ExcludeQuuid{ get; set; }
 
 

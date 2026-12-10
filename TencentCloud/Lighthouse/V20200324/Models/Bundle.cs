@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Bundle : AbstractModel
+    public class Bundle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package ID.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// Memory size in GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
@@ -41,61 +39,61 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Values: 
         /// <li>`CLOUD_SSD`: SSD cloud disks</li><li>`CLOUD_PREMIUM`: Premium cloud disks</li>
         /// </summary>
-        [JsonProperty("SystemDiskType")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskType")]
         public string SystemDiskType{ get; set; }
 
         /// <summary>
         /// System disk size in GB.
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public long? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// Monthly network traffic in GB.
         /// </summary>
-        [JsonProperty("MonthlyTraffic")]
+        [Newtonsoft.Json.JsonProperty("MonthlyTraffic")]
         public long? MonthlyTraffic{ get; set; }
 
         /// <summary>
         /// Whether Linux/Unix is supported.
         /// </summary>
-        [JsonProperty("SupportLinuxUnixPlatform")]
+        [Newtonsoft.Json.JsonProperty("SupportLinuxUnixPlatform")]
         public bool? SupportLinuxUnixPlatform{ get; set; }
 
         /// <summary>
         /// Whether Windows is supported.
         /// </summary>
-        [JsonProperty("SupportWindowsPlatform")]
+        [Newtonsoft.Json.JsonProperty("SupportWindowsPlatform")]
         public bool? SupportWindowsPlatform{ get; set; }
 
         /// <summary>
         /// Current package unit price information.
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public Price Price{ get; set; }
 
         /// <summary>
         /// Number of CPU cores.
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public long? CPU{ get; set; }
 
         /// <summary>
         /// Peak bandwidth in Mbps.
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Network billing mode.
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// Package sale status. Valid values: AVAILABLE, SOLD_OUT
         /// </summary>
-        [JsonProperty("BundleSalesState")]
+        [Newtonsoft.Json.JsonProperty("BundleSalesState")]
         public string BundleSalesState{ get; set; }
 
         /// <summary>
@@ -110,13 +108,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <Li>CAREFREE_BUNDLE: carefree</li>.
         /// <Li>RAZOR_SPEED_BUNDLE: razor speed bundle</li>.
         /// </summary>
-        [JsonProperty("BundleType")]
+        [Newtonsoft.Json.JsonProperty("BundleType")]
         public string BundleType{ get; set; }
 
         /// <summary>
         /// Package type description.
         /// </summary>
-        [JsonProperty("BundleTypeDescription")]
+        [Newtonsoft.Json.JsonProperty("BundleTypeDescription")]
         public string BundleTypeDescription{ get; set; }
 
         /// <summary>
@@ -126,13 +124,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// "NORMAL": regular package
         /// "CAREFREE": carefree package
         /// </summary>
-        [JsonProperty("BundleDisplayLabel")]
+        [Newtonsoft.Json.JsonProperty("BundleDisplayLabel")]
         public string BundleDisplayLabel{ get; set; }
 
         /// <summary>
         /// Whether the traffic volume is unlimited.
         /// </summary>
-        [JsonProperty("TrafficUnlimited")]
+        [Newtonsoft.Json.JsonProperty("TrafficUnlimited")]
         public bool? TrafficUnlimited{ get; set; }
 
 

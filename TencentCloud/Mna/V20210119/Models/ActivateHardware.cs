@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivateHardware : AbstractModel
+    public class ActivateHardware : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vendor name
         /// </summary>
-        [JsonProperty("Vendor")]
+        [Newtonsoft.Json.JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
         /// Device SN serial number
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
         /// Device name.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// device key
         /// </summary>
-        [JsonProperty("DataKey")]
+        [Newtonsoft.Json.JsonProperty("DataKey")]
         public string DataKey{ get; set; }
 
         /// <summary>
         /// Access environment. 0: public cloud gateway; 1: private gateway; 2: public cloud gateway and private gateway. By default if left blank, public cloud gateway is selected. Specific meaning: Public cloud gateway: device can only integrate with public cloud gateway (nearby access). Private gateway: device can only integrate with private gateway that has been launched (nearby access or fixed ip). Public cloud gateway and private gateway: device can also integrate with public cloud gateway and private gateway that has been launched (nearby access or fixed ip).
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public long? AccessScope{ get; set; }
 
         /// <summary>
@@ -67,31 +65,31 @@ namespace TencentCloud.Mna.V20210119.Models
         /// If not passed, it defaults to monthly authorization.
         /// This parameter is invalid when the manufacturer is the payer.
         /// </summary>
-        [JsonProperty("LicensePayMode")]
+        [Newtonsoft.Json.JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
         /// device group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Device group name. Reserved parameter. GroupId must be imported when grouping is required.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// No traffic processing method for the device. 0: pay-as-you-go, 1: truncate and accelerate
         /// </summary>
-        [JsonProperty("FlowTrunc")]
+        [Newtonsoft.Json.JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }
 
         /// <summary>
         /// Device ID after activation
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
 

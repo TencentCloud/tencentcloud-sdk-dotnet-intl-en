@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedAuthenticationTypeE : AbstractModel
+    public class AdvancedAuthenticationTypeE : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key used for signature calculation, allowing 6 to 32 bytes of letters and digits.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Signature field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SignParam")]
+        [Newtonsoft.Json.JsonProperty("SignParam")]
         public string SignParam{ get; set; }
 
         /// <summary>
         /// ACL signature field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AclSignParam")]
+        [Newtonsoft.Json.JsonProperty("AclSignParam")]
         public string AclSignParam{ get; set; }
 
         /// <summary>
         /// Start time field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTimeParam")]
+        [Newtonsoft.Json.JsonProperty("StartTimeParam")]
         public string StartTimeParam{ get; set; }
 
         /// <summary>
         /// Expiration time field name in the URI string, starting with a letter, and consisting of letters, digits, and underscores.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTimeParam")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimeParam")]
         public string ExpireTimeParam{ get; set; }
 
         /// <summary>
         /// Time format (dec)
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
 

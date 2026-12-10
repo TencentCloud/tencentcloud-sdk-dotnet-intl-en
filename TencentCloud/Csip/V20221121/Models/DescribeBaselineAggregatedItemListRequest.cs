@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineAggregatedItemListRequest : AbstractModel
+    public class DescribeBaselineAggregatedItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Baseline policy ID list (multiple entries can be passed at the same time for federated statistics).</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong?[] PolicyID{ get; set; }
 
         /// <summary>
         /// <p>ID of the parent category in the baseline system.</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>Detect asset major category, case-sensitive host baseline and container cluster baseline. Parameter values:</p><ul><li>HOST: Host</li><li>CLUSTER: Container cluster</li></ul>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
         /// <summary>
         /// <p>Baseline subcategory ID.</p>
         /// </summary>
-        [JsonProperty("CategoryID")]
+        [Newtonsoft.Json.JsonProperty("CategoryID")]
         public ulong? CategoryID{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Universal Filter Criteria. Supported Name: ResultStatus (result status: PASS/NOT_PASS/CHECKING/CHECK_FAILED/NOT_INVOLVED), Name (detection item name, fuzzy search), RiskLevel (risk level: CRITICAL/HIGH/MEDIUM/LOW), PolicyName (associated baseline/policy name, fuzzy search).</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Number of items per page for paging query. Maximum value: 100. If exceeded, the server will automatically roll back to the default value 10.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Starting offset amount for paging query. It starts from 0.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Sorting order. Valid values: asc (ascending) and desc (descending). Default value: desc.</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Sort field name, an optional field defined by the specific API.</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

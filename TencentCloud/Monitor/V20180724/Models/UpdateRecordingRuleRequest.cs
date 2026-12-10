@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordingRuleRequest : AbstractModel
+    public class UpdateRecordingRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recording rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Recording rule group content, which is in YAML format and is Base64-encoded.
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// Prometheus instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Prometheus recording rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>3=RuleDisabled</li>
         /// Default value: 2 (enabled).
         /// </summary>
-        [JsonProperty("RuleState")]
+        [Newtonsoft.Json.JsonProperty("RuleState")]
         public long? RuleState{ get; set; }
 
 

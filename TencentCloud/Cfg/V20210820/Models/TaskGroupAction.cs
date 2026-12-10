@@ -17,142 +17,140 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupAction : AbstractModel
+    public class TaskGroupAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task group action ID
         /// </summary>
-        [JsonProperty("TaskGroupActionId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionId")]
         public long? TaskGroupActionId{ get; set; }
 
         /// <summary>
         /// Action instance list of the task group
         /// </summary>
-        [JsonProperty("TaskGroupInstances")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstances")]
         public TaskGroupInstance[] TaskGroupInstances{ get; set; }
 
         /// <summary>
         /// Action ID
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public long? ActionId{ get; set; }
 
         /// <summary>
         /// Order of actions in the group
         /// </summary>
-        [JsonProperty("TaskGroupActionOrder")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionOrder")]
         public long? TaskGroupActionOrder{ get; set; }
 
         /// <summary>
         /// General configurations of actions in the group
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionGeneralConfiguration")]
         public string TaskGroupActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// Custom configurations of actions in the group
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionCustomConfiguration")]
         public string TaskGroupActionCustomConfiguration{ get; set; }
 
         /// <summary>
         /// Status of actions in the group
         /// </summary>
-        [JsonProperty("TaskGroupActionStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionStatus")]
         public long? TaskGroupActionStatus{ get; set; }
 
         /// <summary>
         /// Action group creation time
         /// </summary>
-        [JsonProperty("TaskGroupActionCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionCreateTime")]
         public string TaskGroupActionCreateTime{ get; set; }
 
         /// <summary>
         /// Action group update time
         /// </summary>
-        [JsonProperty("TaskGroupActionUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionUpdateTime")]
         public string TaskGroupActionUpdateTime{ get; set; }
 
         /// <summary>
         /// Action name
         /// </summary>
-        [JsonProperty("ActionTitle")]
+        [Newtonsoft.Json.JsonProperty("ActionTitle")]
         public string ActionTitle{ get; set; }
 
         /// <summary>
         /// Status. 0: no status; 1: successful; 2; failed; 3: terminated; 4: skipped.
         /// </summary>
-        [JsonProperty("TaskGroupActionStatusType")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionStatusType")]
         public long? TaskGroupActionStatusType{ get; set; }
 
         /// <summary>
         /// RandomId
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupActionRandomId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionRandomId")]
         public long? TaskGroupActionRandomId{ get; set; }
 
         /// <summary>
         /// RecoverId
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupActionRecoverId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionRecoverId")]
         public long? TaskGroupActionRecoverId{ get; set; }
 
         /// <summary>
         /// ExecuteId
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupActionExecuteId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionExecuteId")]
         public long? TaskGroupActionExecuteId{ get; set; }
 
         /// <summary>
         /// Called API type. 0: tat; 1: cloud API.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionApiType")]
+        [Newtonsoft.Json.JsonProperty("ActionApiType")]
         public long? ActionApiType{ get; set; }
 
         /// <summary>
         /// 1: fault; 2: recovery.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionAttribute")]
+        [Newtonsoft.Json.JsonProperty("ActionAttribute")]
         public long? ActionAttribute{ get; set; }
 
         /// <summary>
         /// Action type: platform and custom
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Whether retry is allowed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsExecuteRedo")]
+        [Newtonsoft.Json.JsonProperty("IsExecuteRedo")]
         public bool? IsExecuteRedo{ get; set; }
 
         /// <summary>
         /// Action risk level
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionRisk")]
+        [Newtonsoft.Json.JsonProperty("ActionRisk")]
         public string ActionRisk{ get; set; }
 
         /// <summary>
         /// Action running time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupActionExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionExecuteTime")]
         public long? TaskGroupActionExecuteTime{ get; set; }
 
 

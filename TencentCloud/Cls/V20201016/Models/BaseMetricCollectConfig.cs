@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaseMetricCollectConfig : AbstractModel
+    public class BaseMetricCollectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine group ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Basic monitoring collection configuration information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public MetricCollectConfig[] Configs{ get; set; }
 
 

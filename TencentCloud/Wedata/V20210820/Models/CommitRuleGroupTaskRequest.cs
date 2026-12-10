@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitRuleGroupTaskRequest : AbstractModel
+    public class CommitRuleGroupTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Group ID
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// Trigger Type 1. Manual Trigger 2. In-process Scheduling Trigger 3. Periodic Scheduling Trigger
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// Rule Configuration List
         /// </summary>
-        [JsonProperty("ExecRuleConfig")]
+        [Newtonsoft.Json.JsonProperty("ExecRuleConfig")]
         public RuleConfig[] ExecRuleConfig{ get; set; }
 
         /// <summary>
         /// Execution configuration
         /// </summary>
-        [JsonProperty("ExecConfig")]
+        [Newtonsoft.Json.JsonProperty("ExecConfig")]
         public RuleExecConfig ExecConfig{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// The execution engine that this rule runs. If this parameter is not passed, the default execution engine under this data source will be requested.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
 

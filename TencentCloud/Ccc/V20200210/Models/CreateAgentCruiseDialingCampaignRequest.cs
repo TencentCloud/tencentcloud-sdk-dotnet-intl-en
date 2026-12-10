@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentCruiseDialingCampaignRequest : AbstractModel
+    public class CreateAgentCruiseDialingCampaignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Agent account.
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public string Agent{ get; set; }
 
         /// <summary>
         /// Single-Round concurrent call volume 1-20.
         /// </summary>
-        [JsonProperty("ConcurrencyNumber")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyNumber")]
         public long? ConcurrencyNumber{ get; set; }
 
         /// <summary>
         /// Task start time. unix timestamp. the task will automatically start after this time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Task termination time. unix timestamp. the task will automatically terminate after this time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Called list supporting e.164 or number formats without country code.
         /// </summary>
-        [JsonProperty("Callees")]
+        [Newtonsoft.Json.JsonProperty("Callees")]
         public string[] Callees{ get; set; }
 
         /// <summary>
         /// Calling list using the number formats displayed on the management side.
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Being called sequence: 0 for random 1 for in order.
         /// </summary>
-        [JsonProperty("CallOrder")]
+        [Newtonsoft.Json.JsonProperty("CallOrder")]
         public long? CallOrder{ get; set; }
 
         /// <summary>
         /// Caller custom data, maximum length 1024.
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
 

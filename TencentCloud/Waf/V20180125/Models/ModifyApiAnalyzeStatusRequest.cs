@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiAnalyzeStatusRequest : AbstractModel
+    public class ModifyApiAnalyzeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enabling status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of entities to be bulk enabled
         /// </summary>
-        [JsonProperty("TargetList")]
+        [Newtonsoft.Json.JsonProperty("TargetList")]
         public TargetEntity[] TargetList{ get; set; }
 
 

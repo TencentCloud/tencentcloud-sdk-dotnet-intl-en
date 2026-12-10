@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutputRTMPPullServerUrl : AbstractModel
+    public class DescribeOutputRTMPPullServerUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tcUrl of the RTMP pull address.
         /// </summary>
-        [JsonProperty("TcUrl")]
+        [Newtonsoft.Json.JsonProperty("TcUrl")]
         public string TcUrl{ get; set; }
 
         /// <summary>
         /// Stream key of the RTMP pull address.
         /// </summary>
-        [JsonProperty("StreamKey")]
+        [Newtonsoft.Json.JsonProperty("StreamKey")]
         public string StreamKey{ get; set; }
 
 

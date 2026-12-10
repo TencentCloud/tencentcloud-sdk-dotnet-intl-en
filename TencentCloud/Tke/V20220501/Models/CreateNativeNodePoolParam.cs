@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNativeNodePoolParam : AbstractModel
+    public class CreateNativeNodePoolParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node pool scaling configuration
         /// </summary>
-        [JsonProperty("Scaling")]
+        [Newtonsoft.Json.JsonProperty("Scaling")]
         public MachineSetScaling Scaling{ get; set; }
 
         /// <summary>
         /// Subnet list
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// Node billing type. PREPAID: Monthly subscription; POSTPAID_BY_HOUR: Pay-as-you-go (default);
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// System disk configuration
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public Disk SystemDisk{ get; set; }
 
         /// <summary>
         /// List of models
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// Security group list
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Automatic upgrade configuration
         /// </summary>
-        [JsonProperty("UpgradeSettings")]
+        [Newtonsoft.Json.JsonProperty("UpgradeSettings")]
         public MachineUpgradeSettings UpgradeSettings{ get; set; }
 
         /// <summary>
         /// Whether to enable self-healing capability
         /// </summary>
-        [JsonProperty("AutoRepair")]
+        [Newtonsoft.Json.JsonProperty("AutoRepair")]
         public bool? AutoRepair{ get; set; }
 
         /// <summary>
         /// Billing configuration of monthly subscription models
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// Management parameter configuration of node pools
         /// </summary>
-        [JsonProperty("Management")]
+        [Newtonsoft.Json.JsonProperty("Management")]
         public ManagementConfig Management{ get; set; }
 
         /// <summary>
         /// Fault self-healing rule name
         /// </summary>
-        [JsonProperty("HealthCheckPolicyName")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPolicyName")]
         public string HealthCheckPolicyName{ get; set; }
 
         /// <summary>
         /// hostname pattern string of native node pools
         /// </summary>
-        [JsonProperty("HostNamePattern")]
+        [Newtonsoft.Json.JsonProperty("HostNamePattern")]
         public string HostNamePattern{ get; set; }
 
         /// <summary>
         /// kubelet custom parameters
         /// </summary>
-        [JsonProperty("KubeletArgs")]
+        [Newtonsoft.Json.JsonProperty("KubeletArgs")]
         public string[] KubeletArgs{ get; set; }
 
         /// <summary>
         /// Predefined script
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public LifecycleConfig Lifecycle{ get; set; }
 
         /// <summary>
         /// Runtime root directory
         /// </summary>
-        [JsonProperty("RuntimeRootDir")]
+        [Newtonsoft.Json.JsonProperty("RuntimeRootDir")]
         public string RuntimeRootDir{ get; set; }
 
         /// <summary>
         /// Whether to enable Auto Scaling (AS)
         /// </summary>
-        [JsonProperty("EnableAutoscaling")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoscaling")]
         public bool? EnableAutoscaling{ get; set; }
 
         /// <summary>
         /// Desired node count
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// Public network bandwidth configuration
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public InternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// Data disk list of native node pools
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// Node pool ssh public key ID array
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
         /// <summary>
         /// Node pool type
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
 

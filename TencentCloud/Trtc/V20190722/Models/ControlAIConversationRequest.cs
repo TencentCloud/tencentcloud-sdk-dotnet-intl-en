@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlAIConversationRequest : AbstractModel
+    public class ControlAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task unique identifier.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Control command. currently supports the following commands: - ServerPushText: server sends text to the AI robot, and the AI robot will broadcast the text. - InvokeLLM: server sends text to the large model to trigger dialogue.
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Server-Sent broadcast text Command. required when Command is ServerPushText.
         /// </summary>
-        [JsonProperty("ServerPushText")]
+        [Newtonsoft.Json.JsonProperty("ServerPushText")]
         public ServerPushText ServerPushText{ get; set; }
 
         /// <summary>
         /// The server sends a Command to proactively request the large model. when Command is InvokeLLM, it sends the content request to the large model and adds X-Invoke-LLM="1" to the header.
         /// </summary>
-        [JsonProperty("InvokeLLM")]
+        [Newtonsoft.Json.JsonProperty("InvokeLLM")]
         public InvokeLLM InvokeLLM{ get; set; }
 
         /// <summary>
         /// Information passed through to the client
         /// </summary>
-        [JsonProperty("TransparentData")]
+        [Newtonsoft.Json.JsonProperty("TransparentData")]
         public TransparentData TransparentData{ get; set; }
 
 

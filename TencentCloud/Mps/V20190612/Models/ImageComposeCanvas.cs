@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageComposeCanvas : AbstractModel
+    public class ImageComposeCanvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Canvas width, value ranges from 1 to 10240. Set both this and Height at the same time.</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>Canvas height, in the range of [1, 10240]. Set it simultaneously with Width.</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>Canvas background color, unified as an 8-digit hexadecimal #RRGGBBAA (including alpha), used as the canvas background color. Default #00000000 (fully transparent). Example: #FFFFFFFF opaque white, #FFFFFF80 semi-transparent white.</p><p>When the output format does not support transparent channel (such as JPEG), transparent areas are collapsed according to the RGB of this background color. The default value will get a black background. If a white background is required, explicitly pass #FFFFFFFF.</p>
         /// </summary>
-        [JsonProperty("Background")]
+        [Newtonsoft.Json.JsonProperty("Background")]
         public string Background{ get; set; }
 
 

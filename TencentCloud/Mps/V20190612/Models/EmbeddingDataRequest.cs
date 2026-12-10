@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbeddingDataRequest : AbstractModel
+    public class EmbeddingDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Embedding model; currently only supports text_embedding_v1</p><p>Enumeration values: </p><ul><li>text_embedding_v1: The text embedding model. Prompt can be filled.</li></ul>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>Embedding input</p>
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public EmbeddingData[] Files{ get; set; }
 
         /// <summary>
         /// <p>Prompt for embedding input</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
 

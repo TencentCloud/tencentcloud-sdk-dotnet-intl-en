@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiReviewVoicePornResult : AbstractModel
+    public class LiveStreamAiReviewVoicePornResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start PTS time of a suspected segment, in seconds.
         /// </summary>
-        [JsonProperty("StartPtsTime")]
+        [Newtonsoft.Json.JsonProperty("StartPtsTime")]
         public float? StartPtsTime{ get; set; }
 
         /// <summary>
         /// End PTS time of a suspected segment, in seconds.
         /// </summary>
-        [JsonProperty("EndPtsTime")]
+        [Newtonsoft.Json.JsonProperty("EndPtsTime")]
         public float? EndPtsTime{ get; set; }
 
         /// <summary>
         /// Porn score of the suspected segment.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -48,14 +46,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>review</li>
         /// <li>block</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Porn information detection result tag. Value range:
         /// <li>sexual_moan: moan.</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

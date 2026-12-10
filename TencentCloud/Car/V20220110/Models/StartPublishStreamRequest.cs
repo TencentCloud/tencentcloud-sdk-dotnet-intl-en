@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartPublishStreamRequest : AbstractModel
+    public class StartPublishStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique user ID, which is customized by you and is not parsed by CAR. It will be used as the `StreamId` for streaming. For example, if the bound streaming domain is **abc.livepush.myqcloud.com**, the streaming address will be **rtmp://abc.livepush.myqcloud.com/live/UserId?txSecret=xxx&txTime=xxx**.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Streaming parameter, which is a custom parameter carried during streaming.
         /// </summary>
-        [JsonProperty("PublishStreamArgs")]
+        [Newtonsoft.Json.JsonProperty("PublishStreamArgs")]
         public string PublishStreamArgs{ get; set; }
 
 

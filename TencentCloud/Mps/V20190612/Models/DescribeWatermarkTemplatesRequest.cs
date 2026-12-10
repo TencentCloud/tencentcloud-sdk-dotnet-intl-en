@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWatermarkTemplatesRequest : AbstractModel
+    public class DescribeWatermarkTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID filter of watermarking templates. Array length limit: 100.
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public long?[] Definitions{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>image: Image watermark;</li>
         /// <li>text: Text watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Paging offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Default value: 10;</li>
         /// <li>Maximum value: 100.</li>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Filter condition for watermark template identifiers, with a length limit of 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalingNotification : AbstractModel
+    public class AutoScalingNotification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto scaling group ID.
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// List of user group IDs.
         /// </summary>
-        [JsonProperty("NotificationUserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("NotificationUserGroupIds")]
         public string[] NotificationUserGroupIds{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>REPLACE_UNHEALTHY_INSTANCE_SUCCESSFUL: unhealthy instance replacement succeeded</li>.
         /// <Li>REPLACE_UNHEALTHY_INSTANCE_FAILED: unhealthy instance replacement failed</li>.
         /// </summary>
-        [JsonProperty("NotificationTypes")]
+        [Newtonsoft.Json.JsonProperty("NotificationTypes")]
         public string[] NotificationTypes{ get; set; }
 
         /// <summary>
         /// Event notification ID.
         /// </summary>
-        [JsonProperty("AutoScalingNotificationId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingNotificationId")]
         public string AutoScalingNotificationId{ get; set; }
 
         /// <summary>
@@ -62,19 +60,19 @@ namespace TencentCloud.As.V20180419.Models
         /// `CMQ_QUEUE`: cmq queue. [cmq API offline](https://intl.cloud.tencent.com/document/product/1496/83970?from_cn_redirect=1). unable to select.
         /// CMQ_TOPIC: cmq topic. [cmq API offline](https://intl.cloud.tencent.com/document/product/1496/83970?from_cn_redirect=1), unable to select.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// TDMQ CMQ queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// TDMQ CMQ topic name.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationListRequest : AbstractModel
+    public class DescribeApplicationListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application list offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Application quantity limit.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filter criteria.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Application category (DESKTOP: desktop; MOBILE: mobile).
         /// </summary>
-        [JsonProperty("ApplicationCategory")]
+        [Newtonsoft.Json.JsonProperty("ApplicationCategory")]
         public string ApplicationCategory{ get; set; }
 
 

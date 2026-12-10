@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ISPCounter : AbstractModel
+    public class ISPCounter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ISP name
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("ProviderNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ProviderNodeNum")]
         public long? ProviderNodeNum{ get; set; }
 
         /// <summary>
         /// Number of instances
         /// </summary>
-        [JsonProperty("ProvederInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("ProvederInstanceNum")]
         public long? ProvederInstanceNum{ get; set; }
 
         /// <summary>
         /// Zone instance information structure array
         /// </summary>
-        [JsonProperty("ZoneInstanceInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneInstanceInfoSet")]
         public ZoneInstanceInfo[] ZoneInstanceInfoSet{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QAModifyFields : AbstractModel
+    public class QAModifyFields : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Answer</p>
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// <p>Category ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>Associated document ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>Knowledge application scope<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>Disabled</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>Development domain only</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>Release domain only</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>Global</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("EffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDomain")]
         public long? EffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>Expiration policy (validity time and behavior after the validity period expires)</p>
         /// </summary>
-        [JsonProperty("ExpirationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpirationPolicy")]
         public ExpirationPolicy ExpirationPolicy{ get; set; }
 
         /// <summary>
         /// <p>Whether to adopt (verification passed)</p>
         /// </summary>
-        [JsonProperty("IsAccepted")]
+        [Newtonsoft.Json.JsonProperty("IsAccepted")]
         public bool? IsAccepted{ get; set; }
 
         /// <summary>
         /// <p>Applicable scope (tag condition).</p>
         /// </summary>
-        [JsonProperty("LabelRefList")]
+        [Newtonsoft.Json.JsonProperty("LabelRefList")]
         public LabelRefIdentity[] LabelRefList{ get; set; }
 
         /// <summary>
         /// <p>Query</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>Problem description</p>
         /// </summary>
-        [JsonProperty("QuestionDescription")]
+        [Newtonsoft.Json.JsonProperty("QuestionDescription")]
         public string QuestionDescription{ get; set; }
 
         /// <summary>
         /// <p>Similar question modification list</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionList")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionList")]
         public SimilarQuestionModifySpec[] SimilarQuestionList{ get; set; }
 
 

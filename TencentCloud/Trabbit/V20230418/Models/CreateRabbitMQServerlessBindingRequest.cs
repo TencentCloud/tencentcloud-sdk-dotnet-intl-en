@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessBindingRequest : AbstractModel
+    public class CreateRabbitMQServerlessBindingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Vhost parameter</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>Source exchange</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Target type, value queue or exchange</p>
         /// </summary>
-        [JsonProperty("DestinationType")]
+        [Newtonsoft.Json.JsonProperty("DestinationType")]
         public string DestinationType{ get; set; }
 
         /// <summary>
         /// <p>Target queue or switch</p>
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>Bind key</p>
         /// </summary>
-        [JsonProperty("RoutingKey")]
+        [Newtonsoft.Json.JsonProperty("RoutingKey")]
         public string RoutingKey{ get; set; }
 
         /// <summary>
         /// <p>When creating a Binding for Header type Exchange, parameters can be passed in. No need to input for other types of Exchange.</p>
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public RabbitMQServerlessKeyValuePair[] Arguments{ get; set; }
 
 

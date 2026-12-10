@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulesInfo : AbstractModel
+    public class SchedulesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The scheme ID.
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }
 
         /// <summary>
         /// The scheme name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScheduleName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleName")]
         public string ScheduleName{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`Custom` </li>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -52,63 +50,63 @@ namespace TencentCloud.Mps.V20190612.Models
         /// `Disabled`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The trigger of the scheme.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTrigger Trigger{ get; set; }
 
         /// <summary>
         /// The subtasks of the scheme.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Activities")]
+        [Newtonsoft.Json.JsonProperty("Activities")]
         public Activity[] Activities{ get; set; }
 
         /// <summary>
         /// The bucket to save the output file.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// The directory to save the output file.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
         /// The notification configuration.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
         /// The creation time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The last updated time in [ISO date format](https://intl.cloud.tencent.com/document/product/862/37710?from_cn_redirect=1#52).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Resource ID. For those without an associated resource ID, fill in with an account's primary resource ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

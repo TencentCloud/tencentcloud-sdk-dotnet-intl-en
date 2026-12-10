@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationSimpleInfoResp : AbstractModel
+    public class ApplicationSimpleInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationID")]
+        [Newtonsoft.Json.JsonProperty("ApplicationID")]
         public string ApplicationID{ get; set; }
 
         /// <summary>
         /// Product ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppIdentityID")]
+        [Newtonsoft.Json.JsonProperty("AppIdentityID")]
         public long? AppIdentityID{ get; set; }
 
         /// <summary>
         /// The application name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

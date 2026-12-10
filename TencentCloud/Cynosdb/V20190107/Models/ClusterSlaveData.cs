@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterSlaveData : AbstractModel
+    public class ClusterSlaveData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Old primary AZ
         /// </summary>
-        [JsonProperty("OldMasterZone")]
+        [Newtonsoft.Json.JsonProperty("OldMasterZone")]
         public string OldMasterZone{ get; set; }
 
         /// <summary>
         /// Secondary availability zone
         /// </summary>
-        [JsonProperty("OldSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("OldSlaveZone")]
         public string[] OldSlaveZone{ get; set; }
 
         /// <summary>
         /// New primary AZ
         /// </summary>
-        [JsonProperty("NewMasterZone")]
+        [Newtonsoft.Json.JsonProperty("NewMasterZone")]
         public string NewMasterZone{ get; set; }
 
         /// <summary>
         /// Secondary AZ
         /// </summary>
-        [JsonProperty("NewSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("NewSlaveZone")]
         public string[] NewSlaveZone{ get; set; }
 
         /// <summary>
         /// New secondary availability zone attribute
         /// </summary>
-        [JsonProperty("NewSlaveZoneAttr")]
+        [Newtonsoft.Json.JsonProperty("NewSlaveZoneAttr")]
         public SlaveZoneAttrItem[] NewSlaveZoneAttr{ get; set; }
 
         /// <summary>
         /// Old availability zone attributes
         /// </summary>
-        [JsonProperty("OldSlaveZoneAttr")]
+        [Newtonsoft.Json.JsonProperty("OldSlaveZoneAttr")]
         public SlaveZoneAttrItem[] OldSlaveZoneAttr{ get; set; }
 
 

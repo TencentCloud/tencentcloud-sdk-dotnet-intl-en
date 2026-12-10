@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLiveWatermarkRequest : AbstractModel
+    public class CreateStreamLiveWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Watermark type. Valid values: STATIC_IMAGE, TEXT.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Watermark image settings. This parameter is valid if `Type` is `STATIC_IMAGE`.
         /// </summary>
-        [JsonProperty("ImageSettings")]
+        [Newtonsoft.Json.JsonProperty("ImageSettings")]
         public CreateImageSettings ImageSettings{ get; set; }
 
         /// <summary>
         /// Watermark text settings. This parameter is valid if `Type` is `TEXT`.
         /// </summary>
-        [JsonProperty("TextSettings")]
+        [Newtonsoft.Json.JsonProperty("TextSettings")]
         public CreateTextSettings TextSettings{ get; set; }
 
         /// <summary>
         /// AB watermark configuration
         /// </summary>
-        [JsonProperty("AbWatermarkSettings")]
+        [Newtonsoft.Json.JsonProperty("AbWatermarkSettings")]
         public AbWatermarkSettingsReq AbWatermarkSettings{ get; set; }
 
 

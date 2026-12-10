@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OsVersion : AbstractModel
+    public class OsVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OS type
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Supported OS versions
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OsVersions")]
+        [Newtonsoft.Json.JsonProperty("OsVersions")]
         public string[] OsVersions{ get; set; }
 
         /// <summary>
         /// Supported OS architecture
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string[] Architecture{ get; set; }
 
 

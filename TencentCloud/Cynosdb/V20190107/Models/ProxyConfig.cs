@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyConfig : AbstractModel
+    public class ProxyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
         /// </summary>
-        [JsonProperty("ProxyCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyCount")]
         [System.Obsolete]
         public long? ProxyCount{ get; set; }
 
         /// <summary>
         /// <p>cpu cores.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>memory</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
         /// <summary>
         /// <p>Whether the connection pool is enabled. yes: enabled; no: not enabled</p>
         /// </summary>
-        [JsonProperty("OpenConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("OpenConnectionPool")]
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>Connection pool threshold: measurement unit (seconds)</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }
 
         /// <summary>
         /// <p>Description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Database node information (this parameter is used in combination with ProxyCount; either one is required as input)</p>
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
 

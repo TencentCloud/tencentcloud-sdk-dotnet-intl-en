@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionItem : AbstractModel
+    public class SessionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type to match
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Start Mode
         /// </summary>
-        [JsonProperty("KeyOrStartMat")]
+        [Newtonsoft.Json.JsonProperty("KeyOrStartMat")]
         public string KeyOrStartMat{ get; set; }
 
         /// <summary>
         /// End Mode
         /// </summary>
-        [JsonProperty("EndMat")]
+        [Newtonsoft.Json.JsonProperty("EndMat")]
         public string EndMat{ get; set; }
 
         /// <summary>
         /// Starting Offset
         /// </summary>
-        [JsonProperty("StartOffset")]
+        [Newtonsoft.Json.JsonProperty("StartOffset")]
         public string StartOffset{ get; set; }
 
         /// <summary>
         /// End Offset
         /// </summary>
-        [JsonProperty("EndOffset")]
+        [Newtonsoft.Json.JsonProperty("EndOffset")]
         public string EndOffset{ get; set; }
 
         /// <summary>
         /// Data source
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Update Timestamp
         /// </summary>
-        [JsonProperty("TsVersion")]
+        [Newtonsoft.Json.JsonProperty("TsVersion")]
         public string TsVersion{ get; set; }
 
         /// <summary>
         /// SessionID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public long? SessionId{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionName")]
+        [Newtonsoft.Json.JsonProperty("SessionName")]
         public string SessionName{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionInUsed")]
+        [Newtonsoft.Json.JsonProperty("SessionInUsed")]
         public bool? SessionInUsed{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelatedRuleID")]
+        [Newtonsoft.Json.JsonProperty("RelatedRuleID")]
         public long?[] RelatedRuleID{ get; set; }
 
 

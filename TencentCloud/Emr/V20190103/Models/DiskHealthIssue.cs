@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskHealthIssue : AbstractModel
+    public class DiskHealthIssue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Disk ID.</p>
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// <p>Mounted directory.</p>
         /// </summary>
-        [JsonProperty("MountDir")]
+        [Newtonsoft.Json.JsonProperty("MountDir")]
         public string MountDir{ get; set; }
 
         /// <summary>
         /// <p>Device path.</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>Exception type.</p>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public long? CheckType{ get; set; }
 
         /// <summary>
         /// <p>Priority.</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public long? Severity{ get; set; }
 
         /// <summary>
         /// <p>Status.</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>Probe source.</p>
         /// </summary>
-        [JsonProperty("DetectSource")]
+        [Newtonsoft.Json.JsonProperty("DetectSource")]
         public string DetectSource{ get; set; }
 
         /// <summary>
         /// <p>First probe time.</p>
         /// </summary>
-        [JsonProperty("FirstDetectTime")]
+        [Newtonsoft.Json.JsonProperty("FirstDetectTime")]
         public string FirstDetectTime{ get; set; }
 
         /// <summary>
         /// <p>Latest probe time.</p>
         /// </summary>
-        [JsonProperty("LastDetectTime")]
+        [Newtonsoft.Json.JsonProperty("LastDetectTime")]
         public string LastDetectTime{ get; set; }
 
         /// <summary>
         /// <p>Probe information.</p>
         /// </summary>
-        [JsonProperty("DetectDetail")]
+        [Newtonsoft.Json.JsonProperty("DetectDetail")]
         public string DetectDetail{ get; set; }
 
 

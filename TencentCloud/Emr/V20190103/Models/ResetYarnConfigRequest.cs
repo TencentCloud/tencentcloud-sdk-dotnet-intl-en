@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetYarnConfigRequest : AbstractModel
+    public class ResetYarnConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// English ID of the EMR cluster.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// - fair: resets the fair scheduling configuration.
         /// - capacity: resets the capacity scheduling configuration.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

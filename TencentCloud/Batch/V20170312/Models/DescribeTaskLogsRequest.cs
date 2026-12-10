@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskLogsRequest : AbstractModel
+    public class DescribeTaskLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Set of task instances
         /// </summary>
-        [JsonProperty("TaskInstanceIndexes")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndexes")]
         public ulong?[] TaskInstanceIndexes{ get; set; }
 
         /// <summary>
         /// The start point of query
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of task instances returned
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

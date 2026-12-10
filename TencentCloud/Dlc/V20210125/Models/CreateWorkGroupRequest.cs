@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkGroupRequest : AbstractModel
+    public class CreateWorkGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Working group name
         /// </summary>
-        [JsonProperty("WorkGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupName")]
         public string WorkGroupName{ get; set; }
 
         /// <summary>
         /// Working group description
         /// </summary>
-        [JsonProperty("WorkGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupDescription")]
         public string WorkGroupDescription{ get; set; }
 
         /// <summary>
         /// Collections of authentication policies bound to working groups
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public Policy[] PolicySet{ get; set; }
 
         /// <summary>
         /// Collection of IDs of users to be bound to working groups
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
 

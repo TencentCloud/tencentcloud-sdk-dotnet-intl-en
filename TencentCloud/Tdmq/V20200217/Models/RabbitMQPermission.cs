@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQPermission : AbstractModel
+    public class RabbitMQPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as amqp-xxxxxxxx. effective InstanceId can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Username, such as admin. effective User names can be found by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1), clicking a cluster in the cluster list, entering cluster details, and locating the list of users under the User and permission management tab, thereby finding the username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// VirtualHost name, such as testvhost. valid VirtualHost names can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1), clicking Vhost in the left sidebar, and finding the Vhost name in the Vhost list.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Type of permissions related to declare operations. This regular expression controls resource creation and deletion permissions of users in this vhost.
         /// </summary>
-        [JsonProperty("ConfigRegexp")]
+        [Newtonsoft.Json.JsonProperty("ConfigRegexp")]
         public string ConfigRegexp{ get; set; }
 
         /// <summary>
         /// Type of permissions related to message write operations. This regular expression controls resource creation and deletion permissions of users in this vhost.
         /// </summary>
-        [JsonProperty("WriteRegexp")]
+        [Newtonsoft.Json.JsonProperty("WriteRegexp")]
         public string WriteRegexp{ get; set; }
 
         /// <summary>
         /// Type of permissions related to message read operations. This regular expression controls resource creation and deletion permissions of users in this vhost.
         /// </summary>
-        [JsonProperty("ReadRegexp")]
+        [Newtonsoft.Json.JsonProperty("ReadRegexp")]
         public string ReadRegexp{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Creation timestamp.
         /// </summary>
-        [JsonProperty("CreateTs")]
+        [Newtonsoft.Json.JsonProperty("CreateTs")]
         public ulong? CreateTs{ get; set; }
 
         /// <summary>
         /// Modification timestamp.
         /// </summary>
-        [JsonProperty("ModifyTs")]
+        [Newtonsoft.Json.JsonProperty("ModifyTs")]
         public ulong? ModifyTs{ get; set; }
 
 

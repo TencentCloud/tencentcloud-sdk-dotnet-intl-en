@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KVMap : AbstractModel
+    public class KVMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k
         /// </summary>
-        [JsonProperty("K")]
+        [Newtonsoft.Json.JsonProperty("K")]
         public string K{ get; set; }
 
         /// <summary>
         /// v
         /// </summary>
-        [JsonProperty("V")]
+        [Newtonsoft.Json.JsonProperty("V")]
         public string V{ get; set; }
 
 

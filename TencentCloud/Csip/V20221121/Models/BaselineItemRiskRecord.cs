@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItemRiskRecord : AbstractModel
+    public class BaselineItemRiskRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Risk record primary key ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Risk-hit host asset information. If no data is available, this field is null.</p>
         /// </summary>
-        [JsonProperty("HostInfo")]
+        [Newtonsoft.Json.JsonProperty("HostInfo")]
         public BaselineHostAsset HostInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster asset information. The value is null if no data is available.</p>
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public BaselineClusterAsset ClusterInfo{ get; set; }
 
         /// <summary>
         /// <p>Asset type of the hit asset. Value:</p><ul><li>HOST: host</li><li>CLUSTER: cluster</li><li>POD: Pod</li><li>CONTAINER: container</li><li>IMAGE: mirror</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Risk detection result status. Parameter values:</p><ul><li>CHECKING: in-progress detection</li><li>PASS: passed</li><li>NOT_PASS: failed</li><li>CHECK_FAILED: detection failed</li><li>NOT_INVOLVED: not involved</li><li>IGNORED: ignored</li></ul>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public string ResultStatus{ get; set; }
 
         /// <summary>
         /// <p>Latest check time.</p>
         /// </summary>
-        [JsonProperty("LatestCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LatestCheckTime")]
         public string LatestCheckTime{ get; set; }
 
         /// <summary>
         /// <p>Baseline detection item ID.</p>
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public ulong? ItemID{ get; set; }
 
         /// <summary>
         /// <p>Risk event ID, used for uniquely identifying this risk record.</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public string RiskID{ get; set; }
 
         /// <summary>
         /// <p>Global JobID of this scan.</p>
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string JobID{ get; set; }
 
 

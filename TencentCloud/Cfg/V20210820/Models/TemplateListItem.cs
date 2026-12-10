@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateListItem : AbstractModel
+    public class TemplateListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template library ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// Template library name
         /// </summary>
-        [JsonProperty("TemplateTitle")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitle")]
         public string TemplateTitle{ get; set; }
 
         /// <summary>
         /// Template library description
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// Template library tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TemplateTag")]
+        [Newtonsoft.Json.JsonProperty("TemplateTag")]
         public string TemplateTag{ get; set; }
 
         /// <summary>
         /// Template library status. 1: in use; 2: not in use.
         /// </summary>
-        [JsonProperty("TemplateIsUsed")]
+        [Newtonsoft.Json.JsonProperty("TemplateIsUsed")]
         public long? TemplateIsUsed{ get; set; }
 
         /// <summary>
         /// Template library creation time
         /// </summary>
-        [JsonProperty("TemplateCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateCreateTime")]
         public string TemplateCreateTime{ get; set; }
 
         /// <summary>
         /// Template library update time
         /// </summary>
-        [JsonProperty("TemplateUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateUpdateTime")]
         public string TemplateUpdateTime{ get; set; }
 
         /// <summary>
         /// Number of tasks associated with the template library
         /// </summary>
-        [JsonProperty("TemplateUsedNum")]
+        [Newtonsoft.Json.JsonProperty("TemplateUsedNum")]
         public long? TemplateUsedNum{ get; set; }
 
         /// <summary>
         /// Template library source. 0: self-built; 1: recommended by experts.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TemplateSource")]
+        [Newtonsoft.Json.JsonProperty("TemplateSource")]
         public long? TemplateSource{ get; set; }
 
 

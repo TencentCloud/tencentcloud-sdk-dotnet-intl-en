@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlvSpecialParam : AbstractModel
+    public class FlvSpecialParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable upload while recording. This parameter is only valid for FLV recording.
         /// </summary>
-        [JsonProperty("UploadInRecording")]
+        [Newtonsoft.Json.JsonProperty("UploadInRecording")]
         public bool? UploadInRecording{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessRuleInfo : AbstractModel
+    public class AbnormalProcessRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of sub-policies of the user policy
         /// </summary>
-        [JsonProperty("ChildRules")]
+        [Newtonsoft.Json.JsonProperty("ChildRules")]
         public AbnormalProcessChildRuleInfo[] ChildRules{ get; set; }
 
         /// <summary>
         /// IDs of associated images. An empty array indicates all images.
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// Valid values: `true` (enabled); `false` (disabled).
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Whether it is the default preset policy
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// Whether the rule applies to all images. true indicates it takes effect on all images.
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Array of sub-policies of the preset policy
         /// </summary>
-        [JsonProperty("SystemChildRules")]
+        [Newtonsoft.Json.JsonProperty("SystemChildRules")]
         public AbnormalProcessSystemChildRuleInfo[] SystemChildRules{ get; set; }
 
 

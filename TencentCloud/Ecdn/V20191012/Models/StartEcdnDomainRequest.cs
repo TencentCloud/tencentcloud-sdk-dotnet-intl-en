@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartEcdnDomainRequest : AbstractModel
+    public class StartEcdnDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name to be enabled.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

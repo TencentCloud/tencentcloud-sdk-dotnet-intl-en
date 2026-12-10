@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIRecognitionTemplateItem : AbstractModel
+    public class AIRecognitionTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the video content recognition template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Video content recognition template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of the video content recognition template.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -47,80 +45,80 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Preset: system-preset template;</li>
         /// <li>Custom: custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Head and tail recognition control parameters.
         /// </summary>
-        [JsonProperty("HeadTailConfigure")]
+        [Newtonsoft.Json.JsonProperty("HeadTailConfigure")]
         public HeadTailConfigureInfo HeadTailConfigure{ get; set; }
 
         /// <summary>
         /// Segmentation recognition control parameter.
         /// </summary>
-        [JsonProperty("SegmentConfigure")]
+        [Newtonsoft.Json.JsonProperty("SegmentConfigure")]
         public SegmentConfigureInfo SegmentConfigure{ get; set; }
 
         /// <summary>
         /// Face recognition control parameter.
         /// </summary>
-        [JsonProperty("FaceConfigure")]
+        [Newtonsoft.Json.JsonProperty("FaceConfigure")]
         public FaceConfigureInfo FaceConfigure{ get; set; }
 
         /// <summary>
         /// Text full-text recognition control parameters.
         /// </summary>
-        [JsonProperty("OcrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextConfigure")]
         public OcrFullTextConfigureInfo OcrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// Text keyword recognition control parameters.
         /// </summary>
-        [JsonProperty("OcrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsConfigure")]
         public OcrWordsConfigureInfo OcrWordsConfigure{ get; set; }
 
         /// <summary>
         /// Voice full-text recognition control parameters.
         /// <font color=red>Note: This parameter is no longer maintained. We recommend using the AsrTranslateConfigure parameter to initiate speech translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full speech recognition).</font>
         /// </summary>
-        [JsonProperty("AsrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextConfigure")]
         public AsrFullTextConfigureInfo AsrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// Voice keyword recognition control parameters.
         /// </summary>
-        [JsonProperty("AsrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsConfigure")]
         public AsrWordsConfigureInfo AsrWordsConfigure{ get; set; }
 
         /// <summary>
         /// Speech translation recognition control parameters.
         /// </summary>
-        [JsonProperty("AsrTranslateConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrTranslateConfigure")]
         public AsrTranslateConfigureInfo AsrTranslateConfigure{ get; set; }
 
         /// <summary>
         /// Object recognition control parameters.
         /// </summary>
-        [JsonProperty("ObjectConfigure")]
+        [Newtonsoft.Json.JsonProperty("ObjectConfigure")]
         public ObjectConfigureInfo ObjectConfigure{ get; set; }
 
         /// <summary>
         /// Screenshot time interval in seconds.
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
         /// <summary>
         /// Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppSecretInfo : AbstractModel
+    public class AppSecretInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application key
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

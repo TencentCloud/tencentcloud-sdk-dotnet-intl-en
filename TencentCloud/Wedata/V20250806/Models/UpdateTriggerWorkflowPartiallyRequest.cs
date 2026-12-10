@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTriggerWorkflowPartiallyRequest : AbstractModel
+    public class UpdateTriggerWorkflowPartiallyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Responsible person ID.
         /// </summary>
-        [JsonProperty("NewSetting")]
+        [Newtonsoft.Json.JsonProperty("NewSetting")]
         public UpdateTriggerWorkflowPartially NewSetting{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Delete the scheduling configuration with TriggerId "da46d950-d5ca-4cfb-a5a9-f3c2eeea1bf0" in TriggerWorkflowSchedulerConfigurations. 
         /// Delete the spark sql general parameter "GeneralTaskParams: spark_sql". 
         /// </summary>
-        [JsonProperty("FieldToRemoveList")]
+        [Newtonsoft.Json.JsonProperty("FieldToRemoveList")]
         public string[] FieldToRemoveList{ get; set; }
 
 

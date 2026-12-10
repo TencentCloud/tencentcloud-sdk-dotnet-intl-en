@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUserContactRequest : AbstractModel
+    public class AddUserContactRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recipient name, which can contain up to 20 letters, digits, spaces, and symbols `!@#$%^&*()_+-=()` and cannot begin with an underscore.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Email address, which can contain letters, digits, underscores, and the @ symbol, cannot begin with an underscore, and must be unique.
         /// </summary>
-        [JsonProperty("ContactInfo")]
+        [Newtonsoft.Json.JsonProperty("ContactInfo")]
         public string ContactInfo{ get; set; }
 
         /// <summary>
         /// Service type, which is fixed to `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

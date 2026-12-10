@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationVersion : AbstractModel
+    public class ApplicationVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Version ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationVersionId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionId")]
         public string ApplicationVersionId{ get; set; }
 
         /// <summary>
         /// Release name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Release description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Entry file
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Creator name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// Creator ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// Git information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GitInfo")]
+        [Newtonsoft.Json.JsonProperty("GitInfo")]
         [System.Obsolete]
         public string GitInfo{ get; set; }
 

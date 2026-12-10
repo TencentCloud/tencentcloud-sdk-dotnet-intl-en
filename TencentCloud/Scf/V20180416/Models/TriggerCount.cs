@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerCount : AbstractModel
+    public class TriggerCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of COS triggers
         /// </summary>
-        [JsonProperty("Cos")]
+        [Newtonsoft.Json.JsonProperty("Cos")]
         public long? Cos{ get; set; }
 
         /// <summary>
         /// Number of timer triggers
         /// </summary>
-        [JsonProperty("Timer")]
+        [Newtonsoft.Json.JsonProperty("Timer")]
         public long? Timer{ get; set; }
 
         /// <summary>
         /// Number of CMQ triggers
         /// </summary>
-        [JsonProperty("Cmq")]
+        [Newtonsoft.Json.JsonProperty("Cmq")]
         public long? Cmq{ get; set; }
 
         /// <summary>
         /// Total number of triggers
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Number of CKafka triggers
         /// </summary>
-        [JsonProperty("Ckafka")]
+        [Newtonsoft.Json.JsonProperty("Ckafka")]
         public long? Ckafka{ get; set; }
 
         /// <summary>
         /// Number of API Gateway triggers
         /// </summary>
-        [JsonProperty("Apigw")]
+        [Newtonsoft.Json.JsonProperty("Apigw")]
         public long? Apigw{ get; set; }
 
         /// <summary>
         /// Number of CLS triggers
         /// </summary>
-        [JsonProperty("Cls")]
+        [Newtonsoft.Json.JsonProperty("Cls")]
         public long? Cls{ get; set; }
 
         /// <summary>
         /// Number of CLB triggers
         /// </summary>
-        [JsonProperty("Clb")]
+        [Newtonsoft.Json.JsonProperty("Clb")]
         public long? Clb{ get; set; }
 
         /// <summary>
         /// Number of MPS triggers
         /// </summary>
-        [JsonProperty("Mps")]
+        [Newtonsoft.Json.JsonProperty("Mps")]
         public long? Mps{ get; set; }
 
         /// <summary>
         /// Number of CM triggers
         /// </summary>
-        [JsonProperty("Cm")]
+        [Newtonsoft.Json.JsonProperty("Cm")]
         public long? Cm{ get; set; }
 
         /// <summary>
         /// Number of VOD triggers
         /// </summary>
-        [JsonProperty("Vod")]
+        [Newtonsoft.Json.JsonProperty("Vod")]
         public long? Vod{ get; set; }
 
         /// <summary>
         /// Number of EventBridge triggers
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Eb")]
+        [Newtonsoft.Json.JsonProperty("Eb")]
         public long? Eb{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThumbnailSettings : AbstractModel
+    public class ThumbnailSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to generate thumbnails  0: disabled  1: enabled  Default value: 0
         /// </summary>
-        [JsonProperty("ThumbnailEnabled")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailEnabled")]
         public long? ThumbnailEnabled{ get; set; }
 
 

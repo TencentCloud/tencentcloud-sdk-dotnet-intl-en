@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Scene : AbstractModel
+    public class Scene : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scene ID.
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// Scenario name.
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// - TAT: public scenario.
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// Creation time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Update time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

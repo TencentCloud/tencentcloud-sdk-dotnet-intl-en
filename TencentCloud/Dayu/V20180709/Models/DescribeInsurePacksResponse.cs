@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInsurePacksResponse : AbstractModel
+    public class DescribeInsurePacksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Guarantee package list
         /// </summary>
-        [JsonProperty("InsurePacks")]
+        [Newtonsoft.Json.JsonProperty("InsurePacks")]
         public KeyValueRecord[] InsurePacks{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

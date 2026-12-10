@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagFilter : AbstractModel
+    public class TagFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Multiple tag values.
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public string[] TagValues{ get; set; }
 
 

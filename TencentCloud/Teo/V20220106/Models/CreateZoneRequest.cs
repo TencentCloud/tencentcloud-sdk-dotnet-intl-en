@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateZoneRequest : AbstractModel
+    public class CreateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `full` (default): Access via NS
         /// - `partial`: Access via CNAME
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Specifies whether to skip resolution record scanning
         /// </summary>
-        [JsonProperty("JumpStart")]
+        [Newtonsoft.Json.JsonProperty("JumpStart")]
         public bool? JumpStart{ get; set; }
 
         /// <summary>
         /// Resource tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

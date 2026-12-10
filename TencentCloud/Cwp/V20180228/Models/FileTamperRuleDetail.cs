@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRuleDetail : AbstractModel
+    public class FileTamperRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Status. 0: Enabled; 1: Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Rule
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public FileTamperRule[] Rule{ get; set; }
 
         /// <summary>
         /// Effective Host UUID. Empty means all hosts, and returned number of entries can be controlled through parameters.
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Global Rule or Not (No by Default). 0: No; 1: Yes
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// Risk Level. 0: None; 1: High-Risk; 2: Medium-Risk; 3: Low-Risk
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Total Number of Effective Hosts
         /// </summary>
-        [JsonProperty("UuidTotalCount")]
+        [Newtonsoft.Json.JsonProperty("UuidTotalCount")]
         public ulong? UuidTotalCount{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>cur: add only the current item to an allowlist</li>
         /// <li>all: add all objects that meet the conditions to the allowlist</li>
         /// </summary>
-        [JsonProperty("AddWhiteType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteType")]
         public string AddWhiteType{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationMessage : AbstractModel
+    public class ConversationMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Session ID.</p>
         /// </summary>
-        [JsonProperty("ConversationId")]
+        [Newtonsoft.Json.JsonProperty("ConversationId")]
         public string ConversationId{ get; set; }
 
         /// <summary>
         /// <p>Message icon</p>
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// <p>Message ID</p>
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// <p>Message name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Record ID</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>Message role</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>Message status. pending: pending execution, processing: in processing, success: completed, failed: processing failure, stop: canceled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Status description</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>Message title</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>List of message contents</p>
         /// </summary>
-        [JsonProperty("ContentList")]
+        [Newtonsoft.Json.JsonProperty("ContentList")]
         public ConversationContent[] ContentList{ get; set; }
 
         /// <summary>
         /// <p>Message content list</p>
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public ConversationContent[] Contents{ get; set; }
 
         /// <summary>
         /// <p>Type.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

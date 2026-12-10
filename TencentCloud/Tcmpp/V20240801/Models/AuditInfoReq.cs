@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditInfoReq : AbstractModel
+    public class AuditInfoReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Approval status 2- Rejected
         /// 3 - Approved
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// Approval description
         /// </summary>
-        [JsonProperty("AuditNote")]
+        [Newtonsoft.Json.JsonProperty("AuditNote")]
         public string AuditNote{ get; set; }
 
 

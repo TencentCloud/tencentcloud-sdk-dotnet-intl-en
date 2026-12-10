@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlatformUsageSummary : AbstractModel
+    public class PlatformUsageSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>PLATFORM domain consumption measurement list (authoritative field): list each measurement type by unit + label, where label is the PlatformBizType enumeration name string; typical examples include unit=TIMES + label=PLATFORM_BIZ_TYPE_SECURITY_AUDIT/WEB_SEARCH/OPEN_CLAW/APP_INVOKE, unit=ITEM + label=PLATFORM_BIZ_TYPE_LONG_TERM_MEMORY</p>
         /// </summary>
-        [JsonProperty("ResourceConsumptionList")]
+        [Newtonsoft.Json.JsonProperty("ResourceConsumptionList")]
         public ResourceConsumption[] ResourceConsumptionList{ get; set; }
 
 

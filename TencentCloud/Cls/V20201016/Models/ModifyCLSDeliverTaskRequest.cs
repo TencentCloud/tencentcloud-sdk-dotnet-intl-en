@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCLSDeliverTaskRequest : AbstractModel
+    public class ModifyCLSDeliverTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task name</p><p>Parameter format: <code>^[a-zA-Z0-9_-]{1,64}$</code></p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Source topic information</p>
         /// </summary>
-        [JsonProperty("SourceTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTopicConfig")]
         public SourceTopicConfig SourceTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>Target topic information</p>
         /// </summary>
-        [JsonProperty("TargetTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetTopicConfig")]
         public TargetTopicConfig TargetTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>Shipping Rule</p>
         /// </summary>
-        [JsonProperty("DeliverRule")]
+        [Newtonsoft.Json.JsonProperty("DeliverRule")]
         public DeliverRule DeliverRule{ get; set; }
 
         /// <summary>
         /// <p>Status.</p><p>Enumeration values: </p><ul><li>0: Running, </li><li>1: Suspension.</li></ul>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>Whether delivery service log is enabled.</p><p>Enumeration values:</p><ul><li>1: Disabled</li><li>2: Enabled</li></ul>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

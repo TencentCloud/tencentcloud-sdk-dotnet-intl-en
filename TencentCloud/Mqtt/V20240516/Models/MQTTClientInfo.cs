@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTClientInfo : AbstractModel
+    public class MQTTClientInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client ID
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Client network address.
         /// </summary>
-        [JsonProperty("ClientAddress")]
+        [Newtonsoft.Json.JsonProperty("ClientAddress")]
         public string ClientAddress{ get; set; }
 
         /// <summary>
@@ -42,43 +40,43 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 4: indicates MQTT 3.1.1.
         /// 5: indicates the MQTT 5.0 protocol.
         /// </summary>
-        [JsonProperty("ProtocolVersion")]
+        [Newtonsoft.Json.JsonProperty("ProtocolVersion")]
         public long? ProtocolVersion{ get; set; }
 
         /// <summary>
         /// Keep-alive duration. Unit: second.
         /// </summary>
-        [JsonProperty("Keepalive")]
+        [Newtonsoft.Json.JsonProperty("Keepalive")]
         public long? Keepalive{ get; set; }
 
         /// <summary>
         /// Connection status. CONNECTED: connected; DISCONNECTED: not connected.
         /// </summary>
-        [JsonProperty("ConnectionStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnectionStatus")]
         public string ConnectionStatus{ get; set; }
 
         /// <summary>
         /// Client creation time. millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Last connection establishment time. millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("ConnectTime")]
+        [Newtonsoft.Json.JsonProperty("ConnectTime")]
         public long? ConnectTime{ get; set; }
 
         /// <summary>
         /// Last disconnection time, only applicable to persistent sessions (cleanSession=false) and when the client is currently disconnected, millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("DisconnectTime")]
+        [Newtonsoft.Json.JsonProperty("DisconnectTime")]
         public long? DisconnectTime{ get; set; }
 
         /// <summary>
         /// Client subscription list.
         /// </summary>
-        [JsonProperty("MQTTClientSubscriptions")]
+        [Newtonsoft.Json.JsonProperty("MQTTClientSubscriptions")]
         public MQTTClientSubscription[] MQTTClientSubscriptions{ get; set; }
 
 

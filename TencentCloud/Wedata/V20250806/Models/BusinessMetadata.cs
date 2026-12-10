@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BusinessMetadata : AbstractModel
+    public class BusinessMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagNames")]
+        [Newtonsoft.Json.JsonProperty("TagNames")]
         public string[] TagNames{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApmInstancesRequest : AbstractModel
+    public class DescribeApmInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// Filters by business system name, and fuzzy search is supported.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Filters by business system ID, and fuzzy search is supported.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Filter by business system id.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Whether to query the official demo business system (0 = non-demo business system, 1 = demo business system, default is 0).
         /// </summary>
-        [JsonProperty("DemoInstanceFlag")]
+        [Newtonsoft.Json.JsonProperty("DemoInstanceFlag")]
         public long? DemoInstanceFlag{ get; set; }
 
         /// <summary>
         /// Whether to query all regional business systems (0 = do not query all regions, 1 = query all regions, default is 0).
         /// </summary>
-        [JsonProperty("AllRegionsFlag")]
+        [Newtonsoft.Json.JsonProperty("AllRegionsFlag")]
         public long? AllRegionsFlag{ get; set; }
 
 

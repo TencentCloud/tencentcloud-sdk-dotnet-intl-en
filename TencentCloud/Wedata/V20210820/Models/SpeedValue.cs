@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpeedValue : AbstractModel
+    public class SpeedValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timestamp with MillisecondsNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// NoNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public float? Speed{ get; set; }
 
 

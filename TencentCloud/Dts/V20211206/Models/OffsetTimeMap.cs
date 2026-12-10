@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OffsetTimeMap : AbstractModel
+    public class OffsetTimeMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Kafka partition numberNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PartitionNo")]
+        [Newtonsoft.Json.JsonProperty("PartitionNo")]
         public ulong? PartitionNo{ get; set; }
 
         /// <summary>
         /// Kafka offsetNote: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

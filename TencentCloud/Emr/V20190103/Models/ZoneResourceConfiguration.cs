@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResourceConfiguration : AbstractModel
+    public class ZoneResourceConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC-related information configuration. This parameter can be used to specify the VPC ID and subnet ID.
         /// </summary>
-        [JsonProperty("VirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("VirtualPrivateCloud")]
         public VirtualPrivateCloud VirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// Location of the instance. This parameter can be used to specify attributes such as the AZ and associated project of the instance.
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// Specifications of all node resources.
         /// </summary>
-        [JsonProperty("AllNodeResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("AllNodeResourceSpec")]
         public AllNodeResourceSpec AllNodeResourceSpec{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Emr.V20190103.Models
         ///   <li>standby</li>
         ///   <li>third-party</li>
         /// </summary>
-        [JsonProperty("ZoneTag")]
+        [Newtonsoft.Json.JsonProperty("ZoneTag")]
         public string ZoneTag{ get; set; }
 
 

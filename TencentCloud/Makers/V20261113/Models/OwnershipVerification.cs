@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwnershipVerification : AbstractModel
+    public class OwnershipVerification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DNS verification</p>
         /// </summary>
-        [JsonProperty("DnsVerification")]
+        [Newtonsoft.Json.JsonProperty("DnsVerification")]
         public DnsVerification DnsVerification{ get; set; }
 
         /// <summary>
         /// <p>File verification</p>
         /// </summary>
-        [JsonProperty("FileVerification")]
+        [Newtonsoft.Json.JsonProperty("FileVerification")]
         public FileVerification FileVerification{ get; set; }
 
         /// <summary>
         /// <p>NS verification</p>
         /// </summary>
-        [JsonProperty("NsVerification")]
+        [Newtonsoft.Json.JsonProperty("NsVerification")]
         public NsVerification NsVerification{ get; set; }
 
 

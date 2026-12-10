@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVoiceConversationRequest : AbstractModel
+    public class ModifyVoiceConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The <a href="https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#sdkappid">SdkAppId</a> of TRTC, which is the same as the SdkAppId corresponding to the conversation room.</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Unique ID of the conversation task. Returned when the conversation task starts successfully.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// For the same task, `SequenceNumber` must increase with each modification request. This prevents requests from being applied out of order.
         /// </summary>
-        [JsonProperty("SequenceNumber")]
+        [Newtonsoft.Json.JsonProperty("SequenceNumber")]
         public ulong? SequenceNumber{ get; set; }
 
         /// <summary>
         /// Large language model (LLM) configuration. Applies only in `Cascade` mode. In `S2S` mode, the request returns an error.
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public VoiceConversationLLMConfig LLMConfig{ get; set; }
 
         /// <summary>
         /// End-to-end speech-to-speech model configuration. Applies only in `S2S` mode. In `Cascade` mode, the request returns an error.
         /// </summary>
-        [JsonProperty("S2SConfig")]
+        [Newtonsoft.Json.JsonProperty("S2SConfig")]
         public VoiceConversationS2SConfig S2SConfig{ get; set; }
 
         /// <summary>
         /// Conversation control configuration. Applies only in `Cascade` mode.
         /// </summary>
-        [JsonProperty("DialogConfig")]
+        [Newtonsoft.Json.JsonProperty("DialogConfig")]
         public VoiceConversationDialogConfig DialogConfig{ get; set; }
 
 

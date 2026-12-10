@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsDictionaryInfo : AbstractModel
+    public class EsDictionaryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of enabled word dictionaries
         /// </summary>
-        [JsonProperty("MainDict")]
+        [Newtonsoft.Json.JsonProperty("MainDict")]
         public DictInfo[] MainDict{ get; set; }
 
         /// <summary>
         /// List of stopword dictionaries
         /// </summary>
-        [JsonProperty("Stopwords")]
+        [Newtonsoft.Json.JsonProperty("Stopwords")]
         public DictInfo[] Stopwords{ get; set; }
 
         /// <summary>
         /// List of QQ word segmentation dictionaries
         /// </summary>
-        [JsonProperty("QQDict")]
+        [Newtonsoft.Json.JsonProperty("QQDict")]
         public DictInfo[] QQDict{ get; set; }
 
         /// <summary>
         /// List of synonym dictionaries
         /// </summary>
-        [JsonProperty("Synonym")]
+        [Newtonsoft.Json.JsonProperty("Synonym")]
         public DictInfo[] Synonym{ get; set; }
 
         /// <summary>
         /// Update the dictionary type
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public string UpdateType{ get; set; }
 
         /// <summary>
         /// List of ansj enabled word dictionaries
         /// </summary>
-        [JsonProperty("AnsjMain")]
+        [Newtonsoft.Json.JsonProperty("AnsjMain")]
         public DictInfo[] AnsjMain{ get; set; }
 
         /// <summary>
         /// List of ansj stopword dictionaries
         /// </summary>
-        [JsonProperty("AnsjStop")]
+        [Newtonsoft.Json.JsonProperty("AnsjStop")]
         public DictInfo[] AnsjStop{ get; set; }
 
         /// <summary>
         /// List of ansj ambiguity lexicons
         /// </summary>
-        [JsonProperty("AnsjAmbiguity")]
+        [Newtonsoft.Json.JsonProperty("AnsjAmbiguity")]
         public DictInfo[] AnsjAmbiguity{ get; set; }
 
         /// <summary>
         /// List of ansj synonym dictionaries
         /// </summary>
-        [JsonProperty("AnsjSynonyms")]
+        [Newtonsoft.Json.JsonProperty("AnsjSynonyms")]
         public DictInfo[] AnsjSynonyms{ get; set; }
 
 

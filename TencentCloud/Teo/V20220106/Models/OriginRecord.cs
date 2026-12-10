@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginRecord : AbstractModel
+    public class OriginRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record value
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
         /// A specific region when `Type=area`.
         /// The default region when `Type` is not specified.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string[] Area{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Teo.V20220106.Models
         /// The value range is [1-100].
         /// The total weight of multiple origins in an origin group should be 100.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// Port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Record ID
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// It is valid only when `OriginType=third_part`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Private")]
+        [Newtonsoft.Json.JsonProperty("Private")]
         public bool? Private{ get; set; }
 
         /// <summary>
@@ -70,13 +68,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// It is valid only when `Private=true`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PrivateParameter")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameter")]
         public OriginRecordPrivateParameter[] PrivateParameter{ get; set; }
 
         /// <summary>
         /// When the origin site configuration type Type=proto, it indicates the client request protocol, values: http/https
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
 

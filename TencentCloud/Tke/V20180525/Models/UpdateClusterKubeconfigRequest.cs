@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateClusterKubeconfigRequest : AbstractModel
+    public class UpdateClusterKubeconfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// List of sub-account UINs. If it’s not specified, the SubUin used to invoke this API is used.
         /// </summary>
-        [JsonProperty("SubAccounts")]
+        [Newtonsoft.Json.JsonProperty("SubAccounts")]
         public string[] SubAccounts{ get; set; }
 
 

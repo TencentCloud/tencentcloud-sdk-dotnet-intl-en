@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIDocInfo : AbstractModel
+    public class APIDocInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API document ID
         /// </summary>
-        [JsonProperty("ApiDocId")]
+        [Newtonsoft.Json.JsonProperty("ApiDocId")]
         public string ApiDocId{ get; set; }
 
         /// <summary>
         /// API document name
         /// </summary>
-        [JsonProperty("ApiDocName")]
+        [Newtonsoft.Json.JsonProperty("ApiDocName")]
         public string ApiDocName{ get; set; }
 
         /// <summary>
         /// API document build status
         /// </summary>
-        [JsonProperty("ApiDocStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiDocStatus")]
         public string ApiDocStatus{ get; set; }
 
         /// <summary>
         /// Number of APIs with API documents
         /// </summary>
-        [JsonProperty("ApiCount")]
+        [Newtonsoft.Json.JsonProperty("ApiCount")]
         public long? ApiCount{ get; set; }
 
         /// <summary>
         /// Number of views of API document
         /// </summary>
-        [JsonProperty("ViewCount")]
+        [Newtonsoft.Json.JsonProperty("ViewCount")]
         public long? ViewCount{ get; set; }
 
         /// <summary>
         /// Number of releases of API document
         /// </summary>
-        [JsonProperty("ReleaseCount")]
+        [Newtonsoft.Json.JsonProperty("ReleaseCount")]
         public long? ReleaseCount{ get; set; }
 
         /// <summary>
         /// API document access URI
         /// </summary>
-        [JsonProperty("ApiDocUri")]
+        [Newtonsoft.Json.JsonProperty("ApiDocUri")]
         public string ApiDocUri{ get; set; }
 
         /// <summary>
         /// API document password for sharing
         /// </summary>
-        [JsonProperty("SharePassword")]
+        [Newtonsoft.Json.JsonProperty("SharePassword")]
         public string SharePassword{ get; set; }
 
         /// <summary>
         /// API document update time
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Environment information
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// ID of the API for which to generate the API document
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
         /// <summary>
         /// Service name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Name of the API for which to generate the API document
         /// </summary>
-        [JsonProperty("ApiNames")]
+        [Newtonsoft.Json.JsonProperty("ApiNames")]
         public string[] ApiNames{ get; set; }
 
 

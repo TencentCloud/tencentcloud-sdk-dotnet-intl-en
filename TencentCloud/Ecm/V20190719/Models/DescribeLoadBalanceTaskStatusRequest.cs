@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalanceTaskStatusRequest : AbstractModel
+    public class DescribeLoadBalanceTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Request ID, i.e., the `RequestId` parameter returned by the API
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

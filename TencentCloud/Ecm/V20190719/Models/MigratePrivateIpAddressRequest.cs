@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigratePrivateIpAddressRequest : AbstractModel
+    public class MigratePrivateIpAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM region, such as `ap-xian-ecm`.
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// ID of the ENI instance bound to the private IP, such as `eni-11112222`.
         /// </summary>
-        [JsonProperty("SourceNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("SourceNetworkInterfaceId")]
         public string SourceNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// ID of the destination ENI instance to be migrated.
         /// </summary>
-        [JsonProperty("DestinationNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("DestinationNetworkInterfaceId")]
         public string DestinationNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// Private IP address to be migrated, such as `10.0.0.6`.
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
 

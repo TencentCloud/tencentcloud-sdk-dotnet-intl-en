@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaveCustomFunctionRequest : AbstractModel
+    public class SaveCustomFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function Unique Identifier
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// Classification: Window functions, Aggregation functions, Date functions...
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Cluster Engine Instance
         /// </summary>
-        [JsonProperty("ClusterIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdentifier")]
         public string ClusterIdentifier{ get; set; }
 
         /// <summary>
         /// Class
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// Resource list
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public FunctionResource[] ResourceList{ get; set; }
 
         /// <summary>
         /// Function Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Usage
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// Parameter description
         /// </summary>
-        [JsonProperty("ParamDesc")]
+        [Newtonsoft.Json.JsonProperty("ParamDesc")]
         public string ParamDesc{ get; set; }
 
         /// <summary>
         /// Return value description
         /// </summary>
-        [JsonProperty("ReturnDesc")]
+        [Newtonsoft.Json.JsonProperty("ReturnDesc")]
         public string ReturnDesc{ get; set; }
 
         /// <summary>
         /// Sample code
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public string Example{ get; set; }
 
         /// <summary>
         /// Project ID, cannot be modified, used by DLC when saving the function
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Database Name, cannot be modified, used by DLC when saving the function
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Function Name, cannot be modified, used by DLC when saving the function
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

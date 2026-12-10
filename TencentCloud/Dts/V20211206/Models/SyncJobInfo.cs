@@ -17,262 +17,260 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncJobInfo : AbstractModel
+    public class SyncJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sync task ID, such as `sync-btso140`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Sync task name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Billing mode. Valid values: `PostPay` (pay-as-you-go); `PrePay` (yearly/monthly subscription).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Running mode. Valid values: `Immediate`, `Timed`. Default value: `Immediate`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// Expected execution time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpectRunTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectRunTime")]
         public string ExpectRunTime{ get; set; }
 
         /// <summary>
         /// All supported operations
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllActions")]
+        [Newtonsoft.Json.JsonProperty("AllActions")]
         public string[] AllActions{ get; set; }
 
         /// <summary>
         /// Operations that can be performed under the current status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public string[] Actions{ get; set; }
 
         /// <summary>
         /// Sync options
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public Options Options{ get; set; }
 
         /// <summary>
         /// Sync database/table objects
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public Objects Objects{ get; set; }
 
         /// <summary>
         /// Task specification
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// Expiration time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Source database region, such as `ap-guangzhou`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcRegion")]
         public string SrcRegion{ get; set; }
 
         /// <summary>
         /// Source database type, such as `mysql`, `cynosdbmysql`, `tdapg`, `tdpg`, and `tdsqlmysql`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// Source database access type. Valid values: `cdb` (database); `cvm` (self-build on CVM); `vpc` (VPC); `extranet` (public network); `vpncloud` (VPN access); `dcg` (Direct Connect); `ccn` (CCN); `intranet` (intranet).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string SrcAccessType{ get; set; }
 
         /// <summary>
         /// Source database information. This parameter is used by single-node databases.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public Endpoint SrcInfo{ get; set; }
 
         /// <summary>
         /// Valid values: `cluster`, `single`. `single`: For single-node source databases; `cluster`: For multi-node source databases.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcNodeType")]
+        [Newtonsoft.Json.JsonProperty("SrcNodeType")]
         public string SrcNodeType{ get; set; }
 
         /// <summary>
         /// Source database information. This parameter is used for multi-node databases.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcInfos")]
+        [Newtonsoft.Json.JsonProperty("SrcInfos")]
         public SyncDBEndpointInfos SrcInfos{ get; set; }
 
         /// <summary>
         /// Target database region, such as `ap-guangzhou`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// Target database type, such as `mysql`, `cynosdbmysql`, `tdapg`, `tdpg`, and `tdsqlmysql`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string DstDatabaseType{ get; set; }
 
         /// <summary>
         /// Target database access type. Valid values: `cdb` (database); `cvm` (self-build on CVM); `vpc` (VPC); `extranet` (public network); `vpncloud` (VPN access); `dcg` (Direct Connect); `ccn` (CCN); `intranet` (intranet).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string DstAccessType{ get; set; }
 
         /// <summary>
         /// Target database information. This parameter is used by single-node databases.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public Endpoint DstInfo{ get; set; }
 
         /// <summary>
         /// Valid values: `cluster`, `single`. `single`: For single-node target databases; `cluster`: For multi-node target databases.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstNodeType")]
+        [Newtonsoft.Json.JsonProperty("DstNodeType")]
         public string DstNodeType{ get; set; }
 
         /// <summary>
         /// Target database information. This parameter is used for multi-node databases.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstInfos")]
+        [Newtonsoft.Json.JsonProperty("DstInfos")]
         public SyncDBEndpointInfos DstInfos{ get; set; }
 
         /// <summary>
         /// Creation time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Start time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: `UnInitialized`, `Initialized`, `Checking`, `CheckPass`, `CheckNotPass`, `ReadyRunning`, `Running`, `Pausing`, `Paused`, `Stopping`, `Stopped`, `ResumableErr`, `Resuming`, `Failed`, `Released`, `Resetting`, `Unknown`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// End time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Tag information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Step information of the sync task
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public SyncDetailInfo Detail{ get; set; }
 
         /// <summary>
         /// Billing status. Valid values: `Normal`, `Resizing`, `Renewing`, `Isolating`, `Isolated`, `Offlining`, `Offlined`, `NotBilled`, `Recovering`, `PostPay2Prepaying`, `PrePay2Postpaying`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TradeStatus")]
+        [Newtonsoft.Json.JsonProperty("TradeStatus")]
         public string TradeStatus{ get; set; }
 
         /// <summary>
         /// Sync link specification, such as `micro`, `small`, `medium`, and `large`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceClass")]
+        [Newtonsoft.Json.JsonProperty("InstanceClass")]
         public string InstanceClass{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag, which takes effect if `PayMode` is `PrePay`. Valid values: `1` (auto-renewal enabled); `0` (auto-renewal disabled).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// Deletion time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// Dynamically modify objects, such as changing the status of a task.
         /// </summary>
-        [JsonProperty("OptObjStatus")]
+        [Newtonsoft.Json.JsonProperty("OptObjStatus")]
         public string OptObjStatus{ get; set; }
 
         /// <summary>
         /// Settings of automatic retry time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoRetryTimeRangeMinutes")]
+        [Newtonsoft.Json.JsonProperty("AutoRetryTimeRangeMinutes")]
         public long? AutoRetryTimeRangeMinutes{ get; set; }
 
         /// <summary>
         /// Whether the task can be reentered in the full export stage. Valid values: `yes`, `no`. `yes`: The current task can be reentered. `no`: The current task is in the full export stage which cannot be reentered. If the value of this parameter is `no`, the checkpoint restart is not supported when the task is restarted in the export stage.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DumperResumeCtrl")]
+        [Newtonsoft.Json.JsonProperty("DumperResumeCtrl")]
         public string DumperResumeCtrl{ get; set; }
 
 

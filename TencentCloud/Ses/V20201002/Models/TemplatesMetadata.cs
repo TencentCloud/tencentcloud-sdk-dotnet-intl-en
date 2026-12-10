@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplatesMetadata : AbstractModel
+    public class TemplatesMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreatedTimestamp")]
         public ulong? CreatedTimestamp{ get; set; }
 
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Template status. 1: under review; 0: approved; 2: rejected; other values: unavailable.
         /// </summary>
-        [JsonProperty("TemplateStatus")]
+        [Newtonsoft.Json.JsonProperty("TemplateStatus")]
         public long? TemplateStatus{ get; set; }
 
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public ulong? TemplateID{ get; set; }
 
         /// <summary>
         /// Review reply
         /// </summary>
-        [JsonProperty("ReviewReason")]
+        [Newtonsoft.Json.JsonProperty("ReviewReason")]
         public string ReviewReason{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotifyAssetConfigItem : AbstractModel
+    public class NotifyAssetConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Module name</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>Submodule</p>
         /// </summary>
-        [JsonProperty("SubModule")]
+        [Newtonsoft.Json.JsonProperty("SubModule")]
         public string SubModule{ get; set; }
 
         /// <summary>
         /// <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: meaningless</li><li>1: all</li><li>2: selected</li><li>3: by tag</li></ul>
         /// </summary>
-        [JsonProperty("AssetRange")]
+        [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
         /// <p>ID of selected instances</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Removed instance ID</p>
         /// </summary>
-        [JsonProperty("ExcludedInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludedInstanceIds")]
         public string[] ExcludedInstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Tag ID</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public long?[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>Cloud tag</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public string[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>Total.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

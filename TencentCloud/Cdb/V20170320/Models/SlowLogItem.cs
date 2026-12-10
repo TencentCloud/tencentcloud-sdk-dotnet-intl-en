@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogItem : AbstractModel
+    public class SlowLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sql execution time. Unix second-level timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// Execution duration of Sql (seconds).
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// Sql statement.
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// Client IP address.
         /// </summary>
-        [JsonProperty("UserHost")]
+        [Newtonsoft.Json.JsonProperty("UserHost")]
         public string UserHost{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Lock duration (unit: second).
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
         /// Number of scanned rows.
         /// </summary>
-        [JsonProperty("RowsExamined")]
+        [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public long? RowsExamined{ get; set; }
 
         /// <summary>
         /// Result set row count.
         /// </summary>
-        [JsonProperty("RowsSent")]
+        [Newtonsoft.Json.JsonProperty("RowsSent")]
         public long? RowsSent{ get; set; }
 
         /// <summary>
         /// Sql Template.
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// md5 of the Sql statement.
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
 

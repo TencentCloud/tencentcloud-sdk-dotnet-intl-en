@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDefaultParamsRequest : AbstractModel
+    public class DescribeDefaultParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine version. Currently supports ["5.1", "5.5", "5.6", "5.7", "8.0"].
         /// Description: Engine version is required.
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// Default parameter template type. Supported values include "HIGH_STABILITY" - high-stability template, "HIGH_PERFORMANCE" - high-performance template. Default value: HIGH_STABILITY.
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public string TemplateType{ get; set; }
 
         /// <summary>
         /// Parameter template engine, default value: InnoDB, valid values: InnoDB, RocksDB.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
 

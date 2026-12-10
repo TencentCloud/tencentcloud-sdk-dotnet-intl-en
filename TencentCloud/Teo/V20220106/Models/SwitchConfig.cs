@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchConfig : AbstractModel
+    public class SwitchConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Switch that controls all web security configuration: basic web protection, custom rules, and rate limiting
         /// </summary>
-        [JsonProperty("WebSwitch")]
+        [Newtonsoft.Json.JsonProperty("WebSwitch")]
         public string WebSwitch{ get; set; }
 
 

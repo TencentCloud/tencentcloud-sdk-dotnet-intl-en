@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticalFilter : AbstractModel
+    public class StatisticalFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2: Occurrence count exceeds the cycle average by percent
         /// 3: Occurrences higher than the user average percent
         /// </summary>
-        [JsonProperty("OperatorType")]
+        [Newtonsoft.Json.JsonProperty("OperatorType")]
         public long? OperatorType{ get; set; }
 
         /// <summary>
         /// Statistical value
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

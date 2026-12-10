@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CvmInstance : AbstractModel
+    public class CvmInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet instance ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// CVM instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// CVM Name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// CVM status.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Number of CPU cores in an instance (in core).
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// Instance’s memory capacity. Unit: GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Instance type.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance ENI quota (including primary ENIs).
         /// </summary>
-        [JsonProperty("EniLimit")]
+        [Newtonsoft.Json.JsonProperty("EniLimit")]
         public ulong? EniLimit{ get; set; }
 
         /// <summary>
         /// Private IP quoata for instance ENIs (including primary ENIs).
         /// </summary>
-        [JsonProperty("EniIpLimit")]
+        [Newtonsoft.Json.JsonProperty("EniIpLimit")]
         public ulong? EniIpLimit{ get; set; }
 
         /// <summary>
         /// The number of ENIs (including primary ENIs) bound to a instance.
         /// </summary>
-        [JsonProperty("InstanceEniCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceEniCount")]
         public ulong? InstanceEniCount{ get; set; }
 
 

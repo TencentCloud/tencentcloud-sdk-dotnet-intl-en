@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KafkaRechargeInfo : AbstractModel
+    public class KafkaRechargeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of Kafka data subscription configuration.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Name of the Kafka import task
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Imports Kafka type. 0: Cloud CKafka; 1: user-built Kafka
         /// </summary>
-        [JsonProperty("KafkaType")]
+        [Newtonsoft.Json.JsonProperty("KafkaType")]
         public ulong? KafkaType{ get; set; }
 
         /// <summary>
         /// CKafka instance ID of cloud platform, required when KafkaType is 0.
         /// </summary>
-        [JsonProperty("KafkaInstance")]
+        [Newtonsoft.Json.JsonProperty("KafkaInstance")]
         public string KafkaInstance{ get; set; }
 
         /// <summary>
         /// Service address
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// Whether ServerAddr is an encrypted connection	
         /// </summary>
-        [JsonProperty("IsEncryptionAddr")]
+        [Newtonsoft.Json.JsonProperty("IsEncryptionAddr")]
         public bool? IsEncryptionAddr{ get; set; }
 
         /// <summary>
         /// Encryption access protocol, which is required when `IsEncryptionAddr` is set to `true`
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public KafkaProtocolInfo Protocol{ get; set; }
 
         /// <summary>
         /// The list of Kafka-related topics that the user needs to import. Separate multiple topics by commas.
         /// </summary>
-        [JsonProperty("UserKafkaTopics")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopics")]
         public string UserKafkaTopics{ get; set; }
 
         /// <summary>
         /// Kafka consumer group name of the user	
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// Status. 1: Running; 2: Suspension.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Data import position. -2: earliest (default); -1: latest
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Creation time. Format `YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time. Format: `YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Log import rule
         /// </summary>
-        [JsonProperty("LogRechargeRule")]
+        [Newtonsoft.Json.JsonProperty("LogRechargeRule")]
         public LogRechargeRuleInfo LogRechargeRule{ get; set; }
 
         /// <summary>
         /// User kafka extended information
         /// </summary>
-        [JsonProperty("UserKafkaMeta")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaMeta")]
         public UserKafkaMeta UserKafkaMeta{ get; set; }
 
 

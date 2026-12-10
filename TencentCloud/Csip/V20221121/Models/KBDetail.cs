@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBDetail : AbstractModel
+    public class KBDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>KB patch internal ID (kb_info.id)</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>KB No.<br>Parameter format: e.g. KB5001234</p>
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// <p>KB patch name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Reference link (Microsoft Official Documentation address)</p>
         /// </summary>
-        [JsonProperty("ReferUrl")]
+        [Newtonsoft.Json.JsonProperty("ReferUrl")]
         public string ReferUrl{ get; set; }
 
         /// <summary>
         /// <p>Release time<br>Parameter format: YYYY-MM-DD HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// <p>Whether restart is required after installing this KB<br>Enumeration values:<br>true: required<br>false: not required</p>
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// <p>Associated vulnerability list</p>
         /// </summary>
-        [JsonProperty("RelateVulList")]
+        [Newtonsoft.Json.JsonProperty("RelateVulList")]
         public VulBriefInfo[] RelateVulList{ get; set; }
 
         /// <summary>
         /// <p>Total number of associated vulnerabilities</p>
         /// </summary>
-        [JsonProperty("RelateVulCount")]
+        [Newtonsoft.Json.JsonProperty("RelateVulCount")]
         public long? RelateVulCount{ get; set; }
 
         /// <summary>
         /// <p>Associated os version</p>
         /// </summary>
-        [JsonProperty("RelateProduct")]
+        [Newtonsoft.Json.JsonProperty("RelateProduct")]
         public string RelateProduct{ get; set; }
 
 

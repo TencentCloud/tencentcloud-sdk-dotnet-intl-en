@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioResultDetailLanguageResult : AbstractModel
+    public class AudioResultDetailLanguageResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is used to return the language information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the confidence under the current tag. Value range: 0 (**the lowest confidence**)–100 (**the highest confidence**), where a higher value indicates that the audio is more likely to fall into the category of the current returned language tag;
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the start time of the segment of an audio file under the corresponding language tag in seconds. 
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// This parameter is used to return the end time of the segment of an audio file under the corresponding language tag in seconds. 
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public float? EndTime{ get; set; }
 
         /// <summary>
         /// *This field is in beta test. Stay tuned*
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubLabelCode")]
+        [Newtonsoft.Json.JsonProperty("SubLabelCode")]
         public string SubLabelCode{ get; set; }
 
 

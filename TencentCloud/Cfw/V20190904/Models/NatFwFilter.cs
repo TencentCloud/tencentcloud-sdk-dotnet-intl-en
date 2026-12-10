@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatFwFilter : AbstractModel
+    public class NatFwFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter type, e.g., instance ID
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
         /// Filtered content, separated with ","
         /// </summary>
-        [JsonProperty("FilterContent")]
+        [Newtonsoft.Json.JsonProperty("FilterContent")]
         public string FilterContent{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreInstanceRequest : AbstractModel
+    public class RestoreInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of mssql-j8kv137v
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backup file ID, which can be obtained through the `Id` field in the returned value of the `DescribeBackups` API
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public long? BackupId{ get; set; }
 
         /// <summary>
         /// ID of the target instance to which the backup is restored. The target instance should be under the same `APPID`. If this parameter is left empty, ID of the source instance will be used.
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// Restore the databases listed in `ReNameRestoreDatabase` and rename them after restoration. If this parameter is left empty, all databases will be restored and renamed in the default format.
         /// </summary>
-        [JsonProperty("RenameRestore")]
+        [Newtonsoft.Json.JsonProperty("RenameRestore")]
         public RenameRestoreDatabase[] RenameRestore{ get; set; }
 
         /// <summary>
         /// Rollback type. Valid values: `0` (overwriting), `1` (renaming).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Database to be overwritten, which is required when overwriting a rollback database.
         /// </summary>
-        [JsonProperty("DBList")]
+        [Newtonsoft.Json.JsonProperty("DBList")]
         public string[] DBList{ get; set; }
 
         /// <summary>
         /// Group ID of unarchived backup files grouped by backup task
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

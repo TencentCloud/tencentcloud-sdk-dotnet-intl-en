@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQGroupsRequest : AbstractModel
+    public class DescribeRocketMQGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Namespace of the consumption group. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of entries per request. Range: [0–100]. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Topic name, which can be used to query all subscription groups under the topic
         /// </summary>
-        [JsonProperty("FilterTopic")]
+        [Newtonsoft.Json.JsonProperty("FilterTopic")]
         public string FilterTopic{ get; set; }
 
         /// <summary>
         /// Consumer group query by consumer group name. Fuzzy query is supported
         /// </summary>
-        [JsonProperty("FilterGroup")]
+        [Newtonsoft.Json.JsonProperty("FilterGroup")]
         public string FilterGroup{ get; set; }
 
         /// <summary>
         /// Sorts by the specified field. Valid value: subscribeNum: number of subscribed topics.
         /// </summary>
-        [JsonProperty("SortedBy")]
+        [Newtonsoft.Json.JsonProperty("SortedBy")]
         public string SortedBy{ get; set; }
 
         /// <summary>
         /// Sort in ascending or descending order. Valid values: `asc`, `desc`.
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// Subscription group name. After it is specified, the information of only this subscription group will be returned.
         /// </summary>
-        [JsonProperty("FilterOneGroup")]
+        [Newtonsoft.Json.JsonProperty("FilterOneGroup")]
         public string FilterOneGroup{ get; set; }
 
         /// <summary>
         /// Group type
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// Tag filter
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

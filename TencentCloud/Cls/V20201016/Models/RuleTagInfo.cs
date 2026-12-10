@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleTagInfo : AbstractModel
+    public class RuleTagInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Case sensitivity
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public bool? CaseSensitive{ get; set; }
 
         /// <summary>
         /// Field information in the metafield index configuration
         /// </summary>
-        [JsonProperty("KeyValues")]
+        [Newtonsoft.Json.JsonProperty("KeyValues")]
         public KeyValueInfo[] KeyValues{ get; set; }
 
 

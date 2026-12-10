@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUsualLoginPlacesRequest : AbstractModel
+    public class DeleteUsualLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CWP agent `Uuid`
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Added usual login city ID array
         /// </summary>
-        [JsonProperty("CityIds")]
+        [Newtonsoft.Json.JsonProperty("CityIds")]
         public ulong?[] CityIds{ get; set; }
 
 

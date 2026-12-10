@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealServerBindSetReq : AbstractModel
+    public class RealServerBindSetReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server ID
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// Origin server port
         /// </summary>
-        [JsonProperty("RealServerPort")]
+        [Newtonsoft.Json.JsonProperty("RealServerPort")]
         public ulong? RealServerPort{ get; set; }
 
         /// <summary>
         /// Origin server IP
         /// </summary>
-        [JsonProperty("RealServerIP")]
+        [Newtonsoft.Json.JsonProperty("RealServerIP")]
         public string RealServerIP{ get; set; }
 
         /// <summary>
         /// Origin server weight
         /// </summary>
-        [JsonProperty("RealServerWeight")]
+        [Newtonsoft.Json.JsonProperty("RealServerWeight")]
         public ulong? RealServerWeight{ get; set; }
 
         /// <summary>
         /// Role of the origin server. Values: `master` (primary origin server); `slave` (secondary origin server). This parameter only takes effect when origin failover is enabled for the listener.
         /// </summary>
-        [JsonProperty("RealServerFailoverRole")]
+        [Newtonsoft.Json.JsonProperty("RealServerFailoverRole")]
         public string RealServerFailoverRole{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookSessionInfo : AbstractModel
+    public class NotebookSessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the session ID.
         /// </summary>
-        [JsonProperty("NotebookSessionId")]
+        [Newtonsoft.Json.JsonProperty("NotebookSessionId")]
         public string NotebookSessionId{ get; set; }
 
         /// <summary>
         /// Session Name
         /// </summary>
-        [JsonProperty("NotebookSessionName")]
+        [Newtonsoft.Json.JsonProperty("NotebookSessionName")]
         public string NotebookSessionName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateIpAddressSpecification : AbstractModel
+    public class PrivateIpAddressSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private IP address.
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// Whether it is a primary IP.
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// Public IP address.
         /// </summary>
-        [JsonProperty("PublicIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
         public string PublicIpAddress{ get; set; }
 
         /// <summary>
         /// EIP instance ID, such as `eip-11112222`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// Private IP description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether the public IP is blocked.
         /// </summary>
-        [JsonProperty("IsWanIpBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsWanIpBlocked")]
         public bool? IsWanIpBlocked{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// DELETING: Deleting
         /// AVAILABLE: Available
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// IP service level. Values: PT` (Gold), `AU` (Silver), `AG `(Bronze) and DEFAULT` (Default).
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
 

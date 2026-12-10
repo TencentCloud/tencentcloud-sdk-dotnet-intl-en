@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BgpPeer : AbstractModel
+    public class BgpPeer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User-side BGP Asn.
         /// </summary>
-        [JsonProperty("Asn")]
+        [Newtonsoft.Json.JsonProperty("Asn")]
         public long? Asn{ get; set; }
 
         /// <summary>
         /// User-side BGP key.
         /// </summary>
-        [JsonProperty("AuthKey")]
+        [Newtonsoft.Json.JsonProperty("AuthKey")]
         public string AuthKey{ get; set; }
 
 

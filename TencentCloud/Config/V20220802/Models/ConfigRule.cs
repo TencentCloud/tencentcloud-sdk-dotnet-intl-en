@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigRule : AbstractModel
+    public class ConfigRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// Rule Name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule parameters
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameter[] InputParameter{ get; set; }
 
         /// <summary>
         /// Rule trigger condition.
         /// </summary>
-        [JsonProperty("SourceCondition")]
+        [Newtonsoft.Json.JsonProperty("SourceCondition")]
         public SourceConditionForManage[] SourceCondition{ get; set; }
 
         /// <summary>
         /// Resource types supported by the rule. The rule applies only to resources of the specified resource types.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// Rule tags.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
         /// <summary>
@@ -66,33 +64,33 @@ namespace TencentCloud.Config.V20220802.Models
         /// 2: Medium-risk
         /// 3: High-risk
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// Function corresponding to the rule.
         /// </summary>
-        [JsonProperty("ServiceFunction")]
+        [Newtonsoft.Json.JsonProperty("ServiceFunction")]
         public string ServiceFunction{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Format: YYYY-MM-DD h:i:s
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// ACTIVE: enable
         /// NO_ACTIVE: Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -100,39 +98,39 @@ namespace TencentCloud.Config.V20220802.Models
         /// Non-compliance: 'NON_COMPLIANT'
         /// Unable to apply rule: 'NOT_APPLICABLE'
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string ComplianceResult{ get; set; }
 
         /// <summary>
         /// ["",""]
         /// </summary>
-        [JsonProperty("Annotation")]
+        [Newtonsoft.Json.JsonProperty("Annotation")]
         public Annotation Annotation{ get; set; }
 
         /// <summary>
         /// Rule evaluation time
         /// Format: YYYY-MM-DD h:i:s
         /// </summary>
-        [JsonProperty("ConfigRuleInvokedTime")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleInvokedTime")]
         public string ConfigRuleInvokedTime{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// CUSTOMIZE: custom rule
         /// SYSTEM: managed rule
         /// </summary>
-        [JsonProperty("IdentifierType")]
+        [Newtonsoft.Json.JsonProperty("IdentifierType")]
         public string IdentifierType{ get; set; }
 
         /// <summary>
         /// Compliance package ID.
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
@@ -140,55 +138,55 @@ namespace TencentCloud.Config.V20220802.Models
         /// ScheduledNotification: periodic trigger.
         /// ConfigurationItemChangeNotification: Triggered by a change
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public TriggerType[] TriggerType{ get; set; }
 
         /// <summary>
         /// Parameter details
         /// </summary>
-        [JsonProperty("ManageInputParameter")]
+        [Newtonsoft.Json.JsonProperty("ManageInputParameter")]
         public InputParameterForManage[] ManageInputParameter{ get; set; }
 
         /// <summary>
         /// Compliance package name
         /// </summary>
-        [JsonProperty("CompliancePackName")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackName")]
         public string CompliancePackName{ get; set; }
 
         /// <summary>
         /// Associated regions.
         /// </summary>
-        [JsonProperty("RegionsScope")]
+        [Newtonsoft.Json.JsonProperty("RegionsScope")]
         public string[] RegionsScope{ get; set; }
 
         /// <summary>
         /// Associated tag
         /// </summary>
-        [JsonProperty("TagsScope")]
+        [Newtonsoft.Json.JsonProperty("TagsScope")]
         public Tag[] TagsScope{ get; set; }
 
         /// <summary>
         ///  The rule is invalid for the specified resource ID, meaning that evaluation will not be performed on this resource.
         /// </summary>
-        [JsonProperty("ExcludeResourceIdsScope")]
+        [Newtonsoft.Json.JsonProperty("ExcludeResourceIdsScope")]
         public string[] ExcludeResourceIdsScope{ get; set; }
 
         /// <summary>
         /// Account group ID.
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// Account group name.
         /// </summary>
-        [JsonProperty("AccountGroupName")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupName")]
         public string AccountGroupName{ get; set; }
 
         /// <summary>
         /// Rule owner user ID.
         /// </summary>
-        [JsonProperty("RuleOwnerId")]
+        [Newtonsoft.Json.JsonProperty("RuleOwnerId")]
         public ulong? RuleOwnerId{ get; set; }
 
         /// <summary>
@@ -196,7 +194,7 @@ namespace TencentCloud.Config.V20220802.Models
         /// ScheduledNotification: periodic trigger
         /// ConfigurationItemChangeNotification: Triggered by a change
         /// </summary>
-        [JsonProperty("ManageTriggerType")]
+        [Newtonsoft.Json.JsonProperty("ManageTriggerType")]
         public string[] ManageTriggerType{ get; set; }
 
 

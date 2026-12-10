@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordingRuleTaskInfo : AbstractModel
+    public class RecordingRuleTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pre-aggregation task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Source Log Topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Pre-aggregation task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Creation Time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Task Update Time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -59,73 +57,73 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 5: Access permission issue 6: Internal failure 7: Other faults
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Task status: 1 Enabled, 2 Disabled
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// Schedule Start Time
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public ulong? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// Scheduling Interval (Minutes)
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// Execution Delay (Seconds)
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// Whether to enable service log shipping. Valid values: 1: disable; 2: enable.
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// Pre-aggregation search statement.
         /// </summary>
-        [JsonProperty("RecordingRuleContent")]
+        [Newtonsoft.Json.JsonProperty("RecordingRuleContent")]
         public string RecordingRuleContent{ get; set; }
 
         /// <summary>
         /// Metric name
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Custom metric name.
         /// </summary>
-        [JsonProperty("CustomMetricLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomMetricLabels")]
         public MetricLabel[] CustomMetricLabels{ get; set; }
 
         /// <summary>
         /// YAML configuration file ID.
         /// </summary>
-        [JsonProperty("YamlId")]
+        [Newtonsoft.Json.JsonProperty("YamlId")]
         public string YamlId{ get; set; }
 
         /// <summary>
         /// YAML configuration file name.
         /// </summary>
-        [JsonProperty("YamlConfigName")]
+        [Newtonsoft.Json.JsonProperty("YamlConfigName")]
         public string YamlConfigName{ get; set; }
 
         /// <summary>
         /// Target log topic ID
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBashPolicyParamsRequest : AbstractModel
+    public class CheckBashPolicyParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,37 +29,37 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Name PProcess Parent process</li>
         /// <li>Name AProcess Ancestor process</li>
         /// </summary>
-        [JsonProperty("CheckField")]
+        [Newtonsoft.Json.JsonProperty("CheckField")]
         public string CheckField{ get; set; }
 
         /// <summary>
         /// Event ID needs to be submitted when allowlisting an event in the event list.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// Name of rule to be entered
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// This field is not in maintenance. If you fill in this parameter, it will automatically replace to Rules.Process.
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// Rule ID passed during editing
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Rule expression
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PolicyRules Rules{ get; set; }
 
 

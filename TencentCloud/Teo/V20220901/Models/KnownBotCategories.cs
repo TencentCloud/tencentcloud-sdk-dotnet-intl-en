@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnownBotCategories : AbstractModel
+    public class KnownBotCategories : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Handling method for access requests from known commercial or open-source tools. Supported values of SecurityAction Name: <li>Deny: Block;</li><li>Monitor: Observe;</li><li>Disabled: Not enabled, disable the specified rule;</li><li>Challenge: Challenge. Among them, ChallengeOption in ChallengeActionParameters supports JSChallenge and ManagedChallenge;</li><li>Allow: Release (to be deprecated).</li>
         /// </summary>
-        [JsonProperty("BaseAction")]
+        [Newtonsoft.Json.JsonProperty("BaseAction")]
         public SecurityAction BaseAction{ get; set; }
 
         /// <summary>
         /// Specify the handling method for access requests from known commercial or open-source tools.
         /// </summary>
-        [JsonProperty("BotManagementActionOverrides")]
+        [Newtonsoft.Json.JsonProperty("BotManagementActionOverrides")]
         public BotManagementActionOverrides[] BotManagementActionOverrides{ get; set; }
 
 

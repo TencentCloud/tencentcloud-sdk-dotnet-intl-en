@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableScoreTrendRequest : AbstractModel
+    public class DescribeTableScoreTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Start time Second-level Timestamp
         /// </summary>
-        [JsonProperty("StatisticsStartDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsStartDate")]
         public long? StatisticsStartDate{ get; set; }
 
         /// <summary>
         /// End time Second-level Timestamp
         /// </summary>
-        [JsonProperty("StatisticsEndDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsEndDate")]
         public long? StatisticsEndDate{ get; set; }
 
         /// <summary>
         /// Table ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 1: Calculate by full dimension weight, 2: Calculate by configured dimension weight, 3: Do not calculate by dimension weight, default is 1
         /// </summary>
-        [JsonProperty("ScoreType")]
+        [Newtonsoft.Json.JsonProperty("ScoreType")]
         public string ScoreType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetParametersForImportRequest : AbstractModel
+    public class GetParametersForImportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
         /// </summary>
-        [JsonProperty("WrappingAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("WrappingAlgorithm")]
         public string WrappingAlgorithm{ get; set; }
 
         /// <summary>
         /// Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
         /// </summary>
-        [JsonProperty("WrappingKeySpec")]
+        [Newtonsoft.Json.JsonProperty("WrappingKeySpec")]
         public string WrappingKeySpec{ get; set; }
 
 

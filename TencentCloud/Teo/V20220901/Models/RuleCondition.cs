@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCondition : AbstractModel
+    public class RuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> exist: exist; </li>
         /// <li> notexist: Not found.</li>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Matching type. Valid values: <li>filename: Filename;</li><li>extension: File suffix;</li><li>host: Host;</li><li>full_url: A complete URL path under the current site, including the HTTP protocol, the host, and the path;</li><li>url: The request for a URL path under the current site;</li><li>client_country: Client country/region;</li><li>query_string: The query string for a requested URL under the current site;</li><li>request_header: HTTP request header;</li><li>client_ip: Client IP;</li><li>request_protocol: Request protocol;</li><li>request_method: HTTP request method.</li>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>Request protocol: protocol of current request. Value range: HTTP, HTTPS;</li>
         /// <li> request_method: The method of the current request. Valid values: GET, HEAD, POST, PUT, DELETE, TRACE, CONNECT, OPTIONS, PATCH, COPY, LOCK, MKCOL, MOVE, PROPFIND, PROPPATCH, and UNLOCK. </li>
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// Whether to ignore the case sensitivity of parameter values. Default value: `false`.
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public bool? IgnoreCase{ get; set; }
 
         /// <summary>
@@ -69,13 +67,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> query_string: The parameter names in the query string of the URL requested under the current site, for example, lang and version in lang=cn&version=1; </li>
         /// <li> request_header: The name of the HTTP request header field. For example, Accept-Language in Accept-Language:zh-CN,zh;q=0.9. </li>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether to ignore the case sensitivity of parameter names. Default value: `false`.
         /// </summary>
-        [JsonProperty("IgnoreNameCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreNameCase")]
         [System.Obsolete]
         public bool? IgnoreNameCase{ get; set; }
 

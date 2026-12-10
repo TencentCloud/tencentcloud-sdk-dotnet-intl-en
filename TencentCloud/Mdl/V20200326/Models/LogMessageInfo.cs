@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogMessageInfo : AbstractModel
+    public class LogMessageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StreamInfo")]
+        [Newtonsoft.Json.JsonProperty("StreamInfo")]
         public StreamInfo StreamInfo{ get; set; }
 
 

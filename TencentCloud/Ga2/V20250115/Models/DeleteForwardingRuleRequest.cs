@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteForwardingRuleRequest : AbstractModel
+    public class DeleteForwardingRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global acceleration instance ID.
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// Listener ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Policy ID.
         /// </summary>
-        [JsonProperty("ForwardingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingPolicyId")]
         public string ForwardingPolicyId{ get; set; }
 
         /// <summary>
         /// Layer 7 forwarding rule ID.
         /// </summary>
-        [JsonProperty("ForwardingRuleId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingRuleId")]
         public string ForwardingRuleId{ get; set; }
 
 

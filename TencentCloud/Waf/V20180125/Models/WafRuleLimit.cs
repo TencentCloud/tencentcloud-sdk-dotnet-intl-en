@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafRuleLimit : AbstractModel
+    public class WafRuleLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifications of Custom CC
         /// </summary>
-        [JsonProperty("CC")]
+        [Newtonsoft.Json.JsonProperty("CC")]
         public ulong? CC{ get; set; }
 
         /// <summary>
         /// Specifications for Custom Policy
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public ulong? CustomRule{ get; set; }
 
         /// <summary>
         /// Specifications for Blocklist/Allowlist
         /// </summary>
-        [JsonProperty("IPControl")]
+        [Newtonsoft.Json.JsonProperty("IPControl")]
         public ulong? IPControl{ get; set; }
 
         /// <summary>
         /// Specifications for Information Leakage Prevention
         /// </summary>
-        [JsonProperty("AntiLeak")]
+        [Newtonsoft.Json.JsonProperty("AntiLeak")]
         public ulong? AntiLeak{ get; set; }
 
         /// <summary>
         /// Tamper-proof Specifications
         /// </summary>
-        [JsonProperty("AntiTamper")]
+        [Newtonsoft.Json.JsonProperty("AntiTamper")]
         public ulong? AntiTamper{ get; set; }
 
         /// <summary>
         /// Specifications for Urgent CC
         /// </summary>
-        [JsonProperty("AutoCC")]
+        [Newtonsoft.Json.JsonProperty("AutoCC")]
         public ulong? AutoCC{ get; set; }
 
         /// <summary>
         /// Specifications for Region Banning
         /// </summary>
-        [JsonProperty("AreaBan")]
+        [Newtonsoft.Json.JsonProperty("AreaBan")]
         public ulong? AreaBan{ get; set; }
 
         /// <summary>
         /// Configure Session in Custom CC
         /// </summary>
-        [JsonProperty("CCSession")]
+        [Newtonsoft.Json.JsonProperty("CCSession")]
         public ulong? CCSession{ get; set; }
 
         /// <summary>
         /// AI Specifications
         /// </summary>
-        [JsonProperty("AI")]
+        [Newtonsoft.Json.JsonProperty("AI")]
         public ulong? AI{ get; set; }
 
         /// <summary>
         /// Specifications of Precision Allowlist
         /// </summary>
-        [JsonProperty("CustomWhite")]
+        [Newtonsoft.Json.JsonProperty("CustomWhite")]
         public ulong? CustomWhite{ get; set; }
 
         /// <summary>
         /// API Security Specification
         /// </summary>
-        [JsonProperty("ApiSecurity")]
+        [Newtonsoft.Json.JsonProperty("ApiSecurity")]
         public ulong? ApiSecurity{ get; set; }
 
         /// <summary>
         /// Specifications for client traffic flag
         /// </summary>
-        [JsonProperty("ClientMsg")]
+        [Newtonsoft.Json.JsonProperty("ClientMsg")]
         public ulong? ClientMsg{ get; set; }
 
         /// <summary>
         /// Specifications for Traffic Tagging
         /// </summary>
-        [JsonProperty("TrafficMarking")]
+        [Newtonsoft.Json.JsonProperty("TrafficMarking")]
         public ulong? TrafficMarking{ get; set; }
 
 

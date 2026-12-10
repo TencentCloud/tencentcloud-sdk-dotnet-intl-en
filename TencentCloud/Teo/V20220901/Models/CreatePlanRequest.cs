@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePlanRequest : AbstractModel
+    public class CreatePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Teo.V20220901.Models
         /// For billing overview, see [Edgeone billing overview](https://www.tencentcloud.com/document/product/1552/94156?from_cn_redirect=1)
         /// For differences between plans, see Edgeone billing plan comparison (https://www.tencentcloud.com/document/product/1552/94165?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// Whether to automatically use a voucher. Valid values: <li>true: Yes;</li><li>false: No. </li> This parameter is valid only when PlanType is personal, basic, or standard.
         /// If this field is not specified, the default value 'false' will be used.
         /// </summary>
-        [JsonProperty("AutoUseVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoUseVoucher")]
         public string AutoUseVoucher{ get; set; }
 
         /// <summary>
         /// Parameters for subscribing to prepaid plans. When PlanType is personal, basic, or standard, this parameter can be optionally set to specify the subscription duration and whether to enable auto-renewal for the plan.
         /// If this field is not specified, the default plan duration is 1 month, with auto-renewal disabled.
         /// </summary>
-        [JsonProperty("PrepaidPlanParam")]
+        [Newtonsoft.Json.JsonProperty("PrepaidPlanParam")]
         public PrepaidPlanParam PrepaidPlanParam{ get; set; }
 
 

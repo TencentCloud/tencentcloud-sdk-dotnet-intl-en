@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAlarmTrendInfo : AbstractModel
+    public class CosAlarmTrendInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current date in string format
         /// </summary>
-        [JsonProperty("CurrentDateStr")]
+        [Newtonsoft.Json.JsonProperty("CurrentDateStr")]
         public string CurrentDateStr{ get; set; }
 
         /// <summary>
         /// Total count for the current date
         /// </summary>
-        [JsonProperty("CurrentDayCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentDayCount")]
         public long? CurrentDayCount{ get; set; }
 
         /// <summary>
         /// Alarm category details on the day
         /// </summary>
-        [JsonProperty("CurrentDayOverView")]
+        [Newtonsoft.Json.JsonProperty("CurrentDayOverView")]
         public CosRiskInfo[] CurrentDayOverView{ get; set; }
 
 

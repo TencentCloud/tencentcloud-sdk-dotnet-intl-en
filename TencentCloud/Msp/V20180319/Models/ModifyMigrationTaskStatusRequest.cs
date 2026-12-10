@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Msp.V20180319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrationTaskStatusRequest : AbstractModel
+    public class ModifyMigrationTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task status, valid values include `unstart` (migration has not started), `migrating` (migration in progress), `finish` (migration completed) or `fail` (migration failed).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Task ID, such as msp-jitoh33n
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

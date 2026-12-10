@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableInvokerRequest : AbstractModel
+    public class DisableInvokerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// Call the [DescribeInvokers](https://www.tencentcloud.com/document/api/1340/61759?from_cn_redirect=1) api to query execution.
         /// </summary>
-        [JsonProperty("InvokerId")]
+        [Newtonsoft.Json.JsonProperty("InvokerId")]
         public string InvokerId{ get; set; }
 
 

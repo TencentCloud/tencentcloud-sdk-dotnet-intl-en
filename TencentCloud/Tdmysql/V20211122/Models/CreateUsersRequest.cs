@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUsersRequest : AbstractModel
+    public class CreateUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Add user list</p>
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public User[] Users{ get; set; }
 
         /// <summary>
         /// <p>Unencrypted password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Encryption password</p>
         /// </summary>
-        [JsonProperty("EncryptedPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptedPassword")]
         public string EncryptedPassword{ get; set; }
 
         /// <summary>
         /// <p>User description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

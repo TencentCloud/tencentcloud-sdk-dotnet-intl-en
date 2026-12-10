@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceReleaseVersionResultVersionListInfo : AbstractModel
+    public class DescribeServiceReleaseVersionResultVersionListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// Version description. 
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionDesc")]
+        [Newtonsoft.Json.JsonProperty("VersionDesc")]
         public string VersionDesc{ get; set; }
 
 

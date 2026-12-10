@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopGameServerSessionPlacementRequest : AbstractModel
+    public class StopGameServerSessionPlacementRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of game server session placement
         /// </summary>
-        [JsonProperty("PlacementId")]
+        [Newtonsoft.Json.JsonProperty("PlacementId")]
         public string PlacementId{ get; set; }
 
 

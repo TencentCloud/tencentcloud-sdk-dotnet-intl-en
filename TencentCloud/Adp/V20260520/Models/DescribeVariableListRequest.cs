@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVariableListRequest : AbstractModel
+    public class DescribeVariableListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Filter criteria (supported: VariableIdList - variable ID list, VariableType - variable type)
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// Module type. Enumeration values: 1: environment parameter, 2: application parameter, 3: system parameter, -1: ALL parameters.
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public long? ModuleType{ get; set; }
 
         /// <summary>
         /// Whether internal variables are required
         /// </summary>
-        [JsonProperty("NeedInternalVariable")]
+        [Newtonsoft.Json.JsonProperty("NeedInternalVariable")]
         public bool? NeedInternalVariable{ get; set; }
 
         /// <summary>
         /// Page number, starting from 0.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page. Maximum: 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Query keyword.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

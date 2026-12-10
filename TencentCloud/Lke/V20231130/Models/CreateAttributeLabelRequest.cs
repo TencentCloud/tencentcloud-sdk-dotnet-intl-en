@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAttributeLabelRequest : AbstractModel
+    public class CreateAttributeLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Label name.
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
         /// Label value.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AttributeLabel[] Labels{ get; set; }
 
         /// <summary>
         /// Label identification (not effective, no need to fill in) . Abolished.
         /// </summary>
-        [JsonProperty("AttrKey")]
+        [Newtonsoft.Json.JsonProperty("AttrKey")]
         public string AttrKey{ get; set; }
 
         /// <summary>
         /// Log in to user's root account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Log in to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

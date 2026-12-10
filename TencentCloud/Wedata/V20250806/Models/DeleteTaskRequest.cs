@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTaskRequest : AbstractModel
+    public class DeleteTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Either Task ID or VirtualTaskId must be provided (optional, choose one).
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// false: Do not send notification
         /// default: false.
         /// </summary>
-        [JsonProperty("OperateInform")]
+        [Newtonsoft.Json.JsonProperty("OperateInform")]
         public bool? OperateInform{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// false: Force downstream task instances to fail
         /// default: false 
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
 

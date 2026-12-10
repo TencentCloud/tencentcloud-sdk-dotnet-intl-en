@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveCallbackTemplateRequest : AbstractModel
+    public class CreateLiveCallbackTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Maximum length: 255 bytes.
         /// Only letters, digits, underscores, and hyphens can be contained.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
@@ -37,61 +35,61 @@ namespace TencentCloud.Live.V20180801.Models
         /// Maximum length: 1,024 bytes.
         /// Only letters, digits, underscores, and hyphens can be contained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Stream starting callback URL,
         /// Protocol document: [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32744?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("StreamBeginNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamBeginNotifyUrl")]
         public string StreamBeginNotifyUrl{ get; set; }
 
         /// <summary>
         /// Interruption callback URL,
         /// Protocol document: [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32744?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("StreamEndNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamEndNotifyUrl")]
         public string StreamEndNotifyUrl{ get; set; }
 
         /// <summary>
         /// Recording callback URL,
         /// Protocol document: [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32744?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("RecordNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordNotifyUrl")]
         public string RecordNotifyUrl{ get; set; }
 
         /// <summary>
         /// Screencapturing callback URL,
         /// Protocol document: [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32744?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SnapshotNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNotifyUrl")]
         public string SnapshotNotifyUrl{ get; set; }
 
         /// <summary>
         /// Porn detection callback URL,
         /// Protocol document: [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32741?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("PornCensorshipNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PornCensorshipNotifyUrl")]
         public string PornCensorshipNotifyUrl{ get; set; }
 
         /// <summary>
         /// Callback key. The callback URL is public. For the callback signature, please see the event message notification document.
         /// [Event Message Notification](https://intl.cloud.tencent.com/document/product/267/32744?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// Disused
         /// </summary>
-        [JsonProperty("StreamMixNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamMixNotifyUrl")]
         public string StreamMixNotifyUrl{ get; set; }
 
         /// <summary>
         /// The push error callback URL.
         /// </summary>
-        [JsonProperty("PushExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PushExceptionNotifyUrl")]
         public string PushExceptionNotifyUrl{ get; set; }
 
 

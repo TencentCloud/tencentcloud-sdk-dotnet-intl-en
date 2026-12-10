@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillDetailAssociatedOrder : AbstractModel
+    public class BillDetailAssociatedOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Newly purchased order
         /// </summary>
-        [JsonProperty("PrepayPurchase")]
+        [Newtonsoft.Json.JsonProperty("PrepayPurchase")]
         public string PrepayPurchase{ get; set; }
 
         /// <summary>
         /// Renewal order
         /// </summary>
-        [JsonProperty("PrepayRenew")]
+        [Newtonsoft.Json.JsonProperty("PrepayRenew")]
         public string PrepayRenew{ get; set; }
 
         /// <summary>
         /// Configuration upgrade order
         /// </summary>
-        [JsonProperty("PrepayModifyUp")]
+        [Newtonsoft.Json.JsonProperty("PrepayModifyUp")]
         public string PrepayModifyUp{ get; set; }
 
         /// <summary>
         /// Write-off order
         /// </summary>
-        [JsonProperty("ReverseOrder")]
+        [Newtonsoft.Json.JsonProperty("ReverseOrder")]
         public string ReverseOrder{ get; set; }
 
         /// <summary>
         /// Order after discount adjustment
         /// </summary>
-        [JsonProperty("NewOrder")]
+        [Newtonsoft.Json.JsonProperty("NewOrder")]
         public string NewOrder{ get; set; }
 
         /// <summary>
         /// Order before discount adjustment
         /// </summary>
-        [JsonProperty("Original")]
+        [Newtonsoft.Json.JsonProperty("Original")]
         public string Original{ get; set; }
 
 

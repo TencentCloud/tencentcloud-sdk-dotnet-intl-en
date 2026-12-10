@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMetricLabelValuesRequest : AbstractModel
+    public class GetMetricLabelValuesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Time Series Topic id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Name of time series label</p>
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// <p>Start time</p>
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public ulong? Start{ get; set; }
 
         /// <summary>
         /// <p>End time.</p>
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public ulong? End{ get; set; }
 
         /// <summary>
         /// <p>Label match rule</p>
         /// </summary>
-        [JsonProperty("Match")]
+        [Newtonsoft.Json.JsonProperty("Match")]
         public string[] Match{ get; set; }
 
 

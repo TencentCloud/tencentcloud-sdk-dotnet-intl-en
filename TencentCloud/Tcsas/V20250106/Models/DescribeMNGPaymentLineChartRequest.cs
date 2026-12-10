@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGPaymentLineChartRequest : AbstractModel
+    public class DescribeMNGPaymentLineChartRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Fixed value: payment_data_analysis.
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Tcsas.V20250106.Models
         /// mng_refund_num: Number of refund orders
         /// mng_refund_amount: Refund amount.
         /// </summary>
-        [JsonProperty("IndexId")]
+        [Newtonsoft.Json.JsonProperty("IndexId")]
         public string IndexId{ get; set; }
 
         /// <summary>
         /// Input parameter base64 string: {"Platform":0,"MnpId":"mgcp5xc2yzw8aixv","BeginDate":20251028,"EndDate":20251126,"DataType":"1","PaymentType":2}.
         /// </summary>
-        [JsonProperty("QueryData")]
+        [Newtonsoft.Json.JsonProperty("QueryData")]
         public string QueryData{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiIncrementRequest : AbstractModel
+    public class ModifyApiIncrementRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// API ID
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// Authorization type of the API to be modified (you can select `OAUTH`, i.e., authorization API)
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string BusinessType{ get; set; }
 
         /// <summary>
         /// Public key value to be modified by OAuth API
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// OAuth API redirect address
         /// </summary>
-        [JsonProperty("LoginRedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginRedirectUrl")]
         public string LoginRedirectUrl{ get; set; }
 
 

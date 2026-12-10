@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManualContinueTime : AbstractModel
+    public class DescribePolicyConditionListConfigManualContinueTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Default duration in seconds.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public long? Default{ get; set; }
 
         /// <summary>
         /// Custom durations in seconds.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long?[] Keys{ get; set; }
 
         /// <summary>
         /// Required or not.
         /// </summary>
-        [JsonProperty("Need")]
+        [Newtonsoft.Json.JsonProperty("Need")]
         public bool? Need{ get; set; }
 
 

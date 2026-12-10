@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseTuple : AbstractModel
+    public class DatabaseTuple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Publish Database Name
         /// </summary>
-        [JsonProperty("PublishDatabase")]
+        [Newtonsoft.Json.JsonProperty("PublishDatabase")]
         public string PublishDatabase{ get; set; }
 
         /// <summary>
         /// Subscription Database Name
         /// </summary>
-        [JsonProperty("SubscribeDatabase")]
+        [Newtonsoft.Json.JsonProperty("SubscribeDatabase")]
         public string SubscribeDatabase{ get; set; }
 
 

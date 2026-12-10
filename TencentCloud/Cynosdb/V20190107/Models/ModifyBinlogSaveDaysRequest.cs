@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBinlogSaveDaysRequest : AbstractModel
+    public class ModifyBinlogSaveDaysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Binlog retention days</p>
         /// </summary>
-        [JsonProperty("BinlogSaveDays")]
+        [Newtonsoft.Json.JsonProperty("BinlogSaveDays")]
         public long? BinlogSaveDays{ get; set; }
 
         /// <summary>
         /// <p>Cross-region backup retention period</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("BinlogCrossRegionSaveDays")]
+        [Newtonsoft.Json.JsonProperty("BinlogCrossRegionSaveDays")]
         public long? BinlogCrossRegionSaveDays{ get; set; }
 
 

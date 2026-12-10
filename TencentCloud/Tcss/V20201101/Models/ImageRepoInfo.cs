@@ -17,288 +17,286 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRepoInfo : AbstractModel
+    public class ImageRepoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image digest
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// Image repository address
         /// </summary>
-        [JsonProperty("ImageRepoAddress")]
+        [Newtonsoft.Json.JsonProperty("ImageRepoAddress")]
         public string ImageRepoAddress{ get; set; }
 
         /// <summary>
         /// Repository type
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Image tag
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// Image size
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public ulong? ImageSize{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// Scanning status
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities
         /// </summary>
-        [JsonProperty("VulCnt")]
+        [Newtonsoft.Json.JsonProperty("VulCnt")]
         public ulong? VulCnt{ get; set; }
 
         /// <summary>
         /// Number of viruses and trojans
         /// </summary>
-        [JsonProperty("VirusCnt")]
+        [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
 
         /// <summary>
         /// Number of risky behaviors
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// Number of sensitive data items
         /// </summary>
-        [JsonProperty("SentiveInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("SentiveInfoCnt")]
         [System.Obsolete]
         public ulong? SentiveInfoCnt{ get; set; }
 
         /// <summary>
         /// Whether it is a trusted image
         /// </summary>
-        [JsonProperty("IsTrustImage")]
+        [Newtonsoft.Json.JsonProperty("IsTrustImage")]
         public bool? IsTrustImage{ get; set; }
 
         /// <summary>
         /// Image system
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Trojan scan error
         /// </summary>
-        [JsonProperty("ScanVirusError")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusError")]
         public string ScanVirusError{ get; set; }
 
         /// <summary>
         /// Vulnerability scan error.
         /// </summary>
-        [JsonProperty("ScanVulError")]
+        [Newtonsoft.Json.JsonProperty("ScanVulError")]
         public string ScanVulError{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// High risk scan error
         /// </summary>
-        [JsonProperty("ScanRiskError")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskError")]
         public string ScanRiskError{ get; set; }
 
         /// <summary>
         /// Sensitive information scan progress
         /// </summary>
-        [JsonProperty("ScanVirusProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusProgress")]
         public ulong? ScanVirusProgress{ get; set; }
 
         /// <summary>
         /// Trojan scan progress.
         /// </summary>
-        [JsonProperty("ScanVulProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVulProgress")]
         public ulong? ScanVulProgress{ get; set; }
 
         /// <summary>
         /// Vulnerability scan progress.
         /// </summary>
-        [JsonProperty("ScanRiskProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskProgress")]
         public ulong? ScanRiskProgress{ get; set; }
 
         /// <summary>
         /// Remaining scan time (seconds)
         /// </summary>
-        [JsonProperty("ScanRemainTime")]
+        [Newtonsoft.Json.JsonProperty("ScanRemainTime")]
         public ulong? ScanRemainTime{ get; set; }
 
         /// <summary>
         /// cve scan status
         /// </summary>
-        [JsonProperty("CveStatus")]
+        [Newtonsoft.Json.JsonProperty("CveStatus")]
         public string CveStatus{ get; set; }
 
         /// <summary>
         /// High risk scan status
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// Trojan scan status
         /// </summary>
-        [JsonProperty("VirusStatus")]
+        [Newtonsoft.Json.JsonProperty("VirusStatus")]
         public string VirusStatus{ get; set; }
 
         /// <summary>
         /// Overall progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// Licensing status
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public ulong? IsAuthorized{ get; set; }
 
         /// <summary>
         /// Repository region
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// List of IDs
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Image ID.
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Image Creation Time
         /// </summary>
-        [JsonProperty("ImageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ImageCreateTime")]
         public string ImageCreateTime{ get; set; }
 
         /// <summary>
         /// Whether the Latest Version of the Image
         /// </summary>
-        [JsonProperty("IsLatestImage")]
+        [Newtonsoft.Json.JsonProperty("IsLatestImage")]
         public bool? IsLatestImage{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("LowLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulCnt")]
         public ulong? LowLevelVulCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MediumLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulCnt")]
         public ulong? MediumLevelVulCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("HighLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulCnt")]
         public ulong? HighLevelVulCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CriticalLevelVulCnt")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulCnt")]
         public ulong? CriticalLevelVulCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ComponentCnt")]
+        [Newtonsoft.Json.JsonProperty("ComponentCnt")]
         public ulong? ComponentCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IsRunning")]
+        [Newtonsoft.Json.JsonProperty("IsRunning")]
         public bool? IsRunning{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("HasNeedFixVul")]
+        [Newtonsoft.Json.JsonProperty("HasNeedFixVul")]
         public bool? HasNeedFixVul{ get; set; }
 
         /// <summary>
         /// Sensitive information
         /// </summary>
-        [JsonProperty("SensitiveInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveInfoCnt")]
         public ulong? SensitiveInfoCnt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RecommendedFix")]
+        [Newtonsoft.Json.JsonProperty("RecommendedFix")]
         public bool? RecommendedFix{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>Reason.</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChargeBackEvent : AbstractModel
+    public class ChargeBackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The ID of the transaction</p>
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// <p>The ID(s) of the order associated with the transaction</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string[] OrderId{ get; set; }
 
         /// <summary>
         /// <p>The code of the chargeback defined by the card organization, for example: 10.1, 13.1, 4870, 4871</p>
         /// </summary>
-        [JsonProperty("ChargeBackCode")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackCode")]
         public string ChargeBackCode{ get; set; }
 
         /// <summary>
         /// <p>The reason of the chargeback defined by the card organization, for example: non-receipt of goods, fraud</p>
         /// </summary>
-        [JsonProperty("ChargeBackReason")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackReason")]
         public string ChargeBackReason{ get; set; }
 
         /// <summary>
         /// <p>The process of the chargeback defined by the card organization</p><p>Enumeration values:</p><ul><li>need_response: Merchant needs to respond</li><li>information_supplied: Merchant has provided information</li><li>chargeback_reversed: Chargeback has been canceled</li><li>chargeback_sustained: Chargeback has been established</li></ul>
         /// </summary>
-        [JsonProperty("ChargeBackProcess")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackProcess")]
         public string ChargeBackProcess{ get; set; }
 
         /// <summary>
         /// <p>The amount of the chargeback</p>
         /// </summary>
-        [JsonProperty("ChargeBackAmount")]
+        [Newtonsoft.Json.JsonProperty("ChargeBackAmount")]
         public Amount ChargeBackAmount{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

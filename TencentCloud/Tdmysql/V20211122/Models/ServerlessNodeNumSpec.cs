@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessNodeNumSpec : AbstractModel
+    public class ServerlessNodeNumSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Minimum number of nodes.</p>
         /// </summary>
-        [JsonProperty("MinNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodeNum")]
         public long? MinNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of nodes.</p>
         /// </summary>
-        [JsonProperty("MaxNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeNum")]
         public long? MaxNodeNum{ get; set; }
 
 

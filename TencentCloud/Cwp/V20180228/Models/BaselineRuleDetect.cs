@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineRuleDetect : AbstractModel
+    public class BaselineRuleDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleDesc")]
         public string RuleDesc{ get; set; }
 
         /// <summary>
         /// Number of associated items.
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public long? ItemCount{ get; set; }
 
         /// <summary>
         /// Associated hosts
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// First detection time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// string
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 0: Failed; 1: Ignored; 3: Passed; 5: Under detection
         /// </summary>
-        [JsonProperty("DetectStatus")]
+        [Newtonsoft.Json.JsonProperty("DetectStatus")]
         public long? DetectStatus{ get; set; }
 
         /// <summary>
         /// Item ID collection.
         /// </summary>
-        [JsonProperty("ItemIds")]
+        [Newtonsoft.Json.JsonProperty("ItemIds")]
         public long?[] ItemIds{ get; set; }
 
 

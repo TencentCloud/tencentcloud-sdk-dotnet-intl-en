@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CAPTCHAPageChallenge : AbstractModel
+    public class CAPTCHAPageChallenge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether human-machine verification is enabled. Valid values: <li>on: enabled;</li><li>off: disabled.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

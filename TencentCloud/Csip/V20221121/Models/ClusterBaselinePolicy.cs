@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterBaselinePolicy : AbstractModel
+    public class ClusterBaselinePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Baseline policy ID.</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong? PolicyID{ get; set; }
 
         /// <summary>
         /// <p>Baseline policy name.</p>
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// <p>Asset type to detect.<br>Enumeration values:<br>HOST: host<br>CLUSTER: container cluster</p>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
         /// <summary>
         /// <p>Baseline system parent category ID.</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a system baseline policy. true means system policy, false means custom policy.</p>
         /// </summary>
-        [JsonProperty("IsSystem")]
+        [Newtonsoft.Json.JsonProperty("IsSystem")]
         public bool? IsSystem{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcEndPointAttributeRequest : AbstractModel
+    public class ModifyVpcEndPointAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint ID
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string EndPointId{ get; set; }
 
         /// <summary>
         /// Endpoint name
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// List of security group IDs
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

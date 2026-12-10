@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QACate : AbstractModel
+    public class QACate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Q&A category business ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// Category name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Quantity of Q&As under the category.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Whether it is possible to add.
         /// </summary>
-        [JsonProperty("CanAdd")]
+        [Newtonsoft.Json.JsonProperty("CanAdd")]
         public bool? CanAdd{ get; set; }
 
         /// <summary>
         /// Whether it can be edited.
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
         /// <summary>
         /// Whether it can be deleted.
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// Subcategory.
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public QACate[] Children{ get; set; }
 
 

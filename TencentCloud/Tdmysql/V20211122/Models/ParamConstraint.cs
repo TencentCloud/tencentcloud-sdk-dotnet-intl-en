@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamConstraint : AbstractModel
+    public class ParamConstraint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Constraint type, for example enumeration, interval.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Lists the available options when the constraint type is enum.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enum")]
+        [Newtonsoft.Json.JsonProperty("Enum")]
         public string Enum{ get; set; }
 
         /// <summary>
         /// Value range when the constraint type is section.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public ConstraintRange Range{ get; set; }
 
         /// <summary>
         /// Valid values when the constraint type is string.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public string String{ get; set; }
 
 

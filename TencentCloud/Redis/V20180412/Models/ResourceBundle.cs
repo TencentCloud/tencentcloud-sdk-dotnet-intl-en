@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceBundle : AbstractModel
+    public class ResourceBundle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource package name.
         /// </summary>
-        [JsonProperty("ResourceBundleName")]
+        [Newtonsoft.Json.JsonProperty("ResourceBundleName")]
         public string ResourceBundleName{ get; set; }
 
         /// <summary>
         /// Saleable memory. Unit: GB.
         /// </summary>
-        [JsonProperty("AvailableMemory")]
+        [Newtonsoft.Json.JsonProperty("AvailableMemory")]
         public long? AvailableMemory{ get; set; }
 
         /// <summary>
         /// Number of resource packages.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

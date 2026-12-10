@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SQLFolderNode : AbstractModel
+    public class SQLFolderNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier
         /// 
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// folder type, script type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Parent folder path, such as /aaa/bbb/ccc. the path must start with a slash. use / for the root directory.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Whether it is a leaf node.
         /// 
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// Business parameters	
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// Permission scope: SHARED, PRIVATE.
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public string AccessScope{ get; set; }
 
         /// <summary>
         /// Node path.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Specifies the permission of the current user for nodes.	
         /// </summary>
-        [JsonProperty("NodePermission")]
+        [Newtonsoft.Json.JsonProperty("NodePermission")]
         public string NodePermission{ get; set; }
 
         /// <summary>
         /// Sub-node list
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public SQLFolderNode[] Children{ get; set; }
 
         /// <summary>
         /// Owner of the file.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
 

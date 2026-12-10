@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficGray : AbstractModel
+    public class TrafficGray : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grayscale release rules for traffic, grayscale by ratio or preheat method
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Grayscale percentage value 1-100 by proportion
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// Preheated interval
         /// </summary>
-        [JsonProperty("IntervalSecond")]
+        [Newtonsoft.Json.JsonProperty("IntervalSecond")]
         public long? IntervalSecond{ get; set; }
 
         /// <summary>
         /// Preheated curvature
         /// </summary>
-        [JsonProperty("Curvature")]
+        [Newtonsoft.Json.JsonProperty("Curvature")]
         public long? Curvature{ get; set; }
 
 

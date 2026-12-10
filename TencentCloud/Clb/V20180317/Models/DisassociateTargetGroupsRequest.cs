@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateTargetGroupsRequest : AbstractModel
+    public class DisassociateTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the relationship array of rules to be unbound, supports batch operations for multiple listeners with a maximum of 20 per bulk removal.
         /// </summary>
-        [JsonProperty("Associations")]
+        [Newtonsoft.Json.JsonProperty("Associations")]
         public TargetGroupAssociation[] Associations{ get; set; }
 
 

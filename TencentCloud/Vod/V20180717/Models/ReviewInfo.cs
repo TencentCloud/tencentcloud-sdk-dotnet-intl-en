@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewInfo : AbstractModel
+    public class ReviewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content review template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review: suggest re-examination;</li>
         /// <li>block: suggest banning.</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Abuse: abusive language;</li>
         /// <li>Moan: panting.</li>
         /// </summary>
-        [JsonProperty("TypeSet")]
+        [Newtonsoft.Json.JsonProperty("TypeSet")]
         public string[] TypeSet{ get; set; }
 
         /// <summary>
         /// Moderation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("ReviewTime")]
+        [Newtonsoft.Json.JsonProperty("ReviewTime")]
         public string ReviewTime{ get; set; }
 
 

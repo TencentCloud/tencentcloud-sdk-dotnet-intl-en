@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDataPanelResponse : AbstractModel
+    public class GetDataPanelResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of blockchain networks.
         /// </summary>
-        [JsonProperty("BlockNetworkCount")]
+        [Newtonsoft.Json.JsonProperty("BlockNetworkCount")]
         public long? BlockNetworkCount{ get; set; }
 
         /// <summary>
         /// The blockchain network name.
         /// </summary>
-        [JsonProperty("BlockNetworkName")]
+        [Newtonsoft.Json.JsonProperty("BlockNetworkName")]
         public string BlockNetworkName{ get; set; }
 
         /// <summary>
         /// The current block height.
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public long? BlockHeight{ get; set; }
 
         /// <summary>
         /// The blockchain network type.
         /// </summary>
-        [JsonProperty("BlockNetworkType")]
+        [Newtonsoft.Json.JsonProperty("BlockNetworkType")]
         public long? BlockNetworkType{ get; set; }
 
         /// <summary>
         /// The number of DIDs.
         /// </summary>
-        [JsonProperty("DidCount")]
+        [Newtonsoft.Json.JsonProperty("DidCount")]
         public long? DidCount{ get; set; }
 
         /// <summary>
         /// The number of claim protocol types (CPT).
         /// </summary>
-        [JsonProperty("CptCount")]
+        [Newtonsoft.Json.JsonProperty("CptCount")]
         public long? CptCount{ get; set; }
 
         /// <summary>
         /// The number of certified authorities.
         /// </summary>
-        [JsonProperty("CertificatedAuthCount")]
+        [Newtonsoft.Json.JsonProperty("CertificatedAuthCount")]
         public long? CertificatedAuthCount{ get; set; }
 
         /// <summary>
         /// The number of credentials issued.
         /// </summary>
-        [JsonProperty("IssueCptCount")]
+        [Newtonsoft.Json.JsonProperty("IssueCptCount")]
         public long? IssueCptCount{ get; set; }
 
         /// <summary>
         /// The number of new DIDs in the current week.
         /// </summary>
-        [JsonProperty("NewDidCount")]
+        [Newtonsoft.Json.JsonProperty("NewDidCount")]
         public long? NewDidCount{ get; set; }
 
         /// <summary>
         /// The number of BCOS networks.
         /// </summary>
-        [JsonProperty("BcosCount")]
+        [Newtonsoft.Json.JsonProperty("BcosCount")]
         public long? BcosCount{ get; set; }
 
         /// <summary>
         /// The number of Fabric networks.
         /// </summary>
-        [JsonProperty("FabricCount")]
+        [Newtonsoft.Json.JsonProperty("FabricCount")]
         public long? FabricCount{ get; set; }
 
         /// <summary>
         /// The number of ChainMaker networks.
         /// </summary>
-        [JsonProperty("ChainMakerCount")]
+        [Newtonsoft.Json.JsonProperty("ChainMakerCount")]
         public long? ChainMakerCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

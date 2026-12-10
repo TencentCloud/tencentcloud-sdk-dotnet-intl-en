@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryInvitationInfoRequest : AbstractModel
+    public class QueryInvitationInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Invite token. array member quantity value: [1, 100].
         /// </summary>
-        [JsonProperty("InvitationToken")]
+        [Newtonsoft.Json.JsonProperty("InvitationToken")]
         public string[] InvitationToken{ get; set; }
 
 

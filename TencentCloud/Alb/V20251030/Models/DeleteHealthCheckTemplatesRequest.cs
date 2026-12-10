@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteHealthCheckTemplatesRequest : AbstractModel
+    public class DeleteHealthCheckTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Health check template ID list. The ID format is `hct-` followed by alphanumeric characters.
         /// </summary>
-        [JsonProperty("HealthCheckTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTemplateIds")]
         public string[] HealthCheckTemplateIds{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false** (default): Send a normal request to directly delete the template.
         /// - **true**: Send a preview request to check whether the parameters, format, and service limits of the template to delete meet the requirements.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

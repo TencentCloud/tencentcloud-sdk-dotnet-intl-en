@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyIntlDomainDNSRequest : AbstractModel
+    public class BatchModifyIntlDomainDNSRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The target domains.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// The domain DNS array.
         /// </summary>
-        [JsonProperty("Dns")]
+        [Newtonsoft.Json.JsonProperty("Dns")]
         public string[] Dns{ get; set; }
 
         /// <summary>
         /// Valid values: `batch_modify_domain_dns1`, `batch_modify_domain_dns2`, `batch_modify_domain_dns3`
         /// </summary>
-        [JsonProperty("BatchAction")]
+        [Newtonsoft.Json.JsonProperty("BatchAction")]
         public string BatchAction{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessEnvironmentRiskRsp : AbstractModel
+    public class AssessEnvironmentRiskRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The risk score information of the IP environment</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public DataScore Score{ get; set; }
 
         /// <summary>
         /// <p>The basic information of the IP environment</p>
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public Environment Environment{ get; set; }
 
 

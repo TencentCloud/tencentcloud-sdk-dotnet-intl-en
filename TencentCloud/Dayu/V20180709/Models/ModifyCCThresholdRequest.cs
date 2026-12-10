@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCCThresholdRequest : AbstractModel
+    public class ModifyCCThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced, `bgp`: Anti-DDoS Pro (single IP), `bgp-multip`: Anti-DDoS Pro (multi-IP), `net`: Anti-DDoS Ultimate, `basic`: Anti-DDoS Basic
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
@@ -43,68 +41,68 @@ namespace TencentCloud.Dayu.V20180709.Models
         ///   80:  250000,
         ///   100: 300000,
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// CC protection type, which is optional. Valid values: [http (HTTP CC protection), https (HTTPS CC protection)]; if this field is left empty, HTTPS CC protection will be used by default; if `https` is entered, the `RuleId` field is required;
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// HTTPS layer-7 forwarding rule ID (which is optional and can be obtained from the layer-7 forwarding rule API);
         /// Required if `Protocol` is `https`;
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Queried IP address (only provided by Anti-DDoS Basic), such as 1.1.1.1
         /// </summary>
-        [JsonProperty("BasicIp")]
+        [Newtonsoft.Json.JsonProperty("BasicIp")]
         public string BasicIp{ get; set; }
 
         /// <summary>
         /// IP region (only provided for Anti-DDoS Basic). Valid values: region abbreviations such as gz, bj, sh, and hk
         /// </summary>
-        [JsonProperty("BasicRegion")]
+        [Newtonsoft.Json.JsonProperty("BasicRegion")]
         public string BasicRegion{ get; set; }
 
         /// <summary>
         /// Zone type (only provided for Anti-DDoS Basic). Valid values: public (public cloud zone), bm (BM zone), nat (NAT server zone), channel (internet channel).
         /// </summary>
-        [JsonProperty("BasicBizType")]
+        [Newtonsoft.Json.JsonProperty("BasicBizType")]
         public string BasicBizType{ get; set; }
 
         /// <summary>
         /// Device type (only provided for Anti-DDoS Basic). Valid values: cvm (CVM), clb (public CLB), lb (BM CLB), nat (NAT server), channel (internet channel).
         /// </summary>
-        [JsonProperty("BasicDeviceType")]
+        [Newtonsoft.Json.JsonProperty("BasicDeviceType")]
         public string BasicDeviceType{ get; set; }
 
         /// <summary>
         /// IPInstance Nat gateway (only provided for Anti-DDoS Basic), which is optional. (If the device type to be queried is a NAT server, this parameter is required, which can be obtained through the NAT resource query API)
         /// </summary>
-        [JsonProperty("BasicIpInstance")]
+        [Newtonsoft.Json.JsonProperty("BasicIpInstance")]
         public string BasicIpInstance{ get; set; }
 
         /// <summary>
         /// ISP line (only provided for Anti-DDoS Basic), which is optional. (If the device type to be queried is a NAT server, this parameter should be 5)
         /// </summary>
-        [JsonProperty("BasicIspCode")]
+        [Newtonsoft.Json.JsonProperty("BasicIspCode")]
         public ulong? BasicIspCode{ get; set; }
 
         /// <summary>
         /// This optional field must be specified when HTTPS protocol is used.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

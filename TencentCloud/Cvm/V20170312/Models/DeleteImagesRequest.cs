@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteImagesRequest : AbstractModel
+    public class DeleteImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of the IDs of the instances to be deleted.
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// Whether to delete the snapshot associated with the image
         /// </summary>
-        [JsonProperty("DeleteBindedSnap")]
+        [Newtonsoft.Json.JsonProperty("DeleteBindedSnap")]
         public bool? DeleteBindedSnap{ get; set; }
 
         /// <summary>
         /// Check whether deleting an image is supported
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

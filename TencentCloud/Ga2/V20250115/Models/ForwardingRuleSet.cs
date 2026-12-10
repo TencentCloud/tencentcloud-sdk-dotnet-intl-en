@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardingRuleSet : AbstractModel
+    public class ForwardingRuleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Conditional information of Layer 7 forwarding rules.</p>
         /// </summary>
-        [JsonProperty("RuleCondition")]
+        [Newtonsoft.Json.JsonProperty("RuleCondition")]
         public RuleCondition[] RuleCondition{ get; set; }
 
         /// <summary>
         /// <p>Behavior information of the Layer 7 forwarding rule.</p>
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public RuleAction[] RuleAction{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable origin-pull Sni.</p>
         /// </summary>
-        [JsonProperty("EnableOriginSni")]
+        [Newtonsoft.Json.JsonProperty("EnableOriginSni")]
         public bool? EnableOriginSni{ get; set; }
 
         /// <summary>
         /// <p>Origin-pull Sni.</p>
         /// </summary>
-        [JsonProperty("OriginSni")]
+        [Newtonsoft.Json.JsonProperty("OriginSni")]
         public string OriginSni{ get; set; }
 
         /// <summary>
         /// <p>Origin-pull Header information.</p>
         /// </summary>
-        [JsonProperty("OriginHeaders")]
+        [Newtonsoft.Json.JsonProperty("OriginHeaders")]
         public OriginHeader[] OriginHeaders{ get; set; }
 
         /// <summary>
         /// <p>Origin-pull Host.</p>
         /// </summary>
-        [JsonProperty("OriginHost")]
+        [Newtonsoft.Json.JsonProperty("OriginHost")]
         public string OriginHost{ get; set; }
 
         /// <summary>
         /// <p>Global acceleration instance ID.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Listener ID.</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Layer-7 forwarding policy ID.</p>
         /// </summary>
-        [JsonProperty("ForwardingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingPolicyId")]
         public string ForwardingPolicyId{ get; set; }
 
         /// <summary>
         /// <p>Layer 7 forwarding rule ID.</p>
         /// </summary>
-        [JsonProperty("ForwardingRuleId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingRuleId")]
         public string ForwardingRuleId{ get; set; }
 
         /// <summary>
         /// <p>Origin server response header</p>
         /// </summary>
-        [JsonProperty("HideResponseHeaders")]
+        [Newtonsoft.Json.JsonProperty("HideResponseHeaders")]
         public HideResponseHeaders[] HideResponseHeaders{ get; set; }
 
         /// <summary>
         /// <p>Delete origin server response headers</p>
         /// </summary>
-        [JsonProperty("ResponseHeaders")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaders")]
         public ResponseHeaders[] ResponseHeaders{ get; set; }
 
 

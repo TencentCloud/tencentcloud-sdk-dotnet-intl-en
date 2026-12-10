@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageHarvestJobRequest : AbstractModel
+    public class DescribeStreamPackageHarvestJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HarvestJob ID, a globally unique identifier.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
 

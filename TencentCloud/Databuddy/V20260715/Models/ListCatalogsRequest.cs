@@ -17,54 +17,58 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCatalogsRequest : AbstractModel
+    public class ListCatalogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Workspace unique id</p>
+        /// <p>Unique workspace id.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Maximum number of result entries</p>
+        /// <p>Maximum number of results.</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
-        /// <p>Pagination token</p>
+        /// <p>Pagination token.</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
-        /// <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+        /// <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
-        /// <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+        /// <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
         /// </summary>
-        [JsonProperty("CurrentWorkspaceOnly")]
+        [Newtonsoft.Json.JsonProperty("CurrentWorkspaceOnly")]
         public bool? CurrentWorkspaceOnly{ get; set; }
 
         /// <summary>
-        /// <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+        /// <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
         /// </summary>
-        [JsonProperty("FetchOption")]
+        [Newtonsoft.Json.JsonProperty("FetchOption")]
         public FetchOption FetchOption{ get; set; }
 
         /// <summary>
-        /// Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+        /// Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
         /// </summary>
-        [JsonProperty("CatalogSources")]
+        [Newtonsoft.Json.JsonProperty("CatalogSources")]
         public string[] CatalogSources{ get; set; }
+
+        /// <summary>
+        /// Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
+        public string ConnectionId{ get; set; }
 
 
         /// <summary>
@@ -79,6 +83,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "CurrentWorkspaceOnly", this.CurrentWorkspaceOnly);
             this.SetParamObj(map, prefix + "FetchOption.", this.FetchOption);
             this.SetParamArraySimple(map, prefix + "CatalogSources.", this.CatalogSources);
+            this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
         }
     }
 }

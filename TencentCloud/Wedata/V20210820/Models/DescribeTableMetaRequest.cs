@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableMetaRequest : AbstractModel
+    public class DescribeTableMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique Table ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Query conditions by Name
         /// </summary>
-        [JsonProperty("TableNameFilter")]
+        [Newtonsoft.Json.JsonProperty("TableNameFilter")]
         public TableNameFilter TableNameFilter{ get; set; }
 
         /// <summary>
         /// Query condition type: 0 by ID, 1 by Name, default is 0
         /// </summary>
-        [JsonProperty("TableFilterType")]
+        [Newtonsoft.Json.JsonProperty("TableFilterType")]
         public ulong? TableFilterType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBEncryptAttributesRequest : AbstractModel
+    public class ModifyDBEncryptAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// A parameter used to enable or disable TDE of the database
         /// </summary>
-        [JsonProperty("DBTDEEncrypt")]
+        [Newtonsoft.Json.JsonProperty("DBTDEEncrypt")]
         public DBTDEEncrypt[] DBTDEEncrypt{ get; set; }
 
 

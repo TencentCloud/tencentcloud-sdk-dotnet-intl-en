@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationData : AbstractModel
+    public class DescribeOrganizationData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization ID
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// Organization name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parent node ID of the organizational unit
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// Organizational hierarchy
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Organizational structure
         /// </summary>
-        [JsonProperty("ParentIds")]
+        [Newtonsoft.Json.JsonProperty("ParentIds")]
         public string ParentIds{ get; set; }
 
         /// <summary>
         /// Total number of devices
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Number of devices online
         /// </summary>
-        [JsonProperty("Online")]
+        [Newtonsoft.Json.JsonProperty("Online")]
         public long? Online{ get; set; }
 
 

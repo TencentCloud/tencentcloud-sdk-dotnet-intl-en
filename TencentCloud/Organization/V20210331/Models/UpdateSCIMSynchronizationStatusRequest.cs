@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSCIMSynchronizationStatusRequest : AbstractModel
+    public class UpdateSCIMSynchronizationStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID, which starts with the z- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// SCIM synchronization status. Enabled: enabled. Disabled: disabled.
         /// </summary>
-        [JsonProperty("SCIMSynchronizationStatus")]
+        [Newtonsoft.Json.JsonProperty("SCIMSynchronizationStatus")]
         public string SCIMSynchronizationStatus{ get; set; }
 
 

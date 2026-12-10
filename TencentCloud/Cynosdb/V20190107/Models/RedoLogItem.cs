@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedoLogItem : AbstractModel
+    public class RedoLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>File name.</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>File size</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// <p>Backup time</p>
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// <p>redoLogId</p>
         /// </summary>
-        [JsonProperty("RedoLogId")]
+        [Newtonsoft.Json.JsonProperty("RedoLogId")]
         public long? RedoLogId{ get; set; }
 
         /// <summary>
         /// <p>Cross-regional information</p>
         /// </summary>
-        [JsonProperty("RedoCrossRegions")]
+        [Newtonsoft.Json.JsonProperty("RedoCrossRegions")]
         public BackupRegionAndIds[] RedoCrossRegions{ get; set; }
 
         /// <summary>
         /// <p>Status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Completion time</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>Safe information.</p>
         /// </summary>
-        [JsonProperty("VaultInfos")]
+        [Newtonsoft.Json.JsonProperty("VaultInfos")]
         public VaultInfo[] VaultInfos{ get; set; }
 
         /// <summary>
         /// <p>Backup delivery status</p>
         /// </summary>
-        [JsonProperty("CopyStatus")]
+        [Newtonsoft.Json.JsonProperty("CopyStatus")]
         public string CopyStatus{ get; set; }
 
         /// <summary>
         /// <p>Encryption key.</p>
         /// </summary>
-        [JsonProperty("EncryptKeyId")]
+        [Newtonsoft.Json.JsonProperty("EncryptKeyId")]
         public string EncryptKeyId{ get; set; }
 
         /// <summary>
         /// <p>Encryption key region</p>
         /// </summary>
-        [JsonProperty("EncryptRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptRegion")]
         public string EncryptRegion{ get; set; }
 
 

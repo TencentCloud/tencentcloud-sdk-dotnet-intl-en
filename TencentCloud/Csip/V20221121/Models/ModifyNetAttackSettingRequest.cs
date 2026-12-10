@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetAttackSettingRequest : AbstractModel
+    public class ModifyNetAttackSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0: disable network attack detection; 1: enable network attack detection</p>
         /// </summary>
-        [JsonProperty("NetAttackEnable")]
+        [Newtonsoft.Json.JsonProperty("NetAttackEnable")]
         public ulong? NetAttackEnable{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>0: new warning events pending processing by default; 1: new warning events processed by default; 3: new warning events ignored by default</p>
         /// </summary>
-        [JsonProperty("NetAttackAlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("NetAttackAlarmStatus")]
         public ulong? NetAttackAlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>Automatic inclusion of new assets: 0 means not included, and 1 means included</p>
         /// </summary>
-        [JsonProperty("AutoInclude")]
+        [Newtonsoft.Json.JsonProperty("AutoInclude")]
         public ulong? AutoInclude{ get; set; }
 
         /// <summary>
         /// <p>Host range: 0 - specify 1 - all 2 - Pro Edition 3 - Flagship Edition 4 - Pro + Flagship</p>
         /// </summary>
-        [JsonProperty("CWPScope")]
+        [Newtonsoft.Json.JsonProperty("CWPScope")]
         public long? CWPScope{ get; set; }
 
         /// <summary>
         /// <p>Specify the host list (used when CWPScope=0)</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Host exclusion list</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Tag ID list</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>Container scope: 0-within specified clusters 1-all clusters</p>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public long? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>Specify the cluster list (used when TCSSScope=0)</p>
         /// </summary>
-        [JsonProperty("ClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDsWithAppId")]
         public ClusterIDWithAppIdItem[] ClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Cluster exclusion list</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDsWithAppId")]
         public ClusterIDWithAppIdItem[] ExcludeClusterIDsWithAppId{ get; set; }
 
 

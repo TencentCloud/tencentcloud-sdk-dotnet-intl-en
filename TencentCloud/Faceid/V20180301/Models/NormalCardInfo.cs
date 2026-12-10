@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormalCardInfo : AbstractModel
+    public class NormalCardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hong Kong identity card
         /// </summary>
-        [JsonProperty("HKIDCard")]
+        [Newtonsoft.Json.JsonProperty("HKIDCard")]
         public NormalHKIDCard HKIDCard{ get; set; }
 
         /// <summary>
         /// Malaysian identity card
         /// </summary>
-        [JsonProperty("MLIDCard")]
+        [Newtonsoft.Json.JsonProperty("MLIDCard")]
         public NormalMLIDCard MLIDCard{ get; set; }
 
         /// <summary>
         /// Philippines voter card
         /// </summary>
-        [JsonProperty("PhilippinesVoteID")]
+        [Newtonsoft.Json.JsonProperty("PhilippinesVoteID")]
         public PhilippinesVoteID PhilippinesVoteID{ get; set; }
 
         /// <summary>
         /// Indonesian Identity Card
         /// </summary>
-        [JsonProperty("IndonesiaIDCard")]
+        [Newtonsoft.Json.JsonProperty("IndonesiaIDCard")]
         public NormalIndonesiaIDCard IndonesiaIDCard{ get; set; }
 
         /// <summary>
         /// Philippines driving license
         /// </summary>
-        [JsonProperty("PhilippinesDrivingLicense")]
+        [Newtonsoft.Json.JsonProperty("PhilippinesDrivingLicense")]
         public PhilippinesDrivingLicense PhilippinesDrivingLicense{ get; set; }
 
         /// <summary>
         /// Philippines TinID
         /// </summary>
-        [JsonProperty("PhilippinesTinID")]
+        [Newtonsoft.Json.JsonProperty("PhilippinesTinID")]
         public PhilippinesTinID PhilippinesTinID{ get; set; }
 
         /// <summary>
         /// Philippines SSSID
         /// </summary>
-        [JsonProperty("PhilippinesSSSID")]
+        [Newtonsoft.Json.JsonProperty("PhilippinesSSSID")]
         public PhilippinesSSSID PhilippinesSSSID{ get; set; }
 
         /// <summary>
         /// Philippines UMID
         /// </summary>
-        [JsonProperty("PhilippinesUMID")]
+        [Newtonsoft.Json.JsonProperty("PhilippinesUMID")]
         public PhilippinesUMID PhilippinesUMID{ get; set; }
 
         /// <summary>
         /// Hong Kong, Macao, and Taiwan region as well as overseas passport
         /// </summary>
-        [JsonProperty("InternationalIDPassport")]
+        [Newtonsoft.Json.JsonProperty("InternationalIDPassport")]
         public InternationalIDPassport InternationalIDPassport{ get; set; }
 
         /// <summary>
         /// General card certificate information
         /// </summary>
-        [JsonProperty("GeneralCard")]
+        [Newtonsoft.Json.JsonProperty("GeneralCard")]
         public GeneralCard GeneralCard{ get; set; }
 
         /// <summary>
         /// Indonesian driving license
         /// </summary>
-        [JsonProperty("IndonesiaDrivingLicense")]
+        [Newtonsoft.Json.JsonProperty("IndonesiaDrivingLicense")]
         public IndonesiaDrivingLicense IndonesiaDrivingLicense{ get; set; }
 
         /// <summary>
         /// Thai Identity Card
         /// </summary>
-        [JsonProperty("ThailandIDCard")]
+        [Newtonsoft.Json.JsonProperty("ThailandIDCard")]
         public NormalThailandIDCard ThailandIDCard{ get; set; }
 
         /// <summary>
         /// Singapore ID card
         /// </summary>
-        [JsonProperty("SingaporeIDCard")]
+        [Newtonsoft.Json.JsonProperty("SingaporeIDCard")]
         public SingaporeIDCard SingaporeIDCard{ get; set; }
 
         /// <summary>
         /// Macao identity card
         /// </summary>
-        [JsonProperty("MacaoIDCard")]
+        [Newtonsoft.Json.JsonProperty("MacaoIDCard")]
         public MacaoIDCard MacaoIDCard{ get; set; }
 
         /// <summary>
         /// Mainland ID card
         /// </summary>
-        [JsonProperty("MainlandIDCard")]
+        [Newtonsoft.Json.JsonProperty("MainlandIDCard")]
         public MainlandIDCard MainlandIDCard{ get; set; }
 
         /// <summary>
         /// Japan identity card
         /// </summary>
-        [JsonProperty("JapanIDCard")]
+        [Newtonsoft.Json.JsonProperty("JapanIDCard")]
         public JapanIDCard JapanIDCard{ get; set; }
 
         /// <summary>
         /// Taiwan (China) identity card
         /// </summary>
-        [JsonProperty("TaiWanIDCard")]
+        [Newtonsoft.Json.JsonProperty("TaiWanIDCard")]
         public TaiWanIDCard TaiWanIDCard{ get; set; }
 
         /// <summary>
         /// Hong Kong, Macau and Taiwan Travel Permit
         /// </summary>
-        [JsonProperty("HMTPermitCard")]
+        [Newtonsoft.Json.JsonProperty("HMTPermitCard")]
         public HMTPermit HMTPermitCard{ get; set; }
 
 

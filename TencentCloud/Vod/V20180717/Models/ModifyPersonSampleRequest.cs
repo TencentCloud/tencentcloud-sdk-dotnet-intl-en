@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPersonSampleRequest : AbstractModel
+    public class ModifyPersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Material ID.
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Name, with a length limit of 128 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description. Length limit: 1024 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -54,19 +52,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 2. Review: Used for inappropriate content recognition, equivalent to Review.Face.
         /// 3. All: used for content recognition and inappropriate content recognition, equivalent to 1+2.
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// Facial operation information.
         /// </summary>
-        [JsonProperty("FaceOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceOperationInfo")]
         public AiSampleFaceOperation FaceOperationInfo{ get; set; }
 
         /// <summary>
         /// Tag operation information.
         /// </summary>
-        [JsonProperty("TagOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("TagOperationInfo")]
         public AiSampleTagOperation TagOperationInfo{ get; set; }
 
 

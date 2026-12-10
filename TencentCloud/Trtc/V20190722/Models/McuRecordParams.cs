@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuRecordParams : AbstractModel
+    public class McuRecordParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,21 +29,21 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 2: enable recording (via console automatic recording template parameters.
         /// 3: enable recording (use API to specify parameter).
         /// </summary>
-        [JsonProperty("UniRecord")]
+        [Newtonsoft.Json.JsonProperty("UniRecord")]
         public ulong? UniRecord{ get; set; }
 
         /// <summary>
         /// Recording task key, identifies a recording task. you can record multiple relay tasks into a file by specifying this parameter. if this parameter is not specified, only the current relay task is recorded.
         /// Limit length to 128 bytes, only allow a combination of uppercase and lowercase letters (a-zA-Z), digits (0-9), underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("RecordKey")]
+        [Newtonsoft.Json.JsonProperty("RecordKey")]
         public string RecordKey{ get; set; }
 
         /// <summary>
         /// [Valid only when UniRecord=3.].
         /// Resume recording waiting time, corresponding to the "wait time for resumption" in the recording template, unit: seconds. the value must be greater than or equal to 5 and less than or equal to 86400 (24 hours), with a default value of 30. when resumption is enabled, the recording task ends automatically if idle for a duration exceeding RecordWaitTime.
         /// </summary>
-        [JsonProperty("RecordWaitTime")]
+        [Newtonsoft.Json.JsonProperty("RecordWaitTime")]
         public ulong? RecordWaitTime{ get; set; }
 
         /// <summary>
@@ -53,35 +51,35 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// The list of output file formats for recording corresponds to the "file format" in the recording template. it supports three formats: "hls", "mp4", and "aac". the default value is "mp4". among them, "mp4" and "aac" formats cannot be specified simultaneously.
         /// Record only the mp4 format, example value: ["mp4"]. record both mp4 and HLS formats simultaneously, example value: ["mp4","HLS"].
         /// </summary>
-        [JsonProperty("RecordFormat")]
+        [Newtonsoft.Json.JsonProperty("RecordFormat")]
         public string[] RecordFormat{ get; set; }
 
         /// <summary>
         /// [Valid only when UniRecord=3.].
         /// Single file recording duration, corresponding to the "max recording time per file" in the recording template, unit: minutes. the value must be greater than or equal to 1 and less than or equal to 1440 (24 hours), with a default value of 1440. it only takes effect for "mp4" or "aac" format. the actual single file recording duration is also limited by the file size not exceeding 2G. if it exceeds 2G, the file will be forcibly split.
         /// </summary>
-        [JsonProperty("MaxMediaFileDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxMediaFileDuration")]
         public ulong? MaxMediaFileDuration{ get; set; }
 
         /// <summary>
         /// [Valid only when UniRecord=3.].
         /// The audio and video type of the recording corresponds to the "recording format" in the recording template. valid values: 0 (audio and video), 1 (pure audio), 2 (video only). the final recording file content is the intersection of the specified type and the relayed content.
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public ulong? StreamType{ get; set; }
 
         /// <summary>
         /// Recording file name prefix, no more than 64 characters. this parameter is valid only when store is vod.
         /// Limit length to 64 bytes, only allow a combination of uppercase and lowercase letters (a-zA-Z), digits (0-9), underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("UserDefineRecordPrefix")]
+        [Newtonsoft.Json.JsonProperty("UserDefineRecordPrefix")]
         public string UserDefineRecordPrefix{ get; set; }
 
         /// <summary>
         /// [Valid only when UniRecord=3.].
         /// Recording files storage parameters, corresponding console "storage location" and related parameters. currently supports VOD and COS storage methods. only one can be filled.
         /// </summary>
-        [JsonProperty("McuStorageParams")]
+        [Newtonsoft.Json.JsonProperty("McuStorageParams")]
         public McuStorageParams McuStorageParams{ get; set; }
 
 

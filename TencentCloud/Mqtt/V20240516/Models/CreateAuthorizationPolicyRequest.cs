@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuthorizationPolicyRequest : AbstractModel
+    public class CreateAuthorizationPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tencent cloud MQTT instance ID, obtained from the [DescribeInstanceList](https://www.tencentcloud.com/document/api/1778/111029?from_cn_redirect=1) api or console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Policy name, which cannot be empty, contains 3 to 64 characters, and supports chinese, letters, digits, "-", and "_".
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy version, defaults to 1. currently only support 1.
         /// </summary>
-        [JsonProperty("PolicyVersion")]
+        [Newtonsoft.Json.JsonProperty("PolicyVersion")]
         public long? PolicyVersion{ get; set; }
 
         /// <summary>
         /// Policy priority. a smaller value indicates higher priority and must be unique. a smaller priority ID means the policy takes effect with higher priority. see [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// deny: denies access requests to the device that override the policy.
         /// Refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Effect")]
+        [Newtonsoft.Json.JsonProperty("Effect")]
         public string Effect{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// Specifies the publish action.
         /// Sub. specifies the subscription.
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public string Actions{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// Matches non-retention messages.
         /// 3. match retained and non-retained messages.
         /// </summary>
-        [JsonProperty("Retain")]
+        [Newtonsoft.Json.JsonProperty("Retain")]
         public long? Retain{ get; set; }
 
         /// <summary>
@@ -82,37 +80,37 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 2: exactly once.
         /// Refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public string Qos{ get; set; }
 
         /// <summary>
         /// Specifies the resource and subscription to match. supports configuration of multiple match rules, separated by commas. see the data plane authorization policy description (https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public string Resources{ get; set; }
 
         /// <summary>
         /// Specifies the condition-username.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Client ID. supports regular expressions.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Specifies the client IP address, supporting IP or CIDR. refer to the [data plane authorization policy description](https://www.tencentcloud.com/document/product/1778/109715?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Specifies the remark information with a maximum length of 128 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

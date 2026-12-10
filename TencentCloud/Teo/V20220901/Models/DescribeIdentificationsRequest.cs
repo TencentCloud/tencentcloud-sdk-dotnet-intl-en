@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdentificationsRequest : AbstractModel
+    public class DescribeIdentificationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter criteria. The maximum value of Filters.Values is 20. The detailed filter criteria are as follows:
         /// <li>zone-name: Filter by site name.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The offset of paginated query. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The limit of paginated query. Default value: 20. Maximum value: 1,000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

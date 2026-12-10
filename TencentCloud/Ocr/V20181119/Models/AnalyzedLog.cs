@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyzedLog : AbstractModel
+    public class AnalyzedLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Indexes of the procedure.</p><p>Enumeration value:</p><ul><li>L1_IMAGE_QUALITY: Image quality detection</li><li>L2_RULE_ENGINE: Rule verification</li><li>L3_LLM_JUDGE: Large model judgment</li></ul>
         /// </summary>
-        [JsonProperty("StepKey")]
+        [Newtonsoft.Json.JsonProperty("StepKey")]
         public string StepKey{ get; set; }
 
         /// <summary>
         /// <p>Compliant and non-compliant are final states; to be determined is an intermediate state. Judgment status of each layer: Compliant Non-Compliant Pending.</p>
         /// </summary>
-        [JsonProperty("Decision")]
+        [Newtonsoft.Json.JsonProperty("Decision")]
         public string Decision{ get; set; }
 
         /// <summary>
         /// <p>Reason for the current layer judgment</p>
         /// </summary>
-        [JsonProperty("DecisionMessage")]
+        [Newtonsoft.Json.JsonProperty("DecisionMessage")]
         public string DecisionMessage{ get; set; }
 
         /// <summary>
         /// <p>Time taken by the current layer</p><p>Unit: ms</p>
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
 

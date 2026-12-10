@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ESTargetParams : AbstractModel
+    public class ESTargetParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network connection type
         /// </summary>
-        [JsonProperty("NetMode")]
+        [Newtonsoft.Json.JsonProperty("NetMode")]
         public string NetMode{ get; set; }
 
         /// <summary>
         /// Index prefix
         /// </summary>
-        [JsonProperty("IndexPrefix")]
+        [Newtonsoft.Json.JsonProperty("IndexPrefix")]
         public string IndexPrefix{ get; set; }
 
         /// <summary>
         /// ES log rotation interval
         /// </summary>
-        [JsonProperty("RotationInterval")]
+        [Newtonsoft.Json.JsonProperty("RotationInterval")]
         public string RotationInterval{ get; set; }
 
         /// <summary>
         /// DTS event configuration
         /// </summary>
-        [JsonProperty("OutputMode")]
+        [Newtonsoft.Json.JsonProperty("OutputMode")]
         public string OutputMode{ get; set; }
 
         /// <summary>
         /// DTS indexing configuration
         /// </summary>
-        [JsonProperty("IndexSuffixMode")]
+        [Newtonsoft.Json.JsonProperty("IndexSuffixMode")]
         public string IndexSuffixMode{ get; set; }
 
         /// <summary>
         /// ES template type
         /// </summary>
-        [JsonProperty("IndexTemplateType")]
+        [Newtonsoft.Json.JsonProperty("IndexTemplateType")]
         public string IndexTemplateType{ get; set; }
 
 

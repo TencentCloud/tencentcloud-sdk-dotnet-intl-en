@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyKBRequest : AbstractModel
+    public class ModifyKBRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Writable attribute (use together with update_mask)</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public KBSpec Spec{ get; set; }
 
         /// <summary>
         /// <p>Field mask: specify the field to be modified (snake-shaped field name). Unlisted fields are ignored</p>
         /// </summary>
-        [JsonProperty("UpdateMask")]
+        [Newtonsoft.Json.JsonProperty("UpdateMask")]
         public FieldMask UpdateMask{ get; set; }
 
         /// <summary>
         /// <p>Scaling operation (for hosting special operations that cannot be categorized into regular field modification, such as triggering over-limit recovery. It is effective only when 'extend_fields' is also input in update_mask. For the value, refer to KBExtendedAction: 1=trigger over-limit recovery)</p>
         /// </summary>
-        [JsonProperty("ExtendFields")]
+        [Newtonsoft.Json.JsonProperty("ExtendFields")]
         public KBModifyExtendFields ExtendFields{ get; set; }
 
 

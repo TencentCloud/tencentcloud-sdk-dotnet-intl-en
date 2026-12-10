@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NextOriginACL : AbstractModel
+    public class NextOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Version effective time, which adopts Beijing time (UTC+8) and follows the date and time format of the ISO 8601 standard.
         /// </summary>
-        [JsonProperty("PlannedActiveTime")]
+        [Newtonsoft.Json.JsonProperty("PlannedActiveTime")]
         public string PlannedActiveTime{ get; set; }
 
         /// <summary>
         /// Origin-pull IP range details.
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// Latest origin-pull IP range newly added compared with the origin-pull IP range in CurrentOrginACL.
         /// </summary>
-        [JsonProperty("AddedAddresses")]
+        [Newtonsoft.Json.JsonProperty("AddedAddresses")]
         public Addresses AddedAddresses{ get; set; }
 
         /// <summary>
         /// The part deleted from the latest origin-pull IP range compared with the origin-pull IP range in CurrentOrginACL.
         /// </summary>
-        [JsonProperty("RemovedAddresses")]
+        [Newtonsoft.Json.JsonProperty("RemovedAddresses")]
         public Addresses RemovedAddresses{ get; set; }
 
         /// <summary>
         /// The part of the latest origin-pull IP range that is unchanged compared with the origin-pull IP range in CurrentOrginACL.
         /// </summary>
-        [JsonProperty("NoChangeAddresses")]
+        [Newtonsoft.Json.JsonProperty("NoChangeAddresses")]
         public Addresses NoChangeAddresses{ get; set; }
 
 

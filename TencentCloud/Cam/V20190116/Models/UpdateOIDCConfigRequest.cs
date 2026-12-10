@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOIDCConfigRequest : AbstractModel
+    public class UpdateOIDCConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IdP URL.
         /// </summary>
-        [JsonProperty("IdentityUrl")]
+        [Newtonsoft.Json.JsonProperty("IdentityUrl")]
         public string IdentityUrl{ get; set; }
 
         /// <summary>
         /// Public key for signature, which must be Base64-encoded.
         /// </summary>
-        [JsonProperty("IdentityKey")]
+        [Newtonsoft.Json.JsonProperty("IdentityKey")]
         public string IdentityKey{ get; set; }
 
         /// <summary>
         /// Client ID.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string[] ClientId{ get; set; }
 
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

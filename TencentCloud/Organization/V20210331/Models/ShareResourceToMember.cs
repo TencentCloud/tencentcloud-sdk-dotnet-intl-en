@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShareResourceToMember : AbstractModel
+    public class ShareResourceToMember : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shared unit resource ID.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Shared unit ID.
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// Shared unit name.
         /// </summary>
-        [JsonProperty("UnitName")]
+        [Newtonsoft.Json.JsonProperty("UnitName")]
         public string UnitName{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Business resource ID.
         /// </summary>
-        [JsonProperty("ProductResourceId")]
+        [Newtonsoft.Json.JsonProperty("ProductResourceId")]
         public string ProductResourceId{ get; set; }
 
         /// <summary>
         /// Shared account Uin.
         /// </summary>
-        [JsonProperty("ShareManagerUin")]
+        [Newtonsoft.Json.JsonProperty("ShareManagerUin")]
         public long? ShareManagerUin{ get; set; }
 
 

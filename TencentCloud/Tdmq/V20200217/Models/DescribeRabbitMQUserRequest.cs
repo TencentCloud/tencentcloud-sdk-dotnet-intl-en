@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQUserRequest : AbstractModel
+    public class DescribeRabbitMQUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as amqp-xxxxxxxx. effective InstanceId can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Username search by prefix or suffix
         /// </summary>
-        [JsonProperty("SearchUser")]
+        [Newtonsoft.Json.JsonProperty("SearchUser")]
         public string SearchUser{ get; set; }
 
         /// <summary>
         /// Specifies the page Offset. default is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Page Limit. default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Username, which is queried by exact match.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// User tag, used to determine the access permission of the user for RabbitMQ Management.
         /// management: ordinary console user. monitoring: administrative console user. other value: non-console user.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

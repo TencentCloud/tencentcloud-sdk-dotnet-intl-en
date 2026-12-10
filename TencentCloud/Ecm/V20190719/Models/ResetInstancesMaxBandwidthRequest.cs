@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstancesMaxBandwidthRequest : AbstractModel
+    public class ResetInstancesMaxBandwidthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the instances for which to reset the bandwidth cap. You can request up to 100 instances in a region at a time.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Modified outbound bandwidth cap.
         /// </summary>
-        [JsonProperty("MaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthOut")]
         public long? MaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Modified inbound bandwidth cap.
         /// </summary>
-        [JsonProperty("MaxBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthIn")]
         public long? MaxBandwidthIn{ get; set; }
 
 

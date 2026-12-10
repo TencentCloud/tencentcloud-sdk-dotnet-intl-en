@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployRecord : AbstractModel
+    public class DeployRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Total successes
         /// </summary>
-        [JsonProperty("SuccessTotalCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessTotalCount")]
         public long? SuccessTotalCount{ get; set; }
 
         /// <summary>
         /// Total failed deployments.
         /// </summary>
-        [JsonProperty("FailedTotalCount")]
+        [Newtonsoft.Json.JsonProperty("FailedTotalCount")]
         public long? FailedTotalCount{ get; set; }
 
         /// <summary>
         /// Deployment in progress total number.
         /// </summary>
-        [JsonProperty("RunningTotalCount")]
+        [Newtonsoft.Json.JsonProperty("RunningTotalCount")]
         public long? RunningTotalCount{ get; set; }
 
         /// <summary>
         /// Deployment record type 0 specifies deployment, 1 indicates rollback.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Deployment record detail list.
         /// </summary>
-        [JsonProperty("RecordDetailList")]
+        [Newtonsoft.Json.JsonProperty("RecordDetailList")]
         public DeployRecordList[] RecordDetailList{ get; set; }
 
         /// <summary>
         /// Hosted resource deployment state: `0` (awaiting deployment), `1` (deployment successful), `2` (deployment failed), `3` (deploying), `4` (rollback successful), `5` (rollback failure).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Managed resource creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

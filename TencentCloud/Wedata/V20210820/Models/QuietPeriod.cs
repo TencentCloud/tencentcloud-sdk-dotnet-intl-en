@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuietPeriod : AbstractModel
+    public class QuietPeriod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Represents the days of the week, 1 for Monday, 7 for Sunday, and so on
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DaysOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DaysOfWeek")]
         public ulong?[] DaysOfWeek{ get; set; }
 
         /// <summary>
         /// Start TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End timeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

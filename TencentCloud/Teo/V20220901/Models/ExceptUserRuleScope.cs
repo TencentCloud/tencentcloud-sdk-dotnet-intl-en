@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptUserRuleScope : AbstractModel
+    public class ExceptUserRuleScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>complete: skip entirely mode;</li>
         /// <li>partial: Partially skip mode.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>cc: CC attack defense;</li>
         /// <li>bot: bot protection.</li>
         /// </summary>
-        [JsonProperty("Modules")]
+        [Newtonsoft.Json.JsonProperty("Modules")]
         public string[] Modules{ get; set; }
 
         /// <summary>
         /// Skip the exception rule details of some rule IDs. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("PartialModules")]
+        [Newtonsoft.Json.JsonProperty("PartialModules")]
         public PartialModule[] PartialModules{ get; set; }
 
         /// <summary>
         /// Exception rule details for skipping specific fields during scan. If null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("SkipConditions")]
+        [Newtonsoft.Json.JsonProperty("SkipConditions")]
         public SkipCondition[] SkipConditions{ get; set; }
 
 

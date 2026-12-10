@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskMetrics : AbstractModel
+    public class TaskMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of submitted tasks
         /// </summary>
-        [JsonProperty("SubmittedCount")]
+        [Newtonsoft.Json.JsonProperty("SubmittedCount")]
         public long? SubmittedCount{ get; set; }
 
         /// <summary>
         /// Number of pending tasks
         /// </summary>
-        [JsonProperty("PendingCount")]
+        [Newtonsoft.Json.JsonProperty("PendingCount")]
         public long? PendingCount{ get; set; }
 
         /// <summary>
         /// Number of Runnable tasks
         /// </summary>
-        [JsonProperty("RunnableCount")]
+        [Newtonsoft.Json.JsonProperty("RunnableCount")]
         public long? RunnableCount{ get; set; }
 
         /// <summary>
         /// Number of starting tasks
         /// </summary>
-        [JsonProperty("StartingCount")]
+        [Newtonsoft.Json.JsonProperty("StartingCount")]
         public long? StartingCount{ get; set; }
 
         /// <summary>
         /// Number of running tasks
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public long? RunningCount{ get; set; }
 
         /// <summary>
         /// Number of successful tasks
         /// </summary>
-        [JsonProperty("SucceedCount")]
+        [Newtonsoft.Json.JsonProperty("SucceedCount")]
         public long? SucceedCount{ get; set; }
 
         /// <summary>
         /// Number of failed and interrupted tasks
         /// </summary>
-        [JsonProperty("FailedInterruptedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedInterruptedCount")]
         public long? FailedInterruptedCount{ get; set; }
 
         /// <summary>
         /// Failed count
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
 

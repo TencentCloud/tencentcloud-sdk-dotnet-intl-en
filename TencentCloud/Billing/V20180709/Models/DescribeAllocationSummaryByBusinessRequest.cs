@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllocationSummaryByBusinessRequest : AbstractModel
+    public class DescribeAllocationSummaryByBusinessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity, with the maximum value of 1,000
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset. If Offset is 0, it indicates the first page. If Limit is 100, then Offset is 100, and it indicates the second page. If Offset is 200, it indicates the third page, and so on.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Bill month, in the format of 2024-02, which is the current month by default if not provided
         /// 
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
@@ -48,14 +46,14 @@ namespace TencentCloud.Billing.V20180709.Models
         /// month - Month
         /// day - Day
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public string PeriodType{ get; set; }
 
         /// <summary>
         /// Unique identifier of a billing unit, used for filtering
         /// 
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeys")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeys")]
         public string[] TreeNodeUniqKeys{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// asc - Ascending
         /// desc - Descending
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
@@ -87,25 +85,25 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Ratio - Proportion (discounted total)
         /// Trend - Month-on-month ratio (discounted total)
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// Date, used for filtering and provided when PeriodType is set to day
         /// </summary>
-        [JsonProperty("BillDates")]
+        [Newtonsoft.Json.JsonProperty("BillDates")]
         public string[] BillDates{ get; set; }
 
         /// <summary>
         /// Product code, used for filtering
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string[] BusinessCodes{ get; set; }
 
         /// <summary>
         /// Fuzzy search criteria
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         [System.Obsolete]
         public string SearchKey{ get; set; }
 

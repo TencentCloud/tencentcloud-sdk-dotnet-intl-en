@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselinePolicyEnableRequest : AbstractModel
+    public class ModifyBaselinePolicyEnableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of baseline policy IDs that need modification. It cannot be empty and elements cannot be 0.</p>
         /// </summary>
-        [JsonProperty("PolicyIDList")]
+        [Newtonsoft.Json.JsonProperty("PolicyIDList")]
         public ulong?[] PolicyIDList{ get; set; }
 
         /// <summary>
         /// <p>Baseline policy type. Valid values:</p><ul><li>SYSTEM: system policy (built-in in CSIP)</li><li>SELF: user-defined policy</li></ul>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>Target enable status. 0: disabled, 1: enabled.</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

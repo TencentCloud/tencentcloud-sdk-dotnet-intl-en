@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostResource : AbstractModel
+    public class HostResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of CPU cores in the CDH instance
         /// </summary>
-        [JsonProperty("CpuTotal")]
+        [Newtonsoft.Json.JsonProperty("CpuTotal")]
         public ulong? CpuTotal{ get; set; }
 
         /// <summary>
         /// Number of available CPU cores in the CDH instance
         /// </summary>
-        [JsonProperty("CpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("CpuAvailable")]
         public ulong? CpuAvailable{ get; set; }
 
         /// <summary>
         /// Total memory size of the CDH instance (unit: GiB)
         /// </summary>
-        [JsonProperty("MemTotal")]
+        [Newtonsoft.Json.JsonProperty("MemTotal")]
         public float? MemTotal{ get; set; }
 
         /// <summary>
         /// Available memory size of the CDH instance (unit: GiB)
         /// </summary>
-        [JsonProperty("MemAvailable")]
+        [Newtonsoft.Json.JsonProperty("MemAvailable")]
         public float? MemAvailable{ get; set; }
 
         /// <summary>
         /// Total disk size of the CDH instance (unit: GiB)
         /// </summary>
-        [JsonProperty("DiskTotal")]
+        [Newtonsoft.Json.JsonProperty("DiskTotal")]
         public ulong? DiskTotal{ get; set; }
 
         /// <summary>
         /// Available disk size of the CDH instance (unit: GiB)
         /// </summary>
-        [JsonProperty("DiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("DiskAvailable")]
         public ulong? DiskAvailable{ get; set; }
 
         /// <summary>
         /// Disk type of the CDH instance
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Total number of GPU cards in the CDH instance
         /// </summary>
-        [JsonProperty("GpuTotal")]
+        [Newtonsoft.Json.JsonProperty("GpuTotal")]
         public ulong? GpuTotal{ get; set; }
 
         /// <summary>
         /// Number of available GPU cards in the CDH instance
         /// </summary>
-        [JsonProperty("GpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("GpuAvailable")]
         public ulong? GpuAvailable{ get; set; }
 
 

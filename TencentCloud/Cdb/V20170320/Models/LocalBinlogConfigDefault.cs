@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalBinlogConfigDefault : AbstractModel
+    public class LocalBinlogConfigDefault : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Local binlog retention duration. Valid values: [6,168].
         /// </summary>
-        [JsonProperty("SaveHours")]
+        [Newtonsoft.Json.JsonProperty("SaveHours")]
         public long? SaveHours{ get; set; }
 
         /// <summary>
         /// Local binlog space utilization. Valid values: [30,50].
         /// </summary>
-        [JsonProperty("MaxUsage")]
+        [Newtonsoft.Json.JsonProperty("MaxUsage")]
         public long? MaxUsage{ get; set; }
 
 

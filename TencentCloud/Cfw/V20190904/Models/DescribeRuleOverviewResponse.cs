@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleOverviewResponse : AbstractModel
+    public class DescribeRuleOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of rules
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AllTotal")]
+        [Newtonsoft.Json.JsonProperty("AllTotal")]
         public ulong? AllTotal{ get; set; }
 
         /// <summary>
         /// Number of blocking rules
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StrategyNum")]
+        [Newtonsoft.Json.JsonProperty("StrategyNum")]
         public ulong? StrategyNum{ get; set; }
 
         /// <summary>
         /// Number of enabled rules
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StartRuleNum")]
+        [Newtonsoft.Json.JsonProperty("StartRuleNum")]
         public ulong? StartRuleNum{ get; set; }
 
         /// <summary>
         /// Number of disabled rules
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StopRuleNum")]
+        [Newtonsoft.Json.JsonProperty("StopRuleNum")]
         public ulong? StopRuleNum{ get; set; }
 
         /// <summary>
         /// Remaining quota
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RemainingNum")]
+        [Newtonsoft.Json.JsonProperty("RemainingNum")]
         public long? RemainingNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

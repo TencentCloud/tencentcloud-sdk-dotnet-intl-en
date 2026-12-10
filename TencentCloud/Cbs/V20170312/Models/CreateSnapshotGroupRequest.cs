@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSnapshotGroupRequest : AbstractModel
+    public class CreateSnapshotGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the cloud disk ID list for creating snapshot groups. disks mounted on the same instance must be selected.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Snapshot group name. snapshots associated with the snapshot group inherit the snapshot group name. example: if the snapshot group name is testSnapshotGroup and the snapshot group is associated with two snapshots, the snapshot names are testSnapshotGroup_0 and testSnapshotGroup_1 respectively.
         /// </summary>
-        [JsonProperty("SnapshotGroupName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupName")]
         public string SnapshotGroupName{ get; set; }
 
         /// <summary>
         /// Specifies the Tag list that should be bound to the snapshot group.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

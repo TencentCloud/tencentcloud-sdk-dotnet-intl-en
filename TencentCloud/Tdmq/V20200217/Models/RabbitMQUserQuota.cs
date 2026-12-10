@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQUserQuota : AbstractModel
+    public class RabbitMQUserQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum creation number of users.
         /// </summary>
-        [JsonProperty("MaxUser")]
+        [Newtonsoft.Json.JsonProperty("MaxUser")]
         public long? MaxUser{ get; set; }
 
         /// <summary>
         /// Indicates the number of users in use.
         /// </summary>
-        [JsonProperty("UsedUser")]
+        [Newtonsoft.Json.JsonProperty("UsedUser")]
         public long? UsedUser{ get; set; }
 
 

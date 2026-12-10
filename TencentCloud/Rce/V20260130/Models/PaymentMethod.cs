@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PaymentMethod : AbstractModel
+    public class PaymentMethod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Payment method</p><p>Enumeration value:</p><ul><li>cash</li><li>check</li><li>credit_card</li><li>debit_card</li><li>crypto_currency</li><li>digital_wallet</li><li>gift_card</li><li>points</li><li>in_app_purchase</li><li>electronic_fund_transfer</li><li>financing</li><li>invoice</li><li>prepaid_card</li><li>sepa_credit</li></ul>
         /// </summary>
-        [JsonProperty("PaymentType")]
+        [Newtonsoft.Json.JsonProperty("PaymentType")]
         public string PaymentType{ get; set; }
 
         /// <summary>
         /// <p>The channel of the payment</p>
         /// </summary>
-        [JsonProperty("PaymentChannel")]
+        [Newtonsoft.Json.JsonProperty("PaymentChannel")]
         public string PaymentChannel{ get; set; }
 
         /// <summary>
         /// <p>The details of the card.Required while PaymentMethod is "credit_card","debit_card"</p>
         /// </summary>
-        [JsonProperty("Card")]
+        [Newtonsoft.Json.JsonProperty("Card")]
         public Card Card{ get; set; }
 
         /// <summary>
         /// <p>SEPA direct debit mandate</p><p>Enumeration value:</p><ul><li>true: Yes</li><li>false: No</li></ul>
         /// </summary>
-        [JsonProperty("SEPADirectDebitMandate")]
+        [Newtonsoft.Json.JsonProperty("SEPADirectDebitMandate")]
         public bool? SEPADirectDebitMandate{ get; set; }
 
         /// <summary>
         /// <p>The details of the digital wallet when involved digital trade</p>
         /// </summary>
-        [JsonProperty("DigitalWallet")]
+        [Newtonsoft.Json.JsonProperty("DigitalWallet")]
         public Wallet DigitalWallet{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPlugin : AbstractModel
+    public class AgentPlugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Basic plug-in configuration</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public AgentPluginConfig Config{ get; set; }
 
         /// <summary>
         /// <p>Plugin name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Plug-in icon url</p>
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// <p>Plugin description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Plug-in product type</p><p>Enumeration values:</p><ul><li>0: ordinary plug-in</li><li>1: connector plug-in</li></ul>
         /// </summary>
-        [JsonProperty("PluginClass")]
+        [Newtonsoft.Json.JsonProperty("PluginClass")]
         public long? PluginClass{ get; set; }
 
         /// <summary>
         /// <p>Plug-in status</p><p>Enumeration values:</p><ul><li>0: unknown</li><li>1: available</li><li>2: unavailable</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Plug-in authentication configuration status</p><p>Enumeration values:</p><ul><li>0: No authorization required</li><li>1: Unconfigured</li><li>2: Configured</li></ul>
         /// </summary>
-        [JsonProperty("AuthConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthConfigStatus")]
         public long? AuthConfigStatus{ get; set; }
 
 

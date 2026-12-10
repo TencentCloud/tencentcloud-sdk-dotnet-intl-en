@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTemplateInfo : AbstractModel
+    public class AudioTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio stream encoding format. Optional values:
         /// <li>libfdk_aac.</li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Audio channel quantity. Available values: <li>2: dual-channel.</li>Default value: 2.
         /// </summary>
-        [JsonProperty("AudioChannel")]
+        [Newtonsoft.Json.JsonProperty("AudioChannel")]
         public ulong? AudioChannel{ get; set; }
 
 

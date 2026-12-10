@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCfsFileSystemSizeLimitRequest : AbstractModel
+    public class UpdateCfsFileSystemSizeLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
         /// </summary>
-        [JsonProperty("FsLimit")]
+        [Newtonsoft.Json.JsonProperty("FsLimit")]
         public ulong? FsLimit{ get; set; }
 
         /// <summary>
         /// File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

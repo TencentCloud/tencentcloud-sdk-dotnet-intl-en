@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTargetGroupsRequest : AbstractModel
+    public class DeleteTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false** (default): Send a normal request to directly delete the target group.
         /// - **true**: Send a preview request to check whether the parameters, format, and service limits for deleting the target group meet the requirements.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Target group ID list. The ID format is lbtg- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupIds")]
         public string[] TargetGroupIds{ get; set; }
 
 

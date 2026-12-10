@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetTableDataFlowRequest : AbstractModel
+    public class SetTableDataFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the cluster where the tables reside
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The list of tables for which data subscription will be enabled
         /// </summary>
-        [JsonProperty("SelectedTables")]
+        [Newtonsoft.Json.JsonProperty("SelectedTables")]
         public SelectedTableWithField[] SelectedTables{ get; set; }
 
 

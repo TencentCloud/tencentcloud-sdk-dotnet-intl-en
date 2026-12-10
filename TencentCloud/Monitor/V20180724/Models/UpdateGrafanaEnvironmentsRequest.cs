@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateGrafanaEnvironmentsRequest : AbstractModel
+    public class UpdateGrafanaEnvironmentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCMG instance ID, such as “grafana-12345678”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Environment variable string
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public string Envs{ get; set; }
 
 

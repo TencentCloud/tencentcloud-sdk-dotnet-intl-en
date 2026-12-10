@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrFullTextConfigureInfo : AbstractModel
+    public class AsrFullTextConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,20 +27,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON: Enable intelligent voice full-text recognition task.</li>
         /// <li>OFF: Disables the intelligent voice full-text recognition task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Generated subtitle file format. Leaving it as an empty string or not filling it in means no subtitle file will be generated. Available values:
         /// <li>vtt: Generate a WebVTT subtitle file.</li>
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
         /// <summary>
         /// Video source language.
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSPolicyRequest : AbstractModel
+    public class ModifyDDoSPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `bgp`: Anti-DDoS Pro (single IP); `bgp-multip`: Anti-DDoS Pro (multi-IP), `net`: Anti-DDoS Ultimate
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Protocol disablement, which must be entered, and the array length must be 1
         /// </summary>
-        [JsonProperty("DropOptions")]
+        [Newtonsoft.Json.JsonProperty("DropOptions")]
         public DDoSPolicyDropOption[] DropOptions{ get; set; }
 
         /// <summary>
         /// Port disablement. If no ports are to be disabled, enter an empty array
         /// </summary>
-        [JsonProperty("PortLimits")]
+        [Newtonsoft.Json.JsonProperty("PortLimits")]
         public DDoSPolicyPortLimit[] PortLimits{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist. Enter an empty array if there is no IP blocklist/allowlist
         /// </summary>
-        [JsonProperty("IpAllowDenys")]
+        [Newtonsoft.Json.JsonProperty("IpAllowDenys")]
         public IpBlackWhite[] IpAllowDenys{ get; set; }
 
         /// <summary>
         /// Packet filter. Enter an empty array if there are no packets to filter
         /// </summary>
-        [JsonProperty("PacketFilters")]
+        [Newtonsoft.Json.JsonProperty("PacketFilters")]
         public DDoSPolicyPacketFilter[] PacketFilters{ get; set; }
 
         /// <summary>
         /// Watermarking policy parameter. Enter an empty array if the watermarking feature is not enabled. At most one watermarking policy can be passed in (that is, the size of the array cannot exceed 1)
         /// </summary>
-        [JsonProperty("WaterPrint")]
+        [Newtonsoft.Json.JsonProperty("WaterPrint")]
         public WaterPrintPolicy[] WaterPrint{ get; set; }
 
 

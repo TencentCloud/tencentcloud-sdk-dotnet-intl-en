@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceCreationLimitPolicy : AbstractModel
+    public class ResourceCreationLimitPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation quantity. Minimum value: 1. Default value: 2.
         /// </summary>
-        [JsonProperty("NewGameServerSessionsPerCreator")]
+        [Newtonsoft.Json.JsonProperty("NewGameServerSessionsPerCreator")]
         public ulong? NewGameServerSessionsPerCreator{ get; set; }
 
         /// <summary>
         /// Unit time. Minimum value: 1. Default value: 3. Unit: minute.
         /// </summary>
-        [JsonProperty("PolicyPeriodInMinutes")]
+        [Newtonsoft.Json.JsonProperty("PolicyPeriodInMinutes")]
         public ulong? PolicyPeriodInMinutes{ get; set; }
 
 

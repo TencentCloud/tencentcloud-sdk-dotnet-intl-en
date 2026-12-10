@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppReportOverviewDataRequest : AbstractModel
+    public class DescribeAppReportOverviewDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data type.</p><p>Valid values:</p><ul><li>1: Production data</li><li>0: Non-production data.</li></ul>
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game type.</p><p>Valid values:</p><ul><li>0: Mini program</li><li>1: Mini game</li><li>100: All.</li></ul>
         /// </summary>
-        [JsonProperty("MNPEngineType")]
+        [Newtonsoft.Json.JsonProperty("MNPEngineType")]
         public long? MNPEngineType{ get; set; }
 
         /// <summary>
         /// <p>List of superapp IDs. The array can contain only one superapp ID.</p>
         /// </summary>
-        [JsonProperty("ApplicationIds")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIds")]
         public string[] ApplicationIds{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

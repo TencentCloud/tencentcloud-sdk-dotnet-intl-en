@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetInstanceAccessResponse : AbstractModel
+    public class GetInstanceAccessResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Credentials required for instance login
         /// </summary>
-        [JsonProperty("InstanceAccess")]
+        [Newtonsoft.Json.JsonProperty("InstanceAccess")]
         public InstanceAccess InstanceAccess{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

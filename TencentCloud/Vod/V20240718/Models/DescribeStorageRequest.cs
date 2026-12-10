@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStorageRequest : AbstractModel
+    public class DescribeStorageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -35,26 +33,26 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
         /// <li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting of returned results. Valid values of SortBy.Field:
         /// <li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public SortBy SortBy{ get; set; }
 
         /// <summary>
         /// Starting offset amount for pagination return. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of records returned in pages. Default value is 20. Maximum value is 1000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

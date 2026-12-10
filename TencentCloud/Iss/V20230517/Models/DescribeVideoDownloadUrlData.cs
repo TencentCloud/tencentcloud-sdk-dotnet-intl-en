@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoDownloadUrlData : AbstractModel
+    public class DescribeVideoDownloadUrlData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,21 +29,21 @@ namespace TencentCloud.Iss.V20230517.Models
         /// Video file download uses chunked transfer encoding, and the response header is Transfer-Encoding: chunked. 
         /// The naming format of the downloaded file is {ChannelId}-{BeginTime}-{EndTime}.{FileType}
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Actual download start time of the video recording
         /// Note: This field is returned only when the IsRespActualTime parameter is set to true in the request.
         /// </summary>
-        [JsonProperty("ActualBeginTime")]
+        [Newtonsoft.Json.JsonProperty("ActualBeginTime")]
         public string ActualBeginTime{ get; set; }
 
         /// <summary>
         /// Actual download end time of the video recording
         /// Note: This field is returned only when the IsRespActualTime parameter is set to true in the request.
         /// </summary>
-        [JsonProperty("ActualEndTime")]
+        [Newtonsoft.Json.JsonProperty("ActualEndTime")]
         public string ActualEndTime{ get; set; }
 
 

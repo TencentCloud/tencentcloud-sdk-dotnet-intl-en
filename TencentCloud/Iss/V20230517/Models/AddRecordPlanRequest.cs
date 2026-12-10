@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordPlanRequest : AbstractModel
+    public class AddRecordPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Real-time cloud migration plan name. It supports Chinese, English, digits, _, and -, with a length not exceeding 32 characters. The plan name must be globally unique and cannot be empty or repeated.
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Real-time cloud template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Lifecycle
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public LifeCycleData LifeCycle{ get; set; }
 
         /// <summary>
         /// Cloud plan description. Supports only Chinese, English, digits, _, and -. Length not exceeding 128 characters.
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Stream type. default: The stream type is not specified, and the default push type of the device is used. main: Main stream. sub: Substream. Other values are customized based on the device capacity. If not specified, the default type is used. The length cannot exceed 32 bytes.
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public string StreamType{ get; set; }
 
         /// <summary>
         /// Channel information of the device to which video recording is added. You can add no more than 5000 channels only once, including the number of channels under the organizational unit directory.
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public ChannelInfo[] Channels{ get; set; }
 
         /// <summary>
         /// Add all device channels under the organization. Json array, can be empty. The total number of channels cannot exceed 5,000 (including the number of Channel fields).
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string[] OrganizationId{ get; set; }
 
         /// <summary>
         /// Video recording supplement mode (0: disabled, 1: enabled). If this field is not specified, it is not enabled by default.
         /// </summary>
-        [JsonProperty("RepairMode")]
+        [Newtonsoft.Json.JsonProperty("RepairMode")]
         public long? RepairMode{ get; set; }
 
 

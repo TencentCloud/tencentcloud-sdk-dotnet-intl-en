@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRoleRequest : AbstractModel
+    public class GetRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role ID, used to specify role. Input either `RoleId` or `RoleName`
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// Role name, used to specify role. Input either `RoleId` or `RoleName`
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MNPSubscribeMessageTemplateDetailResp : AbstractModel
+    public class MNPSubscribeMessageTemplateDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subscription message template ID.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template title.</p>
         /// </summary>
-        [JsonProperty("TemplateTitle")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitle")]
         public string TemplateTitle{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template title in multiple languages.</p>
         /// </summary>
-        [JsonProperty("TitleList")]
+        [Newtonsoft.Json.JsonProperty("TitleList")]
         public I18nItem[] TitleList{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template default language.</p>
         /// </summary>
-        [JsonProperty("DefaultLang")]
+        [Newtonsoft.Json.JsonProperty("DefaultLang")]
         public string DefaultLang{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template supported languages.</p>
         /// </summary>
-        [JsonProperty("Languages")]
+        [Newtonsoft.Json.JsonProperty("Languages")]
         public string[] Languages{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template keywords.</p>
         /// </summary>
-        [JsonProperty("KeywordList")]
+        [Newtonsoft.Json.JsonProperty("KeywordList")]
         public DescribeSubscribeMessageTemplateLibraryKeywordData[] KeywordList{ get; set; }
 
         /// <summary>
         /// <p>Mini program name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini program icon.</p>
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// <p>Template type. Valid values: 2: One-time message; 3: Long-term subscription message.</p>
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public long? TemplateType{ get; set; }
 
 

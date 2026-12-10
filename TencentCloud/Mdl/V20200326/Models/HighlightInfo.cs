@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HighlightInfo : AbstractModel
+    public class HighlightInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable input recognition  0: disabled  1: enabled  Default value: 0.
         /// </summary>
-        [JsonProperty("HighlightEnabled")]
+        [Newtonsoft.Json.JsonProperty("HighlightEnabled")]
         public ulong? HighlightEnabled{ get; set; }
 
         /// <summary>
         /// Products to save results. Option: COS.
         /// Currently supports Tencent Cloud COS only. AWS S3 integration will be supported later. Default is COS.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Valid when Type is COS. Region of COS storage.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Valid when Type is COS. Bucket name of COS storage.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// Valid when Type is COS. Path of COS storage.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Valid when Type is COS. Name of the stored file in COS.
         /// </summary>
-        [JsonProperty("Filename")]
+        [Newtonsoft.Json.JsonProperty("Filename")]
         public string Filename{ get; set; }
 
         /// <summary>
         /// Valid when Type is COS. The file extension of COS storage is automatically generated in time format. Available values: unix, utc.
         /// unix is a second-level timestamp. utc 0 represents the year, month, day.
         /// </summary>
-        [JsonProperty("TimestampFormat")]
+        [Newtonsoft.Json.JsonProperty("TimestampFormat")]
         public string TimestampFormat{ get; set; }
 
         /// <summary>
         /// Audio selector list, selectable, can be left blank. By default, an audio is used as the output of the recognition result.
         /// </summary>
-        [JsonProperty("AudioSelectorNames")]
+        [Newtonsoft.Json.JsonProperty("AudioSelectorNames")]
         public string[] AudioSelectorNames{ get; set; }
 
 

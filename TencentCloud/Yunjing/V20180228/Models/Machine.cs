@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Machine : AbstractModel
+    public class Machine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server name.
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Server OS.
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
@@ -42,31 +40,31 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>ONLINE: online</li>
         /// <li>MACHINE_STOPPED: shut down</li>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// CWP agent `Uuid`. If the agent is offline for a long time, a null character will be returned.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// CVM or BM instance `Uuid`.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities.
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public long? VulNum{ get; set; }
 
         /// <summary>
         /// Server IP.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
@@ -74,44 +72,44 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>true: yes</li>
         /// <li>false: no</li>
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
         /// <summary>
         /// Public IP of server.
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Server status.
         /// <li>POSTPAY: post-paid, i.e., pay-as-you-go </li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Number of trojans.
         /// </summary>
-        [JsonProperty("MalwareNum")]
+        [Newtonsoft.Json.JsonProperty("MalwareNum")]
         public long? MalwareNum{ get; set; }
 
         /// <summary>
         /// Tag information
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public MachineTag[] Tag{ get; set; }
 
         /// <summary>
         /// Number of baseline risks.
         /// </summary>
-        [JsonProperty("BaselineNum")]
+        [Newtonsoft.Json.JsonProperty("BaselineNum")]
         public long? BaselineNum{ get; set; }
 
         /// <summary>
         /// Number of network risks.
         /// </summary>
-        [JsonProperty("CyberAttackNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackNum")]
         public long? CyberAttackNum{ get; set; }
 
         /// <summary>
@@ -120,19 +118,19 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>RISK: at risk</li>
         /// <li>UNKNOWN: unknown</li>
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public string SecurityStatus{ get; set; }
 
         /// <summary>
         /// Number of intrusions
         /// </summary>
-        [JsonProperty("InvasionNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionNum")]
         public long? InvasionNum{ get; set; }
 
         /// <summary>
         /// Region information
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecRulesTask : AbstractModel
+    public class ExecRulesTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Conditional judgment information.
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public Rules[] Rules{ get; set; }
 
 

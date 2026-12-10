@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAgentInfo : AbstractModel
+    public class AIAgentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intelligent agent ID.
         /// </summary>
-        [JsonProperty("AIAgentId")]
+        [Newtonsoft.Json.JsonProperty("AIAgentId")]
         public ulong? AIAgentId{ get; set; }
 
         /// <summary>
         /// Intelligent agent name.
         /// </summary>
-        [JsonProperty("AIAgentName")]
+        [Newtonsoft.Json.JsonProperty("AIAgentName")]
         public string AIAgentName{ get; set; }
 
         /// <summary>
         /// List of intelligent agent variable names.
         /// </summary>
-        [JsonProperty("VariableNames")]
+        [Newtonsoft.Json.JsonProperty("VariableNames")]
         public string[] VariableNames{ get; set; }
 
 

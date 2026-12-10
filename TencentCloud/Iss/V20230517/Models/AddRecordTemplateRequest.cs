@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordTemplateRequest : AbstractModel
+    public class AddRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name. It can contain only Chinese characters, letters, digits, underscores (_), and hyphens (-), with a length not exceeding 32 characters. The template name must be globally unique and cannot be empty or duplicated.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Cloud upload time period. Settings can be done by week. Multiple time periods can be set for each day, with each time period not less than 10 minutes.
         /// </summary>
-        [JsonProperty("TimeSections")]
+        [Newtonsoft.Json.JsonProperty("TimeSections")]
         public RecordTemplateTimeSections[] TimeSections{ get; set; }
 
 

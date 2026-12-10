@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiComposeConfig : AbstractModel
+    public class AiComposeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Capability configuration switch.</p><li>ON: Enable (default value);</li><li>OFF: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Compose model. Available values: compose-1.0-lite (default value, can be omitted).</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>Canvas definition. Can be omitted: if omitted, the natural size of the layer with the minimum ZIndex (bottom layer) is used.</p>
         /// </summary>
-        [JsonProperty("Canvas")]
+        [Newtonsoft.Json.JsonProperty("Canvas")]
         public ImageComposeCanvas Canvas{ get; set; }
 
         /// <summary>
         /// <p>Layer list, the unique source of layers. At least 1 layer and up to 20 layers.</p>
         /// </summary>
-        [JsonProperty("Layers")]
+        [Newtonsoft.Json.JsonProperty("Layers")]
         public ImageComposeLayer[] Layers{ get; set; }
 
 

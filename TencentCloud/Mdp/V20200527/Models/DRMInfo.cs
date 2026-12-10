@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DRMInfo : AbstractModel
+    public class DRMInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Encryption method, optional values: `CBCS`, `CENC`.
         /// </summary>
-        [JsonProperty("EncryptionMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptionMethod")]
         public string EncryptionMethod{ get; set; }
 
         /// <summary>
         /// DRM system providers, when the encryption method is CBCS, the optional values are `PlayReady`, `Widevine`, `FairPlay`; when the encryption method is CENC, the oprional values are `PlayReady`, `Widevine`.
         /// </summary>
-        [JsonProperty("DRMSystems")]
+        [Newtonsoft.Json.JsonProperty("DRMSystems")]
         public string[] DRMSystems{ get; set; }
 
         /// <summary>
         /// The resource ID sent to the key server. It can contain 1 to 128 characters, including numbers, letters, underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
         /// Key server address; must start with https://.
         /// </summary>
-        [JsonProperty("KeyServerUrl")]
+        [Newtonsoft.Json.JsonProperty("KeyServerUrl")]
         public string KeyServerUrl{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Mdp.V20200527.Models
         /// `Shared` - Encrypts all video and audio tracks with one key
         /// `Unencrypted` - Does not encrypt any track
         /// </summary>
-        [JsonProperty("VideoEncryptionPreset")]
+        [Newtonsoft.Json.JsonProperty("VideoEncryptionPreset")]
         public string VideoEncryptionPreset{ get; set; }
 
         /// <summary>
@@ -72,19 +70,19 @@ namespace TencentCloud.Mdp.V20200527.Models
         /// `Shared` - Encrypts all video and audio tracks with one key
         /// `Unencrypted` - Does not encrypt any track
         /// </summary>
-        [JsonProperty("AudioEncryptionPreset")]
+        [Newtonsoft.Json.JsonProperty("AudioEncryptionPreset")]
         public string AudioEncryptionPreset{ get; set; }
 
         /// <summary>
         /// Optional, used together with the key to encrypt the content; a 128-bit, 32-character, hexadecimal-encoded string.
         /// </summary>
-        [JsonProperty("ConstantInitializationVector")]
+        [Newtonsoft.Json.JsonProperty("ConstantInitializationVector")]
         public string ConstantInitializationVector{ get; set; }
 
         /// <summary>
         /// Optional, specifies the rotation interval in seconds; empty, or an integer between 300-2592000.
         /// </summary>
-        [JsonProperty("KeyRotationInterval")]
+        [Newtonsoft.Json.JsonProperty("KeyRotationInterval")]
         public long? KeyRotationInterval{ get; set; }
 
 

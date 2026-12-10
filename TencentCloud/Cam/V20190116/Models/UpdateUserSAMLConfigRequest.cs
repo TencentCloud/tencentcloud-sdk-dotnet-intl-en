@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserSAMLConfigRequest : AbstractModel
+    public class UpdateUserSAMLConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type of the modification operation. `enable`: enable, `disable`: disable, `updateSAML`: modify metadata document.
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// Metadata document, which must be Base64 encoded. This parameter is required only when the value of `Operate` is `updateSAML`.
         /// </summary>
-        [JsonProperty("SAMLMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("SAMLMetadataDocument")]
         public string SAMLMetadataDocument{ get; set; }
 
 

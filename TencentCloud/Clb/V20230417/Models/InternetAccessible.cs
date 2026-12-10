@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAccessible : AbstractModel
+    public class InternetAccessible : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRAFFIC_POSTPAID_BY_HOUR: postpaid by traffic on an hourly basis;
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Clb.V20230417.Models
         /// -For LCU-supported CLB instances with public network attributes and private network attributes, the maximum outbound bandwidth ranges from 1Mbps to 61440Mbps.
         /// (If this parameter is not specified when CreateLoadBalancer is called to create a CLB instance, the default value of 10 Mbps is used. This value can be modified.)
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Bandwidth package type, such as SINGLEISP (single ISP) and BGP (multi ISP).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BandwidthPackageSubType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageSubType")]
         public string BandwidthPackageSubType{ get; set; }
 
 

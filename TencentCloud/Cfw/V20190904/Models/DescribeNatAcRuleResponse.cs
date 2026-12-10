@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatAcRuleResponse : AbstractModel
+    public class DescribeNatAcRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of entries.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// NAT access control list data.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public DescAcItem[] Data{ get; set; }
 
         /// <summary>
         /// Total number of entries returned without filtering.
         /// </summary>
-        [JsonProperty("AllTotal")]
+        [Newtonsoft.Json.JsonProperty("AllTotal")]
         public ulong? AllTotal{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

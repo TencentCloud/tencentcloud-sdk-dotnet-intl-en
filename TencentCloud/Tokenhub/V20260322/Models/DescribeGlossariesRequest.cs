@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGlossariesRequest : AbstractModel
+    public class DescribeGlossariesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of returned results. Defaults to 20, maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RequestFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
         /// </summary>
-        [JsonProperty("Sorts")]
+        [Newtonsoft.Json.JsonProperty("Sorts")]
         public RequestSort[] Sorts{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServicePortMappingItem : AbstractModel
+    public class ServicePortMappingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application access port
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Application listening port
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetPort")]
+        [Newtonsoft.Json.JsonProperty("TargetPort")]
         public long? TargetPort{ get; set; }
 
         /// <summary>
         /// Protocol type
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

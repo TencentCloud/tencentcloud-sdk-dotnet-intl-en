@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Price : AbstractModel
+    public class Price : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Describes the instance pricing.
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public ItemPrice InstancePrice{ get; set; }
 
         /// <summary>
         /// Network price.
         /// Note: This field may return·null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPrice")]
         public ItemPrice BandwidthPrice{ get; set; }
 
         /// <summary>
         /// LCU price.
         /// Note: This field may return·null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LcuPrice")]
+        [Newtonsoft.Json.JsonProperty("LcuPrice")]
         public ItemPrice LcuPrice{ get; set; }
 
 

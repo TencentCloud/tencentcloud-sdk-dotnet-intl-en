@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItemInfo : AbstractModel
+    public class BaselineItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Baseline Detection Item ID
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public long? ItemId{ get; set; }
 
         /// <summary>
         /// Detection Item Name
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// ID of the Rule to Which the Detection Item Belongs
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Detection item description
         /// </summary>
-        [JsonProperty("ItemDesc")]
+        [Newtonsoft.Json.JsonProperty("ItemDesc")]
         public string ItemDesc{ get; set; }
 
         /// <summary>
         /// Remediation Method for Inspection Items
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public string FixMethod{ get; set; }
 
         /// <summary>
         /// Rule Name of Detection Item
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// System Rule ID
         /// </summary>
-        [JsonProperty("SysRuleId")]
+        [Newtonsoft.Json.JsonProperty("SysRuleId")]
         public long? SysRuleId{ get; set; }
 
         /// <summary>
         /// Referenced Custom Rule Information
         /// </summary>
-        [JsonProperty("RelatedCustomRuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RelatedCustomRuleInfo")]
         public BaselineCustomRuleIdName[] RelatedCustomRuleInfo{ get; set; }
 
 

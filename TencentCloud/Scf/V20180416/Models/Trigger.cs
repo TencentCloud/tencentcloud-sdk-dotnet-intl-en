@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Trigger : AbstractModel
+    public class Trigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Last modification time of the trigger
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// Trigger type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Trigger detailed configuration
         /// </summary>
-        [JsonProperty("TriggerDesc")]
+        [Newtonsoft.Json.JsonProperty("TriggerDesc")]
         public string TriggerDesc{ get; set; }
 
         /// <summary>
         /// Trigger name.
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// Trigger creation time
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Enable switch
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Customer custom parameter
         /// </summary>
-        [JsonProperty("CustomArgument")]
+        [Newtonsoft.Json.JsonProperty("CustomArgument")]
         public string CustomArgument{ get; set; }
 
         /// <summary>
         /// Trigger status
         /// </summary>
-        [JsonProperty("AvailableStatus")]
+        [Newtonsoft.Json.JsonProperty("AvailableStatus")]
         public string AvailableStatus{ get; set; }
 
         /// <summary>
         /// Minimum resource ID of the trigger
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         [System.Obsolete]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Binding status of the trigger and SCF
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         [System.Obsolete]
         public string BindStatus{ get; set; }
 
         /// <summary>
         /// Trigger type. Two-way means both the left and right consoles can operate. One-way means only the SCF console can create.
         /// </summary>
-        [JsonProperty("TriggerAttribute")]
+        [Newtonsoft.Json.JsonProperty("TriggerAttribute")]
         [System.Obsolete]
         public string TriggerAttribute{ get; set; }
 
         /// <summary>
         /// Alias name or version bound to the trigger
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// Trigger description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

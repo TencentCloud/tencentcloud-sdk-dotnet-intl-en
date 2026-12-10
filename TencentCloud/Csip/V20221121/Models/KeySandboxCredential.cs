@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeySandboxCredential : AbstractModel
+    public class KeySandboxCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Credential ID
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// Credential name
         /// </summary>
-        [JsonProperty("CredentialName")]
+        [Newtonsoft.Json.JsonProperty("CredentialName")]
         public string CredentialName{ get; set; }
 
         /// <summary>
@@ -42,27 +40,27 @@ namespace TencentCloud.Csip.V20221121.Models
         /// access: standard Key (Key-Value pair)
         /// sts: STS temporary key credential
         /// </summary>
-        [JsonProperty("CredentialType")]
+        [Newtonsoft.Json.JsonProperty("CredentialType")]
         public string CredentialType{ get; set; }
 
         /// <summary>
         /// Scope of effective machines
         /// </summary>
-        [JsonProperty("CredentialEffectScope")]
+        [Newtonsoft.Json.JsonProperty("CredentialEffectScope")]
         public CredentialEffectScope CredentialEffectScope{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

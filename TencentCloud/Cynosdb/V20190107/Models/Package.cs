@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Package : AbstractModel
+    public class Package : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AppID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Unique ID of the resource package
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Resource package name.
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// Resource package type
         /// CCU: compute resource package. DISK: storage resource package.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Resource package edition
         /// base - basic, common - general, enterprise - business
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// Region of resource package use
         /// china: common in the Chinese mainland; overseas: common in Hong Kong (China), Macao (China), Taiwan (China), and overseas regions
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
@@ -72,49 +70,49 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// apply_refund: Refund requested
         /// refund: refunded.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Total resource package quantity
         /// </summary>
-        [JsonProperty("PackageTotalSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageTotalSpec")]
         public float? PackageTotalSpec{ get; set; }
 
         /// <summary>
         /// Used amount of the resource package
         /// </summary>
-        [JsonProperty("PackageUsedSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageUsedSpec")]
         public float? PackageUsedSpec{ get; set; }
 
         /// <summary>
         /// Whether there is still inventory surplus
         /// </summary>
-        [JsonProperty("HasQuota")]
+        [Newtonsoft.Json.JsonProperty("HasQuota")]
         public bool? HasQuota{ get; set; }
 
         /// <summary>
         /// Bound instance information
         /// </summary>
-        [JsonProperty("BindInstanceInfos")]
+        [Newtonsoft.Json.JsonProperty("BindInstanceInfos")]
         public BindInstanceInfo[] BindInstanceInfos{ get; set; }
 
         /// <summary>
         /// Effective time: 2022-07-01 00:00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Expiration time: 2022-08-01 00:00:00
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Resource package historic bound (unbound) instance information
         /// </summary>
-        [JsonProperty("HistoryBindResourceInfos")]
+        [Newtonsoft.Json.JsonProperty("HistoryBindResourceInfos")]
         public BindInstanceInfo[] HistoryBindResourceInfos{ get; set; }
 
 

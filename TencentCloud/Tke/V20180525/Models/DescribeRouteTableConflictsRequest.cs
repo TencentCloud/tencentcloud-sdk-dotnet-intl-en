@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteTableConflictsRequest : AbstractModel
+    public class DescribeRouteTableConflictsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Route table CIDR
         /// </summary>
-        [JsonProperty("RouteTableCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("RouteTableCidrBlock")]
         public string RouteTableCidrBlock{ get; set; }
 
         /// <summary>
         /// VPC bound to the route table
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

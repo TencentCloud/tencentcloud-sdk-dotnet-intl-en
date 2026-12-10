@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApmSampleConfigRequest : AbstractModel
+    public class DeleteApmSampleConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Sampling rule name.
         /// </summary>
-        [JsonProperty("SampleName")]
+        [Newtonsoft.Json.JsonProperty("SampleName")]
         public string SampleName{ get; set; }
 
 

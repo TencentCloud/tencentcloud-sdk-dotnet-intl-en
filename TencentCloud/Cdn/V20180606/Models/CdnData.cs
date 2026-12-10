@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnData : AbstractModel
+    public class CdnData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `5XX`: Returns the aggregate list of 5xx status codes and the data for status codes starting with 5 (in entries)
         /// You can also specify a status code for querying.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Detailed data combination
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TimestampData[] DetailData{ get; set; }
 
         /// <summary>
         /// Aggregate data combination
         /// </summary>
-        [JsonProperty("SummarizedData")]
+        [Newtonsoft.Json.JsonProperty("SummarizedData")]
         public SummarizedData SummarizedData{ get; set; }
 
 

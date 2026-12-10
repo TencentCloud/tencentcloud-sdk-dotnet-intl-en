@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBaselineEffectHostListRequest : AbstractModel
+    public class ExportBaselineEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Baseline ID
         /// </summary>
-        [JsonProperty("BaselineId")]
+        [Newtonsoft.Json.JsonProperty("BaselineId")]
         public ulong? BaselineId{ get; set; }
 
         /// <summary>
         /// Filtering criteria
         /// <li>AliasName - String - host alias</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// Host UUID array
         /// </summary>
-        [JsonProperty("UuidList")]
+        [Newtonsoft.Json.JsonProperty("UuidList")]
         public string[] UuidList{ get; set; }
 
         /// <summary>
         /// Baseline name
         /// </summary>
-        [JsonProperty("BaselineName")]
+        [Newtonsoft.Json.JsonProperty("BaselineName")]
         public string BaselineName{ get; set; }
 
 

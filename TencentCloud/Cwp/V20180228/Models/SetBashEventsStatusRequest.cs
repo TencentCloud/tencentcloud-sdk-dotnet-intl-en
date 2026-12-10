@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetBashEventsStatusRequest : AbstractModel
+    public class SetBashEventsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID array (The maximum number of IDs is 100)
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// New status (0 - pending; 1 - high-risk; 2 - normal)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

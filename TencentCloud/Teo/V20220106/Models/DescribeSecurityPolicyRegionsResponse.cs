@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPolicyRegionsResponse : AbstractModel
+    public class DescribeSecurityPolicyRegionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of regions
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Region information
         /// </summary>
-        [JsonProperty("GeoIp")]
+        [Newtonsoft.Json.JsonProperty("GeoIp")]
         public GeoIp[] GeoIp{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

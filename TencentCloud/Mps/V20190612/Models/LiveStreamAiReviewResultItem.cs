@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiReviewResultItem : AbstractModel
+    public class LiveStreamAiReviewResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ImagePolitical: politically sensitive image.</li>
         /// <li>VoicePorn: sound violation.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Result of porn detection on the image. Valid when Type is ImagePorn.
         /// </summary>
-        [JsonProperty("ImagePornResultSet")]
+        [Newtonsoft.Json.JsonProperty("ImagePornResultSet")]
         public LiveStreamAiReviewImagePornResult[] ImagePornResultSet{ get; set; }
 
         /// <summary>
         /// Image moderation result. Valid when Type is ImageTerrorism.
         /// </summary>
-        [JsonProperty("ImageTerrorismResultSet")]
+        [Newtonsoft.Json.JsonProperty("ImageTerrorismResultSet")]
         public LiveStreamAiReviewImageTerrorismResult[] ImageTerrorismResultSet{ get; set; }
 
         /// <summary>
         /// Image moderation result. Valid when Type is ImagePolitical.
         /// </summary>
-        [JsonProperty("ImagePoliticalResultSet")]
+        [Newtonsoft.Json.JsonProperty("ImagePoliticalResultSet")]
         public LiveStreamAiReviewImagePoliticalResult[] ImagePoliticalResultSet{ get; set; }
 
         /// <summary>
         /// Result of sound rule violation. Valid when `Type` is `VoicePorn`.
         /// </summary>
-        [JsonProperty("VoicePornResultSet")]
+        [Newtonsoft.Json.JsonProperty("VoicePornResultSet")]
         public LiveStreamAiReviewVoicePornResult[] VoicePornResultSet{ get; set; }
 
 

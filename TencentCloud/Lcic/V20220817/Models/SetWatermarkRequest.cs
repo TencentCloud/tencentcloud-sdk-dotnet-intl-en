@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetWatermarkRequest : AbstractModel
+    public class SetWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The URL of the watermark for the teacher’s video. If you pass in an empty string, the teacher’s video will not have a watermark.
         /// </summary>
-        [JsonProperty("TeacherUrl")]
+        [Newtonsoft.Json.JsonProperty("TeacherUrl")]
         public string TeacherUrl{ get; set; }
 
         /// <summary>
         /// The URL of the watermark for the whiteboard. If you pass in an empty string, the whiteboard video will not have a watermark.
         /// </summary>
-        [JsonProperty("BoardUrl")]
+        [Newtonsoft.Json.JsonProperty("BoardUrl")]
         public string BoardUrl{ get; set; }
 
         /// <summary>
         /// The image displayed when there is no video. If you pass in an empty string, no images will be displayed.
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// The width of the whiteboard’s watermark, which is expressed as a percentage of the video width. The value range is 0-100, and the default value is 0.
         /// </summary>
-        [JsonProperty("BoardW")]
+        [Newtonsoft.Json.JsonProperty("BoardW")]
         public float? BoardW{ get; set; }
 
         /// <summary>
         /// The height of the whiteboard’s watermark, which is expressed as a percentage of the video height. The value range is 0-100, and the default value is 0.
         /// </summary>
-        [JsonProperty("BoardH")]
+        [Newtonsoft.Json.JsonProperty("BoardH")]
         public float? BoardH{ get; set; }
 
         /// <summary>
         /// The horizontal offset of the whiteboard’s watermark, which is expressed as a percentage of the video width. For example, 50 indicates that the watermark will appear in the middle horizontally. Value range: 0-100.
         /// </summary>
-        [JsonProperty("BoardX")]
+        [Newtonsoft.Json.JsonProperty("BoardX")]
         public float? BoardX{ get; set; }
 
         /// <summary>
         /// The vertical offset of the whiteboard’s watermark, which is expressed as a percentage of the video width. For example, 50 indicates that the watermark will appear in the middle vertically. Value range: 0-100.
         /// </summary>
-        [JsonProperty("BoardY")]
+        [Newtonsoft.Json.JsonProperty("BoardY")]
         public float? BoardY{ get; set; }
 
         /// <summary>
         /// The width of the watermark for the teacher’s video, which is expressed as a percentage of the video width. The value range is 0-100, and the default value is 0.
         /// </summary>
-        [JsonProperty("TeacherW")]
+        [Newtonsoft.Json.JsonProperty("TeacherW")]
         public float? TeacherW{ get; set; }
 
         /// <summary>
         /// The height of the watermark for the teacher’s video, which is expressed as a percentage of the video height. The value range is 0-100, and the default value is 0.
         /// </summary>
-        [JsonProperty("TeacherH")]
+        [Newtonsoft.Json.JsonProperty("TeacherH")]
         public float? TeacherH{ get; set; }
 
         /// <summary>
         /// The horizontal offset of the watermark for the teacher’s video, which is expressed as a percentage of the video width. For example, 50 indicates that the watermark will appear in the middle horizontally. Value range: 0-100.
         /// </summary>
-        [JsonProperty("TeacherX")]
+        [Newtonsoft.Json.JsonProperty("TeacherX")]
         public float? TeacherX{ get; set; }
 
         /// <summary>
         /// The vertical offset of the watermark for the teacher’s video, which is expressed as a percentage of the video width. For example, 50 indicates that the watermark will appear in the middle vertically. Value range: 0-100.
         /// </summary>
-        [JsonProperty("TeacherY")]
+        [Newtonsoft.Json.JsonProperty("TeacherY")]
         public float? TeacherY{ get; set; }
 
         /// <summary>
         /// The watermark text. If you pass in an empty string, there will be no text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The watermark text color.
         /// </summary>
-        [JsonProperty("TextColor")]
+        [Newtonsoft.Json.JsonProperty("TextColor")]
         public string TextColor{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDashboardSubscribeRequest : AbstractModel
+    public class CreateDashboardSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Length cannot exceed 128 bytes.
         /// -Cannot contain the character '|'
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Dashboard Id.
         /// -Get the dashboard Id by [searching for a dashboard](https://www.tencentcloud.com/document/product/614/95636?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -{Month} value ranges from 1 to 12. 
         /// -Week value ranges from 0 to 6 [0:Sunday, 6:Saturday].
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public string Cron{ get; set; }
 
         /// <summary>
         /// Dashboard subscription data.
         /// </summary>
-        [JsonProperty("SubscribeData")]
+        [Newtonsoft.Json.JsonProperty("SubscribeData")]
         public DashboardSubscribeData SubscribeData{ get; set; }
 
 

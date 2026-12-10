@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseWafProtectionRequest : AbstractModel
+    public class CloseWafProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Tse.V20201207.Models
         /// -Route
         /// -Object
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// When resource type Type is Service or Route, input the list of services or routes
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public string[] List{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmergencyVul : AbstractModel
+    public class EmergencyVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Release date
         /// </summary>
-        [JsonProperty("PublishDate")]
+        [Newtonsoft.Json.JsonProperty("PublishDate")]
         public string PublishDate{ get; set; }
 
         /// <summary>
         /// Vulnerability category
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public ulong? Category{ get; set; }
 
         /// <summary>
         /// Vulnerability status. 0: not detected; 1: at risk; 2: not at risk; 3: show progress during check
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Scan progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
         /// Vulnerability Tags, Separated by Multiple Commas
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// Number of affected machines
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// Support defense: 0-no support 1-support
         /// </summary>
-        [JsonProperty("IsSupportDefense")]
+        [Newtonsoft.Json.JsonProperty("IsSupportDefense")]
         public ulong? IsSupportDefense{ get; set; }
 
         /// <summary>
         /// Number of Attacks Defended
         /// </summary>
-        [JsonProperty("DefenseAttackCount")]
+        [Newtonsoft.Json.JsonProperty("DefenseAttackCount")]
         public ulong? DefenseAttackCount{ get; set; }
 
         /// <summary>
         /// Detection rule. 0: version comparison, 1: POC verification.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// Attack intensity level.
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public ulong? AttackLevel{ get; set; }
 
         /// <summary>
         /// Whether vulnerable hosts are enabled with vulnerability defense.
         /// </summary>
-        [JsonProperty("DefenseState")]
+        [Newtonsoft.Json.JsonProperty("DefenseState")]
         public bool? DefenseState{ get; set; }
 
 

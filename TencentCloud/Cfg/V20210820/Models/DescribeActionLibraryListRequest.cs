@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeActionLibraryListRequest : AbstractModel
+    public class DescribeActionLibraryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0-100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Object type ID
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public ulong? ObjectType{ get; set; }
 
         /// <summary>
         /// Keyword value {"action name": "a_title", "description": "a_desc", "action type": "a_type", "creation time": "a_create_time", "level-2 type": "a_resource_type"}
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ActionFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Action type. 1: fault action; 2: recovery action.
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public long?[] Attribute{ get; set; }
 
         /// <summary>
         /// Filter item - action ID
         /// </summary>
-        [JsonProperty("ActionIds")]
+        [Newtonsoft.Json.JsonProperty("ActionIds")]
         public ulong?[] ActionIds{ get; set; }
 
 

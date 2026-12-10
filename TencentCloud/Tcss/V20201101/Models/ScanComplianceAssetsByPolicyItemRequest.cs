@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanComplianceAssetsByPolicyItemRequest : AbstractModel
+    public class ScanComplianceAssetsByPolicyItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the specified check item
         /// </summary>
-        [JsonProperty("CustomerPolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemId")]
         public ulong? CustomerPolicyItemId{ get; set; }
 
         /// <summary>
         /// List of IDs of customer assets to be scanned again
         /// </summary>
-        [JsonProperty("CustomerAssetIdSet")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetIdSet")]
         public ulong?[] CustomerAssetIdSet{ get; set; }
 
         /// <summary>
         /// Type of assets to be scanned. <li>ASSET_CONTAINER: Docker container.</li> <li>ASSET_IMAGE: Docker image.</li> <li>ASSET_HOST: Docker host.</li> <li>ASSET_K8S: Kubernetes.</li> <li>ASSET_CONTAINERD: containerd host.</li> <li>ASSET_CONTAINERD_CONTAINER: containerd container.</li>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

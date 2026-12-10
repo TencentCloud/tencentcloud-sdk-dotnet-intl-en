@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageReplicationRequest : AbstractModel
+    public class ManageReplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source instance ID
         /// </summary>
-        [JsonProperty("SourceRegistryId")]
+        [Newtonsoft.Json.JsonProperty("SourceRegistryId")]
         public string SourceRegistryId{ get; set; }
 
         /// <summary>
         /// Destination instance ID
         /// </summary>
-        [JsonProperty("DestinationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegistryId")]
         public string DestinationRegistryId{ get; set; }
 
         /// <summary>
         /// Synchronization rule
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ReplicationRule Rule{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Region ID of the destination instance. For example, `1` represents Guangzhou
         /// </summary>
-        [JsonProperty("DestinationRegionId")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegionId")]
         public ulong? DestinationRegionId{ get; set; }
 
         /// <summary>
         /// Configuration of the synchronization rule
         /// </summary>
-        [JsonProperty("PeerReplicationOption")]
+        [Newtonsoft.Json.JsonProperty("PeerReplicationOption")]
         public PeerReplicationOption PeerReplicationOption{ get; set; }
 
 

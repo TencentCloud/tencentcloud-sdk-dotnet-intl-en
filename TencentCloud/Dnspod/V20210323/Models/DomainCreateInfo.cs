@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainCreateInfo : AbstractModel
+    public class DomainCreateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Domain Punycode
         /// </summary>
-        [JsonProperty("Punycode")]
+        [Newtonsoft.Json.JsonProperty("Punycode")]
         public string Punycode{ get; set; }
 
         /// <summary>
         /// NS list of the domain
         /// </summary>
-        [JsonProperty("GradeNsList")]
+        [Newtonsoft.Json.JsonProperty("GradeNsList")]
         public string[] GradeNsList{ get; set; }
 
 

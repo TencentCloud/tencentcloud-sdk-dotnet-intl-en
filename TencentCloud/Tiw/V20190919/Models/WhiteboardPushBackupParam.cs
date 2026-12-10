@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteboardPushBackupParam : AbstractModel
+    public class WhiteboardPushBackupParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID used by the whiteboard push service for entering a room,
         /// The ID must be an unused ID in the SDK. The whiteboard push service uses the user ID to enter the room for whiteboard push. If this ID is already used in the SDK, the SDK and recording service will conflict, affecting the pushing operation.
         /// </summary>
-        [JsonProperty("PushUserId")]
+        [Newtonsoft.Json.JsonProperty("PushUserId")]
         public string PushUserId{ get; set; }
 
         /// <summary>
         /// Signature corresponding to the PushUserId ID.
         /// </summary>
-        [JsonProperty("PushUserSig")]
+        [Newtonsoft.Json.JsonProperty("PushUserSig")]
         public string PushUserSig{ get; set; }
 
 

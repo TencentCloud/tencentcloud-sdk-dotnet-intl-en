@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDirectConnectGatewayCcnRoutesRequest : AbstractModel
+    public class DeleteDirectConnectGatewayCcnRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the Direct Connect gateway, such as `dcg-prpqlmg1`
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// The route ID, such as `ccnr-f49l6u0z`.
         /// </summary>
-        [JsonProperty("RouteIds")]
+        [Newtonsoft.Json.JsonProperty("RouteIds")]
         public string[] RouteIds{ get; set; }
 
 

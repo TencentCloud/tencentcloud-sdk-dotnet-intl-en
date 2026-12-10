@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSaleRegionInfo : AbstractModel
+    public class DescribeSaleRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>English string of Region</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Purchasable Zone list</p>
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public DescribeSaleZonesInfo[] ZoneList{ get; set; }
 
         /// <summary>
         /// <p>Region Chinese character string</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>Whether to sell. 1: sell, 0: do not sell</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>Optional quantity of multiple availability</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableZoneNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableZoneNum")]
         public long? AvailableZoneNum{ get; set; }
 
         /// <summary>
         /// <p>Whether to allow usage log replica</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsSupportedLogReplica")]
+        [Newtonsoft.Json.JsonProperty("IsSupportedLogReplica")]
         public bool? IsSupportedLogReplica{ get; set; }
 
         /// <summary>
         /// <p>Availability zone combination</p>
         /// </summary>
-        [JsonProperty("ZoneGroup")]
+        [Newtonsoft.Json.JsonProperty("ZoneGroup")]
         public DescribeSaleZonesGroup[] ZoneGroup{ get; set; }
 
         /// <summary>
         /// <p>Whether serverless is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
 

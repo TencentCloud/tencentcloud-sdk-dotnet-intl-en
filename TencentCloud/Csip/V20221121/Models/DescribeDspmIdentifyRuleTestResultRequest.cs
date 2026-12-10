@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmIdentifyRuleTestResultRequest : AbstractModel
+    public class DescribeDspmIdentifyRuleTestResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule type</p><p>Enumeration values:</p><ul><li>structured: Structured rule</li><li>unstructrued: Unstructured rule</li></ul>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>Rule content</p>
         /// </summary>
-        [JsonProperty("RuleContent")]
+        [Newtonsoft.Json.JsonProperty("RuleContent")]
         public string RuleContent{ get; set; }
 
         /// <summary>
         /// <p>Data item id</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Structured test content</p>
         /// </summary>
-        [JsonProperty("StructuredTestContent")]
+        [Newtonsoft.Json.JsonProperty("StructuredTestContent")]
         public DspmIdentifyRuleStructuredTestItem[] StructuredTestContent{ get; set; }
 
         /// <summary>
         /// <p>Unstructured test content</p>
         /// </summary>
-        [JsonProperty("UnStructuredTestContent")]
+        [Newtonsoft.Json.JsonProperty("UnStructuredTestContent")]
         public string UnStructuredTestContent{ get; set; }
 
         /// <summary>
         /// <p>Operation source: empty/dspm=database risk monitoring entry, cos=object storage risk monitoring entry</p>
         /// </summary>
-        [JsonProperty("OperationSource")]
+        [Newtonsoft.Json.JsonProperty("OperationSource")]
         public string OperationSource{ get; set; }
 
 

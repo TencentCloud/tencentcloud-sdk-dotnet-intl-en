@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpField : AbstractModel
+    public class IpField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country/region of the IP
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public bool? Country{ get; set; }
 
         /// <summary>
         /// Province/municipality/state of the IP
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public bool? Province{ get; set; }
 
         /// <summary>
         /// City of the IP
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public bool? City{ get; set; }
 
         /// <summary>
         /// City district of the IP
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public bool? Region{ get; set; }
 
         /// <summary>
         /// Access ISP field
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public bool? Isp{ get; set; }
 
         /// <summary>
         /// ISP backbone network’s AS field
         /// </summary>
-        [JsonProperty("AsName")]
+        [Newtonsoft.Json.JsonProperty("AsName")]
         public bool? AsName{ get; set; }
 
         /// <summary>
         /// Backbone AS ID
         /// </summary>
-        [JsonProperty("AsId")]
+        [Newtonsoft.Json.JsonProperty("AsId")]
         public bool? AsId{ get; set; }
 
         /// <summary>
         /// Comment
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public bool? Comment{ get; set; }
 
 

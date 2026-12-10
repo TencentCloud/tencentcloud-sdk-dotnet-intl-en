@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotifySetting : AbstractModel
+    public class NotifySetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Notification module</p><p>Enumeration values:</p><ul><li>AkSk: Cloud API Risk Governance</li><li>Alert: Alert Center</li><li>Agent: Client</li></ul>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>Notification settings mode</p><p>Enumeration values:</p><ul><li>0: Standard mode</li><li>1: Advanced mode</li></ul>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// <p>Notification status</p><p>Enumeration values:</p><ul><li>0: notification off</li><li>1: notification on</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Notification start time</p><p>Parameter format: hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>Notification end time</p><p>Parameter format: hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Asset scope</p><p>Enumeration values:</p><ul><li>1: All hosts</li><li>2: Selected hosts</li><li>3: Select by tag</li></ul>
         /// </summary>
-        [JsonProperty("AssetRange")]
+        [Newtonsoft.Json.JsonProperty("AssetRange")]
         public long? AssetRange{ get; set; }
 
         /// <summary>
         /// <p>Notification option</p><p>Enumeration values:</p><ul><li>CRITICAL: Alarm level: critical</li><li>HIGH: Alarm level: high risk</li><li>MEDIUM: Alarm level: medium risk</li><li>LOW: Alarm level: low risk</li><li>INFO: Alarm level: reminder</li><li>AGENT_UNINSTALL: Client uninstallation</li><li>AGENT_OFFLINE: Client offline</li></ul>
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public string[] Option{ get; set; }
 
         /// <summary>
         /// <p>Notification module (secondary module)</p>
         /// </summary>
-        [JsonProperty("SubModule")]
+        [Newtonsoft.Json.JsonProperty("SubModule")]
         public string SubModule{ get; set; }
 
         /// <summary>
         /// <p>Handling status</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string[] Item{ get; set; }
 
 

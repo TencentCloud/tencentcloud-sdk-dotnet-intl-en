@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskVersionDetail : AbstractModel
+    public class TriggerTaskVersionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,63 +28,63 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionNum")]
+        [Newtonsoft.Json.JsonProperty("VersionNum")]
         public string VersionNum{ get; set; }
 
         /// <summary>
         /// Creator of the version.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Save version Id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// Version description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionRemark")]
+        [Newtonsoft.Json.JsonProperty("VersionRemark")]
         public string VersionRemark{ get; set; }
 
         /// <summary>
         /// Approval status (only submit version has).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApproveStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproveStatus")]
         public string ApproveStatus{ get; set; }
 
         /// <summary>
         /// Production status (only submit version has).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
         /// <summary>
         /// Approver Id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApproveUserUin")]
+        [Newtonsoft.Json.JsonProperty("ApproveUserUin")]
         public string ApproveUserUin{ get; set; }
 
         /// <summary>
         /// Task detail of the version.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public TriggerTask Task{ get; set; }
 
 

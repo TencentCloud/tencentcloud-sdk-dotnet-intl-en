@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MiniTagItem : AbstractModel
+    public class MiniTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag display color.
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// Tag description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Tag ID.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Tag key (Chinese).
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Tag value (Chinese).
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// Tag key (English).
         /// </summary>
-        [JsonProperty("TagKeyEn")]
+        [Newtonsoft.Json.JsonProperty("TagKeyEn")]
         public string TagKeyEn{ get; set; }
 
         /// <summary>
         /// Tag value (English).
         /// </summary>
-        [JsonProperty("TagValueEn")]
+        [Newtonsoft.Json.JsonProperty("TagValueEn")]
         public string TagValueEn{ get; set; }
 
 

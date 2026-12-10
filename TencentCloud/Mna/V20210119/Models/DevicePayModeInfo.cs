@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DevicePayModeInfo : AbstractModel
+    public class DevicePayModeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// device ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mna.V20210119.Models
         /// Prepaid Traffic Package
         /// 0: Pay-as-you-go by traffic
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Payment mode description.
         /// </summary>
-        [JsonProperty("PayModeDesc")]
+        [Newtonsoft.Json.JsonProperty("PayModeDesc")]
         public string PayModeDesc{ get; set; }
 
         /// <summary>
         /// Traffic package ID. Only available when the payment mode is package type.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

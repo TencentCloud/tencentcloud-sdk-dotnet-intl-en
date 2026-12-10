@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQQueueListConsumerDetailInfo : AbstractModel
+    public class RabbitMQQueueListConsumerDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer count.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumersNumber")]
+        [Newtonsoft.Json.JsonProperty("ConsumersNumber")]
         public long? ConsumersNumber{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExclusiveHSM : AbstractModel
+    public class ExclusiveHSM : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dedicated cluster Id.
         /// </summary>
-        [JsonProperty("HsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
         /// <summary>
         /// Dedicated cluster name.
         /// </summary>
-        [JsonProperty("HsmClusterName")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterName")]
         public string HsmClusterName{ get; set; }
 
 

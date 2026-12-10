@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenSummaryBillingItem : AbstractModel
+    public class TokenSummaryBillingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing item. Values: input (input Token), output (output Token), cache (cache Token), call_count (call count).
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// Aggregated raw usage of this billing item during a period. Unit: tokens.
         /// </summary>
-        [JsonProperty("TotalQty")]
+        [Newtonsoft.Json.JsonProperty("TotalQty")]
         public long? TotalQty{ get; set; }
 
 

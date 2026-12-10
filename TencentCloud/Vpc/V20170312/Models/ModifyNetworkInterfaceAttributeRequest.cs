@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkInterfaceAttributeRequest : AbstractModel
+    public class ModifyNetworkInterfaceAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the ENI instance, such as `eni-pxir56ns`.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// The name of the ENI. The maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("NetworkInterfaceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceName")]
         public string NetworkInterfaceName{ get; set; }
 
         /// <summary>
         /// ENI description can be named freely, but the maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("NetworkInterfaceDescription")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceDescription")]
         public string NetworkInterfaceDescription{ get; set; }
 
         /// <summary>
         /// The specified security groups to be bound with, such as ['sg-1dd51d'].
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Configuration of the ENI trunking mode. Valid values: `Enable` and `Disable`. Default value: `Disable`.
         /// </summary>
-        [JsonProperty("TrunkingFlag")]
+        [Newtonsoft.Json.JsonProperty("TrunkingFlag")]
         public string TrunkingFlag{ get; set; }
 
 

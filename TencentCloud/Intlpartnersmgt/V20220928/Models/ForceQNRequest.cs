@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceQNRequest : AbstractModel
+    public class ForceQNRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-account UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public ulong? ClientUin{ get; set; }
 
         /// <summary>
         /// 0: Normal  2: Forced service suspension
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

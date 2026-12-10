@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParquetKeyInfo : AbstractModel
+    public class ParquetKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key name
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// Supported data types: string, boolean, int32, int64, float, and double
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// Assigned value for parsing failure
         /// </summary>
-        [JsonProperty("KeyNonExistingField")]
+        [Newtonsoft.Json.JsonProperty("KeyNonExistingField")]
         public string KeyNonExistingField{ get; set; }
 
 

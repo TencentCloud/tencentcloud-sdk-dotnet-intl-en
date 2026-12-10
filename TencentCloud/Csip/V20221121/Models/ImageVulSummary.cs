@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVulSummary : AbstractModel
+    public class ImageVulSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Owner account name</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>Owner account uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Owner account appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>First detected time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("FirstFoundTime")]
+        [Newtonsoft.Json.JsonProperty("FirstFoundTime")]
         public string FirstFoundTime{ get; set; }
 
         /// <summary>
         /// <p>Last discovery time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// <p>Numbers of affected images</p>
         /// </summary>
-        [JsonProperty("AffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectImageCount")]
         public ulong? AffectImageCount{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability information</p>
         /// </summary>
-        [JsonProperty("VulInfo")]
+        [Newtonsoft.Json.JsonProperty("VulInfo")]
         public ImageVulBaseInfo VulInfo{ get; set; }
 
         /// <summary>
         /// <p>Record id</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
 

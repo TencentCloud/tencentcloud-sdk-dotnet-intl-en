@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityTemplateBindingsRequest : AbstractModel
+    public class DescribeSecurityTemplateBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID to query.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Template ID of the policy to query.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string[] TemplateId{ get; set; }
 
 

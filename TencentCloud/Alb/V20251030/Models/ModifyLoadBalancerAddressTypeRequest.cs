@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerAddressTypeRequest : AbstractModel
+    public class ModifyLoadBalancerAddressTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Intranet** (private network)
         /// Load balancing instances are assigned only private IP addresses, and the domain name (DNS) resolves to the private IP. Access is supported only within the private network environment of the VPC to which the load balancing instance belongs. This is suitable for internal business or scenarios with high security requirements.
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// CLB instance ID. The format is alb- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Bandwidth package ID.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
@@ -51,14 +49,14 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: Send a check request without updating the network type of the instance. Check items include whether required parameters are filled in, request format, and service limits. If the check fails, return the corresponding error. If the check passes, return the error code `DryRunOperation`.
         /// - **false** (default value): Send a normal request, return HTTP 2xx status code after check, and directly perform the operation.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Availability zone and subnet mapping structure.
         /// If the current region supports 2 or more AZs, a minimum of 2 AZs is required.
         /// </summary>
-        [JsonProperty("ZoneMappings")]
+        [Newtonsoft.Json.JsonProperty("ZoneMappings")]
         public ZoneMappingsItem[] ZoneMappings{ get; set; }
 
 

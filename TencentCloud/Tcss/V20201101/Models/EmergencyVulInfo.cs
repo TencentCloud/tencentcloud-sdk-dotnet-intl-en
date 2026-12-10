@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmergencyVulInfo : AbstractModel
+    public class EmergencyVulInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// vulnerability tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// CVSS V3 score
         /// </summary>
-        [JsonProperty("CVSSV3Score")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Score")]
         public float? CVSSV3Score{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// CVE No.
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// Vulnerability type
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Vulnerability disclosure time
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// Last discovery time
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// Emergency vulnerability risk information. Valid values: `NOT_SCAN` (not scanned); `SCANNING` (scanning); `SCANNED_NOT_RISK` (scanned and at no risk); `SCANNED_RISK` (scanned and at risk).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// POC ID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// Defense Status. NO_DEFENDED: Not Defended; DEFENDED: Defended
         /// </summary>
-        [JsonProperty("DefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenceStatus")]
         public string DefenceStatus{ get; set; }
 
         /// <summary>
         /// Vulnerability Defense Host Range. MANUAL: Selected Host Nodes; ALL: All
         /// </summary>
-        [JsonProperty("DefenceScope")]
+        [Newtonsoft.Json.JsonProperty("DefenceScope")]
         public string DefenceScope{ get; set; }
 
         /// <summary>
         /// Number of Hosts Defended Against Vulnerabilities
         /// </summary>
-        [JsonProperty("DefenceHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefenceHostCount")]
         public long? DefenceHostCount{ get; set; }
 
         /// <summary>
         /// Number of Attacks Defended
         /// </summary>
-        [JsonProperty("DefendedCount")]
+        [Newtonsoft.Json.JsonProperty("DefendedCount")]
         public long? DefendedCount{ get; set; }
 
 

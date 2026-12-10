@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosProtectionConfig : AbstractModel
+    public class DDosProtectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>BASE30_MAX300: enables exclusive DDoS protection, providing 30 Gbps baseline protection bandwidth and 300 Gbps elastic protection bandwidth;</li>
         /// <li>BASE60_MAX600: uses dedicated anti-DDoS, which provides 60 Gbps guaranteed protection bandwidth and up to 600 Gbps elastic protection bandwidth. </li>If this field is not specified, the default value 'PLATFORM' will be used.
         /// </summary>
-        [JsonProperty("LevelMainland")]
+        [Newtonsoft.Json.JsonProperty("LevelMainland")]
         public string LevelMainland{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>To enable exclusive DDoS protection in the Chinese mainland with a 60 Gbps baseline protection bandwidth specification (when the LevelMainland parameter value is BASE60_MAX600): the valid value range is 60 to 600, in Gbps;</li>
         /// <li>Use platform default protection (LevelMainland parameter value is PLATFORM): cannot be configured, the value of this parameter is invalid.</li>
         /// </summary>
-        [JsonProperty("MaxBandwidthMainland")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthMainland")]
         public ulong? MaxBandwidthMainland{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ANYCAST300: enables exclusive DDoS protection, providing 300 Gbps protection bandwidth;</li>
         /// <li>ANYCAST_ALLIN: uses dedicated anti-DDoS, which provides all available protection resources. </li>If this field is not specified, the default value 'PLATFORM' will be used.
         /// </summary>
-        [JsonProperty("LevelOverseas")]
+        [Newtonsoft.Json.JsonProperty("LevelOverseas")]
         public string LevelOverseas{ get; set; }
 
 

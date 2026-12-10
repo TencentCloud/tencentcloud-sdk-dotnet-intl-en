@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetHostDetailResponse : AbstractModel
+    public class DescribeAssetHostDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Container Security UUID
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Host grouping
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// Host IP address
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// Operating system.
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Agent version
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// Kernel version
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// docker version
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// docker api version
         /// </summary>
-        [JsonProperty("DockerAPIVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerAPIVersion")]
         public string DockerAPIVersion{ get; set; }
 
         /// <summary>
         /// docker go version
         /// </summary>
-        [JsonProperty("DockerGoVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerGoVersion")]
         public string DockerGoVersion{ get; set; }
 
         /// <summary>
         /// docker file system type
         /// </summary>
-        [JsonProperty("DockerFileSystemDriver")]
+        [Newtonsoft.Json.JsonProperty("DockerFileSystemDriver")]
         public string DockerFileSystemDriver{ get; set; }
 
         /// <summary>
         /// docker root directory
         /// </summary>
-        [JsonProperty("DockerRootDir")]
+        [Newtonsoft.Json.JsonProperty("DockerRootDir")]
         public string DockerRootDir{ get; set; }
 
         /// <summary>
         /// Image count
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// Number of containers
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// k8s IP
         /// </summary>
-        [JsonProperty("K8sMasterIP")]
+        [Newtonsoft.Json.JsonProperty("K8sMasterIP")]
         public string K8sMasterIP{ get; set; }
 
         /// <summary>
         /// k8s version
         /// </summary>
-        [JsonProperty("K8sVersion")]
+        [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
 
         /// <summary>
         /// kube proxy
         /// </summary>
-        [JsonProperty("KubeProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("KubeProxyVersion")]
         public string KubeProxyVersion{ get; set; }
 
         /// <summary>
         /// "UNINSTALL": Not Installed; "OFFLINE": Offline; "ONLINE": Protected
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Is Containerd
         /// </summary>
-        [JsonProperty("IsContainerd")]
+        [Newtonsoft.Json.JsonProperty("IsContainerd")]
         public bool? IsContainerd{ get; set; }
 
         /// <summary>
         /// Host Source. "TENCENTCLOUD": "Tencent Cloud Servers"; "OTHERCLOUD": "Non-Tencent Cloud Servers"
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Host instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Region ID.
         /// </summary>
-        [JsonProperty("RegionID")]
+        [Newtonsoft.Json.JsonProperty("RegionID")]
         public long? RegionID{ get; set; }
 
         /// <summary>
         /// Associated project
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public ProjectInfo Project{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster Access Status
         /// </summary>
-        [JsonProperty("ClusterAccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterAccessedStatus")]
         public string ClusterAccessedStatus{ get; set; }
 
         /// <summary>
         /// Asset synchronization time.
         /// </summary>
-        [JsonProperty("AssetSyncTime")]
+        [Newtonsoft.Json.JsonProperty("AssetSyncTime")]
         public string AssetSyncTime{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

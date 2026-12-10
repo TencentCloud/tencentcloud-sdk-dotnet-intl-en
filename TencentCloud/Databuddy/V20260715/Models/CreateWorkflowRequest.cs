@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkflowRequest : AbstractModel
+    public class CreateWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+        /// <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public WorkflowBaseInfo BaseInfo{ get; set; }
 
         /// <summary>
         /// <p>Workflow scheduling configuration.</p>
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTriggerConfiguration[] Trigger{ get; set; }
 
         /// <summary>
-        /// <p>Workflow parameter list</p>
+        /// <p>Workflow parameter list.</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamInfo[] ParamList{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
-        /// <p>Workflow alert configuration.</p>
+        /// <p>Workflow alarm configuration.</p>
         /// </summary>
-        [JsonProperty("Alarm")]
+        [Newtonsoft.Json.JsonProperty("Alarm")]
         public AlarmBrief Alarm{ get; set; }
 
         /// <summary>
-        /// <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+        /// <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
         /// </summary>
-        [JsonProperty("MonitorMetric")]
+        [Newtonsoft.Json.JsonProperty("MonitorMetric")]
         public MonitorMetricBrief MonitorMetric{ get; set; }
 
         /// <summary>
-        /// <p>Workflow advanced setting.</p>
+        /// <p>Advanced workflow settings.</p>
         /// </summary>
-        [JsonProperty("AdvanceConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvanceConfig")]
         public WorkflowAdvanceConfig AdvanceConfig{ get; set; }
 
         /// <summary>
-        /// <p>Workflow task list</p>
+        /// <p>Workflow task list.</p>
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public WorkflowTask[] TaskList{ get; set; }
 
         /// <summary>
-        /// <p>BundleId, obtainable through the Bundle API</p>
+        /// <p>BundleId, which can be obtained through Bundle-related APIs.</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
-        /// <p>Bundle information</p>
+        /// <p>Bundle information.</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
-        /// <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+        /// <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
         /// </summary>
-        [JsonProperty("GitConfigId")]
+        [Newtonsoft.Json.JsonProperty("GitConfigId")]
         public string GitConfigId{ get; set; }
 
         /// <summary>
         /// <p>Git branch information.</p>
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
 

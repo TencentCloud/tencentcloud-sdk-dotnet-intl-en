@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEksLogConfigRequest : AbstractModel
+    public class CreateEksLogConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Log collection configuration in json form
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public string LogConfig{ get; set; }
 
         /// <summary>
         /// Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEmailSmtpPassWordRequest : AbstractModel
+    public class UpdateEmailSmtpPassWordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SMTP password. Length limit: 64.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Email address. Length limit: 128.
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
 

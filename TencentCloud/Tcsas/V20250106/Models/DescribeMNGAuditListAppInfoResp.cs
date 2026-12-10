@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGAuditListAppInfoResp : AbstractModel
+    public class DescribeMNGAuditListAppInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Superapp ID.</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>Superapp icon</p>
         /// </summary>
-        [JsonProperty("ApplicationIcon")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIcon")]
         public string ApplicationIcon{ get; set; }
 
         /// <summary>
         /// <p>Superapp name.</p>
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

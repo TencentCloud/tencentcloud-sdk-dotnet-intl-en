@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCallOutSessionRequest : AbstractModel
+    public class CreateCallOutSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Agent email, underwrite the mobile number has been bound. https://www.tencentcloud.com/document/product/679/76067?from_cn_redirect=1#.E6.AD.A5.E9.AA.A42.EF.BC.9A.E5.AE.8C.E5.96.84.E8.B4.A6.E5.8F.B7.E4.BF.A1.E6.81.AF.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Called number must be preceded by 0086.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// Caller number (obsolete one and use callers) must be preceded by 0086.
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// Designated caller number list. if the prior number fails, it will automatically switch to the next number that must be preceded by 0086.
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Whether to force the use of mobile outbound call. currently only supports true. if set to true, ensure the allowlist is configured. https://intl.cloud.tencent.com/document/product/679/76744?from_cn_redirect=1#.E6.93.8D.E4.BD.9C.E6.AD.A5.E9.AA.A4.
         /// </summary>
-        [JsonProperty("IsForceUseMobile")]
+        [Newtonsoft.Json.JsonProperty("IsForceUseMobile")]
         public bool? IsForceUseMobile{ get; set; }
 
         /// <summary>
         /// Custom data, length limited to 1024 bytes.
         /// </summary>
-        [JsonProperty("Uui")]
+        [Newtonsoft.Json.JsonProperty("Uui")]
         [System.Obsolete]
         public string Uui{ get; set; }
 
         /// <summary>
         /// Custom data, length limited to 1024 bytes.
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCustomizedConfigRequest : AbstractModel
+    public class ModifyCustomizedConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration name
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// Configuration ID.
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// Specifies the configuration content.
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
 

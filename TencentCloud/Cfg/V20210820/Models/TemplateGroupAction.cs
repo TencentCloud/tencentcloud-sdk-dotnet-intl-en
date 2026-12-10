@@ -17,110 +17,108 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateGroupAction : AbstractModel
+    public class TemplateGroupAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template library group action ID
         /// </summary>
-        [JsonProperty("TemplateGroupActionId")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroupActionId")]
         public long? TemplateGroupActionId{ get; set; }
 
         /// <summary>
         /// Action ID
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public long? ActionId{ get; set; }
 
         /// <summary>
         /// Order of actions in the group
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// General configurations of actions in the group
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("GeneralConfiguration")]
         public string GeneralConfiguration{ get; set; }
 
         /// <summary>
         /// Custom configurations of actions in the group
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("CustomConfiguration")]
         public string CustomConfiguration{ get; set; }
 
         /// <summary>
         /// Action group creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Action group update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Action name
         /// </summary>
-        [JsonProperty("ActionTitle")]
+        [Newtonsoft.Json.JsonProperty("ActionTitle")]
         public string ActionTitle{ get; set; }
 
         /// <summary>
         /// Random ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RandomId")]
+        [Newtonsoft.Json.JsonProperty("RandomId")]
         public long? RandomId{ get; set; }
 
         /// <summary>
         /// Recovery action ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecoverId")]
+        [Newtonsoft.Json.JsonProperty("RecoverId")]
         public long? RecoverId{ get; set; }
 
         /// <summary>
         /// Executed action ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecuteId")]
+        [Newtonsoft.Json.JsonProperty("ExecuteId")]
         public long? ExecuteId{ get; set; }
 
         /// <summary>
         /// Called API type. 0: tat; 1: cloud API.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionApiType")]
+        [Newtonsoft.Json.JsonProperty("ActionApiType")]
         public long? ActionApiType{ get; set; }
 
         /// <summary>
         /// 1: fault; 2: recovery.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionAttribute")]
+        [Newtonsoft.Json.JsonProperty("ActionAttribute")]
         public long? ActionAttribute{ get; set; }
 
         /// <summary>
         /// Action type: platform and custom
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Action risk level. 1: low-risk; 2: medium-risk; 3: high-risk.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionRisk")]
+        [Newtonsoft.Json.JsonProperty("ActionRisk")]
         public string ActionRisk{ get; set; }
 
 

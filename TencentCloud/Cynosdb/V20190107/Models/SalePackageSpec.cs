@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SalePackageSpec : AbstractModel
+    public class SalePackageSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region of use for the resource package
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
@@ -35,32 +33,32 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// CCU: compute resource package
         /// DISK: storage resource package.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Resource pack version
         /// base: basic edition, common: general edition, enterprise: Enterprise Edition
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// Minimum number of resources in the current resource package version. Compute resource unit: count; storage resource: GB.
         /// </summary>
-        [JsonProperty("MinPackageSpec")]
+        [Newtonsoft.Json.JsonProperty("MinPackageSpec")]
         public float? MinPackageSpec{ get; set; }
 
         /// <summary>
         /// Maximum number of resources in the current resource package version. Compute resource unit: count; storage resource: GB.
         /// </summary>
-        [JsonProperty("MaxPackageSpec")]
+        [Newtonsoft.Json.JsonProperty("MaxPackageSpec")]
         public float? MaxPackageSpec{ get; set; }
 
         /// <summary>
         /// Resource pack validity period. Unit: day.
         /// </summary>
-        [JsonProperty("ExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ExpireDay")]
         public long? ExpireDay{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpEndpointInfo : AbstractModel
+    public class IncrementalMigrationHttpEndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Address information supports IP address.
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// Backup address info.
         /// </summary>
-        [JsonProperty("StandbyEndpointSet")]
+        [Newtonsoft.Json.JsonProperty("StandbyEndpointSet")]
         public string[] StandbyEndpointSet{ get; set; }
 
 

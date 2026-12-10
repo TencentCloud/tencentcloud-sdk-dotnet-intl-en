@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Deal : AbstractModel
+    public class Deal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order ID.
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// The status of the order. 1: unpaid; 2: paid; 3: shipping; 4: shipped; 5: shipment failed; 6: refunded; 7: closed case; 8: order expired; 9: order invalidated; 10: product invalidated; 11: third-party payment refused; 12: payment in process
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Payer
         /// </summary>
-        [JsonProperty("Payer")]
+        [Newtonsoft.Json.JsonProperty("Payer")]
         public string Payer{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Actual payment amount (pent)
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public long? RealTotalCost{ get; set; }
 
         /// <summary>
         /// Voucher offset amount (pent)
         /// </summary>
-        [JsonProperty("VoucherDecline")]
+        [Newtonsoft.Json.JsonProperty("VoucherDecline")]
         public long? VoucherDecline{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Product category ID
         /// </summary>
-        [JsonProperty("GoodsCategoryId")]
+        [Newtonsoft.Json.JsonProperty("GoodsCategoryId")]
         public long? GoodsCategoryId{ get; set; }
 
         /// <summary>
         /// Product details
         /// </summary>
-        [JsonProperty("ProductInfo")]
+        [Newtonsoft.Json.JsonProperty("ProductInfo")]
         public ProductInfo[] ProductInfo{ get; set; }
 
         /// <summary>
         /// Duration
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public float? TimeSpan{ get; set; }
 
         /// <summary>
         /// Time unit
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Currency unit
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// Discount rate
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public float? Policy{ get; set; }
 
         /// <summary>
         /// Unit price (cents)
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// Original price (cents)
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public float? TotalCost{ get; set; }
 
         /// <summary>
         /// Product code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// Large order number.
         /// </summary>
-        [JsonProperty("BigDealId")]
+        [Newtonsoft.Json.JsonProperty("BigDealId")]
         public string BigDealId{ get; set; }
 
         /// <summary>
         /// Refund formula.
         /// </summary>
-        [JsonProperty("Formula")]
+        [Newtonsoft.Json.JsonProperty("Formula")]
         public string Formula{ get; set; }
 
         /// <summary>
         /// Refund involves order information.
         /// </summary>
-        [JsonProperty("RefReturnDeals")]
+        [Newtonsoft.Json.JsonProperty("RefReturnDeals")]
         public string RefReturnDeals{ get; set; }
 
         /// <summary>
         /// Billing mode: `prePay` (prepaid), `postPay` (pay-as-you-go), `riPay` (reserved instance)
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
@@ -171,32 +169,32 @@ namespace TencentCloud.Billing.V20180709.Models
         /// postMoveOut specifies the pay-as-you-go resources to be migrated out.
         /// postMoveIn specifies the pay-as-you-go resources for inbound migration.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Product code chinese name.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Sub-Product code chinese name.
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// The resource ID corresponding to the order. If the query parameter `Limit` exceeds 200, null will be returned.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string[] ResourceId{ get; set; }
 
         /// <summary>
         /// Availability zone Id corresponding to the order
         /// </summary>
-        [JsonProperty("ZoneCode")]
+        [Newtonsoft.Json.JsonProperty("ZoneCode")]
         public string ZoneCode{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainHTTPSConfig : AbstractModel
+    public class DomainHTTPSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Certificate expiration time.<li>Format according to the ISO 8601 standard. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</li></p><p>Parameter format: YYYY-MM-DDThh:mm:ss+08:00</p>
         /// </summary>
-        [JsonProperty("CertExpireTime")]
+        [Newtonsoft.Json.JsonProperty("CertExpireTime")]
         public string CertExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Certificate ID in Tencent Cloud SSL product.</p>
         /// </summary>
-        [JsonProperty("CloudCertId")]
+        [Newtonsoft.Json.JsonProperty("CloudCertId")]
         public string CloudCertId{ get; set; }
 
 

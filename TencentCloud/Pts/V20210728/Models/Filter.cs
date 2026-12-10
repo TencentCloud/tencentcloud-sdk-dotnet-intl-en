@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Equals: 0, not equals: 1.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public long? Operator{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 5.result: response details
         /// 6.check: check name.
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 5.result: response details, used to determine whether the request was successful or failed; if successful, the result Tag value is ok; if failed, the result Tag carries an error code and description.
         /// 6.check: check name, the Tag value is the checkpoint name set by the user.
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
 

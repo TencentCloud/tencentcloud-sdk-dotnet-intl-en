@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePlatformAuditRequest : AbstractModel
+    public class CreatePlatformAuditRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program version ID
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// submit - submit the review ticket, cancel - cancel the review ticket
         /// </summary>
-        [JsonProperty("ApplyAction")]
+        [Newtonsoft.Json.JsonProperty("ApplyAction")]
         public string ApplyAction{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

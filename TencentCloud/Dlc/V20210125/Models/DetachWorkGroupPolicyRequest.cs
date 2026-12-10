@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachWorkGroupPolicyRequest : AbstractModel
+    public class DetachWorkGroupPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Working group ID
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// Collection of unbound permissions
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public Policy[] PolicySet{ get; set; }
 
 

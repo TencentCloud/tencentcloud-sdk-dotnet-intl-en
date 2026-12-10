@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckPolicy : AbstractModel
+    public class HealthCheckPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Health check policy name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// List of health check policy rules
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public HealthCheckPolicyRule[] Rules{ get; set; }
 
 

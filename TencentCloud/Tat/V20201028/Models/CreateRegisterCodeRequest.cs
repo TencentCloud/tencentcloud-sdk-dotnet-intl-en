@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRegisterCodeRequest : AbstractModel
+    public class CreateRegisterCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Describes the registration code. maximum length is 128 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Prefix of the registered instance name. maximum length is 32 characters.
         /// </summary>
-        [JsonProperty("InstanceNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("InstanceNamePrefix")]
         public string InstanceNamePrefix{ get; set; }
 
         /// <summary>
         /// Number of instances allowed by the registration code. default value is 10, minimum value is 1, maximum value is 10000.
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public long? RegisterLimit{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// -If the input value is less than or equal to 99999, the time is deemed valid in hours.
         /// -If the input value is more than 99999, it is set to permanently valid.
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public long? EffectiveTime{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// The value should be in standard IPv4 or CIDRv4 format, such as 192.168.1.1 or 192.168.0.0/16.
         /// </summary>
-        [JsonProperty("IpAddressRange")]
+        [Newtonsoft.Json.JsonProperty("IpAddressRange")]
         public string IpAddressRange{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddLoginWhiteListsRequest : AbstractModel
+    public class AddLoginWhiteListsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unusual-login allowlist entry</p>
         /// </summary>
-        [JsonProperty("HostLoginWhiteObj")]
+        [Newtonsoft.Json.JsonProperty("HostLoginWhiteObj")]
         public HostLoginWhiteObj HostLoginWhiteObj{ get; set; }
 
         /// <summary>
         /// <p>Event sync processing method:<br>"" -- No action<br>"All" -- Add all event records matching this configuration to the allowlist<br>"Id" -- Add the event record corresponding to EventId to the allowlist</p>
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// <p>Unusual-login event ID. This parameter is required when ProcessType is Id.</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

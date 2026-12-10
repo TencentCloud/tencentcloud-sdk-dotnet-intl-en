@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddVulIgnoreRuleRequest : AbstractModel
+    public class AddVulIgnoreRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Collection of ignore rules.
         /// </summary>
-        [JsonProperty("RuleDetailList")]
+        [Newtonsoft.Json.JsonProperty("RuleDetailList")]
         public VulIgnoreRule[] RuleDetailList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionHostInfo : AbstractModel
+    public class PermissionHostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GlobalPermissions")]
+        [Newtonsoft.Json.JsonProperty("GlobalPermissions")]
         public string[] GlobalPermissions{ get; set; }
 
         /// <summary>
         /// The key is the database name, and the value is the permission list of the user on the database.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatabasePermissions")]
+        [Newtonsoft.Json.JsonProperty("DatabasePermissions")]
         public DatabasePermissions[] DatabasePermissions{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TablePermissions")]
+        [Newtonsoft.Json.JsonProperty("TablePermissions")]
         public TablePermissions[] TablePermissions{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CatalogPermissions")]
+        [Newtonsoft.Json.JsonProperty("CatalogPermissions")]
         public CatalogPermission[] CatalogPermissions{ get; set; }
 
 

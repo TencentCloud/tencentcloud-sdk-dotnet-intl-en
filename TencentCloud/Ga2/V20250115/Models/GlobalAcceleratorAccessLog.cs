@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalAcceleratorAccessLog : AbstractModel
+    public class GlobalAcceleratorAccessLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log Unique Id</p>
         /// </summary>
-        [JsonProperty("LogPushTaskId")]
+        [Newtonsoft.Json.JsonProperty("LogPushTaskId")]
         public string LogPushTaskId{ get; set; }
 
         /// <summary>
         /// <p>Unique Id of the GA instance.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Unique Id of the listener</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Unique Id of the terminal node group</p>
         /// </summary>
-        [JsonProperty("EndpointGroupId")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupId")]
         public string EndpointGroupId{ get; set; }
 
         /// <summary>
         /// <p>Log task description</p>
         /// </summary>
-        [JsonProperty("FlowLogDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowLogDescription")]
         public string FlowLogDescription{ get; set; }
 
         /// <summary>
         /// <p>Region where the logs are located.</p>
         /// </summary>
-        [JsonProperty("CloudRegion")]
+        [Newtonsoft.Json.JsonProperty("CloudRegion")]
         public string CloudRegion{ get; set; }
 
         /// <summary>
         /// <p>Log topic Id</p>
         /// </summary>
-        [JsonProperty("CloudLogId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogId")]
         public string CloudLogId{ get; set; }
 
         /// <summary>
         /// <p>Log Set Id</p>
         /// </summary>
-        [JsonProperty("CloudLogSetId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogSetId")]
         public string CloudLogSetId{ get; set; }
 
         /// <summary>
         /// <p>Select log data collection field</p>
         /// </summary>
-        [JsonProperty("FieldKeys")]
+        [Newtonsoft.Json.JsonProperty("FieldKeys")]
         public string[] FieldKeys{ get; set; }
 
         /// <summary>
         /// <p>Log task status</p><p>Enumeration values:</p><ul><li>active: Running</li><li>stopped: Suspended</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

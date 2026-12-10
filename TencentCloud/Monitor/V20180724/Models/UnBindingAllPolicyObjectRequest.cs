@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindingAllPolicyObjectRequest : AbstractModel
+    public class UnBindingAllPolicyObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Policy group ID. If `PolicyId` is used, this parameter will be ignored, and any value, e.g., `0`, can be passed in.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Alarm policy ID. If this parameter is used, `GroupId` will be ignored.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// The alert configured for an event
         /// </summary>
-        [JsonProperty("EbSubject")]
+        [Newtonsoft.Json.JsonProperty("EbSubject")]
         public string EbSubject{ get; set; }
 
         /// <summary>
         /// Whether the event alert has been configured
         /// </summary>
-        [JsonProperty("EbEventFlag")]
+        [Newtonsoft.Json.JsonProperty("EbEventFlag")]
         public long? EbEventFlag{ get; set; }
 
 

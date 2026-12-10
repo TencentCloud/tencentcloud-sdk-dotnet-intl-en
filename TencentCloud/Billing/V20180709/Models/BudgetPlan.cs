@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetPlan : AbstractModel
+    public class BudgetPlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Frontend page date display
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DateDesc")]
+        [Newtonsoft.Json.JsonProperty("DateDesc")]
         public string DateDesc{ get; set; }
 
         /// <summary>
         /// Budget limit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public string Quota{ get; set; }
 
 

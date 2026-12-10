@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamPackageVodRemuxTaskRequest : AbstractModel
+    public class CreateStreamPackageVodRemuxTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VOD remux task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The supported remuxing formats for VOD remux tasks.
         /// Optional values: WEBVTT.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Input configuration.
         /// </summary>
-        [JsonProperty("InputFileInfo")]
+        [Newtonsoft.Json.JsonProperty("InputFileInfo")]
         public InputFileInfo InputFileInfo{ get; set; }
 
         /// <summary>
         /// Output configuration.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public OutputStorage OutputStorage{ get; set; }
 
 

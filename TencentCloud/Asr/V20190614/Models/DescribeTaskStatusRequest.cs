@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskStatusRequest : AbstractModel
+    public class DescribeTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID obtained from the CreateRecTask API, which is used to obtain the task status and results.
         /// **Note: A task is valid for 24 hours. Do not query the results with the tasks that have existed for more than 24 hours.**
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

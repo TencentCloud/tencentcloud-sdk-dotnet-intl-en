@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceSSLRequest : AbstractModel
+    public class ModifyDBInstanceSSLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Operation type. enable - enable SSL; disable - disable SSL; renew - update the validity period of the certificate.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Operation settings. 0 - execute immediately; 1 - execute within the maintenance time. The default value is 0.
         /// </summary>
-        [JsonProperty("WaitSwitch")]
+        [Newtonsoft.Json.JsonProperty("WaitSwitch")]
         public ulong? WaitSwitch{ get; set; }
 
         /// <summary>
         /// Whether it is protected through KMS encryption. 0 - no; 1 - yes. The default value is 0.
         /// </summary>
-        [JsonProperty("IsKMS")]
+        [Newtonsoft.Json.JsonProperty("IsKMS")]
         public long? IsKMS{ get; set; }
 
         /// <summary>
         /// This parameter is required when the value of IsKMS is 1.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// This parameter is required when the value of IsKMS is 1.
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
 

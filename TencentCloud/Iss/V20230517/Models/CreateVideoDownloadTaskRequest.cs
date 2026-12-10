@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoDownloadTaskRequest : AbstractModel
+    public class CreateVideoDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Default: 1x. Supports 1x, 2x, 4x, and 8x playback speeds.
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// Expiration time of the transcoded mp4 file (7, 15, 30, 60, 90, 180, and 365 are supported)
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
         /// <summary>
         /// Download file format. Currently only supports (1: mp4)
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
         /// <summary>
         /// Completion policy (0: The task fails and no MP4 is generated if the stream pull fails but the video recording is incomplete. 1: The task succeeds and an MP4 is generated if the stream pull fails but the video recording is incomplete.)
         /// </summary>
-        [JsonProperty("CompletionPolicy")]
+        [Newtonsoft.Json.JsonProperty("CompletionPolicy")]
         public long? CompletionPolicy{ get; set; }
 
 

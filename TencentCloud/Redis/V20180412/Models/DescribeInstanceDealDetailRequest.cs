@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceDealDetailRequest : AbstractModel
+    public class DescribeInstanceDealDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order ID, which is the output parameter DealId of [CreateInstances](https://www.tencentcloud.com/document/api/239/20026?from_cn_redirect=1), with the maximum array length of 10.
         /// </summary>
-        [JsonProperty("DealIds")]
+        [Newtonsoft.Json.JsonProperty("DealIds")]
         [System.Obsolete]
         public string[] DealIds{ get; set; }
 
         /// <summary>
         /// Order number, which is the output parameter DealName of [CreateInstances](https://www.tencentcloud.com/document/api/239/20026?from_cn_redirect=1), with the maximum array length of 10.
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerPushText : AbstractModel
+    public class ServerPushText : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server push broadcast text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Whether to allow the text to interrupt the robot's speaking.
         /// </summary>
-        [JsonProperty("Interrupt")]
+        [Newtonsoft.Json.JsonProperty("Interrupt")]
         public bool? Interrupt{ get; set; }
 
         /// <summary>
         /// Broadcast the text and automatically close the dialogue task.
         /// </summary>
-        [JsonProperty("StopAfterPlay")]
+        [Newtonsoft.Json.JsonProperty("StopAfterPlay")]
         public bool? StopAfterPlay{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// Format description: audio must be mono, sampling rate must be consistent with the corresponding TTS sampling rate, and coded as a Base64 string.
         /// Input rule: when the Audio field is provided, the system will not accept user-submitted input in the Text field. the system will play the Audio content in the Audio field directly.
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public string Audio{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// </ul>
         /// Note: if DropMode is 1, multiple messages can be cached. if an interruption occurs subsequently, the cache of messages will be cleared.
         /// </summary>
-        [JsonProperty("DropMode")]
+        [Newtonsoft.Json.JsonProperty("DropMode")]
         public ulong? DropMode{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// <li>Priority=1, Interrupt=false, DropMode=1. wait for the current interaction to complete before broadcasting. the broadcast will not be interrupted during the process.</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// Whether to add the text to the llm history context.
         /// </summary>
-        [JsonProperty("AddHistory")]
+        [Newtonsoft.Json.JsonProperty("AddHistory")]
         public bool? AddHistory{ get; set; }
 
         /// <summary>
         /// If filled, it will be bound to the subtitle and sent to the terminal. note that the content must be a json string.
         /// </summary>
-        [JsonProperty("MetaInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaInfo")]
         public string MetaInfo{ get; set; }
 
 

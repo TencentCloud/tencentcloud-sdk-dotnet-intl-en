@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOnSubtitle : AbstractModel
+    public class AddOnSubtitle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Insertion method. Valid values:</p><li>subtitle-stream: Inserts a subtitle track.</li><li>close-caption-708: Encodes CEA-708 subtitles into SEI frames.</li><li>close-caption-608: Encodes CEA-608 subtitles into SEI frames.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Subtitle file.</p>
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public MediaInputInfo Subtitle{ get; set; }
 
         /// <summary>
         /// <p>Subtitle name.<br>Note: Only Chinese characters, letters, digits, spaces, underscores (_), hyphens (-), periods (.), and brackets are supported. The length cannot exceed 64 characters.</p>
         /// </summary>
-        [JsonProperty("SubtitleName")]
+        [Newtonsoft.Json.JsonProperty("SubtitleName")]
         public string SubtitleName{ get; set; }
 
         /// <summary>
         /// <p>Subtitle language, such as eng.</p>
         /// </summary>
-        [JsonProperty("SubtitleLanguage")]
+        [Newtonsoft.Json.JsonProperty("SubtitleLanguage")]
         public string SubtitleLanguage{ get; set; }
 
         /// <summary>
         /// <p>Subtitle output format. Valid values: {&quot;WebVTT&quot;,&quot;TTML&quot;}.<br>Default value: &quot;WebVTT&quot;.</p>
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// <p>Default subtitle track. When set to true, the current subtitle is designated as the default subtitle track. A maximum of 1 default subtitle track can be specified.<br>Default value: false.</p>
         /// </summary>
-        [JsonProperty("DefaultTrack")]
+        [Newtonsoft.Json.JsonProperty("DefaultTrack")]
         public bool? DefaultTrack{ get; set; }
 
 

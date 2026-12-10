@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductSupport : AbstractModel
+    public class ProductSupport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// True supports scanning. False does not support scanning.
         /// </summary>
-        [JsonProperty("VSSScan")]
+        [Newtonsoft.Json.JsonProperty("VSSScan")]
         public bool? VSSScan{ get; set; }
 
         /// <summary>
         /// 0-Not Supported; 1-Supported
         /// </summary>
-        [JsonProperty("CWPScan")]
+        [Newtonsoft.Json.JsonProperty("CWPScan")]
         public string CWPScan{ get; set; }
 
         /// <summary>
         /// 1 indicates virtual patches supported, 0 or null indicates not supported.
         /// </summary>
-        [JsonProperty("CFWPatch")]
+        [Newtonsoft.Json.JsonProperty("CFWPatch")]
         public string CFWPatch{ get; set; }
 
         /// <summary>
         /// 0-Not Supported; 1-Supported	
         /// </summary>
-        [JsonProperty("WafPatch")]
+        [Newtonsoft.Json.JsonProperty("WafPatch")]
         public long? WafPatch{ get; set; }
 
         /// <summary>
         /// 0-Not Supported; 1-Supported	
         /// </summary>
-        [JsonProperty("CWPFix")]
+        [Newtonsoft.Json.JsonProperty("CWPFix")]
         public long? CWPFix{ get; set; }
 
         /// <summary>
         /// cveid
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
 

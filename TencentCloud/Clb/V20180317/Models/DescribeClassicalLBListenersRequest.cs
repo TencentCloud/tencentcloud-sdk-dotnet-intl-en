@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClassicalLBListenersRequest : AbstractModel
+    public class DescribeClassicalLBListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// List of CLB listener IDs
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
         /// <summary>
         /// CLB listening protocol. Valid values: TCP, UDP, HTTP, and HTTPS.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// CLB listening port. Value range: 1 - 65535.
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public long? ListenerPort{ get; set; }
 
         /// <summary>
         /// Listener status. Valid values: 0 (creating) and 1 (running).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

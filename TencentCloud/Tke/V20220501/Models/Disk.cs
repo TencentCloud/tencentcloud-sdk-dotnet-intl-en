@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Disk : AbstractModel
+    public class Disk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk type
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Cloud disk size (G)
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Whether to automatically format and mount disks.
         /// </summary>
-        [JsonProperty("AutoFormatAndMount")]
+        [Newtonsoft.Json.JsonProperty("AutoFormatAndMount")]
         public bool? AutoFormatAndMount{ get; set; }
 
         /// <summary>
         /// File system
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public string FileSystem{ get; set; }
 
         /// <summary>
         /// Mounting directory
         /// </summary>
-        [JsonProperty("MountTarget")]
+        [Newtonsoft.Json.JsonProperty("MountTarget")]
         public string MountTarget{ get; set; }
 
         /// <summary>
         /// Cloud disk ID
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Encrypt the system disk
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public string Encrypt{ get; set; }
 
         /// <summary>
         /// Custom KMS ID
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkFlowRealtimeStatusRequest : AbstractModel
+    public class DescribeStreamLinkFlowRealtimeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Stream ID.</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>Input an id array. If both the input and output arrays are empty, it signifies a full query.</p>
         /// </summary>
-        [JsonProperty("InputIds")]
+        [Newtonsoft.Json.JsonProperty("InputIds")]
         public string[] InputIds{ get; set; }
 
         /// <summary>
         /// <p>Output id array. If both input and output arrays are empty, it signifies a full query.</p>
         /// </summary>
-        [JsonProperty("OutputIds")]
+        [Newtonsoft.Json.JsonProperty("OutputIds")]
         public string[] OutputIds{ get; set; }
 
 

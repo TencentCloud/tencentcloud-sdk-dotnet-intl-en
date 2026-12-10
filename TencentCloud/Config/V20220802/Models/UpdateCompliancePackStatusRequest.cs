@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCompliancePackStatusRequest : AbstractModel
+    public class UpdateCompliancePackStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Compliance package ID.</p>
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
         /// <p>ACTIVE: Enable<br>UN_ACTIVE: Disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

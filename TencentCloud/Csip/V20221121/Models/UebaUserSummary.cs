@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaUserSummary : AbstractModel
+    public class UebaUserSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity of all users
         /// </summary>
-        [JsonProperty("AllUserCount")]
+        [Newtonsoft.Json.JsonProperty("AllUserCount")]
         public ulong? AllUserCount{ get; set; }
 
         /// <summary>
         /// Number of abnormal users
         /// </summary>
-        [JsonProperty("AbnormalUserCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalUserCount")]
         public ulong? AbnormalUserCount{ get; set; }
 
         /// <summary>
         /// Number of users for the cloud account
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public ulong? UserCount{ get; set; }
 
         /// <summary>
         /// Number of sub-users
         /// </summary>
-        [JsonProperty("SubUserCount")]
+        [Newtonsoft.Json.JsonProperty("SubUserCount")]
         public ulong? SubUserCount{ get; set; }
 
         /// <summary>
         /// Number of custom users
         /// </summary>
-        [JsonProperty("CustomUserCount")]
+        [Newtonsoft.Json.JsonProperty("CustomUserCount")]
         public ulong? CustomUserCount{ get; set; }
 
         /// <summary>
         /// Custom user sum building block
         /// </summary>
-        [JsonProperty("Element")]
+        [Newtonsoft.Json.JsonProperty("Element")]
         public UebaUserSummaryElement[] Element{ get; set; }
 
 

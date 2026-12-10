@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitlesTaskInput : AbstractModel
+    public class SmartSubtitlesTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Smart subtitle template ID.	
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// User extension field, which does not need to be filled in for general scenarios.
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
         /// <summary>
         /// Custom smart subtitle parameter. It takes effect when Definition is set to 0. This parameter is used in high customization scenarios. It is recommended that you preferentially use Definition to specify smart subtitle parameters.	
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public RawSmartSubtitleParameter RawParameter{ get; set; }
 
         /// <summary>
         /// Target storage of media processing output files. If not specified, inherits the storage location in InputInfo. 
         /// **Note**: This parameter is required when InputInfo.Type is set to URL.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// If this field is left unspecified, the default value is the relative path in the following format: {inputName}_smartsubtitle_{definition}.{format}.
         /// </summary>
-        [JsonProperty("OutputObjectPath")]
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }
 
 

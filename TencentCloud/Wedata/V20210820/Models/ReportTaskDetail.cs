@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportTaskDetail : AbstractModel
+    public class ReportTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine task id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineTaskId")]
+        [Newtonsoft.Json.JsonProperty("EngineTaskId")]
         public string EngineTaskId{ get; set; }
 
         /// <summary>
         /// Engine execution status, enumerate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineExeStatus")]
+        [Newtonsoft.Json.JsonProperty("EngineExeStatus")]
         public string EngineExeStatus{ get; set; }
 
         /// <summary>
         /// Engine execution start time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineExeStartTime")]
+        [Newtonsoft.Json.JsonProperty("EngineExeStartTime")]
         public string EngineExeStartTime{ get; set; }
 
         /// <summary>
         /// Engine execution end time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineExeEndTime")]
+        [Newtonsoft.Json.JsonProperty("EngineExeEndTime")]
         public string EngineExeEndTime{ get; set; }
 
         /// <summary>
         /// Task type id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public ulong? TaskTypeId{ get; set; }
 
         /// <summary>
         /// Business information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BusinessInfo")]
+        [Newtonsoft.Json.JsonProperty("BusinessInfo")]
         public string BusinessInfo{ get; set; }
 
         /// <summary>
         /// Engine task information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineTaskInfo")]
+        [Newtonsoft.Json.JsonProperty("EngineTaskInfo")]
         public EngineTaskInfo EngineTaskInfo{ get; set; }
 
 

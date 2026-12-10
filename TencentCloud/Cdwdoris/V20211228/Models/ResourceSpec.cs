@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceSpec : AbstractModel
+    public class ResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specification name, such as SCH1
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size, in GB
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// Classification markers, STANDARD/BIGDATA/HIGHIO respectively represent standard type/big data type/high IO.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// System disk description information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskSpec SystemDisk{ get; set; }
 
         /// <summary>
         /// Data disk description information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public DiskSpec DataDisk{ get; set; }
 
         /// <summary>
         /// Limit of the maximum number of nodes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxNodeSize")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeSize")]
         public long? MaxNodeSize{ get; set; }
 
         /// <summary>
         /// Whether it is available. False indicates sell-out.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// Specification description information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ComputeSpecDesc")]
+        [Newtonsoft.Json.JsonProperty("ComputeSpecDesc")]
         public string ComputeSpecDesc{ get; set; }
 
         /// <summary>
         /// CVM inventory
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceQuota")]
+        [Newtonsoft.Json.JsonProperty("InstanceQuota")]
         public long? InstanceQuota{ get; set; }
 
 

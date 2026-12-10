@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SCFParams : AbstractModel
+    public class SCFParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum waiting time for batch delivery
         /// </summary>
-        [JsonProperty("BatchTimeout")]
+        [Newtonsoft.Json.JsonProperty("BatchTimeout")]
         public long? BatchTimeout{ get; set; }
 
         /// <summary>
         /// Maximum number of events in batch delivery
         /// </summary>
-        [JsonProperty("BatchEventCount")]
+        [Newtonsoft.Json.JsonProperty("BatchEventCount")]
         public long? BatchEventCount{ get; set; }
 
         /// <summary>
         /// Enables batch delivery
         /// </summary>
-        [JsonProperty("EnableBatchDelivery")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchDelivery")]
         public bool? EnableBatchDelivery{ get; set; }
 
 

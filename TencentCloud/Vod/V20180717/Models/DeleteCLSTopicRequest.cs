@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCLSTopicRequest : AbstractModel
+    public class DeleteCLSTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region to which the logset belongs. Valid values: <li>ap-guangzhou: Guangzhou;</li> <li>ap-beijing: Beijing;</li> <li>ap-chengdu: Chengdu;</li> <li>ap-chongqing: Chongqing;</li> <li>ap-nanjing: Nanjing;</li> <li>ap-shanghai: Shanghai;</li> <li>ap-singapore: Singapore.</li>
         /// </summary>
-        [JsonProperty("CLSRegion")]
+        [Newtonsoft.Json.JsonProperty("CLSRegion")]
         public string CLSRegion{ get; set; }
 
         /// <summary>
         /// Log topic ID.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
 

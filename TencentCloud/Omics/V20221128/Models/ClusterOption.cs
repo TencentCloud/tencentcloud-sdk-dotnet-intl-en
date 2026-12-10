@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterOption : AbstractModel
+    public class ClusterOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Computing cluster availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Computing cluster type. Valid values:
         /// - KUBERNETES
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Computing cluster Service CIDR. It must not overlap with the VPC IP range.
         /// </summary>
-        [JsonProperty("ServiceCidr")]
+        [Newtonsoft.Json.JsonProperty("ServiceCidr")]
         public string ServiceCidr{ get; set; }
 
         /// <summary>
         /// Resource quota
         /// </summary>
-        [JsonProperty("ResourceQuota")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuota")]
         public ResourceQuota ResourceQuota{ get; set; }
 
         /// <summary>
         /// Limit scope
         /// </summary>
-        [JsonProperty("LimitRange")]
+        [Newtonsoft.Json.JsonProperty("LimitRange")]
         public LimitRange LimitRange{ get; set; }
 
 

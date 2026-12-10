@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitSqlTaskRequest : AbstractModel
+    public class SubmitSqlTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database Type
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// Resource Group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Script File ID
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Execution Engine Instance ID
         /// </summary>
-        [JsonProperty("EngineId")]
+        [Newtonsoft.Json.JsonProperty("EngineId")]
         public string EngineId{ get; set; }
 
         /// <summary>
         /// Script Content
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// Resource Queue
         /// </summary>
-        [JsonProperty("ResourceQueue")]
+        [Newtonsoft.Json.JsonProperty("ResourceQueue")]
         public string ResourceQueue{ get; set; }
 
         /// <summary>
         /// Database Type
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public string DatasourceType{ get; set; }
 
         /// <summary>
         /// Compute Resource Name
         /// </summary>
-        [JsonProperty("ComputeResource")]
+        [Newtonsoft.Json.JsonProperty("ComputeResource")]
         public string ComputeResource{ get; set; }
 
         /// <summary>
         /// Advanced Running Parameters
         /// </summary>
-        [JsonProperty("RunParams")]
+        [Newtonsoft.Json.JsonProperty("RunParams")]
         public string RunParams{ get; set; }
 
         /// <summary>
         /// Advanced Settings
         /// </summary>
-        [JsonProperty("ConfParams")]
+        [Newtonsoft.Json.JsonProperty("ConfParams")]
         public string ConfParams{ get; set; }
 
         /// <summary>
         /// Whether the script content is Base64 encrypted
         /// </summary>
-        [JsonProperty("ScriptEncryption")]
+        [Newtonsoft.Json.JsonProperty("ScriptEncryption")]
         public bool? ScriptEncryption{ get; set; }
 
 

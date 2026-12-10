@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulLevelCountRequest : AbstractModel
+    public class DescribeVulLevelCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1: web CMS vulnerability; 2: application vulnerability; 3: security baseline; 4: Linux software vulnerability; 5: Windows system vulnerability; 6: emergency vulnerability. If this parameter is left blank or set to 0, the statistics data of all vulnerabilities of types 1, 2, 4, and 5 is returned.
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// Whether to count only critical vulnerabilities. 1: only critical vulnerabilities; 0: all vulnerabilities.
         /// </summary>
-        [JsonProperty("IsFollowVul")]
+        [Newtonsoft.Json.JsonProperty("IsFollowVul")]
         public ulong? IsFollowVul{ get; set; }
 
 

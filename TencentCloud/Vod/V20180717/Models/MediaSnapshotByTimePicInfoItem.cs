@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSnapshotByTimePicInfoItem : AbstractModel
+    public class MediaSnapshotByTimePicInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time offset of this screenshot in the video file, in <font color=red>ms</font>.
         /// </summary>
-        [JsonProperty("TimeOffset")]
+        [Newtonsoft.Json.JsonProperty("TimeOffset")]
         public float? TimeOffset{ get; set; }
 
         /// <summary>
         /// URL address of the screenshot.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// List of template IDs if the screenshot is watermarked.
         /// </summary>
-        [JsonProperty("WaterMarkDefinition")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkDefinition")]
         public long?[] WaterMarkDefinition{ get; set; }
 
 

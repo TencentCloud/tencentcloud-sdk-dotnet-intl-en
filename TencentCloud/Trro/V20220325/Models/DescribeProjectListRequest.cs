@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectListRequest : AbstractModel
+    public class DescribeProjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The maximum number of projects returned per page. the default value is 10 if it is not filled in.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// The current page number. the default value is 1 (homepage) if it is not filled in.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
 

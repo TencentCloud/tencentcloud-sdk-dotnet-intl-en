@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcAttributeRequest : AbstractModel
+    public class ModifyVpcAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID, in the format of vpc-f49l6u0z.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC can be named freely, but the maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Whether multicast is enabled. `true`: Enabled. `false`: Off.
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public string EnableMulticast{ get; set; }
 
         /// <summary>
         /// DNS address. A maximum of 4 addresses is supported. The first one is primary server by default, and the rest are secondary servers.
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public string[] DnsServers{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Vpc association with CCN route publish policy. true enables cidr route publishing. false enables subnet route publishing. the default is subnet route publishing when creating a vpc. to use cidr route publishing, submit a ticket to add to allowlist.
         /// </summary>
-        [JsonProperty("EnableRouteVpcPublish")]
+        [Newtonsoft.Json.JsonProperty("EnableRouteVpcPublish")]
         public bool? EnableRouteVpcPublish{ get; set; }
 
         /// <summary>
         /// Whether to publish the CDC subnet to CCN. `true`: Publish; `false`: Do not publish
         /// </summary>
-        [JsonProperty("EnableCdcPublish")]
+        [Newtonsoft.Json.JsonProperty("EnableCdcPublish")]
         public bool? EnableCdcPublish{ get; set; }
 
 

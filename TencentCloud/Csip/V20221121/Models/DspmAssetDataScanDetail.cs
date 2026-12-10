@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetDataScanDetail : AbstractModel
+    public class DspmAssetDataScanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Recognition task status. 0: unrecognized; 1: in process; 2: terminated; 3: successful; 4: failed.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Identification task status. 0: unrecognized; 1: in process; 2: terminated; 3: successful; 4: failed.</p>
         /// </summary>
-        [JsonProperty("StatusInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusInfo")]
         public string StatusInfo{ get; set; }
 
         /// <summary>
         /// <p>Recognition progress</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>Last scan time.</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>Recognition failure message</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>Number of databases</p>
         /// </summary>
-        [JsonProperty("DbCount")]
+        [Newtonsoft.Json.JsonProperty("DbCount")]
         public ulong? DbCount{ get; set; }
 
         /// <summary>
         /// <p>Category id set</p>
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public ulong?[] CategoryIds{ get; set; }
 
         /// <summary>
         /// <p>Category name collection.</p>
         /// </summary>
-        [JsonProperty("CategoryNames")]
+        [Newtonsoft.Json.JsonProperty("CategoryNames")]
         public string[] CategoryNames{ get; set; }
 
         /// <summary>
         /// <p>Scan task configuration</p>
         /// </summary>
-        [JsonProperty("TaskConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskConfig")]
         public DspmSensitiveScanTaskConfig TaskConfig{ get; set; }
 
         /// <summary>
         /// <p>Categorization details of recognition results</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public DspmIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
 

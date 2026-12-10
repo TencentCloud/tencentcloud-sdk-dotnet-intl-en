@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteTable : AbstractModel
+    public class RouteTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The route table instance ID, such as `rtb-azd4dt1c`.
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// Route table name.
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// The association relationships of the route table.
         /// </summary>
-        [JsonProperty("AssociationSet")]
+        [Newtonsoft.Json.JsonProperty("AssociationSet")]
         public RouteTableAssociation[] AssociationSet{ get; set; }
 
         /// <summary>
         /// IPv4 routing policy set.
         /// </summary>
-        [JsonProperty("RouteSet")]
+        [Newtonsoft.Json.JsonProperty("RouteSet")]
         public Route[] RouteSet{ get; set; }
 
         /// <summary>
         /// Whether it is the default route table.
         /// </summary>
-        [JsonProperty("Main")]
+        [Newtonsoft.Json.JsonProperty("Main")]
         public bool? Main{ get; set; }
 
         /// <summary>
         /// Creation Time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Tag key-value pairs.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Whether the local route is published to CCN.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LocalCidrForCcn")]
+        [Newtonsoft.Json.JsonProperty("LocalCidrForCcn")]
         public CidrForCcn[] LocalCidrForCcn{ get; set; }
 
 

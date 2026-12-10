@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListenersRequest : AbstractModel
+    public class DescribeListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Load Balancer instance ID, in the format of "alb-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Protocol**: Protocol type
         /// - **Tags**: Tag
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Listener ID list. ID format: lst- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Value: 1-100.
         /// Default value: 20
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// Token for the next query. If it is empty, this queries page 1.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
 

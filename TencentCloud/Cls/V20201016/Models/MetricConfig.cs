@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricConfig : AbstractModel
+    public class MetricConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Statistical cycle (seconds).
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public ulong?[] Periods{ get; set; }
 
         /// <summary>
         /// Custom metric label.
         /// </summary>
-        [JsonProperty("MetricLabels")]
+        [Newtonsoft.Json.JsonProperty("MetricLabels")]
         public MetricLabel[] MetricLabels{ get; set; }
 
 

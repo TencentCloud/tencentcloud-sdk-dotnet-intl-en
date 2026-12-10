@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionInfo : AbstractModel
+    public class SessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session id.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Remote device id.
         /// </summary>
-        [JsonProperty("RemoteDeviceId")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceId")]
         public string RemoteDeviceId{ get; set; }
 
         /// <summary>
         /// On-Site device id.
         /// </summary>
-        [JsonProperty("FieldDeviceId")]
+        [Newtonsoft.Json.JsonProperty("FieldDeviceId")]
         public string FieldDeviceId{ get; set; }
 
         /// <summary>
         /// Target resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Session start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// Session end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Call quality: good|normal|bad.
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public string Quality{ get; set; }
 
 

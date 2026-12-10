@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Activity : AbstractModel
+    public class Activity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Activity ID
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// Compute node ID
         /// </summary>
-        [JsonProperty("ComputeNodeId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeId")]
         public string ComputeNodeId{ get; set; }
 
         /// <summary>
         /// Activity type. Values: `CREATE_COMPUTE_NODE`, `TERMINATE_COMPUTE_NODE`
         /// </summary>
-        [JsonProperty("ComputeNodeActivityType")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeActivityType")]
         public string ComputeNodeActivityType{ get; set; }
 
         /// <summary>
         /// Compute environment ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Cause of the activity
         /// </summary>
-        [JsonProperty("Cause")]
+        [Newtonsoft.Json.JsonProperty("Cause")]
         public string Cause{ get; set; }
 
         /// <summary>
         /// Activity state
         /// </summary>
-        [JsonProperty("ActivityState")]
+        [Newtonsoft.Json.JsonProperty("ActivityState")]
         public string ActivityState{ get; set; }
 
         /// <summary>
         /// Reason of going to this state
         /// </summary>
-        [JsonProperty("StateReason")]
+        [Newtonsoft.Json.JsonProperty("StateReason")]
         public string StateReason{ get; set; }
 
         /// <summary>
         /// Activity start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Activity end time
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// CVM instance ID
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

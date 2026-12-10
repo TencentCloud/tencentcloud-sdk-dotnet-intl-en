@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerDetail : AbstractModel
+    public class LoadBalancerDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// CLB instance name.
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// Public: Public network attribute. Private: Private network attribute. for Private network cloud load balancer, bind EIP for Public network access. refer to EIP document.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
@@ -49,254 +47,254 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 0: creating; 1: running.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// CLB instance VIP.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// IPv6 VIP address of the CLB instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddressIPv6")]
+        [Newtonsoft.Json.JsonProperty("AddressIPv6")]
         public string AddressIPv6{ get; set; }
 
         /// <summary>
         /// IP version of the CLB instance. Valid values: IPv4, IPv6.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// IPv6 address type of the CLB instance. Valid values: IPv6Nat64, IPv6FullChain.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IPv6Mode")]
+        [Newtonsoft.Json.JsonProperty("IPv6Mode")]
         public string IPv6Mode{ get; set; }
 
         /// <summary>
         /// Availability zone where the CLB instance resides.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// ISP for the IP address of the CLB instance. Valid values: BGP (multi-line), CMCC (China Mobile), CUCC (China Unicom), CTCC (China Telecom), INTERNAL (private network).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddressIsp")]
+        [Newtonsoft.Json.JsonProperty("AddressIsp")]
         public string AddressIsp{ get; set; }
 
         /// <summary>
         /// ID of the VPC instance to which the CLB instance belongs.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// ID of the project to which the CLB instance belongs. 0: default project.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// CLB instance creation time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Billing type of a CLB instance. Valid values: PREPAID (prepaid), POSTPAID_BY_HOUR (pay-as-you-go).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// CLB instance network attribute.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkAttributes")]
+        [Newtonsoft.Json.JsonProperty("NetworkAttributes")]
         public InternetAccessible NetworkAttributes{ get; set; }
 
         /// <summary>
         /// Pay-as-you-go attribute of the CLB instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrepaidAttributes")]
+        [Newtonsoft.Json.JsonProperty("PrepaidAttributes")]
         public LBChargePrepaid PrepaidAttributes{ get; set; }
 
         /// <summary>
         /// Reserved field, which can be ignored generally.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public ExtraInfo ExtraInfo{ get; set; }
 
         /// <summary>
         /// Custom configuration IDs of CLB instances. Multiple IDs must be separated by commas (,).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// CLB instance tag information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// CLB listener ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Listener protocol.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Listener port.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Forwarding rule ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// Domain name of the forwarding rule.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Forwarding rule path.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// ID of target real servers.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// Address of target real servers.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetAddress")]
+        [Newtonsoft.Json.JsonProperty("TargetAddress")]
         public string TargetAddress{ get; set; }
 
         /// <summary>
         /// Listening port of target real servers.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetPort")]
+        [Newtonsoft.Json.JsonProperty("TargetPort")]
         public ulong? TargetPort{ get; set; }
 
         /// <summary>
         /// Forwarding weight of target real servers.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetWeight")]
+        [Newtonsoft.Json.JsonProperty("TargetWeight")]
         public ulong? TargetWeight{ get; set; }
 
         /// <summary>
         /// 0: not isolated; 1: isolated.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Isolation")]
+        [Newtonsoft.Json.JsonProperty("Isolation")]
         public ulong? Isolation{ get; set; }
 
         /// <summary>
         /// List of the security groups bound to the CLB instance.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string[] SecurityGroup{ get; set; }
 
         /// <summary>
         /// Whether to enable moving up CLB security groups. Valid values: 1 (enabled), 0 (not enabled).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoadBalancerPassToTarget")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPassToTarget")]
         public ulong? LoadBalancerPassToTarget{ get; set; }
 
         /// <summary>
         /// Health status of the target real server.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetHealth")]
+        [Newtonsoft.Json.JsonProperty("TargetHealth")]
         public string TargetHealth{ get; set; }
 
         /// <summary>
         /// List o domain names associated with the forwarding rule
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string Domains{ get; set; }
 
         /// <summary>
         /// The secondary zone of multi-AZ CLB instance
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string[] SlaveZone{ get; set; }
 
         /// <summary>
         /// The AZ of private CLB instance. This is only available for beta users.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Whether to enable SNI. `1`: Enable; `0`: Do not enable. This parameter is only meaningful for HTTPS listeners.
         /// Note: This field may return·null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SniSwitch")]
+        [Newtonsoft.Json.JsonProperty("SniSwitch")]
         public long? SniSwitch{ get; set; }
 
         /// <summary>
         /// Specifies the domain name of the load balancing instance.
         /// </summary>
-        [JsonProperty("LoadBalancerDomain")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerDomain")]
         public string LoadBalancerDomain{ get; set; }
 
         /// <summary>
         /// Specifies the network outbound.
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
         /// <summary>
         /// Specifies the attributes of cloud load balancer.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttributeFlags")]
+        [Newtonsoft.Json.JsonProperty("AttributeFlags")]
         public string[] AttributeFlags{ get; set; }
 
         /// <summary>
@@ -304,21 +302,21 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SlaType")]
+        [Newtonsoft.Json.JsonProperty("SlaType")]
         public string SlaType{ get; set; }
 
         /// <summary>
         /// 0 means non-dedicated instance. 1 means dedicated instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public ulong? Exclusive{ get; set; }
 
         /// <summary>
         /// Availability zone forwarding affinity info
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableZoneAffinityInfo")]
+        [Newtonsoft.Json.JsonProperty("AvailableZoneAffinityInfo")]
         public AvailableZoneAffinityInfo AvailableZoneAffinityInfo{ get; set; }
 
 

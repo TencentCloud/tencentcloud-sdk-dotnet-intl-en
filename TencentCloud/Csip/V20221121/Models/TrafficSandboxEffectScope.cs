@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxEffectScope : AbstractModel
+    public class TrafficSandboxEffectScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// INCLUDE: specified asset takes effect
         /// EXCLUDE: Remove the specified asset (all take effect by default)
         /// </summary>
-        [JsonProperty("EffectType")]
+        [Newtonsoft.Json.JsonProperty("EffectType")]
         public string EffectType{ get; set; }
 
         /// <summary>
         /// List of effective assets
         /// Input parameter limits: required and non-empty when EffectType=INCLUDE; an empty array can be passed when EffectType=EXCLUDE.
         /// </summary>
-        [JsonProperty("EffectAssets")]
+        [Newtonsoft.Json.JsonProperty("EffectAssets")]
         public TrafficSandboxAssetScope[] EffectAssets{ get; set; }
 
 

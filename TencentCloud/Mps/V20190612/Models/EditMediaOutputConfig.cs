@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaOutputConfig : AbstractModel
+    public class EditMediaOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The container. Valid values: `mp4` (default), `hls`, `mov`, `flv`, `avi`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: fast only supports individual files, and the default output transcoding format of normal is h264.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

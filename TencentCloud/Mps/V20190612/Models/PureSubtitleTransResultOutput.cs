@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PureSubtitleTransResultOutput : AbstractModel
+    public class PureSubtitleTransResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage location of the subtitle file.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// Result set of multilingual translation.
         /// </summary>
-        [JsonProperty("SubtitleResults")]
+        [Newtonsoft.Json.JsonProperty("SubtitleResults")]
         public SubtitleTransResultItem[] SubtitleResults{ get; set; }
 
 

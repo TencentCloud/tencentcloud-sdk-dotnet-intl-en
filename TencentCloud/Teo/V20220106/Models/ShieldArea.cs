@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShieldArea : AbstractModel
+    public class ShieldArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site (top-level domain name)
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Type of protected resource. Values: `domain` and `application`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Layer-4 proxy name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EntityName")]
+        [Newtonsoft.Json.JsonProperty("EntityName")]
         public string EntityName{ get; set; }
 
         /// <summary>
         /// Layer-7 domain name parameters
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Application")]
+        [Newtonsoft.Json.JsonProperty("Application")]
         public DDoSApplication[] Application{ get; set; }
 
         /// <summary>
         /// Number of layer-4 TCP forwarding rules
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TcpNum")]
+        [Newtonsoft.Json.JsonProperty("TcpNum")]
         public long? TcpNum{ get; set; }
 
         /// <summary>
         /// Number of layer-4 UDP forwarding rules
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UdpNum")]
+        [Newtonsoft.Json.JsonProperty("UdpNum")]
         public long? UdpNum{ get; set; }
 
         /// <summary>
         /// Name of the protected resource
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Entity")]
+        [Newtonsoft.Json.JsonProperty("Entity")]
         public string Entity{ get; set; }
 
         /// <summary>
         /// Whether the shared resource is used. Values: `true` (yes) and `false` (no). The proxy mode cannot be switched when the shared resource is used.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Share")]
+        [Newtonsoft.Json.JsonProperty("Share")]
         public bool? Share{ get; set; }
 
 

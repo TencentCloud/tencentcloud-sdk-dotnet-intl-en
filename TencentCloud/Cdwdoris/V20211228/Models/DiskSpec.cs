@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskSpec : AbstractModel
+    public class DiskSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Disk type, such as CLOUD_SSD and LOCAL_SSD
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Disk type description, such as cloud SSD and local SSD
         /// </summary>
-        [JsonProperty("DiskDesc")]
+        [Newtonsoft.Json.JsonProperty("DiskDesc")]
         public string DiskDesc{ get; set; }
 
         /// <summary>
         /// Minimum disk size, in GB
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public long? MinDiskSize{ get; set; }
 
         /// <summary>
         /// Maximum disk size, in GB
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// Number of disks
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
 

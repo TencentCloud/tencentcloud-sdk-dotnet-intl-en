@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGroupWithMembersRequest : AbstractModel
+    public class CreateGroupWithMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The user ID of the teacher.
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
         /// <summary>
         /// The group members. Array length limit: 200.
         /// </summary>
-        [JsonProperty("MemberIds")]
+        [Newtonsoft.Json.JsonProperty("MemberIds")]
         public string[] MemberIds{ get; set; }
 
 

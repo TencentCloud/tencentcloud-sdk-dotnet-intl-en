@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSampleSnapshotItem : AbstractModel
+    public class MediaSampleSnapshotItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sampled screenshot specification ID. Please refer to <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.87.87.E6.A0.B7.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF">sampling screenshot parameter template</a>.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Sampling method, valid value:</p><li>Percent: Sampling based on percentage interval.</li><li>Time: Sampling based on time interval.</li>
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
         /// <p>Sampling interval</p><li>When SampleType is Percent, this value indicates the percentage of images.</li><li>When SampleType is Time, this value indicates the time interval for each image, in seconds. The first image is always the first video frame.</li>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// <p>Storage location of a file after screenshot.</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public TaskOutputStorage Storage{ get; set; }
 
         /// <summary>
         /// <p>List of generated screenshot paths.</p>
         /// </summary>
-        [JsonProperty("ImagePathSet")]
+        [Newtonsoft.Json.JsonProperty("ImagePathSet")]
         public string[] ImagePathSet{ get; set; }
 
         /// <summary>
         /// <p>List of template IDs of watermarked screenshots.</p>
         /// </summary>
-        [JsonProperty("WaterMarkDefinition")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkDefinition")]
         public long?[] WaterMarkDefinition{ get; set; }
 
 

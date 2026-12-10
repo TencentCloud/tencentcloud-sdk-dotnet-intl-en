@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleRequest : AbstractModel
+    public class ModifyRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the CLB instance. You can call the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1) API to obtain the ID.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// ID of the clb listener. can be obtained through the [DescribeListeners](https://www.tencentcloud.com/document/product/214/30686?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Specifies the rule ID of the forwarding rule to be modified, which can be obtained through the [DescribeListeners](https://www.tencentcloud.com/document/product/214/30686?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// New forwarding path of the forwarding rule. This parameter is not required if the URL does not need to be modified.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Health check information
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public HealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// Request forwarding method of the rule. Value range: WRR, LEAST_CONN, IP_HASH
         /// They represent weighted round robin, least connections, and IP hash, respectively. Default value: WRR.
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// Session persistence duration, in seconds. Value range: 0 or 30-86400.
         /// Defaults to 0.
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// Forwarding protocol between a CLB instance and the real server. Default value: HTTP. Valid values: HTTP, HTTPS, GRPC. This parameter is valid only for HTTPS listeners.
         /// </summary>
-        [JsonProperty("ForwardType")]
+        [Newtonsoft.Json.JsonProperty("ForwardType")]
         public string ForwardType{ get; set; }
 
         /// <summary>
         /// TRPC callee server route, which is required when `ForwardType` is "TRPC". This is now only for internal usage.
         /// </summary>
-        [JsonProperty("TrpcCallee")]
+        [Newtonsoft.Json.JsonProperty("TrpcCallee")]
         public string TrpcCallee{ get; set; }
 
         /// <summary>
         /// TRPC calling service API, which is required when `ForwardType` is "TRPC". This is now only for internal usage.
         /// </summary>
-        [JsonProperty("TrpcFunc")]
+        [Newtonsoft.Json.JsonProperty("TrpcFunc")]
         public string TrpcFunc{ get; set; }
 
         /// <summary>
         /// OAuth configuration information.
         /// </summary>
-        [JsonProperty("OAuth")]
+        [Newtonsoft.Json.JsonProperty("OAuth")]
         public OAuth OAuth{ get; set; }
 
         /// <summary>
         /// Specifies the custom cookie name.
         /// </summary>
-        [JsonProperty("CookieName")]
+        [Newtonsoft.Json.JsonProperty("CookieName")]
         public string CookieName{ get; set; }
 
 

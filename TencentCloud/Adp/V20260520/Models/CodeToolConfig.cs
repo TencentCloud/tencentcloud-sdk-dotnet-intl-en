@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeToolConfig : AbstractModel
+    public class CodeToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Code</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>Example.</p>
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public ToolExample Example{ get; set; }
 
         /// <summary>
         /// <p>Input parameter</p>
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public RequestParam[] Inputs{ get; set; }
 
         /// <summary>
         /// <p>Output parameters</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public ResponseParam[] Outputs{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppShareURLInfo : AbstractModel
+    public class AppShareURLInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Currently effective access control configuration
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public AppShareAccessControl AccessControl{ get; set; }
 
         /// <summary>
         /// Share URL
         /// </summary>
-        [JsonProperty("ShareUrl")]
+        [Newtonsoft.Json.JsonProperty("ShareUrl")]
         public string ShareUrl{ get; set; }
 
 

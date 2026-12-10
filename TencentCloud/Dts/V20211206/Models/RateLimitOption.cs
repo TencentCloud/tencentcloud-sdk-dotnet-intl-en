@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitOption : AbstractModel
+    public class RateLimitOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Currently effective number of threads for full export. You can adjust this field value when the task is configured. Note: If it is not set or set to 0, the current value is kept. The maximum value is 16.
         /// </summary>
-        [JsonProperty("CurrentDumpThread")]
+        [Newtonsoft.Json.JsonProperty("CurrentDumpThread")]
         public long? CurrentDumpThread{ get; set; }
 
         /// <summary>
         /// The default number of threads for full export. This field is only meaningful in the output parameters.
         /// </summary>
-        [JsonProperty("DefaultDumpThread")]
+        [Newtonsoft.Json.JsonProperty("DefaultDumpThread")]
         public long? DefaultDumpThread{ get; set; }
 
         /// <summary>
         /// The currently effective Rps for full export. You can adjust this field value when configuring the task. Note: If not set or set to 0, it indicates to keep the current value. The maximum value is 50000000.
         /// </summary>
-        [JsonProperty("CurrentDumpRps")]
+        [Newtonsoft.Json.JsonProperty("CurrentDumpRps")]
         public long? CurrentDumpRps{ get; set; }
 
         /// <summary>
         /// The default Rps for full export. This field is only meaningful in the output parameters.
         /// </summary>
-        [JsonProperty("DefaultDumpRps")]
+        [Newtonsoft.Json.JsonProperty("DefaultDumpRps")]
         public long? DefaultDumpRps{ get; set; }
 
         /// <summary>
         /// Currently effective number of threads for full import. You can adjust this field value when the task is configured. Note: If it is not set or set to 0, the current value is kept. The maximum value is 16.
         /// </summary>
-        [JsonProperty("CurrentLoadThread")]
+        [Newtonsoft.Json.JsonProperty("CurrentLoadThread")]
         public long? CurrentLoadThread{ get; set; }
 
         /// <summary>
         /// The default number of threads for full import. This field is only meaningful in the output parameters.
         /// </summary>
-        [JsonProperty("DefaultLoadThread")]
+        [Newtonsoft.Json.JsonProperty("DefaultLoadThread")]
         public long? DefaultLoadThread{ get; set; }
 
         /// <summary>
         /// The currently effective Rps for full import. You can adjust this field value when configuring the task. Note: If not set or set to 0, it indicates to keep the current value. The maximum value is 50000000.	
         /// </summary>
-        [JsonProperty("CurrentLoadRps")]
+        [Newtonsoft.Json.JsonProperty("CurrentLoadRps")]
         public long? CurrentLoadRps{ get; set; }
 
         /// <summary>
         /// Default full import Rps. This field is only meaningful in the output parameter.	
         /// </summary>
-        [JsonProperty("DefaultLoadRps")]
+        [Newtonsoft.Json.JsonProperty("DefaultLoadRps")]
         public long? DefaultLoadRps{ get; set; }
 
         /// <summary>
         /// The currently effective number of threads for incremental import. You can adjust this field value when configuring the task. Note: If not set or set to 0, it indicates to keep the current value. The maximum value is 128.
         /// </summary>
-        [JsonProperty("CurrentSinkerThread")]
+        [Newtonsoft.Json.JsonProperty("CurrentSinkerThread")]
         public long? CurrentSinkerThread{ get; set; }
 
         /// <summary>
         /// The default number of threads for incremental import. This field is only meaningful in the output parameters.
         /// </summary>
-        [JsonProperty("DefaultSinkerThread")]
+        [Newtonsoft.Json.JsonProperty("DefaultSinkerThread")]
         public long? DefaultSinkerThread{ get; set; }
 
         /// <summary>
         /// enum: "no"/"yes". no indicates that the user has not set a speed limit, while yes indicates that a speed limit has been set. This field is only meaningful in the output parameters.
         /// </summary>
-        [JsonProperty("HasUserSetRateLimit")]
+        [Newtonsoft.Json.JsonProperty("HasUserSetRateLimit")]
         public string HasUserSetRateLimit{ get; set; }
 
         /// <summary>
         /// Default full export BPS, currently supported only for MongoDB links.
         /// </summary>
-        [JsonProperty("DefaultDumpBps")]
+        [Newtonsoft.Json.JsonProperty("DefaultDumpBps")]
         public long? DefaultDumpBps{ get; set; }
 
         /// <summary>
         /// Incremental import RPS, currently supported only for MongoDB links.
         /// </summary>
-        [JsonProperty("CurrentSinkerRps")]
+        [Newtonsoft.Json.JsonProperty("CurrentSinkerRps")]
         public long? CurrentSinkerRps{ get; set; }
 
         /// <summary>
         /// Default incremental import RPS, currently supported only for MongoDB links.
         /// </summary>
-        [JsonProperty("DefaultSinkerRps")]
+        [Newtonsoft.Json.JsonProperty("DefaultSinkerRps")]
         public long? DefaultSinkerRps{ get; set; }
 
         /// <summary>
         /// Current import BPS. Currently, it is only used for Redis.
         /// </summary>
-        [JsonProperty("CurrentLoadBps")]
+        [Newtonsoft.Json.JsonProperty("CurrentLoadBps")]
         public long? CurrentLoadBps{ get; set; }
 
         /// <summary>
         /// Number of shards in the target database. Currently, only used for Redis.
         /// </summary>
-        [JsonProperty("CurrentDstShardCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentDstShardCount")]
         public long? CurrentDstShardCount{ get; set; }
 
         /// <summary>
         /// Full export BPS, currently supported only for MongoDB links.
         /// </summary>
-        [JsonProperty("CurrentDumpBps")]
+        [Newtonsoft.Json.JsonProperty("CurrentDumpBps")]
         public long? CurrentDumpBps{ get; set; }
 
         /// <summary>
         /// Incremental import BPS, currently supported only for MongoDB links.
         /// </summary>
-        [JsonProperty("CurrentSinkerBps")]
+        [Newtonsoft.Json.JsonProperty("CurrentSinkerBps")]
         public long? CurrentSinkerBps{ get; set; }
 
         /// <summary>
         /// Default incremental import BPS, currently supported only for MongoDB links.
         /// </summary>
-        [JsonProperty("DefaultSinkerBps")]
+        [Newtonsoft.Json.JsonProperty("DefaultSinkerBps")]
         public long? DefaultSinkerBps{ get; set; }
 
 

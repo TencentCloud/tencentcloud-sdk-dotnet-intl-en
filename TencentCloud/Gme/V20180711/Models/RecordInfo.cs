@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordInfo : AbstractModel
+    public class RecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID. The value is `0` in mixed streams recording mode.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Recording filename.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Recording start time, which is a Unix timestamp. Example: 1234567868.
         /// </summary>
-        [JsonProperty("RecordBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RecordBeginTime")]
         public ulong? RecordBeginTime{ get; set; }
 
         /// <summary>
         /// Recording status. Valid values: `2`: recording; `10`: to be transcoded; `11`: transcoding; `12`: uploading; `13`: uploaded; `14`: user notified.
         /// </summary>
-        [JsonProperty("RecordStatus")]
+        [Newtonsoft.Json.JsonProperty("RecordStatus")]
         public ulong? RecordStatus{ get; set; }
 
 

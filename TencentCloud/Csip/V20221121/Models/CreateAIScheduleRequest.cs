@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIScheduleRequest : AbstractModel
+    public class CreateAIScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task name. Maximum 128 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Execute the prompt content. Maximum 2048 characters.</p>
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
         /// <summary>
         /// <p>Trigger list. Multiple triggers have an "or" relationship, and any one of them triggers the action.</p>
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public AiScheduleTriggerInfo[] Triggers{ get; set; }
 
         /// <summary>
         /// <p>Maximum trigger count. 0 indicates unlimited.</p>
         /// </summary>
-        [JsonProperty("MaxFireCount")]
+        [Newtonsoft.Json.JsonProperty("MaxFireCount")]
         public long? MaxFireCount{ get; set; }
 
         /// <summary>
         /// <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

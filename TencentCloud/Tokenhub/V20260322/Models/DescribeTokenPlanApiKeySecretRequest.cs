@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenPlanApiKeySecretRequest : AbstractModel
+    public class DescribeTokenPlanApiKeySecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API Key ID. You can obtain it through the DescribeTokenPlanApiKeyList API.
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
 

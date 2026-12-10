@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRotationStatusRequest : AbstractModel
+    public class UpdateRotationStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the cloud product credential.
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Ssm.V20190923.Models
         /// true -- rotation is enabled;
         /// false -- rotation is disabled.
         /// </summary>
-        [JsonProperty("EnableRotation")]
+        [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
         /// Rotation period in days. Valid range: 30 to 365.
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
         /// User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
         /// If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
         /// </summary>
-        [JsonProperty("RotationBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlDomainPriceNewListRequest : AbstractModel
+    public class DescribeIntlDomainPriceNewListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The list of domain suffixes for which you want to query prices. This parameter defaults to all suffixes.
         /// </summary>
-        [JsonProperty("TldList")]
+        [Newtonsoft.Json.JsonProperty("TldList")]
         public string[] TldList{ get; set; }
 
         /// <summary>
         /// The purchase year of the domains for which you want to query prices. This parameter defaults to all years.
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public long?[] Year{ get; set; }
 
         /// <summary>
         /// The domain purchase type. Valid values: `new`, `renew`, `redem` (redeem), `tran` (transfer in).
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string[] Operation{ get; set; }
 
 

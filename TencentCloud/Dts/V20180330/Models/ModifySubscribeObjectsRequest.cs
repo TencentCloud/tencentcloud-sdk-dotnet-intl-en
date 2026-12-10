@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscribeObjectsRequest : AbstractModel
+    public class ModifySubscribeObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data subscription instance ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// Data subscription type. Valid values: 0 (full instance subscription), 1 (data subscription), 2 (structure subscription), 3 (data subscription + structure subscription)
         /// </summary>
-        [JsonProperty("SubscribeObjectType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjectType")]
         public long? SubscribeObjectType{ get; set; }
 
         /// <summary>
         /// Information of subscribed table
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public SubscribeObject[] Objects{ get; set; }
 
 

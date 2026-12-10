@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Volume : AbstractModel
+    public class Volume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Date</p>
         /// </summary>
-        [JsonProperty("SendDate")]
+        [Newtonsoft.Json.JsonProperty("SendDate")]
         public string SendDate{ get; set; }
 
         /// <summary>
         /// <p>Request quantity by email</p>
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// <p>Tencent Cloud pass count</p>
         /// </summary>
-        [JsonProperty("AcceptedCount")]
+        [Newtonsoft.Json.JsonProperty("AcceptedCount")]
         public ulong? AcceptedCount{ get; set; }
 
         /// <summary>
         /// <p>Delivery quantity</p>
         /// </summary>
-        [JsonProperty("DeliveredCount")]
+        [Newtonsoft.Json.JsonProperty("DeliveredCount")]
         public ulong? DeliveredCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of times emails were opened</p>
         /// </summary>
-        [JsonProperty("OpenedCount")]
+        [Newtonsoft.Json.JsonProperty("OpenedCount")]
         public ulong? OpenedCount{ get; set; }
 
         /// <summary>
         /// <p>Number of users who clicked the link in the mail</p>
         /// </summary>
-        [JsonProperty("ClickedCount")]
+        [Newtonsoft.Json.JsonProperty("ClickedCount")]
         public ulong? ClickedCount{ get; set; }
 
         /// <summary>
         /// <p>Bounced count</p>
         /// </summary>
-        [JsonProperty("BounceCount")]
+        [Newtonsoft.Json.JsonProperty("BounceCount")]
         public ulong? BounceCount{ get; set; }
 
         /// <summary>
         /// <p>Number of users for unsubscription</p>
         /// </summary>
-        [JsonProperty("UnsubscribeCount")]
+        [Newtonsoft.Json.JsonProperty("UnsubscribeCount")]
         public ulong? UnsubscribeCount{ get; set; }
 
 

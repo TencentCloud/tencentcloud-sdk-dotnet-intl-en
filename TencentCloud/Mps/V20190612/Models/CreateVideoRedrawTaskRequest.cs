@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoRedrawTaskRequest : AbstractModel
+    public class CreateVideoRedrawTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input the url information of the video to be redrawn</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public VideoRedrawInput Input{ get; set; }
 
         /// <summary>
         /// <p>User cos information, used to store the generation result</p>
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public VideoRedrawCosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// <p>ai redrawing task information</p>
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public VideoRedrawTaskInfo TaskInfo{ get; set; }
 
 

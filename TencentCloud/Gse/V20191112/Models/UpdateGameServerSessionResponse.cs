@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateGameServerSessionResponse : AbstractModel
+    public class UpdateGameServerSessionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Updated game session
         /// </summary>
-        [JsonProperty("GameServerSession")]
+        [Newtonsoft.Json.JsonProperty("GameServerSession")]
         public GameServerSession GameServerSession{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

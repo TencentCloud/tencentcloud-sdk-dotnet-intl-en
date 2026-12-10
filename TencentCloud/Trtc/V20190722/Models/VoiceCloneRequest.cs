@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceCloneRequest : AbstractModel
+    public class VoiceCloneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the SdkAppId of TRTC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Sound clone name. only digits, letters, and underscores are allowed with a maximum of 36 characters.
         /// </summary>
-        [JsonProperty("VoiceName")]
+        [Newtonsoft.Json.JsonProperty("VoiceName")]
         public string VoiceName{ get; set; }
 
         /// <summary>
         /// The reference audio for voice cloning must be a base64 string of a 16k mono wav file with length between 10–180 seconds.
         /// </summary>
-        [JsonProperty("PromptAudio")]
+        [Newtonsoft.Json.JsonProperty("PromptAudio")]
         public string PromptAudio{ get; set; }
 
         /// <summary>
         /// API key for TTS.
         /// </summary>
-        [JsonProperty("APIKey")]
+        [Newtonsoft.Json.JsonProperty("APIKey")]
         [System.Obsolete]
         public string APIKey{ get; set; }
 
         /// <summary>
         /// Reference text for voice cloning. specifies the text corresponding to the reference audio.
         /// </summary>
-        [JsonProperty("PromptText")]
+        [Newtonsoft.Json.JsonProperty("PromptText")]
         public string PromptText{ get; set; }
 
         /// <summary>
         /// TTS model: flow_01_turbo, flow_01_ex.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// Language parameter, empty by default. see: (ISO 639-1).
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
 

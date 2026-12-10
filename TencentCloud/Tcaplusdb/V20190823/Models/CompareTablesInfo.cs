@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareTablesInfo : AbstractModel
+    public class CompareTablesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID of the source table
         /// </summary>
-        [JsonProperty("SrcTableClusterId")]
+        [Newtonsoft.Json.JsonProperty("SrcTableClusterId")]
         public string SrcTableClusterId{ get; set; }
 
         /// <summary>
         /// Table group ID of the source table
         /// </summary>
-        [JsonProperty("SrcTableGroupId")]
+        [Newtonsoft.Json.JsonProperty("SrcTableGroupId")]
         public string SrcTableGroupId{ get; set; }
 
         /// <summary>
         /// Source table name
         /// </summary>
-        [JsonProperty("SrcTableName")]
+        [Newtonsoft.Json.JsonProperty("SrcTableName")]
         public string SrcTableName{ get; set; }
 
         /// <summary>
         /// Cluster ID of the target table
         /// </summary>
-        [JsonProperty("DstTableClusterId")]
+        [Newtonsoft.Json.JsonProperty("DstTableClusterId")]
         public string DstTableClusterId{ get; set; }
 
         /// <summary>
         /// Table group ID of the target table
         /// </summary>
-        [JsonProperty("DstTableGroupId")]
+        [Newtonsoft.Json.JsonProperty("DstTableGroupId")]
         public string DstTableGroupId{ get; set; }
 
         /// <summary>
         /// Target table name
         /// </summary>
-        [JsonProperty("DstTableName")]
+        [Newtonsoft.Json.JsonProperty("DstTableName")]
         public string DstTableName{ get; set; }
 
         /// <summary>
         /// Source table ID
         /// </summary>
-        [JsonProperty("SrcTableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcTableInstanceId")]
         public string SrcTableInstanceId{ get; set; }
 
         /// <summary>
         /// Target table ID
         /// </summary>
-        [JsonProperty("DstTableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstTableInstanceId")]
         public string DstTableInstanceId{ get; set; }
 
 

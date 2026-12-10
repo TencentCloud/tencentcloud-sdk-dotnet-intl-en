@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationConfigRequest : AbstractModel
+    public class ModifyApplicationConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Superapp configuration ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Package name. Corresponds to the package name on Android and the bundle ID on iOS.
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// Superapp URL.
         /// </summary>
-        [JsonProperty("AppURL")]
+        [Newtonsoft.Json.JsonProperty("AppURL")]
         public string AppURL{ get; set; }
 
 

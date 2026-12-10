@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud native API gateway instance ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Cloud Native API Gateway name, supports up to 60 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway description, supports up to 120 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether CLS log is enabled. The value can only be true temporarily, meaning it can only be changed from disabled to enabled.
         /// </summary>
-        [JsonProperty("EnableCls")]
+        [Newtonsoft.Json.JsonProperty("EnableCls")]
         public bool? EnableCls{ get; set; }
 
         /// <summary>
         /// Public network billing mode. Option values: BANDWIDTH | TRAFFIC, which means billing by bandwidth or by traffic.
         /// </summary>
-        [JsonProperty("InternetPayMode")]
+        [Newtonsoft.Json.JsonProperty("InternetPayMode")]
         public string InternetPayMode{ get; set; }
 
         /// <summary>
         /// Enable instance deletion protection, default false
         /// </summary>
-        [JsonProperty("DeleteProtect")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtect")]
         public bool? DeleteProtect{ get; set; }
 
 

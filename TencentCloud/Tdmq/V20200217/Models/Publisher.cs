@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Publisher : AbstractModel
+    public class Publisher : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Producer ID.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProducerId")]
+        [Newtonsoft.Json.JsonProperty("ProducerId")]
         public long? ProducerId{ get; set; }
 
         /// <summary>
         /// Producer name.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProducerName")]
+        [Newtonsoft.Json.JsonProperty("ProducerName")]
         public string ProducerName{ get; set; }
 
         /// <summary>
         /// Producer address.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Client version.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientVersion")]
+        [Newtonsoft.Json.JsonProperty("ClientVersion")]
         public string ClientVersion{ get; set; }
 
         /// <summary>
         /// Message production rate (message/sec).
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgRateIn")]
+        [Newtonsoft.Json.JsonProperty("MsgRateIn")]
         public float? MsgRateIn{ get; set; }
 
         /// <summary>
         /// Message production throughput rate (byte/sec).
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgThroughputIn")]
+        [Newtonsoft.Json.JsonProperty("MsgThroughputIn")]
         public float? MsgThroughputIn{ get; set; }
 
         /// <summary>
         /// Average message size in bytes.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AverageMsgSize")]
+        [Newtonsoft.Json.JsonProperty("AverageMsgSize")]
         public float? AverageMsgSize{ get; set; }
 
         /// <summary>
         /// Connection time.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConnectedSince")]
+        [Newtonsoft.Json.JsonProperty("ConnectedSince")]
         public string ConnectedSince{ get; set; }
 
         /// <summary>
         /// Serial number of the topic partition connected to the producer.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
 

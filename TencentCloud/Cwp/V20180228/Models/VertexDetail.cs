@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VertexDetail : AbstractModel
+    public class VertexDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node type. 1: process, 2: network, 3: file, 4: SSH.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Time used by each node type, in the format of 2022-11-29 00:00:00.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Alarm information.
         /// </summary>
-        [JsonProperty("AlarmInfo")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfo")]
         public AlarmInfo[] AlarmInfo{ get; set; }
 
         /// <summary>
         /// Process name. This parameter takes effect when this node is a process.
         /// </summary>
-        [JsonProperty("ProcName")]
+        [Newtonsoft.Json.JsonProperty("ProcName")]
         public string ProcName{ get; set; }
 
         /// <summary>
         /// Command line. This parameter takes effect when this node is a process.
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Process ID. This parameter takes effect when this node is a process.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public string Pid{ get; set; }
 
         /// <summary>
         /// File MD5. This parameter takes effect when this node is a file.
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// File write content. This parameter takes effect when this node is a file.
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// File path. This parameter takes effect when this node is a file.
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// File creation time. This parameter takes effect when this node is a file.
         /// </summary>
-        [JsonProperty("FileCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FileCreateTime")]
         public string FileCreateTime{ get; set; }
 
         /// <summary>
         /// Request destination address. This parameter takes effect when this node is a network.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Target port. This parameter takes effect when this node is a network.
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// Login source IP address. This parameter takes effect when this node is ssh.
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// Login username and user group. This parameter takes effect when this node is ssh.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Vulnerability name. This parameter takes effect when this node is a vulnerability.
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Vulnerability exploitation time. This parameter takes effect when this node is a vulnerability.
         /// </summary>
-        [JsonProperty("VulTime")]
+        [Newtonsoft.Json.JsonProperty("VulTime")]
         public string VulTime{ get; set; }
 
         /// <summary>
         /// HTTP request content. This parameter takes effect when this node is a vulnerability.
         /// </summary>
-        [JsonProperty("HttpContent")]
+        [Newtonsoft.Json.JsonProperty("HttpContent")]
         public string HttpContent{ get; set; }
 
         /// <summary>
         /// Source IP address of the vulnerability exploiter. This parameter takes effect when this node is a vulnerability.
         /// </summary>
-        [JsonProperty("VulSrcIP")]
+        [Newtonsoft.Json.JsonProperty("VulSrcIP")]
         public string VulSrcIP{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("VertexId")]
+        [Newtonsoft.Json.JsonProperty("VertexId")]
         public string VertexId{ get; set; }
 
 

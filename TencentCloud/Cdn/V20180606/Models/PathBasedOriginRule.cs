@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathBasedOriginRule : AbstractModel
+    public class PathBasedOriginRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `path`: Apply to specified absolute paths.
         /// `index`: Apply to specified homepages.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `path`, enter an absolute path, e.g., `/xxx/test.html`.
         /// For `index`, enter a forward slash `/`.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
         /// Origin server list. Domain name and IPv4 addresses are supported.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string[] Origin{ get; set; }
 
 

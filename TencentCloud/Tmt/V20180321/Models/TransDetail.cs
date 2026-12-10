@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tmt.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransDetail : AbstractModel
+    public class TransDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Original text of the current row</p>
         /// </summary>
-        [JsonProperty("SourceLineText")]
+        [Newtonsoft.Json.JsonProperty("SourceLineText")]
         public string SourceLineText{ get; set; }
 
         /// <summary>
         /// <p>Translation of the current row</p>
         /// </summary>
-        [JsonProperty("TargetLineText")]
+        [Newtonsoft.Json.JsonProperty("TargetLineText")]
         public string TargetLineText{ get; set; }
 
         /// <summary>
         /// <p>Paragraph text box location</p>
         /// </summary>
-        [JsonProperty("BoundingBox")]
+        [Newtonsoft.Json.JsonProperty("BoundingBox")]
         public BoundingBox BoundingBox{ get; set; }
 
         /// <summary>
         /// <p>Row count</p>
         /// </summary>
-        [JsonProperty("LinesCount")]
+        [Newtonsoft.Json.JsonProperty("LinesCount")]
         public long? LinesCount{ get; set; }
 
         /// <summary>
         /// <p>Line height.</p><p>Unit: px.</p>
         /// </summary>
-        [JsonProperty("LineHeight")]
+        [Newtonsoft.Json.JsonProperty("LineHeight")]
         public long? LineHeight{ get; set; }
 
         /// <summary>
         /// <p>The spam_code field is 0 in a normal paragraph; if the spam_code field exists and its value is above 0 (1: hit garbage check; 2: hit security policy; 3: another.), then the security check hit is filtered.</p>
         /// </summary>
-        [JsonProperty("SpamCode")]
+        [Newtonsoft.Json.JsonProperty("SpamCode")]
         public long? SpamCode{ get; set; }
 
         /// <summary>
         /// <p>Rotation information of paragraph text. Coordinates are valid only when valid is true.</p>
         /// </summary>
-        [JsonProperty("RotateParagraphRect")]
+        [Newtonsoft.Json.JsonProperty("RotateParagraphRect")]
         public RotateParagraphRect RotateParagraphRect{ get; set; }
 
 

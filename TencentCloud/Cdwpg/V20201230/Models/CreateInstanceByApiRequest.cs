@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceByApiRequest : AbstractModel
+    public class CreateInstanceByApiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Availability zone.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Virtual Private Cloud (VPC).
         /// </summary>
-        [JsonProperty("UserVPCId")]
+        [Newtonsoft.Json.JsonProperty("UserVPCId")]
         public string UserVPCId{ get; set; }
 
         /// <summary>
         /// Subnet.
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// Billing method.
         /// </summary>
-        [JsonProperty("ChargeProperties")]
+        [Newtonsoft.Json.JsonProperty("ChargeProperties")]
         public ChargeProperties ChargeProperties{ get; set; }
 
         /// <summary>
         /// Instance password.
         /// </summary>
-        [JsonProperty("AdminPassword")]
+        [Newtonsoft.Json.JsonProperty("AdminPassword")]
         public string AdminPassword{ get; set; }
 
         /// <summary>
         /// Resource information.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceSpecNew[] Resources{ get; set; }
 
         /// <summary>
         /// Tag list.Deprecated, use TagItems.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag Tags{ get; set; }
 
         /// <summary>
         /// Version.
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         ///  TagItems list.
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public Tag[] TagItems{ get; set; }
 
 

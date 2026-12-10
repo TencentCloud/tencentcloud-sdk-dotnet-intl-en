@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceHardwareConfig : AbstractModel
+    public class InferenceHardwareConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of GPU cards assigned to each inference service instance. Currently, supports integers only, and must be an available value in <code>AllowedGPUNums</code> of the specification corresponding to <code>HardwareSpecId</code>.</p><p>If not filled, the default <code>GPUNum</code> value of the selected <code>HardwareSpecId</code> specification is used.</p>
         /// </summary>
-        [JsonProperty("GPUNum")]
+        [Newtonsoft.Json.JsonProperty("GPUNum")]
         public float? GPUNum{ get; set; }
 
         /// <summary>
         /// <p>Number of CPU cores allocated to each inference service instance. Currently only supports integer values.</p><p>If left blank, use the default <code>CPUNum</code> value of the selected <code>HardwareSpecId</code> specification.</p>
         /// </summary>
-        [JsonProperty("CPUNum")]
+        [Newtonsoft.Json.JsonProperty("CPUNum")]
         public float? CPUNum{ get; set; }
 
         /// <summary>
         /// <p>Memory size allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If left blank, use the default <code>MemSize</code> value of the selected <code>HardwareSpecId</code>; if filled, it must be a multiple of <code>1024</code>.</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>Temporary disk capacity allocated to a single instance of the inference service.</p><p>Unit: MB</p><p>If not filled, the default <code>DiskSize</code> value of the specification corresponding to the selected <code>HardwareSpecId</code> is used; if filled, it must be an integral multiple of <code>1024</code>.</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

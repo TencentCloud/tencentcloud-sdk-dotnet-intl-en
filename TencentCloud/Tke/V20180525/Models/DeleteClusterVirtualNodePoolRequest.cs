@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterVirtualNodePoolRequest : AbstractModel
+    public class DeleteClusterVirtualNodePoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Super Node Pool ID list
         /// </summary>
-        [JsonProperty("NodePoolIds")]
+        [Newtonsoft.Json.JsonProperty("NodePoolIds")]
         public string[] NodePoolIds{ get; set; }
 
         /// <summary>
         /// Mandatory deletion or not. If there are pods on the super node, and you choose non-mandatory deletion, the deletion will fail.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

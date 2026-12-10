@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMonthPeakNetworkRequest : AbstractModel
+    public class DescribeMonthPeakNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Month (xxxx-xx), such as `2021-03`. Default value: the last month
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Filter
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

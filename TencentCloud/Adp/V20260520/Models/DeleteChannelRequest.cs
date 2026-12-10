@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteChannelRequest : AbstractModel
+    public class DeleteChannelRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoadBalancerRequest : AbstractModel
+    public class CreateLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM region, such as `ap-xian-ecm`.
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// Network type of the CLB instance. Currently, you can pass in only `OPEN`, which indicates public network.
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// CMCC: China Mobile; CTCC: China Telecom; CUCC: China Unicom.
         /// </summary>
-        [JsonProperty("VipIsp")]
+        [Newtonsoft.Json.JsonProperty("VipIsp")]
         public string VipIsp{ get; set; }
 
         /// <summary>
         /// CLB instance name, which will take effect only when one instance is created. It can contain 1–50 letters, digits, hyphens, and underscores.
         /// Note: if the name of the new CLB instance already exists, a default name will be generated automatically.
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// Network ID of the target device on the CLB backend, such as `vpc-12345678`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Number of CLB instances to be created. Default value: 1.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public long? Number{ get; set; }
 
         /// <summary>
         /// CLB information such as bandwidth limit.
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public LoadBalancerInternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// Tags.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Security groups.
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
         /// <summary>
         /// IP version. Valid values: `IPV4` (default), `IPv6FullChain` (IPv6 version). This parameter is only for public network CLB instances.
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// Subnet ID. This parameter is required for IPv6 CLB instances.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

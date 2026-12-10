@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGMAUDataDetailRequest : AbstractModel
+    public class DescribeMNGMAUDataDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Mini program appid. If not empty, results are filtered by mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program team ID.
         /// </summary>
-        [JsonProperty("MNPTeamId")]
+        [Newtonsoft.Json.JsonProperty("MNPTeamId")]
         public long? MNPTeamId{ get; set; }
 
 

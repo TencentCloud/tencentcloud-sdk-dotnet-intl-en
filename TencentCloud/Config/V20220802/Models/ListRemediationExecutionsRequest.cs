@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRemediationExecutionsRequest : AbstractModel
+    public class ListRemediationExecutionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Number of items per page. Default value: 20; value range: 1–200.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Remediation status. Valid values: 1 (running), 2 (successful), and 3 (failed).
         /// </summary>
-        [JsonProperty("ExecutionStatus")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatus")]
         public ulong? ExecutionStatus{ get; set; }
 
 

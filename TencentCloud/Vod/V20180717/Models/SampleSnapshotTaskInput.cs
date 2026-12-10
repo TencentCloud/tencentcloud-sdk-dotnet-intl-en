@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SampleSnapshotTaskInput : AbstractModel
+    public class SampleSnapshotTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sampled screenshot template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
 

@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutput : AbstractModel
+    public class DescribeOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Output Id.</p>
         /// </summary>
-        [JsonProperty("OutputId")]
+        [Newtonsoft.Json.JsonProperty("OutputId")]
         public string OutputId{ get; set; }
 
         /// <summary>
         /// <p>Output name.</p>
         /// </summary>
-        [JsonProperty("OutputName")]
+        [Newtonsoft.Json.JsonProperty("OutputName")]
         public string OutputName{ get; set; }
 
         /// <summary>
         /// <p>Output type.</p>
         /// </summary>
-        [JsonProperty("OutputType")]
+        [Newtonsoft.Json.JsonProperty("OutputType")]
         public string OutputType{ get; set; }
 
         /// <summary>
         /// <p>Output description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Output protocol.</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>List of output egress address information.</p>
         /// </summary>
-        [JsonProperty("OutputAddressList")]
+        [Newtonsoft.Json.JsonProperty("OutputAddressList")]
         public OutputAddress[] OutputAddressList{ get; set; }
 
         /// <summary>
         /// <p>Output region.</p>
         /// </summary>
-        [JsonProperty("OutputRegion")]
+        [Newtonsoft.Json.JsonProperty("OutputRegion")]
         public string OutputRegion{ get; set; }
 
         /// <summary>
         /// <p>SRT configuration information of the output.</p>
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public DescribeOutputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// <p>Output RTP configuration message.</p>
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public DescribeOutputRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// <p>Output RTMP configuration message.</p>
         /// </summary>
-        [JsonProperty("RTMPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPSettings")]
         public DescribeOutputRTMPSettings RTMPSettings{ get; set; }
 
         /// <summary>
         /// <p>Output RTMP pull configuration message.</p>
         /// </summary>
-        [JsonProperty("RTMPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPPullSettings")]
         public DescribeOutputRTMPPullSettings RTMPPullSettings{ get; set; }
 
         /// <summary>
         /// <p>CIDR allowlist.<br>Valid when Protocol is RTMP_PULL. If empty, it represents no limit on client IP.</p>
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// <p>Output RTSP pull stream configuration message.</p>
         /// </summary>
-        [JsonProperty("RTSPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTSPPullSettings")]
         public DescribeOutputRTSPPullSettings RTSPPullSettings{ get; set; }
 
         /// <summary>
         /// <p>Output HLS pull configuration message.</p>
         /// </summary>
-        [JsonProperty("HLSPullSettings")]
+        [Newtonsoft.Json.JsonProperty("HLSPullSettings")]
         public DescribeOutputHLSPullSettings HLSPullSettings{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of concurrent stream pulls. Maximum value: 4. Default value: 4.</p>
         /// </summary>
-        [JsonProperty("MaxConcurrent")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrent")]
         public ulong? MaxConcurrent{ get; set; }
 
         /// <summary>
         /// <p>ID of the bound security group.</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>Availability zone. output currently supports a maximum of one.</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Output RIST configuration message.</p>
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public DescribeOutputRISTSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// <p>For streams with multiple audio/video tracks, you can specify the track to be used</p>
         /// </summary>
-        [JsonProperty("PidSelector")]
+        [Newtonsoft.Json.JsonProperty("PidSelector")]
         [System.Obsolete]
         public PidSelector PidSelector{ get; set; }
 
         /// <summary>
         /// <p>Output module type, including Pinpoint (single-point output, supports up to four concurrent outputs); MultiMesh (multiple streams output, supports more than four concurrent outputs, currently up to 200). The default type is Pinpoint output. For one Flow, only one MultiMesh output is allowed in one zone.</p>
         /// </summary>
-        [JsonProperty("OutputKind")]
+        [Newtonsoft.Json.JsonProperty("OutputKind")]
         public string OutputKind{ get; set; }
 
         /// <summary>
         /// <p>Output module configuration, related URLs, including the provided pull stream address or the configured relay address for output to a third party</p>
         /// </summary>
-        [JsonProperty("StreamUrls")]
+        [Newtonsoft.Json.JsonProperty("StreamUrls")]
         public StreamUrlDetail[] StreamUrls{ get; set; }
 
         /// <summary>
         /// <p>For streams with multiple audio/video tracks, you can specify the track to be used</p>
         /// </summary>
-        [JsonProperty("StreamSelector")]
+        [Newtonsoft.Json.JsonProperty("StreamSelector")]
         public StreamSelector StreamSelector{ get; set; }
 
         /// <summary>
         /// <p>Output status.</p><p>Enumeration values:</p><ul><li>DISABLED</li><li>ENABLED</li></ul>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

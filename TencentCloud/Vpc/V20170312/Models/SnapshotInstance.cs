@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotInstance : AbstractModel
+    public class SnapshotInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the instance.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Type of associated resource. Values: `securitygroup`
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance region
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// Snapshot policy IDs
         /// </summary>
-        [JsonProperty("SnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyId")]
         public string SnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// The instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
 

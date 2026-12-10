@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSandboxDLPRuleRequest : AbstractModel
+    public class CreateSandboxDLPRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule name<br>Input parameter limit: length 1-128</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Rule level<br>Enumeration values:<br>INFO: notification<br>LOW: low risk<br>MEDIUM: medium risk<br>HIGH: high risk<br>CRITICAL: critical</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>Rule action<br>Enumeration value:<br>PASS: allowlist<br>BLOCK: block and alarm<br>MONITOR: alarm</p>
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// <p>Affiliated asset type<br>Enumeration values:<br>HOST: Host<br>CONTAINER: Container</p>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>Effective scope</p>
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
         /// <p>Initial status<br>Enumeration values:<br>ON: Enable<br>OFF: Disable</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Referenced system rule ID list<br>Input limit: up to 1000; at least one of this or UserRuleContent must be provided</p>
         /// </summary>
-        [JsonProperty("SystemRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleIDList")]
         public long?[] SystemRuleIDList{ get; set; }
 
         /// <summary>
         /// <p>User-defined rule content<br>Input limits: up to 100 sub-rules; import either this or UserRuleInfo. If both are imported at the same time, UserRuleInfo takes precedence</p>
         /// </summary>
-        [JsonProperty("UserRuleContent")]
+        [Newtonsoft.Json.JsonProperty("UserRuleContent")]
         public TrafficSandboxDLPRuleContentItem[] UserRuleContent{ get; set; }
 
         /// <summary>
         /// <p>Newly-added selectable structured input parameters support 5 detection dimensions (file name/file size/file format/outbound domain name/outbound content). Each dimension is selectable and at least one must be hit. It will override when passed at the same time as UserRuleContent.</p>
         /// </summary>
-        [JsonProperty("UserRuleInfo")]
+        [Newtonsoft.Json.JsonProperty("UserRuleInfo")]
         public TrafficSandboxDLPUserRuleInfo UserRuleInfo{ get; set; }
 
 

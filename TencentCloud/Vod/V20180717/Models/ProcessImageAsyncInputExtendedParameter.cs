@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessImageAsyncInputExtendedParameter : AbstractModel
+    public class ProcessImageAsyncInputExtendedParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prompt input to the model.
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string[] Prompts{ get; set; }
 
 

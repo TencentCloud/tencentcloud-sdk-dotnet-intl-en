@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRequest : AbstractModel
+    public class ModifyAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Agent Id</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Information of the Agent after modification</p>
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public AgentSpec Agent{ get; set; }
 
         /// <summary>
         /// <p>Field path that needs to be updated, for example ["Profile.Name", "Profile.IconUrl", "Instructions", "Model", "ToolList", "PluginList", "SkillList", "AdvancedConfig"]</p>
         /// </summary>
-        [JsonProperty("UpdateMask")]
+        [Newtonsoft.Json.JsonProperty("UpdateMask")]
         public FieldMask UpdateMask{ get; set; }
 
 

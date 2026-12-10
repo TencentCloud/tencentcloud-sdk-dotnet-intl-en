@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDAGInfoRequest : AbstractModel
+    public class DescribeDAGInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// DAG type. Only STARROCKS is supported currently.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Query ID list. The maximum length is 1.
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public string[] IDList{ get; set; }
 
 

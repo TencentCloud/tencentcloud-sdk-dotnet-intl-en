@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowCanvasOpsDto : AbstractModel
+    public class WorkflowCanvasOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workflow IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow Detail Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkflowDesc")]
         public string WorkflowDesc{ get; set; }
 
         /// <summary>
         /// Workflow nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Parent Folder IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Associated Folder IDs
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FolderIds")]
+        [Newtonsoft.Json.JsonProperty("FolderIds")]
         public string[] FolderIds{ get; set; }
 
         /// <summary>
         /// Task ListNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public TaskOpsDto[] Tasks{ get; set; }
 
         /// <summary>
         /// Task Dependency Edge List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Links")]
+        [Newtonsoft.Json.JsonProperty("Links")]
         public LinkOpsDto[] Links{ get; set; }
 
         /// <summary>
         /// Workflow User Group ID, if multiple, separated by semicolons: a;b;c
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
         /// <summary>
         /// Workflow User Group Name, if multiple, separated by semicolons: a;b;c
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserGroupName")]
+        [Newtonsoft.Json.JsonProperty("UserGroupName")]
         public string UserGroupName{ get; set; }
 
         /// <summary>
         /// Project IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project IdentifierNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// Project nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Person in ChargeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Responsible User ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
 

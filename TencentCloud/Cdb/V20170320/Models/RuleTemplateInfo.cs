@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleTemplateInfo : AbstractModel
+    public class RuleTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule template ID.
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public string RuleTemplateId{ get; set; }
 
         /// <summary>
         /// Rule template name.
         /// </summary>
-        [JsonProperty("RuleTemplateName")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateName")]
         public string RuleTemplateName{ get; set; }
 
         /// <summary>
         /// Rule content.
         /// </summary>
-        [JsonProperty("RuleFilters")]
+        [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public RuleFilters[] RuleFilters{ get; set; }
 
         /// <summary>
         /// Alarm level. Valid values: 1 - Low risk, 2 - Medium risk, 3 - High risk.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Alarm policy. Valid values: 0 - Alarm disabled, 1 - Alarm enabled.
         /// </summary>
-        [JsonProperty("AlarmPolicy")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public long? AlarmPolicy{ get; set; }
 
         /// <summary>
         /// Rule description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

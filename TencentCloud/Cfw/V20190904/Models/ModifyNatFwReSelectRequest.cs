@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatFwReSelectRequest : AbstractModel
+    public class ModifyNatFwReSelectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mode. 1: use existing; 0: create new
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// Firewall instance ID
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// List of NAT gateways reconnected for the Using Existing mode. Only one of NatGwList and VpcList can be passed.
         /// </summary>
-        [JsonProperty("NatGwList")]
+        [Newtonsoft.Json.JsonProperty("NatGwList")]
         public string[] NatGwList{ get; set; }
 
         /// <summary>
         /// List of VPCs reconnected for the Create New mode. Only one of NatGwList and VpcList can be passed.
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
         /// <summary>
         /// IP range of the firewall
         /// </summary>
-        [JsonProperty("FwCidrInfo")]
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
         public FwCidrInfo FwCidrInfo{ get; set; }
 
 

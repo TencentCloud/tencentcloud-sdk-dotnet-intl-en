@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodVolume : AbstractModel
+    public class PodVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage type. Valid values: "pvc" and "hostpath".
         /// </summary>
-        [JsonProperty("VolumeType")]
+        [Newtonsoft.Json.JsonProperty("VolumeType")]
         public string VolumeType{ get; set; }
 
         /// <summary>
         /// When VolumeType is set to "pvc", this parameter takes effect.
         /// </summary>
-        [JsonProperty("PVCVolume")]
+        [Newtonsoft.Json.JsonProperty("PVCVolume")]
         public PersistentVolumeContext PVCVolume{ get; set; }
 
         /// <summary>
         /// When VolumeType is set to "hostpath", this parameter takes effect.
         /// </summary>
-        [JsonProperty("HostVolume")]
+        [Newtonsoft.Json.JsonProperty("HostVolume")]
         public HostVolumeContext HostVolume{ get; set; }
 
 

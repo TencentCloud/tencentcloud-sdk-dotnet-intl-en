@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewImage : AbstractModel
+    public class ViewImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>View type</p><p>Enumeration values:</p><ul><li>front: Front view (required)</li><li>back: Back view</li><li>left: Left view</li><li>right: Right view</li><li>top: Top view</li><li>bottom: Bottom view</li><li>left_front: Left front 45°</li><li>right_front: Right front 45°</li></ul><p>MultiViewImages array length ≥ 2; must contain the front view; the same ViewType cannot be duplicated; each item must provide ViewImageUrl</p>
         /// </summary>
-        [JsonProperty("ViewType")]
+        [Newtonsoft.Json.JsonProperty("ViewType")]
         public string ViewType{ get; set; }
 
         /// <summary>
         /// <p>Image URL (http/https)</p>
         /// </summary>
-        [JsonProperty("ViewImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ViewImageUrl")]
         public string ViewImageUrl{ get; set; }
 
 

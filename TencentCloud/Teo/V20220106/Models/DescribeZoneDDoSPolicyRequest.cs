@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZoneDDoSPolicyRequest : AbstractModel
+    public class DescribeZoneDDoSPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site (top-level domain name)
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
 

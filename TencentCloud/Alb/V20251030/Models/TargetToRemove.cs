@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetToRemove : AbstractModel
+    public class TargetToRemove : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// >When the **targetType** value of the target group is **Instance**, this parameter is required.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - When the server group is of the **Instance** type, this parameter is the primary or secondary private IP of **Eni**.
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
 

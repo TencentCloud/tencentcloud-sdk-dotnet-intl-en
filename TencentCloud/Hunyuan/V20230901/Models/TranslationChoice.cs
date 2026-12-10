@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslationChoice : AbstractModel
+    public class TranslationChoice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// stop means output ends normally.
         /// sensitive only appears when streaming output review is enabled, indicating security review not passed.
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// Index value, used when streaming.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// Incremental return value used when streaming this field.
         /// </summary>
-        [JsonProperty("Delta")]
+        [Newtonsoft.Json.JsonProperty("Delta")]
         public TranslationDelta Delta{ get; set; }
 
         /// <summary>
         /// Return value, used when non-streaming.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public TranslationMessage Message{ get; set; }
 
 

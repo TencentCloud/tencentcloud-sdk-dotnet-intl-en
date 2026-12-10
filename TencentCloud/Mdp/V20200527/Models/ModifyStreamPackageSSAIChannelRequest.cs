@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamPackageSSAIChannelRequest : AbstractModel
+    public class ModifyStreamPackageSSAIChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ad insertion configuration name, globally unique, cannot be repeated.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Content source prefix.
         /// </summary>
-        [JsonProperty("ContentSource")]
+        [Newtonsoft.Json.JsonProperty("ContentSource")]
         public string ContentSource{ get; set; }
 
         /// <summary>
         /// Ad insertion configuration information
         /// </summary>
-        [JsonProperty("SSAIInfo")]
+        [Newtonsoft.Json.JsonProperty("SSAIInfo")]
         public SSAIConf SSAIInfo{ get; set; }
 
         /// <summary>
         /// Ad insertion configuration ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
 

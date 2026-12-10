@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclRuleInfo : AbstractModel
+    public class AclRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL operation types. Enumerated values: `All` (all operations), `Read` (read), `Write` (write).
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Permission type. Deny: Deny. Allow: permission.
         /// </summary>
-        [JsonProperty("PermissionType")]
+        [Newtonsoft.Json.JsonProperty("PermissionType")]
         public string PermissionType{ get; set; }
 
         /// <summary>
         /// Indicates any host is accessible in the entire region.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// The User. User:* means any User is accessible in the entire region. the current User can only be the User in the list of users. the input format requires the [User:] prefix. for example, for User A, input User:A.
         /// </summary>
-        [JsonProperty("Principal")]
+        [Newtonsoft.Json.JsonProperty("Principal")]
         public string Principal{ get; set; }
 
 

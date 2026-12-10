@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossBorderCompliance : AbstractModel
+    public class CrossBorderCompliance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service provider. Valid values: `UNICOM`.
         /// </summary>
-        [JsonProperty("ServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("ServiceProvider")]
         public string ServiceProvider{ get; set; }
 
         /// <summary>
         /// ID of compliance review request.
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// Full company name.
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// Unified Social Credit Code.
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// Legal person.
         /// </summary>
-        [JsonProperty("LegalPerson")]
+        [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
         /// Issuing authority.
         /// </summary>
-        [JsonProperty("IssuingAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
         /// Business license.
         /// </summary>
-        [JsonProperty("BusinessLicense")]
+        [Newtonsoft.Json.JsonProperty("BusinessLicense")]
         public string BusinessLicense{ get; set; }
 
         /// <summary>
         /// Business address.
         /// </summary>
-        [JsonProperty("BusinessAddress")]
+        [Newtonsoft.Json.JsonProperty("BusinessAddress")]
         public string BusinessAddress{ get; set; }
 
         /// <summary>
         /// Zip code.
         /// </summary>
-        [JsonProperty("PostCode")]
+        [Newtonsoft.Json.JsonProperty("PostCode")]
         public ulong? PostCode{ get; set; }
 
         /// <summary>
         /// Operator.
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public string Manager{ get; set; }
 
         /// <summary>
         /// Operator ID card number.
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
         /// Operator ID card.
         /// </summary>
-        [JsonProperty("ManagerIdCard")]
+        [Newtonsoft.Json.JsonProperty("ManagerIdCard")]
         public string ManagerIdCard{ get; set; }
 
         /// <summary>
         /// Operator address.
         /// </summary>
-        [JsonProperty("ManagerAddress")]
+        [Newtonsoft.Json.JsonProperty("ManagerAddress")]
         public string ManagerAddress{ get; set; }
 
         /// <summary>
         /// Operator phone number.
         /// </summary>
-        [JsonProperty("ManagerTelephone")]
+        [Newtonsoft.Json.JsonProperty("ManagerTelephone")]
         public string ManagerTelephone{ get; set; }
 
         /// <summary>
         /// Email.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Service handling form.
         /// </summary>
-        [JsonProperty("ServiceHandlingForm")]
+        [Newtonsoft.Json.JsonProperty("ServiceHandlingForm")]
         public string ServiceHandlingForm{ get; set; }
 
         /// <summary>
         /// Authorization letter.
         /// </summary>
-        [JsonProperty("AuthorizationLetter")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationLetter")]
         public string AuthorizationLetter{ get; set; }
 
         /// <summary>
         /// Information security commitment.
         /// </summary>
-        [JsonProperty("SafetyCommitment")]
+        [Newtonsoft.Json.JsonProperty("SafetyCommitment")]
         public string SafetyCommitment{ get; set; }
 
         /// <summary>
         /// Service start date.
         /// </summary>
-        [JsonProperty("ServiceStartDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceStartDate")]
         public string ServiceStartDate{ get; set; }
 
         /// <summary>
         /// Service end date.
         /// </summary>
-        [JsonProperty("ServiceEndDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceEndDate")]
         public string ServiceEndDate{ get; set; }
 
         /// <summary>
         /// Status. Valid values: `PENDING`, `APPROVED`, and `DENY`.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Creation time of the review form.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

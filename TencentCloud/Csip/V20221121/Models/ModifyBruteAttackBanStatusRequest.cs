@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBruteAttackBanStatusRequest : AbstractModel
+    public class ModifyBruteAttackBanStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the intelligent over-whitening mode</p>
         /// </summary>
-        [JsonProperty("OpenSmartMode")]
+        [Newtonsoft.Json.JsonProperty("OpenSmartMode")]
         public bool? OpenSmartMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to block intelligence blacklisted IPs</p>
         /// </summary>
-        [JsonProperty("BanBlackIp")]
+        [Newtonsoft.Json.JsonProperty("BanBlackIp")]
         public bool? BanBlackIp{ get; set; }
 
         /// <summary>
         /// <p>Whether to block the black IP exploiting the vulnerability</p>
         /// </summary>
-        [JsonProperty("BanVulIp")]
+        [Newtonsoft.Json.JsonProperty("BanVulIp")]
         public bool? BanVulIp{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable rule blocking</p>
         /// </summary>
-        [JsonProperty("BanByRule")]
+        [Newtonsoft.Json.JsonProperty("BanByRule")]
         public bool? BanByRule{ get; set; }
 
 

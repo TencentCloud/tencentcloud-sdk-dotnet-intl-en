@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigGroupFunctionWeightedSelection : AbstractModel
+    public class ConfigGroupFunctionWeightedSelection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specify the function executed. The value is the unique identifier of the function in the site. This parameter is valid only when TriggerType is direct.</p>
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public string Function{ get; set; }
 
         /// <summary>
         /// <p>Select the weight. The value ranges from 0 to 100, and the sum of all weights must be 100. The probability of being selected is calculated as: weight/100. For example, if two functions A and B are set, where the weight of A is 30, then the weight of B must be 70. Finally, the probability of selecting A is 30%, and the probability of selecting B is 70%.</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffInfo : AbstractModel
+    public class StaffInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// On-duty personnel ID group.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StaffIDs")]
+        [Newtonsoft.Json.JsonProperty("StaffIDs")]
         public string[] StaffIDs{ get; set; }
 
 

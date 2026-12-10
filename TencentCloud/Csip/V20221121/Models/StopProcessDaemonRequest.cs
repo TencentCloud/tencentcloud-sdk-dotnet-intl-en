@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopProcessDaemonRequest : AbstractModel
+    public class StopProcessDaemonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to close global. 0: No, 1: Yes</p>
         /// </summary>
-        [JsonProperty("StopGlobal")]
+        [Newtonsoft.Json.JsonProperty("StopGlobal")]
         public ulong? StopGlobal{ get; set; }
 
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>quuid collection that is off when it is not global</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string[] Quuid{ get; set; }
 
 

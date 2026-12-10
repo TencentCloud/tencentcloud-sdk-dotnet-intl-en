@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerModificationProtectionRequest : AbstractModel
+    public class ModifyLoadBalancerModificationProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Load Balancer instance ID, in the format of "alb-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable modification protection. Once enabled, the instance is protected from unintended modification or deletion.\n- true: enables modification protection\n- false: disables modification protection
         /// </summary>
-        [JsonProperty("ModificationProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("ModificationProtectionEnabled")]
         public bool? ModificationProtectionEnabled{ get; set; }
 
         /// <summary>
@@ -41,14 +39,14 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - true: Only perform precheck without performing operations on a resource. Check parameter integrity, request format, and service limits. If approved, DryRunOperation is returned. If not approved, the corresponding error is returned.
         /// -false (default): Execute a normal request. After the check is passed, directly perform operations on the resource.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Reason explanation for enabling modification protection.
         /// Length: 1–255 characters. It must be a Chinese or harmless string and can contain Chinese characters, letters, digits, dashes (-), forward slashes (/), half-width periods (.), and underscores (_).
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

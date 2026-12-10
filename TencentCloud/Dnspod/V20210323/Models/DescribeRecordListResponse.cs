@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordListResponse : AbstractModel
+    public class DescribeRecordListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The record count info.
         /// </summary>
-        [JsonProperty("RecordCountInfo")]
+        [Newtonsoft.Json.JsonProperty("RecordCountInfo")]
         public RecordCountInfo RecordCountInfo{ get; set; }
 
         /// <summary>
         /// The record list result.
         /// </summary>
-        [JsonProperty("RecordList")]
+        [Newtonsoft.Json.JsonProperty("RecordList")]
         public RecordListItem[] RecordList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

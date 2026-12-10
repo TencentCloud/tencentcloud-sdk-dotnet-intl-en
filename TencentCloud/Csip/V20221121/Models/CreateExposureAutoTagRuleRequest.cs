@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExposureAutoTagRuleRequest : AbstractModel
+    public class CreateExposureAutoTagRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>rule name</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>Rule description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Rule opening status</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetTypes")]
+        [Newtonsoft.Json.JsonProperty("AssetTypes")]
         public string[] AssetTypes{ get; set; }
 
         /// <summary>
         /// <p>Port</p>
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public string[] Ports{ get; set; }
 
         /// <summary>
         /// <p>Open status</p>
         /// </summary>
-        [JsonProperty("OpenStatuses")]
+        [Newtonsoft.Json.JsonProperty("OpenStatuses")]
         public string[] OpenStatuses{ get; set; }
 
         /// <summary>
         /// <p>Whether to execute the policy immediately</p>
         /// </summary>
-        [JsonProperty("ApplyNow")]
+        [Newtonsoft.Json.JsonProperty("ApplyNow")]
         public bool? ApplyNow{ get; set; }
 
 

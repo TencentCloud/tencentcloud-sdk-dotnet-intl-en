@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartDataEngineRequest : AbstractModel
+    public class RestartDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// Whether to restart by force and ignore tasks
         /// </summary>
-        [JsonProperty("ForcedOperation")]
+        [Newtonsoft.Json.JsonProperty("ForcedOperation")]
         public bool? ForcedOperation{ get; set; }
 
 

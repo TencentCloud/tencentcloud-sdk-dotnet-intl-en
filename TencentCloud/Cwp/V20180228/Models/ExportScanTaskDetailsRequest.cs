@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportScanTaskDetailsRequest : AbstractModel
+    public class ExportScanTaskDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID for this detection (different from the ID of the task for exporting the detection Excel file in the input parameters)
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Module type. Malware: Trojan; Vul: vulnerability; Baseline: baseline.
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
         /// <summary>
         /// Filter parameter: ipOrAlias (server name/IP address)
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

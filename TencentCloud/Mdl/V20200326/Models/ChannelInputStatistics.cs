@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelInputStatistics : AbstractModel
+    public class ChannelInputStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input ID.
         /// </summary>
-        [JsonProperty("InputId")]
+        [Newtonsoft.Json.JsonProperty("InputId")]
         public string InputId{ get; set; }
 
         /// <summary>
         /// Input statistics.
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public InputStatistics Statistics{ get; set; }
 
 

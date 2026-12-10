@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTrackItem : AbstractModel
+    public class MediaTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,38 +30,38 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Transition: transition.</li>
         /// <li>Empty: empty segment.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Video clip. Valid when Type is Video.
         /// </summary>
-        [JsonProperty("VideoItem")]
+        [Newtonsoft.Json.JsonProperty("VideoItem")]
         public VideoTrackItem VideoItem{ get; set; }
 
         /// <summary>
         /// Audio clip. Valid when Type is Audio.
         /// </summary>
-        [JsonProperty("AudioItem")]
+        [Newtonsoft.Json.JsonProperty("AudioItem")]
         public AudioTrackItem AudioItem{ get; set; }
 
         /// <summary>
         /// Texture segment. Valid when Type is Sticker.
         /// </summary>
-        [JsonProperty("StickerItem")]
+        [Newtonsoft.Json.JsonProperty("StickerItem")]
         public StickerTrackItem StickerItem{ get; set; }
 
         /// <summary>
         /// Transition. Valid when Type is Transition.
         /// </summary>
-        [JsonProperty("TransitionItem")]
+        [Newtonsoft.Json.JsonProperty("TransitionItem")]
         public MediaTransitionItem TransitionItem{ get; set; }
 
         /// <summary>
         /// Empty segment. Valid when Type = Empty. The empty segment is used as a placeholder on the timeline.<li>If a period of silence is required between two audio clips, you can use EmptyTrackItem as a placeholder.</li>
         /// <li>Use EmptyTrackItem as a placeholder to locate a certain Item.</li>
         /// </summary>
-        [JsonProperty("EmptyItem")]
+        [Newtonsoft.Json.JsonProperty("EmptyItem")]
         public EmptyTrackItem EmptyItem{ get; set; }
 
 

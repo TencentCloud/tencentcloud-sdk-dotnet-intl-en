@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmAttributeRequest : AbstractModel
+    public class ModifyAlarmAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>NonlocalLogin: unusual login location discovered</li>
         /// <li>CrackSuccess: brute force attack succeeded</li>
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public string Attribute{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>CLOSE: disabled</li>
         /// <li>OPEN: enabled</li>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

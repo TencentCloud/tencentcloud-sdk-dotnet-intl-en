@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunMetadata : AbstractModel
+    public class RunMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Run type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// Run ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
         /// Parent layer ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// Job ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Job name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CallName")]
+        [Newtonsoft.Json.JsonProperty("CallName")]
         public string CallName{ get; set; }
 
         /// <summary>
         /// Scatter index
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScatterIndex")]
+        [Newtonsoft.Json.JsonProperty("ScatterIndex")]
         public string ScatterIndex{ get; set; }
 
         /// <summary>
         /// Input
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// Output
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// Status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Error message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// Start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Submission time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// End time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Command Line
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Runtime
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// Preprocessing
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Preprocess")]
+        [Newtonsoft.Json.JsonProperty("Preprocess")]
         public bool? Preprocess{ get; set; }
 
         /// <summary>
         /// Post-processing
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PostProcess")]
+        [Newtonsoft.Json.JsonProperty("PostProcess")]
         public bool? PostProcess{ get; set; }
 
         /// <summary>
         /// Cache hit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CallCached")]
+        [Newtonsoft.Json.JsonProperty("CallCached")]
         public bool? CallCached{ get; set; }
 
         /// <summary>
         /// Standard output
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Stdout")]
+        [Newtonsoft.Json.JsonProperty("Stdout")]
         public string Stdout{ get; set; }
 
         /// <summary>
         /// Error output
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Stderr")]
+        [Newtonsoft.Json.JsonProperty("Stderr")]
         public string Stderr{ get; set; }
 
         /// <summary>
         /// Other information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public string Meta{ get; set; }
 
 

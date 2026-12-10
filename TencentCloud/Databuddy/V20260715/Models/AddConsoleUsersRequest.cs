@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddConsoleUsersRequest : AbstractModel
+    public class AddConsoleUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>List of user UINs, up to 100 at a time</p>
+        /// <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
         /// <summary>
-        /// <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+        /// <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
 

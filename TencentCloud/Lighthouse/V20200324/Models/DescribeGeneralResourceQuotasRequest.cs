@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGeneralResourceQuotasRequest : AbstractModel
+    public class DescribeGeneralResourceQuotasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// - `DATA_DISK`: Data disk
         /// - `FIREWALL_RULE`: Firewall rules
         /// </summary>
-        [JsonProperty("ResourceNames")]
+        [Newtonsoft.Json.JsonProperty("ResourceNames")]
         public string[] ResourceNames{ get; set; }
 
 

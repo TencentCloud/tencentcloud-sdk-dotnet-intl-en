@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOpsMakePlanRequest : AbstractModel
+    public class CreateOpsMakePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Supplemental Plan Name
         /// </summary>
-        [JsonProperty("MakeName")]
+        [Newtonsoft.Json.JsonProperty("MakeName")]
         public string MakeName{ get; set; }
 
         /// <summary>
         /// Supplementary Task Collection
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// Supplementary Plan Date Range
         /// </summary>
-        [JsonProperty("MakeDatetimeList")]
+        [Newtonsoft.Json.JsonProperty("MakeDatetimeList")]
         public CreateMakeDatetimeInfo[] MakeDatetimeList{ get; set; }
 
         /// <summary>
         /// Project Identifier
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// Check Parent Task Status for Supplement, default is not to check. Not recommended for use, will be deprecated, recommend using CheckParentType.
         /// </summary>
-        [JsonProperty("CheckParent")]
+        [Newtonsoft.Json.JsonProperty("CheckParent")]
         public bool? CheckParent{ get; set; }
 
         /// <summary>
@@ -66,103 +64,103 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// <li> ALL: Check all upstream parent tasks </li>
         /// <li> MAKE_SCOPE: Check only within the selected tasks of (the current supplementary plan) </li>
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
         /// <summary>
         /// Project name
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Deprecated. Task Self-Dependency Type: parallel, serial (unordered parallel), orderly (ordered serial)
         /// </summary>
-        [JsonProperty("SelfDependence")]
+        [Newtonsoft.Json.JsonProperty("SelfDependence")]
         public string SelfDependence{ get; set; }
 
         /// <summary>
         /// Parallelism
         /// </summary>
-        [JsonProperty("ParallelNum")]
+        [Newtonsoft.Json.JsonProperty("ParallelNum")]
         public long? ParallelNum{ get; set; }
 
         /// <summary>
         /// Is the generation cycle of the supplementary instance the same as the original cycle, default is true
         /// </summary>
-        [JsonProperty("SameCycle")]
+        [Newtonsoft.Json.JsonProperty("SameCycle")]
         public bool? SameCycle{ get; set; }
 
         /// <summary>
         /// Supplementary Instance Target Cycle Type
         /// </summary>
-        [JsonProperty("TargetTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskCycle")]
         public string TargetTaskCycle{ get; set; }
 
         /// <summary>
         /// Specified Time for Supplementary Instance Target Cycle Type
         /// </summary>
-        [JsonProperty("TargetTaskAction")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskAction")]
         public long? TargetTaskAction{ get; set; }
 
         /// <summary>
         /// Custom Parameters for Supplement Instance
         /// </summary>
-        [JsonProperty("MapParamList")]
+        [Newtonsoft.Json.JsonProperty("MapParamList")]
         public StrToStrMap[] MapParamList{ get; set; }
 
         /// <summary>
         /// Creator ID
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Supplementary Plan Description
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Use Original Self-Dependency Configuration of Task, default is true
         /// </summary>
-        [JsonProperty("SameSelfDependType")]
+        [Newtonsoft.Json.JsonProperty("SameSelfDependType")]
         public bool? SameSelfDependType{ get; set; }
 
         /// <summary>
         /// Supplementary Instance Original Cycle Type
         /// </summary>
-        [JsonProperty("SourceTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("SourceTaskCycle")]
         public string SourceTaskCycle{ get; set; }
 
         /// <summary>
         /// If no specified scheduling resource group (ID) is provided, the original task scheduling execution resource group will be used
         /// </summary>
-        [JsonProperty("SchedulerResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroup")]
         public string SchedulerResourceGroup{ get; set; }
 
         /// <summary>
         /// If no specified integration resource group (ID) is provided, the original task integration execution resource group will be used
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
         /// <summary>
         /// If no specified scheduling resource group name is provided, the original task scheduling execution resource group will be used
         /// </summary>
-        [JsonProperty("SchedulerResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroupName")]
         public string SchedulerResourceGroupName{ get; set; }
 
         /// <summary>
         /// If no specified integration resource group name is provided, the original task integration execution resource group will be used
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupName")]
         public string IntegrationResourceGroupName{ get; set; }
 
 

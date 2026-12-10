@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomVariableOperation : AbstractModel
+    public class CustomVariableOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sub-rule branch. This list currently only supports filling in one rule. Additional rules are invalid.</p>
         /// </summary>
-        [JsonProperty("Branches")]
+        [Newtonsoft.Json.JsonProperty("Branches")]
         public CustomVariableOperationRuleBranch[] Branches{ get; set; }
 
         /// <summary>
         /// <p>Rule annotation. Multiple annotations can be filled.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string[] Description{ get; set; }
 
 

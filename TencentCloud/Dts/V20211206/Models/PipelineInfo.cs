@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineInfo : AbstractModel
+    public class PipelineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Aggregation operators: $addFields, $match, $project, $replaceRoot, $redact, $replaceWith, $set, $unset. $replaceWith, $set, $unset are available options for subscription instances that are version 4.2 or higher.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AggOp")]
+        [Newtonsoft.Json.JsonProperty("AggOp")]
         public string AggOp{ get; set; }
 
         /// <summary>
         /// Aggregation expression must be in json format.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AggCmd")]
+        [Newtonsoft.Json.JsonProperty("AggCmd")]
         public string AggCmd{ get; set; }
 
 

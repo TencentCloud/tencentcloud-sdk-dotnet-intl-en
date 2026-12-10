@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Position : AbstractModel
+    public class Position : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone information of the instance.
         /// </summary>
-        [JsonProperty("ZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfo")]
         public ZoneInfo ZoneInfo{ get; set; }
 
         /// <summary>
         /// Country/Region information of the instance.
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public Country Country{ get; set; }
 
         /// <summary>
         /// Area information of the instance.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public Area Area{ get; set; }
 
         /// <summary>
         /// Province/State information of the instance.
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public Province Province{ get; set; }
 
         /// <summary>
         /// City information of the instance.
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public City City{ get; set; }
 
         /// <summary>
         /// Region information of the instance.
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
 

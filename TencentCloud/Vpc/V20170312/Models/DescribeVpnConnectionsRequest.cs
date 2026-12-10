@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpnConnectionsRequest : AbstractModel
+    public class DescribeVpnConnectionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The instance ID of the VPN tunnel, such as `vpnx-f49l6u0z`. Each request can have a maximum of 100 instances. `VpnConnectionIds` and `Filters` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("VpnConnectionIds")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionIds")]
         public string[] VpnConnectionIds{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>vpn-connection-name - String - Connection name, such as `test-vpn`.</li>
         /// <li>vpn-connection-id - String - Connection instance ID, such as `vpnx-5p7vkch8"`.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The Offset. The default value is 0. For more information about Offset, see the relevant section in the API Introduction.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of values to be returned. The default value is 20. Maximum is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

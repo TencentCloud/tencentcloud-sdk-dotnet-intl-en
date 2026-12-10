@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTableTagsRequest : AbstractModel
+    public class ModifyTableTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the cluster where table tags need to be modified
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The list of tables whose tags need to be modified
         /// </summary>
-        [JsonProperty("SelectedTables")]
+        [Newtonsoft.Json.JsonProperty("SelectedTables")]
         public SelectedTableInfoNew[] SelectedTables{ get; set; }
 
         /// <summary>
         /// The list of tags to add or modify
         /// </summary>
-        [JsonProperty("ReplaceTags")]
+        [Newtonsoft.Json.JsonProperty("ReplaceTags")]
         public TagInfoUnit[] ReplaceTags{ get; set; }
 
         /// <summary>
         /// The list of tags to delete
         /// </summary>
-        [JsonProperty("DeleteTags")]
+        [Newtonsoft.Json.JsonProperty("DeleteTags")]
         public TagInfoUnit[] DeleteTags{ get; set; }
 
 

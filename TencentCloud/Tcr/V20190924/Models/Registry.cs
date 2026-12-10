@@ -17,111 +17,109 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Registry : AbstractModel
+    public class Registry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
         /// <summary>
         /// Instance specification
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Instance status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Public access URL of the instance
         /// </summary>
-        [JsonProperty("PublicDomain")]
+        [Newtonsoft.Json.JsonProperty("PublicDomain")]
         public string PublicDomain{ get; set; }
 
         /// <summary>
         /// Instance creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Region name
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Whether to enable anonymity
         /// </summary>
-        [JsonProperty("EnableAnonymous")]
+        [Newtonsoft.Json.JsonProperty("EnableAnonymous")]
         public bool? EnableAnonymous{ get; set; }
 
         /// <summary>
         /// Token validity period
         /// </summary>
-        [JsonProperty("TokenValidTime")]
+        [Newtonsoft.Json.JsonProperty("TokenValidTime")]
         public ulong? TokenValidTime{ get; set; }
 
         /// <summary>
         /// Internal access address of the instance
         /// </summary>
-        [JsonProperty("InternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternalEndpoint")]
         public string InternalEndpoint{ get; set; }
 
         /// <summary>
         /// Cloud tag of the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// Instance expiration time (for prepayment)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredAt")]
+        [Newtonsoft.Json.JsonProperty("ExpiredAt")]
         public string ExpiredAt{ get; set; }
 
         /// <summary>
         /// Instance billing mode. Valid values: 0: Postpayment; 1: Prepayment.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMod")]
+        [Newtonsoft.Json.JsonProperty("PayMod")]
         public long? PayMod{ get; set; }
 
         /// <summary>
         /// Prepayment renewal flag. Valid values: 0: Manual renewal; 1: Auto-renewal; 2: No renewal and no notification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// Whether to enable instance deletion protection. false indicates it is not enabled.
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
 

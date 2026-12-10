@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebAttackEvent : AbstractModel
+    public class WebAttackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client IP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Attack URL
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackUrl")]
+        [Newtonsoft.Json.JsonProperty("AttackUrl")]
         public string AttackUrl{ get; set; }
 
         /// <summary>
         /// Attack time in seconds
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackTime")]
+        [Newtonsoft.Json.JsonProperty("AttackTime")]
         public long? AttackTime{ get; set; }
 
 

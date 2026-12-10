@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Widget : AbstractModel
+    public class Widget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Widget configuration ID
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// Widget instance ID
         /// </summary>
-        [JsonProperty("WidgetRunId")]
+        [Newtonsoft.Json.JsonProperty("WidgetRunId")]
         public string WidgetRunId{ get; set; }
 
         /// <summary>
         /// Widget display data
         /// </summary>
-        [JsonProperty("View")]
+        [Newtonsoft.Json.JsonProperty("View")]
         public string View{ get; set; }
 
         /// <summary>
         /// Widget status information
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Widget position
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// Base64-encoded Widget information.
         /// </summary>
-        [JsonProperty("EncodedWidget")]
+        [Newtonsoft.Json.JsonProperty("EncodedWidget")]
         public string EncodedWidget{ get; set; }
 
         /// <summary>
         /// payload of the user's last submission
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
 

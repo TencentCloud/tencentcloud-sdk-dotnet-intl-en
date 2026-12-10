@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientInfo : AbstractModel
+    public class ClientInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint type for login. "Web" means Web workbench. "WeChatMiniProgram" refers to wechat mini program.
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public string ClientType{ get; set; }
 
         /// <summary>
         /// Whether the currently logged-in endpoint is in the foreground. if the endpoint is Web, the value is true. if the endpoint is WeChatMiniProgram, true indicates the wechat mini program is open, and false indicates it is in the background.
         /// </summary>
-        [JsonProperty("IsConnected")]
+        [Newtonsoft.Json.JsonProperty("IsConnected")]
         public bool? IsConnected{ get; set; }
 
 

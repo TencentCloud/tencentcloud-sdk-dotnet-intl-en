@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisInstanceInfo : AbstractModel
+    public class AnalysisInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of replicas</p>
         /// </summary>
-        [JsonProperty("ReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicasNum")]
         public ulong? ReplicasNum{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparseCheckoutConfig : AbstractModel
+    public class SparseCheckoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable sparse detect</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>Whether to use cone mode (true recommended for greater efficiency in directory matching)</p>
         /// </summary>
-        [JsonProperty("ConeMode")]
+        [Newtonsoft.Json.JsonProperty("ConeMode")]
         public bool? ConeMode{ get; set; }
 
         /// <summary>
         /// <p>Sparse checkout path list (for example, ["src/module-a/", "docs/"])</p>
         /// </summary>
-        [JsonProperty("Patterns")]
+        [Newtonsoft.Json.JsonProperty("Patterns")]
         public string[] Patterns{ get; set; }
 
 

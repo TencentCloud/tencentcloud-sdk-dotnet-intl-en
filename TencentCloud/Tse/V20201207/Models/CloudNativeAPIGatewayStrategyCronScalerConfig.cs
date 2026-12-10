@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyCronScalerConfig : AbstractModel
+    public class CloudNativeAPIGatewayStrategyCronScalerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enable scheduled scaling
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         [System.Obsolete]
         public bool? Enabled{ get; set; }
 
@@ -36,14 +34,14 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Scheduled scaling configuration parameter list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public CloudNativeAPIGatewayStrategyCronScalerConfigParam[] Params{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         [System.Obsolete]
         public string CreateTime{ get; set; }
 
@@ -51,7 +49,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Modification time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         [System.Obsolete]
         public string ModifyTime{ get; set; }
 
@@ -59,7 +57,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Auto scaling policy ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         [System.Obsolete]
         public string StrategyId{ get; set; }
 

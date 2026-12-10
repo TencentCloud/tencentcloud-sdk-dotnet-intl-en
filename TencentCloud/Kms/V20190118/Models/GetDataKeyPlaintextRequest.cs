@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDataKeyPlaintextRequest : AbstractModel
+    public class GetDataKeyPlaintextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique id of a data key.
         /// </summary>
-        [JsonProperty("DataKeyId")]
+        [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
         /// PEM formatted public key string, supporting RSA2048 and SM2 public keys, and used to encrypt the plaintext value in the returned data. If it is empty, plaintext value will not be encrypted.
         /// </summary>
-        [JsonProperty("EncryptionPublicKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptionPublicKey")]
         public string EncryptionPublicKey{ get; set; }
 
         /// <summary>
         /// Asymmetric encryption algorithm, used in conjunction with EncryptionPublicKey to encrypt the returned data. It currently supports SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If it is empty, the default value SM2 is used.
         /// </summary>
-        [JsonProperty("EncryptionAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptionAlgorithm")]
         public string EncryptionAlgorithm{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckIntegrationTaskNameExistsRequest : AbstractModel
+    public class CheckIntegrationTaskNameExistsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task Name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Synchronization Type 1. Single Table Synchronization, 2. Solution
         /// </summary>
-        [JsonProperty("SyncType")]
+        [Newtonsoft.Json.JsonProperty("SyncType")]
         public long? SyncType{ get; set; }
 
 

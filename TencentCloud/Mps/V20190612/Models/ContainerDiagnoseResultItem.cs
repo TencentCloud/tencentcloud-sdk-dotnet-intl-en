@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerDiagnoseResultItem : AbstractModel
+    public class ContainerDiagnoseResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// DecodeException: decoding exception.
         /// HLSRequirements: HLS format exception
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -88,7 +86,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// HLSMediaSegmentsDTSJitterDeviation: DTS jumps between segments with no EXT-X-DISCONTINUITY
         /// TimecodeTrackExist: MP4 has a tmcd track
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -99,19 +97,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Notice: Important stream information
         /// Info: general stream information.
         /// </summary>
-        [JsonProperty("SeverityLevel")]
+        [Newtonsoft.Json.JsonProperty("SeverityLevel")]
         public string SeverityLevel{ get; set; }
 
         /// <summary>
         /// Timestamp of warning, format such as "2022-12-25T13:14:16Z"
         /// </summary>
-        [JsonProperty("DateTimeSet")]
+        [Newtonsoft.Json.JsonProperty("DateTimeSet")]
         public string[] DateTimeSet{ get; set; }
 
         /// <summary>
         /// Timestamp.
         /// </summary>
-        [JsonProperty("TimestampSet")]
+        [Newtonsoft.Json.JsonProperty("TimestampSet")]
         public float?[] TimestampSet{ get; set; }
 
 

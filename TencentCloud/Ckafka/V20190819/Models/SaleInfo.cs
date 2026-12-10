@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaleInfo : AbstractModel
+    public class SaleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The manually configured flag. valid values: true (sold-out), false (available).
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public bool? Flag{ get; set; }
 
         /// <summary>
         /// Specifies the ckafka version number (1.1.1/2.4.2/0.10.2).
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Pro edition, standard version flag.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// Specifies whether the item is sold-out. valid values: true (sold-out).
         /// </summary>
-        [JsonProperty("SoldOut")]
+        [Newtonsoft.Json.JsonProperty("SoldOut")]
         public bool? SoldOut{ get; set; }
 
 

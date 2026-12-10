@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnIp : AbstractModel
+    public class CdnIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP to be queried
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// yes: Tencent Cloud CDN node
         /// no: non-Tencent Cloud CDN node
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// Node district/country
         /// unknown: unknown node location
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Activation and deactivation history of the node.
         /// </summary>
-        [JsonProperty("History")]
+        [Newtonsoft.Json.JsonProperty("History")]
         public CdnIpHistory[] History{ get; set; }
 
         /// <summary>
@@ -57,14 +55,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `overseas`: Acceleration nodes outside the Chinese mainland
         /// `unknown`: Service region unknown
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// City where the nodes reside
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceUsage : AbstractModel
+    public class ResourceUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Resource usage
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public ulong? Usage{ get; set; }
 
         /// <summary>
         /// Resource usage details
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public ResourceUsageDetail[] Details{ get; set; }
 
 

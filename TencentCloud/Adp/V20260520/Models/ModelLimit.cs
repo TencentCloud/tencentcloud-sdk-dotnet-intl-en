@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelLimit : AbstractModel
+    public class ModelLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Model context length display copy (for example, 128K, 1000K)</p>
         /// </summary>
-        [JsonProperty("ContextLengthDescription")]
+        [Newtonsoft.Json.JsonProperty("ContextLengthDescription")]
         public string ContextLengthDescription{ get; set; }
 
         /// <summary>
         /// <p>Character limit for model dialog box input length</p>
         /// </summary>
-        [JsonProperty("InputLengthLimit")]
+        [Newtonsoft.Json.JsonProperty("InputLengthLimit")]
         public long? InputLengthLimit{ get; set; }
 
         /// <summary>
         /// <p>Maximum input Tokens display copy (for example, 960k, formatted on the server, empty string if not configured)</p>
         /// </summary>
-        [JsonProperty("MaxInputTokensDescription")]
+        [Newtonsoft.Json.JsonProperty("MaxInputTokensDescription")]
         public string MaxInputTokensDescription{ get; set; }
 
         /// <summary>
         /// <p>Display copy for the maximum output Tokens (for example, 64k, formatted on the server, empty string if not configured)</p>
         /// </summary>
-        [JsonProperty("MaxOutputTokensDescription")]
+        [Newtonsoft.Json.JsonProperty("MaxOutputTokensDescription")]
         public string MaxOutputTokensDescription{ get; set; }
 
         /// <summary>
         /// <p>Model prompt content length character limit</p>
         /// </summary>
-        [JsonProperty("PromptLengthLimit")]
+        [Newtonsoft.Json.JsonProperty("PromptLengthLimit")]
         public long? PromptLengthLimit{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookCustomField : AbstractModel
+    public class WebhookCustomField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field name
         /// Input parameter limit: length 1-64
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// field value
         /// Input parameter limits: length 1-256
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditProxyLogItem : AbstractModel
+    public class AuditProxyLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Time point of SQL execution (format string, yyyy-MM-dd HH:mm:ss).</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID (dcdb/mariadb cluster identifier, same as InstanceId).</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Number of affected rows.</p>
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// <p>Whether to autocommit. 1 means enabling, and 0 means disabling.</p>
         /// </summary>
-        [JsonProperty("Autocommit")]
+        [Newtonsoft.Json.JsonProperty("Autocommit")]
         public string Autocommit{ get; set; }
 
         /// <summary>
         /// <p>MySQL network protocol command types (such as COM_QUERY and COM_CONNECT).</p>
         /// </summary>
-        [JsonProperty("ComType")]
+        [Newtonsoft.Json.JsonProperty("ComType")]
         public string ComType{ get; set; }
 
         /// <summary>
         /// <p>Duration of creating a connection.</p>
         /// </summary>
-        [JsonProperty("ConnTc")]
+        [Newtonsoft.Json.JsonProperty("ConnTc")]
         public long? ConnTc{ get; set; }
 
         /// <summary>
         /// <p>Backend DB instance address (multiple entries are separated by commas).</p>
         /// </summary>
-        [JsonProperty("DBHost")]
+        [Newtonsoft.Json.JsonProperty("DBHost")]
         public string DBHost{ get; set; }
 
         /// <summary>
         /// <p>Database name where the SQL is executed.</p>
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// <p>Error code returned by SQL execution. 0 indicates success.</p>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public string ErrCode{ get; set; }
 
         /// <summary>
         /// <p>Error message.</p>
         /// </summary>
-        [JsonProperty("ErrInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrInfo")]
         public string ErrInfo{ get; set; }
 
         /// <summary>
         /// <p>SQL execution time (µs).</p>
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// <p>Number of connections still occupied after request ends (typically 0 for non-transaction requests).</p>
         /// </summary>
-        [JsonProperty("HoldConns")]
+        [Newtonsoft.Json.JsonProperty("HoldConns")]
         public string HoldConns{ get; set; }
 
         /// <summary>
         /// <p>Client source IP.</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable global consistency read (0: no, 1: yes).</p>
         /// </summary>
-        [JsonProperty("Mc")]
+        [Newtonsoft.Json.JsonProperty("Mc")]
         public string Mc{ get; set; }
 
         /// <summary>
         /// <p>SQL start time (microsecond portion in microsecond precision).</p>
         /// </summary>
-        [JsonProperty("SqlStartTimeUs")]
+        [Newtonsoft.Json.JsonProperty("SqlStartTimeUs")]
         public long? SqlStartTimeUs{ get; set; }
 
         /// <summary>
         /// <p>Number of connections created in the current request.</p>
         /// </summary>
-        [JsonProperty("NewConnNum")]
+        [Newtonsoft.Json.JsonProperty("NewConnNum")]
         public long? NewConnNum{ get; set; }
 
         /// <summary>
         /// <p>Proxy node address.</p>
         /// </summary>
-        [JsonProperty("ProxyHost")]
+        [Newtonsoft.Json.JsonProperty("ProxyHost")]
         public string ProxyHost{ get; set; }
 
         /// <summary>
         /// <p>Proxy ID.</p>
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// <p>Query ID (used for join queries).</p>
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
         /// <summary>
         /// <p>Number of rows returned (rows in the scanning result set).</p>
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a query rewritten by Proxy: 0 original query, 1 rewritten query.</p>
         /// </summary>
-        [JsonProperty("Splited")]
+        [Newtonsoft.Json.JsonProperty("Splited")]
         public long? Splited{ get; set; }
 
         /// <summary>
         /// <p>Original executed SQL statement.</p>
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// <p>SQL template.</p>
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// <p>SQL Template ID.</p>
         /// </summary>
-        [JsonProperty("SqlTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplateId")]
         public string SqlTemplateId{ get; set; }
 
         /// <summary>
         /// <p>SQL type (for example, Select, Insert, Create, Login, Set).</p>
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// <p>Tables involved (separated by commas for multiple tables).</p>
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public string Tables{ get; set; }
 
         /// <summary>
         /// <p>Thread ID.</p>
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// <p>SQL start time (millisecond-level timestamp).</p>
         /// </summary>
-        [JsonProperty("SqlStartTime")]
+        [Newtonsoft.Json.JsonProperty("SqlStartTime")]
         public long? SqlStartTime{ get; set; }
 
         /// <summary>
         /// <p>Database username that executes the SQL.</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// <p>HostPort of the client connection.</p>
         /// </summary>
-        [JsonProperty("HostPort")]
+        [Newtonsoft.Json.JsonProperty("HostPort")]
         public string HostPort{ get; set; }
 
         /// <summary>
         /// <p>Proxy Node processing thread ID.</p>
         /// </summary>
-        [JsonProperty("ProxyThread")]
+        [Newtonsoft.Json.JsonProperty("ProxyThread")]
         public string ProxyThread{ get; set; }
 
         /// <summary>
         /// <p>Number of backend DB hosts.</p>
         /// </summary>
-        [JsonProperty("DbHostNum")]
+        [Newtonsoft.Json.JsonProperty("DbHostNum")]
         public string DbHostNum{ get; set; }
 
         /// <summary>
         /// <p>Business code (extracted from i/o/p and other KV in business-side SQL annotations).</p>
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// <p>Business tag (completed post based on the business code).</p>
         /// </summary>
-        [JsonProperty("BusinessTag")]
+        [Newtonsoft.Json.JsonProperty("BusinessTag")]
         public string BusinessTag{ get; set; }
 
 

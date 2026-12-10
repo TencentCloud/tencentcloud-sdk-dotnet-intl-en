@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Conditions : AbstractModel
+    public class Conditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Only supports two values: 6 and 12.
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// Product name code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// Payment mode. Options include prePay and postPay.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Resource keyword
         /// </summary>
-        [JsonProperty("ResourceKeyword")]
+        [Newtonsoft.Json.JsonProperty("ResourceKeyword")]
         public string ResourceKeyword{ get; set; }
 
         /// <summary>
         /// Product name code
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string[] BusinessCodes{ get; set; }
 
         /// <summary>
         /// Subproduct name code
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public long?[] RegionIds{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// Payment mode. Options include prePay and postPay.
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string[] PayModes{ get; set; }
 
         /// <summary>
         /// Transaction type
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string[] ActionTypes{ get; set; }
 
         /// <summary>
         /// Whether to hide zero-amount transactions
         /// </summary>
-        [JsonProperty("HideFreeCost")]
+        [Newtonsoft.Json.JsonProperty("HideFreeCost")]
         public long? HideFreeCost{ get; set; }
 
         /// <summary>
         /// Sorting rule. Options include desc and asc.
         /// </summary>
-        [JsonProperty("OrderByCost")]
+        [Newtonsoft.Json.JsonProperty("OrderByCost")]
         public string OrderByCost{ get; set; }
 
         /// <summary>
         /// Transaction ID
         /// </summary>
-        [JsonProperty("BillIds")]
+        [Newtonsoft.Json.JsonProperty("BillIds")]
         public string[] BillIds{ get; set; }
 
         /// <summary>
         /// Component code
         /// </summary>
-        [JsonProperty("ComponentCodes")]
+        [Newtonsoft.Json.JsonProperty("ComponentCodes")]
         public string[] ComponentCodes{ get; set; }
 
         /// <summary>
         /// File ID
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
         /// <summary>
         /// File type
         /// </summary>
-        [JsonProperty("FileTypes")]
+        [Newtonsoft.Json.JsonProperty("FileTypes")]
         public string[] FileTypes{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong?[] Status{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayFlowQosRequest : AbstractModel
+    public class DescribeGatewayFlowQosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// NAT gateway instance, such as `nat-ltjahce6`;
         /// VPN gateway instance, such as `vpn-ltjahce6`.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// CVM private IP addresses with limited bandwidth.
         /// </summary>
-        [JsonProperty("IpAddresses")]
+        [Newtonsoft.Json.JsonProperty("IpAddresses")]
         public string[] IpAddresses{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

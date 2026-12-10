@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkRegionsRequest : AbstractModel
+    public class DescribeStreamLinkRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

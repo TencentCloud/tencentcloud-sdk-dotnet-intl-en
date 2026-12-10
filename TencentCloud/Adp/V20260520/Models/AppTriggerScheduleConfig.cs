@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerScheduleConfig : AbstractModel
+    public class AppTriggerScheduleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Trigger scheduled configuration.</p>
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public TimerScheduleConfig Schedule{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTCPListenersRequest : AbstractModel
+    public class CreateTCPListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener name.
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// List of listener ports.
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public ulong?[] Ports{ get; set; }
 
         /// <summary>
         /// The strategy used by the listener to access the origin server. Values: `rr` (round-robin), `wrr` (weighted round-robin), `lc` (the least-connections strategy), `lrtt` (the least-response-time strategy).
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// Whether origin server has the health check enabled. 1: enabled; 0: disabled. UDP listeners do not support health check.
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// The origin server type. Values: `IP` (IP address); `DOMAIN` (domain name).
         /// </summary>
-        [JsonProperty("RealServerType")]
+        [Newtonsoft.Json.JsonProperty("RealServerType")]
         public string RealServerType{ get; set; }
 
         /// <summary>
         /// Connection ID; Either `ProxyId` or `GroupId` must be set, but you cannot set both.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Connection group ID; Either `ProxyId` or `GroupId` must be set, but you cannot set both.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Time interval of origin server health check (unit: seconds). Value range: [5, 300].
         /// </summary>
-        [JsonProperty("DelayLoop")]
+        [Newtonsoft.Json.JsonProperty("DelayLoop")]
         public ulong? DelayLoop{ get; set; }
 
         /// <summary>
         /// Response timeout of origin server health check (unit: seconds). Value range: [2, 60]. The timeout value shall be less than the time interval for health check DelayLoop.
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// List of origin server ports, which only supports the listeners of version 1.0 and connection group.
         /// </summary>
-        [JsonProperty("RealServerPorts")]
+        [Newtonsoft.Json.JsonProperty("RealServerPorts")]
         public ulong?[] RealServerPorts{ get; set; }
 
         /// <summary>
         /// Listener methods of getting client IPs. 0: TOA; 1: Proxy Protocol.
         /// </summary>
-        [JsonProperty("ClientIPMethod")]
+        [Newtonsoft.Json.JsonProperty("ClientIPMethod")]
         public long? ClientIPMethod{ get; set; }
 
         /// <summary>
         /// Whether to enable the primary/secondary origin server mode. Valid values: 1 (enable) and 0 (disable). It cannot be enabled for domain name origin servers.
         /// </summary>
-        [JsonProperty("FailoverSwitch")]
+        [Newtonsoft.Json.JsonProperty("FailoverSwitch")]
         public long? FailoverSwitch{ get; set; }
 
         /// <summary>
         /// Healthy threshold. The number of consecutive successful health checks required before considering an origin server healthy. Value range: 1 - 10.
         /// </summary>
-        [JsonProperty("HealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthyThreshold")]
         public ulong? HealthyThreshold{ get; set; }
 
         /// <summary>
         /// Unhealthy threshold. The number of consecutive failed health checks required before considering an origin server unhealthy. Value range: 1 - 10.
         /// </summary>
-        [JsonProperty("UnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyThreshold")]
         public ulong? UnhealthyThreshold{ get; set; }
 
 

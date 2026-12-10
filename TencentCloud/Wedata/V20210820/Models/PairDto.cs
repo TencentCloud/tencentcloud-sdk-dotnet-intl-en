@@ -17,25 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PairDto : AbstractModel
+    public class PairDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Key Name
-        /// Note: This field may return null, indicating that no valid value can be obtained.
+        /// Key name
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// ValueNote: This field may return null, indicating that no valid value can be obtained.
+        /// Value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
+
+        /// <summary>
+        /// Description.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Description")]
+        public string Description{ get; set; }
 
 
         /// <summary>
@@ -45,6 +48,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         {
             this.SetParamSimple(map, prefix + "Key", this.Key);
             this.SetParamSimple(map, prefix + "Value", this.Value);
+            this.SetParamSimple(map, prefix + "Description", this.Description);
         }
     }
 }

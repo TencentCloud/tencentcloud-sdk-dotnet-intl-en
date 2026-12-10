@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LibraDBClusterSrcInfo : AbstractModel
+    public class LibraDBClusterSrcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source type
         /// </summary>
-        [JsonProperty("SrcInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceType")]
         public string SrcInstanceType{ get; set; }
 
         /// <summary>
         /// Network type.
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// Source instance ID
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// Source cluster ID
         /// </summary>
-        [JsonProperty("SrcClusterId")]
+        [Newtonsoft.Json.JsonProperty("SrcClusterId")]
         public string SrcClusterId{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Password.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// sql_mode of the source
         /// </summary>
-        [JsonProperty("SqlMode")]
+        [Newtonsoft.Json.JsonProperty("SqlMode")]
         public string SqlMode{ get; set; }
 
         /// <summary>
         /// Source application id
         /// </summary>
-        [JsonProperty("SrcAppId")]
+        [Newtonsoft.Json.JsonProperty("SrcAppId")]
         public long? SrcAppId{ get; set; }
 
         /// <summary>
         /// Source account
         /// </summary>
-        [JsonProperty("SrcUin")]
+        [Newtonsoft.Json.JsonProperty("SrcUin")]
         public string SrcUin{ get; set; }
 
         /// <summary>
         /// Source sub-account
         /// </summary>
-        [JsonProperty("SrcSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SrcSubAccountUin")]
         public string SrcSubAccountUin{ get; set; }
 
         /// <summary>
         /// Account
         /// </summary>
-        [JsonProperty("AccountMode")]
+        [Newtonsoft.Json.JsonProperty("AccountMode")]
         public string AccountMode{ get; set; }
 
         /// <summary>
         /// Source instance region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Operations on the source instance
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
 

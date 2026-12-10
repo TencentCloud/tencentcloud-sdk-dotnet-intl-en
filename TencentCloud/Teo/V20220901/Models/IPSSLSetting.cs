@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPSSLSetting : AbstractModel
+    public class IPSSLSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation type. Values are as follows: <li>bind: Bind</li> <li>unbind: Unbind</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Domain name of the IP SSL that should be bound.
         /// </summary>
-        [JsonProperty("AssociatedDomain")]
+        [Newtonsoft.Json.JsonProperty("AssociatedDomain")]
         public string AssociatedDomain{ get; set; }
 
 

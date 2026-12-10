@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCloudNativeAPIGatewaySpecRequest : AbstractModel
+    public class UpdateCloudNativeAPIGatewaySpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud Native API gateway instance ID.
         /// Only supports postpaid instances
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Gateway group id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Gateway grouping node specification configuration.
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
 

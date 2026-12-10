@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQConsumersListInfo : AbstractModel
+    public class RabbitMQConsumersListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client Ip.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Consumer Tag.
         /// </summary>
-        [JsonProperty("ConsumerTag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerTag")]
         public string ConsumerTag{ get; set; }
 
         /// <summary>
         /// Consume target queue
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Whether required for the consumer to manually ack
         /// </summary>
-        [JsonProperty("AckRequired")]
+        [Newtonsoft.Json.JsonProperty("AckRequired")]
         public bool? AckRequired{ get; set; }
 
         /// <summary>
         /// Consumer qos value
         /// </summary>
-        [JsonProperty("PrefetchCount")]
+        [Newtonsoft.Json.JsonProperty("PrefetchCount")]
         public ulong? PrefetchCount{ get; set; }
 
         /// <summary>
         /// Consumer status
         /// </summary>
-        [JsonProperty("Active")]
+        [Newtonsoft.Json.JsonProperty("Active")]
         public string Active{ get; set; }
 
         /// <summary>
         /// Time of the last message submission
         /// </summary>
-        [JsonProperty("LastDeliveredTime")]
+        [Newtonsoft.Json.JsonProperty("LastDeliveredTime")]
         public string LastDeliveredTime{ get; set; }
 
         /// <summary>
         /// Number of unconfirmed messages of the consumer
         /// </summary>
-        [JsonProperty("UnAckMsgCount")]
+        [Newtonsoft.Json.JsonProperty("UnAckMsgCount")]
         public long? UnAckMsgCount{ get; set; }
 
         /// <summary>
         /// channel belonging to the consumer
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
 

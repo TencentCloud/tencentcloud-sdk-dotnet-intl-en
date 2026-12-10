@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReduceInstanceRequest : AbstractModel
+    public class ReduceInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node list
         /// </summary>
-        [JsonProperty("DelHosts")]
+        [Newtonsoft.Json.JsonProperty("DelHosts")]
         public string[] DelHosts{ get; set; }
 
         /// <summary>
         /// Role (MATER/CORE), MASTER corresponds to FE, CORE corresponds to BE.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// High availability cluster type after scale-in. 0: non-high availability; 1: read high availability; 2: read-write high availability
         /// </summary>
-        [JsonProperty("HaType")]
+        [Newtonsoft.Json.JsonProperty("HaType")]
         public long? HaType{ get; set; }
 
 

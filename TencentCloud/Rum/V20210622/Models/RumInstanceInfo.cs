@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RumInstanceInfo : AbstractModel
+    public class RumInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance status (1=creating, 2=running, 3=abnormal, 4=restarting, 5=stopping, 6=stopped, 7=deleted)
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// Zone Id
         /// </summary>
-        [JsonProperty("AreaId")]
+        [Newtonsoft.Json.JsonProperty("AreaId")]
         public long? AreaId{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public long? ClusterId{ get; set; }
 
         /// <summary>
         /// Instance description
         /// </summary>
-        [JsonProperty("InstanceDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceDesc")]
         public string InstanceDesc{ get; set; }
 
         /// <summary>
         /// Billing status (1=Active, 2=Expired, 3=Terminated, 4=Allocating, 5=Allocation failure)
         /// </summary>
-        [JsonProperty("ChargeStatus")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatus")]
         public long? ChargeStatus{ get; set; }
 
         /// <summary>
         /// Billing type (1=Free edition, 2=Prepayment, 3=Pay-as-you-go)
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// Data retention time (days)
         /// </summary>
-        [JsonProperty("DataRetentionDays")]
+        [Newtonsoft.Json.JsonProperty("DataRetentionDays")]
         public long? DataRetentionDays{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Instance type 1: Original web-related class 2: app endpoint type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackUpJobDisplay : AbstractModel
+    public class BackUpJobDisplay : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup instance ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// Backup instance name
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// Backup data volume
         /// </summary>
-        [JsonProperty("BackUpSize")]
+        [Newtonsoft.Json.JsonProperty("BackUpSize")]
         public long? BackUpSize{ get; set; }
 
         /// <summary>
         /// Backup single replica data volume
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackUpSingleSize")]
+        [Newtonsoft.Json.JsonProperty("BackUpSingleSize")]
         public long? BackUpSingleSize{ get; set; }
 
         /// <summary>
         /// Instance creation time
         /// </summary>
-        [JsonProperty("BackUpTime")]
+        [Newtonsoft.Json.JsonProperty("BackUpTime")]
         public string BackUpTime{ get; set; }
 
         /// <summary>
         /// Instance expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Instance status
         /// </summary>
-        [JsonProperty("JobStatus")]
+        [Newtonsoft.Json.JsonProperty("JobStatus")]
         public string JobStatus{ get; set; }
 
         /// <summary>
         /// 0: default; 1: one-time backup for the remote Doris
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public long? BackupType{ get; set; }
 
         /// <summary>
         /// 0: default; 1: immediate backup; 2: migration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupTimeType")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeType")]
         public long? BackupTimeType{ get; set; }
 
         /// <summary>
         /// Connection information of the remote Doris
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DorisSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DorisSourceInfo")]
         public DorisSourceInfo DorisSourceInfo{ get; set; }
 
         /// <summary>
         /// The value corresponding to the instance status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobStatusNum")]
+        [Newtonsoft.Json.JsonProperty("JobStatusNum")]
         public long? JobStatusNum{ get; set; }
 
         /// <summary>
         /// Information about cos in the backup instance	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupCosInfo")]
+        [Newtonsoft.Json.JsonProperty("BackupCosInfo")]
         public BackupCosInfo BackupCosInfo{ get; set; }
 
 

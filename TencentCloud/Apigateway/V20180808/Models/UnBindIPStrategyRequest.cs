@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindIPStrategyRequest : AbstractModel
+    public class UnBindIPStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the service to be unbound.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Unique ID of the IP policy to be unbound.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// Environment to be unbound.
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// List of APIs to be unbound.
         /// </summary>
-        [JsonProperty("UnBindApiIds")]
+        [Newtonsoft.Json.JsonProperty("UnBindApiIds")]
         public string[] UnBindApiIds{ get; set; }
 
 

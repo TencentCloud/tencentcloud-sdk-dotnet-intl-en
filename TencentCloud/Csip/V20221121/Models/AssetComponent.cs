@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetComponent : AbstractModel
+    public class AssetComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Component name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Component version</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Component type</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>First discovery time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("FirstFoundTime")]
+        [Newtonsoft.Json.JsonProperty("FirstFoundTime")]
         public string FirstFoundTime{ get; set; }
 
         /// <summary>
         /// <p>Last discovery time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// <p>Component id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Component associated account name</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>appid of the account associated with the component</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>Account uin associated with the component</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Numbers of affected images</p>
         /// </summary>
-        [JsonProperty("AffectedImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedImageCount")]
         public ulong? AffectedImageCount{ get; set; }
 
 

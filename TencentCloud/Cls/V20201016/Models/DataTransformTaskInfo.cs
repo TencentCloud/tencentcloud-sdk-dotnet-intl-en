@@ -17,141 +17,139 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataTransformTaskInfo : AbstractModel
+    public class DataTransformTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data processing task name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Data processing task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: 1 (enabled) and 2 (disabled).
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// Processing task type, 1: DSL (processing task using custom language), 2: SQL (processing task using SQL)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Source log topic
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
         /// <summary>
         /// Current task status. Valid values: 1 (preparing), 2 (in progress), 3 (being stopped), and 4 (stopped).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Time format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modification time
         /// Time format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Last enabled time. Modify this time if the cluster needs to be rebuilt.
         /// Time format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("LastEnableTime")]
+        [Newtonsoft.Json.JsonProperty("LastEnableTime")]
         public string LastEnableTime{ get; set; }
 
         /// <summary>
         /// Log topic name
         /// </summary>
-        [JsonProperty("SrcTopicName")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicName")]
         public string SrcTopicName{ get; set; }
 
         /// <summary>
         /// Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Target topic ID and alias of the data processing task
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// Processing logic function.
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// Fallback Topic ID
         /// </summary>
-        [JsonProperty("BackupTopicID")]
+        [Newtonsoft.Json.JsonProperty("BackupTopicID")]
         public string BackupTopicID{ get; set; }
 
         /// <summary>
         /// Whether to discard log data after the limit is exceeded
         /// </summary>
-        [JsonProperty("BackupGiveUpData")]
+        [Newtonsoft.Json.JsonProperty("BackupGiveUpData")]
         public bool? BackupGiveUpData{ get; set; }
 
         /// <summary>
         /// Whether to enable service log shipping. Valid values: 1: disable; 2: enable.
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// Number of the target log topics of a task.
         /// </summary>
-        [JsonProperty("TaskDstCount")]
+        [Newtonsoft.Json.JsonProperty("TaskDstCount")]
         public ulong? TaskDstCount{ get; set; }
 
         /// <summary>
         /// Data processing type. Valid values: 0: standard processing task; 1: pre-processing task.
         /// </summary>
-        [JsonProperty("DataTransformType")]
+        [Newtonsoft.Json.JsonProperty("DataTransformType")]
         public ulong? DataTransformType{ get; set; }
 
         /// <summary>
         /// Whether to keep the failure log status. Valid values: 1: no; 2: yes.
         /// </summary>
-        [JsonProperty("KeepFailureLog")]
+        [Newtonsoft.Json.JsonProperty("KeepFailureLog")]
         public ulong? KeepFailureLog{ get; set; }
 
         /// <summary>
         /// Field name of a failed log.
         /// </summary>
-        [JsonProperty("FailureLogKey")]
+        [Newtonsoft.Json.JsonProperty("FailureLogKey")]
         public string FailureLogKey{ get; set; }
 
         /// <summary>
         /// Specify the start time of data processing (a second-level timestamp).
         /// -For any time range within the log topic lifecycle, if it exceeds the lifecycle, only process the part with data within the lifecycle.
         /// </summary>
-        [JsonProperty("ProcessFromTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ProcessFromTimestamp")]
         public ulong? ProcessFromTimestamp{ get; set; }
 
         /// <summary>
@@ -159,19 +157,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 1. Cannot specify a future time
         /// 2. If left blank, it means that the task will run constantly.
         /// </summary>
-        [JsonProperty("ProcessToTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ProcessToTimestamp")]
         public ulong? ProcessToTimestamp{ get; set; }
 
         /// <summary>
         /// sql data source information
         /// </summary>
-        [JsonProperty("DataTransformSqlDataSources")]
+        [Newtonsoft.Json.JsonProperty("DataTransformSqlDataSources")]
         public DataTransformSqlDataSource[] DataTransformSqlDataSources{ get; set; }
 
         /// <summary>
         /// Environment variable.
         /// </summary>
-        [JsonProperty("EnvInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvInfos")]
         public EnvInfo[] EnvInfos{ get; set; }
 
 

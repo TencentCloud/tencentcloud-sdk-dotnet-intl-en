@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApproveClientApplyRequest : AbstractModel
+    public class ApproveClientApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-customer uin.
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public long? ClientUin{ get; set; }
 
         /// <summary>
         /// Approval type. only supports pass and reject.
         /// </summary>
-        [JsonProperty("ApproveType")]
+        [Newtonsoft.Json.JsonProperty("ApproveType")]
         public string ApproveType{ get; set; }
 
         /// <summary>
         /// Reason for rejection. required only when approvetype is reject.
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
 

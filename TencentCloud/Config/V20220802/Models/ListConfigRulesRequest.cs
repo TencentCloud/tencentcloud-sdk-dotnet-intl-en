@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListConfigRulesRequest : AbstractModel
+    public class ListConfigRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of entries per page.
         /// Valid values: 1-200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// Value range: minimum value is 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Config.V20220802.Models
         /// - desc: descending order.
         /// asc: ascending order.
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Config.V20220802.Models
         /// 2: Medium-risk,
         /// 3: Low risk.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong?[] RiskLevel{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Config.V20220802.Models
         /// ACTIVE: enable
         /// UN_ACTIVE: Disabled
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
@@ -68,13 +66,13 @@ namespace TencentCloud.Config.V20220802.Models
         /// COMPLIANT: compliant
         /// NON_COMPLIANT: non-compliance
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string[] ComplianceResult{ get; set; }
 
         /// <summary>
         /// Rule Name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
 

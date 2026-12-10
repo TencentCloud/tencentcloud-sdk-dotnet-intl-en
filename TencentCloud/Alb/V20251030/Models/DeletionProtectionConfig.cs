@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletionProtectionConfig : AbstractModel
+    public class DeletionProtectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - true: enable deletion protection
         /// - false: disable deletion protection
         /// </summary>
-        [JsonProperty("DeletionProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtectionEnabled")]
         public bool? DeletionProtectionEnabled{ get; set; }
 
         /// <summary>
         /// Reason explanation for enabling modification protection.
         /// Length: 1 to 255 characters. It must contain Chinese and characters from harmless strings. It can contain Chinese, letters, digits, hyphens (-), forward slashes (/), half-width periods (.), and underscores (_).
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

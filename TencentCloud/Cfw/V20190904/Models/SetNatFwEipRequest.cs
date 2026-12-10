@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetNatFwEipRequest : AbstractModel
+    public class SetNatFwEipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// bind: bind EIP; unbind: unbind EIP; newAdd: add firewall EIP
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// Firewall instance ID
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// This field is required when OperationType is "bind" or "unbind".
         /// </summary>
-        [JsonProperty("EipList")]
+        [Newtonsoft.Json.JsonProperty("EipList")]
         public string[] EipList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicInSyncReplicaResult : AbstractModel
+    public class TopicInSyncReplicaResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Set of topic details and replicas
         /// </summary>
-        [JsonProperty("TopicInSyncReplicaList")]
+        [Newtonsoft.Json.JsonProperty("TopicInSyncReplicaList")]
         public TopicInSyncReplicaInfo[] TopicInSyncReplicaList{ get; set; }
 
         /// <summary>
         /// Total number
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

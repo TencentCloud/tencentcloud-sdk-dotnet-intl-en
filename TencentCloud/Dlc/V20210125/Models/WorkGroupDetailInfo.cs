@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkGroupDetailInfo : AbstractModel
+    public class WorkGroupDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Working group ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// Working group name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupName")]
         public string WorkGroupName{ get; set; }
 
         /// <summary>
         /// Types of information included. User: user information; DataAuth: data permissions; EngineAuth: engine permissions
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Collection of users bound to working groups
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public Users UserInfo{ get; set; }
 
         /// <summary>
         /// Collection of data permissions
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataPolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("DataPolicyInfo")]
         public Policys DataPolicyInfo{ get; set; }
 
         /// <summary>
         /// Collection of engine permissions
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnginePolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("EnginePolicyInfo")]
         public Policys EnginePolicyInfo{ get; set; }
 
         /// <summary>
         /// Working group description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupDescription")]
         public string WorkGroupDescription{ get; set; }
 
         /// <summary>
         /// Collection of information about filtered rows
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RowFilterInfo")]
+        [Newtonsoft.Json.JsonProperty("RowFilterInfo")]
         public Policys RowFilterInfo{ get; set; }
 
 

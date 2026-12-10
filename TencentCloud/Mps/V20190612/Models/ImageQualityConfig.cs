@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageQualityConfig : AbstractModel
+    public class ImageQualityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image quality assessment dimensions</p><p>Enumeration values:</p><ul><li>Brightness: Brightness assessment</li><li>Contrast: Contrast assessment</li><li>Sharpness: Clarity assessment</li><li>IQA: Comprehensive quality assessment</li></ul>
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public string[] Attributes{ get; set; }
 
 

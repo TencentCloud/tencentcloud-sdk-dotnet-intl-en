@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KyuubiQueryInfo : AbstractModel
+    public class KyuubiQueryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Submission IP address.
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// Execution duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Engine Id
         /// </summary>
-        [JsonProperty("EngineID")]
+        [Newtonsoft.Json.JsonProperty("EngineID")]
         public string EngineID{ get; set; }
 
         /// <summary>
         /// Computing engine.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Session Id
         /// </summary>
-        [JsonProperty("SessionID")]
+        [Newtonsoft.Json.JsonProperty("SessionID")]
         public string SessionID{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// Execution status.
         /// </summary>
-        [JsonProperty("ExecutionState")]
+        [Newtonsoft.Json.JsonProperty("ExecutionState")]
         public string ExecutionState{ get; set; }
 
         /// <summary>
         /// Execution statement.
         /// </summary>
-        [JsonProperty("ExecutionStatement")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatement")]
         public string ExecutionStatement{ get; set; }
 
         /// <summary>
         /// Statement Id
         /// </summary>
-        [JsonProperty("StatementID")]
+        [Newtonsoft.Json.JsonProperty("StatementID")]
         public string StatementID{ get; set; }
 
         /// <summary>
         /// Submission user.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScratchRepairConfig : AbstractModel
+    public class ScratchRepairConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>OFF: disabled.</li>
         /// Default value: ON.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Strength. Value range: 0.0 to 1.0.
         /// Default: 0.0.
         /// </summary>
-        [JsonProperty("Intensity")]
+        [Newtonsoft.Json.JsonProperty("Intensity")]
         public float? Intensity{ get; set; }
 
 

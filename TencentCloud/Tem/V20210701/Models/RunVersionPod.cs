@@ -17,118 +17,116 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunVersionPod : AbstractModel
+    public class RunVersionPod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shell address
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public string Webshell{ get; set; }
 
         /// <summary>
         /// Pod ID
         /// </summary>
-        [JsonProperty("PodId")]
+        [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Pod IP
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Deployed version
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// Number of restarts
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
         /// <summary>
         /// Whether the pod is ready
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ready")]
+        [Newtonsoft.Json.JsonProperty("Ready")]
         public bool? Ready{ get; set; }
 
         /// <summary>
         /// Container status
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContainerState")]
+        [Newtonsoft.Json.JsonProperty("ContainerState")]
         public string ContainerState{ get; set; }
 
         /// <summary>
         /// Information of the node whether the instance locates
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NodeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeInfo")]
         public NodeInfo NodeInfo{ get; set; }
 
         /// <summary>
         /// Start time
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Whether the status is unhealthy or healthy
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Unhealthy")]
+        [Newtonsoft.Json.JsonProperty("Unhealthy")]
         public bool? Unhealthy{ get; set; }
 
         /// <summary>
         /// Warning message when the result is unhealthy
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UnhealthyWarningMsg")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyWarningMsg")]
         public string UnhealthyWarningMsg{ get; set; }
 
         /// <summary>
         /// Version ID
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

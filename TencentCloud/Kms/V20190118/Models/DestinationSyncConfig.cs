@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestinationSyncConfig : AbstractModel
+    public class DestinationSyncConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the target region of the synchronization task.
         /// </summary>
-        [JsonProperty("DestinationRegion")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegion")]
         public string DestinationRegion{ get; set; }
 
         /// <summary>
         /// HsmClusterId being empty indicates public cloud shared version. if not empty, it indicates exclusive edition cluster in the region.
         /// </summary>
-        [JsonProperty("HsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
 

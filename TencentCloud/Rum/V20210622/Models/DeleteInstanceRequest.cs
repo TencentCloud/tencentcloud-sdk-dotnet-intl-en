@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInstanceRequest : AbstractModel
+    public class DeleteInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the instance to be deleted
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

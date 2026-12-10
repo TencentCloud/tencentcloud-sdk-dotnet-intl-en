@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIPv6AddressesAttributesRequest : AbstractModel
+    public class ModifyIPv6AddressesAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of unique IDs of EIPv6.
         /// </summary>
-        [JsonProperty("IPv6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressIds")]
         public string[] IPv6AddressIds{ get; set; }
 
         /// <summary>
         /// Name of the EIPv6 address
         /// </summary>
-        [JsonProperty("IPv6AddressName")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressName")]
         public string IPv6AddressName{ get; set; }
 
 

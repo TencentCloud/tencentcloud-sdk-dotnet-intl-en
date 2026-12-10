@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDspmApplyOrderRequest : AbstractModel
+    public class CreateDspmApplyOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Application type. `0`: sub-account authorization. `1`: visitor authorization.
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public long? ApplyType{ get; set; }
 
         /// <summary>
         /// Permission information.
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public DspmDbAccountPrivilege Privilege{ get; set; }
 
         /// <summary>
         /// Host address. Currently only support '%'. Default: '%'.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Access privilege expiration time calculated after approval is complete. The temporary account is valid. Milliseconds.
         /// </summary>
-        [JsonProperty("ValidatePeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidatePeriod")]
         public long? ValidatePeriod{ get; set; }
 
         /// <summary>
         /// List of approvers. If empty, all asset admins are used.
         /// </summary>
-        [JsonProperty("ApproverUin")]
+        [Newtonsoft.Json.JsonProperty("ApproverUin")]
         public string[] ApproverUin{ get; set; }
 
         /// <summary>
         /// Reason for request
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Management type. 0: ordinary member; 1: admin.
         /// </summary>
-        [JsonProperty("ManagerType")]
+        [Newtonsoft.Json.JsonProperty("ManagerType")]
         public long? ManagerType{ get; set; }
 
         /// <summary>
         /// Authorized person. For sub-account authorization, pass the target uin. If empty, use the current uin by default. For visitor authorization, pass the visitor identity ID.
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
 

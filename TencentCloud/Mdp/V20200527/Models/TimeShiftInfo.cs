@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftInfo : AbstractModel
+    public class TimeShiftInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lookback window, in seconds.
         /// </summary>
-        [JsonProperty("TimeWindows")]
+        [Newtonsoft.Json.JsonProperty("TimeWindows")]
         public ulong? TimeWindows{ get; set; }
 
 

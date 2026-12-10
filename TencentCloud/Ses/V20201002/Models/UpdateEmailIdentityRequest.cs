@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEmailIdentityRequest : AbstractModel
+    public class UpdateEmailIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Domain name for request verification</p>
         /// </summary>
-        [JsonProperty("EmailIdentity")]
+        [Newtonsoft.Json.JsonProperty("EmailIdentity")]
         public string EmailIdentity{ get; set; }
 
         /// <summary>
         /// <p>Match the new and old APIs in the console</p>
         /// </summary>
-        [JsonProperty("NewAPI")]
+        [Newtonsoft.Json.JsonProperty("NewAPI")]
         public bool? NewAPI{ get; set; }
 
         /// <summary>
         /// <p>dkim digits</p><p>Enumeration value:</p><ul><li>0: 1024</li><li>1: 2048</li><li>2: Dual signature</li></ul>
         /// </summary>
-        [JsonProperty("DKIMOption")]
+        [Newtonsoft.Json.JsonProperty("DKIMOption")]
         public ulong? DKIMOption{ get; set; }
 
 

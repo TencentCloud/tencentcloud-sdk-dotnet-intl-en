@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocRequest : AbstractModel
+    public class DescribeDocRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Document ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>ID of the knowledge base it belongs to</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Field mask: Currently supported Path: DocLink.CosUrl. Other unlisted fields are returned by default.</p>
         /// </summary>
-        [JsonProperty("ReadMask")]
+        [Newtonsoft.Json.JsonProperty("ReadMask")]
         public FieldMask ReadMask{ get; set; }
 
 

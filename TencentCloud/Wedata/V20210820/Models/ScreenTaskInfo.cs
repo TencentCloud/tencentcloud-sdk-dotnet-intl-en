@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenTaskInfo : AbstractModel
+    public class ScreenTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistical Indicator 0: All Instances, 1: Current Day, 2: Yesterday
         /// </summary>
-        [JsonProperty("CountTag")]
+        [Newtonsoft.Json.JsonProperty("CountTag")]
         public ulong? CountTag{ get; set; }
 
         /// <summary>
         /// Total numberNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// RunningNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RunningNum")]
+        [Newtonsoft.Json.JsonProperty("RunningNum")]
         public ulong? RunningNum{ get; set; }
 
         /// <summary>
         /// StoppingNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StoppingNum")]
+        [Newtonsoft.Json.JsonProperty("StoppingNum")]
         public ulong? StoppingNum{ get; set; }
 
         /// <summary>
         /// StoppedNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StoppedNum")]
+        [Newtonsoft.Json.JsonProperty("StoppedNum")]
         public ulong? StoppedNum{ get; set; }
 
         /// <summary>
         /// Pause
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FrozenNum")]
+        [Newtonsoft.Json.JsonProperty("FrozenNum")]
         public ulong? FrozenNum{ get; set; }
 
         /// <summary>
         /// Annual task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("YearNum")]
+        [Newtonsoft.Json.JsonProperty("YearNum")]
         public ulong? YearNum{ get; set; }
 
         /// <summary>
         /// Monthly task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonthNum")]
+        [Newtonsoft.Json.JsonProperty("MonthNum")]
         public ulong? MonthNum{ get; set; }
 
         /// <summary>
         /// Weekly task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WeekNum")]
+        [Newtonsoft.Json.JsonProperty("WeekNum")]
         public ulong? WeekNum{ get; set; }
 
         /// <summary>
         /// Daily task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DayNum")]
+        [Newtonsoft.Json.JsonProperty("DayNum")]
         public ulong? DayNum{ get; set; }
 
         /// <summary>
         /// Hourly task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HourNum")]
+        [Newtonsoft.Json.JsonProperty("HourNum")]
         public ulong? HourNum{ get; set; }
 
         /// <summary>
         /// Minute Task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MinuteNum")]
+        [Newtonsoft.Json.JsonProperty("MinuteNum")]
         public ulong? MinuteNum{ get; set; }
 
 

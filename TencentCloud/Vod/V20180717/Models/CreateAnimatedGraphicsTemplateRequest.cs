@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAnimatedGraphicsTemplateRequest : AbstractModel
+    public class CreateAnimatedGraphicsTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Frame rate. Value range: [1, 30]. Unit: Hz.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -64,31 +62,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>close: closed. At this point, Width represents the width of the video, and Height indicates the height of the video.</li>
         /// Default value: open.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
         /// Animated image file format. Valid values: `gif` and `webp`. Default value: `gif`.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Image quality. Valid range: [1, 100]. Default value: 75.
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public float? Quality{ get; set; }
 
         /// <summary>
         /// Rotating image template name. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

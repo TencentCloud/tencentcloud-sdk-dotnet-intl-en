@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentSummary : AbstractModel
+    public class AgentSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AgentId</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Agent Identity Portrait</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public AgentProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>Advanced setting; returned when scope=0</p>
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public AgentAdvancedConfig AdvancedConfig{ get; set; }
 
 

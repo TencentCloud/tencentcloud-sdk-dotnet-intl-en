@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanVulSettingRequest : AbstractModel
+    public class ScanVulSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Regular detection interval (days)
         /// </summary>
-        [JsonProperty("TimerInterval")]
+        [Newtonsoft.Json.JsonProperty("TimerInterval")]
         public ulong? TimerInterval{ get; set; }
 
         /// <summary>
         /// Vulnerability type. 1: web CMS vulnerability; 2: application vulnerability; 4: Linux software vulnerability; 5: Windows system vulnerability. Pass in the values in array format. Example: [1,2]
         /// </summary>
-        [JsonProperty("VulCategories")]
+        [Newtonsoft.Json.JsonProperty("VulCategories")]
         public ulong?[] VulCategories{ get; set; }
 
         /// <summary>
         /// Severity level. 1: low-risk; 2: medium-risk; 3: high-risk; 4: critical. Pass in the values in array format. Example: [1,2,3]
         /// </summary>
-        [JsonProperty("VulLevels")]
+        [Newtonsoft.Json.JsonProperty("VulLevels")]
         public ulong?[] VulLevels{ get; set; }
 
         /// <summary>
         /// Periodic detection time. Example: 02:10:50
         /// </summary>
-        [JsonProperty("TimerTime")]
+        [Newtonsoft.Json.JsonProperty("TimerTime")]
         public string TimerTime{ get; set; }
 
         /// <summary>
         /// Whether the vulnerability is an emergency vulnerability. 0: no; 1: yes.
         /// </summary>
-        [JsonProperty("VulEmergency")]
+        [Newtonsoft.Json.JsonProperty("VulEmergency")]
         public ulong? VulEmergency{ get; set; }
 
         /// <summary>
         /// Scan start time. Example: 00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Scan end time. Example: 08:00
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Whether to enable scanning. 1: enable; 0: disable.
         /// </summary>
-        [JsonProperty("EnableScan")]
+        [Newtonsoft.Json.JsonProperty("EnableScan")]
         public ulong? EnableScan{ get; set; }
 
         /// <summary>
         /// If empty, scan all Pro Edition, Flagship Edition, and Lite hosts by default. If not empty, only scan selected hosts.
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// 0: version comparison, 2: version comparison + POC.
         /// </summary>
-        [JsonProperty("ScanMethod")]
+        [Newtonsoft.Json.JsonProperty("ScanMethod")]
         public ulong? ScanMethod{ get; set; }
 
 

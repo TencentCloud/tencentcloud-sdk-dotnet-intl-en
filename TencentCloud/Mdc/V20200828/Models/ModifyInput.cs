@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInput : AbstractModel
+    public class ModifyInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input Id.
         /// </summary>
-        [JsonProperty("InputId")]
+        [Newtonsoft.Json.JsonProperty("InputId")]
         public string InputId{ get; set; }
 
         /// <summary>
         /// Enter a name.
         /// </summary>
-        [JsonProperty("InputName")]
+        [Newtonsoft.Json.JsonProperty("InputName")]
         public string InputName{ get; set; }
 
         /// <summary>
         /// Input description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// IPs allowed for push, in CIDR format.
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// Configuration of SRT.
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public CreateInputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// Configuration message of RTP.
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public CreateInputRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// Input protocol. Options: SRT, RTP, RTMP, RTMP_PULL, RTSP_PULL, RIST.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Input primary/replica switch. Option: [OPEN|CLOSE].
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// Configuration message of RTMP_PULL.
         /// </summary>
-        [JsonProperty("RTMPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPPullSettings")]
         public CreateInputRTMPPullSettings RTMPPullSettings{ get; set; }
 
         /// <summary>
         /// Configuration message of RTSP_PULL.
         /// </summary>
-        [JsonProperty("RTSPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTSPPullSettings")]
         public CreateInputRTSPPullSettings RTSPPullSettings{ get; set; }
 
         /// <summary>
         /// Configuration message of HLS_PULL.
         /// </summary>
-        [JsonProperty("HLSPullSettings")]
+        [Newtonsoft.Json.JsonProperty("HLSPullSettings")]
         public CreateInputHLSPullSettings HLSPullSettings{ get; set; }
 
         /// <summary>
         /// Configuration message for smooth stream output during delayed playback.
         /// </summary>
-        [JsonProperty("ResilientStream")]
+        [Newtonsoft.Json.JsonProperty("ResilientStream")]
         public ResilientStreamConf ResilientStream{ get; set; }
 
         /// <summary>
         /// ID of the bound input security group. Only one security group can be associated.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Availability zone. Optional. input limit: two availability zones. For this API, only the second availability zone participates in resource allocation. It is valid if disaster recovery is enabled or the RTSP_PULL protocol is involved during switching. The address will be reallocated.	
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Configuration information of RIST.
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public CreateInputRISTSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// Region of the input node.
         /// </summary>
-        [JsonProperty("InputRegion")]
+        [Newtonsoft.Json.JsonProperty("InputRegion")]
         public string InputRegion{ get; set; }
 
         /// <summary>
         /// Hot/cold backup related
         /// </summary>
-        [JsonProperty("FailOverOption")]
+        [Newtonsoft.Json.JsonProperty("FailOverOption")]
         public FailOverOption FailOverOption{ get; set; }
 
 

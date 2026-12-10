@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPVersionCompileTaskExtInfo : AbstractModel
+    public class DescribeMNPVersionCompileTaskExtInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCMPP error message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TCMPPErrMsg")]
+        [Newtonsoft.Json.JsonProperty("TCMPPErrMsg")]
         public string TCMPPErrMsg{ get; set; }
 
         /// <summary>
         /// WX Error Message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WXErrMsg")]
+        [Newtonsoft.Json.JsonProperty("WXErrMsg")]
         public string WXErrMsg{ get; set; }
 
         /// <summary>
         /// WeChat QR code
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WXQrCode")]
+        [Newtonsoft.Json.JsonProperty("WXQrCode")]
         public string WXQrCode{ get; set; }
 
         /// <summary>
         /// Compile size Information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SizeInfo")]
+        [Newtonsoft.Json.JsonProperty("SizeInfo")]
         public string SizeInfo{ get; set; }
 
 

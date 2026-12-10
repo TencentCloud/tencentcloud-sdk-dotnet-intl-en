@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAutoScalingGroupLastActivitiesRequest : AbstractModel
+    public class DescribeAutoScalingGroupLastActivitiesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto scaling group ID list. obtain the scaling group ID by logging in to the [console](https://console.cloud.tencent.com/autoscaling/group) or calling the api [DescribeAutoScalingGroups](https://intl.cloud.tencent.com/document/api/377/20438?from_cn_redirect=1) and retrieving AutoScalingGroupId from the returned information.
         /// </summary>
-        [JsonProperty("AutoScalingGroupIds")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupIds")]
         public string[] AutoScalingGroupIds{ get; set; }
 
         /// <summary>
         /// Excludes cancelled type activities when querying. Default value is false, which means cancelled type activities are not excluded.
         /// </summary>
-        [JsonProperty("ExcludeCancelledActivity")]
+        [Newtonsoft.Json.JsonProperty("ExcludeCancelledActivity")]
         public bool? ExcludeCancelledActivity{ get; set; }
 
 

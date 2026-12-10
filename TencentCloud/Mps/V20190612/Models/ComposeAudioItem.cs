@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeAudioItem : AbstractModel
+    public class ComposeAudioItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The media information of the element.
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public ComposeSourceMedia SourceMedia{ get; set; }
 
         /// <summary>
         /// The time of the element in the timeline. If this is not specified, the element will follow the previous element.
         /// </summary>
-        [JsonProperty("TrackTime")]
+        [Newtonsoft.Json.JsonProperty("TrackTime")]
         public ComposeTrackTime TrackTime{ get; set; }
 
         /// <summary>
         /// The operations performed, such as muting.
         /// </summary>
-        [JsonProperty("AudioOperations")]
+        [Newtonsoft.Json.JsonProperty("AudioOperations")]
         public ComposeAudioOperation[] AudioOperations{ get; set; }
 
 

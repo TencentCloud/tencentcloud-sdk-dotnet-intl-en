@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailedRolePerm : AbstractModel
+    public class DetailedRolePerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// Specifies the topic name, which can be obtained from [TopicItem](https://www.tencentcloud.com/document/api/1493/96031?from_cn_redirect=1#TopicItem) returned by the api [DescribeTopicList](https://www.tencentcloud.com/document/api/1493/96030?from_cn_redirect=1) or from the console.
         /// Specifies the consumer group name, which can be obtained from the api response of DescribeConsumerGroupList (https://www.tencentcloud.com/document/api/1493/101535?from_cn_redirect=1) or the console.
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Whether to enable production permission
         /// </summary>
-        [JsonProperty("PermWrite")]
+        [Newtonsoft.Json.JsonProperty("PermWrite")]
         public bool? PermWrite{ get; set; }
 
         /// <summary>
         /// Whether to enable consumption permission
         /// </summary>
-        [JsonProperty("PermRead")]
+        [Newtonsoft.Json.JsonProperty("PermRead")]
         public bool? PermRead{ get; set; }
 
         /// <summary>
         /// Authorize resource type (Topic: theme; Group: consumption Group).
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource remark.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PythonSparkImage : AbstractModel
+    public class PythonSparkImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the spark image
         /// </summary>
-        [JsonProperty("SparkImageId")]
+        [Newtonsoft.Json.JsonProperty("SparkImageId")]
         public string SparkImageId{ get; set; }
 
         /// <summary>
         /// ID of the cluster image of the minor version
         /// </summary>
-        [JsonProperty("ChildImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ChildImageVersionId")]
         public string ChildImageVersionId{ get; set; }
 
         /// <summary>
         /// Name of the spark image
         /// </summary>
-        [JsonProperty("SparkImageVersion")]
+        [Newtonsoft.Json.JsonProperty("SparkImageVersion")]
         public string SparkImageVersion{ get; set; }
 
         /// <summary>
         /// Description of the spark image
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

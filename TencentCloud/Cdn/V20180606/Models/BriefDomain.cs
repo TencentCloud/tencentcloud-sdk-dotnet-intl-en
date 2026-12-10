@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BriefDomain : AbstractModel
+    public class BriefDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Tencent Cloud account ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Acceleration domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// CNAME address of domain name
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `online`: Enabled
         /// `offline`: Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Project ID, which can be viewed on the Tencent Cloud project management page
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
@@ -71,25 +69,25 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `download`: Download acceleration
         /// `media`: Streaming media VOD acceleration
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Domain name creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Domain name update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Origin server configuration details.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `capping`: The configured upper limit for bandwidth has been reached.
         /// `readonly`: The domain name has a special configuration and has been locked.
         /// </summary>
-        [JsonProperty("Disable")]
+        [Newtonsoft.Json.JsonProperty("Disable")]
         public string Disable{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `overseas`: Acceleration outside the Chinese mainland
         /// `global`: Acceleration over the globe
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -122,19 +120,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// overseas: Locked outside the Chinese mainland
         /// global: Locked globally
         /// </summary>
-        [JsonProperty("Readonly")]
+        [Newtonsoft.Json.JsonProperty("Readonly")]
         public string Readonly{ get; set; }
 
         /// <summary>
         /// Product of the domain name, either `cdn` or `ecdn`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Primary domain name
         /// </summary>
-        [JsonProperty("ParentHost")]
+        [Newtonsoft.Json.JsonProperty("ParentHost")]
         public string ParentHost{ get; set; }
 
 

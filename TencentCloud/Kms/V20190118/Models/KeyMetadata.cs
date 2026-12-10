@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyMetadata : AbstractModel
+    public class KeyMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Globally unique ID of the CMK.</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// <p>An alias name as a key that is easier to identify and understand</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>Key creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Description of the CMK.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>CMK state, value: Enabled | Disabled | PendingDelete | PendingImport | Archived</p>
         /// </summary>
-        [JsonProperty("KeyState")]
+        [Newtonsoft.Json.JsonProperty("KeyState")]
         public string KeyState{ get; set; }
 
         /// <summary>
         /// <p>CMK purpose. Value: ENCRYPT_DECRYPT | ASYMMETRIC_DECRYPT_RSA_2048 | ASYMMETRIC_DECRYPT_SM2 | ASYMMETRIC_SIGN_VERIFY_SM2 | ASYMMETRIC_SIGN_VERIFY_RSA_2048 | ASYMMETRIC_SIGN_VERIFY_ECC</p>
         /// </summary>
-        [JsonProperty("KeyUsage")]
+        [Newtonsoft.Json.JsonProperty("KeyUsage")]
         public string KeyUsage{ get; set; }
 
         /// <summary>
         /// <p>CMK type. 2 means compliant with FIPS 140-2 standard. 4 means compliant with national cryptography standards.</p><p>Enumeration value:</p><ul><li>2: Complies with FIPS 140-2 standard</li><li>4: Complies with national cryptography standards</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public ulong? CreatorUin{ get; set; }
 
         /// <summary>
         /// <p>Is key rotation function enabled?</p>
         /// </summary>
-        [JsonProperty("KeyRotationEnabled")]
+        [Newtonsoft.Json.JsonProperty("KeyRotationEnabled")]
         public bool? KeyRotationEnabled{ get; set; }
 
         /// <summary>
         /// <p>Creator of the CMK. For user-created CMKs, the value is user. For CMKs auto-created by authorized Cloud services, the value is the corresponding product name.</p>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>The time when the next rotation occurs with key rotation enabled</p>
         /// </summary>
-        [JsonProperty("NextRotateTime")]
+        [Newtonsoft.Json.JsonProperty("NextRotateTime")]
         public ulong? NextRotateTime{ get; set; }
 
         /// <summary>
         /// <p>The time when schedule deletion</p>
         /// </summary>
-        [JsonProperty("DeletionDate")]
+        [Newtonsoft.Json.JsonProperty("DeletionDate")]
         public ulong? DeletionDate{ get; set; }
 
         /// <summary>
         /// <p>CMK key material type. TENCENT_KMS for those created by KMS, EXTERNAL for user import.</p>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// <p>Valid when Origin is EXTERNAL. Indicates the expiration date of the key material. 0 means never expire.</p>
         /// </summary>
-        [JsonProperty("ValidTo")]
+        [Newtonsoft.Json.JsonProperty("ValidTo")]
         public ulong? ValidTo{ get; set; }
 
         /// <summary>
         /// <p>Resource ID, format: creatorUin/$creatorUin/$keyId</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>HSM Cluster ID (only applicable to KMS exclusive/managed service instance)</p>
         /// </summary>
-        [JsonProperty("HsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
         /// <summary>
         /// <p>Key rotation cycle (days)</p>
         /// </summary>
-        [JsonProperty("RotateDays")]
+        [Newtonsoft.Json.JsonProperty("RotateDays")]
         public ulong? RotateDays{ get; set; }
 
         /// <summary>
         /// <p>Last rotation time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("LastRotateTime")]
+        [Newtonsoft.Json.JsonProperty("LastRotateTime")]
         public ulong? LastRotateTime{ get; set; }
 
         /// <summary>
         /// <p>Whether the key is the primary replica. 0: primary replica, 1: synced replica.</p>
         /// </summary>
-        [JsonProperty("IsSyncReplica")]
+        [Newtonsoft.Json.JsonProperty("IsSyncReplica")]
         public long? IsSyncReplica{ get; set; }
 
         /// <summary>
         /// <p>Synchronous original region</p>
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// <p>Key synchronization state: 0: unsynced, 1: synced successfully, 2: synchronization failed, 3: syncing.</p>
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public long? SyncStatus{ get; set; }
 
         /// <summary>
         /// <p>Synchronous result description</p>
         /// </summary>
-        [JsonProperty("SyncMessages")]
+        [Newtonsoft.Json.JsonProperty("SyncMessages")]
         public string SyncMessages{ get; set; }
 
         /// <summary>
         /// <p>Start time of synchronization</p>
         /// </summary>
-        [JsonProperty("SyncStartTime")]
+        [Newtonsoft.Json.JsonProperty("SyncStartTime")]
         public ulong? SyncStartTime{ get; set; }
 
         /// <summary>
         /// <p>Synchronous end time</p>
         /// </summary>
-        [JsonProperty("SyncEndTime")]
+        [Newtonsoft.Json.JsonProperty("SyncEndTime")]
         public ulong? SyncEndTime{ get; set; }
 
         /// <summary>
         /// <p>Synchronous original cluster. If empty, it is a public cloud public cluster.</p>
         /// </summary>
-        [JsonProperty("SourceHsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("SourceHsmClusterId")]
         public string SourceHsmClusterId{ get; set; }
 
         /// <summary>
         /// <p>Member account appId</p>
         /// </summary>
-        [JsonProperty("AccountAppId")]
+        [Newtonsoft.Json.JsonProperty("AccountAppId")]
         public ulong? AccountAppId{ get; set; }
 
         /// <summary>
         /// <p>member account uin</p>
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public ulong? AccountUin{ get; set; }
 
         /// <summary>
         /// <p>Member account name</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>Creator UIN</p>
         /// </summary>
-        [JsonProperty("CreatorUinString")]
+        [Newtonsoft.Json.JsonProperty("CreatorUinString")]
         public string CreatorUinString{ get; set; }
 
 

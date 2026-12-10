@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUsersInOrgNodeResponse : AbstractModel
+    public class ListUsersInOrgNodeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User information list under the organization sub-node.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeChildUserInfo")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeChildUserInfo")]
         public OrgNodeChildUserInfo[] OrgNodeChildUserInfo{ get; set; }
 
         /// <summary>
         /// Organization node ID, which is globally unique and can contain up to 64 characters.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// User information list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public UserInfo[] UserInfo{ get; set; }
 
         /// <summary>
         /// Total number of users under the current organization node.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalUserNum")]
+        [Newtonsoft.Json.JsonProperty("TotalUserNum")]
         public long? TotalUserNum{ get; set; }
 
         /// <summary>
         /// Organization ID path.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeIdPath")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeIdPath")]
         public string OrgNodeIdPath{ get; set; }
 
         /// <summary>
         /// Organization name path.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeNamePath")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeNamePath")]
         public string OrgNodeNamePath{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

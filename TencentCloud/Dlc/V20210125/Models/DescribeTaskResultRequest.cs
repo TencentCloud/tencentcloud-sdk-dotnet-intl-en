@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskResultRequest : AbstractModel
+    public class DescribeTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The pagination information returned by the last response. This parameter can be omitted for the first response, where the data will be returned from the beginning. The data with a volume set by the `MaxResults` field is returned each time.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// Maximum number of returned rows. Value range: 0–1,000. Default value: 1,000.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// Whether to convert the data type
         /// </summary>
-        [JsonProperty("IsTransformDataType")]
+        [Newtonsoft.Json.JsonProperty("IsTransformDataType")]
         public bool? IsTransformDataType{ get; set; }
 
 

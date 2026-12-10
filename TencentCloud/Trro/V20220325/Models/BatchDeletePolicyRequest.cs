@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeletePolicyRequest : AbstractModel
+    public class BatchDeletePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project id of the deleted permission configuration.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Remote device id list of the deleted permission configuration.
         /// </summary>
-        [JsonProperty("RemoteDeviceIds")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceIds")]
         public string[] RemoteDeviceIds{ get; set; }
 
         /// <summary>
         /// Permission mode of the deleted permission configuration, black for blocklist, white for allowlist.
         /// </summary>
-        [JsonProperty("PolicyMode")]
+        [Newtonsoft.Json.JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
 

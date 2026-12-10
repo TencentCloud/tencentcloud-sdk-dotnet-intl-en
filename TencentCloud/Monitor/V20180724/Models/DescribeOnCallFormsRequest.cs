@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOnCallFormsRequest : AbstractModel
+    public class DescribeOnCallFormsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The fixed value is monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Pagination start offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of pages for pagination query.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Supports searching based on user ID.
         /// </summary>
-        [JsonProperty("OnCallFormStaffIDs")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormStaffIDs")]
         public string[] OnCallFormStaffIDs{ get; set; }
 
         /// <summary>
         /// Rotation type
         /// </summary>
-        [JsonProperty("RotationType")]
+        [Newtonsoft.Json.JsonProperty("RotationType")]
         public string RotationType{ get; set; }
 
         /// <summary>
         /// Sorting method.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Supports searching bay on ID and name.
         /// </summary>
-        [JsonProperty("OnCallFormName")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormName")]
         public string OnCallFormName{ get; set; }
 
 

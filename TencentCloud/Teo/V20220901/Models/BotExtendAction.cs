@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotExtendAction : AbstractModel
+    public class BotExtendAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,13 +32,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>shortdelay: short-term response;</li>
         /// <li>longdelay: long-time response.</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Probability for triggering the handling method. Value range: 0-100.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
 

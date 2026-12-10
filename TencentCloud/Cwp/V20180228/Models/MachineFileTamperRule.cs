@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineFileTamperRule : AbstractModel
+    public class MachineFileTamperRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Rule Type. 0: System Rule; 1: User Rule
         /// </summary>
-        [JsonProperty("RuleCategory")]
+        [Newtonsoft.Json.JsonProperty("RuleCategory")]
         public ulong? RuleCategory{ get; set; }
 
         /// <summary>
         /// Rule
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public FileTamperRule[] Rule{ get; set; }
 
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

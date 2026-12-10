@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEnvironmentRequest : AbstractModel
+    public class CreateEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment name
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// Environment description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// VPC name
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// List of subnets
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// Kubernetes version
         /// </summary>
-        [JsonProperty("K8sVersion")]
+        [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
 
         /// <summary>
         /// Source channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// Whether to enable the TSW service
         /// </summary>
-        [JsonProperty("EnableTswTraceService")]
+        [Newtonsoft.Json.JsonProperty("EnableTswTraceService")]
         public bool? EnableTswTraceService{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Environment type. Values: `test`, `pre`, `prod`
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// The region to create the environment
         /// </summary>
-        [JsonProperty("CreateRegion")]
+        [Newtonsoft.Json.JsonProperty("CreateRegion")]
         public string CreateRegion{ get; set; }
 
         /// <summary>
         /// Whether to create a VPC
         /// </summary>
-        [JsonProperty("SetupVpc")]
+        [Newtonsoft.Json.JsonProperty("SetupVpc")]
         public bool? SetupVpc{ get; set; }
 
         /// <summary>
         /// Whether to create a TMP instance
         /// </summary>
-        [JsonProperty("SetupPrometheus")]
+        [Newtonsoft.Json.JsonProperty("SetupPrometheus")]
         public bool? SetupPrometheus{ get; set; }
 
         /// <summary>
         /// TMP instance ID
         /// </summary>
-        [JsonProperty("PrometheusId")]
+        [Newtonsoft.Json.JsonProperty("PrometheusId")]
         public string PrometheusId{ get; set; }
 
         /// <summary>
         /// APM ID
         /// </summary>
-        [JsonProperty("ApmId")]
+        [Newtonsoft.Json.JsonProperty("ApmId")]
         public string ApmId{ get; set; }
 
 

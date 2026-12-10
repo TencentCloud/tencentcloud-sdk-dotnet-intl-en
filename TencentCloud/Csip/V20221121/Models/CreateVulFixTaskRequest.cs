@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulFixTaskRequest : AbstractModel
+    public class CreateVulFixTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
         /// </summary>
-        [JsonProperty("FixItems")]
+        [Newtonsoft.Json.JsonProperty("FixItems")]
         public VulFixItem[] FixItems{ get; set; }
 
         /// <summary>
         /// <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Create a disk snapshot before repair<br>Default value: false</p>
         /// </summary>
-        [JsonProperty("CreateSnapshot")]
+        [Newtonsoft.Json.JsonProperty("CreateSnapshot")]
         public bool? CreateSnapshot{ get; set; }
 
         /// <summary>
         /// <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public long? SaveDays{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

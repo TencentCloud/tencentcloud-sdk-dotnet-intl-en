@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigurationItem : AbstractModel
+    public class ConfigurationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration item name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Configuration item value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Name of the configuration file where the configuration items are located.
         /// </summary>
-        [JsonProperty("InFile")]
+        [Newtonsoft.Json.JsonProperty("InFile")]
         public string InFile{ get; set; }
 
 

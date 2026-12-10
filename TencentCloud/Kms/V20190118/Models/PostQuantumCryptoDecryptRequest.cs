@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostQuantumCryptoDecryptRequest : AbstractModel
+    public class PostQuantumCryptoDecryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ciphertext data to be decrypted.
         /// </summary>
-        [JsonProperty("CiphertextBlob")]
+        [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
         /// PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
         /// </summary>
-        [JsonProperty("EncryptionPublicKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptionPublicKey")]
         public string EncryptionPublicKey{ get; set; }
 
         /// <summary>
         /// Asymmetric encryption algorithm. It is used in combination with `EncryptionPublicKey` to encrypt the returned data. Values: `SM2`(Return the ciphertext in the format of "C1C3C2"), `SM2_C1C3C2_ASN1` (Return the ciphertext in the format of "C1C3C2 ASN1"), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, `RSAES_OAEP_SHA_256`. It defaults to `SM2` if it's not specified. 
         /// </summary>
-        [JsonProperty("EncryptionAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptionAlgorithm")]
         public string EncryptionAlgorithm{ get; set; }
 
 

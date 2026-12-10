@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityData : AbstractModel
+    public class QualityData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The quality data.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public TimeValue[] Content{ get; set; }
 
         /// <summary>
         /// The user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The remote user ID. An empty string indicates that the data is upstream data.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
 
         /// <summary>
         /// The data type.
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
 

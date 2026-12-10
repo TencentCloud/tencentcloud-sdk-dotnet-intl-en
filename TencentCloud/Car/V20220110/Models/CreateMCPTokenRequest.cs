@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMCPTokenRequest : AbstractModel
+    public class CreateMCPTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Token expiration time</p><p>Value range: [0, 2592000]</p><p>Unit: seconds</p><p>Default value: 86400</p><p>If this parameter is not specified, the default timeout is 1 day. The expiration time is the current time + the timeout period.</p>
         /// </summary>
-        [JsonProperty("ExpireSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpireSeconds")]
         public long? ExpireSeconds{ get; set; }
 
         /// <summary>
         /// <p>Token name (comment)</p><p>Format: Only a combination of Chinese characters, English letters, digits, and hyphens (&quot;-&quot;) is supported.</p><p>Maximum length: 16 characters</p>
         /// </summary>
-        [JsonProperty("TokenName")]
+        [Newtonsoft.Json.JsonProperty("TokenName")]
         public string TokenName{ get; set; }
 
         /// <summary>
         /// <p>User Id</p><p>Format: Only a combination of letters (A-Za-z), digits (0-9), and underscores (_) is supported.</p><p>This UserId is always used to operate cloud rendering concurrent resources. Maximum length: 64 characters</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

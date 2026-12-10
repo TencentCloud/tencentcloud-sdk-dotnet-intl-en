@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebHookReceiverUsageRequest : AbstractModel
+    public class DescribeWebHookReceiverUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm recipient list
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public WebHookReceiver[] List{ get; set; }
 
 

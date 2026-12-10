@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoginWhiteLearnEDRRequest : AbstractModel
+    public class ModifyLoginWhiteLearnEDRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule ID; for self-learning, it is the rule group ID (minimum line ID in the group)</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>List of common login locations. Required. 1-200 entries. It is the unique content dimension of the self-learning rule.</p>
         /// </summary>
-        [JsonProperty("Places")]
+        [Newtonsoft.Json.JsonProperty("Places")]
         public LoginWhitePlaceInput[] Places{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>AppId of the account associated with the policy (obtained from the list output parameter AppId); if empty, the current account is used; non-current accounts must pass ownership verification</p>
         /// </summary>
-        [JsonProperty("RuleAppId")]
+        [Newtonsoft.Json.JsonProperty("RuleAppId")]
         public ulong? RuleAppId{ get; set; }
 
         /// <summary>
         /// <p>Remark, up to 255 characters</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Effective asset scope: 0-specified hosts (host or tag hit) 1-all hosts</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <p>List of specified hosts (in instance ID form), up to 10,000 items. The server translates them to QUUIDs via idmap, then merges and deduplicates them with QUUIDSWithAppId.</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>List of hosts (instance ID form) to remove, up to 10,000 items</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Security center tag ID list, up to 100. When Scope=0, it is in an OR relationship with the host. Self-learning allowlist does not support taking effect by tag (a non-empty value will be rejected).</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
 

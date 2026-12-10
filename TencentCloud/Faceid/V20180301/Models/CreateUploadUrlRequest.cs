@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUploadUrlRequest : AbstractModel
+    public class CreateUploadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target API
         /// </summary>
-        [JsonProperty("TargetAction")]
+        [Newtonsoft.Json.JsonProperty("TargetAction")]
         public string TargetAction{ get; set; }
 
 

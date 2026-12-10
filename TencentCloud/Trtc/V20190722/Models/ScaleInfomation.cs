@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleInfomation : AbstractModel
+    public class ScaleInfomation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time for each day
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// The number of users. If a user enters a room multiple times, it will be counted as one user.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserNumber")]
+        [Newtonsoft.Json.JsonProperty("UserNumber")]
         public ulong? UserNumber{ get; set; }
 
         /// <summary>
         /// The number of room entries. Every time a user enters a room, it will be counted as one room entry.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public ulong? UserCount{ get; set; }
 
         /// <summary>
         /// The total number of rooms of the application on a day.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoomNumbers")]
+        [Newtonsoft.Json.JsonProperty("RoomNumbers")]
         public ulong? RoomNumbers{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetTrafficMirrorTargetRequest : AbstractModel
+    public class ResetTrafficMirrorTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic mirroring instance ID.
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// Traffic mirroring receiving destination information.
         /// </summary>
-        [JsonProperty("CollectorTarget")]
+        [Newtonsoft.Json.JsonProperty("CollectorTarget")]
         public TrafficMirrorTarget CollectorTarget{ get; set; }
 
         /// <summary>
         /// Subnet of the sender of the traffic mirroring collection traffic of the public IP address type.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

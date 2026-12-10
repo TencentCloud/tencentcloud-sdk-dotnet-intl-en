@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamInfo : AbstractModel
+    public class StreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client IP.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Video information of pushed streams.
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public StreamVideoInfo[] Video{ get; set; }
 
         /// <summary>
         /// Audio information of pushed streams.
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public StreamAudioInfo[] Audio{ get; set; }
 
         /// <summary>
         /// SCTE-35 information of pushed streams.
         /// </summary>
-        [JsonProperty("Scte35")]
+        [Newtonsoft.Json.JsonProperty("Scte35")]
         public StreamScte35Info[] Scte35{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Origin : AbstractModel
+    public class Origin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `https`: Switch HTTP requests to HTTPS. This only supports port 443 on the origin server.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginPullProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginPullProtocol")]
         public string OriginPullProtocol{ get; set; }
 
 

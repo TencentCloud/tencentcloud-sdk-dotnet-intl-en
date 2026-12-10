@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordLineListResponse : AbstractModel
+    public class DescribeRecordLineListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of split zones.
         /// </summary>
-        [JsonProperty("LineList")]
+        [Newtonsoft.Json.JsonProperty("LineList")]
         public LineInfo[] LineList{ get; set; }
 
         /// <summary>
         /// List of split zone groups.
         /// </summary>
-        [JsonProperty("LineGroupList")]
+        [Newtonsoft.Json.JsonProperty("LineGroupList")]
         public LineGroupInfo[] LineGroupList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BankCard2EVerificationRequest : AbstractModel
+    public class BankCard2EVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Bank card.
         /// </summary>
-        [JsonProperty("BankCard")]
+        [Newtonsoft.Json.JsonProperty("BankCard")]
         public string BankCard{ get; set; }
 
         /// <summary>
         /// Sensitive data encryption info.
         /// - Users with encryption requirements for incoming information (name, bank card number) can use this parameter. For details, please click the left-side link.
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
 

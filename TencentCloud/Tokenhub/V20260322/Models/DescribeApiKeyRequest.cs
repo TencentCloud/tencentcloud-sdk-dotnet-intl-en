@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiKeyRequest : AbstractModel
+    public class DescribeApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Platform type. Currently supported values: maas.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// API key plaintext. At least one of it and ApiKeyId must be imported.
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
 

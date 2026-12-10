@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAccelerationDomainsRequest : AbstractModel
+    public class DeleteAccelerationDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID of the acceleration domain name.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// List of acceleration domain name IDs that need to be deleted.
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string[] DomainNames{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> true: delete that domain name and all associated resources;</li>
         /// <li> false: When the acceleration domain name has associated resources, deletion is not allowed.</li>If not specified, the default value is false.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

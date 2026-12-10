@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TldQuota : AbstractModel
+    public class TldQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total quota
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Used quota
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public long? Used{ get; set; }
 
         /// <summary>
         /// Available quota
         /// </summary>
-        [JsonProperty("Stock")]
+        [Newtonsoft.Json.JsonProperty("Stock")]
         public long? Stock{ get; set; }
 
         /// <summary>
         /// User’s quota
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public long? Quota{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayCertificate : AbstractModel
+    public class GatewayCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway certificate ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// gateway certificate name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Bind Domain Name
         /// </summary>
-        [JsonProperty("BindDomains")]
+        [Newtonsoft.Json.JsonProperty("BindDomains")]
         public string[] BindDomains{ get; set; }
 
         /// <summary>
         /// Certificate source
         /// </summary>
-        [JsonProperty("CertSource")]
+        [Newtonsoft.Json.JsonProperty("CertSource")]
         public string CertSource{ get; set; }
 
         /// <summary>
         /// Currently bound SSL certificate ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
 

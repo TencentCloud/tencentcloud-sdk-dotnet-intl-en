@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticationTypeC : AbstractModel
+    public class AuthenticationTypeC : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,28 +27,28 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 6-32 characters. Only digits and letters are allowed. 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Signature expiration time
         /// Unit: second. The maximum value is 630720000.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// File extension list settings determining if authentication should be performed
         /// If it contains an asterisk (*), this indicates all files.
         /// </summary>
-        [JsonProperty("FileExtensions")]
+        [Newtonsoft.Json.JsonProperty("FileExtensions")]
         public string[] FileExtensions{ get; set; }
 
         /// <summary>
         /// `whitelist`: All file types apart from the FileExtensions list are authenticated.
         /// `blacklist`: Only the file types in the FileExtensions list are authenticated.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `hex`: Hexadecimal
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 6-32 characters. Only digits and letters are allowed. 
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BackupSecretKey")]
+        [Newtonsoft.Json.JsonProperty("BackupSecretKey")]
         public string BackupSecretKey{ get; set; }
 
 

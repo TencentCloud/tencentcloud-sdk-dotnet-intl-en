@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRealServerNameRequest : AbstractModel
+    public class ModifyRealServerNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server name
         /// </summary>
-        [JsonProperty("RealServerName")]
+        [Newtonsoft.Json.JsonProperty("RealServerName")]
         public string RealServerName{ get; set; }
 
         /// <summary>
         /// Origin server ID
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
 

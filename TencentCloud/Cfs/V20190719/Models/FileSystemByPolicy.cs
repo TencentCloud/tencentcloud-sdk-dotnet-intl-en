@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystemByPolicy : AbstractModel
+    public class FileSystemByPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File System Name
         /// </summary>
-        [JsonProperty("CreationToken")]
+        [Newtonsoft.Json.JsonProperty("CreationToken")]
         public string CreationToken{ get; set; }
 
         /// <summary>
         /// File system ID.
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// File system size, in bytes.
         /// </summary>
-        [JsonProperty("SizeByte")]
+        [Newtonsoft.Json.JsonProperty("SizeByte")]
         public ulong? SizeByte{ get; set; }
 
         /// <summary>
         /// Storage type. HP: high-performance; SD: standard; TP: high-performance Turbo; TB: standard Turbo; THP: throughput.
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Total snapshot size, in GiB.
         /// </summary>
-        [JsonProperty("TotalSnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSnapshotSize")]
         public ulong? TotalSnapshotSize{ get; set; }
 
         /// <summary>
         /// File System Creation Time
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// ID of the Zone Where the File System Resides
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
 

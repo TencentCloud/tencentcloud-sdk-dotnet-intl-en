@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateInfo : AbstractModel
+    public class TemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
         /// </summary>
-        [JsonProperty("Vcodec")]
+        [Newtonsoft.Json.JsonProperty("Vcodec")]
         public string Vcodec{ get; set; }
 
         /// <summary>
         /// <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
         /// </summary>
-        [JsonProperty("VideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("VideoBitrate")]
         public long? VideoBitrate{ get; set; }
 
         /// <summary>
         /// <p>Audio coding. Default value: Auto.</p>
         /// </summary>
-        [JsonProperty("Acodec")]
+        [Newtonsoft.Json.JsonProperty("Acodec")]
         public string Acodec{ get; set; }
 
         /// <summary>
         /// <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("AudioBitrate")]
+        [Newtonsoft.Json.JsonProperty("AudioBitrate")]
         public long? AudioBitrate{ get; set; }
 
         /// <summary>
         /// <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public long? Gop{ get; set; }
 
         /// <summary>
         /// <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
         /// </summary>
-        [JsonProperty("Rotate")]
+        [Newtonsoft.Json.JsonProperty("Rotate")]
         public long? Rotate{ get; set; }
 
         /// <summary>
         /// <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("BitrateToOrig")]
+        [Newtonsoft.Json.JsonProperty("BitrateToOrig")]
         public long? BitrateToOrig{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("HeightToOrig")]
+        [Newtonsoft.Json.JsonProperty("HeightToOrig")]
         public long? HeightToOrig{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
         /// </summary>
-        [JsonProperty("FpsToOrig")]
+        [Newtonsoft.Json.JsonProperty("FpsToOrig")]
         public long? FpsToOrig{ get; set; }
 
         /// <summary>
         /// <p>Whether to keep the video. 0: No; 1: Yes.</p>
         /// </summary>
-        [JsonProperty("NeedVideo")]
+        [Newtonsoft.Json.JsonProperty("NeedVideo")]
         public long? NeedVideo{ get; set; }
 
         /// <summary>
         /// <p>Whether to keep the audio. 0: No; 1: Yes.</p>
         /// </summary>
-        [JsonProperty("NeedAudio")]
+        [Newtonsoft.Json.JsonProperty("NeedAudio")]
         public long? NeedAudio{ get; set; }
 
         /// <summary>
         /// <p>Template ID.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Template name.</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>Template description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("AiTransCode")]
+        [Newtonsoft.Json.JsonProperty("AiTransCode")]
         public long? AiTransCode{ get; set; }
 
         /// <summary>
         /// <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
         /// </summary>
-        [JsonProperty("AdaptBitratePercent")]
+        [Newtonsoft.Json.JsonProperty("AdaptBitratePercent")]
         public float? AdaptBitratePercent{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("ShortEdgeAsHeight")]
+        [Newtonsoft.Json.JsonProperty("ShortEdgeAsHeight")]
         public long? ShortEdgeAsHeight{ get; set; }
 
         /// <summary>
         /// <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
         /// </summary>
-        [JsonProperty("DRMType")]
+        [Newtonsoft.Json.JsonProperty("DRMType")]
         public string DRMType{ get; set; }
 
         /// <summary>
         /// <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
         /// </summary>
-        [JsonProperty("DRMTracks")]
+        [Newtonsoft.Json.JsonProperty("DRMTracks")]
         public string DRMTracks{ get; set; }
 
         /// <summary>
         /// <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
         /// </summary>
-        [JsonProperty("IsAdaptiveBitRate")]
+        [Newtonsoft.Json.JsonProperty("IsAdaptiveBitRate")]
         public long? IsAdaptiveBitRate{ get; set; }
 
         /// <summary>
         /// <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
         /// </summary>
-        [JsonProperty("AdaptiveChildren")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveChildren")]
         public ChildTemplateInfo[] AdaptiveChildren{ get; set; }
 
         /// <summary>
         /// <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
         /// </summary>
-        [JsonProperty("AudienceDrivenTranscode")]
+        [Newtonsoft.Json.JsonProperty("AudienceDrivenTranscode")]
         public long? AudienceDrivenTranscode{ get; set; }
 
         /// <summary>
         /// <p>Threshold of the number of viewers for on-demand transcoding.</p>
         /// </summary>
-        [JsonProperty("AudienceThreshold")]
+        [Newtonsoft.Json.JsonProperty("AudienceThreshold")]
         public long? AudienceThreshold{ get; set; }
 
 

@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DMSSds : AbstractModel
+    public class DMSSds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Input format
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InputFormat")]
+        [Newtonsoft.Json.JsonProperty("InputFormat")]
         public string InputFormat{ get; set; }
 
         /// <summary>
         /// Output format
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputFormat")]
+        [Newtonsoft.Json.JsonProperty("OutputFormat")]
         public string OutputFormat{ get; set; }
 
         /// <summary>
         /// Number of buckets
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NumBuckets")]
+        [Newtonsoft.Json.JsonProperty("NumBuckets")]
         public long? NumBuckets{ get; set; }
 
         /// <summary>
         /// Whether it is compressed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Compressed")]
+        [Newtonsoft.Json.JsonProperty("Compressed")]
         public bool? Compressed{ get; set; }
 
         /// <summary>
         /// Whether it has a subdirectory
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StoredAsSubDirectories")]
+        [Newtonsoft.Json.JsonProperty("StoredAsSubDirectories")]
         public bool? StoredAsSubDirectories{ get; set; }
 
         /// <summary>
         /// Serialization lib
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SerdeLib")]
+        [Newtonsoft.Json.JsonProperty("SerdeLib")]
         public string SerdeLib{ get; set; }
 
         /// <summary>
         /// Serialization name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SerdeName")]
+        [Newtonsoft.Json.JsonProperty("SerdeName")]
         public string SerdeName{ get; set; }
 
         /// <summary>
         /// Bucket name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BucketCols")]
+        [Newtonsoft.Json.JsonProperty("BucketCols")]
         public string[] BucketCols{ get; set; }
 
         /// <summary>
         /// Serialization parameters
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SerdeParams")]
+        [Newtonsoft.Json.JsonProperty("SerdeParams")]
         public KVPair[] SerdeParams{ get; set; }
 
         /// <summary>
         /// Additional Parameters
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public KVPair[] Params{ get; set; }
 
         /// <summary>
         /// Column sorting (Expired)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SortCols")]
+        [Newtonsoft.Json.JsonProperty("SortCols")]
         public DMSColumnOrder SortCols{ get; set; }
 
         /// <summary>
         /// Column
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cols")]
+        [Newtonsoft.Json.JsonProperty("Cols")]
         public DMSColumn[] Cols{ get; set; }
 
         /// <summary>
         /// Column sorting field
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SortColumns")]
+        [Newtonsoft.Json.JsonProperty("SortColumns")]
         public DMSColumnOrder[] SortColumns{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAlarmMessageRequest : AbstractModel
+    public class GetAlarmMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Alarm message Id.
         /// </summary>
-        [JsonProperty("AlarmMessageId")]
+        [Newtonsoft.Json.JsonProperty("AlarmMessageId")]
         public string AlarmMessageId{ get; set; }
 
         /// <summary>
         /// Specifies the time zone of the return date. default UTC+8.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

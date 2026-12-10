@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyEndPointConfigInfo : AbstractModel
+    public class ProxyEndPointConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC network ID
         /// </summary>
-        [JsonProperty("UniqueVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqueVpcId")]
         public string UniqueVpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID.
         /// </summary>
-        [JsonProperty("UniqueSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqueSubnetId")]
         public string UniqueSubnetId{ get; set; }
 
         /// <summary>
         /// Security group id array
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Weight mode: system: system-assigned, custom: customization
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// Whether to automatically add a read-only instance. yes: add automatically; no: do not add automatically
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public string AutoAddRo{ get; set; }
 
         /// <summary>
         /// Read-write attribute. Available values: READWRITE, READONLY
         /// </summary>
-        [JsonProperty("RwType")]
+        [Newtonsoft.Json.JsonProperty("RwType")]
         public string RwType{ get; set; }
 
         /// <summary>
         /// Weight information
         /// </summary>
-        [JsonProperty("InstanceNameWeights")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameWeights")]
         public InstanceNameWeight[] InstanceNameWeights{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecretRequest : AbstractModel
+    public class DeleteSecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specifies the name of the credential to delete.</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
         /// </summary>
-        [JsonProperty("RecoveryWindowInDays")]
+        [Newtonsoft.Json.JsonProperty("RecoveryWindowInDays")]
         public ulong? RecoveryWindowInDays{ get; set; }
 
         /// <summary>
         /// <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
         /// </summary>
-        [JsonProperty("CleanSSHKey")]
+        [Newtonsoft.Json.JsonProperty("CleanSSHKey")]
         public bool? CleanSSHKey{ get; set; }
 
         /// <summary>
         /// <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public ulong? DeleteMode{ get; set; }
 
 

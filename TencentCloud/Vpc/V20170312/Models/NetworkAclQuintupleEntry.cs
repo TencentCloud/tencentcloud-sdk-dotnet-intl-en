@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAclQuintupleEntry : AbstractModel
+    public class NetworkAclQuintupleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol. Valid values: `TCP`, `UDP`, `ICMP`, `ALL`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Source port. Valid values: all, single port, range. When `Protocol` is `ALL` or `ICMP`, `Port` cannot be specified.
         /// </summary>
-        [JsonProperty("SourcePort")]
+        [Newtonsoft.Json.JsonProperty("SourcePort")]
         public string SourcePort{ get; set; }
 
         /// <summary>
         /// Source CIDR block.
         /// </summary>
-        [JsonProperty("SourceCidr")]
+        [Newtonsoft.Json.JsonProperty("SourceCidr")]
         public string SourceCidr{ get; set; }
 
         /// <summary>
         /// Destination port. Valid values: all, single port, range. When `Protocol` is `ALL` or `ICMP`, `Port` cannot be specified.
         /// </summary>
-        [JsonProperty("DestinationPort")]
+        [Newtonsoft.Json.JsonProperty("DestinationPort")]
         public string DestinationPort{ get; set; }
 
         /// <summary>
         /// Destination CIDR block.
         /// </summary>
-        [JsonProperty("DestinationCidr")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidr")]
         public string DestinationCidr{ get; set; }
 
         /// <summary>
         /// Action. Valid values: `ACCEPT` and `DROP`.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Unique ID of a network ACL entry.
         /// </summary>
-        [JsonProperty("NetworkAclQuintupleEntryId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclQuintupleEntryId")]
         public string NetworkAclQuintupleEntryId{ get; set; }
 
         /// <summary>
         /// Priority. `1` refers to the highest priority.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Creation time. It’s returned by `DescribeNetworkAclQuintupleEntries`.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Direction of the rule. It’s returned by `DescribeNetworkAclQuintupleEntries`. Valid values: `INGRESS` and `EGRESS`.
         /// </summary>
-        [JsonProperty("NetworkAclDirection")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclDirection")]
         public string NetworkAclDirection{ get; set; }
 
 

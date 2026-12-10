@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlTemplateListResponse : AbstractModel
+    public class DescribeIntlTemplateListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The registrant profile list information.
         /// </summary>
-        [JsonProperty("TemplateSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateSet")]
         public IntlTemplate[] TemplateSet{ get; set; }
 
         /// <summary>
         /// The total count.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

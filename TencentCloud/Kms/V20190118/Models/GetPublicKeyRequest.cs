@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPublicKeyRequest : AbstractModel
+    public class GetPublicKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique CMK ID.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
 

@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupPlanRequest : AbstractModel
+    public class CreateBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the name of the backup plan.
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Specifies the schedule type of the backup created. currently only support month.
         /// </summary>
-        [JsonProperty("BackupPeriodType")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodType")]
         public string BackupPeriodType{ get; set; }
 
         /// <summary>
         /// Backup date. example: enable backup on the 2nd of every month.
         /// </summary>
-        [JsonProperty("BackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriod")]
         public string[] BackupPeriod{ get; set; }
 
         /// <summary>
         /// Specifies the backup start time. if not passed, it follows the default backup plan.
         /// </summary>
-        [JsonProperty("MinBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinBackupStartTime")]
         public string MinBackupStartTime{ get; set; }
 
         /// <summary>
         /// Backup end time. follows the default plan if not specified.
         /// </summary>
-        [JsonProperty("MaxBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxBackupStartTime")]
         public string MaxBackupStartTime{ get; set; }
 
         /// <summary>
         /// Specifies the data backup retention duration in days. value range: [0,30000).
         /// BackupPeriodType defaults to 7 when set to week and 31 when set to month.
         /// </summary>
-        [JsonProperty("BaseBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BaseBackupRetentionPeriod")]
         public ulong? BaseBackupRetentionPeriod{ get; set; }
 
 

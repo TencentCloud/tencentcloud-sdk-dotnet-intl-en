@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOverviewL7DataRequest : AbstractModel
+    public class DescribeOverviewL7DataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>l7Flow_flux: upstream and downstream traffic of access requests;</li>
         /// <li>l7Flow_bandwidth: upstream and downstream bandwidths of access requests.</li>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// Site ID set. This parameter is required.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Queried domain name set. This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>http2: HTTP/2 protocol;</li>
         /// <li>all: all protocols.</li>If this parameter is not input, the default value `all` is used. This parameter is not yet effective.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>hour: 1 hour;</li>
         /// <li>day: 1 day.</li>If this parameter is not input, the granularity will be automatically inferred based on the interval between the start time and end time. Specifically, the granularity value is min, 5min, hour, and day respectively for queries of data within 1 hour, within 2 days, within 7 days, and over 7 days.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
@@ -89,7 +87,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>tagKey<br>?? Filter by [<strong>tag key</strong>].</li>
         /// <li>tagValue<br>?? Filter by [<strong>tag value</strong>].</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryCondition[] Filters{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>mainland: Chinese mainland data;</li>
         /// <li>global: global data.</li>If this parameter is not input, the default value `global` is used.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

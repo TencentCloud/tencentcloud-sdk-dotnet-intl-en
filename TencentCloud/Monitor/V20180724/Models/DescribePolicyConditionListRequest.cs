@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListRequest : AbstractModel
+    public class DescribePolicyConditionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralRequest : AbstractModel
+    public class CloneViralRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Viral video Url</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// <p>Product information</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public CloneViralProduct Product{ get; set; }
 
         /// <summary>
         /// <p>AIGC video-related parameters</p>
         /// </summary>
-        [JsonProperty("AIGCParam")]
+        [Newtonsoft.Json.JsonProperty("AIGCParam")]
         public CloneViralAIGC AIGCParam{ get; set; }
 
         /// <summary>
         /// <p>Content/style-related parameters</p>
         /// </summary>
-        [JsonProperty("ContentParam")]
+        [Newtonsoft.Json.JsonProperty("ContentParam")]
         public CloneViralContent ContentParam{ get; set; }
 
         /// <summary>
         /// <p>Model appearance</p>
         /// </summary>
-        [JsonProperty("Persona")]
+        [Newtonsoft.Json.JsonProperty("Persona")]
         public CloneViralPersona Persona{ get; set; }
 
 

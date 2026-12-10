@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VendorHardware : AbstractModel
+    public class VendorHardware : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hardware id
         /// </summary>
-        [JsonProperty("HardwareId")]
+        [Newtonsoft.Json.JsonProperty("HardwareId")]
         public string HardwareId{ get; set; }
 
         /// <summary>
         /// Hardware Serial Number
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Activation status, empty: all; 1: to be activated; 2: activated
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Activation time
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
         /// vendor remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Device ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// License billing mode: 1. Tenant monthly payment 2. Manufacturer monthly payment 3. Permanent license.
         /// Note: When the device is paid by the tenant and inactive (not selected for monthly or permanent payment), this parameter returns 1, indicating only that the tenant has paid. This parameter will be subsequently deprecated. For new access, please use LicensePayMode and Payer.
         /// </summary>
-        [JsonProperty("LicenseChargingMode")]
+        [Newtonsoft.Json.JsonProperty("LicenseChargingMode")]
         public long? LicenseChargingMode{ get; set; }
 
         /// <summary>
         /// Last online time
         /// </summary>
-        [JsonProperty("LastOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTime")]
         public string LastOnlineTime{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 1: Permanent license
         /// -1: Unknown
         /// </summary>
-        [JsonProperty("LicensePayMode")]
+        [Newtonsoft.Json.JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 0: Customer payment
         /// 1: Manufacturer payment
         /// </summary>
-        [JsonProperty("Payer")]
+        [Newtonsoft.Json.JsonProperty("Payer")]
         public long? Payer{ get; set; }
 
 

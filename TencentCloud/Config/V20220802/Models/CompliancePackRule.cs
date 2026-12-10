@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompliancePackRule : AbstractModel
+    public class CompliancePackRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>rule name</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Risk level.</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Input parameters.</p>
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameter[] InputParameter{ get; set; }
 
         /// <summary>
         /// <p>Rule ID</p>
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Preset rule identifier</p>
         /// </summary>
-        [JsonProperty("ManagedRuleIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ManagedRuleIdentifier")]
         public string ManagedRuleIdentifier{ get; set; }
 
         /// <summary>
         /// <p>Rule ID.</p>
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// <p>Compliance package ID.</p>
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
 

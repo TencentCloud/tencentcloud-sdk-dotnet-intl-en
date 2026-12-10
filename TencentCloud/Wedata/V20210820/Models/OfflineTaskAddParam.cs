@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OfflineTaskAddParam : AbstractModel
+    public class OfflineTaskAddParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Dependencies: yes, no
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
         /// <summary>
         /// Task Start Data Time. Not Empty. Default to Current Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task End Data Time. Not Empty. Default to Current Time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Cycle Type. One-time task: 6, Minute Task: 1, Hourly task: 2, Daily Task: 3, Weekly Task: 4, Monthly Task: 5, Cron task: 0
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public ulong? CycleType{ get; set; }
 
         /// <summary>
         /// Interval, optional, default is 1. Not null. Default is 1
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public ulong? CycleStep{ get; set; }
 
         /// <summary>
         /// Delayed Execution Time, in minutes
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public ulong? DelayTime{ get; set; }
 
         /// <summary>
         /// Task cron expression, used only for cron tasks, else defaults to empty
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// Retry Wait
         /// </summary>
-        [JsonProperty("RetryWait")]
+        [Newtonsoft.Json.JsonProperty("RetryWait")]
         public ulong? RetryWait{ get; set; }
 
         /// <summary>
         /// Is Retry Allowed
         /// </summary>
-        [JsonProperty("Retriable")]
+        [Newtonsoft.Json.JsonProperty("Retriable")]
         public ulong? Retriable{ get; set; }
 
         /// <summary>
         /// Retry Limit
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public ulong? TryLimit{ get; set; }
 
         /// <summary>
         /// Priority
         /// </summary>
-        [JsonProperty("RunPriority")]
+        [Newtonsoft.Json.JsonProperty("RunPriority")]
         public ulong? RunPriority{ get; set; }
 
         /// <summary>
         /// Product
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 2 Unordered Serial, one at a time, not queued serial
         /// 3 Parallel, multiple at a time parallel
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public ulong? SelfDepend{ get; set; }
 
         /// <summary>
@@ -116,35 +114,35 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Monthly Task: for specific days like "1,3", specifying end of month as "L" alone, cannot be mixed with specific dates
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// Scheduled Execution End Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// Scheduled Execution Start Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// Is Auto-submit
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskAutoSubmit")]
+        [Newtonsoft.Json.JsonProperty("TaskAutoSubmit")]
         public bool? TaskAutoSubmit{ get; set; }
 
         /// <summary>
         /// Instance Generation Method, T_PLUS_0 schedule task on the same day / T_PLUS_1 schedule task the next day
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceInitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InstanceInitStrategy")]
         public string InstanceInitStrategy{ get; set; }
 
 

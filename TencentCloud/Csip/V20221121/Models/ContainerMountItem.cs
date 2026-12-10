@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerMountItem : AbstractModel
+    public class ContainerMountItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mount type</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Host path</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Path within container</p>
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>Mount mode</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>Whether it is readable and writable</p>
         /// </summary>
-        [JsonProperty("RW")]
+        [Newtonsoft.Json.JsonProperty("RW")]
         public bool? RW{ get; set; }
 
         /// <summary>
         /// <p>Spread method</p>
         /// </summary>
-        [JsonProperty("Propagation")]
+        [Newtonsoft.Json.JsonProperty("Propagation")]
         public string Propagation{ get; set; }
 
         /// <summary>
         /// <p>Mount name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Driver name</p>
         /// </summary>
-        [JsonProperty("Driver")]
+        [Newtonsoft.Json.JsonProperty("Driver")]
         public string Driver{ get; set; }
 
 

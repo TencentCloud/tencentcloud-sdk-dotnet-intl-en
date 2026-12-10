@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGrafanaIntegrationsRequest : AbstractModel
+    public class DescribeGrafanaIntegrationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Integration ID
         /// </summary>
-        [JsonProperty("IntegrationId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationId")]
         public string IntegrationId{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
 

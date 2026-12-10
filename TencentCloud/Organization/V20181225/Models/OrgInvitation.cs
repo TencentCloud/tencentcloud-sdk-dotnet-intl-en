@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgInvitation : AbstractModel
+    public class OrgInvitation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Invitation ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// UIN of the invitee
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Creator UIN
         /// </summary>
-        [JsonProperty("HostUin")]
+        [Newtonsoft.Json.JsonProperty("HostUin")]
         public ulong? HostUin{ get; set; }
 
         /// <summary>
         /// Creator's name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Creator's email address
         /// </summary>
-        [JsonProperty("HostMail")]
+        [Newtonsoft.Json.JsonProperty("HostMail")]
         public string HostMail{ get; set; }
 
         /// <summary>
         /// Invitation status. `-1`: expired; `0`: normal; `1`: accepted; `2`: invalid; `3`: cancelled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Notes
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Organization type
         /// </summary>
-        [JsonProperty("OrgType")]
+        [Newtonsoft.Json.JsonProperty("OrgType")]
         public ulong? OrgType{ get; set; }
 
         /// <summary>
         /// Time of invitation
         /// </summary>
-        [JsonProperty("InviteTime")]
+        [Newtonsoft.Json.JsonProperty("InviteTime")]
         public string InviteTime{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

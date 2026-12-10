@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CnameStatus : AbstractModel
+    public class CnameStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("RecordName")]
+        [Newtonsoft.Json.JsonProperty("RecordName")]
         public string RecordName{ get; set; }
 
         /// <summary>
         /// CNAME assigned to the domain name integrated with EdgeOne.
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>moved: indicates that the domain name is not configured to the designated CNAME assigned by EdgeOne;</li>
         /// <li>invalid: indicates that the CNAME in the access domain configuration is assigned by EdgeOne to another domain, which will cause service exception. Change it to the designated CNAME provided by EdgeOne for this access domain. You can get the CNAME provided by EdgeOne for this access domain from the Cname field of this struct.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

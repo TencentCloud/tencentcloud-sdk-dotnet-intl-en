@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRansomDefenseStrategyMachinesRequest : AbstractModel
+    public class ExportRansomDefenseStrategyMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>LastBackupTimeBegin - String - required: no - start of the last backup time</li>
         /// <li>LastBackupTimeEnd - String - required: no - end of the last backup time</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting method: ASC / DESC
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting fields, supporting CreateTime and MachineCount
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

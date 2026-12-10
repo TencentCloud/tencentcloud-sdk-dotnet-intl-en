@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordBatch : AbstractModel
+    public class AddRecordBatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record type. For more information, see the `DescribeRecordType` API.
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
         /// <summary>
         /// Record value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Subdomain (host record), which is `@` by default.
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// Split zone of the DNS record. For more information, see the `DescribeRecordLineList` API. If neither `RecordLine` nor `RecordLineId` is specified, the default split zone will be used.
         /// </summary>
-        [JsonProperty("RecordLine")]
+        [Newtonsoft.Json.JsonProperty("RecordLine")]
         public string RecordLine{ get; set; }
 
         /// <summary>
         /// Split zone ID of the DNS record. If both `RecordLine` and `RecordLineId` are specified, `RecordLineId` will be used.
         /// </summary>
-        [JsonProperty("RecordLineId")]
+        [Newtonsoft.Json.JsonProperty("RecordLineId")]
         public string RecordLineId{ get; set; }
 
         /// <summary>
         /// The record weight (not supported).
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// MX record value. It is `0` by default for non-MX records and required for MX records.
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public ulong? MX{ get; set; }
 
         /// <summary>
         /// TTL value of the record, which is `600` by default.
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// Record status (not supported). Valid values: `0` (disabled); `1` (enabled). Default value: `1`.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public ulong? Enabled{ get; set; }
 
         /// <summary>
         /// Record remarks (not supported).
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

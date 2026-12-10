@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleChoicePropertiesItem : AbstractModel
+    public class RuleChoicePropertiesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -37,38 +35,38 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CUSTOM_NUM: The parameter value is user-customized, integer type;</li>
         /// <li>CUSTOM_STRING: The parameter value is user-customized and of string type.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Available values of the parameter.
         /// Note: If the parameter value is user-customized, this array is an empty array.
         /// </summary>
-        [JsonProperty("ChoicesValue")]
+        [Newtonsoft.Json.JsonProperty("ChoicesValue")]
         public string[] ChoicesValue{ get; set; }
 
         /// <summary>
         /// Minimum value of the value parameter. This item is meaningless for non-numeric parameters or when both Min and Max are 0.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// Maximum value of a numeric parameter. This item is meaningless for non-numeric parameters or when both Min and Max are 0.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// Whether the parameter value supports multi-select or filling in multiple values.
         /// </summary>
-        [JsonProperty("IsMultiple")]
+        [Newtonsoft.Json.JsonProperty("IsMultiple")]
         public bool? IsMultiple{ get; set; }
 
         /// <summary>
         /// Allow Empty.
         /// </summary>
-        [JsonProperty("IsAllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEmpty")]
         public bool? IsAllowEmpty{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> The member parameter Id is Action: select RewirteAction for RuleAction;</li>
         /// <li> The member parameter Id is StatusCode: select CodeAction for RuleAction.</li>
         /// </summary>
-        [JsonProperty("ExtraParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtraParameter")]
         public RuleExtraParameter ExtraParameter{ get; set; }
 
 

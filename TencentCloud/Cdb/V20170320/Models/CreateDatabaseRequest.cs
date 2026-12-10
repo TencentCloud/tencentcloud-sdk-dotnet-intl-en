@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatabaseRequest : AbstractModel
+    public class CreateDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of `cdb-c1nl9rpv`,  which is the same as the one displayed in the TencentDB console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Database name, length not exceeding 64.
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// Character set. Valid values:  `utf8`, `gbk`, `latin1`, `utf8mb4`.
         /// </summary>
-        [JsonProperty("CharacterSetName")]
+        [Newtonsoft.Json.JsonProperty("CharacterSetName")]
         public string CharacterSetName{ get; set; }
 
 

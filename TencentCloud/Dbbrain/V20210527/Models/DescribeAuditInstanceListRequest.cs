@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditInstanceListRequest : AbstractModel
+    public class DescribeAuditInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service type. Valid values: `dcdb` (TDSQL for MySQL), `mariadb` (TencentDB for MariaDB).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Use the value of `Product` for this parameter, such as `dcdb` and `mariadb`.
         /// </summary>
-        [JsonProperty("NodeRequestType")]
+        [Newtonsoft.Json.JsonProperty("NodeRequestType")]
         public string NodeRequestType{ get; set; }
 
         /// <summary>
         /// Audit status. Valid values: `0` (Not enabled), `1` (Enabled). Default value: `0`.
         /// </summary>
-        [JsonProperty("AuditSwitch")]
+        [Newtonsoft.Json.JsonProperty("AuditSwitch")]
         public long? AuditSwitch{ get; set; }
 
         /// <summary>
         /// The offset. Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The number of queried items. Default value: `20`. Max value: `100`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filters for querying instances
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AuditInstanceFilter[] Filters{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodePoolOption : AbstractModel
+    public class NodePoolOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to add to the node pool.
         /// </summary>
-        [JsonProperty("AddToNodePool")]
+        [Newtonsoft.Json.JsonProperty("AddToNodePool")]
         public bool? AddToNodePool{ get; set; }
 
         /// <summary>
         /// Node pool ID
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// Whether to inherit the node pool configuration.
         /// </summary>
-        [JsonProperty("InheritConfigurationFromNodePool")]
+        [Newtonsoft.Json.JsonProperty("InheritConfigurationFromNodePool")]
         public bool? InheritConfigurationFromNodePool{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetPrice : AbstractModel
+    public class InternetPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Detailed parameters of Public IP inquiry.
         /// </summary>
-        [JsonProperty("AddressPrice")]
+        [Newtonsoft.Json.JsonProperty("AddressPrice")]
         public InternetPriceDetail AddressPrice{ get; set; }
 
 

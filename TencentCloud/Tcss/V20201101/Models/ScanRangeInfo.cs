@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanRangeInfo : AbstractModel
+    public class ScanRangeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// true: select all;
         /// false: partial select
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// SCAN_SUPER: Super node
         /// SCAN_CONTAINER: Container
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public string RangeType{ get; set; }
 
         /// <summary>
         /// Selected ID
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public string[] IDs{ get; set; }
 
 

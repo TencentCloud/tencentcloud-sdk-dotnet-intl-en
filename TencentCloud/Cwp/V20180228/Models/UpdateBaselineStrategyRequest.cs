@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateBaselineStrategyRequest : AbstractModel
+    public class UpdateBaselineStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// Detection period
         /// </summary>
-        [JsonProperty("ScanCycle")]
+        [Newtonsoft.Json.JsonProperty("ScanCycle")]
         public ulong? ScanCycle{ get; set; }
 
         /// <summary>
         /// Time when routine detection scans are triggered.
         /// </summary>
-        [JsonProperty("ScanAt")]
+        [Newtonsoft.Json.JsonProperty("ScanAt")]
         public string ScanAt{ get; set; }
 
         /// <summary>
         /// Array of baseline IDs selected under this policy
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public string[] CategoryIds{ get; set; }
 
         /// <summary>
         /// Whether all servers are scanned: 1: yes; 0 :no. If the value is 1, all Professional Edition hosts are scanned.
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
@@ -68,19 +66,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// lh: Tencent Cloud Lighthouse
         /// other: hybrid cloud machine
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Host region ap-guangzhou
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// Host ID array
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

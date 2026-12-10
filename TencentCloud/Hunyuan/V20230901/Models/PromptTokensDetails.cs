@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PromptTokensDetails : AbstractModel
+    public class PromptTokensDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of cache tokens.
         /// </summary>
-        [JsonProperty("CachedTokens")]
+        [Newtonsoft.Json.JsonProperty("CachedTokens")]
         public string CachedTokens{ get; set; }
 
 

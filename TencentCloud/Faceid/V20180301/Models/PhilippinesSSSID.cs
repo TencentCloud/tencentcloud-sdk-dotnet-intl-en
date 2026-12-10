@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhilippinesSSSID : AbstractModel
+    public class PhilippinesSSSID : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// No.
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Birthday
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
 

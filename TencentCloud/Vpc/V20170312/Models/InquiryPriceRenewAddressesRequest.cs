@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceRenewAddressesRequest : AbstractModel
+    public class InquiryPriceRenewAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Indicates the renewal resource instance ID.
         /// </summary>
-        [JsonProperty("AddressIds")]
+        [Newtonsoft.Json.JsonProperty("AddressIds")]
         public string[] AddressIds{ get; set; }
 
         /// <summary>
         /// A required billing parameter for an EIP billed by "BANDWIDTH_PREPAID_BY_MONTH". When the EIP is billed by "BANDWIDTH_PREPAID_BY_MONTH", this parameter is required. For other scenarios, it can be ignored.
         /// </summary>
-        [JsonProperty("AddressChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("AddressChargePrepaid")]
         public AddressChargePrepaid AddressChargePrepaid{ get; set; }
 
 

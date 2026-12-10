@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetAttackWhiteListRequest : AbstractModel
+    public class ModifyNetAttackWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether applies all hosts: 0: no; 1: yes
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// Source IP. Single IP: 1.1.1.1, IP Range: 1.1.1.1-1.1.2.1, IP Range: 1.1.1.0/24 
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string[] SrcIp{ get; set; }
 
         /// <summary>
         /// Whether to allowlist all alarms that match this rule: 1: Yes, 0: No.
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public ulong? DealOldEvents{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// QUUID list
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

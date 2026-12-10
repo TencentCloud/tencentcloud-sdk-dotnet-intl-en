@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQExchangeListInfo : AbstractModel
+    public class RabbitMQExchangeListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Exchange name.
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
@@ -35,107 +33,107 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Exchange type. Valid values: "fanout", "direct", "topic", "headers".
         /// </summary>
-        [JsonProperty("ExchangeType")]
+        [Newtonsoft.Json.JsonProperty("ExchangeType")]
         public string ExchangeType{ get; set; }
 
         /// <summary>
         /// Specifies the Host name of the Virtual switch.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Exchange creator. "system": "created by the system"; "user": "created by a user".
         /// </summary>
-        [JsonProperty("ExchangeCreator")]
+        [Newtonsoft.Json.JsonProperty("ExchangeCreator")]
         public string ExchangeCreator{ get; set; }
 
         /// <summary>
         /// Exchange creation time.
         /// </summary>
-        [JsonProperty("CreateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStamp")]
         public string CreateTimeStamp{ get; set; }
 
         /// <summary>
         /// Exchange modification time.
         /// </summary>
-        [JsonProperty("ModTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("ModTimeStamp")]
         public string ModTimeStamp{ get; set; }
 
         /// <summary>
         /// Input message rate.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageRateIn")]
+        [Newtonsoft.Json.JsonProperty("MessageRateIn")]
         public float? MessageRateIn{ get; set; }
 
         /// <summary>
         /// Indicates the output message rate.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageRateOut")]
+        [Newtonsoft.Json.JsonProperty("MessageRateOut")]
         public float? MessageRateOut{ get; set; }
 
         /// <summary>
         /// Whether the exchange is a durable one. true: durable; false: non-durable.
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// Whether automatic deletion is set for the exchange. true: automatic deletion set; false: automatic deletion not set.
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// Whether the exchange is an internal one. true: internal exchange.
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public bool? Internal{ get; set; }
 
         /// <summary>
         /// Instance ID of the exchange.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Effective policy name.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Extended parameters of the key-value object type.
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
         /// <summary>
         /// Number of unscheduled delayed messages.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessagesDelayed")]
+        [Newtonsoft.Json.JsonProperty("MessagesDelayed")]
         public ulong? MessagesDelayed{ get; set; }
 
         /// <summary>
         /// Creation time timestamp.
         /// </summary>
-        [JsonProperty("CreateTs")]
+        [Newtonsoft.Json.JsonProperty("CreateTs")]
         public ulong? CreateTs{ get; set; }
 
         /// <summary>
         /// Modification time timestamp.
         /// </summary>
-        [JsonProperty("ModifyTs")]
+        [Newtonsoft.Json.JsonProperty("ModifyTs")]
         public ulong? ModifyTs{ get; set; }
 
 

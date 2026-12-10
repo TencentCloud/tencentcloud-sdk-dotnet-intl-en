@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillProduct : AbstractModel
+    public class BillProduct : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Subproduct name: Product subdivision type purchased by the user
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
 

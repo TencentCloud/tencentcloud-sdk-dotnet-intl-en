@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QAQuery : AbstractModel
+    public class QAQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,74 +28,74 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Query content.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// Verification status.
         /// </summary>
-        [JsonProperty("AcceptStatus")]
+        [Newtonsoft.Json.JsonProperty("AcceptStatus")]
         public ulong?[] AcceptStatus{ get; set; }
 
         /// <summary>
         /// Release status.
         /// </summary>
-        [JsonProperty("ReleaseStatus")]
+        [Newtonsoft.Json.JsonProperty("ReleaseStatus")]
         public ulong?[] ReleaseStatus{ get; set; }
 
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// Q&A ID.
         /// </summary>
-        [JsonProperty("QaBizId")]
+        [Newtonsoft.Json.JsonProperty("QaBizId")]
         public string QaBizId{ get; set; }
 
         /// <summary>
         /// Source.
         /// 
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// Query an answer.
         /// </summary>
-        [JsonProperty("QueryAnswer")]
+        [Newtonsoft.Json.JsonProperty("QueryAnswer")]
         public string QueryAnswer{ get; set; }
 
         /// <summary>
         /// Query type: filename, attribute label.
         /// </summary>
-        [JsonProperty("QueryType")]
+        [Newtonsoft.Json.JsonProperty("QueryType")]
         public string QueryType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillOperateUin : AbstractModel
+    public class BillOperateUin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operator account ID (the resource account ID or role ID opened by prepaid resource ordering or postpaid operation)
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
 

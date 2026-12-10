@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModerationParams : AbstractModel
+    public class ModerationParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Moderation task type. 1: audio slicing moderation; 2: video frame extraction moderation; 3: audio slicing moderation + video frame extraction moderation; 4: audio stream moderation; 5: audio stream moderation + video frame extraction moderation. The default value is 1. (Support from suppliers is required for stream moderation to take effect.)
         /// </summary>
-        [JsonProperty("ModerationType")]
+        [Newtonsoft.Json.JsonProperty("ModerationType")]
         public ulong? ModerationType{ get; set; }
 
         /// <summary>
         /// Slicing is stopped automatically when there is no user (anchor) performing upstream push in the room for more than MaxIdleTime. Unit: seconds. Default value: 30 seconds. This value needs to be greater than or equal to 5 seconds and less than or equal to 1800 seconds (0.5 hours). Example value: 30.
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// Audio slicing duration. Default value: 15s. Example value: 15.
         /// </summary>
-        [JsonProperty("SliceAudio")]
+        [Newtonsoft.Json.JsonProperty("SliceAudio")]
         public ulong? SliceAudio{ get; set; }
 
         /// <summary>
         /// Interval for video frame extraction. Default value: 5s.
         /// </summary>
-        [JsonProperty("SliceVideo")]
+        [Newtonsoft.Json.JsonProperty("SliceVideo")]
         public ulong? SliceVideo{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// shumei: shumei moderation. (Valid values: 1: audio slicing moderation; 2: video frame extraction moderation; 3: audio-visual slicing moderation + video frame extraction moderation.)
         /// Yidun: NetEase Yidun moderation. (Valid values: 1: audio slicing moderation; 2: video frame extraction moderation; 3: audio-visual slicing moderation + video frame extraction moderation.)
         /// </summary>
-        [JsonProperty("ModerationSupplier")]
+        [Newtonsoft.Json.JsonProperty("ModerationSupplier")]
         public string ModerationSupplier{ get; set; }
 
         /// <summary>
         /// Configuration information required for submitting content to the third-party moderation supplier.
         /// </summary>
-        [JsonProperty("ModerationSupplierParam")]
+        [Newtonsoft.Json.JsonProperty("ModerationSupplierParam")]
         public ModerationSupplierParam ModerationSupplierParam{ get; set; }
 
         /// <summary>
         /// Whether to save file. 0: not save by default; 1: save; 2 save the hit file.
         /// </summary>
-        [JsonProperty("SaveModerationFile")]
+        [Newtonsoft.Json.JsonProperty("SaveModerationFile")]
         public ulong? SaveModerationFile{ get; set; }
 
         /// <summary>
@@ -75,13 +73,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 0: call back all results by default; 
         /// 1: only call back hit results.
         /// </summary>
-        [JsonProperty("CallbackAllResults")]
+        [Newtonsoft.Json.JsonProperty("CallbackAllResults")]
         public ulong? CallbackAllResults{ get; set; }
 
         /// <summary>
         /// Specifies the allowlist or blocklist for the subscription stream.
         /// </summary>
-        [JsonProperty("SubscribeStreamUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeStreamUserIds")]
         public SubscribeModerationUserIds SubscribeStreamUserIds{ get; set; }
 
 

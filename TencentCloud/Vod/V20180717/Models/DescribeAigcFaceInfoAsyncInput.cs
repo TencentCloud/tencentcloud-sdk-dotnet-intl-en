@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcFaceInfoAsyncInput : AbstractModel
+    public class DescribeAigcFaceInfoAsyncInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input video information that requires face information.</p>
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcFaceInputFileInfo[] FileInfos{ get; set; }
 
 

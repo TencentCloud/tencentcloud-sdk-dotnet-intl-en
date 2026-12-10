@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Service : AbstractModel
+    public class Service : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Port for HTTPS access over private network.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InnerHttpsPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpsPort")]
         public long? InnerHttpsPort{ get; set; }
 
         /// <summary>
         /// Custom service description.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// Service frontend request type, such as `http`, `https`, and `http&https`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Last modified time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// Network types supported by service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
         /// <summary>
         /// Dedicated cluster name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExclusiveSetName")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveSetName")]
         public string ExclusiveSetName{ get; set; }
 
         /// <summary>
         /// Unique service ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// IP version.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// List of published environments, such as test, prepub, and release.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableEnvironments")]
+        [Newtonsoft.Json.JsonProperty("AvailableEnvironments")]
         public string[] AvailableEnvironments{ get; set; }
 
         /// <summary>
         /// Custom service name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Public domain name assigned by the system for this service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OuterSubDomain")]
+        [Newtonsoft.Json.JsonProperty("OuterSubDomain")]
         public string OuterSubDomain{ get; set; }
 
         /// <summary>
         /// Creation time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Port for HTTP access over private network.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InnerHttpPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpPort")]
         public ulong? InnerHttpPort{ get; set; }
 
         /// <summary>
         /// Private domain name automatically assigned by the system for this service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InnerSubDomain")]
+        [Newtonsoft.Json.JsonProperty("InnerSubDomain")]
         public string InnerSubDomain{ get; set; }
 
         /// <summary>
         /// Billing status of service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TradeIsolateStatus")]
+        [Newtonsoft.Json.JsonProperty("TradeIsolateStatus")]
         public long? TradeIsolateStatus{ get; set; }
 
         /// <summary>
         /// Tags bound to a service.
         /// Note: this field may return null, indicating that no valid values found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Dedicated instance
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Cluster type
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SetType")]
+        [Newtonsoft.Json.JsonProperty("SetType")]
         public string SetType{ get; set; }
 
         /// <summary>
         /// Cluster type for service deployment
         /// Note: this field may return null, indicating that no valid values found.
         /// </summary>
-        [JsonProperty("DeploymentType")]
+        [Newtonsoft.Json.JsonProperty("DeploymentType")]
         public string DeploymentType{ get; set; }
 
 

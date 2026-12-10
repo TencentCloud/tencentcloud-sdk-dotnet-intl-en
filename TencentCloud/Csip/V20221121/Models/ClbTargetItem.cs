@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClbTargetItem : AbstractModel
+    public class ClbTargetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Private IP address.</p>
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// <p>ENI ID.</p>
         /// </summary>
-        [JsonProperty("EniID")]
+        [Newtonsoft.Json.JsonProperty("EniID")]
         public string EniID{ get; set; }
 
         /// <summary>
         /// <p>Port</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
 

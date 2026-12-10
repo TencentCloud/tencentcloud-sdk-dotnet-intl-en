@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusTargetsTMPResponse : AbstractModel
+    public class DescribePrometheusTargetsTMPResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Targets information of all jobs
         /// </summary>
-        [JsonProperty("Jobs")]
+        [Newtonsoft.Json.JsonProperty("Jobs")]
         public PrometheusJobTargets[] Jobs{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

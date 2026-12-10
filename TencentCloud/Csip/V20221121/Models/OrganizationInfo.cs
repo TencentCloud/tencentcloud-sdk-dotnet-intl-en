@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationInfo : AbstractModel
+    public class OrganizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member account name
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Department Node Name, Account's Department
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Member/Admin/DelegatedAdmin/EntityAdmin, corresponding to Member/Administrator/Delegated Administrator/Entity Administrator
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// Member Account ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// Account Joining Method: Create/Invite.
         /// </summary>
-        [JsonProperty("JoinType")]
+        [Newtonsoft.Json.JsonProperty("JoinType")]
         public string JoinType{ get; set; }
 
         /// <summary>
         /// Group Name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Admin account name
         /// </summary>
-        [JsonProperty("AdminName")]
+        [Newtonsoft.Json.JsonProperty("AdminName")]
         public string AdminName{ get; set; }
 
         /// <summary>
         /// Administrator UIN
         /// </summary>
-        [JsonProperty("AdminUin")]
+        [Newtonsoft.Json.JsonProperty("AdminUin")]
         public string AdminUin{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Number of departments
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Number of members
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// Number of sub-accounts
         /// </summary>
-        [JsonProperty("SubAccountCount")]
+        [Newtonsoft.Json.JsonProperty("SubAccountCount")]
         public long? SubAccountCount{ get; set; }
 
         /// <summary>
         /// Number of exceptional sub-accounts
         /// </summary>
-        [JsonProperty("AbnormalSubUserCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalSubUserCount")]
         public long? AbnormalSubUserCount{ get; set; }
 
         /// <summary>
         /// Group Relationship Policy Permissions
         /// </summary>
-        [JsonProperty("GroupPermission")]
+        [Newtonsoft.Json.JsonProperty("GroupPermission")]
         public string[] GroupPermission{ get; set; }
 
         /// <summary>
         /// Membership Policy Permissions
         /// </summary>
-        [JsonProperty("MemberPermission")]
+        [Newtonsoft.Json.JsonProperty("MemberPermission")]
         public string[] MemberPermission{ get; set; }
 
         /// <summary>
         /// Group Payment Mode. 0: Self-payment; 1: Proxy Payment.
         /// </summary>
-        [JsonProperty("GroupPayMode")]
+        [Newtonsoft.Json.JsonProperty("GroupPayMode")]
         public long? GroupPayMode{ get; set; }
 
         /// <summary>
         /// Personal Payment Mode. 0: Self-payment; 1: Proxy payment.
         /// </summary>
-        [JsonProperty("MemberPayMode")]
+        [Newtonsoft.Json.JsonProperty("MemberPayMode")]
         public long? MemberPayMode{ get; set; }
 
         /// <summary>
         /// Not enabled if empty. Otherwise, different strings correspond to different versions. Common for General, regardless of version.
         /// </summary>
-        [JsonProperty("CFWProtect")]
+        [Newtonsoft.Json.JsonProperty("CFWProtect")]
         public string CFWProtect{ get; set; }
 
         /// <summary>
         /// Not enabled if empty. Otherwise, different strings correspond to different versions. Common for General, regardless of version.
         /// </summary>
-        [JsonProperty("WAFProtect")]
+        [Newtonsoft.Json.JsonProperty("WAFProtect")]
         public string WAFProtect{ get; set; }
 
         /// <summary>
         /// Not enabled if empty. Otherwise, different strings correspond to different versions. Common for General, regardless of version.
         /// </summary>
-        [JsonProperty("CWPProtect")]
+        [Newtonsoft.Json.JsonProperty("CWPProtect")]
         public string CWPProtect{ get; set; }
 
         /// <summary>
         /// Array of Collections for All Departments
         /// </summary>
-        [JsonProperty("Departments")]
+        [Newtonsoft.Json.JsonProperty("Departments")]
         public string[] Departments{ get; set; }
 
         /// <summary>
         /// Member Creation Time
         /// </summary>
-        [JsonProperty("MemberCreateTime")]
+        [Newtonsoft.Json.JsonProperty("MemberCreateTime")]
         public string MemberCreateTime{ get; set; }
 
         /// <summary>
         /// Advanced/Enterprise/Ultimate 
         /// </summary>
-        [JsonProperty("CSIPProtect")]
+        [Newtonsoft.Json.JsonProperty("CSIPProtect")]
         public string CSIPProtect{ get; set; }
 
         /// <summary>
         /// 1 indicates the quota consumer.
         /// </summary>
-        [JsonProperty("QuotaConsumer")]
+        [Newtonsoft.Json.JsonProperty("QuotaConsumer")]
         public long? QuotaConsumer{ get; set; }
 
         /// <summary>
         /// Number of enabled admins/delegated admins
         /// </summary>
-        [JsonProperty("EnableAdminCount")]
+        [Newtonsoft.Json.JsonProperty("EnableAdminCount")]
         public long? EnableAdminCount{ get; set; }
 
         /// <summary>
         /// Account Multi-Cloud Information Statistics, in array format. Refer to the description of CloudCountDesc for details.
         /// </summary>
-        [JsonProperty("CloudCountDesc")]
+        [Newtonsoft.Json.JsonProperty("CloudCountDesc")]
         public CloudCountDesc[] CloudCountDesc{ get; set; }
 
         /// <summary>
         /// Total number of admins/delegated admins
         /// </summary>
-        [JsonProperty("AdminCount")]
+        [Newtonsoft.Json.JsonProperty("AdminCount")]
         public long? AdminCount{ get; set; }
 
 

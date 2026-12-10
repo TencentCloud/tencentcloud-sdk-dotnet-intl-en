@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferCodeInfo : AbstractModel
+    public class InferCodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Details of Cloud Object Storage (COS) where the inference code is located.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
 

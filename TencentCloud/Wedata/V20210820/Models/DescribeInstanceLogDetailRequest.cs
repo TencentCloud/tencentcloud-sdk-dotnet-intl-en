@@ -17,54 +17,112 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceLogDetailRequest : AbstractModel
+    public class DescribeInstanceLogDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Project ID
+        /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// Task ID
+        /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// Data Timestamp
+        /// <p>Data time</p>
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
-        /// Server Ip
+        /// <p>Log level. Valid values: Info/Debug/Warn/Error/All</p>
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("LogLevelType")]
+        public string LogLevelType{ get; set; }
+
+        /// <summary>
+        /// <p>File type. Valid values: Log/Code</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExecutionFileType")]
+        public string ExecutionFileType{ get; set; }
+
+        /// <summary>
+        /// <p>Execution id of the unified execution platform. Note: Either ExecutionJobId or "BrokerIp+OriginFileName" must be non-empty.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExecutionJobId")]
+        public string ExecutionJobId{ get; set; }
+
+        /// <summary>
+        /// <p>Server Ip. Note: Either "BrokerIp+OriginFileName" or ExecutionJobId must be non-empty.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
-        /// File Name
+        /// <p>File Name. Note: Either &quot;BrokerIp+OriginFileName&quot; or ExecutionJobId must be non-empty.</p>
         /// </summary>
-        [JsonProperty("OriginFileName")]
+        [Newtonsoft.Json.JsonProperty("OriginFileName")]
         public string OriginFileName{ get; set; }
 
         /// <summary>
-        /// Starting Row
+        /// <p>Start line</p>
         /// </summary>
-        [JsonProperty("StartCount")]
+        [Newtonsoft.Json.JsonProperty("StartCount")]
         public long? StartCount{ get; set; }
 
         /// <summary>
-        /// Number of Rows Per Query
+        /// <p>Number of lines per query</p>
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public long? LineCount{ get; set; }
+
+        /// <summary>
+        /// <p>Extended log query information. It is required when querying logs by page through the unified execution platform API, and is null for the first page.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
+        public string ExtInfo{ get; set; }
+
+        /// <summary>
+        /// Request source. Valid values: WEB (frontend) and CLIENT (client).
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
+        public string RequestFromSource{ get; set; }
+
+        /// <summary>
+        /// <p>Matches logs based on lifecycle basic data.Note: Required when Dynamic is true.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceLifeDetailDtoList")]
+        public InstanceLifeDetailDto[] InstanceLifeDetailDtoList{ get; set; }
+
+        /// <summary>
+        /// <p>Current lifecycle</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CurrentLifeRound")]
+        public long? CurrentLifeRound{ get; set; }
+
+        /// <summary>
+        /// <p>Total number of lifecycles</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MaxLifeRound")]
+        public long? MaxLifeRound{ get; set; }
+
+        /// <summary>
+        /// <p>Number of retries for the current lifecycle</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tries")]
+        public long? Tries{ get; set; }
+
+        /// <summary>
+        /// <p>Dynamically load logs; When Dynamic is true, InstanceLifeDetailDtoList must be passed and cannot be empty.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Dynamic")]
+        public bool? Dynamic{ get; set; }
 
 
         /// <summary>
@@ -75,10 +133,20 @@ namespace TencentCloud.Wedata.V20210820.Models
             this.SetParamSimple(map, prefix + "ProjectId", this.ProjectId);
             this.SetParamSimple(map, prefix + "TaskId", this.TaskId);
             this.SetParamSimple(map, prefix + "CurRunDate", this.CurRunDate);
+            this.SetParamSimple(map, prefix + "LogLevelType", this.LogLevelType);
+            this.SetParamSimple(map, prefix + "ExecutionFileType", this.ExecutionFileType);
+            this.SetParamSimple(map, prefix + "ExecutionJobId", this.ExecutionJobId);
             this.SetParamSimple(map, prefix + "BrokerIp", this.BrokerIp);
             this.SetParamSimple(map, prefix + "OriginFileName", this.OriginFileName);
             this.SetParamSimple(map, prefix + "StartCount", this.StartCount);
             this.SetParamSimple(map, prefix + "LineCount", this.LineCount);
+            this.SetParamSimple(map, prefix + "ExtInfo", this.ExtInfo);
+            this.SetParamSimple(map, prefix + "RequestFromSource", this.RequestFromSource);
+            this.SetParamArrayObj(map, prefix + "InstanceLifeDetailDtoList.", this.InstanceLifeDetailDtoList);
+            this.SetParamSimple(map, prefix + "CurrentLifeRound", this.CurrentLifeRound);
+            this.SetParamSimple(map, prefix + "MaxLifeRound", this.MaxLifeRound);
+            this.SetParamSimple(map, prefix + "Tries", this.Tries);
+            this.SetParamSimple(map, prefix + "Dynamic", this.Dynamic);
         }
     }
 }

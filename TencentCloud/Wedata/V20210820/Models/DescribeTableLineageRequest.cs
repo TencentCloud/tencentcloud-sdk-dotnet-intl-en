@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableLineageRequest : AbstractModel
+    public class DescribeTableLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,43 +29,43 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - OUTPUT
         /// - BOTH
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// Table information
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public TableLineageInfo Data{ get; set; }
 
         /// <summary>
         /// Single Query Indegree, default 1
         /// </summary>
-        [JsonProperty("InputDepth")]
+        [Newtonsoft.Json.JsonProperty("InputDepth")]
         public long? InputDepth{ get; set; }
 
         /// <summary>
         /// Single Query Outdegree, default 1
         /// </summary>
-        [JsonProperty("OutputDepth")]
+        [Newtonsoft.Json.JsonProperty("OutputDepth")]
         public long? OutputDepth{ get; set; }
 
         /// <summary>
         /// Additional Parameters (Pass Caller Information)
         /// </summary>
-        [JsonProperty("ExtParams")]
+        [Newtonsoft.Json.JsonProperty("ExtParams")]
         public LineageParamRecord[] ExtParams{ get; set; }
 
         /// <summary>
         /// Filter Temporary Tables, default true
         /// </summary>
-        [JsonProperty("IgnoreTemp")]
+        [Newtonsoft.Json.JsonProperty("IgnoreTemp")]
         public bool? IgnoreTemp{ get; set; }
 
         /// <summary>
         /// Recursively Query Number of Secondary Nodes, default is true
         /// </summary>
-        [JsonProperty("RecursiveSecond")]
+        [Newtonsoft.Json.JsonProperty("RecursiveSecond")]
         public bool? RecursiveSecond{ get; set; }
 
 

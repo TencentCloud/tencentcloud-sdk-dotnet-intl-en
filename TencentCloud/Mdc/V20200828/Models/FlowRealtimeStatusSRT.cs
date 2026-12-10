@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusSRT : AbstractModel
+    public class FlowRealtimeStatusSRT : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Delay in ms.
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// RTT in ms.
         /// </summary>
-        [JsonProperty("RTT")]
+        [Newtonsoft.Json.JsonProperty("RTT")]
         public long? RTT{ get; set; }
 
         /// <summary>
         /// Number of packets sent or received in real time.
         /// </summary>
-        [JsonProperty("Packets")]
+        [Newtonsoft.Json.JsonProperty("Packets")]
         public long? Packets{ get; set; }
 
         /// <summary>
         /// Packet loss rate.
         /// </summary>
-        [JsonProperty("PacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("PacketLossRate")]
         public float? PacketLossRate{ get; set; }
 
         /// <summary>
         /// Retransmission rate.
         /// </summary>
-        [JsonProperty("RetransmitRate")]
+        [Newtonsoft.Json.JsonProperty("RetransmitRate")]
         public float? RetransmitRate{ get; set; }
 
         /// <summary>
         /// Real-time packet loss count.
         /// </summary>
-        [JsonProperty("DroppedPackets")]
+        [Newtonsoft.Json.JsonProperty("DroppedPackets")]
         public long? DroppedPackets{ get; set; }
 
         /// <summary>
         /// Whether to encrypt. On | Off.
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookRuleDetail : AbstractModel
+    public class WebHookRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Chatbot address
         /// </summary>
-        [JsonProperty("HookAddr")]
+        [Newtonsoft.Json.JsonProperty("HookAddr")]
         public string HookAddr{ get; set; }
 
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("RuleItems")]
+        [Newtonsoft.Json.JsonProperty("RuleItems")]
         public WebHookEventKv[] RuleItems{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("RuleRemark")]
+        [Newtonsoft.Json.JsonProperty("RuleRemark")]
         public string RuleRemark{ get; set; }
 
         /// <summary>
         /// Host scope
         /// </summary>
-        [JsonProperty("HostLabels")]
+        [Newtonsoft.Json.JsonProperty("HostLabels")]
         public WebHookHostLabel[] HostLabels{ get; set; }
 
         /// <summary>
         /// Host ID List
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
         /// <summary>
         /// Whether it is disabled [1: disabled|0: enabled]
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public long? IsDisabled{ get; set; }
 
 

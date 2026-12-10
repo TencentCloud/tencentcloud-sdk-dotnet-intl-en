@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TradeTwoNode : AbstractModel
+    public class TradeTwoNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Secondary industry id.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Secondary industry name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Industry information.
         /// </summary>
-        [JsonProperty("TradeInfo")]
+        [Newtonsoft.Json.JsonProperty("TradeInfo")]
         public string TradeInfo{ get; set; }
 
 

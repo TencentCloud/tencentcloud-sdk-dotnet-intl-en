@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedClustersRequest : AbstractModel
+    public class DescribeDedicatedClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query using one or more filter criteria. filter criteria currently supported include:.
         /// dedicated-cluster-id: filters by dedicated cluster id. string type.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

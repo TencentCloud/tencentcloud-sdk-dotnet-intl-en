@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticsDataInfo : AbstractModel
+    public class StatisticsDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Corresponding time point
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// Statistics value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public float? Data{ get; set; }
 
 

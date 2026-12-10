@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonInfo : AbstractModel
+    public class PersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the inquirer
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Gender
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("BirthDate")]
+        [Newtonsoft.Json.JsonProperty("BirthDate")]
         public string BirthDate{ get; set; }
 
         /// <summary>
         /// Citizen ID number
         /// </summary>
-        [JsonProperty("IdCardNo")]
+        [Newtonsoft.Json.JsonProperty("IdCardNo")]
         public string IdCardNo{ get; set; }
 
 

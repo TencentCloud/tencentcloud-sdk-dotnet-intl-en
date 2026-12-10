@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceNetworkRequest : AbstractModel
+    public class ModifyInstanceNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// VpcId, ID of the desired VPC network.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// SubnetId, subnet ID of the desired VPC network.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// The field is required to specify VIP.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// The field is required to specify VIPv6.
         /// </summary>
-        [JsonProperty("Vipv6")]
+        [Newtonsoft.Json.JsonProperty("Vipv6")]
         public string Vipv6{ get; set; }
 
         /// <summary>
         /// VIP retention period in hours. Value range: 0-168. Default value: `24`. `0` indicates that the VIP will be released immediately, but there will be 1-minute delay.
         /// </summary>
-        [JsonProperty("VipReleaseDelay")]
+        [Newtonsoft.Json.JsonProperty("VipReleaseDelay")]
         public ulong? VipReleaseDelay{ get; set; }
 
 

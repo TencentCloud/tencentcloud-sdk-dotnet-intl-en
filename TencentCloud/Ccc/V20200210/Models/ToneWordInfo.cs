@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToneWordInfo : AbstractModel
+    public class ToneWordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the timeout period for the first request in seconds.
         /// </summary>
-        [JsonProperty("FirstSentenceTimeout")]
+        [Newtonsoft.Json.JsonProperty("FirstSentenceTimeout")]
         public float? FirstSentenceTimeout{ get; set; }
 
         /// <summary>
         /// Undertakes a modal particle.
         /// </summary>
-        [JsonProperty("ZHToneWords")]
+        [Newtonsoft.Json.JsonProperty("ZHToneWords")]
         public ZHToneWordsInfo ZHToneWords{ get; set; }
 
 

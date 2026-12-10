@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePolicyVersionRequest : AbstractModel
+    public class CreatePolicyVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// The policy document to use as the content for the new version
         /// </summary>
-        [JsonProperty("PolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("PolicyDocument")]
         public string PolicyDocument{ get; set; }
 
         /// <summary>
         /// Specifies whether to set this version as the default version
         /// </summary>
-        [JsonProperty("SetAsDefault")]
+        [Newtonsoft.Json.JsonProperty("SetAsDefault")]
         public bool? SetAsDefault{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteShipperRequest : AbstractModel
+    public class DeleteShipperRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shipping Rule Id.
         /// -Obtain the ShipperId by [obtaining the shipping task list](https://www.tencentcloud.com/document/product/614/58745?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ShipperId")]
+        [Newtonsoft.Json.JsonProperty("ShipperId")]
         public string ShipperId{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleStatusRequest : AbstractModel
+    public class ModifyModuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain to be set
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Enabling status of the web security module. The value is 0 or 1.
         /// </summary>
-        [JsonProperty("WebSecurity")]
+        [Newtonsoft.Json.JsonProperty("WebSecurity")]
         public ulong? WebSecurity{ get; set; }
 
         /// <summary>
         /// Access control module switch: 0 or 1
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public ulong? AccessControl{ get; set; }
 
         /// <summary>
         /// CC module switch, 0 or 1
         /// </summary>
-        [JsonProperty("CcProtection")]
+        [Newtonsoft.Json.JsonProperty("CcProtection")]
         public ulong? CcProtection{ get; set; }
 
         /// <summary>
         /// API security module switch, 0 or 1
         /// </summary>
-        [JsonProperty("ApiProtection")]
+        [Newtonsoft.Json.JsonProperty("ApiProtection")]
         public ulong? ApiProtection{ get; set; }
 
         /// <summary>
         /// Tamper-proof module switch: 0 or 1
         /// </summary>
-        [JsonProperty("AntiTamper")]
+        [Newtonsoft.Json.JsonProperty("AntiTamper")]
         public ulong? AntiTamper{ get; set; }
 
         /// <summary>
         /// Leakage prevention module switch: 0 or 1
         /// </summary>
-        [JsonProperty("AntiLeakage")]
+        [Newtonsoft.Json.JsonProperty("AntiLeakage")]
         public ulong? AntiLeakage{ get; set; }
 
         /// <summary>
         /// Traffic limiting module switch: 0 or 1
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public ulong? RateLimit{ get; set; }
 
 

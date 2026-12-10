@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceScanFailedAsset : AbstractModel
+    public class ComplianceScanFailedAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer asset ID
         /// </summary>
-        [JsonProperty("CustomerAssetId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetId")]
         public ulong? CustomerAssetId{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
@@ -43,31 +41,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `CHECK_FINISHED`: Checked.
         /// `CHECK_FAILED`: Check failed.
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Cause of the asset check failure
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// Suggestion for handling the check failure
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Check time
         /// </summary>
-        [JsonProperty("CheckTime")]
+        [Newtonsoft.Json.JsonProperty("CheckTime")]
         public string CheckTime{ get; set; }
 
 

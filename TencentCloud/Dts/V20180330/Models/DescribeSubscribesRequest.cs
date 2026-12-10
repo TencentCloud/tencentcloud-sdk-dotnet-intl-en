@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubscribesRequest : AbstractModel
+    public class DescribeSubscribesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data subscription instance ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// Data subscription instance name
         /// </summary>
-        [JsonProperty("SubscribeName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeName")]
         public string SubscribeName{ get; set; }
 
         /// <summary>
         /// ID of bound database instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Data subscription instance channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Billing mode filter. Default value: 1 (pay-as-you-go)
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
         /// Subscribed database product, such as MySQL
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Data subscription instance status. Valid values: creating, normal, isolating, isolated, offlining
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// Data subscription instance configuration status. Valid values: unconfigure, configuring, configured
         /// </summary>
-        [JsonProperty("SubsStatus")]
+        [Newtonsoft.Json.JsonProperty("SubsStatus")]
         public string[] SubsStatus{ get; set; }
 
         /// <summary>
         /// Starting offset of returned results
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of results to be returned at a time
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Sorting order. Valid values: DESC, ASC. Default value: DESC, indicating descending by creation time
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// Tag filtering condition
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
         /// Subscription instance edition. `txdts`: legacy data subscription; `kafka`: data subscription in Kafka edition
         /// </summary>
-        [JsonProperty("SubscribeVersion")]
+        [Newtonsoft.Json.JsonProperty("SubscribeVersion")]
         public string SubscribeVersion{ get; set; }
 
 

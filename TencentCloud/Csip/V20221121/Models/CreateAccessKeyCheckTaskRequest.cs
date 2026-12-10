@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccessKeyCheckTaskRequest : AbstractModel
+    public class CreateAccessKeyCheckTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Risk list.
         /// </summary>
-        [JsonProperty("RiskIDList")]
+        [Newtonsoft.Json.JsonProperty("RiskIDList")]
         public long?[] RiskIDList{ get; set; }
 
         /// <summary>
         /// Access key list
         /// </summary>
-        [JsonProperty("AccessKeyList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyList")]
         public string[] AccessKeyList{ get; set; }
 
         /// <summary>
         /// List of account uins
         /// </summary>
-        [JsonProperty("SubUinList")]
+        [Newtonsoft.Json.JsonProperty("SubUinList")]
         public string[] SubUinList{ get; set; }
 
         /// <summary>
         /// List of risk rule IDs
         /// </summary>
-        [JsonProperty("RiskRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleIDList")]
         public long?[] RiskRuleIDList{ get; set; }
 
 

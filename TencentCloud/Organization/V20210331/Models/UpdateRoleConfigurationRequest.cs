@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRoleConfigurationRequest : AbstractModel
+    public class UpdateRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Permission configuration ID.
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// New permission configuration description, which contains up to 1,024 characters.
         /// </summary>
-        [JsonProperty("NewDescription")]
+        [Newtonsoft.Json.JsonProperty("NewDescription")]
         public string NewDescription{ get; set; }
 
         /// <summary>
         /// New session duration, in seconds. It is the maximum time a CIC user can maintain a session while using permission configurations to access a target account in TCO. Value range: 900 to 43200 (15 minutes to 12 hours).
         /// </summary>
-        [JsonProperty("NewSessionDuration")]
+        [Newtonsoft.Json.JsonProperty("NewSessionDuration")]
         public long? NewSessionDuration{ get; set; }
 
         /// <summary>
         /// New initial access page. It is the initial page address when a CIC user uses permission configurations to access a target account in TCO. This page must be a Tencent Cloud console page.
         /// </summary>
-        [JsonProperty("NewRelayState")]
+        [Newtonsoft.Json.JsonProperty("NewRelayState")]
         public string NewRelayState{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseIPv6AddressesRequest : AbstractModel
+    public class ReleaseIPv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the IPv6 address.
         /// </summary>
-        [JsonProperty("IPv6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressIds")]
         public string[] IPv6AddressIds{ get; set; }
 
 

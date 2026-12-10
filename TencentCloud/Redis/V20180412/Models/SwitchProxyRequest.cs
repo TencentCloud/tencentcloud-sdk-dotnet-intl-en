@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchProxyRequest : AbstractModel
+    public class SwitchProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance ProxyID. Obtain it through the NodeId in the Proxy response parameter of the DescribeInstanceNodeInfo interface (https://www.tencentcloud.com/document/product/239/48603?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ProxyID")]
+        [Newtonsoft.Json.JsonProperty("ProxyID")]
         public string ProxyID{ get; set; }
 
         /// <summary>
         /// List of instance ProxyIDs. Obtain it through the NodeId in the Proxy response parameter of the DescribeInstanceNodeInfo interface (https://www.tencentcloud.com/document/product/239/48603?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ProxyIDList")]
+        [Newtonsoft.Json.JsonProperty("ProxyIDList")]
         public string[] ProxyIDList{ get; set; }
 
 

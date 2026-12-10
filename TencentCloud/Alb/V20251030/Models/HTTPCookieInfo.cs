@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPCookieInfo : AbstractModel
+    public class HTTPCookieInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key of the Cookie, 1-64 characters, supporting letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Cookie value, 1–128 characters in length, supporting printable characters.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

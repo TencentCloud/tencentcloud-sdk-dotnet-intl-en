@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenUsageRequest : AbstractModel
+    public class DescribeTokenUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Root account of Tencent Cloud.
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string[] UinAccount{ get; set; }
 
         /// <summary>
         /// Log in to user's root account (required in the integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// Sub-business types of Tencent Cloud Agent Development Platform/ADP: FileParse (document parsing), embedding, Rewrite (multi-round rewriting), Concurrency, KnowledgeSummary (knowledge summary), KnowledgeQA (knowledge Q&A), KnowledgeCapacity (knowledge base capacity), SearchEngine (search engine).
         /// </summary>
-        [JsonProperty("SubBizType")]
+        [Newtonsoft.Json.JsonProperty("SubBizType")]
         public string SubBizType{ get; set; }
 
         /// <summary>
         /// Model identifier.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Start timestamp, in seconds (default value: 0).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         [System.Obsolete]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp, in seconds (default value: 0, must be greater than the start timestamp).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         [System.Obsolete]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Application ID list.
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// Filter sub-scenario (used in document parsing scenario).
         /// </summary>
-        [JsonProperty("SubScenes")]
+        [Newtonsoft.Json.JsonProperty("SubScenes")]
         public string[] SubScenes{ get; set; }
 
         /// <summary>
         /// Application Type (knowledge_qa: Knowledge Q&A Application Management, shared_knowledge: Shared Knowledge Base)
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Space ID, used to limit the query scope. If left blank, data of all spaces will be returned.
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// Start time. Unix timestamp in seconds, empty by default.
         /// </summary>
-        [JsonProperty("StatStartTime")]
+        [Newtonsoft.Json.JsonProperty("StatStartTime")]
         public long? StatStartTime{ get; set; }
 
         /// <summary>
         /// End time. Unix timestamp in seconds, empty by default.
         /// </summary>
-        [JsonProperty("StatEndTime")]
+        [Newtonsoft.Json.JsonProperty("StatEndTime")]
         public long? StatEndTime{ get; set; }
 
 

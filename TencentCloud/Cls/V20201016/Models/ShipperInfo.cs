@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShipperInfo : AbstractModel
+    public class ShipperInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Delivery Rule ID</p>
         /// </summary>
-        [JsonProperty("ShipperId")]
+        [Newtonsoft.Json.JsonProperty("ShipperId")]
         public string ShipperId{ get; set; }
 
         /// <summary>
         /// <p>Log topic ID.</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>bucket address for shipping</p>
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// <p>Delivery prefix directory</p>
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// <p>Shipping rule name</p>
         /// </summary>
-        [JsonProperty("ShipperName")]
+        [Newtonsoft.Json.JsonProperty("ShipperName")]
         public string ShipperName{ get; set; }
 
         /// <summary>
         /// <p>Shipping time interval. Unit: seconds</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// <p>Maximum value of delivered files in MB</p>
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public ulong? MaxSize{ get; set; }
 
         /// <summary>
         /// <p>Whether effective</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>Filter rules for log shipping</p>
         /// </summary>
-        [JsonProperty("FilterRules")]
+        [Newtonsoft.Json.JsonProperty("FilterRules")]
         public FilterRuleInfo[] FilterRules{ get; set; }
 
         /// <summary>
         /// <p>Partition rules for log shipping support strftime time format representation</p>
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public string Partition{ get; set; }
 
         /// <summary>
         /// <p>Compression configuration of shipped logs</p>
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public CompressInfo Compress{ get; set; }
 
         /// <summary>
         /// <p>Content format configuration for shipped logs</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ContentInfo Content{ get; set; }
 
         /// <summary>
         /// <p>Creation time of shipped logs. Format: YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Delivery file naming configuration. 0: Random number naming, 1: Delivery time naming. Default: 0 (Random number naming).</p>
         /// </summary>
-        [JsonProperty("FilenameMode")]
+        [Newtonsoft.Json.JsonProperty("FilenameMode")]
         public ulong? FilenameMode{ get; set; }
 
         /// <summary>
         /// <p>Start time of the data shipping range</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time of the data delivery range</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Progress of historical data delivery (valid only when users select historical data within the dataset)</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>Remaining time for all historical data delivery completion (valid only when there is historical data in the selected data)</p><p>Unit: second</p>
         /// </summary>
-        [JsonProperty("RemainTime")]
+        [Newtonsoft.Json.JsonProperty("RemainTime")]
         public long? RemainTime{ get; set; }
 
         /// <summary>
         /// <p>Historical task status:<br>0: Real-time task<br>1: Task preparing<br>2: Task running<br>3: Task execution exception<br>4: Task execution complete</p>
         /// </summary>
-        [JsonProperty("HistoryStatus")]
+        [Newtonsoft.Json.JsonProperty("HistoryStatus")]
         public long? HistoryStatus{ get; set; }
 
         /// <summary>
         /// <p>Storage type. Default value is STANDARD. For enumeration values, see the <a href="https://www.tencentcloud.com/document/product/436/33417?from_cn_redirect=1">storage type overview</a> document.<br>Reference values:<br>STANDARD: standard storage<br>STANDARD_IA: infrequent storage<br>ARCHIVE: archive storage<br>DEEP_ARCHIVE: deep archive storage<br>MAZ_STANDARD: standard storage (multi-AZ)<br>MAZ_STANDARD_IA: infrequent storage (multi-AZ)<br>INTELLIGENT_TIERING: intelligent tiering storage<br>MAZ_INTELLIGENT_TIERING: intelligent tiering storage (multi-AZ)</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>ARN <a href="https://www.tencentcloud.com/document/product/598/19381?from_cn_redirect=1">Create role</a></p>
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// <p>External ID</p>
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
         /// <summary>
         /// <p>Task running status. Supports <code>0</code>, <code>1</code>, <code>2</code></p><ul><li><code>0</code>: Stop</li><li><code>1</code>: Running</li><li><code>2</code>: Exception</li></ul>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>Time variable used to generate the file path shipped to COS</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>Pre-filtering process - filter out original data before writing to COS</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OcrWordsConfigureInfo : AbstractModel
+    public class OcrWordsConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable the text keyword recognition task;</li>
         /// <li>OFF: Disable the text keyword recognition task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Keyword filtering tag. Specify the tag of the keyword to return. If this parameter is left empty, all results are returned.
         /// The number of tags can be up to 10, and each tag can contain up to 16 characters.
         /// </summary>
-        [JsonProperty("LabelSet")]
+        [Newtonsoft.Json.JsonProperty("LabelSet")]
         public string[] LabelSet{ get; set; }
 
 

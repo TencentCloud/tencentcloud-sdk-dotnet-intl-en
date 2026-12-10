@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgePathCacheRequest : AbstractModel
+    public class PurgePathCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of directories. The protocol header such as "http://" or "https://" needs to be included.
         /// </summary>
-        [JsonProperty("Paths")]
+        [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `flush`: purges updated resources
         /// `delete`: purges all resources
         /// </summary>
-        [JsonProperty("FlushType")]
+        [Newtonsoft.Json.JsonProperty("FlushType")]
         public string FlushType{ get; set; }
 
         /// <summary>
         /// Whether to encode Chinese characters before purge.
         /// </summary>
-        [JsonProperty("UrlEncode")]
+        [Newtonsoft.Json.JsonProperty("UrlEncode")]
         public bool? UrlEncode{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If `overseas` is passed in, only the content cached on nodes outside the Chinese mainland will be purged.
         /// The specified region to purge should match the domain name’s acceleration region.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

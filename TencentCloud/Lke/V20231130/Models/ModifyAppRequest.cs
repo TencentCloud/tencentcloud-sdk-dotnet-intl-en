@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAppRequest : AbstractModel
+    public class ModifyAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// Application type; knowledge_qa - knowledge Q&A management; summary - knowledge summary; classifys - knowledge label extraction.
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Basic application configuration.
         /// </summary>
-        [JsonProperty("BaseConfig")]
+        [Newtonsoft.Json.JsonProperty("BaseConfig")]
         public BaseConfig BaseConfig{ get; set; }
 
         /// <summary>
         /// Application configuration.
         /// </summary>
-        [JsonProperty("AppConfig")]
+        [Newtonsoft.Json.JsonProperty("AppConfig")]
         public AppConfig AppConfig{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).	
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

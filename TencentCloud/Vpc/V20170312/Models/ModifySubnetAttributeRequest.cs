@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubnetAttributeRequest : AbstractModel
+    public class ModifySubnetAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subnet instance ID, such as `subnet-pxir56ns`.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// The subnet name. The maximum length is 60 bytes.
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// Whether the subnet has broadcast enabled.
         /// </summary>
-        [JsonProperty("EnableBroadcast")]
+        [Newtonsoft.Json.JsonProperty("EnableBroadcast")]
         public string EnableBroadcast{ get; set; }
 
 

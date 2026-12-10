@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TcrRepositoryInfo : AbstractModel
+    public class TcrRepositoryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Repository name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Creation time, such as `2006-01-02 15:04:05.999999999 -0700 MST`
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Whether to make public
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public bool? Public{ get; set; }
 
         /// <summary>
         /// Detailed repository description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Brief description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BriefDescription")]
+        [Newtonsoft.Json.JsonProperty("BriefDescription")]
         public string BriefDescription{ get; set; }
 
         /// <summary>
         /// Update time, such as `2006-01-02 15:04:05.999999999 -0700 MST`
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

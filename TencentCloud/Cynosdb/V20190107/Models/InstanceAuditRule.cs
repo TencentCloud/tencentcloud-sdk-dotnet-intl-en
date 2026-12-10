@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAuditRule : AbstractModel
+    public class InstanceAuditRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether it is rule audit. true - Rule audit, false - Full audit.
         /// </summary>
-        [JsonProperty("AuditRule")]
+        [Newtonsoft.Json.JsonProperty("AuditRule")]
         public bool? AuditRule{ get; set; }
 
         /// <summary>
         /// Audit rule details. Valid only when AuditRule=true.
         /// </summary>
-        [JsonProperty("AuditRuleFilters")]
+        [Newtonsoft.Json.JsonProperty("AuditRuleFilters")]
         public AuditRuleFilters[] AuditRuleFilters{ get; set; }
 
         /// <summary>
         /// Whether it is an audit policy.
         /// </summary>
-        [JsonProperty("OldRule")]
+        [Newtonsoft.Json.JsonProperty("OldRule")]
         public bool? OldRule{ get; set; }
 
         /// <summary>
         /// Description of the rule template applied to the instance.
         /// </summary>
-        [JsonProperty("RuleTemplates")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplates")]
         public RuleTemplateInfo[] RuleTemplates{ get; set; }
 
 

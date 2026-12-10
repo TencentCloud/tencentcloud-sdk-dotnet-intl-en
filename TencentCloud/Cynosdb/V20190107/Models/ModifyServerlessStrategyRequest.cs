@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServerlessStrategyRequest : AbstractModel
+    public class ModifyServerlessStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>serverless cluster id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Whether the cluster auto pauses, optional range</p><li>yes</li><li>no</li>
         /// </summary>
-        [JsonProperty("AutoPause")]
+        [Newtonsoft.Json.JsonProperty("AutoPause")]
         public string AutoPause{ get; set; }
 
         /// <summary>
         /// <p>Delay of Cluster Auto-Pause, in seconds. Optional range: [600,691200]. Default: 600</p>
         /// </summary>
-        [JsonProperty("AutoPauseDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoPauseDelay")]
         public long? AutoPauseDelay{ get; set; }
 
         /// <summary>
         /// <p>This parameter is temporarily unavailable.</p>
         /// </summary>
-        [JsonProperty("AutoScaleUpDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleUpDelay")]
         public long? AutoScaleUpDelay{ get; set; }
 
         /// <summary>
         /// <p>This parameter is temporarily unavailable.</p>
         /// </summary>
-        [JsonProperty("AutoScaleDownDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDownDelay")]
         public long? AutoScaleDownDelay{ get; set; }
 
         /// <summary>
         /// <p>Minimum cpu value. For the optional range, see the API response of DescribeServerlessInstanceSpecs.</p>
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// <p>Maximum value of cpu. For the optional range, see the API response of DescribeServerlessInstanceSpecs</p>
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// <p>Minimum cpu value of the read-only instance. For the optional range, see the API response of DescribeServerlessInstanceSpecs</p>
         /// </summary>
-        [JsonProperty("MinRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MinRoCpu")]
         public float? MinRoCpu{ get; set; }
 
         /// <summary>
         /// <p>Read-only maximum value of cpu. For the optional range, see the API response of DescribeServerlessInstanceSpecs.</p>
         /// </summary>
-        [JsonProperty("MaxRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCpu")]
         public float? MaxRoCpu{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of read-only nodes</p>
         /// </summary>
-        [JsonProperty("MinRoCount")]
+        [Newtonsoft.Json.JsonProperty("MinRoCount")]
         public long? MinRoCount{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of read-only nodes</p>
         /// </summary>
-        [JsonProperty("MaxRoCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCount")]
         public long? MaxRoCount{ get; set; }
 
         /// <summary>
         /// <p>Whether archive is enabled, optional range<li>yes</li><li>no</li>Default value: yes</p>
         /// </summary>
-        [JsonProperty("AutoArchive")]
+        [Newtonsoft.Json.JsonProperty("AutoArchive")]
         public string AutoArchive{ get; set; }
 
         /// <summary>
         /// <p>Upgrade type. Default value: upgradeImmediate. Available values: upgradeImmediate: complete the modification immediately; upgradeInMaintain: complete the modification during the maintenance window</p>
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// <p>List of security groups that the newly-added read-only instances need to bind to. This only binds security groups to read-only instances newly generated during this adjustment of policies, and existing instances are not bound.</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIdsForNewRo")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIdsForNewRo")]
         public string[] SecurityGroupIdsForNewRo{ get; set; }
 
 

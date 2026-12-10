@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Transform : AbstractModel
+    public class Transform : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Describes how to transform data
         /// </summary>
-        [JsonProperty("OutputStructs")]
+        [Newtonsoft.Json.JsonProperty("OutputStructs")]
         public OutputStructParam[] OutputStructs{ get; set; }
 
 

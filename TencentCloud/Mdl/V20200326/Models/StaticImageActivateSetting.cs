@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticImageActivateSetting : AbstractModel
+    public class StaticImageActivateSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The address of the image to be inserted, starting with http or https and ending with .png .PNG .bmp .BMP .tga .TGA.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// The layer of the superimposed image, 0-7; the default value is 0, and a higher layer means it is on the top.
         /// </summary>
-        [JsonProperty("Layer")]
+        [Newtonsoft.Json.JsonProperty("Layer")]
         public long? Layer{ get; set; }
 
         /// <summary>
         /// Opacity, range 0-100; the default value is 100, which means completely opaque.
         /// </summary>
-        [JsonProperty("Opacity")]
+        [Newtonsoft.Json.JsonProperty("Opacity")]
         public long? Opacity{ get; set; }
 
         /// <summary>
         /// The distance from the left edge in pixels; the default value is 0 and the maximum value is 4096.
         /// </summary>
-        [JsonProperty("ImageX")]
+        [Newtonsoft.Json.JsonProperty("ImageX")]
         public long? ImageX{ get; set; }
 
         /// <summary>
         /// The distance from the top edge in pixels; the default value is 0 and the maximum value is 2160.
         /// </summary>
-        [JsonProperty("ImageY")]
+        [Newtonsoft.Json.JsonProperty("ImageY")]
         public long? ImageY{ get; set; }
 
         /// <summary>
         /// The width of the image superimposed on the video frame, in pixels. The default value is empty (not set), which means using the original image size. The minimum value is 1 and the maximum value is 4096.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// The height of the image superimposed on the video frame, in pixels. The default value is empty (not set), which means the original image size is used. The minimum value is 1 and the maximum value is 2160.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Overlay duration, in milliseconds, range 0-86400000; default value 0, 0 means continuous.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Fade-in duration, in milliseconds, range 0-5000; default value 0, 0 means no fade-in effect.
         /// </summary>
-        [JsonProperty("FadeIn")]
+        [Newtonsoft.Json.JsonProperty("FadeIn")]
         public long? FadeIn{ get; set; }
 
         /// <summary>
         /// Fade-out duration, in milliseconds, range 0-5000; default value 0, 0 means no fade-out effect.
         /// </summary>
-        [JsonProperty("FadeOut")]
+        [Newtonsoft.Json.JsonProperty("FadeOut")]
         public long? FadeOut{ get; set; }
 
 

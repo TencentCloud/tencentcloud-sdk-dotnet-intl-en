@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NsVerification : AbstractModel
+    public class NsVerification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DNS server address assigned to the user for NS access. Switch the domain's NameServer to this address.
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
 

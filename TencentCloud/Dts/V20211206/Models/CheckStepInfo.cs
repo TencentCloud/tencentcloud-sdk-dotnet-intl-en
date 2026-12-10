@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckStepInfo : AbstractModel
+    public class CheckStepInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// Task end time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndAt")]
+        [Newtonsoft.Json.JsonProperty("EndAt")]
         public string EndAt{ get; set; }
 
         /// <summary>
         /// Task step information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ProcessProgress Progress{ get; set; }
 
 

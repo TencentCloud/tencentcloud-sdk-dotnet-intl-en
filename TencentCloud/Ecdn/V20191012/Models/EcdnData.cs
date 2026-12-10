@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EcdnData : AbstractModel
+    public class EcdnData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queries the specified metric. Valid values: Bandwidth, Flux, Request, Delay, status code, LogBandwidth, LogFlux, LogRequest
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
         /// Detailed data collection
         /// </summary>
-        [JsonProperty("DetailData")]
+        [Newtonsoft.Json.JsonProperty("DetailData")]
         public TimestampData[] DetailData{ get; set; }
 
 

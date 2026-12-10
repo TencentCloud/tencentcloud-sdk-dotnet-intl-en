@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StringData : AbstractModel
+    public class StringData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// String response data. 
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

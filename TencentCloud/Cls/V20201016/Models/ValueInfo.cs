@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueInfo : AbstractModel
+    public class ValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field type. Supported types: long, text, double, json.
         /// Note: The json data type is currently supported by partial users or log topics. If needed, contact us to enable the allowlist.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -37,39 +35,39 @@ namespace TencentCloud.Cls.V20201016.Models
         /// `long` and `double` fields need to be null.
         /// Note: \n\t\r can be directly enclosed in double quotes as the input parameter without escaping. When debugging with API Explorer, use the JSON parameter input method to avoid repeated escaping of \n\t\r.
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// Whether the analysis feature is enabled for the field
         /// </summary>
-        [JsonProperty("SqlFlag")]
+        [Newtonsoft.Json.JsonProperty("SqlFlag")]
         public bool? SqlFlag{ get; set; }
 
         /// <summary>
         /// Whether to include node data. Set this parameter to false for the long and double fields.
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
         /// <summary>
         /// field alias
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Enable index only for sub-node. This field is not enabled.
         /// Note: Only json type fields can configure this parameter.
         /// </summary>
-        [JsonProperty("OpenIndexForChildOnly")]
+        [Newtonsoft.Json.JsonProperty("OpenIndexForChildOnly")]
         public bool? OpenIndexForChildOnly{ get; set; }
 
         /// <summary>
         /// subnode list
         /// Note: Only json type fields can configure this parameter.
         /// </summary>
-        [JsonProperty("ChildNode")]
+        [Newtonsoft.Json.JsonProperty("ChildNode")]
         public KeyValueInfo[] ChildNode{ get; set; }
 
 

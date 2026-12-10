@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunEIPDirectServiceEnabled : AbstractModel
+    public class RunEIPDirectServiceEnabled : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Default value: TRUE.
         /// Currently, Windows images do not support IP direct access.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

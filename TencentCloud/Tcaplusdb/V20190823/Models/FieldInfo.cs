@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldInfo : AbstractModel
+    public class FieldInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table field name
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// Whether it is a primary key field
         /// </summary>
-        [JsonProperty("IsPrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("IsPrimaryKey")]
         public string IsPrimaryKey{ get; set; }
 
         /// <summary>
         /// Field type
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// Field length
         /// </summary>
-        [JsonProperty("FieldSize")]
+        [Newtonsoft.Json.JsonProperty("FieldSize")]
         public long? FieldSize{ get; set; }
 
 

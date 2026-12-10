@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendConsumerHeartbeatRequest : AbstractModel
+    public class SendConsumerHeartbeatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Flag of the consumer group that reports the heartbeat.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Consumer name for reporting heartbeat
         /// (alphanumeric underscore, no numbers or _ at the beginning, length less than 256)
         /// </summary>
-        [JsonProperty("Consumer")]
+        [Newtonsoft.Json.JsonProperty("Consumer")]
         public string Consumer{ get; set; }
 
         /// <summary>
         /// Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Topic partition information.
         /// </summary>
-        [JsonProperty("TopicPartitionsInfo")]
+        [Newtonsoft.Json.JsonProperty("TopicPartitionsInfo")]
         public TopicPartitionInfo[] TopicPartitionsInfo{ get; set; }
 
 

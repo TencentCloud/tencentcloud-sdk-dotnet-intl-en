@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchemaSpaceTimeSeries : AbstractModel
+    public class SchemaSpaceTimeSeries : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// Space metric value in a unit of time interval
         /// </summary>
-        [JsonProperty("SeriesData")]
+        [Newtonsoft.Json.JsonProperty("SeriesData")]
         public MonitorMetricSeriesData SeriesData{ get; set; }
 
 

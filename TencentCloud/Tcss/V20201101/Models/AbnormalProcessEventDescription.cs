@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessEventDescription : AbstractModel
+    public class AbnormalProcessEventDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event rule
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// Event remark information
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Details of the hit rule
         /// </summary>
-        [JsonProperty("MatchRule")]
+        [Newtonsoft.Json.JsonProperty("MatchRule")]
         public AbnormalProcessChildRuleInfo MatchRule{ get; set; }
 
         /// <summary>
         /// Name of the hit rule. Valid values: `PROXY_TOOL` (proxy); `TRANSFER_CONTROL` (lateral movement); `ATTACK_CMD` (malicious command); `REVERSE_SHELL` (reverse shell); `FILELESS` (fileless execution); `RISK_CMD` (high-risk command); `ABNORMAL_CHILD_PROC` (unusual start found in the child process of the sensitive service); `USER_DEFINED_RULE` (custom rule).
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// ID of the hit rule
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Last Time for Event Handling
         /// </summary>
-        [JsonProperty("OperationTime")]
+        [Newtonsoft.Json.JsonProperty("OperationTime")]
         public string OperationTime{ get; set; }
 
         /// <summary>
         /// Hit Policy Name: SYSTEM_DEFINED_RULE (System Policy) or Custom Policy Name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrazilRNEInfo : AbstractModel
+    public class BrazilRNEInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RNE
         /// </summary>
-        [JsonProperty("RNE")]
+        [Newtonsoft.Json.JsonProperty("RNE")]
         public string RNE{ get; set; }
 
         /// <summary>
         /// CLASSIFICAÇÃO(CLASSIFICATION)
         /// </summary>
-        [JsonProperty("CLASSIFICATION")]
+        [Newtonsoft.Json.JsonProperty("CLASSIFICATION")]
         public string CLASSIFICATION{ get; set; }
 
         /// <summary>
         /// VALIDADE
         /// </summary>
-        [JsonProperty("VALIDADE")]
+        [Newtonsoft.Json.JsonProperty("VALIDADE")]
         public string VALIDADE{ get; set; }
 
         /// <summary>
         /// NOME
         /// </summary>
-        [JsonProperty("NOME")]
+        [Newtonsoft.Json.JsonProperty("NOME")]
         public string NOME{ get; set; }
 
         /// <summary>
         /// FILIAÇÃO(MEMBERSHIP)
         /// </summary>
-        [JsonProperty("Membership")]
+        [Newtonsoft.Json.JsonProperty("Membership")]
         public string Membership{ get; set; }
 
         /// <summary>
         /// NACIONALIDADE
         /// </summary>
-        [JsonProperty("NACIONALIDADE")]
+        [Newtonsoft.Json.JsonProperty("NACIONALIDADE")]
         public string NACIONALIDADE{ get; set; }
 
         /// <summary>
         /// NATURALIDADE(PAÍS)
         /// </summary>
-        [JsonProperty("NATURALIDADE")]
+        [Newtonsoft.Json.JsonProperty("NATURALIDADE")]
         public string NATURALIDADE{ get; set; }
 
         /// <summary>
         /// ORGÃO EXPEDIDOR(IssuingAgency)
         /// </summary>
-        [JsonProperty("IssuingAgency")]
+        [Newtonsoft.Json.JsonProperty("IssuingAgency")]
         public string IssuingAgency{ get; set; }
 
         /// <summary>
         /// DATA DE NASCIMENTO(DateOfBirth)
         /// </summary>
-        [JsonProperty("DateOfBirth")]
+        [Newtonsoft.Json.JsonProperty("DateOfBirth")]
         public string DateOfBirth{ get; set; }
 
         /// <summary>
         /// SEXO
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// DATA DE ENTRADA(EntryDate)
         /// </summary>
-        [JsonProperty("EntryDate")]
+        [Newtonsoft.Json.JsonProperty("EntryDate")]
         public string EntryDate{ get; set; }
 
         /// <summary>
         /// VIA
         /// </summary>
-        [JsonProperty("VIA")]
+        [Newtonsoft.Json.JsonProperty("VIA")]
         public string VIA{ get; set; }
 
         /// <summary>
         /// DATA DE EXPEDIÇÃO(DispatchDate)
         /// </summary>
-        [JsonProperty("DispatchDate")]
+        [Newtonsoft.Json.JsonProperty("DispatchDate")]
         public string DispatchDate{ get; set; }
 
         /// <summary>
         /// MRZ
         /// </summary>
-        [JsonProperty("MRZ")]
+        [Newtonsoft.Json.JsonProperty("MRZ")]
         public string MRZ{ get; set; }
 
         /// <summary>
         /// PortraitImage
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
 

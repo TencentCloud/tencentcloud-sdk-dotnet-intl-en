@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SvgWatermarkInputForUpdate : AbstractModel
+    public class SvgWatermarkInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the string ends in %, the meaning is the same as `W%`.</li>
         /// Default value: 10W%.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the string ends in %, the meaning is the same as `W%`.</li>
         /// Default value: 0px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
 

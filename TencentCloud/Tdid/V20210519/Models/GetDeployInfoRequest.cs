@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDeployInfoRequest : AbstractModel
+    public class GetDeployInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CNS address of the contract.
         /// </summary>
-        [JsonProperty("Hash")]
+        [Newtonsoft.Json.JsonProperty("Hash")]
         public string Hash{ get; set; }
 
 

@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUArgs : AbstractModel
+    public class GPUArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable MIG
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MIGEnable")]
+        [Newtonsoft.Json.JsonProperty("MIGEnable")]
         public bool? MIGEnable{ get; set; }
 
         /// <summary>
         /// GPU driver version
         /// </summary>
-        [JsonProperty("Driver")]
+        [Newtonsoft.Json.JsonProperty("Driver")]
         public DriverVersion Driver{ get; set; }
 
         /// <summary>
         /// CUDA version
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CUDA")]
+        [Newtonsoft.Json.JsonProperty("CUDA")]
         public DriverVersion CUDA{ get; set; }
 
         /// <summary>
         /// cuDNN version
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CUDNN")]
+        [Newtonsoft.Json.JsonProperty("CUDNN")]
         public CUDNN CUDNN{ get; set; }
 
         /// <summary>
         /// Custom GPU driver
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CustomDriver")]
+        [Newtonsoft.Json.JsonProperty("CustomDriver")]
         public CustomDriver CustomDriver{ get; set; }
 
 

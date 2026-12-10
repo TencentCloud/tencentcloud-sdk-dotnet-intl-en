@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HarvestJobResp : AbstractModel
+    public class HarvestJobResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HarvestJob ID, a globally unique identifier.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// The associated channel name.
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// The associated endpoint name.
         /// </summary>
-        [JsonProperty("EndpointName")]
+        [Newtonsoft.Json.JsonProperty("EndpointName")]
         public string EndpointName{ get; set; }
 
         /// <summary>
         /// Time format, supports the following types: 1. Epoch seconds 2. ISO-8601
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// HarvestJob start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// HarvestJob end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// The path where the recording file is stored in COS.
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// The file name of the recording file stored in COS.
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// The task status is divided into running: Running, execution completed: Completed, and execution failure: Failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// HarvestJob error message.
         /// </summary>
-        [JsonProperty("ErrMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrMessage")]
         public string ErrMessage{ get; set; }
 
         /// <summary>
         /// HarvestJob creation time, timestamp in seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// The associated ChannelID.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// The region corresponding to the harvest job.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Callback URL after recording is completed
         /// </summary>
-        [JsonProperty("CallbackURL")]
+        [Newtonsoft.Json.JsonProperty("CallbackURL")]
         public string CallbackURL{ get; set; }
 
 

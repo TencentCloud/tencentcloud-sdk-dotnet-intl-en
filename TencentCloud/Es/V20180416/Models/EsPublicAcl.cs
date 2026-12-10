@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsPublicAcl : AbstractModel
+    public class EsPublicAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access the blocklist
         /// </summary>
-        [JsonProperty("BlackIpList")]
+        [Newtonsoft.Json.JsonProperty("BlackIpList")]
         public string[] BlackIpList{ get; set; }
 
         /// <summary>
         /// Access allowlist
         /// </summary>
-        [JsonProperty("WhiteIpList")]
+        [Newtonsoft.Json.JsonProperty("WhiteIpList")]
         public string[] WhiteIpList{ get; set; }
 
 

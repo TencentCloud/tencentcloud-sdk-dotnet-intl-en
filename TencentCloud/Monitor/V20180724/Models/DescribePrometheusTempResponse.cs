@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusTempResponse : AbstractModel
+    public class DescribePrometheusTempResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of templates
         /// </summary>
-        [JsonProperty("Templates")]
+        [Newtonsoft.Json.JsonProperty("Templates")]
         public PrometheusTemp[] Templates{ get; set; }
 
         /// <summary>
         /// Total number
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

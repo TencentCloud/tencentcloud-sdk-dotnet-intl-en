@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdditionalRateSetting : AbstractModel
+    public class AdditionalRateSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The maximum bitrate in the VBR scenario must be a multiple of 1000 and between 50000 and 40000000.
         /// </summary>
-        [JsonProperty("VideoMaxBitrate")]
+        [Newtonsoft.Json.JsonProperty("VideoMaxBitrate")]
         public ulong? VideoMaxBitrate{ get; set; }
 
         /// <summary>
         /// Cache configuration supports configuration as 1-4x the Max Bitrate value.
         /// </summary>
-        [JsonProperty("BufferSize")]
+        [Newtonsoft.Json.JsonProperty("BufferSize")]
         public ulong? BufferSize{ get; set; }
 
         /// <summary>
         /// Valid in VBR scenarios. Video quality level. Only supports user input of numbers between 1 and 51.
         /// </summary>
-        [JsonProperty("QualityLevel")]
+        [Newtonsoft.Json.JsonProperty("QualityLevel")]
         public ulong? QualityLevel{ get; set; }
 
 

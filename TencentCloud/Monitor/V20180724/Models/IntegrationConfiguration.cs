@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationConfiguration : AbstractModel
+    public class IntegrationConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Content
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Instance description
         /// </summary>
-        [JsonProperty("InstanceDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceDesc")]
         public string InstanceDesc{ get; set; }
 
         /// <summary>
         /// Dashboard URL
         /// </summary>
-        [JsonProperty("GrafanaDashboardURL")]
+        [Newtonsoft.Json.JsonProperty("GrafanaDashboardURL")]
         public string GrafanaDashboardURL{ get; set; }
 
 

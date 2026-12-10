@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchConditionInstanceNew : AbstractModel
+    public class SearchConditionInstanceNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution space, optional 
         ///  "DRY_RUN"
         /// </summary>
-        [JsonProperty("ExecutionSpace")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSpace")]
         public string ExecutionSpace{ get; set; }
 
         /// <summary>
         /// Business Products, options: DATA_DEV, DATA_QUALITY, DATA_INTEGRATION, default DATA_DEV. Non-empty. Default own project
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Resource Group Information, optional
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
 

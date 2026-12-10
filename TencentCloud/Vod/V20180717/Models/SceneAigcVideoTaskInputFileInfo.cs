@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneAigcVideoTaskInputFileInfo : AbstractModel
+    public class SceneAigcVideoTaskInputFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input video file type. Valid values: <li>File: on-demand media file;</li> <li>Url: accessible URL;</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 1. An image less than 7 MB is recommended.
         /// 2. Image format. Valid values: jpeg, jpg, png, and webp.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 1. An image less than 7 MB is recommended.
         /// 2. Image format. Valid values: jpeg, jpg, png, and webp.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

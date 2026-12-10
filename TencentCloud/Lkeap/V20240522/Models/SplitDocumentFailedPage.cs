@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplitDocumentFailedPage : AbstractModel
+    public class SplitDocumentFailedPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number that failed to parse.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
 

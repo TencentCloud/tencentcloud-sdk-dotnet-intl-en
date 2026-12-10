@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVoiceConversationRequest : AbstractModel
+    public class CreateVoiceConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The TRTC [SdkAppId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#sdkappid). It must be the same SdkAppId as the conversation room.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// [Room ID](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#roomid) of the TRTC room where the conversation runs. Room IDs are numeric by default. If the room ID is a string, set RoomIdType to 1.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - 0: numeric room ID (Default)
         /// - 1: string room ID
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// <p>Chatbot configuration.</p>
         /// </summary>
-        [JsonProperty("AgentConfig")]
+        [Newtonsoft.Json.JsonProperty("AgentConfig")]
         public VoiceConversationConfig AgentConfig{ get; set; }
 
         /// <summary>
@@ -58,43 +56,43 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - S2S: end-to-end speech-to-speech model.
         /// Default: Cascade
         /// </summary>
-        [JsonProperty("ConversationMode")]
+        [Newtonsoft.Json.JsonProperty("ConversationMode")]
         public string ConversationMode{ get; set; }
 
         /// <summary>
         /// End-to-end speech-to-speech model configuration. Required only in `S2S` mode. Ignored in `Cascade` mode.
         /// </summary>
-        [JsonProperty("S2SConfig")]
+        [Newtonsoft.Json.JsonProperty("S2SConfig")]
         public VoiceConversationS2SConfig S2SConfig{ get; set; }
 
         /// <summary>
         /// <p>Speech recognition configuration. <strong>Required only in <code>Cascade</code> mode</strong>; ignored in <code>S2S</code> mode.</p>
         /// </summary>
-        [JsonProperty("STTConfig")]
+        [Newtonsoft.Json.JsonProperty("STTConfig")]
         public VoiceConversationSTTConfig STTConfig{ get; set; }
 
         /// <summary>
         /// Large language model (LLM) configuration. Required only in `Cascade` mode. Ignored in `S2S` mode.
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public VoiceConversationLLMConfig LLMConfig{ get; set; }
 
         /// <summary>
         /// <p>Text to speech configuration. <strong>Required only in <code>Cascade</code> mode</strong>; ignored in <code>S2S</code> mode.</p>
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public VoiceConversationTTSConfig TTSConfig{ get; set; }
 
         /// <summary>
         /// Conversation control configuration. Not supported in `S2S` mode.
         /// </summary>
-        [JsonProperty("DialogConfig")]
+        [Newtonsoft.Json.JsonProperty("DialogConfig")]
         public VoiceConversationDialogConfig DialogConfig{ get; set; }
 
         /// <summary>
         /// Visual understanding configuration. Not supported in `S2S` mode.
         /// </summary>
-        [JsonProperty("VisionConfig")]
+        [Newtonsoft.Json.JsonProperty("VisionConfig")]
         public VoiceConversationVisionConfig VisionConfig{ get; set; }
 
 

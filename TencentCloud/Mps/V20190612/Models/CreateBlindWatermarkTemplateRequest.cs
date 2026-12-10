@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBlindWatermarkTemplateRequest : AbstractModel
+    public class CreateBlindWatermarkTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Digital watermark type. Valid values: <li>blind-basic: basic copyright digital watermark;</li> <li>blind-nagra: NAGRA watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Text content of the digital watermark. The length cannot exceed 64 characters. After NAGRA watermark templates are created, the text content cannot be modified.
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
         /// <summary>
         /// Digital watermark template name, which supports Chinese, English, digits, underscores (_), hyphens (-), and periods (.). The length cannot exceed 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description information of the digital watermark template. The length cannot exceed 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// stronger: clear image quality, strong resilience.
         /// strongest: normal video quality, highest resilience.
         /// </summary>
-        [JsonProperty("Strength")]
+        [Newtonsoft.Json.JsonProperty("Strength")]
         public string Strength{ get; set; }
 
 

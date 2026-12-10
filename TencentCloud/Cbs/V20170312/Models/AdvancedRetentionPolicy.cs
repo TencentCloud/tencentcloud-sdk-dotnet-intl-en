@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedRetentionPolicy : AbstractModel
+    public class AdvancedRetentionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Retains the latest snapshot of each day within the specified number of Days. value range: [0, 100].
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong? Days{ get; set; }
 
         /// <summary>
         /// Reserve the latest snapshot of each week for Weeks. value range: [0, 100].
         /// </summary>
-        [JsonProperty("Weeks")]
+        [Newtonsoft.Json.JsonProperty("Weeks")]
         public ulong? Weeks{ get; set; }
 
         /// <summary>
         /// Reserve the latest snapshot of each month within Months Months. value range: [0, 100].
         /// </summary>
-        [JsonProperty("Months")]
+        [Newtonsoft.Json.JsonProperty("Months")]
         public ulong? Months{ get; set; }
 
         /// <summary>
         /// Reserve the latest snapshot of each year within Years Years. value range: [0, 100].
         /// </summary>
-        [JsonProperty("Years")]
+        [Newtonsoft.Json.JsonProperty("Years")]
         public ulong? Years{ get; set; }
 
 

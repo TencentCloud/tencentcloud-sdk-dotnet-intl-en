@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CKafkaInstanceInfo : AbstractModel
+    public class CKafkaInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Version No.
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// Topic list
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public CKafkaTopicInfo[] TopicList{ get; set; }
 
         /// <summary>
         /// Routing List
         /// </summary>
-        [JsonProperty("RouteList")]
+        [Newtonsoft.Json.JsonProperty("RouteList")]
         public CKafkaRouteInfo[] RouteList{ get; set; }
 
         /// <summary>
         /// Disk capacity (unit: GB)
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// vpcId. Leaving it blank indicates a basic network.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Status: 1 - healthy; 2 - alarm; 3 - abnormal instance status
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Az")]
+        [Newtonsoft.Json.JsonProperty("Az")]
         public string Az{ get; set; }
 
         /// <summary>
         /// Instance bandwidth (unit: Mbps)
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
 

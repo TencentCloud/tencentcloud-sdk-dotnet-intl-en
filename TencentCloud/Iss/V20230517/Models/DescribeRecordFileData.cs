@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordFileData : AbstractModel
+    public class DescribeRecordFileData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notification type. 0: No archived video recording within the period. 1: Archived video recording within the period.
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public long? Tips{ get; set; }
 
         /// <summary>
         /// Exists in array format. If it does not exist, the field content is empty.
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public RecordTimeLine[] List{ get; set; }
 
 

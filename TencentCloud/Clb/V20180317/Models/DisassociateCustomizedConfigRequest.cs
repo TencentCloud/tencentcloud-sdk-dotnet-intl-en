@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateCustomizedConfigRequest : AbstractModel
+    public class DisassociateCustomizedConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration ID.
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// Specifies the list of unbinding.
         /// </summary>
-        [JsonProperty("BindList")]
+        [Newtonsoft.Json.JsonProperty("BindList")]
         public BindItem[] BindList{ get; set; }
 
 

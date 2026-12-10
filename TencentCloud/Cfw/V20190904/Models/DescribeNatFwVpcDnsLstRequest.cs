@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatFwVpcDnsLstRequest : AbstractModel
+    public class DescribeNatFwVpcDnsLstRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT firewall instance ID
         /// </summary>
-        [JsonProperty("NatFwInsId")]
+        [Newtonsoft.Json.JsonProperty("NatFwInsId")]
         public string NatFwInsId{ get; set; }
 
         /// <summary>
         /// Content filtered by NAT firewall, separated with ","
         /// </summary>
-        [JsonProperty("NatInsIdFilter")]
+        [Newtonsoft.Json.JsonProperty("NatInsIdFilter")]
         public string NatInsIdFilter{ get; set; }
 
         /// <summary>
         /// Number of pages
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum entries per page
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

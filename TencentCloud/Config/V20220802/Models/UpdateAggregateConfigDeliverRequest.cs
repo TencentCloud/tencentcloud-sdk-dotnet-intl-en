@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAggregateConfigDeliverRequest : AbstractModel
+    public class UpdateAggregateConfigDeliverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid values: 0 (disabled) and 1 (enabled).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Account group ID.
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// Delivery service name
         /// </summary>
-        [JsonProperty("DeliverName")]
+        [Newtonsoft.Json.JsonProperty("DeliverName")]
         public string DeliverName{ get; set; }
 
         /// <summary>
@@ -48,31 +46,31 @@ namespace TencentCloud.Config.V20220802.Models
         /// CLS:
         /// qcs::cls:$region:$account:cls/topicId
         /// </summary>
-        [JsonProperty("TargetArn")]
+        [Newtonsoft.Json.JsonProperty("TargetArn")]
         public string TargetArn{ get; set; }
 
         /// <summary>
         /// Resource prefix.
         /// </summary>
-        [JsonProperty("DeliverPrefix")]
+        [Newtonsoft.Json.JsonProperty("DeliverPrefix")]
         public string DeliverPrefix{ get; set; }
 
         /// <summary>
         /// Delivery type. Valid value: COS and CLS.
         /// </summary>
-        [JsonProperty("DeliverType")]
+        [Newtonsoft.Json.JsonProperty("DeliverType")]
         public string DeliverType{ get; set; }
 
         /// <summary>
         /// Member account UIN supporting cross-account delivery, which can only be the delegated administrator. The default value is 0, indicating delivery to the administrator account.
         /// </summary>
-        [JsonProperty("DeliverUin")]
+        [Newtonsoft.Json.JsonProperty("DeliverUin")]
         public long? DeliverUin{ get; set; }
 
         /// <summary>
         /// Valid values: 1 (configuration changes), 2 (resource list), and 3 (all).
         /// </summary>
-        [JsonProperty("DeliverContentType")]
+        [Newtonsoft.Json.JsonProperty("DeliverContentType")]
         public ulong? DeliverContentType{ get; set; }
 
 

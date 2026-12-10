@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchOperateDeviceData : AbstractModel
+    public class BatchOperateDeviceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID (used to query task progress in the ListSubTasks API for querying the subtask list of a job)
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

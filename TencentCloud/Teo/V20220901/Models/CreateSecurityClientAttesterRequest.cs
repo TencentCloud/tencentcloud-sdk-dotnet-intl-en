@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityClientAttesterRequest : AbstractModel
+    public class CreateSecurityClientAttesterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Authentication option list.
         /// </summary>
-        [JsonProperty("ClientAttesters")]
+        [Newtonsoft.Json.JsonProperty("ClientAttesters")]
         public ClientAttester[] ClientAttesters{ get; set; }
 
 

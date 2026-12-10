@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupDownloadRestrictionRequest : AbstractModel
+    public class ModifyBackupDownloadRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid values: `NoLimit` (backups can be downloaded over both private and public networks with any IPs), `LimitOnlyIntranet` (backups can be downloaded over the private network with any private IPs), `Customize` (backups can be downloaded over specified VPCs with specified IPs). The `LimitVpc` and `LimitIp` parameters are valid only when this parameter is set to `Customize`.
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// Valid value: `In` (backups can only be downloaded over the VPCs specified in `LimitVpc`). Default value: `In`.
         /// </summary>
-        [JsonProperty("VpcComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
         /// Valid values: `In` (backups can only be downloaded with the IPs specified in `LimitIp`), `NotIn` (backups cannot be downloaded with the IPs specified in `LimitIp`). Default value: `In`.
         /// </summary>
-        [JsonProperty("IpComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
         /// VPCs used to restrict backup download.
         /// </summary>
-        [JsonProperty("LimitVpc")]
+        [Newtonsoft.Json.JsonProperty("LimitVpc")]
         public BackupLimitVpcItem[] LimitVpc{ get; set; }
 
         /// <summary>
         /// IPs used to restrict backup download.
         /// </summary>
-        [JsonProperty("LimitIp")]
+        [Newtonsoft.Json.JsonProperty("LimitIp")]
         public string[] LimitIp{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMongodbLogsRequest : AbstractModel
+    public class DescribeMongodbLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb#/), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Format: yyyy-mm-dd hh:mm:ss. For example, 2019-06-01 10:00:00.
         /// - Query time range: Only log data within the last 7 days can be queried.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Format: yyyy-mm-dd hh:mm:ss. For example, 2019-06-01 10:00:00.
         /// - Query time range: Only log data within the last 7 days can be queried.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Node ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and go to the **Node Management** page to obtain the ID of the node to be queried.
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Log categories include but are not limited to COMMAND, ACCESS, CONTROL, FTDC, INDEX, NETWORK, QUERY, REPL, SHARDING, STORAGE, RECOVERY, JOURNAL, and WRITE. The specific supported categories may vary depending on the MongoDB version. For details, see [Log Messages](https://www.mongodb.com/docs/v5.0/reference/log-messages/#log-message-examples).
         /// - Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and view the **log category** on the **Error Log** tab of the **Log Management** page.
         /// </summary>
-        [JsonProperty("LogComponents")]
+        [Newtonsoft.Json.JsonProperty("LogComponents")]
         public string[] LogComponents{ get; set; }
 
         /// <summary>
@@ -65,37 +63,37 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - The log levels are ranked by severity from high to low: FATAL, ERROR, and WARNING.
         /// -Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and view the **log level** on the **Error Log** tab of the **Log Management** page.
         /// </summary>
-        [JsonProperty("LogLevels")]
+        [Newtonsoft.Json.JsonProperty("LogLevels")]
         public string[] LogLevels{ get; set; }
 
         /// <summary>
         /// Log ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and view the **log ID** on the **Error Log** tab of the **Log Management** page.
         /// </summary>
-        [JsonProperty("LogIds")]
+        [Newtonsoft.Json.JsonProperty("LogIds")]
         public string[] LogIds{ get; set; }
 
         /// <summary>
         /// Log connection information. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and view the **log connection information** on the **Error Log** tab of the **Log Management** page.
         /// </summary>
-        [JsonProperty("LogConnections")]
+        [Newtonsoft.Json.JsonProperty("LogConnections")]
         public string[] LogConnections{ get; set; }
 
         /// <summary>
         /// Specifies the field for filtering the logs.
         /// </summary>
-        [JsonProperty("LogDetailParams")]
+        [Newtonsoft.Json.JsonProperty("LogDetailParams")]
         public string[] LogDetailParams{ get; set; }
 
         /// <summary>
         /// Offset. The minimum value is 0, and the maximum value is 10000. The default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination size. The minimum value is 1, and the maximum value is 100. The default value is 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

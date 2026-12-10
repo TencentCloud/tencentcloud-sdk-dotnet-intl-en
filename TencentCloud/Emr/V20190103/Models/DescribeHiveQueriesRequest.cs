@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHiveQueriesRequest : AbstractModel
+    public class DescribeHiveQueriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time (s).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End time (s). The difference between the values of EndTime and StartTime cannot exceed 86,400 seconds (one day).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Starting offset for pages, starting from 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Value range: [1, 100].
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Execution status, for example, ERROR.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string[] State{ get; set; }
 
         /// <summary>
         /// Time point earlier than the end time.
         /// </summary>
-        [JsonProperty("EndTimeGte")]
+        [Newtonsoft.Json.JsonProperty("EndTimeGte")]
         public ulong? EndTimeGte{ get; set; }
 
         /// <summary>
         /// Time point later than the end time.
         /// </summary>
-        [JsonProperty("EndTimeLte")]
+        [Newtonsoft.Json.JsonProperty("EndTimeLte")]
         public ulong? EndTimeLte{ get; set; }
 
 

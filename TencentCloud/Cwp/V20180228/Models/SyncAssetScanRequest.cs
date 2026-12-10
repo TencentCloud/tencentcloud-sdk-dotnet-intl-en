@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncAssetScanRequest : AbstractModel
+    public class SyncAssetScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether synchronized: true - yes; false - no; the default is false
         /// </summary>
-        [JsonProperty("Sync")]
+        [Newtonsoft.Json.JsonProperty("Sync")]
         public bool? Sync{ get; set; }
 
 

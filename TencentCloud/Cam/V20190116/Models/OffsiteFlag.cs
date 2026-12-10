@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OffsiteFlag : AbstractModel
+    public class OffsiteFlag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Verification flag
         /// </summary>
-        [JsonProperty("VerifyFlag")]
+        [Newtonsoft.Json.JsonProperty("VerifyFlag")]
         public ulong? VerifyFlag{ get; set; }
 
         /// <summary>
         /// Phone notification
         /// </summary>
-        [JsonProperty("NotifyPhone")]
+        [Newtonsoft.Json.JsonProperty("NotifyPhone")]
         public ulong? NotifyPhone{ get; set; }
 
         /// <summary>
         /// Email notification
         /// </summary>
-        [JsonProperty("NotifyEmail")]
+        [Newtonsoft.Json.JsonProperty("NotifyEmail")]
         public long? NotifyEmail{ get; set; }
 
         /// <summary>
         /// WeChat notification
         /// </summary>
-        [JsonProperty("NotifyWechat")]
+        [Newtonsoft.Json.JsonProperty("NotifyWechat")]
         public ulong? NotifyWechat{ get; set; }
 
         /// <summary>
         /// Alert
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public ulong? Tips{ get; set; }
 
 

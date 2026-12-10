@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAlarmPolicyRequest : AbstractModel
+    public class AddAlarmPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm policy name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Event type 1: Resource non-compliance event.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Event range. Valid values: 1 (current account) and 2 (multi-account).</p>
         /// </summary>
-        [JsonProperty("EventScope")]
+        [Newtonsoft.Json.JsonProperty("EventScope")]
         public long?[] EventScope{ get; set; }
 
         /// <summary>
         /// <p>Risk level. 1: high-risk 2: medium-risk 3: low risk</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long?[] RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Notification period</p>
         /// </summary>
-        [JsonProperty("NoticeTime")]
+        [Newtonsoft.Json.JsonProperty("NoticeTime")]
         public string NoticeTime{ get; set; }
 
         /// <summary>
         /// <p>Notification mechanism</p>
         /// </summary>
-        [JsonProperty("NotificationMechanism")]
+        [Newtonsoft.Json.JsonProperty("NotificationMechanism")]
         public string NotificationMechanism{ get; set; }
 
         /// <summary>
         /// <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Notification cycle</p>
         /// </summary>
-        [JsonProperty("NoticePeriod")]
+        [Newtonsoft.Json.JsonProperty("NoticePeriod")]
         public long?[] NoticePeriod{ get; set; }
 
         /// <summary>
         /// <p>Policy description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

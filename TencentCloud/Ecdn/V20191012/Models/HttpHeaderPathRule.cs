@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpHeaderPathRule : AbstractModel
+    public class HttpHeaderPathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,35 +27,35 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// Request header currently does not support `set`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HeaderMode")]
+        [Newtonsoft.Json.JsonProperty("HeaderMode")]
         public string HeaderMode{ get; set; }
 
         /// <summary>
         /// HTTP header name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HeaderName")]
+        [Newtonsoft.Json.JsonProperty("HeaderName")]
         public string HeaderName{ get; set; }
 
         /// <summary>
         /// HTTP header value, which is optional when it is `del`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HeaderValue")]
+        [Newtonsoft.Json.JsonProperty("HeaderValue")]
         public string HeaderValue{ get; set; }
 
         /// <summary>
         /// Type of effective URL path rule. Valid values: all (all paths), file (file extension), directory (directory), path (absolute path).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// URL path or file type list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

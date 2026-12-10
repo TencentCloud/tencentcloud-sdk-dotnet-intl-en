@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunAMLNameScreeningRequest : AbstractModel
+    public class RunAMLNameScreeningRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique identifier of the end user in the customer system, up to 256 characters.</p>
         /// </summary>
-        [JsonProperty("UniqueCustomerID")]
+        [Newtonsoft.Json.JsonProperty("UniqueCustomerID")]
         public string UniqueCustomerID{ get; set; }
 
         /// <summary>
         /// <p>Entity type. Enumeration values: PERSON / COMPANY</p><p>Enumeration values:</p><ul><li>PERSON: individual</li><li>COMPANY: company</li></ul>
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// <p>Personal info, required when EntityType=PERSON</p><p>Input limitation: EntityType=PERSON</p>
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public Person Person{ get; set; }
 
         /// <summary>
         /// <p>Enterprise info. Required when EntityType=COMPANY</p><p>Input limitation: EntityType=COMPANY</p>
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public Company Company{ get; set; }
 
         /// <summary>
         /// <p>Whether continuous monitoring and screening is enabled. Default value: false</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("EnableOngoingScreening")]
+        [Newtonsoft.Json.JsonProperty("EnableOngoingScreening")]
         public bool? EnableOngoingScreening{ get; set; }
 
 

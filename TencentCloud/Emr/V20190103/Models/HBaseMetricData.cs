@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HBaseMetricData : AbstractModel
+    public class HBaseMetricData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name, for example, read_request_rate.
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Metric description, for example, read request rate.
         /// </summary>
-        [JsonProperty("MetricDesc")]
+        [Newtonsoft.Json.JsonProperty("MetricDesc")]
         public string MetricDesc{ get; set; }
 
         /// <summary>
         /// Timestamp array.
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public long?[] Timestamps{ get; set; }
 
         /// <summary>
         /// Numeric array.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
 

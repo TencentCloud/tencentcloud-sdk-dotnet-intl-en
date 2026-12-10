@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionResult : AbstractModel
+    public class AiRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,42 +31,42 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>OcrFullTextRecognition: full text recognition.</li>
         /// <li>TransTextRecognition: speech translation</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Face recognition result, which is valid when Type is 
         /// Valid for FaceRecognition.
         /// </summary>
-        [JsonProperty("FaceTask")]
+        [Newtonsoft.Json.JsonProperty("FaceTask")]
         public AiRecognitionTaskFaceResult FaceTask{ get; set; }
 
         /// <summary>
         /// Speech keyword recognition result, which is valid when Type is
         /// Valid when set to AsrWordsRecognition.
         /// </summary>
-        [JsonProperty("AsrWordsTask")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsTask")]
         public AiRecognitionTaskAsrWordsResult AsrWordsTask{ get; set; }
 
         /// <summary>
         /// Full speech recognition result. When Type is
         /// Valid when AsrFullTextRecognition is used.
         /// </summary>
-        [JsonProperty("AsrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextTask")]
         public AiRecognitionTaskAsrFullTextResult AsrFullTextTask{ get; set; }
 
         /// <summary>
         /// Text keyword recognition result. When Type is
         /// Valid when set to OcrWordsRecognition.
         /// </summary>
-        [JsonProperty("OcrWordsTask")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsTask")]
         public AiRecognitionTaskOcrWordsResult OcrWordsTask{ get; set; }
 
         /// <summary>
         /// Full text recognition result. When Type is
         /// Valid when OcrFullTextRecognition is used.
         /// </summary>
-        [JsonProperty("OcrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextTask")]
         public AiRecognitionTaskOcrFullTextResult OcrFullTextTask{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Valid when set to TransTextRecognition.
         /// </summary>
-        [JsonProperty("TransTextTask")]
+        [Newtonsoft.Json.JsonProperty("TransTextTask")]
         public AiRecognitionTaskTransTextResult TransTextTask{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Valid for ObjectRecognition.
         /// </summary>
-        [JsonProperty("ObjectTask")]
+        [Newtonsoft.Json.JsonProperty("ObjectTask")]
         public AiRecognitionTaskObjectResult ObjectTask{ get; set; }
 
 

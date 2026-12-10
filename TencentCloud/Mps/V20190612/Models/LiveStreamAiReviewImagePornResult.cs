@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiReviewImagePornResult : AbstractModel
+    public class LiveStreamAiReviewImagePornResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start PTS time of a suspected segment, in seconds.
         /// </summary>
-        [JsonProperty("StartPtsTime")]
+        [Newtonsoft.Json.JsonProperty("StartPtsTime")]
         public float? StartPtsTime{ get; set; }
 
         /// <summary>
         /// End PTS time of a suspected segment, in seconds.
         /// </summary>
-        [JsonProperty("EndPtsTime")]
+        [Newtonsoft.Json.JsonProperty("EndPtsTime")]
         public float? EndPtsTime{ get; set; }
 
         /// <summary>
         /// Pornography score of the suspected segment.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>review</li>
         /// <li>block</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -58,20 +56,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>vulgar: vulgar.</li>
         /// <li>intimacy: intimate behavior.</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Suspected image URL (images are not retained permanently and will be deleted upon reaching
         /// Images will be deleted after the PicUrlExpireTime time point).
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Expiration time of the suspected image URL, using the [ISO date format](https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("PicUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("PicUrlExpireTime")]
         public string PicUrlExpireTime{ get; set; }
 
 

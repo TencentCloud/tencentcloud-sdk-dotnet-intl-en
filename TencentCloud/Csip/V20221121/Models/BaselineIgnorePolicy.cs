@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineIgnorePolicy : AbstractModel
+    public class BaselineIgnorePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Ignore policy record ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Detection item name.</p>
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// <p>Category name of the detection item.</p>
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// <p>User AppID.</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Ignorable range type</p><p>Enumeration values:</p><ul><li>ALL: all assets</li><li>PICK: specified asset</li></ul>
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// <p>Custom asset ID list. This parameter is valid only when PICK is selected. Store instance-id or cluster ID.</p>
         /// </summary>
-        [JsonProperty("ScopeIncludeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeIncludeList")]
         public string[] ScopeIncludeList{ get; set; }
 
         /// <summary>
         /// <p>Remove asset ID list. This parameter is valid only when set to ALL. Store instance-id or cluster ID.</p>
         /// </summary>
-        [JsonProperty("ScopeExcludeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeExcludeList")]
         public string[] ScopeExcludeList{ get; set; }
 
         /// <summary>
         /// <p>Remark information.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Last modification time.</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>Corresponding asset type</p><p>Enumeration values:</p><ul><li>HOST: host</li><li>CLUSTER: cluster-related assets</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Check item ID</p>
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public ulong? ItemID{ get; set; }
 
 

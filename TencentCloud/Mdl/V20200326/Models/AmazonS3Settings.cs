@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AmazonS3Settings : AbstractModel
+    public class AmazonS3Settings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access key ID of the S3 sub-user.
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public string AccessKeyID{ get; set; }
 
         /// <summary>
         /// Secret access key of the S3 sub-user.
         /// </summary>
-        [JsonProperty("SecretAccessKey")]
+        [Newtonsoft.Json.JsonProperty("SecretAccessKey")]
         public string SecretAccessKey{ get; set; }
 
         /// <summary>
         /// S3 region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Bucket name of S3.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// File output path, can be empty, starts and ends with / if not empty.
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// User-defined name supports 1 to 32 characters consisting of digits, letters, underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File suffix only supports jpg.
         /// </summary>
-        [JsonProperty("FileExt")]
+        [Newtonsoft.Json.JsonProperty("FileExt")]
         public string FileExt{ get; set; }
 
         /// <summary>
         /// Support [unix|utc0]. Default is unix.
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
 

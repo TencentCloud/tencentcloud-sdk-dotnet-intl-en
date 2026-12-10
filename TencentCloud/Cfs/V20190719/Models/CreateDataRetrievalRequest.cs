@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataRetrievalRequest : AbstractModel
+    public class CreateDataRetrievalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>File system instance ID, which can be obtained through the DescribeCfsFileSystems API. Example value: cfs-xxxxxx</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Data retrieval name. Example value: DataDive</p>
         /// </summary>
-        [JsonProperty("DataRetrievalName")]
+        [Newtonsoft.Json.JsonProperty("DataRetrievalName")]
         public string DataRetrievalName{ get; set; }
 
         /// <summary>
         /// <p>Aggregated retrieval condition. Example value: from entries|where size &gt;4096</p>
         /// </summary>
-        [JsonProperty("CompoundCondition")]
+        [Newtonsoft.Json.JsonProperty("CompoundCondition")]
         public string CompoundCondition{ get; set; }
 
         /// <summary>
         /// <p>List retrieval condition.</p>
         /// </summary>
-        [JsonProperty("QueryCondition")]
+        [Newtonsoft.Json.JsonProperty("QueryCondition")]
         public string QueryCondition{ get; set; }
 
         /// <summary>
         /// <p>Monthly data retrieval. Valid values: 1–31. The retrieval will be automatically created on the specified day of each month. For example, 1 indicates the 1st day of a month. You must specify either this parameter or DayOfWeek. Example value: 1</p>
         /// </summary>
-        [JsonProperty("DayOfMonth")]
+        [Newtonsoft.Json.JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
         /// <p>Day of the week for data retrieval repetition. Valid values: 1–7. 1 indicates Monday and 7 indicates Sunday. You must specify either this parameter or DayOfMonth. Example value: 2,3</p>
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
         /// <p>Hour of the day for repetition. Valid values: 0–23. Example value: 1,3,5</p>
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
 

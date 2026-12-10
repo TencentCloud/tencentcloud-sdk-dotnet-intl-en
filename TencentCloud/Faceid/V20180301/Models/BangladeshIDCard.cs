@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BangladeshIDCard : AbstractModel
+    public class BangladeshIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// Identity card
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Age
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// Birthday
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// City of issuance
         /// </summary>
-        [JsonProperty("IssuedCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuedCountry")]
         public string IssuedCountry{ get; set; }
 
 

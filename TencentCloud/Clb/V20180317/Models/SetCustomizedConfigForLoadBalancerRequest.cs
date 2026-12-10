@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetCustomizedConfigForLoadBalancerRequest : AbstractModel
+    public class SetCustomizedConfigForLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,33 +30,33 @@ namespace TencentCloud.Clb.V20180317.Models
         /// -BIND: specifies the binding status.
         /// -UNBIND: unbind.
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// Personalized configuration ID. this field is required except when creating a custom configuration, for example: pz-1234abcd.
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// Specifies the personalized configuration content. this field is required when creating or modifying custom configuration.
         /// Specifies specific restrictions. view [layer-7 personalized configuration](https://www.tencentcloud.com/document/product/214/15171?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
         /// Custom configuration name. specifies the name when creating or modifying a custom configuration. this field is required.
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// CLB instance ID. this field is required for bind/unbind operations.
         /// Can be queried through the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/1108/48459?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSharedCNAMERequest : AbstractModel
+    public class CreateSharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site associated with the shared CNAME.	
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// For example, if the prefix input is example.com, EdgeOne will create a shared CNAME for you: example.com.sai2ig51kaa5.share.dnse2.com.
         /// </summary>
-        [JsonProperty("SharedCNAMEPrefix")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAMEPrefix")]
         public string SharedCNAMEPrefix{ get; set; }
 
         /// <summary>
         /// Description. Enter 1-50 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

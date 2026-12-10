@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckViewRiskItem : AbstractModel
+    public class CheckViewRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>check item rule ID</p>
         /// </summary>
-        [JsonProperty("RiskRuleId")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleId")]
         public string RiskRuleId{ get; set; }
 
         /// <summary>
         /// <p>Risk name</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
         /// <p>Check type</p>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// <p>Risk level.</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>There is 1 risk item</p>
         /// </summary>
-        [JsonProperty("RiskDesc")]
+        [Newtonsoft.Json.JsonProperty("RiskDesc")]
         public string RiskDesc{ get; set; }
 
         /// <summary>
         /// <p>First discovery time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Risk update time</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Cloud service provider.</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>Risk status</p>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public ulong? RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of affected assets</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public ulong? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of risks</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Event type</p>
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>Handling category</p>
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public string Classify{ get; set; }
 
         /// <summary>
         /// <p>cspm specification clause</p>
         /// </summary>
-        [JsonProperty("StandardTerms")]
+        [Newtonsoft.Json.JsonProperty("StandardTerms")]
         public StandardTerm[] StandardTerms{ get; set; }
 
         /// <summary>
         /// <p>Asset type icon</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
 

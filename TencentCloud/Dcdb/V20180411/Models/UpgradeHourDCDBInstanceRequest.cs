@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeHourDCDBInstanceRequest : AbstractModel
+    public class UpgradeHourDCDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID to be upgraded in the format of dcdbt-ow728lmc, which can be obtained through the `DescribeDCDBInstances` API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,49 +34,49 @@ namespace TencentCloud.Dcdb.V20180411.Models
         ///  <li> `EXPAND`: Upgrade the existing shads</li> 
         ///  <li> `SPLIT`: Split data of the existing shads to the new ones</li>
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// Add shards when `UpgradeType` is `ADD`.
         /// </summary>
-        [JsonProperty("AddShardConfig")]
+        [Newtonsoft.Json.JsonProperty("AddShardConfig")]
         public AddShardConfig AddShardConfig{ get; set; }
 
         /// <summary>
         /// Expand shard when `UpgradeType` is `EXPAND`.
         /// </summary>
-        [JsonProperty("ExpandShardConfig")]
+        [Newtonsoft.Json.JsonProperty("ExpandShardConfig")]
         public ExpandShardConfig ExpandShardConfig{ get; set; }
 
         /// <summary>
         /// Split shard when `UpgradeType` is `SPLIT`.
         /// </summary>
-        [JsonProperty("SplitShardConfig")]
+        [Newtonsoft.Json.JsonProperty("SplitShardConfig")]
         public SplitShardConfig SplitShardConfig{ get; set; }
 
         /// <summary>
         /// Switch start time in the format of "2019-12-12 07:00:00", which is no less than one hour and within 3 days from the current time.
         /// </summary>
-        [JsonProperty("SwitchStartTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchStartTime")]
         public string SwitchStartTime{ get; set; }
 
         /// <summary>
         /// Switch end time in the format of "2019-12-12 07:15:00", which must be later than the start time.
         /// </summary>
-        [JsonProperty("SwitchEndTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchEndTime")]
         public string SwitchEndTime{ get; set; }
 
         /// <summary>
         /// Whether to retry automatically. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("SwitchAutoRetry")]
+        [Newtonsoft.Json.JsonProperty("SwitchAutoRetry")]
         public long? SwitchAutoRetry{ get; set; }
 
         /// <summary>
         /// The list of new AZs specified in deployment modification. The first one is the source AZ, and the rest are replica AZs.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
 

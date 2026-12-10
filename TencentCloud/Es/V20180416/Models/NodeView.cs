@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeView : AbstractModel
+    public class NodeView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Node IP
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
         /// <summary>
         /// Whether the node is visible
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public float? Visible{ get; set; }
 
         /// <summary>
         /// Whether to fuse
         /// </summary>
-        [JsonProperty("Break")]
+        [Newtonsoft.Json.JsonProperty("Break")]
         public float? Break{ get; set; }
 
         /// <summary>
         /// Total node disk size
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Disk utilization rate
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public float? DiskUsage{ get; set; }
 
         /// <summary>
         /// Node memory size (unit: GB)
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// Memory usage rate
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public float? MemUsage{ get; set; }
 
         /// <summary>
         /// Number of CPUs on the node
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// CPU utilization
         /// </summary>
-        [JsonProperty("CpuUsage")]
+        [Newtonsoft.Json.JsonProperty("CpuUsage")]
         public float? CpuUsage{ get; set; }
 
         /// <summary>
         /// AZ.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Node role
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// Node HTTP IP
         /// </summary>
-        [JsonProperty("NodeHttpIp")]
+        [Newtonsoft.Json.JsonProperty("NodeHttpIp")]
         public string NodeHttpIp{ get; set; }
 
         /// <summary>
         /// JVM memory usage rate
         /// </summary>
-        [JsonProperty("JvmMemUsage")]
+        [Newtonsoft.Json.JsonProperty("JvmMemUsage")]
         public float? JvmMemUsage{ get; set; }
 
         /// <summary>
         /// Number of shards per node
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public long? ShardNum{ get; set; }
 
         /// <summary>
         /// Disk ID list on node
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Whether it is a hidden AZ
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public bool? Hidden{ get; set; }
 
         /// <summary>
         /// Whether to act as the coordination node role
         /// </summary>
-        [JsonProperty("IsCoordinationNode")]
+        [Newtonsoft.Json.JsonProperty("IsCoordinationNode")]
         public bool? IsCoordinationNode{ get; set; }
 
         /// <summary>
         /// CVM running state
         /// </summary>
-        [JsonProperty("CVMStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMStatus")]
         public string CVMStatus{ get; set; }
 
         /// <summary>
         /// id of the placement group bound to the cvm
         /// </summary>
-        [JsonProperty("CVMDisasterRecoverGroupId")]
+        [Newtonsoft.Json.JsonProperty("CVMDisasterRecoverGroupId")]
         public string CVMDisasterRecoverGroupId{ get; set; }
 
         /// <summary>
         /// Status of the placement group bound to the cvm. 2: Bound; 1: Binding; 0: Not enabled
         /// </summary>
-        [JsonProperty("CVMDisasterRecoverGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMDisasterRecoverGroupStatus")]
         public long? CVMDisasterRecoverGroupStatus{ get; set; }
 
 

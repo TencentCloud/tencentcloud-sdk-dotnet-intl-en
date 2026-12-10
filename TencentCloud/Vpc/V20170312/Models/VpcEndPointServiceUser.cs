@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcEndPointServiceUser : AbstractModel
+    public class VpcEndPointServiceUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APP ID
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public ulong? Owner{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Endpoint service ID
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheRule : AbstractModel
+    public class CacheRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cache type. Valid values: all (all files), file (extension type), directory (directory), path (full path), index (homepage).
         /// </summary>
-        [JsonProperty("CacheType")]
+        [Newtonsoft.Json.JsonProperty("CacheType")]
         public string CacheType{ get; set; }
 
         /// <summary>
         /// Cached content list.
         /// </summary>
-        [JsonProperty("CacheContents")]
+        [Newtonsoft.Json.JsonProperty("CacheContents")]
         public string[] CacheContents{ get; set; }
 
         /// <summary>
         /// Cache time in seconds.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

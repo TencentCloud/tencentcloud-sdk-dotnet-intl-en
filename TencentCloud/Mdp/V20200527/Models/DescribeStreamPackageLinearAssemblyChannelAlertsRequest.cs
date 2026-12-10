@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageLinearAssemblyChannelAlertsRequest : AbstractModel
+    public class DescribeStreamPackageLinearAssemblyChannelAlertsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Query start time, Unix timestamp, supports queries in the last seven days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// Query end time, Unix timestamp, supports queries in the last seven days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
 

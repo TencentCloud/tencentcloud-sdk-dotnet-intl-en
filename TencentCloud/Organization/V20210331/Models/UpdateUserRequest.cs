@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserRequest : AbstractModel
+    public class UpdateUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// First name of the user.
         /// </summary>
-        [JsonProperty("NewFirstName")]
+        [Newtonsoft.Json.JsonProperty("NewFirstName")]
         public string NewFirstName{ get; set; }
 
         /// <summary>
         /// Last name of the user.
         /// </summary>
-        [JsonProperty("NewLastName")]
+        [Newtonsoft.Json.JsonProperty("NewLastName")]
         public string NewLastName{ get; set; }
 
         /// <summary>
         /// Display name of the user.
         /// </summary>
-        [JsonProperty("NewDisplayName")]
+        [Newtonsoft.Json.JsonProperty("NewDisplayName")]
         public string NewDisplayName{ get; set; }
 
         /// <summary>
         /// User description.
         /// </summary>
-        [JsonProperty("NewDescription")]
+        [Newtonsoft.Json.JsonProperty("NewDescription")]
         public string NewDescription{ get; set; }
 
         /// <summary>
         /// Email address of the user.
         /// </summary>
-        [JsonProperty("NewEmail")]
+        [Newtonsoft.Json.JsonProperty("NewEmail")]
         public string NewEmail{ get; set; }
 
         /// <summary>
         /// Whether password reset is required.
         /// </summary>
-        [JsonProperty("NeedResetPassword")]
+        [Newtonsoft.Json.JsonProperty("NeedResetPassword")]
         public bool? NeedResetPassword{ get; set; }
 
 

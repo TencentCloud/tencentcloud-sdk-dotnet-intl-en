@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Property : AbstractModel
+    public class Property : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attribute key
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PropertyKey")]
+        [Newtonsoft.Json.JsonProperty("PropertyKey")]
         public string PropertyKey{ get; set; }
 
         /// <summary>
         /// Attribute value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PropertyValue")]
+        [Newtonsoft.Json.JsonProperty("PropertyValue")]
         public string PropertyValue{ get; set; }
 
 

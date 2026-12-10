@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowExtOpsDto : AbstractModel
+    public class WorkflowExtOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of Tasks Count
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public ulong? TaskCount{ get; set; }
 
         /// <summary>
         /// File NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// Workflow IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WorkFlowId")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowId")]
         public string WorkFlowId{ get; set; }
 
         /// <summary>
         /// Person in ChargeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Person in charge userId\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
         /// <summary>
         /// Project IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project IdentifierNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// Project nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Workflow DescriptionNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WorkFlowDesc")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowDesc")]
         public string WorkFlowDesc{ get; set; }
 
         /// <summary>
         /// Workflow nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WorkFlowName")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowName")]
         public string WorkFlowName{ get; set; }
 
         /// <summary>
         /// Workflow file id\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Workflow statusNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Workflow creation time\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last update time\nNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

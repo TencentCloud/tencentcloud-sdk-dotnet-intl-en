@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAgencyTDidResponse : AbstractModel
+    public class GetAgencyTDidResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The prefix (fixed).
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// The details of the DID.
         /// </summary>
-        [JsonProperty("Identity")]
+        [Newtonsoft.Json.JsonProperty("Identity")]
         public Identity[] Identity{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

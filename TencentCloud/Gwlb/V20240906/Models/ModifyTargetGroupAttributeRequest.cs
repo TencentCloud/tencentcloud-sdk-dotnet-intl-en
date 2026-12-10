@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetGroupAttributeRequest : AbstractModel
+    public class ModifyTargetGroupAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group ID.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// New name of target group.
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// Health check details.
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public TargetGroupHealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// Whether "All Dead, All Alive" is supported.
         /// </summary>
-        [JsonProperty("AllDeadToAlive")]
+        [Newtonsoft.Json.JsonProperty("AllDeadToAlive")]
         public bool? AllDeadToAlive{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RescheduleUnbindRs")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRs")]
         public bool? RescheduleUnbindRs{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RescheduleUnbindRsStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnbindRsStartTime")]
         public long? RescheduleUnbindRsStartTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RescheduleUnhealthy")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthy")]
         public bool? RescheduleUnhealthy{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RescheduleUnhealthyStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleUnhealthyStartTime")]
         public long? RescheduleUnhealthyStartTime{ get; set; }
 
 

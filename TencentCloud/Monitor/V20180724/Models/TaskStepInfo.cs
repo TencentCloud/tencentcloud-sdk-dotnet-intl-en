@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStepInfo : AbstractModel
+    public class TaskStepInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Step name
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public string Step{ get; set; }
 
         /// <summary>
@@ -37,28 +35,28 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// `success`
         /// `failed`
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// Step start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// Step end time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndAt")]
+        [Newtonsoft.Json.JsonProperty("EndAt")]
         public string EndAt{ get; set; }
 
         /// <summary>
         /// If `LifeState` is `failed`, this field displays the error message.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedMsg")]
+        [Newtonsoft.Json.JsonProperty("FailedMsg")]
         public string FailedMsg{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppSummary : AbstractModel
+    public class AppSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Application mode. Enumeration values: 1: standard mode, 2: Agent mode, 3: single workflow mode, 4: ClawAgent mode</p>
         /// </summary>
-        [JsonProperty("AppMode")]
+        [Newtonsoft.Json.JsonProperty("AppMode")]
         public long? AppMode{ get; set; }
 
         /// <summary>
         /// <p>Application avatar</p>
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// <p>Application name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Operation information</p>
         /// </summary>
-        [JsonProperty("OperationInfo")]
+        [Newtonsoft.Json.JsonProperty("OperationInfo")]
         public AppOperation OperationInfo{ get; set; }
 
         /// <summary>
         /// <p>Status information</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public AppStatusInfo Status{ get; set; }
 
         /// <summary>
         /// <p>Sub-status information</p>
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public AppSubStatusInfo SubStatus{ get; set; }
 
         /// <summary>
         /// <p>Resource operation permissions</p>
         /// </summary>
-        [JsonProperty("PermissionIdList")]
+        [Newtonsoft.Json.JsonProperty("PermissionIdList")]
         public string[] PermissionIdList{ get; set; }
 
         /// <summary>
         /// <p>Application description information</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

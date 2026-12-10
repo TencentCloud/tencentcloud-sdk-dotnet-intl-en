@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareObjectItem : AbstractModel
+    public class CompareObjectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Database selection mode. Valid values: `all`, `partial`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// Schema name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// Schema selection mode. Valid values: `all`, `partial`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public string TableMode{ get; set; }
 
         /// <summary>
         /// Table configuration for data consistency check, which is required if `TableMode` is `partial`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public CompareTableItem[] Tables{ get; set; }
 
         /// <summary>
         /// View selection mode: all refers to all view objects under the current object, partial refers to partial view objects (consistency check does not check views, and the current parameters are disabled).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ViewMode")]
+        [Newtonsoft.Json.JsonProperty("ViewMode")]
         public string ViewMode{ get; set; }
 
         /// <summary>
         /// View configuration used for consistency check. When ViewMode is partial, it needs to be filled in (consistency check does not check views, and the current parameters are disabled).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Views")]
+        [Newtonsoft.Json.JsonProperty("Views")]
         public CompareViewItem[] Views{ get; set; }
 
 

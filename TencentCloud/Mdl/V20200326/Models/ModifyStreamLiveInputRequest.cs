@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamLiveInputRequest : AbstractModel
+    public class ModifyStreamLiveInputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Input name, which can contain 1-32 case-sensitive letters, digits, and underscores and must be unique at the region level
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// List of the IDs of the security groups to attach
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// 
         /// Note: If this parameter is not specified or empty, the original input settings will be used.
         /// </summary>
-        [JsonProperty("InputSettings")]
+        [Newtonsoft.Json.JsonProperty("InputSettings")]
         public InputSettingInfo[] InputSettings{ get; set; }
 
 

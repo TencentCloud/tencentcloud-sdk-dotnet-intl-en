@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceProjectRequest : AbstractModel
+    public class ModifyDBInstanceProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,14 +30,14 @@ namespace TencentCloud.Cdb.V20170320.Models
         ///     "cdb-93h11efg"
         ///   ]
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// ID of the project to which instance belongs can be queried on the Projects page in the account center.
         /// Description: This item is required.
         /// </summary>
-        [JsonProperty("NewProjectId")]
+        [Newtonsoft.Json.JsonProperty("NewProjectId")]
         public long? NewProjectId{ get; set; }
 
 

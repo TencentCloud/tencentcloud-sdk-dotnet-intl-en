@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListClsLogTopicsRequest : AbstractModel
+    public class ListClsLogTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies whether to access CDN or ECDN. Valid values: `cdn` (default) and `ecdn`.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
 

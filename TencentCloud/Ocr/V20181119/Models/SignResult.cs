@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignResult : AbstractModel
+    public class SignResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Signature verification status. 1 indicates that the signature verification is passed.</p>
         /// </summary>
-        [JsonProperty("VerifyStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifyStatus")]
         public long? VerifyStatus{ get; set; }
 
         /// <summary>
         /// <p>Signer name</p>
         /// </summary>
-        [JsonProperty("SignerName")]
+        [Newtonsoft.Json.JsonProperty("SignerName")]
         public string SignerName{ get; set; }
 
         /// <summary>
         /// <p>Signature algorithm, such as SHA256withRSA</p>
         /// </summary>
-        [JsonProperty("SignAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SignAlgorithm")]
         public string SignAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>Signature time (Unix timestamp in milliseconds)</p>
         /// </summary>
-        [JsonProperty("SignTime")]
+        [Newtonsoft.Json.JsonProperty("SignTime")]
         public long? SignTime{ get; set; }
 
         /// <summary>
         /// <p>Signature verification information</p>
         /// </summary>
-        [JsonProperty("CertSn")]
+        [Newtonsoft.Json.JsonProperty("CertSn")]
         public string CertSn{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DesignVoiceAsyncOutput : AbstractModel
+    public class DesignVoiceAsyncOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Audition audio.</p>
         /// </summary>
-        [JsonProperty("TrialAudio")]
+        [Newtonsoft.Json.JsonProperty("TrialAudio")]
         public string TrialAudio{ get; set; }
 
 

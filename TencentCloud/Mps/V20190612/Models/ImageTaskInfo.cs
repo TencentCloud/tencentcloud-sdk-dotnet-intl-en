@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTaskInfo : AbstractModel
+    public class ImageTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TaskId of the image processing task.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task status.</p><p>Enumeration values: </p><ul><li>FINISH: Task completion</li><li>PROCESSING: Task processing</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Input file.</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p><p>Parameter format: YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Processing start time.</p><p>Parameter format: YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("BeginProcessTime")]
+        [Newtonsoft.Json.JsonProperty("BeginProcessTime")]
         public string BeginProcessTime{ get; set; }
 
         /// <summary>
         /// <p>End time.</p><p>Parameter format: YYYY-MM-DDThh:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>Subtask failure identifier.</p>
         /// </summary>
-        [JsonProperty("SubTaskHasFailed")]
+        [Newtonsoft.Json.JsonProperty("SubTaskHasFailed")]
         public bool? SubTaskHasFailed{ get; set; }
 
 

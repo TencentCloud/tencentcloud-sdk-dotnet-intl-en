@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7OfflineLog : AbstractModel
+    public class L7OfflineLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of the log packaging
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LogTime")]
+        [Newtonsoft.Json.JsonProperty("LogTime")]
         public long? LogTime{ get; set; }
 
         /// <summary>
         /// Subdomain name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Log size, in bytes
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Download address
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Log package name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LogPacketName")]
+        [Newtonsoft.Json.JsonProperty("LogPacketName")]
         public string LogPacketName{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL4ProxyRulesRequest : AbstractModel
+    public class ModifyL4ProxyRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Layer 4 Proxy Instance ID.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Forwarding rule list. Supports up to 200 forwarding rules at a time.
         /// Note: When L4ProxyRule is used here, RuleId is a required field. Protocol, PortRange, OriginType, OriginValue, OriginPortRange, ClientIPPassThroughMode, SessionPersist, SessionPersistTime, and RuleTag are optional fields. Retain existing value if not specified. Status should not be filled.
         /// </summary>
-        [JsonProperty("L4ProxyRules")]
+        [Newtonsoft.Json.JsonProperty("L4ProxyRules")]
         public L4ProxyRule[] L4ProxyRules{ get; set; }
 
 

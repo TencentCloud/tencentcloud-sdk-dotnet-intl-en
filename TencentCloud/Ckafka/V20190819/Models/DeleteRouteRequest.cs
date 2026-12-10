@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRouteRequest : AbstractModel
+    public class DeleteRouteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka cluster instance Id. obtain through the API [DescribeInstances](https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Route id, obtain through the API [DescribeRoute](https://www.tencentcloud.com/document/product/597/45484?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public long? RouteId{ get; set; }
 
         /// <summary>
         /// AppId of the caller.
         /// </summary>
-        [JsonProperty("CallerAppid")]
+        [Newtonsoft.Json.JsonProperty("CallerAppid")]
         public long? CallerAppid{ get; set; }
 
         /// <summary>
         /// Sets the scheduled deletion time for routes. only public network routes support scheduled deletion. available for any time within the next 24 hours.
         /// </summary>
-        [JsonProperty("DeleteRouteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteRouteTime")]
         public string DeleteRouteTime{ get; set; }
 
 

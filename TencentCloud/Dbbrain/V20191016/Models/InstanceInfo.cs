@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// The region where the instance belongs
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Health score
         /// </summary>
-        [JsonProperty("HealthScore")]
+        [Newtonsoft.Json.JsonProperty("HealthScore")]
         public long? HealthScore{ get; set; }
 
         /// <summary>
         /// Service
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Number of exceptions
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// Instance type. Valid values: 1: MASTER, 2: DR, 3: RO, 4: SDR
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// Number of cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Memory in MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Disk storage in GB
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
         /// <summary>
         /// Database version
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
         /// Private network address
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Private network port
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Access source
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Group name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Instance status. Valid values: 0: Delivering, 1: Running, 4: Terminating, 5: Isolated
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Subnet unified ID
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// cdb (TencentDB instance) type
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// cdb (TencentDB instance) initialization flag. Valid values: 0: not initialized, 1: initialized
         /// </summary>
-        [JsonProperty("InitFlag")]
+        [Newtonsoft.Json.JsonProperty("InitFlag")]
         public long? InitFlag{ get; set; }
 
         /// <summary>
         /// Task status
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// Unified VPC ID
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Instance inspection/overview status
         /// </summary>
-        [JsonProperty("InstanceConf")]
+        [Newtonsoft.Json.JsonProperty("InstanceConf")]
         public InstanceConfs InstanceConf{ get; set; }
 
         /// <summary>
         /// Resource expiration time
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// Whether it is an instance supported by DBbrain.
         /// </summary>
-        [JsonProperty("IsSupported")]
+        [Newtonsoft.Json.JsonProperty("IsSupported")]
         public bool? IsSupported{ get; set; }
 
         /// <summary>
         /// The status of instance security audit log. ON: enabled, OFF: disabled.
         /// </summary>
-        [JsonProperty("SecAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("SecAuditStatus")]
         public string SecAuditStatus{ get; set; }
 
         /// <summary>
         /// The status of instance audit log. ALL_AUDIT: full audit is enabled, RULE_AUDIT: rule audit is enabled, UNBOUND: audit is disabled.
         /// </summary>
-        [JsonProperty("AuditPolicyStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditPolicyStatus")]
         public string AuditPolicyStatus{ get; set; }
 
         /// <summary>
         /// The running status of instance audit log. normal: running, paused: suspension due to arrears
         /// </summary>
-        [JsonProperty("AuditRunningStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditRunningStatus")]
         public string AuditRunningStatus{ get; set; }
 
 

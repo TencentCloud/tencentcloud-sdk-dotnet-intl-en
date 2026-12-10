@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupDomainConfigResponse : AbstractModel
+    public class DescribeGroupDomainConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Nearest access configuration list of domain name resolution.
         /// </summary>
-        [JsonProperty("AccessRegionList")]
+        [Newtonsoft.Json.JsonProperty("AccessRegionList")]
         public DomainAccessRegionDict[] AccessRegionList{ get; set; }
 
         /// <summary>
         /// Default accesses Ip.
         /// </summary>
-        [JsonProperty("DefaultDnsIp")]
+        [Newtonsoft.Json.JsonProperty("DefaultDnsIp")]
         public string DefaultDnsIp{ get; set; }
 
         /// <summary>
         /// Connection group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Total number of configuration of access regions.
         /// </summary>
-        [JsonProperty("AccessRegionCount")]
+        [Newtonsoft.Json.JsonProperty("AccessRegionCount")]
         public long? AccessRegionCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

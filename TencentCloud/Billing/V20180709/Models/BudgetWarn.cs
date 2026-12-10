@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetWarn : AbstractModel
+    public class BudgetWarn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACTUAL amount
         /// FORECAST Amount
         /// </summary>
-        [JsonProperty("WarnType")]
+        [Newtonsoft.Json.JsonProperty("WarnType")]
         public string WarnType{ get; set; }
 
         /// <summary>
         /// PERCENTAGE Percentage of the budget amount, ABS Fixed value
         /// </summary>
-        [JsonProperty("CalType")]
+        [Newtonsoft.Json.JsonProperty("CalType")]
         public string CalType{ get; set; }
 
         /// <summary>
         /// Threshold (greater than or equal to 0)
         /// </summary>
-        [JsonProperty("ThresholdValue")]
+        [Newtonsoft.Json.JsonProperty("ThresholdValue")]
         public string ThresholdValue{ get; set; }
 
 

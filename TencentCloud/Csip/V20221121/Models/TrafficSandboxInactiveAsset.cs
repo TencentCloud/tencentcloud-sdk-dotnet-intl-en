@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxInactiveAsset : AbstractModel
+    public class TrafficSandboxInactiveAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. It is required only for host assets.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Container ID. Refill only for container assets.
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// Traffic sandbox plug-in status
         /// </summary>
-        [JsonProperty("TrafficPluginState")]
+        [Newtonsoft.Json.JsonProperty("TrafficPluginState")]
         public TrafficPluginState TrafficPluginState{ get; set; }
 
 

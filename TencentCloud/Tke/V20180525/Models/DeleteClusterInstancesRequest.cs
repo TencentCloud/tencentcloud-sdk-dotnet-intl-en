@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteClusterInstancesRequest : AbstractModel
+    public class DeleteClusterInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// List of Instance IDs
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Policy used to delete an instance in the cluster: `terminate` (terminates the instance. Only available for pay-as-you-go CVMs); `retain` (only removes it from the cluster. The instance will be retained.)
         /// </summary>
-        [JsonProperty("InstanceDeleteMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceDeleteMode")]
         public string InstanceDeleteMode{ get; set; }
 
         /// <summary>
         /// Whether or not there is forced deletion (when a node is initialized, the parameters can be specified as TRUE)
         /// </summary>
-        [JsonProperty("ForceDelete")]
+        [Newtonsoft.Json.JsonProperty("ForceDelete")]
         public bool? ForceDelete{ get; set; }
 
 

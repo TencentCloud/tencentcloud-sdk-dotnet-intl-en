@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Taint : AbstractModel
+    public class Taint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key of Taint
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Value of Taint
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Effect of Taint
         /// </summary>
-        [JsonProperty("Effect")]
+        [Newtonsoft.Json.JsonProperty("Effect")]
         public string Effect{ get; set; }
 
 

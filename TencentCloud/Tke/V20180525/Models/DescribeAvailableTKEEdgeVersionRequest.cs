@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAvailableTKEEdgeVersionRequest : AbstractModel
+    public class DescribeAvailableTKEEdgeVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// You can enter the `ClusterId` to query the current and latest versions of all cluster components.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardingTarget : AbstractModel
+    public class ForwardingTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Call forwarding target type. valid values: 1 (agent), 2 (skill group), 3 (extension).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Specifies the agent account when the call forwarding target is set to agent and Type is 1.
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// Specifies the ID of the skill group as the call forwarding target. fill when Type is 2.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// The account to which the call is forwarded is an extension. fill when Type is 3.
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public string Extension{ get; set; }
 
 

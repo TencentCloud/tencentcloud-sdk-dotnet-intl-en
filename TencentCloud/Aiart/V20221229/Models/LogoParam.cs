@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoParam : AbstractModel
+    public class LogoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Logo URL
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
         /// Logo Base64 code. Either the Base64 code or URL must be provided. If both are provided, URL prevails.
         /// </summary>
-        [JsonProperty("LogoImage")]
+        [Newtonsoft.Json.JsonProperty("LogoImage")]
         public string LogoImage{ get; set; }
 
         /// <summary>
         /// Coordinates of the logo image in the generated image. The logo image will be stretched according to the coordinates.
         /// </summary>
-        [JsonProperty("LogoRect")]
+        [Newtonsoft.Json.JsonProperty("LogoRect")]
         public LogoRect LogoRect{ get; set; }
 
 

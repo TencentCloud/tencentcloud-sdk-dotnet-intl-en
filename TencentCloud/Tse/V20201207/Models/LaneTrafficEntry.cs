@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaneTrafficEntry : AbstractModel
+    public class LaneTrafficEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,28 +28,28 @@ namespace TencentCloud.Tse.V20201207.Models
         /// // If type == "polarismesh.cn/service", selector is ServiceSelector
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EntryType")]
+        [Newtonsoft.Json.JsonProperty("EntryType")]
         public string EntryType{ get; set; }
 
         /// <summary>
         /// TSE cloud-native gateway selector
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TSEGatewaySelector")]
+        [Newtonsoft.Json.JsonProperty("TSEGatewaySelector")]
         public TSEGatewaySelector TSEGatewaySelector{ get; set; }
 
         /// <summary>
         /// Microservice gateway selector
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceGatewaySelector")]
+        [Newtonsoft.Json.JsonProperty("ServiceGatewaySelector")]
         public ServiceGatewaySelector ServiceGatewaySelector{ get; set; }
 
         /// <summary>
         /// Standard microservice selector
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceSelector")]
+        [Newtonsoft.Json.JsonProperty("ServiceSelector")]
         public ServiceSelector ServiceSelector{ get; set; }
 
 

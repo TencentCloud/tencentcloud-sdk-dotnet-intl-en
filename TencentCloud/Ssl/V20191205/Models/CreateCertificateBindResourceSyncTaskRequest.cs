@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCertificateBindResourceSyncTaskRequest : AbstractModel
+    public class CreateCertificateBindResourceSyncTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The list of certificate IDs, 100 IDs at most.
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
         /// Whether to use the cached results. Valid values: `1` (default) for yes and `0` for no. If any task completed within last 30 minutes exists under the current certificate ID, and the cache is used, the query result of the last task completed within 30 minutes will be read.
         /// </summary>
-        [JsonProperty("IsCache")]
+        [Newtonsoft.Json.JsonProperty("IsCache")]
         public ulong? IsCache{ get; set; }
 
 

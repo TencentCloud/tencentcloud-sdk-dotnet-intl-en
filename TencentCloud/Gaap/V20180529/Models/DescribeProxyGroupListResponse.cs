@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxyGroupListResponse : AbstractModel
+    public class DescribeProxyGroupListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of connection groups.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// List of connection groups.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyGroupList")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupList")]
         public ProxyGroupInfo[] ProxyGroupList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

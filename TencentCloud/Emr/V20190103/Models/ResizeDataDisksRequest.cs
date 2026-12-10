@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResizeDataDisksRequest : AbstractModel
+    public class ResizeDataDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the EMR cluster.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Scale-out value, which should be greater than the original capacity and a multiple of 10.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// ID list of nodes to be scaled out.
         /// </summary>
-        [JsonProperty("CvmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
         /// ID of the cloud disks to be scaled out.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Whether to scale out all cloud disks.
         /// </summary>
-        [JsonProperty("ResizeAll")]
+        [Newtonsoft.Json.JsonProperty("ResizeAll")]
         public bool? ResizeAll{ get; set; }
 
 

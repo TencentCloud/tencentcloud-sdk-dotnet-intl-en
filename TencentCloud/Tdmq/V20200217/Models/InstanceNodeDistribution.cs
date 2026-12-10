@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNodeDistribution : AbstractModel
+    public class InstanceNodeDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// AZ ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// This flag is true if there is a scheduling task with no switchback AZs.
         /// </summary>
-        [JsonProperty("NodePermWipeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodePermWipeFlag")]
         public bool? NodePermWipeFlag{ get; set; }
 
         /// <summary>
         /// Availability zone status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneStatus")]
+        [Newtonsoft.Json.JsonProperty("ZoneStatus")]
         public string ZoneStatus{ get; set; }
 
 

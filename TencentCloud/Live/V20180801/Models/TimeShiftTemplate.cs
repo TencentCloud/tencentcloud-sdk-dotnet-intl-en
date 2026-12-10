@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftTemplate : AbstractModel
+    public class TimeShiftTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// The time shifting duration.
         /// Unit: second
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// Unit: Second.
         /// Default value: 5
         /// </summary>
-        [JsonProperty("ItemDuration")]
+        [Newtonsoft.Json.JsonProperty("ItemDuration")]
         public ulong? ItemDuration{ get; set; }
 
         /// <summary>
         /// The template ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// The template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `Overseas`: Outside the Chinese mainland.
         /// Default value: `Mainland`.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -72,14 +70,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// If you pass in `true`, the original stream will be recorded.
         /// Default value: `false`.
         /// </summary>
-        [JsonProperty("RemoveWatermark")]
+        [Newtonsoft.Json.JsonProperty("RemoveWatermark")]
         public bool? RemoveWatermark{ get; set; }
 
         /// <summary>
         /// The transcoding template IDs.
         /// This API works only if `RemoveWatermark` is `false`.
         /// </summary>
-        [JsonProperty("TranscodeTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTemplateIds")]
         public ulong?[] TranscodeTemplateIds{ get; set; }
 
 

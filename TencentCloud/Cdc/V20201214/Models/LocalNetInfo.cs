@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalNetInfo : AbstractModel
+    public class LocalNetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Network id 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Routing information 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("BGPRoute")]
+        [Newtonsoft.Json.JsonProperty("BGPRoute")]
         public string BGPRoute{ get; set; }
 
         /// <summary>
         /// Local IP 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LocalIp")]
+        [Newtonsoft.Json.JsonProperty("LocalIp")]
         public string LocalIp{ get; set; }
 
 

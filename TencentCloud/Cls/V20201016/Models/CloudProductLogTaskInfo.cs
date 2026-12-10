@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudProductLogTaskInfo : AbstractModel
+    public class CloudProductLogTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log service region</p>
         /// </summary>
-        [JsonProperty("ClsRegion")]
+        [Newtonsoft.Json.JsonProperty("ClsRegion")]
         public string ClsRegion{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Logset ID</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>Log topic ID.</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Extended information for logging configuration, generally used to store additional log delivery configuration</p>
         /// </summary>
-        [JsonProperty("Extend")]
+        [Newtonsoft.Json.JsonProperty("Extend")]
         public string Extend{ get; set; }
 
         /// <summary>
         /// <p>Log type, supports enumeration: CDS-AUDIT, CDS-RISK, CDB-AUDIT, TDSQL-C-AUDIT, MongoDB-AUDIT, MongoDB-SlowLog, MongoDB-ErrorLog, TDMYSQL-SLOW, DCDB-AUDIT, DCDB-SLOW, DCDB-ERROR, MariaDB-AUDIT, MariaDB-SLOW, MariaDB-ERROR, PostgreSQL-SLOW, PostgreSQL-ERROR, PostgreSQL-AUDIT, BH-FILELOG, BH-COMMANDLOG, APIS-ACCESS</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>Task status: 0 creating, 1 creation completed, 2 deleting</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Tag information of the topic associated with the delivery task</p>
         /// </summary>
-        [JsonProperty("TopicTags")]
+        [Newtonsoft.Json.JsonProperty("TopicTags")]
         public Tag[] TopicTags{ get; set; }
 
         /// <summary>
         /// <p>Tag information of the logset associated with the delivery task</p>
         /// </summary>
-        [JsonProperty("LogsetTags")]
+        [Newtonsoft.Json.JsonProperty("LogsetTags")]
         public Tag[] LogsetTags{ get; set; }
 
 

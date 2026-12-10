@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerDsEventRequest : AbstractModel
+    public class TriggerDsEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Event Instance Information
         /// </summary>
-        [JsonProperty("EventCaseList")]
+        [Newtonsoft.Json.JsonProperty("EventCaseList")]
         public EventCaseDTO[] EventCaseList{ get; set; }
 
         /// <summary>
         /// Event Instance Information (Continuous Time)
         /// </summary>
-        [JsonProperty("EventBatchCaseList")]
+        [Newtonsoft.Json.JsonProperty("EventBatchCaseList")]
         public EventBatchCaseDTO[] EventBatchCaseList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnterpriseSecurityGroupRuleRequest : AbstractModel
+    public class DescribeEnterpriseSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// 1 by default.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public string PageNo{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// Maximum value: 50.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public string PageSize{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// region: region (ap-gaungzhou)
         /// Wildcards are supported.
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// region: region (ap-gaungzhou)
         /// Wildcards are supported.
         /// </summary>
-        [JsonProperty("DestContent")]
+        [Newtonsoft.Json.JsonProperty("DestContent")]
         public string DestContent{ get; set; }
 
         /// <summary>
         /// Rule description. Wildcards are supported.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -77,14 +75,14 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// accept: allow
         /// drop: deny
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable the rules. Default: enable. Valid values:
         /// true: enable; false: disable
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
         /// <summary>
@@ -92,19 +90,19 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// -1/-1: all ports
         /// 80: port 80
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Protocol. TCP/UDP/ICMP/ANY
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Parameter template ID of port and protocol type; mutually exclusive with Protocol and Port
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatMiniProgramPublishTask : AbstractModel
+    public class WechatMiniProgramPublishTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// PROCESSING: Processing;
         /// FINISH: completed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -44,25 +42,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0: success;</li>
         /// <li>Other value: failure.</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Publish the video file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Transcoding template ID of the published video. 0 represents the original video.
         /// </summary>
-        [JsonProperty("SourceDefinition")]
+        [Newtonsoft.Json.JsonProperty("SourceDefinition")]
         public ulong? SourceDefinition{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Failed: Release failure;</li>
         /// <li>Rejected: The audio and video moderation failed to pass.</li>
         /// </summary>
-        [JsonProperty("PublishResult")]
+        [Newtonsoft.Json.JsonProperty("PublishResult")]
         public string PublishResult{ get; set; }
 
 

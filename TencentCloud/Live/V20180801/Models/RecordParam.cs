@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordParam : AbstractModel
+    public class RecordParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Value range: 30-7200
         /// This parameter is invalid for HLS. Only one HLS file will be generated from push start to push end.
         /// </summary>
-        [JsonProperty("RecordInterval")]
+        [Newtonsoft.Json.JsonProperty("RecordInterval")]
         public long? RecordInterval{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// Value range: 0-129600000 seconds (0-1500 days)
         /// `0`: permanent
         /// </summary>
-        [JsonProperty("StorageTime")]
+        [Newtonsoft.Json.JsonProperty("StorageTime")]
         public long? StorageTime{ get; set; }
 
         /// <summary>
         /// Whether to enable recording in the current format. Default value: 0. 0: no, 1: yes.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// VOD subapplication ID.
         /// </summary>
-        [JsonProperty("VodSubAppId")]
+        [Newtonsoft.Json.JsonProperty("VodSubAppId")]
         public long? VodSubAppId{ get; set; }
 
         /// <summary>
@@ -74,14 +72,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// If this parameter is not set, the recording filename will be `{StreamID}_{StartYear}-{StartMonth}-{StartDay}-{StartHour}-{StartMinute}-{StartSecond}_{EndYear}-{EndMonth}-{EndDay}-{EndHour}-{EndMinute}-{EndSecond}` by default
         /// </summary>
-        [JsonProperty("VodFileName")]
+        [Newtonsoft.Json.JsonProperty("VodFileName")]
         public string VodFileName{ get; set; }
 
         /// <summary>
         /// Task flow
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Procedure")]
+        [Newtonsoft.Json.JsonProperty("Procedure")]
         public string Procedure{ get; set; }
 
         /// <summary>
@@ -90,14 +88,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// `cold`: STANDARD_IA
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("StorageMode")]
+        [Newtonsoft.Json.JsonProperty("StorageMode")]
         public string StorageMode{ get; set; }
 
         /// <summary>
         /// VOD subapplication category
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
 

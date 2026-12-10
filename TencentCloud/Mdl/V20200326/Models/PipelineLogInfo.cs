@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineLogInfo : AbstractModel
+    public class PipelineLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log information of pipeline 0.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pipeline0")]
+        [Newtonsoft.Json.JsonProperty("Pipeline0")]
         public LogInfo[] Pipeline0{ get; set; }
 
         /// <summary>
         /// Log information of pipeline 1.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pipeline1")]
+        [Newtonsoft.Json.JsonProperty("Pipeline1")]
         public LogInfo[] Pipeline1{ get; set; }
 
 

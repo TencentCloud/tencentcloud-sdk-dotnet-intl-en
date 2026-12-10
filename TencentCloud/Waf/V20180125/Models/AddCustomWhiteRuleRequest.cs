@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCustomWhiteRuleRequest : AbstractModel
+    public class AddCustomWhiteRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Priority
         /// </summary>
-        [JsonProperty("SortId")]
+        [Newtonsoft.Json.JsonProperty("SortId")]
         public string SortId{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Policy details
         /// </summary>
-        [JsonProperty("Strategies")]
+        [Newtonsoft.Json.JsonProperty("Strategies")]
         public Strategy[] Strategies{ get; set; }
 
         /// <summary>
         /// Domain name for adding policy
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Details of release
         /// </summary>
-        [JsonProperty("Bypass")]
+        [Newtonsoft.Json.JsonProperty("Bypass")]
         public string Bypass{ get; set; }
 
         /// <summary>
         /// Scheduled task type
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
         /// Scheduled task configuration
         /// </summary>
-        [JsonProperty("JobDateTime")]
+        [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
 

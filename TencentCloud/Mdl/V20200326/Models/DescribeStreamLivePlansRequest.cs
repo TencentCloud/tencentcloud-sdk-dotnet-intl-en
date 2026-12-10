@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLivePlansRequest : AbstractModel
+    public class DescribeStreamLivePlansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the channel whose events you want to query
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

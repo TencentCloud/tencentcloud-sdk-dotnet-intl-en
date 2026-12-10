@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExportJobResultRequest : AbstractModel
+    public class DescribeExportJobResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value of the `JobId` field returned by `CreateExportComplianceStatusListJob`
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

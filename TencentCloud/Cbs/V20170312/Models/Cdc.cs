@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cdc : AbstractModel
+    public class Cdc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CageId")]
+        [Newtonsoft.Json.JsonProperty("CageId")]
         public string CageId{ get; set; }
 
         /// <summary>
         /// Exclusive cluster status. value ranges from:<br><li>NORMAL: NORMAL;</li><br><li>CLOSED: CLOSED. at this time, the exclusive cluster will be unavailable to create new cloud disks;</li><br><li>FAULT: abnormal exclusive cluster status. at this point, the exclusive cluster will be inoperable, and the tencent cloud ops team will promptly fix the cluster;</li><br><li>ISOLATED: the exclusive cluster is ISOLATED due to not renewed timely. at this moment, the exclusive cluster will be unavailable to create new cloud disks, and the corresponding cloud disks will also be inoperable.</li>.
         /// </summary>
-        [JsonProperty("CdcState")]
+        [Newtonsoft.Json.JsonProperty("CdcState")]
         public string CdcState{ get; set; }
 
         /// <summary>
         /// Specifies the AZ ID of the exclusive cluster.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CdcName")]
+        [Newtonsoft.Json.JsonProperty("CdcName")]
         public string CdcName{ get; set; }
 
         /// <summary>
         /// Specifies the capacity size of the dedicated cluster.
         /// </summary>
-        [JsonProperty("CdcResource")]
+        [Newtonsoft.Json.JsonProperty("CdcResource")]
         public CdcSize CdcResource{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// Exclusive cluster type. valid values: <br><li>CLOUD_BASIC: BASIC CLOUD disk cluster</li><br><li>CLOUD_PREMIUM: high-performance CLOUD block storage cluster</li><br><li>CLOUD_SSD: SSD CLOUD disk cluster.</li>.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Expiry time of the dedicated cloud disk cluster.
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// Creation time of the resource pool.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Number of cloud disks created in the current cluster.
         /// </summary>
-        [JsonProperty("DiskNumber")]
+        [Newtonsoft.Json.JsonProperty("DiskNumber")]
         public ulong? DiskNumber{ get; set; }
 
 

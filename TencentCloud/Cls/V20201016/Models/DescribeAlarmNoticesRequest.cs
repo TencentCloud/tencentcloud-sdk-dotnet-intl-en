@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNoticesRequest : AbstractModel
+    public class DescribeAlarmNoticesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -54,19 +52,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// "Filters":[{"Key":"deliverFlag","Values":["2"]}]
         /// The maximum number of Filters per request is 10, and the maximum for Filter.Values is 5.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Page offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of entries per page. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - true: Need to return.
         /// - false: do not return (default false).
         /// </summary>
-        [JsonProperty("HasAlarmShieldCount")]
+        [Newtonsoft.Json.JsonProperty("HasAlarmShieldCount")]
         public bool? HasAlarmShieldCount{ get; set; }
 
 

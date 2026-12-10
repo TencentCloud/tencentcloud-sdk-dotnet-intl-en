@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceContainerConfig : AbstractModel
+    public class InferenceContainerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud container mirroring service.</li></p>
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// <p>TCR image repository info. Required when ImageType is TCR.</p>
         /// </summary>
-        [JsonProperty("TcrRepositoryConfig")]
+        [Newtonsoft.Json.JsonProperty("TcrRepositoryConfig")]
         public InferenceTCRRepositoryConfig TcrRepositoryConfig{ get; set; }
 
         /// <summary>
         /// <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
         /// </summary>
-        [JsonProperty("StartupCommand")]
+        [Newtonsoft.Json.JsonProperty("StartupCommand")]
         public string StartupCommand{ get; set; }
 
         /// <summary>
         /// <p>Environment variables for the container runtime. Supports up to 10 variables.</p>
         /// </summary>
-        [JsonProperty("EnvironmentVariables")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentVariables")]
         public InferenceEnvironmentVariable[] EnvironmentVariables{ get; set; }
 
         /// <summary>
         /// <p>Container health check configuration.</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public InferenceHealthCheckConfig HealthCheckConfig{ get; set; }
 
 

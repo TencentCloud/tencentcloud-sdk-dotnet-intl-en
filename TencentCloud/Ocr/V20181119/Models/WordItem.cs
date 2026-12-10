@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WordItem : AbstractModel
+    public class WordItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The text content.
         /// </summary>
-        [JsonProperty("DetectedText")]
+        [Newtonsoft.Json.JsonProperty("DetectedText")]
         public string DetectedText{ get; set; }
 
         /// <summary>
         /// The coordinates of the four vertices.
         /// </summary>
-        [JsonProperty("Coord")]
+        [Newtonsoft.Json.JsonProperty("Coord")]
         public Polygon Coord{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// Specifies the four-point coordinate of the word.
         /// </summary>
-        [JsonProperty("WordCoord")]
+        [Newtonsoft.Json.JsonProperty("WordCoord")]
         public WordPolygon[] WordCoord{ get; set; }
 
 

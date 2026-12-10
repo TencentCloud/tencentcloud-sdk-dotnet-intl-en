@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCurrentPlaylistRequest : AbstractModel
+    public class DescribeCurrentPlaylistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID.</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Carousel playlist unique identifier.</p>
         /// </summary>
-        [JsonProperty("RoundPlayId")]
+        [Newtonsoft.Json.JsonProperty("RoundPlayId")]
         public string RoundPlayId{ get; set; }
 
         /// <summary>
         /// <p>Length of the returned playlist. Maximum: 10. Default value: 5.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkloadGroupRequest : AbstractModel
+    public class DeleteWorkloadGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Resource group name to be deleted
         /// </summary>
-        [JsonProperty("WorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroupName")]
         public string WorkloadGroupName{ get; set; }
 
 

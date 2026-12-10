@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoginWhiteListRequest : AbstractModel
+    public class ModifyLoginWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whitelist rule
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public LoginWhiteListsRule Rules{ get; set; }
 
 

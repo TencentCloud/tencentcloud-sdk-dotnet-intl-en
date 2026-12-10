@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmStatisticsRequest : AbstractModel
+    public class DescribeDspmStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Filter by asset type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li><li>cynosdb: cynosdb</li></ul><p>Default value: empty by default, meaning no filtering by asset type and return all asset information</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string[] AssetType{ get; set; }
 
 

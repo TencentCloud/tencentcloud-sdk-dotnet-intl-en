@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentReviewOcrResult : AbstractModel
+    public class ContentReviewOcrResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Score of Ocr text identification result. Value range: 0-100.</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>Result suggestions for Ocr text identification. Value range:</p><li>pass;</li><li>review;</li><li>block.</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>List of suspicious keywords for Ocr text identification.</p>
         /// </summary>
-        [JsonProperty("KeywordSet")]
+        [Newtonsoft.Json.JsonProperty("KeywordSet")]
         public string[] KeywordSet{ get; set; }
 
         /// <summary>
         /// <p>Area coordinates (pixel level) where the suspected text appears in Ocr text identification, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.</p>
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
 

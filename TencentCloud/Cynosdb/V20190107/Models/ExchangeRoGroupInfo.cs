@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExchangeRoGroupInfo : AbstractModel
+    public class ExchangeRoGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source RO group information
         /// </summary>
-        [JsonProperty("SrcRoGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcRoGroupInfo")]
         public RollbackRoGroupInfo SrcRoGroupInfo{ get; set; }
 
         /// <summary>
         /// Target RO group information
         /// </summary>
-        [JsonProperty("DstRoGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("DstRoGroupInfo")]
         public RollbackRoGroupInfo DstRoGroupInfo{ get; set; }
 
 

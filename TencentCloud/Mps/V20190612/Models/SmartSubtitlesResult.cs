@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitlesResult : AbstractModel
+    public class SmartSubtitlesResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - PureSubtitleTrans: pure subtitle translation.
         /// - OcrFullTextRecognition: text-based subtitle extraction.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Full speech recognition result. When Type is
         /// Valid when AsrFullTextRecognition is set.
         /// </summary>
-        [JsonProperty("AsrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextTask")]
         public SmartSubtitleTaskAsrFullTextResult AsrFullTextTask{ get; set; }
 
         /// <summary>
@@ -46,20 +44,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Valid when set to TransTextRecognition.
         /// </summary>
-        [JsonProperty("TransTextTask")]
+        [Newtonsoft.Json.JsonProperty("TransTextTask")]
         public SmartSubtitleTaskTransTextResult TransTextTask{ get; set; }
 
         /// <summary>
         /// The translation result of the pure subtitle file is returned when the translation type is PureSubtitleTrans.
         /// </summary>
-        [JsonProperty("PureSubtitleTransTask")]
+        [Newtonsoft.Json.JsonProperty("PureSubtitleTransTask")]
         public PureSubtitleTransResult PureSubtitleTransTask{ get; set; }
 
         /// <summary>
         /// Text-based subtitle extraction result. This field is valid when the value of Type is
         /// Valid when OcrFullTextRecognition is set.
         /// </summary>
-        [JsonProperty("OcrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextTask")]
         public SmartSubtitleTaskFullTextResult OcrFullTextTask{ get; set; }
 
 

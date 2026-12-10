@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginWhiteItem : AbstractModel
+    public class LoginWhiteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Allowlist type: Custom - custom allowlist; Learn - self-learning allowlist</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>AppId of the account associated with the policy, used to distinguish and locate for subsequent editing in multi-account scenarios</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Rule ID; for self-learning, it is the rule group ID (minimum line ID in the group)</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Login source IP (comma-separated); self-learning allowlist is always empty</p>
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// <p>Login usernames (separate with commas); self-learning allowlist is always empty</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Starting HH:MM when logging in; the self-learning allowlist is always empty</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Login period ends at HH:MM; self-learning allowlist is always empty</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Common login location list</p>
         /// </summary>
-        [JsonProperty("Places")]
+        [Newtonsoft.Json.JsonProperty("Places")]
         public LoginWhitePlace[] Places{ get; set; }
 
         /// <summary>
         /// <p>Common login location display copy (comma-separated) for direct display in the list</p>
         /// </summary>
-        [JsonProperty("Locations")]
+        [Newtonsoft.Json.JsonProperty("Locations")]
         public string Locations{ get; set; }
 
         /// <summary>
         /// <p>Effective asset scope: 0-specified hosts (host or tag hit) 1-all hosts</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <p>Effective host QUUID list (one-to-one correspondence with InstanceIDs)</p>
         /// </summary>
-        [JsonProperty("QUUIDS")]
+        [Newtonsoft.Json.JsonProperty("QUUIDS")]
         public string[] QUUIDS{ get; set; }
 
         /// <summary>
         /// <p>List of host instance IDs that take effect (one-to-one correspondence with QUUIDS)</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Remove host QUUID list</p>
         /// </summary>
-        [JsonProperty("ExcludeQUUIDS")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQUUIDS")]
         public string[] ExcludeQUUIDS{ get; set; }
 
         /// <summary>
         /// <p>Host instance ID list for removal</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>List of effective tag details.</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public EDRRuleTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>Hosts: custom to the specified number of hosts (0 when Scope=1, all hosts displayed on the front-end); self-learning is the number of deduplicated hosts in the group</p>
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Creation time, format 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Last modification time, format 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

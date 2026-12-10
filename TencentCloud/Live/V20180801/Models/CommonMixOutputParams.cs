@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixOutputParams : AbstractModel
+    public class CommonMixOutputParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output stream name.
         /// </summary>
-        [JsonProperty("OutputStreamName")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamName")]
         public string OutputStreamName{ get; set; }
 
         /// <summary>
@@ -37,55 +35,55 @@ namespace TencentCloud.Live.V20180801.Models
         /// If you want the stream mix result to be a new stream, enter 1.
         /// If this value is 1, `output_stream_id` cannot appear in `input_stram_list`, and there cannot be a stream with the same ID on the LVB backend.
         /// </summary>
-        [JsonProperty("OutputStreamType")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamType")]
         public long? OutputStreamType{ get; set; }
 
         /// <summary>
         /// The output bitrate. Value range: 1-10000.
         /// If you do not specify this, the system will select a bitrate automatically.
         /// </summary>
-        [JsonProperty("OutputStreamBitRate")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamBitRate")]
         public long? OutputStreamBitRate{ get; set; }
 
         /// <summary>
         /// Output stream GOP size. Value range: [1,10].
         /// If this parameter is left empty, the system will automatically determine.
         /// </summary>
-        [JsonProperty("OutputStreamGop")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamGop")]
         public long? OutputStreamGop{ get; set; }
 
         /// <summary>
         /// Output stream frame rate. Value range: [1,60].
         /// If this parameter is left empty, the system will automatically determine.
         /// </summary>
-        [JsonProperty("OutputStreamFrameRate")]
+        [Newtonsoft.Json.JsonProperty("OutputStreamFrameRate")]
         public long? OutputStreamFrameRate{ get; set; }
 
         /// <summary>
         /// Output stream audio bitrate. Value range: [1,500]
         /// If this parameter is left empty, the system will automatically determine.
         /// </summary>
-        [JsonProperty("OutputAudioBitRate")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioBitRate")]
         public long? OutputAudioBitRate{ get; set; }
 
         /// <summary>
         /// Output stream audio sample rate. Valid values: [96000, 88200, 64000, 48000, 44100, 32000,24000, 22050, 16000, 12000, 11025, 8000].
         /// If this parameter is left empty, the system will automatically determine.
         /// </summary>
-        [JsonProperty("OutputAudioSampleRate")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioSampleRate")]
         public long? OutputAudioSampleRate{ get; set; }
 
         /// <summary>
         /// Output stream audio sound channel. Valid values: [1,2].
         /// If this parameter is left empty, the system will automatically determine.
         /// </summary>
-        [JsonProperty("OutputAudioChannels")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioChannels")]
         public long? OutputAudioChannels{ get; set; }
 
         /// <summary>
         /// SEI information in output stream. If there are no special needs, leave it empty.
         /// </summary>
-        [JsonProperty("MixSei")]
+        [Newtonsoft.Json.JsonProperty("MixSei")]
         public string MixSei{ get; set; }
 
 

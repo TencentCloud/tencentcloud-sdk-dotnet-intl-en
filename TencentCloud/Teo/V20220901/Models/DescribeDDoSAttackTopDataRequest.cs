@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSAttackTopDataRequest : AbstractModel
+    public class DescribeDDoSAttackTopDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time. The query time range (`EndTime` - `StartTime`) must be less than or equal to 31 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>ddos_attackFlux_sip: ranking by number of attacks from attack source IPs;</li>
         /// <li>ddos_attackFlux_sregion: ranking of attackNum by attack source region.</li>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Site ID set. This parameter will change from optional to required after May 30, 2024. For details, see the announcement: [Tencent Cloud EdgeOne Cloud API Change Notification](https://www.tencentcloud.com/document/product/1552/104902?from_cn_redirect=1). Import up to 100 site IDs. To query data of all sites under the Tencent Cloud root account, use `*` instead. To query account-level data, you need permission for all site resources of this interface.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Set of DDoS policy group IDs. If not specified, all policy IDs are selected by default.
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public long?[] PolicyIds{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>icmpFlood: ICMP flood attack;</li>
         /// <li>all: all attack types.</li>If this parameter is not input, the default value `all` is used, indicating a query for all attack types.
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
@@ -75,19 +73,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>udp: UDP protocol;</li>
         /// <li>all: all protocol types.</li>If this parameter is not input, the default value `all` is used, indicating a query for all protocols.
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
         /// <summary>
         /// Port number.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Indicates the top N data to be queried. If this parameter is not input, the default value is 10, indicating querying the top 10 data.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas: global (excluding the Chinese mainland) data;</li>
         /// <li>mainland: Chinese mainland data.</li>If not specified, the region will be smart selected according to the user's location.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkGroupRequest : AbstractModel
+    public class ModifyWorkGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Working group IDs
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// Working group description, and the upper limit of the number of its characters is 50.
         /// </summary>
-        [JsonProperty("WorkGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupDescription")]
         public string WorkGroupDescription{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssistantCidr : AbstractModel
+    public class AssistantCidr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID, such as `vpc-6v2ht8q5`
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Secondary CIDR, such as `172.16.0.0/16`
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Secondary CIDR block type. 0: general secondary CIDR block; 1: container secondary CIDR block. Default value: 0.
         /// </summary>
-        [JsonProperty("AssistantType")]
+        [Newtonsoft.Json.JsonProperty("AssistantType")]
         public ulong? AssistantType{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public Subnet[] SubnetSet{ get; set; }
 
 

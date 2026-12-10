@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOpsAlarmRuleRequest : AbstractModel
+    public class DeleteOpsAlarmRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Alarm Rule Unique ID. Obtained from the response of the CreateAlarmRule API. Either this field or AlarmRuleName must be provided.
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
 

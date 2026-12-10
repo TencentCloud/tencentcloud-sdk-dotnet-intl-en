@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancingRequest : AbstractModel
+    public class DescribeLoadBalancingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Ignore query string parameter
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Specifies whether the `Host` parameter supports fuzzy match
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

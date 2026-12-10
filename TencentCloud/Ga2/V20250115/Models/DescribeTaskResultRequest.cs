@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskResultRequest : AbstractModel
+    public class DescribeTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asynchronous task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

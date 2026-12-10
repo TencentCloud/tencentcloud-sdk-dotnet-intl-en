@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMaintainTimeWindowRequest : AbstractModel
+    public class ModifyMaintainTimeWindowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Maintenance start time. time zone is UTC+8.
         /// </summary>
-        [JsonProperty("MaintainStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaintainStartTime")]
         public string MaintainStartTime{ get; set; }
 
         /// <summary>
         /// Maintenance duration. unit: hr. value range: [1,4].
         /// </summary>
-        [JsonProperty("MaintainDuration")]
+        [Newtonsoft.Json.JsonProperty("MaintainDuration")]
         public ulong? MaintainDuration{ get; set; }
 
         /// <summary>
         /// Specifies the maintenance period.
         /// </summary>
-        [JsonProperty("MaintainWeekDays")]
+        [Newtonsoft.Json.JsonProperty("MaintainWeekDays")]
         public string[] MaintainWeekDays{ get; set; }
 
 

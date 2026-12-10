@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowSRTInfo : AbstractModel
+    public class FlowSRTInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Timestamp in seconds.</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// <p>Packet loss rate on transmitting.</p>
         /// </summary>
-        [JsonProperty("SendPacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("SendPacketLossRate")]
         public long? SendPacketLossRate{ get; set; }
 
         /// <summary>
         /// <p>Retransmission rate.</p>
         /// </summary>
-        [JsonProperty("SendRetransmissionRate")]
+        [Newtonsoft.Json.JsonProperty("SendRetransmissionRate")]
         public long? SendRetransmissionRate{ get; set; }
 
         /// <summary>
         /// <p>Packet loss rate on receiving.</p>
         /// </summary>
-        [JsonProperty("RecvPacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("RecvPacketLossRate")]
         public long? RecvPacketLossRate{ get; set; }
 
         /// <summary>
         /// <p>Receiving retransmission rate.</p>
         /// </summary>
-        [JsonProperty("RecvRetransmissionRate")]
+        [Newtonsoft.Json.JsonProperty("RecvRetransmissionRate")]
         public long? RecvRetransmissionRate{ get; set; }
 
         /// <summary>
         /// <p>RTT latency to the peer.</p>
         /// </summary>
-        [JsonProperty("RTT")]
+        [Newtonsoft.Json.JsonProperty("RTT")]
         public long? RTT{ get; set; }
 
         /// <summary>
         /// <p>Flag the same streaming session.</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Number of discarded packets on sending.</p>
         /// </summary>
-        [JsonProperty("SendPacketDropNumber")]
+        [Newtonsoft.Json.JsonProperty("SendPacketDropNumber")]
         public long? SendPacketDropNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of received dropped packets.</p>
         /// </summary>
-        [JsonProperty("RecvPacketDropNumber")]
+        [Newtonsoft.Json.JsonProperty("RecvPacketDropNumber")]
         public long? RecvPacketDropNumber{ get; set; }
 
         /// <summary>
         /// <p>Bandwidth.</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public float? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>Transmit bandwidth</p>
         /// </summary>
-        [JsonProperty("SendBandwidth")]
+        [Newtonsoft.Json.JsonProperty("SendBandwidth")]
         public float? SendBandwidth{ get; set; }
 
         /// <summary>
         /// <p>Receiving bandwidth</p>
         /// </summary>
-        [JsonProperty("RecvBandwidth")]
+        [Newtonsoft.Json.JsonProperty("RecvBandwidth")]
         public float? RecvBandwidth{ get; set; }
 
         /// <summary>
         /// <p>Sent packet count</p>
         /// </summary>
-        [JsonProperty("SendPackets")]
+        [Newtonsoft.Json.JsonProperty("SendPackets")]
         public long? SendPackets{ get; set; }
 
         /// <summary>
         /// <p>Number of received packets</p>
         /// </summary>
-        [JsonProperty("RecvPackets")]
+        [Newtonsoft.Json.JsonProperty("RecvPackets")]
         public long? RecvPackets{ get; set; }
 
         /// <summary>
         /// <p>Sending lost packets</p>
         /// </summary>
-        [JsonProperty("SendLostPackets")]
+        [Newtonsoft.Json.JsonProperty("SendLostPackets")]
         public long? SendLostPackets{ get; set; }
 
         /// <summary>
         /// <p>Accept lost packets</p>
         /// </summary>
-        [JsonProperty("RecvLostPackets")]
+        [Newtonsoft.Json.JsonProperty("RecvLostPackets")]
         public long? RecvLostPackets{ get; set; }
 
         /// <summary>
         /// <p>Sent retransmission packet count</p>
         /// </summary>
-        [JsonProperty("SendRetransmitPackets")]
+        [Newtonsoft.Json.JsonProperty("SendRetransmitPackets")]
         public long? SendRetransmitPackets{ get; set; }
 
         /// <summary>
         /// <p>Number of received retransmission packets</p>
         /// </summary>
-        [JsonProperty("RecvRetransmitPackets")]
+        [Newtonsoft.Json.JsonProperty("RecvRetransmitPackets")]
         public long? RecvRetransmitPackets{ get; set; }
 
         /// <summary>
         /// <p>Flight window size</p>
         /// </summary>
-        [JsonProperty("FlightSize")]
+        [Newtonsoft.Json.JsonProperty("FlightSize")]
         public long? FlightSize{ get; set; }
 
         /// <summary>
         /// <p>Congestion window.</p>
         /// </summary>
-        [JsonProperty("CongestionWindow")]
+        [Newtonsoft.Json.JsonProperty("CongestionWindow")]
         public long? CongestionWindow{ get; set; }
 
         /// <summary>
         /// <p>Sending buffer (ms)</p>
         /// </summary>
-        [JsonProperty("SendBuffer")]
+        [Newtonsoft.Json.JsonProperty("SendBuffer")]
         public long? SendBuffer{ get; set; }
 
         /// <summary>
         /// <p>Receive buffer (ms)</p>
         /// </summary>
-        [JsonProperty("RecvBuffer")]
+        [Newtonsoft.Json.JsonProperty("RecvBuffer")]
         public long? RecvBuffer{ get; set; }
 
         /// <summary>
         /// <p>Sending delay</p>
         /// </summary>
-        [JsonProperty("SendLatency")]
+        [Newtonsoft.Json.JsonProperty("SendLatency")]
         public long? SendLatency{ get; set; }
 
         /// <summary>
         /// <p>Receive latency</p>
         /// </summary>
-        [JsonProperty("RecvLatency")]
+        [Newtonsoft.Json.JsonProperty("RecvLatency")]
         public long? RecvLatency{ get; set; }
 
         /// <summary>
         /// <p>Sent NAK packet count</p>
         /// </summary>
-        [JsonProperty("SendNAKPackets")]
+        [Newtonsoft.Json.JsonProperty("SendNAKPackets")]
         public long? SendNAKPackets{ get; set; }
 
         /// <summary>
         /// <p>Number of received NAK packets</p>
         /// </summary>
-        [JsonProperty("RecvNAKPackets")]
+        [Newtonsoft.Json.JsonProperty("RecvNAKPackets")]
         public long? RecvNAKPackets{ get; set; }
 
 

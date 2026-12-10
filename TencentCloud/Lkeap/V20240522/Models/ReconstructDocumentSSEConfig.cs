@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReconstructDocumentSSEConfig : AbstractModel
+    public class ReconstructDocumentSSEConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - 1: returned as HTML.
         /// The default is 0.
         /// </summary>
-        [JsonProperty("TableResultType")]
+        [Newtonsoft.Json.JsonProperty("TableResultType")]
         public string TableResultType{ get; set; }
 
         /// <summary>
@@ -39,19 +37,19 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - 1: only return the text content extracted from the image in markdown.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("MarkdownImageResponseType")]
+        [Newtonsoft.Json.JsonProperty("MarkdownImageResponseType")]
         public string MarkdownImageResponseType{ get; set; }
 
         /// <summary>
         /// Whether the Markdown file contains page number information.
         /// </summary>
-        [JsonProperty("ReturnPageFormat")]
+        [Newtonsoft.Json.JsonProperty("ReturnPageFormat")]
         public bool? ReturnPageFormat{ get; set; }
 
         /// <summary>
         /// The custom output page number style. {{p}} is a placeholder for the page number. Enable ReturnPageFormat to take effect. If empty, the default style is: <page_num>page {{p}}</page_num>.
         /// </summary>
-        [JsonProperty("PageFormat")]
+        [Newtonsoft.Json.JsonProperty("PageFormat")]
         public string PageFormat{ get; set; }
 
 

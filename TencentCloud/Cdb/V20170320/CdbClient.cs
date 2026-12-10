@@ -18,25 +18,22 @@
 namespace TencentCloud.Cdb.V20170320
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Cdb.V20170320.Models;
 
-   public class CdbClient : AbstractClient{
+   public class CdbClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "cdb.intl.tencentcloudapi.com";
        private const string version = "2017-03-20";
-       private const string sdkVersion = "SDK_NET_3.0.1369";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public CdbClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public CdbClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Cdb.V20170320
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public CdbClient(Credential credential, string region, ClientProfile profile)
+        public CdbClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -2716,6 +2713,27 @@ namespace TencentCloud.Cdb.V20170320
         public ModifyDBInstanceProjectResponse ModifyDBInstanceProjectSync(ModifyDBInstanceProjectRequest req)
         {
             return InternalRequestAsync<ModifyDBInstanceProjectResponse>(req, "ModifyDBInstanceProject")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to set a MySQL cloud database instance to read-only.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDBInstanceReadOnlyStatusRequest"/></param>
+        /// <returns><see cref="ModifyDBInstanceReadOnlyStatusResponse"/></returns>
+        public Task<ModifyDBInstanceReadOnlyStatusResponse> ModifyDBInstanceReadOnlyStatus(ModifyDBInstanceReadOnlyStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyDBInstanceReadOnlyStatusResponse>(req, "ModifyDBInstanceReadOnlyStatus");
+        }
+
+        /// <summary>
+        /// This API is used to set a MySQL cloud database instance to read-only.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDBInstanceReadOnlyStatusRequest"/></param>
+        /// <returns><see cref="ModifyDBInstanceReadOnlyStatusResponse"/></returns>
+        public ModifyDBInstanceReadOnlyStatusResponse ModifyDBInstanceReadOnlyStatusSync(ModifyDBInstanceReadOnlyStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyDBInstanceReadOnlyStatusResponse>(req, "ModifyDBInstanceReadOnlyStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

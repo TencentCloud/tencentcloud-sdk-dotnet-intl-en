@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractBlindWatermarkRequest : AbstractModel
+    public class ExtractBlindWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Digital watermark type. Valid values: <li>blind-basic: basic copyright digital watermark;</li> <li>blind-abseq: ab sequence copyright digital watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// File input information for the Media Processing Service (MPS) task.
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// Event notification information of the task. If it is left unspecified, it indicates that no event notification is obtained.
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
         /// Configuration of the digital watermark extraction task.
         /// </summary>
-        [JsonProperty("ExtractBlindWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtractBlindWatermarkConfig")]
         public ExtractBlindWatermarkTaskConfig ExtractBlindWatermarkConfig{ get; set; }
 
         /// <summary>
         /// Resource ID. Ensure that the corresponding resource is enabled. The default value is the primary resource ID of the account.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckTemplate : AbstractModel
+    public class HealthCheckTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 	- **"20"**
         /// 	- **"0-99"**
         /// </summary>
-        [JsonProperty("HealthCheckCodes")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckCodes")]
         public string[] HealthCheckCodes{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Value range: **2**-**10**.
         /// Default value: **2**.
         /// </summary>
-        [JsonProperty("HealthCheckHealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHealthyThreshold")]
         public ulong? HealthCheckHealthyThreshold{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// > This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP/HTTPS/GRPC/GRPCS**.
         /// </summary>
-        [JsonProperty("HealthCheckHost")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHost")]
         public string HealthCheckHost{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **HTTP1.0** 
         /// > This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP** or **HTTPS**.
         /// </summary>
-        [JsonProperty("HealthCheckHttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckHttpVersion")]
         public string HealthCheckHttpVersion{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Valid values: **2**-**300**.
         /// Default value: **5**.
         /// </summary>
-        [JsonProperty("HealthCheckInterval")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckInterval")]
         public ulong? HealthCheckInterval{ get; set; }
 
         /// <summary>
@@ -86,14 +84,14 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **HEAD** (default value)
         /// > This parameter takes effect only when **HealthCheckProtocol** is set to **HTTP** or **HTTPS**.
         /// </summary>
-        [JsonProperty("HealthCheckMethod")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckMethod")]
         public string HealthCheckMethod{ get; set; }
 
         /// <summary>
         /// Health check forwarding rule path. Length: **1-80** characters. Only letters, digits, characters `-/.%?#&=` and extended characters `_;~!（)*[]@$^:',+` can be used. The URL must start with a forward slash (/). 
         /// > The forwarding rule path parameter takes effect only when **HealthCheckProtocol** is set to **HTTP/HTTPS/GRPC/GRPCS**.
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// Default value: **0**, which indicates the backend server port.
         /// </summary>
-        [JsonProperty("HealthCheckPort")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPort")]
         public ulong? HealthCheckPort{ get; set; }
 
         /// <summary>
@@ -114,19 +112,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **GRPC**: Check whether the server application is healthy by sending a POST or GET request.
         /// - **GRPCS**: Check whether the server application is healthy by sending a POST or GET request.
         /// </summary>
-        [JsonProperty("HealthCheckProtocol")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckProtocol")]
         public string HealthCheckProtocol{ get; set; }
 
         /// <summary>
         /// Health check template ID, in the format of hct- followed by alphanumeric characters. All APIs (creation, querying, modification, deletion) use the hct- prefix.
         /// </summary>
-        [JsonProperty("HealthCheckTemplateId")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTemplateId")]
         public string HealthCheckTemplateId{ get; set; }
 
         /// <summary>
         /// Health check template name. It must contain **1-255** characters, consisting of digits, upper- and lower-case letters, Chinese characters, half-width periods (.), underscores (_), and dashes (-).
         /// </summary>
-        [JsonProperty("HealthCheckTemplateName")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTemplateName")]
         public string HealthCheckTemplateName{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Valid values: **2**-**60**.
         /// Default value: **2**.
         /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
         public ulong? HealthCheckTimeout{ get; set; }
 
         /// <summary>
@@ -142,19 +140,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Value range: **2**-**10**.
         /// Default value: **2**.
         /// </summary>
-        [JsonProperty("HealthCheckUnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckUnhealthyThreshold")]
         public ulong? HealthCheckUnhealthyThreshold{ get; set; }
 
         /// <summary>
         /// Modify the time.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

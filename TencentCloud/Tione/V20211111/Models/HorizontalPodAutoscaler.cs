@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HorizontalPodAutoscaler : AbstractModel
+    public class HorizontalPodAutoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum number of instances.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// Maximum number of instances.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// Supported."gpu-util": GPU utilization; value range: 10-100. "cpu-util": CPU utilization; value range: 10-100. "memory-util": memory utilization; value range: 10-100. "service-qps": the QPS value of single instances; value range: 1-5000."concurrency-util": the number of concurrent requests of single instances. Value range: 1-100000.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HpaMetrics")]
+        [Newtonsoft.Json.JsonProperty("HpaMetrics")]
         public Option[] HpaMetrics{ get; set; }
 
         /// <summary>
         /// Scale-out cooldown period, in seconds.
         /// </summary>
-        [JsonProperty("ScaleUpStabilizationWindowSeconds")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpStabilizationWindowSeconds")]
         public long? ScaleUpStabilizationWindowSeconds{ get; set; }
 
         /// <summary>
         /// Scale-in cooldown period, in seconds.
         /// </summary>
-        [JsonProperty("ScaleDownStabilizationWindowSeconds")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownStabilizationWindowSeconds")]
         public long? ScaleDownStabilizationWindowSeconds{ get; set; }
 
 

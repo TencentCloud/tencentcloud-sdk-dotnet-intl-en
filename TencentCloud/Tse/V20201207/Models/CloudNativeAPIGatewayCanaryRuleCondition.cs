@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayCanaryRuleCondition : AbstractModel
+    public class CloudNativeAPIGatewayCanaryRuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Condition type, support path, method, query, header, cookie, body, and system.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Operator, supports "le", "eq", "lt", "ne", "ge", "gt", "regex", "exists", "in", "not in", "prefix", "exact", "regex"
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Target parameter value
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Separator. This parameter is valid only when Operator is in or not in. Supported values: comma, semicolon, space, line break.
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
         /// <summary>
         /// Global configuration Id
         /// </summary>
-        [JsonProperty("GlobalConfigId")]
+        [Newtonsoft.Json.JsonProperty("GlobalConfigId")]
         public string GlobalConfigId{ get; set; }
 
         /// <summary>
         /// Global configuration name
         /// </summary>
-        [JsonProperty("GlobalConfigName")]
+        [Newtonsoft.Json.JsonProperty("GlobalConfigName")]
         public string GlobalConfigName{ get; set; }
 
 

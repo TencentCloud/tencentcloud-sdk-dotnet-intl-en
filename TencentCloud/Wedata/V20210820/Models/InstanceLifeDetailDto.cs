@@ -17,56 +17,50 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLifeDetailDto : AbstractModel
+    public class InstanceLifeDetailDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Indicates the status of an instance.
-        /// -[0] Indicates waiting for event.
-        /// -[12] indicates waiting for upstream.
-        /// -[6, 7, 9, 10, 18] indicates awaiting execution.
-        /// -[1, 19, 22]  indicate running.
-        /// -[21] skip running.
-        /// -[3] indicates retry on failure.
-        /// -[8, 4, 5, 13] indicates a failure.
-        /// -[2] indicates a success.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// **Instance status**
+        /// - [0] indicates waiting for an event
+        /// - [12] indicates waiting for upstream
+        /// - [6, 7, 9, 10, 18] indicates waiting to run
+        /// - [1, 19, 22] indicates running
+        /// - [21] indicates skipped
+        /// - [3] indicates failed retry
+        /// - [8, 4, 5, 13] indicates failed
+        /// - [2] indicates success
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
-        /// Start Time of the State
-        /// Note: This field may return null, indicating that no valid value can be obtained.
+        /// Time when the status started
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// Instance lifecycle phase status.
+        /// **Instance lifecycle stage status**
         /// 
-        /// -WAIT_UPSTREAM indicates waiting for an event or upstream status.
-        /// -WAIT_RUN indicates waiting for running status.
-        /// -RUNNING indicates the running state.
-        /// -COMPLETE indicates terminal state - completed.
-        /// -FAILED indicates terminal state - retry after failure.
-        /// -EXPIRED indicates terminal state - failure.
-        /// -SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
-        /// -HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-        /// Note: This field may return null, indicating that no valid values can be obtained.
+        /// - WAIT_UPSTREAM indicates waiting for event/upstream status
+        /// - WAIT_RUN indicates waiting for running status
+        /// - RUNNING indicates running status
+        /// - COMPLETE indicates final state - completed
+        /// - FAILED indicates final state - failed retry
+        /// - EXPIRED indicates final state - failed
+        /// - SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+        /// - HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
         /// </summary>
-        [JsonProperty("DetailState")]
+        [Newtonsoft.Json.JsonProperty("DetailState")]
         public string DetailState{ get; set; }
 
         /// <summary>
-        /// End Time of the State
-        /// Note: This field may return null, indicating that no valid value can be obtained.
+        /// Time when the status ended
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

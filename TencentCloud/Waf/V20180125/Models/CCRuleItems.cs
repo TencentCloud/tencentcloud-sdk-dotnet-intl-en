@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCRuleItems : AbstractModel
+    public class CCRuleItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Mode
         /// </summary>
-        [JsonProperty("Advance")]
+        [Newtonsoft.Json.JsonProperty("Advance")]
         public ulong? Advance{ get; set; }
 
         /// <summary>
         /// Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Detection interval
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Type to match
         /// </summary>
-        [JsonProperty("MatchFunc")]
+        [Newtonsoft.Json.JsonProperty("MatchFunc")]
         public ulong? MatchFunc{ get; set; }
 
         /// <summary>
         /// Action
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public ulong? ActionType{ get; set; }
 
         /// <summary>
         /// Priority
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public ulong? ValidTime{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("TsVersion")]
+        [Newtonsoft.Json.JsonProperty("TsVersion")]
         public ulong? TsVersion{ get; set; }
 
         /// <summary>
         /// Rule details
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public string Options{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
@@ -115,7 +113,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionApplied")]
+        [Newtonsoft.Json.JsonProperty("SessionApplied")]
         public long?[] SessionApplied{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

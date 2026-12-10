@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceUpgradePreCheckResultItem : AbstractModel
+    public class InstanceUpgradePreCheckResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The namespace of the workload
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Workload type
         /// </summary>
-        [JsonProperty("WorkLoadKind")]
+        [Newtonsoft.Json.JsonProperty("WorkLoadKind")]
         public string WorkLoadKind{ get; set; }
 
         /// <summary>
         /// Workload name
         /// </summary>
-        [JsonProperty("WorkLoadName")]
+        [Newtonsoft.Json.JsonProperty("WorkLoadName")]
         public string WorkLoadName{ get; set; }
 
         /// <summary>
         /// The number of running pods in the workload before draining the node
         /// </summary>
-        [JsonProperty("Before")]
+        [Newtonsoft.Json.JsonProperty("Before")]
         public ulong? Before{ get; set; }
 
         /// <summary>
         /// The number of running pods in the workload after draining the node
         /// </summary>
-        [JsonProperty("After")]
+        [Newtonsoft.Json.JsonProperty("After")]
         public ulong? After{ get; set; }
 
         /// <summary>
         /// The pod list of the workload on this node
         /// </summary>
-        [JsonProperty("Pods")]
+        [Newtonsoft.Json.JsonProperty("Pods")]
         public string[] Pods{ get; set; }
 
 

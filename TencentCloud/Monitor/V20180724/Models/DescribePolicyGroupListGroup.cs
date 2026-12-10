@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupListGroup : AbstractModel
+    public class DescribePolicyGroupListGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Policy group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Whether it is enabled.
         /// </summary>
-        [JsonProperty("IsOpen")]
+        [Newtonsoft.Json.JsonProperty("IsOpen")]
         public bool? IsOpen{ get; set; }
 
         /// <summary>
         /// Policy view name.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// Uin that was last edited.
         /// </summary>
-        [JsonProperty("LastEditUin")]
+        [Newtonsoft.Json.JsonProperty("LastEditUin")]
         public string LastEditUin{ get; set; }
 
         /// <summary>
         /// Last modified time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// Number of instances that are bound to the policy group.
         /// </summary>
-        [JsonProperty("UseSum")]
+        [Newtonsoft.Json.JsonProperty("UseSum")]
         public long? UseSum{ get; set; }
 
         /// <summary>
         /// Number of unshielded instances that are bound to the policy group.
         /// </summary>
-        [JsonProperty("NoShieldedSum")]
+        [Newtonsoft.Json.JsonProperty("NoShieldedSum")]
         public long? NoShieldedSum{ get; set; }
 
         /// <summary>
         /// Whether it is the default policy. The value 0 indicates that it is not the default policy. The value 1 indicates that it is the default policy.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// Whether the policy can be configured as the default policy.
         /// </summary>
-        [JsonProperty("CanSetDefault")]
+        [Newtonsoft.Json.JsonProperty("CanSetDefault")]
         public bool? CanSetDefault{ get; set; }
 
         /// <summary>
         /// Parent policy group ID.
         /// </summary>
-        [JsonProperty("ParentGroupId")]
+        [Newtonsoft.Json.JsonProperty("ParentGroupId")]
         public long? ParentGroupId{ get; set; }
 
         /// <summary>
         /// Remarks of the policy group.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// ID of the project to which the policy group belongs.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Threshold rule list.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public DescribePolicyGroupInfoCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// Product event rule list.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventConditions")]
+        [Newtonsoft.Json.JsonProperty("EventConditions")]
         public DescribePolicyGroupInfoEventCondition[] EventConditions{ get; set; }
 
         /// <summary>
         /// Recipient list.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ReceiverInfos")]
+        [Newtonsoft.Json.JsonProperty("ReceiverInfos")]
         public DescribePolicyGroupInfoReceiverInfo[] ReceiverInfos{ get; set; }
 
         /// <summary>
         /// Template-based policy group.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ConditionsTemp")]
+        [Newtonsoft.Json.JsonProperty("ConditionsTemp")]
         public DescribePolicyGroupInfoConditionTpl ConditionsTemp{ get; set; }
 
         /// <summary>
         /// Instance group that is bound to the policy group.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroup")]
         public DescribePolicyGroupListGroupInstanceGroup InstanceGroup{ get; set; }
 
         /// <summary>
         /// The 'AND' or 'OR' rule. The value 0 indicates the 'OR' rule (indicating that an alarm will be triggered if any rule meets the threshold condition). The value 1 indicates the 'AND' rule (indicating that an alarm will be triggered when all rules meet the threshold conditions).
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
 

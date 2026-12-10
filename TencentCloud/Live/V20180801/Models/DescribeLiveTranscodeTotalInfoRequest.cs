@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveTranscodeTotalInfoRequest : AbstractModel
+    public class DescribeLiveTranscodeTotalInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1) YYYY-MM-DDThh:mm:ssZ: ISO time format, for details, see [ISO Date Format Description](https://cloud.tencent.com/document/product/267/38543#:~:text=I- ,ISO,-%E6%97%A5%E6%9C%9F%E6%A0%BC%E5%BC%8F)
         /// 2) YYYY-MM-DD hh:mm:ss: When using this format, it represents Beijing time by default.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1) YYYY-MM-DDThh:mm:ssZ: ISO time format,for details,see [ISO Date Format Description](https://cloud.tencent.com/document/product/267/38543#:~:text=I- ,ISO,-%E6%97%A5%E6%9C%9F%E6%A0%BC%E5%BC%8F)
         /// 2) YYYY-MM-DD hh:mm:ss: When using this format, it represents Beijing time by default.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// List of push domains to query. If this parameter is left empty, the data of all domains is queried.
         /// If this parameter is specified, the data returned will be on an hourly basis.
         /// </summary>
-        [JsonProperty("PushDomains")]
+        [Newtonsoft.Json.JsonProperty("PushDomains")]
         public string[] PushDomains{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `Oversea`: queries transcoding data outside the Chinese mainland
         /// By default, the data both in and outside the Chinese mainland is queried.
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
 

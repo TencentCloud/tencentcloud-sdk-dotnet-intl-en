@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Event : AbstractModel
+    public class Event : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Event Time
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// Log details
         /// </summary>
-        [JsonProperty("CloudAuditEvent")]
+        [Newtonsoft.Json.JsonProperty("CloudAuditEvent")]
         public string CloudAuditEvent{ get; set; }
 
         /// <summary>
         /// Description of resource type in Chinese (please use this field as required; if you are using other languages, ignore this field)
         /// </summary>
-        [JsonProperty("ResourceTypeCn")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypeCn")]
         public string ResourceTypeCn{ get; set; }
 
         /// <summary>
         /// Authentication error code
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Event name
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Certificate ID
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// Request source
         /// </summary>
-        [JsonProperty("EventSource")]
+        [Newtonsoft.Json.JsonProperty("EventSource")]
         public string EventSource{ get; set; }
 
         /// <summary>
         /// Request ID
         /// </summary>
-        [JsonProperty("RequestID")]
+        [Newtonsoft.Json.JsonProperty("RequestID")]
         public string RequestID{ get; set; }
 
         /// <summary>
         /// Resource region
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Root account ID
         /// </summary>
-        [JsonProperty("AccountID")]
+        [Newtonsoft.Json.JsonProperty("AccountID")]
         public long? AccountID{ get; set; }
 
         /// <summary>
         /// Source IP
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceIPAddress")]
+        [Newtonsoft.Json.JsonProperty("SourceIPAddress")]
         public string SourceIPAddress{ get; set; }
 
         /// <summary>
         /// Description of event name in Chinese (please use this field as required; if you are using other languages, ignore this field)
         /// </summary>
-        [JsonProperty("EventNameCn")]
+        [Newtonsoft.Json.JsonProperty("EventNameCn")]
         public string EventNameCn{ get; set; }
 
         /// <summary>
         /// Resource pair
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public Resource Resources{ get; set; }
 
         /// <summary>
         /// Event region
         /// </summary>
-        [JsonProperty("EventRegion")]
+        [Newtonsoft.Json.JsonProperty("EventRegion")]
         public string EventRegion{ get; set; }
 
         /// <summary>
         /// IP location
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

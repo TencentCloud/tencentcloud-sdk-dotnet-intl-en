@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceTemplateRequest : AbstractModel
+    public class CreateServiceTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name of the protocol port
         /// </summary>
-        [JsonProperty("ServiceTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateName")]
         public string ServiceTemplateName{ get; set; }
 
         /// <summary>
         /// Supported ports inlcude single port, multiple ports, consecutive ports and all ports. Supported protocols include TCP, UDP, ICMP and GRE. Either Services or ServicesExtra is required.
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string[] Services{ get; set; }
 
         /// <summary>
         /// You can add remarks. Supported ports include single port, multiple ports, consecutive ports and all ports. Supported protocols include TCP, UDP, ICMP and GRE. Either Services or ServicesExtra is required.
         /// </summary>
-        [JsonProperty("ServicesExtra")]
+        [Newtonsoft.Json.JsonProperty("ServicesExtra")]
         public ServicesInfo[] ServicesExtra{ get; set; }
 
 

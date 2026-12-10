@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSmartEraseSubtitleConfig : AbstractModel
+    public class UpdateSmartEraseSubtitleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - auto: automatic erasing.
         /// - custom: specified area erasing.
         /// </summary>
-        [JsonProperty("SubtitleEraseMethod")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEraseMethod")]
         public string SubtitleEraseMethod{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - standard: standard edition.
         /// - area: area edition.
         /// </summary>
-        [JsonProperty("SubtitleModel")]
+        [Newtonsoft.Json.JsonProperty("SubtitleModel")]
         public string SubtitleModel{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - ON: enabled.
         /// -OFF: disabled.
         /// </summary>
-        [JsonProperty("OcrSwitch")]
+        [Newtonsoft.Json.JsonProperty("OcrSwitch")]
         public string OcrSwitch{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese, Vietnamese, Malay, Russian, Italian, Dutch, Swedish, Finnish, Danish, Norwegian, Hungarian, Thai, Hindi, Arabic, Bengali (India), Gujarati (India), Kannada (India), Malayalam (India), Tamil (India), Telugu (India), Slovenian, Polish, Catalan, Bosnian, Czech, Estonian, Croatian, Punjabi, Marathi, Azerbaijani, Indonesian, Luxembourgish, Lithuanian, Latvian, Maltese, Slovak, Turkish, Kazakh, Greek, Irish, Belarusian, Khmer, Tagalog, Pashto, Persian, Tajik
         /// 
         /// </summary>
-        [JsonProperty("SubtitleLang")]
+        [Newtonsoft.Json.JsonProperty("SubtitleLang")]
         public string SubtitleLang{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// -srt format
         /// - vtt: WebVTT format.
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - ON: enabled.
         /// -OFF: disabled.
         /// </summary>
-        [JsonProperty("TransSwitch")]
+        [Newtonsoft.Json.JsonProperty("TransSwitch")]
         public string TransSwitch{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// ar: Arabic
         /// hi: Hindi
         /// </summary>
-        [JsonProperty("TransDstLang")]
+        [Newtonsoft.Json.JsonProperty("TransDstLang")]
         public string TransDstLang{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// For the specified area, AI models are used to automatically detect and erase the target objects.
         /// Note: When the erasing method is set to custom, this parameter is invalid. When a template is modified, input [] for the erasing area; if this parameter is unspecified, the template area information will remain unchanged.
         /// </summary>
-        [JsonProperty("AutoAreas")]
+        [Newtonsoft.Json.JsonProperty("AutoAreas")]
         public EraseArea[] AutoAreas{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// For the specified area, erase the target objects directly without detection and recognition within a selected time period.
         /// Note: When a template is modified, input [] for the erasing area; if this parameter is unspecified, the template area information will remain unchanged.
         /// </summary>
-        [JsonProperty("CustomAreas")]
+        [Newtonsoft.Json.JsonProperty("CustomAreas")]
         public EraseTimeArea[] CustomAreas{ get; set; }
 
 

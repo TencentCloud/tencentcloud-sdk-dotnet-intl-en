@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceJumboRequest : AbstractModel
+    public class DescribeInstanceJumboRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID list of CVM. limits up to 10 instances for each query.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

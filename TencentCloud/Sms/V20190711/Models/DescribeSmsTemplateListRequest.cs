@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsTemplateListRequest : AbstractModel
+    public class DescribeSmsTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID array.
         /// </summary>
-        [JsonProperty("TemplateIdSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateIdSet")]
         public ulong?[] TemplateIdSet{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
 

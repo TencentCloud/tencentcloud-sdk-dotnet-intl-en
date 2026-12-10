@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveInfo : AbstractModel
+    public class SlaveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Secondary server information of the top spot</p>
         /// </summary>
-        [JsonProperty("First")]
+        [Newtonsoft.Json.JsonProperty("First")]
         public SlaveInstanceInfo First{ get; set; }
 
         /// <summary>
         /// <p>Second standby machine information</p>
         /// </summary>
-        [JsonProperty("Second")]
+        [Newtonsoft.Json.JsonProperty("Second")]
         public SlaveInstanceInfo Second{ get; set; }
 
 

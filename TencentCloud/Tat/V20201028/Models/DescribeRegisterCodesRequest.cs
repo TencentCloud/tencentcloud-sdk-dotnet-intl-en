@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegisterCodesRequest : AbstractModel
+    public class DescribeRegisterCodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// Parameters must not be specified simultaneously `RegisterCodeIds` and `Filters`.
         /// </summary>
-        [JsonProperty("RegisterCodeIds")]
+        [Newtonsoft.Json.JsonProperty("RegisterCodeIds")]
         public string[] RegisterCodeIds{ get; set; }
 
         /// <summary>
         /// Offset. default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results, defaults to 20, maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

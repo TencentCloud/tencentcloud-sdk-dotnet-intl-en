@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkspacesRsp : AbstractModel
+    public class ListWorkspacesRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace list.</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public WorkspaceInfo[] Items{ get; set; }
 
         /// <summary>
-        /// <p>Current page</p>
+        /// <p>Current page number.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Page Size</p>
+        /// <p>Page size.</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// <p>Total number of records</p>
+        /// <p>Total number of records.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// <p>Total number of pages</p>
+        /// <p>Total number of pages.</p>
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Console administrator or not</p>
+        /// <p>Indicates whether the user is a console administrator.</p>
         /// </summary>
-        [JsonProperty("IsConsoleAdmin")]
+        [Newtonsoft.Json.JsonProperty("IsConsoleAdmin")]
         public bool? IsConsoleAdmin{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueInfo : AbstractModel
+    public class ValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Value type, 0: unknown or empty; 1: string; 2: integer; 3: float; 4: boolean; 5: array (string array); 6: object_array (structure array); 7: object (structure).
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public long? ValueType{ get; set; }
 
         /// <summary>
         /// String.
         /// </summary>
-        [JsonProperty("ValueStr")]
+        [Newtonsoft.Json.JsonProperty("ValueStr")]
         public string ValueStr{ get; set; }
 
         /// <summary>
         /// Int (return as a string to avoid precision loss).
         /// </summary>
-        [JsonProperty("ValueInt")]
+        [Newtonsoft.Json.JsonProperty("ValueInt")]
         public string ValueInt{ get; set; }
 
         /// <summary>
         /// Float.
         /// </summary>
-        [JsonProperty("ValueFloat")]
+        [Newtonsoft.Json.JsonProperty("ValueFloat")]
         public float? ValueFloat{ get; set; }
 
         /// <summary>
         /// Bool.
         /// </summary>
-        [JsonProperty("ValueBool")]
+        [Newtonsoft.Json.JsonProperty("ValueBool")]
         public bool? ValueBool{ get; set; }
 
         /// <summary>
         /// Array.
         /// </summary>
-        [JsonProperty("ValueStrArray")]
+        [Newtonsoft.Json.JsonProperty("ValueStrArray")]
         public string[] ValueStrArray{ get; set; }
 
 

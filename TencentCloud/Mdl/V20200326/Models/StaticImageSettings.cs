@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticImageSettings : AbstractModel
+    public class StaticImageSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether global static image overlay is enabled. 0: not enabled, 1: enabled. Default value: 0.
         /// </summary>
-        [JsonProperty("GlobalImageOverlayEnabled")]
+        [Newtonsoft.Json.JsonProperty("GlobalImageOverlayEnabled")]
         public long? GlobalImageOverlayEnabled{ get; set; }
 
 

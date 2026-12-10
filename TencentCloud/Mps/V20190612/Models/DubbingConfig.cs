@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DubbingConfig : AbstractModel
+    public class DubbingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Dubbing type. Available values: FullAutoEmotionClone: fully automated high-emotion clone dubbing; RoleBasedSmartDubbing: intelligent dubbing by role; SingleVoice: specify a single voice type;</p>
         /// </summary>
-        [JsonProperty("DubbingMode")]
+        [Newtonsoft.Json.JsonProperty("DubbingMode")]
         public string DubbingMode{ get; set; }
 
         /// <summary>
         /// <p>Background sound volume, range: 0-100</p><p>Default value: 80</p>
         /// </summary>
-        [JsonProperty("BackgroundVolume")]
+        [Newtonsoft.Json.JsonProperty("BackgroundVolume")]
         public long? BackgroundVolume{ get; set; }
 
         /// <summary>
         /// <p>Secondary fine-tuning switch. Available values: <br>ON: Enable secondary fine-tuning; <br>OFF: Disable secondary fine-tuning;</p><p>Default value: OFF</p><p>It can be set to ON only for RoleBasedSmartDubbing.</p>
         /// </summary>
-        [JsonProperty("SecondaryTuning")]
+        [Newtonsoft.Json.JsonProperty("SecondaryTuning")]
         public string SecondaryTuning{ get; set; }
 
         /// <summary>
         /// <p>Specify voice tone</p><p>Valid only for SingleVoice and required for Create</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Dubbing version. Available values: v1, v2</p><p>Default value: v2</p><p>Only takes effect in FullAutoEmotionClone (fully automated high-emotion clone dubbing) mode</p>
         /// </summary>
-        [JsonProperty("DubbingVersion")]
+        [Newtonsoft.Json.JsonProperty("DubbingVersion")]
         public string DubbingVersion{ get; set; }
 
 

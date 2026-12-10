@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyFunctionRequest : AbstractModel
+    public class CopyFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the function to be replicated
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Name of the new function
         /// </summary>
-        [JsonProperty("NewFunctionName")]
+        [Newtonsoft.Json.JsonProperty("NewFunctionName")]
         public string NewFunctionName{ get; set; }
 
         /// <summary>
         /// Namespace of the function to be replicated. The default value is `default`.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Namespace of the replicated function. The default value is default.
         /// </summary>
-        [JsonProperty("TargetNamespace")]
+        [Newtonsoft.Json.JsonProperty("TargetNamespace")]
         public string TargetNamespace{ get; set; }
 
         /// <summary>
         /// Description of the new function
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Region of the target of the function replication. If the value is not set, the current region is used by default.
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// TRUE: Replaces the function.
         /// FALSE: Does not replace the function.
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// TRUE: Replicates the function configuration.
         /// FALSE: Does not replicate the function configuration.
         /// </summary>
-        [JsonProperty("CopyConfiguration")]
+        [Newtonsoft.Json.JsonProperty("CopyConfiguration")]
         public bool? CopyConfiguration{ get; set; }
 
 

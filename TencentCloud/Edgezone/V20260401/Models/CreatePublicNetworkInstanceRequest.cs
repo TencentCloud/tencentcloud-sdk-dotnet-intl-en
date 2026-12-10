@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePublicNetworkInstanceRequest : AbstractModel
+    public class CreatePublicNetworkInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Public network instance name
         /// </summary>
-        [JsonProperty("NetworkInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
         /// <summary>
         /// Network line
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public string Line{ get; set; }
 
         /// <summary>
         /// Routing mode
         /// </summary>
-        [JsonProperty("RouteMode")]
+        [Newtonsoft.Json.JsonProperty("RouteMode")]
         public string RouteMode{ get; set; }
 
         /// <summary>
         /// Public network bandwidth (Mbps)
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
 

@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmqSubscription : AbstractModel
+    public class CmqSubscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscription name, which must be unique under the same account and same topic in a single region. the name is a string of no more than 64 characters, beginning with a letter, and the remaining part may contain letters, numbers, and hyphens (-).
         /// </summary>
-        [JsonProperty("SubscriptionName")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionName")]
         public string SubscriptionName{ get; set; }
 
         /// <summary>
         /// Subscription ID. The subscription ID is used when monitoring data is pulled.
         /// </summary>
-        [JsonProperty("SubscriptionId")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionId")]
         public string SubscriptionId{ get; set; }
 
         /// <summary>
         /// Subscription owner `APPID`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicOwner")]
+        [Newtonsoft.Json.JsonProperty("TopicOwner")]
         public ulong? TopicOwner{ get; set; }
 
         /// <summary>
         /// The number of messages waiting for shipping for this subscription.
         /// </summary>
-        [JsonProperty("MsgCount")]
+        [Newtonsoft.Json.JsonProperty("MsgCount")]
         public ulong? MsgCount{ get; set; }
 
         /// <summary>
         /// The last time the subscription attribute was modified. Returns a Unix timestamp, accurate to milliseconds.
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public ulong? LastModifyTime{ get; set; }
 
         /// <summary>
         /// The time when the subscription was created. Returns a Unix timestamp, accurate to milliseconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Filtering policy for subscribing to and receiving messages.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindingKey")]
+        [Newtonsoft.Json.JsonProperty("BindingKey")]
         public string[] BindingKey{ get; set; }
 
         /// <summary>
         /// The endpoint that receives notifications is differentiated by protocol: For HTTP, the endpoint must start with http://, and the host can be a domain name or IP; for queue, fill in queueName.
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
@@ -79,13 +77,13 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// filterType = 1 indicates Tag filtering when users use filterTag.
         /// filterType = 2 indicates user use bindingKey for filtering.
         /// </summary>
-        [JsonProperty("FilterTags")]
+        [Newtonsoft.Json.JsonProperty("FilterTags")]
         public string[] FilterTags{ get; set; }
 
         /// <summary>
         /// The subscription protocol, currently supports two protocols: HTTP and queue. When the HTTP protocol is used, users need to set up their own web server to accept messages. When the queue protocol is used, messages will automatically be pushed to CMQ queues, and users can pull messages concurrently.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -93,19 +91,19 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// BACKOFF_RETRY, backoff retry. retry at regular intervals, discard the message after a certain number of retries, and continue to push the next message.
         /// (2) EXPONENTIAL_DECAY_RETRY, EXPONENTIAL DECAY RETRY. the interval between retries increases exponentially, for example starting at 1s, followed by 2s, 4s, 8s... since the Topic message period is one day, RETRY for at most one day then discard the message. default value is EXPONENTIAL_DECAY_RETRY.
         /// </summary>
-        [JsonProperty("NotifyStrategy")]
+        [Newtonsoft.Json.JsonProperty("NotifyStrategy")]
         public string NotifyStrategy{ get; set; }
 
         /// <summary>
         /// The format of the push content. Values: (1) JSON; (2) SIMPLIFIED, i.e., raw format. If protocol is queue, the value must be SIMPLIFIED. If protocol is HTTP, both values are acceptable, with the default being JSON.
         /// </summary>
-        [JsonProperty("NotifyContentFormat")]
+        [Newtonsoft.Json.JsonProperty("NotifyContentFormat")]
         public string NotifyContentFormat{ get; set; }
 
         /// <summary>
         /// Topic Name of the Subscription
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupExDescriptionInfo : AbstractModel
+    public class GroupExDescriptionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom group description field index, whose value starts from 0.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupExDescriptionIndex")]
+        [Newtonsoft.Json.JsonProperty("GroupExDescriptionIndex")]
         public ulong? GroupExDescriptionIndex{ get; set; }
 
         /// <summary>
         /// Content of the custom group description field to be updated
         /// </summary>
-        [JsonProperty("GroupExDescription")]
+        [Newtonsoft.Json.JsonProperty("GroupExDescription")]
         public string GroupExDescription{ get; set; }
 
 

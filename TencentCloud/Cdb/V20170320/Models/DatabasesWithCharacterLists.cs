@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabasesWithCharacterLists : AbstractModel
+    public class DatabasesWithCharacterLists : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Character set
         /// </summary>
-        [JsonProperty("CharacterSet")]
+        [Newtonsoft.Json.JsonProperty("CharacterSet")]
         public string CharacterSet{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInputSRTSettings : AbstractModel
+    public class DescribeInputSRTSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SRT mode.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Stream Id.
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
         /// <summary>
         /// Delay.
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// Receive delay.
         /// </summary>
-        [JsonProperty("RecvLatency")]
+        [Newtonsoft.Json.JsonProperty("RecvLatency")]
         public long? RecvLatency{ get; set; }
 
         /// <summary>
         /// Peer delay.
         /// </summary>
-        [JsonProperty("PeerLatency")]
+        [Newtonsoft.Json.JsonProperty("PeerLatency")]
         public long? PeerLatency{ get; set; }
 
         /// <summary>
         /// Idle timeout period of the peer.
         /// </summary>
-        [JsonProperty("PeerIdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("PeerIdleTimeout")]
         public long? PeerIdleTimeout{ get; set; }
 
         /// <summary>
         /// Decryption key.
         /// </summary>
-        [JsonProperty("Passphrase")]
+        [Newtonsoft.Json.JsonProperty("Passphrase")]
         public string Passphrase{ get; set; }
 
         /// <summary>
         /// Key length.
         /// </summary>
-        [JsonProperty("PbKeyLen")]
+        [Newtonsoft.Json.JsonProperty("PbKeyLen")]
         public long? PbKeyLen{ get; set; }
 
         /// <summary>
         /// SRT peer address.
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public SRTSourceAddressResp[] SourceAddresses{ get; set; }
 
         /// <summary>
         /// FEC settings
         /// </summary>
-        [JsonProperty("FEC")]
+        [Newtonsoft.Json.JsonProperty("FEC")]
         public SRTFECSimpleOptions FEC{ get; set; }
 
 

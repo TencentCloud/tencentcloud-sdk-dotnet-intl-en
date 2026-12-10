@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Options : AbstractModel
+    public class Options : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Synchronization initialization options: Data (Full Data initialization), Structure (Structure initialization), Full (Full Data and Structure initialization, default), None (incremental only). The mongodb link supports only Full Data initialization or incremental only.</p>
         /// </summary>
-        [JsonProperty("InitType")]
+        [Newtonsoft.Json.JsonProperty("InitType")]
         public string InitType{ get; set; }
 
         /// <summary>
         /// <p>Handling of tables with the same name, ReportErrorAfterCheck (pre-validation and error reporting, default), ExecuteAfterIgnore (ignore and continue execution).</p>
         /// </summary>
-        [JsonProperty("DealOfExistSameTable")]
+        [Newtonsoft.Json.JsonProperty("DealOfExistSameTable")]
         public string DealOfExistSameTable{ get; set; }
 
         /// <summary>
         /// <p>Conflict resolution options: ReportError (report error, default), Ignore, Cover, ConditionCover</p>
         /// </summary>
-        [JsonProperty("ConflictHandleType")]
+        [Newtonsoft.Json.JsonProperty("ConflictHandleType")]
         public string ConflictHandleType{ get; set; }
 
         /// <summary>
         /// <p>Whether to add an additional column</p>
         /// </summary>
-        [JsonProperty("AddAdditionalColumn")]
+        [Newtonsoft.Json.JsonProperty("AddAdditionalColumn")]
         public bool? AddAdditionalColumn{ get; set; }
 
         /// <summary>
         /// <p>Options for DML and DDL to be synchronized: Insert, Update, Delete, DDL (structure synchronization), PartialDDL (custom, can be used together with DdlOptions). Note that it must contain at least one DML option.</p>
         /// </summary>
-        [JsonProperty("OpTypes")]
+        [Newtonsoft.Json.JsonProperty("OpTypes")]
         public string[] OpTypes{ get; set; }
 
         /// <summary>
         /// <p>Detailed options for conflict resolution, such as condition row and conditional operation in condition coverage</p>
         /// </summary>
-        [JsonProperty("ConflictHandleOption")]
+        [Newtonsoft.Json.JsonProperty("ConflictHandleOption")]
         public ConflictHandleOption ConflictHandleOption{ get; set; }
 
         /// <summary>
         /// <p>DDL synchronization option. Description of which DDLs to synchronize.</p>
         /// </summary>
-        [JsonProperty("DdlOptions")]
+        [Newtonsoft.Json.JsonProperty("DdlOptions")]
         public DdlOption[] DdlOptions{ get; set; }
 
         /// <summary>
         /// <p>kafka sync options</p>
         /// </summary>
-        [JsonProperty("KafkaOption")]
+        [Newtonsoft.Json.JsonProperty("KafkaOption")]
         public KafkaOption KafkaOption{ get; set; }
 
         /// <summary>
         /// <p>Task speed limit information</p>
         /// </summary>
-        [JsonProperty("RateLimitOption")]
+        [Newtonsoft.Json.JsonProperty("RateLimitOption")]
         public RateLimitOption RateLimitOption{ get; set; }
 
         /// <summary>
         /// <p>Time window for automatic retry settings</p>
         /// </summary>
-        [JsonProperty("AutoRetryTimeRangeMinutes")]
+        [Newtonsoft.Json.JsonProperty("AutoRetryTimeRangeMinutes")]
         public long? AutoRetryTimeRangeMinutes{ get; set; }
 
         /// <summary>
         /// <p>Synchronize to the specified checkpoint of the kafka link. Currently only support time format: 2023-12-20T19:24:23+08:00. If not specified, it is empty.</p>
         /// </summary>
-        [JsonProperty("StartPosition")]
+        [Newtonsoft.Json.JsonProperty("StartPosition")]
         public string StartPosition{ get; set; }
 
         /// <summary>
         /// <p>Whether to filter out begin and commit messages when synchronizing to kafka. Currently, only the mysql-to-kafka link supports this.</p>
         /// </summary>
-        [JsonProperty("FilterBeginCommit")]
+        [Newtonsoft.Json.JsonProperty("FilterBeginCommit")]
         public bool? FilterBeginCommit{ get; set; }
 
         /// <summary>
         /// <p>Whether to filter out checkpoint messages when synchronizing to kafka. Currently, only the mysql-to-kafka link supports this.</p>
         /// </summary>
-        [JsonProperty("FilterCheckpoint")]
+        [Newtonsoft.Json.JsonProperty("FilterCheckpoint")]
         public bool? FilterCheckpoint{ get; set; }
 
 

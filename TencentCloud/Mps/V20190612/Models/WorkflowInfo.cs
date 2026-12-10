@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowInfo : AbstractModel
+    public class WorkflowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public long? WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
@@ -41,73 +39,73 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Enabled: on</li>
         /// <li>Disabled: Disabled.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The input rule bound to the workflow triggers the workflow when an uploaded video hits the rule for the object.
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTrigger Trigger{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MediaProcessTask")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessTask")]
         public MediaProcessTaskInput MediaProcessTask{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AiContentReviewTask")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AiAnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AiRecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTask")]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
         /// Priority of the task flow. The higher the value, the higher the priority. The value range is from -10 to 10. If left blank, the default value is 0.
         /// </summary>
-        [JsonProperty("TaskPriority")]
+        [Newtonsoft.Json.JsonProperty("TaskPriority")]
         public long? TaskPriority{ get; set; }
 
         /// <summary>
         /// Storage directory for the output file, such as `/movie/201907/`.
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
         /// Workflow creation time, using the ISO date format (https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modification time of the workflow, using the ISO date format (https://www.tencentcloud.com/document/product/862/37710?from_cn_redirect=1#52).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

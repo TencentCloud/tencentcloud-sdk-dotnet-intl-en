@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InsL7Rules : AbstractModel
+    public class InsL7Rules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rules can only be modified when the status is `0`, `2`, or `8`.
         /// Rule status. Values: `0` (Normal), `1` (Being configured), `2` (Configuration failed), `3` (Being deleted), `5` (Failed to be deleted), `6` (Pending add), `7` (Pending delete), `8` (Pending certificate upload), `9` (Associated resource not exist), `10` (Pending modify), `11` (Being modified).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Protocol
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InsId")]
+        [Newtonsoft.Json.JsonProperty("InsId")]
         public string InsId{ get; set; }
 
         /// <summary>
         /// User App ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// High-defense port
         /// </summary>
-        [JsonProperty("VirtualPort")]
+        [Newtonsoft.Json.JsonProperty("VirtualPort")]
         public string VirtualPort{ get; set; }
 
         /// <summary>
         /// Certificate ID
         /// </summary>
-        [JsonProperty("SSLId")]
+        [Newtonsoft.Json.JsonProperty("SSLId")]
         public string SSLId{ get; set; }
 
 

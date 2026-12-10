@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamPackageChannelsRequest : AbstractModel
+    public class DeleteStreamPackageChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of the IDs of the channels to delete
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiverInfo : AbstractModel
+    public class ReceiverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of the alarm period. Value range: [0,86400). Convert the Unix timestamp to Beijing time and then remove the date. For example, 7200 indicates “10:0:0”.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time of the alarm period. The meaning is the same as that of StartTime.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Alarm notification method. Valid values: "SMS", "SITE", "EMAIL", "CALL", and "WECHAT".
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// Recipient type. Valid values: group and user.
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// ReceiverId
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Alarm call notification time. Valid values: OCCUR (indicating that a notice is sent when the alarm is triggered) and RECOVER (indicating that a notice is sent when the alarm is recovered).
         /// </summary>
-        [JsonProperty("SendFor")]
+        [Newtonsoft.Json.JsonProperty("SendFor")]
         public string[] SendFor{ get; set; }
 
         /// <summary>
         /// UID of the phone call alarm.
         /// </summary>
-        [JsonProperty("UidList")]
+        [Newtonsoft.Json.JsonProperty("UidList")]
         public long?[] UidList{ get; set; }
 
         /// <summary>
         /// Number of alarm call rounds.
         /// </summary>
-        [JsonProperty("RoundNumber")]
+        [Newtonsoft.Json.JsonProperty("RoundNumber")]
         public long? RoundNumber{ get; set; }
 
         /// <summary>
         /// Alarm call intervals for individuals in seconds.
         /// </summary>
-        [JsonProperty("PersonInterval")]
+        [Newtonsoft.Json.JsonProperty("PersonInterval")]
         public long? PersonInterval{ get; set; }
 
         /// <summary>
         /// Intervals of alarm call rounds in seconds.
         /// </summary>
-        [JsonProperty("RoundInterval")]
+        [Newtonsoft.Json.JsonProperty("RoundInterval")]
         public long? RoundInterval{ get; set; }
 
         /// <summary>
         /// Notification method when an alarm is recovered. Valid value: SMS.
         /// </summary>
-        [JsonProperty("RecoverNotify")]
+        [Newtonsoft.Json.JsonProperty("RecoverNotify")]
         public string[] RecoverNotify{ get; set; }
 
         /// <summary>
         /// Whether to send an alarm call delivery notice. The value 0 indicates that no notice needs to be sent. The value 1 indicates that a notice needs to be sent.
         /// </summary>
-        [JsonProperty("NeedSendNotice")]
+        [Newtonsoft.Json.JsonProperty("NeedSendNotice")]
         public long? NeedSendNotice{ get; set; }
 
         /// <summary>
         /// Recipient group list. The list of recipient group IDs that is queried by API.
         /// </summary>
-        [JsonProperty("ReceiverGroupList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroupList")]
         public long?[] ReceiverGroupList{ get; set; }
 
         /// <summary>
         /// Recipient list. The list of recipient IDs that is queried by API.
         /// </summary>
-        [JsonProperty("ReceiverUserList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserList")]
         public long?[] ReceiverUserList{ get; set; }
 
         /// <summary>
         /// Language of received alarms. Enumerated values: zh-CN and en-US.
         /// </summary>
-        [JsonProperty("ReceiveLanguage")]
+        [Newtonsoft.Json.JsonProperty("ReceiveLanguage")]
         public string ReceiveLanguage{ get; set; }
 
 

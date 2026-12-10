@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvironmentConfig : AbstractModel
+    public class EnvironmentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC configuration
         /// </summary>
-        [JsonProperty("VPCOption")]
+        [Newtonsoft.Json.JsonProperty("VPCOption")]
         public VPCOption VPCOption{ get; set; }
 
         /// <summary>
         /// Computing cluster configuration
         /// </summary>
-        [JsonProperty("ClusterOption")]
+        [Newtonsoft.Json.JsonProperty("ClusterOption")]
         public ClusterOption ClusterOption{ get; set; }
 
         /// <summary>
         /// Database configuration
         /// </summary>
-        [JsonProperty("DatabaseOption")]
+        [Newtonsoft.Json.JsonProperty("DatabaseOption")]
         public DatabaseOption DatabaseOption{ get; set; }
 
         /// <summary>
         /// Storage configuration
         /// </summary>
-        [JsonProperty("StorageOption")]
+        [Newtonsoft.Json.JsonProperty("StorageOption")]
         public StorageOption StorageOption{ get; set; }
 
         /// <summary>
         /// CVM configuration
         /// </summary>
-        [JsonProperty("CVMOption")]
+        [Newtonsoft.Json.JsonProperty("CVMOption")]
         public CVMOption CVMOption{ get; set; }
 
         /// <summary>
         /// Security group configuration
         /// </summary>
-        [JsonProperty("SecurityGroupOption")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupOption")]
         public SecurityGroupOption SecurityGroupOption{ get; set; }
 
 

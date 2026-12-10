@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticationTypeB : AbstractModel
+    public class AuthenticationTypeB : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key used for signature calculation.
         /// Only allow upper- and lower-case letters and digits, with a length of 6–32 characters.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Signature expiration time setting;
         /// In seconds. The maximum settable value is 630720000.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// List of filename extensions for authentication/no authentication settings;
         /// If it contains the character *, it means all files.
         /// </summary>
-        [JsonProperty("FileExtensions")]
+        [Newtonsoft.Json.JsonProperty("FileExtensions")]
         public string[] FileExtensions{ get; set; }
 
         /// <summary>
         /// whitelist: allowlist, means to authenticate all types except those in the FileExtensions list;
         /// blacklist: blocklist, means authentication is only applicable to the types in FileExtensions.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
         /// <summary>
         /// Secondary key for signature calculation.
         /// Only allow upper- and lower-case letters and digits, with a length of 6–32 characters.
         /// </summary>
-        [JsonProperty("BackupSecretKey")]
+        [Newtonsoft.Json.JsonProperty("BackupSecretKey")]
         public string BackupSecretKey{ get; set; }
 
 

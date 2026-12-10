@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewWorkflowSchedulerInfoDsRequest : AbstractModel
+    public class RenewWorkflowSchedulerInfoDsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Delay Time
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public ulong? DelayTime{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public ulong? StartupTime{ get; set; }
 
         /// <summary>
         /// Task Dependency
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public string SelfDepend{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End Time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Specified Running Time
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// Scheduling Cycle Time Unit
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Scheduling Cycle
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public long? CycleStep{ get; set; }
 
         /// <summary>
         /// Execution Time Left Closed Interval
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// Execution Time Right Closed Interval
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// Task initialization strategy. valid values: T_PLUS_1, T_PLUS_0, T_MINUS_1
         /// </summary>
-        [JsonProperty("InstanceInitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InstanceInitStrategy")]
         public string InstanceInitStrategy{ get; set; }
 
         /// <summary>
         /// Workflow dependency. valid values: yes or no
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
         /// <summary>
         /// CrontabExpression
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// 0: Do not modify 
         /// 1: Change the upstream dependency configuration of the task to the default value
         /// </summary>
-        [JsonProperty("ModifyCycleValue")]
+        [Newtonsoft.Json.JsonProperty("ModifyCycleValue")]
         public string ModifyCycleValue{ get; set; }
 
         /// <summary>
         /// Whether calendar scheduling is enabled. 1 means enabled, and 0 means disabled.
         /// </summary>
-        [JsonProperty("CalendarOpen")]
+        [Newtonsoft.Json.JsonProperty("CalendarOpen")]
         public string CalendarOpen{ get; set; }
 
         /// <summary>
         /// Calendar name.
         /// </summary>
-        [JsonProperty("CalendarName")]
+        [Newtonsoft.Json.JsonProperty("CalendarName")]
         public string CalendarName{ get; set; }
 
         /// <summary>
         /// Calendar id.
         /// </summary>
-        [JsonProperty("CalendarId")]
+        [Newtonsoft.Json.JsonProperty("CalendarId")]
         public string CalendarId{ get; set; }
 
         /// <summary>
         /// Specifies the time zone.
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// Whether to automatically clean up links to unsupported tasks.
         /// </summary>
-        [JsonProperty("ClearLink")]
+        [Newtonsoft.Json.JsonProperty("ClearLink")]
         public bool? ClearLink{ get; set; }
 
 

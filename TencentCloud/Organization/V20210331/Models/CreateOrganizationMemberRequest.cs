@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrganizationMemberRequest : AbstractModel
+    public class CreateOrganizationMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member name, which can contain up to 25 letters, digits, and symbols `+@&._[]-:,`.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Relationship policy. Valid value: `Financial`.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// Member Finanace Authorization. Valid values: 1: View Bills. 2: View Balance.  4: Consolidate Bills. 5: Invoice. 6: Inherit Offer. 7: Pay On Behalf. 8: Cost Explorer. 9: Budget Management.  1, 2 and 7 are required.
         /// </summary>
-        [JsonProperty("PermissionIds")]
+        [Newtonsoft.Json.JsonProperty("PermissionIds")]
         public ulong?[] PermissionIds{ get; set; }
 
         /// <summary>
         /// Node ID of the member's department, which can be obtained through [DescribeOrganizationNodes](https://intl.cloud.tencent.com/document/product/850/82926?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
         /// <summary>
         /// Account name, which can contain up to 25 letters, digits, and symbols `+@&._[]-:,`.
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Member creation record ID, which is required during retry upon creation exception.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public long? RecordId{ get; set; }
 
         /// <summary>
         /// Payer UIN, which is required during paying for a member.
         /// </summary>
-        [JsonProperty("PayUin")]
+        [Newtonsoft.Json.JsonProperty("PayUin")]
         public string PayUin{ get; set; }
 
         /// <summary>
         /// List of member access identity IDs, which can be obtained through the `ListOrganizationIdentity` API. `1` indicates supported, which is the default value.
         /// </summary>
-        [JsonProperty("IdentityRoleID")]
+        [Newtonsoft.Json.JsonProperty("IdentityRoleID")]
         public ulong?[] IdentityRoleID{ get; set; }
 
         /// <summary>
         /// Verified entity relationship ID, which is required during creating members for different entities.
         /// </summary>
-        [JsonProperty("AuthRelationId")]
+        [Newtonsoft.Json.JsonProperty("AuthRelationId")]
         public long? AuthRelationId{ get; set; }
 
         /// <summary>
         /// Member tag list, with a maximum of 10.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

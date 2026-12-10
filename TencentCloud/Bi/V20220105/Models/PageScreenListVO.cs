@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageScreenListVO : AbstractModel
+    public class PageScreenListVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image export type. Valid values: Base64, and URL.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PicType")]
+        [Newtonsoft.Json.JsonProperty("PicType")]
         public string PicType{ get; set; }
 
         /// <summary>
         /// Image list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public PageScreenVO[] List{ get; set; }
 
         /// <summary>
         /// Async transaction ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 1: processing; 2: processing successful; 3: processing failed (error content in outer Msg).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranStatus")]
+        [Newtonsoft.Json.JsonProperty("TranStatus")]
         public long? TranStatus{ get; set; }
 
 

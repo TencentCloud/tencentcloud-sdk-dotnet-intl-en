@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskTagOutput : AbstractModel
+    public class AiAnalysisTaskTagOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video intelligent tag list.
         /// <font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to TagSetFileUrl.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public MediaAiAnalysisTagItem[] TagSet{ get; set; }
 
         /// <summary>
         /// URL of the video intelligent tag list file. The file content is in JSON format, and its data structure is consistent with the TagSet field. (The file will not be retained permanently and will be deleted after reaching the TagSetFileUrlExpireTime time point.)
         /// </summary>
-        [JsonProperty("TagSetFileUrl")]
+        [Newtonsoft.Json.JsonProperty("TagSetFileUrl")]
         public string TagSetFileUrl{ get; set; }
 
         /// <summary>
         /// Expiration time of the video intelligent tag list file URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("TagSetFileUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("TagSetFileUrlExpireTime")]
         public string TagSetFileUrlExpireTime{ get; set; }
 
 

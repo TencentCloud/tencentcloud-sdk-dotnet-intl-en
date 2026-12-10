@@ -17,86 +17,84 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmRiskCount : AbstractModel
+    public class DspmRiskCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of Pending Risks
         /// </summary>
-        [JsonProperty("UnprocessedRisk")]
+        [Newtonsoft.Json.JsonProperty("UnprocessedRisk")]
         public long? UnprocessedRisk{ get; set; }
 
         /// <summary>
         /// Configuration risk count
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         [System.Obsolete]
         public long? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// Baseline risk count
         /// </summary>
-        [JsonProperty("BaselineDeviation")]
+        [Newtonsoft.Json.JsonProperty("BaselineDeviation")]
         [System.Obsolete]
         public long? BaselineDeviation{ get; set; }
 
         /// <summary>
         /// Number of leakage risks
         /// </summary>
-        [JsonProperty("LeakDetection")]
+        [Newtonsoft.Json.JsonProperty("LeakDetection")]
         [System.Obsolete]
         public long? LeakDetection{ get; set; }
 
         /// <summary>
         /// Number of SQL abnormal behavior risks
         /// </summary>
-        [JsonProperty("SQLBehaviorAnomaly")]
+        [Newtonsoft.Json.JsonProperty("SQLBehaviorAnomaly")]
         public long? SQLBehaviorAnomaly{ get; set; }
 
         /// <summary>
         /// Number of permission exception risks
         /// </summary>
-        [JsonProperty("PermissionAnomaly")]
+        [Newtonsoft.Json.JsonProperty("PermissionAnomaly")]
         public long? PermissionAnomaly{ get; set; }
 
         /// <summary>
         /// Number of login behavior anomaly risks
         /// </summary>
-        [JsonProperty("LoginBehaviorAnomaly")]
+        [Newtonsoft.Json.JsonProperty("LoginBehaviorAnomaly")]
         public long? LoginBehaviorAnomaly{ get; set; }
 
         /// <summary>
         /// Number of attack surface risks
         /// </summary>
-        [JsonProperty("AttackSurfaceRisk")]
+        [Newtonsoft.Json.JsonProperty("AttackSurfaceRisk")]
         public long? AttackSurfaceRisk{ get; set; }
 
         /// <summary>
         /// Number of sensitive operations on the account
         /// </summary>
-        [JsonProperty("AccountSensitiveOperation")]
+        [Newtonsoft.Json.JsonProperty("AccountSensitiveOperation")]
         public long? AccountSensitiveOperation{ get; set; }
 
         /// <summary>
         /// Pending alarm count
         /// </summary>
-        [JsonProperty("UnprocessedAlarm")]
+        [Newtonsoft.Json.JsonProperty("UnprocessedAlarm")]
         public long? UnprocessedAlarm{ get; set; }
 
         /// <summary>
         /// Newly-added event alarm
         /// </summary>
-        [JsonProperty("NumOfNewAlarmEvent")]
+        [Newtonsoft.Json.JsonProperty("NumOfNewAlarmEvent")]
         public long? NumOfNewAlarmEvent{ get; set; }
 
         /// <summary>
         /// Newly-added configuration risk
         /// </summary>
-        [JsonProperty("NumOfNewConfigRisk")]
+        [Newtonsoft.Json.JsonProperty("NumOfNewConfigRisk")]
         public long? NumOfNewConfigRisk{ get; set; }
 
 

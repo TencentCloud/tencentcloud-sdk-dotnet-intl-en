@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MainlandPermitOCRRequest : AbstractModel
+    public class MainlandPermitOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image size: The downloaded image after Base64 encoding can be up to 7 MB. The download time of the image cannot exceed 3s.
         /// Either `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageUrl` is used.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// We recommend that you store the image in Tencent Cloud for higher download speed and stability.
         /// The download speed and stability of non-Tencent Cloud URLs may be low.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// Whether to return the ID photo. By default, the ID photo is not returned.
         /// </summary>
-        [JsonProperty("RetProfile")]
+        [Newtonsoft.Json.JsonProperty("RetProfile")]
         public bool? RetProfile{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// BACK (back side, only supported for Mainland Travel Permit for inbound visits). 
         /// Note: Back side recognition is only supported for the "Mainland Travel Permit for Hong Kong and Macao Residents" , and is not supported for Hong Kong, Macao, or Taiwan passes.
         /// </summary>
-        [JsonProperty("CardSide")]
+        [Newtonsoft.Json.JsonProperty("CardSide")]
         public string CardSide{ get; set; }
 
 

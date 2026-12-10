@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubTaskData : AbstractModel
+    public class SubTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subtask ID
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
         /// <summary>
         /// Task status. 1: NEW, 2: RUNNING, 3: COMPLETED, 4: FAILED
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Cause of the task failure.
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// Task progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// Operation type.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Operation type Chinese description
         /// </summary>
-        [JsonProperty("ActionZhDesc")]
+        [Newtonsoft.Json.JsonProperty("ActionZhDesc")]
         public string ActionZhDesc{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Task start time
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Task update time
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// Task running time in milliseconds
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public long? Runtime{ get; set; }
 
         /// <summary>
         /// Device ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Device name.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Channel name
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
 

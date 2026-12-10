@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MergePartitionRequest : AbstractModel
+    public class MergePartitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic ID
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 2. The PartitionId cannot be the last partition (the ExclusiveEndKey of PartitionId cannot be ffffffffffffffffffffffffffffffff).
         /// 3. The number of topic partitions is limited (50 by default). After merging, it must not exceed the maximum partition, otherwise merging is not allowed.
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public long? PartitionId{ get; set; }
 
 

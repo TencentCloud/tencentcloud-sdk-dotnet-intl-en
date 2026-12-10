@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchAdvancedConfig : AbstractModel
+    public class SearchAdvancedConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Final ReRank Configuration</p>
         /// </summary>
-        [JsonProperty("FinalRerankConfig")]
+        [Newtonsoft.Json.JsonProperty("FinalRerankConfig")]
         public FinalRerankConfig FinalRerankConfig{ get; set; }
 
         /// <summary>
         /// <p>Search configuration of each knowledge base</p>
         /// </summary>
-        [JsonProperty("KbRetrievalList")]
+        [Newtonsoft.Json.JsonProperty("KbRetrievalList")]
         public KBRetrievalConfig[] KbRetrievalList{ get; set; }
 
         /// <summary>
         /// <p>Retrieve knowledge type: 1=document and QA, 2=rejected question<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_DOC_QA</td><td>1</td><td>Document and QA</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_REJECTED_QUESTION</td><td>2</td><td>Rejected question</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
         /// <p>Number of final returned results</p>
         /// </summary>
-        [JsonProperty("RecallCount")]
+        [Newtonsoft.Json.JsonProperty("RecallCount")]
         public ulong? RecallCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MinimalRequestBodyTransferRate : AbstractModel
+    public class MinimalRequestBodyTransferRate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum body transfer rate threshold. The measurement unit only supports bps.
         /// </summary>
-        [JsonProperty("MinimalAvgTransferRateThreshold")]
+        [Newtonsoft.Json.JsonProperty("MinimalAvgTransferRateThreshold")]
         public string MinimalAvgTransferRateThreshold{ get; set; }
 
         /// <summary>
         /// Statistical time range for minimum body transfer rate. Valid values: <li>10s: 10 seconds;</li><li>30s: 30 seconds;</li><li>60s: 60 seconds;</li><li>120s: 120 seconds.</li>
         /// </summary>
-        [JsonProperty("CountingPeriod")]
+        [Newtonsoft.Json.JsonProperty("CountingPeriod")]
         public string CountingPeriod{ get; set; }
 
         /// <summary>
         /// Whether the minimum body transfer rate threshold is enabled. Valid values: <li>on: enabled;</li><li>off: disabled.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

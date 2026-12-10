@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamInfo : AbstractModel
+    public class ParamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,112 +40,112 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// When the parameter type is boolean, the valid values are true or false. 
         /// When the parameter type is enum (enumeration type) or mutil_enum (multi-enum type), the valid values are determined by EnumValue in the return value.
         /// </summary>
-        [JsonProperty("ParamValueType")]
+        [Newtonsoft.Json.JsonProperty("ParamValueType")]
         public string ParamValueType{ get; set; }
 
         /// <summary>
         /// Parameter value unit. returns null if the parameter has no units.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Default parameter value. returns in string form.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// Specifies the current value in string form.
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// Specifies the numerical type (integer, real) parameter and its lower bound.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// Value range of the enum parameter
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// Numerical type (integer, real) parameter specifies the upper bound.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// Chinese description.
         /// </summary>
-        [JsonProperty("ParamDescriptionCH")]
+        [Newtonsoft.Json.JsonProperty("ParamDescriptionCH")]
         public string ParamDescriptionCH{ get; set; }
 
         /// <summary>
         /// Specifies the english description of the parameter.
         /// </summary>
-        [JsonProperty("ParamDescriptionEN")]
+        [Newtonsoft.Json.JsonProperty("ParamDescriptionEN")]
         public string ParamDescriptionEN{ get; set; }
 
         /// <summary>
         /// Specifies whether a restart is required for parameter modification (true indicates required, false indicates not required).
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public bool? NeedReboot{ get; set; }
 
         /// <summary>
         /// Parameter chinese category.
         /// </summary>
-        [JsonProperty("ClassificationCN")]
+        [Newtonsoft.Json.JsonProperty("ClassificationCN")]
         public string ClassificationCN{ get; set; }
 
         /// <summary>
         /// Parameter english category.
         /// </summary>
-        [JsonProperty("ClassificationEN")]
+        [Newtonsoft.Json.JsonProperty("ClassificationEN")]
         public string ClassificationEN{ get; set; }
 
         /// <summary>
         /// Specifies whether it is related to the specification (true for related, false for unrelated).
         /// </summary>
-        [JsonProperty("SpecRelated")]
+        [Newtonsoft.Json.JsonProperty("SpecRelated")]
         public bool? SpecRelated{ get; set; }
 
         /// <summary>
         /// Indicates whether it is a key parameter (true means it is a key parameter, modification requires special attention and may affect instance performance).
         /// </summary>
-        [JsonProperty("Advanced")]
+        [Newtonsoft.Json.JsonProperty("Advanced")]
         public bool? Advanced{ get; set; }
 
         /// <summary>
         /// Specifies the last modified time.
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public string LastModifyTime{ get; set; }
 
         /// <summary>
         /// Parameter primary-secondary constraints. `0`: no constraint between primary and standby. `1`: standby parameter value > primary machine parameter value. `2`: primary parameter value must be greater than that of the standby machine.
         /// </summary>
-        [JsonProperty("StandbyRelated")]
+        [Newtonsoft.Json.JsonProperty("StandbyRelated")]
         public long? StandbyRelated{ get; set; }
 
         /// <summary>
         /// Parameter version association information, containing detailed parameter information for the respective kernel version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionRelationSet")]
+        [Newtonsoft.Json.JsonProperty("VersionRelationSet")]
         public ParamVersionRelation[] VersionRelationSet{ get; set; }
 
         /// <summary>
         /// Parameter specification association information, containing detailed parameter information for the respective specification
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpecRelationSet")]
+        [Newtonsoft.Json.JsonProperty("SpecRelationSet")]
         public ParamSpecRelation[] SpecRelationSet{ get; set; }
 
 

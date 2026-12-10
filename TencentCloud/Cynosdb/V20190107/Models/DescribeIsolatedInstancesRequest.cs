@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIsolatedInstancesRequest : AbstractModel
+    public class DescribeIsolatedInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Returned quantity. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Record offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// <li> CREATETIME: creation time</li>
         /// <li> PERIODENDTIME: Expiration time</li>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// <li> ASC: ascending order </li>
         /// <li> DESC: sort in descending order </li>
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// Search criteria. When multiple filters exist, the relationship between filters is logical AND.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Engine type: Currently supports "MYSQL" and "POSTGRESQL"
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
 

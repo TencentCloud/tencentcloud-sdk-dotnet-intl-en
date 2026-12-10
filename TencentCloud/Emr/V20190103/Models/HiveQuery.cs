@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HiveQuery : AbstractModel
+    public class HiveQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query statement.
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// Execution duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// Start time (ms).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time (ms).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// User.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// APPID list.
         /// </summary>
-        [JsonProperty("JobIds")]
+        [Newtonsoft.Json.JsonProperty("JobIds")]
         public string[] JobIds{ get; set; }
 
         /// <summary>
         /// Execution engine.
         /// </summary>
-        [JsonProperty("ExecutionEngine")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEngine")]
         public string ExecutionEngine{ get; set; }
 
         /// <summary>
         /// Query ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

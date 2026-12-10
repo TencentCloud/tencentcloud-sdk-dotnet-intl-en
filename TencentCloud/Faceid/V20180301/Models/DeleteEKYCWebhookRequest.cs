@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEKYCWebhookRequest : AbstractModel
+    public class DeleteEKYCWebhookRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the Webhook configuration to delete</p>
         /// </summary>
-        [JsonProperty("WebhookId")]
+        [Newtonsoft.Json.JsonProperty("WebhookId")]
         public long? WebhookId{ get; set; }
 
 

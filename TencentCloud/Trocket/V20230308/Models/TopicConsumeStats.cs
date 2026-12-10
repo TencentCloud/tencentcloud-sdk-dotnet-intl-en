@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicConsumeStats : AbstractModel
+    public class TopicConsumeStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
@@ -39,31 +37,31 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -DELAY: specifies the delayed message.
         /// -Specifies the TRANSACTION message.
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// Number of topic queues per node
         /// </summary>
-        [JsonProperty("QueueNum")]
+        [Newtonsoft.Json.JsonProperty("QueueNum")]
         public long? QueueNum{ get; set; }
 
         /// <summary>
         /// Consumption heap
         /// </summary>
-        [JsonProperty("ConsumerLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLag")]
         public long? ConsumerLag{ get; set; }
 
         /// <summary>
         /// Subscription rule. `*` indicates subscription to all topics.
         /// </summary>
-        [JsonProperty("SubString")]
+        [Newtonsoft.Json.JsonProperty("SubString")]
         public string SubString{ get; set; }
 
         /// <summary>
         /// Last consumption progress update time. **It is a Unix timestamp (ms).**
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
 

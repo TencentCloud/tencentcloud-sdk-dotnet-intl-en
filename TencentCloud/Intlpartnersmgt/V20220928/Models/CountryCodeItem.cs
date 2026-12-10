@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CountryCodeItem : AbstractModel
+    public class CountryCodeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country/region name in English
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// Country/region name in Chinese
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ISO2 standard country/region code
         /// </summary>
-        [JsonProperty("IOS2")]
+        [Newtonsoft.Json.JsonProperty("IOS2")]
         public string IOS2{ get; set; }
 
         /// <summary>
         /// ISO3 standard country/region code
         /// </summary>
-        [JsonProperty("IOS3")]
+        [Newtonsoft.Json.JsonProperty("IOS3")]
         public string IOS3{ get; set; }
 
         /// <summary>
         /// International dialing code
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
 

@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupPolicy : AbstractModel
+    public class SecurityGroupPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group policy index number
         /// </summary>
-        [JsonProperty("PolicyIndex")]
+        [Newtonsoft.Json.JsonProperty("PolicyIndex")]
         public long? PolicyIndex{ get; set; }
 
         /// <summary>
         /// Protocol. Valid values: TCP, UDP, ICMP.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port. Valid values: all, discrete port, range.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Protocol port ID or protocol port group ID. `ServiceTemplate` and `Protocol+Port` are mutually exclusive.
         /// </summary>
-        [JsonProperty("ServiceTemplate")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplate")]
         public ServiceTemplateSpecification ServiceTemplate{ get; set; }
 
         /// <summary>
         /// IP range or IP address (mutually exclusive).
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Security group instance ID, such as `esg-ohuuioma`.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// IP address ID or IP address group ID.
         /// </summary>
-        [JsonProperty("AddressTemplate")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplate")]
         public AddressTemplateSpecification AddressTemplate{ get; set; }
 
         /// <summary>
         /// `ACCEPT` or `DROP`.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Security group policy description.
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// Modification time, such as `2020-07-22 19:27:23`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// IP range or IPv6 address (mutually exclusive).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
 

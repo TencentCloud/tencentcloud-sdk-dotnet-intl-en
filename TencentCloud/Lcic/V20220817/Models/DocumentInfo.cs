@@ -17,141 +17,139 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocumentInfo : AbstractModel
+    public class DocumentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The document ID. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string DocumentId{ get; set; }
 
         /// <summary>
         /// The document's original URL. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DocumentUrl")]
+        [Newtonsoft.Json.JsonProperty("DocumentUrl")]
         public string DocumentUrl{ get; set; }
 
         /// <summary>
         /// The document title. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DocumentName")]
+        [Newtonsoft.Json.JsonProperty("DocumentName")]
         public string DocumentName{ get; set; }
 
         /// <summary>
         /// The user ID of the document's owner. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// The application ID. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The document access type. 0: Private; 1: Public. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public ulong? Permission{ get; set; }
 
         /// <summary>
         /// The transcoding result. If the file is not transcoded, this parameter will be empty. If it is successfully transcoded, this parameter will be the URL of the transcoded file. If transcoding fails, this parameter will indicate the error code. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranscodeResult")]
+        [Newtonsoft.Json.JsonProperty("TranscodeResult")]
         public string TranscodeResult{ get; set; }
 
         /// <summary>
         /// The transcoding type. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranscodeType")]
+        [Newtonsoft.Json.JsonProperty("TranscodeType")]
         public ulong? TranscodeType{ get; set; }
 
         /// <summary>
         /// The transcoding progress. Value range: 0-100. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranscodeProgress")]
+        [Newtonsoft.Json.JsonProperty("TranscodeProgress")]
         public ulong? TranscodeProgress{ get; set; }
 
         /// <summary>
         /// The transcoding status. 0: The file is not transcoded. 1: The file is being transcoded. 2: Transcoding failed. 3: Transcoding is successful. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranscodeState")]
+        [Newtonsoft.Json.JsonProperty("TranscodeState")]
         public ulong? TranscodeState{ get; set; }
 
         /// <summary>
         /// The error message for failed transcoding. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TranscodeInfo")]
+        [Newtonsoft.Json.JsonProperty("TranscodeInfo")]
         public string TranscodeInfo{ get; set; }
 
         /// <summary>
         /// The document type. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DocumentType")]
+        [Newtonsoft.Json.JsonProperty("DocumentType")]
         public string DocumentType{ get; set; }
 
         /// <summary>
         /// The document size (bytes). Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DocumentSize")]
+        [Newtonsoft.Json.JsonProperty("DocumentSize")]
         public ulong? DocumentSize{ get; set; }
 
         /// <summary>
         /// The time (Unix timestamp) when the document was last updated. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// The number of pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public ulong? Pages{ get; set; }
 
         /// <summary>
         /// The width. This parameter is valid only if static document transcoding is used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// The height. This parameter is valid only if static document transcoding is used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// The thumbnail. Only transcoded courseware has thumbnails.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cover")]
+        [Newtonsoft.Json.JsonProperty("Cover")]
         public string Cover{ get; set; }
 
         /// <summary>
         /// Document preview address
         /// </summary>
-        [JsonProperty("Preview")]
+        [Newtonsoft.Json.JsonProperty("Preview")]
         public string Preview{ get; set; }
 
         /// <summary>
         /// Document resolution.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Minimum resolution of a transcoded document, consistent with the parameters provided when the document is created.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinScaleResolution")]
+        [Newtonsoft.Json.JsonProperty("MinScaleResolution")]
         public string MinScaleResolution{ get; set; }
 
 

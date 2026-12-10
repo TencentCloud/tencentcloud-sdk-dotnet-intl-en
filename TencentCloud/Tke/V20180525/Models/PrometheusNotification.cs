@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusNotification : AbstractModel
+    public class PrometheusNotification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Convergence time
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("TimeRangeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeStart")]
         public string TimeRangeStart{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("TimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeEnd")]
         public string TimeRangeEnd{ get; set; }
 
         /// <summary>
@@ -53,14 +51,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// It respectively represents SMS, email, phone calls, and WeChat.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// The alarm recipient group (user group)
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public ulong?[] ReceiverGroups{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// This parameter is used when you specify `CALL` for `NotifyWay`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PhoneNotifyOrder")]
+        [Newtonsoft.Json.JsonProperty("PhoneNotifyOrder")]
         public ulong?[] PhoneNotifyOrder{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// This parameter is used when you specify `CALL` for `NotifyWay`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCircleTimes")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleTimes")]
         public long? PhoneCircleTimes{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// This parameter is used when you specify `CALL` for `NotifyWay`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PhoneInnerInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneInnerInterval")]
         public long? PhoneInnerInterval{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// This parameter is used when you specify `CALL` for `NotifyWay`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCircleInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleInterval")]
         public long? PhoneCircleInterval{ get; set; }
 
         /// <summary>
@@ -100,7 +98,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// This parameter is used when you specify `CALL` for `NotifyWay`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PhoneArriveNotice")]
+        [Newtonsoft.Json.JsonProperty("PhoneArriveNotice")]
         public bool? PhoneArriveNotice{ get; set; }
 
         /// <summary>
@@ -109,14 +107,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// webhook
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// This parameter is required if `Type` is `webhook`.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WebHook")]
+        [Newtonsoft.Json.JsonProperty("WebHook")]
         public string WebHook{ get; set; }
 
 

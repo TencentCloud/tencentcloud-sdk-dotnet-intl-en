@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityBroadcastsRequest : AbstractModel
+    public class DescribeSecurityBroadcastsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset, which defaults to 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of records to return, which is 10 by default, and 0 = all.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Filter release date: start time
         /// </summary>
-        [JsonProperty("BeginDate")]
+        [Newtonsoft.Json.JsonProperty("BeginDate")]
         public string BeginDate{ get; set; }
 
         /// <summary>
         /// Filter release date: end time
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// Filter by security report type. 0 - emergency notification; 1 - feature update; 2 - industry honor; 3 - version release; 4 - practical tutorial.
         /// </summary>
-        [JsonProperty("BroadcastType")]
+        [Newtonsoft.Json.JsonProperty("BroadcastType")]
         public string BroadcastType{ get; set; }
 
 

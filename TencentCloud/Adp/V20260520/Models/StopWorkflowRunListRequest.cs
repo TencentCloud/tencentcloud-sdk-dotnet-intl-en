@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopWorkflowRunListRequest : AbstractModel
+    public class StopWorkflowRunListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Workflow running instance ID list</p>
         /// </summary>
-        [JsonProperty("WorkflowRunIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunIdList")]
         public string[] WorkflowRunIdList{ get; set; }
 
 

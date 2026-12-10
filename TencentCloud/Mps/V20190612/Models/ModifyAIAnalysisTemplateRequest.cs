@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIAnalysisTemplateRequest : AbstractModel
+    public class ModifyAIAnalysisTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of video content analysis template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Video content analysis template name. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Video content analysis template description. Length limit: 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent categorization task.
         /// </summary>
-        [JsonProperty("ClassificationConfigure")]
+        [Newtonsoft.Json.JsonProperty("ClassificationConfigure")]
         public ClassificationConfigureInfoForUpdate ClassificationConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent tagging task.
         /// </summary>
-        [JsonProperty("TagConfigure")]
+        [Newtonsoft.Json.JsonProperty("TagConfigure")]
         public TagConfigureInfoForUpdate TagConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent cover generating task.
         /// </summary>
-        [JsonProperty("CoverConfigure")]
+        [Newtonsoft.Json.JsonProperty("CoverConfigure")]
         public CoverConfigureInfoForUpdate CoverConfigure{ get; set; }
 
         /// <summary>
         /// Control parameter of intelligent frame-specific tagging task.
         /// </summary>
-        [JsonProperty("FrameTagConfigure")]
+        [Newtonsoft.Json.JsonProperty("FrameTagConfigure")]
         public FrameTagConfigureInfoForUpdate FrameTagConfigure{ get; set; }
 
 

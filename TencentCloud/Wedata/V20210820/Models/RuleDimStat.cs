@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleDimStat : AbstractModel
+    public class RuleDimStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number
         /// </summary>
-        [JsonProperty("TotalCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalCnt")]
         public ulong? TotalCnt{ get; set; }
 
         /// <summary>
         /// Dimension Count Statistics
         /// </summary>
-        [JsonProperty("DimCntList")]
+        [Newtonsoft.Json.JsonProperty("DimCntList")]
         public RuleDimCnt[] DimCntList{ get; set; }
 
 

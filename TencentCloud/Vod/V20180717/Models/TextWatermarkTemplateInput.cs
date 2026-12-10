@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextWatermarkTemplateInput : AbstractModel
+    public class TextWatermarkTemplateInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>simkai.ttf: Supports Chinese and English;</li>
         /// <li>arial.ttf: English only.</li>
         /// </summary>
-        [JsonProperty("FontType")]
+        [Newtonsoft.Json.JsonProperty("FontType")]
         public string FontType{ get; set; }
 
         /// <summary>
         /// Font size. Format: Npx, where N is a numerical value.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public string FontSize{ get; set; }
 
         /// <summary>
         /// Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1: completely opaque.</li>
         /// Default value: 1.
         /// </summary>
-        [JsonProperty("FontAlpha")]
+        [Newtonsoft.Json.JsonProperty("FontAlpha")]
         public float? FontAlpha{ get; set; }
 
 

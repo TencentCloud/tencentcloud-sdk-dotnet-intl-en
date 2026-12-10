@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAssetImageRegistryRegistryDetailRequest : AbstractModel
+    public class AddAssetImageRegistryRegistryDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Repository Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Password.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Warehouse url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Repository type. Valid values: harbor, quay, jfrog, aws, azure, and other-tcr.
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Network type. List: public
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Warehouse version
         /// </summary>
-        [JsonProperty("RegistryVersion")]
+        [Newtonsoft.Json.JsonProperty("RegistryVersion")]
         public string RegistryVersion{ get; set; }
 
         /// <summary>
         /// Region, list: default.
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// Speed limit
         /// </summary>
-        [JsonProperty("SpeedLimit")]
+        [Newtonsoft.Json.JsonProperty("SpeedLimit")]
         public long? SpeedLimit{ get; set; }
 
         /// <summary>
         /// 0: Secure Mode (Certificate Verification) (Default); 1: Insecure Mode (Skip Certificate Verification)
         /// </summary>
-        [JsonProperty("Insecure")]
+        [Newtonsoft.Json.JsonProperty("Insecure")]
         public ulong? Insecure{ get; set; }
 
         /// <summary>
         /// Record ID of Connectivity Check
         /// </summary>
-        [JsonProperty("ConnDetectConfig")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectConfig")]
         public ConnDetectConfig[] ConnDetectConfig{ get; set; }
 
         /// <summary>
         /// Whether authorization and scanning are performed automatically. For full synchronization, only images of the latest version are involved. For incremental synchronization, all new images are involved.
         /// </summary>
-        [JsonProperty("NeedScan")]
+        [Newtonsoft.Json.JsonProperty("NeedScan")]
         public bool? NeedScan{ get; set; }
 
         /// <summary>
         /// Synchronization method. 0: full synchronization; 1: incremental synchronization.
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public ulong? SyncMode{ get; set; }
 
         /// <summary>
         /// Webhook access address.
         /// </summary>
-        [JsonProperty("WebhookUrl")]
+        [Newtonsoft.Json.JsonProperty("WebhookUrl")]
         public string WebhookUrl{ get; set; }
 
         /// <summary>
         /// Webhook access token.
         /// </summary>
-        [JsonProperty("WebhookToken")]
+        [Newtonsoft.Json.JsonProperty("WebhookToken")]
         public string WebhookToken{ get; set; }
 
         /// <summary>
         /// TCR instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

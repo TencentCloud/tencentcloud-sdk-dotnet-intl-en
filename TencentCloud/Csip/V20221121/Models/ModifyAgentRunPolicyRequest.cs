@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRunPolicyRequest : AbstractModel
+    public class ModifyAgentRunPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Custom running policy (CPU/Memory/NetworkPps). No modification if not passed in</p>
         /// </summary>
-        [JsonProperty("CustomPolicy")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicy")]
         public CustomAgentRunModePolicy CustomPolicy{ get; set; }
 
         /// <summary>
         /// <p>Advanced mode machine instance_id list, automatically convert to quuid for storage in the backend</p>
         /// </summary>
-        [JsonProperty("AdvanceModeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("AdvanceModeInstanceIDs")]
         public string[] AdvanceModeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>List of instance_id in custom mode machines, automatically convert to quuid for storage by the backend</p>
         /// </summary>
-        [JsonProperty("CustomModeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("CustomModeInstanceIDs")]
         public string[] CustomModeInstanceIDs{ get; set; }
 
 

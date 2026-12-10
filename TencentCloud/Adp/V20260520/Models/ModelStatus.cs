@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelStatus : AbstractModel
+    public class ModelStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of exclusive concurrencies</p>
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long? Concurrency{ get; set; }
 
         /// <summary>
         /// <p>Whether it is exclusive concurrency</p>
         /// </summary>
-        [JsonProperty("IsExclusive")]
+        [Newtonsoft.Json.JsonProperty("IsExclusive")]
         public bool? IsExclusive{ get; set; }
 
         /// <summary>
         /// <p>Whether direct experience in the intelligent workbench is supported (model plaza details page: dynamically determined based on space_id; when false, the frontend disables the "experience now" button)</p>
         /// </summary>
-        [JsonProperty("IsExperienceSupported")]
+        [Newtonsoft.Json.JsonProperty("IsExperienceSupported")]
         public bool? IsExperienceSupported{ get; set; }
 
         /// <summary>
         /// <p>Resource status</p><table><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>RESOURCE_STATUS_UNSPECIFIED</td><td>0</td><td>Not specified</td></tr><tr><td>RESOURCE_STATUS_AVAILABLE</td><td>1</td><td>Resource available</td></tr><tr><td>RESOURCE_STATUS_EXHAUSTED</td><td>2</td><td>Resource exhausted</td></tr></table>
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public long? ResourceStatus{ get; set; }
 
         /// <summary>
         /// <p>RPM call cap (current account dimension: use the configured value if available; otherwise, take default. 0 means not obtained)</p>
         /// </summary>
-        [JsonProperty("RpmLimit")]
+        [Newtonsoft.Json.JsonProperty("RpmLimit")]
         public string RpmLimit{ get; set; }
 
         /// <summary>
         /// <p>TPM call upper limit (at the current account level: use the configured value if available; otherwise, take default. 0 means failed to obtain)</p>
         /// </summary>
-        [JsonProperty("TpmLimit")]
+        [Newtonsoft.Json.JsonProperty("TpmLimit")]
         public string TpmLimit{ get; set; }
 
 

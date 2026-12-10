@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityPolicyRequest : AbstractModel
+    public class CreateSecurityPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Default policy: ACCEPT or DROP
         /// </summary>
-        [JsonProperty("DefaultAction")]
+        [Newtonsoft.Json.JsonProperty("DefaultAction")]
         public string DefaultAction{ get; set; }
 
         /// <summary>
         /// Acceleration connection ID
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Connection group ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

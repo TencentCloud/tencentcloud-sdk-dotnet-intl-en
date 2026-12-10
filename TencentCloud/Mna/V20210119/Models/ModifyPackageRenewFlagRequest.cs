@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPackageRenewFlagRequest : AbstractModel
+    public class ModifyPackageRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique resource ID of the data transfer plan
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. true represents auto-renewal, false represents no auto-renewal.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public bool? RenewFlag{ get; set; }
 
 

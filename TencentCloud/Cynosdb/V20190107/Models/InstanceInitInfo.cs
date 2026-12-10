@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInitInfo : AbstractModel
+    public class InstanceInitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance cpu</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Instance memory</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>Instance type rw/ro</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Number of instances. Value range: [1,15]</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of Serverless instances. Value range: [1,15]</p>
         /// </summary>
-        [JsonProperty("MinRoCount")]
+        [Newtonsoft.Json.JsonProperty("MinRoCount")]
         public long? MinRoCount{ get; set; }
 
         /// <summary>
         /// <p>Maximum count of Serverless instances, ranging from 1 to 15</p>
         /// </summary>
-        [JsonProperty("MaxRoCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCount")]
         public long? MaxRoCount{ get; set; }
 
         /// <summary>
         /// <p>Minimum specification of a Serverless instance</p>
         /// </summary>
-        [JsonProperty("MinRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MinRoCpu")]
         public float? MinRoCpu{ get; set; }
 
         /// <summary>
         /// <p>Maximum specification of a Serverless instance</p>
         /// </summary>
-        [JsonProperty("MaxRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCpu")]
         public float? MaxRoCpu{ get; set; }
 
         /// <summary>
         /// <p>Instance Machine Type</p><ol><li>common, universal type.</li><li>exclusive, dedicated.</li></ol>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
 

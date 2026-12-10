@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplunkDeliverInfo : AbstractModel
+    public class SplunkDeliverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task Name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>User id</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// <p>Log topic id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Task status; 1. Running; 2. Suspended; 3. Exception</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Enable status; 0: Disabled; 1: Enabled</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>Creation time; unit: second</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time; Unit: seconds</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>splunk delivery task - target configuration</p>
         /// </summary>
-        [JsonProperty("NetInfo")]
+        [Newtonsoft.Json.JsonProperty("NetInfo")]
         public NetInfo NetInfo{ get; set; }
 
         /// <summary>
         /// <p>splunk delivery task meta-information</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public MetadataInfo Metadata{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable service logs; 1: disable; 2: enable</p>
         /// </summary>
-        [JsonProperty("HasServiceLog")]
+        [Newtonsoft.Json.JsonProperty("HasServiceLog")]
         public long? HasServiceLog{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - data source;</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - data source type;</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Splunk write indexes</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Whether to enable indexer; 1 - not enabled; 2 - enable;</p>
         /// </summary>
-        [JsonProperty("IndexAck")]
+        [Newtonsoft.Json.JsonProperty("IndexAck")]
         public long? IndexAck{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Channel</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// <p>Pre-filtering process - perform pre-filtering statements on original data written to Splunk</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
         /// <summary>
         /// <p>Advanced configuration - Cross-account delivery parameter</p>
         /// </summary>
-        [JsonProperty("ExternalRole")]
+        [Newtonsoft.Json.JsonProperty("ExternalRole")]
         public ExternalRole ExternalRole{ get; set; }
 
 

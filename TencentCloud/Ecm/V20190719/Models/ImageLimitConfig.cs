@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageLimitConfig : AbstractModel
+    public class ImageLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Supported maximum image size in GB, including custom image size for import and central cloud image size.
         /// </summary>
-        [JsonProperty("MaxImageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxImageSize")]
         public long? MaxImageSize{ get; set; }
 
 

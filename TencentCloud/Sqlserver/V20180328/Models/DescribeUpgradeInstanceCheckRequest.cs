@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUpgradeInstanceCheckRequest : AbstractModel
+    public class DescribeUpgradeInstanceCheckRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database instance ID, in the format of mssql-njj2mtpl.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Number of CPU cores after instance configuration adjustment. If it is left blank, no modification is required.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size after instance configuration adjustment, in GB. If it is left blank, no modification is required.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Disk size after instance configuration adjustment, in GB. If it is left blank, no modification is required.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Instance version. If it is left blank, no modification is required.
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// Type after instance configuration adjustment. Valid values: CLUSTER - cluster. If it is left blank, no modification is required.
         /// </summary>
-        [JsonProperty("HAType")]
+        [Newtonsoft.Json.JsonProperty("HAType")]
         public string HAType{ get; set; }
 
         /// <summary>
         /// Cross-AZ type after instance configuration adjustment. Valid values: SameZones - change to the same AZ; MultiZones - change to cross-AZ. If it is left blank, no modification is required.
         /// </summary>
-        [JsonProperty("MultiZones")]
+        [Newtonsoft.Json.JsonProperty("MultiZones")]
         public string MultiZones{ get; set; }
 
         /// <summary>
         /// Secondary node AZ of the multi-node architecture instance. The default value is null. It should be specified when modifying the AZ of the specified secondary node needs to be performed during configuration adjustment. When MultiZones = MultiZones, the AZs of the primary nodes and secondary nodes cannot all be the same. The collection of AZs of the secondary node can include 2-5 AZs.
         /// </summary>
-        [JsonProperty("DrZones")]
+        [Newtonsoft.Json.JsonProperty("DrZones")]
         public DrZoneInfo[] DrZones{ get; set; }
 
 

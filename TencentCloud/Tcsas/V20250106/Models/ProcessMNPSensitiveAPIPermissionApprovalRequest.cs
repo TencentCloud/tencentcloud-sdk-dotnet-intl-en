@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessMNPSensitiveAPIPermissionApprovalRequest : AbstractModel
+    public class ProcessMNPSensitiveAPIPermissionApprovalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval number.
         /// </summary>
-        [JsonProperty("ApprovalNo")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNo")]
         public string ApprovalNo{ get; set; }
 
         /// <summary>
         /// Approval status. Valid values: 1: Processing; 20: Rejected; 30: Approved.
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Approval note.
         /// </summary>
-        [JsonProperty("ApprovalNote")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNote")]
         public string ApprovalNote{ get; set; }
 
 

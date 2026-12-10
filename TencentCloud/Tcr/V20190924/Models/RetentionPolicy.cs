@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetentionPolicy : AbstractModel
+    public class RetentionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag retention policy ID
         /// </summary>
-        [JsonProperty("RetentionId")]
+        [Newtonsoft.Json.JsonProperty("RetentionId")]
         public long? RetentionId{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// List of rules
         /// </summary>
-        [JsonProperty("RetentionRuleList")]
+        [Newtonsoft.Json.JsonProperty("RetentionRuleList")]
         public RetentionRule[] RetentionRuleList{ get; set; }
 
         /// <summary>
         /// Regular execution mode
         /// </summary>
-        [JsonProperty("CronSetting")]
+        [Newtonsoft.Json.JsonProperty("CronSetting")]
         public string CronSetting{ get; set; }
 
         /// <summary>
         /// Whether to enable the rule
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public bool? Disabled{ get; set; }
 
         /// <summary>
         /// The execution time of the next task based on the current time and `cronSetting`, which is for reference only
         /// </summary>
-        [JsonProperty("NextExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("NextExecutionTime")]
         public string NextExecutionTime{ get; set; }
 
 

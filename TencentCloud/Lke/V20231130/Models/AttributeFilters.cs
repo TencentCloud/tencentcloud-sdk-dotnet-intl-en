@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributeFilters : AbstractModel
+    public class AttributeFilters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Retrieve, attribute or label name.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

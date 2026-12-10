@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTranscodeRequest : AbstractModel
+    public class CreateTranscodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the customer
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// URL of the transcoded document after URL encoding. URL encoding converts characters into a format that can be transmitted over the Internet. For example, URL encoding can convert the document URL http://example.com/Test.pdf into http://example.com/%E6%B5%8B%E8%AF%95.pdf. To improve the success rate of URL parsing, use URL encoding.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Whether the PowerPoint file is static. The default value is False.
         /// If IsStaticPPT is False, documents with the .ppt or .pptx extension will be dynamically transcoded to HTML5 pages, and documents with other extensions will be statically transcoded to images. If IsStaticPPT is True, documents with any extensions will be statically transcoded to images.
         /// </summary>
-        [JsonProperty("IsStaticPPT")]
+        [Newtonsoft.Json.JsonProperty("IsStaticPPT")]
         public bool? IsStaticPPT{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// Example: 1280x720. Note that the character between the numbers is the letter x.
         /// </summary>
-        [JsonProperty("MinResolution")]
+        [Newtonsoft.Json.JsonProperty("MinResolution")]
         public string MinResolution{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// For static transcoding, this parameter does not work.
         /// </summary>
-        [JsonProperty("ThumbnailResolution")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailResolution")]
         public string ThumbnailResolution{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// `zip`: generates a .zip compression package.
         /// `tar.gz: generates a .tar.gz compression package.
         /// </summary>
-        [JsonProperty("CompressFileType")]
+        [Newtonsoft.Json.JsonProperty("CompressFileType")]
         public string CompressFileType{ get; set; }
 
         /// <summary>
         /// Internal parameter.
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// <br/>
         /// Note: For static transcoding such as PDF transcoding, each task can transcode at most 200 MB of data regardless of the transcoding priority.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public string Priority{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// Example: 1280x720. Note that the character between the numbers is the letter x.
         /// </summary>
-        [JsonProperty("MinScaleResolution")]
+        [Newtonsoft.Json.JsonProperty("MinScaleResolution")]
         public string MinScaleResolution{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 2. Auto page flip: Clear the auto page clip settings in the PowerPoint file and set the page flip mode to mouse click.
         /// 3. Corrupted audio/videos: Remove the references to corrupted audio/videos in the PowerPoint file.
         /// </summary>
-        [JsonProperty("AutoHandleUnsupportedElement")]
+        [Newtonsoft.Json.JsonProperty("AutoHandleUnsupportedElement")]
         public bool? AutoHandleUnsupportedElement{ get; set; }
 
 

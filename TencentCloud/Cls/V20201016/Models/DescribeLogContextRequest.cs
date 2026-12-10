@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogContextRequest : AbstractModel
+    public class DescribeLogContextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,44 +27,44 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// - Obtain the log topic Id through [Create Log Topic](https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Log time, which is the Time in the Results structure in the returned information of the [retrieve and analyze logs](https://www.tencentcloud.com/document/product/614/56447?from_cn_redirect=1) api, should be converted from the millisecond-level Unix timestamp to a string in the YYYY-mm-dd HH:MM:SS.FFF format according to the UTC+8 time zone.
         /// </summary>
-        [JsonProperty("BTime")]
+        [Newtonsoft.Json.JsonProperty("BTime")]
         public string BTime{ get; set; }
 
         /// <summary>
         /// Log package sequence number, which is the PkgId in the Results structure returned by the retrieve and analyze logs api (https://www.tencentcloud.com/document/product/614/56447?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// Sequence number of a log within the log package, which is the PkgLogId in the Results structure returned by the [retrieve and analyze logs](https://www.tencentcloud.com/document/product/614/56447?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("PkgLogId")]
+        [Newtonsoft.Json.JsonProperty("PkgLogId")]
         public long? PkgLogId{ get; set; }
 
         /// <summary>
         /// The previous ${PrevLogs} logs. Default value: 10.
         /// </summary>
-        [JsonProperty("PrevLogs")]
+        [Newtonsoft.Json.JsonProperty("PrevLogs")]
         public long? PrevLogs{ get; set; }
 
         /// <summary>
         /// The next ${NextLogs} logs. Default value: 10.
         /// </summary>
-        [JsonProperty("NextLogs")]
+        [Newtonsoft.Json.JsonProperty("NextLogs")]
         public long? NextLogs{ get; set; }
 
         /// <summary>
         /// Query statement, filtering the log context with a maximum length of 12KB
         /// The statement consists of <a href="https://www.tencentcloud.com/document/product/614/47044?from_cn_redirect=1" target="_blank">[retrieval criteria]</a> and does not support SQL statement.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -From and To are not empty, From < To
         /// -Currently, the system only supports the Shanghai/Virginia/Singapore region.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public ulong? From{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -From and To are not empty, From < To
         /// -Currently, the system only supports the Shanghai/Virginia/Singapore region.
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public ulong? To{ get; set; }
 
 

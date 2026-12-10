@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GBDeviceSnapInfo : AbstractModel
+    public class GBDeviceSnapInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Download link. Empty value means the stored image expires.
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// Image size in Unit B.
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
         /// Creation time of the file.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Reception time of the image
         /// </summary>
-        [JsonProperty("ReceivedTime")]
+        [Newtonsoft.Json.JsonProperty("ReceivedTime")]
         public string ReceivedTime{ get; set; }
 
         /// <summary>
         /// Preview link. Empty value means the stored image expires.
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
         /// National standard signaling session ID, corresponding to the request_id returned by the ControlDeviceSnapshot API.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

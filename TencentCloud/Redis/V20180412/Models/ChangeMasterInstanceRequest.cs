@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeMasterInstanceRequest : AbstractModel
+    public class ChangeMasterInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Replication group ID, such as `crs-rpl-m3zt****`. It is the unique identifier automatically assigned by the system when creating a replication group. Log in to the [TencentDB for Redis console](https://console.cloud.tencent.com/redis/replication), and get it in the global replication list.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// ID of the read-only instance to be promoted to the master instance, such as `crs-xjhsdj****`. Log in to the the [TencentDB for Redis console](https://console.cloud.tencent.com/redis), and copy it in the instance list.
         /// 
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `true`: Yes
         /// - `false`: No
         /// </summary>
-        [JsonProperty("ForceSwitch")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitch")]
         public bool? ForceSwitch{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Disk : AbstractModel
+    public class Disk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>CLOUD_SSD: SSD Cloud Disk</li>
         /// <li>CLOUD_PREMIUM: Premium Disk</li>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Single block size (GB).
         /// </summary>
-        [JsonProperty("DiskCapacity")]
+        [Newtonsoft.Json.JsonProperty("DiskCapacity")]
         public long? DiskCapacity{ get; set; }
 
         /// <summary>
         /// Number of data disks.
         /// </summary>
-        [JsonProperty("DiskNumber")]
+        [Newtonsoft.Json.JsonProperty("DiskNumber")]
         public long? DiskNumber{ get; set; }
 
 

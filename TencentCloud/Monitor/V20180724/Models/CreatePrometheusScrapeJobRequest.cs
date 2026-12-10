@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrometheusScrapeJobRequest : AbstractModel
+    public class CreatePrometheusScrapeJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TMP instance ID, such as “prom-abcd1234”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Agent ID, such as “agent-abcd1234”. It can be obtained on the **Agent Management** page in the console.
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// Scrape task ID in the format of “job_name:xx”
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
 

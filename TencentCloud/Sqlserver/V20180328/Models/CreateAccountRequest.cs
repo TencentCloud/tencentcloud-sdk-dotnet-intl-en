@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccountRequest : AbstractModel
+    public class CreateAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database instance ID in the format of mssql-njj2mtpl.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Database instance account information.
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public AccountCreateInfo[] Accounts{ get; set; }
 
 

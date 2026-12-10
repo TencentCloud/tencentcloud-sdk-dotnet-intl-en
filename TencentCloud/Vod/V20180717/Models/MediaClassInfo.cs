@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaClassInfo : AbstractModel
+    public class MediaClassInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
         /// <summary>
         /// Parent category ID. The parent category ID of a first-level category is -1.
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// Category name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Category level. The first-level category is 0, and the maximum value is 3, which allows up to 4 category levels.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// ID set of level-1 subcategories in the current category.
         /// </summary>
-        [JsonProperty("SubClassIdSet")]
+        [Newtonsoft.Json.JsonProperty("SubClassIdSet")]
         public long?[] SubClassIdSet{ get; set; }
 
         /// <summary>
         /// Category name (this field is not recommended. Use the new category name field Name instead).
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
 

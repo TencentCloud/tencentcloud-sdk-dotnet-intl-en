@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserDetailResp : AbstractModel
+    public class DescribeUserDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User account
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserAccount")]
+        [Newtonsoft.Json.JsonProperty("UserAccount")]
         public string UserAccount{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Tcmpp.V20240801.Models
         /// 1 - Super admin 2 - Platform admin 3 - Ordinary member
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// User name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
 

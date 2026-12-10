@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQARequest : AbstractModel
+    public class DescribeQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>QA ID</p>
         /// </summary>
-        [JsonProperty("QaId")]
+        [Newtonsoft.Json.JsonProperty("QaId")]
         public string QaId{ get; set; }
 
 

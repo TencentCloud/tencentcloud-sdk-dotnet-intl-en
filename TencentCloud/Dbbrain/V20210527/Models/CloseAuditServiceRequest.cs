@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseAuditServiceRequest : AbstractModel
+    public class CloseAuditServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service type. Valid values: `dcdb` (TDSQL for MySQL), `mariadb` (TencentDB for MariaDB).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Use the value of `u200cProduct` for this parameter, such as `dcdb` and `mariadb`.
         /// </summary>
-        [JsonProperty("NodeRequestType")]
+        [Newtonsoft.Json.JsonProperty("NodeRequestType")]
         public string NodeRequestType{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

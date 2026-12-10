@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSimpleTeamListRequest : AbstractModel
+    public class DescribeSimpleTeamListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Team permission type 1. Mini program management 2 Application management
         /// </summary>
-        [JsonProperty("TeamRoleTypeList")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleTypeList")]
         public long?[] TeamRoleTypeList{ get; set; }
 
 

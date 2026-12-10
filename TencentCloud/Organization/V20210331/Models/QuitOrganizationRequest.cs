@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuitOrganizationRequest : AbstractModel
+    public class QuitOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization ID.
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public ulong? OrgId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQAResponse : AbstractModel
+    public class DescribeQAResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Q&A business ID.
         /// </summary>
-        [JsonProperty("QaBizId")]
+        [Newtonsoft.Json.JsonProperty("QaBizId")]
         public string QaBizId{ get; set; }
 
         /// <summary>
         /// Question.
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Answer.
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// Custom parameter.
         /// </summary>
-        [JsonProperty("CustomParam")]
+        [Newtonsoft.Json.JsonProperty("CustomParam")]
         public string CustomParam{ get; set; }
 
         /// <summary>
@@ -55,160 +53,160 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 3 - Q&A pairs input manually one by one.
         /// 
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// Source description.
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// Update time.
         /// 
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Status<br>1 - pending verification; 2 - not released; 3 - releasing; 4 - released; 5 - release failed; 6 - not approved; 7 - under review; 8 - review failed, 9 - review failed, pending manual review after appeal; 11 - review failed, manual review not passed after appeal; 12 - expired; 13 - excessive invalid; 14 - excessive invalid recovered; 19 - learning; 20 - learning failed.
         /// 
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Status description.
         /// 
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// Whether verification is allowed.
         /// </summary>
-        [JsonProperty("IsAllowAccept")]
+        [Newtonsoft.Json.JsonProperty("IsAllowAccept")]
         public bool? IsAllowAccept{ get; set; }
 
         /// <summary>
         /// Whether deletion is allowed.
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
         /// <summary>
         /// Whether editing is allowed.
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// Document name.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Document type.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// Segment ID.
         /// </summary>
-        [JsonProperty("SegmentBizId")]
+        [Newtonsoft.Json.JsonProperty("SegmentBizId")]
         public string SegmentBizId{ get; set; }
 
         /// <summary>
         /// Segment content.
         /// </summary>
-        [JsonProperty("PageContent")]
+        [Newtonsoft.Json.JsonProperty("PageContent")]
         public string PageContent{ get; set; }
 
         /// <summary>
         /// Segment highlight content.
         /// </summary>
-        [JsonProperty("Highlights")]
+        [Newtonsoft.Json.JsonProperty("Highlights")]
         public Highlight[] Highlights{ get; set; }
 
         /// <summary>
         /// Segment content.
         /// </summary>
-        [JsonProperty("OrgData")]
+        [Newtonsoft.Json.JsonProperty("OrgData")]
         public string OrgData{ get; set; }
 
         /// <summary>
         /// Applicable scope of label.
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public long? AttrRange{ get; set; }
 
         /// <summary>
         /// Label.
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabel[] AttrLabels{ get; set; }
 
         /// <summary>
         /// Effective start time, unix timestamp.
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// Effective end time, unix timestamp. 0 indicates permanent validity.
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// Similar question list information.
         /// </summary>
-        [JsonProperty("SimilarQuestions")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestions")]
         public SimilarQuestion[] SimilarQuestions{ get; set; }
 
         /// <summary>
         /// Review status of Q&A text: 1 - review failed.
         /// </summary>
-        [JsonProperty("QaAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("QaAuditStatus")]
         public ulong? QaAuditStatus{ get; set; }
 
         /// <summary>
         /// Review status of image in Q&A: 1-review failed.
         /// </summary>
-        [JsonProperty("PicAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("PicAuditStatus")]
         public ulong? PicAuditStatus{ get; set; }
 
         /// <summary>
         /// Review status of video in Q&A: 1 - review failed.
         /// </summary>
-        [JsonProperty("VideoAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("VideoAuditStatus")]
         public ulong? VideoAuditStatus{ get; set; }
 
         /// <summary>
         /// Question description.
         /// </summary>
-        [JsonProperty("QuestionDesc")]
+        [Newtonsoft.Json.JsonProperty("QuestionDesc")]
         public string QuestionDesc{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

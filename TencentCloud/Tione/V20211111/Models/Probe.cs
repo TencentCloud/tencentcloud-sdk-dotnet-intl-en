@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Probe : AbstractModel
+    public class Probe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Probe action.
         /// </summary>
-        [JsonProperty("ProbeAction")]
+        [Newtonsoft.Json.JsonProperty("ProbeAction")]
         public ProbeAction ProbeAction{ get; set; }
 
         /// <summary>
         /// Delay in waiting for a service startup.
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// Polling check interval.
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
         /// <summary>
         /// Check timeout duration.
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public long? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// Number of acknowledged failed detections.
         /// </summary>
-        [JsonProperty("FailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailureThreshold")]
         public long? FailureThreshold{ get; set; }
 
         /// <summary>
         /// Number of acknowledged successful detections. The default values for readiness, liveness, and startup statuses are 3, 1, and 1.
         /// </summary>
-        [JsonProperty("SuccessThreshold")]
+        [Newtonsoft.Json.JsonProperty("SuccessThreshold")]
         public long? SuccessThreshold{ get; set; }
 
 

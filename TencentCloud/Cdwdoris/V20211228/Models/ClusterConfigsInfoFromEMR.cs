@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterConfigsInfoFromEMR : AbstractModel
+    public class ClusterConfigsInfoFromEMR : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration file's name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Related attribute information corresponding to the configuration files
         /// </summary>
-        [JsonProperty("FileConf")]
+        [Newtonsoft.Json.JsonProperty("FileConf")]
         public string FileConf{ get; set; }
 
         /// <summary>
         /// Other attribute information corresponding to the configuration files
         /// </summary>
-        [JsonProperty("KeyConf")]
+        [Newtonsoft.Json.JsonProperty("KeyConf")]
         public string KeyConf{ get; set; }
 
         /// <summary>
         /// Contents of the configuration files, base64 encoded
         /// </summary>
-        [JsonProperty("OriParam")]
+        [Newtonsoft.Json.JsonProperty("OriParam")]
         public string OriParam{ get; set; }
 
         /// <summary>
         /// This is used to indicate whether the current configuration file has been modified without a restart, and reminds the user that a restart is needed.
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public long? NeedRestart{ get; set; }
 
         /// <summary>
         /// Configuration file path
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// kv value of a configuration file
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FileKeyValues")]
+        [Newtonsoft.Json.JsonProperty("FileKeyValues")]
         [System.Obsolete]
         public string FileKeyValues{ get; set; }
 
@@ -73,7 +71,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// kv value of a configuration file
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FileKeyValuesNew")]
+        [Newtonsoft.Json.JsonProperty("FileKeyValuesNew")]
         public ConfigKeyValue[] FileKeyValuesNew{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PointInfo : AbstractModel
+    public class PointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel input list.
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public InputInfo[] Inputs{ get; set; }
 
         /// <summary>
         /// Channel output list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Endpoints")]
+        [Newtonsoft.Json.JsonProperty("Endpoints")]
         public EndpointInfo[] Endpoints{ get; set; }
 
 

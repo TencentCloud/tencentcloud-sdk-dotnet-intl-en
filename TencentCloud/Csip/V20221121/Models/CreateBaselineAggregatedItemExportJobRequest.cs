@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBaselineAggregatedItemExportJobRequest : AbstractModel
+    public class CreateBaselineAggregatedItemExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Baseline policy ID list (you can pass multiple entries at the same time for federated statistics).</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong?[] PolicyID{ get; set; }
 
         /// <summary>
         /// <p>Baseline system parent category ID.</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>Baseline subcategory ID.</p>
         /// </summary>
-        [JsonProperty("CategoryID")]
+        [Newtonsoft.Json.JsonProperty("CategoryID")]
         public ulong? CategoryID{ get; set; }
 
         /// <summary>
         /// <p>Export task name. If not specified, it will be automatically generated.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Export type. Default value: RISK.<br>Enumeration values:<br>STATISTIC: export statistics<br>RISK: export risk details</p>
         /// </summary>
-        [JsonProperty("ExportType")]
+        [Newtonsoft.Json.JsonProperty("ExportType")]
         public string ExportType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Universal Filter Criteria. Supported Name: ResultStatus (pass status: PASS/NOT_PASS), Name (detection item name, fuzzy search), RiskLevel (risk level: CRITICAL/HIGH/MEDIUM/LOW), PolicyName (associated baseline/policy name, fuzzy search).</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Deprecated.</p>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
 

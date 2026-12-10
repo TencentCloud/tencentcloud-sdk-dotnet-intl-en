@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveAcRuleResponse : AbstractModel
+    public class RemoveAcRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Returns the UUID of the deleted policy after the deletion is successful
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public long? RuleUuid{ get; set; }
 
         /// <summary>
         /// 0: operation successful; -1: operation failed
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
 
         /// <summary>
         /// success: operation successful; failed: operation failed
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

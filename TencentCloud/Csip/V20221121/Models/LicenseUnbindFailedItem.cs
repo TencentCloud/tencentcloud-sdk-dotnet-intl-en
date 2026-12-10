@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseUnbindFailedItem : AbstractModel
+    public class LicenseUnbindFailedItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Failure reason</p>
         /// </summary>
-        [JsonProperty("ExceptionMessage")]
+        [Newtonsoft.Json.JsonProperty("ExceptionMessage")]
         public string ExceptionMessage{ get; set; }
 
 

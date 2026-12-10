@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetail : AbstractModel
+    public class InstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the alarm policy is available	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableAlarmStrategy")]
+        [Newtonsoft.Json.JsonProperty("EnableAlarmStrategy")]
         public bool? EnableAlarmStrategy{ get; set; }
 
 

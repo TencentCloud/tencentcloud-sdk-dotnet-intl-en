@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAbility : AbstractModel
+    public class InstanceAbility : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the instance supports forced reboot. Available values: yes: support, no: no support
         /// </summary>
-        [JsonProperty("IsSupportForceRestart")]
+        [Newtonsoft.Json.JsonProperty("IsSupportForceRestart")]
         public string IsSupportForceRestart{ get; set; }
 
         /// <summary>
         /// The causes for not supporting forced reboot
         /// </summary>
-        [JsonProperty("NonsupportForceRestartReason")]
+        [Newtonsoft.Json.JsonProperty("NonsupportForceRestartReason")]
         public string NonsupportForceRestartReason{ get; set; }
 
 

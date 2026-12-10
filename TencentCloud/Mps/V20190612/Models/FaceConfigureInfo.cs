@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceConfigureInfo : AbstractModel
+    public class FaceConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON: Enable intelligent face recognition task.</li>
         /// <li>OFF: Disables the intelligent face recognition task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Face recognition filter score. Returns recognition result when the recognition result reaches or exceeds this score. Default is 95. Value ranges from 0 to 100.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Sport: sports celebrity;</li>
         /// <li>politician: sensitive person.</li>
         /// </summary>
-        [JsonProperty("DefaultLibraryLabelSet")]
+        [Newtonsoft.Json.JsonProperty("DefaultLibraryLabelSet")]
         public string[] DefaultLibraryLabelSet{ get; set; }
 
         /// <summary>
         /// User-defined character filter tag. Specify the tag of the user-defined character to be returned. If left blank or empty, all customized figure results will be returned.
         /// The number of tags is up to 100, and each tag can have up to 16 characters.
         /// </summary>
-        [JsonProperty("UserDefineLibraryLabelSet")]
+        [Newtonsoft.Json.JsonProperty("UserDefineLibraryLabelSet")]
         public string[] UserDefineLibraryLabelSet{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>All: Use default character library and user-defined character library simultaneously.</li>
         /// Default value: All, using the default figure library and user-defined character library.
         /// </summary>
-        [JsonProperty("FaceLibrary")]
+        [Newtonsoft.Json.JsonProperty("FaceLibrary")]
         public string FaceLibrary{ get; set; }
 
 

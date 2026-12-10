@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDidDetailResponse : AbstractModel
+    public class GetDidDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The DID.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// The public key.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// Whether the DID is a certified authority.
         /// </summary>
-        [JsonProperty("AuthorityState")]
+        [Newtonsoft.Json.JsonProperty("AuthorityState")]
         public long? AuthorityState{ get; set; }
 
         /// <summary>
         /// The consortium ID.
         /// </summary>
-        [JsonProperty("ConsortiumId")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumId")]
         public long? ConsortiumId{ get; set; }
 
         /// <summary>
         /// The consortium name.
         /// </summary>
-        [JsonProperty("ConsortiumName")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumName")]
         public string ConsortiumName{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The BCOS resource ID.
         /// </summary>
-        [JsonProperty("ResChainId")]
+        [Newtonsoft.Json.JsonProperty("ResChainId")]
         public string ResChainId{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

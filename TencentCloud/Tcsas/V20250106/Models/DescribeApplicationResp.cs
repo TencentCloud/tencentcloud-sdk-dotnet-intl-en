@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationResp : AbstractModel
+    public class DescribeApplicationResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Product ID.
         /// </summary>
-        [JsonProperty("AppIdentityId")]
+        [Newtonsoft.Json.JsonProperty("AppIdentityId")]
         public long? AppIdentityId{ get; set; }
 
         /// <summary>
         /// Superapp name.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Superapp icon.
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Android superapp package name.
         /// </summary>
-        [JsonProperty("AndroidAppKey")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppKey")]
         public string AndroidAppKey{ get; set; }
 
         /// <summary>
         /// iOS superapp bundle ID.
         /// </summary>
-        [JsonProperty("IosAppKey")]
+        [Newtonsoft.Json.JsonProperty("IosAppKey")]
         public string IosAppKey{ get; set; }
 
         /// <summary>
         /// Creator.
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modifier.
         /// </summary>
-        [JsonProperty("UpdateUser")]
+        [Newtonsoft.Json.JsonProperty("UpdateUser")]
         public string UpdateUser{ get; set; }
 
         /// <summary>
         /// Last modified time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Superapp introduction.
         /// </summary>
-        [JsonProperty("Intro")]
+        [Newtonsoft.Json.JsonProperty("Intro")]
         public string Intro{ get; set; }
 
         /// <summary>
         /// Team ID.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Number of sensitive APIs.
         /// </summary>
-        [JsonProperty("SensitiveApiCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveApiCount")]
         public long? SensitiveApiCount{ get; set; }
 
         /// <summary>
         /// Superapp type. Valid values: 1: Test; 2: Production.
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// Superapp scheme.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndonesiaIDCard : AbstractModel
+    public class IndonesiaIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID number
         /// </summary>
-        [JsonProperty("NIK")]
+        [Newtonsoft.Json.JsonProperty("NIK")]
         public string NIK{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Nama")]
+        [Newtonsoft.Json.JsonProperty("Nama")]
         public string Nama{ get; set; }
 
         /// <summary>
         /// Birthplace/Date of birth
         /// </summary>
-        [JsonProperty("TempatTglLahir")]
+        [Newtonsoft.Json.JsonProperty("TempatTglLahir")]
         public string TempatTglLahir{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("JenisKelamin")]
+        [Newtonsoft.Json.JsonProperty("JenisKelamin")]
         public string JenisKelamin{ get; set; }
 
         /// <summary>
         /// Blood type
         /// </summary>
-        [JsonProperty("GolDarah")]
+        [Newtonsoft.Json.JsonProperty("GolDarah")]
         public string GolDarah{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Alamat")]
+        [Newtonsoft.Json.JsonProperty("Alamat")]
         public string Alamat{ get; set; }
 
         /// <summary>
         /// Street
         /// </summary>
-        [JsonProperty("RTRW")]
+        [Newtonsoft.Json.JsonProperty("RTRW")]
         public string RTRW{ get; set; }
 
         /// <summary>
         /// Village
         /// </summary>
-        [JsonProperty("KelDesa")]
+        [Newtonsoft.Json.JsonProperty("KelDesa")]
         public string KelDesa{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Kecamatan")]
+        [Newtonsoft.Json.JsonProperty("Kecamatan")]
         public string Kecamatan{ get; set; }
 
         /// <summary>
         /// Religious belief
         /// </summary>
-        [JsonProperty("Agama")]
+        [Newtonsoft.Json.JsonProperty("Agama")]
         public string Agama{ get; set; }
 
         /// <summary>
         /// Marital status
         /// </summary>
-        [JsonProperty("StatusPerkawinan")]
+        [Newtonsoft.Json.JsonProperty("StatusPerkawinan")]
         public string StatusPerkawinan{ get; set; }
 
         /// <summary>
         /// Occupation
         /// </summary>
-        [JsonProperty("Perkerjaan")]
+        [Newtonsoft.Json.JsonProperty("Perkerjaan")]
         public string Perkerjaan{ get; set; }
 
         /// <summary>
         /// Nationality
         /// </summary>
-        [JsonProperty("KewargaNegaraan")]
+        [Newtonsoft.Json.JsonProperty("KewargaNegaraan")]
         public string KewargaNegaraan{ get; set; }
 
         /// <summary>
         /// Validity period of the ID card
         /// </summary>
-        [JsonProperty("BerlakuHingga")]
+        [Newtonsoft.Json.JsonProperty("BerlakuHingga")]
         public string BerlakuHingga{ get; set; }
 
         /// <summary>
         /// Issue date
         /// </summary>
-        [JsonProperty("IssuedDate")]
+        [Newtonsoft.Json.JsonProperty("IssuedDate")]
         public string IssuedDate{ get; set; }
 
         /// <summary>
         /// Province
         /// </summary>
-        [JsonProperty("Provinsi")]
+        [Newtonsoft.Json.JsonProperty("Provinsi")]
         public string Provinsi{ get; set; }
 
         /// <summary>
         /// city
         /// </summary>
-        [JsonProperty("Kota")]
+        [Newtonsoft.Json.JsonProperty("Kota")]
         public string Kota{ get; set; }
 
 

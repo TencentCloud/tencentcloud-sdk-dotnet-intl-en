@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySparkAppBatchRequest : AbstractModel
+    public class ModifySparkAppBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The list of the IDs of the Spark job tasks to be modified in batches.
         /// </summary>
-        [JsonProperty("SparkAppId")]
+        [Newtonsoft.Json.JsonProperty("SparkAppId")]
         public string[] SparkAppId{ get; set; }
 
         /// <summary>
         /// The engine ID.
         /// </summary>
-        [JsonProperty("DataEngine")]
+        [Newtonsoft.Json.JsonProperty("DataEngine")]
         public string DataEngine{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// Valid values for the standard resource type: `small`, `medium`, `large`, and `xlarge`.
         /// Valid values for the memory resource type: `m.small`, `m.medium`, `m.large`, and `m.xlarge`.
         /// </summary>
-        [JsonProperty("AppDriverSize")]
+        [Newtonsoft.Json.JsonProperty("AppDriverSize")]
         public string AppDriverSize{ get; set; }
 
         /// <summary>
@@ -49,25 +47,25 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// Valid values for the standard resource type: `small`, `medium`, `large`, and `xlarge`.
         /// Valid values for the memory resource type: `m.small`, `m.medium`, `m.large`, and `m.xlarge`.
         /// </summary>
-        [JsonProperty("AppExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorSize")]
         public string AppExecutorSize{ get; set; }
 
         /// <summary>
         /// The executor count. The minimum value is 1 and the maximum value is less than the cluster specification.
         /// </summary>
-        [JsonProperty("AppExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorNums")]
         public ulong? AppExecutorNums{ get; set; }
 
         /// <summary>
         /// The maximum executor count (in dynamic configuration scenarios). The minimum value is 1 and the maximum value is less than the cluster specification. If you set `ExecutorMaxNumbers` to a value smaller than that of `ExecutorNums`, the value of `ExecutorMaxNumbers` is automatically changed to that of `ExecutorNums`.
         /// </summary>
-        [JsonProperty("AppExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorMaxNumbers")]
         public ulong? AppExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// Whether to inherit the task resource configuration from the cluster template. Valid values: `0` (default): No; `1`: Yes.
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public ulong? IsInherit{ get; set; }
 
 

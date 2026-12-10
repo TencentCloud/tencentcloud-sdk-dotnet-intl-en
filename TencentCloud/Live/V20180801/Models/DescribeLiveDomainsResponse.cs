@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainsResponse : AbstractModel
+    public class DescribeLiveDomainsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of results.
         /// </summary>
-        [JsonProperty("AllCount")]
+        [Newtonsoft.Json.JsonProperty("AllCount")]
         public ulong? AllCount{ get; set; }
 
         /// <summary>
         /// List of domain name details.
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public DomainInfo[] DomainList{ get; set; }
 
         /// <summary>
         /// The number of domain names that can be added
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateLimitCount")]
+        [Newtonsoft.Json.JsonProperty("CreateLimitCount")]
         public long? CreateLimitCount{ get; set; }
 
         /// <summary>
         /// The number of domains accelerated in the Chinese mainland, globally, and outside the Chinese mainland respectively.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PlayTypeCount")]
+        [Newtonsoft.Json.JsonProperty("PlayTypeCount")]
         public long?[] PlayTypeCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

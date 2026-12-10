@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeShiftStreamListResponse : AbstractModel
+    public class DescribeTimeShiftStreamListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The total number of records in the specified time period.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
         /// <summary>
         /// The information of the streams.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StreamList")]
+        [Newtonsoft.Json.JsonProperty("StreamList")]
         public TimeShiftStreamInfo[] StreamList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

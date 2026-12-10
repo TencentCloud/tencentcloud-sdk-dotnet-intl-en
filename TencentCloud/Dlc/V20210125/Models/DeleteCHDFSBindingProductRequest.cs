@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCHDFSBindingProductRequest : AbstractModel
+    public class DeleteCHDFSBindingProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Names of metadata acceleration buckets to be unbound
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string MountPoint{ get; set; }
 
         /// <summary>
         /// Types of buckets which are divided into cos and lakefs
         /// </summary>
-        [JsonProperty("BucketType")]
+        [Newtonsoft.Json.JsonProperty("BucketType")]
         public string BucketType{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Engine name. When ProductName selects DLC products, this parameter must be specified. When ProductName selects other products, it can be unspecified.
         /// </summary>
-        [JsonProperty("EngineName")]
+        [Newtonsoft.Json.JsonProperty("EngineName")]
         public string EngineName{ get; set; }
 
         /// <summary>
         /// VPC information. When ProductName is other, this parameter must be specified.
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public VpcInfo[] VpcInfo{ get; set; }
 
 

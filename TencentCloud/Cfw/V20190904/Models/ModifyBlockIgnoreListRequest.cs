@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIgnoreListRequest : AbstractModel
+    public class ModifyBlockIgnoreListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type of the rule. Values: `1` (Blocklist); `2` (Allowlist)
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// Either IP or Domain is required
         /// </summary>
-        [JsonProperty("IOC")]
+        [Newtonsoft.Json.JsonProperty("IOC")]
         public IocListData[] IOC{ get; set; }
 
         /// <summary>
         /// Optional values: delete, edit, and add
         /// </summary>
-        [JsonProperty("IocAction")]
+        [Newtonsoft.Json.JsonProperty("IocAction")]
         public string IocAction{ get; set; }
 
         /// <summary>
         /// Time format: yyyy-MM-dd HH:mm:ss. Required when IocAction is edit or add
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of the period in the format of yyyy-MM-dd HH:mm:ss. It must be later than both the start time and the current time. It’s required when `IocAction` is `edit` or `add`. 
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

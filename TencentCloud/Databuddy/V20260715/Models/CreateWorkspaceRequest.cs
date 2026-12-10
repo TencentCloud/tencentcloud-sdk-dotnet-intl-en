@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkspaceRequest : AbstractModel
+    public class CreateWorkspaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace name. max_len=128</p>
         /// </summary>
-        [JsonProperty("WorkspaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceName")]
         public string WorkspaceName{ get; set; }
 
         /// <summary>
-        /// <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+        /// <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
         /// </summary>
-        [JsonProperty("WorkspaceRegion")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceRegion")]
         public string WorkspaceRegion{ get; set; }
 
         /// <summary>
-        /// <p>Workspace description, max_len=300</p>
+        /// <p>Workspace description. max_len=300</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

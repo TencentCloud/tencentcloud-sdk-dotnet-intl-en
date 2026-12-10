@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCSIPRaspLicenseUnBindsRequest : AbstractModel
+    public class ModifyCSIPRaspLicenseUnBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID list to be unbound (can be omitted when IsAll=true)</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Whether to unbind all bound RASP machines</p>
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
 

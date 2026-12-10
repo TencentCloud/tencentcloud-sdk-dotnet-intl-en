@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateAsyncEventRequest : AbstractModel
+    public class TerminateAsyncEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Terminated invocation request ID
         /// </summary>
-        [JsonProperty("InvokeRequestId")]
+        [Newtonsoft.Json.JsonProperty("InvokeRequestId")]
         public string InvokeRequestId{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Whether to enable grace shutdown. If it’s `true`, a `SIGTERM` signal is sent to the specified request. See [Sending termination signal](https://intl.cloud.tencent.com/document/product/583/63969?from_cn_redirect=1#.E5.8F.91.E9.80.81.E7.BB.88.E6.AD.A2.E4.BF.A1.E5.8F.B7]. It’s set to `false` by default.
         /// </summary>
-        [JsonProperty("GraceShutdown")]
+        [Newtonsoft.Json.JsonProperty("GraceShutdown")]
         public bool? GraceShutdown{ get; set; }
 
 

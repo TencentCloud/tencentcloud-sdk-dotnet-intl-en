@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationRequest : AbstractModel
+    public class CreateApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// SKey required for creating an IM application.
         /// </summary>
-        [JsonProperty("SKey")]
+        [Newtonsoft.Json.JsonProperty("SKey")]
         public string SKey{ get; set; }
 
         /// <summary>
         /// TinyId required for creating an IM application.
         /// </summary>
-        [JsonProperty("TinyId")]
+        [Newtonsoft.Json.JsonProperty("TinyId")]
         public string TinyId{ get; set; }
 
         /// <summary>
         /// List of tags to be bound.
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

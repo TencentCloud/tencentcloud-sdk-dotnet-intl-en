@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSparkAppTaskRequest : AbstractModel
+    public class CreateSparkAppTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Spark job name
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// The input parameters of the Spark job, separated by space. They are generally used for periodic calls.
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
 

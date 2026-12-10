@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGovernanceLaneGroupsRequest : AbstractModel
+    public class CreateGovernanceLaneGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Lane group rule list
         /// </summary>
-        [JsonProperty("LaneGroups")]
+        [Newtonsoft.Json.JsonProperty("LaneGroups")]
         public GovernanceLaneGroup[] LaneGroups{ get; set; }
 
 

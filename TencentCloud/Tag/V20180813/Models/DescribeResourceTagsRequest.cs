@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceTagsRequest : AbstractModel
+    public class DescribeResourceTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creator `uin`
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// Resource region.
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Service type.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Resource prefix
         /// </summary>
-        [JsonProperty("ResourcePrefix")]
+        [Newtonsoft.Json.JsonProperty("ResourcePrefix")]
         public string ResourcePrefix{ get; set; }
 
         /// <summary>
         /// Unique resource ID. Queries with `ResourceId` only may be slow or fail to return results. We recommend you also enter `ServiceType`, `ResourcePrefix`, and `ResourceRegion` (which can be ignored for resources that don't have the region attribute) when entering `ResourceId`.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Data offset. Default value: 0. It must be an integer multiple of the `Limit` parameter
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Default value: 15
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Whether it is a COS resource (0 or 1). This parameter is required when the entered `ResourceId` is a COS resource.
         /// </summary>
-        [JsonProperty("CosResourceId")]
+        [Newtonsoft.Json.JsonProperty("CosResourceId")]
         public ulong? CosResourceId{ get; set; }
 
 

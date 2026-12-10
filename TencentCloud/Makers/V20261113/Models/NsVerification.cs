@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NsVerification : AbstractModel
+    public class NsVerification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>NS server</p>
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
 

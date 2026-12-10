@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceDetailInfo : AbstractModel
+    public class FaceDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Position of the detected face frame.
         /// </summary>
-        [JsonProperty("FaceRect")]
+        [Newtonsoft.Json.JsonProperty("FaceRect")]
         public FaceRect FaceRect{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// nose information (Nose), face shape (Shape), skin color (Skin), and smile information (Smile), etc.  
         /// If no types are specified in `FaceAttributesType`, the detailed items returned by `FaceDetaiAttributesInfo` will be meaningless.
         /// </summary>
-        [JsonProperty("FaceDetailAttributesInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceDetailAttributesInfo")]
         public FaceDetailAttributesInfo FaceDetailAttributesInfo{ get; set; }
 
 

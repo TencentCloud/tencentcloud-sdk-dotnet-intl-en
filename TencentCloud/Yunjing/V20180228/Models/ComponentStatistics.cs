@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentStatistics : AbstractModel
+    public class ComponentStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Number of servers.
         /// </summary>
-        [JsonProperty("MachineNum")]
+        [Newtonsoft.Json.JsonProperty("MachineNum")]
         public ulong? MachineNum{ get; set; }
 
         /// <summary>
         /// Component name.
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>WEB: web component</li>
         /// <li>SYSTEM: system component</li>
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
         /// Component description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

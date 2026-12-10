@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupPolicy : AbstractModel
+    public class SecurityGroupPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The index number of security group rules, which dynamically changes with the rules. This parameter can be obtained via the `DescribeSecurityGroupPolicies` API and used with the `Version` field in the returned value of the API.
         /// </summary>
-        [JsonProperty("PolicyIndex")]
+        [Newtonsoft.Json.JsonProperty("PolicyIndex")]
         public long? PolicyIndex{ get; set; }
 
         /// <summary>
         /// Protocol. Valid values: TCP, UDP, ICMP, ICMPv6, ALL.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port (`all`, a single port, or a port range).
         /// Note: If the `Protocol` value is set to `ALL`, the `Port` value also needs to be set to `all`.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Protocol port ID or protocol port group ID. ServiceTemplate and Protocol+Port are mutually exclusive.
         /// </summary>
-        [JsonProperty("ServiceTemplate")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplate")]
         public ServiceTemplateSpecification ServiceTemplate{ get; set; }
 
         /// <summary>
         /// Either `CidrBlock` or `Ipv6CidrBlock can be specified. Note that if `0.0.0.0/n` is entered, it is mapped to 0.0.0.0/0.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// The CIDR block or IPv6 (mutually exclusive).
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// The security group instance ID, such as `sg-ohuuioma`.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// IP address ID or IP address group ID.
         /// </summary>
-        [JsonProperty("AddressTemplate")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplate")]
         public AddressTemplateSpecification AddressTemplate{ get; set; }
 
         /// <summary>
         /// ACCEPT or DROP.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Security group policy description.
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// The last modification time of the security group.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

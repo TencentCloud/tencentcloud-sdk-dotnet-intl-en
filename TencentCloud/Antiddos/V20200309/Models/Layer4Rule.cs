@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Layer4Rule : AbstractModel
+    public class Layer4Rule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Real server port. Value range: 1–65535.
         /// </summary>
-        [JsonProperty("BackendPort")]
+        [Newtonsoft.Json.JsonProperty("BackendPort")]
         public ulong? BackendPort{ get; set; }
 
         /// <summary>
         /// Forwarding port. Value range: 1–65535.
         /// </summary>
-        [JsonProperty("FrontendPort")]
+        [Newtonsoft.Json.JsonProperty("FrontendPort")]
         public ulong? FrontendPort{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// UDP
         /// ]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// List of real servers
         /// </summary>
-        [JsonProperty("RealServers")]
+        [Newtonsoft.Json.JsonProperty("RealServers")]
         public SourceServer[] RealServers{ get; set; }
 
         /// <summary>
         /// Information of the Anti-DDoS instance
         /// </summary>
-        [JsonProperty("InstanceDetails")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetails")]
         public InstanceRelation[] InstanceDetails{ get; set; }
 
         /// <summary>
         /// Information of the Anti-DDoS instance configured
         /// </summary>
-        [JsonProperty("InstanceDetailRule")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailRule")]
         public RuleInstanceRelation[] InstanceDetailRule{ get; set; }
 
 

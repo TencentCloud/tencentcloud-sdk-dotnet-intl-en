@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Role : AbstractModel
+    public class Role : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Role name.</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>Role token value.</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Authorization type (Cluster: cluster; TopicAndGroup: topic/consumer group)</p>
         /// </summary>
-        [JsonProperty("PermType")]
+        [Newtonsoft.Json.JsonProperty("PermType")]
         public string PermType{ get; set; }
 
         /// <summary>
         /// <p>Role type</p><p>Enumeration value:</p><ul><li>Temporary: Rotation key</li><li>Permanent: Permanent key</li></ul>
         /// </summary>
-        [JsonProperty("TokenType")]
+        [Newtonsoft.Json.JsonProperty("TokenType")]
         public string TokenType{ get; set; }
 
         /// <summary>
         /// <p>SSM unique ID</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>Rotation cycle</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("RotateFreq")]
+        [Newtonsoft.Json.JsonProperty("RotateFreq")]
         public ulong? RotateFreq{ get; set; }
 
 

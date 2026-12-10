@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterNamespaceListExportJobRequest : AbstractModel
+    public class CreateClusterNamespaceListExportJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster CA certificate MD5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Common filter criteria list. Supported filter fields:<br>Name: namespace name, fuzzy matching.<br>Label: tag, fuzzy matching (match the key or value of the tag. A match is made if either is hit).</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>Export field list (if not specified, all fields will be exported)<br>Enumeration values:<br>Name: namespace name<br>Labels: tags (format: key1=value1;key2=value2)<br>CreateTime: creation time</p>
         /// </summary>
-        [JsonProperty("ExportFields")]
+        [Newtonsoft.Json.JsonProperty("ExportFields")]
         public string[] ExportFields{ get; set; }
 
 

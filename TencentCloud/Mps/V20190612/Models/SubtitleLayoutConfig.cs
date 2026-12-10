@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleLayoutConfig : AbstractModel
+    public class SubtitleLayoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subtitle arrangement configuration switch, 0 for off, 1 for on, default 0
         /// </summary>
-        [JsonProperty("SubtitleLayoutConfigSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubtitleLayoutConfigSwitch")]
         public long? SubtitleLayoutConfigSwitch{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for pixels: [0, 1000].
         /// - Value range for percentages: [0, 100]. If left blank, the default is 0.
         /// </summary>
-        [JsonProperty("LineSpacing")]
+        [Newtonsoft.Json.JsonProperty("LineSpacing")]
         public long? LineSpacing{ get; set; }
 
         /// <summary>
         /// LineSpacing measurement unit, 0 pixel, 1 percentage, defaults to 0, pixel
         /// </summary>
-        [JsonProperty("LineSpacingUnit")]
+        [Newtonsoft.Json.JsonProperty("LineSpacingUnit")]
         public long? LineSpacingUnit{ get; set; }
 
         /// <summary>
         /// Alignment mode. Valid values: top: The top position of the subtitle is fixed, while the bottom position changes according to the line count. bottom: The bottom position of the subtitle is fixed, while the top position changes according to the line count. If this is not specified, bottom alignment is used by default.
         /// </summary>
-        [JsonProperty("Alignment")]
+        [Newtonsoft.Json.JsonProperty("Alignment")]
         public string Alignment{ get; set; }
 
 

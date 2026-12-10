@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyDetail : AbstractModel
+    public class AccessKeyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access key ID
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// Access key, which is visible only when it is created. Keep it properly.
         /// </summary>
-        [JsonProperty("SecretAccessKey")]
+        [Newtonsoft.Json.JsonProperty("SecretAccessKey")]
         public string SecretAccessKey{ get; set; }
 
         /// <summary>
         /// Key status. Valid values: `Active` (activated), `Inactive` (not activated).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

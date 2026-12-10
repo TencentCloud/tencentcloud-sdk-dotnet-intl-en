@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlDomainListResponse : AbstractModel
+    public class DescribeIntlDomainListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain information set.
         /// </summary>
-        [JsonProperty("DomainSet")]
+        [Newtonsoft.Json.JsonProperty("DomainSet")]
         public IntlDomainInfo[] DomainSet{ get; set; }
 
         /// <summary>
         /// The total number of domains.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

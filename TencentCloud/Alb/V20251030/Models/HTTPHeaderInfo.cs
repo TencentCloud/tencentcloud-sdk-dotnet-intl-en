@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPHeaderInfo : AbstractModel
+    public class HTTPHeaderInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key of the HTTP Header. Length: 1–40 characters. Supported character sets: a-z a-z 0-9 - _
         /// Chinese characters are not allowed. No support for Host and Cookie.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Value of the HTTP Header. Length: 1-128 characters. Printable characters supported.
         /// Unsupported. It cannot begin or end with a space, and cannot end with a backslash.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ abbreviation
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// AZ name
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// AZ number
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
@@ -49,20 +47,20 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// `SELLOUT`.
         /// `SUPPORTMODIFYONLY` (supports configuration adjustment).
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public string ZoneState{ get; set; }
 
         /// <summary>
         /// Whether the AZ supports IPv6 address access
         /// </summary>
-        [JsonProperty("ZoneSupportIpv6")]
+        [Newtonsoft.Json.JsonProperty("ZoneSupportIpv6")]
         public ulong? ZoneSupportIpv6{ get; set; }
 
         /// <summary>
         /// AZs that can be used as standby when this AZ is primary
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StandbyZoneSet")]
+        [Newtonsoft.Json.JsonProperty("StandbyZoneSet")]
         public string[] StandbyZoneSet{ get; set; }
 
 

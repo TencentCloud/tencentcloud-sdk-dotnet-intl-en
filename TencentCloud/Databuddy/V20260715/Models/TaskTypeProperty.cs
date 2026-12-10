@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTypeProperty : AbstractModel
+    public class TaskTypeProperty : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Attribute key name. When used as an input parameter in TaskType, if it is not passed or is empty, this attribute item is silently ignored by the server (no error reported), equivalent to the attribute being unconfigured. For the list of valid PropertyKey, see the description in TaskType.</p>
+        /// <p>Attribute key. When used as an input parameter in TaskType, if this parameter is not passed or is empty, the attribute item is silently ignored by the server (no error is reported), which is equivalent to the attribute not being configured. For a list of valid PropertyKey values, see the description in TaskType.</p>
         /// </summary>
-        [JsonProperty("PropertyKey")]
+        [Newtonsoft.Json.JsonProperty("PropertyKey")]
         public string PropertyKey{ get; set; }
 
         /// <summary>
         /// <p>Attribute value.</p>
         /// </summary>
-        [JsonProperty("PropertyValue")]
+        [Newtonsoft.Json.JsonProperty("PropertyValue")]
         public string PropertyValue{ get; set; }
 
 

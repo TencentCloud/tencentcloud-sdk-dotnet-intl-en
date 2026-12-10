@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRocketMQInstanceRequest : AbstractModel
+    public class ModifyRocketMQInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dedicated Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Instance Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Instance message retention time, in hours
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// Whether to enable deletion protection
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
         /// <summary>
         /// Controls the TPS ratio for producing and consuming messages. Value range: 0–1. Default value: 0.5.
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
 

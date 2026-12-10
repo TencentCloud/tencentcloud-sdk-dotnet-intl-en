@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SRTFECFullOptions : AbstractModel
+    public class SRTFECFullOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable FEC.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Number of FEC data packet Layout columns. Value range: >0
         /// </summary>
-        [JsonProperty("Cols")]
+        [Newtonsoft.Json.JsonProperty("Cols")]
         public long? Cols{ get; set; }
 
         /// <summary>
         /// Number of FEC data packet Layout rows. Value ranges from >=2 or <=-2.
         /// </summary>
-        [JsonProperty("Rows")]
+        [Newtonsoft.Json.JsonProperty("Rows")]
         public long? Rows{ get; set; }
 
         /// <summary>
         /// ARQ policy when FEC is enabled. Value: "always", "onreq", "never".
         /// </summary>
-        [JsonProperty("ARQ")]
+        [Newtonsoft.Json.JsonProperty("ARQ")]
         public string ARQ{ get; set; }
 
         /// <summary>
         /// FEC data packet Layout organization. Value: "even", "staircase"
         /// </summary>
-        [JsonProperty("Layout")]
+        [Newtonsoft.Json.JsonProperty("Layout")]
         public string Layout{ get; set; }
 
 

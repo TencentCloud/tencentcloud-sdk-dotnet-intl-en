@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceEnvironmentStrategyStatus : AbstractModel
+    public class ServiceEnvironmentStrategyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of throttling policies.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Throttling policy list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentList")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentList")]
         public ServiceEnvironmentStrategy[] EnvironmentList{ get; set; }
 
 

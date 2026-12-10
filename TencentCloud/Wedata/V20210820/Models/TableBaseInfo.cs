@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableBaseInfo : AbstractModel
+    public class TableBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Data Table's Data Source Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// Table Remarks
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableComment")]
+        [Newtonsoft.Json.JsonProperty("TableComment")]
         public string TableComment{ get; set; }
 
         /// <summary>
         /// TypeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Data Format Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableFormat")]
+        [Newtonsoft.Json.JsonProperty("TableFormat")]
         public string TableFormat{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// Table Creation User ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserSubUin")]
+        [Newtonsoft.Json.JsonProperty("UserSubUin")]
         public string UserSubUin{ get; set; }
 
         /// <summary>
         /// Data Governance Configuration ItemsNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("GovernPolicy")]
+        [Newtonsoft.Json.JsonProperty("GovernPolicy")]
         public DlcDataGovernPolicy GovernPolicy{ get; set; }
 
         /// <summary>
         /// Is Database Data Governance disabled, true for disabled, false for enabled
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DbGovernPolicyIsDisable")]
+        [Newtonsoft.Json.JsonProperty("DbGovernPolicyIsDisable")]
         public string DbGovernPolicyIsDisable{ get; set; }
 
 

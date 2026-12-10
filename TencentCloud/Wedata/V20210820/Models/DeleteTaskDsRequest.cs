@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTaskDsRequest : AbstractModel
+    public class DeleteTaskDsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// false: do not delete
         /// Default false if not passed
         /// </summary>
-        [JsonProperty("DeleteScript")]
+        [Newtonsoft.Json.JsonProperty("DeleteScript")]
         public bool? DeleteScript{ get; set; }
 
         /// <summary>
@@ -45,20 +43,20 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// false: do not notify
         /// Default false if not passed
         /// </summary>
-        [JsonProperty("OperateInform")]
+        [Newtonsoft.Json.JsonProperty("OperateInform")]
         public bool? OperateInform{ get; set; }
 
         /// <summary>
         /// Task IDChoose either VirtualTaskId or
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Virtual task id
         /// Either TaskId or this field is optional
         /// </summary>
-        [JsonProperty("VirtualTaskId")]
+        [Newtonsoft.Json.JsonProperty("VirtualTaskId")]
         public string VirtualTaskId{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// false: It is not a virtual task
         /// Default false if not passed
         /// </summary>
-        [JsonProperty("VirtualFlag")]
+        [Newtonsoft.Json.JsonProperty("VirtualFlag")]
         public bool? VirtualFlag{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// false: Force fail downstream task instances
         /// If not specified, the default is false
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
 

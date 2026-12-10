@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityConfig : AbstractModel
+    public class SecurityConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// WAF configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WafConfig")]
+        [Newtonsoft.Json.JsonProperty("WafConfig")]
         public WafConfig WafConfig{ get; set; }
 
         /// <summary>
         /// Rate limit configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RateLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("RateLimitConfig")]
         public RateLimitConfig RateLimitConfig{ get; set; }
 
         /// <summary>
         /// DDoS mitigation configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdosConfig")]
+        [Newtonsoft.Json.JsonProperty("DdosConfig")]
         public DDoSConfig DdosConfig{ get; set; }
 
         /// <summary>
         /// ACL configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AclConfig")]
+        [Newtonsoft.Json.JsonProperty("AclConfig")]
         public AclConfig AclConfig{ get; set; }
 
         /// <summary>
         /// Bot configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BotConfig")]
+        [Newtonsoft.Json.JsonProperty("BotConfig")]
         public BotConfig BotConfig{ get; set; }
 
         /// <summary>
         /// Switch that controls all web security configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SwitchConfig")]
+        [Newtonsoft.Json.JsonProperty("SwitchConfig")]
         public SwitchConfig SwitchConfig{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpTableConfig")]
+        [Newtonsoft.Json.JsonProperty("IpTableConfig")]
         public IpTableConfig IpTableConfig{ get; set; }
 
 

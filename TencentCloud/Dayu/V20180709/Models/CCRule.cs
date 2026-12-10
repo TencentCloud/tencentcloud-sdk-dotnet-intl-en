@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCRule : AbstractModel
+    public class CCRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key of the policy. Valid values: `host`, `cgi`, `ua`, `referer`
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
         /// <summary>
         /// Rule condition. Valid values: `include`, `not_include`, `equal`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Value of the policy. Length limit: 31 bytes
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

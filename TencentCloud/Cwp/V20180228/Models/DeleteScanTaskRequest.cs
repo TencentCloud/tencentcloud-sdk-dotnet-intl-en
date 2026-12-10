@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScanTaskRequest : AbstractModel
+    public class DeleteScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Module type. Malware (Trojan), Vul (vulnerability), and Baseline are currently available.
         /// </summary>
-        [JsonProperty("ModuleType")]
+        [Newtonsoft.Json.JsonProperty("ModuleType")]
         public string ModuleType{ get; set; }
 
         /// <summary>
         /// Effective for selected servers; a string array of host QUUIDs
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
 

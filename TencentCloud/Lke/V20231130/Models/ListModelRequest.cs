@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListModelRequest : AbstractModel
+    public class ListModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application type; knowledge_qa - knowledge Q&A management; summary - knowledge summary; classifys - knowledge label extraction.
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Application mode standard: standard; agent; single_workflow.
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Lke.V20231130.Models
         /// Generate: Generative model
         /// Thought: Thinking model
         /// </summary>
-        [JsonProperty("ModelCategory")]
+        [Newtonsoft.Json.JsonProperty("ModelCategory")]
         public string ModelCategory{ get; set; }
 
         /// <summary>
         /// Login to user's root account (required in integrator mode).	
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).	
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
 

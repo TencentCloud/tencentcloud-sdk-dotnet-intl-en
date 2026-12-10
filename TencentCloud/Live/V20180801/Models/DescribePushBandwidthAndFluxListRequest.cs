@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePushBandwidthAndFluxListRequest : AbstractModel
+    public class DescribePushBandwidthAndFluxListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// Queries for the most recent two months are supported. The span between query start and end time cannot exceed 31 days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -45,37 +43,37 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// Queries for the most recent two months are supported. The span between query start and end time cannot exceed 31 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Domain name, you can fill in multiple. If left blank, it represents the overall data.
         /// </summary>
-        [JsonProperty("PushDomains")]
+        [Newtonsoft.Json.JsonProperty("PushDomains")]
         public string[] PushDomains{ get; set; }
 
         /// <summary>
         /// Optional values: Mainland: Query data for Mainland China (domestic). Oversea: Query data for international/regions such as Hong Kong, Macao, Taiwan (overseas). If left blank, it defaults to querying global data (domestic + overseas).
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
         /// <summary>
         /// Data granularity, supports the following granularities: 5: 5-minute granularity (span cannot exceed 1 day), 60: 1-hour granularity (span cannot exceed 1 month), 1440: daily granularity (span cannot exceed 1 month). Default value: 5.
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
         /// <summary>
         /// Region, mapping table as follows: China Mainland: Mainland China, Asia Pacific I: Asia Pacific Region 1, Asia Pacific II: Asia Pacific Region 2, Asia Pacific III: Asia Pacific Region 3, Europe: Europe, North America: North America, South America: South America, Middle East: Middle East, Africa: Africa.
         /// </summary>
-        [JsonProperty("RegionNames")]
+        [Newtonsoft.Json.JsonProperty("RegionNames")]
         public string[] RegionNames{ get; set; }
 
         /// <summary>
         /// Country, the mapping table is referenced as follows in the document: https://cloud.tencent.com/document/product/267/34019.
         /// </summary>
-        [JsonProperty("CountryNames")]
+        [Newtonsoft.Json.JsonProperty("CountryNames")]
         public string[] CountryNames{ get; set; }
 
 

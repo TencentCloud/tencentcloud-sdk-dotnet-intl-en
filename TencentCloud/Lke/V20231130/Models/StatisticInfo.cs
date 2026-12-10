@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticInfo : AbstractModel
+    public class StatisticInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Time consumption of the first token.
         /// </summary>
-        [JsonProperty("FirstTokenCost")]
+        [Newtonsoft.Json.JsonProperty("FirstTokenCost")]
         public ulong? FirstTokenCost{ get; set; }
 
         /// <summary>
         /// Total time consumption.
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public ulong? TotalCost{ get; set; }
 
         /// <summary>
         /// Number of input tokens.
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public ulong? InputTokens{ get; set; }
 
         /// <summary>
         /// Number of output tokens.
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public ulong? OutputTokens{ get; set; }
 
         /// <summary>
         /// Total number of tokens.
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
 

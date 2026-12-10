@@ -17,123 +17,121 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupExecResult : AbstractModel
+    public class RuleGroupExecResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Group Execution ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleGroupExecId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupExecId")]
         public ulong? RuleGroupExecId{ get; set; }
 
         /// <summary>
         /// Rule Group ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// Execution Trigger Type (1: Manual Trigger, 2: In-process Scheduling Trigger, 3: Periodic Scheduling Trigger)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// Execution time yyyy-MM-dd HH:mm:ss
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public string ExecTime{ get; set; }
 
         /// <summary>
         /// Execution Status (1. Submitted, 2. Under detection, 3. Normal, 4. Abnormal)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Number of Exceptional Rules
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlarmRuleCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleCount")]
         public ulong? AlarmRuleCount{ get; set; }
 
         /// <summary>
         /// Total Number of Rules
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalRuleCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRuleCount")]
         public ulong? TotalRuleCount{ get; set; }
 
         /// <summary>
         /// Source Table Responsible Person
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// Source Table Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Database ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Permission Availability
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public bool? Permission{ get; set; }
 
         /// <summary>
         /// Execution Details, Scheduling Plan, or Associated Production Task ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecDetail")]
+        [Newtonsoft.Json.JsonProperty("ExecDetail")]
         public string ExecDetail{ get; set; }
 
         /// <summary>
         /// Actual Execution Engine
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// Rule Execution Result
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleExecResultVOList")]
+        [Newtonsoft.Json.JsonProperty("RuleExecResultVOList")]
         public RuleExecResult[] RuleExecResultVOList{ get; set; }
 
 

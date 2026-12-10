@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cmq.V20190304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadLetterSource : AbstractModel
+    public class DeadLetterSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// QueueId
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public string QueueId{ get; set; }
 
         /// <summary>
         /// QueueName
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
 

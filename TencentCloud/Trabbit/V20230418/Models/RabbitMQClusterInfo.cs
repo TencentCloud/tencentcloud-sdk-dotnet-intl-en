@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterInfo : AbstractModel
+    public class RabbitMQClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Regional information</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Creation time in milliseconds</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Cluster description information</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>VPC and network info</p>
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public VpcEndpointInfo[] Vpcs{ get; set; }
 
         /// <summary>
         /// <p>AZ information</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>Number of virtual hosts</p>
         /// </summary>
-        [JsonProperty("VirtualHostNumber")]
+        [Newtonsoft.Json.JsonProperty("VirtualHostNumber")]
         public long? VirtualHostNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of queues</p>
         /// </summary>
-        [JsonProperty("QueueNumber")]
+        [Newtonsoft.Json.JsonProperty("QueueNumber")]
         public long? QueueNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of messages produced per second Unit: messages/second</p>
         /// </summary>
-        [JsonProperty("MessagePublishRate")]
+        [Newtonsoft.Json.JsonProperty("MessagePublishRate")]
         public float? MessagePublishRate{ get; set; }
 
         /// <summary>
         /// <p>Number of accumulated messages Unit: unit</p>
         /// </summary>
-        [JsonProperty("MessageStackNumber")]
+        [Newtonsoft.Json.JsonProperty("MessageStackNumber")]
         public long? MessageStackNumber{ get; set; }
 
         /// <summary>
         /// <p>Expiration time</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Number of channels</p>
         /// </summary>
-        [JsonProperty("ChannelNumber")]
+        [Newtonsoft.Json.JsonProperty("ChannelNumber")]
         public long? ChannelNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of connections</p>
         /// </summary>
-        [JsonProperty("ConnectionNumber")]
+        [Newtonsoft.Json.JsonProperty("ConnectionNumber")]
         public long? ConnectionNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of consumers</p>
         /// </summary>
-        [JsonProperty("ConsumerNumber")]
+        [Newtonsoft.Json.JsonProperty("ConsumerNumber")]
         public long? ConsumerNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of Exchanges</p>
         /// </summary>
-        [JsonProperty("ExchangeNumber")]
+        [Newtonsoft.Json.JsonProperty("ExchangeNumber")]
         public long? ExchangeNumber{ get; set; }
 
         /// <summary>
         /// <p>Cluster exception information</p>
         /// </summary>
-        [JsonProperty("ExceptionInformation")]
+        [Newtonsoft.Json.JsonProperty("ExceptionInformation")]
         public string ExceptionInformation{ get; set; }
 
         /// <summary>
         /// <p>Instance status. 0 indicates creating in progress, 1 indicates normal, 2 indicates isolated, 3 indicates terminated, 4 - abnormal, 5 - delivery failed</p>
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// <p>Automatic renewal flag. 0: default status (initial status (that is manual renewal) if no status is set by the user); 1: automatic renewal; 2: no automatic renewal (set by the user).</p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the mirror queue policy. 1 means enabled, 0 means disabled.</p>
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public long? MirrorQueuePolicyFlag{ get; set; }
 
         /// <summary>
         /// <p>Number of messages consumed per second Unit: messages/second</p>
         /// </summary>
-        [JsonProperty("MessageConsumeRate")]
+        [Newtonsoft.Json.JsonProperty("MessageConsumeRate")]
         public float? MessageConsumeRate{ get; set; }
 
         /// <summary>
         /// <p>Cluster version information</p>
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// <p>Billing mode. 0 - Postpaid, 1 - Prepaid</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>Cluster type.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Message retention period Unit: hour</p>
         /// </summary>
-        [JsonProperty("MessageRetainTime")]
+        [Newtonsoft.Json.JsonProperty("MessageRetainTime")]
         public ulong? MessageRetainTime{ get; set; }
 
         /// <summary>
         /// <p>Traffic ratio of sending messages</p>
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
         /// <summary>
         /// <p>Message trace retention time in hours</p>
         /// </summary>
-        [JsonProperty("TraceTime")]
+        [Newtonsoft.Json.JsonProperty("TraceTime")]
         public ulong? TraceTime{ get; set; }
 
         /// <summary>
         /// <p>Instance tag list</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RabbitMQServerlessTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Elastic scaling enabled tps</p>
         /// </summary>
-        [JsonProperty("ElasticTpsFlag")]
+        [Newtonsoft.Json.JsonProperty("ElasticTpsFlag")]
         public bool? ElasticTpsFlag{ get; set; }
 
         /// <summary>
         /// <p>Elastic tps multiple, default is 1x</p>
         /// </summary>
-        [JsonProperty("ElasticTpsRatio")]
+        [Newtonsoft.Json.JsonProperty("ElasticTpsRatio")]
         public float? ElasticTpsRatio{ get; set; }
 
         /// <summary>
         /// <p>Maximum retry count</p>
         /// </summary>
-        [JsonProperty("MaxRedeliverCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRedeliverCount")]
         public ulong? MaxRedeliverCount{ get; set; }
 
         /// <summary>
         /// <p>Consumption timeout period Unit: min</p>
         /// </summary>
-        [JsonProperty("ConsumerTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConsumerTimeout")]
         public ulong? ConsumerTimeout{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TelCdrInfo : AbstractModel
+    public class TelCdrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Caller number.
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// Called number.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// Call initiation timestamp, unix timestamp.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public long? Time{ get; set; }
 
         /// <summary>
         /// Call direction: 0 - inbound, 1 - outbound.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// Call Type: 1. Voice outbound call 2. Voice Inbound call 3. Audio Inbound 5 Predictive Dialing Call 6. Internal Call between Staff
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// Call duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Recording information.
         /// </summary>
-        [JsonProperty("RecordURL")]
+        [Newtonsoft.Json.JsonProperty("RecordURL")]
         public string RecordURL{ get; set; }
 
         /// <summary>
         /// Recording id.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Agent information.
         /// </summary>
-        [JsonProperty("SeatUser")]
+        [Newtonsoft.Json.JsonProperty("SeatUser")]
         public SeatUserInfo SeatUser{ get; set; }
 
         /// <summary>
@@ -157,141 +155,141 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 
         /// For english details, see [reference](https://www.tencentcloud.com/document/product/1229/71847?lang=en).
         /// </summary>
-        [JsonProperty("EndStatus")]
+        [Newtonsoft.Json.JsonProperty("EndStatus")]
         public long? EndStatus{ get; set; }
 
         /// <summary>
         /// Skill group name.
         /// </summary>
-        [JsonProperty("SkillGroup")]
+        [Newtonsoft.Json.JsonProperty("SkillGroup")]
         public string SkillGroup{ get; set; }
 
         /// <summary>
         /// Caller'S location.
         /// </summary>
-        [JsonProperty("CallerLocation")]
+        [Newtonsoft.Json.JsonProperty("CallerLocation")]
         public string CallerLocation{ get; set; }
 
         /// <summary>
         /// Time spent in ivr stage.
         /// </summary>
-        [JsonProperty("IVRDuration")]
+        [Newtonsoft.Json.JsonProperty("IVRDuration")]
         public long? IVRDuration{ get; set; }
 
         /// <summary>
         /// Ring timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// Answer timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public long? AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// End timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("EndedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndedTimestamp")]
         public long? EndedTimestamp{ get; set; }
 
         /// <summary>
         /// IVR key information, e.g. ["1","2","3"].
         /// </summary>
-        [JsonProperty("IVRKeyPressed")]
+        [Newtonsoft.Json.JsonProperty("IVRKeyPressed")]
         public string[] IVRKeyPressed{ get; set; }
 
         /// <summary>
         /// Hang-Up side, seat, user, system.
         /// </summary>
-        [JsonProperty("HungUpSide")]
+        [Newtonsoft.Json.JsonProperty("HungUpSide")]
         public string HungUpSide{ get; set; }
 
         /// <summary>
         /// Service participant list.
         /// </summary>
-        [JsonProperty("ServeParticipants")]
+        [Newtonsoft.Json.JsonProperty("ServeParticipants")]
         public ServeParticipant[] ServeParticipants{ get; set; }
 
         /// <summary>
         /// Skill group id.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// Refers to the EndStatus field.
         /// </summary>
-        [JsonProperty("EndStatusString")]
+        [Newtonsoft.Json.JsonProperty("EndStatusString")]
         public string EndStatusString{ get; set; }
 
         /// <summary>
         /// Session start timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// Queue entry time. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("QueuedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("QueuedTimestamp")]
         public long? QueuedTimestamp{ get; set; }
 
         /// <summary>
         /// Post-IVR key information (e.g. [{"key":"1","label":"very satisfied"}]).
         /// </summary>
-        [JsonProperty("PostIVRKeyPressed")]
+        [Newtonsoft.Json.JsonProperty("PostIVRKeyPressed")]
         public IVRKeyPressedElement[] PostIVRKeyPressed{ get; set; }
 
         /// <summary>
         /// Queue skill group id.
         /// </summary>
-        [JsonProperty("QueuedSkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("QueuedSkillGroupId")]
         public long? QueuedSkillGroupId{ get; set; }
 
         /// <summary>
         /// Session id.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Caller number protection id. effective when the number protection map feature is activated, and the caller field is empty.
         /// </summary>
-        [JsonProperty("ProtectedCaller")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCaller")]
         public string ProtectedCaller{ get; set; }
 
         /// <summary>
         /// Called number protection id. effective when the number protection map feature is activated, and the callee field is empty.
         /// </summary>
-        [JsonProperty("ProtectedCallee")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCallee")]
         public string ProtectedCallee{ get; set; }
 
         /// <summary>
         /// Customer custom data. (user - to - user interface).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Uui")]
+        [Newtonsoft.Json.JsonProperty("Uui")]
         [System.Obsolete]
         public string Uui{ get; set; }
 
         /// <summary>
         /// Customer custom data. (user - to - user interface).
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// IVR key information (e.g. [{"key":"1","label":"very satisfied"}]).
         /// </summary>
-        [JsonProperty("IVRKeyPressedEx")]
+        [Newtonsoft.Json.JsonProperty("IVRKeyPressedEx")]
         public IVRKeyPressedElement[] IVRKeyPressedEx{ get; set; }
 
         /// <summary>
         /// Access to the asr text information address of the recording.
         /// </summary>
-        [JsonProperty("AsrUrl")]
+        [Newtonsoft.Json.JsonProperty("AsrUrl")]
         public string AsrUrl{ get; set; }
 
         /// <summary>
@@ -302,61 +300,61 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// NotExists.
         /// No record (offline asr generation is not enabled or no package is available).
         /// </summary>
-        [JsonProperty("AsrStatus")]
+        [Newtonsoft.Json.JsonProperty("AsrStatus")]
         public string AsrStatus{ get; set; }
 
         /// <summary>
         /// Address of the third-party cos for transferring recording.
         /// </summary>
-        [JsonProperty("CustomRecordURL")]
+        [Newtonsoft.Json.JsonProperty("CustomRecordURL")]
         public string CustomRecordURL{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Queue skill group name.
         /// </summary>
-        [JsonProperty("QueuedSkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("QueuedSkillGroupName")]
         public string QueuedSkillGroupName{ get; set; }
 
         /// <summary>
         /// Audio message recording url during call.
         /// </summary>
-        [JsonProperty("VoicemailRecordURL")]
+        [Newtonsoft.Json.JsonProperty("VoicemailRecordURL")]
         public string[] VoicemailRecordURL{ get; set; }
 
         /// <summary>
         /// Text information address of asr audio message during a call.
         /// </summary>
-        [JsonProperty("VoicemailAsrURL")]
+        [Newtonsoft.Json.JsonProperty("VoicemailAsrURL")]
         public string[] VoicemailAsrURL{ get; set; }
 
         /// <summary>
         /// If it is a call related to intelligent agent, this is the intelligent agent ID.
         /// </summary>
-        [JsonProperty("AIAgentId")]
+        [Newtonsoft.Json.JsonProperty("AIAgentId")]
         public long? AIAgentId{ get; set; }
 
         /// <summary>
         /// If it is a call related to intelligent agent, this is the intelligent agent name.
         /// </summary>
-        [JsonProperty("AIAgentName")]
+        [Newtonsoft.Json.JsonProperty("AIAgentName")]
         public string AIAgentName{ get; set; }
 
         /// <summary>
         /// Reasons for system hang-up after connection, enumeration class.
         /// </summary>
-        [JsonProperty("SysHangupReason")]
+        [Newtonsoft.Json.JsonProperty("SysHangupReason")]
         public long? SysHangupReason{ get; set; }
 
         /// <summary>
         /// Reason for hang-up after connect, text description.
         /// </summary>
-        [JsonProperty("SysHangupReasonString")]
+        [Newtonsoft.Json.JsonProperty("SysHangupReasonString")]
         public string SysHangupReasonString{ get; set; }
 
 

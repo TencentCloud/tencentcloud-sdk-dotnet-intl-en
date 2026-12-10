@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpAccessControlRequest : AbstractModel
+    public class DescribeIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Count identifier
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Action. 40 for querying the allowlist, 42 for querying the blocklist
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public ulong? ActionType{ get; set; }
 
         /// <summary>
         /// Timestamp of the minimum valid time
         /// </summary>
-        [JsonProperty("VtsMin")]
+        [Newtonsoft.Json.JsonProperty("VtsMin")]
         [System.Obsolete]
         public ulong? VtsMin{ get; set; }
 
         /// <summary>
         /// Timestamp of the maximum valid time
         /// </summary>
-        [JsonProperty("VtsMax")]
+        [Newtonsoft.Json.JsonProperty("VtsMax")]
         [System.Obsolete]
         public ulong? VtsMax{ get; set; }
 
         /// <summary>
         /// Timestamp for minimum creation time
         /// </summary>
-        [JsonProperty("CtsMin")]
+        [Newtonsoft.Json.JsonProperty("CtsMin")]
         public ulong? CtsMin{ get; set; }
 
         /// <summary>
         /// Timestamp for Maximum Creation Time
         /// </summary>
-        [JsonProperty("CtsMax")]
+        [Newtonsoft.Json.JsonProperty("CtsMax")]
         public ulong? CtsMax{ get; set; }
 
         /// <summary>
         /// Paging offset, a multiple of limit. The minimum value is 0, and the maximum value is Total/Limit rounded up.
         /// </summary>
-        [JsonProperty("OffSet")]
+        [Newtonsoft.Json.JsonProperty("OffSet")]
         public ulong? OffSet{ get; set; }
 
         /// <summary>
         /// Number of records returned per page, which is 20 by default.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Source.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Sort parameters
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Effective status.
         /// </summary>
-        [JsonProperty("ValidStatus")]
+        [Newtonsoft.Json.JsonProperty("ValidStatus")]
         public long? ValidStatus{ get; set; }
 
         /// <summary>
         /// Timestamp of the minimum valid time
         /// </summary>
-        [JsonProperty("ValidTimeStampMin")]
+        [Newtonsoft.Json.JsonProperty("ValidTimeStampMin")]
         public string ValidTimeStampMin{ get; set; }
 
         /// <summary>
         /// Timestamp of the maximum valid time
         /// </summary>
-        [JsonProperty("ValidTimeStampMax")]
+        [Newtonsoft.Json.JsonProperty("ValidTimeStampMax")]
         public string ValidTimeStampMax{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Filter by scheduled task type. Valid values: 0, 1, 2, 3, 4.
         /// </summary>
-        [JsonProperty("TimerType")]
+        [Newtonsoft.Json.JsonProperty("TimerType")]
         public long? TimerType{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineUpgradeSettings : AbstractModel
+    public class MachineUpgradeSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable automatic upgrade
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoUpgrade")]
+        [Newtonsoft.Json.JsonProperty("AutoUpgrade")]
         public bool? AutoUpgrade{ get; set; }
 
         /// <summary>
         /// Ops window
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpgradeOptions")]
+        [Newtonsoft.Json.JsonProperty("UpgradeOptions")]
         public AutoUpgradeOptions UpgradeOptions{ get; set; }
 
         /// <summary>
         /// Upgrade item
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string[] Components{ get; set; }
 
         /// <summary>
         /// Maximum number of nodes that cannot be upgraded during upgrade
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxUnavailable")]
+        [Newtonsoft.Json.JsonProperty("MaxUnavailable")]
         public IntOrString MaxUnavailable{ get; set; }
 
 

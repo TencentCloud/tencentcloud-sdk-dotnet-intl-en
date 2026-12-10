@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeContent : AbstractModel
+    public class NoticeContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Email: mail; Sms: Sms; WeChat: WeChat; Phone: call; WeCom: WeCom; DingTalk: DingTalk; Lark: Lark; Http: Custom Callback
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Alarm trigger notification content template.
         /// </summary>
-        [JsonProperty("TriggerContent")]
+        [Newtonsoft.Json.JsonProperty("TriggerContent")]
         public NoticeContentInfo TriggerContent{ get; set; }
 
         /// <summary>
         /// Alarm clearing notification content template.
         /// </summary>
-        [JsonProperty("RecoveryContent")]
+        [Newtonsoft.Json.JsonProperty("RecoveryContent")]
         public NoticeContentInfo RecoveryContent{ get; set; }
 
 

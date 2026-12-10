@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineHostAsset : AbstractModel
+    public class BaselineHostAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cloud host instance ID, e.g. ins-instanceid.</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Host unique identifier QUUID.</p>
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// <p>UUID submitted by the Host Agent.</p>
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// <p>Public IP address of the host.</p>
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// <p>Private IP of the host.</p>
         /// </summary>
-        [JsonProperty("PrivateIP")]
+        [Newtonsoft.Json.JsonProperty("PrivateIP")]
         public string PrivateIP{ get; set; }
 
         /// <summary>
         /// <p>CWP Agent status. Valid values:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALLED: not installed</li></ul>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>Cloud virtual machine instance running status. Parameter values:</p><ul><li>RUNNING: running</li><li>STOPPED: stopped</li><li>UNKNOWN: unknown</li></ul>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Appid of the tenant associated with the host.</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// <p>CSIP internal asset tag list.</p>
         /// </summary>
-        [JsonProperty("TagItem")]
+        [Newtonsoft.Json.JsonProperty("TagItem")]
         public MiniTagItem[] TagItem{ get; set; }
 
         /// <summary>
         /// <p>Cloud natively asset Tag list.</p>
         /// </summary>
-        [JsonProperty("CloudTag")]
+        [Newtonsoft.Json.JsonProperty("CloudTag")]
         public Tag[] CloudTag{ get; set; }
 
         /// <summary>
         /// <p>Region information of the host.</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>Host operating system information (including distro and version number).</p>
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// <p>Host protection version. Value: NONE (no protection), BASIC (basic version), PRO (pro edition), ULTIMATE (flagship edition), PRO_LH (lite edition).</p>
         /// </summary>
-        [JsonProperty("ProtectVersion")]
+        [Newtonsoft.Json.JsonProperty("ProtectVersion")]
         public string ProtectVersion{ get; set; }
 
 

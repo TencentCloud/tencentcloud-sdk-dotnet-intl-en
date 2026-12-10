@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribleL4RulesResponse : AbstractModel
+    public class DescribleL4RulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding rule list
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public L4RuleEntry[] Rules{ get; set; }
 
         /// <summary>
         /// Total number of rules
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// Health check configuration list
         /// </summary>
-        [JsonProperty("Healths")]
+        [Newtonsoft.Json.JsonProperty("Healths")]
         public L4RuleHealth[] Healths{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

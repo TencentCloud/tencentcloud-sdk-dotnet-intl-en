@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeAudioRequest : AbstractModel
+    public class RecognizeAudioRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64-encoded audio data.
         /// </summary>
-        [JsonProperty("AudioData")]
+        [Newtonsoft.Json.JsonProperty("AudioData")]
         public string AudioData{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// xh: isiXhosa
         /// zu: Zulu
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
@@ -124,7 +122,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// pcm (mono 16-bit sampling pcm data with a 16000 sampling rate)
         /// ogg-opus (mono Opus-encoded Ogg data with sample rates of 16000, 24000, or 48000).
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public string AudioFormat{ get; set; }
 
         /// <summary>
@@ -134,13 +132,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// pcm 16000
         /// ogg-opus 16000 / 24000 / 48000
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// Extended parameter. This is left empty by default. Use this parameter for special requirements.
         /// </summary>
-        [JsonProperty("UserExtPara")]
+        [Newtonsoft.Json.JsonProperty("UserExtPara")]
         public string UserExtPara{ get; set; }
 
 

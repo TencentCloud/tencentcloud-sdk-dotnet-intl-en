@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeImageOperation : AbstractModel
+    public class ComposeImageOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>`Rotate`: Image rotation. </li>
         /// <li>`Flip`: Image flipping. </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// This is valid if `Type` is `Rotate`. The angle of rotation around the image center. Value range: 0–360.
         /// </summary>
-        [JsonProperty("RotateAngle")]
+        [Newtonsoft.Json.JsonProperty("RotateAngle")]
         public float? RotateAngle{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>`Horizental`: Flip horizontally. </li>
         /// <li>`Vertical`: Flip vertically. </li>
         /// </summary>
-        [JsonProperty("FlipType")]
+        [Newtonsoft.Json.JsonProperty("FlipType")]
         public string FlipType{ get; set; }
 
 

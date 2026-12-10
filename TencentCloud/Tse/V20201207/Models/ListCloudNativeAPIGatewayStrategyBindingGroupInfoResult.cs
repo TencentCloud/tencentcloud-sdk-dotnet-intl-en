@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCloudNativeAPIGatewayStrategyBindingGroupInfoResult : AbstractModel
+    public class ListCloudNativeAPIGatewayStrategyBindingGroupInfoResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway instance policy binding gateway grouping list
         /// </summary>
-        [JsonProperty("GroupInfos")]
+        [Newtonsoft.Json.JsonProperty("GroupInfos")]
         public CloudNativeAPIGatewayStrategyBindingGroupInfo[] GroupInfos{ get; set; }
 
 

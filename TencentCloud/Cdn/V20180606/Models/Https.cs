@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Https : AbstractModel
+    public class Https : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public string Http2{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// It is disabled by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public string OcspStapling{ get; set; }
 
         /// <summary>
@@ -59,21 +57,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// This is disabled by default. The client certificate information is needed when enabled. This is still in beta and not generally available yet.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("VerifyClient")]
+        [Newtonsoft.Json.JsonProperty("VerifyClient")]
         public string VerifyClient{ get; set; }
 
         /// <summary>
         /// Server certificate configuration information
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CertInfo")]
+        [Newtonsoft.Json.JsonProperty("CertInfo")]
         public ServerCert CertInfo{ get; set; }
 
         /// <summary>
         /// Client certificate configuration information
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClientCertInfo")]
+        [Newtonsoft.Json.JsonProperty("ClientCertInfo")]
         public ClientCert ClientCertInfo{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// It is disabled by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Spdy")]
+        [Newtonsoft.Json.JsonProperty("Spdy")]
         public string Spdy{ get; set; }
 
         /// <summary>
@@ -94,21 +92,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// failed: deployment failed
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SslStatus")]
+        [Newtonsoft.Json.JsonProperty("SslStatus")]
         public string SslStatus{ get; set; }
 
         /// <summary>
         /// HSTS configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public Hsts Hsts{ get; set; }
 
         /// <summary>
         /// Specifies the Tls version setting, which has partial support for Advance domain names and can be set to TLSv1, TLSv1.1, TLSv1.2, or TLSv1.3. consecutive versions must be enabled when modifying.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TlsVersion")]
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
         public string[] TlsVersion{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcRemoveOrphanFilesInfo : AbstractModel
+    public class DlcRemoveOrphanFilesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enable Removal of Isolated Files Governance Item: enable, none
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RemoveOrphanFilesEnable")]
+        [Newtonsoft.Json.JsonProperty("RemoveOrphanFilesEnable")]
         public string RemoveOrphanFilesEnable{ get; set; }
 
         /// <summary>
         /// Engine Name for Running Removal of Isolated Files Governance Item
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Remove Isolated Files Older Than Specified Days
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BeforeDays")]
+        [Newtonsoft.Json.JsonProperty("BeforeDays")]
         public ulong? BeforeDays{ get; set; }
 
         /// <summary>
         /// Number of Concurrent Processes for Removing Isolated Files
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxConcurrentDeletes")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentDeletes")]
         public ulong? MaxConcurrentDeletes{ get; set; }
 
         /// <summary>
         /// Isolated Files Governance Run Cycle, in minutes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

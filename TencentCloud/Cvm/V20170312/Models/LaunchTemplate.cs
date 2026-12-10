@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplate : AbstractModel
+    public class LaunchTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance launch template ID. This parameter enables you to create an instance using the preset parameters in the template.
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// Instance launch template version number. If specified, this parameter will be used to create a new instance launch template.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersion")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersion")]
         public ulong? LaunchTemplateVersion{ get; set; }
 
 

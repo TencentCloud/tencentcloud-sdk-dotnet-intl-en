@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatGatewayAttributeRequest : AbstractModel
+    public class ModifyNatGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the NAT gateway, such as `nat-df45454`.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// The NAT gateway name, such as `test_nat`.
         /// </summary>
-        [JsonProperty("NatGatewayName")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayName")]
         public string NatGatewayName{ get; set; }
 
         /// <summary>
         /// The maximum outbound bandwidth of the NAT gateway. Unit: Mbps.
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Whether to modify the security group bound to the NAT gateway
         /// </summary>
-        [JsonProperty("ModifySecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("ModifySecurityGroup")]
         public bool? ModifySecurityGroup{ get; set; }
 
         /// <summary>
         /// The final security groups bound to the NAT Gateway, such as `['sg-1n232323', 'sg-o4242424']`. An empty list indicates that all the security groups have been deleted.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

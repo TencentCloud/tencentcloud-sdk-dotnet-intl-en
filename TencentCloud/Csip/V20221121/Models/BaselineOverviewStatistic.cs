@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineOverviewStatistic : AbstractModel
+    public class BaselineOverviewStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Current total count of failed check items (including hosts and container clusters).</p>
         /// </summary>
-        [JsonProperty("NotPassItemCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemCount")]
         public ulong? NotPassItemCount{ get; set; }
 
         /// <summary>
         /// <p>Statistics list of detection failed items by policy group.</p>
         /// </summary>
-        [JsonProperty("NotPassItemStatistic")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemStatistic")]
         public NotPassItemStatistic[] NotPassItemStatistic{ get; set; }
 
         /// <summary>
         /// <p>Total baseline risks fixed in the past one year.</p>
         /// </summary>
-        [JsonProperty("LastYearFixCount")]
+        [Newtonsoft.Json.JsonProperty("LastYearFixCount")]
         public ulong? LastYearFixCount{ get; set; }
 
 

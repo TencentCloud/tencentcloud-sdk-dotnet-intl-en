@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlowLogRequest : AbstractModel
+    public class CreateFlowLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the flow log instance.
         /// </summary>
-        [JsonProperty("FlowLogName")]
+        [Newtonsoft.Json.JsonProperty("FlowLogName")]
         public string FlowLogName{ get; set; }
 
         /// <summary>
         /// The type of resource associated with the flow log. Valid values: `VPC`, `SUBNET`, `NETWORKINTERFACE`, `CCN`, `NAT`, and `DCG`.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// The unique ID of the resource.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Type of the flow logs to be collected. Valid values: `ACCEPT`, `REJECT` and `ALL`.
         /// </summary>
-        [JsonProperty("TrafficType")]
+        [Newtonsoft.Json.JsonProperty("TrafficType")]
         public string TrafficType{ get; set; }
 
         /// <summary>
         /// The VPC ID or unique ID of the resource. We recommend using the unique ID. This parameter is required unless the `ResourceType` is set to `CCN`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The description of the flow log.
         /// </summary>
-        [JsonProperty("FlowLogDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowLogDescription")]
         public string FlowLogDescription{ get; set; }
 
         /// <summary>
         /// The storage ID of the flow log.
         /// </summary>
-        [JsonProperty("CloudLogId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogId")]
         public string CloudLogId{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Consumer types: `cls` and `ckafka`
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Information of the flow log consumer, which is required when the consumer type is `ckafka`.
         /// </summary>
-        [JsonProperty("FlowLogStorage")]
+        [Newtonsoft.Json.JsonProperty("FlowLogStorage")]
         public FlowLogStorage FlowLogStorage{ get; set; }
 
         /// <summary>
         /// The region corresponding to the flow log storage ID. If not passed in, this field defaults to the current region.
         /// </summary>
-        [JsonProperty("CloudLogRegion")]
+        [Newtonsoft.Json.JsonProperty("CloudLogRegion")]
         public string CloudLogRegion{ get; set; }
 
 

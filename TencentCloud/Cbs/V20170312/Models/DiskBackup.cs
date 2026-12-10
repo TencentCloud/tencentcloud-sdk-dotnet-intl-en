@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskBackup : AbstractModel
+    public class DiskBackup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk backup point ID.
         /// </summary>
-        [JsonProperty("DiskBackupId")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupId")]
         public string DiskBackupId{ get; set; }
 
         /// <summary>
         /// ID of the cloud disk with which the backup point is associated.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Specifies the disk capacity in GiB.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <Li>SYSTEM_DISK: specifies the system disk.</li>.
         /// <Li>DATA_DISK: specifies the data disk.</li>.
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Backup point name.
         /// </summary>
-        [JsonProperty("DiskBackupName")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupName")]
         public string DiskBackupName{ get; set; }
 
         /// <summary>
@@ -64,25 +62,25 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <Li>ROLLBACKING: indicates the rollback is in progress.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("DiskBackupState")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupState")]
         public string DiskBackupState{ get; set; }
 
         /// <summary>
         /// Specifies the creation percentage of the cloud disk backup point.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// Creation time of the cloud disk backup point.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Indicates whether the cloud disk is encrypted. valid values:<br><li>false: non-encrypted disk</li><li>true: encrypted disk</li>.
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public bool? Encrypt{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenNameValue : AbstractModel
+    public class ScreenNameValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistics type: Different APIs correspond to different content
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Statistics quantity
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public ulong? Value{ get; set; }
 
 

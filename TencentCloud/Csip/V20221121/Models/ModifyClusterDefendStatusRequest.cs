@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterDefendStatusRequest : AbstractModel
+    public class ModifyClusterDefendStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Protection switch</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public bool? DefendStatus{ get; set; }
 
         /// <summary>
@@ -38,32 +36,32 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Default value: `false`.
         /// Supplementary description: This parameter is valid only when DefendStatus=false (protection disabled).
         /// </summary>
-        [JsonProperty("UnbindHostLicense")]
+        [Newtonsoft.Json.JsonProperty("UnbindHostLicense")]
         public bool? UnbindHostLicense{ get; set; }
 
         /// <summary>
         /// <p>Cluster id array.</p>
         /// </summary>
-        [JsonProperty("ClusterAssetIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterAssetIds")]
         [System.Obsolete]
         public string[] ClusterAssetIds{ get; set; }
 
         /// <summary>
         /// Member ID of the Called Group Account
         /// </summary>
-        [JsonProperty("OperatedMemberId")]
+        [Newtonsoft.Json.JsonProperty("OperatedMemberId")]
         public string[] OperatedMemberId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ca certificate md5 value, the unique identifier of the cluster</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5List")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5List")]
         public string[] ClusterCaMD5List{ get; set; }
 
 

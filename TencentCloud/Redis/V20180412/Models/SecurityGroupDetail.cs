@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupDetail : AbstractModel
+    public class SecurityGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Security group creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Security group ID
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Security group name
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// Security group remarks
         /// </summary>
-        [JsonProperty("SecurityGroupRemark")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupRemark")]
         public string SecurityGroupRemark{ get; set; }
 
         /// <summary>
         /// Inbound rules of the security group, which control the access source to the database.
         /// </summary>
-        [JsonProperty("InboundRule")]
+        [Newtonsoft.Json.JsonProperty("InboundRule")]
         public SecurityGroupsInboundAndOutbound[] InboundRule{ get; set; }
 
         /// <summary>
         /// Security group outbound rule
         /// </summary>
-        [JsonProperty("OutboundRule")]
+        [Newtonsoft.Json.JsonProperty("OutboundRule")]
         public SecurityGroupsInboundAndOutbound[] OutboundRule{ get; set; }
 
 

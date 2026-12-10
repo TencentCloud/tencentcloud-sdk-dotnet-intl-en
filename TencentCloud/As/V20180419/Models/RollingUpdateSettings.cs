@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollingUpdateSettings : AbstractModel
+    public class RollingUpdateSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Batch quantity. The batch quantity should be a positive integer greater than 0, but cannot exceed the total number of instances pending refresh.
         /// </summary>
-        [JsonProperty("BatchNumber")]
+        [Newtonsoft.Json.JsonProperty("BatchNumber")]
         public ulong? BatchNumber{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>BATCH_INTERVAL_PAUSE: Pause between batches.</li>
         /// <li>AUTOMATIC: Do not pause.</li>
         /// </summary>
-        [JsonProperty("BatchPause")]
+        [Newtonsoft.Json.JsonProperty("BatchPause")]
         public string BatchPause{ get; set; }
 
         /// <summary>
         /// The maximum additional quantity of instances. After this parameter is set, create a batch of additional pay-as-you-go instances according to the launch configuration before the rolling update starts. After the rolling update is completed, the additional instances will be terminated.This parameter is used to ensure a certain number of instances available during the rolling update. The maximum additional quantity of instances cannot exceed the number of refreshing instances in a single batch of the rolling update. The rollback process does not support this parameter currently.
         /// </summary>
-        [JsonProperty("MaxSurge")]
+        [Newtonsoft.Json.JsonProperty("MaxSurge")]
         public long? MaxSurge{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>AUTO_ROLLBACK: roll back after a refresh fails. each batch rolls back one instance during ROLLBACK, and the CheckInstanceTargetHealth parameter value matches the original refresh activity. no need to roll back if the shrinkage process introduced by the MaxSurge parameter fails. a cancel action will replace the ROLLBACK.</li>.
         /// <Li>AUTO_CANCEL: cancel after refresh fails</li>.
         /// </summary>
-        [JsonProperty("FailProcess")]
+        [Newtonsoft.Json.JsonProperty("FailProcess")]
         public string FailProcess{ get; set; }
 
 

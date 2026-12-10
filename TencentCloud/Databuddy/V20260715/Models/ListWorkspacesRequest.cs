@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkspacesRequest : AbstractModel
+    public class ListWorkspacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Workspace ID exact match</p>
+        /// <p>Exact match by workspace ID.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Fuzzy matching by workspace name</p>
+        /// <p>Fuzzy match by workspace name.</p>
         /// </summary>
-        [JsonProperty("WorkspaceKeyword")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceKeyword")]
         public string WorkspaceKeyword{ get; set; }
 
         /// <summary>
-        /// <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+        /// <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public long?[] StatusList{ get; set; }
 
         /// <summary>
-        /// <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+        /// <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
         /// <summary>
-        /// <p>Page number. Value range: starts from 1. Default value: 1.</p>
+        /// <p>Page number, starting from 1. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+        /// <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+        /// <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
         /// </summary>
-        [JsonProperty("WorkspaceRegion")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceRegion")]
         public string[] WorkspaceRegion{ get; set; }
 
         /// <summary>
-        /// <p>Creator UIN filter (multi-option)</p>
+        /// <p>Filter by creator UIN (multiple selection).</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string[] Creator{ get; set; }
 
 

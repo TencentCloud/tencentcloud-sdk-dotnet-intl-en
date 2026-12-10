@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCondition : AbstractModel
+    public class EventCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm notification frequency.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public string AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// Predefined repeated notification policy. `0`: One-time alarm; `1`: exponential alarm; `2`: consecutive alarm
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public string AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// Event ID.
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public string EventID{ get; set; }
 
         /// <summary>
         /// Displayed event name.
         /// </summary>
-        [JsonProperty("EventDisplayName")]
+        [Newtonsoft.Json.JsonProperty("EventDisplayName")]
         public string EventDisplayName{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
 

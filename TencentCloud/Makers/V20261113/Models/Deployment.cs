@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Deployment : AbstractModel
+    public class Deployment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Deployment ID</p>
         /// </summary>
-        [JsonProperty("DeploymentId")]
+        [Newtonsoft.Json.JsonProperty("DeploymentId")]
         public string DeploymentId{ get; set; }
 
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Success,Failed,Process,Invalid,Pending,Timeout,Cancelled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Original status before deployment removal</p>
         /// </summary>
-        [JsonProperty("OriginalStatus")]
+        [Newtonsoft.Json.JsonProperty("OriginalStatus")]
         public string OriginalStatus{ get; set; }
 
         /// <summary>
         /// <p>Build exit code. 0 indicates success</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>Build duration, in milliseconds.</p>
         /// </summary>
-        [JsonProperty("BuildCost")]
+        [Newtonsoft.Json.JsonProperty("BuildCost")]
         public string BuildCost{ get; set; }
 
         /// <summary>
         /// <p>Trigger source. Github, ReDeploy, Api, Coding, Gitee, Upload, Gitlab</p>
         /// </summary>
-        [JsonProperty("ViaMeta")]
+        [Newtonsoft.Json.JsonProperty("ViaMeta")]
         public string ViaMeta{ get; set; }
 
         /// <summary>
         /// <p>Environment slug</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// <p>Branch</p>
         /// </summary>
-        [JsonProperty("RepoBranch")]
+        [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
         /// <p>Submit hash</p>
         /// </summary>
-        [JsonProperty("RepoCommitHash")]
+        [Newtonsoft.Json.JsonProperty("RepoCommitHash")]
         public string RepoCommitHash{ get; set; }
 
         /// <summary>
         /// <p>Commit description</p>
         /// </summary>
-        [JsonProperty("RepoCommitMsg")]
+        [Newtonsoft.Json.JsonProperty("RepoCommitMsg")]
         public string RepoCommitMsg{ get; set; }
 
         /// <summary>
         /// <p>Access address of this deployment</p>
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
         /// <p>Default domain address of the project</p>
         /// </summary>
-        [JsonProperty("ProjectUrl")]
+        [Newtonsoft.Json.JsonProperty("ProjectUrl")]
         public string ProjectUrl{ get; set; }
 
         /// <summary>
         /// <p>Whether it is the current production version</p>
         /// </summary>
-        [JsonProperty("UsedInProd")]
+        [Newtonsoft.Json.JsonProperty("UsedInProd")]
         public bool? UsedInProd{ get; set; }
 
         /// <summary>
         /// <p>Address of a cover</p>
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
         /// <p>Routing configuration, JSON string</p>
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public string MetaData{ get; set; }
 
         /// <summary>
         /// <p>Repository address used for this deployment</p>
         /// </summary>
-        [JsonProperty("DplRepoUrl")]
+        [Newtonsoft.Json.JsonProperty("DplRepoUrl")]
         public string DplRepoUrl{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
 

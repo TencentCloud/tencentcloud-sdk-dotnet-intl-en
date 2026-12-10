@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesRequest : AbstractModel
+    public class DescribeDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
@@ -45,97 +43,97 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// <li>11: read-only</li>
         /// <li>12: restarting</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Page number. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of results per page. Value range: 1-100. Default value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// One or more instance IDs in the format of mssql-si2823jyl
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Retrieves billing type. 0: pay-as-you-go
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Unique string-type ID of instance VPC in the format of `vpc-xxx`. If an empty string ("") is passed in, filtering will be made by basic network.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unique string-type ID of instance subnet in the format of `subnet-xxx`. If an empty string ("") is passed in, filtering will be made by basic network.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// The list of instance private IPs, such as 172.1.0.12
         /// </summary>
-        [JsonProperty("VipSet")]
+        [Newtonsoft.Json.JsonProperty("VipSet")]
         public string[] VipSet{ get; set; }
 
         /// <summary>
         /// The list of instance names used for fuzzy match
         /// </summary>
-        [JsonProperty("InstanceNameSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSet")]
         public string[] InstanceNameSet{ get; set; }
 
         /// <summary>
         /// The list of instance version numbers, such as 2008R2, 2012SP3
         /// </summary>
-        [JsonProperty("VersionSet")]
+        [Newtonsoft.Json.JsonProperty("VersionSet")]
         public string[] VersionSet{ get; set; }
 
         /// <summary>
         /// Instance availability zone, such as ap-guangzhou-3
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The list of instance tags
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
         /// <summary>
         /// Keyword used for fuzzy match, including instance ID, instance name, and instance private IP
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// Unique Uid of an instance
         /// </summary>
-        [JsonProperty("UidSet")]
+        [Newtonsoft.Json.JsonProperty("UidSet")]
         public string[] UidSet{ get; set; }
 
         /// <summary>
         /// Instance type. HA: high-availability instance; RO: read-only instance; SI: basic edition instance; BI: business intelligence service instance; cvmHA: dual-server high-availability instance with cloud disk; cvmRO: read-only instance with cloud disk; MultiHA: multi-node instance; cvmMultiHA: multi-node instance with cloud disk.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Pagination query method. offset - pagination query by offset; pageNumber - pagination query by number of pages. The default value is pageNumber.
         /// </summary>
-        [JsonProperty("PaginationType")]
+        [Newtonsoft.Json.JsonProperty("PaginationType")]
         public string PaginationType{ get; set; }
 
 

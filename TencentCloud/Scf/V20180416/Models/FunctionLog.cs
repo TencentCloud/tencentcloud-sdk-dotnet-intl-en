@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionLog : AbstractModel
+    public class FunctionLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function name.
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Returned value after function execution
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// requestId for executing the function
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// Time point when the function starts execution
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Function execution result. 0 indicates successful execution, 2 indicates the function is running, 3 indicates an execution interrupt, and other values indicate failure.
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
         /// <summary>
         /// Whether the function call ends. If so, 1 means execution ended, and additional values indicate a call exception.
         /// </summary>
-        [JsonProperty("InvokeFinished")]
+        [Newtonsoft.Json.JsonProperty("InvokeFinished")]
         public long? InvokeFinished{ get; set; }
 
         /// <summary>
         /// Function execution duration in milliseconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Billing duration of a function. It is rounded up to the nearest 100 ms based on the duration, in ms.
         /// </summary>
-        [JsonProperty("BillDuration")]
+        [Newtonsoft.Json.JsonProperty("BillDuration")]
         public long? BillDuration{ get; set; }
 
         /// <summary>
         /// Memory size actually consumed during function execution, in bytes.
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public long? MemUsage{ get; set; }
 
         /// <summary>
         /// Log output during function execution
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// Log level.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         [System.Obsolete]
         public string Level{ get; set; }
 
         /// <summary>
         /// Log source
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         [System.Obsolete]
         public string Source{ get; set; }
 
         /// <summary>
         /// Number of retries.
         /// </summary>
-        [JsonProperty("RetryNum")]
+        [Newtonsoft.Json.JsonProperty("RetryNum")]
         public ulong? RetryNum{ get; set; }
 
 

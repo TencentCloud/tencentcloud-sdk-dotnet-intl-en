@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTopicAttributesRequest : AbstractModel
+    public class ModifyTopicAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka cluster instance Id</p><p>For reference: <a href="https://www.tencentcloud.com/document/api/597/40835?from_cn_redirect=1">DescribeInstances</a></p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Topic name</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>Topic remark</p><p>Input parameter limit: no more than 64 characters</p><p>Default value: ""</p>
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// <p>IP allowlist switch, 1: on; 0: off.</p>
         /// </summary>
-        [JsonProperty("EnableWhiteList")]
+        [Newtonsoft.Json.JsonProperty("EnableWhiteList")]
         public long? EnableWhiteList{ get; set; }
 
         /// <summary>
         /// <p>Minimum sync replica count</p><p>Default value: 1</p><p>Minimum value: 1</p>
         /// </summary>
-        [JsonProperty("MinInsyncReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinInsyncReplicas")]
         public long? MinInsyncReplicas{ get; set; }
 
         /// <summary>
         /// <p>Whether to allow unsynchronized replicas to be elected as leader</p><p>Enumeration value:</p><ul><li>0: Not allowed</li><li>1: Allowed</li></ul><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("UncleanLeaderElectionEnable")]
+        [Newtonsoft.Json.JsonProperty("UncleanLeaderElectionEnable")]
         public long? UncleanLeaderElectionEnable{ get; set; }
 
         /// <summary>
         /// <p>Duration of Segment shard scrolling</p><p>Unit: ms</p><p>Default value: 86400000</p><p>Minimum value: 86400000ms (1 day)</p>
         /// </summary>
-        [JsonProperty("RetentionMs")]
+        [Newtonsoft.Json.JsonProperty("RetentionMs")]
         public long? RetentionMs{ get; set; }
 
         /// <summary>
         /// <p>Maximum topic messages</p><p>Value ranges from 1024 to 12582912</p><p>Unit: Bytes</p>
         /// </summary>
-        [JsonProperty("MaxMessageBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageBytes")]
         public long? MaxMessageBytes{ get; set; }
 
         /// <summary>
         /// <p>Duration of Segment fragment scrolling</p><p>Unit: ms</p><p>Minimum value: 86400000ms (1 day)</p>
         /// </summary>
-        [JsonProperty("SegmentMs")]
+        [Newtonsoft.Json.JsonProperty("SegmentMs")]
         public long? SegmentMs{ get; set; }
 
         /// <summary>
         /// <p>Message deletion strategy: choose delete or compact</p>
         /// </summary>
-        [JsonProperty("CleanUpPolicy")]
+        [Newtonsoft.Json.JsonProperty("CleanUpPolicy")]
         public string CleanUpPolicy{ get; set; }
 
         /// <summary>
         /// <p>Ip whitelist, Quota limit, essential when enableWhileList=1</p>
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// <p>Preset ACL rule, 1: on 0: off, default is off</p>
         /// </summary>
-        [JsonProperty("EnableAclRule")]
+        [Newtonsoft.Json.JsonProperty("EnableAclRule")]
         public long? EnableAclRule{ get; set; }
 
         /// <summary>
         /// <p>ACL rule name</p>
         /// </summary>
-        [JsonProperty("AclRuleName")]
+        [Newtonsoft.Json.JsonProperty("AclRuleName")]
         public string AclRuleName{ get; set; }
 
         /// <summary>
         /// <p>Option, retain file size</p><p>Value ranges from [1073741824, 1099511627776]</p><p>Unit: Bytes</p><p>Default value: -1</p><p>Special value: -1 indicates unlimited</p>
         /// </summary>
-        [JsonProperty("RetentionBytes")]
+        [Newtonsoft.Json.JsonProperty("RetentionBytes")]
         public long? RetentionBytes{ get; set; }
 
         /// <summary>
         /// <p>Tag list</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Production traffic throttling in MB/s. Set to -1 for unlimited production traffic throttling.</p>
         /// </summary>
-        [JsonProperty("QuotaProducerByteRate")]
+        [Newtonsoft.Json.JsonProperty("QuotaProducerByteRate")]
         public long? QuotaProducerByteRate{ get; set; }
 
         /// <summary>
         /// <p>Consumption throttling, unit MB/s; set to -1 for unlimited consumption throttling.</p>
         /// </summary>
-        [JsonProperty("QuotaConsumerByteRate")]
+        [Newtonsoft.Json.JsonProperty("QuotaConsumerByteRate")]
         public long? QuotaConsumerByteRate{ get; set; }
 
         /// <summary>
         /// <p>topic replica count Minimum value: 1, Maximum value: 3</p>
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
         /// <summary>
         /// <p>Time type for message saving: CreateTime/LogAppendTime</p>
         /// </summary>
-        [JsonProperty("LogMsgTimestampType")]
+        [Newtonsoft.Json.JsonProperty("LogMsgTimestampType")]
         public string LogMsgTimestampType{ get; set; }
 
 

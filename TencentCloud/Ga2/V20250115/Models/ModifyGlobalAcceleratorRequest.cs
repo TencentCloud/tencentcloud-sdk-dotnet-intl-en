@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalAcceleratorRequest : AbstractModel
+    public class ModifyGlobalAcceleratorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Global acceleration instance ID.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Name.</p><p>Parameter format: starting with a letter or Chinese characters, 2–128 characters in length, supporting letters, digits, Chinese characters, . - _</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Description.</p><p>Parameter format: should not exceed 100 characters.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Cross-border type.</p><p>Enumeration values:</p><ul><li>HighQuality: high-quality cross-border.</li><li>Unicom: China Unicom cross-border.</li></ul>
         /// </summary>
-        [JsonProperty("CrossBorderType")]
+        [Newtonsoft.Json.JsonProperty("CrossBorderType")]
         public string CrossBorderType{ get; set; }
 
         /// <summary>
         /// <p>Indicates whether to complete the cross-border service commitment.</p><p>When CrossBorderType is passed in, this field must be set to true, indicating the cross-border commitment is completed.</p>
         /// </summary>
-        [JsonProperty("CrossBorderPromiseFlag")]
+        [Newtonsoft.Json.JsonProperty("CrossBorderPromiseFlag")]
         public bool? CrossBorderPromiseFlag{ get; set; }
 
 

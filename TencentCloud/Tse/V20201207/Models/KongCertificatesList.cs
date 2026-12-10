@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongCertificatesList : AbstractModel
+    public class KongCertificatesList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total Quantity of Certificate Lists
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// None.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificatesList")]
+        [Newtonsoft.Json.JsonProperty("CertificatesList")]
         public KongCertificatesPreview[] CertificatesList{ get; set; }
 
         /// <summary>
         /// Total number of pages in the certificate list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         [System.Obsolete]
         public long? Pages{ get; set; }
 

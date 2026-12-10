@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Target : AbstractModel
+    public class Target : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Event bus ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// Target ID
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// Target description
         /// </summary>
-        [JsonProperty("TargetDescription")]
+        [Newtonsoft.Json.JsonProperty("TargetDescription")]
         public TargetDescription TargetDescription{ get; set; }
 
         /// <summary>
         /// Event rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Enables batch delivery
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableBatchDelivery")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchDelivery")]
         public bool? EnableBatchDelivery{ get; set; }
 
         /// <summary>
         /// Maximum waiting time for batch delivery
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BatchTimeout")]
+        [Newtonsoft.Json.JsonProperty("BatchTimeout")]
         public long? BatchTimeout{ get; set; }
 
         /// <summary>
         /// Maximum number of events in batch delivery
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BatchEventCount")]
+        [Newtonsoft.Json.JsonProperty("BatchEventCount")]
         public long? BatchEventCount{ get; set; }
 
 

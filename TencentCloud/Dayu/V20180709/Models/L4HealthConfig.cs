@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4HealthConfig : AbstractModel
+    public class L4HealthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding protocol. Valid values: [TCP, UDP]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Forwarding port
         /// </summary>
-        [JsonProperty("VirtualPort")]
+        [Newtonsoft.Json.JsonProperty("VirtualPort")]
         public ulong? VirtualPort{ get; set; }
 
         /// <summary>
         /// 1: enabled, 0: disabled
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// Response timeout period in seconds
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public ulong? TimeOut{ get; set; }
 
         /// <summary>
         /// Detection interval in seconds
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// Unhealthy threshold in times.
         /// </summary>
-        [JsonProperty("KickNum")]
+        [Newtonsoft.Json.JsonProperty("KickNum")]
         public ulong? KickNum{ get; set; }
 
         /// <summary>
         /// Healthy threshold in times.
         /// </summary>
-        [JsonProperty("AliveNum")]
+        [Newtonsoft.Json.JsonProperty("AliveNum")]
         public ulong? AliveNum{ get; set; }
 
         /// <summary>
         /// Session persistence duration in seconds
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
 

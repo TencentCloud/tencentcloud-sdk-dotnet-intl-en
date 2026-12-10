@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchResultDs : AbstractModel
+    public class BatchResultDs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of successes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public long? Success{ get; set; }
 
         /// <summary>
         /// Failure count.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Failed")]
+        [Newtonsoft.Json.JsonProperty("Failed")]
         public long? Failed{ get; set; }
 
         /// <summary>
         /// Total.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyRule : AbstractModel
+    public class KeyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `index`, enter a backslash (/).
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `index`: home page
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable full-path cache (i.e., enable Ignore Query String).
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FullUrlCache")]
+        [Newtonsoft.Json.JsonProperty("FullUrlCache")]
         public string FullUrlCache{ get; set; }
 
         /// <summary>
@@ -61,21 +59,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Off: turn off the switch.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public string IgnoreCase{ get; set; }
 
         /// <summary>
         /// Request parameter contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public RuleQueryString QueryString{ get; set; }
 
         /// <summary>
         /// Path cache key tag, the value "user" is passed.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleTag")]
+        [Newtonsoft.Json.JsonProperty("RuleTag")]
         public string RuleTag{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceRenewVpnGatewayRequest : AbstractModel
+    public class InquiryPriceRenewVpnGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the VPN gateway instance.
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// Specifies the purchased validity period, whether to enable auto-renewal. This parameter is required for monthly-subscription instances.
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
 

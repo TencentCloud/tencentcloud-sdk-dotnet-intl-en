@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloneInstanceRequest : AbstractModel
+    public class CreateCloneInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Creating an Instance Region</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Character type vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Character type subnetid</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Purchase specification</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>Node disk capacity (unit: GB)</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>Number of storage nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Source instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance name. The required length is 1-60. It can contain Chinese characters, English case, digits, hyphens (-), and underscores (_).</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Tag key-value pair array</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Backup and rollback name</p>
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// <p>CPU cores of the storage node</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Storage node memory size</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Create version</p>
         /// </summary>
-        [JsonProperty("CreateVersion")]
+        [Newtonsoft.Json.JsonProperty("CreateVersion")]
         public string CreateVersion{ get; set; }
 
         /// <summary>
         /// <p>Create port number</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>Recovery time point</p>
         /// </summary>
-        [JsonProperty("RecoverTime")]
+        [Newtonsoft.Json.JsonProperty("RecoverTime")]
         public string RecoverTime{ get; set; }
 
         /// <summary>
         /// <p>Instance Architecture Type, separate: decoupled architecture; hybrid: peer-to-peer architecture</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Disk Type, CLOUD_HSSD enhanced SSD, CLOUD_TCS local SSD disk</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Multi-AZ list, Zones[0] refers to the primary AZ</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>Instance mode, normal: standard type; enhanced: enhanced</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>Security group id list</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyZoneStockInfo : AbstractModel
+    public class ProxyZoneStockInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>AZ.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>CPU inventory</p><p>This field is not a judgment standard for whether there are resources for delivery. For resources, refer to CheckProxyStockInfos</p>
         /// </summary>
-        [JsonProperty("CpuStock")]
+        [Newtonsoft.Json.JsonProperty("CpuStock")]
         public long? CpuStock{ get; set; }
 
         /// <summary>
         /// <p>Memory inventory</p><p>This field is not used as a judgment standard for whether there are resources for delivery. For resources, see CheckProxyStockInfos</p>
         /// </summary>
-        [JsonProperty("MemStock")]
+        [Newtonsoft.Json.JsonProperty("MemStock")]
         public long? MemStock{ get; set; }
 
 

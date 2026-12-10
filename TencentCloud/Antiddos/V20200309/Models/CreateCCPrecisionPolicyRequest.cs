@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCCPrecisionPolicyRequest : AbstractModel
+    public class CreateCCPrecisionPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Protocol. Valid values: `HTTP` and `HTTPS`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Action of limiting request frequency. Valid values: `alg` (limit request frequency via verification codes) and `drop`(drop requests).
         /// </summary>
-        [JsonProperty("PolicyAction")]
+        [Newtonsoft.Json.JsonProperty("PolicyAction")]
         public string PolicyAction{ get; set; }
 
         /// <summary>
         /// Policy records
         /// </summary>
-        [JsonProperty("PolicyList")]
+        [Newtonsoft.Json.JsonProperty("PolicyList")]
         public CCPrecisionPlyRecord[] PolicyList{ get; set; }
 
 

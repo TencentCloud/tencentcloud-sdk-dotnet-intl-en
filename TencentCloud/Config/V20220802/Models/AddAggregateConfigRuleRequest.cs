@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddAggregateConfigRuleRequest : AbstractModel
+    public class AddAggregateConfigRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule template ID. The preset rule template is Identifier, and the custom rule is the serverless cloud function ARN (region:functionName).
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// Rule template type. Valid values: SYSTEM and CUSTOMIZE.
         /// </summary>
-        [JsonProperty("IdentifierType")]
+        [Newtonsoft.Json.JsonProperty("IdentifierType")]
         public string IdentifierType{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Resources supported by the rule.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// Trigger types. A maximum of two types are supported.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public TriggerType[] TriggerType{ get; set; }
 
         /// <summary>
@@ -60,43 +58,43 @@ namespace TencentCloud.Config.V20220802.Models
         /// 2: Medium-risk.
         /// 3: Low risk.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// Account group ID.
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// Input parameters
         /// </summary>
-        [JsonProperty("InputParameter")]
+        [Newtonsoft.Json.JsonProperty("InputParameter")]
         public InputParameter[] InputParameter{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Associated regions.
         /// </summary>
-        [JsonProperty("RegionScope")]
+        [Newtonsoft.Json.JsonProperty("RegionScope")]
         public string[] RegionScope{ get; set; }
 
         /// <summary>
         /// Associated tag
         /// </summary>
-        [JsonProperty("TagsScope")]
+        [Newtonsoft.Json.JsonProperty("TagsScope")]
         public Tag[] TagsScope{ get; set; }
 
         /// <summary>
         /// Excluded resource ID.
         /// </summary>
-        [JsonProperty("ExcludeResourceIdsScope")]
+        [Newtonsoft.Json.JsonProperty("ExcludeResourceIdsScope")]
         public string[] ExcludeResourceIdsScope{ get; set; }
 
 

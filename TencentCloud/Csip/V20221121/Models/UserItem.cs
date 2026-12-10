@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserItem : AbstractModel
+    public class UserItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Login user appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Type of user</p>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
         /// <summary>
         /// <p>User payment mode</p>
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public ulong? PayType{ get; set; }
 
         /// <summary>
         /// <p>Total quota count</p>
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
         /// <p>Consumed quota count</p>
         /// </summary>
-        [JsonProperty("CostQuota")]
+        [Newtonsoft.Json.JsonProperty("CostQuota")]
         public ulong? CostQuota{ get; set; }
 
         /// <summary>
         /// <p>Cloud vendor information</p>
         /// </summary>
-        [JsonProperty("Providers")]
+        [Newtonsoft.Json.JsonProperty("Providers")]
         public string[] Providers{ get; set; }
 
         /// <summary>
         /// <p>refresh: update next time; expire: no longer update next time</p>
         /// </summary>
-        [JsonProperty("QuotaFlushType")]
+        [Newtonsoft.Json.JsonProperty("QuotaFlushType")]
         public string QuotaFlushType{ get; set; }
 
         /// <summary>
         /// <p>Next quota refresh time</p>
         /// </summary>
-        [JsonProperty("QuotaFlushTime")]
+        [Newtonsoft.Json.JsonProperty("QuotaFlushTime")]
         public string QuotaFlushTime{ get; set; }
 
         /// <summary>
         /// <p>Purchase type</p>
         /// </summary>
-        [JsonProperty("QuotaSource")]
+        [Newtonsoft.Json.JsonProperty("QuotaSource")]
         public ulong? QuotaSource{ get; set; }
 
         /// <summary>
         /// <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
         /// </summary>
-        [JsonProperty("ShareFromAppID")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public ulong? ShareFromAppID{ get; set; }
 
         /// <summary>
         /// <p>Quota sharing party account</p>
         /// </summary>
-        [JsonProperty("ShareFromUser")]
+        [Newtonsoft.Json.JsonProperty("ShareFromUser")]
         public string ShareFromUser{ get; set; }
 
 

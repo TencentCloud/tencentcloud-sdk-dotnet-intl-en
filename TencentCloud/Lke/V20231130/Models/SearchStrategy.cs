@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchStrategy : AbstractModel
+    public class SearchStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Retrieval strategy type, 0: hybrid retrieval; 1: semantic retrieval.
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public ulong? StrategyType{ get; set; }
 
         /// <summary>
         /// Excel retrieval enhancement switch.
         /// </summary>
-        [JsonProperty("TableEnhancement")]
+        [Newtonsoft.Json.JsonProperty("TableEnhancement")]
         public bool? TableEnhancement{ get; set; }
 
 

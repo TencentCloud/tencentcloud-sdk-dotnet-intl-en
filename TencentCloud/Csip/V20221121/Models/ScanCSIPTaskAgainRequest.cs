@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanCSIPTaskAgainRequest : AbstractModel
+    public class ScanCSIPTaskAgainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Scan task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Limit the target host list for this rescan. If it is empty, all instance IDs in the sub-table corresponding to the primary table are used. Maximum length: 1000</p>
         /// </summary>
-        [JsonProperty("InstanceIDList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDList")]
         public string[] InstanceIDList{ get; set; }
 
         /// <summary>
         /// <p>Scan timeout duration (seconds). Optional. If it is not zero, update the one-click scan timeout configuration and synchronously update the timeout field in the sub-table. The cap is 7200 seconds (2 hours). If it is exceeded, InvalidParameter is returned.</p>
         /// </summary>
-        [JsonProperty("TimeoutPeriod")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPeriod")]
         public ulong? TimeoutPeriod{ get; set; }
 
 

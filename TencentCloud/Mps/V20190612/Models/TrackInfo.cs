@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrackInfo : AbstractModel
+    public class TrackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: 1.0.
         /// Note: The integer part represents the audio track serial number, and the decimal part represents the sound channel. The audio track serial number is the stream index of the audio track, and supports input of 0 and positive integers. The decimal part supports up to 2 decimal places and only supports 0-63. However, if Codec is aac/eac3/ac3, the decimal part only supports 0-15. For example: For an audio track with stream index 1, 1.0 represents the first sound channel of this audio track, and 1.1 represents the second sound channel of this audio track.
         /// </summary>
-        [JsonProperty("TrackNum")]
+        [Newtonsoft.Json.JsonProperty("TrackNum")]
         public string TrackNum{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Value range: [-60, 6]. -60 means mute, 0 means keep the original volume, and 6 means double the original volume. Default value: -60.
         /// Note: Supports 3 decimal places.
         /// </summary>
-        [JsonProperty("ChannelVolume")]
+        [Newtonsoft.Json.JsonProperty("ChannelVolume")]
         public float?[] ChannelVolume{ get; set; }
 
 

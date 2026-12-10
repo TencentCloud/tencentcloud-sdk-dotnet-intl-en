@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTagsRequest : AbstractModel
+    public class DescribeTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key. Either exists or does not exist alongside the tag value. If it does not exist, all of the user's tags will be queried.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Tag value. Either exists or does not exist alongside the tag key. If it does not exist, all of the user's tags will be queried.
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// Data offset. The default value is 0. Must be an integral multiple of the `Limit` parameter.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Page size. The default value is 0.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Creator `Uin`. If not specified, `Uin` is only used as the query condition.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// Tag key array, which either exists or does not exist with the tag value. If it does not exist, all tags of the user will be queried. If it is passed in together with `TagKey`, it will be used and the `TagKey` will be ignored.
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
         /// <summary>
         /// Whether to show project tag
         /// </summary>
-        [JsonProperty("ShowProject")]
+        [Newtonsoft.Json.JsonProperty("ShowProject")]
         public ulong? ShowProject{ get; set; }
 
 

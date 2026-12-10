@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBEngineInfo : AbstractModel
+    public class DBEngineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Engine type</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Engine version</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Engine name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Engine description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Whether it is the latest version</p>
         /// </summary>
-        [JsonProperty("New")]
+        [Newtonsoft.Json.JsonProperty("New")]
         public bool? New{ get; set; }
 
         /// <summary>
         /// <p>Supported compatible modes, separated by commas</p>
         /// </summary>
-        [JsonProperty("SQLMode")]
+        [Newtonsoft.Json.JsonProperty("SQLMode")]
         public string[] SQLMode{ get; set; }
 
         /// <summary>
         /// <p>Whether parameter template is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportParamTemplate")]
+        [Newtonsoft.Json.JsonProperty("IsSupportParamTemplate")]
         public bool? IsSupportParamTemplate{ get; set; }
 
         /// <summary>
         /// <p>Whether Serverless mode is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
 

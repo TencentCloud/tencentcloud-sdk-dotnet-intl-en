@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenClusterTransparentEncryptRequest : AbstractModel
+    public class OpenClusterTransparentEncryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Key type (cloud, custom)
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// Secret Id
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Key region
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
         /// <summary>
         /// Whether global encryption is enabled
         /// </summary>
-        [JsonProperty("IsOpenGlobalEncryption")]
+        [Newtonsoft.Json.JsonProperty("IsOpenGlobalEncryption")]
         public bool? IsOpenGlobalEncryption{ get; set; }
 
 

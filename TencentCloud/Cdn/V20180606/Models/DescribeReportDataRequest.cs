@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReportDataRequest : AbstractModel
+    public class DescribeReportDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If the report type is `weekly`, the start time must be Monday and the end time must be the Sunday of the same week.
         /// If the report type is `monthly`, the start time must be the first day of the month and the end time must be the last day of the same month.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// If the report type is `weekly`, the start time must be Monday and the end time must be the Sunday of the same week.
         /// If the report type is `monthly`, the start time must be the first day of the month and the end time must be the last day of the same month.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// weekly: weekly report (Monday to Sunday)
         /// monthly: monthly report (calendar month)
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public string ReportType{ get; set; }
 
         /// <summary>
@@ -56,25 +54,25 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `mainland`: Regions within the Chinese mainland
         /// `overseas`: Regions outside the Chinese mainland
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of data entries. Default value: 1000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filters by project ID
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public long? Project{ get; set; }
 
 

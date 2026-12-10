@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleItem : AbstractModel
+    public class RuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         ///  Information Type
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         ///  Operator. Default value: Contains.
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// Information Type
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// Information type.
         /// </summary>
-        [JsonProperty("Levels")]
+        [Newtonsoft.Json.JsonProperty("Levels")]
         public ValueLevel[] Levels{ get; set; }
 
         /// <summary>
         /// Toolcall tool parameter name. Supports multi-level paths (such as apiData.operate_op). Only used for the tool_args information type.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApmSampleConfigRequest : AbstractModel
+    public class CreateApmSampleConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Sampling rate.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Sampling rule name.
         /// </summary>
-        [JsonProperty("SampleName")]
+        [Newtonsoft.Json.JsonProperty("SampleName")]
         public string SampleName{ get; set; }
 
         /// <summary>
         /// Sampling tags
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public APMKVItem[] Tags{ get; set; }
 
         /// <summary>
         /// API name.
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// 0: exact match (default); 1: prefix match; 2: suffix match.
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public long? OperationType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Https : AbstractModel
+    public class Https : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public string Http2{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("OcspStapling")]
+        [Newtonsoft.Json.JsonProperty("OcspStapling")]
         public string OcspStapling{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>TLSv1.2: TLSv1.2 version;</li>
         /// <li>TLSv1.3: TLSv1.3 version.</li>Consecutive versions must be enabled when modifying.
         /// </summary>
-        [JsonProperty("TlsVersion")]
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
         public string[] TlsVersion{ get; set; }
 
         /// <summary>
         /// HSTS configuration.
         /// </summary>
-        [JsonProperty("Hsts")]
+        [Newtonsoft.Json.JsonProperty("Hsts")]
         public Hsts Hsts{ get; set; }
 
         /// <summary>
         /// Certificate configuration.
         /// </summary>
-        [JsonProperty("CertInfo")]
+        [Newtonsoft.Json.JsonProperty("CertInfo")]
         public ServerCertInfo[] CertInfo{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>apply: manage EdgeOne;</li>
         /// <li>none: EdgeOne is not managed.</li>If not specified, the default value is none.
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public string ApplyType{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>general-v2023: Provides relatively high compatibility with moderate security, and supports TLS 1.2-1.3 cipher suites;</li>
         /// <li>strict-v2023: Provides high security, disables all cipher suites with security risks, and supports TLS 1.2-1.3 cipher suites.</li>
         /// </summary>
-        [JsonProperty("CipherSuite")]
+        [Newtonsoft.Json.JsonProperty("CipherSuite")]
         public string CipherSuite{ get; set; }
 
 

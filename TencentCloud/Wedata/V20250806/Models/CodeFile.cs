@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeFile : AbstractModel
+    public class CodeFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Script ID
         /// 
         /// </summary>
-        [JsonProperty("CodeFileId")]
+        [Newtonsoft.Json.JsonProperty("CodeFileId")]
         public string CodeFileId{ get; set; }
 
         /// <summary>
         /// Script name.
         /// </summary>
-        [JsonProperty("CodeFileName")]
+        [Newtonsoft.Json.JsonProperty("CodeFileName")]
         public string CodeFileName{ get; set; }
 
         /// <summary>
         /// Specifies the script owner uin.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Specifies the script configuration.
         /// </summary>
-        [JsonProperty("CodeFileConfig")]
+        [Newtonsoft.Json.JsonProperty("CodeFileConfig")]
         public CodeFileConfig CodeFileConfig{ get; set; }
 
         /// <summary>
         /// Specifies the script content.
         /// </summary>
-        [JsonProperty("CodeFileContent")]
+        [Newtonsoft.Json.JsonProperty("CodeFileContent")]
         public string CodeFileContent{ get; set; }
 
         /// <summary>
         /// Latest operator.
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// 
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Update time. format: yyyy-MM-dd hh:MM:ss.
         /// Note: This field may return null, indicating that no valid 
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Creation time. format: yyyy-MM-dd hh:MM:ss.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Access permission: SHARED, PRIVATE.
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public string AccessScope{ get; set; }
 
         /// <summary>
         /// Full path of the node, /aaa/bbb/ccc.ipynb, consists of the name of each node.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Parent folder path.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
 

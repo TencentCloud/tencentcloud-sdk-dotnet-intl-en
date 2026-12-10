@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MNGMAULineChartData : AbstractModel
+    public class MNGMAULineChartData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date in YYYYMM format. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public long? DataTime{ get; set; }
 
         /// <summary>
         /// MAU count.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MAUCount")]
+        [Newtonsoft.Json.JsonProperty("MAUCount")]
         public long? MAUCount{ get; set; }
 
         /// <summary>
         /// Last modified time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

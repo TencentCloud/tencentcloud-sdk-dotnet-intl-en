@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceRecognitionTask : AbstractModel
+    public class FaceRecognitionTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Face recognition template No.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Output file information</p>
         /// </summary>
-        [JsonProperty("OutputFile")]
+        [Newtonsoft.Json.JsonProperty("OutputFile")]
         public FaceRecognitionOutputFileInfo[] OutputFile{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBindingPolicyObjectListInstance : AbstractModel
+    public class DescribeBindingPolicyObjectListInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the object.
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string UniqueId{ get; set; }
 
         /// <summary>
         /// Dimension set of an object instance, which is a jsonObj string.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// Whether the object is shielded. The value 0 indicates that the object is not shielded. The value 1 indicates that the object is shielded.
         /// </summary>
-        [JsonProperty("IsShielded")]
+        [Newtonsoft.Json.JsonProperty("IsShielded")]
         public long? IsShielded{ get; set; }
 
         /// <summary>
         /// Region where the object resides.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

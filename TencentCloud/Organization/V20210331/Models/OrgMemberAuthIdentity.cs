@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgMemberAuthIdentity : AbstractModel
+    public class OrgMemberAuthIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity ID.
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public long? IdentityId{ get; set; }
 
         /// <summary>
         /// Role name of an identity.
         /// </summary>
-        [JsonProperty("IdentityRoleName")]
+        [Newtonsoft.Json.JsonProperty("IdentityRoleName")]
         public string IdentityRoleName{ get; set; }
 
         /// <summary>
         /// Role alias of an identity.
         /// </summary>
-        [JsonProperty("IdentityRoleAliasName")]
+        [Newtonsoft.Json.JsonProperty("IdentityRoleAliasName")]
         public string IdentityRoleAliasName{ get; set; }
 
         /// <summary>
         /// Identity description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Time of initial configuration success.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Time of the last successful configuration.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Identity type. Valid values: 1: preset identity; 2: custom identity.
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public ulong? IdentityType{ get; set; }
 
         /// <summary>
         /// Configuration status. Valid values: 1: configuration completed; 2: reconfiguration required.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Member UIN.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Member name.
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
 

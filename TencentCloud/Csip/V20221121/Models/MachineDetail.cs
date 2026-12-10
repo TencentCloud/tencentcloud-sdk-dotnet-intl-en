@@ -17,317 +17,315 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineDetail : AbstractModel
+    public class MachineDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent status</p>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>Agent version</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>Account AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Asset type name</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>System boot time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("BootTime")]
+        [Newtonsoft.Json.JsonProperty("BootTime")]
         public long? BootTime{ get; set; }
 
         /// <summary>
         /// <p>Purchase time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public long? BuyTime{ get; set; }
 
         /// <summary>
         /// <p>Cloud service provider</p>
         /// </summary>
-        [JsonProperty("CloudFromEnum")]
+        [Newtonsoft.Json.JsonProperty("CloudFromEnum")]
         public string CloudFromEnum{ get; set; }
 
         /// <summary>
         /// <p>Cloud tag list</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public Tags[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>Kernel version</p>
         /// </summary>
-        [JsonProperty("CoreVersion")]
+        [Newtonsoft.Json.JsonProperty("CoreVersion")]
         public string CoreVersion{ get; set; }
 
         /// <summary>
         /// <p>CPU info</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public string Cpu{ get; set; }
 
         /// <summary>
         /// <p>CPU load</p>
         /// </summary>
-        [JsonProperty("CpuLoad")]
+        [Newtonsoft.Json.JsonProperty("CpuLoad")]
         public string CpuLoad{ get; set; }
 
         /// <summary>
         /// <p>CPU cores.</p>
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public ulong? CpuSize{ get; set; }
 
         /// <summary>
         /// <p>Device model</p>
         /// </summary>
-        [JsonProperty("DeviceVersion")]
+        [Newtonsoft.Json.JsonProperty("DeviceVersion")]
         public string DeviceVersion{ get; set; }
 
         /// <summary>
         /// <p>Disk partition information</p>
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public DiskPartitionInfo[] Disks{ get; set; }
 
         /// <summary>
         /// <p>Expiration time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Exposure status</p>
         /// </summary>
-        [JsonProperty("ExposedStatus")]
+        [Newtonsoft.Json.JsonProperty("ExposedStatus")]
         public string ExposedStatus{ get; set; }
 
         /// <summary>
         /// <p>Installation time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("InstallTime")]
+        [Newtonsoft.Json.JsonProperty("InstallTime")]
         public long? InstallTime{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Instance status</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>Kernel version</p>
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// <p>Last online time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("LatestLiveTime")]
+        [Newtonsoft.Json.JsonProperty("LatestLiveTime")]
         public long? LatestLiveTime{ get; set; }
 
         /// <summary>
         /// <p>Last offline time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("LatestOfflineTime")]
+        [Newtonsoft.Json.JsonProperty("LatestOfflineTime")]
         public long? LatestOfflineTime{ get; set; }
 
         /// <summary>
         /// <p>Private IP address.</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>Operating system (cloud collection)</p>
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// <p>Host status</p>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// <p>Public IP address.</p>
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// <p>Memory size (MB)</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// <p>Memory usage rate</p>
         /// </summary>
-        [JsonProperty("MemoryLoad")]
+        [Newtonsoft.Json.JsonProperty("MemoryLoad")]
         public string MemoryLoad{ get; set; }
 
         /// <summary>
         /// <p>ENI information.</p>
         /// </summary>
-        [JsonProperty("NetCards")]
+        [Newtonsoft.Json.JsonProperty("NetCards")]
         public NetworkCardInfo[] NetCards{ get; set; }
 
         /// <summary>
         /// <p>Operating system (client collection)</p>
         /// </summary>
-        [JsonProperty("OsByAgent")]
+        [Newtonsoft.Json.JsonProperty("OsByAgent")]
         public string OsByAgent{ get; set; }
 
         /// <summary>
         /// <p>Payment mode</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Days protected</p>
         /// </summary>
-        [JsonProperty("ProtectDays")]
+        [Newtonsoft.Json.JsonProperty("ProtectDays")]
         public ulong? ProtectDays{ get; set; }
 
         /// <summary>
         /// <p>Protection type</p>
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// <p>Host unique identifier</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Region information.</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Serial number</p>
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// <p>Asset tag list</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public MiniTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>Tag change information</p>
         /// </summary>
-        [JsonProperty("TagModifyInfo")]
+        [Newtonsoft.Json.JsonProperty("TagModifyInfo")]
         public AssetTagModifyAssetItem TagModifyInfo{ get; set; }
 
         /// <summary>
         /// <p>Agent unique ID</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>VPC CIDR</p>
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>VPC name.</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>Host node type</p><p>Enumeration values:</p><ul><li>NONE: Host node</li><li>CLUSTER: Cluster node</li><li>CONTAINER: Container node</li></ul>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>Container protection status</p><p>Enumeration values:</p><ul><li>Enabled: Enable protection</li><li>Disabled: Disable protection</li><li>Unknown: Unknown</li></ul>
         /// </summary>
-        [JsonProperty("ContainerDefendStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerDefendStatus")]
         public string ContainerDefendStatus{ get; set; }
 
         /// <summary>
         /// <p>Cluster visa md5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMd5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMd5")]
         public string ClusterCaMd5{ get; set; }
 
         /// <summary>
         /// <p>Container environment info</p>
         /// </summary>
-        [JsonProperty("ContainerEnvInfo")]
+        [Newtonsoft.Json.JsonProperty("ContainerEnvInfo")]
         public ContainerEnvInfo ContainerEnvInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupMigrationRequest : AbstractModel
+    public class CreateBackupMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of imported target instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Migration task restoration type. FULL: full backup restoration, FULL_LOG: full backup and transaction log restoration, FULL_DIFF: full backup and differential backup restoration
         /// </summary>
-        [JsonProperty("RecoveryType")]
+        [Newtonsoft.Json.JsonProperty("RecoveryType")]
         public string RecoveryType{ get; set; }
 
         /// <summary>
         /// Backup upload type. COS_URL: the backup is stored in user's Cloud Object Storage, with URL provided. COS_UPLOAD: the backup is stored in the application's Cloud Object Storage and needs to be uploaded by the user.
         /// </summary>
-        [JsonProperty("UploadType")]
+        [Newtonsoft.Json.JsonProperty("UploadType")]
         public string UploadType{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("MigrationName")]
+        [Newtonsoft.Json.JsonProperty("MigrationName")]
         public string MigrationName{ get; set; }
 
         /// <summary>
         /// If the UploadType is COS_URL, fill in the URL here. If the UploadType is COS_UPLOAD, fill in the name of the backup file here. Only 1 backup file is supported, but a backup file can involve multiple databases.
         /// </summary>
-        [JsonProperty("BackupFiles")]
+        [Newtonsoft.Json.JsonProperty("BackupFiles")]
         public string[] BackupFiles{ get; set; }
 
 

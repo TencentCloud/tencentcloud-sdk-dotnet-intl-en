@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkAclsRequest : AbstractModel
+    public class DescribeNetworkAclsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of network ACL instance IDs, such as [acl-12345678]. Up to 100 instances are allowed for each request. This parameter does not support specifying `NetworkAclIds` and `Filters` at the same time.
         /// </summary>
-        [JsonProperty("NetworkAclIds")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclIds")]
         public string[] NetworkAclIds{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>network-acl-id - String - (Filter condition) Network ACL instance ID, such as acl-12345678.</li>
         /// <li>network-acl-name - String - (Filter condition) Network ACL instance name.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Returned quantity. Default: 20. Value range: 1-100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

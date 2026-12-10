@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceBenchmarkStandard : AbstractModel
+    public class ComplianceBenchmarkStandard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compliance standard ID
         /// </summary>
-        [JsonProperty("StandardId")]
+        [Newtonsoft.Json.JsonProperty("StandardId")]
         public ulong? StandardId{ get; set; }
 
         /// <summary>
         /// Compliance standard name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Number of items contained in the compliance standard
         /// </summary>
-        [JsonProperty("PolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyItemCount")]
         public ulong? PolicyItemCount{ get; set; }
 
         /// <summary>
         /// Whether to enable the standard
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Description of the standard
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

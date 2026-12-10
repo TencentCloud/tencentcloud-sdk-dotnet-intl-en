@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceRequest : AbstractModel
+    public class ModifyServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the service to be modified.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Service name after modification.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Service description after modification.
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// Service frontend request type after modification, such as `http`, `https`, and `http&https`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Network type list, which is used to specify the supported network types. INNER: private network access; OUTER: public network access. Default value: OUTER.
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
 

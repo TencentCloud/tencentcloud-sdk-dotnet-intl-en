@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyPersonResponse : AbstractModel
+    public class VerifyPersonResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Similarity between given face image and `PersonId`. If there are multiple faces under the `PersonId`, their information will be fused for verification.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// Whether the person in the image matches the `PersonId`.
         /// </summary>
-        [JsonProperty("IsMatch")]
+        [Newtonsoft.Json.JsonProperty("IsMatch")]
         public bool? IsMatch{ get; set; }
 
         /// <summary>
         /// Algorithm model version used for face recognition in the group where the `Person` is, which is set when the group is created.
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

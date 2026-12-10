@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiSchedulePlanInfo : AbstractModel
+    public class AiSchedulePlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trigger ID.
         /// </summary>
-        [JsonProperty("TriggerId")]
+        [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
         /// <summary>
         /// Expected trigger time, Unix millisecond timestamp.
         /// </summary>
-        [JsonProperty("FireTime")]
+        [Newtonsoft.Json.JsonProperty("FireTime")]
         public long? FireTime{ get; set; }
 
         /// <summary>
         /// Trigger type. Parameter Value: 1 (Cron expression), 2 (fixed time).
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public long? TriggerType{ get; set; }
 
 

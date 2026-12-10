@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCompareTaskRequest : AbstractModel
+    public class ModifyCompareTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Data consistency check task ID in the format of `dts-8yv4w2i1-cmp-37skmii9`
         /// </summary>
-        [JsonProperty("CompareTaskId")]
+        [Newtonsoft.Json.JsonProperty("CompareTaskId")]
         public string CompareTaskId{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Data comparison object mode. Valid values: `sameAsMigrate` (All migration objects), `custom` (Custom mode. The custom comparison objects must be a subset of the migration objects). Default value: `sameAsMigrate`.
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// Compared object, which is required if `CompareObjectMode` is `custom`.
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public CompareObject Objects{ get; set; }
 
         /// <summary>
         /// Consistency check options
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public CompareOptions Options{ get; set; }
 
 

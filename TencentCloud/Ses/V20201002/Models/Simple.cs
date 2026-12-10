@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Simple : AbstractModel
+    public class Simple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTML code after base64 encoding. To ensure correct display, this parameter should include all code information and cannot contain external CSS.
         /// </summary>
-        [JsonProperty("Html")]
+        [Newtonsoft.Json.JsonProperty("Html")]
         public string Html{ get; set; }
 
         /// <summary>
         /// Plain text content after base64 encoding. If HTML is not involved, the plain text will be displayed in the email. Otherwise, this parameter represents the plain text style of the email.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

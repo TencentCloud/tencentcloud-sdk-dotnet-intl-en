@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomBlackListRequest : AbstractModel
+    public class DeleteCustomBlackListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Email address that needs to be deleted.
         /// </summary>
-        [JsonProperty("Emails")]
+        [Newtonsoft.Json.JsonProperty("Emails")]
         public string[] Emails{ get; set; }
 
 

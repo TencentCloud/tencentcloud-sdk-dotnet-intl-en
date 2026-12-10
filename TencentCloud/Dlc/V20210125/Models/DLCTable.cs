@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DLCTable : AbstractModel
+    public class DLCTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Basic information of the data table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// Data table column information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public TColumn[] Columns{ get; set; }
 
         /// <summary>
         /// Data table partition information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public TPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// Data storage path
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Data table attribute information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// Data table update information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// Database creation time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Data format
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InputFormat")]
+        [Newtonsoft.Json.JsonProperty("InputFormat")]
         public string InputFormat{ get; set; }
 
         /// <summary>
         /// Data storage size
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// Number of rows in the data table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// Materialized view name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MapMaterializedViewName")]
+        [Newtonsoft.Json.JsonProperty("MapMaterializedViewName")]
         public string MapMaterializedViewName{ get; set; }
 
         /// <summary>
         /// Visit hot spots
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HeatValue")]
+        [Newtonsoft.Json.JsonProperty("HeatValue")]
         public long? HeatValue{ get; set; }
 
         /// <summary>
         /// External table configuration information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExternalDataConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ExternalDataConfiguration")]
         public ExternalDataConfiguration ExternalDataConfiguration{ get; set; }
 
 

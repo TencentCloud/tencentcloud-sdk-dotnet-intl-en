@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAMLOngoingScreeningStatusRequest : AbstractModel
+    public class UpdateAMLOngoingScreeningStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique identifier of the end user in the customer system, up to 256 characters.</p>
         /// </summary>
-        [JsonProperty("UniqueCustomerID")]
+        [Newtonsoft.Json.JsonProperty("UniqueCustomerID")]
         public string UniqueCustomerID{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable continuous monitoring and screening. Default value: false</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("EnableOngoingScreening")]
+        [Newtonsoft.Json.JsonProperty("EnableOngoingScreening")]
         public bool? EnableOngoingScreening{ get; set; }
 
 

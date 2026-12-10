@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompleteLifecycleActionRequest : AbstractModel
+    public class CompleteLifecycleActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle hook ID. you can get the lifecycle hook ID by calling the api [DescribeLifecycleHooks](https://intl.cloud.tencent.com/document/api/377/34452?from_cn_redirect=1) and retrieving the `LifecycleHookId` from the returned information.
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>CONTINUE: default value, means continue execution of capacity expansion or reduction</li>.
         /// <li>ABANDON: for scale-out hooks, CVM instances with hook timeout or failed LifecycleCommand execution will be released directly or moved; for scale-in hooks, scale-in activities will continue.</li>.
         /// </summary>
-        [JsonProperty("LifecycleActionResult")]
+        [Newtonsoft.Json.JsonProperty("LifecycleActionResult")]
         public string LifecycleActionResult{ get; set; }
 
         /// <summary>
         /// One of the parameters `InstanceId` or `LifecycleActionToken` is required. you can get the instance ID by logging in to the [console](https://console.cloud.tencent.com/cvm/index) or making an api call to [DescribeInstances](https://intl.cloud.tencent.com/document/api/213/15728?from_cn_redirect=1) and retrieving the `InstanceId` from the returned information.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Lifecycle action token. specifies that one of `InstanceId` or `LifecycleActionToken` must be filled.
         /// The method for accessing the parameter is as follows: when the hook of the `NotificationTarget` parameter is triggered, deliver a message containing the token to the message queue specified in the `NotificationTarget` parameter. the message queue consumer can obtain the token from the message.
         /// </summary>
-        [JsonProperty("LifecycleActionToken")]
+        [Newtonsoft.Json.JsonProperty("LifecycleActionToken")]
         public string LifecycleActionToken{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartWebRecordRequest : AbstractModel
+    public class StartWebRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// [Required] webpage URL that needs to be recorded.
         /// </summary>
-        [JsonProperty("RecordUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordUrl")]
         public string RecordUrl{ get; set; }
 
         /// <summary>
         /// [Required] cloud storage related parameters. currently supports tencent cloud object storage as well as VOD. no support for third-party cloud storage. the storage format of the output file is only supported for hls or mp4.
         /// </summary>
-        [JsonProperty("StorageParams")]
+        [Newtonsoft.Json.JsonProperty("StorageParams")]
         public StorageParams StorageParams{ get; set; }
 
         /// <summary>
         /// [Required] the SdkAppId of TRTC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Maximum recording duration limit in seconds. valid values [1800, 86400]. default 86400s (24 hr).
         /// </summary>
-        [JsonProperty("MaxDurationLimit")]
+        [Newtonsoft.Json.JsonProperty("MaxDurationLimit")]
         public ulong? MaxDurationLimit{ get; set; }
 
         /// <summary>
         /// Page recording video parameter.
         /// </summary>
-        [JsonProperty("WebRecordVideoParams")]
+        [Newtonsoft.Json.JsonProperty("WebRecordVideoParams")]
         public WebRecordVideoParams WebRecordVideoParams{ get; set; }
 
         /// <summary>
         /// When sensitive to repetition tasks, pay attention to this value: to avoid triggering tasks repeatedly in a short time frame, which may lead to task duplication.
         /// Import the recording RecordId to identify the task, less than 32 bytes. if carrying RecordId initiates start recording requests more than twice, only one task will start up, and the second will report error FailedOperation.TaskExist. note that when StartWebRecord call fails instead of FailedOperation.TaskExist error, change RecordId and re-initiate the request.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// If you want to push stream to CDN, you can configure parameters in PublishCdnParams.N. it supports streaming simultaneously to up to 10 CDN addresses. if the relay address is tencent cloud CDN, set IsTencentCdn to 1.
         /// </summary>
-        [JsonProperty("PublishCdnParams")]
+        [Newtonsoft.Json.JsonProperty("PublishCdnParams")]
         public McuPublishCdnParam[] PublishCdnParams{ get; set; }
 
         /// <summary>
         /// Timeout period for recording page resource loading, unit: second. default value is 0, which must be greater than or equal to 0 and less than or equal to 60. do not set this parameter when page loading timeout detection is disabled for the recording page.
         /// </summary>
-        [JsonProperty("ReadyTimeout")]
+        [Newtonsoft.Json.JsonProperty("ReadyTimeout")]
         public ulong? ReadyTimeout{ get; set; }
 
         /// <summary>
         /// Render the mobile mode parameter. do not set this parameter when not preparing to render the mobile mode webpage.
         /// </summary>
-        [JsonProperty("EmulateMobileParams")]
+        [Newtonsoft.Json.JsonProperty("EmulateMobileParams")]
         public EmulateMobileParams EmulateMobileParams{ get; set; }
 
 

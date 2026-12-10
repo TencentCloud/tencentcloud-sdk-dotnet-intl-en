@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Quota.V20241204.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Alarm : AbstractModel
+    public class Alarm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm rule ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Alarm rule name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Product ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public ulong? ProductId{ get; set; }
 
         /// <summary>
         /// Quota ID.
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public ulong? QuotaId{ get; set; }
 
         /// <summary>
         /// Alarm condition.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public long? Metrics{ get; set; }
 
         /// <summary>
         /// Alarm frequency.
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
         /// Specifies the Alarm threshold. valid values: 0-100.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public long? Threshold{ get; set; }
 
         /// <summary>
         /// Creator UIN
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public long? OwnerUin{ get; set; }
 
         /// <summary>
         /// Specifies the uin of the rule owner.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Specifies the quota name.
         /// </summary>
-        [JsonProperty("QuotaName")]
+        [Newtonsoft.Json.JsonProperty("QuotaName")]
         public string QuotaName{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Whether to delete. 1: not deleted.
         /// 2: delete.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

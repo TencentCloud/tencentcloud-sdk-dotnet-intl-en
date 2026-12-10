@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiAnalysisResultItem : AbstractModel
+    public class LiveStreamAiAnalysisResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,26 +28,26 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Highlight: highlight.</li>
         /// <li>Description: summary.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Split result. When `Type` is
         /// Valid for SegmentRecognition.
         /// </summary>
-        [JsonProperty("SegmentResultSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentResultSet")]
         public SegmentRecognitionItem[] SegmentResultSet{ get; set; }
 
         /// <summary>
         /// Highlight result. This field is valid when Type is set to Highlight.
         /// </summary>
-        [JsonProperty("HighlightResultSet")]
+        [Newtonsoft.Json.JsonProperty("HighlightResultSet")]
         public MediaAiAnalysisHighlightItem[] HighlightResultSet{ get; set; }
 
         /// <summary>
         /// Summary result. It is valid when Type is Description.
         /// </summary>
-        [JsonProperty("DescriptionResult")]
+        [Newtonsoft.Json.JsonProperty("DescriptionResult")]
         public LiveAiAnalysisDescriptionItem DescriptionResult{ get; set; }
 
 

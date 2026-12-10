@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationOriginSuffixConfig : AbstractModel
+    public class IncrementalMigrationOriginSuffixConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public string Suffix{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetIdentifyInfo : AbstractModel
+    public class DspmAssetIdentifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Asset instance id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>Asset name</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p><p>Enumeration values:</p><ul><li>cdb: MySQL</li><li>mariadb: MariaDB</li><li>mongodb: MongoDB</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Number of detected databases</p>
         /// </summary>
-        [JsonProperty("DetectedDbCount")]
+        [Newtonsoft.Json.JsonProperty("DetectedDbCount")]
         public ulong? DetectedDbCount{ get; set; }
 
         /// <summary>
         /// <p>Number of detected tables</p>
         /// </summary>
-        [JsonProperty("DetectedTableCount")]
+        [Newtonsoft.Json.JsonProperty("DetectedTableCount")]
         public ulong? DetectedTableCount{ get; set; }
 
         /// <summary>
         /// <p>Data item id set</p>
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public ulong?[] RuleIds{ get; set; }
 
         /// <summary>
         /// <p>Collection of data item names.</p>
         /// </summary>
-        [JsonProperty("RuleNames")]
+        [Newtonsoft.Json.JsonProperty("RuleNames")]
         public string[] RuleNames{ get; set; }
 
         /// <summary>
         /// <p>Category id set</p>
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public ulong?[] CategoryIds{ get; set; }
 
         /// <summary>
         /// <p>Collection of category names</p>
         /// </summary>
-        [JsonProperty("CategoryNames")]
+        [Newtonsoft.Json.JsonProperty("CategoryNames")]
         public string[] CategoryNames{ get; set; }
 
         /// <summary>
         /// <p>Highest level ID</p>
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public ulong? LevelId{ get; set; }
 
         /// <summary>
         /// <p>Highest level name</p>
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// <p>Sensitivity level</p>
         /// </summary>
-        [JsonProperty("LevelScore")]
+        [Newtonsoft.Json.JsonProperty("LevelScore")]
         public ulong? LevelScore{ get; set; }
 
         /// <summary>
         /// <p>Detection time</p>
         /// </summary>
-        [JsonProperty("DetectedTime")]
+        [Newtonsoft.Json.JsonProperty("DetectedTime")]
         public string DetectedTime{ get; set; }
 
         /// <summary>
         /// <p>Category details</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public DspmIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Account name</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>Account ID</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectConnectGateway : AbstractModel
+    public class DirectConnectGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Direct Connect `ID`.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// Direct Connect gateway name.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayName")]
         public string DirectConnectGatewayName{ get; set; }
 
         /// <summary>
         /// The `ID` of the `VPC` instance associated with the Direct Connect gateway.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`VPC` - VPC</li>
         /// <li>`CCN` - CCN</li>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>When the NetworkType is `VPC`, this value is the VPC instance `ID`</li>
         /// <li>When the NetworkType is `CCN`, this value is the CCN instance `ID`</li>
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
@@ -64,25 +62,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>NAT - NAT type</li>
         /// NAT type supports network address switch configuration. After the type is confirmed, it cannot be modified. A VPC can create one NAT-type Direct Connect gateway and one non-NAT-type Direct Connect gateway
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// Creation Time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Direct Connect gateway IP.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayIp")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayIp")]
         public string DirectConnectGatewayIp{ get; set; }
 
         /// <summary>
         /// The `ID` of the `CCN` instance associated with the Direct Connect gateway.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
@@ -90,54 +88,54 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`BGP` - Automatic learning.</li>
         /// <li>`STATIC` - Static, that is, user-configured.</li>
         /// </summary>
-        [JsonProperty("CcnRouteType")]
+        [Newtonsoft.Json.JsonProperty("CcnRouteType")]
         public string CcnRouteType{ get; set; }
 
         /// <summary>
         /// Whether BGP is enabled.
         /// </summary>
-        [JsonProperty("EnableBGP")]
+        [Newtonsoft.Json.JsonProperty("EnableBGP")]
         public bool? EnableBGP{ get; set; }
 
         /// <summary>
         /// Whether to enable BGP's `community` attribute. Valid values: enable, disable
         /// </summary>
-        [JsonProperty("EnableBGPCommunity")]
+        [Newtonsoft.Json.JsonProperty("EnableBGPCommunity")]
         public bool? EnableBGPCommunity{ get; set; }
 
         /// <summary>
         /// ID of the NAT gateway bound.
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// Whether the direct connect gateway supports the VXLAN architecture.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VXLANSupport")]
+        [Newtonsoft.Json.JsonProperty("VXLANSupport")]
         public bool?[] VXLANSupport{ get; set; }
 
         /// <summary>
         /// CCN route publishing mode. Valid values: `standard` and `exquisite`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModeType")]
+        [Newtonsoft.Json.JsonProperty("ModeType")]
         public string ModeType{ get; set; }
 
         /// <summary>
         /// Whether the direct connect gateway is for an edge zone.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LocalZone")]
+        [Newtonsoft.Json.JsonProperty("LocalZone")]
         public bool? LocalZone{ get; set; }
 
         /// <summary>
         /// Availability zone where the direct connect gateway resides.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
@@ -146,14 +144,14 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 1: enable
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableFlowDetails")]
+        [Newtonsoft.Json.JsonProperty("EnableFlowDetails")]
         public ulong? EnableFlowDetails{ get; set; }
 
         /// <summary>
         /// The last time when the gateway traffic monitoring is enabled/disabled
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FlowDetailsUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("FlowDetailsUpdateTime")]
         public string FlowDetailsUpdateTime{ get; set; }
 
         /// <summary>
@@ -162,7 +160,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 1: Yes
         /// Note: this field may return `null`, indicating that no valid values can be found.
         /// </summary>
-        [JsonProperty("NewAfc")]
+        [Newtonsoft.Json.JsonProperty("NewAfc")]
         public ulong? NewAfc{ get; set; }
 
         /// <summary>
@@ -172,14 +170,14 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`Hybrid` - Hybrid type.</li>
         /// Note: this field may return `null`, indicating that no valid values can be found.
         /// </summary>
-        [JsonProperty("AccessNetworkType")]
+        [Newtonsoft.Json.JsonProperty("AccessNetworkType")]
         public string AccessNetworkType{ get; set; }
 
         /// <summary>
         /// AZ list of direct connect gateway with cross-AZ placement groups
         /// Note: this field may return `null`, indicating that no valid values can be found.
         /// </summary>
-        [JsonProperty("HaZoneList")]
+        [Newtonsoft.Json.JsonProperty("HaZoneList")]
         public string[] HaZoneList{ get; set; }
 
 

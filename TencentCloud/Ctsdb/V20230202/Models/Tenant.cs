@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ctsdb.V20230202.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tenant : AbstractModel
+    public class Tenant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the password is encrypted.
         /// </summary>
-        [JsonProperty("IsPasswordEncrypted")]
+        [Newtonsoft.Json.JsonProperty("IsPasswordEncrypted")]
         public bool? IsPasswordEncrypted{ get; set; }
 
 

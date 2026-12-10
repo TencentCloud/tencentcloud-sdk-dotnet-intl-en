@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShardInfo : AbstractModel
+    public class ShardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shard ID
         /// </summary>
-        [JsonProperty("ShardInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceId")]
         public string ShardInstanceId{ get; set; }
 
         /// <summary>
         /// Shard set ID
         /// </summary>
-        [JsonProperty("ShardSerialId")]
+        [Newtonsoft.Json.JsonProperty("ShardSerialId")]
         public string ShardSerialId{ get; set; }
 
         /// <summary>
         /// Status. 0: creating; 1: processing; 2: running; 3: shard not initialized; -2: shard deleted
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("Createtime")]
+        [Newtonsoft.Json.JsonProperty("Createtime")]
         public string Createtime{ get; set; }
 
         /// <summary>
         /// Memory size in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Storage capacity in GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Numeric ID of a shard
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public long? ShardId{ get; set; }
 
         /// <summary>
         /// Number of nodes. 2: one primary and one secondary; 3: one primary and two secondaries
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Product type ID (this field is obsolete and should not be depended on)
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
 

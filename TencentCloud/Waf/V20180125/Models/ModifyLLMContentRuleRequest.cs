@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLLMContentRuleRequest : AbstractModel
+    public class ModifyLLMContentRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Priority.</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>Rule switch.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Detection scope. 1: Inbound. 2: Outbound. 3: Inbound and outbound.</p>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public ulong? CheckType{ get; set; }
 
         /// <summary>
         /// <p>Detection content matching.</p>
         /// </summary>
-        [JsonProperty("RuleItem")]
+        [Newtonsoft.Json.JsonProperty("RuleItem")]
         public RuleItem[] RuleItem{ get; set; }
 
         /// <summary>
         /// <p>Matching condition.</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public LLMOptionsItem[] Options{ get; set; }
 
         /// <summary>
         /// <p>Domain name.</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>Action. monitor: Observe. Intercept: Intercept.</p>
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// <p>Response prompt content.</p>
         /// </summary>
-        [JsonProperty("ResponseText")]
+        [Newtonsoft.Json.JsonProperty("ResponseText")]
         public string ResponseText{ get; set; }
 
         /// <summary>
         /// <p>Session ID for which the rule is to be enabled.</p>
         /// </summary>
-        [JsonProperty("SessionApplied")]
+        [Newtonsoft.Json.JsonProperty("SessionApplied")]
         public string[] SessionApplied{ get; set; }
 
         /// <summary>
         /// <p>Rule ID. Enter 0 when adding a rule.</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Interception page id.</p>
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public ulong? PageId{ get; set; }
 
         /// <summary>
         /// <p>Detection content and/or expression. Defaults to and.</p>
         /// </summary>
-        [JsonProperty("ContentLogicalOp")]
+        [Newtonsoft.Json.JsonProperty("ContentLogicalOp")]
         public string ContentLogicalOp{ get; set; }
 
         /// <summary>
         /// <p>Instance id. Required.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Response type. 1: Built-in trusted model security response. 2: Custom response, which takes effect when ActionType=reply.</p><p>Valid values:</p><ul><li>1: Built-in trusted model security response</li><li>2: Custom response, which takes effect when ActionType=reply</li></ul>
         /// </summary>
-        [JsonProperty("ReplyType")]
+        [Newtonsoft.Json.JsonProperty("ReplyType")]
         public ulong? ReplyType{ get; set; }
 
         /// <summary>
         /// <p>Custom response template.</p>
         /// </summary>
-        [JsonProperty("CustomReplyRuleId")]
+        [Newtonsoft.Json.JsonProperty("CustomReplyRuleId")]
         public string CustomReplyRuleId{ get; set; }
 
         /// <summary>
         /// <p>Modality type. 0: Text (default). 1: Image.</p><p>Valid values:</p><ul><li>0: Text</li><li>1: Image</li></ul>
         /// </summary>
-        [JsonProperty("ModalType")]
+        [Newtonsoft.Json.JsonProperty("ModalType")]
         public ulong? ModalType{ get; set; }
 
         /// <summary>
         /// <p>Rule category. black: Regular rule (default). white: Allowlist rule. If this parameter is left empty, the black category is used. When this parameter is set to white, ActionType can only be set to pass, and RuleItem supports allowlist matching fields (Key: ip/geo/type/content/chat_id/user_id/tool_name/tool_args/keyword_whitelist; Op: belong/not_belong/equal/not_equal/contain/not_contain/prefix/suffix/wildcard).</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>Effective scope of the allowlist rule: a list of multiple serviceId/domain values (used when Category=white), indicating the domains/serviceIds to which the allowlist rule applies. This field is not used for blocklist rules.</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>List of module types for which the allowlist takes effect (used when Category=white), indicating the protection modules to which the allowlist rule applies (pass) after a match. Valid values: 2: Compute resource consumption rule; 3: Custom protection rule; 4: ToolCall protection; 5: Prompt attack protection; 6: Content compliance detection; 7: Sensitive data detection.</p>
         /// </summary>
-        [JsonProperty("AppliedModules")]
+        [Newtonsoft.Json.JsonProperty("AppliedModules")]
         public ulong?[] AppliedModules{ get; set; }
 
         /// <summary>
         /// <p>Severity. critical: Critical. high: High. medium: Medium (default). low: Low. When this rule is matched, the risk level is displayed in attack logs based on this parameter. If this parameter is not passed or is left empty, the medium severity is used.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium (default)</li><li>low: Low</li></ul>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
 

@@ -17,215 +17,213 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchConfiguration : AbstractModel
+    public class LaunchConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Project ID of the instance.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Launch configuration ID.</p>
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// <p>Startup configuration name.</p>
         /// </summary>
-        [JsonProperty("LaunchConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationName")]
         public string LaunchConfigurationName{ get; set; }
 
         /// <summary>
         /// <p>Instance model.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Instance system disk configuration information.</p>
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>Instance data disk configuration information.</p>
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
         /// <summary>
         /// <p>Instance login settings.</p>
         /// </summary>
-        [JsonProperty("LoginSettings")]
+        [Newtonsoft.Json.JsonProperty("LoginSettings")]
         public LimitedLoginSettings LoginSettings{ get; set; }
 
         /// <summary>
         /// <p>Public network bandwidth-related information settings.</p>
         /// </summary>
-        [JsonProperty("InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
         public InternetAccessible InternetAccessible{ get; set; }
 
         /// <summary>
         /// <p>Security group to which an instance belongs.</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// <p>The scaling group bound to the launch configuration.</p>
         /// </summary>
-        [JsonProperty("AutoScalingGroupAbstractSet")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupAbstractSet")]
         public AutoScalingGroupAbstract[] AutoScalingGroupAbstractSet{ get; set; }
 
         /// <summary>
         /// <p>Custom data.</p>
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// <p>Launch configuration creation time, in standard <code>UTC</code> time.</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>Enhanced services enabling situation of the instance and its settings.</p>
         /// </summary>
-        [JsonProperty("EnhancedService")]
+        [Newtonsoft.Json.JsonProperty("EnhancedService")]
         public EnhancedService EnhancedService{ get; set; }
 
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Current status of the launch configuration. Value range: <li>NORMAL: Normal</li><li>IMAGE_ABNORMAL: The launch configuration image is exceptional</li><li>CBS_SNAP_ABNORMAL: The launch configuration data disk snapshot is exceptional</li><li>SECURITY_GROUP_ABNORMAL: The launch configuration security group is exceptional</li></p>
         /// </summary>
-        [JsonProperty("LaunchConfigurationStatus")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationStatus")]
         public string LaunchConfigurationStatus{ get; set; }
 
         /// <summary>
         /// <p>Instance billing type. The value range is as follows:</p><li>POSTPAID_BY_HOUR: hourly postpaid</li><li>SPOTPAID: spot payment</li><li>PREPAID: prepaid, i.e. monthly subscription</li><li>CDCPAID: dedicated cluster payment</li>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>Market-related options of the instance, such as spot instance parameters. If the payment mode of the specified instance is spot payment, this parameter is required.</p>
         /// </summary>
-        [JsonProperty("InstanceMarketOptions")]
+        [Newtonsoft.Json.JsonProperty("InstanceMarketOptions")]
         public InstanceMarketOptionsRequest InstanceMarketOptions{ get; set; }
 
         /// <summary>
         /// <p>Instance model list.</p>
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public string[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// <p>Instance tag list. Instances scaled out will automatically come with tags, supporting up to 10 tags.</p>
         /// </summary>
-        [JsonProperty("InstanceTags")]
+        [Newtonsoft.Json.JsonProperty("InstanceTags")]
         public InstanceTag[] InstanceTags{ get; set; }
 
         /// <summary>
         /// <p>Tag list. The tags in this parameter are only used to bind launch configurations and will not be passed to CVM instances scaled out based on the launch configuration.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Version number.</p>
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         public long? VersionNumber{ get; set; }
 
         /// <summary>
         /// <p>Update time in standard <code>UTC</code> format.</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>CAM role name, which can be obtained from the roleName in the return value from the <a href="https://www.tencentcloud.com/document/product/598/36223?from_cn_redirect=1">DescribeRoleList</a> API.</p>
         /// </summary>
-        [JsonProperty("CamRoleName")]
+        [Newtonsoft.Json.JsonProperty("CamRoleName")]
         public string CamRoleName{ get; set; }
 
         /// <summary>
         /// <p>The value of InstanceTypesCheckPolicy last time when operating.</p>
         /// </summary>
-        [JsonProperty("LastOperationInstanceTypesCheckPolicy")]
+        [Newtonsoft.Json.JsonProperty("LastOperationInstanceTypesCheckPolicy")]
         public string LastOperationInstanceTypesCheckPolicy{ get; set; }
 
         /// <summary>
         /// <p>Related settings for the CVM host name (HostName).</p>
         /// </summary>
-        [JsonProperty("HostNameSettings")]
+        [Newtonsoft.Json.JsonProperty("HostNameSettings")]
         public HostNameSettings HostNameSettings{ get; set; }
 
         /// <summary>
         /// <p>Related settings for the cloud server instance name (InstanceName).</p>
         /// </summary>
-        [JsonProperty("InstanceNameSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSettings")]
         public InstanceNameSettings InstanceNameSettings{ get; set; }
 
         /// <summary>
         /// <p>Prepaid mode, i.e., parameter settings related to monthly/annual subscription. By specifying this parameter, you can specify the purchase duration of annual and monthly subscription instances, whether to enable auto-renewal, and other attributes. This parameter is required if the billing mode for the specified instance is prepaid.</p>
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p>Cloud disk type selection policy. Parameter value range: <li>ORIGINAL: use the set cloud disk type</li><li>AUTOMATIC: automatically select available cloud disk types in the current AZ</li></p>
         /// </summary>
-        [JsonProperty("DiskTypePolicy")]
+        [Newtonsoft.Json.JsonProperty("DiskTypePolicy")]
         public string DiskTypePolicy{ get; set; }
 
         /// <summary>
         /// <p>Hyper Computing Cluster ID.<br><br>Note: This field is empty by default.</p>
         /// </summary>
-        [JsonProperty("HpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("HpcClusterId")]
         public string HpcClusterId{ get; set; }
 
         /// <summary>
         /// <p>IPv6 public network bandwidth-related information settings.</p>
         /// </summary>
-        [JsonProperty("IPv6InternetAccessible")]
+        [Newtonsoft.Json.JsonProperty("IPv6InternetAccessible")]
         public IPv6InternetAccessible IPv6InternetAccessible{ get; set; }
 
         /// <summary>
         /// <p>Placement Group id. Only one can be specified.</p>
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
         /// <summary>
         /// <p>Image family name.</p>
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
         /// <summary>
         /// <p>Local dedicated cluster ID.</p>
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// <p>ENI configuration of the launch configuration.</p>
         /// </summary>
-        [JsonProperty("NetworkInterfaces")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaces")]
         public NetworkInterface[] NetworkInterfaces{ get; set; }
 
 

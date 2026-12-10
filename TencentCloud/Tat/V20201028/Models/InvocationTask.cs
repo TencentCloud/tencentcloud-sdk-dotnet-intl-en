@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvocationTask : AbstractModel
+    public class InvocationTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution activity ID.
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
         /// Execution task ID.
         /// </summary>
-        [JsonProperty("InvocationTaskId")]
+        [Newtonsoft.Json.JsonProperty("InvocationTaskId")]
         public string InvocationTaskId{ get; set; }
 
         /// <summary>
         /// Command ID.
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
@@ -59,57 +57,57 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - CANCELLED: canceled (command canceled before startup).
         /// - TERMINATED: suspended (canceled during command execution).
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Execution result.
         /// </summary>
-        [JsonProperty("TaskResult")]
+        [Newtonsoft.Json.JsonProperty("TaskResult")]
         public TaskResult TaskResult{ get; set; }
 
         /// <summary>
         /// Task start time. format: YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time. format: YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Creation time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Update time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// Command details of the execution task.
         /// </summary>
-        [JsonProperty("CommandDocument")]
+        [Newtonsoft.Json.JsonProperty("CommandDocument")]
         public CommandDocument CommandDocument{ get; set; }
 
         /// <summary>
         /// Error message displayed when the execution task fails.
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
@@ -118,13 +116,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - USER: originate from user invocation.
         /// - INVOKER: originate from scheduled execution.
         /// </summary>
-        [JsonProperty("InvocationSource")]
+        [Newtonsoft.Json.JsonProperty("InvocationSource")]
         public string InvocationSource{ get; set; }
 
         /// <summary>
         /// Name of the executed command.
         /// </summary>
-        [JsonProperty("CommandName")]
+        [Newtonsoft.Json.JsonProperty("CommandName")]
         public string CommandName{ get; set; }
 
 

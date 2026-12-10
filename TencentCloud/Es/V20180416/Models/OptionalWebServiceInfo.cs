@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OptionalWebServiceInfo : AbstractModel
+    public class OptionalWebServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Public url
         /// </summary>
-        [JsonProperty("PublicUrl")]
+        [Newtonsoft.Json.JsonProperty("PublicUrl")]
         public string PublicUrl{ get; set; }
 
         /// <summary>
         /// Private network url
         /// </summary>
-        [JsonProperty("PrivateUrl")]
+        [Newtonsoft.Json.JsonProperty("PrivateUrl")]
         public string PrivateUrl{ get; set; }
 
         /// <summary>
         /// Public access permissions
         /// </summary>
-        [JsonProperty("PublicAccess")]
+        [Newtonsoft.Json.JsonProperty("PublicAccess")]
         public string PublicAccess{ get; set; }
 
         /// <summary>
         /// Private network access permission
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Intranet vip of the web service
         /// </summary>
-        [JsonProperty("PrivateVip")]
+        [Newtonsoft.Json.JsonProperty("PrivateVip")]
         public string PrivateVip{ get; set; }
 
         /// <summary>
         /// Custom url of cerebro on the private network
         /// </summary>
-        [JsonProperty("CustomPrivateUrl")]
+        [Newtonsoft.Json.JsonProperty("CustomPrivateUrl")]
         public string CustomPrivateUrl{ get; set; }
 
 

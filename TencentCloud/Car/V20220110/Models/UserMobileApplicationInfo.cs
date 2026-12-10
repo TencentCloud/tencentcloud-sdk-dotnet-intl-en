@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserMobileApplicationInfo : AbstractModel
+    public class UserMobileApplicationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application Id</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>Application name</p>
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// <p>App type (Cloud APK: ApplicationAPK)</p>
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// <p>Application running status (ApplicationRunning: normal running; ApplicationNoPackage: no available package)</p>
         /// </summary>
-        [JsonProperty("ApplicationRunStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRunStatus")]
         public string ApplicationRunStatus{ get; set; }
 
         /// <summary>
         /// <p>Application update status (ApplicationUpdateCreating: version creation in progress; ApplicationUpdateCreateFail: version creation failed; ApplicationUpdateNoReleased: version to be released; ApplicationUpdateReleased: version release completed; ApplicationUpdateNormal: none)</p>
         /// </summary>
-        [JsonProperty("ApplicationUpdateStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationUpdateStatus")]
         public string ApplicationUpdateStatus{ get; set; }
 
         /// <summary>
         /// <p>Application creation time</p>
         /// </summary>
-        [JsonProperty("ApplicationCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ApplicationCreateTime")]
         public string ApplicationCreateTime{ get; set; }
 
         /// <summary>
         /// <p>Application version list</p>
         /// </summary>
-        [JsonProperty("ApplicationVersions")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersions")]
         public UserApplicationVersion[] ApplicationVersions{ get; set; }
 
         /// <summary>
         /// <p>Application nature (PUBLIC: public application; PRIVATE: user application)</p>
         /// </summary>
-        [JsonProperty("ApplicationNature")]
+        [Newtonsoft.Json.JsonProperty("ApplicationNature")]
         public string ApplicationNature{ get; set; }
 
         /// <summary>
         /// <p>Application tag</p>
         /// </summary>
-        [JsonProperty("ApplicationTags")]
+        [Newtonsoft.Json.JsonProperty("ApplicationTags")]
         public Tag[] ApplicationTags{ get; set; }
 
 

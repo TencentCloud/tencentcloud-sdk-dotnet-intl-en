@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEmbedTokenRequest : AbstractModel
+    public class CreateEmbedTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shares the project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Shares the page ID. This field is empty (0) for embedding a dashboard and is not passed for embedding ChatBI.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public ulong? PageId{ get; set; }
 
         /// <summary>
         /// "embed" indicates page dashboard embedding, and "chatBIEmbed" indicates ChatBI embedding.
         /// </summary>
-        [JsonProperty("Intention")]
+        [Newtonsoft.Json.JsonProperty("Intention")]
         public string Intention{ get; set; }
 
         /// <summary>
         /// "page" indicates embedding a page, "panel" indicates embedding the entire dashboard, and "project" is used for ChatBI embedding.
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// Expiration time. Unit: minutes. Maximum value: 240 (namely, 4 hours). Default value: 240.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Alternate field.
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// User enterprise ID (only used for multi-user).
         /// </summary>
-        [JsonProperty("UserCorpId")]
+        [Newtonsoft.Json.JsonProperty("UserCorpId")]
         public string UserCorpId{ get; set; }
 
         /// <summary>
         /// User ID (only used for multi-user).
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Access count limit (range: 1-99999). Leave empty to disable access restrictions.
         /// </summary>
-        [JsonProperty("TicketNum")]
+        [Newtonsoft.Json.JsonProperty("TicketNum")]
         public long? TicketNum{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Bi.V20220105.Models
         ///  -eq equal to = operator.
         ///  -is in operator.
         /// </summary>
-        [JsonProperty("GlobalParam")]
+        [Newtonsoft.Json.JsonProperty("GlobalParam")]
         public string GlobalParam{ get; set; }
 
         /// <summary>
@@ -127,19 +125,19 @@ namespace TencentCloud.Bi.V20220105.Models
         /// 200: single token per user. Create 1 token at a time. UserCorpId and UserId required.
         /// 300: multiple tokens per user. Create multiple tokens at a time. UserCorpId and UserId required.
         /// </summary>
-        [JsonProperty("TokenType")]
+        [Newtonsoft.Json.JsonProperty("TokenType")]
         public long? TokenType{ get; set; }
 
         /// <summary>
         /// The number of tokens created at one time.
         /// </summary>
-        [JsonProperty("TokenNum")]
+        [Newtonsoft.Json.JsonProperty("TokenNum")]
         public long? TokenNum{ get; set; }
 
         /// <summary>
         /// Embedded display configurations: Currently for ChatBI embedding scenarios; TableFilter represents data table list filtering, SqlView represents SQL view feature.
         /// </summary>
-        [JsonProperty("ConfigParam")]
+        [Newtonsoft.Json.JsonProperty("ConfigParam")]
         public string ConfigParam{ get; set; }
 
 

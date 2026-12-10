@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncActionRsp : AbstractModel
+    public class AsyncActionRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Result list of multiple action items
+        /// List of results for multiple operation items.
         /// </summary>
-        [JsonProperty("ActionResults")]
+        [Newtonsoft.Json.JsonProperty("ActionResults")]
         public RunActionBrief[] ActionResults{ get; set; }
 
 

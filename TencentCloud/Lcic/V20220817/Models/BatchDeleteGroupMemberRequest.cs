@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteGroupMemberRequest : AbstractModel
+    public class BatchDeleteGroupMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The target group IDs. Array length limit: 100.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The users to remove. Array length limit: 256.
         /// </summary>
-        [JsonProperty("MemberIds")]
+        [Newtonsoft.Json.JsonProperty("MemberIds")]
         public string[] MemberIds{ get; set; }
 
 

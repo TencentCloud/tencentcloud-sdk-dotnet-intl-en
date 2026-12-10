@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressRuleBackend : AbstractModel
+    public class IngressRuleBackend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EKS service name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// EKS service port
         /// </summary>
-        [JsonProperty("ServicePort")]
+        [Newtonsoft.Json.JsonProperty("ServicePort")]
         public long? ServicePort{ get; set; }
 
 

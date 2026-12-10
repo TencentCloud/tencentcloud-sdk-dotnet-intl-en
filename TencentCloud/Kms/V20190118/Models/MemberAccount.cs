@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemberAccount : AbstractModel
+    public class MemberAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member account appid.
         /// </summary>
-        [JsonProperty("MemberAppId")]
+        [Newtonsoft.Json.JsonProperty("MemberAppId")]
         public ulong? MemberAppId{ get; set; }
 
         /// <summary>
         /// Member account UIN
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public ulong? MemberUin{ get; set; }
 
 

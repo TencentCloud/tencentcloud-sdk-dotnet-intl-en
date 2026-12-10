@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClientExceptionRequest : AbstractModel
+    public class DescribeClientExceptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client Exception Type 1: Client Offline, 2: Client Uninstallation
         /// </summary>
-        [JsonProperty("ExceptionType")]
+        [Newtonsoft.Json.JsonProperty("ExceptionType")]
         public long? ExceptionType{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Limit per Page, not 0, up to 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Start time in the format of `2006-01-02 15:04:05`
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time in the format of `2006-01-02 15:04:05`
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

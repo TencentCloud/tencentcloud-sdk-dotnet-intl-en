@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordPlanOptData : AbstractModel
+    public class RecordPlanOptData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud migration plan ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Cloud migration plan name
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Cloud template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Cloud migration plan description
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Cloud file lifecycle
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public LifeCycleData LifeCycle{ get; set; }
 
         /// <summary>
         /// Stream type. default: The default stream type of the device. main: Main stream. sub: Substream. Other values are customized based on the device capacity.
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public string StreamType{ get; set; }
 
         /// <summary>
         /// Video recording supplement mode (0: disabled, 1: enabled)
         /// </summary>
-        [JsonProperty("RepairMode")]
+        [Newtonsoft.Json.JsonProperty("RepairMode")]
         public long? RepairMode{ get; set; }
 
 

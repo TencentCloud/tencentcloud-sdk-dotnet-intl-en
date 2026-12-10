@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiKeysStatus : AbstractModel
+    public class ApiKeysStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of eligible API keys.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// API key list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiKeySet")]
+        [Newtonsoft.Json.JsonProperty("ApiKeySet")]
         public ApiKey[] ApiKeySet{ get; set; }
 
 

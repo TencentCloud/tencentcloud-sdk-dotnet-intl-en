@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveTranscodeTemplatesRequest : AbstractModel
+    public class DescribeLiveTranscodeTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: Standard transcoding template.
         /// 1: Adaptive bitrate transcoding template.
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public long? TemplateType{ get; set; }
 
 

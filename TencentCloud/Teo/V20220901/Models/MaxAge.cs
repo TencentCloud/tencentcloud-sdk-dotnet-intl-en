@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAge : AbstractModel
+    public class MaxAge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: follow the origin site, ignore the MaxAge time setting;</li>
         /// <li>off: Do not follow the origin site. Use the MaxAge time setting.</li>
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
         /// <summary>
         /// MaxAge time setting, in seconds. Value range: 0–315360000.
         /// Note: If the time is 0, no cache is used.
         /// </summary>
-        [JsonProperty("MaxAgeTime")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeTime")]
         public long? MaxAgeTime{ get; set; }
 
 

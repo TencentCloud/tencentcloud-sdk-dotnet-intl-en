@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceEncryptAttributesRequest : AbstractModel
+    public class ModifyInstanceEncryptAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Certificate ownership. Valid values: `self` (certificate of this account), `others` (certificate of the other account). Default value: `self`.
         /// </summary>
-        [JsonProperty("CertificateAttribution")]
+        [Newtonsoft.Json.JsonProperty("CertificateAttribution")]
         public string CertificateAttribution{ get; set; }
 
         /// <summary>
         /// ID of the other referenced root account, which is required when `CertificateAttribution` is `others`.
         /// </summary>
-        [JsonProperty("QuoteUin")]
+        [Newtonsoft.Json.JsonProperty("QuoteUin")]
         public string QuoteUin{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteScalingPolicyRequest : AbstractModel
+    public class ExecuteScalingPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm scaling policy ID. target tracking policy is unsupported. the alert policy type can be obtained via the `ScalingPolicyType` parameter in the api response of [DescribeScalingPolicies](https://intl.cloud.tencent.com/document/api/377/33178?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("AutoScalingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingPolicyId")]
         public string AutoScalingPolicyId{ get; set; }
 
         /// <summary>
         /// Whether to check if the auto scaling group is in the cooldown period. Default value: false
         /// </summary>
-        [JsonProperty("HonorCooldown")]
+        [Newtonsoft.Json.JsonProperty("HonorCooldown")]
         public bool? HonorCooldown{ get; set; }
 
         /// <summary>
         /// Source that triggers the scaling policy. Valid values: API and CLOUD_MONITOR. Default value: API. The value `CLOUD_MONITOR` is specific to the Cloud Monitor service.
         /// </summary>
-        [JsonProperty("TriggerSource")]
+        [Newtonsoft.Json.JsonProperty("TriggerSource")]
         public string TriggerSource{ get; set; }
 
 

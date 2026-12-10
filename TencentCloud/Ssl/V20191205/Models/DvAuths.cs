@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DvAuths : AbstractModel
+    public class DvAuths : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate domain name verification record key.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthKey")]
+        [Newtonsoft.Json.JsonProperty("DvAuthKey")]
         public string DvAuthKey{ get; set; }
 
         /// <summary>
         /// Certificate domain name verification record value.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthValue")]
+        [Newtonsoft.Json.JsonProperty("DvAuthValue")]
         public string DvAuthValue{ get; set; }
 
         /// <summary>
         /// Certificate domain name verification domain value.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthDomain")]
+        [Newtonsoft.Json.JsonProperty("DvAuthDomain")]
         public string DvAuthDomain{ get; set; }
 
         /// <summary>
         /// Certificate domain name verification file path, used only for file and file_proxy.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthPath")]
+        [Newtonsoft.Json.JsonProperty("DvAuthPath")]
         public string DvAuthPath{ get; set; }
 
         /// <summary>
         /// Certificate domain name verification subdomain.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthSubDomain")]
+        [Newtonsoft.Json.JsonProperty("DvAuthSubDomain")]
         public string DvAuthSubDomain{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// CNAME: add cname record for dns domain verification.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthVerifyType")]
+        [Newtonsoft.Json.JsonProperty("DvAuthVerifyType")]
         public string DvAuthVerifyType{ get; set; }
 
 

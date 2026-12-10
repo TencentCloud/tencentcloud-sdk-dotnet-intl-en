@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrHotWordsConfigure : AbstractModel
+    public class AsrHotWordsConfigure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hotword switch.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Hotword lexicon ID
         /// </summary>
-        [JsonProperty("LibraryId")]
+        [Newtonsoft.Json.JsonProperty("LibraryId")]
         public string LibraryId{ get; set; }
 
 

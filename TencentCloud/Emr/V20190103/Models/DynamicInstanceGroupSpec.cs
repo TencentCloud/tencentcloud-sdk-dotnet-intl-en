@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicInstanceGroupSpec : AbstractModel
+    public class DynamicInstanceGroupSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Number of Pods.</p>
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public long? PodCount{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of nodes.</p>
         /// </summary>
-        [JsonProperty("MinNodes")]
+        [Newtonsoft.Json.JsonProperty("MinNodes")]
         public long? MinNodes{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of nodes.</p>
         /// </summary>
-        [JsonProperty("MaxNodes")]
+        [Newtonsoft.Json.JsonProperty("MaxNodes")]
         public long? MaxNodes{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable storage configuration.</p>
         /// </summary>
-        [JsonProperty("StorageConfigEnabled")]
+        [Newtonsoft.Json.JsonProperty("StorageConfigEnabled")]
         public bool? StorageConfigEnabled{ get; set; }
 
         /// <summary>
         /// <p>headGroup:head;<br>workerGroup:worker</p>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>Number of CPU cores.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Memory (GB).</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>GPU type.</p>
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
         /// <summary>
         /// <p>Number of GPU cores.</p>
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public long? Gpu{ get; set; }
 
         /// <summary>
         /// <p>Resource label.</p>
         /// </summary>
-        [JsonProperty("ResourceLabels")]
+        [Newtonsoft.Json.JsonProperty("ResourceLabels")]
         public string ResourceLabels{ get; set; }
 
         /// <summary>
         /// <p>Environment variable.</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public NameValue[] Env{ get; set; }
 
         /// <summary>
         /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public NameValue[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Tolerations.</p>
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>Scheduling policy.</p>
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// <p>Volume directory.</p>
         /// </summary>
-        [JsonProperty("PersistentVolume")]
+        [Newtonsoft.Json.JsonProperty("PersistentVolume")]
         public PersistentVolume PersistentVolume{ get; set; }
 
         /// <summary>
         /// <p>Pre-start command.</p>
         /// </summary>
-        [JsonProperty("PreStartCommand")]
+        [Newtonsoft.Json.JsonProperty("PreStartCommand")]
         public string PreStartCommand{ get; set; }
 
         /// <summary>
         /// <p>RayStart startup parameters.</p>
         /// </summary>
-        [JsonProperty("RayStartParams")]
+        [Newtonsoft.Json.JsonProperty("RayStartParams")]
         public string RayStartParams{ get; set; }
 
 

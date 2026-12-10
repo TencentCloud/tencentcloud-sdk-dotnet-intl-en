@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrivateZoneRecordRequest : AbstractModel
+    public class DeletePrivateZoneRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private domain ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Record ID (which can be obtained by calling DescribePrivateZoneRecordList).
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Record ID array, with RecordId preferred.
         /// </summary>
-        [JsonProperty("RecordIdSet")]
+        [Newtonsoft.Json.JsonProperty("RecordIdSet")]
         public string[] RecordIdSet{ get; set; }
 
 

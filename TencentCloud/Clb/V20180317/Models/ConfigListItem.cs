@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigListItem : AbstractModel
+    public class ConfigListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration ID.
         /// </summary>
-        [JsonProperty("UconfigId")]
+        [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
         /// Configuration type. available values: CLB (instance dimension configuration), SERVER (service dimension configuration), LOCATION (rule dimension configuration).
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public string ConfigType{ get; set; }
 
         /// <summary>
         /// Configuration name
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// Configuration content.
         /// </summary>
-        [JsonProperty("ConfigContent")]
+        [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
         /// Specifies the configured creation time.
         /// Format: YYYY-MM-DD HH:MM:ss.
         /// </summary>
-        [JsonProperty("CreateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimestamp")]
         public string CreateTimestamp{ get; set; }
 
         /// <summary>
         /// Specifies the modification time of the configuration.
         /// Format: YYYY-MM-DD HH:MM:ss.
         /// </summary>
-        [JsonProperty("UpdateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimestamp")]
         public string UpdateTimestamp{ get; set; }
 
 

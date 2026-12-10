@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiVarAttrInfo : AbstractModel
+    public class ApiVarAttrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom variable ID.
         /// </summary>
-        [JsonProperty("ApiVarId")]
+        [Newtonsoft.Json.JsonProperty("ApiVarId")]
         public string ApiVarId{ get; set; }
 
         /// <summary>
         /// Label ID.
         /// </summary>
-        [JsonProperty("AttrBizId")]
+        [Newtonsoft.Json.JsonProperty("AttrBizId")]
         public string AttrBizId{ get; set; }
 
 

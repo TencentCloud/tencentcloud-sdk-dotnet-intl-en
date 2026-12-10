@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixLayoutParams : AbstractModel
+    public class MixLayoutParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,25 +37,25 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 
         /// Custom layout: customize the layout of each host's video as needed in MixLayoutList.
         /// </summary>
-        [JsonProperty("MixLayoutMode")]
+        [Newtonsoft.Json.JsonProperty("MixLayoutMode")]
         public ulong? MixLayoutMode{ get; set; }
 
         /// <summary>
         /// The custom layout details. This parameter is valid if `MixLayoutMode` is set to `4`. Up to 25 videos can be displayed.
         /// </summary>
-        [JsonProperty("MixLayoutList")]
+        [Newtonsoft.Json.JsonProperty("MixLayoutList")]
         public MixLayout[] MixLayoutList{ get; set; }
 
         /// <summary>
         /// The background color, which is a hexadecimal value (starting with "#", followed by the color value) converted from an 8-bit RGB value. For example, the RGB value of orange is `R:255 G:165 B:0`, and its hexadecimal value is `#FFA500`. The default color is black.
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
         /// The user whose video is displayed in the big window. This parameter is valid if `MixLayoutMode` is set to `1` (floating) or `2` (screen sharing). If it is left empty, the first anchor entering the room is displayed in the big window in the floating mode and the canvas background is displayed in the screen sharing mode.
         /// </summary>
-        [JsonProperty("MaxResolutionUserId")]
+        [Newtonsoft.Json.JsonProperty("MaxResolutionUserId")]
         public string MaxResolutionUserId{ get; set; }
 
         /// <summary>
@@ -66,55 +64,55 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1: Substream (screen sharing stream)
         /// This parameter specifies the type of the stream displayed in the big window. If it appears in `MixLayoutList`, it indicates the type of the stream of a specified user.
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public ulong? MediaId{ get; set; }
 
         /// <summary>
         /// The image url supports only jpg, png, and jpeg. the image resolution is limited to no more than 2K, and the image size limit is no more than 5MB. note that the url must carry the format extension, and only specific strings are supported in the url, including a-z, a-z, 0-9, '-', '.', '_', '~', ':', '/', '?', '#', '[', ']', '@', '!', '&', '(', ')', '*', '+', ',', '%', and '='.
         /// </summary>
-        [JsonProperty("BackgroundImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageUrl")]
         public string BackgroundImageUrl{ get; set; }
 
         /// <summary>
         /// Set to 1 to enable the placeholder image function, and 0 to disable it. default is 0. when enabled, the corresponding placeholder image can be displayed in the preset position if the user has no upload audio and video.
         /// </summary>
-        [JsonProperty("PlaceHolderMode")]
+        [Newtonsoft.Json.JsonProperty("PlaceHolderMode")]
         public ulong? PlaceHolderMode{ get; set; }
 
         /// <summary>
         /// Handling solution when the background image aspect ratio is not the same, consistent with the RenderMode defined in MixLayoutList.
         /// </summary>
-        [JsonProperty("BackgroundImageRenderMode")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageRenderMode")]
         public ulong? BackgroundImageRenderMode{ get; set; }
 
         /// <summary>
         /// Sub-Picture placeholder image url supports only jpg, png, jpeg. resolution limitation is no more than 2K. image size limit is no more than 5MB. note that the url must carry format extension and supports only specific string literals within the range of a-z a-z 0-9 '-', '.', '_', '~', ':', '/', '?', '#', '[', ']' '@', '!', '&', '(', ')', '*', '+', ',', '%', '='.
         /// </summary>
-        [JsonProperty("DefaultSubBackgroundImage")]
+        [Newtonsoft.Json.JsonProperty("DefaultSubBackgroundImage")]
         public string DefaultSubBackgroundImage{ get; set; }
 
         /// <summary>
         /// The watermark layout. Up to 25 watermarks are supported.
         /// </summary>
-        [JsonProperty("WaterMarkList")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkList")]
         public WaterMark[] WaterMarkList{ get; set; }
 
         /// <summary>
         /// When the aspect ratio of the background image does not match in the template layout, the handling solution is applied. the custom layout is disabled and aligns with the RenderMode defined in MixLayoutList.
         /// </summary>
-        [JsonProperty("RenderMode")]
+        [Newtonsoft.Json.JsonProperty("RenderMode")]
         public ulong? RenderMode{ get; set; }
 
         /// <summary>
         /// This parameter is valid only if the screen sharing layout is used. If you set it to `1`, the large video window will appear on the right and the small window on the left. The default value is `0`.
         /// </summary>
-        [JsonProperty("MaxResolutionUserAlign")]
+        [Newtonsoft.Json.JsonProperty("MaxResolutionUserAlign")]
         public ulong? MaxResolutionUserAlign{ get; set; }
 
         /// <summary>
         /// Controls whether audio users inside the room occupy the stream mixing layout. this takes effect only in mixed stream recording and template layout. true: represents that audio users do not occupy placeholders. false: represents that audio users occupy placeholders (false by default).
         /// </summary>
-        [JsonProperty("PureAudioDisableLayout")]
+        [Newtonsoft.Json.JsonProperty("PureAudioDisableLayout")]
         public bool? PureAudioDisableLayout{ get; set; }
 
 

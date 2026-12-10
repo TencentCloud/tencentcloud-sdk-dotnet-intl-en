@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataBaseAuditRecord : AbstractModel
+    public class DataBaseAuditRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query user
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OsUser")]
+        [Newtonsoft.Json.JsonProperty("OsUser")]
         public string OsUser{ get; set; }
 
         /// <summary>
         /// Query ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InitialQueryId")]
+        [Newtonsoft.Json.JsonProperty("InitialQueryId")]
         public string InitialQueryId{ get; set; }
 
         /// <summary>
         /// SQL statement
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// Start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueryStartTime")]
+        [Newtonsoft.Json.JsonProperty("QueryStartTime")]
         public string QueryStartTime{ get; set; }
 
         /// <summary>
         /// Execution duration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DurationMs")]
+        [Newtonsoft.Json.JsonProperty("DurationMs")]
         public long? DurationMs{ get; set; }
 
         /// <summary>
         /// The number of read rows
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReadRows")]
+        [Newtonsoft.Json.JsonProperty("ReadRows")]
         public long? ReadRows{ get; set; }
 
         /// <summary>
         /// Total number of read bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultRows")]
+        [Newtonsoft.Json.JsonProperty("ResultRows")]
         public long? ResultRows{ get; set; }
 
         /// <summary>
         /// Result bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultBytes")]
+        [Newtonsoft.Json.JsonProperty("ResultBytes")]
         public ulong? ResultBytes{ get; set; }
 
         /// <summary>
         /// Memory
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsage")]
         public long? MemoryUsage{ get; set; }
 
         /// <summary>
         /// Initial query IP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InitialAddress")]
+        [Newtonsoft.Json.JsonProperty("InitialAddress")]
         public string InitialAddress{ get; set; }
 
         /// <summary>
         /// Database
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// SQL type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// Catalog name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
 

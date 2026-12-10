@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageSceneAigcEncodeConfig : AbstractModel
+    public class ImageSceneAigcEncodeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image format. Valid values: JPEG, PNG. If it is not specified, the original image format is used. Animations are not supported.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Relative image quality. Valid range: 1 - 100. The value is based on the original image quality, and the default is the original image quality.
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public long? Quality{ get; set; }
 
 

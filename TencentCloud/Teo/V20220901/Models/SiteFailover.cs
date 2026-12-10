@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SiteFailover : AbstractModel
+    public class SiteFailover : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> FailoverRedirectToURL: redirect to the specified URL;</li>
         /// <li> FailoverCustomResponsePage: Use a custom response page.</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>When Mode = FailoverToCOS, fill in the access domain name of the COS bucket;</li>
         /// <li>When Mode = FailoverToS3CompatibleObjectStorage, fill in the access domain name of the S3 bucket.</li>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
@@ -50,43 +48,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>https: Use HTTPS protocol;</li>
         /// <li>follow: follow protocol.</li>
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP origin-pull port. Value range: 1–65535. This parameter is required when the origin-pull protocol OriginProtocol is http or follow.
         /// </summary>
-        [JsonProperty("HTTPOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HTTPOriginPort")]
         public long? HTTPOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS origin-pull port, in the range of 1–65535. This parameter is required when OriginProtocol is https or follow.
         /// </summary>
-        [JsonProperty("HTTPSOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HTTPSOriginPort")]
         public long? HTTPSOriginPort{ get; set; }
 
         /// <summary>
         /// Host Header rewrite configuration for origin-pull.
         /// </summary>
-        [JsonProperty("UpstreamHostHeader")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHostHeader")]
         public HostHeaderParameters UpstreamHostHeader{ get; set; }
 
         /// <summary>
         /// Origin-pull URL rewrite configuration.
         /// </summary>
-        [JsonProperty("UpstreamURLRewrite")]
+        [Newtonsoft.Json.JsonProperty("UpstreamURLRewrite")]
         public UpstreamURLRewriteParameters UpstreamURLRewrite{ get; set; }
 
         /// <summary>
         /// Origin-pull request parameter configuration.
         /// </summary>
-        [JsonProperty("UpstreamRequestParameters")]
+        [Newtonsoft.Json.JsonProperty("UpstreamRequestParameters")]
         public UpstreamRequestParameters UpstreamRequestParameters{ get; set; }
 
         /// <summary>
         /// HTTP/2 origin-pull configuration parameter.
         /// </summary>
-        [JsonProperty("UpstreamHTTP2Parameters")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHTTP2Parameters")]
         public UpstreamHTTP2Parameters UpstreamHTTP2Parameters{ get; set; }
 
         /// <summary>
@@ -94,25 +92,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Enable private authentication;</li>
         /// <li>off: Disable private authentication.</li>
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// Private authentication parameter. This parameter is valid only when Mode = FailoverToS3CompatibleObjectStorage and PrivateAccess = on.
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public OriginPrivateParameters PrivateParameters{ get; set; }
 
         /// <summary>
         /// Redirect target URL. This parameter is required when Mode is FailoverRedirectToURL.
         /// </summary>
-        [JsonProperty("RedirectURL")]
+        [Newtonsoft.Json.JsonProperty("RedirectURL")]
         public string RedirectURL{ get; set; }
 
         /// <summary>
         /// page ID. This parameter is required when Mode is FailoverCustomResponsePage.
         /// </summary>
-        [JsonProperty("ResponsePageId")]
+        [Newtonsoft.Json.JsonProperty("ResponsePageId")]
         public string ResponsePageId{ get; set; }
 
         /// <summary>
@@ -120,7 +118,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>When Mode = FailoverRedirectToURL, the parameter value is one of 301, 302, 303, 307, 308;</li>
         /// <li>When Mode = FailoverCustomResponsePage, the parameter value is one of 400, 403, 404, 405, 414, 416, 451, 500, 501, 502, 503, 504.</li>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
 

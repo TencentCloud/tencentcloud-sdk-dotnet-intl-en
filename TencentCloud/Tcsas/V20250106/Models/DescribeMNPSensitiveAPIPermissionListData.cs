@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPSensitiveAPIPermissionListData : AbstractModel
+    public class DescribeMNPSensitiveAPIPermissionListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID.
         /// </summary>
-        [JsonProperty("APIId")]
+        [Newtonsoft.Json.JsonProperty("APIId")]
         public string APIId{ get; set; }
 
         /// <summary>
         /// API name.
         /// </summary>
-        [JsonProperty("APIName")]
+        [Newtonsoft.Json.JsonProperty("APIName")]
         public string APIName{ get; set; }
 
         /// <summary>
         /// API method.
         /// </summary>
-        [JsonProperty("APIMethod")]
+        [Newtonsoft.Json.JsonProperty("APIMethod")]
         public string APIMethod{ get; set; }
 
         /// <summary>
         /// API status.
         /// </summary>
-        [JsonProperty("APIStatus")]
+        [Newtonsoft.Json.JsonProperty("APIStatus")]
         public long? APIStatus{ get; set; }
 
         /// <summary>
         /// API application status.
         /// </summary>
-        [JsonProperty("APIApplyStatus")]
+        [Newtonsoft.Json.JsonProperty("APIApplyStatus")]
         public long? APIApplyStatus{ get; set; }
 
         /// <summary>
         /// Reason for rejection.
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
         /// <summary>
         /// Approval number.
         /// </summary>
-        [JsonProperty("ApprovalNo")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNo")]
         public string ApprovalNo{ get; set; }
 
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Superapp icon.
         /// </summary>
-        [JsonProperty("ApplicationIcon")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIcon")]
         public string ApplicationIcon{ get; set; }
 
         /// <summary>
         /// Superapp name.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// API type. Valid values: 1: System; 2: Custom.
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
         /// <summary>
         /// API feature description.
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
 

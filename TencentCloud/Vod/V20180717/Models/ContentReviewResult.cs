@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentReviewResult : AbstractModel
+    public class ContentReviewResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,43 +31,43 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Terrorism.Ocr: Authentication result of unsafe information in image OCR text;</li>
         /// <li>Political.Ocr: Authentication result of inappropriate information in image OCR text.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Authentication result for offensive content in the image. Valid when Type is Porn.Image.
         /// </summary>
-        [JsonProperty("PornImageResult")]
+        [Newtonsoft.Json.JsonProperty("PornImageResult")]
         public PornImageResult PornImageResult{ get; set; }
 
         /// <summary>
         /// Authentication result of unsafe information in the image. Valid when Type is Terrorism.Image.
         /// </summary>
-        [JsonProperty("TerrorismImageResult")]
+        [Newtonsoft.Json.JsonProperty("TerrorismImageResult")]
         public TerrorismImageResult TerrorismImageResult{ get; set; }
 
         /// <summary>
         /// Authentication result for inappropriate information in the image. Valid when Type is Political.Image.
         /// </summary>
-        [JsonProperty("PoliticalImageResult")]
+        [Newtonsoft.Json.JsonProperty("PoliticalImageResult")]
         public PoliticalImageResult PoliticalImageResult{ get; set; }
 
         /// <summary>
         /// Authentication result for offensive content in image OCR text. Valid when Type is Porn.Ocr.
         /// </summary>
-        [JsonProperty("PornOcrResult")]
+        [Newtonsoft.Json.JsonProperty("PornOcrResult")]
         public ContentReviewOcrResult PornOcrResult{ get; set; }
 
         /// <summary>
         /// Authentication result of unsafe information in image OCR. Valid when Type is Terrorism.Ocr.
         /// </summary>
-        [JsonProperty("TerrorismOcrResult")]
+        [Newtonsoft.Json.JsonProperty("TerrorismOcrResult")]
         public ContentReviewOcrResult TerrorismOcrResult{ get; set; }
 
         /// <summary>
         /// Authentication result of inappropriate information in image OCR text. Valid when Type is Political.Ocr.
         /// </summary>
-        [JsonProperty("PoliticalOcrResult")]
+        [Newtonsoft.Json.JsonProperty("PoliticalOcrResult")]
         public ContentReviewOcrResult PoliticalOcrResult{ get; set; }
 
 

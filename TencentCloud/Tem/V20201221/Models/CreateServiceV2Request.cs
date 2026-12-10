@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceV2Request : AbstractModel
+    public class CreateServiceV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether to use the default image service. 1: yes; 0: no
         /// </summary>
-        [JsonProperty("UseDefaultImageService")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultImageService")]
         public long? UseDefaultImageService{ get; set; }
 
         /// <summary>
         /// Type of the bound repository. 0: Personal Edition; 1: Enterprise Edition
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public long? RepoType{ get; set; }
 
         /// <summary>
         /// Instance ID of Enterprise Edition image service
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Address of the bound image server
         /// </summary>
-        [JsonProperty("RepoServer")]
+        [Newtonsoft.Json.JsonProperty("RepoServer")]
         public string RepoServer{ get; set; }
 
         /// <summary>
         /// Name of the bound image repository
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// Source channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// Service subnet
         /// </summary>
-        [JsonProperty("SubnetList")]
+        [Newtonsoft.Json.JsonProperty("SubnetList")]
         public string[] SubnetList{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - JAVA
         /// - OTHER
         /// </summary>
-        [JsonProperty("CodingLanguage")]
+        [Newtonsoft.Json.JsonProperty("CodingLanguage")]
         public string CodingLanguage{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - JAR
         /// - WAR
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
 

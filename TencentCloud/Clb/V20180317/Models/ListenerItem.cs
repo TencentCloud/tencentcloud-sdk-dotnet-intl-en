@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerItem : AbstractModel
+    public class ListenerItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Listener protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Listener port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Bound rule.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RulesItems[] Rules{ get; set; }
 
         /// <summary>
         /// Object bound to the layer-4 listener.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public LbRsTargets[] Targets{ get; set; }
 
         /// <summary>
         /// End port of a port range for a listener
         /// </summary>
-        [JsonProperty("EndPort")]
+        [Newtonsoft.Json.JsonProperty("EndPort")]
         public long? EndPort{ get; set; }
 
 

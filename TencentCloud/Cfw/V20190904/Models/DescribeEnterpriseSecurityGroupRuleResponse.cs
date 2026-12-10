@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnterpriseSecurityGroupRuleResponse : AbstractModel
+    public class DescribeEnterpriseSecurityGroupRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number of the current page displayed for query by page number.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public string PageNo{ get; set; }
 
         /// <summary>
         /// Maximum number of entries per page displayed for query by page number.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public string PageSize{ get; set; }
 
         /// <summary>
         /// Access control rule list
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public SecurityGroupRule[] Rules{ get; set; }
 
         /// <summary>
         /// Total number of access control rules
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public string TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

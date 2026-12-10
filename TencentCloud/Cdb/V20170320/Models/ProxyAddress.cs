@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyAddress : AbstractModel
+    public class ProxyAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Address ID of the proxy group
         /// </summary>
-        [JsonProperty("ProxyAddressId")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddressId")]
         public string ProxyAddressId{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Port
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public ulong? VPort{ get; set; }
 
         /// <summary>
         /// Weight allocation mode.
         /// System Auto-Assignment: "system", Custom: "custom"
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// Whether to enable delay removal. Parameter value: "true" | "false"
         /// </summary>
-        [JsonProperty("IsKickOut")]
+        [Newtonsoft.Json.JsonProperty("IsKickOut")]
         public bool? IsKickOut{ get; set; }
 
         /// <summary>
         /// Minimum retention quantity, minimum value: 0.
         /// </summary>
-        [JsonProperty("MinCount")]
+        [Newtonsoft.Json.JsonProperty("MinCount")]
         public ulong? MinCount{ get; set; }
 
         /// <summary>
         /// Delay removal threshold, minimum value: 0
         /// </summary>
-        [JsonProperty("MaxDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxDelay")]
         public ulong? MaxDelay{ get; set; }
 
         /// <summary>
         /// Automatically add RO. Value: "true" | "false"
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public bool? AutoAddRo{ get; set; }
 
         /// <summary>
         /// Whether it is read-only. Value: "true" | "false".
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// Whether transaction splitting is enabled
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// Whether fault migration is enabled
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public bool? FailOver{ get; set; }
 
         /// <summary>
         /// Whether to enable connection pool
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public bool? ConnectionPool{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Read weight distribution of an instance
         /// </summary>
-        [JsonProperty("ProxyAllocation")]
+        [Newtonsoft.Json.JsonProperty("ProxyAllocation")]
         public ProxyAllocation[] ProxyAllocation{ get; set; }
 
         /// <summary>
         /// Access mode
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// Whether automatic CLB is enabled
         /// </summary>
-        [JsonProperty("AutoLoadBalance")]
+        [Newtonsoft.Json.JsonProperty("AutoLoadBalance")]
         public bool? AutoLoadBalance{ get; set; }
 
         /// <summary>
         /// Whether to treat libra as a read-only node
         /// </summary>
-        [JsonProperty("ApNodeAsRoNode")]
+        [Newtonsoft.Json.JsonProperty("ApNodeAsRoNode")]
         public bool? ApNodeAsRoNode{ get; set; }
 
         /// <summary>
         /// libra node fault, whether to forward to other nodes
         /// </summary>
-        [JsonProperty("ApQueryToOtherNode")]
+        [Newtonsoft.Json.JsonProperty("ApQueryToOtherNode")]
         public bool? ApQueryToOtherNode{ get; set; }
 
 

@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageDenyEventDetailResponse : AbstractModel
+    public class DescribeImageDenyEventDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public long? EventID{ get; set; }
 
         /// <summary>
         /// Event Type. EVENT_RISK: Risk Event Type; EVENT_PRIVILEGE: Privilege
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// Rule type
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Rule Enable Status. 0: Enabled; 1: Disabled
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public long? RuleStatus{ get; set; }
 
         /// <summary>
         /// Rule Policy Status. IN_THE_TEST: Observing; IN_EFFECT: Effective
         /// </summary>
-        [JsonProperty("RuleEffectStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleEffectStatus")]
         public string RuleEffectStatus{ get; set; }
 
         /// <summary>
         /// Rule content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleInfo")]
+        [Newtonsoft.Json.JsonProperty("RuleInfo")]
         public string[] RuleInfo{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleDescription")]
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
         public string RuleDescription{ get; set; }
 
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Private IP address
         /// </summary>
-        [JsonProperty("NodeIP")]
+        [Newtonsoft.Json.JsonProperty("NodeIP")]
         public string NodeIP{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
         /// First generation time
         /// </summary>
-        [JsonProperty("FoundTime")]
+        [Newtonsoft.Json.JsonProperty("FoundTime")]
         public string FoundTime{ get; set; }
 
         /// <summary>
         /// Latest creation time
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// Number of events
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
@@ -138,109 +136,109 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// BEHAVIOR_ALERT: Alert
         /// BEHAVIOR_HOLDUP_SUCCESSED: Interception
         /// </summary>
-        [JsonProperty("DealBehavior")]
+        [Newtonsoft.Json.JsonProperty("DealBehavior")]
         public string DealBehavior{ get; set; }
 
         /// <summary>
         /// Pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Rule Start Interception Time
         /// </summary>
-        [JsonProperty("RuleEffectTime")]
+        [Newtonsoft.Json.JsonProperty("RuleEffectTime")]
         public string RuleEffectTime{ get; set; }
 
         /// <summary>
         /// Event description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Image startup parameter
         /// </summary>
-        [JsonProperty("StartParam")]
+        [Newtonsoft.Json.JsonProperty("StartParam")]
         public string StartParam{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// pod ip
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         ///  Pod Status
         /// </summary>
-        [JsonProperty("PodStatus")]
+        [Newtonsoft.Json.JsonProperty("PodStatus")]
         public string PodStatus{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// Node Unique ID
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// Node subnet id
         /// </summary>
-        [JsonProperty("NodeSubNetID")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetID")]
         public string NodeSubNetID{ get; set; }
 
         /// <summary>
         /// Node Subnet Name
         /// </summary>
-        [JsonProperty("NodeSubNetName")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetName")]
         public string NodeSubNetName{ get; set; }
 
         /// <summary>
         /// Node subnet cidr
         /// </summary>
-        [JsonProperty("NodeSubNetCIDR")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetCIDR")]
         public string NodeSubNetCIDR{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Image repository information.
         /// </summary>
-        [JsonProperty("ImageRegistryInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageRegistryInfo")]
         public ImageRegistryInfo ImageRegistryInfo{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

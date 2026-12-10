@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeriodItemDetail : AbstractModel
+    public class PeriodItemDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Date</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// <p>Fee</p>
         /// </summary>
-        [JsonProperty("Cost")]
+        [Newtonsoft.Json.JsonProperty("Cost")]
         public string Cost{ get; set; }
 
 

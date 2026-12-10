@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterEvent : AbstractModel
+    public class RegisterEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The result of the register</p>
         /// </summary>
-        [JsonProperty("RegisterResult")]
+        [Newtonsoft.Json.JsonProperty("RegisterResult")]
         public Result RegisterResult{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the user</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>The personal information of the account when registered</p>
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public Person Person{ get; set; }
 
         /// <summary>
         /// <p>The billing address the user provided when registered</p>
         /// </summary>
-        [JsonProperty("BillingAddress")]
+        [Newtonsoft.Json.JsonProperty("BillingAddress")]
         public Address BillingAddress{ get; set; }
 
         /// <summary>
         /// <p>The delivery address the user provided when registered</p>
         /// </summary>
-        [JsonProperty("DeliveryAddress")]
+        [Newtonsoft.Json.JsonProperty("DeliveryAddress")]
         public Address DeliveryAddress{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the inviter who invited the user to your business</p>
         /// </summary>
-        [JsonProperty("Inviter")]
+        [Newtonsoft.Json.JsonProperty("Inviter")]
         public Inviter Inviter{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

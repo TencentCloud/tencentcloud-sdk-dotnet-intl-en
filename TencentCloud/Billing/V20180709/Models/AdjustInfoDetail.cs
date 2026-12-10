@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustInfoDetail : AbstractModel
+    public class AdjustInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Payer UIN: Account ID of the payer, which is the unique account identifier for the user in Tencent Cloud.
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// Bill month, formatted as yyyy-MM.
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Supplementary settlement: supplementarySettlement
         /// Re-settlement
         /// </summary>
-        [JsonProperty("AdjustType")]
+        [Newtonsoft.Json.JsonProperty("AdjustType")]
         public string AdjustType{ get; set; }
 
         /// <summary>
         /// Adjustment Number
         /// </summary>
-        [JsonProperty("AdjustNum")]
+        [Newtonsoft.Json.JsonProperty("AdjustNum")]
         public string AdjustNum{ get; set; }
 
         /// <summary>
         /// Abnormal adjustment completion time. Format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("AdjustCompletionTime")]
+        [Newtonsoft.Json.JsonProperty("AdjustCompletionTime")]
         public string AdjustCompletionTime{ get; set; }
 
         /// <summary>
         /// Adjustment Amount
         /// </summary>
-        [JsonProperty("AdjustAmount")]
+        [Newtonsoft.Json.JsonProperty("AdjustAmount")]
         public float? AdjustAmount{ get; set; }
 
 

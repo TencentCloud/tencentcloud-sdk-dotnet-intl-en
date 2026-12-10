@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosDictionary : AbstractModel
+    public class CosDictionary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Dictionary id.</p>
         /// </summary>
-        [JsonProperty("DictId")]
+        [Newtonsoft.Json.JsonProperty("DictId")]
         public ulong? DictId{ get; set; }
 
         /// <summary>
         /// <p>Dictionary name</p>
         /// </summary>
-        [JsonProperty("DictName")]
+        [Newtonsoft.Json.JsonProperty("DictName")]
         public string DictName{ get; set; }
 
 

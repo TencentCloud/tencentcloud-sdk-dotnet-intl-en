@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HKIDCard : AbstractModel
+    public class HKIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Chinese name
         /// </summary>
-        [JsonProperty("CnName")]
+        [Newtonsoft.Json.JsonProperty("CnName")]
         public string CnName{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// Chinese name telegraph code
         /// </summary>
-        [JsonProperty("TelexCode")]
+        [Newtonsoft.Json.JsonProperty("TelexCode")]
         public string TelexCode{ get; set; }
 
         /// <summary>
         /// Gender: "M" (male) or "F" (female)
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Permanent resident ID card: 0: non-permanent; 1: permanent; -1: unknown
         /// </summary>
-        [JsonProperty("Permanent")]
+        [Newtonsoft.Json.JsonProperty("Permanent")]
         public string Permanent{ get; set; }
 
         /// <summary>
         /// Identity number
         /// </summary>
-        [JsonProperty("IdNum")]
+        [Newtonsoft.Json.JsonProperty("IdNum")]
         public string IdNum{ get; set; }
 
         /// <summary>
         /// Document symbol, the symbol below the date of birth, for example, "***AZ"
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public string Symbol{ get; set; }
 
         /// <summary>
         /// Date of first issue
         /// </summary>
-        [JsonProperty("FirstIssueDate")]
+        [Newtonsoft.Json.JsonProperty("FirstIssueDate")]
         public string FirstIssueDate{ get; set; }
 
         /// <summary>
         /// Most recent date of issue
         /// </summary>
-        [JsonProperty("CurrentIssueDate")]
+        [Newtonsoft.Json.JsonProperty("CurrentIssueDate")]
         public string CurrentIssueDate{ get; set; }
 
 

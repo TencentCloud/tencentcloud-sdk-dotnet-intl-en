@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcFailHandle : AbstractModel
+    public class DlcFailHandle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to store in DLC</p><p>Default value: false</p><p>Controls whether to enable storing delivery failure logs in DLC tables</p>
         /// </summary>
-        [JsonProperty("StoreToDlc")]
+        [Newtonsoft.Json.JsonProperty("StoreToDlc")]
         public bool? StoreToDlc{ get; set; }
 
         /// <summary>
         /// <p>DLC table information</p>
         /// </summary>
-        [JsonProperty("DlcFailTableInfo")]
+        [Newtonsoft.Json.JsonProperty("DlcFailTableInfo")]
         public DlcFailTableInfo DlcFailTableInfo{ get; set; }
 
 

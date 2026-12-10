@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAuditLogFilters : AbstractModel
+    public class InstanceAuditLogFilters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// `affectRows` - Number of affected rows,
         /// `sentRows` - Number of returned rows.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// `NEQ` - Not equal to.
         /// `RA` - Range
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
         /// <summary>
         /// The filter value. In a reverse query, multiple values are in an "AND" relationship; while in a forward query, multiple values are in an "OR" relationship.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
 

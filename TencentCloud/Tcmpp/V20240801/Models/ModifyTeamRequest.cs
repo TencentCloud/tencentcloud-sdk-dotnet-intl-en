@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTeamRequest : AbstractModel
+    public class ModifyTeamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Team ID
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Team administrator
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
 

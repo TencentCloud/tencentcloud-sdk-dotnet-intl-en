@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStaffRequest : AbstractModel
+    public class ModifyStaffRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Agent account.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Agent name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Agent phone number (preceded by 0086, example: 008618011111111).
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Agent nickname.
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// Agent id.
         /// </summary>
-        [JsonProperty("StaffNo")]
+        [Newtonsoft.Json.JsonProperty("StaffNo")]
         public string StaffNo{ get; set; }
 
         /// <summary>
         /// Bind skill group id list.
         /// </summary>
-        [JsonProperty("SkillGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupIds")]
         public long?[] SkillGroupIds{ get; set; }
 
         /// <summary>
         /// Whether the cell phone outbound call switch is enabled or not.
         /// </summary>
-        [JsonProperty("UseMobileCallOut")]
+        [Newtonsoft.Json.JsonProperty("UseMobileCallOut")]
         public bool? UseMobileCallOut{ get; set; }
 
         /// <summary>
         /// Cell phone answering pattern: 0 - off | 1 - only when offline | 2 - always.
         /// </summary>
-        [JsonProperty("UseMobileAccept")]
+        [Newtonsoft.Json.JsonProperty("UseMobileAccept")]
         public long? UseMobileAccept{ get; set; }
 
         /// <summary>
         /// Agent extension number (starting with 1 to 8, 4 - 6 digits).
         /// </summary>
-        [JsonProperty("ExtensionNumber")]
+        [Newtonsoft.Json.JsonProperty("ExtensionNumber")]
         public string ExtensionNumber{ get; set; }
 
         /// <summary>
         /// Call forwarding configuration.
         /// </summary>
-        [JsonProperty("ForwardingConfig")]
+        [Newtonsoft.Json.JsonProperty("ForwardingConfig")]
         public ForwardingConfig ForwardingConfig{ get; set; }
 
 

@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccidentEventListAlarms : AbstractModel
+    public class DescribeAccidentEventListAlarms : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event type.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("BusinessTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("BusinessTypeDesc")]
         public string BusinessTypeDesc{ get; set; }
 
         /// <summary>
         /// Event type.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AccidentTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("AccidentTypeDesc")]
         public string AccidentTypeDesc{ get; set; }
 
         /// <summary>
         /// ID of the event type. The value 1 indicates service issues. The value 2 indicates other subscriptions.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("BusinessID")]
+        [Newtonsoft.Json.JsonProperty("BusinessID")]
         public long? BusinessID{ get; set; }
 
         /// <summary>
         /// Event status ID. The value 0 indicates that the event has been recovered. The value 1 indicates that the event has not been recovered.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public long? EventStatus{ get; set; }
 
         /// <summary>
         /// Affected object.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AffectResource")]
+        [Newtonsoft.Json.JsonProperty("AffectResource")]
         public string AffectResource{ get; set; }
 
         /// <summary>
         /// Region where the event occurs.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Time when the event occurs.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("OccurTime")]
+        [Newtonsoft.Json.JsonProperty("OccurTime")]
         public string OccurTime{ get; set; }
 
         /// <summary>
         /// Update time.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertTargetForIgnore : AbstractModel
+    public class EdrAlertTargetForIgnore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm primary key ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Alarm Account ID (across different accounts, required for frontend)
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Alarm unique ID
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// Host UUID (optional)
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Instance ID (selectable, used for allowlist deletion)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

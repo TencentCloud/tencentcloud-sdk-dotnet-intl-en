@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMountTargetsRequest : AbstractModel
+    public class DescribeMountTargetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmMessage : AbstractModel
+    public class AlarmMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm message Id.
         /// </summary>
-        [JsonProperty("AlarmMessageId")]
+        [Newtonsoft.Json.JsonProperty("AlarmMessageId")]
         public ulong? AlarmMessageId{ get; set; }
 
         /// <summary>
         /// Alarm time. the same Alarm may be sent multiple times, only the latest Alarm time is displayed.
         /// </summary>
-        [JsonProperty("AlarmTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmTime")]
         public string AlarmTime{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Instance data time of the task.
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// Indicates the Alarm cause.
         /// </summary>
-        [JsonProperty("AlarmReason")]
+        [Newtonsoft.Json.JsonProperty("AlarmReason")]
         public string AlarmReason{ get; set; }
 
         /// <summary>
         /// Alarm level. 1. ordinary, 2. important, 3. critical.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Specifies the Id of the Alarm rule.
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
         /// <summary>
         /// Alarm channel specifies the notification methods: 1. mail, 2. sms, 3. wechat, 4. voice, 5. wecom, 6. Http, 7. wecom group, 8. lark group, 9. dingtalk group, 10. Slack group, 11. Teams group (default: 1. mail).
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string[] AlarmWays{ get; set; }
 
         /// <summary>
         /// Alarm recipient
         /// </summary>
-        [JsonProperty("AlarmRecipients")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipients")]
         public string[] AlarmRecipients{ get; set; }
 
 

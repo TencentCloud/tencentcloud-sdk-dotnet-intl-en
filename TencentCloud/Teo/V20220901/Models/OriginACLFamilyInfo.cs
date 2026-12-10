@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginACLFamilyInfo : AbstractModel
+    public class OriginACLFamilyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>mlc:mainlandChina;</li>
         /// <li>emc:Exclude mainlandChina.</li>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Version effective time, which adopts Beijing time (UTC+8) and follows the date and time format of the ISO 8601 standard.
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
         /// Origin-pull IP range details.	
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>plat-mlc: Simplified Chinese mainland availability zone control domain;</li>
         /// <li>plat-emc: Simplified global (excluding Chinese mainland) availability zone control domain;</li>
         /// </summary>
-        [JsonProperty("OriginACLFamily")]
+        [Newtonsoft.Json.JsonProperty("OriginACLFamily")]
         public string OriginACLFamily{ get; set; }
 
 

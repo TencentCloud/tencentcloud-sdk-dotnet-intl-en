@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of instance IDs (if it is empty,
         /// it indicates to get all instances under the current account)
         /// </summary>
-        [JsonProperty("Registryids")]
+        [Newtonsoft.Json.JsonProperty("Registryids")]
         public string[] Registryids{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of output entries. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filters
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Whether to get the instances in all regions. Default value: False.
         /// </summary>
-        [JsonProperty("AllRegion")]
+        [Newtonsoft.Json.JsonProperty("AllRegion")]
         public bool? AllRegion{ get; set; }
 
 

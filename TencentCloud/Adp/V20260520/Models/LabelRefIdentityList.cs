@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelRefIdentityList : AbstractModel
+    public class LabelRefIdentityList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag references list.</p>
         /// </summary>
-        [JsonProperty("ItemList")]
+        [Newtonsoft.Json.JsonProperty("ItemList")]
         public LabelRefIdentity[] ItemList{ get; set; }
 
 

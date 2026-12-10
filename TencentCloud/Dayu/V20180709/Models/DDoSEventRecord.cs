@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSEventRecord : AbstractModel
+    public class DDoSEventRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `bgp`: Anti-DDoS Pro (Single IP); `bgp-multip`: Anti-DDoS Pro (Multi-IP); `net`: Anti-DDoS Ultimate; `basic`: Anti-DDoS Basic
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Resource IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Attack start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Attack end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Maximum attack bandwidth
         /// </summary>
-        [JsonProperty("Mbps")]
+        [Newtonsoft.Json.JsonProperty("Mbps")]
         public ulong? Mbps{ get; set; }
 
         /// <summary>
         /// Maximum attack packet rate
         /// </summary>
-        [JsonProperty("Pps")]
+        [Newtonsoft.Json.JsonProperty("Pps")]
         public ulong? Pps{ get; set; }
 
         /// <summary>
         /// Attack type
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// Whether the IP is blocked. Valid values: [1 (yes), 0 (no), 2 (invalid value)]
         /// </summary>
-        [JsonProperty("BlockFlag")]
+        [Newtonsoft.Json.JsonProperty("BlockFlag")]
         public ulong? BlockFlag{ get; set; }
 
         /// <summary>
         /// Whether the elastic protection bandwidth is exceeded. Valid values: [yes (yes), no (no), empty string (unknown value)]
         /// </summary>
-        [JsonProperty("OverLoad")]
+        [Newtonsoft.Json.JsonProperty("OverLoad")]
         public string OverLoad{ get; set; }
 
         /// <summary>
         /// Attack status. Valid values: [0 (ongoing), 1 (ended)]
         /// </summary>
-        [JsonProperty("AttackStatus")]
+        [Newtonsoft.Json.JsonProperty("AttackStatus")]
         public ulong? AttackStatus{ get; set; }
 
         /// <summary>
         /// Resource name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Attack event ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

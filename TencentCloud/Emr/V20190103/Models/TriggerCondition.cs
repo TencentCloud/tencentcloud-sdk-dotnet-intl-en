@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerCondition : AbstractModel
+    public class TriggerCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Condition comparison method. Valid values: 1 for greater than, 2 for less than, 3 for greater than or equal to, and 4 for less than or equal to.
         /// </summary>
-        [JsonProperty("CompareMethod")]
+        [Newtonsoft.Json.JsonProperty("CompareMethod")]
         public long? CompareMethod{ get; set; }
 
         /// <summary>
         /// Condition threshold.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public float? Threshold{ get; set; }
 
 

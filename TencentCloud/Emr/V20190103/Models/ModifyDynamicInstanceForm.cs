@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDynamicInstanceForm : AbstractModel
+    public class ModifyDynamicInstanceForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Update scope:<br>1: Add a worker group (DynamicInstance level)<br>2: Update storage configuration (DynamicInstance level)<br>3: Update tag configuration (DynamicInstance level)<br>4: Update advanced configuration (DynamicInstance level)<br>5: Update PodCpu and PodMem (DynamicInstance-group level)<br>6: Update PodNum, MinPodNum, and MaxPodNum (DynamicInstance-group level)<br>7: Update storage configuration (DynamicInstance-group level)<br>8: Update tag configuration (DynamicInstance-group level)</p>
         /// </summary>
-        [JsonProperty("ModifyScope")]
+        [Newtonsoft.Json.JsonProperty("ModifyScope")]
         public long? ModifyScope{ get; set; }
 
         /// <summary>
         /// <p>Added worker group information.</p>
         /// </summary>
-        [JsonProperty("AddDynamicInstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("AddDynamicInstanceGroup")]
         public DynamicInstanceGroup AddDynamicInstanceGroup{ get; set; }
 
         /// <summary>
         /// <p>Whether to support storage configuration.</p>
         /// </summary>
-        [JsonProperty("SupportPV")]
+        [Newtonsoft.Json.JsonProperty("SupportPV")]
         public bool? SupportPV{ get; set; }
 
         /// <summary>
         /// <p>CBS storage volume list.</p>
         /// </summary>
-        [JsonProperty("CBSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CBSVolumes")]
         public CBSVolume[] CBSVolumes{ get; set; }
 
         /// <summary>
         /// <p>CFS storage volume list, excluding the CFS Turbo list.</p>
         /// </summary>
-        [JsonProperty("CFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
         public CFSVolume[] CFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>COS storage volume list.</p>
         /// </summary>
-        [JsonProperty("COSVolumes")]
+        [Newtonsoft.Json.JsonProperty("COSVolumes")]
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
         /// <p>Mount volume list.</p>
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// <p>Pod label.</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public TkeLabel[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Tolerations definition.</p>
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>Environment variable.</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public NameValue[] Envs{ get; set; }
 
         /// <summary>
         /// <p>Dependent external components.</p>
         /// </summary>
-        [JsonProperty("DependServices")]
+        [Newtonsoft.Json.JsonProperty("DependServices")]
         public DependService[] DependServices{ get; set; }
 
         /// <summary>
         /// <p>Whether to generate a new token for authentication.</p>
         /// </summary>
-        [JsonProperty("SupportNewToken")]
+        [Newtonsoft.Json.JsonProperty("SupportNewToken")]
         public bool? SupportNewToken{ get; set; }
 
         /// <summary>
         /// <p>Update information at the DynamicInstance-group level.</p>
         /// </summary>
-        [JsonProperty("ModifyDynamicInstanceGroup")]
+        [Newtonsoft.Json.JsonProperty("ModifyDynamicInstanceGroup")]
         public DynamicInstanceGroup ModifyDynamicInstanceGroup{ get; set; }
 
         /// <summary>
         /// <p>CFS Turbo mount list, excluding the standard edition.</p>
         /// </summary>
-        [JsonProperty("CFSTurboVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboVolumes")]
         public CFSTurboVolume[] CFSTurboVolumes{ get; set; }
 
         /// <summary>
         /// <p>Custom image.</p>
         /// </summary>
-        [JsonProperty("CustomImage")]
+        [Newtonsoft.Json.JsonProperty("CustomImage")]
         public CustomImage CustomImage{ get; set; }
 
         /// <summary>
         /// <p>Custom image.</p>
         /// </summary>
-        [JsonProperty("ImageInfoV2")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoV2")]
         public ImageInfoV2 ImageInfoV2{ get; set; }
 
         /// <summary>
         /// <p>GooseFS disk.</p>
         /// </summary>
-        [JsonProperty("GooseFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("GooseFSVolumes")]
         public GooseFSVolume[] GooseFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable log collection.</p>
         /// </summary>
-        [JsonProperty("EnableHistoryServer")]
+        [Newtonsoft.Json.JsonProperty("EnableHistoryServer")]
         public bool? EnableHistoryServer{ get; set; }
 
 

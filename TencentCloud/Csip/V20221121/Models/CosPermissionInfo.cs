@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosPermissionInfo : AbstractModel
+    public class CosPermissionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission source
         /// </summary>
-        [JsonProperty("PermissionSource")]
+        [Newtonsoft.Json.JsonProperty("PermissionSource")]
         public string PermissionSource{ get; set; }
 
         /// <summary>
         /// Permission content
         /// </summary>
-        [JsonProperty("PermissionContent")]
+        [Newtonsoft.Json.JsonProperty("PermissionContent")]
         public string PermissionContent{ get; set; }
 
         /// <summary>
         /// Authorize resources
         /// </summary>
-        [JsonProperty("GrantResource")]
+        [Newtonsoft.Json.JsonProperty("GrantResource")]
         public string GrantResource{ get; set; }
 
         /// <summary>
         /// Authorize the action
         /// </summary>
-        [JsonProperty("GrantAction")]
+        [Newtonsoft.Json.JsonProperty("GrantAction")]
         public string GrantAction{ get; set; }
 
         /// <summary>
         /// Authorization conditions
         /// </summary>
-        [JsonProperty("GrantCondition")]
+        [Newtonsoft.Json.JsonProperty("GrantCondition")]
         public string GrantCondition{ get; set; }
 
 

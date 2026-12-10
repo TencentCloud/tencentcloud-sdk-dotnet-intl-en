@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskRuleInfo : AbstractModel
+    public class RiskRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Risk check item ID
+        /// <p>Risk check item ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
-        /// Vendor name
+        /// <p>Cloud vendor name</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
-        /// Instance type
+        /// <p>Instance type</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
-        /// Risk name
+        /// <p>Risk name</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
-        /// Check type
+        /// <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
-        /// Risk level
+        /// <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
-        /// Risk damage
+        /// <p>Risk impact</p>
         /// </summary>
-        [JsonProperty("RiskInfluence")]
+        [Newtonsoft.Json.JsonProperty("RiskInfluence")]
         public string RiskInfluence{ get; set; }
 
         /// <summary>
-        /// Risk remediation guide report link
+        /// <p>Link to the risk remediation guide report</p>
         /// </summary>
-        [JsonProperty("RiskFixAdvance")]
+        [Newtonsoft.Json.JsonProperty("RiskFixAdvance")]
         public string RiskFixAdvance{ get; set; }
 
         /// <summary>
-        /// Boundary management and control
+        /// <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
         /// </summary>
-        [JsonProperty("DispositionType")]
+        [Newtonsoft.Json.JsonProperty("DispositionType")]
         public string DispositionType{ get; set; }
 
 

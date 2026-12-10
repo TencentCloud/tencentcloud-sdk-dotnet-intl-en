@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicStats : AbstractModel
+    public class TopicStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Broker node.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BrokerName")]
+        [Newtonsoft.Json.JsonProperty("BrokerName")]
         public string BrokerName{ get; set; }
 
         /// <summary>
         /// Queue number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public long? QueueId{ get; set; }
 
         /// <summary>
         /// Minimum offset.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinOffset")]
+        [Newtonsoft.Json.JsonProperty("MinOffset")]
         public long? MinOffset{ get; set; }
 
         /// <summary>
         /// Specifies the maximum offset.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxOffset")]
+        [Newtonsoft.Json.JsonProperty("MaxOffset")]
         public long? MaxOffset{ get; set; }
 
         /// <summary>
         /// Message count.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageCount")]
+        [Newtonsoft.Json.JsonProperty("MessageCount")]
         public long? MessageCount{ get; set; }
 
         /// <summary>
         /// Last message write time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastUpdateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimestamp")]
         public long? LastUpdateTimestamp{ get; set; }
 
 

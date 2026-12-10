@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendSmsCodeRequest : AbstractModel
+    public class SendSmsCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Captcha target, currently supported: rebind super administrator account, BindSuperAdmin; trial version business upgrade, ChannelUpdateVerify.
         /// </summary>
-        [JsonProperty("Purpose")]
+        [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
         /// <summary>
         /// Specifies the mobile number as the super admin account.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Official cloud disk instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the country code of the mobile number that serves as the super administrator account. defaults to +86.
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
 

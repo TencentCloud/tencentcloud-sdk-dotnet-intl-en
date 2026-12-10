@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ability : AbstractModel
+    public class Ability : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether a secondary AZ is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("IsSupportSlaveZone")]
         public string IsSupportSlaveZone{ get; set; }
 
         /// <summary>
         /// <p>The causes for no support from the availability zone</p>
         /// </summary>
-        [JsonProperty("NonsupportSlaveZoneReason")]
+        [Newtonsoft.Json.JsonProperty("NonsupportSlaveZoneReason")]
         public string NonsupportSlaveZoneReason{ get; set; }
 
         /// <summary>
         /// <p>Whether RO instance is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportRo")]
+        [Newtonsoft.Json.JsonProperty("IsSupportRo")]
         public string IsSupportRo{ get; set; }
 
         /// <summary>
         /// <p>Reasons for no support for RO instances</p>
         /// </summary>
-        [JsonProperty("NonsupportRoReason")]
+        [Newtonsoft.Json.JsonProperty("NonsupportRoReason")]
         public string NonsupportRoReason{ get; set; }
 
         /// <summary>
         /// <p>Whether manual snapshot backup initiation is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportManualSnapshot")]
+        [Newtonsoft.Json.JsonProperty("IsSupportManualSnapshot")]
         public string IsSupportManualSnapshot{ get; set; }
 
         /// <summary>
         /// <p>Whether transparent data encryption is supported.</p>
         /// </summary>
-        [JsonProperty("IsSupportTransparentDataEncryption")]
+        [Newtonsoft.Json.JsonProperty("IsSupportTransparentDataEncryption")]
         public string IsSupportTransparentDataEncryption{ get; set; }
 
         /// <summary>
         /// <p>Reasons for no support for transparent data encryption</p>
         /// </summary>
-        [JsonProperty("NoSupportTransparentDataEncryptionReason")]
+        [Newtonsoft.Json.JsonProperty("NoSupportTransparentDataEncryptionReason")]
         public string NoSupportTransparentDataEncryptionReason{ get; set; }
 
         /// <summary>
         /// <p>Whether manual initiation of logical backup is supported.</p>
         /// </summary>
-        [JsonProperty("IsSupportManualLogic")]
+        [Newtonsoft.Json.JsonProperty("IsSupportManualLogic")]
         public string IsSupportManualLogic{ get; set; }
 
         /// <summary>
         /// <p>Whether global encryption can be enabled</p>
         /// </summary>
-        [JsonProperty("IsSupportGlobalEncryption")]
+        [Newtonsoft.Json.JsonProperty("IsSupportGlobalEncryption")]
         public string IsSupportGlobalEncryption{ get; set; }
 
         /// <summary>
         /// <p>The causes for no support for global encryption</p>
         /// </summary>
-        [JsonProperty("NoSupportGlobalEncryptionReason")]
+        [Newtonsoft.Json.JsonProperty("NoSupportGlobalEncryptionReason")]
         public string NoSupportGlobalEncryptionReason{ get; set; }
 
         /// <summary>
         /// <p>Status code for reasons of no support for transparent encryption</p>
         /// </summary>
-        [JsonProperty("NoSupportTransparentDataEncryptionReasonCode")]
+        [Newtonsoft.Json.JsonProperty("NoSupportTransparentDataEncryptionReasonCode")]
         public string NoSupportTransparentDataEncryptionReasonCode{ get; set; }
 
         /// <summary>
         /// <p>Status code for the reason why global encryption is not supported</p>
         /// </summary>
-        [JsonProperty("NoSupportGlobalEncryptionReasonCode")]
+        [Newtonsoft.Json.JsonProperty("NoSupportGlobalEncryptionReasonCode")]
         public string NoSupportGlobalEncryptionReasonCode{ get; set; }
 
 

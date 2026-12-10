@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDevicePTZRequest : AbstractModel
+    public class ControlDevicePTZRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID (obtain from the channel query API DescribeDeviceChannel)
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Iss.V20230517.Models
         /// Focus far: focusfar, focus near: focusnear
         /// Iris in: enlarge aperture, iris out: shrink aperture)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Command description (speed range: 1-8)
         /// </summary>
-        [JsonProperty("Speed")]
+        [Newtonsoft.Json.JsonProperty("Speed")]
         public long? Speed{ get; set; }
 
 

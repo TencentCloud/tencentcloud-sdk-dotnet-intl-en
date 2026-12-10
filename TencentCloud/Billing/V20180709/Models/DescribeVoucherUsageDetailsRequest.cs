@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVoucherUsageDetailsRequest : AbstractModel
+    public class DescribeVoucherUsageDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of records per page. The default is 20, and the maximum is 1,000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// The page number the records start from. The default is 1.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The voucher ID.
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// The operator. The default is the UIN of the current.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

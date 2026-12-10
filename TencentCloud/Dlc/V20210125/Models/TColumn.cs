@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TColumn : AbstractModel
+    public class TColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Field type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Field description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Field default values
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// Is the field non-empty?
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NotNull")]
+        [Newtonsoft.Json.JsonProperty("NotNull")]
         public bool? NotNull{ get; set; }
 
         /// <summary>
         /// Indicate the length of the entire numeric with a value of 1-38
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Precision")]
+        [Newtonsoft.Json.JsonProperty("Precision")]
         public long? Precision{ get; set; }
 
         /// <summary>
@@ -71,21 +69,21 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// Scale is smaller than Precision.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// Field position: Fields with smaller values need to be placed first.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// Whether it is a partition field
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsPartition")]
+        [Newtonsoft.Json.JsonProperty("IsPartition")]
         public bool? IsPartition{ get; set; }
 
 

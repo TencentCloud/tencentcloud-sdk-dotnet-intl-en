@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyContainerNetStatusRequest : AbstractModel
+    public class ModifyContainerNetStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Container ID
         /// </summary>
-        [JsonProperty("ContainerID")]
+        [Newtonsoft.Json.JsonProperty("ContainerID")]
         public string ContainerID{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `EVENT_RESOTRE_CONTAINER`: Recover the container.
         /// )
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

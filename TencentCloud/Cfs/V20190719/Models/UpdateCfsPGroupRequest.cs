@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCfsPGroupRequest : AbstractModel
+    public class UpdateCfsPGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("PGroupId")]
+        [Newtonsoft.Json.JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
         /// Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
         /// </summary>
-        [JsonProperty("DescInfo")]
+        [Newtonsoft.Json.JsonProperty("DescInfo")]
         public string DescInfo{ get; set; }
 
 

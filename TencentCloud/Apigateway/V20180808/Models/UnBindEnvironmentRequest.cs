@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindEnvironmentRequest : AbstractModel
+    public class UnBindEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Binding type. Valid values: API, SERVICE. Default value: SERVICE.
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
         /// List of unique IDs of the usage plans to be bound.
         /// </summary>
-        [JsonProperty("UsagePlanIds")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanIds")]
         public string[] UsagePlanIds{ get; set; }
 
         /// <summary>
         /// Service environment to be unbound.
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// Unique ID of the service to be unbound.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Unique API ID array, which is required if `BindType` is `API`.
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
 

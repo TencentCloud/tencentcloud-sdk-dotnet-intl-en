@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCptListResponse : AbstractModel
+    public class GetCptListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The information of claim protocol types (CPT).
         /// </summary>
-        [JsonProperty("CptDataList")]
+        [Newtonsoft.Json.JsonProperty("CptDataList")]
         public CptListData[] CptDataList{ get; set; }
 
         /// <summary>
         /// The total number of claim protocol types (CPT).
         /// </summary>
-        [JsonProperty("AllCount")]
+        [Newtonsoft.Json.JsonProperty("AllCount")]
         public ulong? AllCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

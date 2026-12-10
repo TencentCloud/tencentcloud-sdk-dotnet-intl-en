@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Proof : AbstractModel
+    public class Proof : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("Created")]
+        [Newtonsoft.Json.JsonProperty("Created")]
         public long? Created{ get; set; }
 
         /// <summary>
         /// The DID of the creator.
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// The salt value.
         /// </summary>
-        [JsonProperty("SaltJson")]
+        [Newtonsoft.Json.JsonProperty("SaltJson")]
         public string SaltJson{ get; set; }
 
         /// <summary>
         /// The signature.
         /// </summary>
-        [JsonProperty("SignatureValue")]
+        [Newtonsoft.Json.JsonProperty("SignatureValue")]
         public string SignatureValue{ get; set; }
 
         /// <summary>
         /// The type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

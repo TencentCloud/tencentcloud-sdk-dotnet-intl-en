@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectInfo : AbstractModel
+    public class ProjectInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// UIN of the project creator
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectCreatorUin")]
+        [Newtonsoft.Json.JsonProperty("ProjectCreatorUin")]
         public ulong? ProjectCreatorUin{ get; set; }
 
         /// <summary>
         /// Project creation time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ProjectCreateTime")]
         public string ProjectCreateTime{ get; set; }
 
         /// <summary>
         /// Brief project information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectResume")]
+        [Newtonsoft.Json.JsonProperty("ProjectResume")]
         public string ProjectResume{ get; set; }
 
         /// <summary>
         /// User UIN
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
         /// <summary>
         /// Project ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

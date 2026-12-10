@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeAudioSentence : AbstractModel
+    public class RecognizeAudioSentence : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in the audio, in seconds.
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public float? Start{ get; set; }
 
         /// <summary>
         /// End time in the audio, in seconds.
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public float? End{ get; set; }
 
         /// <summary>
         /// Audio recognition result.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Word timestamp result.
         /// </summary>
-        [JsonProperty("WordsInfo")]
+        [Newtonsoft.Json.JsonProperty("WordsInfo")]
         public WordResult[] WordsInfo{ get; set; }
 
 

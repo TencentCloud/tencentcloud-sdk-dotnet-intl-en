@@ -17,188 +17,186 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubscribeConfResponse : AbstractModel
+    public class DescribeSubscribeConfResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscription instance ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// Subscription instance name
         /// </summary>
-        [JsonProperty("SubscribeName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeName")]
         public string SubscribeName{ get; set; }
 
         /// <summary>
         /// Subscription channel
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Subscribed database type
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Subscribed instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Subscribed instance status. Valid values: running, offline, isolate
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Subscription instance status. Valid values: unconfigure, configuring, configured
         /// </summary>
-        [JsonProperty("SubsStatus")]
+        [Newtonsoft.Json.JsonProperty("SubsStatus")]
         public string SubsStatus{ get; set; }
 
         /// <summary>
         /// Subscription instance lifecycle status. Valid values: normal, isolating, isolated, offlining
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Subscription instance creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Subscription instance isolation time
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public string IsolateTime{ get; set; }
 
         /// <summary>
         /// Subscription instance expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Subscription instance deactivation time
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// Consumption starting time point of subscription instance
         /// </summary>
-        [JsonProperty("ConsumeStartTime")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStartTime")]
         public string ConsumeStartTime{ get; set; }
 
         /// <summary>
         /// Subscription instance billing mode. 1: hourly billing
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public long? PayType{ get; set; }
 
         /// <summary>
         /// Subscription channel VIP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Subscription channel port
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Subscription channel `VpcId`
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Subscription channel `SubnetId`
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// Current SDK consumption time point
         /// </summary>
-        [JsonProperty("SdkConsumedTime")]
+        [Newtonsoft.Json.JsonProperty("SdkConsumedTime")]
         public string SdkConsumedTime{ get; set; }
 
         /// <summary>
         /// Subscription SDK IP address
         /// </summary>
-        [JsonProperty("SdkHost")]
+        [Newtonsoft.Json.JsonProperty("SdkHost")]
         public string SdkHost{ get; set; }
 
         /// <summary>
         /// Subscription object type. 0: full instance subscription, 1: DDL data subscription, 2: DML structure subscription, 3: DDL data subscription + DML structure subscription
         /// </summary>
-        [JsonProperty("SubscribeObjectType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjectType")]
         public long? SubscribeObjectType{ get; set; }
 
         /// <summary>
         /// Subscription object, which is an empty array if `SubscribeObjectType` is 0
         /// </summary>
-        [JsonProperty("SubscribeObjects")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjects")]
         public SubscribeObject[] SubscribeObjects{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Tags of the subscription
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Whether auto-renewal is enabled. 0: do not enable, 1: enable
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Data subscription edition. `txdts`: Legacy edition; `kafka`: Kafka edition.
         /// </summary>
-        [JsonProperty("SubscribeVersion")]
+        [Newtonsoft.Json.JsonProperty("SubscribeVersion")]
         public string SubscribeVersion{ get; set; }
 
         /// <summary>
         /// Error message.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public SubsErr[] Errors{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

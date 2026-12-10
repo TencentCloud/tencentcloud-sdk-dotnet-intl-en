@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductEventListEvents : AbstractModel
+    public class DescribeProductEventListEvents : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// Event name in Chinese.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventCName")]
+        [Newtonsoft.Json.JsonProperty("EventCName")]
         public string EventCName{ get; set; }
 
         /// <summary>
         /// Event name in English.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventEName")]
+        [Newtonsoft.Json.JsonProperty("EventEName")]
         public string EventEName{ get; set; }
 
         /// <summary>
         /// Event name abbreviation.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Product name in Chinese.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ProductCName")]
+        [Newtonsoft.Json.JsonProperty("ProductCName")]
         public string ProductCName{ get; set; }
 
         /// <summary>
         /// Product name in English.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ProductEName")]
+        [Newtonsoft.Json.JsonProperty("ProductEName")]
         public string ProductEName{ get; set; }
 
         /// <summary>
         /// Product name abbreviation.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Region.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Status.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Whether to support alarms.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("SupportAlarm")]
+        [Newtonsoft.Json.JsonProperty("SupportAlarm")]
         public long? SupportAlarm{ get; set; }
 
         /// <summary>
         /// Event type.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Start time.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Update time.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Instance object information.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public DescribeProductEventListEventsDimensions[] Dimensions{ get; set; }
 
         /// <summary>
         /// Additional information of the instance object.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AdditionMsg")]
+        [Newtonsoft.Json.JsonProperty("AdditionMsg")]
         public DescribeProductEventListEventsDimensions[] AdditionMsg{ get; set; }
 
         /// <summary>
         /// Whether to configure alarms.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("IsAlarmConfig")]
+        [Newtonsoft.Json.JsonProperty("IsAlarmConfig")]
         public long? IsAlarmConfig{ get; set; }
 
         /// <summary>
         /// Policy information.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GroupInfo")]
+        [Newtonsoft.Json.JsonProperty("GroupInfo")]
         public DescribeProductEventListEventsGroupInfo[] GroupInfo{ get; set; }
 
         /// <summary>
         /// Display name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
 

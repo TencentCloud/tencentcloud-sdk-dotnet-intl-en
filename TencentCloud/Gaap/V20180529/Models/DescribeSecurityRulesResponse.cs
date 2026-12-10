@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityRulesResponse : AbstractModel
+    public class DescribeSecurityRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of returned security rules.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// List of returned security rules.
         /// </summary>
-        [JsonProperty("SecurityRuleSet")]
+        [Newtonsoft.Json.JsonProperty("SecurityRuleSet")]
         public SecurityPolicyRuleOut[] SecurityRuleSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

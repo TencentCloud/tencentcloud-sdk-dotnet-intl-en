@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCredentialRequest : AbstractModel
+    public class CreateCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A parameter set. For details, see the example.
         /// </summary>
-        [JsonProperty("FunctionArg")]
+        [Newtonsoft.Json.JsonProperty("FunctionArg")]
         public FunctionArg FunctionArg{ get; set; }
 
         /// <summary>
         /// A parameter set. For details, see the example.
         /// </summary>
-        [JsonProperty("TransactionArg")]
+        [Newtonsoft.Json.JsonProperty("TransactionArg")]
         public TransactionArg TransactionArg{ get; set; }
 
         /// <summary>
         /// The version.
         /// </summary>
-        [JsonProperty("VersionCredential")]
+        [Newtonsoft.Json.JsonProperty("VersionCredential")]
         public string VersionCredential{ get; set; }
 
         /// <summary>
         /// Whether the credential is unsigned.
         /// </summary>
-        [JsonProperty("UnSigned")]
+        [Newtonsoft.Json.JsonProperty("UnSigned")]
         public bool? UnSigned{ get; set; }
 
 

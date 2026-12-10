@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumeGroupItem : AbstractModel
+    public class ConsumeGroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Consumer group name
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Enable consumption
         /// </summary>
-        [JsonProperty("ConsumeEnable")]
+        [Newtonsoft.Json.JsonProperty("ConsumeEnable")]
         public bool? ConsumeEnable{ get; set; }
 
         /// <summary>
         /// Ordered delivery: true
         /// Concurrent delivery: false.
         /// </summary>
-        [JsonProperty("ConsumeMessageOrderly")]
+        [Newtonsoft.Json.JsonProperty("ConsumeMessageOrderly")]
         public bool? ConsumeMessageOrderly{ get; set; }
 
         /// <summary>
         /// Maximum number of retries
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// ID of a 4.x cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterIdV4")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdV4")]
         public string ClusterIdV4{ get; set; }
 
         /// <summary>
         /// Namespace of a 4.x cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("NamespaceV4")]
         public string NamespaceV4{ get; set; }
 
         /// <summary>
         /// Consumer group name of a 4.x cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerGroupV4")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupV4")]
         public string ConsumerGroupV4{ get; set; }
 
         /// <summary>
         /// Complete namespace of a 4.x cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FullNamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("FullNamespaceV4")]
         public string FullNamespaceV4{ get; set; }
 
         /// <summary>
         /// Number of subscribed topics.
         /// </summary>
-        [JsonProperty("SubscribeTopicNum")]
+        [Newtonsoft.Json.JsonProperty("SubscribeTopicNum")]
         public long? SubscribeTopicNum{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// List of bound tags
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// Retry policy
         /// </summary>
-        [JsonProperty("RetryPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetryPolicy")]
         public RetryPolicy RetryPolicy{ get; set; }
 
 

@@ -17,193 +17,191 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VULBaseInfo : AbstractModel
+    public class VULBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risk level
         /// high risk / Medium risk / low risk / Notification
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Component
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// Vulnerability release time
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Number of Affected Assets
         /// </summary>
-        [JsonProperty("AffectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AffectAssetCount")]
         public ulong? AffectAssetCount{ get; set; }
 
         /// <summary>
         /// Risk ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// Vulnerability type
         /// </summary>
-        [JsonProperty("VULType")]
+        [Newtonsoft.Json.JsonProperty("VULType")]
         public string VULType{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// cve
         /// </summary>
-        [JsonProperty("CVE")]
+        [Newtonsoft.Json.JsonProperty("CVE")]
         public string CVE{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Vulnerability Payload
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// Vulnerability Impact component
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Technical reference
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string References{ get; set; }
 
         /// <summary>
         /// Vulnerability Impact version
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// Risk point
         /// </summary>
-        [JsonProperty("VULURL")]
+        [Newtonsoft.Json.JsonProperty("VULURL")]
         public string VULURL{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// User appid.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Fixing suggestion
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// Emergency Vulnerability Type. 1-Emergency Vulnerability; 0-Non-emergency Vulnerability.
         /// </summary>
-        [JsonProperty("EMGCVulType")]
+        [Newtonsoft.Json.JsonProperty("EMGCVulType")]
         public long? EMGCVulType{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public float? CVSS{ get; set; }
 
         /// <summary>
         /// Attack heat
         /// 0/1/2/3 
         /// </summary>
-        [JsonProperty("AttackHeat")]
+        [Newtonsoft.Json.JsonProperty("AttackHeat")]
         public long? AttackHeat{ get; set; }
 
         /// <summary>
         /// Detection status. 0: unscanned; 1: scan in progress; 2: scan complete
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public long? ScanStatus{ get; set; }
 
         /// <summary>
         /// Whether 1/0 is required
         /// </summary>
-        [JsonProperty("IsSuggest")]
+        [Newtonsoft.Json.JsonProperty("IsSuggest")]
         public long? IsSuggest{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("VulTag")]
+        [Newtonsoft.Json.JsonProperty("VulTag")]
         public string[] VulTag{ get; set; }
 
         /// <summary>
         /// Supported products, separate with commas: "cfw_waf_virtual", "cwp_detect", "cwp_defense", "cwp_fix"
         /// </summary>
-        [JsonProperty("SupportProduct")]
+        [Newtonsoft.Json.JsonProperty("SupportProduct")]
         public string SupportProduct{ get; set; }
 
         /// <summary>
         /// Vulnerability detection task id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Primary key
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// Vulnerability id (legacy version)
         /// </summary>
-        [JsonProperty("PcmgrID")]
+        [Newtonsoft.Json.JsonProperty("PcmgrID")]
         public string PcmgrID{ get; set; }
 
         /// <summary>
         /// Vulnerability id New version
         /// </summary>
-        [JsonProperty("TvdID")]
+        [Newtonsoft.Json.JsonProperty("TvdID")]
         public string TvdID{ get; set; }
 
 

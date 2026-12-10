@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSSpeedLimitConfig : AbstractModel
+    public class DDoSSpeedLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `2`: rate limit based on the destination port
         /// ]
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// Rate limit value. This field contains at least one valid rate limit type. Note that only up to one value of each type is supported.
         /// </summary>
-        [JsonProperty("SpeedValues")]
+        [Newtonsoft.Json.JsonProperty("SpeedValues")]
         public SpeedValue[] SpeedValues{ get; set; }
 
         /// <summary>
         /// This field is replaced with a new field DstPortList.
         /// </summary>
-        [JsonProperty("DstPortScopes")]
+        [Newtonsoft.Json.JsonProperty("DstPortScopes")]
         public PortSegment[] DstPortScopes{ get; set; }
 
         /// <summary>
         /// Configuration ID is generated after the configuration is successfully added. When adding a new restriction configuration, this field does not need to be filled in; when modifying or deleting a rate limiting configuration, the Configuration ID needs to be filled in.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// ]
         /// Note: For custom protocol ranges, only protocol number is supported. Multiple ranges are separated by ";". If the value is `ALL`, any other protocol or protocol number should be excluded.
         /// </summary>
-        [JsonProperty("ProtocolList")]
+        [Newtonsoft.Json.JsonProperty("ProtocolList")]
         public string ProtocolList{ get; set; }
 
         /// <summary>
         /// Port range list, which contains up to 8 ranges. Use ";" to separate multiple ports and "–" to indicate a range of ports, as described in the following formats: `0–65535`, `80;443;1000–2000`.
         /// </summary>
-        [JsonProperty("DstPortList")]
+        [Newtonsoft.Json.JsonProperty("DstPortList")]
         public string DstPortList{ get; set; }
 
 

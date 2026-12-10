@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginProtectionInfo : AbstractModel
+    public class OriginProtectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Domain name list.
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// List of proxy IDs.
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
         /// <summary>
         /// IP allowlist of the current version.
         /// </summary>
-        [JsonProperty("CurrentIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("CurrentIPWhitelist")]
         public IPWhitelist CurrentIPWhitelist{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true: The IP allowlist needs to be updated;</li>
         /// <li>false: No need to update the IP allowlist.</li>
         /// </summary>
-        [JsonProperty("NeedUpdate")]
+        [Newtonsoft.Json.JsonProperty("NeedUpdate")]
         public bool? NeedUpdate{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>offline: Origin protection disabled;</li>
         /// <li>nonactivate: Origin protection is inactive. It is only returned in calls for sites that have never used the origin protection feature.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -70,13 +68,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true: support;</li>
         /// <li>false: not supported.</li>
         /// </summary>
-        [JsonProperty("PlanSupport")]
+        [Newtonsoft.Json.JsonProperty("PlanSupport")]
         public bool? PlanSupport{ get; set; }
 
         /// <summary>
         /// Comparison between the latest IP allowlist and the current IP allowlist.
         /// </summary>
-        [JsonProperty("DiffIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("DiffIPWhitelist")]
         public DiffIPWhitelist DiffIPWhitelist{ get; set; }
 
 

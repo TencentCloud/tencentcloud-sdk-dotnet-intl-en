@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HistogramInfo : AbstractModel
+    public class HistogramInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of logs within the statistical period
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Unix timestamp rounded by `period`, in milliseconds
         /// </summary>
-        [JsonProperty("BTime")]
+        [Newtonsoft.Json.JsonProperty("BTime")]
         public long? BTime{ get; set; }
 
 

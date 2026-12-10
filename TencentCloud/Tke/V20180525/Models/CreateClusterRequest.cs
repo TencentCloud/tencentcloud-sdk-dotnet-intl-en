@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRequest : AbstractModel
+    public class CreateClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster type. Managed cluster: MANAGED_CLUSTER; self-deployed cluster: INDEPENDENT_CLUSTER.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Container networking configuration information for the cluster
         /// </summary>
-        [JsonProperty("ClusterCIDRSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDRSettings")]
         public ClusterCIDRSettings ClusterCIDRSettings{ get; set; }
 
         /// <summary>
         /// Pass-through parameter for CVM creation in the format of a JSON string. For more information, see the API for [creating a CVM instance](https://intl.cloud.tencent.com/document/product/213/15730?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("RunInstancesForNode")]
+        [Newtonsoft.Json.JsonProperty("RunInstancesForNode")]
         public RunInstancesForNode[] RunInstancesForNode{ get; set; }
 
         /// <summary>
         /// Basic configuration information of the cluster
         /// </summary>
-        [JsonProperty("ClusterBasicSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterBasicSettings")]
         public ClusterBasicSettings ClusterBasicSettings{ get; set; }
 
         /// <summary>
         /// Advanced configuration information of the cluster
         /// </summary>
-        [JsonProperty("ClusterAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("ClusterAdvancedSettings")]
         public ClusterAdvancedSettings ClusterAdvancedSettings{ get; set; }
 
         /// <summary>
         /// Advanced configuration information of the node
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
         /// <summary>
         /// The configuration information for existing instances. All instances must be in the same VPC. Up to 100 instances are allowed in one VPC. Spot instances are not supported.
         /// </summary>
-        [JsonProperty("ExistedInstancesForNode")]
+        [Newtonsoft.Json.JsonProperty("ExistedInstancesForNode")]
         public ExistedInstancesForNode[] ExistedInstancesForNode{ get; set; }
 
         /// <summary>
         /// CVM type and the corresponding data disk mounting configuration information.
         /// </summary>
-        [JsonProperty("InstanceDataDiskMountSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceDataDiskMountSettings")]
         public InstanceDataDiskMountSetting[] InstanceDataDiskMountSettings{ get; set; }
 
         /// <summary>
         /// Information of the add-on to be installed
         /// </summary>
-        [JsonProperty("ExtensionAddons")]
+        [Newtonsoft.Json.JsonProperty("ExtensionAddons")]
         public ExtensionAddon[] ExtensionAddons{ get; set; }
 
         /// <summary>
         /// CDC Id
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
 

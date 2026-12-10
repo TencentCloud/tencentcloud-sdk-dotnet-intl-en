@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerWorkflowExecuteConfig : AbstractModel
+    public class AppTriggerWorkflowExecuteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workflow API parameter binding</p>
         /// </summary>
-        [JsonProperty("ParamBindingsApi")]
+        [Newtonsoft.Json.JsonProperty("ParamBindingsApi")]
         public AppTriggerParamBindingConfig ParamBindingsApi{ get; set; }
 
         /// <summary>
         /// <p>Workflow parameter binding</p>
         /// </summary>
-        [JsonProperty("ParamBindingsWorkflow")]
+        [Newtonsoft.Json.JsonProperty("ParamBindingsWorkflow")]
         public AppTriggerParamBindingConfig ParamBindingsWorkflow{ get; set; }
 
         /// <summary>
         /// <p>Workflow ID</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>Workflow name</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSAttackEvent : AbstractModel
+    public class DDoSAttackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Event ID.</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// <p>Attack type.</p>
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// <p>Attack status.</p><p>Enumeration values:</p><ul><li>0: Observing</li><li>1: Attacking</li><li>2: Attack ended</li></ul>
         /// </summary>
-        [JsonProperty("AttackStatus")]
+        [Newtonsoft.Json.JsonProperty("AttackStatus")]
         public long? AttackStatus{ get; set; }
 
         /// <summary>
         /// <p>Maximum attack bandwidth, in bps.</p>
         /// </summary>
-        [JsonProperty("AttackMaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("AttackMaxBandWidth")]
         public long? AttackMaxBandWidth{ get; set; }
 
         /// <summary>
         /// <p>Peak attack packet rate, unit: pps.</p>
         /// </summary>
-        [JsonProperty("AttackPacketMaxRate")]
+        [Newtonsoft.Json.JsonProperty("AttackPacketMaxRate")]
         public long? AttackPacketMaxRate{ get; set; }
 
         /// <summary>
         /// <p>Attack start timestamp.</p><p>Unit: second</p>
         /// </summary>
-        [JsonProperty("AttackStartTime")]
+        [Newtonsoft.Json.JsonProperty("AttackStartTime")]
         public long? AttackStartTime{ get; set; }
 
         /// <summary>
         /// <p>Attack end timestamp.</p><p>Unit: second</p>
         /// </summary>
-        [JsonProperty("AttackEndTime")]
+        [Newtonsoft.Json.JsonProperty("AttackEndTime")]
         public long? AttackEndTime{ get; set; }
 
         /// <summary>
         /// <p>DDoS policy group ID.</p>
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// <p>Zone ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Region of the attack event.</p><p>Enumeration values:</p><ul><li>overseas: global (excluding the Chinese mainland) data;</li><li>mainland: Chinese mainland data.</li></ul>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <p>Block and unblock info.</p>
         /// </summary>
-        [JsonProperty("DDoSBlockData")]
+        [Newtonsoft.Json.JsonProperty("DDoSBlockData")]
         public DDoSBlockData[] DDoSBlockData{ get; set; }
 
         /// <summary>
         /// <p>List of target IPs under DDoS attack.</p>
         /// </summary>
-        [JsonProperty("DDoSAttackDips")]
+        [Newtonsoft.Json.JsonProperty("DDoSAttackDips")]
         public string[] DDoSAttackDips{ get; set; }
 
 

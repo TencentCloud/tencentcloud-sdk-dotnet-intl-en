@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthParam : AbstractModel
+    public class AuthParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Signature corresponding to the user ID.
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
 

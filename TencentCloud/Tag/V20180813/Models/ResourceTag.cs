@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceTag : AbstractModel
+    public class ResourceTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The resource's region.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Service type.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Resource prefix.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("ResourcePrefix")]
+        [Newtonsoft.Json.JsonProperty("ResourcePrefix")]
         public string ResourcePrefix{ get; set; }
 
         /// <summary>
         /// Unique resource ID.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource tag.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

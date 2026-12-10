@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteboardPushTaskSearchResult : AbstractModel
+    public class WhiteboardPushTaskSearchResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,37 +34,37 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - PUSHING: Pushing in progress.
         /// - STOPPED: Pushing stopped.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Room ID of the whiteboard push task.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// Creation time of the task.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Whiteboard push result.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public WhiteboardPushResult Result{ get; set; }
 
         /// <summary>
         /// User ID of the whiteboard push task.
         /// </summary>
-        [JsonProperty("PushUserId")]
+        [Newtonsoft.Json.JsonProperty("PushUserId")]
         public string PushUserId{ get; set; }
 
 

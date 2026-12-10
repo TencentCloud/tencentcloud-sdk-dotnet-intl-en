@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWafProtectionRequest : AbstractModel
+    public class DescribeWafProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Tse.V20201207.Models
         /// -Route
         /// -Object
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         [System.Obsolete]
         public string Type{ get; set; }
 
         /// <summary>
         /// Resource type list for protection supports querying multiple types (Global, Service, Route, Object). If left empty, it defaults to querying the Global type.
         /// </summary>
-        [JsonProperty("TypeList")]
+        [Newtonsoft.Json.JsonProperty("TypeList")]
         public string[] TypeList{ get; set; }
 
 

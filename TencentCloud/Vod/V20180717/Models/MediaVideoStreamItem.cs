@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaVideoStreamItem : AbstractModel
+    public class MediaVideoStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bitrate of the video stream. Unit: bps.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// Height of the video stream in px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Video stream width in px.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Video stream encoding format, for example, h264.
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Frame rate. Unit: hz.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// Encoding tag. Valid only when Codec is hevc.
         /// </summary>
-        [JsonProperty("CodecTag")]
+        [Newtonsoft.Json.JsonProperty("CodecTag")]
         public string CodecTag{ get; set; }
 
         /// <summary>
         /// Visual dynamic range information.
         /// <li><font color=red>Note</font>: This field is valid for transcoded files processed after 2023-01-10T00:00:00Z.</li>
         /// </summary>
-        [JsonProperty("DynamicRangeInfo")]
+        [Newtonsoft.Json.JsonProperty("DynamicRangeInfo")]
         public DynamicRangeInfo DynamicRangeInfo{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddPermissionPolicyToRoleConfigurationRequest : AbstractModel
+    public class AddPermissionPolicyToRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Permission configuration ID.
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// Permission policy type. Valid values: System: system policy, namely the CAM system policy reused; Custom: custom policy, namely the custom policy prepared according to the CAM permission policy syntax and structure.  
         /// </summary>
-        [JsonProperty("RolePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyType")]
         public string RolePolicyType{ get; set; }
 
         /// <summary>
         /// Permission policy name, supporting up to 20 policies, with each policy having a maximum of 32 characters. If you need to add a system policy, it is recommended to use the RolePolicies parameter. For custom policies, the array length is up to 1.
         /// </summary>
-        [JsonProperty("RolePolicyNames")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyNames")]
         public string[] RolePolicyNames{ get; set; }
 
         /// <summary>
         /// Details of an added system policy.
         /// </summary>
-        [JsonProperty("RolePolicies")]
+        [Newtonsoft.Json.JsonProperty("RolePolicies")]
         public PolicyDetail[] RolePolicies{ get; set; }
 
         /// <summary>
         /// Custom policy content, which contains up to 4096 characters. When RolePolicyType is Inline, this parameter must be configured. For details, see the permission policy syntax and structure.
         /// </summary>
-        [JsonProperty("CustomPolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicyDocument")]
         public string CustomPolicyDocument{ get; set; }
 
         /// <summary>
         /// List of custom policy content. (The number of custom policies in this list is the same as that specified by RolePolicyNames.)
         /// </summary>
-        [JsonProperty("CustomPolicyDocuments")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicyDocuments")]
         public string[] CustomPolicyDocuments{ get; set; }
 
 

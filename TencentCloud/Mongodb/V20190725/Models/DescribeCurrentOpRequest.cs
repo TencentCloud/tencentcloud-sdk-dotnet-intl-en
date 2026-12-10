@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCurrentOpRequest : AbstractModel
+    public class DescribeCurrentOpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID to be queried. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Namespace where the operation belongs, in the format of db.collection.
         /// </summary>
-        [JsonProperty("Ns")]
+        [Newtonsoft.Json.JsonProperty("Ns")]
         public string Ns{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - The default value is 0, and the value range is [0, 3600000], in milliseconds.
         /// - The result will return the operation whose execution time exceeds the set time.
         /// </summary>
-        [JsonProperty("MillisecondRunning")]
+        [Newtonsoft.Json.JsonProperty("MillisecondRunning")]
         public ulong? MillisecondRunning{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - remove: deletion operation.
         /// - killcursors: operation of releasing the query cursor.
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// Filtering condition, such as the shard name.
         /// </summary>
-        [JsonProperty("ReplicaSetName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetName")]
         public string ReplicaSetName{ get; set; }
 
         /// <summary>
@@ -69,25 +67,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - primary: primary node.
         /// - secondary: secondary node.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Number of entries returned per request. The default value is 100, and the value range is [0, 100].
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset. The default value is 0, and the value range is [0, 10000].
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Sorting field of the returned result set. Currently, sorting by MicrosecsRunning (execution time of the operation task) is supported.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - ASC: ascending order. The default value is ASC, which indicates sorting in ascending order.
         /// - DESC: descending order.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

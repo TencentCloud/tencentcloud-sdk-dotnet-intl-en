@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrContainerGlobalCount : AbstractModel
+    public class EdrContainerGlobalCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of alarms</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of clusters with alarms (COUNT(DISTINCT cluster_id), excluding empty cluster_id)</p>
         /// </summary>
-        [JsonProperty("ClustersCount")]
+        [Newtonsoft.Json.JsonProperty("ClustersCount")]
         public ulong? ClustersCount{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CBSConfig : AbstractModel
+    public class CBSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage size.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public long? VolumeSizeInGB{ get; set; }
 
 

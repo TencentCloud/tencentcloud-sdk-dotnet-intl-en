@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Span : AbstractModel
+    public class Span : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trace ID
         /// </summary>
-        [JsonProperty("TraceID")]
+        [Newtonsoft.Json.JsonProperty("TraceID")]
         public string TraceID{ get; set; }
 
         /// <summary>
         /// Log.
         /// </summary>
-        [JsonProperty("Logs")]
+        [Newtonsoft.Json.JsonProperty("Logs")]
         public SpanLog[] Logs{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public SpanTag[] Tags{ get; set; }
 
         /// <summary>
         /// Submit application service information.
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public SpanProcess Process{ get; set; }
 
         /// <summary>
         /// Generated timestamp (ms).
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Span name.
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// Association relationship.
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public SpanReference[] References{ get; set; }
 
         /// <summary>
         /// Generated timestamp (ms).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Duration (ms).
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Span ID
         /// </summary>
-        [JsonProperty("SpanID")]
+        [Newtonsoft.Json.JsonProperty("SpanID")]
         public string SpanID{ get; set; }
 
         /// <summary>
         /// Generated timestamp (ms).
         /// </summary>
-        [JsonProperty("StartTimeMillis")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMillis")]
         public long? StartTimeMillis{ get; set; }
 
         /// <summary>
         /// Parent Span ID
         /// </summary>
-        [JsonProperty("ParentSpanID")]
+        [Newtonsoft.Json.JsonProperty("ParentSpanID")]
         public string ParentSpanID{ get; set; }
 
 

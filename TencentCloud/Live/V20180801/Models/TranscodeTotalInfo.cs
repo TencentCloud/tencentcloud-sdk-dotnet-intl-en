@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTotalInfo : AbstractModel
+    public class TranscodeTotalInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Usage time (Beijing time)
         /// Example: 2019-03-01 00:00:00
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Transcoding duration in minutes
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
@@ -45,14 +43,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// `topspeed_H264`: top speed codec-H264
         /// `topspeed_H265`: top speed codec-H265
         /// </summary>
-        [JsonProperty("ModuleCodec")]
+        [Newtonsoft.Json.JsonProperty("ModuleCodec")]
         public string ModuleCodec{ get; set; }
 
         /// <summary>
         /// Resolution
         /// Example: 540*480
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

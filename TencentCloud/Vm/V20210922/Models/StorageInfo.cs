@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageInfo : AbstractModel
+    public class StorageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Vm.V20210922.Models
         /// `URL`: Resource link
         /// `COS`: Tencent Cloud COS
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Resource link
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Tencent Cloud bucket information
         /// </summary>
-        [JsonProperty("BucketInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketInfo")]
         public BucketInfo BucketInfo{ get; set; }
 
 

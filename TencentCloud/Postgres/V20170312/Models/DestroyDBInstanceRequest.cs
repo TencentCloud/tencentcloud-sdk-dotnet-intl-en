@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestroyDBInstanceRequest : AbstractModel
+    public class DestroyDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the instance to be shut down</p>
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
 

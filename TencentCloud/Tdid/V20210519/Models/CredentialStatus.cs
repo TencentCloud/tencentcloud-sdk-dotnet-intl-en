@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CredentialStatus : AbstractModel
+    public class CredentialStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The credential ID.
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// The credential status. `0`: Invalid; `1`: Valid.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// The DID of the issuer.
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// A summary of the credential.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Digest")]
+        [Newtonsoft.Json.JsonProperty("Digest")]
         public string Digest{ get; set; }
 
         /// <summary>
         /// The credential signature.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// The last updated timestamp.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimeStamp")]
+        [Newtonsoft.Json.JsonProperty("TimeStamp")]
         public ulong? TimeStamp{ get; set; }
 
 

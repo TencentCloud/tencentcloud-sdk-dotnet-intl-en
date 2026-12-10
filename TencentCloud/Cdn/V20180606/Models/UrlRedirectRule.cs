@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UrlRedirectRule : AbstractModel
+    public class UrlRedirectRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Redirect status code. Valid values: 301, 302
         /// </summary>
-        [JsonProperty("RedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectStatusCode")]
         public long? RedirectStatusCode{ get; set; }
 
         /// <summary>
         /// URL to be matched. Only URLs are supported, while parameters are not. The exact match is used by default. In regex match, up to 5 wildcards `*` are supported. The URL can contain up to 1,024 characters.
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// Target URL, starting with `/` and excluding parameters. The path can contain up to 1,024 characters. The wildcards in the matching path can be respectively captured using `$1`, `$2`, `$3`, `$4`, and `$5`. Up to 10 values can be captured.
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
         /// <summary>
         /// Target host. It should be a standard domain name starting with `http://` or `https://`. If it is left empty, "http://[current domain name]" will be used by default.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RedirectHost")]
+        [Newtonsoft.Json.JsonProperty("RedirectHost")]
         public string RedirectHost{ get; set; }
 
         /// <summary>
         /// Whether to use full-path matching or arbitrary matching
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FullMatch")]
+        [Newtonsoft.Json.JsonProperty("FullMatch")]
         public bool? FullMatch{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public bool? Regex{ get; set; }
 
 

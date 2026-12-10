@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetApplicationVersionOnlineRequest : AbstractModel
+    public class SetApplicationVersionOnlineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application version ID.
         /// </summary>
-        [JsonProperty("ApplicationVersionId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionId")]
         public string ApplicationVersionId{ get; set; }
 
 

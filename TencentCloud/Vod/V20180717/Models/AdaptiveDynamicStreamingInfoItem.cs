@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingInfoItem : AbstractModel
+    public class AdaptiveDynamicStreamingInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Adaptive bitrate streaming specification.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Packaging format. Value range:</p><li>HLS;</li><li>DASH.</li>
         /// </summary>
-        [JsonProperty("Package")]
+        [Newtonsoft.Json.JsonProperty("Package")]
         public string Package{ get; set; }
 
         /// <summary>
         /// <p>Encryption type.</p>
         /// </summary>
-        [JsonProperty("DrmType")]
+        [Newtonsoft.Json.JsonProperty("DrmType")]
         public string DrmType{ get; set; }
 
         /// <summary>
         /// <p>Playback address.</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>Media file size, unit: byte.</p><li>For HLS media files, the size is the sum of the m3u8 and ts file sizes;</li><li>For DASH media files, the size is the sum of the mpd and fragment file sizes;</li><li><font color="red">Note</font>: This field is 0 for adaptive bitrate stream files generated before 2022-01-10T16:00:00Z.</li>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>Digital watermark type. Available values:</p><li>Trace means processed with traceable watermark;</li><li>CopyRight means processed with copyright watermark;</li><li>None means no digital watermark processing.</li>
         /// </summary>
-        [JsonProperty("DigitalWatermarkType")]
+        [Newtonsoft.Json.JsonProperty("DigitalWatermarkType")]
         public string DigitalWatermarkType{ get; set; }
 
         /// <summary>
         /// <p>List of substream info.</p>
         /// </summary>
-        [JsonProperty("SubStreamSet")]
+        [Newtonsoft.Json.JsonProperty("SubStreamSet")]
         public MediaSubStreamInfoItem[] SubStreamSet{ get; set; }
 
         /// <summary>
         /// <p>Copyright information.</p>
         /// </summary>
-        [JsonProperty("CopyRightWatermarkText")]
+        [Newtonsoft.Json.JsonProperty("CopyRightWatermarkText")]
         public string CopyRightWatermarkText{ get; set; }
 
         /// <summary>
         /// <p>Digital watermark template id.</p>
         /// </summary>
-        [JsonProperty("BlindWatermarkDefinition")]
+        [Newtonsoft.Json.JsonProperty("BlindWatermarkDefinition")]
         public long? BlindWatermarkDefinition{ get; set; }
 
         /// <summary>
         /// <p>Subtitle information list.</p>
         /// </summary>
-        [JsonProperty("SubtitleSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public MediaSubtitleItem[] SubtitleSet{ get; set; }
 
         /// <summary>
         /// <p>Unique identifier for default subtitle.</p>
         /// </summary>
-        [JsonProperty("DefaultSubtitleId")]
+        [Newtonsoft.Json.JsonProperty("DefaultSubtitleId")]
         public string DefaultSubtitleId{ get; set; }
 
         /// <summary>
         /// <p>DRM encryption method.</p>
         /// </summary>
-        [JsonProperty("DrmEncryptType")]
+        [Newtonsoft.Json.JsonProperty("DrmEncryptType")]
         public string DrmEncryptType{ get; set; }
 
 

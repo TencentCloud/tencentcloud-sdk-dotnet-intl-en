@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologyEdgeNew : AbstractModel
+    public class TopologyEdgeNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source node
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Edge ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Edge weight
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
         /// <summary>
         /// Target node
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// response time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Error rate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrRate")]
+        [Newtonsoft.Json.JsonProperty("ErrRate")]
         public float? ErrRate{ get; set; }
 
         /// <summary>
         /// throughput
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public float? Qps{ get; set; }
 
         /// <summary>
         /// Edge type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Edge color
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// SQL call count
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SqlRequestCount")]
         public float? SqlRequestCount{ get; set; }
 
         /// <summary>
         /// SQL call error count
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlErrorRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SqlErrorRequestCount")]
         public float? SqlErrorRequestCount{ get; set; }
 
         /// <summary>
         /// Source node type on the edge of the topology diagram. Application/MQ/DB.
         /// </summary>
-        [JsonProperty("SourceComp")]
+        [Newtonsoft.Json.JsonProperty("SourceComp")]
         public string SourceComp{ get; set; }
 
         /// <summary>
         /// Target node type on the edge of the topology diagram. Application/MQ/DB.
         /// </summary>
-        [JsonProperty("TargetComp")]
+        [Newtonsoft.Json.JsonProperty("TargetComp")]
         public string TargetComp{ get; set; }
 
 

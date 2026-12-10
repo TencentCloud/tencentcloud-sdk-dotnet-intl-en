@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyAlarmInfo : AbstractModel
+    public class AccessKeyAlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: Configuration risk
         /// 1: Custom risk
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Alarm count / risk quantity
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

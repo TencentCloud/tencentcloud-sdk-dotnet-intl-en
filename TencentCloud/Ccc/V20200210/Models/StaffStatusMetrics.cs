@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffStatusMetrics : AbstractModel
+    public class StaffStatusMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Agent status free available | busy busy | rest on break | notready not ready | aftercallwork post-call adjustment | offline offline.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Supplementary information on agent status.
         /// </summary>
-        [JsonProperty("StatusExtra")]
+        [Newtonsoft.Json.JsonProperty("StatusExtra")]
         public StaffStatusExtra StatusExtra{ get; set; }
 
         /// <summary>
         /// Total online duration of the day.
         /// </summary>
-        [JsonProperty("OnlineDuration")]
+        [Newtonsoft.Json.JsonProperty("OnlineDuration")]
         public long? OnlineDuration{ get; set; }
 
         /// <summary>
         /// Total available duration of the day.
         /// </summary>
-        [JsonProperty("FreeDuration")]
+        [Newtonsoft.Json.JsonProperty("FreeDuration")]
         public long? FreeDuration{ get; set; }
 
         /// <summary>
         /// Total busy duration of the day.
         /// </summary>
-        [JsonProperty("BusyDuration")]
+        [Newtonsoft.Json.JsonProperty("BusyDuration")]
         public long? BusyDuration{ get; set; }
 
         /// <summary>
         /// Total not ready status duration of the day.
         /// </summary>
-        [JsonProperty("NotReadyDuration")]
+        [Newtonsoft.Json.JsonProperty("NotReadyDuration")]
         public long? NotReadyDuration{ get; set; }
 
         /// <summary>
         /// Total break duration of the day.
         /// </summary>
-        [JsonProperty("RestDuration")]
+        [Newtonsoft.Json.JsonProperty("RestDuration")]
         public long? RestDuration{ get; set; }
 
         /// <summary>
         /// Adjust the total duration of after-call work for the day.
         /// </summary>
-        [JsonProperty("AfterCallWorkDuration")]
+        [Newtonsoft.Json.JsonProperty("AfterCallWorkDuration")]
         public long? AfterCallWorkDuration{ get; set; }
 
         /// <summary>
         /// Reason for break.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Whether to reserve break status.
         /// </summary>
-        [JsonProperty("ReserveRest")]
+        [Newtonsoft.Json.JsonProperty("ReserveRest")]
         public bool? ReserveRest{ get; set; }
 
         /// <summary>
         /// Whether to reserve not ready status.
         /// </summary>
-        [JsonProperty("ReserveNotReady")]
+        [Newtonsoft.Json.JsonProperty("ReserveNotReady")]
         public bool? ReserveNotReady{ get; set; }
 
         /// <summary>
         /// Cell phone answering pattern: 0 - off | 1 - only when offline | 2 - always.
         /// </summary>
-        [JsonProperty("UseMobileAccept")]
+        [Newtonsoft.Json.JsonProperty("UseMobileAccept")]
         public long? UseMobileAccept{ get; set; }
 
         /// <summary>
         /// Cell phone outbound call switch.
         /// </summary>
-        [JsonProperty("UseMobileCallOut")]
+        [Newtonsoft.Json.JsonProperty("UseMobileCallOut")]
         public bool? UseMobileCallOut{ get; set; }
 
         /// <summary>
         /// Last online timestamp.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastOnlineTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastOnlineTimestamp")]
         public long? LastOnlineTimestamp{ get; set; }
 
         /// <summary>
         /// Last status timestamp.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastStatusTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastStatusTimestamp")]
         public long? LastStatusTimestamp{ get; set; }
 
         /// <summary>
         /// Specifies the endpoint information for customer service logon.
         /// </summary>
-        [JsonProperty("ClientInfo")]
+        [Newtonsoft.Json.JsonProperty("ClientInfo")]
         public ClientInfo[] ClientInfo{ get; set; }
 
 

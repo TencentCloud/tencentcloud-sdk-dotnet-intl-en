@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntlBatchDetails : AbstractModel
+    public class IntlBatchDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the bulk task.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// The task status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The reason.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// The reason, expressed in Chinese.
         /// </summary>
-        [JsonProperty("ReasonZh")]
+        [Newtonsoft.Json.JsonProperty("ReasonZh")]
         public string ReasonZh{ get; set; }
 
 

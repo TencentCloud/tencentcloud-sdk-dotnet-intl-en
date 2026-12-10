@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkAclEntriesRequest : AbstractModel
+    public class ModifyNetworkAclEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network ACL instance ID, such as `acl-12345678`.
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// Network ACL rule set. `NetworkAclEntrySet` and `NetworkAclQuintupleSet` cannot be entered at the same time.
         /// </summary>
-        [JsonProperty("NetworkAclEntrySet")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclEntrySet")]
         public NetworkAclEntrySet NetworkAclEntrySet{ get; set; }
 
         /// <summary>
         /// Network ACL quintuple rule set. `NetworkAclEntrySet` and `NetworkAclQuintupleSet` cannot be entered at the same time.
         /// </summary>
-        [JsonProperty("NetworkAclQuintupleSet")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclQuintupleSet")]
         public NetworkAclQuintupleEntries NetworkAclQuintupleSet{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareFaceRequest : AbstractModel
+    public class CompareFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// If there are multiple faces in the image, only the face with the largest size will be selected.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("ImageA")]
+        [Newtonsoft.Json.JsonProperty("ImageA")]
         public string ImageA{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// If there are multiple faces in the image, only the face with the largest size will be selected.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("ImageB")]
+        [Newtonsoft.Json.JsonProperty("ImageB")]
         public string ImageB{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// If there are multiple faces in the image, only the face with the largest size will be selected.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("UrlA")]
+        [Newtonsoft.Json.JsonProperty("UrlA")]
         public string UrlA{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// If there are multiple faces in the image, only the face with the largest size will be selected.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("UrlB")]
+        [Newtonsoft.Json.JsonProperty("UrlB")]
         public string UrlB{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// 
         /// Different algorithm model versions correspond to different face recognition algorithms. The 3.0 version has a better overall effect than the legacy version and is recommended.
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
@@ -90,13 +88,13 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Default value: 0. 
         /// If the image quality does not meet the requirement, the returned result will prompt that the detected image quality is unsatisfactory.
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
         /// Whether to enable the support for rotated image recognition. 0: no; 1: yes. Default value: 0. When the face in the image is rotated and the image has no EXIF information, if this parameter is not enabled, the face in the image cannot be correctly detected and recognized. If you are sure that the input image contains EXIF information or the face in the image will not be rotated, do not enable this parameter, as the overall time consumption may increase by hundreds of milliseconds after it is enabled.
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartAITranscriptionRequest : AbstractModel
+    public class StartAITranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// [SdkAppId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#SdkAppId) of TRTC, which is the same as the SdkAppId used by the room with transcription task enabled.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// [RoomId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#RoomId) of TRTC refers to the room number that enables the transcription task.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// Transcription robot parameters.
         /// </summary>
-        [JsonProperty("TranscriptionParams")]
+        [Newtonsoft.Json.JsonProperty("TranscriptionParams")]
         public TranscriptionParams TranscriptionParams{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// Note:.
         /// When TranscriptionMode is 0, ensure only one task is initiated in a room. if multiple tasks are initiated, robots will subscribe to each other. unless the task is stopped proactively, it will timeout exit after 10 hours. in such cases, it is advisable to fill in SessionId to ensure subsequent repeated tasks fail.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Type of the TRTC room number. 0 indicates digit room number, 1 indicates string room number. by default if left blank, it is digit room number.
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// Speech recognition configuration.
         /// </summary>
-        [JsonProperty("RecognizeConfig")]
+        [Newtonsoft.Json.JsonProperty("RecognizeConfig")]
         public RecognizeConfig RecognizeConfig{ get; set; }
 
         /// <summary>
         /// Translate configuration details.
         /// </summary>
-        [JsonProperty("TranslationConfig")]
+        [Newtonsoft.Json.JsonProperty("TranslationConfig")]
         public TranslationConfig TranslationConfig{ get; set; }
 
 

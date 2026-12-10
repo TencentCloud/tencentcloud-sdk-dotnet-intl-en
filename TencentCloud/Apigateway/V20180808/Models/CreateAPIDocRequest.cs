@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAPIDocRequest : AbstractModel
+    public class CreateAPIDocRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API document name
         /// </summary>
-        [JsonProperty("ApiDocName")]
+        [Newtonsoft.Json.JsonProperty("ApiDocName")]
         public string ApiDocName{ get; set; }
 
         /// <summary>
         /// Service name
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Environment name
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// List of APIs for which to generate documents
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
 

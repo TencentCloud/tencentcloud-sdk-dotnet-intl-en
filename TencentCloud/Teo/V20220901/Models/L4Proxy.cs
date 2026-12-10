@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4Proxy : AbstractModel
+    public class L4Proxy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Layer 4 Proxy Instance ID.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Name of the L4 proxy instance.
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas: global availability zone (excluding the Chinese mainland);</li>
         ///  <li>global: global availability zone.</li>	
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Access via CNAME.
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// After fixed IP address is enabled, this value returns the corresponding access IP address. If not enabled, this value is empty.
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`banned`: The name server is banned.</li>
         /// <li>fail: deployment or disabling failed.</li>	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -80,41 +78,41 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li> 
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public string Ipv6{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable the fixed IP address.
         /// <li>`on`: Enable;</li> <li>`off`: Disable.</li>
         /// </summary>
-        [JsonProperty("StaticIp")]
+        [Newtonsoft.Json.JsonProperty("StaticIp")]
         public string StaticIp{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable network optimization in the Chinese mainland.
         /// <li>on: Enable.</li> <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public string AccelerateMainland{ get; set; }
 
         /// <summary>
         /// Security protection configuration.
         /// This field is deprecated.
         /// </summary>
-        [JsonProperty("DDosProtectionConfig")]
+        [Newtonsoft.Json.JsonProperty("DDosProtectionConfig")]
         [System.Obsolete]
         public DDosProtectionConfig DDosProtectionConfig{ get; set; }
 
         /// <summary>
         /// Number of forwarding rules under the layer 4 proxy instance.
         /// </summary>
-        [JsonProperty("L4ProxyRuleCount")]
+        [Newtonsoft.Json.JsonProperty("L4ProxyRuleCount")]
         public long? L4ProxyRuleCount{ get; set; }
 
         /// <summary>
         /// Latest modification time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

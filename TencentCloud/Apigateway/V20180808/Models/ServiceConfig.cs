@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceConfig : AbstractModel
+    public class ServiceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The backend type. It’s available when `vpc` is enabled. Values: `clb`, `cvm` and `upstream`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Unique VPC ID.
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// API backend service URL, which is required if `ServiceType` is `HTTP`.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// API backend service path, such as `/path`, which is required if `ServiceType` is `HTTP`. The frontend and backend paths can be different.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// API backend service request method, such as `GET`, which is required if `ServiceType` is `HTTP`. The frontend and backend methods can be different
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// It’s required for `upstream`.
         /// Note: This field may return `NULL`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpstreamId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamId")]
         public string UpstreamId{ get; set; }
 
         /// <summary>
         /// API backend COS configuration. It’s required if the `ServiceType` is ·`COS`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CosConfig")]
+        [Newtonsoft.Json.JsonProperty("CosConfig")]
         public CosConfig CosConfig{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcHunyuan3DTaskOutput : AbstractModel
+    public class AigcHunyuan3DTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Output file information for an AIGC Hunyuan 3D task.</p>
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcHunyuan3DTaskOutputFileInfo[] FileInfos{ get; set; }
 
 

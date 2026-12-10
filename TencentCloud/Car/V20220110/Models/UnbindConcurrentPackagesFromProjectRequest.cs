@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindConcurrentPackagesFromProjectRequest : AbstractModel
+    public class UnbindConcurrentPackagesFromProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Concurrency pack ID list.
         /// </summary>
-        [JsonProperty("ConcurrentIds")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentIds")]
         public string[] ConcurrentIds{ get; set; }
 
         /// <summary>
         /// Cloud application project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

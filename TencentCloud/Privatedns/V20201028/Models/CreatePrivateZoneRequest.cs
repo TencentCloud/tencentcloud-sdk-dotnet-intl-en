@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrivateZoneRequest : AbstractModel
+    public class CreatePrivateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name, which must be in the format of standard TLD
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Tags the private domain when it is created
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagInfo[] TagSet{ get; set; }
 
         /// <summary>
         /// Associates the private domain to a VPC when it is created
         /// </summary>
-        [JsonProperty("VpcSet")]
+        [Newtonsoft.Json.JsonProperty("VpcSet")]
         public VpcInfo[] VpcSet{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether to enable subdomain recursive DNS. Valid values: `ENABLED` (default) and `DISABLED`.
         /// </summary>
-        [JsonProperty("DnsForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsForwardStatus")]
         public string DnsForwardStatus{ get; set; }
 
         /// <summary>
         /// Associates the private domain to a VPC when it is created
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         [System.Obsolete]
         public VpcInfo[] Vpcs{ get; set; }
 
         /// <summary>
         /// List of authorized accounts' VPCs to associate with the private domain
         /// </summary>
-        [JsonProperty("AccountVpcSet")]
+        [Newtonsoft.Json.JsonProperty("AccountVpcSet")]
         public AccountVpcInfo[] AccountVpcSet{ get; set; }
 
         /// <summary>
         /// Whether to enable CNAME flattening. Valid values: `ENABLED` (default) and `DISABLED`.
         /// </summary>
-        [JsonProperty("CnameSpeedupStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedupStatus")]
         public string CnameSpeedupStatus{ get; set; }
 
 

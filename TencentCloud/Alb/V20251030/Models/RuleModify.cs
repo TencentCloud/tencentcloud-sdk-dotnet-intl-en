@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleModify : AbstractModel
+    public class RuleModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Action list of the forwarding rule.
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public RuleAction[] Actions{ get; set; }
 
         /// <summary>
         /// List of forward rule conditions.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public RuleCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// Priority. A smaller value indicates higher priority. Value range: 1-10000.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Forwarding rule ID in the format of `rule-` followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Forwarding rule name.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
 

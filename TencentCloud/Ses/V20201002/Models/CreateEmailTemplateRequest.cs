@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEmailTemplateRequest : AbstractModel
+    public class CreateEmailTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Template content.
         /// </summary>
-        [JsonProperty("TemplateContent")]
+        [Newtonsoft.Json.JsonProperty("TemplateContent")]
         public TemplateContent TemplateContent{ get; set; }
 
 

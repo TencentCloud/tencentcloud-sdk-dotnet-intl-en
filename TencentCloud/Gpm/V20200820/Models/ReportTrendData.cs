@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportTrendData : AbstractModel
+    public class ReportTrendData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total count
         /// </summary>
-        [JsonProperty("TotalList")]
+        [Newtonsoft.Json.JsonProperty("TotalList")]
         public string[] TotalList{ get; set; }
 
         /// <summary>
         /// Number of requests cancelled
         /// </summary>
-        [JsonProperty("CancelList")]
+        [Newtonsoft.Json.JsonProperty("CancelList")]
         public string[] CancelList{ get; set; }
 
         /// <summary>
         /// Number of successes
         /// </summary>
-        [JsonProperty("SuccessList")]
+        [Newtonsoft.Json.JsonProperty("SuccessList")]
         public string[] SuccessList{ get; set; }
 
         /// <summary>
         /// Number of failures
         /// </summary>
-        [JsonProperty("FailList")]
+        [Newtonsoft.Json.JsonProperty("FailList")]
         public string[] FailList{ get; set; }
 
         /// <summary>
         /// Number of request timeout
         /// </summary>
-        [JsonProperty("TimeoutList")]
+        [Newtonsoft.Json.JsonProperty("TimeoutList")]
         public string[] TimeoutList{ get; set; }
 
         /// <summary>
         /// Time array in seconds
         /// </summary>
-        [JsonProperty("TimeList")]
+        [Newtonsoft.Json.JsonProperty("TimeList")]
         public string[] TimeList{ get; set; }
 
 

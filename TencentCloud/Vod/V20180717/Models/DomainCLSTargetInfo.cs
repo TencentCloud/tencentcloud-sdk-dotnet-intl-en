@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainCLSTargetInfo : AbstractModel
+    public class DomainCLSTargetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Log push target in the Chinese mainland.
         /// </summary>
-        [JsonProperty("ChineseMainlandCLSTargetInfo")]
+        [Newtonsoft.Json.JsonProperty("ChineseMainlandCLSTargetInfo")]
         public AreaCLSTargetInfo ChineseMainlandCLSTargetInfo{ get; set; }
 
         /// <summary>
         /// Log push targets outside the Chinese mainland.
         /// </summary>
-        [JsonProperty("OutsideChineseMainlandCLSTargetInfo")]
+        [Newtonsoft.Json.JsonProperty("OutsideChineseMainlandCLSTargetInfo")]
         public AreaCLSTargetInfo OutsideChineseMainlandCLSTargetInfo{ get; set; }
 
 

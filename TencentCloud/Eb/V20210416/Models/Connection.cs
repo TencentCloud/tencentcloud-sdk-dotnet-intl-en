@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Connection : AbstractModel
+    public class Connection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// Switch
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Connector ID
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
         /// Event bus ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// Connector description
         /// </summary>
-        [JsonProperty("ConnectionDescription")]
+        [Newtonsoft.Json.JsonProperty("ConnectionDescription")]
         public ConnectionDescription ConnectionDescription{ get; set; }
 
         /// <summary>
         /// Connector name
         /// </summary>
-        [JsonProperty("ConnectionName")]
+        [Newtonsoft.Json.JsonProperty("ConnectionName")]
         public string ConnectionName{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

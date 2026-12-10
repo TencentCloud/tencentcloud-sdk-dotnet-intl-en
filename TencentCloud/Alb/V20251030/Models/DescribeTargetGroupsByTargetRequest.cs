@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetGroupsByTargetRequest : AbstractModel
+    public class DescribeTargetGroupsByTargetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backend service instance ID. For a CVM instance, the format is "ins-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string[] TargetId{ get; set; }
 
 

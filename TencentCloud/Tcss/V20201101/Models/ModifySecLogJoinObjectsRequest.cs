@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogJoinObjectsRequest : AbstractModel
+    public class ModifySecLogJoinObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// Container startup: container_launch
         /// K8s API: k8s_api
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// Bound list
         /// </summary>
-        [JsonProperty("BindList")]
+        [Newtonsoft.Json.JsonProperty("BindList")]
         public string[] BindList{ get; set; }
 
         /// <summary>
         /// List of assets to be unbound. When the node scope involves all nodes, this parameter indicates the list of assets to be excluded.
         /// </summary>
-        [JsonProperty("UnBindList")]
+        [Newtonsoft.Json.JsonProperty("UnBindList")]
         public string[] UnBindList{ get; set; }
 
         /// <summary>
@@ -50,19 +48,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `NORMAL`: General node (default)
         /// `SUPER`: Super node
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Log node scope type. 0: specified; 1: all.
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public long? RangeType{ get; set; }
 
         /// <summary>
         /// Whether new assets are accessed automatically. This parameter is valid only when the node scope involves all nodes.
         /// </summary>
-        [JsonProperty("AutoJoin")]
+        [Newtonsoft.Json.JsonProperty("AutoJoin")]
         public bool? AutoJoin{ get; set; }
 
 

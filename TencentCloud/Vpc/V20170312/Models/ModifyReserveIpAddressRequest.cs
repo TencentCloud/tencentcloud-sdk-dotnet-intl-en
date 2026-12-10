@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReserveIpAddressRequest : AbstractModel
+    public class ModifyReserveIpAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the VPC.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unique ID of the reserved private IP address.
         /// </summary>
-        [JsonProperty("ReserveIpId")]
+        [Newtonsoft.Json.JsonProperty("ReserveIpId")]
         public string ReserveIpId{ get; set; }
 
         /// <summary>
         /// Name of the reserved private IP address.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of the reserved private IP address.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetSummary : AbstractModel
+    public class ComplianceAssetSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Whether it is the first check. This parameter is used together with `CheckStatus`.
         /// </summary>
-        [JsonProperty("IsCustomerFirstCheck")]
+        [Newtonsoft.Json.JsonProperty("IsCustomerFirstCheck")]
         public bool? IsCustomerFirstCheck{ get; set; }
 
         /// <summary>
@@ -49,127 +47,127 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// `CHECK_FAILED`: Check failed.
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// The detection progress of this category is a number between 0 and 100. If not in progress, field not found.
         /// </summary>
-        [JsonProperty("CheckProgress")]
+        [Newtonsoft.Json.JsonProperty("CheckProgress")]
         public float? CheckProgress{ get; set; }
 
         /// <summary>
         /// Number of check items that the asset passed
         /// </summary>
-        [JsonProperty("PassedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassedPolicyItemCount")]
         public ulong? PassedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of check items that the asset failed
         /// </summary>
-        [JsonProperty("FailedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedPolicyItemCount")]
         public ulong? FailedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of critical check items that the asset failed
         /// </summary>
-        [JsonProperty("FailedCriticalPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCriticalPolicyItemCount")]
         public ulong? FailedCriticalPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of high-risk check items that the asset failed
         /// </summary>
-        [JsonProperty("FailedHighRiskPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedHighRiskPolicyItemCount")]
         public ulong? FailedHighRiskPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of medium-risk check items that the asset failed
         /// </summary>
-        [JsonProperty("FailedMediumRiskPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedMediumRiskPolicyItemCount")]
         public ulong? FailedMediumRiskPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of low-risk check items that the asset failed
         /// </summary>
-        [JsonProperty("FailedLowRiskPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedLowRiskPolicyItemCount")]
         public ulong? FailedLowRiskPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of prompt check items of the asset
         /// </summary>
-        [JsonProperty("NoticePolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("NoticePolicyItemCount")]
         public ulong? NoticePolicyItemCount{ get; set; }
 
         /// <summary>
         /// Number of assets that passed the check
         /// </summary>
-        [JsonProperty("PassedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("PassedAssetCount")]
         public ulong? PassedAssetCount{ get; set; }
 
         /// <summary>
         /// Number of assets that failed the check
         /// </summary>
-        [JsonProperty("FailedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("FailedAssetCount")]
         public ulong? FailedAssetCount{ get; set; }
 
         /// <summary>
         /// Asset compliance rate. Value range: 0-100.
         /// </summary>
-        [JsonProperty("AssetPassedRate")]
+        [Newtonsoft.Json.JsonProperty("AssetPassedRate")]
         public float? AssetPassedRate{ get; set; }
 
         /// <summary>
         /// Number of assets that failed the check
         /// </summary>
-        [JsonProperty("ScanFailedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("ScanFailedAssetCount")]
         public ulong? ScanFailedAssetCount{ get; set; }
 
         /// <summary>
         /// Time taken for last detection, in seconds.
         /// </summary>
-        [JsonProperty("CheckCostTime")]
+        [Newtonsoft.Json.JsonProperty("CheckCostTime")]
         public float? CheckCostTime{ get; set; }
 
         /// <summary>
         /// Last detection time.
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// Scheduled check rule
         /// </summary>
-        [JsonProperty("PeriodRule")]
+        [Newtonsoft.Json.JsonProperty("PeriodRule")]
         public CompliancePeriodTaskRule PeriodRule{ get; set; }
 
         /// <summary>
         /// Total Number of Enabled Check Items
         /// </summary>
-        [JsonProperty("OpenPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("OpenPolicyItemCount")]
         public ulong? OpenPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Total Number of Ignored Check Items
         /// </summary>
-        [JsonProperty("IgnoredPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoredPolicyItemCount")]
         public ulong? IgnoredPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Total number of detection items.
         /// </summary>
-        [JsonProperty("TotalPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPolicyItemCount")]
         public ulong? TotalPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Detection hosts
         /// </summary>
-        [JsonProperty("DetectHostCount")]
+        [Newtonsoft.Json.JsonProperty("DetectHostCount")]
         public ulong? DetectHostCount{ get; set; }
 
         /// <summary>
         /// Remaining time of the current task, in seconds.
         /// </summary>
-        [JsonProperty("LeftTime")]
+        [Newtonsoft.Json.JsonProperty("LeftTime")]
         public ulong? LeftTime{ get; set; }
 
 

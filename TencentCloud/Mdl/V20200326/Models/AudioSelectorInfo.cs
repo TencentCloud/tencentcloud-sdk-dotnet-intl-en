@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioSelectorInfo : AbstractModel
+    public class AudioSelectorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio name, which can contain 1-32 letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Audio `Pid` selection.
         /// </summary>
-        [JsonProperty("AudioPidSelection")]
+        [Newtonsoft.Json.JsonProperty("AudioPidSelection")]
         public AudioPidSelectionInfo AudioPidSelection{ get; set; }
 
         /// <summary>
         /// Audio input type. Value range: 'PID_SELECTOR' | 'TRACK_SELECTOR'. Default value: PID_SELECTOR.
         /// </summary>
-        [JsonProperty("AudioSelectorType")]
+        [Newtonsoft.Json.JsonProperty("AudioSelectorType")]
         public string AudioSelectorType{ get; set; }
 
         /// <summary>
         /// AudioTrack configuration.
         /// </summary>
-        [JsonProperty("AudioTrackSelection")]
+        [Newtonsoft.Json.JsonProperty("AudioTrackSelection")]
         public InputTracks AudioTrackSelection{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMqMsgTraceRequest : AbstractModel
+    public class DescribeMqMsgTraceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pulsar,rocketmq,rabbitmq,cmq
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Message ID
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// Cluster id. cmq is empty.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Namespace. cmq is empty.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic. empty for cmq. group id when querying rocketmq dead letters.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// cmq is required. fill in the blank for other protocols.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Consumer Group and Subscription
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The value is true when querying dead letters, and only valid for RocketMQ.
         /// </summary>
-        [JsonProperty("QueryDlqMsg")]
+        [Newtonsoft.Json.JsonProperty("QueryDlqMsg")]
         public bool? QueryDlqMsg{ get; set; }
 
         /// <summary>
         /// Message production time.
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
 

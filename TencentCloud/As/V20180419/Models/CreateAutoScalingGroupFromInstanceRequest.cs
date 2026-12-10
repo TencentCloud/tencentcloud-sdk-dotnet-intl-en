@@ -17,47 +17,45 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoScalingGroupFromInstanceRequest : AbstractModel
+    public class CreateAutoScalingGroupFromInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The scaling group name. It must be unique under your account. The name can only contain letters, numbers, underscore, hyphen "-" and periods. It cannot exceed 55 bytes.
         /// </summary>
-        [JsonProperty("AutoScalingGroupName")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupName")]
         public string AutoScalingGroupName{ get; set; }
 
         /// <summary>
         /// Instance ID. you can get the instance ID by logging in to the [console](https://console.cloud.tencent.com/cvm/index) or making an api call to [DescribeInstances](https://intl.cloud.tencent.com/document/api/213/15728?from_cn_redirect=1) and retrieving the `InstanceId` from the returned information.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Minimum number of instances. value range: [0,2000]. to meet MaxSize >= DesiredCapacity >= MinSize at the same time.
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// Maximum instance count. value range [0,2000]. to meet MaxSize >= DesiredCapacity >= MinSize.
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
         /// <summary>
         /// Expected number of instances, value ranges from 0 to 2000, default value equals current MinSize, to meet MaxSize >= DesiredCapacity >= MinSize.
         /// </summary>
-        [JsonProperty("DesiredCapacity")]
+        [Newtonsoft.Json.JsonProperty("DesiredCapacity")]
         public long? DesiredCapacity{ get; set; }
 
         /// <summary>
         /// Whether to inherit the instance tag. Default value: False
         /// </summary>
-        [JsonProperty("InheritInstanceTag")]
+        [Newtonsoft.Json.JsonProperty("InheritInstanceTag")]
         public bool? InheritInstanceTag{ get; set; }
 
 

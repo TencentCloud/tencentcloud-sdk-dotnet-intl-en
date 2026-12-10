@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSnapshotTaskRequest : AbstractModel
+    public class CreateSnapshotTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whiteboard parameters.
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public SnapshotWhiteboard Whiteboard{ get; set; }
 
         /// <summary>
         /// `SdkAppId` of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Whiteboard room ID.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// Callback URL to which the whiteboard snapshot result is to be sent.
         /// </summary>
-        [JsonProperty("CallbackURL")]
+        [Newtonsoft.Json.JsonProperty("CallbackURL")]
         public string CallbackURL{ get; set; }
 
         /// <summary>
         /// `COS` bucket in which the generated whiteboard snapshot file is to be stored. If you leave this parameter empty, the generated file will be stored in the public bucket and retained for only three days.
         /// </summary>
-        [JsonProperty("COS")]
+        [Newtonsoft.Json.JsonProperty("COS")]
         public SnapshotCOS COS{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// **Note: The `LatestMarksOnly` mode takes effect only when the `addSnapshotMark` API is called by using Tencent Interactive Whiteboard SDK v2.6.8 or later. Otherwise, even if this parameter is set to `LatestMarksOnly`, the default `AllMarks` mode is used.**
         /// </summary>
-        [JsonProperty("SnapshotMode")]
+        [Newtonsoft.Json.JsonProperty("SnapshotMode")]
         public string SnapshotMode{ get; set; }
 
 

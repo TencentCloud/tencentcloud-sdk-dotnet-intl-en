@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelUsageSummary : AbstractModel
+    public class ModelUsageSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of calls (top-level count of API calls)</p>
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public float? CallCount{ get; set; }
+
+        /// <summary>
+        /// <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConsumptionPU")]
+        public float? ConsumptionPU{ get; set; }
 
         /// <summary>
         /// <p>Whether it is the default knowledge base</p>
         /// </summary>
-        [JsonProperty("IsDefaultKB")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultKB")]
         public bool? IsDefaultKB{ get; set; }
 
         /// <summary>
         /// <p>Model name, flag indicating the AI model used</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
-        /// <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+        /// <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
         /// </summary>
-        [JsonProperty("ResourceConsumptionList")]
+        [Newtonsoft.Json.JsonProperty("ResourceConsumptionList")]
         public ResourceConsumption[] ResourceConsumptionList{ get; set; }
-
-        /// <summary>
-        /// <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-        /// </summary>
-        [JsonProperty("ConsumptionPU")]
-        public float? ConsumptionPU{ get; set; }
 
 
         /// <summary>
@@ -61,10 +59,10 @@ namespace TencentCloud.Adp.V20260520.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "CallCount", this.CallCount);
+            this.SetParamSimple(map, prefix + "ConsumptionPU", this.ConsumptionPU);
             this.SetParamSimple(map, prefix + "IsDefaultKB", this.IsDefaultKB);
             this.SetParamSimple(map, prefix + "ModelName", this.ModelName);
             this.SetParamArrayObj(map, prefix + "ResourceConsumptionList.", this.ResourceConsumptionList);
-            this.SetParamSimple(map, prefix + "ConsumptionPU", this.ConsumptionPU);
         }
     }
 }

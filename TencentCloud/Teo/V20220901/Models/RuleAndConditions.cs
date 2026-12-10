@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleAndConditions : AbstractModel
+    public class RuleAndConditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Condition of a rule engine. This condition is considered met if all items in the array are met.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public RuleCondition[] Conditions{ get; set; }
 
 

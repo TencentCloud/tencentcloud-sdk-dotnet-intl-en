@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimedMetadataSettingInfo : AbstractModel
+    public class TimedMetadataSettingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to pass through ID3 info. Available values:
         /// 0:NO_PASSTHROUGH, 1:PASSTHROUGH, default 0.
         /// </summary>
-        [JsonProperty("Behavior")]
+        [Newtonsoft.Json.JsonProperty("Behavior")]
         public ulong? Behavior{ get; set; }
 
 

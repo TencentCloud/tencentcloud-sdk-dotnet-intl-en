@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeMediaItem : AbstractModel
+    public class ComposeMediaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,43 +31,43 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`Subtitle` </li>
         /// <li>`Empty` </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The information of the video element, which is valid if `Type` is `Video`.
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public ComposeVideoItem Video{ get; set; }
 
         /// <summary>
         /// The information of the audio element, which is valid if `Type` is `Audio`.
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public ComposeAudioItem Audio{ get; set; }
 
         /// <summary>
         /// The information of the image element, which is valid if `Type` is `Image`.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public ComposeImageItem Image{ get; set; }
 
         /// <summary>
         /// The information of the transition element, which is valid if `Type` is `Transition`.
         /// </summary>
-        [JsonProperty("Transition")]
+        [Newtonsoft.Json.JsonProperty("Transition")]
         public ComposeTransitionItem Transition{ get; set; }
 
         /// <summary>
         /// The information of the subtitle element, which is valid if `Type` is `Subtitle`.
         /// </summary>
-        [JsonProperty("Subtitle")]
+        [Newtonsoft.Json.JsonProperty("Subtitle")]
         public ComposeSubtitleItem Subtitle{ get; set; }
 
         /// <summary>
         /// The information of the empty element, which is valid if `Type` is `Empty`. An empty element is used as a placeholder in the timeline.
         /// </summary>
-        [JsonProperty("Empty")]
+        [Newtonsoft.Json.JsonProperty("Empty")]
         public ComposeEmptyItem Empty{ get; set; }
 
 

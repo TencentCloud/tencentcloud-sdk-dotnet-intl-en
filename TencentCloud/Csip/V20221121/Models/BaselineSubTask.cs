@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineSubTask : AbstractModel
+    public class BaselineSubTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subtask ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>ID of the main task it belongs to (corresponds to BaselineMainTask.ID).</p>
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public ulong? TaskID{ get; set; }
 
         /// <summary>
         /// <p>Execution result of the subtask. Value:</p><ul><li>SUCCESS: successful</li><li>FAILED: failed</li><li>USER_CANCELED: canceled by the user</li><li>CHECKING: detecting</li><li>UNKNOWN: unknown status</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Appid of the tenant associated with the subtask.</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// <p>Subtask start execution time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Subtask end time. If not ended, it is empty</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>Detect asset major category, case-sensitive between host baseline and container cluster baseline. Parameter Value:</p><ul><li>HOST: host</li><li>CLUSTER: container cluster</li></ul>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
         /// <summary>
         /// <p>Host asset information returned when CheckAssetType=HOST. Empty when CheckAssetType=CLUSTER.</p>
         /// </summary>
-        [JsonProperty("HostAsset")]
+        [Newtonsoft.Json.JsonProperty("HostAsset")]
         public BaselineHostAsset HostAsset{ get; set; }
 
         /// <summary>
         /// <p>Status code: In case of failure, a failure code is returned (for example, AGENT_OFFLINE, SCAN_TIMEOUT, CLIENT_SCAN_FAILED). During detection, the detection status is returned. It is empty for success or user cancellation.</p>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public string ErrCode{ get; set; }
 
         /// <summary>
         /// <p>Detailed description of the reason for failure. Empty on success, canceled by the user, or during detection.</p>
         /// </summary>
-        [JsonProperty("ErrMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrMessage")]
         public string ErrMessage{ get; set; }
 
         /// <summary>
         /// <p>Solution recommendation in case of failure. Empty for success, canceled by the user, or in-progress detection.</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>Cluster asset information returned when CheckAssetType=CLUSTER. Empty when CheckAssetType=HOST.</p>
         /// </summary>
-        [JsonProperty("ClusterAsset")]
+        [Newtonsoft.Json.JsonProperty("ClusterAsset")]
         public BaselineClusterAsset ClusterAsset{ get; set; }
 
 

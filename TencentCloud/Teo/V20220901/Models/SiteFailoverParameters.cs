@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SiteFailoverParameters : AbstractModel
+    public class SiteFailoverParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status code for origin fault migration condition. Origin migration is executed as specified in SiteFailoverParams only when the response status code returned by the origin hits the value of this field. The parameter value is one of 4xx and 5xx.
         /// </summary>
-        [JsonProperty("SiteFailoverStatusCodes")]
+        [Newtonsoft.Json.JsonProperty("SiteFailoverStatusCodes")]
         public long?[] SiteFailoverStatusCodes{ get; set; }
 
         /// <summary>
         /// List of origin server failover configuration parameters. Minimum length: 1. Maximum length: 2.
         /// </summary>
-        [JsonProperty("SiteFailoverParams")]
+        [Newtonsoft.Json.JsonProperty("SiteFailoverParams")]
         public SiteFailover[] SiteFailoverParams{ get; set; }
 
 

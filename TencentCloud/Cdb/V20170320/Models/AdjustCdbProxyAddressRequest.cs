@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustCdbProxyAddressRequest : AbstractModel
+    public class AdjustCdbProxyAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Proxy group ID, which can be obtained through the <a href="https://www.tencentcloud.com/document/api/236/90585?from_cn_redirect=1">DescribeCdbProxyInfo</a> API.</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>Weight allocation mode,<br>system Auto-Assignment: "system", custom: "custom"</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>Whether delay removal is enabled. Value: "true" | "false"</p>
         /// </summary>
-        [JsonProperty("IsKickOut")]
+        [Newtonsoft.Json.JsonProperty("IsKickOut")]
         public bool? IsKickOut{ get; set; }
 
         /// <summary>
         /// <p>Minimum retention quantity, minimum value: 0.<br>Description: Valid only when IsKickOut is true.</p>
         /// </summary>
-        [JsonProperty("MinCount")]
+        [Newtonsoft.Json.JsonProperty("MinCount")]
         public ulong? MinCount{ get; set; }
 
         /// <summary>
         /// <p>Delay removal threshold, minimum value: 1, value ranges from 1 to 10000, integer.</p>
         /// </summary>
-        [JsonProperty("MaxDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxDelay")]
         public ulong? MaxDelay{ get; set; }
 
         /// <summary>
         /// <p>Whether fault migration is enabled, value: "true" | "false"</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public bool? FailOver{ get; set; }
 
         /// <summary>
         /// <p>Automatically add RO. Parameter: "true" | "false"</p>
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public bool? AutoAddRo{ get; set; }
 
         /// <summary>
         /// <p>Whether it is read-only. Value: "true" | "false".</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public bool? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>Proxy group address ID. Obtain through the <a href="https://www.tencentcloud.com/document/api/236/90585?from_cn_redirect=1">DescribeCdbProxyInfo</a> API.</p>
         /// </summary>
-        [JsonProperty("ProxyAddressId")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddressId")]
         public string ProxyAddressId{ get; set; }
 
         /// <summary>
         /// <p>Whether transaction splitting is enabled. Value: "true" | "false". Default value: false.</p>
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// <p>Whether the connection pool is enabled. Off by default.<br>Note: If you need to use the database proxy connection pool capability, the kernel minor version of the MySQL 8.0 primary instance must be at least MySQL 8.0 20230630.</p>
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public bool? ConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>Read-write weight allocation. If WeightMode is passed in as system, the passed-in weight does not take effect and the default weight is assigned by the system.</p>
         /// </summary>
-        [JsonProperty("ProxyAllocation")]
+        [Newtonsoft.Json.JsonProperty("ProxyAllocation")]
         public ProxyAllocation[] ProxyAllocation{ get; set; }
 
         /// <summary>
         /// <p>Whether self-adaptive load balancing is enabled. Off by default.</p>
         /// </summary>
-        [JsonProperty("AutoLoadBalance")]
+        [Newtonsoft.Json.JsonProperty("AutoLoadBalance")]
         public bool? AutoLoadBalance{ get; set; }
 
         /// <summary>
         /// <p>Access mode: nearby - proximity access, balance - balanced allocation. Default is proximity access.</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to treat the libra node as an ordinary RO node</p>
         /// </summary>
-        [JsonProperty("ApNodeAsRoNode")]
+        [Newtonsoft.Json.JsonProperty("ApNodeAsRoNode")]
         public bool? ApNodeAsRoNode{ get; set; }
 
         /// <summary>
         /// <p>Whether to forward to other nodes in case of a libra node fault</p>
         /// </summary>
-        [JsonProperty("ApQueryToOtherNode")]
+        [Newtonsoft.Json.JsonProperty("ApQueryToOtherNode")]
         public bool? ApQueryToOtherNode{ get; set; }
 
 

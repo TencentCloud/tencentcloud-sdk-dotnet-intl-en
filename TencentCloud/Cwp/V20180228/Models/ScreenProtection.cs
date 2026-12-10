@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenProtection : AbstractModel
+    public class ScreenProtection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type value: virus scanning, brute force cracking, vulnerability scan, baseline check
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// Vulnerability scan: 0: never scanned or asset not paid; 1: vulnerability found; 2: no risk found.
         /// Baseline check: 0: never checked or asset not paid; 1: baseline risks found; 2: no risk found.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

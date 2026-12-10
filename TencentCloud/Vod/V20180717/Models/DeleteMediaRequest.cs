@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMediaRequest : AbstractModel
+    public class DeleteMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the media file.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Specify the part to delete this time. Default value: "[]", which means to delete the media and all its video processing files.
         /// </summary>
-        [JsonProperty("DeleteParts")]
+        [Newtonsoft.Json.JsonProperty("DeleteParts")]
         public MediaDeleteItem[] DeleteParts{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlertRecordHistoryRequest : AbstractModel
+    public class DescribeAlertRecordHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of the query time range, unix timestamp in milliseconds (ms)
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public ulong? From{ get; set; }
 
         /// <summary>
         /// End time of query time range, unix timestamp in milliseconds (ms)
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public ulong? To{ get; set; }
 
         /// <summary>
         /// Page offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of entries per page. Maximum value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Each request can have up to 10 `Filters` and 100 `Filter.Values`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

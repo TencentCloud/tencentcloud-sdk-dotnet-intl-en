@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRiskProcessEventsRequest : AbstractModel
+    public class ExportRiskProcessEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>BeginTime - String - whether required: no - process startup time - end</li>
         /// <li>Status - String - whether required: no - filter by status: 0 - pending; 1 - under detection; 2 - detected; 3 - exited; 4 - trusted</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting method: [ASC: ascending order|DESC: descending order]
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// [StartTime: Process start time | DetectTime: Last detection time]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

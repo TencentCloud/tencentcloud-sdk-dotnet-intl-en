@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRewriteRequest : AbstractModel
+    public class DescribeRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Array of CLB listener IDs
         /// </summary>
-        [JsonProperty("SourceListenerIds")]
+        [Newtonsoft.Json.JsonProperty("SourceListenerIds")]
         public string[] SourceListenerIds{ get; set; }
 
         /// <summary>
         /// Array of CLB forwarding rule IDs
         /// </summary>
-        [JsonProperty("SourceLocationIds")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationIds")]
         public string[] SourceLocationIds{ get; set; }
 
 

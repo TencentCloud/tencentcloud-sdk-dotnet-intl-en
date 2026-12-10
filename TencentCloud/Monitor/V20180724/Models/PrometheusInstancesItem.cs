@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusInstancesItem : AbstractModel
+    public class PrometheusInstancesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -43,38 +41,38 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>3: Pay-as-you-go</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public long? InstanceChargeType{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// AZ
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Storage period
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("DataRetentionTime")]
         public long? DataRetentionTime{ get; set; }
 
         /// <summary>
@@ -90,20 +88,20 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>9: Service suspended for overdue payment</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// Grafana dashboard URL
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GrafanaURL")]
+        [Newtonsoft.Json.JsonProperty("GrafanaURL")]
         public string GrafanaURL{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
@@ -111,28 +109,28 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>0: Disabled</li>
         /// <li>1: Enabled</li>
         /// </summary>
-        [JsonProperty("EnableGrafana")]
+        [Newtonsoft.Json.JsonProperty("EnableGrafana")]
         public long? EnableGrafana{ get; set; }
 
         /// <summary>
         /// Instance IPv4 address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IPv4Address")]
+        [Newtonsoft.Json.JsonProperty("IPv4Address")]
         public string IPv4Address{ get; set; }
 
         /// <summary>
         /// List of tags associated with the instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public PrometheusTag[] TagSpecification{ get; set; }
 
         /// <summary>
         /// Expiration time of the purchased instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
@@ -146,14 +144,14 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// </ul>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChargeStatus")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatus")]
         public long? ChargeStatus{ get; set; }
 
         /// <summary>
         /// Specification name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
@@ -166,7 +164,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// </ul>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
@@ -177,35 +175,35 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// </ul>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsNearExpire")]
+        [Newtonsoft.Json.JsonProperty("IsNearExpire")]
         public long? IsNearExpire{ get; set; }
 
         /// <summary>
         /// The token required for data writing
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthToken")]
+        [Newtonsoft.Json.JsonProperty("AuthToken")]
         public string AuthToken{ get; set; }
 
         /// <summary>
         /// Prometheus remote write address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RemoteWrite")]
+        [Newtonsoft.Json.JsonProperty("RemoteWrite")]
         public string RemoteWrite{ get; set; }
 
         /// <summary>
         /// Prometheus HTTP API root address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiRootPath")]
+        [Newtonsoft.Json.JsonProperty("ApiRootPath")]
         public string ApiRootPath{ get; set; }
 
         /// <summary>
         /// Proxy address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyAddress")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddress")]
         public string ProxyAddress{ get; set; }
 
         /// <summary>
@@ -221,55 +219,55 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// </ul>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GrafanaStatus")]
+        [Newtonsoft.Json.JsonProperty("GrafanaStatus")]
         public long? GrafanaStatus{ get; set; }
 
         /// <summary>
         /// Grafana IP allowlist, where IPs are separated by comma.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GrafanaIpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("GrafanaIpWhiteList")]
         public string GrafanaIpWhiteList{ get; set; }
 
         /// <summary>
         /// Instance authorization information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Grant")]
+        [Newtonsoft.Json.JsonProperty("Grant")]
         public PrometheusInstanceGrantInfo Grant{ get; set; }
 
         /// <summary>
         /// ID of the bound Grafana instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GrafanaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GrafanaInstanceId")]
         public string GrafanaInstanceId{ get; set; }
 
         /// <summary>
         /// The alert rule limit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertRuleLimit")]
+        [Newtonsoft.Json.JsonProperty("AlertRuleLimit")]
         public long? AlertRuleLimit{ get; set; }
 
         /// <summary>
         /// The recording rule limit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecordingRuleLimit")]
+        [Newtonsoft.Json.JsonProperty("RecordingRuleLimit")]
         public long? RecordingRuleLimit{ get; set; }
 
         /// <summary>
         /// Migration status. 0: Not migrating; 1: Migrating from source instance; 2: Migrating to target instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MigrationType")]
+        [Newtonsoft.Json.JsonProperty("MigrationType")]
         public long? MigrationType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("InstanceAttributes")]
+        [Newtonsoft.Json.JsonProperty("InstanceAttributes")]
         public PrometheusRuleKV[] InstanceAttributes{ get; set; }
 
 

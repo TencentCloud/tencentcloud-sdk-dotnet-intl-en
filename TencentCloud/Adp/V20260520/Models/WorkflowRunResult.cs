@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunResult : AbstractModel
+    public class WorkflowRunResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Running state. 1: Queuing; 2: running; 3: run successfully; 4: fail to run; 5: canceled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// Total number of tokens consumed
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
 

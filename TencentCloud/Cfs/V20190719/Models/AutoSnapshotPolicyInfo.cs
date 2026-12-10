@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoSnapshotPolicyInfo : AbstractModel
+    public class AutoSnapshotPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot policy ID
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// Snapshot policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Snapshot policy creation time
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Number of Associated File Systems
         /// </summary>
-        [JsonProperty("FileSystemNums")]
+        [Newtonsoft.Json.JsonProperty("FileSystemNums")]
         public ulong? FileSystemNums{ get; set; }
 
         /// <summary>
         /// Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string DayOfWeek{ get; set; }
 
         /// <summary>
         /// Hour for scheduled snapshot backups
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
         /// Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public ulong? IsActivated{ get; set; }
 
         /// <summary>
         /// Next snapshot trigger time
         /// </summary>
-        [JsonProperty("NextActiveTime")]
+        [Newtonsoft.Json.JsonProperty("NextActiveTime")]
         public string NextActiveTime{ get; set; }
 
         /// <summary>
         /// Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Account ID.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Retention period.
         /// </summary>
-        [JsonProperty("AliveDays")]
+        [Newtonsoft.Json.JsonProperty("AliveDays")]
         public ulong? AliveDays{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// File System Information
         /// </summary>
-        [JsonProperty("FileSystems")]
+        [Newtonsoft.Json.JsonProperty("FileSystems")]
         public FileSystemByPolicy[] FileSystems{ get; set; }
 
         /// <summary>
         /// Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
         /// </summary>
-        [JsonProperty("DayOfMonth")]
+        [Newtonsoft.Json.JsonProperty("DayOfMonth")]
         public string DayOfMonth{ get; set; }
 
         /// <summary>
         /// Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
         /// </summary>
-        [JsonProperty("IntervalDays")]
+        [Newtonsoft.Json.JsonProperty("IntervalDays")]
         public ulong? IntervalDays{ get; set; }
 
         /// <summary>
         /// Retention period of cross-region snapshot replication, in days.
         /// </summary>
-        [JsonProperty("CrossRegionsAliveDays")]
+        [Newtonsoft.Json.JsonProperty("CrossRegionsAliveDays")]
         public ulong? CrossRegionsAliveDays{ get; set; }
 
         /// <summary>
         /// Snapshot policy tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

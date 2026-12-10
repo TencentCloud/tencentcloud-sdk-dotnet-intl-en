@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpStatusResponse : AbstractModel
+    public class DescribeIpStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node list
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public IpStatus[] Ips{ get; set; }
 
         /// <summary>
         /// Total number of nodes
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

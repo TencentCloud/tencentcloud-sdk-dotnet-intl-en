@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOpenPortsResponse : AbstractModel
+    public class DescribeOpenPortsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of records in port list.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Port list.
         /// </summary>
-        [JsonProperty("OpenPorts")]
+        [Newtonsoft.Json.JsonProperty("OpenPorts")]
         public OpenPort[] OpenPorts{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

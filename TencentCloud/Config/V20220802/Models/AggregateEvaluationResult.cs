@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregateEvaluationResult : AbstractModel
+    public class AggregateEvaluationResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource region
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Resource name
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("ConfigRuleName")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleName")]
         public string ConfigRuleName{ get; set; }
 
         /// <summary>
         /// Compliance package ID.
         /// </summary>
-        [JsonProperty("CompliancePackId")]
+        [Newtonsoft.Json.JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// Assessment result
         /// </summary>
-        [JsonProperty("Annotation")]
+        [Newtonsoft.Json.JsonProperty("Annotation")]
         public Annotation Annotation{ get; set; }
 
         /// <summary>
         /// Compliance type.
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public string ComplianceType{ get; set; }
 
         /// <summary>
         /// Rule initiation type.
         /// </summary>
-        [JsonProperty("InvokingEventMessageType")]
+        [Newtonsoft.Json.JsonProperty("InvokingEventMessageType")]
         public string InvokingEventMessageType{ get; set; }
 
         /// <summary>
         /// Evaluation initiation time.
         /// </summary>
-        [JsonProperty("ConfigRuleInvokedTime")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleInvokedTime")]
         public string ConfigRuleInvokedTime{ get; set; }
 
         /// <summary>
         /// Actual evaluation time.
         /// </summary>
-        [JsonProperty("ResultRecordedTime")]
+        [Newtonsoft.Json.JsonProperty("ResultRecordedTime")]
         public string ResultRecordedTime{ get; set; }
 
         /// <summary>
         /// Resource owner ID.
         /// </summary>
-        [JsonProperty("ResourceOwnerId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerId")]
         public ulong? ResourceOwnerId{ get; set; }
 
         /// <summary>
         /// Resource owner user name.
         /// </summary>
-        [JsonProperty("ResourceOwnerName")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerName")]
         public string ResourceOwnerName{ get; set; }
 
 

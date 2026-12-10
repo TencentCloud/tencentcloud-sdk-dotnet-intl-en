@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogFilter : AbstractModel
+    public class AuditLogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client address.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string[] DBName{ get; set; }
 
         /// <summary>
         /// Table name.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string[] TableName{ get; set; }
 
         /// <summary>
         /// Audit policy name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string[] PolicyName{ get; set; }
 
         /// <summary>
         /// SQL statement. Fuzzy matching supported.
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// SQL type. Currently supports: "SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE".
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// Execution time. Unit: ms. Filter audit logs with an execution time more than this value.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// Number of affected rows. Filter audit logs where the number of affected rows is more than this value.
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// SQL type. Supports simultaneous query of multiple types. Currently supports: "SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE".
         /// </summary>
-        [JsonProperty("SqlTypes")]
+        [Newtonsoft.Json.JsonProperty("SqlTypes")]
         public string[] SqlTypes{ get; set; }
 
         /// <summary>
         /// SQL statement. Supports transmission of multiple sql statements.
         /// </summary>
-        [JsonProperty("Sqls")]
+        [Newtonsoft.Json.JsonProperty("Sqls")]
         public string[] Sqls{ get; set; }
 
         /// <summary>
         /// Number of rows returned.
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public ulong? SentRows{ get; set; }
 
         /// <summary>
         /// Thread ID.
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string[] ThreadId{ get; set; }
 
 

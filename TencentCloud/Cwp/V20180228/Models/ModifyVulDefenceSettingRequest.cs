@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVulDefenceSettingRequest : AbstractModel
+    public class ModifyVulDefenceSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Defense switch: 0 - off; 1 - on
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// 1 - All Ultimate edition hosts; 0 - list of hosts with Quuids
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// List of Ultimate Edition hosts within the scope
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// Exclude the list of Ultimate Edition hosts within the scope
         /// </summary>
-        [JsonProperty("ExcludeInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIds")]
         public string[] ExcludeInstanceIds{ get; set; }
 
         /// <summary>
         /// New assets automatically include: 0 - Do not include, 1 - include.
         /// </summary>
-        [JsonProperty("AutoInclude")]
+        [Newtonsoft.Json.JsonProperty("AutoInclude")]
         public ulong? AutoInclude{ get; set; }
 
         /// <summary>
         /// List of Ultimate Edition hosts within the scope
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

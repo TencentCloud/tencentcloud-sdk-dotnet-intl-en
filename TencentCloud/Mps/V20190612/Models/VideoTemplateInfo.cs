@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoTemplateInfo : AbstractModel
+    public class VideoTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: MPEG2 and dnxhd encoding containers currently only support mxf.
         /// Note: The MV-HEVC codec currently only supports mp4, hls, and mov. Among them, the HLS format only supports the MP4 segmented format and requires the input source to be a panoramic video (with multiple views).
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
@@ -51,14 +49,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// When FpsDenominator is not empty, the Fps/FpsDenominator range is [0, 120].
         /// If the value is 0, the frame rate will be the same as that of the source video.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
         /// Video stream bitrate, in kbps. Value range: 0 and [128, 100000].
         /// If the value is 0, the bitrate of the video will be the same as that of the source video.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: open.
         /// Note: In self-adaptation mode, Width cannot be less than Height.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: 0.
         /// Note: If Codec is set to MV-HEVC, the maximum value can be 7680.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -92,14 +90,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: 0.
         /// Note: If Codec is set to MV-HEVC, the maximum value can be 7680.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// Interval between I-frames (keyframes), which can be customized in frames or seconds. GOP value range: 0 and [1, 100000].
         /// If this parameter is 0 or left blank, the system will automatically set the GOP length.
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public ulong? Gop{ get; set; }
 
         /// <summary>
@@ -108,7 +106,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// second: indicates second
         /// Default value: frame
         /// </summary>
-        [JsonProperty("GopUnit")]
+        [Newtonsoft.Json.JsonProperty("GopUnit")]
         public string GopUnit{ get; set; }
 
         /// <summary>
@@ -120,7 +118,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>smarttailor: intelligent cropping: smartly select video images to ensure proportional image cropping.</li>
         /// Default value: black.
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
@@ -129,14 +127,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// When Mode is set to CRF, the Bitrate setting will become invalid, and encoding will be performed based on the Vcrf value.
         /// If Mode is set to ABR or CBR, the Vcrf value does not need to be configured.
         /// </summary>
-        [JsonProperty("Vcrf")]
+        [Newtonsoft.Json.JsonProperty("Vcrf")]
         public ulong? Vcrf{ get; set; }
 
         /// <summary>
         /// Average segment duration. Value range: (0-10], unit: second.
         /// If not specified, it means auto. The appropriate segment duration will be automatically selected based on video features such as GOP.
         /// </summary>
-        [JsonProperty("HlsTime")]
+        [Newtonsoft.Json.JsonProperty("HlsTime")]
         public ulong? HlsTime{ get; set; }
 
         /// <summary>
@@ -148,14 +146,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: 0
         /// Note: This field is used for ordinary/TSC transcoding settings and does not take effect for adaptive bitrate streams. To configure the shard type for an adaptive bitrate stream, use the outer field.
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public long? SegmentType{ get; set; }
 
         /// <summary>
         /// Denominator of the frame rate.
         /// Note: The value must be greater than 0.
         /// </summary>
-        [JsonProperty("FpsDenominator")]
+        [Newtonsoft.Json.JsonProperty("FpsDenominator")]
         public long? FpsDenominator{ get; set; }
 
         /// <summary>
@@ -165,7 +163,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Billing will be based on the segmented resolution size to report usage and charges.
         /// Default value: side_by_side.
         /// </summary>
-        [JsonProperty("Stereo3dType")]
+        [Newtonsoft.Json.JsonProperty("Stereo3dType")]
         public string Stereo3dType{ get; set; }
 
         /// <summary>
@@ -177,7 +175,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// This configuration appears only when the encoding standard is set to H264. baseline/main/high is supported. Default value: default
         /// </summary>
-        [JsonProperty("VideoProfile")]
+        [Newtonsoft.Json.JsonProperty("VideoProfile")]
         public string VideoProfile{ get; set; }
 
         /// <summary>
@@ -185,14 +183,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// If the encoding standard is set to H264, the following options are supported: "", 1, 1.1, 1.2, 1.3, 2, 2.1, 2.2, 3, 3.1, 3.2, 4, 4.1, 4.2, 5, and 5.1.
         /// If the encoding standard is set to H265, the following options are supported: "", 1, 2, 2.1, 3, 3.1, 4, 4.1, 5, 5.1, 5.2, 6, 6.1, 6.2, and 8.5.
         /// </summary>
-        [JsonProperty("VideoLevel")]
+        [Newtonsoft.Json.JsonProperty("VideoLevel")]
         public string VideoLevel{ get; set; }
 
         /// <summary>
         /// Number of B-frames between reference frames. The default is auto, and a range of 0 - 16 is supported.
         /// Note: Leaving it blank means using the auto option.
         /// </summary>
-        [JsonProperty("Bframes")]
+        [Newtonsoft.Json.JsonProperty("Bframes")]
         public long? Bframes{ get; set; }
 
         /// <summary>
@@ -203,14 +201,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// VCRF (Constant Rate Factor): A constant quality factor. It controls video quality by setting a quality factor to achieve constant quality encoding of videos. The bitrate is automatically adjusted based on content complexity, making it suitable for scenarios where maintaining a certain quality is desired.
         /// VBR is selected by default.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Display aspect ratio. Optional values: [1:1, 2:1, default]
         /// Default value: default
         /// </summary>
-        [JsonProperty("Sar")]
+        [Newtonsoft.Json.JsonProperty("Sar")]
         public string Sar{ get; set; }
 
         /// <summary>
@@ -219,13 +217,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1: Enable the adaptive I-frame decision
         /// Default value: 0
         /// </summary>
-        [JsonProperty("NoScenecut")]
+        [Newtonsoft.Json.JsonProperty("NoScenecut")]
         public long? NoScenecut{ get; set; }
 
         /// <summary>
         /// Bit: 8/10 is supported. Default value: 8
         /// </summary>
-        [JsonProperty("BitDepth")]
+        [Newtonsoft.Json.JsonProperty("BitDepth")]
         public long? BitDepth{ get; set; }
 
         /// <summary>
@@ -234,20 +232,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1: Indicates open
         /// Default value: Disabled
         /// </summary>
-        [JsonProperty("RawPts")]
+        [Newtonsoft.Json.JsonProperty("RawPts")]
         public long? RawPts{ get; set; }
 
         /// <summary>
         /// Proportional compression bitrate. When enabled, the output video's bitrate is adjusted according to the proportion. After the compression ratio is entered, the system automatically calculates the target output bitrate based on the source video bitrate. Compression ratio range: 0-100
         /// Leaving this value blank means it is not enabled by default.
         /// </summary>
-        [JsonProperty("Compress")]
+        [Newtonsoft.Json.JsonProperty("Compress")]
         public long? Compress{ get; set; }
 
         /// <summary>
         /// Segment duration at startup
         /// </summary>
-        [JsonProperty("SegmentSpecificInfo")]
+        [Newtonsoft.Json.JsonProperty("SegmentSpecificInfo")]
         public SegmentSpecificInfo SegmentSpecificInfo{ get; set; }
 
         /// <summary>
@@ -257,7 +255,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: 0	
         /// Note: The values of the SceneType and CompressType fields are effective only when the value of this field is 1.
         /// </summary>
-        [JsonProperty("ScenarioBased")]
+        [Newtonsoft.Json.JsonProperty("ScenarioBased")]
         public long? ScenarioBased{ get; set; }
 
         /// <summary>
@@ -271,7 +269,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: normal.
         /// Note: To use this value, the value of ScenarioBased must be 1. Otherwise, this value does not take effect.
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
@@ -284,7 +282,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: The ultra_compress policy is not recommended for use if you need to watch videos on TV. The billing standard for the ultra_compress policy is TSC transcoding + audio/video enhancement-artifacts removal.
         /// Note: To use this value, the value of ScenarioBased must be 1. Otherwise, this value does not take effect.
         /// </summary>
-        [JsonProperty("CompressType")]
+        [Newtonsoft.Json.JsonProperty("CompressType")]
         public string CompressType{ get; set; }
 
 

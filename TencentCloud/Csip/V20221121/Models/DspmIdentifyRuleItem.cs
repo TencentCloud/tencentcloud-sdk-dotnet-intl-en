@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyRuleItem : AbstractModel
+    public class DspmIdentifyRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data item id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Data item name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Data item description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the data item</p><p>Enumeration values:</p><ul><li>0: No</li><li>1: Yes</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Data item type</p><p>Enumeration values:</p><ul><li>0: Built-in</li><li>1: Custom</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Structure rule configuration status</p>
         /// </summary>
-        [JsonProperty("StructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("StructuredStatus")]
         public bool? StructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>Unstructured rule configuration status</p>
         /// </summary>
-        [JsonProperty("UnStructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("UnStructuredStatus")]
         public bool? UnStructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>Associated identification template information</p>
         /// </summary>
-        [JsonProperty("ComplianceRelations")]
+        [Newtonsoft.Json.JsonProperty("ComplianceRelations")]
         public DspmIdentifyRefComplianceInfo[] ComplianceRelations{ get; set; }
 
 

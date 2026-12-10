@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlResult : AbstractModel
+    public class QualityControlResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// AudioEvaluation: Audio no-reference scoring (MOS) is below the threshold.
         /// AudioNoise: Audio noise.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Quality inspection result item.
         /// </summary>
-        [JsonProperty("QualityControlItems")]
+        [Newtonsoft.Json.JsonProperty("QualityControlItems")]
         public QualityControlItem[] QualityControlItems{ get; set; }
 
 

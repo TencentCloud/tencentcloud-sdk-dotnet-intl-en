@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserApplicationVersion : AbstractModel
+    public class UserApplicationVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application version Id</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionId")]
         public string ApplicationVersionId{ get; set; }
 
         /// <summary>
         /// <p>Application version size</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionSize")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionSize")]
         public long? ApplicationVersionSize{ get; set; }
 
         /// <summary>
         /// <p>Application version status (Uploading: Creating, Creating: Creating, CreateFailed: Failed to create, Deleting: Deleting, Inuse: Current version, Normal: To be released, Usable: Available)</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionStatus")]
         public string ApplicationVersionStatus{ get; set; }
 
         /// <summary>
         /// <p>Application version name</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionName")]
         public string ApplicationVersionName{ get; set; }
 
         /// <summary>
         /// <p>Application version creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Application version distribution regions (<br>Standard regions:<br>ap-chinese-mainland: Chinese mainland,<br>na-north-america: North America,<br>eu-frankfurt: Frankfurt,<br>ap-mumbai: Mumbai,<br>ap-tokyo: Tokyo,<br>ap-seoul: Seoul,<br>ap-singapore: Singapore,<br>ap-bangkok: Bangkok,<br>ap-hongkong: Hong Kong (China),<br>Fusion regions:<br>me-middle-east-fusion: Middle East<br>na-north-america-fusion: North America<br>sa-south-america-fusion: South America<br>ap-tokyo-fusion: Tokyo<br>ap-seoul-fusion: Seoul<br>eu-frankfurt-fusion: Frankfurt<br>ap-singapore-fusion: Singapore<br>ap-hongkong-fusion: Hong Kong (China)<br>)</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionRegions")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionRegions")]
         public string[] ApplicationVersionRegions{ get; set; }
 
         /// <summary>
         /// <p>Application version update mode: <br>FULL: Full update, <br>INCREMENT: Incremental update</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionUpdateMode")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionUpdateMode")]
         public string ApplicationVersionUpdateMode{ get; set; }
 
 

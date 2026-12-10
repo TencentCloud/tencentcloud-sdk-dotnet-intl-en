@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRenewPriceDetail : AbstractModel
+    public class NodeRenewPriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing mode. Valid values: 1 (monthly subscription) and 3 (committed use).
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// EMR resource ID.
         /// </summary>
-        [JsonProperty("EmrResourceId")]
+        [Newtonsoft.Json.JsonProperty("EmrResourceId")]
         public string EmrResourceId{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Node private network IP address.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Current expiration time.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Original price.
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public float? OriginalCost{ get; set; }
 
         /// <summary>
         /// Discounted price.
         /// </summary>
-        [JsonProperty("DiscountCost")]
+        [Newtonsoft.Json.JsonProperty("DiscountCost")]
         public float? DiscountCost{ get; set; }
 
         /// <summary>
         /// Node sub-item renewal inquiry details list.
         /// </summary>
-        [JsonProperty("RenewPriceDetails")]
+        [Newtonsoft.Json.JsonProperty("RenewPriceDetails")]
         public RenewPriceDetail[] RenewPriceDetails{ get; set; }
 
 

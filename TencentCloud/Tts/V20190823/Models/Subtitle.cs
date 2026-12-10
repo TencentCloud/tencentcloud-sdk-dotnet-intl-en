@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tts.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subtitle : AbstractModel
+    public class Subtitle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The word in the text that is sent.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The start timestamp of the word in the synthesized audio data, in milliseconds.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// The end timestamp of the word in the synthesized audio data, in milliseconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// The start index of the character in the whole sentence, starting from 0.
         /// </summary>
-        [JsonProperty("BeginIndex")]
+        [Newtonsoft.Json.JsonProperty("BeginIndex")]
         public long? BeginIndex{ get; set; }
 
         /// <summary>
         /// The end index of the character in the whole sentence, starting from 0.
         /// </summary>
-        [JsonProperty("EndIndex")]
+        [Newtonsoft.Json.JsonProperty("EndIndex")]
         public long? EndIndex{ get; set; }
 
         /// <summary>
         /// The phonemes of the word.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Phoneme")]
+        [Newtonsoft.Json.JsonProperty("Phoneme")]
         public string Phoneme{ get; set; }
 
 

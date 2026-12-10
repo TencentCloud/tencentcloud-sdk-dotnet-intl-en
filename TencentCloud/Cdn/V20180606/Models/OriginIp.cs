@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginIp : AbstractModel
+    public class OriginIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intermediate IP range/intermediate IP. The IP range information is returned by default.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
 

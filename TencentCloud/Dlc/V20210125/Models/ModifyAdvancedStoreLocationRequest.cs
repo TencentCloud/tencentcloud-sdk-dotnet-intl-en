@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAdvancedStoreLocationRequest : AbstractModel
+    public class ModifyAdvancedStoreLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS path for saving querying results
         /// </summary>
-        [JsonProperty("StoreLocation")]
+        [Newtonsoft.Json.JsonProperty("StoreLocation")]
         public string StoreLocation{ get; set; }
 
         /// <summary>
         /// Whether to enable advanced settings. 0 means no while 1 means yes.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
 

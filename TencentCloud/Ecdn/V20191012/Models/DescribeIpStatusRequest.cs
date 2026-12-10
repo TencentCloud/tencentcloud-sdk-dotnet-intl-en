@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpStatusRequest : AbstractModel
+    public class DescribeIpStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Acceleration domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// overseas: nodes outside Mainland China
         /// global: global nodes
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCreditByUinListRequest : AbstractModel
+    public class QueryCreditByUinListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of user. Array length value: 1-50.
         /// </summary>
-        [JsonProperty("UinList")]
+        [Newtonsoft.Json.JsonProperty("UinList")]
         public ulong?[] UinList{ get; set; }
 
 

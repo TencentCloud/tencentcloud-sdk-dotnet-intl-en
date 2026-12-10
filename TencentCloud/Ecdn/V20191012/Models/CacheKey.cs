@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheKey : AbstractModel
+    public class CacheKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable full path cache. Valid values: on, off.
         /// </summary>
-        [JsonProperty("FullUrlCache")]
+        [Newtonsoft.Json.JsonProperty("FullUrlCache")]
         public string FullUrlCache{ get; set; }
 
 

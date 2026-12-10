@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginCertificateVerify : AbstractModel
+    public class OriginCertificateVerify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin certificate verification mode. Valid values: <li>disable: Disable origin certificate verification.</li><li>custom_ca: Use a specified trusted CA certificate for verification.</li>
         /// </summary>
-        [JsonProperty("VerificationMode")]
+        [Newtonsoft.Json.JsonProperty("VerificationMode")]
         public string VerificationMode{ get; set; }
 
         /// <summary>
         /// Specify the trusted CA certificate list. The origin certificate must be issued by this CA to pass verification. Note: This parameter is required only when VerificationMode is custom_ca. Specify the trusted CA certificate information.
         /// When OriginCertificateVerify is used as an input parameter in ModifyHostsCertificate, just pass in the CertId of the corresponding certificate. You can go to the [SSL certificate list](https://console.cloud.tencent.com/ssl) to check the CertId.	
         /// </summary>
-        [JsonProperty("CustomCACerts")]
+        [Newtonsoft.Json.JsonProperty("CustomCACerts")]
         public CertificateInfo[] CustomCACerts{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Place : AbstractModel
+    public class Place : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>City ID.</p>
         /// </summary>
-        [JsonProperty("CityId")]
+        [Newtonsoft.Json.JsonProperty("CityId")]
         public ulong? CityId{ get; set; }
 
         /// <summary>
         /// <p>Province ID.</p>
         /// </summary>
-        [JsonProperty("ProvinceId")]
+        [Newtonsoft.Json.JsonProperty("ProvinceId")]
         public ulong? ProvinceId{ get; set; }
 
         /// <summary>
         /// <p>Country ID. Currently, only 1 is supported, indicating China.</p>
         /// </summary>
-        [JsonProperty("CountryId")]
+        [Newtonsoft.Json.JsonProperty("CountryId")]
         public ulong? CountryId{ get; set; }
 
         /// <summary>
         /// <p>Location name.</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

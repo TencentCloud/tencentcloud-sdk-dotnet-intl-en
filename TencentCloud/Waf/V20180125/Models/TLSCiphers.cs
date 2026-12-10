@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TLSCiphers : AbstractModel
+    public class TLSCiphers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public long? VersionId{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CipherId")]
+        [Newtonsoft.Json.JsonProperty("CipherId")]
         public long? CipherId{ get; set; }
 
         /// <summary>
         /// Cipher suite
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CipherName")]
+        [Newtonsoft.Json.JsonProperty("CipherName")]
         public string CipherName{ get; set; }
 
 

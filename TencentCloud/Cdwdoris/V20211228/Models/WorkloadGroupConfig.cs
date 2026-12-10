@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadGroupConfig : AbstractModel
+    public class WorkloadGroupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource group name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroupName")]
         public string WorkloadGroupName{ get; set; }
 
         /// <summary>
         /// CPU weight
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CpuShare")]
+        [Newtonsoft.Json.JsonProperty("CpuShare")]
         public long? CpuShare{ get; set; }
 
         /// <summary>
         /// Memory limit. The sum of memory limit values of all resource groups should be less than or equal to 100.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemoryLimit")]
+        [Newtonsoft.Json.JsonProperty("MemoryLimit")]
         public long? MemoryLimit{ get; set; }
 
         /// <summary>
         /// Whether to allow over-allocation
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableMemoryOverCommit")]
+        [Newtonsoft.Json.JsonProperty("EnableMemoryOverCommit")]
         public bool? EnableMemoryOverCommit{ get; set; }
 
         /// <summary>
         /// CPU hard limit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CpuHardLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuHardLimit")]
         public string CpuHardLimit{ get; set; }
 
 

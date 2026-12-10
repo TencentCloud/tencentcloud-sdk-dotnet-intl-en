@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseTable : AbstractModel
+    public class DatabaseTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
 

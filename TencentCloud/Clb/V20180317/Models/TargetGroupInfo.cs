@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInfo : AbstractModel
+    public class TargetGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Target group ID</p>
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// <p>VPC ID of the target group</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Target group name</p>
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
         /// <p>Default port of target group. This field returns 0 for full listen target group, indicating an invalid port.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>Creation time of target group</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>Target group modification time</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>Associated rule array. This parameter cannot be obtained in the DescribeTargetGroupList API call.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AssociatedRule")]
+        [Newtonsoft.Json.JsonProperty("AssociatedRule")]
         public AssociationItem[] AssociatedRule{ get; set; }
 
         /// <summary>
         /// <p>Backend forwarding protocol of the target group. Only the new version target group v2 returns a valid value.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>Scheduling algorithm. This parameter returns valid values only for target groups with backend forwarding protocol (HTTP, HTTPS, GRPC). Available values:</p><ur></p><li>WRR: weighted round-robin.</li><li>LEAST_CONN: LEAST connection.</li><li>IP_HASH: based on IP HASH.</li></ur>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScheduleAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("ScheduleAlgorithm")]
         public string ScheduleAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>Health check details.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public TargetGroupHealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// <p>Target Group Type, currently supported v1 (legacy version target group), v2 (new version target group). Defaults to v1 (legacy version target group).</p>
         /// </summary>
-        [JsonProperty("TargetGroupType")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupType")]
         public string TargetGroupType{ get; set; }
 
         /// <summary>
         /// <p>Number of rules associated with the target group.</p>
         /// </summary>
-        [JsonProperty("AssociatedRuleCount")]
+        [Newtonsoft.Json.JsonProperty("AssociatedRuleCount")]
         public long? AssociatedRuleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of instances in the target group.</p>
         /// </summary>
-        [JsonProperty("RegisteredInstancesCount")]
+        [Newtonsoft.Json.JsonProperty("RegisteredInstancesCount")]
         public long? RegisteredInstancesCount{ get; set; }
 
         /// <summary>
         /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public TagInfo[] Tag{ get; set; }
 
         /// <summary>
         /// <p>Default weight. Only target groups of v2 type return this field. When NULL is returned, it means the default weight is not set.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// <p>Whether to listen to the target group.</p>
         /// </summary>
-        [JsonProperty("FullListenSwitch")]
+        [Newtonsoft.Json.JsonProperty("FullListenSwitch")]
         public bool? FullListenSwitch{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable long connections. Only target groups with HTTP/HTTPS/GRPC as the backend forwarding protocol return a valid value.</p>
         /// </summary>
-        [JsonProperty("KeepaliveEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepaliveEnable")]
         public bool? KeepaliveEnable{ get; set; }
 
         /// <summary>
         /// <p>Session hold time. Only target groups with backend forwarding protocol set to HTTP/HTTPS/GRPC return a valid value.</p>
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// <p>IP version.</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable SNAT</p>
         /// </summary>
-        [JsonProperty("SnatEnable")]
+        [Newtonsoft.Json.JsonProperty("SnatEnable")]
         public bool? SnatEnable{ get; set; }
 
 

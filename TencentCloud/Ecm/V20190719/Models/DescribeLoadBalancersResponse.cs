@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancersResponse : AbstractModel
+    public class DescribeLoadBalancersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of eligible CLB instances. This value is independent of the `Limit` in the input parameter.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Array of returned CLB instances.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoadBalancerSet")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerSet")]
         public LoadBalancer[] LoadBalancerSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

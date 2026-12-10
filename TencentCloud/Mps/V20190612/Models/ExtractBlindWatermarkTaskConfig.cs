@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractBlindWatermarkTaskConfig : AbstractModel
+    public class ExtractBlindWatermarkTaskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid when the digital watermark extraction type is blind-abseq. Used to specify the segment duration of the input video. Unit: ms.
         /// If left empty, the default segment duration is 5 seconds.
         /// </summary>
-        [JsonProperty("SegmentDuration")]
+        [Newtonsoft.Json.JsonProperty("SegmentDuration")]
         public long? SegmentDuration{ get; set; }
 
 

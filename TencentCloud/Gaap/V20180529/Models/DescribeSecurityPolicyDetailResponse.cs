@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityPolicyDetailResponse : AbstractModel
+    public class DescribeSecurityPolicyDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
@@ -38,31 +36,31 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// BINDING (enabling security policies)
         /// UNBINDING (disabling security policies)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Default policy: ACCEPT or DROP.
         /// </summary>
-        [JsonProperty("DefaultAction")]
+        [Newtonsoft.Json.JsonProperty("DefaultAction")]
         public string DefaultAction{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// List of rules
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public SecurityPolicyRuleOut[] RuleList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

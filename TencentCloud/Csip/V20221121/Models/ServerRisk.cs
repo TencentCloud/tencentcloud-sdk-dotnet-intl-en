@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerRisk : AbstractModel
+    public class ServerRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mapping Tag
         /// </summary>
-        [JsonProperty("ServiceTag")]
+        [Newtonsoft.Json.JsonProperty("ServiceTag")]
         public string ServiceTag{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Affect assets
         /// </summary>
-        [JsonProperty("AffectAsset")]
+        [Newtonsoft.Json.JsonProperty("AffectAsset")]
         public string AffectAsset{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Risk level. low: low risk. high: high risk. middle: medium risk. info: notification. extreme: critical
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Protocol
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// component
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// Service.
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// Latest Recognition Time
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// First Recognition Time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Risk details
         /// </summary>
-        [JsonProperty("RiskDetails")]
+        [Newtonsoft.Json.JsonProperty("RiskDetails")]
         public string RiskDetails{ get; set; }
 
         /// <summary>
         /// Handling suggestion
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Status. 0-Unprocessed; 1-Disposed; 2-Ignored; 3-Defended by Cloud Firewall.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Unique ID of Asset
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// User appid.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Service Snapshot
         /// </summary>
-        [JsonProperty("ServiceSnapshot")]
+        [Newtonsoft.Json.JsonProperty("ServiceSnapshot")]
         public string ServiceSnapshot{ get; set; }
 
         /// <summary>
         /// Service Access URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// List Index Value
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// Risk list
         /// </summary>
-        [JsonProperty("RiskList")]
+        [Newtonsoft.Json.JsonProperty("RiskList")]
         public ServerRiskSuggestion[] RiskList{ get; set; }
 
         /// <summary>
         /// Recommendation List
         /// </summary>
-        [JsonProperty("SuggestionList")]
+        [Newtonsoft.Json.JsonProperty("SuggestionList")]
         public ServerRiskSuggestion[] SuggestionList{ get; set; }
 
         /// <summary>
         /// HTTP Response Status Code
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public string StatusCode{ get; set; }
 
         /// <summary>
         /// New risk level. high_risk: high risk. suspect: suspected. Normal: no risk data yet.
         /// </summary>
-        [JsonProperty("NewLevel")]
+        [Newtonsoft.Json.JsonProperty("NewLevel")]
         public string NewLevel{ get; set; }
 
         /// <summary>
         /// Status. 0: unprocessed; 1: processed; 2: ignored; 3: defended by Cloud Firewall; 4: no action is required.
         /// </summary>
-        [JsonProperty("XspmStatus")]
+        [Newtonsoft.Json.JsonProperty("XspmStatus")]
         public ulong? XspmStatus{ get; set; }
 
 

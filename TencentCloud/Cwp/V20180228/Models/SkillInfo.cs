@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillInfo : AbstractModel
+    public class SkillInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Skill name
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// Skill description
         /// </summary>
-        [JsonProperty("SkillDesc")]
+        [Newtonsoft.Json.JsonProperty("SkillDesc")]
         public string SkillDesc{ get; set; }
 
         /// <summary>
         /// Skill source
         /// </summary>
-        [JsonProperty("SkillSource")]
+        [Newtonsoft.Json.JsonProperty("SkillSource")]
         public string SkillSource{ get; set; }
 
         /// <summary>
         /// Skill risk tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// skill risk description
         /// </summary>
-        [JsonProperty("RiskDesc")]
+        [Newtonsoft.Json.JsonProperty("RiskDesc")]
         public string RiskDesc{ get; set; }
 
         /// <summary>
         /// evidence chain
         /// </summary>
-        [JsonProperty("Evidence")]
+        [Newtonsoft.Json.JsonProperty("Evidence")]
         public string Evidence{ get; set; }
 
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

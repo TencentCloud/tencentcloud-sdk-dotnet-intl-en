@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewInstanceRequest : AbstractModel
+    public class RenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag and purchase duration in months for prepayment. Valid values: 0: Manual renewal; 1: Auto-renewal; 2: No renewal and no notification.
         /// </summary>
-        [JsonProperty("RegistryChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RegistryChargePrepaid")]
         public RegistryChargePrepaid RegistryChargePrepaid{ get; set; }
 
         /// <summary>
         /// Valid values: 0: renewal; 1: change from pay-as-you-go to monthly subscription billing
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
 

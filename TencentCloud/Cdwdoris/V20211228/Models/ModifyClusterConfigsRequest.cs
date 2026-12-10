@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterConfigsRequest : AbstractModel
+    public class ModifyClusterConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID, for example, cdwch-xxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Configuration file modification information
         /// </summary>
-        [JsonProperty("ModifyConfContext")]
+        [Newtonsoft.Json.JsonProperty("ModifyConfContext")]
         public ConfigSubmitContext[] ModifyConfContext{ get; set; }
 
         /// <summary>
         /// Reason for modification
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

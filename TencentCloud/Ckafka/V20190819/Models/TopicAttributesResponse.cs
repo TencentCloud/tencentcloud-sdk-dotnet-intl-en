@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicAttributesResponse : AbstractModel
+    public class TopicAttributesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Specifies the unix second-level timestamp of the creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Describes the topic remark.
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// Number of partitions
         /// </summary>
-        [JsonProperty("PartitionNum")]
+        [Newtonsoft.Json.JsonProperty("PartitionNum")]
         public long? PartitionNum{ get; set; }
 
         /// <summary>
         /// IP allowlist switch. 1: enabled, 0: disabled
         /// </summary>
-        [JsonProperty("EnableWhiteList")]
+        [Newtonsoft.Json.JsonProperty("EnableWhiteList")]
         public long? EnableWhiteList{ get; set; }
 
         /// <summary>
         /// IP allowlist list
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// Topic configuration array
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public Config Config{ get; set; }
 
         /// <summary>
         /// Partition details
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public TopicPartitionDO[] Partitions{ get; set; }
 
         /// <summary>
         /// ACL preset policy switch. valid values: 1 (on); 0 (off).
         /// </summary>
-        [JsonProperty("EnableAclRule")]
+        [Newtonsoft.Json.JsonProperty("EnableAclRule")]
         public long? EnableAclRule{ get; set; }
 
         /// <summary>
         /// Preset policy list.
         /// </summary>
-        [JsonProperty("AclRuleList")]
+        [Newtonsoft.Json.JsonProperty("AclRuleList")]
         public AclRule[] AclRuleList{ get; set; }
 
         /// <summary>
         /// topic throttling policy.
         /// </summary>
-        [JsonProperty("QuotaConfig")]
+        [Newtonsoft.Json.JsonProperty("QuotaConfig")]
         public InstanceQuotaConfigResp QuotaConfig{ get; set; }
 
         /// <summary>
         /// Number of replicas
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
 

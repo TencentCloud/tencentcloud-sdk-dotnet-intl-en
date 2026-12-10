@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtocolBlockConfig : AbstractModel
+    public class ProtocolBlockConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCP blocking. Valid values: `0` (disabled), `1`(enabled).
         /// </summary>
-        [JsonProperty("DropTcp")]
+        [Newtonsoft.Json.JsonProperty("DropTcp")]
         public long? DropTcp{ get; set; }
 
         /// <summary>
         /// UDP blocking. Valid values: `0` (disabled), `1`(enabled).
         /// </summary>
-        [JsonProperty("DropUdp")]
+        [Newtonsoft.Json.JsonProperty("DropUdp")]
         public long? DropUdp{ get; set; }
 
         /// <summary>
         /// ICMP blocking. Valid values: `0` (disabled), `1`(enabled).
         /// </summary>
-        [JsonProperty("DropIcmp")]
+        [Newtonsoft.Json.JsonProperty("DropIcmp")]
         public long? DropIcmp{ get; set; }
 
         /// <summary>
         /// Other protocol blocking. Valid values: `0` (disabled), `1`(enabled).
         /// </summary>
-        [JsonProperty("DropOther")]
+        [Newtonsoft.Json.JsonProperty("DropOther")]
         public long? DropOther{ get; set; }
 
         /// <summary>
         /// Null connection protection. Valid values: `0` (disabled), `1` (enabled).
         /// </summary>
-        [JsonProperty("CheckExceptNullConnect")]
+        [Newtonsoft.Json.JsonProperty("CheckExceptNullConnect")]
         public long? CheckExceptNullConnect{ get; set; }
 
         /// <summary>
         /// PoD protection. Values: `0` (disable), `1` (enable).
         /// </summary>
-        [JsonProperty("PingOfDeath")]
+        [Newtonsoft.Json.JsonProperty("PingOfDeath")]
         public long? PingOfDeath{ get; set; }
 
         /// <summary>
         /// Teardrop protection. Values: `0` (disable), `1` (enable).
         /// </summary>
-        [JsonProperty("TearDrop")]
+        [Newtonsoft.Json.JsonProperty("TearDrop")]
         public long? TearDrop{ get; set; }
 
 

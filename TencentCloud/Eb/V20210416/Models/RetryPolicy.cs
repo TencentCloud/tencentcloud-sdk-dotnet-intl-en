@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryPolicy : AbstractModel
+    public class RetryPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Retry interval in seconds
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public ulong? RetryInterval{ get; set; }
 
         /// <summary>
         /// Maximum number of retries
         /// </summary>
-        [JsonProperty("MaxRetryAttempts")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryAttempts")]
         public ulong? MaxRetryAttempts{ get; set; }
 
 

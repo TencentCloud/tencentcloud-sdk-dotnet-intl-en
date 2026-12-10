@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewMetricData : AbstractModel
+    public class OverviewMetricData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// First data timestamp.
         /// </summary>
-        [JsonProperty("First")]
+        [Newtonsoft.Json.JsonProperty("First")]
         public long? First{ get; set; }
 
         /// <summary>
         /// Last data timestamp.
         /// </summary>
-        [JsonProperty("Last")]
+        [Newtonsoft.Json.JsonProperty("Last")]
         public long? Last{ get; set; }
 
         /// <summary>
         /// Sampling point time interval.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// Sampling point data.
         /// </summary>
-        [JsonProperty("DataPoints")]
+        [Newtonsoft.Json.JsonProperty("DataPoints")]
         public string[] DataPoints{ get; set; }
 
         /// <summary>
         /// Metric tags.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public MetricTags Tags{ get; set; }
 
 

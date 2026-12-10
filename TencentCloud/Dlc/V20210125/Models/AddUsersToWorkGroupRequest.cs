@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUsersToWorkGroupRequest : AbstractModel
+    public class AddUsersToWorkGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information about working groups and users to be operated
         /// </summary>
-        [JsonProperty("AddInfo")]
+        [Newtonsoft.Json.JsonProperty("AddInfo")]
         public UserIdSetOfWorkGroupId AddInfo{ get; set; }
 
 

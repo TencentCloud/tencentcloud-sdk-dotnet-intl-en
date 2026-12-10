@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosOverview : AbstractModel
+    public class CosOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of assets</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of assets that need to be processed immediately</p>
         /// </summary>
-        [JsonProperty("AlarmAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmAssetCount")]
         public long? AlarmAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of assets to be hardened</p>
         /// </summary>
-        [JsonProperty("RiskAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAssetCount")]
         public long? RiskAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of alarms</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public long? AlarmCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of new alarms on the day</p>
         /// </summary>
-        [JsonProperty("IncrementAlarmCount")]
+        [Newtonsoft.Json.JsonProperty("IncrementAlarmCount")]
         public long? IncrementAlarmCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of risks</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of new alarms on the day</p>
         /// </summary>
-        [JsonProperty("IncrementRiskCount")]
+        [Newtonsoft.Json.JsonProperty("IncrementRiskCount")]
         public long? IncrementRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Risk top details</p>
         /// </summary>
-        [JsonProperty("RiskTop")]
+        [Newtonsoft.Json.JsonProperty("RiskTop")]
         public CosRiskInfo[] RiskTop{ get; set; }
 
         /// <summary>
         /// <p>top alarm risks</p>
         /// </summary>
-        [JsonProperty("AlarmTop")]
+        [Newtonsoft.Json.JsonProperty("AlarmTop")]
         public CosRiskInfo[] AlarmTop{ get; set; }
 
         /// <summary>
         /// <p>Number of high-level sensitive files</p>
         /// </summary>
-        [JsonProperty("HighLevelSensitiveFileCount")]
+        [Newtonsoft.Json.JsonProperty("HighLevelSensitiveFileCount")]
         public long? HighLevelSensitiveFileCount{ get; set; }
 
 

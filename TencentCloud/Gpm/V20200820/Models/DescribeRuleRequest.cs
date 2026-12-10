@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleRequest : AbstractModel
+    public class DescribeRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RuleCode
         /// </summary>
-        [JsonProperty("RuleCode")]
+        [Newtonsoft.Json.JsonProperty("RuleCode")]
         public string RuleCode{ get; set; }
 
 

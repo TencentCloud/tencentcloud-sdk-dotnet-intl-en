@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowPermission : AbstractModel
+    public class WorkflowPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target type (user: user, role: role).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PermissionTargetType")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetType")]
         public string PermissionTargetType{ get; set; }
 
         /// <summary>
         /// id array of the authorization target (userId/roleId).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PermissionTargetId")]
+        [Newtonsoft.Json.JsonProperty("PermissionTargetId")]
         public string PermissionTargetId{ get; set; }
 
         /// <summary>
         /// Authorization permission type array (CAN_VIEW/CAN_RUN/CAN_EDIT/CAN_MANAGE, currently only support CAN_MANAGE).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PermissionTypeList")]
+        [Newtonsoft.Json.JsonProperty("PermissionTypeList")]
         public string[] PermissionTypeList{ get; set; }
 
 

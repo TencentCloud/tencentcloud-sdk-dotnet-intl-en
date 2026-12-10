@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMatchRequest : AbstractModel
+    public class DeleteMatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchCode
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
 

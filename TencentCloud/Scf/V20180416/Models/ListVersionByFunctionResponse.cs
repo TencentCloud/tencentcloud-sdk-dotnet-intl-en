@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListVersionByFunctionResponse : AbstractModel
+    public class ListVersionByFunctionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function version
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string[] FunctionVersion{ get; set; }
 
         /// <summary>
         /// Function version list
         /// Note: This field may return null, indicating that no valid values is found.
         /// </summary>
-        [JsonProperty("Versions")]
+        [Newtonsoft.Json.JsonProperty("Versions")]
         public FunctionVersion[] Versions{ get; set; }
 
         /// <summary>
         /// Total number of function versions
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

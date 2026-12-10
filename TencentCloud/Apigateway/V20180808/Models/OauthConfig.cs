@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OauthConfig : AbstractModel
+    public class OauthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public key for user token verification.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// Token delivery location.
         /// </summary>
-        [JsonProperty("TokenLocation")]
+        [Newtonsoft.Json.JsonProperty("TokenLocation")]
         public string TokenLocation{ get; set; }
 
         /// <summary>
         /// Redirect address, which is used to guide user logins.
         /// </summary>
-        [JsonProperty("LoginRedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginRedirectUrl")]
         public string LoginRedirectUrl{ get; set; }
 
 

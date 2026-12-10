@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosInvokeLog : AbstractModel
+    public class CosInvokeLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Call timestamp
         /// </summary>
-        [JsonProperty("InvokeTimestamp")]
+        [Newtonsoft.Json.JsonProperty("InvokeTimestamp")]
         public ulong? InvokeTimestamp{ get; set; }
 
         /// <summary>
         /// Request ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// Request content in base64 json structure
         /// </summary>
-        [JsonProperty("RequestContent")]
+        [Newtonsoft.Json.JsonProperty("RequestContent")]
         public string RequestContent{ get; set; }
 
 

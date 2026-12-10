@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClipRangeInfo : AbstractModel
+    public class ClipRangeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The vod type is valid, the content is valid starting time, Entire and SpecifyTimeRange are optional.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Offset, valid when Type is SpecifyTimeRange.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         [System.Obsolete]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Start offset, Valid when the Type is SpecifyTimeRange.
         /// </summary>
-        [JsonProperty("StartOffset")]
+        [Newtonsoft.Json.JsonProperty("StartOffset")]
         public ulong? StartOffset{ get; set; }
 
         /// <summary>
         /// End offset, valid when Type is SpecifyTimeRange.
         /// </summary>
-        [JsonProperty("EndOffset")]
+        [Newtonsoft.Json.JsonProperty("EndOffset")]
         public ulong? EndOffset{ get; set; }
 
 

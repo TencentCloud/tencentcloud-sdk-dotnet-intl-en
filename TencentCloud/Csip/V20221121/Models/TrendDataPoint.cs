@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrendDataPoint : AbstractModel
+    public class TrendDataPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date
         /// Parameter format: YYYY-MM-DD
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// Number of risks. `0` indicates no data.
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
 

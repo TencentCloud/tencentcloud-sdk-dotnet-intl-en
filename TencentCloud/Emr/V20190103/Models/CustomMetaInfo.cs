@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomMetaInfo : AbstractModel
+    public class CustomMetaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom MetaDB JDBC connection, which starts with jdbc:mysql://.
         /// </summary>
-        [JsonProperty("MetaDataJdbcUrl")]
+        [Newtonsoft.Json.JsonProperty("MetaDataJdbcUrl")]
         public string MetaDataJdbcUrl{ get; set; }
 
         /// <summary>
         /// Custom MetaDB username.
         /// </summary>
-        [JsonProperty("MetaDataUser")]
+        [Newtonsoft.Json.JsonProperty("MetaDataUser")]
         public string MetaDataUser{ get; set; }
 
         /// <summary>
         /// Custom MetaDB password.
         /// </summary>
-        [JsonProperty("MetaDataPass")]
+        [Newtonsoft.Json.JsonProperty("MetaDataPass")]
         public string MetaDataPass{ get; set; }
 
 

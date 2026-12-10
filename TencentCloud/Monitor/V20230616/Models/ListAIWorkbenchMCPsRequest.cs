@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchMCPsRequest : AbstractModel
+    public class ListAIWorkbenchMCPsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of items per page</p>
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// <p>Page number.</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>Filter by transmission protocol</p>
         /// </summary>
-        [JsonProperty("Transport")]
+        [Newtonsoft.Json.JsonProperty("Transport")]
         public string Transport{ get; set; }
 
         /// <summary>
         /// <p>Search keyword</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable filter</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>Associated mcp</p>
         /// </summary>
-        [JsonProperty("MCPIds")]
+        [Newtonsoft.Json.JsonProperty("MCPIds")]
         public string[] MCPIds{ get; set; }
 
         /// <summary>
         /// <p>MCP type (built-in/private)</p><p>Enumeration values:</p><ul><li>builtin: platform built-in</li><li>private: user-customized</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

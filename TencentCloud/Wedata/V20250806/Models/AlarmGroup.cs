@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmGroup : AbstractModel
+    public class AlarmGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the list of Alarm escalation recipient ids.
         /// If the Alarm recipient or supervisor does not confirm the Alarm within the Alarm interval, an Alarm will be sent to the next-level superior.
         /// </summary>
-        [JsonProperty("AlarmEscalationRecipientIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmEscalationRecipientIds")]
         public string[] AlarmEscalationRecipientIds{ get; set; }
 
         /// <summary>
         /// Escalation interval for alarms.
         /// </summary>
-        [JsonProperty("AlarmEscalationInterval")]
+        [Newtonsoft.Json.JsonProperty("AlarmEscalationInterval")]
         public long? AlarmEscalationInterval{ get; set; }
 
         /// <summary>
         /// Alarm notification fatigue configuration.
         /// </summary>
-        [JsonProperty("NotificationFatigue")]
+        [Newtonsoft.Json.JsonProperty("NotificationFatigue")]
         public NotificationFatigue NotificationFatigue{ get; set; }
 
         /// <summary>
         /// Alarm channel. valid values: 1. mail, 2. sms, 3. wechat, 4. voice, 5. wecom, 6. Http, 7. wecom group, 8. lark group, 9. dingtalk group, 10. Slack group, 11. Teams group (default: 1. mail). only select one channel.
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string[] AlarmWays{ get; set; }
 
         /// <summary>
         /// webhook url list for wecom group/lark group/dingtalk group/Slack group/Teams group.
         /// </summary>
-        [JsonProperty("WebHooks")]
+        [Newtonsoft.Json.JsonProperty("WebHooks")]
         public AlarmWayWebHook[] WebHooks{ get; set; }
 
         /// <summary>
         /// Alarm recipient type: 1. specified personnel, 2. task owner, 3. duty schedule (default: 1. specified personnel).
         /// </summary>
-        [JsonProperty("AlarmRecipientType")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientType")]
         public long? AlarmRecipientType{ get; set; }
 
         /// <summary>
         /// Specifies different business ids based on AlarmRecipientType. valid values: 1 (designated personnel): Alarm recipient id list. 2 (task owner): no configuration required. 3 (duty schedule): schedule id list.
         /// </summary>
-        [JsonProperty("AlarmRecipientIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientIds")]
         public string[] AlarmRecipientIds{ get; set; }
 
 

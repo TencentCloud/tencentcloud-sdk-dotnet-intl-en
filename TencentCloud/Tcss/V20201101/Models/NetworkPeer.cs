@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkPeer : AbstractModel
+    public class NetworkPeer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// IP type: `IPBlock`, which indicates that only `IPBlock` has a value.
         /// </summary>
-        [JsonProperty("PeerType")]
+        [Newtonsoft.Json.JsonProperty("PeerType")]
         public string PeerType{ get; set; }
 
         /// <summary>
         /// Namespace Selector
         /// </summary>
-        [JsonProperty("NamespaceSelector")]
+        [Newtonsoft.Json.JsonProperty("NamespaceSelector")]
         public string NamespaceSelector{ get; set; }
 
         /// <summary>
         /// Pod Selector
         /// </summary>
-        [JsonProperty("PodSelector")]
+        [Newtonsoft.Json.JsonProperty("PodSelector")]
         public string PodSelector{ get; set; }
 
         /// <summary>
         /// IP Selector
         /// </summary>
-        [JsonProperty("IPBlock")]
+        [Newtonsoft.Json.JsonProperty("IPBlock")]
         public string IPBlock{ get; set; }
 
 

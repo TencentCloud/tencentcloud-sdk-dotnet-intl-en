@@ -17,134 +17,132 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateZone : AbstractModel
+    public class PrivateZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private domain ID, which is in zone-xxxxxxxx format.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// UIN of the domain name owner.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public long? OwnerUin{ get; set; }
 
         /// <summary>
         /// Private domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// Number of records.
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// List of bound VPCs.
         /// </summary>
-        [JsonProperty("VpcSet")]
+        [Newtonsoft.Json.JsonProperty("VpcSet")]
         public VpcInfo[] VpcSet{ get; set; }
 
         /// <summary>
         /// Status of the VPC bound with the private domain. SUSPEND: The VPC is not associated; ENABLED: the VPC has been associated.
         /// , FAILED: the VPC fails to be associated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Recursive resolution status of the domain name. ENABLED: enabled; DISABLED: disabled.
         /// </summary>
-        [JsonProperty("DnsForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsForwardStatus")]
         public string DnsForwardStatus{ get; set; }
 
         /// <summary>
         /// Tag key-value pair collection.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// List of bound VPCs of the associated account.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccountVpcSet")]
+        [Newtonsoft.Json.JsonProperty("AccountVpcSet")]
         public AccountVpcInfoOutput[] AccountVpcSet{ get; set; }
 
         /// <summary>
         /// Whether the TLD is a custom one.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsCustomTld")]
+        [Newtonsoft.Json.JsonProperty("IsCustomTld")]
         public bool? IsCustomTld{ get; set; }
 
         /// <summary>
         /// CNAME acceleration status. ENABLED: enabled; DISABLED: disabled.
         /// </summary>
-        [JsonProperty("CnameSpeedupStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedupStatus")]
         public string CnameSpeedupStatus{ get; set; }
 
         /// <summary>
         /// Forwarding rule name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForwardRuleName")]
+        [Newtonsoft.Json.JsonProperty("ForwardRuleName")]
         public string ForwardRuleName{ get; set; }
 
         /// <summary>
         /// Forwarding rule type. DOWN: from cloud to off-cloud; UP: from off-cloud to cloud. Currently, only DOWN is supported.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForwardRuleType")]
+        [Newtonsoft.Json.JsonProperty("ForwardRuleType")]
         public string ForwardRuleType{ get; set; }
 
         /// <summary>
         /// Forwarding address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForwardAddress")]
+        [Newtonsoft.Json.JsonProperty("ForwardAddress")]
         public string ForwardAddress{ get; set; }
 
         /// <summary>
         /// Endpoint name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// Deleted VPC.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeletedVpcSet")]
+        [Newtonsoft.Json.JsonProperty("DeletedVpcSet")]
         public VpcInfo[] DeletedVpcSet{ get; set; }
 
 

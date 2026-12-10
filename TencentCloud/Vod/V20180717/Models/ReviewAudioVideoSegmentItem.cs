@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewAudioVideoSegmentItem : AbstractModel
+    public class ReviewAudioVideoSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time offset of a suspected segment, in seconds.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// End time offset of a suspected segment, in seconds.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// Score of offensive information involved in suspected clips.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review: suspected violation, suggest re-examination;</li>
         /// <li>block: Confirmed violation. Suggest banning.</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Abuse: abusive language;</li>
         /// <li>Moan: panting.</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Rule-violating subtag.
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
@@ -76,38 +74,38 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ASR: text in speech.</li>
         /// <li>Voice: sound.</li>
         /// </summary>
-        [JsonProperty("Form")]
+        [Newtonsoft.Json.JsonProperty("Form")]
         public string Form{ get; set; }
 
         /// <summary>
         /// Valid when Form is Image or OCR. Indicates the pixel-level coordinates of the area where the suspect, icon, or text appears, [x1, y1, x2, y2], which are the coordinates of the top-left corner and the bottom-right corner.
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// Valid when Form is OCR or ASR. It indicates the recognized OCR or ASR text content.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Valid when Form is OCR or ASR. It indicates the list of violation keywords hit by suspicious fragments.
         /// </summary>
-        [JsonProperty("KeywordSet")]
+        [Newtonsoft.Json.JsonProperty("KeywordSet")]
         public string[] KeywordSet{ get; set; }
 
         /// <summary>
         /// Suspected image URL (images are not retained permanently and will be deleted after reaching
         /// Images will be deleted after the PicUrlExpireTime time point).
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("PicUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("PicUrlExpireTime")]
         public string PicUrlExpireTime{ get; set; }
 
 

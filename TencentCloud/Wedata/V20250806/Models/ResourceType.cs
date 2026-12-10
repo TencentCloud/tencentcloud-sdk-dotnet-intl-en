@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceType : AbstractModel
+    public class ResourceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -Integration - integration resource group.
         /// -DataService - data service resource group.
         /// </summary>
-        [JsonProperty("ResourceGroupType")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupType")]
         public string ResourceGroupType{ get; set; }
 
         /// <summary>
         /// Integration resource group, segmentation of real-time resource group and offline resource group (simultaneous purchase of integration, scheduling, and data service resource group not allowed).
         /// </summary>
-        [JsonProperty("Integration")]
+        [Newtonsoft.Json.JsonProperty("Integration")]
         public IntegrationResource Integration{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ResourceGroupSpecification Schedule{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -ds_m (general specifications).
         /// -ds_l (professional specification).
         /// </summary>
-        [JsonProperty("DataService")]
+        [Newtonsoft.Json.JsonProperty("DataService")]
         public ResourceGroupSpecification DataService{ get; set; }
 
 

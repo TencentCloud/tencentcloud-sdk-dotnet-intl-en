@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateScope : AbstractModel
+    public class TemplateScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Instance status list.
         /// </summary>
-        [JsonProperty("EntityStatus")]
+        [Newtonsoft.Json.JsonProperty("EntityStatus")]
         public EntityStatus[] EntityStatus{ get; set; }
 
 

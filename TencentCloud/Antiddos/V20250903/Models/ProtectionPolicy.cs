@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionPolicy : AbstractModel
+    public class ProtectionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Default protection configuration.</p>
         /// </summary>
-        [JsonProperty("DefaultProtection")]
+        [Newtonsoft.Json.JsonProperty("DefaultProtection")]
         public DefaultProtectionConfig DefaultProtection{ get; set; }
 
         /// <summary>
         /// <p>List of IP allowlist and blocklist rules.</p>
         /// </summary>
-        [JsonProperty("IPACLRules")]
+        [Newtonsoft.Json.JsonProperty("IPACLRules")]
         public IPACLRules IPACLRules{ get; set; }
 
         /// <summary>
         /// <p>List of port filtering rules.</p>
         /// </summary>
-        [JsonProperty("PortACLRules")]
+        [Newtonsoft.Json.JsonProperty("PortACLRules")]
         public PortACLRules PortACLRules{ get; set; }
 
         /// <summary>
         /// <p>List of rate limiting rules.</p>
         /// </summary>
-        [JsonProperty("SpeedLimitRules")]
+        [Newtonsoft.Json.JsonProperty("SpeedLimitRules")]
         public SpeedLimitRules SpeedLimitRules{ get; set; }
 
         /// <summary>
         /// <p>List of packet feature filtering rules.</p>
         /// </summary>
-        [JsonProperty("PacketFilterRules")]
+        [Newtonsoft.Json.JsonProperty("PacketFilterRules")]
         public PacketFilterRules PacketFilterRules{ get; set; }
 
         /// <summary>
         /// <p>Region blocking configuration.</p>
         /// </summary>
-        [JsonProperty("GeoBlocking")]
+        [Newtonsoft.Json.JsonProperty("GeoBlocking")]
         public GeoBlockingConfig GeoBlocking{ get; set; }
 
         /// <summary>
         /// <p>Protocol blocking configuration.</p>
         /// </summary>
-        [JsonProperty("ProtocolBlocking")]
+        [Newtonsoft.Json.JsonProperty("ProtocolBlocking")]
         public ProtocolBlockingConfig ProtocolBlocking{ get; set; }
 
         /// <summary>
         /// <p>Connection attack protection configuration.</p>
         /// </summary>
-        [JsonProperty("ConnectionProtection")]
+        [Newtonsoft.Json.JsonProperty("ConnectionProtection")]
         public ConnectionProtectionConfig ConnectionProtection{ get; set; }
 
         /// <summary>
         /// <p>Traffic signature configuration.</p>
         /// </summary>
-        [JsonProperty("TrafficSignature")]
+        [Newtonsoft.Json.JsonProperty("TrafficSignature")]
         public TrafficSignatureConfig TrafficSignature{ get; set; }
 
 

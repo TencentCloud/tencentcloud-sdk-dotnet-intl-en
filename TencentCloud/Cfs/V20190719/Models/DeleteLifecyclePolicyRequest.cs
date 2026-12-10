@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLifecyclePolicyRequest : AbstractModel
+    public class DeleteLifecyclePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle management policy ID.
         /// </summary>
-        [JsonProperty("LifecyclePolicyID")]
+        [Newtonsoft.Json.JsonProperty("LifecyclePolicyID")]
         public string LifecyclePolicyID{ get; set; }
 
 

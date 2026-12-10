@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotsResponse : AbstractModel
+    public class DescribeSnapshotsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of snapshots.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// List of snapshot details.
         /// </summary>
-        [JsonProperty("SnapshotSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSet")]
         public Snapshot[] SnapshotSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

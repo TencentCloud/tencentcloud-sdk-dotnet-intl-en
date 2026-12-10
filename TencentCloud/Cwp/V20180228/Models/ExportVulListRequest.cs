@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulListRequest : AbstractModel
+    public class ExportVulListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Level - String - required: no - filter by vulnerability level: 1 - low; 2 - medium; 3 - high; 4 - prompt</li>
         /// <li>VulName - String - required: no - search by vulnerability name</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Whether to export details: 1 - yes; 0 - no
         /// </summary>
-        [JsonProperty("IfDetail")]
+        [Newtonsoft.Json.JsonProperty("IfDetail")]
         public ulong? IfDetail{ get; set; }
 
 

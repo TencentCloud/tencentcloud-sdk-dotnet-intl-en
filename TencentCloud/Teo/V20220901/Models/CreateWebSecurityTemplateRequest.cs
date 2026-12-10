@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWebSecurityTemplateRequest : AbstractModel
+    public class CreateWebSecurityTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID. This parameter clarifies the site to which the policy template belongs in terms of access permission.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Policy template name. It consists of Chinese characters, letters, digits, and underscores. It cannot begin with an underscore and cannot exceed 32 characters in length.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Configuration file content of the security policy template. If the field is empty, a default configuration is generated. Currently supports exception rules, custom rules, rate limiting rules, and managed rule configuration in the Web protection module. Configure the security policy through expression syntax. Bot management rule configuration is not currently supported and is under development.
         /// </summary>
-        [JsonProperty("SecurityPolicy")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicy")]
         public SecurityPolicy SecurityPolicy{ get; set; }
 
 

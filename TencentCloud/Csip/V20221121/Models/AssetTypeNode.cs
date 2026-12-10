@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetTypeNode : AbstractModel
+    public class AssetTypeNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Asset type name</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>Asset type count</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public ulong? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>Asset type ID</p>
         /// </summary>
-        [JsonProperty("AssetTypeID")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeID")]
         public ulong? AssetTypeID{ get; set; }
 
 

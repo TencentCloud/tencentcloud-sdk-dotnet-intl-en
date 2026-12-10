@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryVoucherPoolRequest : AbstractModel
+    public class QueryVoucherPoolRequest : TencentCloud.Common.AbstractModel
     {
         
 

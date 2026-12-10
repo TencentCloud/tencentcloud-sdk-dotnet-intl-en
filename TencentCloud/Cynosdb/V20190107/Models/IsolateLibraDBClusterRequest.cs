@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateLibraDBClusterRequest : AbstractModel
+    public class IsolateLibraDBClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Analysis Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Isolation reason type
         /// </summary>
-        [JsonProperty("IsolateReasonTypes")]
+        [Newtonsoft.Json.JsonProperty("IsolateReasonTypes")]
         public long?[] IsolateReasonTypes{ get; set; }
 
         /// <summary>
         /// Isolation reason
         /// </summary>
-        [JsonProperty("IsolateReason")]
+        [Newtonsoft.Json.JsonProperty("IsolateReason")]
         public string IsolateReason{ get; set; }
 
 

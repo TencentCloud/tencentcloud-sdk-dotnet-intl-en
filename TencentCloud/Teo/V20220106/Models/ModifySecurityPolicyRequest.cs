@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityPolicyRequest : AbstractModel
+    public class ModifySecurityPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Top-level domain name
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Subdomain name/layer-4 proxy
         /// </summary>
-        [JsonProperty("Entity")]
+        [Newtonsoft.Json.JsonProperty("Entity")]
         public string Entity{ get; set; }
 
         /// <summary>
         /// Security configuration
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public SecurityConfig Config{ get; set; }
 
 

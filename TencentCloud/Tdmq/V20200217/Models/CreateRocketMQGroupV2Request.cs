@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRocketMQGroupV2Request : AbstractModel
+    public class CreateRocketMQGroupV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// consumer group name
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Namespace of the consumption group. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Enable consumption
         /// </summary>
-        [JsonProperty("ReadEnable")]
+        [Newtonsoft.Json.JsonProperty("ReadEnable")]
         public bool? ReadEnable{ get; set; }
 
         /// <summary>
         /// Enable broadcast consumption
         /// </summary>
-        [JsonProperty("BroadcastEnable")]
+        [Newtonsoft.Json.JsonProperty("BroadcastEnable")]
         public bool? BroadcastEnable{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Group Type (TCP/HTTP)
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// Group Max Retry Count
         /// </summary>
-        [JsonProperty("RetryMaxTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryMaxTimes")]
         public ulong? RetryMaxTimes{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
 

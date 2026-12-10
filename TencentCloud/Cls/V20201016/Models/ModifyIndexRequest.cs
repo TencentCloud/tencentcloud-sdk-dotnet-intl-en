@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIndexRequest : AbstractModel
+    public class ModifyIndexRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic Id.
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Index status. false: close index, true: enable index.
         /// Once enabled, retrieval and analysis of logs will generate indexing traffic, index storage and corresponding fees. [Billing details](https://www.tencentcloud.com/document/product/614/45802?from_cn_redirect=1#.E8.AE.A1.E8.B4.B9.E9.A1.B9)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// Index rule
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public RuleInfo Rule{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// * `false`: Full-text indexing does not include internal fields.
         /// * `true`: Full-text indexing includes internal fields.
         /// </summary>
-        [JsonProperty("IncludeInternalFields")]
+        [Newtonsoft.Json.JsonProperty("IncludeInternalFields")]
         public bool? IncludeInternalFields{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// * `1`: Full-text indexing includes all metadata fields.
         /// * `2`: Full-text indexing does not include metadata fields.
         /// </summary>
-        [JsonProperty("MetadataFlag")]
+        [Newtonsoft.Json.JsonProperty("MetadataFlag")]
         public ulong? MetadataFlag{ get; set; }
 
         /// <summary>
         /// Custom log parsing exception storage fields
         /// </summary>
-        [JsonProperty("CoverageField")]
+        [Newtonsoft.Json.JsonProperty("CoverageField")]
         public string CoverageField{ get; set; }
 
 

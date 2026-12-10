@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordTaskResult : AbstractModel
+    public class RecordTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `AUTO`: Recording automatically stops. `USER_CALL`: The API for stopping recording is called.
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// Number of exceptions.
         /// </summary>
-        [JsonProperty("ExceptionCnt")]
+        [Newtonsoft.Json.JsonProperty("ExceptionCnt")]
         public long? ExceptionCnt{ get; set; }
 
         /// <summary>
         /// Room ID.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// Group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Actual recording start time.
         /// </summary>
-        [JsonProperty("RecordStartTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStartTime")]
         public long? RecordStartTime{ get; set; }
 
         /// <summary>
         /// Recording end time.
         /// </summary>
-        [JsonProperty("RecordStopTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStopTime")]
         public long? RecordStopTime{ get; set; }
 
         /// <summary>
         /// Recording duration.
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// List of video information.
         /// </summary>
-        [JsonProperty("VideoInfos")]
+        [Newtonsoft.Json.JsonProperty("VideoInfos")]
         public VideoInfo[] VideoInfos{ get; set; }
 
         /// <summary>
         /// Omitted video durations.
         /// </summary>
-        [JsonProperty("OmittedDurations")]
+        [Newtonsoft.Json.JsonProperty("OmittedDurations")]
         public OmittedDuration[] OmittedDurations{ get; set; }
 
         /// <summary>
         /// Details.
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public string Details{ get; set; }
 
         /// <summary>
         /// Task execution error code.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
 

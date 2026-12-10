@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackDataEngineImageRequest : AbstractModel
+    public class RollbackDataEngineImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// FromRecordId parameters returned by the API for checking the availability of rolling back
         /// </summary>
-        [JsonProperty("FromRecordId")]
+        [Newtonsoft.Json.JsonProperty("FromRecordId")]
         public string FromRecordId{ get; set; }
 
         /// <summary>
         /// ToRecordId parameters returned by the API for checking the availability of rolling back
         /// </summary>
-        [JsonProperty("ToRecordId")]
+        [Newtonsoft.Json.JsonProperty("ToRecordId")]
         public string ToRecordId{ get; set; }
 
 

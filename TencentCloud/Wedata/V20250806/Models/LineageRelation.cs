@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageRelation : AbstractModel
+    public class LineageRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Association ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelationId")]
+        [Newtonsoft.Json.JsonProperty("RelationId")]
         public string RelationId{ get; set; }
 
         /// <summary>
         /// Source lineage ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceUniqueId")]
+        [Newtonsoft.Json.JsonProperty("SourceUniqueId")]
         public string SourceUniqueId{ get; set; }
 
         /// <summary>
         /// Target unique lineage ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetUniqueId")]
+        [Newtonsoft.Json.JsonProperty("TargetUniqueId")]
         public string TargetUniqueId{ get; set; }
 
         /// <summary>
         /// Lineage processing process.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Processes")]
+        [Newtonsoft.Json.JsonProperty("Processes")]
         public LineageProcess[] Processes{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Zone : AbstractModel
+    public class Zone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Site name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// List of name servers used by the site
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// List of name servers assigned by Tencent Cloud
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `moved`: The name server is moved.
         /// - `deactivated`: The name server is blocked.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `full`: The site is connected via name server.
         /// - `partial`: The site is connected via CNAME.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Indicates whether the site is disabled
         /// </summary>
-        [JsonProperty("Paused")]
+        [Newtonsoft.Json.JsonProperty("Paused")]
         public bool? Paused{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `disabled`: Disable
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CnameSpeedUp")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedUp")]
         public string CnameSpeedUp{ get; set; }
 
         /// <summary>
@@ -87,33 +85,33 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - `pending`: Verifying the ownership of the site.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CnameStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameStatus")]
         public string CnameStatus{ get; set; }
 
         /// <summary>
         /// Resource tag
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Billable resource
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public Resource[] Resources{ get; set; }
 
         /// <summary>
         /// Site creation date
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// Site modification date
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
         /// <summary>
@@ -125,7 +123,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// 
         /// <li> overseas: Overseas regions.</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

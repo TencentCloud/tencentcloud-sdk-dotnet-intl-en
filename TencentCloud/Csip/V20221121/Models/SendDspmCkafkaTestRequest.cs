@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendDspmCkafkaTestRequest : AbstractModel
+    public class SendDspmCkafkaTestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1 represents public network, and 7 represents supporting environment access.
         /// </summary>
-        [JsonProperty("VipType")]
+        [Newtonsoft.Json.JsonProperty("VipType")]
         public long? VipType{ get; set; }
 
         /// <summary>
         /// CKafka Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Valid if it is 7.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Valid if it is 7.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
         /// <summary>
         /// Domain name, which is valid when VipType is 1.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Domain port, which is valid when VipType is 1.
         /// </summary>
-        [JsonProperty("DomainPort")]
+        [Newtonsoft.Json.JsonProperty("DomainPort")]
         public string DomainPort{ get; set; }
 
         /// <summary>
         /// Username, which is valid when VipType is 1.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// User password, which is valid when VipType is 1.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

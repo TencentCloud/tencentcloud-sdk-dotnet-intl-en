@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplayInstanceAuditLogRequest : AbstractModel
+    public class ReplayInstanceAuditLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source cluster id
         /// </summary>
-        [JsonProperty("SourceClusterId")]
+        [Newtonsoft.Json.JsonProperty("SourceClusterId")]
         public string SourceClusterId{ get; set; }
 
         /// <summary>
         /// Source instance ID.
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
         /// <summary>
         /// Target cluster ID.
         /// The target cluster must be a cluster cloned from the original cluster within three days.
         /// </summary>
-        [JsonProperty("TargetClusterId")]
+        [Newtonsoft.Json.JsonProperty("TargetClusterId")]
         public string TargetClusterId{ get; set; }
 
         /// <summary>
         /// Target instance ID.
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// userName. A userName with the host as % is required.
         /// </summary>
-        [JsonProperty("TargetUserName")]
+        [Newtonsoft.Json.JsonProperty("TargetUserName")]
         public string TargetUserName{ get; set; }
 
         /// <summary>
         /// Password.
         /// </summary>
-        [JsonProperty("TargetPassword")]
+        [Newtonsoft.Json.JsonProperty("TargetPassword")]
         public string TargetPassword{ get; set; }
 
         /// <summary>
         /// Start time. Time format: yyyy-DD-mm hh:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time. Time format: yyyy-DD-mm hh:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

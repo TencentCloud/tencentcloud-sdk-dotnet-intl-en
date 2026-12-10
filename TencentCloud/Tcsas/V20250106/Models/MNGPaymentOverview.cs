@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MNGPaymentOverview : AbstractModel
+    public class MNGPaymentOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ARPPU. Calculated as: paying revenue / paying users * 100%.
         /// </summary>
-        [JsonProperty("ARPPu")]
+        [Newtonsoft.Json.JsonProperty("ARPPu")]
         public string ARPPu{ get; set; }
 
         /// <summary>
         /// Data time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
         /// <summary>
         /// New paying user ratio. Calculated as: NewUserNum / OrderUserNum * 100%.
         /// </summary>
-        [JsonProperty("NewPaidUseRatio")]
+        [Newtonsoft.Json.JsonProperty("NewPaidUseRatio")]
         public string NewPaidUseRatio{ get; set; }
 
         /// <summary>
         /// Number of new paying users.
         /// </summary>
-        [JsonProperty("NewPaidUserNum")]
+        [Newtonsoft.Json.JsonProperty("NewPaidUserNum")]
         public long? NewPaidUserNum{ get; set; }
 
         /// <summary>
         /// Total payment amount from new users.
         /// </summary>
-        [JsonProperty("NewUserPaidAmount")]
+        [Newtonsoft.Json.JsonProperty("NewUserPaidAmount")]
         public string NewUserPaidAmount{ get; set; }
 
         /// <summary>
         /// Total payment amount.
         /// </summary>
-        [JsonProperty("PaidAmount")]
+        [Newtonsoft.Json.JsonProperty("PaidAmount")]
         public string PaidAmount{ get; set; }
 
         /// <summary>
         /// Number of paying users.
         /// </summary>
-        [JsonProperty("PaidUserNum")]
+        [Newtonsoft.Json.JsonProperty("PaidUserNum")]
         public long? PaidUserNum{ get; set; }
 
         /// <summary>
         /// Refund amount.
         /// </summary>
-        [JsonProperty("RefundAmount")]
+        [Newtonsoft.Json.JsonProperty("RefundAmount")]
         public string RefundAmount{ get; set; }
 
         /// <summary>
         /// Number of refund orders.
         /// </summary>
-        [JsonProperty("RefundNum")]
+        [Newtonsoft.Json.JsonProperty("RefundNum")]
         public long? RefundNum{ get; set; }
 
         /// <summary>
         /// Last modified time (timestamp in seconds).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

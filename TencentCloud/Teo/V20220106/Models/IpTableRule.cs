@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpTableRule : AbstractModel
+    public class IpTableRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Action: `drop` (block), `trans` (allow), `monitor` (observe)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Matches by IP or region. Values: `ip` and `area`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string MatchFrom{ get; set; }
 
         /// <summary>
         /// Matching content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Update time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

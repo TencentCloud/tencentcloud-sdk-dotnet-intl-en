@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionConfigItem : AbstractModel
+    public class ProtectionConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration item ID
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// Configuration item name.
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// Configuration item description
         /// </summary>
-        [JsonProperty("ConfigDescription")]
+        [Newtonsoft.Json.JsonProperty("ConfigDescription")]
         public string ConfigDescription{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// auto-defense
         /// client_hardening: Client hardening
         /// </summary>
-        [JsonProperty("ConfigGroup")]
+        [Newtonsoft.Json.JsonProperty("ConfigGroup")]
         public string ConfigGroup{ get; set; }
 
         /// <summary>
         /// Whether enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

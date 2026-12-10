@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileNode : AbstractModel
+    public class FileNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Current node</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public FileMeta Node{ get; set; }
 
         /// <summary>
         /// <p>Parent node</p>
         /// </summary>
-        [JsonProperty("Parent")]
+        [Newtonsoft.Json.JsonProperty("Parent")]
         public FileMeta Parent{ get; set; }
 
         /// <summary>
         /// <p>Creator</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserInfo Creator{ get; set; }
 
         /// <summary>
         /// <p>Owner</p>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public UserInfo Owner{ get; set; }
 
         /// <summary>
         /// <p>Node type.</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>Original path</p>
         /// </summary>
-        [JsonProperty("OriginPath")]
+        [Newtonsoft.Json.JsonProperty("OriginPath")]
         public string OriginPath{ get; set; }
 
         /// <summary>
         /// <p>Recycle time</p>
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
         /// <p>File git configuration.</p>
         /// </summary>
-        [JsonProperty("GitConfig")]
+        [Newtonsoft.Json.JsonProperty("GitConfig")]
         public GitRepoConfig GitConfig{ get; set; }
 
 

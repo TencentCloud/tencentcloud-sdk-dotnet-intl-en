@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryPendingSubAgentsV2ResponseData : AbstractModel
+    public class QueryPendingSubAgentsV2ResponseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Second-level reseller UIN.
         /// </summary>
-        [JsonProperty("SubAgentUin")]
+        [Newtonsoft.Json.JsonProperty("SubAgentUin")]
         public long? SubAgentUin{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Mobile number.
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// Specifies the mailbox.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Application time
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// 
         /// {Reviewing: pending review}.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Application material.
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
         /// <summary>
         /// Identity verification status -1: file not uploaded 0: pending review 1: under review; 2: review error; 3: approved.
         /// </summary>
-        [JsonProperty("AuthState")]
+        [Newtonsoft.Json.JsonProperty("AuthState")]
         public long? AuthState{ get; set; }
 
 

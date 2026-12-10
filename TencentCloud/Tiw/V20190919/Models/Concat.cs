@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Concat : AbstractModel
+    public class Concat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable the video splicing feature
         /// If the video splicing feature is enabled, the real-time recording service will splice multiple video clips resulting from the pause into one video.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Download address of the padding image used during video splicing. If it is not specified, a pure black image is used by default.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
 

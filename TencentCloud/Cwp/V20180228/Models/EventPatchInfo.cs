@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventPatchInfo : AbstractModel
+    public class EventPatchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Patch name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Patch Number
         /// </summary>
-        [JsonProperty("KbNo")]
+        [Newtonsoft.Json.JsonProperty("KbNo")]
         public string KbNo{ get; set; }
 
         /// <summary>
         /// Disclosure time
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// Number of affected hosts.
         /// </summary>
-        [JsonProperty("EffectHostCount")]
+        [Newtonsoft.Json.JsonProperty("EffectHostCount")]
         public ulong? EffectHostCount{ get; set; }
 
         /// <summary>
         /// Number of associated vulnerabilities
         /// </summary>
-        [JsonProperty("RelateVulCount")]
+        [Newtonsoft.Json.JsonProperty("RelateVulCount")]
         public ulong? RelateVulCount{ get; set; }
 
         /// <summary>
         /// Associated vulnerability ID array
         /// </summary>
-        [JsonProperty("RelateVulList")]
+        [Newtonsoft.Json.JsonProperty("RelateVulList")]
         public string[] RelateVulList{ get; set; }
 
         /// <summary>
         /// Whether it is the latest disclosure [0: no | 1: yes], no by default
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// 0 pending, 1 ignored, 3 fixed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Prerequisite for installing the kb is generally other KBs, and there may be multiple, with KBs separated by ", "
         /// </summary>
-        [JsonProperty("KbPreCondition")]
+        [Newtonsoft.Json.JsonProperty("KbPreCondition")]
         public string KbPreCondition{ get; set; }
 
         /// <summary>
         /// Name of the windows product associated with the kb
         /// </summary>
-        [JsonProperty("RelatedProduct")]
+        [Newtonsoft.Json.JsonProperty("RelatedProduct")]
         public string RelatedProduct{ get; set; }
 
         /// <summary>
         /// Patch ID
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// Related kb event id collection
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string Ids{ get; set; }
 
 

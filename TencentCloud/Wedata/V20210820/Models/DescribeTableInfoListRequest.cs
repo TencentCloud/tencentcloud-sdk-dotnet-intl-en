@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableInfoListRequest : AbstractModel
+    public class DescribeTableInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// If it is hive write rpc, if it is other types do not transmit
         /// </summary>
-        [JsonProperty("ConnectionType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionType")]
         public string ConnectionType{ get; set; }
 
         /// <summary>
         /// Database source type
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConflictHandleOption : AbstractModel
+    public class ConflictHandleOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Columns for conditional overwrite.
         /// </summary>
-        [JsonProperty("ConditionColumn")]
+        [Newtonsoft.Json.JsonProperty("ConditionColumn")]
         public string ConditionColumn{ get; set; }
 
         /// <summary>
         /// Condition coverage operation. Currently, only > is supported.
         /// </summary>
-        [JsonProperty("ConditionOperator")]
+        [Newtonsoft.Json.JsonProperty("ConditionOperator")]
         public string ConditionOperator{ get; set; }
 
         /// <summary>
         /// Condition coverage priority processing. Supported types are >, <, and =.
         /// </summary>
-        [JsonProperty("ConditionOrderInSrcAndDst")]
+        [Newtonsoft.Json.JsonProperty("ConditionOrderInSrcAndDst")]
         public string ConditionOrderInSrcAndDst{ get; set; }
 
 

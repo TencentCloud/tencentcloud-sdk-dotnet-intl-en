@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueRange : AbstractModel
+    public class ValueRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter types. Valid values: enum, string, and section. Enum indicates enumeration, namely utf8, latin1, gbk. String indicates that the returned parameter value is a string. Section indicates that the returned parameter value is a value range, for example, 4-8.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Response parameter when the type is a section.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public Range Range{ get; set; }
 
         /// <summary>
         /// Response parameter when the type is an enum.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enum")]
+        [Newtonsoft.Json.JsonProperty("Enum")]
         public string[] Enum{ get; set; }
 
         /// <summary>
         /// Response parameter when the type is a string.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public string String{ get; set; }
 
 

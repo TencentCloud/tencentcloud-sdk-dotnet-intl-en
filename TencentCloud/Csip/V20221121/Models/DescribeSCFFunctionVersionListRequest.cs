@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSCFFunctionVersionListRequest : AbstractModel
+    public class DescribeSCFFunctionVersionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SCF region
         /// Parameter format: Tencent Cloud standard Region, for example, ap-guangzhou.
         /// </summary>
-        [JsonProperty("SCFRegion")]
+        [Newtonsoft.Json.JsonProperty("SCFRegion")]
         public string SCFRegion{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// Value reference: obtain through the DescribeSCFNamespaceList API.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Function name
         /// Value reference: obtain through the DescribeSCFFunctionList API.
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Value range: [1, 100].
         /// Default value: 20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Valid values: [0, +∞)
         /// Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

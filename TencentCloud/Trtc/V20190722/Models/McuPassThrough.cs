@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuPassThrough : AbstractModel
+    public class McuPassThrough : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The payload of the pass-through SEI.
         /// </summary>
-        [JsonProperty("PayloadContent")]
+        [Newtonsoft.Json.JsonProperty("PayloadContent")]
         public string PayloadContent{ get; set; }
 
         /// <summary>
         /// PayloadType of SEI message. valid values: 5, 100-254 (exclusion: 244, which is internal custom timestamp SEI).
         /// Note: some players may not support the standard type with PayloadType 5 and PayloadUuid. recommend using another PayloadType.
         /// </summary>
-        [JsonProperty("PayloadType")]
+        [Newtonsoft.Json.JsonProperty("PayloadType")]
         public ulong? PayloadType{ get; set; }
 
         /// <summary>
         /// This parameter is required only if `PayloadType` is 5. It must be a 32-character hexadecimal string. If `PayloadType` is not 5, this parameter will be ignored.
         /// </summary>
-        [JsonProperty("PayloadUuid")]
+        [Newtonsoft.Json.JsonProperty("PayloadUuid")]
         public string PayloadUuid{ get; set; }
 
         /// <summary>
         /// The SEI sending interval (milliseconds). The default value is 1000.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// Valid values: `1`: SEI is guaranteed when keyframes are sent; `0` (default): SEI is not guaranteed when keyframes are sent.
         /// </summary>
-        [JsonProperty("FollowIdr")]
+        [Newtonsoft.Json.JsonProperty("FollowIdr")]
         public ulong? FollowIdr{ get; set; }
 
 

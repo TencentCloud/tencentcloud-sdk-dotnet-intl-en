@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CalleeAttribute : AbstractModel
+    public class CalleeAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Called number.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// Accompanying data.
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// Parameter.
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
 

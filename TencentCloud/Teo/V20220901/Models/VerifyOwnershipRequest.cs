@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyOwnershipRequest : AbstractModel
+    public class VerifyOwnershipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site domain name or acceleration domain name under the site.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

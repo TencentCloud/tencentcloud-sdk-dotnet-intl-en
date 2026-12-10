@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatFwInfoCountResponse : AbstractModel
+    public class DescribeNatFwInfoCountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Response parameter
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// Number of NAT instances of the current tenant
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NatFwInsCount")]
+        [Newtonsoft.Json.JsonProperty("NatFwInsCount")]
         public long? NatFwInsCount{ get; set; }
 
         /// <summary>
         /// Number of subnets connected by the current tenant
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("SubnetCount")]
+        [Newtonsoft.Json.JsonProperty("SubnetCount")]
         public long? SubnetCount{ get; set; }
 
         /// <summary>
         /// Number of firewalls enabled
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("OpenSwitchCount")]
+        [Newtonsoft.Json.JsonProperty("OpenSwitchCount")]
         public long? OpenSwitchCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

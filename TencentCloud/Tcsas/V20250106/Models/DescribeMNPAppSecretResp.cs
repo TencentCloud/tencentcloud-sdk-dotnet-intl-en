@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPAppSecretResp : AbstractModel
+    public class DescribeMNPAppSecretResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini program secret key status. Valid values: 0: Not generated; 1: Active; 2: Frozen; 3: Reset.</p>
         /// </summary>
-        [JsonProperty("SecretStatus")]
+        [Newtonsoft.Json.JsonProperty("SecretStatus")]
         public long? SecretStatus{ get; set; }
 
         /// <summary>
         /// <p>Public service URL that developers need to access when integrating login, payment, and subscription message features.</p>
         /// </summary>
-        [JsonProperty("OpenServerURL")]
+        [Newtonsoft.Json.JsonProperty("OpenServerURL")]
         public string OpenServerURL{ get; set; }
 
 

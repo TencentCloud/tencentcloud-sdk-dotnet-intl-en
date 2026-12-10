@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrderEvent : AbstractModel
+    public class CreateOrderEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The ID of the order</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>The amount of the order</p>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public Amount Amount{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the merchant associated with the order</p>
         /// </summary>
-        [JsonProperty("Merchant")]
+        [Newtonsoft.Json.JsonProperty("Merchant")]
         public Merchant Merchant{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the bill associated with the order</p>
         /// </summary>
-        [JsonProperty("Billing")]
+        [Newtonsoft.Json.JsonProperty("Billing")]
         public Billing Billing{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the items in the order</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Item[] Items{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the delivery associated with the order</p>
         /// </summary>
-        [JsonProperty("Delivery")]
+        [Newtonsoft.Json.JsonProperty("Delivery")]
         public Delivery Delivery{ get; set; }
 
         /// <summary>
         /// <p>The promotion(s) associated with the order</p>
         /// </summary>
-        [JsonProperty("Promotions")]
+        [Newtonsoft.Json.JsonProperty("Promotions")]
         public Promotion[] Promotions{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

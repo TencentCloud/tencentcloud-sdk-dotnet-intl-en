@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBotManagedRulesRequest : AbstractModel
+    public class DescribeBotManagedRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Top-level domain name
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Subdomain name/layer-4 proxy
         /// </summary>
-        [JsonProperty("Entity")]
+        [Newtonsoft.Json.JsonProperty("Entity")]
         public string Entity{ get; set; }
 
         /// <summary>
         /// Total number of pages
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// Number of rules per page
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// Rule type. Values: `idcid`, `sipbot` and `uabot`. All rules will be returned if this field is not specified.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
 

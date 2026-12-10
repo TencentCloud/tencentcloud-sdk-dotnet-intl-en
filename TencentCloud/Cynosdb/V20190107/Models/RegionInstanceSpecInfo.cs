@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionInstanceSpecInfo : AbstractModel
+    public class RegionInstanceSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Minimum storage size
         /// </summary>
-        [JsonProperty("MinStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MinStorageSize")]
         public long? MinStorageSize{ get; set; }
 
         /// <summary>
         /// Maximum storage size
         /// </summary>
-        [JsonProperty("MaxStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageSize")]
         public long? MaxStorageSize{ get; set; }
 
         /// <summary>
         /// Whether there is inventory
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Storage type
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Minimum replica count
         /// </summary>
-        [JsonProperty("MinReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("MinReplicaNum")]
         public ulong? MinReplicaNum{ get; set; }
 
         /// <summary>
         /// Maximum number of replicas
         /// </summary>
-        [JsonProperty("MaxReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicaNum")]
         public ulong? MaxReplicaNum{ get; set; }
 
         /// <summary>
         /// Availability zone inventory information list
         /// </summary>
-        [JsonProperty("ZoneStockInfos")]
+        [Newtonsoft.Json.JsonProperty("ZoneStockInfos")]
         public ZoneStockInfo4Libra[] ZoneStockInfos{ get; set; }
 
 

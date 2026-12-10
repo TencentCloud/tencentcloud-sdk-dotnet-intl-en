@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlayErrorCodeSumInfoListResponse : AbstractModel
+    public class DescribePlayErrorCodeSumInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information of error codes starting with 2, 3, 4, or 5 by district and ISP.
         /// </summary>
-        [JsonProperty("ProIspInfoList")]
+        [Newtonsoft.Json.JsonProperty("ProIspInfoList")]
         public ProIspPlayCodeDataInfo[] ProIspInfoList{ get; set; }
 
         /// <summary>
         /// Total occurrences of all status codes.
         /// </summary>
-        [JsonProperty("TotalCodeAll")]
+        [Newtonsoft.Json.JsonProperty("TotalCodeAll")]
         public ulong? TotalCodeAll{ get; set; }
 
         /// <summary>
         /// Occurrences of 4xx status codes.
         /// </summary>
-        [JsonProperty("TotalCode4xx")]
+        [Newtonsoft.Json.JsonProperty("TotalCode4xx")]
         public ulong? TotalCode4xx{ get; set; }
 
         /// <summary>
         /// Occurrences of 5xx status codes.
         /// </summary>
-        [JsonProperty("TotalCode5xx")]
+        [Newtonsoft.Json.JsonProperty("TotalCode5xx")]
         public ulong? TotalCode5xx{ get; set; }
 
         /// <summary>
         /// Total occurrences of each status code.
         /// </summary>
-        [JsonProperty("TotalCodeList")]
+        [Newtonsoft.Json.JsonProperty("TotalCodeList")]
         public PlayCodeTotalInfo[] TotalCodeList{ get; set; }
 
         /// <summary>
         /// Page number.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Number of entries per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Total number of pages.
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// Total number of results.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// Occurrences of 2xx status codes.
         /// </summary>
-        [JsonProperty("TotalCode2xx")]
+        [Newtonsoft.Json.JsonProperty("TotalCode2xx")]
         public ulong? TotalCode2xx{ get; set; }
 
         /// <summary>
         /// Occurrences of 3xx status codes.
         /// </summary>
-        [JsonProperty("TotalCode3xx")]
+        [Newtonsoft.Json.JsonProperty("TotalCode3xx")]
         public ulong? TotalCode3xx{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

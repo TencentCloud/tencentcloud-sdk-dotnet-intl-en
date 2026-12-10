@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDspmWhitelistStrategyRequest : AbstractModel
+    public class DeleteDspmWhitelistStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Allowlist id
         /// </summary>
-        [JsonProperty("WhitelistStrategyId")]
+        [Newtonsoft.Json.JsonProperty("WhitelistStrategyId")]
         public string[] WhitelistStrategyId{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentThought : AbstractModel
+    public class AgentThought : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session ID.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Request ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// It corresponds to a session, session ID, used for message storage in answering. It can be generated in advance and used when saving messages.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Current request execution time, in milliseconds.
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public ulong? Elapsed{ get; set; }
 
         /// <summary>
         /// Whether it is a workflow currently.
         /// </summary>
-        [JsonProperty("IsWorkflow")]
+        [Newtonsoft.Json.JsonProperty("IsWorkflow")]
         public bool? IsWorkflow{ get; set; }
 
         /// <summary>
         /// If it is a workflow, workflow name.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Detailed thinking process.
         /// </summary>
-        [JsonProperty("Procedures")]
+        [Newtonsoft.Json.JsonProperty("Procedures")]
         public AgentProcedure[] Procedures{ get; set; }
 
         /// <summary>
         /// TraceId.
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// File information
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public FileInfo[] Files{ get; set; }
 
 

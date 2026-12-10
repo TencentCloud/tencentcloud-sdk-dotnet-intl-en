@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProIspPlayCodeDataInfo : AbstractModel
+    public class ProIspPlayCodeDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country or region.
         /// </summary>
-        [JsonProperty("CountryAreaName")]
+        [Newtonsoft.Json.JsonProperty("CountryAreaName")]
         public string CountryAreaName{ get; set; }
 
         /// <summary>
         /// District.
         /// </summary>
-        [JsonProperty("ProvinceName")]
+        [Newtonsoft.Json.JsonProperty("ProvinceName")]
         public string ProvinceName{ get; set; }
 
         /// <summary>
         /// ISP.
         /// </summary>
-        [JsonProperty("IspName")]
+        [Newtonsoft.Json.JsonProperty("IspName")]
         public string IspName{ get; set; }
 
         /// <summary>
         /// Occurrences of 2xx error codes.
         /// </summary>
-        [JsonProperty("Code2xx")]
+        [Newtonsoft.Json.JsonProperty("Code2xx")]
         public ulong? Code2xx{ get; set; }
 
         /// <summary>
         /// Occurrences of 3xx error codes.
         /// </summary>
-        [JsonProperty("Code3xx")]
+        [Newtonsoft.Json.JsonProperty("Code3xx")]
         public ulong? Code3xx{ get; set; }
 
         /// <summary>
         /// Occurrences of 4xx error codes.
         /// </summary>
-        [JsonProperty("Code4xx")]
+        [Newtonsoft.Json.JsonProperty("Code4xx")]
         public ulong? Code4xx{ get; set; }
 
         /// <summary>
         /// Occurrences of 5xx error codes.
         /// </summary>
-        [JsonProperty("Code5xx")]
+        [Newtonsoft.Json.JsonProperty("Code5xx")]
         public ulong? Code5xx{ get; set; }
 
 

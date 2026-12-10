@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRocketMQNamespaceRequest : AbstractModel
+    public class ModifyRocketMQNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Namespace name, which can contain 3–64 letters, digits, hyphens, and underscores
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// This parameter is disused.
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public ulong? Ttl{ get; set; }
 
         /// <summary>
         /// This parameter is disused.
         /// </summary>
-        [JsonProperty("RetentionTime")]
+        [Newtonsoft.Json.JsonProperty("RetentionTime")]
         public ulong? RetentionTime{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters)
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether to enable the public network access
         /// </summary>
-        [JsonProperty("PublicAccessEnabled")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEnabled")]
         public bool? PublicAccessEnabled{ get; set; }
 
 

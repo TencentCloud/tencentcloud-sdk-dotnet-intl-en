@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgDetectRule : AbstractModel
+    public class AlgDetectRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule id.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Rule name.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule switch.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Custom rule.
         /// </summary>
-        [JsonProperty("AlgConditions")]
+        [Newtonsoft.Json.JsonProperty("AlgConditions")]
         public AclCondition[] AlgConditions{ get; set; }
 
         /// <summary>
         /// Cookie checksum and session behavior analysis.
         /// </summary>
-        [JsonProperty("AlgDetectSession")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectSession")]
         public AlgDetectSession AlgDetectSession{ get; set; }
 
         /// <summary>
         /// Client behavior validation.
         /// </summary>
-        [JsonProperty("AlgDetectJS")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectJS")]
         public AlgDetectJS[] AlgDetectJS{ get; set; }
 
         /// <summary>
         /// Update time. For output usage only.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceUpgradeClusterStatus : AbstractModel
+    public class InstanceUpgradeClusterStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total Pods
         /// </summary>
-        [JsonProperty("PodTotal")]
+        [Newtonsoft.Json.JsonProperty("PodTotal")]
         public long? PodTotal{ get; set; }
 
         /// <summary>
         /// Total number of NotReady Pods
         /// </summary>
-        [JsonProperty("NotReadyPod")]
+        [Newtonsoft.Json.JsonProperty("NotReadyPod")]
         public long? NotReadyPod{ get; set; }
 
 

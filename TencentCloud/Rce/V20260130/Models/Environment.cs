@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Environment : AbstractModel
+    public class Environment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The geographical location of the IP address</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public IPLocation Location{ get; set; }
 
         /// <summary>
         /// <p>The basic IP network information</p>
         /// </summary>
-        [JsonProperty("Network")]
+        [Newtonsoft.Json.JsonProperty("Network")]
         public IPNetwork Network{ get; set; }
 
 

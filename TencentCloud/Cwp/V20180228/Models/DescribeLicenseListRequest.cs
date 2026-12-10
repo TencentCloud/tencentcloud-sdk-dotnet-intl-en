@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseListRequest : AbstractModel
+    public class DescribeLicenseListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,37 +34,37 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>OrderStatus order status. 1: normal; 2: isolated; 3: terminated</li>
         /// <li>DealNames sub-order number, with a maximum length of 10, exceeding this will result in a failure.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Limit number, 10 by default.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset, which is 0 by default.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Tag filtering; filter by the platform's tag capabilities. In this case, you should pass in the tag key and tag value as an object.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// ASC for ascending order; DESC for descending order.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Number of LicenseCnt authorizations.
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

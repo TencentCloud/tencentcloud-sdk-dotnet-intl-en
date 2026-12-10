@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkflowRsp : AbstractModel
+    public class GetWorkflowRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Workflow basic info</p>
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public WorkflowBaseInfoDetail BaseInfo{ get; set; }
 
         /// <summary>
         /// <p>Workflow scheduling configuration.</p>
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTriggerConfiguration[] Trigger{ get; set; }
 
         /// <summary>
         /// <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamInfo[] ParamList{ get; set; }
 
         /// <summary>
         /// <p>Tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;</p>
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
         /// <p>Workflow alert configuration.</p>
         /// </summary>
-        [JsonProperty("Alarm")]
+        [Newtonsoft.Json.JsonProperty("Alarm")]
         public AlarmBrief Alarm{ get; set; }
 
         /// <summary>
         /// <p>Monitoring metrics configuration</p>
         /// </summary>
-        [JsonProperty("MonitorMetric")]
+        [Newtonsoft.Json.JsonProperty("MonitorMetric")]
         public MonitorMetricBrief MonitorMetric{ get; set; }
 
         /// <summary>
         /// <p>Workflow advanced setting.</p>
         /// </summary>
-        [JsonProperty("AdvanceConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvanceConfig")]
         public WorkflowAdvanceConfig AdvanceConfig{ get; set; }
 
         /// <summary>
         /// <p>Workflow task list</p>
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public WorkflowTask[] TaskList{ get; set; }
 
         /// <summary>
         /// <p>Unique ID of the Bundle bound to the workflow. It is empty if not bound.</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>Bundle information.</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>Git configuration ID.</p>
         /// </summary>
-        [JsonProperty("GitConfigId")]
+        [Newtonsoft.Json.JsonProperty("GitConfigId")]
         public string GitConfigId{ get; set; }
 
         /// <summary>
         /// <p>Git branch information.</p>
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
 

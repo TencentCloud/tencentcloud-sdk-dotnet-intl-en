@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainFilter : AbstractModel
+    public class DomainFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,20 +36,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// -originPullProtocol: specifies the origin-pull protocol. valid values: http, follow, https.
         /// -tagKey: specifies the Tag key.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Specifies the filter field value. the default maximum is 5. when Name is origin/domain and Fuzzy is true, the maximum is 1.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// Whether to enable fuzzy query. Only `origin` or `domain` is supported for the filter field name.
         /// When fuzzy query is enabled, the maximum Value length is 1. When fuzzy query is disabled, the maximum Value length is 5.
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetInstanceMaintenanceRequest : AbstractModel
+    public class SetInstanceMaintenanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID. For example, cmgo-p8vn****. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time of the maintenance window. The value range is any hour or half-hour between 00:00 and 23:00, such as 00:00 or 00:30.
         /// </summary>
-        [JsonProperty("MaintenanceStart")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceStart")]
         public string MaintenanceStart{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - The value range is any hour or half-hour between 00:00 and 23:00. The minimum value of maintenance time is 30 minutes, and the maximum value is 3 hours.
         /// - The end time should be later than the start time.
         /// </summary>
-        [JsonProperty("MaintenanceEnd")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceEnd")]
         public string MaintenanceEnd{ get; set; }
 
 

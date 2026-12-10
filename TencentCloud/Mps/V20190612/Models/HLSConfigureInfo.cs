@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HLSConfigureInfo : AbstractModel
+    public class HLSConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Leave it blank and it defaults to 30 seconds.
         /// </summary>
-        [JsonProperty("ItemDuration")]
+        [Newtonsoft.Json.JsonProperty("ItemDuration")]
         public long? ItemDuration{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Leave it blank defaults to 10 minutes (3600 seconds).
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// Continuation waiting time, unit: second. Value range: 60 seconds to 1800 seconds.
         /// Leave blank defaults to 0 (recording continuation disabled).
         /// </summary>
-        [JsonProperty("ContinueTimeout")]
+        [Newtonsoft.Json.JsonProperty("ContinueTimeout")]
         public long? ContinueTimeout{ get; set; }
 
 

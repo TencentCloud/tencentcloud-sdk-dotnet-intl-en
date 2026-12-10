@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRegionBandwidthLimit : AbstractModel
+    public class CcnRegionBandwidthLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region, such as `ap-guangzhou`
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// The outbound bandwidth cap. Units: Mbps
         /// </summary>
-        [JsonProperty("BandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimit")]
         public ulong? BandwidthLimit{ get; set; }
 
         /// <summary>
         /// Whether it is a BM region. The default is `false`.
         /// </summary>
-        [JsonProperty("IsBm")]
+        [Newtonsoft.Json.JsonProperty("IsBm")]
         public bool? IsBm{ get; set; }
 
         /// <summary>
         /// The target region, such as `ap-shanghai`
         /// Note: This field may return null, indicating no valid value.
         /// </summary>
-        [JsonProperty("DstRegion")]
+        [Newtonsoft.Json.JsonProperty("DstRegion")]
         public string DstRegion{ get; set; }
 
         /// <summary>
         /// Whether the target region is a BM region. The default is `false`.
         /// </summary>
-        [JsonProperty("DstIsBm")]
+        [Newtonsoft.Json.JsonProperty("DstIsBm")]
         public bool? DstIsBm{ get; set; }
 
 

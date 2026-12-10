@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongActiveHealthCheck : AbstractModel
+    public class KongActiveHealthCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Probe interval for active health check in seconds. 0 means disabled.
         /// </summary>
-        [JsonProperty("HealthyInterval")]
+        [Newtonsoft.Json.JsonProperty("HealthyInterval")]
         public ulong? HealthyInterval{ get; set; }
 
         /// <summary>
         /// Proactive health check exception probe interval, unit: second. 0 indicates disabled.
         /// </summary>
-        [JsonProperty("UnHealthyInterval")]
+        [Newtonsoft.Json.JsonProperty("UnHealthyInterval")]
         public ulong? UnHealthyInterval{ get; set; }
 
         /// <summary>
         /// Path used in GET HTTP request to run as a proactive health check probe. Default: "/".
         /// </summary>
-        [JsonProperty("HttpPath")]
+        [Newtonsoft.Json.JsonProperty("HttpPath")]
         public string HttpPath{ get; set; }
 
         /// <summary>
         /// Timeout for GET HTTP requests, unit: seconds. Default 60.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public float? Timeout{ get; set; }
 
 

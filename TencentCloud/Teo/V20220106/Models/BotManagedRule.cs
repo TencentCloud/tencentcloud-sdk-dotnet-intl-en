@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotManagedRule : AbstractModel
+    public class BotManagedRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the rule to be enabled
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ManagedIds")]
+        [Newtonsoft.Json.JsonProperty("ManagedIds")]
         public long?[] ManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule being applied
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Action of the rule. Values: `drop`; `trans`; `monitor`; `alg`.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// The amount of time the IP is blocked
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PunishTime")]
+        [Newtonsoft.Json.JsonProperty("PunishTime")]
         public long? PunishTime{ get; set; }
 
         /// <summary>
         /// Unit of IP blocking time
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PunishTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("PunishTimeUnit")]
         public string PunishTimeUnit{ get; set; }
 
         /// <summary>
         /// Name of the custom block page
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ID of the custom block page
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public long? PageId{ get; set; }
 
         /// <summary>
         /// Redirection URL, which must be a subdomain name of your site encoded by URLEncode
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
         /// <summary>
         /// Response code returned after redirection
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public long? ResponseCode{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to allow requests
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TransManagedIds")]
+        [Newtonsoft.Json.JsonProperty("TransManagedIds")]
         public long?[] TransManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to verify requests by JavaScript challenge
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlgManagedIds")]
+        [Newtonsoft.Json.JsonProperty("AlgManagedIds")]
         public long?[] AlgManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to verify requests by CAPTCHA
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CapManagedIds")]
+        [Newtonsoft.Json.JsonProperty("CapManagedIds")]
         public long?[] CapManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to observe requests
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonManagedIds")]
+        [Newtonsoft.Json.JsonProperty("MonManagedIds")]
         public long?[] MonManagedIds{ get; set; }
 
         /// <summary>
         /// ID of the rule that is set to block requests
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DropManagedIds")]
+        [Newtonsoft.Json.JsonProperty("DropManagedIds")]
         public long?[] DropManagedIds{ get; set; }
 
 

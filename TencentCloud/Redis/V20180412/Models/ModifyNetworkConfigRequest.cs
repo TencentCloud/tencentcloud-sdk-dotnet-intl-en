@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkConfigRequest : AbstractModel
+    public class ModifyNetworkConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `changeBaseToVpc`: Change from classic network to VPC.
         /// - `changeVPort`: Port change.
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Private IPv4 address of the instance, which is required if `Operation` is `changeVip`.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Configure this parameter when **Operation** is set to **changeVpc** or **changeBaseToVpc**.
         /// - Log in to the [Redis console](https://console.tencentcloud.com/redis/instance), switch to the **Instance Details** page, and click the VPC name next to the associated network in the **Network Information** area to obtain the VPC ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Configure this parameter when **Operation** is set to **changeVpc** or **changeBaseToVpc**.
         /// - Log in to the [Redis console](https://console.tencentcloud.com/redis/instance), switch to the **Instance Details** page, and click the subnet name next to the associated network in the **Network Information** area to obtain the subnet ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -68,13 +66,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Valid values: 0, 1, 2, 3, 7, and 15.
         /// **Note**: If the retention duration is not set or set to 0, the original network address will be released immediately.
         /// </summary>
-        [JsonProperty("Recycle")]
+        [Newtonsoft.Json.JsonProperty("Recycle")]
         public long? Recycle{ get; set; }
 
         /// <summary>
         /// Network port after the change, which is required if `Operation` is `changeVPort` or `changeVip`. Value range: [1024,65535].
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
 

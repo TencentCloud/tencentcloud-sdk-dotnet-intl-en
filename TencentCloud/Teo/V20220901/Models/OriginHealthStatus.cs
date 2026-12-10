@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginHealthStatus : AbstractModel
+    public class OriginHealthStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>Unhealthy: unhealthy.</li>
         /// <li>Undetected: no data detected.</li>
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public string Healthy{ get; set; }
 
 

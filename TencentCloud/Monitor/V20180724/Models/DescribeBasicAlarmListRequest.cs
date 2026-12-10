@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicAlarmListRequest : AbstractModel
+    public class DescribeBasicAlarmListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API component name. The value for the current API is monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Start time, which is the timestamp one day prior by default.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time, which is the current timestamp by default.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Number of parameters that can be returned on each page. Value range: 1 - 100. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Parameter offset on each page. The value starts from 0 and the default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Sorting by occurrence time. Valid values: asc and desc.
         /// </summary>
-        [JsonProperty("OccurTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("OccurTimeOrder")]
         public string OccurTimeOrder{ get; set; }
 
         /// <summary>
         /// Filter by project ID.
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// Filter by policy type.
         /// </summary>
-        [JsonProperty("ViewNames")]
+        [Newtonsoft.Json.JsonProperty("ViewNames")]
         public string[] ViewNames{ get; set; }
 
         /// <summary>
         /// Filter by alarm status.
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public long?[] AlarmStatus{ get; set; }
 
         /// <summary>
         /// Filter by alarm object.
         /// </summary>
-        [JsonProperty("ObjLike")]
+        [Newtonsoft.Json.JsonProperty("ObjLike")]
         public string ObjLike{ get; set; }
 
         /// <summary>
         /// Filter by instance group ID.
         /// </summary>
-        [JsonProperty("InstanceGroupIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupIds")]
         public long?[] InstanceGroupIds{ get; set; }
 
         /// <summary>
         /// Filtering by metric names
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
 

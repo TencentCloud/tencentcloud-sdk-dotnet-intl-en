@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExportConfsRequest : AbstractModel
+    public class DescribeExportConfsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Configuration to be exported.</p>
         /// </summary>
-        [JsonProperty("ExportConfContexts")]
+        [Newtonsoft.Json.JsonProperty("ExportConfContexts")]
         public ExportConfContext[] ExportConfContexts{ get; set; }
 
         /// <summary>
         /// <p>Export type.</p><p>Enumeration values:</p><ul><li>0: all configurations</li><li>1: only custom and modified configurations</li></ul>
         /// </summary>
-        [JsonProperty("ExportType")]
+        [Newtonsoft.Json.JsonProperty("ExportType")]
         public long? ExportType{ get; set; }
 
         /// <summary>
         /// <p>Node IP address.</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Configuration group name.</p>
         /// </summary>
-        [JsonProperty("ConfGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupName")]
         public string ConfGroupName{ get; set; }
 
 

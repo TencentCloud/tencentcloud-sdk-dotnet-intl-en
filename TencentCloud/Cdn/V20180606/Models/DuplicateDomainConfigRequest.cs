@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DuplicateDomainConfigRequest : AbstractModel
+    public class DuplicateDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Adds a domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Specifies the configured domain name to be copied.
         /// </summary>
-        [JsonProperty("ReferenceDomain")]
+        [Newtonsoft.Json.JsonProperty("ReferenceDomain")]
         public string ReferenceDomain{ get; set; }
 
 

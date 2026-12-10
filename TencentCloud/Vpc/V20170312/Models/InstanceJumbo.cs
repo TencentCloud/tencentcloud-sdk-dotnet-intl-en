@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceJumbo : AbstractModel
+    public class InstanceJumbo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether the instance supports jumbo frames.
         /// </summary>
-        [JsonProperty("JumboState")]
+        [Newtonsoft.Json.JsonProperty("JumboState")]
         public bool? JumboState{ get; set; }
 
 

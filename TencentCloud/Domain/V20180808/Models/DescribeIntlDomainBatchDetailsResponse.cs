@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlDomainBatchDetailsResponse : AbstractModel
+    public class DescribeIntlDomainBatchDetailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The total count.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The list of log details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainBatchDetailSet")]
+        [Newtonsoft.Json.JsonProperty("DomainBatchDetailSet")]
         public BatchDomainBuyDetails[] DomainBatchDetailSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

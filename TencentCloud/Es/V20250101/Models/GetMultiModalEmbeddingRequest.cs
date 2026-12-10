@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMultiModalEmbeddingRequest : AbstractModel
+    public class GetMultiModalEmbeddingRequest : TencentCloud.Common.AbstractModel
     {
         
 

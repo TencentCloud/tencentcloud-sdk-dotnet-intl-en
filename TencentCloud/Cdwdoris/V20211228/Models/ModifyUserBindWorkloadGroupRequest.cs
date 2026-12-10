@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserBindWorkloadGroupRequest : AbstractModel
+    public class ModifyUserBindWorkloadGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The user information of the resource group needs to be bound. If an account has information of multiple hosts, all information needs to be uploaded.
         /// </summary>
-        [JsonProperty("BindUsers")]
+        [Newtonsoft.Json.JsonProperty("BindUsers")]
         public BindUser[] BindUsers{ get; set; }
 
         /// <summary>
         /// Name of the resource group bound before modification
         /// </summary>
-        [JsonProperty("OldWorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("OldWorkloadGroupName")]
         public string OldWorkloadGroupName{ get; set; }
 
         /// <summary>
         /// Name of the resource group bound after modification
         /// </summary>
-        [JsonProperty("NewWorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("NewWorkloadGroupName")]
         public string NewWorkloadGroupName{ get; set; }
 
 

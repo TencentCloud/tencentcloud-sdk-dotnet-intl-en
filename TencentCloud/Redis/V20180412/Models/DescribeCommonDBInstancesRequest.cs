@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCommonDBInstancesRequest : AbstractModel
+    public class DescribeCommonDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of VPC IDs
         /// </summary>
-        [JsonProperty("VpcIds")]
+        [Newtonsoft.Json.JsonProperty("VpcIds")]
         public long?[] VpcIds{ get; set; }
 
         /// <summary>
         /// List of subnet IDs
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public long?[] SubnetIds{ get; set; }
 
         /// <summary>
         /// List of billing modes. 0: monthly subscription; 1: pay-as-you-go
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Instance ID filter information list, with a maximum array length of 100.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// List of instance names
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// List of instance status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// Sorting field
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting order
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// List of instance VIPs
         /// </summary>
-        [JsonProperty("Vips")]
+        [Newtonsoft.Json.JsonProperty("Vips")]
         public string[] Vips{ get; set; }
 
         /// <summary>
         /// List of VPC IDs
         /// </summary>
-        [JsonProperty("UniqVpcIds")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcIds")]
         public string[] UniqVpcIds{ get; set; }
 
         /// <summary>
         /// List of unique subnet IDs
         /// </summary>
-        [JsonProperty("UniqSubnetIds")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetIds")]
         public string[] UniqSubnetIds{ get; set; }
 
         /// <summary>
         /// Quantity limit. Recommended default value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Code : AbstractModel
+    public class Code : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Object bucket name (enter the custom part of the bucket name without `-appid`)
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// File path of code package stored in COS, which should start with “/”
         /// </summary>
-        [JsonProperty("CosObjectName")]
+        [Newtonsoft.Json.JsonProperty("CosObjectName")]
         public string CosObjectName{ get; set; }
 
         /// <summary>
         /// This parameter contains a .zip file (up to 50 MB) of the function code file and its dependencies. When this API is used, the content of the .zip file needs to be Base64-encoded
         /// </summary>
-        [JsonProperty("ZipFile")]
+        [Newtonsoft.Json.JsonProperty("ZipFile")]
         public string ZipFile{ get; set; }
 
         /// <summary>
         /// COS region. For Beijing regions, you need to import `ap-beijing`. For Beijing Region 1, you need to input `ap-beijing-1`. For other regions, no import is required.
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
         /// `DemoId` is required if Demo is used for the creation.
         /// </summary>
-        [JsonProperty("DemoId")]
+        [Newtonsoft.Json.JsonProperty("DemoId")]
         public string DemoId{ get; set; }
 
         /// <summary>
         /// `TempCosObjectName` is required if TempCos is used for the creation.
         /// </summary>
-        [JsonProperty("TempCosObjectName")]
+        [Newtonsoft.Json.JsonProperty("TempCosObjectName")]
         public string TempCosObjectName{ get; set; }
 
         /// <summary>
         /// (Disused) Git address
         /// </summary>
-        [JsonProperty("GitUrl")]
+        [Newtonsoft.Json.JsonProperty("GitUrl")]
         public string GitUrl{ get; set; }
 
         /// <summary>
         /// (Disused) Git username
         /// </summary>
-        [JsonProperty("GitUserName")]
+        [Newtonsoft.Json.JsonProperty("GitUserName")]
         public string GitUserName{ get; set; }
 
         /// <summary>
         /// (Disused) Git password
         /// </summary>
-        [JsonProperty("GitPassword")]
+        [Newtonsoft.Json.JsonProperty("GitPassword")]
         public string GitPassword{ get; set; }
 
         /// <summary>
         /// (Disused) Git password after encryption. It’s usually not required.
         /// </summary>
-        [JsonProperty("GitPasswordSecret")]
+        [Newtonsoft.Json.JsonProperty("GitPasswordSecret")]
         public string GitPasswordSecret{ get; set; }
 
         /// <summary>
         /// (Disused) Git branch
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
         /// <summary>
         /// (Disused) Directory to the codes in the Git repository. 
         /// </summary>
-        [JsonProperty("GitDirectory")]
+        [Newtonsoft.Json.JsonProperty("GitDirectory")]
         public string GitDirectory{ get; set; }
 
         /// <summary>
         /// (Disused) 
         /// </summary>
-        [JsonProperty("GitCommitId")]
+        [Newtonsoft.Json.JsonProperty("GitCommitId")]
         public string GitCommitId{ get; set; }
 
         /// <summary>
         /// (Disused) Git username after encryption. It’s usually not required.
         /// </summary>
-        [JsonProperty("GitUserNameSecret")]
+        [Newtonsoft.Json.JsonProperty("GitUserNameSecret")]
         public string GitUserNameSecret{ get; set; }
 
         /// <summary>
         /// TCR image configurations
         /// </summary>
-        [JsonProperty("ImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public ImageConfig ImageConfig{ get; set; }
 
 

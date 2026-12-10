@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaleZone : AbstractModel
+    public class SaleZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone name
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Availability zone numeric ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// AZ Chinese name
         /// </summary>
-        [JsonProperty("ZoneZh")]
+        [Newtonsoft.Json.JsonProperty("ZoneZh")]
         public string ZoneZh{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 0: not supported
         /// 1: Support
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public long? IsSupportServerless{ get; set; }
 
         /// <summary>
@@ -55,31 +53,31 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// 0: not supported
         /// 1: Support
         /// </summary>
-        [JsonProperty("IsSupportNormal")]
+        [Newtonsoft.Json.JsonProperty("IsSupportNormal")]
         public long? IsSupportNormal{ get; set; }
 
         /// <summary>
         /// Physical zone
         /// </summary>
-        [JsonProperty("PhysicalZone")]
+        [Newtonsoft.Json.JsonProperty("PhysicalZone")]
         public string PhysicalZone{ get; set; }
 
         /// <summary>
         /// Whether the user has AZ permissions
         /// </summary>
-        [JsonProperty("HasPermission")]
+        [Newtonsoft.Json.JsonProperty("HasPermission")]
         public bool? HasPermission{ get; set; }
 
         /// <summary>
         /// Whether it is an all-link RDMA availability zone
         /// </summary>
-        [JsonProperty("IsWholeRdmaZone")]
+        [Newtonsoft.Json.JsonProperty("IsWholeRdmaZone")]
         public string IsWholeRdmaZone{ get; set; }
 
         /// <summary>
         /// Whether new cluster purchase is allowed in the current AZ. 1: allowed, 0: not allowed
         /// </summary>
-        [JsonProperty("IsSupportCreateCluster")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCreateCluster")]
         public long? IsSupportCreateCluster{ get; set; }
 
 

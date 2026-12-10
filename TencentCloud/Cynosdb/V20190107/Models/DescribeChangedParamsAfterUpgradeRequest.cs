@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChangedParamsAfterUpgradeRequest : AbstractModel
+    public class DescribeChangedParamsAfterUpgradeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// CPU after configuration change
         /// </summary>
-        [JsonProperty("DstCpu")]
+        [Newtonsoft.Json.JsonProperty("DstCpu")]
         public long? DstCpu{ get; set; }
 
         /// <summary>
         /// MEM after specification modification, in GB
         /// </summary>
-        [JsonProperty("DstMem")]
+        [Newtonsoft.Json.JsonProperty("DstMem")]
         public long? DstMem{ get; set; }
 
 

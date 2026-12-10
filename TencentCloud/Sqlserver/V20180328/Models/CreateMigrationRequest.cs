@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrationRequest : AbstractModel
+    public class CreateMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Migration task name
         /// </summary>
-        [JsonProperty("MigrateName")]
+        [Newtonsoft.Json.JsonProperty("MigrateName")]
         public string MigrateName{ get; set; }
 
         /// <summary>
         /// Migration type (1: structure migration, 2: data migration, 3: incremental sync)
         /// </summary>
-        [JsonProperty("MigrateType")]
+        [Newtonsoft.Json.JsonProperty("MigrateType")]
         public ulong? MigrateType{ get; set; }
 
         /// <summary>
         /// Migration source type. 1: TencentDB for SQL Server, 2: CVM-based self-created SQL Server database; 3: SQL Server backup restoration, 4: SQL Server backup restoration (in COS mode)
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// Migration source
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public MigrateSource Source{ get; set; }
 
         /// <summary>
         /// Migration target
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public MigrateTarget Target{ get; set; }
 
         /// <summary>
         /// Database objects to be migrated. This parameter is not used for offline migration (SourceType=4 or SourceType=5)
         /// </summary>
-        [JsonProperty("MigrateDBSet")]
+        [Newtonsoft.Json.JsonProperty("MigrateDBSet")]
         public MigrateDB[] MigrateDBSet{ get; set; }
 
         /// <summary>
         /// Restore and rename the databases listed in `ReNameRestoreDatabase`. If this parameter is left empty, all restored databases will be renamed in the default format. This parameter takes effect only when `SourceType=5`.
         /// </summary>
-        [JsonProperty("RenameRestore")]
+        [Newtonsoft.Json.JsonProperty("RenameRestore")]
         public RenameRestoreDatabase[] RenameRestore{ get; set; }
 
 

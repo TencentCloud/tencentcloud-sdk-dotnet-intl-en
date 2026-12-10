@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskConfig : AbstractModel
+    public class TaskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Action group configurations. The number of configured action groups needs to be consistent with that in the template.
         /// </summary>
-        [JsonProperty("TaskGroupsConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupsConfig")]
         public TaskGroupConfig[] TaskGroupsConfig{ get; set; }
 
         /// <summary>
         /// Experiment name after change. If this parameter is left blank, the template name is used by default.
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// Experiment description after change. If this parameter is left blank, the template description is used by default.
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// Experiment execution mode. 1: manual execution; 2: automatic execution. If this parameter is left blank, the template execution mode is used by default.
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public ulong? TaskMode{ get; set; }
 
         /// <summary>
         /// Automatic pause time of the experiment, in minutes. If this parameter is left blank, the automatic pause time of the template is used by default.
         /// </summary>
-        [JsonProperty("TaskPauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TaskPauseDuration")]
         public ulong? TaskPauseDuration{ get; set; }
 
         /// <summary>
         /// Experiment tag. If this parameter is left blank, the template tag is used by default.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithCreate[] Tags{ get; set; }
 
         /// <summary>
         /// Guardrail processing method. 1: roll back sequentially; 2: pause experiment.
         /// </summary>
-        [JsonProperty("PolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("PolicyDealType")]
         public long? PolicyDealType{ get; set; }
 
 

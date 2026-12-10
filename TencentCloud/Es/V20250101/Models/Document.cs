@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Document : AbstractModel
+    public class Document : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Es.V20250101.Models
         /// -Maximum 10M for TXT, MD
         /// -Another maximum of 20M
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// File storage on Tencent Cloud's URL ensures higher download speed and stability by using Tencent Cloud COS file address.
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
@@ -54,25 +52,25 @@ namespace TencentCloud.Es.V20250101.Models
         /// Supported file size: The downloaded file is no more than 8M after Base64 encoding. File download time is not more than 3 seconds.
         /// Supported image pixel: Unilateral between 20-10000px.
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// File name, used when uploading with base64.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Starting page number of the document
         /// </summary>
-        [JsonProperty("FileStartPageNumber")]
+        [Newtonsoft.Json.JsonProperty("FileStartPageNumber")]
         public long? FileStartPageNumber{ get; set; }
 
         /// <summary>
         /// End page number of the document
         /// </summary>
-        [JsonProperty("FileEndPageNumber")]
+        [Newtonsoft.Json.JsonProperty("FileEndPageNumber")]
         public long? FileEndPageNumber{ get; set; }
 
 

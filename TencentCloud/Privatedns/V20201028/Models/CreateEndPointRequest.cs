@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEndPointRequest : AbstractModel
+    public class CreateEndPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint name.
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// Endpoint service ID (namely, VPC endpoint service ID).
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// Endpoint region, which should be consistent with the region of the endpoint service.
         /// </summary>
-        [JsonProperty("EndPointRegion")]
+        [Newtonsoft.Json.JsonProperty("EndPointRegion")]
         public string EndPointRegion{ get; set; }
 
         /// <summary>
         /// Number of endpoint IP addresses.
         /// </summary>
-        [JsonProperty("IpNum")]
+        [Newtonsoft.Json.JsonProperty("IpNum")]
         public long? IpNum{ get; set; }
 
 

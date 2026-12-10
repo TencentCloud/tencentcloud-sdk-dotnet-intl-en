@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateOpt : AbstractModel
+    public class MigrateOpt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Contains database table information
         /// </summary>
-        [JsonProperty("DatabaseTables")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTables")]
         public MigrateObject DatabaseTables{ get; set; }
 
 

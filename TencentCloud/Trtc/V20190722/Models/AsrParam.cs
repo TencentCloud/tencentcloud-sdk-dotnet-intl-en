@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrParam : AbstractModel
+    public class AsrParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The model type used by the transcription service. Example value "bigmodel-zh". The languages supported by different package versions of speech to text are as follows:</p><ol><li>V2 version (recommended)</li></ol><p>"bigmodel-xxx": large model engine, recommended for use. "xxx" can be filled with specific languages, such as "bigmodel-zh". "xxx" can be filled with Chinese ("zh"), English ("en"), Cantonese ("yue"), Arabic ("ar"), German ("de"), French ("fr"), Spanish ("es"), Portuguese ("pt"), Indonesian ("id"), Italian ("it"), Korean ("ko"), Russian ("ru"), Thai ("th"), Vietnamese ("vi"), Japanese ("ja"), Turkish ("tr"), Hindi ("hi"), Malay ("ms"), Dutch ("nl"), Swedish ("sv"), Danish ("da"), Finnish ("fi"), Polish ("pl"), Czech ("cs"), Filipino ("fil"), Persian ("fa"), Greek ("el"), Hungarian ("hu"), Macedonian ("mk"), Romanian ("ro").</p><ol start="2"><li>V1 version (legacy version)</li></ol><p>Standard language engine:</p><ul><li>"16k_zh_large": 16k large model engine, simultaneously supports Chinese, English, and multiple Chinese dialects with accent recognition.</li><li>"16k_zh_en": latest 16k Chinese-English large model engine, simultaneously supports Chinese, English, and multiple Chinese dialects with accent recognition, optimized for Chinese-English mixed scenarios.</li></ul><p>Advanced language engine:</p><ul><li>"zh-yue": Cantonese Chinese</li><li>"vi": Vietnamese</li><li>"ja": Japanese</li><li>"ko": Korean</li><li>"id": Indonesian</li><li>"th": Thai</li><li>"pt": Portuguese</li><li>"tr": Turkish</li><li>"ar": Arabic</li><li>"es": Spanish</li><li>"hi": Hindi</li><li>"fr": French</li><li>"ms": Malay</li><li>"fil": Filipino</li><li>"de": German</li><li>"it": Italian</li><li>"ru": Russian</li><li>"sv": Swedish</li><li>"da": Danish</li><li>"no": Norwegian</li></ul><p>Note:<br>If the language you need is not available, contact our technical support.</p>
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
         /// <summary>
         /// <p>The time when speech recognition vad ranges from 240 to 2000, with a default of 1000. The unit is ms. A smaller value enables faster sentence segmentation for speech recognition.<br>Example value: 1000</p>
         /// </summary>
-        [JsonProperty("VadSilenceTime")]
+        [Newtonsoft.Json.JsonProperty("VadSilenceTime")]
         public ulong? VadSilenceTime{ get; set; }
 
         /// <summary>
@@ -48,37 +46,37 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// Example value: voice assistant|10</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("HotWordList")]
+        [Newtonsoft.Json.JsonProperty("HotWordList")]
         public string HotWordList{ get; set; }
 
         /// <summary>
         /// <p>Fuzzy recognition is an advanced language engine feature. You can only specify advanced language engines other than zh-dialect and zh-yue. Note: You can specify up to 4 languages.</p>
         /// </summary>
-        [JsonProperty("AlternativeLanguage")]
+        [Newtonsoft.Json.JsonProperty("AlternativeLanguage")]
         public string[] AlternativeLanguage{ get; set; }
 
         /// <summary>
         /// <p>The far-field voice suppression capacity of vad (without impacting asr recognition accuracy) ranges from [0, 3], defaulting to 0. Recommended setting is 2 for better far-field voice suppression capacity.</p>
         /// </summary>
-        [JsonProperty("VadLevel")]
+        [Newtonsoft.Json.JsonProperty("VadLevel")]
         public ulong? VadLevel{ get; set; }
 
         /// <summary>
         /// <p>Whether to filter profanity (currently only support basic language engine and standard language engine), range [0, 2], default value 0.<br>0: not filter profanity; 1: filter dirty words; 2: replace with " * ".</p>
         /// </summary>
-        [JsonProperty("FilterDirty")]
+        [Newtonsoft.Json.JsonProperty("FilterDirty")]
         public ulong? FilterDirty{ get; set; }
 
         /// <summary>
         /// <p>Whether to filter modal particles (currently only support basic language engine and standard language engine). Range: [0, 2]. Default value: 0.<br>0: Do not filter modal particles; 1: Partial filtering; 2: Strict filtering.</p>
         /// </summary>
-        [JsonProperty("FilterModal")]
+        [Newtonsoft.Json.JsonProperty("FilterModal")]
         public ulong? FilterModal{ get; set; }
 
         /// <summary>
         /// <p>Whether to filter periods at the end of sentences (currently only support basic language engine and standard language engine), range [0, 1], default value 0.<br>0: does not filter periods at the end of sentences; 1: filter out periods at the end of sentences.</p>
         /// </summary>
-        [JsonProperty("FilterPunc")]
+        [Newtonsoft.Json.JsonProperty("FilterPunc")]
         public ulong? FilterPunc{ get; set; }
 
 

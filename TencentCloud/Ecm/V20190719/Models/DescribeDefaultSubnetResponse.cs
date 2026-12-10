@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDefaultSubnetResponse : AbstractModel
+    public class DescribeDefaultSubnetResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Default subnet information. If there is no subnet, this parameter will be empty.
         /// </summary>
-        [JsonProperty("Subnet")]
+        [Newtonsoft.Json.JsonProperty("Subnet")]
         public Subnet Subnet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

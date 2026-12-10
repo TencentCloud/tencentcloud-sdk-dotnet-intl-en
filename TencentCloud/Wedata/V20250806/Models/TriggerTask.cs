@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTask : AbstractModel
+    public class TriggerTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task basic attributes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerTaskBaseAttribute")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskBaseAttribute")]
         public TriggerTaskBaseAttribute TriggerTaskBaseAttribute{ get; set; }
 
         /// <summary>
         /// Task configurations.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerTaskConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskConfiguration")]
         public TriggerTaskConfiguration TriggerTaskConfiguration{ get; set; }
 
         /// <summary>
         /// Task scheduling configuration.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerTaskSchedulerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskSchedulerConfiguration")]
         public TriggerTaskSchedulerConfiguration TriggerTaskSchedulerConfiguration{ get; set; }
 
 

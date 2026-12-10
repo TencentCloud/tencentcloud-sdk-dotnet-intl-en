@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExceptUserRuleCondition : AbstractModel
+    public class ExceptUserRuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>header: request header;</li>
         /// <li>sip_proto: network layer protocol.</li>
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string MatchFrom{ get; set; }
 
         /// <summary>
         /// Parameter of the matching item. Only when MatchFrom is header, you can use this parameter, and the key of the header can be set to this parameter.
         /// </summary>
-        [JsonProperty("MatchParam")]
+        [Newtonsoft.Json.JsonProperty("MatchParam")]
         public string MatchParam{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>match_suffix: suffix matching;</li>
         /// <li>wildcard: wildcard.</li>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Matching value.
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsInfo : AbstractModel
+    public class EsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES Types. 1: Cloud ES, 2: Self-build ES.
         /// </summary>
-        [JsonProperty("EsType")]
+        [Newtonsoft.Json.JsonProperty("EsType")]
         public ulong? EsType{ get; set; }
 
         /// <summary>
         /// Access method 1: private network, 2: public network. Self-built ES required.
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public ulong? AccessMode{ get; set; }
 
         /// <summary>
         /// Instance id. Required for es instance.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Access address. Self-built ES required.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Access port. Self-built ES required.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Network. Required when accessing self-built ES via private network.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Network service type. Required when accessing a self-built ES via private network.
         /// CLB:1025 Cloud Virtual Machine (CVM):0
         /// </summary>
-        [JsonProperty("VirtualGatewayType")]
+        [Newtonsoft.Json.JsonProperty("VirtualGatewayType")]
         public ulong? VirtualGatewayType{ get; set; }
 
         /// <summary>
         /// Password.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

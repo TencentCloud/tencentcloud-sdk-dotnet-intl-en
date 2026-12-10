@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfoData : AbstractModel
+    public class RuleInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Priority
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public ulong? OrderIndex{ get; set; }
 
         /// <summary>
         /// Access source
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// Access destination
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
         /// <summary>
         /// Protocol
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Policy. 0: observe; 1: block; 2: allow
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public string Strategy{ get; set; }
 
         /// <summary>
         /// Access source type. 1: IP; 3: domain name; 4: IP address template; 5: domain name address template
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// Direction. 0: outbound; 1: inbound
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// Access destination type. 1: IP, 3: domain name; 4: IP address template; 5: domain name address template
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public ulong? TargetType{ get; set; }
 
         /// <summary>
         /// Port
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// ID value
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Log ID, required when an alert log is created
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
         /// <summary>
         /// City code
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public ulong? City{ get; set; }
 
         /// <summary>
         /// Country code
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public ulong? Country{ get; set; }
 
         /// <summary>
         /// Cloud vendor. Multiple vendors are supported and separated with commas. 1: Tencent Cloud (only in Hong Kong, China and overseas); 2: Alibaba Cloud; 3: Amazon Cloud; 4: Huawei Cloud; 5: Microsoft Cloud
         /// </summary>
-        [JsonProperty("CloudCode")]
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
         public string CloudCode{ get; set; }
 
         /// <summary>
         /// Indicates whether it is a region
         /// </summary>
-        [JsonProperty("IsRegion")]
+        [Newtonsoft.Json.JsonProperty("IsRegion")]
         public ulong? IsRegion{ get; set; }
 
         /// <summary>
         /// City name
         /// </summary>
-        [JsonProperty("CityName")]
+        [Newtonsoft.Json.JsonProperty("CityName")]
         public string CityName{ get; set; }
 
         /// <summary>
         /// Country name
         /// </summary>
-        [JsonProperty("CountryName")]
+        [Newtonsoft.Json.JsonProperty("CountryName")]
         public string CountryName{ get; set; }
 
 

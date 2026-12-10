@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAccountResponse : AbstractModel
+    public class GetAccountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace usage information
         /// </summary>
-        [JsonProperty("AccountUsage")]
+        [Newtonsoft.Json.JsonProperty("AccountUsage")]
         public UsageInfo AccountUsage{ get; set; }
 
         /// <summary>
         /// Namespace limit information
         /// </summary>
-        [JsonProperty("AccountLimit")]
+        [Newtonsoft.Json.JsonProperty("AccountLimit")]
         public LimitsInfo AccountLimit{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

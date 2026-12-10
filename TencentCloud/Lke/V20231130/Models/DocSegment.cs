@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocSegment : AbstractModel
+    public class DocSegment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fragment ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Business ID.
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// File type (markdown, word, txt).
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// Document segment type (segment, table).
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public string SegmentType{ get; set; }
 
         /// <summary>
         /// Title.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Paragraph content.
         /// </summary>
-        [JsonProperty("PageContent")]
+        [Newtonsoft.Json.JsonProperty("PageContent")]
         public string PageContent{ get; set; }
 
         /// <summary>
         /// Original paragraph.
         /// </summary>
-        [JsonProperty("OrgData")]
+        [Newtonsoft.Json.JsonProperty("OrgData")]
         public string OrgData{ get; set; }
 
         /// <summary>
         /// Article ID.
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// Document business ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// Document URL.
         /// </summary>
-        [JsonProperty("DocUrl")]
+        [Newtonsoft.Json.JsonProperty("DocUrl")]
         public string DocUrl{ get; set; }
 
 

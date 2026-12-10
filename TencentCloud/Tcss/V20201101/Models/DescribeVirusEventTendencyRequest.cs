@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusEventTendencyRequest : AbstractModel
+    public class DescribeVirusEventTendencyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trend cycle in days. Default value: `7`.
         /// </summary>
-        [JsonProperty("TendencyPeriod")]
+        [Newtonsoft.Json.JsonProperty("TendencyPeriod")]
         public ulong? TendencyPeriod{ get; set; }
 
 

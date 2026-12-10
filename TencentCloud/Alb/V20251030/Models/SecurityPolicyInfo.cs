@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicyInfo : AbstractModel
+    public class SecurityPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,43 +31,43 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// Call the DescribeSecurityPolicyCapabilities API to get the supported encryption suite list.
         /// </summary>
-        [JsonProperty("Ciphers")]
+        [Newtonsoft.Json.JsonProperty("Ciphers")]
         public string[] Ciphers{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Security policy ID, format: tls- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("SecurityPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyId")]
         public string SecurityPolicyId{ get; set; }
 
         /// <summary>
         /// Security policy name. It must be 2-128 English or Chinese characters, starting with letters or Chinese characters. It can consist of digits, half-width periods (.), underscores (_), and dashes (-).
         /// </summary>
-        [JsonProperty("SecurityPolicyName")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyName")]
         public string SecurityPolicyName{ get; set; }
 
         /// <summary>
         /// Security policy status. The current API most often returns Active, which means the security policy is in available status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// List of supported TLS protocol versions. Optional values include: TLSv1.0, TLSv1.1, TLSv1.2, TLSv1.3.
         /// </summary>
-        [JsonProperty("TLSVersions")]
+        [Newtonsoft.Json.JsonProperty("TLSVersions")]
         public string[] TLSVersions{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

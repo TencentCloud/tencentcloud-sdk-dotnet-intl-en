@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigratingTopic : AbstractModel
+    public class MigratingTopic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
@@ -38,52 +36,52 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// SRDRW specifies source cluster read and destination cluster read/write.
         /// S_NA_D_RW specifies the read-write target cluster.
         /// </summary>
-        [JsonProperty("MigrationStatus")]
+        [Newtonsoft.Json.JsonProperty("MigrationStatus")]
         public string MigrationStatus{ get; set; }
 
         /// <summary>
         /// Specifies whether the health check is completed.	
         /// </summary>
-        [JsonProperty("HealthCheckPassed")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPassed")]
         public bool? HealthCheckPassed{ get; set; }
 
         /// <summary>
         /// Error information returned by the last health check is valid only when HealthCheckPassed is false. NotChecked: check not executed. Unknown: Unknown error. TopicNotImported: topic not imported. TopicNotExistsInSourceCluster: topic does not exist in the source cluster. TopicNotExistsInTargetCluster: topic does not exist in the target cluster. ConsumerConnectedOnTarget: consumer connections exist on the target cluster. SourceTopicHasNewMessagesIn5Minutes: new messages were written to the source cluster topic in the last 5 Minutes. TargetTopicHasNewMessagesIn5Minutes: new messages were written to the target cluster topic in the last 5 Minutes. SourceTopicHasNoMessagesIn5Minutes: no new messages were written to the source cluster in the last 5 Minutes. TargetTopicHasNoMessagesIn5Minutes: no new messages were written to the target cluster in the last 5 Minutes. ConsumerGroupCountNotMatch: inconsistent number of subscription groups. SourceTopicHasUnconsumedMessages: unconsumed messages exist in the source cluster topic.
         /// </summary>
-        [JsonProperty("HealthCheckError")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckError")]
         public string HealthCheckError{ get; set; }
 
         /// <summary>
         /// Namespace. specifies that it is only valid for 4.x clusters.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Namespace of 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("NamespaceV4")]
         public string NamespaceV4{ get; set; }
 
         /// <summary>
         /// Topic name for version 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNameV4")]
+        [Newtonsoft.Json.JsonProperty("TopicNameV4")]
         public string TopicNameV4{ get; set; }
 
         /// <summary>
         /// Complete namespace for 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FullNamespaceV4")]
+        [Newtonsoft.Json.JsonProperty("FullNamespaceV4")]
         public string FullNamespaceV4{ get; set; }
 
         /// <summary>
         /// Error list returned from the last health check.
         /// </summary>
-        [JsonProperty("HealthCheckErrorList")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckErrorList")]
         public string[] HealthCheckErrorList{ get; set; }
 
 

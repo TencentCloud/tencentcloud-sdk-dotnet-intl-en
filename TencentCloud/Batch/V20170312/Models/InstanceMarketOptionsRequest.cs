@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceMarketOptionsRequest : AbstractModel
+    public class InstanceMarketOptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Relevant options for spot instances.
         /// </summary>
-        [JsonProperty("SpotOptions")]
+        [Newtonsoft.Json.JsonProperty("SpotOptions")]
         public SpotMarketOptions SpotOptions{ get; set; }
 
         /// <summary>
         /// Market option type. The value can only be spot currently.
         /// </summary>
-        [JsonProperty("MarketType")]
+        [Newtonsoft.Json.JsonProperty("MarketType")]
         public string MarketType{ get; set; }
 
 

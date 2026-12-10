@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JustInTimeTranscodeTemplate : AbstractModel
+    public class JustInTimeTranscodeTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the instant transcoding template.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Transcoding template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Template description information.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Template type. Valid values: <li>preset: system-preset template.</li><li>custom: custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Enable the video stream switch. Value: <li>on: enable;</li><li>off: disable.</li>
         /// </summary>
-        [JsonProperty("VideoStreamSwitch")]
+        [Newtonsoft.Json.JsonProperty("VideoStreamSwitch")]
         public string VideoStreamSwitch{ get; set; }
 
         /// <summary>
         /// Enable the audio stream switch. Valid values: <li>on: enable;</li><li>off: disable.</li>
         /// </summary>
-        [JsonProperty("AudioStreamSwitch")]
+        [Newtonsoft.Json.JsonProperty("AudioStreamSwitch")]
         public string AudioStreamSwitch{ get; set; }
 
         /// <summary>
         /// Video stream configuration parameters. This field is valid only when VideoStreamSwitch is on.
         /// </summary>
-        [JsonProperty("VideoTemplate")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplate")]
         public VideoTemplateInfo VideoTemplate{ get; set; }
 
         /// <summary>
         /// Audio stream configuration parameters. This field is valid only when AudioStreamSwitch is on.
         /// </summary>
-        [JsonProperty("AudioTemplate")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplate")]
         public AudioTemplateInfo AudioTemplate{ get; set; }
 
         /// <summary>
         /// Template creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Template last modified time, use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

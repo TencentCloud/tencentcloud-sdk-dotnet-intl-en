@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListJobsRequest : AbstractModel
+    public class ListJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User directory ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// List of task IDs. If this parameter is empty, all tasks will be returned.
         /// </summary>
-        [JsonProperty("JobIds")]
+        [Newtonsoft.Json.JsonProperty("JobIds")]
         public string[] JobIds{ get; set; }
 
 

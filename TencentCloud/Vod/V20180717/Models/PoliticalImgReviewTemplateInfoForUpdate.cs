@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PoliticalImgReviewTemplateInfoForUpdate : AbstractModel
+    public class PoliticalImgReviewTemplateInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task switch for image recognition involving inappropriate information. Available values:</p><li>ON: Enable the task of image recognition involving inappropriate information;</li><li>OFF: Disable the task of image recognition involving inappropriate information.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Filter tags for inappropriate information detected in image recognition. The auditing results including the selected tags are returned. If the filter tag is empty, all auditing results will be returned. Valid values:</p><li>violation_photo: violation icon;</li><li>politician: relevant people;</li><li>entertainment: people in the entertainment industry;</li><li>sport: sports celebrity;</li><li>entrepreneur: commercial figure;</li><li>scholar: educational scholars;</li><li>celebrity: celebrity;</li><li>military: relevant people.</li>
         /// </summary>
-        [JsonProperty("LabelSet")]
+        [Newtonsoft.Json.JsonProperty("LabelSet")]
         public string[] LabelSet{ get; set; }
 
         /// <summary>
         /// <p>Threshold score for determining suspected violations. When the review score reaches or exceeds this threshold, it is considered a suspected violation. Value range: 0–100.</p>
         /// </summary>
-        [JsonProperty("BlockConfidence")]
+        [Newtonsoft.Json.JsonProperty("BlockConfidence")]
         public long? BlockConfidence{ get; set; }
 
         /// <summary>
         /// <p>Threshold score for determining whether manual review is required for violations. When the review score reaches or exceeds this threshold, manual review is deemed necessary. Value range: 0–100.</p>
         /// </summary>
-        [JsonProperty("ReviewConfidence")]
+        [Newtonsoft.Json.JsonProperty("ReviewConfidence")]
         public long? ReviewConfidence{ get; set; }
 
 

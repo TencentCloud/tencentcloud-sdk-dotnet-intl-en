@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEDRRuleStatusRequest : AbstractModel
+    public class ModifyEDRRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Enabled status: 0 - Enabled, 1 - Disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Policy ID array</p>
         /// </summary>
-        [JsonProperty("RuleIDs")]
+        [Newtonsoft.Json.JsonProperty("RuleIDs")]
         public string[] RuleIDs{ get; set; }
 
         /// <summary>
         /// <p>Policy type. 0: system; 1: custom</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>APPID of the modify policy</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
 

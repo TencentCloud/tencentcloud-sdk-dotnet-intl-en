@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlData : AbstractModel
+    public class QualityControlData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>A value of true indicates that the video has no audio track.</p>
         /// </summary>
-        [JsonProperty("NoAudio")]
+        [Newtonsoft.Json.JsonProperty("NoAudio")]
         public bool? NoAudio{ get; set; }
 
         /// <summary>
         /// <p>A value of true indicates that the video has no video track.</p>
         /// </summary>
-        [JsonProperty("NoVideo")]
+        [Newtonsoft.Json.JsonProperty("NoVideo")]
         public bool? NoVideo{ get; set; }
 
         /// <summary>
         /// <p>No-reference quality score of the video, on a scale of 0 to 100.</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationScore")]
         public long? QualityEvaluationScore{ get; set; }
 
         /// <summary>
         /// <p>No-reference quality score of the video (MOS).</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationMeanOpinionScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationMeanOpinionScore")]
         public float? QualityEvaluationMeanOpinionScore{ get; set; }
 
         /// <summary>
         /// <p>Video aesthetic score. Value range: [0, 100].</p>
         /// </summary>
-        [JsonProperty("AestheticEvaluationScore")]
+        [Newtonsoft.Json.JsonProperty("AestheticEvaluationScore")]
         public long? AestheticEvaluationScore{ get; set; }
 
         /// <summary>
         /// <p>Exception items detected in content quality inspection.</p>
         /// </summary>
-        [JsonProperty("QualityControlResultSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlResultSet")]
         public QualityControlResult[] QualityControlResultSet{ get; set; }
 
         /// <summary>
         /// <p>Exception items detected in format diagnosis.</p>
         /// </summary>
-        [JsonProperty("ContainerDiagnoseResultSet")]
+        [Newtonsoft.Json.JsonProperty("ContainerDiagnoseResultSet")]
         public ContainerDiagnoseResultItem[] ContainerDiagnoseResultSet{ get; set; }
 
         /// <summary>
         /// <p>LLM AIGC quality detection result.</p>
         /// </summary>
-        [JsonProperty("LLMDetectionReport")]
+        [Newtonsoft.Json.JsonProperty("LLMDetectionReport")]
         public LLMDetectionReport LLMDetectionReport{ get; set; }
 
 

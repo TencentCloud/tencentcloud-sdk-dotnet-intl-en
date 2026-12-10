@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDimensionScoreRequest : AbstractModel
+    public class DescribeDimensionScoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistics Date Timestamp
         /// </summary>
-        [JsonProperty("StatisticsDate")]
+        [Newtonsoft.Json.JsonProperty("StatisticsDate")]
         public long? StatisticsDate{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Data source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Ignore Query String
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

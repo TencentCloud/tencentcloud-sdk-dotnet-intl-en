@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ipv6Address : AbstractModel
+    public class Ipv6Address : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `IPv6` address, such as `3402:4e00:20:100:0:8cd9:2a67:71f3`
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Whether it is a primary `IP`.
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// The `ID` of the `EIP` instance, such as `eip-hxlqja90`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// Message description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether the public IP is blocked.
         /// </summary>
-        [JsonProperty("IsWanIpBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsWanIpBlocked")]
         public bool? IsWanIpBlocked{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`DELETING`: Deleting</li>
         /// <li>`AVAILABLE`: Available</li>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

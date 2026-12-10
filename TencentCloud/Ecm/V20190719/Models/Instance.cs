@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name, such as `ens-34241f3s`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -49,70 +47,70 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// SHUTDOWN: to be terminated
         /// TERMINATING: terminating.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Information of the image currently used by the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public Image Image{ get; set; }
 
         /// <summary>
         /// Basic information of the current module of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SimpleModule")]
+        [Newtonsoft.Json.JsonProperty("SimpleModule")]
         public SimpleModule SimpleModule{ get; set; }
 
         /// <summary>
         /// Location information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public Position Position{ get; set; }
 
         /// <summary>
         /// Network information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Internet")]
+        [Newtonsoft.Json.JsonProperty("Internet")]
         public Internet Internet{ get; set; }
 
         /// <summary>
         /// Configuration information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeConfig")]
         public InstanceTypeConfig InstanceTypeConfig{ get; set; }
 
         /// <summary>
         /// Instance creation time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Instance tag information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Last operation on the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
         /// Result of the last operation on the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
@@ -122,28 +120,28 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// PROTECTIVELY_ISOLATED: isolated.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RestrictState")]
+        [Newtonsoft.Json.JsonProperty("RestrictState")]
         public string RestrictState{ get; set; }
 
         /// <summary>
         /// System disk size in GB.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public long? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// Data disk size in GB.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DataDiskSize")]
         public long? DataDiskSize{ get; set; }
 
         /// <summary>
         /// Instance UUID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
@@ -152,21 +150,21 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///     1: prepaid.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Expiration time in the format of `yyyy-mm-dd HH:mm:ss`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Isolation time in the format of `yyyy-mm-dd HH:mm:ss`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
@@ -175,7 +173,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///       1: yes.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
@@ -185,56 +183,56 @@ namespace TencentCloud.Ecm.V20190719.Models
         ///     EXPIRED: expired.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireState")]
+        [Newtonsoft.Json.JsonProperty("ExpireState")]
         public string ExpireState{ get; set; }
 
         /// <summary>
         /// System disk information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public DiskInfo SystemDisk{ get; set; }
 
         /// <summary>
         /// Data disk information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DiskInfo[] DataDisks{ get; set; }
 
         /// <summary>
         /// New instance flag
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NewFlag")]
+        [Newtonsoft.Json.JsonProperty("NewFlag")]
         public long? NewFlag{ get; set; }
 
         /// <summary>
         /// Security group of the instance, which can be obtained from the `sgId` field in the returned value of the `DescribeSecurityGroups` API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// VPC attribute
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("VirtualPrivateCloud")]
         public VirtualPrivateCloud VirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// ISP field of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// Physical location information. Note that this field is currently a reserved field and null.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhysicalPosition")]
+        [Newtonsoft.Json.JsonProperty("PhysicalPosition")]
         public PhysicalPosition PhysicalPosition{ get; set; }
 
 

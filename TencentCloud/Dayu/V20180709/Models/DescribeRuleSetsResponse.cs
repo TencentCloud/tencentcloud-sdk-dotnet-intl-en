@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleSetsResponse : AbstractModel
+    public class DescribeRuleSetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// If `Key` is "RuleNameList", `Value` indicates the resource rule name. Multiple rule names are separated by ","
         /// If `Key` is "RuleNum", `Value` indicates the number of resource rules
         /// </summary>
-        [JsonProperty("L4RuleSets")]
+        [Newtonsoft.Json.JsonProperty("L4RuleSets")]
         public KeyValueRecord[] L4RuleSets{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// If `Key` is "RuleNameList", `Value` indicates the resource rule name. Multiple rule names are separated by ","
         /// If `Key` is "RuleNum", `Value` indicates the number of resource rules
         /// </summary>
-        [JsonProperty("L7RuleSets")]
+        [Newtonsoft.Json.JsonProperty("L7RuleSets")]
         public KeyValueRecord[] L7RuleSets{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

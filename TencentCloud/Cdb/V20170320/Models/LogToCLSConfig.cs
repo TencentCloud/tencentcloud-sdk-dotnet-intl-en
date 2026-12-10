@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogToCLSConfig : AbstractModel
+    public class LogToCLSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Delivery status on or turn off
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// CLS Logset ID
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
         /// Region of the CLS service
         /// </summary>
-        [JsonProperty("ClsRegion")]
+        [Newtonsoft.Json.JsonProperty("ClsRegion")]
         public string ClsRegion{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushUrlsCacheRequest : AbstractModel
+    public class PushUrlsCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of URLs. The protocol header such as `http://` or `https://` needs to be included.
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// Specifies the User-Agent header of an HTTP prefetch request when it is forwarded to the origin server
         /// Default value: `TencentCdn`
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `global`: prefetches resources to global nodes
         /// Default value: `mainland`. You can prefetch a URL to nodes in a region provided that CDN service has been enabled for the domain name in the URL in the region.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// By default, prefetch for regions in the Chinese mainland is performed onto the intermediate nodes, while prefetch for regions outside the Chinese mainland is performed onto the edge nodes and the traffic generated will be billed.
         /// If this parameter is `middle` or left empty, prefetch will be performed onto the intermediate node.
         /// </summary>
-        [JsonProperty("Layer")]
+        [Newtonsoft.Json.JsonProperty("Layer")]
         public string Layer{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 2. In the M3U8 index file, currently only the TS shards at the first to the third level can be recursively resolved.
         /// 3. Prefetching the TS shards obtained through recursive resolution consumes the daily prefetch quota. If the usage exceeds the quota, the feature will be disabled and TS shards will not be prefetched.
         /// </summary>
-        [JsonProperty("ParseM3U8")]
+        [Newtonsoft.Json.JsonProperty("ParseM3U8")]
         public bool? ParseM3U8{ get; set; }
 
         /// <summary>
@@ -69,19 +67,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Notes:
         /// This feature is in beta test.
         /// </summary>
-        [JsonProperty("DisableRange")]
+        [Newtonsoft.Json.JsonProperty("DisableRange")]
         public bool? DisableRange{ get; set; }
 
         /// <summary>
         /// Custom HTTP request headers (Up to 20). `Name`: Up to 128 characters. `Value`: Up to 1024 characters.
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public HTTPHeader[] Headers{ get; set; }
 
         /// <summary>
         /// Whether to encode the URL
         /// </summary>
-        [JsonProperty("UrlEncode")]
+        [Newtonsoft.Json.JsonProperty("UrlEncode")]
         public bool? UrlEncode{ get; set; }
 
 

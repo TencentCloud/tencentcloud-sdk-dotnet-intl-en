@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateScalingPolicyRequest : AbstractModel
+    public class CreateScalingPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scaling group ID. obtain the scaling group ID by logging in to the [console](https://console.cloud.tencent.com/autoscaling/group) or calling the api [DescribeAutoScalingGroups](https://intl.cloud.tencent.com/document/api/377/20438?from_cn_redirect=1), and retrieve AutoScalingGroupId from the returned information.
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// The Alarm policy name must be unique in your account. the name length cannot exceed 60 characters. the name only supports chinese, english, digits, underscores, hyphens, and decimal points.
         /// </summary>
-        [JsonProperty("ScalingPolicyName")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicyName")]
         public string ScalingPolicyName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>`SIMPLE`: a simple policy.</li>.
         /// <Li>`TARGET_TRACKING`: a target tracking policy.</li>.
         /// </summary>
-        [JsonProperty("ScalingPolicyType")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicyType")]
         public string ScalingPolicyType{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>EXACT_CAPACITY: adjust to the expected number of instances</li>.
         /// <Li>PERCENT_CHANGE_IN_CAPACITY: adjust expected instance number by percent</li>.
         /// </summary>
-        [JsonProperty("AdjustmentType")]
+        [Newtonsoft.Json.JsonProperty("AdjustmentType")]
         public string AdjustmentType{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>When AdjustmentType is set to EXACT_CAPACITY, the value of AdjustmentValue indicates the new desired number of instances after the Alarm is triggered. it must be at least 0.</li>. 
         /// <li>When AdjustmentType is set to PERCENT_CHANGE_IN_CAPACITY, a positive value of AdjustmentValue indicates an increase in the number of instances by a percentage after the alarm is triggered, while a negative value indicates a decrease in the number of instances by a percentage after the alarm is triggered. Unit: %.</li>
         /// </summary>
-        [JsonProperty("AdjustmentValue")]
+        [Newtonsoft.Json.JsonProperty("AdjustmentValue")]
         public long? AdjustmentValue{ get; set; }
 
         /// <summary>
         /// Cooldown period (in seconds). This parameter is only applicable to a simple policy. Default value: 300.
         /// </summary>
-        [JsonProperty("Cooldown")]
+        [Newtonsoft.Json.JsonProperty("Cooldown")]
         public ulong? Cooldown{ get; set; }
 
         /// <summary>
         /// Alarm monitoring metric, apply only to simple policies, required in the scenario of simple policy.
         /// </summary>
-        [JsonProperty("MetricAlarm")]
+        [Newtonsoft.Json.JsonProperty("MetricAlarm")]
         public MetricAlarm MetricAlarm{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>ASG_AVG_WAN_TRAFFIC_OUT: specifies the average outbound public network bandwidth.</li>.
         /// <li>ASG_AVG_WAN_TRAFFIC_IN: average inbound public network bandwidth</li>
         /// </summary>
-        [JsonProperty("PredefinedMetricType")]
+        [Newtonsoft.Json.JsonProperty("PredefinedMetricType")]
         public string PredefinedMetricType{ get; set; }
 
         /// <summary>
@@ -93,13 +91,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>ASG_AVG_WAN_TRAFFIC_OUT: value range: > 0; unit: Mbps.</li>.
         /// <li>ASG_AVG_WAN_TRAFFIC_IN: value range: > 0; unit: Mbps.</li>
         /// </summary>
-        [JsonProperty("TargetValue")]
+        [Newtonsoft.Json.JsonProperty("TargetValue")]
         public ulong? TargetValue{ get; set; }
 
         /// <summary>
         /// Instance warm-up period (in seconds). It is only available when `ScalingPolicyType` is `TARGET_TRACKING`. Value range: 0-3600. Default value: 300.
         /// </summary>
-        [JsonProperty("EstimatedInstanceWarmup")]
+        [Newtonsoft.Json.JsonProperty("EstimatedInstanceWarmup")]
         public ulong? EstimatedInstanceWarmup{ get; set; }
 
         /// <summary>
@@ -107,14 +105,14 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>true: Target tracking policies trigger only scale-out.</li>
         /// <li>false: Target tracking policies trigger both scale-out and scale-in.</li>
         /// </summary>
-        [JsonProperty("DisableScaleIn")]
+        [Newtonsoft.Json.JsonProperty("DisableScaleIn")]
         public bool? DisableScaleIn{ get; set; }
 
         /// <summary>
         /// This parameter is diused. Please use [CreateNotificationConfiguration](https://intl.cloud.tencent.com/document/api/377/33185?from_cn_redirect=1) instead.
         /// Notification group ID, which is the set of user group IDs.
         /// </summary>
-        [JsonProperty("NotificationUserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("NotificationUserGroupIds")]
         public string[] NotificationUserGroupIds{ get; set; }
 
 

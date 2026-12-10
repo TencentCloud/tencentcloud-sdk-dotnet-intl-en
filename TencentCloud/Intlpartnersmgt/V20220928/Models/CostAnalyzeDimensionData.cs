@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostAnalyzeDimensionData : AbstractModel
+    public class CostAnalyzeDimensionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of entries by dimension statistics</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Sum value</p>
         /// </summary>
-        [JsonProperty("SumCost")]
+        [Newtonsoft.Json.JsonProperty("SumCost")]
         public string SumCost{ get; set; }
 
         /// <summary>
         /// <p>Total amount by date dimension</p>
         /// </summary>
-        [JsonProperty("PeriodItemDetail")]
+        [Newtonsoft.Json.JsonProperty("PeriodItemDetail")]
         public PeriodItemDetail[] PeriodItemDetail{ get; set; }
 
 

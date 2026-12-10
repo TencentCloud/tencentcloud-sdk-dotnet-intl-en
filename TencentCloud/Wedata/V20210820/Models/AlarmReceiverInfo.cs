@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmReceiverInfo : AbstractModel
+    public class AlarmReceiverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alert ID
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// Alarm Recipient ID
         /// </summary>
-        [JsonProperty("AlarmReceiver")]
+        [Newtonsoft.Json.JsonProperty("AlarmReceiver")]
         public string AlarmReceiver{ get; set; }
 
         /// <summary>
         /// Email,0: Not set,1: Success,2: Failure
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public ulong? Email{ get; set; }
 
         /// <summary>
         /// SMS,0: Not set,1: Success,2: Failure
         /// </summary>
-        [JsonProperty("Sms")]
+        [Newtonsoft.Json.JsonProperty("Sms")]
         public ulong? Sms{ get; set; }
 
         /// <summary>
         /// WeChat,0: Not set,1: Success,2: Failure
         /// </summary>
-        [JsonProperty("Wechat")]
+        [Newtonsoft.Json.JsonProperty("Wechat")]
         public ulong? Wechat{ get; set; }
 
         /// <summary>
         /// Telephone,0: Not set,1: Success,2: Failure
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public ulong? Voice{ get; set; }
 
         /// <summary>
         /// WeCom,0: Not set,1: Success,2: Failure
         /// </summary>
-        [JsonProperty("Wecom")]
+        [Newtonsoft.Json.JsonProperty("Wecom")]
         public ulong? Wecom{ get; set; }
 
         /// <summary>
         /// http,0: Not set,1: Success,2: Failure
         /// </summary>
-        [JsonProperty("Http")]
+        [Newtonsoft.Json.JsonProperty("Http")]
         public ulong? Http{ get; set; }
 
         /// <summary>
         /// Enterprise WeChat group,0: Not set,1: Success,2: Failure
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WecomGroup")]
+        [Newtonsoft.Json.JsonProperty("WecomGroup")]
         public ulong? WecomGroup{ get; set; }
 
         /// <summary>
         /// FeiShu Group,0: Not set,1: Success,2: Failure
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LarkGroup")]
+        [Newtonsoft.Json.JsonProperty("LarkGroup")]
         public ulong? LarkGroup{ get; set; }
 
 

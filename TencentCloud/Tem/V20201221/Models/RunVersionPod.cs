@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunVersionPod : AbstractModel
+    public class RunVersionPod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shell address
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public string Webshell{ get; set; }
 
         /// <summary>
         /// Pod ID
         /// </summary>
-        [JsonProperty("PodId")]
+        [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Pod IP.
         /// </summary>
-        [JsonProperty("PodIp")]
+        [Newtonsoft.Json.JsonProperty("PodIp")]
         public string PodIp{ get; set; }
 
         /// <summary>
         /// Availability zone.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Deployed version.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// Number of Restarts
         /// Note: This is field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
 

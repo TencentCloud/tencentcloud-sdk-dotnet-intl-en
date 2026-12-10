@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlueprintInstancesRequest : AbstractModel
+    public class DescribeBlueprintInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID list, which currently can contain only one instance.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

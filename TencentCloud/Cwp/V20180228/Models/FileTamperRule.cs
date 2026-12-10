@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileTamperRule : AbstractModel
+    public class FileTamperRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Accessed file path
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// Recommended action: skip: skip; alarm: alert
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>write: modify file</li>
         /// <li>read-write: read and modify file</li>
         /// </summary>
-        [JsonProperty("FileAction")]
+        [Newtonsoft.Json.JsonProperty("FileAction")]
         public string FileAction{ get; set; }
 
         /// <summary>
         /// Command line parameter not filled
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
 

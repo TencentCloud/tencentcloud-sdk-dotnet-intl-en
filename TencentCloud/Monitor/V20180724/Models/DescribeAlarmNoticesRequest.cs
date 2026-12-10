@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNoticesRequest : AbstractModel
+    public class DescribeAlarmNoticesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module name. Enter "monitor" here
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Page number. Minimum value: 1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Value range: 1–200
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Sort by update time. Valid values: ASC (ascending), DESC (descending)
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Root account `uid`, which is used to create preset notifications
         /// </summary>
-        [JsonProperty("OwnerUid")]
+        [Newtonsoft.Json.JsonProperty("OwnerUid")]
         public long? OwnerUid{ get; set; }
 
         /// <summary>
         /// Alarm notification template name, which is used for fuzzy search
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Filter by recipient. The type of notified users should be selected for the alarm notification template. Valid values: USER (user), GROUP (user group). If this parameter is left empty, no filter by recipient will be performed
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// Recipient object list
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public long?[] UserIds{ get; set; }
 
         /// <summary>
         /// Recipient group list
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
         /// <summary>
         /// Filter by notification template ID. If an empty array is passed in or if this parameter is left empty, the filter operation will not be performed.
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// Filter templates by tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Schedule list
         /// </summary>
-        [JsonProperty("OnCallFormIDs")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormIDs")]
         public string[] OnCallFormIDs{ get; set; }
 
 

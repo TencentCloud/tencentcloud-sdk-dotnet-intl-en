@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrometheusTempSyncRequest : AbstractModel
+    public class DeletePrometheusTempSyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// List of unsynced objects
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public PrometheusTemplateSyncTarget[] Targets{ get; set; }
 
 

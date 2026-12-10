@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationNodeMapping : AbstractModel
+    public class IntegrationNodeMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source Node ID
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// Target Node ID
         /// </summary>
-        [JsonProperty("SinkId")]
+        [Newtonsoft.Json.JsonProperty("SinkId")]
         public string SinkId{ get; set; }
 
         /// <summary>
         /// Source Node Schema
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SourceSchema")]
+        [Newtonsoft.Json.JsonProperty("SourceSchema")]
         public IntegrationNodeSchema[] SourceSchema{ get; set; }
 
         /// <summary>
         /// Node Schema Mapping
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SchemaMappings")]
+        [Newtonsoft.Json.JsonProperty("SchemaMappings")]
         public IntegrationNodeSchemaMapping[] SchemaMappings{ get; set; }
 
         /// <summary>
         /// Node Mapping Extended Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtConfig")]
         public RecordField[] ExtConfig{ get; set; }
 
 

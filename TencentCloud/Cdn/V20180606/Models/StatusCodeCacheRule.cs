@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatusCodeCacheRule : AbstractModel
+    public class StatusCodeCacheRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP status code
         /// Supports 403 and 404 status codes
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public string StatusCode{ get; set; }
 
         /// <summary>
         /// Status code cache expiration time (in seconds)
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrometheusAgentExternalLabelsRequest : AbstractModel
+    public class ModifyPrometheusAgentExternalLabelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// New external labels
         /// </summary>
-        [JsonProperty("ExternalLabels")]
+        [Newtonsoft.Json.JsonProperty("ExternalLabels")]
         public Label[] ExternalLabels{ get; set; }
 
 

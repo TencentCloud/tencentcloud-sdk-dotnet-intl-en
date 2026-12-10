@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditRule : AbstractModel
+    public class AuditRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audit rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Creation time of audit rule in the format of 2019-03-20 17:09:13
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified time of audit rule in the format of 2019-03-20 17:09:13
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Audit rule name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Audit rule description
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Audit rule filters
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RuleFilters")]
+        [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public AuditFilter[] RuleFilters{ get; set; }
 
         /// <summary>
         /// Whether to enable full audit
         /// </summary>
-        [JsonProperty("AuditAll")]
+        [Newtonsoft.Json.JsonProperty("AuditAll")]
         public bool? AuditAll{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioEnhanceConfig : AbstractModel
+    public class AudioEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Audio noise reduction configuration.</p>
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public AudioDenoiseConfig Denoise{ get; set; }
 
         /// <summary>
         /// <p>Audio separation configuration.</p>
         /// </summary>
-        [JsonProperty("Separate")]
+        [Newtonsoft.Json.JsonProperty("Separate")]
         public AudioSeparateConfig Separate{ get; set; }
 
         /// <summary>
         /// <p>Volume equalization configuration.</p>
         /// </summary>
-        [JsonProperty("VolumeBalance")]
+        [Newtonsoft.Json.JsonProperty("VolumeBalance")]
         public VolumeBalanceConfig VolumeBalance{ get; set; }
 
         /// <summary>
         /// <p>Audio improvement configuration.</p>
         /// </summary>
-        [JsonProperty("Beautify")]
+        [Newtonsoft.Json.JsonProperty("Beautify")]
         public AudioBeautifyConfig Beautify{ get; set; }
 
         /// <summary>
         /// <p>Audio enhancement edit.</p>
         /// </summary>
-        [JsonProperty("AudioEnhanceEdit")]
+        [Newtonsoft.Json.JsonProperty("AudioEnhanceEdit")]
         public AudioEnhanceEditConfig AudioEnhanceEdit{ get; set; }
 
 

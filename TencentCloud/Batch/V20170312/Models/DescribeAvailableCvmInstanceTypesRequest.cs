@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAvailableCvmInstanceTypesRequest : AbstractModel
+    public class DescribeAvailableCvmInstanceTypesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Batch.V20170312.Models
         /// <li> zone - String - Required: No - (Filter) Filter by availability zone.</li>
         /// <li> instance-family - String - Required: No - (Filter) Filter by model family such as S1, I1, and M1.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SizeRange : AbstractModel
+    public class SizeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Minimum value.</p><p>When it is equal to <code>Max</code>, it indicates a single value.</p>
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public ulong? Min{ get; set; }
 
         /// <summary>
         /// <p>Maximum value.</p>
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public ulong? Max{ get; set; }
 
 

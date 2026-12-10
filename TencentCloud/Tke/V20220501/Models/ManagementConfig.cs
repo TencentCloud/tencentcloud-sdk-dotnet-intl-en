@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagementConfig : AbstractModel
+    public class ManagementConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dns configuration
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Nameservers")]
+        [Newtonsoft.Json.JsonProperty("Nameservers")]
         public string[] Nameservers{ get; set; }
 
         /// <summary>
         /// hosts configuration
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// Kernel parameter configuration
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("KernelArgs")]
+        [Newtonsoft.Json.JsonProperty("KernelArgs")]
         public string[] KernelArgs{ get; set; }
 
 

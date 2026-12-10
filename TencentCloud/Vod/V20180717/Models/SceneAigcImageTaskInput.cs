@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneAigcImageTaskInput : AbstractModel
+    public class SceneAigcImageTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scenario-based image generation parameter configuration.
         /// </summary>
-        [JsonProperty("SceneInfo")]
+        [Newtonsoft.Json.JsonProperty("SceneInfo")]
         public AigcImageSceneInfo SceneInfo{ get; set; }
 
         /// <summary>
         /// List of input images.
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public SceneAigcImageTaskInputFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// Output media file configuration for scenario-based image generation tasks.
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public SceneAigcImageOutputConfig OutputConfig{ get; set; }
 
 

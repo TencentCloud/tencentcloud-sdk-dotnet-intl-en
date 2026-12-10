@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceItemExtraInfo : AbstractModel
+    public class InstanceItemExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is a vip.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// Specifies the dedicated cluster status of version 4.x.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VipInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("VipInstanceStatus")]
         public long? VipInstanceStatus{ get; set; }
 
         /// <summary>
         /// Specifies the peak bandwidth of the dedicated cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public long? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// Exclusive cluster specification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// Specifies the quantity of exclusive cluster nodes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Specifies the maximum storage of the dedicated cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
         /// Specifies the maximum retention time of the dedicated cluster. the unit is hour.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRetention")]
+        [Newtonsoft.Json.JsonProperty("MaxRetention")]
         public long? MaxRetention{ get; set; }
 
         /// <summary>
         /// Special project cluster maximum retention time, unit: hr.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinRetention")]
+        [Newtonsoft.Json.JsonProperty("MinRetention")]
         public long? MinRetention{ get; set; }
 
         /// <summary>
         /// Status of 4.0 shared cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// Whether it is frozen.
         /// </summary>
-        [JsonProperty("IsFrozen")]
+        [Newtonsoft.Json.JsonProperty("IsFrozen")]
         public bool? IsFrozen{ get; set; }
 
 

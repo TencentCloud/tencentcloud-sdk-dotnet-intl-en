@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceSpecsRequest : AbstractModel
+    public class DescribeInstanceSpecsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Database type. Value range: </p><li> MYSQL </li>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>Whether to return AZ information</p>
         /// </summary>
-        [JsonProperty("IncludeZoneStocks")]
+        [Newtonsoft.Json.JsonProperty("IncludeZoneStocks")]
         public bool? IncludeZoneStocks{ get; set; }
 
         /// <summary>
         /// <p>Instance Machine Type</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>Cluster level. For example, P0, P1. If no availability zone is specified, the query for non-affinity resources will be downgraded for availability zones that do not support affinity.</p>
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// <p>AZ.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

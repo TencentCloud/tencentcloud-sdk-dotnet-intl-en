@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBInstanceParamTplRequest : AbstractModel
+    public class CreateDBInstanceParamTplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template name.
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT: version of the MongoDB 7.0 WiredTiger storage engine.
         /// - MONGO_80_WT: version of the MongoDB 8.0 WiredTiger storage engine.
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
@@ -50,26 +48,26 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - SHARD: shard instance.
         /// -STANDALONE: Single-node instance.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Template description information.
         /// </summary>
-        [JsonProperty("TplDesc")]
+        [Newtonsoft.Json.JsonProperty("TplDesc")]
         public string TplDesc{ get; set; }
 
         /// <summary>
         /// Template parameter. If this parameter is not configured, the system default template is used as the version parameter.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ParamType[] Params{ get; set; }
 
         /// <summary>
         /// Image template ID. If an image template is specified, a new template is cloned from this template.
         /// **Note**: When MirrorTplId is not empty, MongoVersion and ClusterType will follow the template version and instance type of MirrorTpl.
         /// </summary>
-        [JsonProperty("MirrorTplId")]
+        [Newtonsoft.Json.JsonProperty("MirrorTplId")]
         public string MirrorTplId{ get; set; }
 
 

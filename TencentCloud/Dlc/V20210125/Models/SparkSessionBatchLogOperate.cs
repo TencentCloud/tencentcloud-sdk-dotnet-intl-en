@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkSessionBatchLogOperate : AbstractModel
+    public class SparkSessionBatchLogOperate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The operation message.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The operation type. Valid values: `COPY`, `LOG`, `UI`, `RESULT`, `List`, and `TAB`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
         /// Additional information, such as taskid, sessionid, and sparkui.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Supplement")]
+        [Newtonsoft.Json.JsonProperty("Supplement")]
         public KVPair[] Supplement{ get; set; }
 
 

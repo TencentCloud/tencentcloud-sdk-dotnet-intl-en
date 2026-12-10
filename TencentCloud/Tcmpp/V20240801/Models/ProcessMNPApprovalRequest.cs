@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessMNPApprovalRequest : AbstractModel
+    public class ProcessMNPApprovalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval ID
         /// </summary>
-        [JsonProperty("ApprovalNo")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNo")]
         public string ApprovalNo{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Approval details
         /// </summary>
-        [JsonProperty("ApprovalItems")]
+        [Newtonsoft.Json.JsonProperty("ApprovalItems")]
         public ApprovalItem[] ApprovalItems{ get; set; }
 
 

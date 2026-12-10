@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchInfo : AbstractModel
+    public class SwitchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enables Identifier. true means enabled.
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Current log-agent Version
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
@@ -59,14 +57,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpgradeAble")]
+        [Newtonsoft.Json.JsonProperty("UpgradeAble")]
         public bool? UpgradeAble{ get; set; }
 
         /// <summary>
         /// CLS Log Topic Region
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TopicRegion")]
+        [Newtonsoft.Json.JsonProperty("TopicRegion")]
         public string TopicRegion{ get; set; }
 
 

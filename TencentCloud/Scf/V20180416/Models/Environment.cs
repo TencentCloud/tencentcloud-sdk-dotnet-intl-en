@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Environment : AbstractModel
+    public class Environment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment variable array
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
 

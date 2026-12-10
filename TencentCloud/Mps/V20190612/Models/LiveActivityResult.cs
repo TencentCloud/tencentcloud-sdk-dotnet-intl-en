@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveActivityResult : AbstractModel
+    public class LiveActivityResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>LiveRecord: live recording</li>
         /// <li>AiQualityControl: media quality inspection</li>
         /// </summary>
-        [JsonProperty("ActivityType")]
+        [Newtonsoft.Json.JsonProperty("ActivityType")]
         public string ActivityType{ get; set; }
 
         /// <summary>
         /// The task output.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LiveActivityResItem")]
+        [Newtonsoft.Json.JsonProperty("LiveActivityResItem")]
         public LiveActivityResItem LiveActivityResItem{ get; set; }
 
 

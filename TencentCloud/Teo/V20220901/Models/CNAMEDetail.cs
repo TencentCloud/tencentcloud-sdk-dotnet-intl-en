@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAMEDetail : AbstractModel
+    public class CNAMEDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 0: non-fake site</li>
         /// <li> 1: Fake site.</li>
         /// </summary>
-        [JsonProperty("IsFake")]
+        [Newtonsoft.Json.JsonProperty("IsFake")]
         public long? IsFake{ get; set; }
 
         /// <summary>
         /// Ownership verification information. For details, see [Site/Domain Ownership Verification](https://www.tencentcloud.com/document/product/1552/70789?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
 

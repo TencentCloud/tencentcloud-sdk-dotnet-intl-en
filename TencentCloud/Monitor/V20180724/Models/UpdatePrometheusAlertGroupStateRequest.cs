@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePrometheusAlertGroupStateRequest : AbstractModel
+    public class UpdatePrometheusAlertGroupStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TMP instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Alarm group ID list, such as alert-xxxx.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// 2 - enable.
         /// 3 - disabled.
         /// </summary>
-        [JsonProperty("GroupState")]
+        [Newtonsoft.Json.JsonProperty("GroupState")]
         public long? GroupState{ get; set; }
 
 

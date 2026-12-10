@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingTemplate : AbstractModel
+    public class AdaptiveDynamicStreamingTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of an adaptive bitrate streaming template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Preset: preset template;</li>
         /// <li>Custom: custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Name of an adaptive bitrate streaming template.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of an adaptive bitrate streaming template.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>HLS;</li>
         /// <li>MPEG-DASH.</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Parameter information of input streams for transcoding to adaptive bitrate streaming. Up to 10 streams can be input.
         /// </summary>
-        [JsonProperty("StreamInfos")]
+        [Newtonsoft.Json.JsonProperty("StreamInfos")]
         public AdaptiveStreamTemplate[] StreamInfos{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0: no,</li>
         /// <li>1: yes.</li>
         /// </summary>
-        [JsonProperty("DisableHigherVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("DisableHigherVideoBitrate")]
         public ulong? DisableHigherVideoBitrate{ get; set; }
 
         /// <summary>
@@ -77,25 +75,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0: no,</li>
         /// <li>1: yes.</li>
         /// </summary>
-        [JsonProperty("DisableHigherVideoResolution")]
+        [Newtonsoft.Json.JsonProperty("DisableHigherVideoResolution")]
         public ulong? DisableHigherVideoResolution{ get; set; }
 
         /// <summary>
         /// Creation time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified time of template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether it is an audio-only template. 0: video template. 1: audio-only template.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PureAudio")]
+        [Newtonsoft.Json.JsonProperty("PureAudio")]
         public ulong? PureAudio{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: The HLS segment format for adaptive bitrate streaming is based on this field.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public string SegmentType{ get; set; }
 
 

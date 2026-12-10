@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserSyncProvisioning : AbstractModel
+    public class UserSyncProvisioning : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Organization.V20210331.Models
         /// When the PrincipalType value is Group, it is the CIC user group ID (g-********).
         /// When the PrincipalType value is User, it is the CIC user ID (u-********).
         /// </summary>
-        [JsonProperty("PrincipalId")]
+        [Newtonsoft.Json.JsonProperty("PrincipalId")]
         public string PrincipalId{ get; set; }
 
         /// <summary>
@@ -44,31 +42,31 @@ namespace TencentCloud.Organization.V20210331.Models
         /// User: indicates that the identity for the CAM user synchronization is a CIC user.
         /// Group: indicates that the identity for the CAM user synchronization is a CIC user group.
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// UIN of the synchronized target account of the Tencent Cloud Organization.
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public long? TargetUin{ get; set; }
 
         /// <summary>
         /// Conflict policy. It indicates the handling policy for existence of a user with the same username when CIC users are synchronized to CAM. Valid values: KeepBoth: Keep both, that is, add the _cic suffix to the CIC user's username and then try to create a CAM user with the username when CIC users are synchronized to CAM and a user with the same username already exists in CAM; TakeOver: Replace, that is, directly replace the existing CAM user with the synchronized CIC user when CIC users are synchronized to CAM and a user with the same username already exists in CAM.
         /// </summary>
-        [JsonProperty("DuplicationStrategy")]
+        [Newtonsoft.Json.JsonProperty("DuplicationStrategy")]
         public string DuplicationStrategy{ get; set; }
 
         /// <summary>
         /// Deletion policy. It indicates the handling policy for CAM users already synchronized when the CAM user synchronization is deleted. Valid values: Delete: Delete the CAM users already synchronized from CIC to CAM when the CAM user synchronization is deleted; Keep: Keep the CAM users already synchronized from CIC to CAM when the CAM user synchronization is deleted.
         /// </summary>
-        [JsonProperty("DeletionStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeletionStrategy")]
         public string DeletionStrategy{ get; set; }
 
         /// <summary>
         /// Type of the synchronized target account of the Tencent Cloud Organization. ManagerUin: admin account; MemberUin: member account.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
 

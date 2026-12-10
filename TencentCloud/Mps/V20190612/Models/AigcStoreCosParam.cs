@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcStoreCosParam : AbstractModel
+    public class AigcStoreCosParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the COS bucket to store to. This value is required if you need to store the results in COS. Example value: bucket.
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// Region of the COS bucket to store to. This is required if you need to upload the results to COS. Example value: ap-guangzhou.
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Optional.
         /// Example value: my_file.
         /// </summary>
-        [JsonProperty("CosBucketPath")]
+        [Newtonsoft.Json.JsonProperty("CosBucketPath")]
         public string CosBucketPath{ get; set; }
 
 

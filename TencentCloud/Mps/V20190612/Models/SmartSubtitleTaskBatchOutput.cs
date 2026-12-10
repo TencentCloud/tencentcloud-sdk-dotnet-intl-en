@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitleTaskBatchOutput : AbstractModel
+    public class SmartSubtitleTaskBatchOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task progress.</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// <p>Task status. Valid values are PROCESSING, SUCCESS, WAITING, and FAIL.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Error code. An empty string indicates that the task is successful, while other values indicate that the task has failed. For valid values, see the list of <a href="https://www.tencentcloud.com/document/product/862/50369?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81">MPS error codes</a>.</p>
         /// </summary>
-        [JsonProperty("ErrCodeExt")]
+        [Newtonsoft.Json.JsonProperty("ErrCodeExt")]
         public string ErrCodeExt{ get; set; }
 
         /// <summary>
         /// <p>Error message.</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>Translation task output information.</p>
         /// </summary>
-        [JsonProperty("TransTextTask")]
+        [Newtonsoft.Json.JsonProperty("TransTextTask")]
         public SmartSubtitleTaskTransTextResultOutput TransTextTask{ get; set; }
 
         /// <summary>
         /// <p>Full speech recognition task output information.</p>
         /// </summary>
-        [JsonProperty("AsrFullTextTask")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextTask")]
         public SmartSubtitleTaskAsrFullTextResultOutput AsrFullTextTask{ get; set; }
 
 

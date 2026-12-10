@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealServerStatus : AbstractModel
+    public class RealServerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server ID.
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// `0`: Not bound; `1`: Bound to rule or listener.
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public long? BindStatus{ get; set; }
 
         /// <summary>
         /// ID of the connection bound to this origin server. This string is empty if they are not bound.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// ID of the connection group bound to this origin server. This string is null if no connection groups are bound.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedCluster : AbstractModel
+    public class DedicatedCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC id, e.g., cluster-xxxxx.
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// Name of AZ to which the CDC belongs
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// CDC description 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// CDC name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Life cycle of the CDC, e.g., PENDING.
         /// </summary>
-        [JsonProperty("LifecycleStatus")]
+        [Newtonsoft.Json.JsonProperty("LifecycleStatus")]
         public string LifecycleStatus{ get; set; }
 
         /// <summary>
         /// Creation time of the CDC
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Site id to which the CDC belongs
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
 

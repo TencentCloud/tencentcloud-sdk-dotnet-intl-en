@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindNewLVBDomainWithChannelRequest : AbstractModel
+    public class BindNewLVBDomainWithChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// The LVB domain name to bind
         /// </summary>
-        [JsonProperty("LVBDomain")]
+        [Newtonsoft.Json.JsonProperty("LVBDomain")]
         public string LVBDomain{ get; set; }
 
 

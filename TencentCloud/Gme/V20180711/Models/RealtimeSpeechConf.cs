@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealtimeSpeechConf : AbstractModel
+    public class RealtimeSpeechConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Voice Chat status. Valid values: `open`, `close`.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Voice Chat sound quality type. Valid values: `high` (HD), `ordinary` (SD).
         /// </summary>
-        [JsonProperty("Quality")]
+        [Newtonsoft.Json.JsonProperty("Quality")]
         public string Quality{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetachGroupPolicyRequest : AbstractModel
+    public class DetachGroupPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// User Group ID
         /// </summary>
-        [JsonProperty("DetachGroupId")]
+        [Newtonsoft.Json.JsonProperty("DetachGroupId")]
         public ulong? DetachGroupId{ get; set; }
 
 

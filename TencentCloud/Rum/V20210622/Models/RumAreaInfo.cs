@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RumAreaInfo : AbstractModel
+    public class RumAreaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("AreaId")]
+        [Newtonsoft.Json.JsonProperty("AreaId")]
         public long? AreaId{ get; set; }
 
         /// <summary>
         /// Region status (1: valid; 2: invalid)
         /// </summary>
-        [JsonProperty("AreaStatus")]
+        [Newtonsoft.Json.JsonProperty("AreaStatus")]
         public long? AreaStatus{ get; set; }
 
         /// <summary>
         /// Region name
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// Region key
         /// </summary>
-        [JsonProperty("AreaKey")]
+        [Newtonsoft.Json.JsonProperty("AreaKey")]
         public string AreaKey{ get; set; }
 
         /// <summary>
         /// Region ID.
         /// </summary>
-        [JsonProperty("AreaRegionID")]
+        [Newtonsoft.Json.JsonProperty("AreaRegionID")]
         public string AreaRegionID{ get; set; }
 
         /// <summary>
         /// Region code, such as “ap-xxx” (xxx is the region name).
         /// </summary>
-        [JsonProperty("AreaRegionCode")]
+        [Newtonsoft.Json.JsonProperty("AreaRegionCode")]
         public string AreaRegionCode{ get; set; }
 
         /// <summary>
         /// Region abbreviation.
         /// </summary>
-        [JsonProperty("AreaAbbr")]
+        [Newtonsoft.Json.JsonProperty("AreaAbbr")]
         public string AreaAbbr{ get; set; }
 
 

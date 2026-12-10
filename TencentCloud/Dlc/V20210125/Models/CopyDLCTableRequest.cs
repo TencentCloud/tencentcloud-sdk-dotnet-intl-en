@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyDLCTableRequest : AbstractModel
+    public class CopyDLCTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Description of the source data table name
         /// </summary>
-        [JsonProperty("SourceData")]
+        [Newtonsoft.Json.JsonProperty("SourceData")]
         public DMSSourceDatabaseInfo[] SourceData{ get; set; }
 
         /// <summary>
         /// Target database name
         /// </summary>
-        [JsonProperty("DestinationDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DestinationDatabaseName")]
         public string DestinationDatabaseName{ get; set; }
 
         /// <summary>
         /// Target data table name
         /// </summary>
-        [JsonProperty("DestinationTableName")]
+        [Newtonsoft.Json.JsonProperty("DestinationTableName")]
         public string DestinationTableName{ get; set; }
 
         /// <summary>
         /// Engine name
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Whether to create a new table
         /// </summary>
-        [JsonProperty("IsCreateTable")]
+        [Newtonsoft.Json.JsonProperty("IsCreateTable")]
         public bool? IsCreateTable{ get; set; }
 
         /// <summary>
         /// Catalog name
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// Resource group name
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
 

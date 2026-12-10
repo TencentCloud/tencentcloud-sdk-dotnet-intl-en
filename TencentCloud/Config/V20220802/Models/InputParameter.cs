@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputParameter : AbstractModel
+    public class InputParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name
         /// </summary>
-        [JsonProperty("ParameterKey")]
+        [Newtonsoft.Json.JsonProperty("ParameterKey")]
         public string ParameterKey{ get; set; }
 
         /// <summary>
         /// Parameter type. Required type: Require, optional type: Optional.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Parameter value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

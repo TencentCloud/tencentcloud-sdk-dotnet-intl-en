@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertTagItem : AbstractModel
+    public class EdrAlertTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm ID</p>
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// <p>Tencent Cloud tag</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public TagItem[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>Security Center tag</p>
         /// </summary>
-        [JsonProperty("CSIPTags")]
+        [Newtonsoft.Json.JsonProperty("CSIPTags")]
         public CSIPTag[] CSIPTags{ get; set; }
 
         /// <summary>
         /// <p>Intelligence tag.</p>
         /// </summary>
-        [JsonProperty("ThreatTags")]
+        [Newtonsoft.Json.JsonProperty("ThreatTags")]
         public string[] ThreatTags{ get; set; }
 
         /// <summary>
         /// <p>IP intelligence information</p>
         /// </summary>
-        [JsonProperty("IPIntel")]
+        [Newtonsoft.Json.JsonProperty("IPIntel")]
         public IPIntelInfo IPIntel{ get; set; }
 
 

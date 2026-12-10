@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSmsTemplateRequest : AbstractModel
+    public class DeleteSmsTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the template to be deleted.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckAttributeLabelReferRequest : AbstractModel
+    public class CheckAttributeLabelReferRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Log in to user's root account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Log in to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// Attribute label.
         /// </summary>
-        [JsonProperty("LabelBizId")]
+        [Newtonsoft.Json.JsonProperty("LabelBizId")]
         public string LabelBizId{ get; set; }
 
         /// <summary>
         /// Attribute ID.
         /// </summary>
-        [JsonProperty("AttributeBizId")]
+        [Newtonsoft.Json.JsonProperty("AttributeBizId")]
         public string[] AttributeBizId{ get; set; }
 
 

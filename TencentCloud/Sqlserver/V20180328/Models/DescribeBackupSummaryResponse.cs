@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupSummaryResponse : AbstractModel
+    public class DescribeBackupSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Actual free total space, in KB.
         /// </summary>
-        [JsonProperty("FreeSpace")]
+        [Newtonsoft.Json.JsonProperty("FreeSpace")]
         public ulong? FreeSpace{ get; set; }
 
         /// <summary>
         /// Actual used space of backups, in KB.
         /// </summary>
-        [JsonProperty("ActualUsedSpace")]
+        [Newtonsoft.Json.JsonProperty("ActualUsedSpace")]
         public ulong? ActualUsedSpace{ get; set; }
 
         /// <summary>
         /// Total number of backup files.
         /// </summary>
-        [JsonProperty("BackupFilesTotal")]
+        [Newtonsoft.Json.JsonProperty("BackupFilesTotal")]
         public ulong? BackupFilesTotal{ get; set; }
 
         /// <summary>
         /// Charged space of the space occupied by backups, in KB.
         /// </summary>
-        [JsonProperty("BillingSpace")]
+        [Newtonsoft.Json.JsonProperty("BillingSpace")]
         public ulong? BillingSpace{ get; set; }
 
         /// <summary>
         /// Data backup usage space, in KB.
         /// </summary>
-        [JsonProperty("DataBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSpace")]
         public ulong? DataBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of data backup files.
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public ulong? DataBackupCount{ get; set; }
 
         /// <summary>
         /// Storage space used by manual backups in data backup, in KB.
         /// </summary>
-        [JsonProperty("ManualBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSpace")]
         public ulong? ManualBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of files for manual backups in data backup.
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public ulong? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// Storage space used by automatic backups in data backup, in KB.
         /// </summary>
-        [JsonProperty("AutoBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSpace")]
         public ulong? AutoBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of files for automatic backups in data backup.
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public ulong? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// Backup usage space for logs, in KB.
         /// </summary>
-        [JsonProperty("LogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSpace")]
         public ulong? LogBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of log backup files.
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// Estimated fees, in USD/hour.
         /// </summary>
-        [JsonProperty("EstimatedAmount")]
+        [Newtonsoft.Json.JsonProperty("EstimatedAmount")]
         public float? EstimatedAmount{ get; set; }
 
         /// <summary>
         /// Total number of local backup files.
         /// </summary>
-        [JsonProperty("LocalBackupFilesTotal")]
+        [Newtonsoft.Json.JsonProperty("LocalBackupFilesTotal")]
         public ulong? LocalBackupFilesTotal{ get; set; }
 
         /// <summary>
         /// Total number of cross-region backup files.
         /// </summary>
-        [JsonProperty("CrossBackupFilesTotal")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupFilesTotal")]
         public ulong? CrossBackupFilesTotal{ get; set; }
 
         /// <summary>
         /// Charged space of the space occupied by cross-region backups, in KB.
         /// </summary>
-        [JsonProperty("CrossBillingSpace")]
+        [Newtonsoft.Json.JsonProperty("CrossBillingSpace")]
         public ulong? CrossBillingSpace{ get; set; }
 
         /// <summary>
         /// Space used by cross-region automatic data backups, in KB.
         /// </summary>
-        [JsonProperty("CrossAutoBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("CrossAutoBackupSpace")]
         public ulong? CrossAutoBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of files for cross-region automatic data backups.
         /// </summary>
-        [JsonProperty("CrossAutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("CrossAutoBackupCount")]
         public ulong? CrossAutoBackupCount{ get; set; }
 
         /// <summary>
         /// Space used by local log backups, in KB.
         /// </summary>
-        [JsonProperty("LocalLogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LocalLogBackupSpace")]
         public ulong? LocalLogBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of files for local log backups.
         /// </summary>
-        [JsonProperty("LocalLogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LocalLogBackupCount")]
         public ulong? LocalLogBackupCount{ get; set; }
 
         /// <summary>
         /// Space used by cross-region log backups, in KB.
         /// </summary>
-        [JsonProperty("CrossLogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("CrossLogBackupSpace")]
         public ulong? CrossLogBackupSpace{ get; set; }
 
         /// <summary>
         /// Total number of files for cross-region log backups.
         /// </summary>
-        [JsonProperty("CrossLogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("CrossLogBackupCount")]
         public ulong? CrossLogBackupCount{ get; set; }
 
         /// <summary>
         /// Estimated fees for cross-region backups, in USD/hour.
         /// </summary>
-        [JsonProperty("CrossEstimatedAmount")]
+        [Newtonsoft.Json.JsonProperty("CrossEstimatedAmount")]
         public float? CrossEstimatedAmount{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

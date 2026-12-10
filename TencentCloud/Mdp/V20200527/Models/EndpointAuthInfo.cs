@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointAuthInfo : AbstractModel
+    public class EndpointAuthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The security group allowlist in CIDR format.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WhiteIpList")]
+        [Newtonsoft.Json.JsonProperty("WhiteIpList")]
         public string[] WhiteIpList{ get; set; }
 
         /// <summary>
         /// The security group blocklist in CIDR format.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BlackIpList")]
+        [Newtonsoft.Json.JsonProperty("BlackIpList")]
         public string[] BlackIpList{ get; set; }
 
         /// <summary>
         /// The authentication key. Its value is same as `X-TENCENT-PACKAGE` set in the HTTP request header.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthKey")]
+        [Newtonsoft.Json.JsonProperty("AuthKey")]
         public string AuthKey{ get; set; }
 
 

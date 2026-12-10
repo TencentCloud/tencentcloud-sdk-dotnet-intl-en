@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BreakStandbyDBInstanceRelationRequest : AbstractModel
+    public class BreakStandbyDBInstanceRelationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Disaster Recovery instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to force disconnection
         /// </summary>
-        [JsonProperty("IsForce")]
+        [Newtonsoft.Json.JsonProperty("IsForce")]
         public bool? IsForce{ get; set; }
 
         /// <summary>
         /// Latency in seconds. 0 means do not check.
         /// </summary>
-        [JsonProperty("SyncDelay")]
+        [Newtonsoft.Json.JsonProperty("SyncDelay")]
         public long? SyncDelay{ get; set; }
 
 

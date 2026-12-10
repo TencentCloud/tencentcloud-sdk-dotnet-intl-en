@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebPageProtectSwitchRequest : AbstractModel
+    public class ModifyWebPageProtectSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Switch type: 1 - protection switch; 2 - auto recovery switch; 3 - remove protection directory
         /// </summary>
-        [JsonProperty("SwitchType")]
+        [Newtonsoft.Json.JsonProperty("SwitchType")]
         public ulong? SwitchType{ get; set; }
 
         /// <summary>
         /// Sites that require operating switches (maximum quantity is 100)
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
         /// <summary>
         /// 1 - on; 0 - off; required when SwitchType is 1 | 2;
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

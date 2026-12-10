@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteProjectEnvsRequest : AbstractModel
+    public class DeleteProjectEnvsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Makers site ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
 

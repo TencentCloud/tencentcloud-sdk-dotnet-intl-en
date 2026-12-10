@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChunkConfig : AbstractModel
+    public class ChunkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// After splitting by the separator, the fragment length is validated. If it exceeds the maximum fragment length, it is split using the next-level separator. If there is no next-level separator, the original length is retained. Default value: 1000.
         /// </summary>
-        [JsonProperty("MaxChunkSize")]
+        [Newtonsoft.Json.JsonProperty("MaxChunkSize")]
         public ulong? MaxChunkSize{ get; set; }
 
         /// <summary>
         /// Separator list, separators positioned towards the front take precedence; when the file type is TXT, default value: ["\n\n", "\n", ".", ".", "?", ",", ""].
         /// </summary>
-        [JsonProperty("Delimiters")]
+        [Newtonsoft.Json.JsonProperty("Delimiters")]
         public string[] Delimiters{ get; set; }
 
         /// <summary>
         /// The number of overlapping characters between adjacent fragments must be less than the fragment length. Fragments that form completely redundant slices are automatically filtered. Default value: 0.2*MaxChunkSize
         /// </summary>
-        [JsonProperty("ChunkOverlap")]
+        [Newtonsoft.Json.JsonProperty("ChunkOverlap")]
         public ulong? ChunkOverlap{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProfileTaskRequest : AbstractModel
+    public class CreateProfileTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// APM business system ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Application instance (online).
         /// </summary>
-        [JsonProperty("ServiceInstance")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstance")]
         public string ServiceInstance{ get; set; }
 
         /// <summary>
         /// Event type (cpu, alloc).
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// Specifies the task duration in milliseconds (ms). value range: 5 to 180 seconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Number of execution. value range: 1-100.
         /// </summary>
-        [JsonProperty("AllTimes")]
+        [Newtonsoft.Json.JsonProperty("AllTimes")]
         public long? AllTimes{ get; set; }
 
         /// <summary>
         /// Start timestamp. 0 indicates start from the current time (unit: seconds).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Specifies the task execution interval in milliseconds (ms). value range: 10 to 600 seconds. cannot be less than 1.5 times the Duration.
         /// </summary>
-        [JsonProperty("TaskInterval")]
+        [Newtonsoft.Json.JsonProperty("TaskInterval")]
         public long? TaskInterval{ get; set; }
 
 

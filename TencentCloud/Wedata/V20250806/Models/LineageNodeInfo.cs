@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageNodeInfo : AbstractModel
+    public class LineageNodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current resource.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public LineageResource Resource{ get; set; }
 
         /// <summary>
         /// Relationship.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public LineageRelation Relation{ get; set; }
 
         /// <summary>
         /// Upstream quantity.
         /// </summary>
-        [JsonProperty("DownStreamCount")]
+        [Newtonsoft.Json.JsonProperty("DownStreamCount")]
         public long? DownStreamCount{ get; set; }
 
         /// <summary>
         /// Downstream quantity.
         /// </summary>
-        [JsonProperty("UpStreamCount")]
+        [Newtonsoft.Json.JsonProperty("UpStreamCount")]
         public long? UpStreamCount{ get; set; }
 
 

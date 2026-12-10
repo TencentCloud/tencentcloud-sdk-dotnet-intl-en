@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySmsSignRequest : AbstractModel
+    public class ModifySmsSignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of signature to be modified.
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public ulong? SignId{ get; set; }
 
         /// <summary>
         /// Signature name.
         /// </summary>
-        [JsonProperty("SignName")]
+        [Newtonsoft.Json.JsonProperty("SignName")]
         public string SignName{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 5: governmental/public institution or others (2, 3).
         /// Note: the identity document type must be selected according to the correspondence; otherwise, the review will fail.
         /// </summary>
-        [JsonProperty("SignType")]
+        [Newtonsoft.Json.JsonProperty("SignType")]
         public ulong? SignType{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 6: screenshot of WeChat Mini Program settings page (for personal WeChat Mini Program).
         /// 7: trademark registration certificate.
         /// </summary>
-        [JsonProperty("DocumentType")]
+        [Newtonsoft.Json.JsonProperty("DocumentType")]
         public ulong? DocumentType{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
@@ -76,13 +74,13 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0: for self-use.
         /// 1: for others.
         /// </summary>
-        [JsonProperty("UsedMethod")]
+        [Newtonsoft.Json.JsonProperty("UsedMethod")]
         public ulong? UsedMethod{ get; set; }
 
         /// <summary>
         /// You should Base64-encode the image of the identity document corresponding to the signature first, remove the prefix `data:image/jpeg;base64,` from the resulted string, and then use it as the value of this parameter.
         /// </summary>
-        [JsonProperty("ProofImage")]
+        [Newtonsoft.Json.JsonProperty("ProofImage")]
         public string ProofImage{ get; set; }
 
         /// <summary>
@@ -90,13 +88,13 @@ namespace TencentCloud.Sms.V20190711.Models
         /// You should Base64-encode the image first, remove the prefix `data:image/jpeg;base64,` from the resulted string, and then use it as the value of this parameter.
         /// Note: this field will take effect only when `UsedMethod` is 1 (for others).
         /// </summary>
-        [JsonProperty("CommissionImage")]
+        [Newtonsoft.Json.JsonProperty("CommissionImage")]
         public string CommissionImage{ get; set; }
 
         /// <summary>
         /// Signature application remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

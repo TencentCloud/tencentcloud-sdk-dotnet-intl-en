@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserClbWafRegionsRequest : AbstractModel
+    public class DescribeUserClbWafRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic source. The default value is clb if not specified. clb: Cloud Load Balancer; tsegw: cloud-native API gateway; scf: Serverless Cloud Function; apisix: other gateways on Tencent Cloud.
         /// </summary>
-        [JsonProperty("AlbType")]
+        [Newtonsoft.Json.JsonProperty("AlbType")]
         public string AlbType{ get; set; }
 
 

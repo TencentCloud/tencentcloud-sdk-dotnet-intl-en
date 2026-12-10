@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfo : AbstractModel
+    public class RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule information
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Listener information
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Rule domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Rule path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Origin server type
         /// </summary>
-        [JsonProperty("RealServerType")]
+        [Newtonsoft.Json.JsonProperty("RealServerType")]
         public string RealServerType{ get; set; }
 
         /// <summary>
         /// The strategy used by the listener to access the origin server. Values: `rr` (round-robin), `wrr` (weighted round-robin), `lc` (the least-connections strategy), `lrtt` (the least-response-time strategy).
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// Whether health check is enabled. 1: enabled, 0: disabled
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// Rule status. 0: running, 1: creating, 2: terminating, 3: binding/unbinding origin server, 4: updating configuration
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public ulong? RuleStatus{ get; set; }
 
         /// <summary>
         /// Health check parameters
         /// </summary>
-        [JsonProperty("CheckParams")]
+        [Newtonsoft.Json.JsonProperty("CheckParams")]
         public RuleCheckParams CheckParams{ get; set; }
 
         /// <summary>
         /// Bound origin server information
         /// </summary>
-        [JsonProperty("RealServerSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerSet")]
         public BindRealServer[] RealServerSet{ get; set; }
 
         /// <summary>
@@ -89,14 +87,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// If health check is not enabled, this status will always be normal.
         /// As long as one origin server is exceptional, this status will be exceptional. Please view `RealServerSet` for the status of specific origin servers.
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public ulong? BindStatus{ get; set; }
 
         /// <summary>
         /// The `host` carried in the request forwarded from the connection to the origin server. `default` indicates directly forwarding the received 'host'.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForwardHost")]
+        [Newtonsoft.Json.JsonProperty("ForwardHost")]
         public string ForwardHost{ get; set; }
 
         /// <summary>
@@ -104,7 +102,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ServerNameIndicationSwitch")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndicationSwitch")]
         public string ServerNameIndicationSwitch{ get; set; }
 
         /// <summary>
@@ -112,14 +110,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ServerNameIndication")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndication")]
         public string ServerNameIndication{ get; set; }
 
         /// <summary>
         /// Forces requests to redirect to HTTPS. When `https:` is passed in, all requests are redirected to HTTPS.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForcedRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForcedRedirect")]
         public string ForcedRedirect{ get; set; }
 
 

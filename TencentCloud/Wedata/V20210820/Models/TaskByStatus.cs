@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskByStatus : AbstractModel
+    public class TaskByStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistical Value
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CountGroup")]
+        [Newtonsoft.Json.JsonProperty("CountGroup")]
         public string CountGroup{ get; set; }
 
         /// <summary>
         /// DateNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ShowTimeGroup")]
+        [Newtonsoft.Json.JsonProperty("ShowTimeGroup")]
         public string ShowTimeGroup{ get; set; }
 
         /// <summary>
         /// StatusNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Cycle Unit
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

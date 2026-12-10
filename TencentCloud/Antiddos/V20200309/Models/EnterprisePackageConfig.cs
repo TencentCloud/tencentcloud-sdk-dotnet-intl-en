@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnterprisePackageConfig : AbstractModel
+    public class EnterprisePackageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the region of the anti-ddos pro package.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Number of protected ips.
         /// </summary>
-        [JsonProperty("ProtectIpCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectIpCount")]
         public ulong? ProtectIpCount{ get; set; }
 
         /// <summary>
         /// Specifies the baseline protection bandwidth.
         /// </summary>
-        [JsonProperty("BasicProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("BasicProtectBandwidth")]
         public ulong? BasicProtectBandwidth{ get; set; }
 
         /// <summary>
         /// Business bandwidth scale.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// Elastic bandwidth in Gbps. valid values: 0, 400, 500, 600, 800, 1000.
         /// The default is 0.
         /// </summary>
-        [JsonProperty("ElasticProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticProtectBandwidth")]
         public ulong? ElasticProtectBandwidth{ get; set; }
 
         /// <summary>
         /// Elastic scaling enabled for business bandwidth.
         /// The default is false.
         /// </summary>
-        [JsonProperty("ElasticBandwidthFlag")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidthFlag")]
         public bool? ElasticBandwidthFlag{ get; set; }
 
 

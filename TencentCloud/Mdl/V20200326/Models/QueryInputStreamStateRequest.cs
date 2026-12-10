@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryInputStreamStateRequest : AbstractModel
+    public class QueryInputStreamStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The StreamLive input ID.Currently, only RTMP_PUSH and RTMPS_PUSH are supported
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

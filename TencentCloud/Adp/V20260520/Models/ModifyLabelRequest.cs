@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLabelRequest : AbstractModel
+    public class ModifyLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Modify field contents (required, use together with update_mask)</p>
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public LabelModifyFields Fields{ get; set; }
 
         /// <summary>
         /// <p>Associated knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>ID of the tag to be modified</p>
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
         /// <summary>
         /// <p>Field mask: specifies the fields to be modified (supported Paths: Name, TermModifyList)</p>
         /// </summary>
-        [JsonProperty("UpdateMask")]
+        [Newtonsoft.Json.JsonProperty("UpdateMask")]
         public FieldMask UpdateMask{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAccess : AbstractModel
+    public class NetworkAccess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network resource id, instance id, or RO group id.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Resource type. valid values: 1 (instance), 2 (RO group).
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public ulong? ResourceType{ get; set; }
 
         /// <summary>
         /// VPC ID. specifies the ID of the virtual private cloud.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// IPv4 Address
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// IPv6 Address
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// Specifies the access port.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Subnet ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Network status. valid values: 1-applying, 2-active, 3-deleting, 4-deleted.
         /// </summary>
-        [JsonProperty("VpcStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcStatus")]
         public long? VpcStatus{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsoleGroupRsp : AbstractModel
+    public class CreateConsoleGroupRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// ID of the successfully created user group
+        /// ID of the created user group.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

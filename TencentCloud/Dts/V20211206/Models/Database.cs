@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Database : AbstractModel
+    public class Database : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Database name for migration or synchronization. This item is required when ObjectMode is Partial.</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>The name of the migrated or synchronized database is identical to that of the source database by default.</p>
         /// </summary>
-        [JsonProperty("NewDbName")]
+        [Newtonsoft.Json.JsonProperty("NewDbName")]
         public string NewDbName{ get; set; }
 
         /// <summary>
         /// <p>DB selection mode: All (for all objects under the current object), Partial (partial objects). This item is required when Mode is Partial. Note that synchronization of advanced objects is independent of this value. If you sync entire database, it should be All here.</p>
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// <p>schema for migration or synchronization</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>schema name after migration or synchronization</p>
         /// </summary>
-        [JsonProperty("NewSchemaName")]
+        [Newtonsoft.Json.JsonProperty("NewSchemaName")]
         public string NewSchemaName{ get; set; }
 
         /// <summary>
         /// <p>schema Selection Mode, pg and sqlserver require the use of</p><p>Enumeration value:</p><ul><li>All: All objects under the current object</li><li>Partial: Partial objects</li></ul>
         /// </summary>
-        [JsonProperty("SchemaMode")]
+        [Newtonsoft.Json.JsonProperty("SchemaMode")]
         public string SchemaMode{ get; set; }
 
         /// <summary>
         /// <p>Schema selection mode: All (for all objects under the current object), Partial (partial objects). This item is required when DBMode is Partial. If you sync entire database, it should be All here.</p>
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public string TableMode{ get; set; }
 
         /// <summary>
         /// <p>Table diagram object set. This item needs to be filled in when TableMode is Partial.</p>
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public Table[] Tables{ get; set; }
 
         /// <summary>
         /// <p>View selection mode: All indicates all view objects under the current object, Partial indicates partial view objects. If you sync entire database, it should be All here.</p>
         /// </summary>
-        [JsonProperty("ViewMode")]
+        [Newtonsoft.Json.JsonProperty("ViewMode")]
         public string ViewMode{ get; set; }
 
         /// <summary>
         /// <p>View object set. When ViewMode is Partial, this item requires filling in.</p>
         /// </summary>
-        [JsonProperty("Views")]
+        [Newtonsoft.Json.JsonProperty("Views")]
         public View[] Views{ get; set; }
 
         /// <summary>
         /// <p>Select the sync mode. Partial means part, and All means the entire database. If you want to sync entire database, select All here.</p>
         /// </summary>
-        [JsonProperty("FunctionMode")]
+        [Newtonsoft.Json.JsonProperty("FunctionMode")]
         public string FunctionMode{ get; set; }
 
         /// <summary>
         /// <p>This item needs to be filled in when FunctionMode value is Partial.</p>
         /// </summary>
-        [JsonProperty("Functions")]
+        [Newtonsoft.Json.JsonProperty("Functions")]
         public string[] Functions{ get; set; }
 
         /// <summary>
         /// <p>Select the sync mode. Partial means part, and All means the entire database. If you want to sync entire database, select All here.</p>
         /// </summary>
-        [JsonProperty("ProcedureMode")]
+        [Newtonsoft.Json.JsonProperty("ProcedureMode")]
         public string ProcedureMode{ get; set; }
 
         /// <summary>
         /// <p>This item needs to be filled in when the ProcedureMode value is Partial.</p>
         /// </summary>
-        [JsonProperty("Procedures")]
+        [Newtonsoft.Json.JsonProperty("Procedures")]
         public string[] Procedures{ get; set; }
 
         /// <summary>
         /// <p>Trigger migration mode, All (all objects under the current object), Partial (partial objects). If syncing the entire database, it should be All here. Data sync does not currently support this advanced object.</p>
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
         /// <summary>
         /// <p>When TriggerMode is partial, specify the trigger name to migrate.</p>
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public string[] Triggers{ get; set; }
 
         /// <summary>
         /// <p>Event migration mode: All (all objects under the current object), Partial (partial objects). If syncing the entire database, it should be All here. This advanced object is not currently supported for data sync.</p>
         /// </summary>
-        [JsonProperty("EventMode")]
+        [Newtonsoft.Json.JsonProperty("EventMode")]
         public string EventMode{ get; set; }
 
         /// <summary>
         /// <p>When EventMode is partial, specify the event name to migrate.</p>
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public string[] Events{ get; set; }
 
 

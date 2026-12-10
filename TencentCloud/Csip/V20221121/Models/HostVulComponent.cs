@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulComponent : AbstractModel
+    public class HostVulComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host brief information</p>
         /// </summary>
-        [JsonProperty("HostInfo")]
+        [Newtonsoft.Json.JsonProperty("HostInfo")]
         public HostBriefInfo HostInfo{ get; set; }
 
         /// <summary>
         /// <p>Affected component version</p>
         /// </summary>
-        [JsonProperty("EffectVersion")]
+        [Newtonsoft.Json.JsonProperty("EffectVersion")]
         public string EffectVersion{ get; set; }
 
         /// <summary>
         /// <p>Installation path of the component on the host</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>Associated process ID.</p>
         /// </summary>
-        [JsonProperty("ProcessID")]
+        [Newtonsoft.Json.JsonProperty("ProcessID")]
         public string ProcessID{ get; set; }
 
         /// <summary>
         /// <p>Fix Command (only display)</p>
         /// </summary>
-        [JsonProperty("FixCommand")]
+        [Newtonsoft.Json.JsonProperty("FixCommand")]
         public string FixCommand{ get; set; }
 
         /// <summary>
         /// <p>Component name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

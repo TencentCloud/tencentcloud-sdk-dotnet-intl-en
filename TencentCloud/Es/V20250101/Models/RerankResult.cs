@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RerankResult : AbstractModel
+    public class RerankResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Location index value of the corresponding doc in the array of candidate docs
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// Similarity score
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelevanceScore")]
+        [Newtonsoft.Json.JsonProperty("RelevanceScore")]
         public float? RelevanceScore{ get; set; }
 
         /// <summary>
         /// Document content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Document")]
+        [Newtonsoft.Json.JsonProperty("Document")]
         public string Document{ get; set; }
 
 

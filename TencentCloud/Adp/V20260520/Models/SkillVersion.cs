@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillVersion : AbstractModel
+    public class SkillVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Detection information</p>
         /// </summary>
-        [JsonProperty("AnalysisInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisInfo")]
         public SkillAnalysisInfo AnalysisInfo{ get; set; }
 
         /// <summary>
         /// <p>Current effective version number.</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Current effective version ID</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>Skill version RELEASE process status:</p><pre><code>  - 0 INITIALIZED      initialization (initial version state)  - 1 AUDITING         under review (f_analysis_status ∈ {PENDING, RUNNING})  - 2 PENDING_RELEASE  awaiting RELEASE (low/medium-risk, waiting for user confirmation to publish)  - 3 RELEASED         RELEASED  - 4 UNRELEASED       not RELEASED (HIGH / UNAVAILABLE / FAILED / user give up, including the semantics of historical "not approved")Decoupled from SkillAnalysisStatus: the former is the RELEASE lifecycle from the user perspective, while the latter is the security detection stage.</code></pre>
         /// </summary>
-        [JsonProperty("VersionStatus")]
+        [Newtonsoft.Json.JsonProperty("VersionStatus")]
         public long? VersionStatus{ get; set; }
 
         /// <summary>
         /// <p>md5 information of the Skill package</p>
         /// </summary>
-        [JsonProperty("SkillMd5")]
+        [Newtonsoft.Json.JsonProperty("SkillMd5")]
         public string SkillMd5{ get; set; }
 
         /// <summary>
         /// <p>Version package address</p>
         /// </summary>
-        [JsonProperty("SkillUrl")]
+        [Newtonsoft.Json.JsonProperty("SkillUrl")]
         public string SkillUrl{ get; set; }
 
         /// <summary>
         /// <p>Version creation time (Unix seconds).</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>skill md document</p>
         /// </summary>
-        [JsonProperty("SkillMarkdownUrl")]
+        [Newtonsoft.Json.JsonProperty("SkillMarkdownUrl")]
         public string SkillMarkdownUrl{ get; set; }
 
         /// <summary>
         /// <p>Version change description</p>
         /// </summary>
-        [JsonProperty("UpdateDesc")]
+        [Newtonsoft.Json.JsonProperty("UpdateDesc")]
         public string UpdateDesc{ get; set; }
 
         /// <summary>
         /// <p>Change user.</p>
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
 

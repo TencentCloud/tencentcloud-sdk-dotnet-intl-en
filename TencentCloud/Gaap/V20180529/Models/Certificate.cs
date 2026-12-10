@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Certificate : AbstractModel
+    public class Certificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Certificate name; It's an old parameter, please switch to CertificateAlias.
         /// </summary>
-        [JsonProperty("CertificateName")]
+        [Newtonsoft.Json.JsonProperty("CertificateName")]
         public string CertificateName{ get; set; }
 
         /// <summary>
         /// Certificate type.
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public long? CertificateType{ get; set; }
 
         /// <summary>
         /// Certificate name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
         /// <summary>
         /// Certificate creation time in the format of UNIX timestamp, indicating the number of seconds that have elapsed since January 1, 1970 (midnight in UTC/GMT).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Certificate effective time in the format of UNIX timestamp, indicating the number of seconds that have elapsed since January 1, 1970 (midnight in UTC/GMT).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public ulong? BeginTime{ get; set; }
 
         /// <summary>
         /// Certificate expiration time in the format of UNIX timestamp, indicating the number of seconds that have elapsed since January 1, 1970 (midnight in UTC/GMT).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Common name of the certificate issuer.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IssuerCN")]
+        [Newtonsoft.Json.JsonProperty("IssuerCN")]
         public string IssuerCN{ get; set; }
 
         /// <summary>
         /// Common name of the certificate subject.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubjectCN")]
+        [Newtonsoft.Json.JsonProperty("SubjectCN")]
         public string SubjectCN{ get; set; }
 
 

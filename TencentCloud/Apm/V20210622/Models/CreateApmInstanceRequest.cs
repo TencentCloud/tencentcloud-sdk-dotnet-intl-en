@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApmInstanceRequest : AbstractModel
+    public class CreateApmInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Business system name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Business system description information.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Retention period of trace data (unit: days, the default storage duration is 3 days).
         /// </summary>
-        [JsonProperty("TraceDuration")]
+        [Newtonsoft.Json.JsonProperty("TraceDuration")]
         public long? TraceDuration{ get; set; }
 
         /// <summary>
         /// Business system tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// The report quota value of the business system. the default value is 0, indicating no limit on the report quota. (obsolete).
         /// </summary>
-        [JsonProperty("SpanDailyCounters")]
+        [Newtonsoft.Json.JsonProperty("SpanDailyCounters")]
         public ulong? SpanDailyCounters{ get; set; }
 
         /// <summary>
         /// Billing model of the business system (0: pay-as-you-go, 1: prepaid).
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Whether it is a free edition business system (0 = paid edition; 1 = tsf restricted free edition; 2 = free edition).
         /// </summary>
-        [JsonProperty("Free")]
+        [Newtonsoft.Json.JsonProperty("Free")]
         public long? Free{ get; set; }
 
 

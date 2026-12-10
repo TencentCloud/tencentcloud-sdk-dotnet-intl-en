@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductImageConfig : AbstractModel
+    public class ProductImageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prompt for generating the image background. If this field is default, inspiration is generated automatically.
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// Prompt used to prevent the model from image generation.
         /// </summary>
-        [JsonProperty("NegativePrompt")]
+        [Newtonsoft.Json.JsonProperty("NegativePrompt")]
         public string NegativePrompt{ get; set; }
 
         /// <summary>
         /// A detailed product description helps generate images that better meet requirements.
         /// </summary>
-        [JsonProperty("ProductDesc")]
+        [Newtonsoft.Json.JsonProperty("ProductDesc")]
         public string ProductDesc{ get; set; }
 
         /// <summary>
         /// Special requirements. If any, input them through this field.
         /// </summary>
-        [JsonProperty("MoreRequirement")]
+        [Newtonsoft.Json.JsonProperty("MoreRequirement")]
         public string MoreRequirement{ get; set; }
 
         /// <summary>
         /// Number of images expected to be generated. Default value: 1. Maximum valid value: 10.
         /// </summary>
-        [JsonProperty("OutputImageCount")]
+        [Newtonsoft.Json.JsonProperty("OutputImageCount")]
         public ulong? OutputImageCount{ get; set; }
 
 

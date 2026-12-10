@@ -17,42 +17,52 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelUsageDetail : AbstractModel
+    public class ModelUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
+        /// <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyDisplay")]
+        public string ApiKeyDisplay{ get; set; }
+
+        /// <summary>
+        /// <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BillingType")]
+        public long? BillingType{ get; set; }
+
+        /// <summary>
+        /// <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public string CallType{ get; set; }
 
         /// <summary>
-        /// <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+        /// <p>PU consumed by this call</p>
         /// </summary>
-        [JsonProperty("IsDefaultKB")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionPU")]
+        public float? ConsumptionPU{ get; set; }
+
+        /// <summary>
+        /// <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsDefaultKB")]
         public bool? IsDefaultKB{ get; set; }
 
         /// <summary>
         /// <p>Model name</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
-        /// <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_*/cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
+        /// <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
         /// </summary>
-        [JsonProperty("ResourceConsumptionList")]
+        [Newtonsoft.Json.JsonProperty("ResourceConsumptionList")]
         public ResourceConsumption[] ResourceConsumptionList{ get; set; }
-
-        /// <summary>
-        /// <p>PU consumption of this call</p>
-        /// </summary>
-        [JsonProperty("ConsumptionPU")]
-        public float? ConsumptionPU{ get; set; }
 
 
         /// <summary>
@@ -60,11 +70,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ApiKeyDisplay", this.ApiKeyDisplay);
+            this.SetParamSimple(map, prefix + "BillingType", this.BillingType);
             this.SetParamSimple(map, prefix + "CallType", this.CallType);
+            this.SetParamSimple(map, prefix + "ConsumptionPU", this.ConsumptionPU);
             this.SetParamSimple(map, prefix + "IsDefaultKB", this.IsDefaultKB);
             this.SetParamSimple(map, prefix + "ModelName", this.ModelName);
             this.SetParamArrayObj(map, prefix + "ResourceConsumptionList.", this.ResourceConsumptionList);
-            this.SetParamSimple(map, prefix + "ConsumptionPU", this.ConsumptionPU);
         }
     }
 }

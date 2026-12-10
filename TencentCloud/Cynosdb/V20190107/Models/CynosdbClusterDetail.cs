@@ -17,377 +17,375 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CynosdbClusterDetail : AbstractModel
+    public class CynosdbClusterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Primary availability zone of the cluster</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Physical AZ</p>
         /// </summary>
-        [JsonProperty("PhysicalZone")]
+        [Newtonsoft.Json.JsonProperty("PhysicalZone")]
         public string PhysicalZone{ get; set; }
 
         /// <summary>
         /// <p>Status. Supported values are as follows:</p><ul><li>creating: Creating</li><li>running: Running</li><li>isolating: Isolating</li><li>isolated: Isolated</li><li>activating: Restoring from recycle bin</li><li>offlining: Offlining</li><li>offlined: Offline</li><li>deleting: Deleting</li><li>deleted: Deleted</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Status description.</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>When the Db type is SERVERLESS, the status of the SERVERLESS cluster. Available values:<br>resume<br>resuming<br>pause<br>pausing</p>
         /// </summary>
-        [JsonProperty("ServerlessStatus")]
+        [Newtonsoft.Json.JsonProperty("ServerlessStatus")]
         public string ServerlessStatus{ get; set; }
 
         /// <summary>
         /// <p>Storage Id</p>
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// <p>Storage size, in GB.</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// <p>Maximum storage specification, in GB</p>
         /// </summary>
-        [JsonProperty("MaxStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageSize")]
         public long? MaxStorageSize{ get; set; }
 
         /// <summary>
         /// <p>Minimum storage specification, in GB.</p>
         /// </summary>
-        [JsonProperty("MinStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MinStorageSize")]
         public long? MinStorageSize{ get; set; }
 
         /// <summary>
         /// <p>Storage billing type. Valid values: 1 (yearly/monthly subscription) and 0 (pay-as-you-go).</p>
         /// </summary>
-        [JsonProperty("StoragePayMode")]
+        [Newtonsoft.Json.JsonProperty("StoragePayMode")]
         public long? StoragePayMode{ get; set; }
 
         /// <summary>
         /// <p>VPC name.</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>vpc Unique id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet name.</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Character set</p>
         /// </summary>
-        [JsonProperty("Charset")]
+        [Newtonsoft.Json.JsonProperty("Charset")]
         public string Charset{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Database type</p>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>Db type: <li>NORMAL</li><li>SERVERLESS</li></p>
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// <p>Database version.</p>
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
         /// <summary>
         /// <p>Maximum storage space</p>
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// <p>Used capacity</p>
         /// </summary>
-        [JsonProperty("UsedStorage")]
+        [Newtonsoft.Json.JsonProperty("UsedStorage")]
         public long? UsedStorage{ get; set; }
 
         /// <summary>
         /// <p>vip address</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>vport</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>vip address and vport of the cluster read-only instance</p>
         /// </summary>
-        [JsonProperty("RoAddr")]
+        [Newtonsoft.Json.JsonProperty("RoAddr")]
         public Addr[] RoAddr{ get; set; }
 
         /// <summary>
         /// <p>Functions supported by the cluster</p>
         /// </summary>
-        [JsonProperty("Ability")]
+        [Newtonsoft.Json.JsonProperty("Ability")]
         public Ability Ability{ get; set; }
 
         /// <summary>
         /// <p>cynos version.</p>
         /// </summary>
-        [JsonProperty("CynosVersion")]
+        [Newtonsoft.Json.JsonProperty("CynosVersion")]
         public string CynosVersion{ get; set; }
 
         /// <summary>
         /// <p>Business type</p>
         /// </summary>
-        [JsonProperty("BusinessType")]
+        [Newtonsoft.Json.JsonProperty("BusinessType")]
         public string BusinessType{ get; set; }
 
         /// <summary>
         /// <p>Whether there is a secondary AZ</p>
         /// </summary>
-        [JsonProperty("HasSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("HasSlaveZone")]
         public string HasSlaveZone{ get; set; }
 
         /// <summary>
         /// <p>Whether to freeze</p>
         /// </summary>
-        [JsonProperty("IsFreeze")]
+        [Newtonsoft.Json.JsonProperty("IsFreeze")]
         public string IsFreeze{ get; set; }
 
         /// <summary>
         /// <p>Task List</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ObjectTask[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>Current instance located availability zone for read-write</p>
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string MasterZone{ get; set; }
 
         /// <summary>
         /// <p>From the availability zone list</p>
         /// </summary>
-        [JsonProperty("SlaveZones")]
+        [Newtonsoft.Json.JsonProperty("SlaveZones")]
         public string[] SlaveZones{ get; set; }
 
         /// <summary>
         /// <p>Instance information</p>
         /// </summary>
-        [JsonProperty("InstanceSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceSet")]
         public ClusterInstanceDetail[] InstanceSet{ get; set; }
 
         /// <summary>
         /// <p>Payment mode</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>Expiration time.</p>
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// <p>Project ID.</p>
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// <p>tag Array information bound to the instance</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Proxy status.</p>
         /// </summary>
-        [JsonProperty("ProxyStatus")]
+        [Newtonsoft.Json.JsonProperty("ProxyStatus")]
         public string ProxyStatus{ get; set; }
 
         /// <summary>
         /// <p>binlog switch. Available values: ON, OFF</p>
         /// </summary>
-        [JsonProperty("LogBin")]
+        [Newtonsoft.Json.JsonProperty("LogBin")]
         public string LogBin{ get; set; }
 
         /// <summary>
         /// <p>Whether to skip transaction</p>
         /// </summary>
-        [JsonProperty("IsSkipTrade")]
+        [Newtonsoft.Json.JsonProperty("IsSkipTrade")]
         public string IsSkipTrade{ get; set; }
 
         /// <summary>
         /// <p>PITR type. Available values: normal, redo_pitr</p>
         /// </summary>
-        [JsonProperty("PitrType")]
+        [Newtonsoft.Json.JsonProperty("PitrType")]
         public string PitrType{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable password complexity</p>
         /// </summary>
-        [JsonProperty("IsOpenPasswordComplexity")]
+        [Newtonsoft.Json.JsonProperty("IsOpenPasswordComplexity")]
         public string IsOpenPasswordComplexity{ get; set; }
 
         /// <summary>
         /// <p>Network type</p>
         /// </summary>
-        [JsonProperty("NetworkStatus")]
+        [Newtonsoft.Json.JsonProperty("NetworkStatus")]
         public string NetworkStatus{ get; set; }
 
         /// <summary>
         /// <p>Resource package information bound to the cluster</p>
         /// </summary>
-        [JsonProperty("ResourcePackages")]
+        [Newtonsoft.Json.JsonProperty("ResourcePackages")]
         public ResourcePackage[] ResourcePackages{ get; set; }
 
         /// <summary>
         /// <p>Auto-renewal flag. Valid values: 1 (auto-renewal) and 0 (non-renewal upon expiration).</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Node network type</p>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <p>Secondary AZ property</p>
         /// </summary>
-        [JsonProperty("SlaveZoneAttr")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneAttr")]
         public SlaveZoneAttrItem[] SlaveZoneAttr{ get; set; }
 
         /// <summary>
         /// <p>Version tag.</p>
         /// </summary>
-        [JsonProperty("CynosVersionTag")]
+        [Newtonsoft.Json.JsonProperty("CynosVersionTag")]
         public string CynosVersionTag{ get; set; }
 
         /// <summary>
         /// <p>Global database network unique ID</p>
         /// </summary>
-        [JsonProperty("GdnId")]
+        [Newtonsoft.Json.JsonProperty("GdnId")]
         public string GdnId{ get; set; }
 
         /// <summary>
         /// <p>Role of the cluster in the global data network.<br>Primary cluster - primary<br>Slave cluster - standby<br>If empty, this field is invalid</p>
         /// </summary>
-        [JsonProperty("GdnRole")]
+        [Newtonsoft.Json.JsonProperty("GdnRole")]
         public string GdnRole{ get; set; }
 
         /// <summary>
         /// <p>Level-2 storage usage, in GB.</p>
         /// </summary>
-        [JsonProperty("UsedArchiveStorage")]
+        [Newtonsoft.Json.JsonProperty("UsedArchiveStorage")]
         public long? UsedArchiveStorage{ get; set; }
 
         /// <summary>
         /// <p>Archiving status. Enumeration values: <li>normal: Normal</li><li>archiving: Archiving</li><li>resuming: Recovering</li><li>archived: Archived</li></p>
         /// </summary>
-        [JsonProperty("ArchiveStatus")]
+        [Newtonsoft.Json.JsonProperty("ArchiveStatus")]
         public string ArchiveStatus{ get; set; }
 
         /// <summary>
         /// <p>Archive progress, percentage.</p>
         /// </summary>
-        [JsonProperty("ArchiveProgress")]
+        [Newtonsoft.Json.JsonProperty("ArchiveProgress")]
         public long? ArchiveProgress{ get; set; }
 
         /// <summary>
         /// <p>Cluster level. For example, P0, P1</p>
         /// </summary>
-        [JsonProperty("ClusterLevel")]
+        [Newtonsoft.Json.JsonProperty("ClusterLevel")]
         public string ClusterLevel{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable transparent encryption</p>
         /// </summary>
-        [JsonProperty("IsOpenTDE")]
+        [Newtonsoft.Json.JsonProperty("IsOpenTDE")]
         public bool? IsOpenTDE{ get; set; }
 
         /// <summary>
         /// <p>Current instance availability zone</p>
         /// </summary>
-        [JsonProperty("RealZone")]
+        [Newtonsoft.Json.JsonProperty("RealZone")]
         public string RealZone{ get; set; }
 
         /// <summary>
         /// <p>Exceed limit enabled status</p><p>Enumeration value:</p><ul><li>yes: Exceed limit enabled</li><li>no: Exceed limit disabled</li></ul><p>Default value: no</p>
         /// </summary>
-        [JsonProperty("StorageOverUse")]
+        [Newtonsoft.Json.JsonProperty("StorageOverUse")]
         public string StorageOverUse{ get; set; }
 
         /// <summary>
         /// <p>Auto-scaling enabled status</p><p>Enumeration value:</p><ul><li>yes: On</li><li>no: Off</li></ul><p>Default value: no</p>
         /// </summary>
-        [JsonProperty("StorageAutoExpand")]
+        [Newtonsoft.Json.JsonProperty("StorageAutoExpand")]
         public string StorageAutoExpand{ get; set; }
 
 

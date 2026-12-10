@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmAgentInfo : AbstractModel
+    public class ApmAgentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent download address.
         /// </summary>
-        [JsonProperty("AgentDownloadURL")]
+        [Newtonsoft.Json.JsonProperty("AgentDownloadURL")]
         public string AgentDownloadURL{ get; set; }
 
         /// <summary>
         /// Collector reporting address.
         /// </summary>
-        [JsonProperty("CollectorURL")]
+        [Newtonsoft.Json.JsonProperty("CollectorURL")]
         public string CollectorURL{ get; set; }
 
         /// <summary>
         /// Token information.
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// Public network reporting address.
         /// </summary>
-        [JsonProperty("PublicCollectorURL")]
+        [Newtonsoft.Json.JsonProperty("PublicCollectorURL")]
         public string PublicCollectorURL{ get; set; }
 
         /// <summary>
         /// Self-Developed vpc report address.
         /// </summary>
-        [JsonProperty("InnerCollectorURL")]
+        [Newtonsoft.Json.JsonProperty("InnerCollectorURL")]
         public string InnerCollectorURL{ get; set; }
 
         /// <summary>
         /// Private link reporting address.
         /// </summary>
-        [JsonProperty("PrivateLinkCollectorURL")]
+        [Newtonsoft.Json.JsonProperty("PrivateLinkCollectorURL")]
         public string PrivateLinkCollectorURL{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestinationInfo : AbstractModel
+    public class DestinationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Relay destination address. Length limit: [1,512].
         /// </summary>
-        [JsonProperty("OutputUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputUrl")]
         public string OutputUrl{ get; set; }
 
         /// <summary>
         /// Authentication key, length limited to [1, 128].
         /// </summary>
-        [JsonProperty("AuthKey")]
+        [Newtonsoft.Json.JsonProperty("AuthKey")]
         public string AuthKey{ get; set; }
 
         /// <summary>
         /// Authentication username, length limited to [1, 128].
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Authentication password, length limited to [1, 128].
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// The destination type for relay. Available values: Standard, AWS_MediaPackageV1, AWS_MediaPackageV2. Default: Standard. AWS_AmazonS3 or COS is supported when FrameCapture group is selected.
         /// </summary>
-        [JsonProperty("DestinationType")]
+        [Newtonsoft.Json.JsonProperty("DestinationType")]
         public string DestinationType{ get; set; }
 
         /// <summary>
         /// Forward the Aws S3 address information.
         /// </summary>
-        [JsonProperty("AmazonS3Settings")]
+        [Newtonsoft.Json.JsonProperty("AmazonS3Settings")]
         public AmazonS3Settings AmazonS3Settings{ get; set; }
 
         /// <summary>
         /// Forward COS address information.
         /// </summary>
-        [JsonProperty("CosSettings")]
+        [Newtonsoft.Json.JsonProperty("CosSettings")]
         public CosSettings CosSettings{ get; set; }
 
 

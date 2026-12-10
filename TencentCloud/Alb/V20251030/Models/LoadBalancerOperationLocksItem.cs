@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancerOperationLocksItem : AbstractModel
+    public class LoadBalancerOperationLocksItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The causes for the lock. Valid when **LoadBalancerStatus** is **Abnormal**.
         /// </summary>
-        [JsonProperty("LockReason")]
+        [Newtonsoft.Json.JsonProperty("LockReason")]
         public string LockReason{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - **ResidualLocked**: residual lock.
         /// </summary>
-        [JsonProperty("LockType")]
+        [Newtonsoft.Json.JsonProperty("LockType")]
         public string LockType{ get; set; }
 
 

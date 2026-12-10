@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteListenersRequest : AbstractModel
+    public class DeleteListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID list of listeners to be deleted
         /// </summary>
-        [JsonProperty("ListenerIds")]
+        [Newtonsoft.Json.JsonProperty("ListenerIds")]
         public string[] ListenerIds{ get; set; }
 
         /// <summary>
         /// Whether to allow a forced deletion of listeners that have been bound to origin servers. 1: allowed; 0: not allow.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public ulong? Force{ get; set; }
 
         /// <summary>
         /// Connection group ID; Either this parameter or `GroupId` must be set, but you cannot set both.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Connection ID; Either this parameter or `GroupId` must be set, but you cannot set both.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
 

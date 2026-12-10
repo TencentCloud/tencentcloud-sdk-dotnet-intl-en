@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcFwIpStatRequest : AbstractModel
+    public class DescribeVpcFwIpStatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Entries per page</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset value</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Firewall group ID</p>
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// <p>Instance id of the firewall</p>
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// <p>Selected time interval 1: within an hour, 2: 24 hours, 3: 7 days, 4: 1 month</p>
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public long? TimeType{ get; set; }
 
         /// <summary>
         /// <p>Filter condition composite</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public CommonFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Start time of retrieval. Can be omitted.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time of retrieval. Can be omitted.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>desc: descending order; asc: ascending order. Sort by the value of the By field. If any parameters are loaded, by must have a value.</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Fields used for sorting</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

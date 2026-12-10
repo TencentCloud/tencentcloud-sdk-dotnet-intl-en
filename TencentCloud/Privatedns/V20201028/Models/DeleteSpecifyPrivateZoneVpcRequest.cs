@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSpecifyPrivateZoneVpcRequest : AbstractModel
+    public class DeleteSpecifyPrivateZoneVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private domain ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// VPC to be deleted.
         /// </summary>
-        [JsonProperty("VpcSet")]
+        [Newtonsoft.Json.JsonProperty("VpcSet")]
         public VpcInfo[] VpcSet{ get; set; }
 
         /// <summary>
         /// VPC of the associated account that is to be deleted.
         /// </summary>
-        [JsonProperty("AccountVpcSet")]
+        [Newtonsoft.Json.JsonProperty("AccountVpcSet")]
         public AccountVpcInfo[] AccountVpcSet{ get; set; }
 
         /// <summary>
         /// Whether the operation is synchronous.
         /// </summary>
-        [JsonProperty("Sync")]
+        [Newtonsoft.Json.JsonProperty("Sync")]
         public bool? Sync{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashRemuxSettingsInfo : AbstractModel
+    public class DashRemuxSettingsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Segment duration in ms. Value range: [1000,30000]. Default value: 4000. The value can only be a multiple of 1,000.
         /// </summary>
-        [JsonProperty("SegmentDuration")]
+        [Newtonsoft.Json.JsonProperty("SegmentDuration")]
         public ulong? SegmentDuration{ get; set; }
 
         /// <summary>
         /// Number of segments. Value range: [1,30]. Default value: 5.
         /// </summary>
-        [JsonProperty("SegmentNumber")]
+        [Newtonsoft.Json.JsonProperty("SegmentNumber")]
         public ulong? SegmentNumber{ get; set; }
 
         /// <summary>
         /// Whether to enable multi-period. Valid values: CLOSE/OPEN. Default value: CLOSE.
         /// </summary>
-        [JsonProperty("PeriodTriggers")]
+        [Newtonsoft.Json.JsonProperty("PeriodTriggers")]
         public string PeriodTriggers{ get; set; }
 
         /// <summary>
         /// The HLS package type when the H.265 codec is used. Valid values: `hvc1`, `hev1` (default).
         /// </summary>
-        [JsonProperty("H265PackageType")]
+        [Newtonsoft.Json.JsonProperty("H265PackageType")]
         public string H265PackageType{ get; set; }
 
 

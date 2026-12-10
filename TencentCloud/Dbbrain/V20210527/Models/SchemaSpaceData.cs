@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchemaSpaceData : AbstractModel
+    public class SchemaSpaceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// Data space in MB.
         /// </summary>
-        [JsonProperty("DataLength")]
+        [Newtonsoft.Json.JsonProperty("DataLength")]
         public float? DataLength{ get; set; }
 
         /// <summary>
         /// Index space in MB.
         /// </summary>
-        [JsonProperty("IndexLength")]
+        [Newtonsoft.Json.JsonProperty("IndexLength")]
         public float? IndexLength{ get; set; }
 
         /// <summary>
         /// Fragmented space in MB.
         /// </summary>
-        [JsonProperty("DataFree")]
+        [Newtonsoft.Json.JsonProperty("DataFree")]
         public float? DataFree{ get; set; }
 
         /// <summary>
         /// Total space usage in MB.
         /// </summary>
-        [JsonProperty("TotalLength")]
+        [Newtonsoft.Json.JsonProperty("TotalLength")]
         public float? TotalLength{ get; set; }
 
         /// <summary>
         /// Fragmentation rate in %.
         /// </summary>
-        [JsonProperty("FragRatio")]
+        [Newtonsoft.Json.JsonProperty("FragRatio")]
         public float? FragRatio{ get; set; }
 
         /// <summary>
         /// Number of rows.
         /// </summary>
-        [JsonProperty("TableRows")]
+        [Newtonsoft.Json.JsonProperty("TableRows")]
         public long? TableRows{ get; set; }
 
         /// <summary>
         /// Total size in MB of physical files exclusive to all tables in the database.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhysicalFileSize")]
+        [Newtonsoft.Json.JsonProperty("PhysicalFileSize")]
         public float? PhysicalFileSize{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteTablesRequest : AbstractModel
+    public class DescribeRouteTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,31 +31,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>tag-key - String - Required: no - (Filter condition) Filter by tag key.</li>
         /// <li>tag:tag-key - String - Required: no - (Filter condition) Filter by tag key-value pair. Use a specific tag key to replace `tag-key`. See Example 2 for the detailed usage.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The route table instance ID, such as `rtb-azd4dt1c`.
         /// </summary>
-        [JsonProperty("RouteTableIds")]
+        [Newtonsoft.Json.JsonProperty("RouteTableIds")]
         public string[] RouteTableIds{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// The number of request objects.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
         /// <summary>
         /// Whether to obtain routing policy information. Enabled by default. Set to False when the console does not need to pull routing policy information.
         /// </summary>
-        [JsonProperty("NeedRouterInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedRouterInfo")]
         public bool? NeedRouterInfo{ get; set; }
 
 

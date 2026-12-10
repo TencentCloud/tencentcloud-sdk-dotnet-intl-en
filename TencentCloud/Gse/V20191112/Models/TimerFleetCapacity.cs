@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimerFleetCapacity : AbstractModel
+    public class TimerFleetCapacity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the fleet to be bound with the policy
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Desired number of instances
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DesiredInstances")]
+        [Newtonsoft.Json.JsonProperty("DesiredInstances")]
         public long? DesiredInstances{ get; set; }
 
         /// <summary>
         /// Minimum number of instances
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// Maximum number of instances
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
         /// <summary>
         /// Scaling cooldown period, in minutes
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScalingInterval")]
+        [Newtonsoft.Json.JsonProperty("ScalingInterval")]
         public long? ScalingInterval{ get; set; }
 
         /// <summary>
         /// Scaling type. `1`: manual, `2`: automatic, `0`: undefined
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScalingType")]
+        [Newtonsoft.Json.JsonProperty("ScalingType")]
         public long? ScalingType{ get; set; }
 
         /// <summary>
         /// Configuration of target tracking scaling
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TargetConfiguration")]
         public TargetConfiguration TargetConfiguration{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSplitDocumentFlowRequest : AbstractModel
+    public class CreateSplitDocumentFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,46 +31,46 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - Max 10 MB for MD, and TXT.
         /// - Max 20 MB for others.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// File URL. It is recommended to store the file in Tencent Cloud as the URL where the file is stored in Tencent Cloud can ensure higher download speed and stability. External URL may affect the speed and stability. 
         /// Refer to: [Tencent Cloud COS Documentation](https://cloud.tencent.com/document/product/436/7749).
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// Filename. optional.
         /// **The file type suffix shall be included**. This field is required to be specified when the file name cannot be obtained from the passed-in "FileUrl".
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// The base64 value of the file. File size limit: the downloaded file shall not exceed 8MB after base64 encoding. File download time does not exceed 3 seconds. Supported image pixels: the length of a single side is between 20-10000px. Either FileUrl or FileBase64 of the file must be provided. If both are provided, only the FileUrl is used.
         /// </summary>
-        [JsonProperty("FileBase64")]
+        [Newtonsoft.Json.JsonProperty("FileBase64")]
         [System.Obsolete]
         public string FileBase64{ get; set; }
 
         /// <summary>
         /// The starting page number of the file. When type of the uploaded file is pdf, doc, ppt, or pptx, it specifies the starting page number for recognition, including the current value.
         /// </summary>
-        [JsonProperty("FileStartPageNumber")]
+        [Newtonsoft.Json.JsonProperty("FileStartPageNumber")]
         public long? FileStartPageNumber{ get; set; }
 
         /// <summary>
         /// The end page number of the file. When type of the uploaded file is pdf, doc, ppt, or pptx, it specifies the end page number for recognition, including the current value.
         /// </summary>
-        [JsonProperty("FileEndPageNumber")]
+        [Newtonsoft.Json.JsonProperty("FileEndPageNumber")]
         public long? FileEndPageNumber{ get; set; }
 
         /// <summary>
         /// Configuration message for document splitting task.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public CreateSplitDocumentFlowConfig Config{ get; set; }
 
 

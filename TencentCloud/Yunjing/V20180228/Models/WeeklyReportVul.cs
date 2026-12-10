@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeeklyReportVul : AbstractModel
+    public class WeeklyReportVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private IP of server.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Vulnerability name.
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li> SYSTEM: system component vulnerability</li>
         /// <li> BASELINE: security baseline</li>
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// Vulnerability description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li> SCANING: scanning</li>
         /// <li> FIXED: fixed</li>
         /// </summary>
-        [JsonProperty("VulStatus")]
+        [Newtonsoft.Json.JsonProperty("VulStatus")]
         public string VulStatus{ get; set; }
 
         /// <summary>
         /// Last scanned time.
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
 

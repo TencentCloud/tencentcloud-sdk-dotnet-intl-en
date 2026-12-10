@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneAccountRequest : AbstractModel
+    public class CloneAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Source user account name
         /// </summary>
-        [JsonProperty("SrcUser")]
+        [Newtonsoft.Json.JsonProperty("SrcUser")]
         public string SrcUser{ get; set; }
 
         /// <summary>
         /// Source user host
         /// </summary>
-        [JsonProperty("SrcHost")]
+        [Newtonsoft.Json.JsonProperty("SrcHost")]
         public string SrcHost{ get; set; }
 
         /// <summary>
         /// Target user account name
         /// </summary>
-        [JsonProperty("DstUser")]
+        [Newtonsoft.Json.JsonProperty("DstUser")]
         public string DstUser{ get; set; }
 
         /// <summary>
         /// Target user host
         /// </summary>
-        [JsonProperty("DstHost")]
+        [Newtonsoft.Json.JsonProperty("DstHost")]
         public string DstHost{ get; set; }
 
         /// <summary>
         /// Target account description
         /// </summary>
-        [JsonProperty("DstDesc")]
+        [Newtonsoft.Json.JsonProperty("DstDesc")]
         public string DstDesc{ get; set; }
 
 

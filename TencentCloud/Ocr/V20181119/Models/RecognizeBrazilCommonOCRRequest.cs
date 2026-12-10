@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeBrazilCommonOCRRequest : AbstractModel
+    public class RecognizeBrazilCommonOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Base64 value of the image. supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. supported image size: no more than 7M after encoding. image download time: no more than 3 seconds.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// The Url of the image. supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. supported image size: no more than 7M after Base64 encoding. image download time is no more than 3 seconds. urls stored in tencent cloud guarantee higher download speed and stability. it is advisable to store images in tencent cloud. urls not stored in tencent cloud may possibly be impacted in speed and stability.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// The Base64 value of the back side of the card. supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. supported image size: no more than 7M after encoding. image download time: not more than 3 seconds. either ImageUrl or ImageBase64 must be provided. if both are provided, only use ImageUrl.
         /// </summary>
-        [JsonProperty("BackImageBase64")]
+        [Newtonsoft.Json.JsonProperty("BackImageBase64")]
         public string BackImageBase64{ get; set; }
 
         /// <summary>
         /// The Url address of the back side of the card. supported image formats: PNG, JPG, JPEG. GIF format is not currently supported. supported image size: no more than 7M after Base64 encoding. image download time is no more than 3 seconds. urls stored in tencent cloud guarantee higher download speed and stability. it is recommended to store images in tencent cloud. speed and stability of non-tencent cloud storage urls may be impacted.
         /// </summary>
-        [JsonProperty("BackImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackImageUrl")]
         public string BackImageUrl{ get; set; }
 
         /// <summary>
         /// Specifies whether to return the portrait photo.
         /// </summary>
-        [JsonProperty("ReturnHeadImage")]
+        [Newtonsoft.Json.JsonProperty("ReturnHeadImage")]
         public bool? ReturnHeadImage{ get; set; }
 
 

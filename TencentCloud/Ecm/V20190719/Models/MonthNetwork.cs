@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonthNetwork : AbstractModel
+    public class MonthNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone information of the node
         /// </summary>
-        [JsonProperty("ZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfo")]
         public ZoneInfo ZoneInfo{ get; set; }
 
         /// <summary>
         /// Bandwidth month, such as `202103`
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Bandwidth package ID format, such as `bwp-xxxxxxxx`
         /// </summary>
-        [JsonProperty("BandwidthPkgId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPkgId")]
         public string BandwidthPkgId{ get; set; }
 
         /// <summary>
         /// ISP abbreviation. Valid values: CUCC, CTCC, CMCC
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// Inbound bandwidth package peak. Value range: 0.0–xxx.xxx
         /// </summary>
-        [JsonProperty("TrafficMaxIn")]
+        [Newtonsoft.Json.JsonProperty("TrafficMaxIn")]
         public float? TrafficMaxIn{ get; set; }
 
         /// <summary>
         /// Outbound bandwidth package peak. Value range: 0.0–xxx.xxx
         /// </summary>
-        [JsonProperty("TrafficMaxOut")]
+        [Newtonsoft.Json.JsonProperty("TrafficMaxOut")]
         public float? TrafficMaxOut{ get; set; }
 
         /// <summary>
         /// Billable bandwidth. Value range: 0.0–xxx.xxx
         /// </summary>
-        [JsonProperty("FeeTraffic")]
+        [Newtonsoft.Json.JsonProperty("FeeTraffic")]
         public float? FeeTraffic{ get; set; }
 
         /// <summary>
         /// Start time of the monthly billable bandwidth in the format of `yyyy-mm-dd HH:mm:ss`
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of the monthly billable bandwidth in the format of `yyyy-mm-dd HH:mm:ss`
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Number of actual valid days for the monthly billable bandwidth, which must be an integer greater than or equal to 0
         /// </summary>
-        [JsonProperty("EffectiveDays")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDays")]
         public long? EffectiveDays{ get; set; }
 
         /// <summary>
         /// Actual number of days in the specified month, such as 30
         /// </summary>
-        [JsonProperty("MonthDays")]
+        [Newtonsoft.Json.JsonProperty("MonthDays")]
         public long? MonthDays{ get; set; }
 
         /// <summary>
         /// Proportion of the number of valid days, accurate to four decimal places, such as `0.2134`
         /// </summary>
-        [JsonProperty("EffectiveDaysRate")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDaysRate")]
         public float? EffectiveDaysRate{ get; set; }
 
         /// <summary>
         /// Billable bandwidth package type. Valid values: Address, LoadBalance, AddressIpv6
         /// </summary>
-        [JsonProperty("BandwidthPkgType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPkgType")]
         public string BandwidthPkgType{ get; set; }
 
 

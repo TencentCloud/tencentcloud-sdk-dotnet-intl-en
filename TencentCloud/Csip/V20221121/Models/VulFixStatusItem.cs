@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixStatusItem : AbstractModel
+    public class VulFixStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID (empty for KB patch repair tasks)
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// KB patch ID (empty for vulnerability repair tasks)
         /// </summary>
-        [JsonProperty("KBId")]
+        [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }
 
         /// <summary>
         /// Vulnerability name or KB patch name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
@@ -50,25 +48,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2: Partially failed
         /// 3: All failed
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// Total number of hosts associated with this vulnerability/KB patch
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// Number of hosts successfully fixed by this vulnerability/KB patch
         /// </summary>
-        [JsonProperty("SuccessHostCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessHostCount")]
         public long? SuccessHostCount{ get; set; }
 
         /// <summary>
         /// Number of hosts failed to be fixed by this vulnerability/KB patch
         /// </summary>
-        [JsonProperty("FailHostCount")]
+        [Newtonsoft.Json.JsonProperty("FailHostCount")]
         public long? FailHostCount{ get; set; }
 
 

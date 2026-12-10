@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CurrentOriginACL : AbstractModel
+    public class CurrentOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin-pull IP range details.
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// Version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Version effective time, which adopts Beijing time (UTC+8) and follows the date and time format of the ISO 8601 standard.
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true: When the version takes effect, the confirmation of updating to the latest origin-pull IP is completed;</li>
         /// <li>false: When the version takes effect, the confirmation of updating to the latest origin-pull IP is not completed, and the origin-pull IP range is forcibly updated to the latest version by the backend.</li>Note: When this parameter returns false, confirm in time whether your origin server firewall configuration has been updated to the latest origin-pull IP range to avoid origin-pull failure.
         /// </summary>
-        [JsonProperty("IsPlaned")]
+        [Newtonsoft.Json.JsonProperty("IsPlaned")]
         public string IsPlaned{ get; set; }
 
 

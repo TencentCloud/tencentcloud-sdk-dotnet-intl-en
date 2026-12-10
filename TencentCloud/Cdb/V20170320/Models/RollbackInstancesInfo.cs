@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackInstancesInfo : AbstractModel
+    public class RollbackInstancesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud database instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Rollback strategy. Optional values: table, db, full. table - Ultra-fast rollback mode, only imports selected table-level backups and binlog. If there are cross-table operations and the associated table hasn't been selected, it will cause rollback failure. In this mode, parameter Databases must be empty. db - Quick mode, only imports selected database-level backups and binlog. If there are cross-database operations and the associated database hasn't been selected, it will cause rollback failure. full - Standard rollback mode, imports backups and binlog of the entire instance, speed is not as fast.
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public string Strategy{ get; set; }
 
         /// <summary>
         /// Database rollback time in the format of yyyy-mm-dd hh:mm:ss.
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
         /// <summary>
         /// Database information to be rolled back, which means database rollback.
         /// </summary>
-        [JsonProperty("Databases")]
+        [Newtonsoft.Json.JsonProperty("Databases")]
         public RollbackDBName[] Databases{ get; set; }
 
         /// <summary>
         /// Database table information to be rolled back, which means rollback by table.
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public RollbackTables[] Tables{ get; set; }
 
 

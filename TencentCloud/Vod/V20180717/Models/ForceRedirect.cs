@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceRedirect : AbstractModel
+    public class ForceRedirect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>http: Force HTTP redirection</li>
         /// <li>`https`: Force HTTPS redirect</li>
         /// </summary>
-        [JsonProperty("RedirectType")]
+        [Newtonsoft.Json.JsonProperty("RedirectType")]
         public string RedirectType{ get; set; }
 
         /// <summary>
         /// Status code returned for forced redirection. Supports 301 and 302.
         /// </summary>
-        [JsonProperty("RedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectStatusCode")]
         public ulong? RedirectStatusCode{ get; set; }
 
         /// <summary>
         /// Whether to return the added header during forced redirection.
         /// </summary>
-        [JsonProperty("CarryHeaders")]
+        [Newtonsoft.Json.JsonProperty("CarryHeaders")]
         public string CarryHeaders{ get; set; }
 
 

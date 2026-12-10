@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainSetList : AbstractModel
+    public class DomainSetList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Domain name resolution status. `1`: normal, `0`: failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Certificate ID.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Whether the default path mapping is used.
         /// </summary>
-        [JsonProperty("IsDefaultMapping")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMapping")]
         public bool? IsDefaultMapping{ get; set; }
 
         /// <summary>
         /// Custom domain name protocol type.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Network type. Valid values: INNER, OUTER.
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Whether to force HTTP requests to redirect to HTTPS. Default value: `false`. When this parameter is `true`, API Gateway will redirect all requests using the custom domain name over the HTTP protocol to the HTTPS protocol for forwarding.
         /// </summary>
-        [JsonProperty("IsForcedHttps")]
+        [Newtonsoft.Json.JsonProperty("IsForcedHttps")]
         public bool? IsForcedHttps{ get; set; }
 
         /// <summary>
         /// ICP filing status
         /// </summary>
-        [JsonProperty("RegistrationStatus")]
+        [Newtonsoft.Json.JsonProperty("RegistrationStatus")]
         public bool? RegistrationStatus{ get; set; }
 
 

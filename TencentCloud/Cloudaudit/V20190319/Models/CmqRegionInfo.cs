@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmqRegionInfo : AbstractModel
+    public class CmqRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region description
         /// </summary>
-        [JsonProperty("CmqRegionName")]
+        [Newtonsoft.Json.JsonProperty("CmqRegionName")]
         public string CmqRegionName{ get; set; }
 
         /// <summary>
         /// CMQ region
         /// </summary>
-        [JsonProperty("CmqRegion")]
+        [Newtonsoft.Json.JsonProperty("CmqRegion")]
         public string CmqRegion{ get; set; }
 
 

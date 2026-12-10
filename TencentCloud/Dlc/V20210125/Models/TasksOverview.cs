@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TasksOverview : AbstractModel
+    public class TasksOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of tasks in queue.
         /// </summary>
-        [JsonProperty("TaskQueuedCount")]
+        [Newtonsoft.Json.JsonProperty("TaskQueuedCount")]
         public long? TaskQueuedCount{ get; set; }
 
         /// <summary>
         /// The number of initialized tasks.
         /// </summary>
-        [JsonProperty("TaskInitCount")]
+        [Newtonsoft.Json.JsonProperty("TaskInitCount")]
         public long? TaskInitCount{ get; set; }
 
         /// <summary>
         /// The number of tasks in progress.
         /// </summary>
-        [JsonProperty("TaskRunningCount")]
+        [Newtonsoft.Json.JsonProperty("TaskRunningCount")]
         public long? TaskRunningCount{ get; set; }
 
         /// <summary>
         /// The total number of tasks in this time range.
         /// </summary>
-        [JsonProperty("TotalTaskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalTaskCount")]
         public long? TotalTaskCount{ get; set; }
 
 

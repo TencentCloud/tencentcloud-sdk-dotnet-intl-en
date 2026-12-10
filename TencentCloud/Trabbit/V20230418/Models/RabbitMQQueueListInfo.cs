@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQQueueListInfo : AbstractModel
+    public class RabbitMQQueueListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queue name.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Consumer information.
         /// </summary>
-        [JsonProperty("ConsumerDetail")]
+        [Newtonsoft.Json.JsonProperty("ConsumerDetail")]
         public RabbitMQQueueListConsumerDetailInfo ConsumerDetail{ get; set; }
 
         /// <summary>
         /// Specifies the queue type. the valid values are "classic" and "quorum".
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
         /// Number of message backlogs.
         /// </summary>
-        [JsonProperty("MessageHeapCount")]
+        [Newtonsoft.Json.JsonProperty("MessageHeapCount")]
         public long? MessageHeapCount{ get; set; }
 
         /// <summary>
         /// Message production rate per second.
         /// </summary>
-        [JsonProperty("MessageRateIn")]
+        [Newtonsoft.Json.JsonProperty("MessageRateIn")]
         public float? MessageRateIn{ get; set; }
 
         /// <summary>
         /// Message consumption rate per second.
         /// </summary>
-        [JsonProperty("MessageRateOut")]
+        [Newtonsoft.Json.JsonProperty("MessageRateOut")]
         public float? MessageRateOut{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Specifies whether the queue is persistent. true indicates persistent, and false indicates non-persistent.
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// Specifies whether the queue is an auto-delete queue. true indicates auto-delete, and false indicates non-auto-delete.
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// instanceId to which the queue belongs.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Name of the virtual host to which the queue belongs.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Specifies the name of the primary node where the queue is located.
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// The name of the effective policy.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Additional parameters key-value objects.
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
         /// <summary>
         /// Whether it is an exclusive queue.
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public bool? Exclusive{ get; set; }
 
 

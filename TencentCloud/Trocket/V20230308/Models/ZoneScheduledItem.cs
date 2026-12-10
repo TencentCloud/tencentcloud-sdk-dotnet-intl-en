@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneScheduledItem : AbstractModel
+    public class ZoneScheduledItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// The value is true when there are scheduling tasks to be eliminated and no AZs for switchback; otherwise, it is false.
         /// </summary>
-        [JsonProperty("NodePermWipeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodePermWipeFlag")]
         public bool? NodePermWipeFlag{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExcludedProducts : AbstractModel
+    public class ExcludedProducts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The names of non-applicable products.
         /// </summary>
-        [JsonProperty("GoodsName")]
+        [Newtonsoft.Json.JsonProperty("GoodsName")]
         public string GoodsName{ get; set; }
 
         /// <summary>
         /// `postPay`: pay-as-you-go; `prePay`: prepaid; `riPay`: reserved instance; empty or `*`: all.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionTrendData : AbstractModel
+    public class DimensionTrendData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// risk_governance: Risk Governance
         /// threat_detection: threat detection
         /// </summary>
-        [JsonProperty("DimensionId")]
+        [Newtonsoft.Json.JsonProperty("DimensionId")]
         public string DimensionId{ get; set; }
 
         /// <summary>
         /// Daily data point
         /// </summary>
-        [JsonProperty("DataPoints")]
+        [Newtonsoft.Json.JsonProperty("DataPoints")]
         public TrendDataPoint[] DataPoints{ get; set; }
 
 

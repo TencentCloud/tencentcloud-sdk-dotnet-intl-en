@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddLabelRequest : AbstractModel
+    public class AddLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The label ID.
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public ulong? LabelId{ get; set; }
 
         /// <summary>
         /// tdid
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayServices : AbstractModel
+    public class GatewayServices : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service list
         /// </summary>
-        [JsonProperty("ServiceList")]
+        [Newtonsoft.Json.JsonProperty("ServiceList")]
         public KongServiceLightPreview[] ServiceList{ get; set; }
 
         /// <summary>
         /// Total number of results
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

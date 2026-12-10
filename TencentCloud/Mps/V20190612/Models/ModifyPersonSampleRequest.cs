@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPersonSampleRequest : AbstractModel
+    public class ModifyPersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// Name. Length limit: 128 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description. Length limit: 1,024 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
         /// 3. All: used for content recognition and inappropriate information recognition; equivalent to 1+2
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// Information of operations on facial features
         /// </summary>
-        [JsonProperty("FaceOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceOperationInfo")]
         public AiSampleFaceOperation FaceOperationInfo{ get; set; }
 
         /// <summary>
         /// Tag operation information.
         /// </summary>
-        [JsonProperty("TagOperationInfo")]
+        [Newtonsoft.Json.JsonProperty("TagOperationInfo")]
         public AiSampleTagOperation TagOperationInfo{ get; set; }
 
 

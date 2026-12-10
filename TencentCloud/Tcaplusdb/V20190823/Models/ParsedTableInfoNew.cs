@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParsedTableInfoNew : AbstractModel
+    public class ParsedTableInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table description language type. Valid values: PROTO, TDR
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// Table instance ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// Table name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table data structure type. Valid values: GENERIC, LIST
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Primary key field information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyFields")]
+        [Newtonsoft.Json.JsonProperty("KeyFields")]
         public string KeyFields{ get; set; }
 
         /// <summary>
         /// Old primary key field information, which is valid during verification of table modification
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OldKeyFields")]
+        [Newtonsoft.Json.JsonProperty("OldKeyFields")]
         public string OldKeyFields{ get; set; }
 
         /// <summary>
         /// Non-primary key field information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ValueFields")]
+        [Newtonsoft.Json.JsonProperty("ValueFields")]
         public string ValueFields{ get; set; }
 
         /// <summary>
         /// Old non-primary key field information, which is valid during verification of table modification
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OldValueFields")]
+        [Newtonsoft.Json.JsonProperty("OldValueFields")]
         public string OldValueFields{ get; set; }
 
         /// <summary>
         /// Table group ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Total size of primary key field
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SumKeyFieldSize")]
+        [Newtonsoft.Json.JsonProperty("SumKeyFieldSize")]
         public long? SumKeyFieldSize{ get; set; }
 
         /// <summary>
         /// Total size of non-primary key fields
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SumValueFieldSize")]
+        [Newtonsoft.Json.JsonProperty("SumValueFieldSize")]
         public long? SumValueFieldSize{ get; set; }
 
         /// <summary>
         /// Index key set
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexKeySet")]
+        [Newtonsoft.Json.JsonProperty("IndexKeySet")]
         public string IndexKeySet{ get; set; }
 
         /// <summary>
         /// Shardkey set
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShardingKeySet")]
+        [Newtonsoft.Json.JsonProperty("ShardingKeySet")]
         public string ShardingKeySet{ get; set; }
 
         /// <summary>
         /// TDR version number
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TdrVersion")]
+        [Newtonsoft.Json.JsonProperty("TdrVersion")]
         public long? TdrVersion{ get; set; }
 
         /// <summary>
         /// Error message
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public ErrorInfo Error{ get; set; }
 
         /// <summary>
         /// Number of LIST-type table elements
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ListElementNum")]
+        [Newtonsoft.Json.JsonProperty("ListElementNum")]
         public long? ListElementNum{ get; set; }
 
         /// <summary>
         /// Number of SORTLIST-type table sort fields
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SortFieldNum")]
+        [Newtonsoft.Json.JsonProperty("SortFieldNum")]
         public long? SortFieldNum{ get; set; }
 
         /// <summary>
         /// Sort order of SORTLIST-type tables
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SortRule")]
+        [Newtonsoft.Json.JsonProperty("SortRule")]
         public long? SortRule{ get; set; }
 
 

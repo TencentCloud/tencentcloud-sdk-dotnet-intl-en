@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectTypeConfigFields : AbstractModel
+    public class ObjectTypeConfigFields : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instanceId
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public string Header{ get; set; }
 
         /// <summary>
         /// Whether the field value needs to be translated. If not, this field returns null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Transfer")]
+        [Newtonsoft.Json.JsonProperty("Transfer")]
         public string Transfer{ get; set; }
 
         /// <summary>
         /// Value returned for container Pod resources
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JsonParse")]
+        [Newtonsoft.Json.JsonProperty("JsonParse")]
         public string JsonParse{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaVideoStream : AbstractModel
+    public class EditMediaVideoStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>av1: AOMedia Video 1 encoding;</li>
         /// <li>H.266: H.266 encoding.</li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Bitrate of video stream. Value range: 0 and [128, 100000]. Unit: kbps.
         /// When the value is 0 or not specified, VOD automatically sets the bitrate.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
         /// Default value: open.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If both Width and Height are not 0, the resolution is as specified by the user.</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// When the value is 0, the frame rate is automatically set for the video.
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
 

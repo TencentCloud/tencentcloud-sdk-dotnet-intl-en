@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubdomainAnalyticsInfo : AbstractModel
+    public class SubdomainAnalyticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `DATE`: Daily; `HOUR`: Hourly
         /// </summary>
-        [JsonProperty("DnsFormat")]
+        [Newtonsoft.Json.JsonProperty("DnsFormat")]
         public string DnsFormat{ get; set; }
 
         /// <summary>
         /// Total DNS query volume for the current statistical period
         /// </summary>
-        [JsonProperty("DnsTotal")]
+        [Newtonsoft.Json.JsonProperty("DnsTotal")]
         public ulong? DnsTotal{ get; set; }
 
         /// <summary>
         /// The queried domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Start date of the current statistical period
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// End date of the current statistical period
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// Subdomain
         /// </summary>
-        [JsonProperty("Subdomain")]
+        [Newtonsoft.Json.JsonProperty("Subdomain")]
         public string Subdomain{ get; set; }
 
 

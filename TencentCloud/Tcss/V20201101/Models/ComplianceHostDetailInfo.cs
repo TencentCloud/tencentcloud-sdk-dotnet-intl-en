@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceHostDetailInfo : AbstractModel
+    public class ComplianceHostDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Docker version on the host.
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// K8S version on the host.
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// Containerd Version on Host
         /// </summary>
-        [JsonProperty("ContainerdVersion")]
+        [Newtonsoft.Json.JsonProperty("ContainerdVersion")]
         public string ContainerdVersion{ get; set; }
 
 

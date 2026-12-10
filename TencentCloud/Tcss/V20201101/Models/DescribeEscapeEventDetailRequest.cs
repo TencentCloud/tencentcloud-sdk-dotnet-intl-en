@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEscapeEventDetailRequest : AbstractModel
+    public class DescribeEscapeEventDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique event ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
 

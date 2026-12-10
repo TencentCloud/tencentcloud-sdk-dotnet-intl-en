@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpStatusRequest : AbstractModel
+    public class DescribeIpStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Acceleration domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `last`: Intermediate server
         /// If this parameter is left empty, edge server information will be returned by default
         /// </summary>
-        [JsonProperty("Layer")]
+        [Newtonsoft.Json.JsonProperty("Layer")]
         public string Layer{ get; set; }
 
         /// <summary>
         /// Query region: mainland: node in chinese mainland; overseas: node outside the chinese mainland; global: global node.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Whether to return a value as an IP range
         /// </summary>
-        [JsonProperty("Segment")]
+        [Newtonsoft.Json.JsonProperty("Segment")]
         public bool? Segment{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ShowIpv6")]
+        [Newtonsoft.Json.JsonProperty("ShowIpv6")]
         public bool? ShowIpv6{ get; set; }
 
         /// <summary>
         /// Whether to abbreviate the IPv6 address.
         /// </summary>
-        [JsonProperty("AbbreviationIpv6")]
+        [Newtonsoft.Json.JsonProperty("AbbreviationIpv6")]
         public bool? AbbreviationIpv6{ get; set; }
 
 

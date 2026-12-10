@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddRecordBackupTemplateRequest : AbstractModel
+    public class AddRecordBackupTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template name (supports only Chinese, English, number, _, -, length not exceeding 32 characters. Template name must be globally unique, cannot be empty, and must be unique)</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>Cloud Upload Time Period (settings can be done by week, supports setting multiple time periods per day, each time period not less than 10 minutes)</p>
         /// </summary>
-        [JsonProperty("TimeSections")]
+        [Newtonsoft.Json.JsonProperty("TimeSections")]
         public RecordTemplateTimeSections[] TimeSections{ get; set; }
 
         /// <summary>
         /// <p>Recording time period (settings can be done by week, support setting multiple time periods per day, each time period not less than 10 minutes)</p>
         /// </summary>
-        [JsonProperty("DevTimeSections")]
+        [Newtonsoft.Json.JsonProperty("DevTimeSections")]
         public RecordTemplateTimeSections[] DevTimeSections{ get; set; }
 
         /// <summary>
         /// <p>Speed multiplication for cloud migration (supports 1x, 2x, and 4x)</p>
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// <p>Cycle offset. Default: 1. It means to pull yesterday's video recording to the device. 0 means to pull today's video recording to the device. 3 means to pull the video recording to the device from the day before yesterday.</p><p>Value range: [0, 90]</p><p>Default value: 1</p>
         /// </summary>
-        [JsonProperty("DayOffset")]
+        [Newtonsoft.Json.JsonProperty("DayOffset")]
         public long? DayOffset{ get; set; }
 
 

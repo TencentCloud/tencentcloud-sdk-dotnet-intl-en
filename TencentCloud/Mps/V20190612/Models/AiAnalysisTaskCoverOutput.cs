@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskCoverOutput : AbstractModel
+    public class AiAnalysisTaskCoverOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of smart covers.
         /// </summary>
-        [JsonProperty("CoverSet")]
+        [Newtonsoft.Json.JsonProperty("CoverSet")]
         public MediaAiAnalysisCoverItem[] CoverSet{ get; set; }
 
         /// <summary>
         /// Storage location of the intelligent cover.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

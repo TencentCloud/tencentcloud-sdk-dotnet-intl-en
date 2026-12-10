@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeRange : AbstractModel
+    public class TimeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>Equal to or greater than this time (start time).</li>
         /// <li>Format according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).</li>
         /// </summary>
-        [JsonProperty("After")]
+        [Newtonsoft.Json.JsonProperty("After")]
         public string After{ get; set; }
 
         /// <summary>
         /// <li>Less than this time (end time).</li>
         /// <li>Format according to the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).</li>
         /// </summary>
-        [JsonProperty("Before")]
+        [Newtonsoft.Json.JsonProperty("Before")]
         public string Before{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallDetail : AbstractModel
+    public class CallDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Associated ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Call time.
         /// </summary>
-        [JsonProperty("CallTime")]
+        [Newtonsoft.Json.JsonProperty("CallTime")]
         public string CallTime{ get; set; }
 
         /// <summary>
         /// Total token consumption.
         /// </summary>
-        [JsonProperty("TotalTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TotalTokenUsage")]
         public float? TotalTokenUsage{ get; set; }
 
         /// <summary>
         /// Token consumption for input.
         /// </summary>
-        [JsonProperty("InputTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("InputTokenUsage")]
         public float? InputTokenUsage{ get; set; }
 
         /// <summary>
         /// Token consumption for output.
         /// </summary>
-        [JsonProperty("OutputTokenUsage")]
+        [Newtonsoft.Json.JsonProperty("OutputTokenUsage")]
         public float? OutputTokenUsage{ get; set; }
 
         /// <summary>
         /// Number of search service calls.
         /// </summary>
-        [JsonProperty("SearchUsage")]
+        [Newtonsoft.Json.JsonProperty("SearchUsage")]
         public ulong? SearchUsage{ get; set; }
 
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Call type.
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public string CallType{ get; set; }
 
         /// <summary>
         /// Account.
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string UinAccount{ get; set; }
 
         /// <summary>
         /// Application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Total number of consumed pages.
         /// </summary>
-        [JsonProperty("PageUsage")]
+        [Newtonsoft.Json.JsonProperty("PageUsage")]
         public ulong? PageUsage{ get; set; }
 
         /// <summary>
         /// Filter sub-scenario.
         /// </summary>
-        [JsonProperty("SubScene")]
+        [Newtonsoft.Json.JsonProperty("SubScene")]
         public string SubScene{ get; set; }
 
 

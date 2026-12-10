@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateGrafanaWhiteListRequest : AbstractModel
+    public class UpdateGrafanaWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCMG instance ID, such as “grafana-abcdefgh”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Array of public IPs (such as “127.0.0.1”) in the allowlist, which can be viewed through the `DescribeGrafanaWhiteList` API.
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
 

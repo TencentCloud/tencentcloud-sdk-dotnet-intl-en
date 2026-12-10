@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDirectConnectTunnelAttributeRequest : AbstractModel
+    public class ModifyDirectConnectTunnelAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dedicated tunnel ID.
         /// </summary>
-        [JsonProperty("DirectConnectTunnelId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelId")]
         public string DirectConnectTunnelId{ get; set; }
 
         /// <summary>
         /// Dedicated tunnel name.
         /// </summary>
-        [JsonProperty("DirectConnectTunnelName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelName")]
         public string DirectConnectTunnelName{ get; set; }
 
         /// <summary>
         /// User-side BGP, including Asn and AuthKey.
         /// </summary>
-        [JsonProperty("BgpPeer")]
+        [Newtonsoft.Json.JsonProperty("BgpPeer")]
         public BgpPeer BgpPeer{ get; set; }
 
         /// <summary>
         /// User-side IP range.
         /// </summary>
-        [JsonProperty("RouteFilterPrefixes")]
+        [Newtonsoft.Json.JsonProperty("RouteFilterPrefixes")]
         public RouteFilterPrefix[] RouteFilterPrefixes{ get; set; }
 
         /// <summary>
         /// Tencent-side IP address.
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// User-side IP address.
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// Bandwidth value of a dedicated tunnel in Mbps.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Tencent-side standby IP address
         /// </summary>
-        [JsonProperty("TencentBackupAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupAddress")]
         public string TencentBackupAddress{ get; set; }
 
 

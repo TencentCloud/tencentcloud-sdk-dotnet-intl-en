@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeClusterExtraArgs : AbstractModel
+    public class EdgeClusterExtraArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kube-apiserver custom parameter, in the format of ["k1=v1", "k1=v2"], for example: ["max-requests-inflight=500","feature-gates=PodShareProcessNamespace=true,DynamicKubeletConfig=true"]
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KubeAPIServer")]
+        [Newtonsoft.Json.JsonProperty("KubeAPIServer")]
         public string[] KubeAPIServer{ get; set; }
 
         /// <summary>
         /// kube-controller-manager custom parameter
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KubeControllerManager")]
+        [Newtonsoft.Json.JsonProperty("KubeControllerManager")]
         public string[] KubeControllerManager{ get; set; }
 
         /// <summary>
         /// kube-scheduler custom parameter
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KubeScheduler")]
+        [Newtonsoft.Json.JsonProperty("KubeScheduler")]
         public string[] KubeScheduler{ get; set; }
 
 

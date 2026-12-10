@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupEncryptionStatusRequest : AbstractModel
+    public class ModifyBackupEncryptionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of cdb-XXXX, which is the same as that displayed in the TencentDB console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Default encryption status for the new auto-generated physical backup files. Valid values: `on`, `off`.
         /// </summary>
-        [JsonProperty("EncryptionStatus")]
+        [Newtonsoft.Json.JsonProperty("EncryptionStatus")]
         public string EncryptionStatus{ get; set; }
 
         /// <summary>
         /// Set the default encryption status of the newly-added automated log backup file for the instance. Available values are on or off.
         /// </summary>
-        [JsonProperty("BinlogEncryptionStatus")]
+        [Newtonsoft.Json.JsonProperty("BinlogEncryptionStatus")]
         public string BinlogEncryptionStatus{ get; set; }
 
 

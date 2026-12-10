@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinGameServerSessionRequest : AbstractModel
+    public class JoinGameServerSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game server session ID. It should contain 1 to 256 ASCII characters.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
         /// <summary>
         /// Player ID. Up to 1024 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("PlayerId")]
+        [Newtonsoft.Json.JsonProperty("PlayerId")]
         public string PlayerId{ get; set; }
 
         /// <summary>
         /// Player custom data. Up to 2048 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("PlayerData")]
+        [Newtonsoft.Json.JsonProperty("PlayerData")]
         public string PlayerData{ get; set; }
 
 

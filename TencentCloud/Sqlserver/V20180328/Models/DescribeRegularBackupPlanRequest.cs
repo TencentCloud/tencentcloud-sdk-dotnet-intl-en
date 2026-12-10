@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegularBackupPlanRequest : AbstractModel
+    public class DescribeRegularBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Scheduled backup retention days, in the range of [90 - 3650]. The default value is 365.
         /// </summary>
-        [JsonProperty("RegularBackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupSaveDays")]
         public ulong? RegularBackupSaveDays{ get; set; }
 
         /// <summary>
         /// Scheduled backup policy. years - annually; quarters - quarterly; months - monthly. The default value is months.
         /// </summary>
-        [JsonProperty("RegularBackupStrategy")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupStrategy")]
         public string RegularBackupStrategy{ get; set; }
 
         /// <summary>
         /// Number of retained scheduled backups. The default value is 1.
         /// </summary>
-        [JsonProperty("RegularBackupCounts")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupCounts")]
         public ulong? RegularBackupCounts{ get; set; }
 
         /// <summary>
         /// Scheduled backup start date, in the format of YYYY-MM-DD. The current date is used by default.
         /// </summary>
-        [JsonProperty("RegularBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("RegularBackupStartTime")]
         public string RegularBackupStartTime{ get; set; }
 
         /// <summary>
         /// Regular backup cycle.
         /// </summary>
-        [JsonProperty("BackupCycle")]
+        [Newtonsoft.Json.JsonProperty("BackupCycle")]
         public ulong?[] BackupCycle{ get; set; }
 
 

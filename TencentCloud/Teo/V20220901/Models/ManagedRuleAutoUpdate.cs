@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagedRuleAutoUpdate : AbstractModel
+    public class ManagedRuleAutoUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether automatic update to the latest version is enabled. Valid values: <li>on: enabled</li><li>off: disabled</li>
         /// </summary>
-        [JsonProperty("AutoUpdateToLatestVersion")]
+        [Newtonsoft.Json.JsonProperty("AutoUpdateToLatestVersion")]
         public string AutoUpdateToLatestVersion{ get; set; }
 
         /// <summary>
         /// Currently used version in ISO 8601 format, for example, 2023-12-21T12:00:32Z. Empty by default. Output only.
         /// </summary>
-        [JsonProperty("RulesetVersion")]
+        [Newtonsoft.Json.JsonProperty("RulesetVersion")]
         public string RulesetVersion{ get; set; }
 
 

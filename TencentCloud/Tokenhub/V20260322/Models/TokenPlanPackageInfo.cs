@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenPlanPackageInfo : AbstractModel
+    public class TokenPlanPackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public string TotalQuota{ get; set; }
 
         /// <summary>
         /// Total used quota. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
         /// </summary>
-        [JsonProperty("TotalUsed")]
+        [Newtonsoft.Json.JsonProperty("TotalUsed")]
         public string TotalUsed{ get; set; }
 
         /// <summary>
         /// Total number of periods.
         /// </summary>
-        [JsonProperty("TotalCycles")]
+        [Newtonsoft.Json.JsonProperty("TotalCycles")]
         public long? TotalCycles{ get; set; }
 
         /// <summary>
         /// Period unit. Value: month
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// Package effective time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Package expiration time.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Allocated quota for dedicated pool. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
         /// </summary>
-        [JsonProperty("ExclusiveAllocated")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveAllocated")]
         public string ExclusiveAllocated{ get; set; }
 
         /// <summary>
         /// Used credit of the dedicated pool. The unit varies based on the package type: credits for the enterprise professional package, and tokens for the enterprise auto package.
         /// </summary>
-        [JsonProperty("ExclusiveUsed")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveUsed")]
         public string ExclusiveUsed{ get; set; }
 
         /// <summary>
         /// Total shared pool quota. The measurement unit varies based on the package type: credits (enterprise edition professional package), tokens (enterprise edition auto package).
         /// </summary>
-        [JsonProperty("SharedPool")]
+        [Newtonsoft.Json.JsonProperty("SharedPool")]
         public string SharedPool{ get; set; }
 
         /// <summary>
         /// Shared used credit. The unit varies by package type: credits (enterprise edition professional package), tokens (enterprise edition auto package)
         /// </summary>
-        [JsonProperty("SharedUsed")]
+        [Newtonsoft.Json.JsonProperty("SharedUsed")]
         public string SharedUsed{ get; set; }
 
         /// <summary>
         /// Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
         /// </summary>
-        [JsonProperty("CycleQuota")]
+        [Newtonsoft.Json.JsonProperty("CycleQuota")]
         public string CycleQuota{ get; set; }
 
         /// <summary>
         /// Current cycle.
         /// </summary>
-        [JsonProperty("CurrentCycle")]
+        [Newtonsoft.Json.JsonProperty("CurrentCycle")]
         public long? CurrentCycle{ get; set; }
 
         /// <summary>
         /// Remaining cycle.
         /// </summary>
-        [JsonProperty("RemainCycles")]
+        [Newtonsoft.Json.JsonProperty("RemainCycles")]
         public long? RemainCycles{ get; set; }
 
 

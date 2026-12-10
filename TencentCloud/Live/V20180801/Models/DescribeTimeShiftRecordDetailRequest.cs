@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeShiftRecordDetailRequest : AbstractModel
+    public class DescribeTimeShiftRecordDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The push domain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The push path.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// The start time, which must be a Unix timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// The end time, which must be a Unix timestamp. 
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// The group the push domain belongs to. You don’t need to specify this parameter if the domain doesn’t belong to any group or the group name is an empty string.
         /// </summary>
-        [JsonProperty("DomainGroup")]
+        [Newtonsoft.Json.JsonProperty("DomainGroup")]
         public string DomainGroup{ get; set; }
 
         /// <summary>
         /// The transcoding template ID. You don’t need to specify this parameter if the transcoding template ID is `0`.
         /// </summary>
-        [JsonProperty("TransCodeId")]
+        [Newtonsoft.Json.JsonProperty("TransCodeId")]
         public ulong? TransCodeId{ get; set; }
 
 

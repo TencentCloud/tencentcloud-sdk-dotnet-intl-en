@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimerScalingPolicy : AbstractModel
+    public class TimerScalingPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the policy. When it’s filled in, the policy will be updated.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerId")]
+        [Newtonsoft.Json.JsonProperty("TimerId")]
         public string TimerId{ get; set; }
 
         /// <summary>
         /// Scheduled scaling policy name
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerName")]
+        [Newtonsoft.Json.JsonProperty("TimerName")]
         public string TimerName{ get; set; }
 
         /// <summary>
         /// Scheduled scaling policy status. `0`: Undefined, `1`: Not started, 2: Activated, `3`: Stopped, `4`: Expired
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerStatus")]
+        [Newtonsoft.Json.JsonProperty("TimerStatus")]
         public long? TimerStatus{ get; set; }
 
         /// <summary>
         /// The capacity configurations of the scheduled scaling policy
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerFleetCapacity")]
+        [Newtonsoft.Json.JsonProperty("TimerFleetCapacity")]
         public TimerFleetCapacity TimerFleetCapacity{ get; set; }
 
         /// <summary>
         /// The recurrence pattern of auto-scaling
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TimerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TimerConfiguration")]
         public TimerConfiguration TimerConfiguration{ get; set; }
 
 

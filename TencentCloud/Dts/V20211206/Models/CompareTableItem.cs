@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareTableItem : AbstractModel
+    public class CompareTableItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// In column mode, all refers to all data, while partial refers to part of the data (this parameter is only valid for data sync tasks).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ColumnMode")]
+        [Newtonsoft.Json.JsonProperty("ColumnMode")]
         public string ColumnMode{ get; set; }
 
         /// <summary>
         /// This field is required when ColumnMode is set to partial (this parameter is only valid for data sync tasks).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public CompareColumnItem[] Columns{ get; set; }
 
 

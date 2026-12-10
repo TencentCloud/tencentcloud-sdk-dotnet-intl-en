@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancerTrafficRequest : AbstractModel
+    public class DescribeLoadBalancerTrafficRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance region. If this parameter is not passed in, CLB instances in all regions will be returned.
         /// </summary>
-        [JsonProperty("LoadBalancerRegion")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerRegion")]
         public string LoadBalancerRegion{ get; set; }
 
 

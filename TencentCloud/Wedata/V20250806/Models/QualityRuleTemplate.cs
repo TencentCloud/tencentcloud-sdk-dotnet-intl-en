@@ -17,152 +17,150 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityRuleTemplate : AbstractModel
+    public class QualityRuleTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule template ID.
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public ulong? RuleTemplateId{ get; set; }
 
         /// <summary>
         /// Rule template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Rule template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Template type (1: system template, 2: custom).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Applicable source data object type for rule (1: constant, 2: offline table level, 3: offline field level).
         /// </summary>
-        [JsonProperty("SourceObjectType")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectType")]
         public ulong? SourceObjectType{ get; set; }
 
         /// <summary>
         /// Applicable source data object type for rule (1: numeric value, 2: string).
         /// </summary>
-        [JsonProperty("SourceObjectDataType")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataType")]
         public ulong? SourceObjectDataType{ get; set; }
 
         /// <summary>
         /// Rule template source side content, case-sensitive, JSON structure.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
         /// Applicable source data type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
         /// <summary>
         /// Quality dimension of rule (1: accuracy, 2: uniqueness, 3: integrity, 4: consistency, 5: timeliness, 6: validity).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// Supported comparison types for rule (1: fixed value comparison, more than, less than, equal to or greater than; 2: fluctuation value comparison, absolute value, rise, drop).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CompareType")]
+        [Newtonsoft.Json.JsonProperty("CompareType")]
         public ulong? CompareType{ get; set; }
 
         /// <summary>
         /// Referenced times.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CitationCount")]
+        [Newtonsoft.Json.JsonProperty("CitationCount")]
         public ulong? CitationCount{ get; set; }
 
         /// <summary>
         /// Creator ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public ulong? UserId{ get; set; }
 
         /// <summary>
         /// Creator nickname.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Last update time yyyy-MM-dd HH:MM:ss.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether to add where parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WhereFlag")]
+        [Newtonsoft.Json.JsonProperty("WhereFlag")]
         public bool? WhereFlag{ get; set; }
 
         /// <summary>
         /// Whether multiple database tables are associated.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MultiSourceFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiSourceFlag")]
         public bool? MultiSourceFlag{ get; set; }
 
         /// <summary>
         /// Custom template SQL expression.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SqlExpression")]
+        [Newtonsoft.Json.JsonProperty("SqlExpression")]
         public string SqlExpression{ get; set; }
 
         /// <summary>
         /// Template sub-dimension, 0. parent dimension type, 1. consistency: enumeration range consistency, 2. consistency: numeric range consistency, 3. consistency: field data correlation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubQualityDim")]
+        [Newtonsoft.Json.JsonProperty("SubQualityDim")]
         public ulong? SubQualityDim{ get; set; }
 
         /// <summary>
         /// sql expression parsing object.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResolvedSqlExpression")]
+        [Newtonsoft.Json.JsonProperty("ResolvedSqlExpression")]
         public QualitySqlExpression ResolvedSqlExpression{ get; set; }
 
         /// <summary>
         /// Supported data source types.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceTypes")]
+        [Newtonsoft.Json.JsonProperty("DatasourceTypes")]
         public long?[] DatasourceTypes{ get; set; }
 
         /// <summary>
         /// Created by user id str.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserIdStr")]
+        [Newtonsoft.Json.JsonProperty("UserIdStr")]
         public string UserIdStr{ get; set; }
 
 

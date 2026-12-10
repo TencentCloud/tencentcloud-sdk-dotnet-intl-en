@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressInfo : AbstractModel
+    public class AddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Country</p>
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// <p>Postal code</p>
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public string PostalCode{ get; set; }
 
         /// <summary>
         /// <p>Sub-region</p>
         /// </summary>
-        [JsonProperty("Subdivision")]
+        [Newtonsoft.Json.JsonProperty("Subdivision")]
         public string Subdivision{ get; set; }
 
         /// <summary>
         /// <p>District</p>
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// <p>City</p>
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// <p>Sub-district office</p>
         /// </summary>
-        [JsonProperty("Subdistrict")]
+        [Newtonsoft.Json.JsonProperty("Subdistrict")]
         public string Subdistrict{ get; set; }
 
         /// <summary>
         /// <p>Complete address</p>
         /// </summary>
-        [JsonProperty("FormattedAddress")]
+        [Newtonsoft.Json.JsonProperty("FormattedAddress")]
         public string FormattedAddress{ get; set; }
 
         /// <summary>
         /// <p>First line of the address bar</p>
         /// </summary>
-        [JsonProperty("LineOne")]
+        [Newtonsoft.Json.JsonProperty("LineOne")]
         public string LineOne{ get; set; }
 
         /// <summary>
         /// <p>Second line of the address bar</p>
         /// </summary>
-        [JsonProperty("LineTwo")]
+        [Newtonsoft.Json.JsonProperty("LineTwo")]
         public string LineTwo{ get; set; }
 
         /// <summary>
         /// <p>Third line of the address bar</p>
         /// </summary>
-        [JsonProperty("LineThree")]
+        [Newtonsoft.Json.JsonProperty("LineThree")]
         public string LineThree{ get; set; }
 
         /// <summary>
         /// <p>Line 4 of the address bar</p>
         /// </summary>
-        [JsonProperty("LineFour")]
+        [Newtonsoft.Json.JsonProperty("LineFour")]
         public string LineFour{ get; set; }
 
         /// <summary>
         /// <p>Line 5 of the address bar</p>
         /// </summary>
-        [JsonProperty("LineFive")]
+        [Newtonsoft.Json.JsonProperty("LineFive")]
         public string LineFive{ get; set; }
 
 

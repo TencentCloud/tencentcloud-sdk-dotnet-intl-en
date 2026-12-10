@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Remediation : AbstractModel
+    public class Remediation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Remediation template ID.
         /// </summary>
-        [JsonProperty("RemediationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RemediationTemplateId")]
         public string RemediationTemplateId{ get; set; }
 
         /// <summary>
         /// Remediation settings ID.
         /// </summary>
-        [JsonProperty("RemediationId")]
+        [Newtonsoft.Json.JsonProperty("RemediationId")]
         public string RemediationId{ get; set; }
 
         /// <summary>
         /// Template source for executing remediation.
         /// </summary>
-        [JsonProperty("RemediationSourceType")]
+        [Newtonsoft.Json.JsonProperty("RemediationSourceType")]
         public string RemediationSourceType{ get; set; }
 
         /// <summary>
         /// Correction type. Valid values:
         /// SCF: Function Compute (custom remediation).
         /// </summary>
-        [JsonProperty("RemediationType")]
+        [Newtonsoft.Json.JsonProperty("RemediationType")]
         public string RemediationType{ get; set; }
 
         /// <summary>
         /// Account ID
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Correction execution mode. Parameter value:
         /// MANUAL_EXECUTION: manual execution.
         /// </summary>
-        [JsonProperty("InvokeType")]
+        [Newtonsoft.Json.JsonProperty("InvokeType")]
         public string InvokeType{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

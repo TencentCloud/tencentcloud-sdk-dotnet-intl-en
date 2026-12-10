@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageItem : AbstractModel
+    public class MessageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
@@ -36,21 +34,21 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// Message key.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string Keys{ get; set; }
 
         /// <summary>
         /// Client address.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProducerAddr")]
+        [Newtonsoft.Json.JsonProperty("ProducerAddr")]
         public string ProducerAddr{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterResendTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendTimes")]
         public long? DeadLetterResendTimes{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterResendSuccessTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendSuccessTimes")]
         public long? DeadLetterResendSuccessTimes{ get; set; }
 
 

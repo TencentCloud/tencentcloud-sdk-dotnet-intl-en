@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RotateProductSecretRequest : AbstractModel
+    public class RotateProductSecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the credential to rotate.
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
 

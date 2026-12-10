@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamTransTextRecognitionResult : AbstractModel
+    public class LiveStreamTransTextRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recognized text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Start PTS time of a translated segment, in seconds.
         /// </summary>
-        [JsonProperty("StartPtsTime")]
+        [Newtonsoft.Json.JsonProperty("StartPtsTime")]
         public float? StartPtsTime{ get; set; }
 
         /// <summary>
         /// End PTS time of a translated segment, in seconds.
         /// </summary>
-        [JsonProperty("EndPtsTime")]
+        [Newtonsoft.Json.JsonProperty("EndPtsTime")]
         public float? EndPtsTime{ get; set; }
 
         /// <summary>
         /// Confidence of a translated segment. Value range: 0-100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Translated text.
         /// </summary>
-        [JsonProperty("Trans")]
+        [Newtonsoft.Json.JsonProperty("Trans")]
         public string Trans{ get; set; }
 
         /// <summary>
         /// Translation start UTC time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// UTC time when translation is completed.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Steady-state tag.
         /// </summary>
-        [JsonProperty("SteadyState")]
+        [Newtonsoft.Json.JsonProperty("SteadyState")]
         public bool? SteadyState{ get; set; }
 
         /// <summary>
         /// UserId for real-time translation over websocket and trtc
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

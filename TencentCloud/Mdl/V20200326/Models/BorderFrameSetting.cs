@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BorderFrameSetting : AbstractModel
+    public class BorderFrameSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Live streaming source layout configuration
         /// </summary>
-        [JsonProperty("LiveSourceLayout")]
+        [Newtonsoft.Json.JsonProperty("LiveSourceLayout")]
         public SourceLayout LiveSourceLayout{ get; set; }
 
         /// <summary>
         /// Background image URL, starting with http/https and ending in jpg/jpeg/png, (only required for UPLOAD_CREATIVES)
         /// </summary>
-        [JsonProperty("BackgroundImgUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImgUrl")]
         public string BackgroundImgUrl{ get; set; }
 
 

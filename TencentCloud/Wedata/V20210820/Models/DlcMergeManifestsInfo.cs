@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcMergeManifestsInfo : AbstractModel
+    public class DlcMergeManifestsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable merging metadata Manifests file governance items: enable, none
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MergeManifestsEnable")]
+        [Newtonsoft.Json.JsonProperty("MergeManifestsEnable")]
         public string MergeManifestsEnable{ get; set; }
 
         /// <summary>
         /// Engine name used to run merging metadata Manifests file governance items
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Merge Metadata Manifests file governance runtime cycle, in minutes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

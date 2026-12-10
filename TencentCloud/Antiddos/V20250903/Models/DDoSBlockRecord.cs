@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSBlockRecord : AbstractModel
+    public class DDoSBlockRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Blocked resources, public IP address, for example:</p><ul><li>Public IP address: 117.175.94.231.</li></ul>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// <p>The time when it was blocked.</p>
         /// </summary>
-        [JsonProperty("BlockTime")]
+        [Newtonsoft.Json.JsonProperty("BlockTime")]
         public string BlockTime{ get; set; }
 
         /// <summary>
         /// <p>Blocking and unblocking status.</p><p>Enumeration value:</p><ul><li>Blocked: Blocked;</li><li>Unblocking: Unblocking;</li><li>Unblocked: Unblocked.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

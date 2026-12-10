@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationAppKeyRequest : AbstractModel
+    public class ModifyApplicationAppKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Android package name
         /// </summary>
-        [JsonProperty("AndroidAppKey")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppKey")]
         public string AndroidAppKey{ get; set; }
 
         /// <summary>
         /// iOS package name
         /// </summary>
-        [JsonProperty("IOSAppKey")]
+        [Newtonsoft.Json.JsonProperty("IOSAppKey")]
         public string IOSAppKey{ get; set; }
 
 

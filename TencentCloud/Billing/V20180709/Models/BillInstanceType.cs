@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillInstanceType : AbstractModel
+    public class BillInstanceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance type code
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance type: The type of an instance corresponding to the product service purchased, including resource packages, RI, SP, and spot instances. It is displayed as "-" by default for regular instances.
         /// </summary>
-        [JsonProperty("InstanceTypeName")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeName")]
         public string InstanceTypeName{ get; set; }
 
 

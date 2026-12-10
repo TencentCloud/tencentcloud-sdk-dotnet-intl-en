@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocSummary : AbstractModel
+    public class DocSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Category path (including category ID, category ID path from the root node, and category name path)</p>
         /// </summary>
-        [JsonProperty("CategoryPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryPath")]
         public CategoryPath CategoryPath{ get; set; }
 
         /// <summary>
         /// <p>Document ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>Knowledge effective scope (aggregate application scope + tag condition)</p>
         /// </summary>
-        [JsonProperty("KnowledgeScope")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeScope")]
         public KnowledgeScope KnowledgeScope{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle information.</p>
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public DocLifecycle Lifecycle{ get; set; }
 
         /// <summary>
         /// <p>Meta information.</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public DocMetadata Metadata{ get; set; }
 
         /// <summary>
         /// <p>Operator information (aggregate modifier + operation permission)</p>
         /// </summary>
-        [JsonProperty("OperatorInfo")]
+        [Newtonsoft.Json.JsonProperty("OperatorInfo")]
         public DocOperator OperatorInfo{ get; set; }
 
         /// <summary>
         /// <p>Task status information</p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public DocTaskStatus TaskStatus{ get; set; }
 
 

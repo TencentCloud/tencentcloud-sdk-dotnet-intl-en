@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicPartitionDO : AbstractModel
+    public class TopicPartitionDO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Partition ID. specifies the Partition ID.
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// Leader running status. 0 means running normally.
         /// </summary>
-        [JsonProperty("LeaderStatus")]
+        [Newtonsoft.Json.JsonProperty("LeaderStatus")]
         public long? LeaderStatus{ get; set; }
 
         /// <summary>
         /// ISR quantity
         /// </summary>
-        [JsonProperty("IsrNum")]
+        [Newtonsoft.Json.JsonProperty("IsrNum")]
         public long? IsrNum{ get; set; }
 
         /// <summary>
         /// Number of replicas
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public long? ReplicaNum{ get; set; }
 
 

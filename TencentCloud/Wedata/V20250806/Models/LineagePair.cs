@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineagePair : AbstractModel
+    public class LineagePair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public LineageResouce Source{ get; set; }
 
         /// <summary>
         /// Goal.
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public LineageResouce Target{ get; set; }
 
         /// <summary>
         /// Lineage processing process.
         /// </summary>
-        [JsonProperty("Processes")]
+        [Newtonsoft.Json.JsonProperty("Processes")]
         public LineageProcess[] Processes{ get; set; }
 
 

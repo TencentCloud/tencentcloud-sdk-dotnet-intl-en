@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneItem : AbstractModel
+    public class CloneItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the original instance in a clone task
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// ID of the cloned instance in a clone task
         /// </summary>
-        [JsonProperty("DstInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceId")]
         public string DstInstanceId{ get; set; }
 
         /// <summary>
         /// Clone task ID
         /// </summary>
-        [JsonProperty("CloneJobId")]
+        [Newtonsoft.Json.JsonProperty("CloneJobId")]
         public long? CloneJobId{ get; set; }
 
         /// <summary>
         /// The policy used in a clone task. Valid values: `timepoint` (roll back to a specific point in time), `backupset` (roll back by using a specific backup file).
         /// </summary>
-        [JsonProperty("RollbackStrategy")]
+        [Newtonsoft.Json.JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
         /// The point in time to which the cloned instance will be rolled back
         /// </summary>
-        [JsonProperty("RollbackTargetTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTargetTime")]
         public string RollbackTargetTime{ get; set; }
 
         /// <summary>
         /// Task start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: `initial`, `running`, `wait_complete`, `success`, `failed`.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// Clone instance region ID
         /// </summary>
-        [JsonProperty("NewRegionId")]
+        [Newtonsoft.Json.JsonProperty("NewRegionId")]
         public long? NewRegionId{ get; set; }
 
         /// <summary>
         /// Source instance region ID
         /// </summary>
-        [JsonProperty("SrcRegionId")]
+        [Newtonsoft.Json.JsonProperty("SrcRegionId")]
         public long? SrcRegionId{ get; set; }
 
 

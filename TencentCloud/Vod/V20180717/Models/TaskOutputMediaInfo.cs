@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskOutputMediaInfo : AbstractModel
+    public class TaskOutputMediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media file ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Basic information of the media file generated after pull conversion.
         /// </summary>
-        [JsonProperty("MediaBasicInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaBasicInfo")]
         public MediaBasicInfo MediaBasicInfo{ get; set; }
 
 

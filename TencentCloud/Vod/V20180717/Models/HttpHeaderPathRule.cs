@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpHeaderPathRule : AbstractModel
+    public class HttpHeaderPathRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>del: delete. Delete the specified header parameter;</li>
         /// <li>add: Add. Add the specified header parameter. Duplicate addition is allowed by default, meaning the same header can be repeatedly added (Note: Duplicate addition may affect browser response. Please prioritize the set operation).</li>
         /// </summary>
-        [JsonProperty("HeaderMode")]
+        [Newtonsoft.Json.JsonProperty("HeaderMode")]
         public string HeaderMode{ get; set; }
 
         /// <summary>
         /// http header name, with a maximum of 100 characters.
         /// </summary>
-        [JsonProperty("HeaderName")]
+        [Newtonsoft.Json.JsonProperty("HeaderName")]
         public string HeaderName{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// Optional when Mode is del.
         /// Required if Mode is add/set.
         /// </summary>
-        [JsonProperty("HeaderValue")]
+        [Newtonsoft.Json.JsonProperty("HeaderValue")]
         public string HeaderValue{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>directory: specify the path to take effect;</li>
         /// <li>path: The absolute path takes effect.</li>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For directory, fill in the path, such as /xxx/test/;</li>
         /// <li>For path, fill in the absolute path, such as /xxx/test.html.</li>
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
 

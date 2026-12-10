@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MatchAttribute : AbstractModel
+    public class MatchAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attribute name. It can contain up to 128 characters, supporting [a-zA-Z0-9-\.]*.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Attribute type. 0: number, 1: string. Default value: 0
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Numeric attribute value. Default value: 0.0
         /// </summary>
-        [JsonProperty("NumberValue")]
+        [Newtonsoft.Json.JsonProperty("NumberValue")]
         public float? NumberValue{ get; set; }
 
         /// <summary>
         /// String attribute value. Up to 128 characters are allowed. Default value: ""
         /// </summary>
-        [JsonProperty("StringValue")]
+        [Newtonsoft.Json.JsonProperty("StringValue")]
         public string StringValue{ get; set; }
 
         /// <summary>
         /// List attribute value
         /// </summary>
-        [JsonProperty("ListValue")]
+        [Newtonsoft.Json.JsonProperty("ListValue")]
         public string[] ListValue{ get; set; }
 
         /// <summary>
         /// Map attribute value
         /// </summary>
-        [JsonProperty("MapValue")]
+        [Newtonsoft.Json.JsonProperty("MapValue")]
         public AttributeMap[] MapValue{ get; set; }
 
 

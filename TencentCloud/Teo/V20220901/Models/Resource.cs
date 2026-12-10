@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Payment mode. Valid values:
         /// <li>0: postpaid.</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Effective time.
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public string EnableTime{ get; set; }
 
         /// <summary>
         /// Expiration time.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>isolated: Isolated;</li>
         /// <li>destroyed: Terminated.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Price inquiry parameters.
         /// </summary>
-        [JsonProperty("Sv")]
+        [Newtonsoft.Json.JsonProperty("Sv")]
         public Sv[] Sv{ get; set; }
 
         /// <summary>
@@ -76,13 +74,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`1`: auto-renewal;</li>
         /// <li>`2`: no auto-renewal.</li>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// ID of the associated resource in the package.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas: outside the Chinese mainland.</li>
         /// <li>global: global.</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -100,20 +98,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>pay-as-you-go: postpaid mode.</li>
         /// <li>value-added: value-added service type.</li>
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// Number of sites bound to the current resource.
         /// </summary>
-        [JsonProperty("ZoneNumber")]
+        [Newtonsoft.Json.JsonProperty("ZoneNumber")]
         public long? ZoneNumber{ get; set; }
 
         /// <summary>
         /// Resource tag type, with values:
         /// <li>vodeo: vodeo resource.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

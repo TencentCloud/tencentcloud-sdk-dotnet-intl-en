@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentDetail : AbstractModel
+    public class AgentDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>Agent Basic Configuration</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public AgentProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>System prompt</p>
         /// </summary>
-        [JsonProperty("Instructions")]
+        [Newtonsoft.Json.JsonProperty("Instructions")]
         public string Instructions{ get; set; }
 
         /// <summary>
         /// <p>Model information</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AgentModelConfig Model{ get; set; }
 
         /// <summary>
         /// <p>Tool details</p>
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public AgentTool[] ToolList{ get; set; }
 
         /// <summary>
         /// <p>Plug-in configuration</p>
         /// </summary>
-        [JsonProperty("PluginList")]
+        [Newtonsoft.Json.JsonProperty("PluginList")]
         public AgentPlugin[] PluginList{ get; set; }
 
         /// <summary>
         /// <p>Skill details.</p>
         /// </summary>
-        [JsonProperty("SkillList")]
+        [Newtonsoft.Json.JsonProperty("SkillList")]
         public AgentSkill[] SkillList{ get; set; }
 
         /// <summary>
         /// <p>Advanced configurations.</p>
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public AgentAdvancedConfig AdvancedConfig{ get; set; }
 
         /// <summary>
         /// <p>List of Function Tools executed by the caller</p><p>Input parameter limit: only available in client user state Agent scenario. This field is ignored in business configuration state Agent</p>
         /// </summary>
-        [JsonProperty("ExternalToolList")]
+        [Newtonsoft.Json.JsonProperty("ExternalToolList")]
         public AgentExternalToolConfig[] ExternalToolList{ get; set; }
 
 

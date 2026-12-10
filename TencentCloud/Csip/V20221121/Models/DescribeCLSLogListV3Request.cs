@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCLSLogListV3Request : AbstractModel
+    public class DescribeCLSLogListV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// <p>End time.</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// <p>Query condition</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>Grammar.</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public long? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>Topic</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public LogContextInfo[] Topics{ get; set; }
 
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Sort</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>limit</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>offset</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Sampling</p>
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public float? SamplingRate{ get; set; }
 
         /// <summary>
         /// <p>Highlight or not</p>
         /// </summary>
-        [JsonProperty("HighLight")]
+        [Newtonsoft.Json.JsonProperty("HighLight")]
         public bool? HighLight{ get; set; }
 
         /// <summary>
         /// <p>Whether to adopt new analytics</p>
         /// </summary>
-        [JsonProperty("UseNewAnalysis")]
+        [Newtonsoft.Json.JsonProperty("UseNewAnalysis")]
         public bool? UseNewAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Query optimization</p>
         /// </summary>
-        [JsonProperty("QueryOptimize")]
+        [Newtonsoft.Json.JsonProperty("QueryOptimize")]
         public long? QueryOptimize{ get; set; }
 
         /// <summary>
         /// <p>Topic id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>context information</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>Query type.</p>
         /// </summary>
-        [JsonProperty("SubQueryTypes")]
+        [Newtonsoft.Json.JsonProperty("SubQueryTypes")]
         public string[] SubQueryTypes{ get; set; }
 
 

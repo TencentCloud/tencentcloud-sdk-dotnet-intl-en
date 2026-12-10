@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSmartEraseWatermarkConfig : AbstractModel
+    public class UpdateSmartEraseWatermarkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - auto: automatic erasing.
         /// - custom: specified area erasing.
         /// </summary>
-        [JsonProperty("WatermarkEraseMethod")]
+        [Newtonsoft.Json.JsonProperty("WatermarkEraseMethod")]
         public string WatermarkEraseMethod{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - basic: Basic Edition.
         /// - advanced: Advanced Edition.
         /// </summary>
-        [JsonProperty("WatermarkModel")]
+        [Newtonsoft.Json.JsonProperty("WatermarkModel")]
         public string WatermarkModel{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// For the specified area, AI models are used to automatically detect and erase the target objects.
         /// Note: When the erasing method is set to custom, this parameter is invalid. Input [] for the erasing area; if this parameter is unspecified, the template area information will remain unchanged.
         /// </summary>
-        [JsonProperty("AutoAreas")]
+        [Newtonsoft.Json.JsonProperty("AutoAreas")]
         public EraseArea[] AutoAreas{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// For the specified area, erase the target objects directly without detection and recognition within a selected time period.
         /// Note: Input [] for the erasing area; if this parameter is unspecified, the template area information will remain unchanged.
         /// </summary>
-        [JsonProperty("CustomAreas")]
+        [Newtonsoft.Json.JsonProperty("CustomAreas")]
         public EraseTimeArea[] CustomAreas{ get; set; }
 
 

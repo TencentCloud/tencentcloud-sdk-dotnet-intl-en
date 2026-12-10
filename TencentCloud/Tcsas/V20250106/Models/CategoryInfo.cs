@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryInfo : AbstractModel
+    public class CategoryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Category ID.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Category name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Subcategory information.
         /// </summary>
-        [JsonProperty("SubItems")]
+        [Newtonsoft.Json.JsonProperty("SubItems")]
         public CategoryItem[] SubItems{ get; set; }
 
 

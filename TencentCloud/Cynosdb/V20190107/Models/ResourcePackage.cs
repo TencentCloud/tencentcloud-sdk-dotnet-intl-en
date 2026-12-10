@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePackage : AbstractModel
+    public class ResourcePackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the resource package
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Resource package type. CCU: compute resource package.
         /// DISK: storage resource package
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Deduction priority of the current resource pack bound to the current instance
         /// </summary>
-        [JsonProperty("DeductionPriority")]
+        [Newtonsoft.Json.JsonProperty("DeductionPriority")]
         public long? DeductionPriority{ get; set; }
 
 

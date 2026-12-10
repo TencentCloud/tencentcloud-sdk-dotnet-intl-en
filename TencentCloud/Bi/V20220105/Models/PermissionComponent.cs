@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionComponent : AbstractModel
+    public class PermissionComponent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
@@ -44,28 +42,28 @@ namespace TencentCloud.Bi.V20220105.Models
         /// Example value: disabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IncludeType")]
+        [Newtonsoft.Json.JsonProperty("IncludeType")]
         public string IncludeType{ get; set; }
 
         /// <summary>
         /// Target upgrade version.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpgradeVersionType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeVersionType")]
         public string UpgradeVersionType{ get; set; }
 
         /// <summary>
         /// Supplemental information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
         /// <summary>
         /// Key for supplementary information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TipsKey")]
+        [Newtonsoft.Json.JsonProperty("TipsKey")]
         public string TipsKey{ get; set; }
 
 

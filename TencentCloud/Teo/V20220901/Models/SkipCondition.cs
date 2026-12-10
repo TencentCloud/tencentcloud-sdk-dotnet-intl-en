@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipCondition : AbstractModel
+    public class SkipCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>body_raw: HTTP request body;</li>
         /// <li>body_json: HTTP Body in JSON format.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>values: The value corresponding to the match Key;</li>
         /// <li>key_value: Match key and match value.</li>
         /// </summary>
-        [JsonProperty("Selector")]
+        [Newtonsoft.Json.JsonProperty("Selector")]
         public string Selector{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>equal: exact match, equal to;</li>
         /// <li>wildcard: wildcard match, supports * wildcard.</li>
         /// </summary>
-        [JsonProperty("MatchFromType")]
+        [Newtonsoft.Json.JsonProperty("MatchFromType")]
         public string MatchFromType{ get; set; }
 
         /// <summary>
         /// Value of the match Key.
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string[] MatchFrom{ get; set; }
 
         /// <summary>
@@ -68,13 +66,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>equal: exact match, equal to;</li>
         /// <li>wildcard: wildcard match, supports * wildcard.</li>
         /// </summary>
-        [JsonProperty("MatchContentType")]
+        [Newtonsoft.Json.JsonProperty("MatchContentType")]
         public string MatchContentType{ get; set; }
 
         /// <summary>
         /// Value of the match Value.
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string[] MatchContent{ get; set; }
 
 

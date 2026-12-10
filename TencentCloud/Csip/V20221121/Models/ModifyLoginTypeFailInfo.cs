@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoginTypeFailInfo : AbstractModel
+    public class ModifyLoginTypeFailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>Host instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Host private IP address</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>Public IP of the server</p>
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// <p>Host availability zone</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Specific host types</p>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// <p>The following fixed values require special handling on the frontend. Other failure reasons can be displayed directly:</p><ol><li>UNINSTALLED -- not installed</li><li>NEED_UPGRADE -- requires upgrading</li><li>NOT_RUNNING -- is shut down</li><li>NO_PASSWORD -- password login is not enabled, so QR code login cannot be enabled</li></ol>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>Failure reason</p>
         /// </summary>
-        [JsonProperty("MessageDesc")]
+        [Newtonsoft.Json.JsonProperty("MessageDesc")]
         public string MessageDesc{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecAvailability : AbstractModel
+    public class SpecAvailability : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <Li>Clb.C2.Medium (standard type)</li><li>clb.c3.small (advanced type 1)</li><li>clb.c3.medium (advanced type 2)</li>.
         /// <li>clb.c4.small (high-strength type 1)</li> <li>clb.c4.medium (high-strength type 2)</li> <li>clb.c4.large (high-strength type 3)</li> <li>clb.c4.xlarge (high-strength type 4)</li> <li>shared (shared type)</li>.
         /// </summary>
-        [JsonProperty("SpecType")]
+        [Newtonsoft.Json.JsonProperty("SpecType")]
         public string SpecType{ get; set; }
 
         /// <summary>
         /// Specification availability. resource availability, "Available": Available, "Unavailable": Unavailable.
         /// </summary>
-        [JsonProperty("Availability")]
+        [Newtonsoft.Json.JsonProperty("Availability")]
         public string Availability{ get; set; }
 
 

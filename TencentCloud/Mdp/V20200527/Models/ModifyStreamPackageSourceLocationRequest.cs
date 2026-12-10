@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamPackageSourceLocationRequest : AbstractModel
+    public class ModifyStreamPackageSourceLocationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SourceLocation Id.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Modified name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// BaseUrl.
         /// </summary>
-        [JsonProperty("BaseUrl")]
+        [Newtonsoft.Json.JsonProperty("BaseUrl")]
         public string BaseUrl{ get; set; }
 
         /// <summary>
         /// Whether to enable patching.
         /// </summary>
-        [JsonProperty("SegmentDeliverEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverEnable")]
         public bool? SegmentDeliverEnable{ get; set; }
 
         /// <summary>
         /// Patch configuration.
         /// </summary>
-        [JsonProperty("SegmentDeliverConf")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverConf")]
         public SegmentDeliverInfo SegmentDeliverConf{ get; set; }
 
         /// <summary>
         /// Whether to enable package distribution sharding, it is enabled by default.
         /// </summary>
-        [JsonProperty("SegmentDeliverUsePackageEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverUsePackageEnable")]
         public bool? SegmentDeliverUsePackageEnable{ get; set; }
 
 

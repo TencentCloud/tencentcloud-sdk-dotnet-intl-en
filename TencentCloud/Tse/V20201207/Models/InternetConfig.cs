@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetConfig : AbstractModel
+    public class InternetConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public network address version. Optional: "IPV4" | "IPV6". By default IPV4 if left blank.
         /// </summary>
-        [JsonProperty("InternetAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("InternetAddressVersion")]
         public string InternetAddressVersion{ get; set; }
 
         /// <summary>
         /// Public network payment mode. Currently, only "BANDWIDTH" is selectable. Defaults to "BANDWIDTH" if left blank.
         /// </summary>
-        [JsonProperty("InternetPayMode")]
+        [Newtonsoft.Json.JsonProperty("InternetPayMode")]
         public string InternetPayMode{ get; set; }
 
         /// <summary>
         /// Public network bandwidth.
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Description of load balancing
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Load balancing specification type. Support clb.c2.medium, clb.c3.small, clb.c3.medium, clb.c4.small, clb.c4.medium, clb.c4.large, clb.c4.xlarge. Defaults to shared type.
         /// </summary>
-        [JsonProperty("SlaType")]
+        [Newtonsoft.Json.JsonProperty("SlaType")]
         public string SlaType{ get; set; }
 
         /// <summary>
         /// Whether load balancing is multi-availability zone
         /// </summary>
-        [JsonProperty("MultiZoneFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneFlag")]
         public bool? MultiZoneFlag{ get; set; }
 
         /// <summary>
         /// Primary AZ.
         /// </summary>
-        [JsonProperty("MasterZoneId")]
+        [Newtonsoft.Json.JsonProperty("MasterZoneId")]
         public string MasterZoneId{ get; set; }
 
         /// <summary>
         /// standby availability zone
         /// </summary>
-        [JsonProperty("SlaveZoneId")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneId")]
         public string SlaveZoneId{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EDRExportJobItem : AbstractModel
+    public class EDRExportJobItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>Data source</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Export status.</p>
         /// </summary>
-        [JsonProperty("ExportStatus")]
+        [Newtonsoft.Json.JsonProperty("ExportStatus")]
         public string ExportStatus{ get; set; }
 
         /// <summary>
         /// <p>Export progress</p>
         /// </summary>
-        [JsonProperty("ExportProgress")]
+        [Newtonsoft.Json.JsonProperty("ExportProgress")]
         public long? ExportProgress{ get; set; }
 
         /// <summary>
         /// <p>Description of failure</p>
         /// </summary>
-        [JsonProperty("FailureMsg")]
+        [Newtonsoft.Json.JsonProperty("FailureMsg")]
         public string FailureMsg{ get; set; }
 
         /// <summary>
         /// <p>Timeout period.</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public string Timeout{ get; set; }
 
         /// <summary>
         /// <p>Insertion time.</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
 

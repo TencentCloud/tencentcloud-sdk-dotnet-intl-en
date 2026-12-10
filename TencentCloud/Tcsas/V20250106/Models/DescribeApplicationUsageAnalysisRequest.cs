@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationUsageAnalysisRequest : AbstractModel
+    public class DescribeApplicationUsageAnalysisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Superapp ID.</p>
         /// </summary>
-        [JsonProperty("ApplicationID")]
+        [Newtonsoft.Json.JsonProperty("ApplicationID")]
         public string ApplicationID{ get; set; }
 
         /// <summary>
         /// <p>Start date of the data to query.</p><p>Format: YYYYMMDD.</p>
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// <p>End date of the data to query.</p><p>Format: YYYYMMDD.</p>
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game type.</p><p>Valid values:</p><ul><li>0: Mini program</li><li>1: Mini game</li><li>100: All.</li></ul>
         /// </summary>
-        [JsonProperty("MNPEngineType")]
+        [Newtonsoft.Json.JsonProperty("MNPEngineType")]
         public long? MNPEngineType{ get; set; }
 
         /// <summary>
         /// <p>Data type.</p><p>Valid values:</p><ul><li>1: Production data</li><li>0: Non-production data.</li></ul>
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// <p>Type of the ad units to query.</p><p>Valid values:</p><ul><li>1: Banner ad</li><li>2: Rewarded ad</li></ul><p>If you pass an empty string, data of all ad unit types is queried by default.</p>
         /// </summary>
-        [JsonProperty("AdUnitType")]
+        [Newtonsoft.Json.JsonProperty("AdUnitType")]
         public string AdUnitType{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

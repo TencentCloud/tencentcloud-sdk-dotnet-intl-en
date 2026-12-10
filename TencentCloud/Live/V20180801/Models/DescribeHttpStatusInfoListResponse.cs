@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHttpStatusInfoListResponse : AbstractModel
+    public class DescribeHttpStatusInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Playback status code list.
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public HttpStatusData[] DataInfoList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

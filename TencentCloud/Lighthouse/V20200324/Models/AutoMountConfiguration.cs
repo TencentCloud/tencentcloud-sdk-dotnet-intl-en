@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoMountConfiguration : AbstractModel
+    public class AutoMountConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the instance to be mounted to. The instance must be **Running**.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The mount point within the instance. Only Linux instances are supported. If it's not specified, the default mount point is "/data/disk".
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string MountPoint{ get; set; }
 
         /// <summary>
         /// The file system type. Values: `ext4` (default) and `xfs`. Only Linux instances are supported. 
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
 

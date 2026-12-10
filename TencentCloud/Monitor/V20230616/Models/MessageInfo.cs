@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageInfo : AbstractModel
+    public class MessageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Entity id</p>
         /// </summary>
-        [JsonProperty("EntryId")]
+        [Newtonsoft.Json.JsonProperty("EntryId")]
         public string EntryId{ get; set; }
 
         /// <summary>
         /// <p>Conversation ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Role: user / assistant</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>Message content</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>Status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Block content.</p>
         /// </summary>
-        [JsonProperty("ContentBlocks")]
+        [Newtonsoft.Json.JsonProperty("ContentBlocks")]
         public ContentBlockInfo[] ContentBlocks{ get; set; }
 
 

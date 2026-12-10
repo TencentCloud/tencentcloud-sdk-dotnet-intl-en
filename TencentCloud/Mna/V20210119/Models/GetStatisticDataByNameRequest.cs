@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetStatisticDataByNameRequest : AbstractModel
+    public class GetStatisticDataByNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Device name. If no device is specified, you can pass "-1"</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>Start time of statistics, unit: s</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// <p>Statistics end time, unit: s</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Time granularity</p><p>Enumeration values:</p><ul><li>1: hourly statistics</li><li>2: daily statistics</li><li>3: per minute</li><li>4: every 5 minutes</li></ul>
         /// </summary>
-        [JsonProperty("TimeGranularity")]
+        [Newtonsoft.Json.JsonProperty("TimeGranularity")]
         public long? TimeGranularity{ get; set; }
 
         /// <summary>
         /// <p>Access region. Value range: ['MC','AP','EU','AM'] MC=Chinese mainland AP=Asia Pacific EU=Europe AM=Americas. If not specified, it represents all regions.</p>
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// <p>Gateway type. 0: public cloud gateway; 1: private gateway. Defaults to 0 if not passed.</p>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public long? GatewayType{ get; set; }
 
         /// <summary>
         /// <p>Device name list, up to 10 devices. Used when downloading traffic for multiple devices. At this point, DeviceName can be set to "-1"</p>
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
         /// <summary>
         /// <p>Device group ID. Do not pass it if no group is specified. Used when downloading data by group</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>Application ID. If not specified, leave it blank. Used when downloading data by application</p>
         /// </summary>
-        [JsonProperty("MpApplicationId")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationId")]
         public string MpApplicationId{ get; set; }
 
 

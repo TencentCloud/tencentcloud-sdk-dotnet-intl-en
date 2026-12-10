@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChannelRequest : AbstractModel
+    public class CreateChannelRequest : TencentCloud.Common.AbstractModel
     {
         
 

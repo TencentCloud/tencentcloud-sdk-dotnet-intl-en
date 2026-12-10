@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTokenPlanApiKeyRequest : AbstractModel
+    public class ModifyTokenPlanApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API Key ID.
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// 
         /// -If the package type is enterprise lightweight edition, do not pass in this parameter.
         /// </summary>
-        [JsonProperty("AllowedModels")]
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
         public string[] AllowedModels{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type: professional. Measurement unit: point.
         /// - Package type is lite package, and the measurement unit is token.
         /// </summary>
-        [JsonProperty("ExclusiveQuota")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveQuota")]
         public long? ExclusiveQuota{ get; set; }
 
         /// <summary>
@@ -56,19 +54,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         /// -Package type: professional. Measurement unit: point.
         /// - Package type is lite package, and the measurement unit is token.
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// Whether to enable the API Key. Values: enable (enable), disable (disable). If not passed, no modification is made.
         /// </summary>
-        [JsonProperty("UseStatus")]
+        [Newtonsoft.Json.JsonProperty("UseStatus")]
         public string UseStatus{ get; set; }
 
         /// <summary>
         /// TPM (Tokens Per Minute) limit. If not passed, no modification will be made. Must be >= 0 and <= the package TPM.
         /// </summary>
-        [JsonProperty("TPM")]
+        [Newtonsoft.Json.JsonProperty("TPM")]
         public long? TPM{ get; set; }
 
 

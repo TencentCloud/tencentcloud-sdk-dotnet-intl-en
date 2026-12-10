@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessVirtualHostRequest : AbstractModel
+    public class CreateRabbitMQServerlessVirtualHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost name
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Description information
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Message trace switch. specifies that the value "true" turns it on, "false" turns it off. indicates that it is off by default.
         /// </summary>
-        [JsonProperty("TraceFlag")]
+        [Newtonsoft.Json.JsonProperty("TraceFlag")]
         public bool? TraceFlag{ get; set; }
 
         /// <summary>
         /// Specifies whether to create a mirrored queue policy. the default value is true.
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public bool? MirrorQueuePolicyFlag{ get; set; }
 
 

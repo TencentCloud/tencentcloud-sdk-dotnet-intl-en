@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileParseModel : AbstractModel
+    public class FileParseModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model alias
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Model description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Enhanced mode
         /// </summary>
-        [JsonProperty("EnhancementMode")]
+        [Newtonsoft.Json.JsonProperty("EnhancementMode")]
         public string EnhancementMode{ get; set; }
 
         /// <summary>
         /// Unique ID of a model
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// Model type
         /// </summary>
-        [JsonProperty("ModelProviderType")]
+        [Newtonsoft.Json.JsonProperty("ModelProviderType")]
         public string ModelProviderType{ get; set; }
 
         /// <summary>
         /// Whether to enable formula enhancement
         /// </summary>
-        [JsonProperty("EnableFormulaEnhancement")]
+        [Newtonsoft.Json.JsonProperty("EnableFormulaEnhancement")]
         public bool? EnableFormulaEnhancement{ get; set; }
 
         /// <summary>
         /// Whether to enable LLM enhancement
         /// </summary>
-        [JsonProperty("EnableLLMEnhancement")]
+        [Newtonsoft.Json.JsonProperty("EnableLLMEnhancement")]
         public bool? EnableLLMEnhancement{ get; set; }
 
         /// <summary>
         /// Whether to output an HTML table
         /// </summary>
-        [JsonProperty("OutputHtmlTable")]
+        [Newtonsoft.Json.JsonProperty("OutputHtmlTable")]
         public bool? OutputHtmlTable{ get; set; }
 
         /// <summary>
         /// Supported file type list
         /// </summary>
-        [JsonProperty("SupportedFileList")]
+        [Newtonsoft.Json.JsonProperty("SupportedFileList")]
         public SupportedFileType[] SupportedFileList{ get; set; }
 
 

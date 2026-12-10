@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventMessage : AbstractModel
+    public class EventMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// `3`: The small video
         /// `7`: A relayed video
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// The event reporting time in the format of UNIX timestamp (milliseconds), such as `1589891188801`.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// The event ID. Events are classified into SDK events and WebRTC events. For more information, see https://www.tencentcloud.com/document/product/647/37906?has_map=1
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// The first event parameter, such as the video width.
         /// </summary>
-        [JsonProperty("ParamOne")]
+        [Newtonsoft.Json.JsonProperty("ParamOne")]
         public long? ParamOne{ get; set; }
 
         /// <summary>
         /// The second event parameter, such as the video height.
         /// </summary>
-        [JsonProperty("ParamTwo")]
+        [Newtonsoft.Json.JsonProperty("ParamTwo")]
         public long? ParamTwo{ get; set; }
 
 

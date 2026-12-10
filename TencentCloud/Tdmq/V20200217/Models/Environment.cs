@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Environment : AbstractModel
+    public class Environment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Retention period for unconsumed messages in seconds. Maximum value: 1,296,000 seconds (15 days).
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public long? MsgTTL{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Namespace ID.
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Namespace name.
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// The number of topics.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// Message retention policy.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetentionPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetentionPolicy")]
         public RetentionPolicy RetentionPolicy{ get; set; }
 
         /// <summary>
         /// Whether to enable "Auto-Create Subscription"
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoSubscriptionCreation")]
+        [Newtonsoft.Json.JsonProperty("AutoSubscriptionCreation")]
         public bool? AutoSubscriptionCreation{ get; set; }
 
         /// <summary>
         /// Offline subscription automatic expiration cleanup time
         /// </summary>
-        [JsonProperty("SubscriptionExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionExpirationTime")]
         public ulong? SubscriptionExpirationTime{ get; set; }
 
         /// <summary>
         /// Offline subscription automatic expiration cleanup time switch
         /// </summary>
-        [JsonProperty("SubscriptionExpirationTimeEnable")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionExpirationTimeEnable")]
         public bool? SubscriptionExpirationTimeEnable{ get; set; }
 
         /// <summary>
         /// Namespace tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

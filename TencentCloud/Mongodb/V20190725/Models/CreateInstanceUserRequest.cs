@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceUserRequest : AbstractModel
+    public class CreateInstanceUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Encrypted password (choose either this or Password)</p>
         /// </summary>
-        [JsonProperty("EncryptedPassword")]
+        [Newtonsoft.Json.JsonProperty("EncryptedPassword")]
         public string EncryptedPassword{ get; set; }
 
         /// <summary>
         /// <p>Authentication database (Belonging Database of the user).</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>Get role list (new method, can include built-in role and custom role)</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public Role[] Roles{ get; set; }
 
         /// <summary>
         /// <p>Permission list (old method)</p>
         /// </summary>
-        [JsonProperty("AuthRole")]
+        [Newtonsoft.Json.JsonProperty("AuthRole")]
         public Auth[] AuthRole{ get; set; }
 
         /// <summary>
         /// <p>Custom description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Whether password rotation is enabled (0: not enabled, 1: enabled)</p>
         /// </summary>
-        [JsonProperty("EnablePasswordRotation")]
+        [Newtonsoft.Json.JsonProperty("EnablePasswordRotation")]
         public long? EnablePasswordRotation{ get; set; }
 
 

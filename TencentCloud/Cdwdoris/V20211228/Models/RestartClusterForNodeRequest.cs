@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartClusterForNodeRequest : AbstractModel
+    public class RestartClusterForNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID, such as cdwch-xxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Configuration file's name
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// Each batch of restarts
         /// </summary>
-        [JsonProperty("BatchSize")]
+        [Newtonsoft.Json.JsonProperty("BatchSize")]
         public long? BatchSize{ get; set; }
 
         /// <summary>
         /// Restart node
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public string[] NodeList{ get; set; }
 
         /// <summary>
         /// False means non-rolling restart, and true means rolling restart.
         /// </summary>
-        [JsonProperty("RollingRestart")]
+        [Newtonsoft.Json.JsonProperty("RollingRestart")]
         public bool? RollingRestart{ get; set; }
 
 

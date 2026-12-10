@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountDataDisk : AbstractModel
+    public class MountDataDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mounting point. A valid path (for Linux) for a drive (for Windows, such as "H:\\")
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// File system type. Linux: `EXT3` (default) and `EXT4`. Windows: `NTFS`
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
 

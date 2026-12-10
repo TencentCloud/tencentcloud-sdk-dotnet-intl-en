@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationRuleExpression : AbstractModel
+    public class AllocationRuleExpression : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// instanceType - instance type.
         /// actionType - transaction type.
         /// </summary>
-        [JsonProperty("RuleKey")]
+        [Newtonsoft.Json.JsonProperty("RuleKey")]
         public string RuleKey{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// in.
         /// not in.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Cost allocation dimension value. for example, when RuleKey is businessCode, ["p_cbs","p_sqlserver"] indicates the cost of products at the "p_cbs","p_sqlserver" level.
         /// </summary>
-        [JsonProperty("RuleValue")]
+        [Newtonsoft.Json.JsonProperty("RuleValue")]
         public string[] RuleValue{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Create and bind a policy query an instance reset the access password of an instance.
         /// Create and bind a policy query an instance reset the access password of an instance.
         /// </summary>
-        [JsonProperty("Connectors")]
+        [Newtonsoft.Json.JsonProperty("Connectors")]
         public string Connectors{ get; set; }
 
         /// <summary>
         /// Nested rule.
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public AllocationRuleExpression[] Children{ get; set; }
 
 

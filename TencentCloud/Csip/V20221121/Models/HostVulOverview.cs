@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulOverview : AbstractModel
+    public class HostVulOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
         /// </summary>
-        [JsonProperty("UrgentRepairCount")]
+        [Newtonsoft.Json.JsonProperty("UrgentRepairCount")]
         public ulong? UrgentRepairCount{ get; set; }
 
         /// <summary>
         /// <p>Hosts with vulnerability protection enabled</p>
         /// </summary>
-        [JsonProperty("DefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCount")]
         public ulong? DefendHostCount{ get; set; }
 
         /// <summary>
         /// <p>Total hosts</p>
         /// </summary>
-        [JsonProperty("TotalHostCount")]
+        [Newtonsoft.Json.JsonProperty("TotalHostCount")]
         public ulong? TotalHostCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of times vulnerabilities have been fixed</p>
         /// </summary>
-        [JsonProperty("FixedVulCount")]
+        [Newtonsoft.Json.JsonProperty("FixedVulCount")]
         public ulong? FixedVulCount{ get; set; }
 
         /// <summary>
         /// <p>Linux software vulnerability count</p>
         /// </summary>
-        [JsonProperty("LinuxVulCount")]
+        [Newtonsoft.Json.JsonProperty("LinuxVulCount")]
         public ulong? LinuxVulCount{ get; set; }
 
         /// <summary>
         /// <p>Number of Windows system patches</p>
         /// </summary>
-        [JsonProperty("WindowVulCount")]
+        [Newtonsoft.Json.JsonProperty("WindowVulCount")]
         public ulong? WindowVulCount{ get; set; }
 
         /// <summary>
         /// <p>Number of Web-CMS vulnerabilities</p>
         /// </summary>
-        [JsonProperty("WebCMSVulCount")]
+        [Newtonsoft.Json.JsonProperty("WebCMSVulCount")]
         public ulong? WebCMSVulCount{ get; set; }
 
         /// <summary>
         /// <p>Number of application vulnerabilities</p>
         /// </summary>
-        [JsonProperty("AppVulCount")]
+        [Newtonsoft.Json.JsonProperty("AppVulCount")]
         public ulong? AppVulCount{ get; set; }
 
         /// <summary>
         /// <p>Number of emergency vulnerabilities</p>
         /// </summary>
-        [JsonProperty("EmergencyCount")]
+        [Newtonsoft.Json.JsonProperty("EmergencyCount")]
         public ulong? EmergencyCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of vulnerability knowledge base</p>
         /// </summary>
-        [JsonProperty("VulItemCount")]
+        [Newtonsoft.Json.JsonProperty("VulItemCount")]
         public ulong? VulItemCount{ get; set; }
 
         /// <summary>
         /// <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
         /// </summary>
-        [JsonProperty("EnableTimingScan")]
+        [Newtonsoft.Json.JsonProperty("EnableTimingScan")]
         public ulong? EnableTimingScan{ get; set; }
 
         /// <summary>
         /// <p>Number of critical fixes</p>
         /// </summary>
-        [JsonProperty("CriticalRepairCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairCount")]
         public ulong? CriticalRepairCount{ get; set; }
 
         /// <summary>
         /// <p>Critical Linux vulnerability fix count</p>
         /// </summary>
-        [JsonProperty("CriticalRepairLinuxVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairLinuxVulCount")]
         public ulong? CriticalRepairLinuxVulCount{ get; set; }
 
         /// <summary>
         /// <p>Severe application vulnerability fix count</p>
         /// </summary>
-        [JsonProperty("CriticalRepairAppVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairAppVulCount")]
         public ulong? CriticalRepairAppVulCount{ get; set; }
 
         /// <summary>
         /// <p>Critical fix for Web-CMS vulnerabilities</p>
         /// </summary>
-        [JsonProperty("CriticalRepairWebCMSVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairWebCMSVulCount")]
         public ulong? CriticalRepairWebCMSVulCount{ get; set; }
 
         /// <summary>
         /// <p>Critical fix emergency vulnerability count</p>
         /// </summary>
-        [JsonProperty("CriticalRepairEmergencyCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRepairEmergencyCount")]
         public ulong? CriticalRepairEmergencyCount{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEncodeConfig : AbstractModel
+    public class VideoEncodeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push streaming GOP length, in seconds.
         /// </summary>
-        [JsonProperty("StreamPushGOPSeconds")]
+        [Newtonsoft.Json.JsonProperty("StreamPushGOPSeconds")]
         public ulong? StreamPushGOPSeconds{ get; set; }
 
 

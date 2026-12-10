@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DuplicateImageRequest : AbstractModel
+    public class DuplicateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Source namespace name.
         /// </summary>
-        [JsonProperty("SourceNamespace")]
+        [Newtonsoft.Json.JsonProperty("SourceNamespace")]
         public string SourceNamespace{ get; set; }
 
         /// <summary>
         /// Source image repository name.
         /// </summary>
-        [JsonProperty("SourceRepo")]
+        [Newtonsoft.Json.JsonProperty("SourceRepo")]
         public string SourceRepo{ get; set; }
 
         /// <summary>
         /// Source image tag or digest value. Currently, only tag is supported.
         /// </summary>
-        [JsonProperty("SourceReference")]
+        [Newtonsoft.Json.JsonProperty("SourceReference")]
         public string SourceReference{ get; set; }
 
         /// <summary>
         /// Destination image version.
         /// </summary>
-        [JsonProperty("DestinationTag")]
+        [Newtonsoft.Json.JsonProperty("DestinationTag")]
         public string DestinationTag{ get; set; }
 
         /// <summary>
         /// Destination namespace. Defaults to the same as the source if not filled.
         /// </summary>
-        [JsonProperty("DestinationNamespace")]
+        [Newtonsoft.Json.JsonProperty("DestinationNamespace")]
         public string DestinationNamespace{ get; set; }
 
         /// <summary>
         /// Destination image repository. Defaults to the same as the source if not filled.
         /// </summary>
-        [JsonProperty("DestinationRepo")]
+        [Newtonsoft.Json.JsonProperty("DestinationRepo")]
         public string DestinationRepo{ get; set; }
 
         /// <summary>
         /// Whether to overwrite.
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
 

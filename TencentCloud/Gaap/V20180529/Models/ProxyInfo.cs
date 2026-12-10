@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyInfo : AbstractModel
+    public class ProxyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection instance ID; It's an old parameter, please switch to ProxyId.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Creation time in the format of UNIX timestamp, indicating the number of seconds that have elapsed since January 1, 1970 (midnight in UTC/GMT).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Connection name.
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
         /// Access region.
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// Origin server region.
         /// </summary>
-        [JsonProperty("RealServerRegion")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegion")]
         public string RealServerRegion{ get; set; }
 
         /// <summary>
         /// Bandwidth. Unit: Mbps.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Concurrence. Unit: 10K requests/second.
         /// </summary>
-        [JsonProperty("Concurrent")]
+        [Newtonsoft.Json.JsonProperty("Concurrent")]
         public long? Concurrent{ get; set; }
 
         /// <summary>
@@ -88,141 +86,141 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `RECOVERING`: Maintaining
         /// `MOVING`: Migrating
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Accessed domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Accessed IP.
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Connection versions: 1.0, 2.0, 3.0.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Connection instance ID; It's a new parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 1: this connection is expandable; 0: this connection is not expandable.
         /// </summary>
-        [JsonProperty("Scalarable")]
+        [Newtonsoft.Json.JsonProperty("Scalarable")]
         public long? Scalarable{ get; set; }
 
         /// <summary>
         /// Supported protocol types.
         /// </summary>
-        [JsonProperty("SupportProtocols")]
+        [Newtonsoft.Json.JsonProperty("SupportProtocols")]
         public string[] SupportProtocols{ get; set; }
 
         /// <summary>
         /// Connection group ID. This field exists if a connection belongs to a connection group.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Security policy ID. This field exists if security policies are configured.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Access region details, including region ID and region name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("AccessRegionInfo")]
         public RegionDetail AccessRegionInfo{ get; set; }
 
         /// <summary>
         /// Origin server region details, including region ID and region name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealServerRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegionInfo")]
         public RegionDetail RealServerRegionInfo{ get; set; }
 
         /// <summary>
         /// Forwarding IP of the connection
         /// </summary>
-        [JsonProperty("ForwardIP")]
+        [Newtonsoft.Json.JsonProperty("ForwardIP")]
         public string ForwardIP{ get; set; }
 
         /// <summary>
         /// Tag list. This field is an empty list if no tags exist.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
         /// <summary>
         /// Whether security groups are supported.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportSecurity")]
+        [Newtonsoft.Json.JsonProperty("SupportSecurity")]
         public long? SupportSecurity{ get; set; }
 
         /// <summary>
         /// Billing mode. 0: bill-by-bandwidth; 1: bill-by-traffic.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// List of domain names associated with resolution record
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelatedGlobalDomains")]
+        [Newtonsoft.Json.JsonProperty("RelatedGlobalDomains")]
         public string[] RelatedGlobalDomains{ get; set; }
 
         /// <summary>
         /// Configuration change time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifyConfigTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyConfigTime")]
         public ulong? ModifyConfigTime{ get; set; }
 
         /// <summary>
         /// Connection type. `100`: THUNDER connection; `103`: Microsoft connection.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public ulong? ProxyType{ get; set; }
 
         /// <summary>
         /// Describes how the connection obtains client IPs. 0: TOA; 1: Proxy Protocol.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientIPMethod")]
+        [Newtonsoft.Json.JsonProperty("ClientIPMethod")]
         public long?[] ClientIPMethod{ get; set; }
 
         /// <summary>
         /// IP version. Valid values: `IPv4`, `IPv6`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// Network type. `normal`: general BGP; `cn2`: Dedicated BGP; `triple`: Non-BGP (provided by the top 3 ISPs in the Chinese mainland); `secure_eip`: Custom security EIP.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -230,20 +228,20 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// and `CrossBorder` (cross-MLC-border connection).
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Blocking-related status of the domain name. `BANNED`: the domain name is blocked; `RECOVER`: the domain name is unblocked or normal; `BANNING`: the domain name is being blocked; `RECOVERING`: the domain name is being unblocked; `BAN_FAILED`: the blocking fails; RECOVER_FAILED: the unblocking fails.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BanStatus")]
+        [Newtonsoft.Json.JsonProperty("BanStatus")]
         public string BanStatus{ get; set; }
 
         /// <summary>
         /// IP List
         /// </summary>
-        [JsonProperty("IPList")]
+        [Newtonsoft.Json.JsonProperty("IPList")]
         public IPDetail[] IPList{ get; set; }
 
         /// <summary>
@@ -252,14 +250,14 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// `1`: enable HTTP3.
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
         /// <summary>
         /// Indicates whether the origin server IP or domain name is in the blocklist. Valid values: `0` (no) and `1` (yes).
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InBanBlacklist")]
+        [Newtonsoft.Json.JsonProperty("InBanBlacklist")]
         public long? InBanBlacklist{ get; set; }
 
         /// <summary>
@@ -277,7 +275,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FeatureBitmap")]
+        [Newtonsoft.Json.JsonProperty("FeatureBitmap")]
         public long? FeatureBitmap{ get; set; }
 
 

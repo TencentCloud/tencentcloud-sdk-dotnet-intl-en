@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiKeyAuthConfig : AbstractModel
+    public class ApiKeyAuthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Adp.V20260520.Models
         /// Header authentication
         /// | 1 | Query authentication |
         /// </summary>
-        [JsonProperty("KeyLocation")]
+        [Newtonsoft.Json.JsonProperty("KeyLocation")]
         public long? KeyLocation{ get; set; }
 
         /// <summary>
         /// Key parameter name
         /// </summary>
-        [JsonProperty("KeyParamName")]
+        [Newtonsoft.Json.JsonProperty("KeyParamName")]
         public string KeyParamName{ get; set; }
 
         /// <summary>
         /// Key parameter value
         /// </summary>
-        [JsonProperty("KeyParamValue")]
+        [Newtonsoft.Json.JsonProperty("KeyParamValue")]
         public string KeyParamValue{ get; set; }
 
 

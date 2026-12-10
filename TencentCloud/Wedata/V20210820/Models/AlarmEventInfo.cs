@@ -17,182 +17,180 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmEventInfo : AbstractModel
+    public class AlarmEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alert ID
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// Alarm Time
         /// </summary>
-        [JsonProperty("AlarmTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmTime")]
         public string AlarmTime{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RegularName")]
+        [Newtonsoft.Json.JsonProperty("RegularName")]
         public string RegularName{ get; set; }
 
         /// <summary>
         /// Alert level, 0 for normal, 1 for important, 2 for urgent
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Alert Method, separated by commas (1: email, 2: SMS, 3: WeChat, 4: voice call, 5: represents WeCom, 6: http)
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public ulong? AlarmWay{ get; set; }
 
         /// <summary>
         /// Alert Recipient ID, separated by commas
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Alert Metrics, 0 for task failure, 1 for task run timeout, 2 for task stop, 3 for task pause
         /// </summary>
-        [JsonProperty("AlarmIndicator")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicator")]
         public ulong? AlarmIndicator{ get; set; }
 
         /// <summary>
         /// Alert Metric Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlarmIndicatorDesc")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicatorDesc")]
         public string AlarmIndicatorDesc{ get; set; }
 
         /// <summary>
         /// Metric threshold, 1 indicates the first run failure of the offline task, 2 indicates failure after all retries of the offline task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// Estimated timeout, minute level
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EstimatedTime")]
+        [Newtonsoft.Json.JsonProperty("EstimatedTime")]
         public ulong? EstimatedTime{ get; set; }
 
         /// <summary>
         /// Instance IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Task NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 0: Partial Success, 1: Complete Success, 2: Complete Failure
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IsSendSuccess")]
+        [Newtonsoft.Json.JsonProperty("IsSendSuccess")]
         public ulong? IsSendSuccess{ get; set; }
 
         /// <summary>
         /// During Do Not Disturb time, 0: No, 1: Yes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InQuitePeriods")]
+        [Newtonsoft.Json.JsonProperty("InQuitePeriods")]
         public ulong? InQuitePeriods{ get; set; }
 
         /// <summary>
         /// Alert Record ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public ulong? RecordId{ get; set; }
 
         /// <summary>
         /// Message ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Threshold Calculation Operator, 1: Greater than, 2: Less than
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public long? Operator{ get; set; }
 
         /// <summary>
         /// Alert Rule ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RegularId")]
+        [Newtonsoft.Json.JsonProperty("RegularId")]
         public string RegularId{ get; set; }
 
         /// <summary>
         /// Alert Recipient Nickname
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlarmRecipientName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientName")]
         public string AlarmRecipientName{ get; set; }
 
         /// <summary>
         /// Alert Task Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Send Result
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SendResult")]
+        [Newtonsoft.Json.JsonProperty("SendResult")]
         public string SendResult{ get; set; }
 
         /// <summary>
         /// Monitoring Object ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonitorObjectId")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectId")]
         public string MonitorObjectId{ get; set; }
 
         /// <summary>
         /// Monitoring Object Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonitorObjectName")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectName")]
         public string MonitorObjectName{ get; set; }
 
         /// <summary>
         /// Metric Threshold
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public float? Threshold{ get; set; }
 
 

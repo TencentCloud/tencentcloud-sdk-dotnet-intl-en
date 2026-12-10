@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBootScriptRequest : AbstractModel
+    public class ModifyBootScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EMR instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Bootstrap script type. Valid values: resourceAfter, clusterAfter, and clusterBefore.
         /// </summary>
-        [JsonProperty("BootType")]
+        [Newtonsoft.Json.JsonProperty("BootType")]
         public string BootType{ get; set; }
 
         /// <summary>
         /// Specific changes to the bootstrap script. If it is left empty, no bootstrap script is configured for the WhenRun timing.
         /// </summary>
-        [JsonProperty("PreExecutedFileSettings")]
+        [Newtonsoft.Json.JsonProperty("PreExecutedFileSettings")]
         public PreExecuteFileSetting[] PreExecutedFileSettings{ get; set; }
 
 

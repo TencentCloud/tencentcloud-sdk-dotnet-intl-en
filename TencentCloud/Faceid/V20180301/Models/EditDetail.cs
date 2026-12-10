@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditDetail : AbstractModel
+    public class EditDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Modified Field Name
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// Value of the field before modification, the original OCR result
         /// </summary>
-        [JsonProperty("OriginalFieldValue")]
+        [Newtonsoft.Json.JsonProperty("OriginalFieldValue")]
         public string OriginalFieldValue{ get; set; }
 
         /// <summary>
         /// Value of the field after modification,the user's manually entered result
         /// </summary>
-        [JsonProperty("RevisedFieldValue")]
+        [Newtonsoft.Json.JsonProperty("RevisedFieldValue")]
         public string RevisedFieldValue{ get; set; }
 
 

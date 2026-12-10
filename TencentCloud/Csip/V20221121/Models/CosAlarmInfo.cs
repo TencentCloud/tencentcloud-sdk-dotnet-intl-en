@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAlarmInfo : AbstractModel
+    public class CosAlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy type. 0: Unknown rule category; 1: abnormal behavior; 2: excessive permissions; 3: resource enumeration; 4: anonymous access.
         /// </summary>
-        [JsonProperty("PolicyAbnormalType")]
+        [Newtonsoft.Json.JsonProperty("PolicyAbnormalType")]
         public long? PolicyAbnormalType{ get; set; }
 
         /// <summary>
         /// Risk level: 0: Normal, 1: Tip, 2: Low, 3: Middle, 4: High, 5: Critical
         /// </summary>
-        [JsonProperty("PolicyRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("PolicyRiskLevel")]
         public long? PolicyRiskLevel{ get; set; }
 
         /// <summary>
         /// Policy information description
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// Bucket name
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Bucket region.
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// Bucket remarks.
         /// </summary>
-        [JsonProperty("BucketMarker")]
+        [Newtonsoft.Json.JsonProperty("BucketMarker")]
         public string BucketMarker{ get; set; }
 
         /// <summary>
         /// Bucket tag information
         /// </summary>
-        [JsonProperty("BucketTagInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketTagInfo")]
         public string BucketTagInfo{ get; set; }
 
         /// <summary>
         /// Bucket accessible property
         /// </summary>
-        [JsonProperty("BucketAccessWay")]
+        [Newtonsoft.Json.JsonProperty("BucketAccessWay")]
         public string BucketAccessWay{ get; set; }
 
         /// <summary>
         /// Account uin
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// Account nickname
         /// </summary>
-        [JsonProperty("AccountNickName")]
+        [Newtonsoft.Json.JsonProperty("AccountNickName")]
         public string AccountNickName{ get; set; }
 
         /// <summary>
         /// Identity of the associated account. 1 - Main account. 2 - Sub-account
         /// </summary>
-        [JsonProperty("AccountIdentify")]
+        [Newtonsoft.Json.JsonProperty("AccountIdentify")]
         public long? AccountIdentify{ get; set; }
 
         /// <summary>
         /// Nickname of the main account to which the sub-account belongs
         /// </summary>
-        [JsonProperty("AccountMainNickName")]
+        [Newtonsoft.Json.JsonProperty("AccountMainNickName")]
         public string AccountMainNickName{ get; set; }
 
         /// <summary>
         /// Alarm timestamp in Unix time in milliseconds
         /// </summary>
-        [JsonProperty("AlarmTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AlarmTimestamp")]
         public long? AlarmTimestamp{ get; set; }
 
         /// <summary>
         /// Handling status. 0: unprocessed. 1: tag disposal. 2: marked as ignored.
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// Alarm object id
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public long? AlarmId{ get; set; }
 
         /// <summary>
         /// Bucket region code value
         /// </summary>
-        [JsonProperty("BucketRegionCode")]
+        [Newtonsoft.Json.JsonProperty("BucketRegionCode")]
         public string BucketRegionCode{ get; set; }
 
         /// <summary>
         /// Data identification and categorization details
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public CosIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FuseFaceRequest : AbstractModel
+    public class FuseFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Activity ID. Check the ID in the <a href="https://console.cloud.tencent.com/facefusion" target="_blank"> Face Fusion console</a>.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Material ID. Check the ID in the <a href="https://console.cloud.tencent.com/facefusion" target="_blank"> Face Fusion console</a>.
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// Image return method (url or base64). You cannot use both methods at the same time. The URL is valid for 7 days.
         /// </summary>
-        [JsonProperty("RspImgType")]
+        [Newtonsoft.Json.JsonProperty("RspImgType")]
         public string RspImgType{ get; set; }
 
         /// <summary>
         /// Face position information on the user face image and material template image. No more than 6 entries.
         /// </summary>
-        [JsonProperty("MergeInfos")]
+        [Newtonsoft.Json.JsonProperty("MergeInfos")]
         public MergeInfo[] MergeInfos{ get; set; }
 
         /// <summary>
@@ -55,20 +53,20 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// Other values: add logo
         /// It is recommended to use an obvious logo to indicate that the result image uses face fusion technology and is synthesized by AI.
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// Logo content settings
         /// By default, the text "Synthesized by AI" is added to the bottom right corner of the fusion result image. You can also use other texts.
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
         /// <summary>
         /// Fusion parameter.
         /// </summary>
-        [JsonProperty("FuseParam")]
+        [Newtonsoft.Json.JsonProperty("FuseParam")]
         public FuseParam FuseParam{ get; set; }
 
 

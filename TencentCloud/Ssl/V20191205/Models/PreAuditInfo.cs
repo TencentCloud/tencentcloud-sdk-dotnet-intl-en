@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreAuditInfo : AbstractModel
+    public class PreAuditInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of years of the certificate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalPeriod")]
+        [Newtonsoft.Json.JsonProperty("TotalPeriod")]
         public long? TotalPeriod{ get; set; }
 
         /// <summary>
         /// Current year of the certificate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NowPeriod")]
+        [Newtonsoft.Json.JsonProperty("NowPeriod")]
         public long? NowPeriod{ get; set; }
 
         /// <summary>
         /// Certificate prereview manager ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
 

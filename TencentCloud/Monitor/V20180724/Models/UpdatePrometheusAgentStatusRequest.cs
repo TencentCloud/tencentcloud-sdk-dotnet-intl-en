@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePrometheusAgentStatusRequest : AbstractModel
+    public class UpdatePrometheusAgentStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TMP instance ID, such as “prom-abcd1234”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of agent IDs such as “agent-abcd1234”, which can be obtained on the **Agent Management** page in the console.
         /// </summary>
-        [JsonProperty("AgentIds")]
+        [Newtonsoft.Json.JsonProperty("AgentIds")]
         public string[] AgentIds{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li> 1 = enabled </li>
         /// <li> 2 = disabled </li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupHealthCheck : AbstractModel
+    public class TargetGroupHealthCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable the health check.
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public bool? HealthSwitch{ get; set; }
 
         /// <summary>
@@ -36,37 +34,37 @@ namespace TencentCloud.Gwlb.V20240906.Models
         /// - PING: icmp
         /// - TCP: tcp
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Health check port, which is required when the probe protocol is TCP.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Health check timeout. The default is 2 seconds. Value range: 2-30 seconds.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Detection interval time. The default is 5 seconds. Value range: 2-300 seconds.
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// Health detection threshold. The default is 3 times. Value range: 2-10 times.
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// Unhealth detection threshold. The default is 3 times. Value range: 2-10 times.
         /// </summary>
-        [JsonProperty("UnHealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnHealthNum")]
         public long? UnHealthNum{ get; set; }
 
 

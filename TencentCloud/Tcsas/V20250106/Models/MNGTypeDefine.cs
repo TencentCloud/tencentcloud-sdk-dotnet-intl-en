@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MNGTypeDefine : AbstractModel
+    public class MNGTypeDefine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini game category name.</p>
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// <p>Mini game category.</p>
         /// </summary>
-        [JsonProperty("TypeValue")]
+        [Newtonsoft.Json.JsonProperty("TypeValue")]
         public string[] TypeValue{ get; set; }
 
         /// <summary>
         /// <p>Category ID.</p>
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public long? TypeId{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a system category.</p>
         /// </summary>
-        [JsonProperty("IsSystem")]
+        [Newtonsoft.Json.JsonProperty("IsSystem")]
         public bool? IsSystem{ get; set; }
 
 

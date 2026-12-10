@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartInstancesRequest : AbstractModel
+    public class StartInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the instances to be started. You can request up to 100 instances in a region at a time.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceOplogRequest : AbstractModel
+    public class DescribeInstanceOplogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EMR instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Start time timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End time timestamp.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Search criteria array.
         /// </summary>
-        [JsonProperty("SearchFields")]
+        [Newtonsoft.Json.JsonProperty("SearchFields")]
         public SearchItem[] SearchFields{ get; set; }
 
         /// <summary>
         /// Cluster, node, and component.
         /// </summary>
-        [JsonProperty("Operand")]
+        [Newtonsoft.Json.JsonProperty("Operand")]
         public string Operand{ get; set; }
 
         /// <summary>
         /// Low-risk, medium-risk, and high-risk.
         /// </summary>
-        [JsonProperty("SecurityLevel")]
+        [Newtonsoft.Json.JsonProperty("SecurityLevel")]
         public string SecurityLevel{ get; set; }
 
 

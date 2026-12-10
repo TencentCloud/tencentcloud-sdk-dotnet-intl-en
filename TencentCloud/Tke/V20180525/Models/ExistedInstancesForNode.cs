@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExistedInstancesForNode : AbstractModel
+    public class ExistedInstancesForNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node role. Values: MASTER_ETCD, WORKER. You only need to specify MASTER_ETCD when creating a self-deployed cluster (INDEPENDENT_CLUSTER).
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// Reinstallation parameter of existing instances
         /// </summary>
-        [JsonProperty("ExistedInstancesPara")]
+        [Newtonsoft.Json.JsonProperty("ExistedInstancesPara")]
         public ExistedInstancesPara ExistedInstancesPara{ get; set; }
 
         /// <summary>
         /// Advanced node setting, which overrides the InstanceAdvancedSettings item set at the cluster level (currently valid for the ExtraArgs node custom parameter only)
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettingsOverride")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettingsOverride")]
         public InstanceAdvancedSettings InstanceAdvancedSettingsOverride{ get; set; }
 
         /// <summary>
         /// When the custom PodCIDR mode is enabled for the cluster, you can specify the maximum number of pods per node.
         /// </summary>
-        [JsonProperty("DesiredPodNumbers")]
+        [Newtonsoft.Json.JsonProperty("DesiredPodNumbers")]
         public long?[] DesiredPodNumbers{ get; set; }
 
 

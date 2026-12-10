@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnDomainInfo : AbstractModel
+    public class CdnDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total list size.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
         /// <summary>
         /// List of associated domain name information.
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public DomainRecordInfo[] Records{ get; set; }
 
 

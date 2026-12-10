@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatus : AbstractModel
+    public class TaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID. Note: The data type of TaskId is uint64.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Task status code. 0: waiting; 1: in process; 2: success; 3: failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: waiting, in process, success, and failed.
         /// </summary>
-        [JsonProperty("StatusStr")]
+        [Newtonsoft.Json.JsonProperty("StatusStr")]
         public string StatusStr{ get; set; }
 
         /// <summary>
         /// Recognition result.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// Failure cause.
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// Recognition result details, including word time offsets for each sentence, which is generally used in subtitle generation scenarios. (This field is not left blank when ResTextFormat in the recording recognition request is set to 1.)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultDetail")]
+        [Newtonsoft.Json.JsonProperty("ResultDetail")]
         public SentenceDetail[] ResultDetail{ get; set; }
 
         /// <summary>
         /// Audio duration (seconds).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AudioDuration")]
+        [Newtonsoft.Json.JsonProperty("AudioDuration")]
         public float? AudioDuration{ get; set; }
 
 

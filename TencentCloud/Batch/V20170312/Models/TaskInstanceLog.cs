@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceLog : AbstractModel
+    public class TaskInstanceLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task instance
         /// </summary>
-        [JsonProperty("TaskInstanceIndex")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndex")]
         public ulong? TaskInstanceIndex{ get; set; }
 
         /// <summary>
         /// Standard output log (Base64-encoded, up to 2048 bytes after decompression)
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StdoutLog")]
+        [Newtonsoft.Json.JsonProperty("StdoutLog")]
         public string StdoutLog{ get; set; }
 
         /// <summary>
         /// Standard error log (Base64-encoded, up to 2048 bytes after decompression)
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StderrLog")]
+        [Newtonsoft.Json.JsonProperty("StderrLog")]
         public string StderrLog{ get; set; }
 
         /// <summary>
         /// Standard output redirection path
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StdoutRedirectPath")]
+        [Newtonsoft.Json.JsonProperty("StdoutRedirectPath")]
         public string StdoutRedirectPath{ get; set; }
 
         /// <summary>
         /// Standard error redirection path
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StderrRedirectPath")]
+        [Newtonsoft.Json.JsonProperty("StderrRedirectPath")]
         public string StderrRedirectPath{ get; set; }
 
         /// <summary>
         /// Standard output redirection file name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StdoutRedirectFileName")]
+        [Newtonsoft.Json.JsonProperty("StdoutRedirectFileName")]
         public string StdoutRedirectFileName{ get; set; }
 
         /// <summary>
         /// Standard error redirection file name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("StderrRedirectFileName")]
+        [Newtonsoft.Json.JsonProperty("StderrRedirectFileName")]
         public string StderrRedirectFileName{ get; set; }
 
 

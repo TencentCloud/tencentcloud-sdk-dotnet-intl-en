@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessAIAnalysisSMTPRequest : AbstractModel
+    public class AccessAIAnalysisSMTPRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Email address</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>Mailbox type</p><p>Enumeration values:</p><ul><li>1: QQ Mail</li><li>2: GMail</li><li>3: OutLook</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Mailbox authorization code</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

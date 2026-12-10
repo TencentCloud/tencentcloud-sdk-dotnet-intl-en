@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPAdvertisingDetailRequest : AbstractModel
+    public class DescribeMNPAdvertisingDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("TimeBegin")]
+        [Newtonsoft.Json.JsonProperty("TimeBegin")]
         public string TimeBegin{ get; set; }
 
         /// <summary>
         /// Mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// End time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public string TimeEnd{ get; set; }
 
         /// <summary>
         /// Operating system. Valid values: 0: All; 2: Android; 3: iOS.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public long? Platform{ get; set; }
 
         /// <summary>
         /// Ad unit type. Valid values: 1: Banner; 2: Rewarded.
         /// </summary>
-        [JsonProperty("AdUnitType")]
+        [Newtonsoft.Json.JsonProperty("AdUnitType")]
         public string AdUnitType{ get; set; }
 
 

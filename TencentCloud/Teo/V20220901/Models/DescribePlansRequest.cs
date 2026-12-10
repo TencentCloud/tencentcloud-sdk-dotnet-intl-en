@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlansRequest : AbstractModel
+    public class DescribePlansRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter criteria. The maximum number of Filters.Values is 20. The detailed filter criteria are as follows:<li>plan-type<br>  Filter by <strong>package type</strong>.<br>  Selectable types:<br>  plan-trial: trial package;<br>  plan-personal: personal plan;<br>  plan-basic: basic plan; <br>  plan-standard: Standard Edition Plan; <br>  plan-enterprise: enterprise plan. </li><li>plan-id<br>  Filter by <strong>Package ID</strong>. The package ID format is: edgeone-268z103ob0sx.</li><li>area<br>  Filter by <strong>package acceleration region</strong>.</li>  Service area. Selectable types:<br>  mainland: Chinese mainland;<br>  overseas: global (excluding Chinese mainland);<br>  global: global (including Chinese mainland).<br><li>status<br>  Filter by <strong>package status</strong>.<br>  Selectable statuses:<br>  normal: normal status;<br>  expiring-soon: expiring soon;<br>  expired: expired;<br>  isolated: isolated.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> enable-time: effective time;</li>
         /// <li> expire-time: expiration time.</li>Use the default value enable-time if not specified.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>asc: sort in ascending order;</li>
         /// <li>desc: descending order.</li>Use default value desc if not specified.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// Number limit of paginated query. Default value: 20. Maximum value: 200.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// The offset of paginated query. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCountryCodesRequest : AbstractModel
+    public class GetCountryCodesRequest : TencentCloud.Common.AbstractModel
     {
         
 

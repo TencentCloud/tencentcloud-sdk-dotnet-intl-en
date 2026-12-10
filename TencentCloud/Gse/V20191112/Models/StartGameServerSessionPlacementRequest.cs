@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartGameServerSessionPlacementRequest : AbstractModel
+    public class StartGameServerSessionPlacementRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the game server session placement. It should contain up to 48 ASCII characters, supporting [a-zA-Z0-9-]+.
         /// </summary>
-        [JsonProperty("PlacementId")]
+        [Newtonsoft.Json.JsonProperty("PlacementId")]
         public string PlacementId{ get; set; }
 
         /// <summary>
         /// Game server session queue name
         /// </summary>
-        [JsonProperty("GameServerSessionQueueName")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionQueueName")]
         public string GameServerSessionQueueName{ get; set; }
 
         /// <summary>
         /// The maximum number of players that can be connected simultaneously to the game session. It should a value between 1 to the maximum number of player sessions.
         /// </summary>
-        [JsonProperty("MaximumPlayerSessionCount")]
+        [Newtonsoft.Json.JsonProperty("MaximumPlayerSessionCount")]
         public ulong? MaximumPlayerSessionCount{ get; set; }
 
         /// <summary>
         /// Player game session information
         /// </summary>
-        [JsonProperty("DesiredPlayerSessions")]
+        [Newtonsoft.Json.JsonProperty("DesiredPlayerSessions")]
         public DesiredPlayerSession[] DesiredPlayerSessions{ get; set; }
 
         /// <summary>
         /// Player game session attributes
         /// </summary>
-        [JsonProperty("GameProperties")]
+        [Newtonsoft.Json.JsonProperty("GameProperties")]
         public GameProperty[] GameProperties{ get; set; }
 
         /// <summary>
         /// Data of game server sessions. Up to 4096 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("GameServerSessionData")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionData")]
         public string GameServerSessionData{ get; set; }
 
         /// <summary>
         /// Name of game server sessions. Up to 4096 ASCII characters are allowed.
         /// </summary>
-        [JsonProperty("GameServerSessionName")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionName")]
         public string GameServerSessionName{ get; set; }
 
         /// <summary>
         /// Player latency
         /// </summary>
-        [JsonProperty("PlayerLatencies")]
+        [Newtonsoft.Json.JsonProperty("PlayerLatencies")]
         public PlayerLatency[] PlayerLatencies{ get; set; }
 
 

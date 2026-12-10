@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationBaseInfoRequest : AbstractModel
+    public class ModifyApplicationBaseInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application program execution path.
         /// </summary>
-        [JsonProperty("ApplicationExePath")]
+        [Newtonsoft.Json.JsonProperty("ApplicationExePath")]
         public string ApplicationExePath{ get; set; }
 
         /// <summary>
         /// Application process list.
         /// </summary>
-        [JsonProperty("ApplicationInterList")]
+        [Newtonsoft.Json.JsonProperty("ApplicationInterList")]
         public string ApplicationInterList{ get; set; }
 
         /// <summary>
         /// Application basic data.
         /// </summary>
-        [JsonProperty("ApplicationBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("ApplicationBaseInfo")]
         public ApplicationBaseInfo ApplicationBaseInfo{ get; set; }
 
         /// <summary>
         /// Application startup parameters.
         /// </summary>
-        [JsonProperty("ApplicationParams")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParams")]
         public string ApplicationParams{ get; set; }
 
         /// <summary>
         /// Application name.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Application repository information list.
         /// </summary>
-        [JsonProperty("ApplicationStores")]
+        [Newtonsoft.Json.JsonProperty("ApplicationStores")]
         public UserApplicationStore[] ApplicationStores{ get; set; }
 
 

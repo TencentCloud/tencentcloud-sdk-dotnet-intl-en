@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobResponseInfo : AbstractModel
+    public class JobResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Statistics
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatisticInfo")]
+        [Newtonsoft.Json.JsonProperty("StatisticInfo")]
         public StatisticInfo StatisticInfo{ get; set; }
 
         /// <summary>
         /// Job configuration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobConfiguration")]
+        [Newtonsoft.Json.JsonProperty("JobConfiguration")]
         public string JobConfiguration{ get; set; }
 
         /// <summary>
         /// The current status of the job: 0: initializing; 1: running; 2: executed; 3: writing data; 4: queuing; -1: execution failed; -3: manually terminated. The job execution result is returned only when the job is successfully executed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobStatus")]
+        [Newtonsoft.Json.JsonProperty("JobStatus")]
         public long? JobStatus{ get; set; }
 
 

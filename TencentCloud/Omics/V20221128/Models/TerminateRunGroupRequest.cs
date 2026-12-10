@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateRunGroupRequest : AbstractModel
+    public class TerminateRunGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Run group ID
         /// </summary>
-        [JsonProperty("RunGroupId")]
+        [Newtonsoft.Json.JsonProperty("RunGroupId")]
         public string RunGroupId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// (If you leave it blank, the default item in the specified region will be used.)
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

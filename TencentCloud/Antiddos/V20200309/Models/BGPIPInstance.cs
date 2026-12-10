@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPIPInstance : AbstractModel
+    public class BGPIPInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS instance details
         /// </summary>
-        [JsonProperty("InstanceDetail")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetail")]
         public InstanceRelation InstanceDetail{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance specifications
         /// </summary>
-        [JsonProperty("SpecificationLimit")]
+        [Newtonsoft.Json.JsonProperty("SpecificationLimit")]
         public BGPIPInstanceSpecification SpecificationLimit{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance usage statistics
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public BGPIPInstanceUsages Usage{ get; set; }
 
         /// <summary>
         /// Region of the Anti-DDoS instance
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public RegionInfo Region{ get; set; }
 
         /// <summary>
@@ -57,25 +55,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `deblocking`: unblocking
         /// `isolate`: reprocessed and isolated
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Purchase time
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// Expired At
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Name of the Anti-DDoS instance
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// Note: This field is `null` for an Anti-DDoS instance without using a package.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PackInfo")]
+        [Newtonsoft.Json.JsonProperty("PackInfo")]
         public PackInfo PackInfo{ get; set; }
 
         /// <summary>
@@ -91,35 +89,35 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// Note: This field is `null` for an Anti-DDoS instance without using a non-BGP package.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StaticPackRelation")]
+        [Newtonsoft.Json.JsonProperty("StaticPackRelation")]
         public StaticPackRelation StaticPackRelation{ get; set; }
 
         /// <summary>
         /// Specifies the ISP. `0`: Chinese mainland ISPs (default); `1`：Radware；`2`: Tencent; `3`: NSFOCUS. Note that `1`, `2` and `3` are used for services outside the Chinese mainland.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// Used to differentiate clusters
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tgw")]
+        [Newtonsoft.Json.JsonProperty("Tgw")]
         public ulong? Tgw{ get; set; }
 
         /// <summary>
         /// EIP states: `CREATING`, `BINDING`, `BIND`, `UNBINDING`, `UNBIND`, `OFFLINING`, and `BIND_ENI`. The EIP must be bound to an Anti-DDoS Advanced instance.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipAddressStatus")]
+        [Newtonsoft.Json.JsonProperty("EipAddressStatus")]
         public string EipAddressStatus{ get; set; }
 
         /// <summary>
         /// Whether it is an Anti-DDoS EIP instance. `1`: Yes; `0`: No.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipFlag")]
+        [Newtonsoft.Json.JsonProperty("EipFlag")]
         public long? EipFlag{ get; set; }
 
         /// <summary>
@@ -127,7 +125,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// Note: This field is `null` for an Anti-DDoS Advanced instance without using an EIP package.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipAddressPackRelation")]
+        [Newtonsoft.Json.JsonProperty("EipAddressPackRelation")]
         public EipAddressPackRelation EipAddressPackRelation{ get; set; }
 
         /// <summary>
@@ -135,41 +133,41 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// Note: This field is `null` if the EIP is not bound to an Anti-DDoS Advanced instance.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipAddressInfo")]
+        [Newtonsoft.Json.JsonProperty("EipAddressInfo")]
         public EipAddressRelation EipAddressInfo{ get; set; }
 
         /// <summary>
         /// Recommended domain name for clients to access.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Whether to enable Sec-MCA. Valid values: `1` (enabled) and `0` (disabled).
         /// </summary>
-        [JsonProperty("DamDDoSStatus")]
+        [Newtonsoft.Json.JsonProperty("DamDDoSStatus")]
         public ulong? DamDDoSStatus{ get; set; }
 
         /// <summary>
         /// Whether it’s an IPv6 address. `1`: Yes; `0`: No.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("V6Flag")]
+        [Newtonsoft.Json.JsonProperty("V6Flag")]
         public ulong? V6Flag{ get; set; }
 
         /// <summary>
         /// Whether it’s an Anti-DDoS Advanced instance from Tencent Cloud channels. `1`: Yes; `0`: No.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BGPIPChannelFlag")]
+        [Newtonsoft.Json.JsonProperty("BGPIPChannelFlag")]
         public ulong? BGPIPChannelFlag{ get; set; }
 
         /// <summary>
         /// Tag that the Anti-DDoS Advanced instance is associated with
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
@@ -177,35 +175,35 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// When an all-out package is not used by the instance, this field is `null`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AnycastOutPackRelation")]
+        [Newtonsoft.Json.JsonProperty("AnycastOutPackRelation")]
         public AnycastOutPackRelation AnycastOutPackRelation{ get; set; }
 
         /// <summary>
         /// Edition of the instance
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public ulong? InstanceVersion{ get; set; }
 
         /// <summary>
         /// Convoy instance ID
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ConvoyId")]
+        [Newtonsoft.Json.JsonProperty("ConvoyId")]
         public string ConvoyId{ get; set; }
 
         /// <summary>
         /// Pay-as-you-go bandwidth
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public ulong? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// Whether it’s the IP broadcasted by EdgeOne. Values: `1` (yes), `0` (no)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EOFlag")]
+        [Newtonsoft.Json.JsonProperty("EOFlag")]
         public ulong? EOFlag{ get; set; }
 
 

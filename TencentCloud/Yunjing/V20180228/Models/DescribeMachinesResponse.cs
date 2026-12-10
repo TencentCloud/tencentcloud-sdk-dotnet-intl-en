@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachinesResponse : AbstractModel
+    public class DescribeMachinesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server list
         /// </summary>
-        [JsonProperty("Machines")]
+        [Newtonsoft.Json.JsonProperty("Machines")]
         public Machine[] Machines{ get; set; }
 
         /// <summary>
         /// Number of servers
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

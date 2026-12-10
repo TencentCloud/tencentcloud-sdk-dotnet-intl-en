@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCertificatesExpiringNotificationSwitchRequest : AbstractModel
+    public class ModifyCertificatesExpiringNotificationSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate ID list. maximum of 50.
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
         /// 0: do not ignore notifications. 1: ignore notifications.
         /// </summary>
-        [JsonProperty("SwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("SwitchStatus")]
         public ulong? SwitchStatus{ get; set; }
 
 

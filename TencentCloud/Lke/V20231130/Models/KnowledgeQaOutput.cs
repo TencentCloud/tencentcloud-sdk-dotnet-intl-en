@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaOutput : AbstractModel
+    public class KnowledgeQaOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output method, 1: streaming 2: non-streaming.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// General model response.
         /// </summary>
-        [JsonProperty("UseGeneralKnowledge")]
+        [Newtonsoft.Json.JsonProperty("UseGeneralKnowledge")]
         public bool? UseGeneralKnowledge{ get; set; }
 
         /// <summary>
         /// Unknown response, within 300 characters.
         /// </summary>
-        [JsonProperty("BareAnswer")]
+        [Newtonsoft.Json.JsonProperty("BareAnswer")]
         public string BareAnswer{ get; set; }
 
         /// <summary>
         /// Whether to display the question clarification switch.
         /// </summary>
-        [JsonProperty("ShowQuestionClarify")]
+        [Newtonsoft.Json.JsonProperty("ShowQuestionClarify")]
         public bool? ShowQuestionClarify{ get; set; }
 
         /// <summary>
         /// Whether to enable question clarification.
         /// </summary>
-        [JsonProperty("UseQuestionClarify")]
+        [Newtonsoft.Json.JsonProperty("UseQuestionClarify")]
         public bool? UseQuestionClarify{ get; set; }
 
         /// <summary>
         /// List of keywords for question clarification.
         /// </summary>
-        [JsonProperty("QuestionClarifyKeywords")]
+        [Newtonsoft.Json.JsonProperty("QuestionClarifyKeywords")]
         public string[] QuestionClarifyKeywords{ get; set; }
 
         /// <summary>
         /// Whether to enable recommended questions.
         /// </summary>
-        [JsonProperty("UseRecommended")]
+        [Newtonsoft.Json.JsonProperty("UseRecommended")]
         public bool? UseRecommended{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogPattern : AbstractModel
+    public class SlowLogPattern : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Slow log output format: database name.table name.command.
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// queryHash value carried during slow log recording. It can be used to identify a query type.
         /// </summary>
-        [JsonProperty("QueryHash")]
+        [Newtonsoft.Json.JsonProperty("QueryHash")]
         public string QueryHash{ get; set; }
 
         /// <summary>
         /// Maximum execution time, in milliseconds.
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public ulong? MaxTime{ get; set; }
 
         /// <summary>
         /// Average execution time, in milliseconds.
         /// </summary>
-        [JsonProperty("AverageTime")]
+        [Newtonsoft.Json.JsonProperty("AverageTime")]
         public ulong? AverageTime{ get; set; }
 
         /// <summary>
         /// Number of slow logs.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
 

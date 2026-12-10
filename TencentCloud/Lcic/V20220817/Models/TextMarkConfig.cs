@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextMarkConfig : AbstractModel
+    public class TextMarkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The watermark text. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The watermark text color. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
 

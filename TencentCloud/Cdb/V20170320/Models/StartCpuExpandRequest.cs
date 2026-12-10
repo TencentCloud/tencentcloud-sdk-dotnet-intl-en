@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartCpuExpandRequest : AbstractModel
+    public class StartCpuExpandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Scale-out type supports auto-scaling and custom scaling.
         /// Description: 1. auto means automatic scaling. 2. manual means custom scaling with immediate effect. 3. timeInterval means custom scaling by time. 4. period means custom scaling by cycle.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Number of CPU cores for scale-out during customization.
         /// Description: 1. This parameter is required when Type is set to manual, timeInterval, or period. 2. The maximum number of CPU cores to increase is the current instance's CPU core number. For example, an 8-core 16GB instance can scale out up to 8 CPU cores, with a range of 1 - 8.
         /// </summary>
-        [JsonProperty("ExpandCpu")]
+        [Newtonsoft.Json.JsonProperty("ExpandCpu")]
         public long? ExpandCpu{ get; set; }
 
         /// <summary>
         /// Automatic scale-out policy. This parameter is required when Type is set to auto.
         /// </summary>
-        [JsonProperty("AutoStrategy")]
+        [Newtonsoft.Json.JsonProperty("AutoStrategy")]
         public AutoStrategy AutoStrategy{ get; set; }
 
         /// <summary>
         /// Scaling policy by time period.
         /// Description: When Type is timeInterval, TimeIntervalStrategy is required.
         /// </summary>
-        [JsonProperty("TimeIntervalStrategy")]
+        [Newtonsoft.Json.JsonProperty("TimeIntervalStrategy")]
         public TimeIntervalStrategy TimeIntervalStrategy{ get; set; }
 
         /// <summary>
         /// Scale by cycle.
         /// Description: When Type is period, PeriodStrategy is required.
         /// </summary>
-        [JsonProperty("PeriodStrategy")]
+        [Newtonsoft.Json.JsonProperty("PeriodStrategy")]
         public PeriodStrategy PeriodStrategy{ get; set; }
 
 

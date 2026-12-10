@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurgeTasksResponse : AbstractModel
+    public class DescribePurgeTasksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Purge history.
         /// </summary>
-        [JsonProperty("PurgeLogs")]
+        [Newtonsoft.Json.JsonProperty("PurgeLogs")]
         public PurgeTask[] PurgeLogs{ get; set; }
 
         /// <summary>
         /// Total number of tasks, which is used for pagination.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

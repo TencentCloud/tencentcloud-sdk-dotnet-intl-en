@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceRenewInstancesRequest : AbstractModel
+    public class InquirePriceRenewInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of the instances to be renewed. Each request can contain up to 50 instances at a time. You can get an instance ID from the `InstanceId` returned by the [DescribeInstances](https://intl.cloud.tencent.com/document/api/1207/47573?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Parameter setting for prepaid mode. This parameter can specify the renewal period, whether to enable auto-renewal, and other attributes of the yearly/monthly subscribed instances.
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// Whether to renew the data disk. Default: `false`.
         /// </summary>
-        [JsonProperty("RenewDataDisk")]
+        [Newtonsoft.Json.JsonProperty("RenewDataDisk")]
         public bool? RenewDataDisk{ get; set; }
 
         /// <summary>
         /// Whether to align the data disk expiration with the instance expiration time. Default: `false`.
         /// </summary>
-        [JsonProperty("AlignInstanceExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("AlignInstanceExpiredTime")]
         public bool? AlignInstanceExpiredTime{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAKInfo : AbstractModel
+    public class UserAKInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APPID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Account nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Number of AKs under the account
         /// </summary>
-        [JsonProperty("AKNum")]
+        [Newtonsoft.Json.JsonProperty("AKNum")]
         public long? AKNum{ get; set; }
 
         /// <summary>
         /// Whether it is shared. 1: shared. 2: not shared.
         /// </summary>
-        [JsonProperty("IsShared")]
+        [Newtonsoft.Json.JsonProperty("IsShared")]
         public long? IsShared{ get; set; }
 
         /// <summary>
         /// Whether to purchase separately. 1: separate purchase; 2: not purchased separately
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// Source account of the quota
         /// </summary>
-        [JsonProperty("ShareFromAppID")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public long? ShareFromAppID{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: Alibaba Cloud
         /// 5: Huawei Cloud
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

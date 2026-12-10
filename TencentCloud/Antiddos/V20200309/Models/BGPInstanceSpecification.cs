@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPInstanceSpecification : AbstractModel
+    public class BGPInstanceSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base protection bandwidth (in Gbps)
         /// </summary>
-        [JsonProperty("ProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ProtectBandwidth")]
         public ulong? ProtectBandwidth{ get; set; }
 
         /// <summary>
         /// Number of protection chances
         /// </summary>
-        [JsonProperty("ProtectCountLimit")]
+        [Newtonsoft.Json.JsonProperty("ProtectCountLimit")]
         public ulong? ProtectCountLimit{ get; set; }
 
         /// <summary>
         /// Number of protected IPs
         /// </summary>
-        [JsonProperty("ProtectIPNumberLimit")]
+        [Newtonsoft.Json.JsonProperty("ProtectIPNumberLimit")]
         public ulong? ProtectIPNumberLimit{ get; set; }
 
         /// <summary>
@@ -48,56 +46,56 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `1`: Enabled
         /// ]
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Protection type of Anti-DDoS Pro. Valid values: `0` (general protection) and `1` (Lighthouse-based protection).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnionPackFlag")]
+        [Newtonsoft.Json.JsonProperty("UnionPackFlag")]
         public ulong? UnionPackFlag{ get; set; }
 
         /// <summary>
         /// Application bandwidth
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceBandWidth")]
+        [Newtonsoft.Json.JsonProperty("ServiceBandWidth")]
         public ulong? ServiceBandWidth{ get; set; }
 
         /// <summary>
         /// Whether it’s an Anti-DDoS Pro Premium edition. Values: `0` (General edition); `1` (Premium edition).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BattleEditionFlag")]
+        [Newtonsoft.Json.JsonProperty("BattleEditionFlag")]
         public ulong? BattleEditionFlag{ get; set; }
 
         /// <summary>
         /// Whether it’s an Anti-DDoS Pro Standard edition. Values: `0` (General edition); `1` (Standard edition).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChannelEditionFlag")]
+        [Newtonsoft.Json.JsonProperty("ChannelEditionFlag")]
         public ulong? ChannelEditionFlag{ get; set; }
 
         /// <summary>
         /// Whether it’s an Anti-DDoS Pro Enterprise edition. Values: `0` (General edition); `1` (Enterprise edition).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnterpriseFlag")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseFlag")]
         public ulong? EnterpriseFlag{ get; set; }
 
         /// <summary>
         /// Elastic bandwidth threshold of the Anti-DDoS Pro Enterprise edition.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public ulong? ElasticLimit{ get; set; }
 
         /// <summary>
         /// Protection bandwidth after the plan downgrade, in Gbps. 
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("DownGradeProtect")]
+        [Newtonsoft.Json.JsonProperty("DownGradeProtect")]
         public ulong? DownGradeProtect{ get; set; }
 
 

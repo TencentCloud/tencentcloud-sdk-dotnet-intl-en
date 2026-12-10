@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetImageScanSettingRequest : AbstractModel
+    public class CreateAssetImageScanSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Switch.</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>Scan start time<br>01:00 Time Division</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// <p>Scan cycle</p>
         /// </summary>
-        [JsonProperty("ScanPeriod")]
+        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
         public ulong? ScanPeriod{ get; set; }
 
         /// <summary>
         /// <p>Scan for trojans</p>
         /// </summary>
-        [JsonProperty("ScanVirus")]
+        [Newtonsoft.Json.JsonProperty("ScanVirus")]
         public bool? ScanVirus{ get; set; }
 
         /// <summary>
         /// <p>Scan sensitive information</p>
         /// </summary>
-        [JsonProperty("ScanRisk")]
+        [Newtonsoft.Json.JsonProperty("ScanRisk")]
         public bool? ScanRisk{ get; set; }
 
         /// <summary>
         /// <p>Scan for vulnerabilities</p>
         /// </summary>
-        [JsonProperty("ScanVul")]
+        [Newtonsoft.Json.JsonProperty("ScanVul")]
         public bool? ScanVul{ get; set; }
 
         /// <summary>
         /// <p>All images</p>
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         [System.Obsolete]
         public bool? All{ get; set; }
 
         /// <summary>
         /// <p>Custom Image</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// <p>Whether the image has running containers</p>
         /// </summary>
-        [JsonProperty("ContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("ContainerRunning")]
         public bool? ContainerRunning{ get; set; }
 
         /// <summary>
         /// <p>Scan range 0 all authorized images, 1 select mirror, 2 recommended scan, 3 cluster filtering scan</p><p>Value ranges from 0 to 3</p><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("ScanScope")]
+        [Newtonsoft.Json.JsonProperty("ScanScope")]
         public ulong? ScanScope{ get; set; }
 
         /// <summary>
         /// <p>Scan end time<br>02:00 Time Division</p>
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// <p>Exclude mirror scan</p>
         /// </summary>
-        [JsonProperty("ExcludeImages")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImages")]
         public string[] ExcludeImages{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
 

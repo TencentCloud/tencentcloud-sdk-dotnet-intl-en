@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineWeakPassword : AbstractModel
+    public class BaselineWeakPassword : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Password Id
         /// </summary>
-        [JsonProperty("PasswordId")]
+        [Newtonsoft.Json.JsonProperty("PasswordId")]
         public long? PasswordId{ get; set; }
 
         /// <summary>
         /// Password.
         /// </summary>
-        [JsonProperty("WeakPassword")]
+        [Newtonsoft.Json.JsonProperty("WeakPassword")]
         public string WeakPassword{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

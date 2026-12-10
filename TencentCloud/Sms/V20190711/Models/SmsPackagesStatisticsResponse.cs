@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsPackagesStatisticsResponse : AbstractModel
+    public class SmsPackagesStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Delivery statistics response packet body.
         /// </summary>
-        [JsonProperty("SmsPackagesStatisticsSet")]
+        [Newtonsoft.Json.JsonProperty("SmsPackagesStatisticsSet")]
         public SmsPackagesStatistics[] SmsPackagesStatisticsSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

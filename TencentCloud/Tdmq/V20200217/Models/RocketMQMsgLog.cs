@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQMsgLog : AbstractModel
+    public class RocketMQMsgLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message ID
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// Message tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgTag")]
+        [Newtonsoft.Json.JsonProperty("MsgTag")]
         public string MsgTag{ get; set; }
 
         /// <summary>
         /// Message key.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// Specifies the client ip address.
         /// </summary>
-        [JsonProperty("ProducerAddr")]
+        [Newtonsoft.Json.JsonProperty("ProducerAddr")]
         public string ProducerAddr{ get; set; }
 
         /// <summary>
         /// Message Sending Time
         /// </summary>
-        [JsonProperty("ProduceTime")]
+        [Newtonsoft.Json.JsonProperty("ProduceTime")]
         public string ProduceTime{ get; set; }
 
         /// <summary>
         /// Pulsar Message ID
         /// </summary>
-        [JsonProperty("PulsarMsgId")]
+        [Newtonsoft.Json.JsonProperty("PulsarMsgId")]
         public string PulsarMsgId{ get; set; }
 
         /// <summary>
         /// Dead-letter resend count
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterResendTimes")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterResendTimes")]
         public long? DeadLetterResendTimes{ get; set; }
 
         /// <summary>
         /// Dead Letter Resend Success Count
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResendSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("ResendSuccessCount")]
         public long? ResendSuccessCount{ get; set; }
 
 

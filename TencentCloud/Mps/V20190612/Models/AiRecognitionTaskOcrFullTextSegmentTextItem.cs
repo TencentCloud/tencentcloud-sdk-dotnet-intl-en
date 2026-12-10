@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskOcrFullTextSegmentTextItem : AbstractModel
+    public class AiRecognitionTaskOcrFullTextSegmentTextItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Confidence of the recognized segment. Value range: 0–100.</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>Area coordinates of the recognition result. The array contains 4 elements [x1,y1,x2,y2], representing the horizontal and vertical coordinates of the top-left corner and bottom-right corner.</p>
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// <p>Recognized text.</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

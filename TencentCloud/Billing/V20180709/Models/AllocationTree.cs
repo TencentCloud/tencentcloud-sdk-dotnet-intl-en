@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationTree : AbstractModel
+    public class AllocationTree : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a cost allocation unit.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Cost allocation unit name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Unique identifier of a cost allocation unit
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// Subtree.
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public AllocationTree[] Children{ get; set; }
 
 

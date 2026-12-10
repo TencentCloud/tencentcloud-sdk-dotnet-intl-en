@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtensionAddon : AbstractModel
+    public class ExtensionAddon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Add-on name
         /// </summary>
-        [JsonProperty("AddonName")]
+        [Newtonsoft.Json.JsonProperty("AddonName")]
         public string AddonName{ get; set; }
 
         /// <summary>
         /// Add-on information (description of the add-on resource object in JSON string format)
         /// </summary>
-        [JsonProperty("AddonParam")]
+        [Newtonsoft.Json.JsonProperty("AddonParam")]
         public string AddonParam{ get; set; }
 
 

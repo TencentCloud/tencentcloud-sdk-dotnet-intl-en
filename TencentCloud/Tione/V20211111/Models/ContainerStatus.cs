@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerStatus : AbstractModel
+    public class ContainerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of restarts.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
         /// <summary>
         /// Status.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Whether it is ready.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ready")]
+        [Newtonsoft.Json.JsonProperty("Ready")]
         public bool? Ready{ get; set; }
 
         /// <summary>
         /// Status reason.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Container error message.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

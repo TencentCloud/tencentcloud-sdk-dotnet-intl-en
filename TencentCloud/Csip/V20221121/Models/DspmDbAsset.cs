@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmDbAsset : AbstractModel
+    public class DspmDbAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Asset instance Id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Asset name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Account number</p>
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public long? AccountCount{ get; set; }
 
         /// <summary>
         /// <p>Public network access address. If there are multiple, separate them with ';'.</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>Intranet access address. If there are multiple, separate them with ';'</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>WAN domain address. If there are multiple, separate them with ';'</p>
         /// </summary>
-        [JsonProperty("WanDomain")]
+        [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>vpc ID of the vpc where the asset is located</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Name of the vpc where the asset is located</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID of the vpc subnet where the asset is located</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Subnet name of the vpc where the asset is located</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>Instance status</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Admin info.</p>
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public DspmUinUser[] Manager{ get; set; }
 
         /// <summary>
         /// <p>Is the identity bound. 0: not bound; 1: bound</p>
         /// </summary>
-        [JsonProperty("BindIdentify")]
+        [Newtonsoft.Json.JsonProperty("BindIdentify")]
         public long? BindIdentify{ get; set; }
 
         /// <summary>
         /// <p>Admin or not</p>
         /// </summary>
-        [JsonProperty("IsManager")]
+        [Newtonsoft.Json.JsonProperty("IsManager")]
         public long? IsManager{ get; set; }
 
         /// <summary>
         /// <p>Risk statistics</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public DspmRiskCount RiskCount{ get; set; }
 
         /// <summary>
         /// <p>Security recommendation.<br>Resolve immediate problem-solving<br>Reinforcement<br>None no abnormality detected</p>
         /// </summary>
-        [JsonProperty("SafetyAdvice")]
+        [Newtonsoft.Json.JsonProperty("SafetyAdvice")]
         public string SafetyAdvice{ get; set; }
 
         /// <summary>
         /// <p>Log delivery status.<br>0 - Delivery off. 1 - Delivery on. 2 - Delivery activating. 3 - Delivery closing.</p>
         /// </summary>
-        [JsonProperty("LogDeliveryStatus")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryStatus")]
         public long? LogDeliveryStatus{ get; set; }
 
         /// <summary>
         /// <p>Whether log shipping is supported. 0: no support; 1: support</p>
         /// </summary>
-        [JsonProperty("LogDeliverySupported")]
+        [Newtonsoft.Json.JsonProperty("LogDeliverySupported")]
         public long? LogDeliverySupported{ get; set; }
 
         /// <summary>
         /// <p>Data scanning info</p>
         /// </summary>
-        [JsonProperty("DataScanInfo")]
+        [Newtonsoft.Json.JsonProperty("DataScanInfo")]
         public DspmAssetDataScanDetail DataScanInfo{ get; set; }
 
         /// <summary>
         /// <p>app id of the account to which the asset belongs</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Account nickname</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>Account uin of asset ownership</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Security analysis status (0-off, 1-on, 2-activating, 3-disabling)</p>
         /// </summary>
-        [JsonProperty("SecurityAnalyseStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityAnalyseStatus")]
         public long? SecurityAnalyseStatus{ get; set; }
 
         /// <summary>
         /// <p>Total number of logs for the current instance.</p>
         /// </summary>
-        [JsonProperty("TotalAuditLogs")]
+        [Newtonsoft.Json.JsonProperty("TotalAuditLogs")]
         public ulong? TotalAuditLogs{ get; set; }
 
         /// <summary>
         /// <p>Reasons why log audit is forbidden. Available values: VersionNotSupportLogSubscription, InstanceIsUpgrading, CdbRuleAuditEnabled, AssetNotExists</p>
         /// </summary>
-        [JsonProperty("LogDeliveryDisableReason")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryDisableReason")]
         public string LogDeliveryDisableReason{ get; set; }
 
         /// <summary>
         /// <p>Start timestamp of online log, accurate to second</p>
         /// </summary>
-        [JsonProperty("OldestOnlineLogTimestamp")]
+        [Newtonsoft.Json.JsonProperty("OldestOnlineLogTimestamp")]
         public ulong? OldestOnlineLogTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Latest timestamp of the online log, accurate to the second</p>
         /// </summary>
-        [JsonProperty("NewestOnlineLogTimestamp")]
+        [Newtonsoft.Json.JsonProperty("NewestOnlineLogTimestamp")]
         public ulong? NewestOnlineLogTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Operation error information</p>
         /// </summary>
-        [JsonProperty("OperationErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("OperationErrorMsg")]
         public string OperationErrorMsg{ get; set; }
 
         /// <summary>
         /// <p>Whether account operations are supported. 0: not supported; 1: supported</p>
         /// </summary>
-        [JsonProperty("AccountOptSupported")]
+        [Newtonsoft.Json.JsonProperty("AccountOptSupported")]
         public long? AccountOptSupported{ get; set; }
 
         /// <summary>
         /// <p>Instance type</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Cluster type (MongoDB), consistent with ClusterType in the cloud API DescribeDBInstances: 0-replica set, 1-sharding; fixed as 0 for non-MongoDB assets</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// <p>Whether sensitive data identification is supported. 0: not supported; 1: supported</p>
         /// </summary>
-        [JsonProperty("IdentifyScanSupported")]
+        [Newtonsoft.Json.JsonProperty("IdentifyScanSupported")]
         public long? IdentifyScanSupported{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
 

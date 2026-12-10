@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAllocationTagRequest : AbstractModel
+    public class CreateAllocationTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cost allocation tag key.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string[] TagKey{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleRequest : AbstractModel
+    public class ModifyRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RuleCode
         /// </summary>
-        [JsonProperty("RuleCode")]
+        [Newtonsoft.Json.JsonProperty("RuleCode")]
         public string RuleCode{ get; set; }
 
         /// <summary>
         /// Rule name. It can only contain numbers, letters, ".", and "-".
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule description. Up to 1024 bytes are allowed.
         /// </summary>
-        [JsonProperty("RuleDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleDesc")]
         public string RuleDesc{ get; set; }
 
         /// <summary>
         /// Tag. It is an array of key-value structure. Up to 50 tags can be associated.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public StringKV[] Tags{ get; set; }
 
 

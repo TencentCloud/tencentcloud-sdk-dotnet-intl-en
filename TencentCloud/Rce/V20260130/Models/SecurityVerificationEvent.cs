@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityVerificationEvent : AbstractModel
+    public class SecurityVerificationEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The event type being verified</p><p>Enumeration values:</p><ul><li>register</li><li>login</li><li>modify_account</li><li>modify_password</li><li>create_order</li><li>transaction</li><li>modify_order</li><li>withdraw</li><li>add_promotion</li><li>redeem</li></ul>
         /// </summary>
-        [JsonProperty("VerificationEvent")]
+        [Newtonsoft.Json.JsonProperty("VerificationEvent")]
         public string VerificationEvent{ get; set; }
 
         /// <summary>
         /// <p>The type of security verification: sms, phone call, email, captcha, shared knowledge, human face, fingerprint, etc</p>
         /// </summary>
-        [JsonProperty("VerificationType")]
+        [Newtonsoft.Json.JsonProperty("VerificationType")]
         public string VerificationType{ get; set; }
 
         /// <summary>
         /// <p>The content of the security verifcation.This value should be passed when the verification type is set to sms, phone_call, email captcha or shared_knowledge</p>
         /// </summary>
-        [JsonProperty("VerificationContent")]
+        [Newtonsoft.Json.JsonProperty("VerificationContent")]
         public string VerificationContent{ get; set; }
 
         /// <summary>
         /// <p>The result of security verification</p>
         /// </summary>
-        [JsonProperty("VerificationResult")]
+        [Newtonsoft.Json.JsonProperty("VerificationResult")]
         public Result VerificationResult{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

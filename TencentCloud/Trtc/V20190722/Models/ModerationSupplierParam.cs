@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModerationSupplierParam : AbstractModel
+    public class ModerationSupplierParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Moderation supplier account ID. For Tencent Tianyu, the value is not null; for NETEASE Yidun, the value is null.
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// Moderation supplier key ID.
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// Moderation supplier key.
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Audio scenario. Policy ID or businessId.
         /// </summary>
-        [JsonProperty("AudioBizType")]
+        [Newtonsoft.Json.JsonProperty("AudioBizType")]
         public string AudioBizType{ get; set; }
 
         /// <summary>
         /// Image scenario. Policy ID or businessId.
         /// </summary>
-        [JsonProperty("ImageBizType")]
+        [Newtonsoft.Json.JsonProperty("ImageBizType")]
         public string ImageBizType{ get; set; }
 
 

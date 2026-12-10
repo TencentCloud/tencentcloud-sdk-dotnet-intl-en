@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeLLM : AbstractModel
+    public class InvokeLLM : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the content of the LLM request.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Whether the text is allowed to interrupt the robot speaking.
         /// </summary>
-        [JsonProperty("Interrupt")]
+        [Newtonsoft.Json.JsonProperty("Interrupt")]
         public bool? Interrupt{ get; set; }
 
 

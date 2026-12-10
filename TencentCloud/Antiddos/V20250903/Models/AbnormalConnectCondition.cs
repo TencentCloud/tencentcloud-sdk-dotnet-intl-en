@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalConnectCondition : AbstractModel
+    public class AbnormalConnectCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SYN packet ratio threshold (percentage). 0 indicates that the check is disabled. If the SYN packet ratio in a connection exceeds the configured threshold, the connection is considered abnormal.</p><p>Valid range: [0, 100]</p>
         /// </summary>
-        [JsonProperty("SynRatioThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynRatioThreshold")]
         public ulong? SynRatioThreshold{ get; set; }
 
         /// <summary>
         /// <p>SYN packet ratio threshold (percentage). 0 indicates that the check is disabled. If the SYN packet ratio in a connection exceeds the configured threshold, the connection is considered abnormal.</p><p>Valid range: [0, 65535]</p>
         /// </summary>
-        [JsonProperty("SynCountThreshold")]
+        [Newtonsoft.Json.JsonProperty("SynCountThreshold")]
         public ulong? SynCountThreshold{ get; set; }
 
         /// <summary>
         /// <p>Connection timeout (in seconds). 0 indicates that the check is disabled. If no data is received within the configured timeout period, the connection is considered abnormal.</p><p>Valid range: [0, 65535]</p>
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable empty connection protection. If a large number of empty connections are associated with the same client, they are considered abnormal connections.</p><p>Valid values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul>
         /// </summary>
-        [JsonProperty("EmptyConnection")]
+        [Newtonsoft.Json.JsonProperty("EmptyConnection")]
         public string EmptyConnection{ get; set; }
 
 

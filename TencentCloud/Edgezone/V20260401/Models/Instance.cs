@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Bound Physical Machine ID</p>
         /// </summary>
-        [JsonProperty("MachineId")]
+        [Newtonsoft.Json.JsonProperty("MachineId")]
         public string MachineId{ get; set; }
 
         /// <summary>
         /// <p>Model specifications</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Availability zone code</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Image version number</p>
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         [System.Obsolete]
         public string VersionNumber{ get; set; }
 
         /// <summary>
         /// <p>Instance status, value range: allocating, running, isolating, isolated, terminating, error.</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>Operation status: normal, starting, stopping, stopped, rebooting.</p>
         /// </summary>
-        [JsonProperty("OperateStatus")]
+        [Newtonsoft.Json.JsonProperty("OperateStatus")]
         public string OperateStatus{ get; set; }
 
         /// <summary>
         /// <p>VPC ID.</p>
         /// </summary>
-        [JsonProperty("PrivateNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PrivateNetworkId")]
         public string PrivateNetworkId{ get; set; }
 
         /// <summary>
         /// <p>Private IPv4 address</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>Private IPv6 address</p>
         /// </summary>
-        [JsonProperty("PrivateIpV6")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpV6")]
         public string PrivateIpV6{ get; set; }
 
         /// <summary>
         /// <p>Public network ID.</p>
         /// </summary>
-        [JsonProperty("PublicNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkId")]
         public string PublicNetworkId{ get; set; }
 
         /// <summary>
         /// <p>Public IPv4 address</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>Public IPv6 address</p>
         /// </summary>
-        [JsonProperty("PublicIpV6")]
+        [Newtonsoft.Json.JsonProperty("PublicIpV6")]
         public string PublicIpV6{ get; set; }
 
         /// <summary>
         /// <p>File System Type</p>
         /// </summary>
-        [JsonProperty("FileSystemType")]
+        [Newtonsoft.Json.JsonProperty("FileSystemType")]
         public string FileSystemType{ get; set; }
 
         /// <summary>
         /// <p>Creation time, in the ISO 8601 standard format, using UTC time. Format: YYYY-MM-DDThh:mm:ssZ.</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>Instance family flag</p>
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// <p>Model Family Name</p>
         /// </summary>
-        [JsonProperty("InstanceFamilyName")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyName")]
         public string InstanceFamilyName{ get; set; }
 
         /// <summary>
         /// <p>CPU Model</p>
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// <p>CPU cores.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Memory size.</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
 

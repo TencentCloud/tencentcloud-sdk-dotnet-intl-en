@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMetricSubscribeRequest : AbstractModel
+    public class CreateMetricSubscribeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name. It can contain a maximum of 64 characters and should start with a letter. Digits (0-9), uppercase letters (A-Z), lowercase letters (a-z), underscores (_), and Chinese characters are allowed.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Log topic ID.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Cloud product namespace.
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Database configuration information.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public MetricConfig[] Metrics{ get; set; }
 
         /// <summary>
         /// Instance configuration.
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public InstanceConfig InstanceInfo{ get; set; }
 
 

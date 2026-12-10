@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSearchStatsGraphRequest : AbstractModel
+    public class DescribeSearchStatsGraphRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Login to user's root account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginUin")]
+        [Newtonsoft.Json.JsonProperty("LoginUin")]
         public string LoginUin{ get; set; }
 
         /// <summary>
         /// Login to user's sub-account (required in integrator mode).
         /// </summary>
-        [JsonProperty("LoginSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LoginSubAccountUin")]
         public string LoginSubAccountUin{ get; set; }
 
         /// <summary>
         /// Uin list.
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string[] UinAccount{ get; set; }
 
         /// <summary>
         /// Sub-business type.
         /// </summary>
-        [JsonProperty("SubBizType")]
+        [Newtonsoft.Json.JsonProperty("SubBizType")]
         public string SubBizType{ get; set; }
 
         /// <summary>
         /// Model identifier.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Start timestamp, in seconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         [System.Obsolete]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp, in seconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         [System.Obsolete]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Application id list.
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// Space ID, used to limit the query scope. If left blank, data of all spaces will be returned.
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// Start time. Unix timestamp in seconds, empty by default.
         /// </summary>
-        [JsonProperty("StatStartTime")]
+        [Newtonsoft.Json.JsonProperty("StatStartTime")]
         public long? StatStartTime{ get; set; }
 
         /// <summary>
         /// End time. Unix timestamp in seconds, empty by default.
         /// </summary>
-        [JsonProperty("StatEndTime")]
+        [Newtonsoft.Json.JsonProperty("StatEndTime")]
         public long? StatEndTime{ get; set; }
 
 

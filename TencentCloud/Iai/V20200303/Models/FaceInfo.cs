@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceInfo : AbstractModel
+    public class FaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The face frame encompasses the facial features and is extended accordingly. If it is larger than the image, the coordinates will be negative. 
         /// If you want to capture a complete face, you can set the negative coordinates to 0 if the `completeness` score meets the requirement.
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
@@ -37,33 +35,33 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The face frame encompasses the facial features and is extended accordingly. If it is larger than the image, the coordinates will be negative. 
         /// If you want to capture a complete face, you can set the negative coordinates to 0 if the `completeness` score meets the requirement.
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// Face frame width.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Face frame height.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Face attributes, including gender, age, expression, 
         /// beauty, glass, mask, hair, and pose (pitch, roll, yaw). Valid information will be returned only if `NeedFaceAttributes` is set to 1.
         /// </summary>
-        [JsonProperty("FaceAttributesInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceAttributesInfo")]
         public FaceAttributesInfo FaceAttributesInfo{ get; set; }
 
         /// <summary>
         /// Face quality information, including score, sharpness, brightness, and completeness. Valid information will be returned only if `NeedFaceDetection` is set to 1.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FaceQualityInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceQualityInfo")]
         public FaceQualityInfo FaceQualityInfo{ get; set; }
 
 

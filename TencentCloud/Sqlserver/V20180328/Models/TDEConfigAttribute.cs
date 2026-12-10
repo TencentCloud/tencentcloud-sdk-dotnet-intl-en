@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TDEConfigAttribute : AbstractModel
+    public class TDEConfigAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TDE status. Valid values: `enable` (enabled), `disable` (disabled).
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// Certificate ownership. Valid values: `self` (certificate of the this account), `others` (certificate of the other account), `none` (no certificate).
         /// </summary>
-        [JsonProperty("CertificateAttribution")]
+        [Newtonsoft.Json.JsonProperty("CertificateAttribution")]
         public string CertificateAttribution{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QuoteUin")]
+        [Newtonsoft.Json.JsonProperty("QuoteUin")]
         public string QuoteUin{ get; set; }
 
 

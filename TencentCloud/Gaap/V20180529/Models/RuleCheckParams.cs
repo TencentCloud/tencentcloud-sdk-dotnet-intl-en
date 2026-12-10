@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCheckParams : AbstractModel
+    public class RuleCheckParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time interval of health check
         /// </summary>
-        [JsonProperty("DelayLoop")]
+        [Newtonsoft.Json.JsonProperty("DelayLoop")]
         public ulong? DelayLoop{ get; set; }
 
         /// <summary>
         /// Response timeout of health check
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// Check path of health check
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Health check method: GET/HEAD
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Return code indicting normal origin servers. Value range: [100, 200, 300, 400, 500]
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public ulong?[] StatusCode{ get; set; }
 
         /// <summary>
         /// Domain name to be performed health check
         /// You cannot modify this parameter when calling ModifyRuleAttribute API.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Origin server failure check frequency
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedCountInter")]
+        [Newtonsoft.Json.JsonProperty("FailedCountInter")]
         public ulong? FailedCountInter{ get; set; }
 
         /// <summary>
         /// Origin server health check threshold. All requests to the origin server will be blocked once the threshold is exceeded.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailedThreshold")]
         public ulong? FailedThreshold{ get; set; }
 
         /// <summary>
         /// Duration to block requests targeting the origin server after a failed health check
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BlockInter")]
+        [Newtonsoft.Json.JsonProperty("BlockInter")]
         public ulong? BlockInter{ get; set; }
 
 

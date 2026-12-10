@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCmqQueuesRequest : AbstractModel
+    public class DescribeCmqQueuesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Starting position of a queue list to be returned on the current page in case of paginated return. If a value is entered, `limit` must be specified. If this parameter is left empty, 0 will be used by default.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The number of queues to be returned per page in case of paginated return. If this parameter is not passed in, 20 will be used by default. Maximum value: 50.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Filter by `QueueName`
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Filter by CMQ queue name.
         /// </summary>
-        [JsonProperty("QueueNameList")]
+        [Newtonsoft.Json.JsonProperty("QueueNameList")]
         public string[] QueueNameList{ get; set; }
 
         /// <summary>
         /// For filtering by tag, this parameter must be set to `true`.
         /// </summary>
-        [JsonProperty("IsTagFilter")]
+        [Newtonsoft.Json.JsonProperty("IsTagFilter")]
         public bool? IsTagFilter{ get; set; }
 
         /// <summary>
         /// Filter. Currently, you can filter by tag. The tag name must be prefixed with “tag:”, such as “tag: owner”, “tag: environment”, or “tag: business”.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

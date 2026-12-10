@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartInstanceXEventRequest : AbstractModel
+    public class StartInstanceXEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to start or stop an extended event
         /// </summary>
-        [JsonProperty("EventConfig")]
+        [Newtonsoft.Json.JsonProperty("EventConfig")]
         public EventConfig[] EventConfig{ get; set; }
 
 

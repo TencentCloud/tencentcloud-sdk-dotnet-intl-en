@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectedTableInfoNew : AbstractModel
+    public class SelectedTableInfoNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the table group where a table resides
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table instance ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// Table description language type. Valid values: PROTO, TDR
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// Table data structure type. Valid values: GENERIC, LIST
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Number of LIST-type table elements
         /// </summary>
-        [JsonProperty("ListElementNum")]
+        [Newtonsoft.Json.JsonProperty("ListElementNum")]
         public long? ListElementNum{ get; set; }
 
         /// <summary>
         /// Reserved table capacity in GB
         /// </summary>
-        [JsonProperty("ReservedVolume")]
+        [Newtonsoft.Json.JsonProperty("ReservedVolume")]
         public long? ReservedVolume{ get; set; }
 
         /// <summary>
         /// Reserved table read QPS
         /// </summary>
-        [JsonProperty("ReservedReadQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedReadQps")]
         public long? ReservedReadQps{ get; set; }
 
         /// <summary>
         /// Reserved table write QPS
         /// </summary>
-        [JsonProperty("ReservedWriteQps")]
+        [Newtonsoft.Json.JsonProperty("ReservedWriteQps")]
         public long? ReservedWriteQps{ get; set; }
 
         /// <summary>
         /// Table remarks
         /// </summary>
-        [JsonProperty("Memo")]
+        [Newtonsoft.Json.JsonProperty("Memo")]
         public string Memo{ get; set; }
 
         /// <summary>
         /// Key rollback filename, which is only used for rollback
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Key rollback file extension, which is only used for rollback
         /// </summary>
-        [JsonProperty("FileExtType")]
+        [Newtonsoft.Json.JsonProperty("FileExtType")]
         public string FileExtType{ get; set; }
 
         /// <summary>
         /// Key rollback file size, which is only used for rollback
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// Key rollback file content, which is only used for rollback
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
 

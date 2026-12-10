@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNoticeContentRequest : AbstractModel
+    public class CreateNoticeContentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name. Supports a maximum of 255 bytes.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template content language. Valid values: 0: Chinese; 1: English.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Detailed configurations of a template.
         /// </summary>
-        [JsonProperty("NoticeContents")]
+        [Newtonsoft.Json.JsonProperty("NoticeContents")]
         public NoticeContent[] NoticeContents{ get; set; }
 
 

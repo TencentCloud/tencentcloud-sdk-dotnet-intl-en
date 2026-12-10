@@ -17,11 +17,9 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackInstanceRefreshRequest : AbstractModel
+    public class RollbackInstanceRefreshRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>Query the scaling group ID by logging in to the [console](https://console.cloud.tencent.com/autoscaling/group).</li>
         /// <li>Obtain the scaling group ID by calling the api [DescribeAutoScalingGroups](https://intl.cloud.tencent.com/document/api/377/20438?from_cn_redirect=1) and retrieving the AutoScalingGroupId from the returned information.</li>
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Refresh settings.
         /// </summary>
-        [JsonProperty("RefreshSettings")]
+        [Newtonsoft.Json.JsonProperty("RefreshSettings")]
         public RefreshSettings RefreshSettings{ get; set; }
 
         /// <summary>
         /// The original refresh activity ID. you can obtain the original refresh activity ID by calling the api [DescribeRefreshActivities](https://intl.cloud.tencent.com/document/api/377/99175?from_cn_redirect=1) and retrieving the OriginRefreshActivityId from the returned information.
         /// </summary>
-        [JsonProperty("OriginRefreshActivityId")]
+        [Newtonsoft.Json.JsonProperty("OriginRefreshActivityId")]
         public string OriginRefreshActivityId{ get; set; }
 
         /// <summary>
         /// Refresh mode, currently, only rolling updates are supported, with the default value being ROLLING_UPDATE_RESET.
         /// </summary>
-        [JsonProperty("RefreshMode")]
+        [Newtonsoft.Json.JsonProperty("RefreshMode")]
         public string RefreshMode{ get; set; }
 
 

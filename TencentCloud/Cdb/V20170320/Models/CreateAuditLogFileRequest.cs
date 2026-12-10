@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuditLogFileRequest : AbstractModel
+    public class CreateAuditLogFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time. We recommend that the interval between start and end time does not exceed 7 days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time. We recommend that the interval between start and end time does not exceed 7 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Sort order. Valid values: "ASC" - Ascending order, "DESC" - Descending order. Default value: "DESC".
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Field to sort by. Valid values: "timestamp" - Timestamp; "affectRows" - Number of affected rows; "execTime" - Execution time. Default value: "timestamp".
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Deprecated.
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         [System.Obsolete]
         public AuditLogFilter Filter{ get; set; }
 
         /// <summary>
         /// Filter conditions. You can filter logs based on these conditions.
         /// </summary>
-        [JsonProperty("LogFilter")]
+        [Newtonsoft.Json.JsonProperty("LogFilter")]
         public InstanceAuditLogFilters[] LogFilter{ get; set; }
 
         /// <summary>
         /// Columns to include in the download.
         /// </summary>
-        [JsonProperty("ColumnFilter")]
+        [Newtonsoft.Json.JsonProperty("ColumnFilter")]
         public string[] ColumnFilter{ get; set; }
 
 

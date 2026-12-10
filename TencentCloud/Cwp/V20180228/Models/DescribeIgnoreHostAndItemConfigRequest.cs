@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIgnoreHostAndItemConfigRequest : AbstractModel
+    public class DescribeIgnoreHostAndItemConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>RuleId - int64 - required: no - rule ID</li>
         /// <li>HostId - string - whether required: no - host ID</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShippersRequest : AbstractModel
+    public class DescribeShippersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,25 +38,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Each request can have up to 10 Filters. The upper limit of Filter.Values is 10.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Page offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of entries per page. Default value: 20. Maximum value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Control whether the relevant fields in Filters use exact matching. 0: Default value, fuzzy matching for shipperName. 1: Exact match for shipperName.
         /// </summary>
-        [JsonProperty("PreciseSearch")]
+        [Newtonsoft.Json.JsonProperty("PreciseSearch")]
         public ulong? PreciseSearch{ get; set; }
 
 

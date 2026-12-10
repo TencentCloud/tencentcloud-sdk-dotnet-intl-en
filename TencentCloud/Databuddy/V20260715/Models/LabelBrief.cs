@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelBrief : AbstractModel
+    public class LabelBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag name.
         /// </summary>
-        [JsonProperty("LabelKey")]
+        [Newtonsoft.Json.JsonProperty("LabelKey")]
         public string LabelKey{ get; set; }
 
         /// <summary>
         /// Tag value.
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
         /// <summary>
-        /// Tag name ID, obtainable through tag-related APIs
+        /// Tag name ID, which can be obtained through tag-related APIs.
         /// </summary>
-        [JsonProperty("LabelKeyId")]
+        [Newtonsoft.Json.JsonProperty("LabelKeyId")]
         public string LabelKeyId{ get; set; }
 
         /// <summary>
-        /// Tag value ID, which can be obtained through tag relevant APIs.
+        /// Tag value ID, which can be obtained through tag-related APIs.
         /// </summary>
-        [JsonProperty("LabelValueId")]
+        [Newtonsoft.Json.JsonProperty("LabelValueId")]
         public string LabelValueId{ get; set; }
 
 

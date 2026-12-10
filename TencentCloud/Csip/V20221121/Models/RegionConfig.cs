@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionConfig : AbstractModel
+    public class RegionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Region in Chinese</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>Outside Chinese Mainland or not</p>
         /// </summary>
-        [JsonProperty("Foreign")]
+        [Newtonsoft.Json.JsonProperty("Foreign")]
         public long? Foreign{ get; set; }
 
         /// <summary>
         /// <p>Region code</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>Whether self-driving cloud</p>
         /// </summary>
-        [JsonProperty("IsAutoDriveCloud")]
+        [Newtonsoft.Json.JsonProperty("IsAutoDriveCloud")]
         public long? IsAutoDriveCloud{ get; set; }
 
         /// <summary>
         /// <p>nat support</p>
         /// </summary>
-        [JsonProperty("IsSupportNat")]
+        [Newtonsoft.Json.JsonProperty("IsSupportNat")]
         public long? IsSupportNat{ get; set; }
 
         /// <summary>
         /// <p>Region information</p>
         /// </summary>
-        [JsonProperty("RegionArea")]
+        [Newtonsoft.Json.JsonProperty("RegionArea")]
         public string RegionArea{ get; set; }
 
         /// <summary>
         /// <p>Region in English</p>
         /// </summary>
-        [JsonProperty("RegionNameEN")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEN")]
         public string RegionNameEN{ get; set; }
 
 

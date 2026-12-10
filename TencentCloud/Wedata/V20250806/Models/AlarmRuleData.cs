@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmRuleData : AbstractModel
+    public class AlarmRuleData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm Rule ID
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
         /// <summary>
         /// Specifies the Alarm rule name.
         /// </summary>
-        [JsonProperty("AlarmRuleName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleName")]
         public string AlarmRuleName{ get; set; }
 
         /// <summary>
         /// Describes the Alarm rule.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Project-level Monitoring - Monitors overall task fluctuations within a project:
         /// 7 = Project fluctuation monitoring alarm
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public long? MonitorObjectType{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 3 (Project): MonitorObjectIds should contain a list of project IDs.
         /// </summary>
-        [JsonProperty("MonitorObjectIds")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectIds")]
         public string[] MonitorObjectIds{ get; set; }
 
         /// <summary>
@@ -91,14 +89,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// reconciliationMismatch: Alarm when the number of mismatched records in reconciliation exceeds the threshold
         /// </summary>
-        [JsonProperty("AlarmTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmTypes")]
         public string[] AlarmTypes{ get; set; }
 
         /// <summary>
         /// Whether the Alarm rule is enabled.
         /// Valid values: 0 (disabled), 1 (enabled).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
@@ -112,37 +110,37 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Project Fluctuation Alarms - Require configuration of the fluctuation rate and the debounce cycle.
         /// </summary>
-        [JsonProperty("AlarmRuleDetail")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleDetail")]
         public AlarmRuleDetail AlarmRuleDetail{ get; set; }
 
         /// <summary>
         /// Alarm level. 1. ordinary, 2. important, 3. critical.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Specifies the id of the Alarm rule creator.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// The Alarm rule bound to the bundle client. it is normal if empty, otherwise it corresponds to the rule bound to the bundle client.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// bundleId is not empty. it indicates the bound client name.
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// Describes the Alarm recipient configuration list.
         /// </summary>
-        [JsonProperty("AlarmGroups")]
+        [Newtonsoft.Json.JsonProperty("AlarmGroups")]
         public AlarmGroup[] AlarmGroups{ get; set; }
 
 

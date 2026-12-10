@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkTemplate : AbstractModel
+    public class WatermarkTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark template unique identifier.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
@@ -35,19 +33,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>image: image watermark;</li>
         /// <li>text: text watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Watermark template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description information.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with %, it indicates that the `Left` of a watermark is a position at a specified percentage of a video's width. For example, `10%` means that `Left` is 10% of a video's width.</li>
         /// <li>If a string ends with px, it means the watermark Left is at the position of the specified pixel of the video width. For example, 100px means Left is 100 pixels.</li>
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -63,37 +61,37 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with %, it indicates that the `Top` of a watermark is a position at a specified percentage of a video's height. For example, `10%` means that `Top` is 10% of a video's height.</li>
         /// <li>If a string ends with px, it means the watermark Top is at the position specified in pixels from the video height. For example, 100px means the Top is 100 pixels.</li>
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
         /// Image watermark template. This field is valid only when Type is image.
         /// </summary>
-        [JsonProperty("ImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ImageTemplate")]
         public ImageWatermarkTemplate ImageTemplate{ get; set; }
 
         /// <summary>
         /// Text watermarking template. This field is valid only when Type is text.
         /// </summary>
-        [JsonProperty("TextTemplate")]
+        [Newtonsoft.Json.JsonProperty("TextTemplate")]
         public TextWatermarkTemplateInput TextTemplate{ get; set; }
 
         /// <summary>
         /// SVG watermark template. This field is valid when Type is `svg`.
         /// </summary>
-        [JsonProperty("SvgTemplate")]
+        [Newtonsoft.Json.JsonProperty("SvgTemplate")]
         public SvgWatermarkInput SvgTemplate{ get; set; }
 
         /// <summary>
         /// Template creation time, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>bottomLeft: indicates that the coordinate origin is at the bottom-left corner of the video image and the watermark origin is at the bottom-left corner of the image or text.</li>
         /// <li>bottomRight: indicates that the coordinate origin is at the bottom right corner of the video image and the watermark origin is at the lower-right of the image or text.;</li>
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
 

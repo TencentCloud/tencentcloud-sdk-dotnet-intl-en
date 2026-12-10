@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTemplateListStatus : AbstractModel
+    public class DescribeTemplateListStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// Whether it is Global SMS. 0: Mainland China SMS; 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// Template application status. Valid values: 0: approved and effective; 1: under review; 2: approved but to be effective; -1: application rejected or failed.
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// Review reply, i.e., response given by the reviewer, which is usually the reason for rejection.
         /// </summary>
-        [JsonProperty("ReviewReply")]
+        [Newtonsoft.Json.JsonProperty("ReviewReply")]
         public string ReviewReply{ get; set; }
 
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Application submission time in the format of UNIX timestamp in seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Template content.
         /// </summary>
-        [JsonProperty("TemplateContent")]
+        [Newtonsoft.Json.JsonProperty("TemplateContent")]
         public string TemplateContent{ get; set; }
 
 

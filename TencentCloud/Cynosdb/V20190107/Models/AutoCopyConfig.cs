@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoCopyConfig : AbstractModel
+    public class AutoCopyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Safe ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// Safe region
         /// </summary>
-        [JsonProperty("VaultRegion")]
+        [Newtonsoft.Json.JsonProperty("VaultRegion")]
         public string VaultRegion{ get; set; }
 
         /// <summary>
         /// Delivery type: binlog, redolog, snapshot, logic
         /// </summary>
-        [JsonProperty("CopyType")]
+        [Newtonsoft.Json.JsonProperty("CopyType")]
         public string CopyType{ get; set; }
 
 

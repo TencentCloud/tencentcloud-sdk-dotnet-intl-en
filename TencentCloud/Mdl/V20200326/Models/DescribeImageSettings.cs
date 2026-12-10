@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageSettings : AbstractModel
+    public class DescribeImageSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// The watermark image’s horizontal distance from the origin as a percentage of the video width
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public long? XPos{ get; set; }
 
         /// <summary>
         /// The watermark image’s vertical distance from the origin as a percentage of the video height
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public long? YPos{ get; set; }
 
         /// <summary>
         /// The watermark image’s width as a percentage of the video width
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// The watermark image’s height as a percentage of the video height
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

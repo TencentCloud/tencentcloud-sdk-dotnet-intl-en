@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyConnectionPoolInfo : AbstractModel
+    public class ProxyConnectionPoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection pool persistence threshold: measurement unit (seconds)
         /// </summary>
-        [JsonProperty("ConnectionPoolTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }
 
         /// <summary>
         /// Whether the connection pool is enabled
         /// </summary>
-        [JsonProperty("OpenConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("OpenConnectionPool")]
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
         /// Connection pool type: SessionConnectionPool (session-level connection pool)
         /// </summary>
-        [JsonProperty("ConnectionPoolType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
 

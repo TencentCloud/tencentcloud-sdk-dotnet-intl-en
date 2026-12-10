@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspAttackTypeListItem : AbstractModel
+    public class RaspAttackTypeListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attack Type Name
         /// </summary>
-        [JsonProperty("AttackTypeName")]
+        [Newtonsoft.Json.JsonProperty("AttackTypeName")]
         public string AttackTypeName{ get; set; }
 
         /// <summary>
         /// Attack Type ID
         /// </summary>
-        [JsonProperty("AttackTypeID")]
+        [Newtonsoft.Json.JsonProperty("AttackTypeID")]
         public long? AttackTypeID{ get; set; }
 
         /// <summary>
         /// Feature type of the vulnerability, rasp: vulnerability defense, memshell_inject: memory shell injection
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

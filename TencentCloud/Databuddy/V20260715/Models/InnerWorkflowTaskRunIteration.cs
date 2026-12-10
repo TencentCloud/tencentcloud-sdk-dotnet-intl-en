@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InnerWorkflowTaskRunIteration : AbstractModel
+    public class InnerWorkflowTaskRunIteration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Built-in flow running ID</p>
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>Iteration serial number</p>
         /// </summary>
-        [JsonProperty("IterationIndex")]
+        [Newtonsoft.Json.JsonProperty("IterationIndex")]
         public string IterationIndex{ get; set; }
 
         /// <summary>
         /// <p>Start time in milliseconds.</p>
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
         /// <p>Running end time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
         /// <summary>
         /// <p>Running state (for reference, see the workflow execution status enumeration)</p>
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
         /// <p>Running time, unit: seconds</p>
         /// </summary>
-        [JsonProperty("RunCostTime")]
+        [Newtonsoft.Json.JsonProperty("RunCostTime")]
         public string RunCostTime{ get; set; }
 
         /// <summary>
         /// <p>Running parameter</p>
         /// </summary>
-        [JsonProperty("WorkflowParams")]
+        [Newtonsoft.Json.JsonProperty("WorkflowParams")]
         public string WorkflowParams{ get; set; }
 
         /// <summary>
         /// <p>Error code</p>
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
         /// <summary>
         /// <p>Task operation inside the built-in workflow</p>
         /// </summary>
-        [JsonProperty("InnerTaskRun")]
+        [Newtonsoft.Json.JsonProperty("InnerTaskRun")]
         public InnerWorkflowTaskRunIterationBrief InnerTaskRun{ get; set; }
 
 

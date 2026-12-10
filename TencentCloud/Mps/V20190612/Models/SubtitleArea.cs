@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleArea : AbstractModel
+    public class SubtitleArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Detected subtitle area.</p>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public EraseArea Area{ get; set; }
 
         /// <summary>
         /// <p>Confidence of the detected area.</p><p>Value range: [0, 100].</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

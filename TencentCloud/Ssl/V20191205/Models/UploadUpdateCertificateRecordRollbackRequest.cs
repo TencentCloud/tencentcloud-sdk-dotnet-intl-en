@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadUpdateCertificateRecordRollbackRequest : AbstractModel
+    public class UploadUpdateCertificateRecordRollbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record ID of the certificate pending rollback, obtained through the UpdateCertificateInstance API.
         /// </summary>
-        [JsonProperty("DeployRecordId")]
+        [Newtonsoft.Json.JsonProperty("DeployRecordId")]
         public long? DeployRecordId{ get; set; }
 
 

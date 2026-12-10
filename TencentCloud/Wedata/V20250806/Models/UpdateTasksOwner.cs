@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTasksOwner : AbstractModel
+    public class UpdateTasksOwner : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Describes the result of modifying the task owner.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

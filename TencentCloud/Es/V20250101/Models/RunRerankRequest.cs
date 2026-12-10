@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunRerankRequest : AbstractModel
+    public class RunRerankRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model name, selectable model list: bge-reranker-large, bge-reranker-v2-m3.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Query text.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// List of candidate docs to sort.
         /// </summary>
-        [JsonProperty("Documents")]
+        [Newtonsoft.Json.JsonProperty("Documents")]
         public string[] Documents{ get; set; }
 
         /// <summary>
         /// Number of top documents returned in sorting order. If not specified, return all candidate docs. If the specified top_n value is larger than the number of input candidate docs, return all docs.
         /// </summary>
-        [JsonProperty("TopN")]
+        [Newtonsoft.Json.JsonProperty("TopN")]
         public long? TopN{ get; set; }
 
         /// <summary>
         /// Whether to return the original document for each sorting result inside the result list. Default value: False.
         /// </summary>
-        [JsonProperty("ReturnDocuments")]
+        [Newtonsoft.Json.JsonProperty("ReturnDocuments")]
         public bool? ReturnDocuments{ get; set; }
 
 

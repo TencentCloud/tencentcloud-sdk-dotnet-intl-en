@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInfo : AbstractModel
+    public class TaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Async task ID.
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public long? AsyncRequestId{ get; set; }
 
         /// <summary>
         /// List of all proxies of the current instance.
         /// </summary>
-        [JsonProperty("InstProxyList")]
+        [Newtonsoft.Json.JsonProperty("InstProxyList")]
         public string[] InstProxyList{ get; set; }
 
         /// <summary>
         /// Total number of proxies of the current instance.
         /// </summary>
-        [JsonProperty("InstProxyCount")]
+        [Newtonsoft.Json.JsonProperty("InstProxyCount")]
         public long? InstProxyCount{ get; set; }
 
         /// <summary>
         /// Task creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Task start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: `created` (create), `chosen` (to be executed), `running` (being executed), `failed` (failed), and `finished` (completed).
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// IDs of the proxies that have completed the session killing tasks.
         /// </summary>
-        [JsonProperty("FinishedProxyList")]
+        [Newtonsoft.Json.JsonProperty("FinishedProxyList")]
         public string[] FinishedProxyList{ get; set; }
 
         /// <summary>
         /// IDs of the proxies that failed to execute the session killing tasks.
         /// </summary>
-        [JsonProperty("FailedProxyList")]
+        [Newtonsoft.Json.JsonProperty("FailedProxyList")]
         public string[] FailedProxyList{ get; set; }
 
         /// <summary>
         /// Task end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Task progress.
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

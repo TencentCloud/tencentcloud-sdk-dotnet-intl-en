@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CidrForCcn : AbstractModel
+    public class CidrForCcn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Local CIDR block, including subnet CIDR block and secondary CIDR block
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
         /// Whether the routing policy of the VPC subnet is published to CCN.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublishedToVbc")]
+        [Newtonsoft.Json.JsonProperty("PublishedToVbc")]
         public bool? PublishedToVbc{ get; set; }
 
 

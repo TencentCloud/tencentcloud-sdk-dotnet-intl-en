@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRegistryDetectionHostParam : AbstractModel
+    public class ImageRegistryDetectionHostParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Host UUID.</p>
         /// </summary>
-        [JsonProperty("InstanceUuid")]
+        [Newtonsoft.Json.JsonProperty("InstanceUuid")]
         public string InstanceUuid{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Host quuid</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
 

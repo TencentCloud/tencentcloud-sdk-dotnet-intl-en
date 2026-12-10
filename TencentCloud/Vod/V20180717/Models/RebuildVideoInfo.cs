@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebuildVideoInfo : AbstractModel
+    public class RebuildVideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image quality restoration control parameters.
         /// </summary>
-        [JsonProperty("RepairInfo")]
+        [Newtonsoft.Json.JsonProperty("RepairInfo")]
         public RepairInfo RepairInfo{ get; set; }
 
         /// <summary>
         /// Intelligent frame interpolation control parameters.
         /// </summary>
-        [JsonProperty("VideoFrameInterpolationInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoFrameInterpolationInfo")]
         public VideoFrameInterpolationInfo VideoFrameInterpolationInfo{ get; set; }
 
         /// <summary>
         /// Image super-resolution control parameters.
         /// </summary>
-        [JsonProperty("SuperResolutionInfo")]
+        [Newtonsoft.Json.JsonProperty("SuperResolutionInfo")]
         public SuperResolutionInfo SuperResolutionInfo{ get; set; }
 
         /// <summary>
         /// High dynamic range type control parameter.
         /// </summary>
-        [JsonProperty("HDRInfo")]
+        [Newtonsoft.Json.JsonProperty("HDRInfo")]
         public HDRInfo HDRInfo{ get; set; }
 
         /// <summary>
         /// Video noise reduction control parameters.
         /// </summary>
-        [JsonProperty("VideoDenoiseInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoDenoiseInfo")]
         public VideoDenoiseInfo VideoDenoiseInfo{ get; set; }
 
         /// <summary>
         /// Color enhancement control parameters.
         /// </summary>
-        [JsonProperty("ColorInfo")]
+        [Newtonsoft.Json.JsonProperty("ColorInfo")]
         public ColorEnhanceInfo ColorInfo{ get; set; }
 
         /// <summary>
         /// Detail enhancement control parameters.
         /// </summary>
-        [JsonProperty("SharpInfo")]
+        [Newtonsoft.Json.JsonProperty("SharpInfo")]
         public SharpEnhanceInfo SharpInfo{ get; set; }
 
         /// <summary>
         /// Face enhancement control parameters.
         /// </summary>
-        [JsonProperty("FaceInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceInfo")]
         public FaceEnhanceInfo FaceInfo{ get; set; }
 
         /// <summary>
         /// Low-light control parameters.
         /// </summary>
-        [JsonProperty("LowLightInfo")]
+        [Newtonsoft.Json.JsonProperty("LowLightInfo")]
         public LowLightEnhanceInfo LowLightInfo{ get; set; }
 
         /// <summary>
         /// Scratch removal control parameter.
         /// </summary>
-        [JsonProperty("ScratchRepairInfo")]
+        [Newtonsoft.Json.JsonProperty("ScratchRepairInfo")]
         public ScratchRepairInfo ScratchRepairInfo{ get; set; }
 
         /// <summary>
         /// Artifact removal control parameter.
         /// </summary>
-        [JsonProperty("ArtifactRepairInfo")]
+        [Newtonsoft.Json.JsonProperty("ArtifactRepairInfo")]
         public ArtifactRepairInfo ArtifactRepairInfo{ get; set; }
 
 

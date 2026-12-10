@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6SubnetCidrBlockRequest : AbstractModel
+    public class AssignIpv6SubnetCidrBlockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `ID` of the VPC where the subnet is located, such as `vpc-f49l6u0z`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The assigned `IPv6` subnet IP range list.
         /// </summary>
-        [JsonProperty("Ipv6SubnetCidrBlocks")]
+        [Newtonsoft.Json.JsonProperty("Ipv6SubnetCidrBlocks")]
         public Ipv6SubnetCidrBlock[] Ipv6SubnetCidrBlocks{ get; set; }
 
 

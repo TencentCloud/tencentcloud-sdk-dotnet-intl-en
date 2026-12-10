@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableZoneAffinityInfo : AbstractModel
+    public class AvailableZoneAffinityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable availability zone forwarding affinity. true: enable availability zone forwarding affinity; false: enable availability zone forwarding affinity.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// The availability zone forwarding affinity failure threshold. When the healthy ratio of backend services in an availability zone is less than this threshold, the Cloud Load Balancer will exit availability zone forwarding affinity and convert to forwarding across all availability zones.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExitRatio")]
+        [Newtonsoft.Json.JsonProperty("ExitRatio")]
         public ulong? ExitRatio{ get; set; }
 
         /// <summary>
         /// The threshold for re-enabling availability zone forwarding affinity. When forwarding is in all availability zones and the proportion of healthy backend services in the Cloud Load Balancer availability zone is greater than or equal to this threshold, the CLB will enter availability zone forwarding affinity again.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReentryRatio")]
+        [Newtonsoft.Json.JsonProperty("ReentryRatio")]
         public ulong? ReentryRatio{ get; set; }
 
 

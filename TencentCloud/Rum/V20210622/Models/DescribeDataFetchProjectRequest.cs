@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataFetchProjectRequest : AbstractModel
+    public class DescribeDataFetchProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// `allcount`: performance view; `day`: 14-day data; `condition`: condition list; `area`: request speed distribution; `nettype`/`version`/`platform`/`isp`/`region`/`device`/`browser`/`ext1`/`ext2`/`ext3`/`ret`/`status`/`from`/`url`/`env`: network/platform view; version view; device view; ISP view; region view; browser view; custom view, and so on.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Custom 2
         /// </summary>
-        [JsonProperty("ExtSecond")]
+        [Newtonsoft.Json.JsonProperty("ExtSecond")]
         public string ExtSecond{ get; set; }
 
         /// <summary>
         /// Browser engine
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// ISP
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// Source page
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// Log level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Brand
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("VersionNum")]
+        [Newtonsoft.Json.JsonProperty("VersionNum")]
         public string VersionNum{ get; set; }
 
         /// <summary>
         /// Platform
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// Custom 3
         /// </summary>
-        [JsonProperty("ExtThird")]
+        [Newtonsoft.Json.JsonProperty("ExtThird")]
         public string ExtThird{ get; set; }
 
         /// <summary>
         /// Custom 1
         /// </summary>
-        [JsonProperty("ExtFirst")]
+        [Newtonsoft.Json.JsonProperty("ExtFirst")]
         public string ExtFirst{ get; set; }
 
         /// <summary>
         /// Network type
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Model
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public string Device{ get; set; }
 
         /// <summary>
         /// Whether it is outside the Chinese mainland
         /// </summary>
-        [JsonProperty("IsAbroad")]
+        [Newtonsoft.Json.JsonProperty("IsAbroad")]
         public string IsAbroad{ get; set; }
 
         /// <summary>
         /// OS
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// Browser
         /// </summary>
-        [JsonProperty("Browser")]
+        [Newtonsoft.Json.JsonProperty("Browser")]
         public string Browser{ get; set; }
 
         /// <summary>
         /// Duration calculation method
         /// </summary>
-        [JsonProperty("CostType")]
+        [Newtonsoft.Json.JsonProperty("CostType")]
         public string CostType{ get; set; }
 
         /// <summary>
         /// Source
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Environment
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public string Env{ get; set; }
 
         /// <summary>
         /// HTTP status code.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// retcode
         /// </summary>
-        [JsonProperty("Ret")]
+        [Newtonsoft.Json.JsonProperty("Ret")]
         public string Ret{ get; set; }
 
 

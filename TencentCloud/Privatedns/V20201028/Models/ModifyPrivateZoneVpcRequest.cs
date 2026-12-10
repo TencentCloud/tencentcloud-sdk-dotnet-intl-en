@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrivateZoneVpcRequest : AbstractModel
+    public class ModifyPrivateZoneVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private domain ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// List of all VPCs associated with private domain
         /// </summary>
-        [JsonProperty("VpcSet")]
+        [Newtonsoft.Json.JsonProperty("VpcSet")]
         public VpcInfo[] VpcSet{ get; set; }
 
         /// <summary>
         /// List of authorized accounts' VPCs to associate with the private domain
         /// </summary>
-        [JsonProperty("AccountVpcSet")]
+        [Newtonsoft.Json.JsonProperty("AccountVpcSet")]
         public AccountVpcInfo[] AccountVpcSet{ get; set; }
 
 

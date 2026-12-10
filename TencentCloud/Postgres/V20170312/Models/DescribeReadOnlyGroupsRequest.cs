@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReadOnlyGroupsRequest : AbstractModel
+    public class DescribeReadOnlyGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// read-only-group-id: Filter by read-only group ID, type string.
         /// Note: in the filter criteria of this parameter, db-master-instance-id must be specified.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Specifies the number of items per page. default value: 10. maximum value: 99.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Specify which page is displayed. Default value: 1 (the first page).
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Specifies the sorting basis for queries. currently supports: ROGroupId, CreateTime, Name. default value: CreateTime.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Specifies the sorting basis type for queries. currently supports: desc, asc. default value: asc.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

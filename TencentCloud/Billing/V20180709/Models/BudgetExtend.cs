@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetExtend : AbstractModel
+    public class BudgetExtend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Budget Name
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// Budget limit
         /// </summary>
-        [JsonProperty("BudgetQuota")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
 
         /// <summary>
         /// DAY, MONTH, QUARTER, YEAR
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// BILL System bill, CONSUMPTION Consumption bill
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// COST Original price, REAL_COST Actual fee, CASH Cash, INCENTIVE Free credit, VOUCHER Voucher, TRANSFER Allocated fees (royalty amount), TAX Tax, AMOUNT_BEFORE_TAX Cash payment (before tax)
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// Validity start time 2025-01-01
         /// </summary>
-        [JsonProperty("PeriodBegin")]
+        [Newtonsoft.Json.JsonProperty("PeriodBegin")]
         public string PeriodBegin{ get; set; }
 
         /// <summary>
         /// Validity end time 2025-12-01
         /// </summary>
-        [JsonProperty("PeriodEnd")]
+        [Newtonsoft.Json.JsonProperty("PeriodEnd")]
         public string PeriodEnd{ get; set; }
 
         /// <summary>
         /// COST,USAGE,RI,SP
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// FIX fixed value, CYCLE different value
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// threshold alert
         /// </summary>
-        [JsonProperty("WarnJson")]
+        [Newtonsoft.Json.JsonProperty("WarnJson")]
         public BudgetWarn[] WarnJson{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public ulong? PayerUin{ get; set; }
 
         /// <summary>
         /// fluctuation alert
         /// </summary>
-        [JsonProperty("WaveThresholdJson")]
+        [Newtonsoft.Json.JsonProperty("WaveThresholdJson")]
         public WaveThresholdForm[] WaveThresholdJson{ get; set; }
 
         /// <summary>
         /// Budget remark
         /// </summary>
-        [JsonProperty("BudgetNote")]
+        [Newtonsoft.Json.JsonProperty("BudgetNote")]
         public string BudgetNote{ get; set; }
 
         /// <summary>
         /// Custom sending object information
         /// </summary>
-        [JsonProperty("SendDetail")]
+        [Newtonsoft.Json.JsonProperty("SendDetail")]
         public string SendDetail{ get; set; }
 
         /// <summary>
         /// Default uin sent
         /// </summary>
-        [JsonProperty("DefaultMode")]
+        [Newtonsoft.Json.JsonProperty("DefaultMode")]
         public long? DefaultMode{ get; set; }
 
         /// <summary>
         /// CUS custom budget, ZERO_COST zero-cost budget template, BY_MONTH monthly cost budget template
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public string TemplateType{ get; set; }
 
         /// <summary>
         /// (1, "Not over budget")
         /// (2, "Overspend")
         /// </summary>
-        [JsonProperty("MoneyStatus")]
+        [Newtonsoft.Json.JsonProperty("MoneyStatus")]
         public long? MoneyStatus{ get; set; }
 
         /// <summary>
         /// Reminder count
         /// </summary>
-        [JsonProperty("RemindTimes")]
+        [Newtonsoft.Json.JsonProperty("RemindTimes")]
         public long? RemindTimes{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update budget time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Associated Id of the budget
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
@@ -158,39 +156,39 @@ namespace TencentCloud.Billing.V20180709.Models
         /// FORECAST_HAS_DATA (Set up prediction with predictive data)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HasForecast")]
+        [Newtonsoft.Json.JsonProperty("HasForecast")]
         public string HasForecast{ get; set; }
 
         /// <summary>
         /// predicted fee
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForecastCost")]
+        [Newtonsoft.Json.JsonProperty("ForecastCost")]
         public string ForecastCost{ get; set; }
 
         /// <summary>
         /// Projection progress
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForecastProgress")]
+        [Newtonsoft.Json.JsonProperty("ForecastProgress")]
         public string ForecastProgress{ get; set; }
 
         /// <summary>
         /// actual fee
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// Custom send
         /// </summary>
-        [JsonProperty("BudgetSendInfoForm")]
+        [Newtonsoft.Json.JsonProperty("BudgetSendInfoForm")]
         public BudgetSendInfoDto[] BudgetSendInfoForm{ get; set; }
 
         /// <summary>
         /// current cycle
         /// </summary>
-        [JsonProperty("CurDateDesc")]
+        [Newtonsoft.Json.JsonProperty("CurDateDesc")]
         public string CurDateDesc{ get; set; }
 
         /// <summary>
@@ -199,28 +197,28 @@ namespace TencentCloud.Billing.V20180709.Models
         /// UNACTIVATED Invalid
         /// ACTIVATED To be effective
         /// </summary>
-        [JsonProperty("BudgetStatus")]
+        [Newtonsoft.Json.JsonProperty("BudgetStatus")]
         public string BudgetStatus{ get; set; }
 
         /// <summary>
         /// Budget dimension range condition
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DimensionsRange")]
+        [Newtonsoft.Json.JsonProperty("DimensionsRange")]
         public BudgetConditionsForm DimensionsRange{ get; set; }
 
         /// <summary>
         /// Budget progress
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BudgetProgress")]
+        [Newtonsoft.Json.JsonProperty("BudgetProgress")]
         public string BudgetProgress{ get; set; }
 
         /// <summary>
         /// Budget Type is set to budget planning and returns the budget limit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BudgetQuotaJson")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuotaJson")]
         public BudgetPlan[] BudgetQuotaJson{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NumberInfo : AbstractModel
+    public class NumberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// Bound outbound call skill group.
         /// </summary>
-        [JsonProperty("CallOutSkillGroupIds")]
+        [Newtonsoft.Json.JsonProperty("CallOutSkillGroupIds")]
         public ulong?[] CallOutSkillGroupIds{ get; set; }
 
         /// <summary>
         /// Number status, 1-normal, 2-disabled due to overdue payment, 4-disabled by the administrator, 5-disabled due to violation.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
 

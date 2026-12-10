@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineFixRecord : AbstractModel
+    public class BaselineFixRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Primary key ID of the correction record.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Tenant AppID.</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Basic information of the repaired detection item.</p>
         /// </summary>
-        [JsonProperty("ItemInfo")]
+        [Newtonsoft.Json.JsonProperty("ItemInfo")]
         public BaselineItem ItemInfo{ get; set; }
 
         /// <summary>
         /// <p>Host asset information involved in this fix. null when no data is available.</p>
         /// </summary>
-        [JsonProperty("HostInfo")]
+        [Newtonsoft.Json.JsonProperty("HostInfo")]
         public BaselineHostAsset HostInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster asset information. The value is null if no data is available.</p>
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public BaselineClusterAsset ClusterInfo{ get; set; }
 
         /// <summary>
         /// <p>Asset type: HOST (host), CLUSTER (container cluster).</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Repair completion time.</p>
         /// </summary>
-        [JsonProperty("FixTime")]
+        [Newtonsoft.Json.JsonProperty("FixTime")]
         public string FixTime{ get; set; }
 
         /// <summary>
         /// <p>The time when the risk was first detected.</p>
         /// </summary>
-        [JsonProperty("DiscoveryTime")]
+        [Newtonsoft.Json.JsonProperty("DiscoveryTime")]
         public string DiscoveryTime{ get; set; }
 
 

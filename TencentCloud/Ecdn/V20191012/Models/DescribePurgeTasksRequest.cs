@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurgeTasksRequest : AbstractModel
+    public class DescribePurgeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Purge type to be queried. url: query URL purge records; path: query directory purge records.
         /// </summary>
-        [JsonProperty("PurgeType")]
+        [Newtonsoft.Json.JsonProperty("PurgeType")]
         public string PurgeType{ get; set; }
 
         /// <summary>
         /// Start time, such as 2018-08-08 00:00:00
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time, such as 2018-08-08 23:59:59
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Task ID returned during submission. Either `TaskId` or start time must be specified for a query.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0 (starting from entry 0).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination limit. Default value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Query keyword. Please enter a domain name or full URL beginning with `http(s)://`.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Specified task status to be queried. fail: failed, done: succeeded, process: purging.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

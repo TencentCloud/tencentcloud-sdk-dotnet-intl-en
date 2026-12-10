@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreDetail : AbstractModel
+    public class ScoreDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Deduction item types. Valid values: availability, maintainability, performance, and reliability.
         /// </summary>
-        [JsonProperty("IssueType")]
+        [Newtonsoft.Json.JsonProperty("IssueType")]
         public string IssueType{ get; set; }
 
         /// <summary>
         /// Total scores deducted.
         /// </summary>
-        [JsonProperty("ScoreLost")]
+        [Newtonsoft.Json.JsonProperty("ScoreLost")]
         public long? ScoreLost{ get; set; }
 
         /// <summary>
         /// Upper limit of the deducted scores.
         /// </summary>
-        [JsonProperty("ScoreLostMax")]
+        [Newtonsoft.Json.JsonProperty("ScoreLostMax")]
         public long? ScoreLostMax{ get; set; }
 
         /// <summary>
         /// Deduction item list.
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public ScoreItem[] Items{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLineageRequest : AbstractModel
+    public class ListLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Entity unique ID.
         /// </summary>
-        [JsonProperty("ResourceUniqueId")]
+        [Newtonsoft.Json.JsonProperty("ResourceUniqueId")]
         public string ResourceUniqueId{ get; set; }
 
         /// <summary>
         /// Entity type TABLE|METRIC|MODEL|SERVICE|COLUMN.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Lineage direction INPUT｜OUTPUT.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// Page number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Pagination size.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Source: WEDATA|THIRD default WEDATA.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
 

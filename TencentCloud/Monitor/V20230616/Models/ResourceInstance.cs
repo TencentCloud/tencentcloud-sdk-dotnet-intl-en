@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceInstance : AbstractModel
+    public class ResourceInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Service name</p>
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Ready?</p>
         /// </summary>
-        [JsonProperty("IsReady")]
+        [Newtonsoft.Json.JsonProperty("IsReady")]
         public bool? IsReady{ get; set; }
 
 

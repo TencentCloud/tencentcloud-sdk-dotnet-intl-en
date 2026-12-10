@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetail : AbstractModel
+    public class InstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka cluster instance Id.</p>.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <P>Specifies the name of the ckafka cluster instance.</p>.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <P>Specifies the vip information for accessing the instance.</p>.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <P>Specifies the port information to access the instance.</p>.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
         /// <summary>
         /// <p>Specifies the virtual IP list.</p>.
         /// </summary>
-        [JsonProperty("VipList")]
+        [Newtonsoft.Json.JsonProperty("VipList")]
         public VipEntity[] VipList{ get; set; }
 
         /// <summary>
         /// <p>Instance status. 0: Creating, 1: Running, 2: Deleting, 3: Deleted, 5: Isolated, 7: Upgrading, -1: Creation failed</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Specifies the instance bandwidth in Mbps.</p>.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>Specifies the disk size of the ckafka cluster instance, in gb.</p>.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>Specifies the available zone ID.</p>.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>vpcId. if empty, indicates a basic network.</p>.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <P>Subnet id.</p>.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <P>Specifies whether to renew the instance. int enumeration value: 1 means auto-renew, 2 means explicitly no auto-renew.</p>.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Specifies the instance status. valid values: 1 (healthy), 2 (alarm), 3 (instance status exception).</p>.
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// <P>Specifies the instance status information.</p>.
         /// </summary>
-        [JsonProperty("HealthyMessage")]
+        [Newtonsoft.Json.JsonProperty("HealthyMessage")]
         public string HealthyMessage{ get; set; }
 
         /// <summary>
         /// <P>Specifies the instance creation time.</p>.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <P>Specifies the instance expiration time.</p>.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <P>Specifies whether it is an internal customer. a value of 1 indicates an internal customer.</p>.
         /// </summary>
-        [JsonProperty("IsInternal")]
+        [Newtonsoft.Json.JsonProperty("IsInternal")]
         public long? IsInternal{ get; set; }
 
         /// <summary>
         /// <p>Specifies the number of topics.</p>.
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// <P>Specifies the identifier tag.</p>.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>kafka version information.</p>.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <P>Specifies the cross-availability zone.</p>.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <P>Specifies the ckafka sales type.</p>.
         /// </summary>
-        [JsonProperty("Cvm")]
+        [Newtonsoft.Json.JsonProperty("Cvm")]
         public long? Cvm{ get; set; }
 
         /// <summary>
         /// <P>Specifies the ckafka cluster instance type.</p>.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <P>Specifies the disk type of the ckafka cluster instance.</p>.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of topics for current specifications.</p>.
         /// </summary>
-        [JsonProperty("MaxTopicNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNumber")]
         public long? MaxTopicNumber{ get; set; }
 
         /// <summary>
         /// <p>Specifies the maximum number of partitions for current specifications.</p>.
         /// </summary>
-        [JsonProperty("MaxPartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxPartitionNumber")]
         public long? MaxPartitionNumber{ get; set; }
 
         /// <summary>
         /// <P>Specifies the planned configuration upgrade time.</p>.
         /// </summary>
-        [JsonProperty("RebalanceTime")]
+        [Newtonsoft.Json.JsonProperty("RebalanceTime")]
         public string RebalanceTime{ get; set; }
 
         /// <summary>
         /// <P>Current number of partitions of the instance.</p>.
         /// </summary>
-        [JsonProperty("PartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("PartitionNumber")]
         public ulong? PartitionNumber{ get; set; }
 
         /// <summary>
         /// <P>Specifies the public network bandwidth type of the ckafka cluster instance.</p>.
         /// </summary>
-        [JsonProperty("PublicNetworkChargeType")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkChargeType")]
         public string PublicNetworkChargeType{ get; set; }
 
         /// <summary>
         /// <p>Specifies the public network bandwidth. value range: 3Mbps to 999Mbps. only supported in pro edition.</p>.
         /// </summary>
-        [JsonProperty("PublicNetwork")]
+        [Newtonsoft.Json.JsonProperty("PublicNetwork")]
         public long? PublicNetwork{ get; set; }
 
         /// <summary>
         /// <P>Specifies the underlying cluster type of the ckafka cluster instance.</p>.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <P>Specifies the instance feature list.</p>.
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string[] Features{ get; set; }
 
         /// <summary>
         /// <p>Message retention size at the instance level</p><p>Measurement unit: byte</p><p>Default value: -1</p><p>Message retention size at the instance level</p>
         /// </summary>
-        [JsonProperty("RetentionBytes")]
+        [Newtonsoft.Json.JsonProperty("RetentionBytes")]
         public long? RetentionBytes{ get; set; }
 
 

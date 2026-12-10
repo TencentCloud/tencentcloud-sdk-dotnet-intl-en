@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Certificates : AbstractModel
+    public class Certificates : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User uin.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Project id.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// wosign.
         /// sheca.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
@@ -133,319 +131,319 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 100: cfca ov wildcard ssl certificate.
         /// 101: cfca enhanced (ev) ssl certificate.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Certificate type. ca = client certificate; svr = server certificate.
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// Certificate product name.
         /// </summary>
-        [JsonProperty("ProductZhName")]
+        [Newtonsoft.Json.JsonProperty("ProductZhName")]
         public string ProductZhName{ get; set; }
 
         /// <summary>
         /// Primary domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Remark name.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Certificate status: 0 = under review, 1 = approved, 2 = review failed, 3 = expired, 4 = dns record added automatically, 5 = enterprise certificate, pending documentation submission, 6 = order cancellation in progress, 7 = canceled, 8 = documents submitted, pending upload of confirmation letter, 9 = certificate revocation in progress, 10 = revoked, 11 = reissue in progress, 12 = pending upload of revocation confirmation letter, 13 = free certificate pending documentation submission, 14 = certificate refunded, 15 = certificate migration in progress.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Certificate extended information.
         /// </summary>
-        [JsonProperty("CertificateExtra")]
+        [Newtonsoft.Json.JsonProperty("CertificateExtra")]
         public CertificateExtra CertificateExtra{ get; set; }
 
         /// <summary>
         /// Vulnerability scanning status: INACTIVE = not enabled, ACTIVE = enabled.
         /// </summary>
-        [JsonProperty("VulnerabilityStatus")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityStatus")]
         public string VulnerabilityStatus{ get; set; }
 
         /// <summary>
         /// Status information.
         /// </summary>
-        [JsonProperty("StatusMsg")]
+        [Newtonsoft.Json.JsonProperty("StatusMsg")]
         public string StatusMsg{ get; set; }
 
         /// <summary>
         /// Validation type: DNS_AUTO = automatic dns validation, DNS = manual dns validation, FILE = file verification, DNS_PROXY = dns proxy validation, FILE_PROXY = file proxy verification.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// Certificate validation time.
         /// </summary>
-        [JsonProperty("CertBeginTime")]
+        [Newtonsoft.Json.JsonProperty("CertBeginTime")]
         public string CertBeginTime{ get; set; }
 
         /// <summary>
         /// Certificate expiration time.
         /// </summary>
-        [JsonProperty("CertEndTime")]
+        [Newtonsoft.Json.JsonProperty("CertEndTime")]
         public string CertEndTime{ get; set; }
 
         /// <summary>
         /// Certificate validity period (month).
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public string ValidityPeriod{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// Certificate id.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Multiple domain names contained in the certificate (including the primary domain name).
         /// </summary>
-        [JsonProperty("SubjectAltName")]
+        [Newtonsoft.Json.JsonProperty("SubjectAltName")]
         public string[] SubjectAltName{ get; set; }
 
         /// <summary>
         /// Certificate type name.
         /// </summary>
-        [JsonProperty("PackageTypeName")]
+        [Newtonsoft.Json.JsonProperty("PackageTypeName")]
         public string PackageTypeName{ get; set; }
 
         /// <summary>
         /// Status name.
         /// </summary>
-        [JsonProperty("StatusName")]
+        [Newtonsoft.Json.JsonProperty("StatusName")]
         public string StatusName{ get; set; }
 
         /// <summary>
         /// Specifies whether the customer is a vip customer. true indicates yes and false indicates no.
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// Specifies whether it is a dv version certificate. true indicates yes and false indicates no.
         /// </summary>
-        [JsonProperty("IsDv")]
+        [Newtonsoft.Json.JsonProperty("IsDv")]
         public bool? IsDv{ get; set; }
 
         /// <summary>
         /// Specifies whether it is a wildcard domain name certificate. true indicates yes and false indicates no.
         /// </summary>
-        [JsonProperty("IsWildcard")]
+        [Newtonsoft.Json.JsonProperty("IsWildcard")]
         public bool? IsWildcard{ get; set; }
 
         /// <summary>
         /// Whether the vulnerability scanning feature is enabled.
         /// </summary>
-        [JsonProperty("IsVulnerability")]
+        [Newtonsoft.Json.JsonProperty("IsVulnerability")]
         public bool? IsVulnerability{ get; set; }
 
         /// <summary>
         /// Whether it is renewable.
         /// </summary>
-        [JsonProperty("RenewAble")]
+        [Newtonsoft.Json.JsonProperty("RenewAble")]
         public bool? RenewAble{ get; set; }
 
         /// <summary>
         /// Project information.
         /// </summary>
-        [JsonProperty("ProjectInfo")]
+        [Newtonsoft.Json.JsonProperty("ProjectInfo")]
         public ProjectInfo ProjectInfo{ get; set; }
 
         /// <summary>
         /// Associated cloud resources are temporarily unavailable.
         /// </summary>
-        [JsonProperty("BoundResource")]
+        [Newtonsoft.Json.JsonProperty("BoundResource")]
         public string[] BoundResource{ get; set; }
 
         /// <summary>
         /// Whether it can be deployed.
         /// </summary>
-        [JsonProperty("Deployable")]
+        [Newtonsoft.Json.JsonProperty("Deployable")]
         public bool? Deployable{ get; set; }
 
         /// <summary>
         /// Tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Whether expiration notice has been ignored.
         /// </summary>
-        [JsonProperty("IsIgnore")]
+        [Newtonsoft.Json.JsonProperty("IsIgnore")]
         public bool? IsIgnore{ get; set; }
 
         /// <summary>
         /// Whether it is a China SM certificate.
         /// </summary>
-        [JsonProperty("IsSM")]
+        [Newtonsoft.Json.JsonProperty("IsSM")]
         public bool? IsSM{ get; set; }
 
         /// <summary>
         /// Certificate algorithm.
         /// </summary>
-        [JsonProperty("EncryptAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgorithm")]
         public string EncryptAlgorithm{ get; set; }
 
         /// <summary>
         /// Encryption algorithm for upload ca certificate.
         /// </summary>
-        [JsonProperty("CAEncryptAlgorithms")]
+        [Newtonsoft.Json.JsonProperty("CAEncryptAlgorithms")]
         public string[] CAEncryptAlgorithms{ get; set; }
 
         /// <summary>
         /// Expiration time for upload ca certificate.
         /// </summary>
-        [JsonProperty("CAEndTimes")]
+        [Newtonsoft.Json.JsonProperty("CAEndTimes")]
         public string[] CAEndTimes{ get; set; }
 
         /// <summary>
         /// Common name of the upload ca certificate.
         /// </summary>
-        [JsonProperty("CACommonNames")]
+        [Newtonsoft.Json.JsonProperty("CACommonNames")]
         public string[] CACommonNames{ get; set; }
 
         /// <summary>
         /// Certificate prereview information.
         /// </summary>
-        [JsonProperty("PreAuditInfo")]
+        [Newtonsoft.Json.JsonProperty("PreAuditInfo")]
         public PreAuditInfo PreAuditInfo{ get; set; }
 
         /// <summary>
         /// Whether to auto-renew.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Hosting status: 0, hosting; 5, resource replacement; 10, hosting completed; -1, not hosted. 
         /// </summary>
-        [JsonProperty("HostingStatus")]
+        [Newtonsoft.Json.JsonProperty("HostingStatus")]
         public long? HostingStatus{ get; set; }
 
         /// <summary>
         /// Hosting completion time.
         /// </summary>
-        [JsonProperty("HostingCompleteTime")]
+        [Newtonsoft.Json.JsonProperty("HostingCompleteTime")]
         public string HostingCompleteTime{ get; set; }
 
         /// <summary>
         /// Manage the new certificate id.
         /// </summary>
-        [JsonProperty("HostingRenewCertId")]
+        [Newtonsoft.Json.JsonProperty("HostingRenewCertId")]
         public string HostingRenewCertId{ get; set; }
 
         /// <summary>
         /// Existing renewal certificate id.
         /// </summary>
-        [JsonProperty("HasRenewOrder")]
+        [Newtonsoft.Json.JsonProperty("HasRenewOrder")]
         public string HasRenewOrder{ get; set; }
 
         /// <summary>
         /// Indicates whether the original certificate is deleted during reissue.
         /// </summary>
-        [JsonProperty("ReplaceOriCertIsDelete")]
+        [Newtonsoft.Json.JsonProperty("ReplaceOriCertIsDelete")]
         public bool? ReplaceOriCertIsDelete{ get; set; }
 
         /// <summary>
         /// Indicates whether it is about to expire. a certificate is about to expire if it will expire within 30 days.
         /// </summary>
-        [JsonProperty("IsExpiring")]
+        [Newtonsoft.Json.JsonProperty("IsExpiring")]
         public bool? IsExpiring{ get; set; }
 
         /// <summary>
         /// Add validation expiration date for DV certificate
         /// </summary>
-        [JsonProperty("DVAuthDeadline")]
+        [Newtonsoft.Json.JsonProperty("DVAuthDeadline")]
         public string DVAuthDeadline{ get; set; }
 
         /// <summary>
         /// Domain verification passed time.
         /// </summary>
-        [JsonProperty("ValidationPassedTime")]
+        [Newtonsoft.Json.JsonProperty("ValidationPassedTime")]
         public string ValidationPassedTime{ get; set; }
 
         /// <summary>
         /// Multiple domain names associated with the certificate.
         /// </summary>
-        [JsonProperty("CertSANs")]
+        [Newtonsoft.Json.JsonProperty("CertSANs")]
         public string[] CertSANs{ get; set; }
 
         /// <summary>
         /// Domain verification rejection information.
         /// </summary>
-        [JsonProperty("AwaitingValidationMsg")]
+        [Newtonsoft.Json.JsonProperty("AwaitingValidationMsg")]
         public string AwaitingValidationMsg{ get; set; }
 
         /// <summary>
         /// Whether to allow downloading.
         /// </summary>
-        [JsonProperty("AllowDownload")]
+        [Newtonsoft.Json.JsonProperty("AllowDownload")]
         public bool? AllowDownload{ get; set; }
 
         /// <summary>
         /// Whether all certificate domain names are managed and resolved by dnspod.
         /// </summary>
-        [JsonProperty("IsDNSPODResolve")]
+        [Newtonsoft.Json.JsonProperty("IsDNSPODResolve")]
         public bool? IsDNSPODResolve{ get; set; }
 
         /// <summary>
         /// Whether the certificate is purchased with benefit points.
         /// </summary>
-        [JsonProperty("IsPackage")]
+        [Newtonsoft.Json.JsonProperty("IsPackage")]
         public bool? IsPackage{ get; set; }
 
         /// <summary>
         /// Whether there is a private key password.
         /// </summary>
-        [JsonProperty("KeyPasswordCustomFlag")]
+        [Newtonsoft.Json.JsonProperty("KeyPasswordCustomFlag")]
         public bool? KeyPasswordCustomFlag{ get; set; }
 
         /// <summary>
         /// Types of web servers supported for download: nginx, apache, iis, tomcat, jks, root, other.
         /// </summary>
-        [JsonProperty("SupportDownloadType")]
+        [Newtonsoft.Json.JsonProperty("SupportDownloadType")]
         public SupportDownloadType SupportDownloadType{ get; set; }
 
         /// <summary>
         /// Certificate revocation completion time.
         /// </summary>
-        [JsonProperty("CertRevokedTime")]
+        [Newtonsoft.Json.JsonProperty("CertRevokedTime")]
         public string CertRevokedTime{ get; set; }
 
         /// <summary>
         /// Hosted resource type list.
         /// </summary>
-        [JsonProperty("HostingResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("HostingResourceTypes")]
         public string[] HostingResourceTypes{ get; set; }
 
         /// <summary>
         /// Managed configuration information.
         /// </summary>
-        [JsonProperty("HostingConfig")]
+        [Newtonsoft.Json.JsonProperty("HostingConfig")]
         public HostingConfig HostingConfig{ get; set; }
 
 

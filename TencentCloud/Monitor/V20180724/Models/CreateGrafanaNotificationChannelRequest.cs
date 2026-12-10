@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGrafanaNotificationChannelRequest : AbstractModel
+    public class CreateGrafanaNotificationChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TCMG instance ID, such as “grafana-abcdefgh”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Alert channel name, such as “test”.
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// Default value: `1`. This parameter has been deprecated. Please use `OrganizationIds` instead.
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public long? OrgId{ get; set; }
 
         /// <summary>
         /// Array of notification channel IDs
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public string[] Receivers{ get; set; }
 
         /// <summary>
         /// Array of extra organization IDs. This parameter has been deprecated. Please use `OrganizationIds` instead.
         /// </summary>
-        [JsonProperty("ExtraOrgIds")]
+        [Newtonsoft.Json.JsonProperty("ExtraOrgIds")]
         public string[] ExtraOrgIds{ get; set; }
 
         /// <summary>
         /// Array of all valid organization IDs. Default value: `1`.
         /// </summary>
-        [JsonProperty("OrganizationIds")]
+        [Newtonsoft.Json.JsonProperty("OrganizationIds")]
         public string[] OrganizationIds{ get; set; }
 
 

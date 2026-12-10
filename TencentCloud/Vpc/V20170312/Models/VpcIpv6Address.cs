@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcIpv6Address : AbstractModel
+    public class VpcIpv6Address : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC` private `IPv6` address
         /// </summary>
-        [JsonProperty("Ipv6Address")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Address")]
         public string Ipv6Address{ get; set; }
 
         /// <summary>
         /// The `IPv6` `CIDR` belonging to the subnet.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// `IPv6` type.
         /// </summary>
-        [JsonProperty("Ipv6AddressType")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressType")]
         public string Ipv6AddressType{ get; set; }
 
         /// <summary>
         /// `IPv6` application time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

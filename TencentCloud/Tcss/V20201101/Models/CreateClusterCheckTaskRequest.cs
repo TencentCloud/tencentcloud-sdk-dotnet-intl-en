@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterCheckTaskRequest : AbstractModel
+    public class CreateClusterCheckTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information of the specified cluster to be scanned
         /// </summary>
-        [JsonProperty("ClusterCheckTaskList")]
+        [Newtonsoft.Json.JsonProperty("ClusterCheckTaskList")]
         public ClusterCheckTaskItem[] ClusterCheckTaskList{ get; set; }
 
 

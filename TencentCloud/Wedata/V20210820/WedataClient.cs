@@ -18,25 +18,22 @@
 namespace TencentCloud.Wedata.V20210820
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Wedata.V20210820.Models;
 
-   public class WedataClient : AbstractClient{
+   public class WedataClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "wedata.intl.tencentcloudapi.com";
        private const string version = "2021-08-20";
-       private const string sdkVersion = "SDK_NET_3.0.1436";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public WedataClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public WedataClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Wedata.V20210820
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public WedataClient(Credential credential, string region, ClientProfile profile)
+        public WedataClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -1688,27 +1685,6 @@ namespace TencentCloud.Wedata.V20210820
         public DescribeDimensionScoreResponse DescribeDimensionScoreSync(DescribeDimensionScoreRequest req)
         {
             return InternalRequestAsync<DescribeDimensionScoreResponse>(req, "DescribeDimensionScore")
-                .ConfigureAwait(false).GetAwaiter().GetResult();
-        }
-
-        /// <summary>
-        /// Paginated Query of Trial Run Instance List
-        /// </summary>
-        /// <param name="req"><see cref="DescribeDrInstancePageRequest"/></param>
-        /// <returns><see cref="DescribeDrInstancePageResponse"/></returns>
-        public Task<DescribeDrInstancePageResponse> DescribeDrInstancePage(DescribeDrInstancePageRequest req)
-        {
-            return InternalRequestAsync<DescribeDrInstancePageResponse>(req, "DescribeDrInstancePage");
-        }
-
-        /// <summary>
-        /// Paginated Query of Trial Run Instance List
-        /// </summary>
-        /// <param name="req"><see cref="DescribeDrInstancePageRequest"/></param>
-        /// <returns><see cref="DescribeDrInstancePageResponse"/></returns>
-        public DescribeDrInstancePageResponse DescribeDrInstancePageSync(DescribeDrInstancePageRequest req)
-        {
-            return InternalRequestAsync<DescribeDrInstancePageResponse>(req, "DescribeDrInstancePage")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3374,27 +3350,6 @@ namespace TencentCloud.Wedata.V20210820
         public DescribeTaskByCycleResponse DescribeTaskByCycleSync(DescribeTaskByCycleRequest req)
         {
             return InternalRequestAsync<DescribeTaskByCycleResponse>(req, "DescribeTaskByCycle")
-                .ConfigureAwait(false).GetAwaiter().GetResult();
-        }
-
-        /// <summary>
-        /// Task Status Cycle Growth Trend
-        /// </summary>
-        /// <param name="req"><see cref="DescribeTaskByCycleReportRequest"/></param>
-        /// <returns><see cref="DescribeTaskByCycleReportResponse"/></returns>
-        public Task<DescribeTaskByCycleReportResponse> DescribeTaskByCycleReport(DescribeTaskByCycleReportRequest req)
-        {
-            return InternalRequestAsync<DescribeTaskByCycleReportResponse>(req, "DescribeTaskByCycleReport");
-        }
-
-        /// <summary>
-        /// Task Status Cycle Growth Trend
-        /// </summary>
-        /// <param name="req"><see cref="DescribeTaskByCycleReportRequest"/></param>
-        /// <returns><see cref="DescribeTaskByCycleReportResponse"/></returns>
-        public DescribeTaskByCycleReportResponse DescribeTaskByCycleReportSync(DescribeTaskByCycleReportRequest req)
-        {
-            return InternalRequestAsync<DescribeTaskByCycleReportResponse>(req, "DescribeTaskByCycleReport")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

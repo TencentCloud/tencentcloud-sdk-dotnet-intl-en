@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationUnit : AbstractModel
+    public class AllocationUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cost allocation unit ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public ulong? NodeId{ get; set; }
 
         /// <summary>
         /// Specifies the name of a cost allocation rule.
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeyName")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeyName")]
         public string TreeNodeUniqKeyName{ get; set; }
 
 

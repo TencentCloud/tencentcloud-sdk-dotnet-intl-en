@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetConsumerGroupOffsetRequest : AbstractModel
+    public class ResetConsumerGroupOffsetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscription instance ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// Subscribed Kafka topic
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Consumer group name. The full name of the actual consumer group is in the form: consumer-grp-#{SubscribeId}-#{ConsumerGroupName}.
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// The partition number of offset needs to be modified.
         /// </summary>
-        [JsonProperty("PartitionNos")]
+        [Newtonsoft.Json.JsonProperty("PartitionNos")]
         public long?[] PartitionNos{ get; set; }
 
         /// <summary>
         /// Reset mode. Valid values: earliest (start consumption from the earliest position); latest (start consumption from the latest position); datetime (start consumption from the most recent checkpoint before the specified time).
         /// </summary>
-        [JsonProperty("ResetMode")]
+        [Newtonsoft.Json.JsonProperty("ResetMode")]
         public string ResetMode{ get; set; }
 
         /// <summary>
         /// When ResetMode is datetime, this field needs to be filled in, the format is: Y-m-d h:m:s. If not filled in, the default time is 0, and the effect is the same as earliest.
         /// </summary>
-        [JsonProperty("ResetDatetime")]
+        [Newtonsoft.Json.JsonProperty("ResetDatetime")]
         public string ResetDatetime{ get; set; }
 
 

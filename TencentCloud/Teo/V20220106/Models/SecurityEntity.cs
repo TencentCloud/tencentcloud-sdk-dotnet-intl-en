@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityEntity : AbstractModel
+    public class SecurityEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User APPID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Top-level domain name
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Second-level domain name
         /// </summary>
-        [JsonProperty("Entity")]
+        [Newtonsoft.Json.JsonProperty("Entity")]
         public string Entity{ get; set; }
 
         /// <summary>
         /// Type of protected resource. Values: `domain` and `application`.
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
 

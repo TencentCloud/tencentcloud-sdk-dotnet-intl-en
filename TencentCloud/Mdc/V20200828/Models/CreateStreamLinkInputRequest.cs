@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLinkInputRequest : AbstractModel
+    public class CreateStreamLinkInputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Media transmission stream ID.</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>Input group of a stream.</p>
         /// </summary>
-        [JsonProperty("InputGroup")]
+        [Newtonsoft.Json.JsonProperty("InputGroup")]
         public CreateInput[] InputGroup{ get; set; }
 
 

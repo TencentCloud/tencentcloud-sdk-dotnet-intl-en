@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoVipInfo : AbstractModel
+    public class RoVipInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VIP status of the read-only instance
         /// </summary>
-        [JsonProperty("RoVipStatus")]
+        [Newtonsoft.Json.JsonProperty("RoVipStatus")]
         public long? RoVipStatus{ get; set; }
 
         /// <summary>
         /// VPC subnet of the read-only instance
         /// </summary>
-        [JsonProperty("RoSubnetId")]
+        [Newtonsoft.Json.JsonProperty("RoSubnetId")]
         public long? RoSubnetId{ get; set; }
 
         /// <summary>
         /// VPC of the read-only instance
         /// </summary>
-        [JsonProperty("RoVpcId")]
+        [Newtonsoft.Json.JsonProperty("RoVpcId")]
         public long? RoVpcId{ get; set; }
 
         /// <summary>
         /// VIP port number of the read-only instance
         /// </summary>
-        [JsonProperty("RoVport")]
+        [Newtonsoft.Json.JsonProperty("RoVport")]
         public long? RoVport{ get; set; }
 
         /// <summary>
         /// VIP of the read-only instance
         /// </summary>
-        [JsonProperty("RoVip")]
+        [Newtonsoft.Json.JsonProperty("RoVip")]
         public string RoVip{ get; set; }
 
 

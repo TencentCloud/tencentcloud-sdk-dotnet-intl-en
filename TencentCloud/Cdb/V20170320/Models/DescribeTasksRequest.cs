@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of cdb-c1nl9rpv. It is the same as the instance ID displayed on the TencentDB Console page. You can use the [instance list querying API](https://intl.cloud.tencent.com/document/api/236/15872?from_cn_redirect=1) to query the ID, whose value is the `InstanceId` value in output parameters.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID of an async task request, i.e., `AsyncRequestId` returned by relevant TencentDB operations.
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public string AsyncRequestId{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// 12 - deleting a TencentDB table;
         /// 13 - promoting a disaster recovery instance.
         /// </summary>
-        [JsonProperty("TaskTypes")]
+        [Newtonsoft.Json.JsonProperty("TaskTypes")]
         public long?[] TaskTypes{ get; set; }
 
         /// <summary>
@@ -65,31 +63,31 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// 5 - deleted;
         /// 6 - paused.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long?[] TaskStatus{ get; set; }
 
         /// <summary>
         /// Start time of the first task in the format of yyyy-MM-dd HH:mm:ss, such as 2017-12-31 10:40:01. It is used for queries by time range.
         /// </summary>
-        [JsonProperty("StartTimeBegin")]
+        [Newtonsoft.Json.JsonProperty("StartTimeBegin")]
         public string StartTimeBegin{ get; set; }
 
         /// <summary>
         /// End time of the last task in the format of yyyy-MM-dd HH:mm:ss, such as 2017-12-31 10:40:01. It is used for queries by time range.
         /// </summary>
-        [JsonProperty("StartTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("StartTimeEnd")]
         public string StartTimeEnd{ get; set; }
 
         /// <summary>
         /// Record offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of results to be returned for a single request. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

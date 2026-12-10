@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppExperienceConfig : AbstractModel
+    public class AppExperienceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Advanced configuration
         /// </summary>
-        [JsonProperty("Advanced")]
+        [Newtonsoft.Json.JsonProperty("Advanced")]
         public AppAdvancedConf Advanced{ get; set; }
 
         /// <summary>
         /// Dialogue experience configuration
         /// </summary>
-        [JsonProperty("Conversation")]
+        [Newtonsoft.Json.JsonProperty("Conversation")]
         public ConversationExperience Conversation{ get; set; }
 
         /// <summary>
         /// Role configuration
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public RoleConfig Role{ get; set; }
 
 

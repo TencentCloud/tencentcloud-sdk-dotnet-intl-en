@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefenceEventDetail : AbstractModel
+    public class VulDefenceEventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability CVE ID
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// POC ID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// Intrusion status
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Attacker IP
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
         /// <summary>
         /// Region of the attacker IP
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// Number of events
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public long? EventCount{ get; set; }
 
         /// <summary>
         /// Container ID
         /// </summary>
-        [JsonProperty("ContainerID")]
+        [Newtonsoft.Json.JsonProperty("ContainerID")]
         public string ContainerID{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Processing status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Attacker port
         /// </summary>
-        [JsonProperty("SourcePort")]
+        [Newtonsoft.Json.JsonProperty("SourcePort")]
         public string[] SourcePort{ get; set; }
 
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public long? EventID{ get; set; }
 
         /// <summary>
         /// General node/Super node name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Server private IP
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// Server public IP
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// Pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Harm description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Fix suggestion
         /// </summary>
-        [JsonProperty("OfficialSolution")]
+        [Newtonsoft.Json.JsonProperty("OfficialSolution")]
         public string OfficialSolution{ get; set; }
 
         /// <summary>
         /// Attack packet
         /// </summary>
-        [JsonProperty("NetworkPayload")]
+        [Newtonsoft.Json.JsonProperty("NetworkPayload")]
         public string NetworkPayload{ get; set; }
 
         /// <summary>
         /// Process PID
         /// </summary>
-        [JsonProperty("PID")]
+        [Newtonsoft.Json.JsonProperty("PID")]
         public long? PID{ get; set; }
 
         /// <summary>
         /// Main class name of process
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// Stack information
         /// </summary>
-        [JsonProperty("StackTrace")]
+        [Newtonsoft.Json.JsonProperty("StackTrace")]
         public string StackTrace{ get; set; }
 
         /// <summary>
         /// Listen to account
         /// </summary>
-        [JsonProperty("ServerAccount")]
+        [Newtonsoft.Json.JsonProperty("ServerAccount")]
         public string ServerAccount{ get; set; }
 
         /// <summary>
         /// Listening port
         /// </summary>
-        [JsonProperty("ServerPort")]
+        [Newtonsoft.Json.JsonProperty("ServerPort")]
         public string ServerPort{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ServerExe")]
+        [Newtonsoft.Json.JsonProperty("ServerExe")]
         public string ServerExe{ get; set; }
 
         /// <summary>
         /// Process command line parameter
         /// </summary>
-        [JsonProperty("ServerArg")]
+        [Newtonsoft.Json.JsonProperty("ServerArg")]
         public string ServerArg{ get; set; }
 
         /// <summary>
         /// Host QUUID/Super Node ID
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string QUUID{ get; set; }
 
         /// <summary>
@@ -207,7 +205,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RESTORING isolation
         /// Isolation restoration failed RESTORE_FAILED
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
@@ -220,13 +218,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 	RESOURCE_LIMIT
         /// 	"UNKNOW"              // Reason unknown
         /// </summary>
-        [JsonProperty("ContainerNetSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetSubStatus")]
         public string ContainerNetSubStatus{ get; set; }
 
         /// <summary>
         /// Container Isolation Operation Source
         /// </summary>
-        [JsonProperty("ContainerIsolateOperationSrc")]
+        [Newtonsoft.Json.JsonProperty("ContainerIsolateOperationSrc")]
         public string ContainerIsolateOperationSrc{ get; set; }
 
         /// <summary>
@@ -239,85 +237,85 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RESTARTING
         /// Migrating: REMOVING
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// API URL
         /// </summary>
-        [JsonProperty("JNDIUrl")]
+        [Newtonsoft.Json.JsonProperty("JNDIUrl")]
         public string JNDIUrl{ get; set; }
 
         /// <summary>
         /// rasp detail
         /// </summary>
-        [JsonProperty("RaspDetail")]
+        [Newtonsoft.Json.JsonProperty("RaspDetail")]
         public RaspInfo[] RaspDetail{ get; set; }
 
         /// <summary>
         /// Super node subnet name
         /// </summary>
-        [JsonProperty("NodeSubNetName")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetName")]
         public string NodeSubNetName{ get; set; }
 
         /// <summary>
         /// Super node subnet IP range
         /// </summary>
-        [JsonProperty("NodeSubNetCIDR")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetCIDR")]
         public string NodeSubNetCIDR{ get; set; }
 
         /// <summary>
         /// Pod IP
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// Node type. Values: `NORMAL` (general node), `SUPER` (super node).
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// ID of a super node
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// UID of a super node
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// Super node subnet ID
         /// </summary>
-        [JsonProperty("NodeSubNetID")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetID")]
         public string NodeSubNetID{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
 

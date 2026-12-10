@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcEndPointServiceRequest : AbstractModel
+    public class DescribeVpcEndPointServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`service-instance-id` - String - Unique backend service ID in the format of `lb-xxx`. </li>
         /// <li>`service-type` - String - Backend PaaS service type. It can be `CLB`, `CDB` or `CRS`. It defaults to `CLB` if not specified. </li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of results per page; default value: 20; maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Endpoint service ID `EndPointServiceIds` and `Filters` cannot be both passed in. 
         /// </summary>
-        [JsonProperty("EndPointServiceIds")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceIds")]
         public string[] EndPointServiceIds{ get; set; }
 
         /// <summary>
         /// <li>Does not support passing the parameter Filters simultaneously.</li> <li>Lists the endpoint service information authorized to the current account. Can be filtered using the EndPointServiceIds parameter to determine which endpoint services are authorized to the account.</li>
         /// </summary>
-        [JsonProperty("IsListAuthorizedEndPointService")]
+        [Newtonsoft.Json.JsonProperty("IsListAuthorizedEndPointService")]
         public bool? IsListAuthorizedEndPointService{ get; set; }
 
 

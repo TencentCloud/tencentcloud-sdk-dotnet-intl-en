@@ -17,184 +17,182 @@
 
 namespace TencentCloud.Cmq.V20190304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueSet : AbstractModel
+    public class QueueSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// QueueId
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public string QueueId{ get; set; }
 
         /// <summary>
         /// QueueName
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Qps
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// Bps
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Bps")]
+        [Newtonsoft.Json.JsonProperty("Bps")]
         public ulong? Bps{ get; set; }
 
         /// <summary>
         /// MaxDelaySeconds
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxDelaySeconds")]
         public ulong? MaxDelaySeconds{ get; set; }
 
         /// <summary>
         /// MaxMsgHeapNum
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxMsgHeapNum")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgHeapNum")]
         public ulong? MaxMsgHeapNum{ get; set; }
 
         /// <summary>
         /// PollingWaitSeconds
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PollingWaitSeconds")]
+        [Newtonsoft.Json.JsonProperty("PollingWaitSeconds")]
         public ulong? PollingWaitSeconds{ get; set; }
 
         /// <summary>
         /// MsgRetentionSeconds
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MsgRetentionSeconds")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionSeconds")]
         public ulong? MsgRetentionSeconds{ get; set; }
 
         /// <summary>
         /// VisibilityTimeout
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VisibilityTimeout")]
+        [Newtonsoft.Json.JsonProperty("VisibilityTimeout")]
         public ulong? VisibilityTimeout{ get; set; }
 
         /// <summary>
         /// MaxMsgSize
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxMsgSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgSize")]
         public ulong? MaxMsgSize{ get; set; }
 
         /// <summary>
         /// RewindSeconds
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RewindSeconds")]
+        [Newtonsoft.Json.JsonProperty("RewindSeconds")]
         public ulong? RewindSeconds{ get; set; }
 
         /// <summary>
         /// CreateTime
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// LastModifyTime
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTime")]
         public ulong? LastModifyTime{ get; set; }
 
         /// <summary>
         /// ActiveMsgNum
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActiveMsgNum")]
+        [Newtonsoft.Json.JsonProperty("ActiveMsgNum")]
         public ulong? ActiveMsgNum{ get; set; }
 
         /// <summary>
         /// InactiveMsgNum
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InactiveMsgNum")]
+        [Newtonsoft.Json.JsonProperty("InactiveMsgNum")]
         public ulong? InactiveMsgNum{ get; set; }
 
         /// <summary>
         /// DelayMsgNum
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DelayMsgNum")]
+        [Newtonsoft.Json.JsonProperty("DelayMsgNum")]
         public ulong? DelayMsgNum{ get; set; }
 
         /// <summary>
         /// RewindMsgNum
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RewindMsgNum")]
+        [Newtonsoft.Json.JsonProperty("RewindMsgNum")]
         public ulong? RewindMsgNum{ get; set; }
 
         /// <summary>
         /// MinMsgTime
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinMsgTime")]
+        [Newtonsoft.Json.JsonProperty("MinMsgTime")]
         public ulong? MinMsgTime{ get; set; }
 
         /// <summary>
         /// Transaction
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Transaction")]
+        [Newtonsoft.Json.JsonProperty("Transaction")]
         public bool? Transaction{ get; set; }
 
         /// <summary>
         /// DeadLetterSource
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterSource")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterSource")]
         public DeadLetterSource[] DeadLetterSource{ get; set; }
 
         /// <summary>
         /// DeadLetterPolicy
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterPolicy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterPolicy")]
         public DeadLetterPolicy DeadLetterPolicy{ get; set; }
 
         /// <summary>
         /// TransactionPolicy
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TransactionPolicy")]
+        [Newtonsoft.Json.JsonProperty("TransactionPolicy")]
         public TransactionPolicy TransactionPolicy{ get; set; }
 
         /// <summary>
         /// Creator `uin`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Message trace flag. true: enabled, false: not enabled
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Trace")]
+        [Newtonsoft.Json.JsonProperty("Trace")]
         public bool? Trace{ get; set; }
 
 

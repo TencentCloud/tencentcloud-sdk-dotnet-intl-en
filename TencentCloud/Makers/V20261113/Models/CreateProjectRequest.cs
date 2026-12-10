@@ -17,132 +17,136 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Project name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Create Source. Template, Custom, CLI, Guest</p>
+        /// <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
-        /// <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+        /// <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
-        /// <p>Accessing party identifier.</p>
+        /// <p>Access party identifier.</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
-        /// <p>Acceleration region. mainland, overseas, global</p>
+        /// <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
-        /// <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+        /// <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
         /// </summary>
-        [JsonProperty("NodeJsVersion")]
+        [Newtonsoft.Json.JsonProperty("NodeJsVersion")]
         public string NodeJsVersion{ get; set; }
 
         /// <summary>
-        /// <p>Project root directory</p>
+        /// <p>Project root directory.</p>
         /// </summary>
-        [JsonProperty("RootDir")]
+        [Newtonsoft.Json.JsonProperty("RootDir")]
         public string RootDir{ get; set; }
 
         /// <summary>
-        /// <p>Build artifact directory</p>
+        /// <p>Build artifact directory.</p>
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
-        /// <p>Build command</p>
+        /// <p>Build command.</p>
         /// </summary>
-        [JsonProperty("BuildCmd")]
+        [Newtonsoft.Json.JsonProperty("BuildCmd")]
         public string BuildCmd{ get; set; }
 
         /// <summary>
-        /// <p>Installation command</p>
+        /// <p>Install command.</p>
         /// </summary>
-        [JsonProperty("InstallCmd")]
+        [Newtonsoft.Json.JsonProperty("InstallCmd")]
         public string InstallCmd{ get; set; }
 
         /// <summary>
-        /// <p>Framework</p>
+        /// <p>Framework.</p>
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
-        /// <p>Template ID</p>
+        /// <p>Template ID.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
-        /// <p>Repository address</p>
+        /// <p>Repository URL.</p>
         /// </summary>
-        [JsonProperty("RepoUrl")]
+        [Newtonsoft.Json.JsonProperty("RepoUrl")]
         public string RepoUrl{ get; set; }
 
         /// <summary>
-        /// <p>Repository owner</p>
+        /// <p>Repository owner.</p>
         /// </summary>
-        [JsonProperty("RepoOwner")]
+        [Newtonsoft.Json.JsonProperty("RepoOwner")]
         public string RepoOwner{ get; set; }
 
         /// <summary>
-        /// <p>Repository name</p>
+        /// <p>Repository name.</p>
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
-        /// <p>Production branch</p>
+        /// <p>Production branch.</p>
         /// </summary>
-        [JsonProperty("RepoBranch")]
+        [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
         /// <p>Initial environment variable.</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
         /// <summary>
-        /// <p>Coding namespace. Used when the Provider is Coding.</p>
+        /// <p>Coding namespace. Used when Provider is Coding.</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
-        /// <p>Coding project ID. Used when the Provider is Coding</p>
+        /// <p>Coding project ID. Used when Provider is Coding.</p>
         /// </summary>
-        [JsonProperty("CodingProjectId")]
+        [Newtonsoft.Json.JsonProperty("CodingProjectId")]
         public long? CodingProjectId{ get; set; }
+
+        /// <summary>
+        /// <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BuildMachine")]
+        public string BuildMachine{ get; set; }
 
 
         /// <summary>
@@ -170,6 +174,7 @@ namespace TencentCloud.Makers.V20261113.Models
             this.SetParamArrayObj(map, prefix + "EnvVars.", this.EnvVars);
             this.SetParamSimple(map, prefix + "Namespace", this.Namespace);
             this.SetParamSimple(map, prefix + "CodingProjectId", this.CodingProjectId);
+            this.SetParamSimple(map, prefix + "BuildMachine", this.BuildMachine);
         }
     }
 }

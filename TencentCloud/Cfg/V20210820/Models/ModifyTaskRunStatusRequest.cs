@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskRunStatusRequest : AbstractModel
+    public class ModifyTaskRunStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// Task status. 1001: not started; 1002: in progress (executing); 1003: in progress (paused); 1004: execution ended.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Whether the execution result meets expectations (This field is required when the task status is Execution Ended.)
         /// </summary>
-        [JsonProperty("IsExpect")]
+        [Newtonsoft.Json.JsonProperty("IsExpect")]
         public bool? IsExpect{ get; set; }
 
         /// <summary>
         /// Experiment result (This field is required when the experiment status changes to Execution Ended.)
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Issue")]
+        [Newtonsoft.Json.JsonProperty("Issue")]
         public string Issue{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("IncludeRecordInReport")]
+        [Newtonsoft.Json.JsonProperty("IncludeRecordInReport")]
         public long? IncludeRecordInReport{ get; set; }
 
 

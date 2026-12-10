@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlDomainListRequest : AbstractModel
+    public class DescribeIntlDomainListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The page number in pagination cases.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The number of records on each page in pagination cases.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// The domain keyword for fuzzy search.
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// The registration time sort order. Valid values: `1` (descending), `2` (ascending).
         /// </summary>
-        [JsonProperty("OrderByRegTime")]
+        [Newtonsoft.Json.JsonProperty("OrderByRegTime")]
         public long? OrderByRegTime{ get; set; }
 
         /// <summary>
         /// The expiration time sort order. Valid values: `1` (descending), `2` (ascending).
         /// </summary>
-        [JsonProperty("OrderByExpireTime")]
+        [Newtonsoft.Json.JsonProperty("OrderByExpireTime")]
         public long? OrderByExpireTime{ get; set; }
 
         /// <summary>
@@ -62,19 +60,19 @@ namespace TencentCloud.Domain.V20180808.Models
         /// `nosubmit`: The domains with unverified identities.
         /// `tran`: The domains that are being transferred in.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The DNS type. Valid values: `1` (DNSPod), `2` (others).
         /// </summary>
-        [JsonProperty("DnsStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsStatus")]
         public ulong? DnsStatus{ get; set; }
 
         /// <summary>
         /// The domain sort order. Valid values: `1` (descending), `2` (ascending).
         /// </summary>
-        [JsonProperty("OrderByDomainName")]
+        [Newtonsoft.Json.JsonProperty("OrderByDomainName")]
         public ulong? OrderByDomainName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dms.V20200819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendTemplatedEmailRequest : AbstractModel
+    public class SendTemplatedEmailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sender address.
         /// </summary>
-        [JsonProperty("FromAddress")]
+        [Newtonsoft.Json.JsonProperty("FromAddress")]
         public string FromAddress{ get; set; }
 
         /// <summary>
         /// Recipient address. Up to 100 recipient addresses are supported. Multiple addresses should be separated by semicolons (;).
         /// </summary>
-        [JsonProperty("ToAddress")]
+        [Newtonsoft.Json.JsonProperty("ToAddress")]
         public string ToAddress{ get; set; }
 
         /// <summary>
         /// The name of the template created in advance.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Template variable value, which is a JSON string.
         /// </summary>
-        [JsonProperty("TemplateValue")]
+        [Newtonsoft.Json.JsonProperty("TemplateValue")]
         public string TemplateValue{ get; set; }
 
         /// <summary>
         /// Sender name.
         /// </summary>
-        [JsonProperty("FromName")]
+        [Newtonsoft.Json.JsonProperty("FromName")]
         public string FromName{ get; set; }
 
         /// <summary>
         /// Reply-to address.
         /// </summary>
-        [JsonProperty("ReplyAddress")]
+        [Newtonsoft.Json.JsonProperty("ReplyAddress")]
         public string ReplyAddress{ get; set; }
 
 

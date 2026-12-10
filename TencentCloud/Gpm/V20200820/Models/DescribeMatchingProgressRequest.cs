@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMatchingProgressRequest : AbstractModel
+    public class DescribeMatchingProgressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of MatchTicket IDs. It can contain up to 12 IDs.
         /// </summary>
-        [JsonProperty("MatchTicketIds")]
+        [Newtonsoft.Json.JsonProperty("MatchTicketIds")]
         public MTicket[] MatchTicketIds{ get; set; }
 
 

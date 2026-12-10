@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliveryRestrictionsInfo : AbstractModel
+    public class DeliveryRestrictionsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Corresponds to SCTE-35 web_delivery_allowed_flag parameter.
         /// </summary>
-        [JsonProperty("WebDeliveryAllowed")]
+        [Newtonsoft.Json.JsonProperty("WebDeliveryAllowed")]
         public string WebDeliveryAllowed{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 no_regional_blackout_flag parameter.
         /// </summary>
-        [JsonProperty("NoRegionalBlackout")]
+        [Newtonsoft.Json.JsonProperty("NoRegionalBlackout")]
         public string NoRegionalBlackout{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 archive_allowed_flag.
         /// </summary>
-        [JsonProperty("ArchiveAllowed")]
+        [Newtonsoft.Json.JsonProperty("ArchiveAllowed")]
         public string ArchiveAllowed{ get; set; }
 
         /// <summary>
         /// Corresponds to SCTE-35 device_restrictions parameter.
         /// </summary>
-        [JsonProperty("DeviceRestrictions")]
+        [Newtonsoft.Json.JsonProperty("DeviceRestrictions")]
         public string DeviceRestrictions{ get; set; }
 
 

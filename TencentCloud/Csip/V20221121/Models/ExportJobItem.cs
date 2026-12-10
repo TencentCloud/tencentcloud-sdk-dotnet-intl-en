@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportJobItem : AbstractModel
+    public class ExportJobItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string JobID{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Task source.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Task status.
         /// </summary>
-        [JsonProperty("ExportJobStatus")]
+        [Newtonsoft.Json.JsonProperty("ExportJobStatus")]
         public string ExportJobStatus{ get; set; }
 
         /// <summary>
         /// Task progress
         /// </summary>
-        [JsonProperty("ExportProgress")]
+        [Newtonsoft.Json.JsonProperty("ExportProgress")]
         public ulong? ExportProgress{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("FailureMsg")]
+        [Newtonsoft.Json.JsonProperty("FailureMsg")]
         public string FailureMsg{ get; set; }
 
         /// <summary>
         /// Task Timeout Duration
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public string Timeout{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
 

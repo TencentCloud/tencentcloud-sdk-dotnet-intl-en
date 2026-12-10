@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CorpUserListData : AbstractModel
+    public class CorpUserListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public UserIdAndUserName[] List{ get; set; }
 
         /// <summary>
         /// Total number.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Number of pages.
         /// </summary>
-        [JsonProperty("TotalPages")]
+        [Newtonsoft.Json.JsonProperty("TotalPages")]
         public long? TotalPages{ get; set; }
 
 

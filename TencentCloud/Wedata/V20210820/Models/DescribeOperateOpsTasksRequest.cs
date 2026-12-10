@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOperateOpsTasksRequest : AbstractModel
+    public class DescribeOperateOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Folder ID, multiple folders separated by commas
         /// </summary>
-        [JsonProperty("FolderIdList")]
+        [Newtonsoft.Json.JsonProperty("FolderIdList")]
         public string FolderIdList{ get; set; }
 
         /// <summary>
         /// Workflow ID, multiple Workflow IDs separated by English commas
         /// </summary>
-        [JsonProperty("WorkFlowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowIdList")]
         public string WorkFlowIdList{ get; set; }
 
         /// <summary>
         /// Workflow name, multiple Workflow names separated by English commas
         /// </summary>
-        [JsonProperty("WorkFlowNameList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowNameList")]
         public string WorkFlowNameList{ get; set; }
 
         /// <summary>
         /// Task Name, multiple Task Names separated by English commas
         /// </summary>
-        [JsonProperty("TaskNameList")]
+        [Newtonsoft.Json.JsonProperty("TaskNameList")]
         public string TaskNameList{ get; set; }
 
         /// <summary>
         /// Task ID, multiple Task IDs separated by English commas
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string TaskIdList{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public string PageNumber{ get; set; }
 
         /// <summary>
         /// Page size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public string PageSize{ get; set; }
 
         /// <summary>
         /// Sort Fields, supported fields are FirstSubmitTime and FirstRunTime, indicating the most recent submission and the first execution event
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// Sort Type. Two values DESC,ASC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
         /// Person in Charge, multiple Persons in Charge separated by English commas
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string InChargeList{ get; set; }
 
         /// <summary>
         /// Task Type ID String, multiple Task Type IDs separated by English commas
         /// </summary>
-        [JsonProperty("TaskTypeIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIdList")]
         public string TaskTypeIdList{ get; set; }
 
         /// <summary>
         /// Task Status String, multiple Task Statuses separated by English commas
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string StatusList{ get; set; }
 
         /// <summary>
         /// Task Cycle Type String, multiple Task Cycles separated by English commas
         /// </summary>
-        [JsonProperty("TaskCycleUnitList")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleUnitList")]
         public string TaskCycleUnitList{ get; set; }
 
         /// <summary>
         /// Task Belonging Product Type
         /// </summary>
-        [JsonProperty("ProductNameList")]
+        [Newtonsoft.Json.JsonProperty("ProductNameList")]
         public string ProductNameList{ get; set; }
 
         /// <summary>
         /// Data Source ID or (only for offline sync tasks) Source Data Source ID
         /// </summary>
-        [JsonProperty("SourceServiceId")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceId")]
         public string SourceServiceId{ get; set; }
 
         /// <summary>
         /// Data Source Type or (only for offline sync tasks) Source Data Source Type
         /// </summary>
-        [JsonProperty("SourceServiceType")]
+        [Newtonsoft.Json.JsonProperty("SourceServiceType")]
         public string SourceServiceType{ get; set; }
 
         /// <summary>
         /// (Only for offline sync tasks) Target Data Source ID
         /// </summary>
-        [JsonProperty("TargetServiceId")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceId")]
         public string TargetServiceId{ get; set; }
 
         /// <summary>
         /// (Only for offline sync tasks) Target Data Source Type
         /// </summary>
-        [JsonProperty("TargetServiceType")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceType")]
         public string TargetServiceType{ get; set; }
 
         /// <summary>
         /// Alarm Type, multiple types separated by commas
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// Resource Group ID, multiple Resource Group IDs separated by English commas
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string ExecutorGroupIdList{ get; set; }
 
         /// <summary>
         /// Task tag
         /// </summary>
-        [JsonProperty("TaskTags")]
+        [Newtonsoft.Json.JsonProperty("TaskTags")]
         public TaskTag[] TaskTags{ get; set; }
 
         /// <summary>
         /// Query Keyword
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
         /// <summary>
         /// Instance Generation Method
         /// </summary>
-        [JsonProperty("InitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InitStrategy")]
         public string InitStrategy{ get; set; }
 
         /// <summary>
         /// Additional Requested Resource Types
         /// </summary>
-        [JsonProperty("RequestResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("RequestResourceTypes")]
         public string[] RequestResourceTypes{ get; set; }
 
 

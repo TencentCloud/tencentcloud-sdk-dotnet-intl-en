@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationContent : AbstractModel
+    public class ConversationContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Text content</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>Content type. text: text, image: image, file: file, custom_variables: custom input parameter information, widget_action: widget action information</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Custom parameter data</p>
         /// </summary>
-        [JsonProperty("CustomParamList")]
+        [Newtonsoft.Json.JsonProperty("CustomParamList")]
         public string[] CustomParamList{ get; set; }
 
         /// <summary>
         /// <p>Custom parameter data</p>
         /// </summary>
-        [JsonProperty("CustomParams")]
+        [Newtonsoft.Json.JsonProperty("CustomParams")]
         public string[] CustomParams{ get; set; }
 
         /// <summary>
         /// <p>Custom variable data</p>
         /// </summary>
-        [JsonProperty("CustomVariablesData")]
+        [Newtonsoft.Json.JsonProperty("CustomVariablesData")]
         public string CustomVariablesData{ get; set; }
 
         /// <summary>
         /// <p>Business form</p>
         /// </summary>
-        [JsonProperty("EnterpriseCharts")]
+        [Newtonsoft.Json.JsonProperty("EnterpriseCharts")]
         public string EnterpriseCharts{ get; set; }
 
         /// <summary>
         /// <p>Tab List</p>
         /// </summary>
-        [JsonProperty("OptionCardList")]
+        [Newtonsoft.Json.JsonProperty("OptionCardList")]
         public string[] OptionCardList{ get; set; }
 
         /// <summary>
         /// <p>Tab list.</p>
         /// </summary>
-        [JsonProperty("OptionCards")]
+        [Newtonsoft.Json.JsonProperty("OptionCards")]
         public string[] OptionCards{ get; set; }
 
         /// <summary>
         /// <p>Tab mode. Enumeration values: 0-OPTION_MODE_SINGLE (single selection), 1-OPTION_MODE_MULTI (multiple selection)</p>
         /// </summary>
-        [JsonProperty("OptionMode")]
+        [Newtonsoft.Json.JsonProperty("OptionMode")]
         public long? OptionMode{ get; set; }
 
         /// <summary>
         /// <p>Reference marker information list</p>
         /// </summary>
-        [JsonProperty("QuoteInfoList")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfoList")]
         public ConversationQuoteInfo[] QuoteInfoList{ get; set; }
 
         /// <summary>
         /// <p>List of reference superscript information</p>
         /// </summary>
-        [JsonProperty("QuoteInfos")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfos")]
         public ConversationQuoteInfo[] QuoteInfos{ get; set; }
 
         /// <summary>
         /// <p>Reference source list</p>
         /// </summary>
-        [JsonProperty("ReferenceList")]
+        [Newtonsoft.Json.JsonProperty("ReferenceList")]
         public ConversationReference[] ReferenceList{ get; set; }
 
         /// <summary>
         /// <p>Reference list</p>
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public ConversationReference[] References{ get; set; }
 
         /// <summary>
         /// <p>Associated record ID</p>
         /// </summary>
-        [JsonProperty("RelatedRecordId")]
+        [Newtonsoft.Json.JsonProperty("RelatedRecordId")]
         public string RelatedRecordId{ get; set; }
 
         /// <summary>
         /// <p>Intelligent Agent Task List</p>
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public ConversationAgentTask[] TaskList{ get; set; }
 
         /// <summary>
         /// <p>Intelligent Agent Task List</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ConversationAgentTask[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>Workflow input parameter</p>
         /// </summary>
-        [JsonProperty("WorkflowInput")]
+        [Newtonsoft.Json.JsonProperty("WorkflowInput")]
         public string WorkflowInput{ get; set; }
 
         /// <summary>
         /// <p>MCP-APP call information</p>
         /// </summary>
-        [JsonProperty("McpApp")]
+        [Newtonsoft.Json.JsonProperty("McpApp")]
         public ConversationMcpApp McpApp{ get; set; }
 
 

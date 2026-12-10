@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallRecordRequest : AbstractModel
+    public class DescribeCallRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Access key ID
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public ulong? AccessKeyID{ get; set; }
 
         /// <summary>
         /// ID of the call source IP
         /// </summary>
-        [JsonProperty("SourceIPID")]
+        [Newtonsoft.Json.JsonProperty("SourceIPID")]
         public ulong? SourceIPID{ get; set; }
 
         /// <summary>
         /// Access account uin
         /// </summary>
-        [JsonProperty("AccUin")]
+        [Newtonsoft.Json.JsonProperty("AccUin")]
         public string AccUin{ get; set; }
 
         /// <summary>
         /// Access key. Note: unsupported for temporary keys.
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// Filter.
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
 

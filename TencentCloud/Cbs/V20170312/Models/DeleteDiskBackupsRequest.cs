@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDiskBackupsRequest : AbstractModel
+    public class DeleteDiskBackupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk backup point ID to be deleted. can be queried through the [DescribeDiskBackups](https://www.tencentcloud.com/document/product/362/80278?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("DiskBackupIds")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupIds")]
         public string[] DiskBackupIds{ get; set; }
 
 

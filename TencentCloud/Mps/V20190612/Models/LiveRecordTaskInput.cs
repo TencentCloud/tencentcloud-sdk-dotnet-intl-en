@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveRecordTaskInput : AbstractModel
+    public class LiveRecordTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The live recording template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// The storage of the recording file. If this parameter is left empty, the `OutputStorage` value of the parent folder will be inherited.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// The output path of the recording file.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputObjectPath")]
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceSSLConfigRequest : AbstractModel
+    public class ModifyDBInstanceSSLConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Turn on or off SSL. true - turn on; false - turn off.
         /// </summary>
-        [JsonProperty("SSLEnabled")]
+        [Newtonsoft.Json.JsonProperty("SSLEnabled")]
         public bool? SSLEnabled{ get; set; }
 
         /// <summary>
         /// The unique connection address protected by an SSL certificate. for a primary instance, it can be set to private and public IP addresses. for a read-only instance, it can be set to the instance IP or read-only group IP. this parameter is required when enabling SSL or modifying the SSL-protected connection address. it will be ignored when disabling SSL.
         /// </summary>
-        [JsonProperty("ConnectAddress")]
+        [Newtonsoft.Json.JsonProperty("ConnectAddress")]
         public string ConnectAddress{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoRedrawTaskOutput : AbstractModel
+    public class AigcVideoRedrawTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Output file information for the AIGC video conversion task.</p>
         /// </summary>
-        [JsonProperty("FileInfo")]
+        [Newtonsoft.Json.JsonProperty("FileInfo")]
         public AigcVideoRedrawOutputFileInfo FileInfo{ get; set; }
 
 

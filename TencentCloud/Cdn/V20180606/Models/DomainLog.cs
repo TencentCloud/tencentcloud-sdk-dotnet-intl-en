@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainLog : AbstractModel
+    public class DomainLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Starting time of the log package
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of the log package
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Log package download link
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
@@ -47,20 +45,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `mainland`: Within the Chinese mainland
         /// `overseas`: Outside the Chinese mainland
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Log package filename
         /// </summary>
-        [JsonProperty("LogName")]
+        [Newtonsoft.Json.JsonProperty("LogName")]
         public string LogName{ get; set; }
 
         /// <summary>
         /// File size, in bytes.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccelerationDomain : AbstractModel
+    public class AccelerationDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Acceleration domain name.</p>
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// <p>Acceleration domain name status</p><p>Enumeration values:</p><ul><li>online: effective</li><li>process: deploying</li><li>offline: disabled</li><li>init: not applied, site to be activated</li></ul>
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public string DomainStatus{ get; set; }
 
         /// <summary>
         /// <p>CNAME address.</p>
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// <p>IPv6 status. Valid values:</p><li>follow: Follow the site IPv6 configuration;</li><li>on: Enabled;</li><li>off: Disabled.</li>
         /// </summary>
-        [JsonProperty("IPv6Status")]
+        [Newtonsoft.Json.JsonProperty("IPv6Status")]
         public string IPv6Status{ get; set; }
 
         /// <summary>
         /// <p>Acceleration domain ownership verification status. Valid values: </p><li>pending: to be verified;</li><li>finished: verified.</li>
         /// </summary>
-        [JsonProperty("IdentificationStatus")]
+        [Newtonsoft.Json.JsonProperty("IdentificationStatus")]
         public string IdentificationStatus{ get; set; }
 
         /// <summary>
         /// <p>When the acceleration domain name needs to perform ownership verification to continue providing services, this object will carry the information required for the corresponding verification method.</p>
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
         /// <summary>
         /// <p>Origin server information.</p>
         /// </summary>
-        [JsonProperty("OriginDetail")]
+        [Newtonsoft.Json.JsonProperty("OriginDetail")]
         public OriginDetail OriginDetail{ get; set; }
 
         /// <summary>
         /// <p>Origin-pull protocol. Valid values:</p><li>FOLLOW: follow protocol;</li><li>HTTP: origin-pull over HTTP protocol;</li><li>HTTPS: origin-pull over HTTPS protocol.</li>
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// <p>HTTP origin port.</p>
         /// </summary>
-        [JsonProperty("HttpOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginPort")]
         public ulong? HttpOriginPort{ get; set; }
 
         /// <summary>
         /// <p>HTTPS origin port.</p>
         /// </summary>
-        [JsonProperty("HttpsOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsOriginPort")]
         public ulong? HttpsOriginPort{ get; set; }
 
         /// <summary>
         /// <p>Acceleration domain name certificate information.</p>
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public AccelerationDomainCertificate Certificate{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// <p>Last modified.</p>
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
         /// <summary>
         /// <p>List of region access restrictions on a domain name due to compliance issues.</p>
         /// </summary>
-        [JsonProperty("ComplianceRestrictions")]
+        [Newtonsoft.Json.JsonProperty("ComplianceRestrictions")]
         public ComplianceRestriction[] ComplianceRestrictions{ get; set; }
 
 

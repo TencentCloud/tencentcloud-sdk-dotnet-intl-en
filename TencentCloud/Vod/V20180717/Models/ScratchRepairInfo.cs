@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScratchRepairInfo : AbstractModel
+    public class ScratchRepairInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: turn on scratch removal;</li>
         /// <li>OFF: Turn off scratch removal.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Scratch removal strength. Valid only when the scratch control switch is ON. Value range: 0.0–1.0.
         /// Default: 0.0.
         /// </summary>
-        [JsonProperty("Intensity")]
+        [Newtonsoft.Json.JsonProperty("Intensity")]
         public float? Intensity{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>normal: normal scratch removal;</li>
         /// Default value: normal.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

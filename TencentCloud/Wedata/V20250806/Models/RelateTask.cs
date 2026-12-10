@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelateTask : AbstractModel
+    public class RelateTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,20 +32,20 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -DataService - data service task.
         /// -MetadataCollection --- metadata collection task.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Number of Tasks
         /// </summary>
-        [JsonProperty("TaskNum")]
+        [Newtonsoft.Json.JsonProperty("TaskNum")]
         public long? TaskNum{ get; set; }
 
         /// <summary>
         /// Task details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public BriefTask[] TaskList{ get; set; }
 
 

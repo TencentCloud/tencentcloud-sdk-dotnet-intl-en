@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupOutput : AbstractModel
+    public class TargetGroupOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Health check configuration.
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public HealthCheckConfig HealthCheckConfig{ get; set; }
 
         /// <summary>
         /// Whether to enable long connections.
         /// </summary>
-        [JsonProperty("KeepaliveEnabled")]
+        [Newtonsoft.Json.JsonProperty("KeepaliveEnabled")]
         public bool? KeepaliveEnabled{ get; set; }
 
         /// <summary>
@@ -49,43 +47,43 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **GRPC**: support binding HTTPS listeners
         /// - **GRPCS**: support binding HTTPS listeners
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Number of load balancers associated with the target group.
         /// </summary>
-        [JsonProperty("RelatedLoadBalancersCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedLoadBalancersCount")]
         public long? RelatedLoadBalancersCount{ get; set; }
 
         /// <summary>
         /// Scheduling algorithm.
         /// </summary>
-        [JsonProperty("SchedulerAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SchedulerAlgorithm")]
         public string SchedulerAlgorithm{ get; set; }
 
         /// <summary>
         /// Session persistence configuration.
         /// </summary>
-        [JsonProperty("StickySessionConfig")]
+        [Newtonsoft.Json.JsonProperty("StickySessionConfig")]
         public StickySessionConfig StickySessionConfig{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Target group ID in the format of lbtg- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// Target group name. Defaults to the target group ID. It contains 1–255 characters, consisting of digits, upper- and lower-case letters, Chinese characters, half-width periods (.), underscores (_), and dashes (-).
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
@@ -95,20 +93,20 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Active**: Running.
         /// - **Configuring**: configuration changing.
         /// </summary>
-        [JsonProperty("TargetGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupStatus")]
         public string TargetGroupStatus{ get; set; }
 
         /// <summary>
         /// Target group type. Valid values:
         /// - **Instance**: Cvm server type or Eni type
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// Virtual Private Cloud (VPC) ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

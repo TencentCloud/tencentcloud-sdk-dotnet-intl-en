@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseDocumentRequest : AbstractModel
+    public class ParseDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File Information
         /// </summary>
-        [JsonProperty("Document")]
+        [Newtonsoft.Json.JsonProperty("Document")]
         public ParseDocument Document{ get; set; }
 
         /// <summary>
         /// Model name, doc-llm.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

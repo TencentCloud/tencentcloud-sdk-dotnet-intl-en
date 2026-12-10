@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaUserSummaryElement : AbstractModel
+    public class UebaUserSummaryElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attendee id
         /// </summary>
-        [JsonProperty("MemberID")]
+        [Newtonsoft.Json.JsonProperty("MemberID")]
         public string MemberID{ get; set; }
 
         /// <summary>
         /// Log type
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// UID basis field
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

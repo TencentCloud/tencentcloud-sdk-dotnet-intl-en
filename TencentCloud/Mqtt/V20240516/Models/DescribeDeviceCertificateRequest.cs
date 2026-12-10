@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceCertificateRequest : AbstractModel
+    public class DescribeDeviceCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The SN serial number of the device certificate is used for unique identification of a device certificate.
         /// </summary>
-        [JsonProperty("DeviceCertificateSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }
 
         /// <summary>
         /// The instance ID of the TDMQ MQTT can be obtained from the DescribeInstanceList API or the console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

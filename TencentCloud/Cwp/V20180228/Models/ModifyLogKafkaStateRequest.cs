@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLogKafkaStateRequest : AbstractModel
+    public class ModifyLogKafkaStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance name, e.g. CWPP test environment
         /// </summary>
-        [JsonProperty("KafkaEnvName")]
+        [Newtonsoft.Json.JsonProperty("KafkaEnvName")]
         public string KafkaEnvName{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("KafkaId")]
+        [Newtonsoft.Json.JsonProperty("KafkaId")]
         public string KafkaId{ get; set; }
 
         /// <summary>
         /// Access method: 1 - public network domain name access; 2 - support environment access
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public ulong? AccessType{ get; set; }
 
         /// <summary>
         /// Access address
         /// </summary>
-        [JsonProperty("AccessAddr")]
+        [Newtonsoft.Json.JsonProperty("AccessAddr")]
         public string AccessAddr{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Az")]
+        [Newtonsoft.Json.JsonProperty("Az")]
         public string Az{ get; set; }
 
         /// <summary>
         /// Network
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Shipping status: 1 - healthy; 2 - alarm; 3 - abnormal
         /// </summary>
-        [JsonProperty("DeliverStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliverStatus")]
         public ulong? DeliverStatus{ get; set; }
 
         /// <summary>
         /// Kafka edition
         /// </summary>
-        [JsonProperty("InsVersion")]
+        [Newtonsoft.Json.JsonProperty("InsVersion")]
         public string InsVersion{ get; set; }
 
         /// <summary>
         /// Peak bandwidth
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// Disk capacity
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
 

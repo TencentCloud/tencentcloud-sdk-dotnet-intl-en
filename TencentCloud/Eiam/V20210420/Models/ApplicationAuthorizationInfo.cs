@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationAuthorizationInfo : AbstractModel
+    public class ApplicationAuthorizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of the user's accounts under authorized applications
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationAccounts")]
+        [Newtonsoft.Json.JsonProperty("ApplicationAccounts")]
         public string[] ApplicationAccounts{ get; set; }
 
         /// <summary>
         /// Application ID, which is globally unique.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// List of IDs of the user's user groups and organization nodes that have access to the application.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InheritedForm")]
+        [Newtonsoft.Json.JsonProperty("InheritedForm")]
         public InheritedForm InheritedForm{ get; set; }
 
         /// <summary>
         /// Application name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Application creation time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public string CreatedDate{ get; set; }
 
 

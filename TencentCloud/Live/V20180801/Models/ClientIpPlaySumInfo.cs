@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientIpPlaySumInfo : AbstractModel
+    public class ClientIpPlaySumInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client IP in dotted-decimal notation.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// District where the client is located.
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// Total traffic.
         /// </summary>
-        [JsonProperty("TotalFlux")]
+        [Newtonsoft.Json.JsonProperty("TotalFlux")]
         public float? TotalFlux{ get; set; }
 
         /// <summary>
         /// Total number of requests.
         /// </summary>
-        [JsonProperty("TotalRequest")]
+        [Newtonsoft.Json.JsonProperty("TotalRequest")]
         public ulong? TotalRequest{ get; set; }
 
         /// <summary>
         /// Total number of failed requests.
         /// </summary>
-        [JsonProperty("TotalFailedRequest")]
+        [Newtonsoft.Json.JsonProperty("TotalFailedRequest")]
         public ulong? TotalFailedRequest{ get; set; }
 
         /// <summary>
         /// Country/region where the client is located.
         /// </summary>
-        [JsonProperty("CountryArea")]
+        [Newtonsoft.Json.JsonProperty("CountryArea")]
         public string CountryArea{ get; set; }
 
 

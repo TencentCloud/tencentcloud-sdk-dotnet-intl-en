@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleTransResultItem : AbstractModel
+    public class SubtitleTransResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Translation flag:</p><ul><li>Success</li><li>Error</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Source language (such as "en")</p>
         /// </summary>
-        [JsonProperty("TransSrc")]
+        [Newtonsoft.Json.JsonProperty("TransSrc")]
         public string TransSrc{ get; set; }
 
         /// <summary>
         /// <p>Target language (such as "zh")</p>
         /// </summary>
-        [JsonProperty("TransDst")]
+        [Newtonsoft.Json.JsonProperty("TransDst")]
         public string TransDst{ get; set; }
 
         /// <summary>
         /// <p>Subtitle file URL</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>Subtitle translation suppression video path.</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedPath")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedPath")]
         public string SubtitleEmbedPath{ get; set; }
 
         /// <summary>
         /// <p>FileId of the subtitle file.</p>
         /// </summary>
-        [JsonProperty("SubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFileId")]
         public string SubtitleFileId{ get; set; }
 
 

@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListInstancesRequest : AbstractModel
+    public class ListInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// **Project ID**.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Filter criteria for instance planned scheduling time.
         /// Specifies the start time for filtering. the time format is yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("ScheduleTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeFrom")]
         public string ScheduleTimeFrom{ get; set; }
 
         /// <summary>
         /// Filter criteria for instance planned scheduling time.
         /// Filter expiration time. the time format is yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("ScheduleTimeTo")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeTo")]
         public string ScheduleTimeTo{ get; set; }
 
         /// <summary>
         /// Page number, integer.
         /// Use in conjunction with pageSize and cannot be less than 1. the default value is 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page, integer.
         /// Use in conjunction with pageNumber and should not exceed 200. default value: 10.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -END_TIME indicates sorting based on the instance execution end time.
         /// -COST_TIME indicates sorting based on instance execution duration.
         /// </summary>
-        [JsonProperty("SortColumn")]
+        [Newtonsoft.Json.JsonProperty("SortColumn")]
         public string SortColumn{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - ASC 
         /// - DESC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -1 indicates Periodic Instance.
         /// -2 indicates Non-Periodic instance.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -[8, 4, 5, 13] indicates a failure.
         /// -[2] indicates a success.
         /// </summary>
-        [JsonProperty("InstanceStateList")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateList")]
         public ulong?[] InstanceStateList{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// -Supports filtering multiple items with an or relationship between conditions.
         /// -You can use the DescribeAllTaskType API to obtain all task types supported by the project.
         /// </summary>
-        [JsonProperty("TaskTypeIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeIdList")]
         public ulong?[] TaskTypeIdList{ get; set; }
 
         /// <summary>
@@ -125,21 +123,21 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// * I: MINUTE_CYCLE
         /// * C: CRONTAB_CYCLE
         /// </summary>
-        [JsonProperty("TaskCycleList")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleList")]
         public string[] TaskCycleList{ get; set; }
 
         /// <summary>
         /// Task name or task ID.
         /// Supports fuzzy search filtering. multiple items are separated by english commas.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Task owner.
         /// Support filtering multiple items with an or relationship between conditions.
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string[] InChargeList{ get; set; }
 
         /// <summary>
@@ -147,7 +145,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Supports filtering multiple conditions with an or relationship between them.
         /// The FindAllFolder API can be used to obtain the folder list under a project.
         /// </summary>
-        [JsonProperty("TaskFolderIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderIdList")]
         public string[] TaskFolderIdList{ get; set; }
 
         /// <summary>
@@ -155,7 +153,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// Supports filtering multiple conditions with an or relationship between them.
         /// The workflow list under a project can be obtained through the DescribeOpsWorkflows api.
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
@@ -164,28 +162,28 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// The scheduling resource group list under the project can be obtained through the DescribeNormalSchedulerExecutorGroups api.
         /// The DescribeNormalIntegrationExecutorGroups API can be used to obtain the list of all integration resource groups under a project.
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string[] ExecutorGroupIdList{ get; set; }
 
         /// <summary>
         /// Instance execution start time filter criteria.
         /// Specifies the start time for filtering. the time format is yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("StartTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("StartTimeFrom")]
         public string StartTimeFrom{ get; set; }
 
         /// <summary>
         /// Instance execution start time filter criteria.
         /// Filter expiration time. the time format is yyyy-MM-dd HH:MM:ss.
         /// </summary>
-        [JsonProperty("StartTimeTo")]
+        [Newtonsoft.Json.JsonProperty("StartTimeTo")]
         public string StartTimeTo{ get; set; }
 
         /// <summary>
         /// Time zone.
         /// Time zone. specifies the time zone. the default value is UTC+8.
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateSLInstanceRequest : AbstractModel
+    public class TerminateSLInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance unique identifier (string).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

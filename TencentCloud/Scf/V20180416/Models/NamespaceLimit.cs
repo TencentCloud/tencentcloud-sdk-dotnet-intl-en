@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceLimit : AbstractModel
+    public class NamespaceLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of functions
         /// </summary>
-        [JsonProperty("FunctionsCount")]
+        [Newtonsoft.Json.JsonProperty("FunctionsCount")]
         public long? FunctionsCount{ get; set; }
 
         /// <summary>
         /// Trigger information
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public TriggerCount Trigger{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Concurrency
         /// </summary>
-        [JsonProperty("ConcurrentExecutions")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentExecutions")]
         public long? ConcurrentExecutions{ get; set; }
 
         /// <summary>
         /// Timeout limit
         /// </summary>
-        [JsonProperty("TimeoutLimit")]
+        [Newtonsoft.Json.JsonProperty("TimeoutLimit")]
         public long? TimeoutLimit{ get; set; }
 
         /// <summary>
         /// Test event limit
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TestModelLimit")]
+        [Newtonsoft.Json.JsonProperty("TestModelLimit")]
         public long? TestModelLimit{ get; set; }
 
         /// <summary>
         /// Initialization timeout limit
         /// </summary>
-        [JsonProperty("InitTimeoutLimit")]
+        [Newtonsoft.Json.JsonProperty("InitTimeoutLimit")]
         public long? InitTimeoutLimit{ get; set; }
 
         /// <summary>
         /// Limit of async retry attempt quantity
         /// </summary>
-        [JsonProperty("RetryNumLimit")]
+        [Newtonsoft.Json.JsonProperty("RetryNumLimit")]
         public long? RetryNumLimit{ get; set; }
 
         /// <summary>
         /// Lower limit of message retention time for async retry
         /// </summary>
-        [JsonProperty("MinMsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MinMsgTTL")]
         public long? MinMsgTTL{ get; set; }
 
         /// <summary>
         /// Upper limit of message retention time for async retry
         /// </summary>
-        [JsonProperty("MaxMsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgTTL")]
         public long? MaxMsgTTL{ get; set; }
 
 

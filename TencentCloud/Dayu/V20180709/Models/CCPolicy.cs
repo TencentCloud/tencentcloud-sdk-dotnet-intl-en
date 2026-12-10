@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCPolicy : AbstractModel
+    public class CCPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Matching mode. Valid values: [matching (matching mode), speedlimit (speed limiting mode)]
         /// </summary>
-        [JsonProperty("Smode")]
+        [Newtonsoft.Json.JsonProperty("Smode")]
         public string Smode{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public string SetId{ get; set; }
 
         /// <summary>
         /// Number of requests allowed per minute
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public ulong? Frequency{ get; set; }
 
         /// <summary>
         /// Executed policy mode. Valid values: [alg (verification code), drop (blocking)]
         /// </summary>
-        [JsonProperty("ExeMode")]
+        [Newtonsoft.Json.JsonProperty("ExeMode")]
         public string ExeMode{ get; set; }
 
         /// <summary>
         /// Specifies whether the policy is activated
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public ulong? Switch{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Rule list
         /// </summary>
-        [JsonProperty("RuleList")]
+        [Newtonsoft.Json.JsonProperty("RuleList")]
         public CCRule[] RuleList{ get; set; }
 
         /// <summary>
         /// IP list. If this field is to be left empty, please pass in an empty instead of null;
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// CC protection type. Valid values: [http, https]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// ID of the forwarding rule corresponding to the HTTPS CC protection domain name
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// HTTPS CC protection domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

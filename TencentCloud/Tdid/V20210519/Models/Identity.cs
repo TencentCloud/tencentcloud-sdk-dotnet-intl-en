@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Identity : AbstractModel
+    public class Identity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The account identifier.
         /// </summary>
-        [JsonProperty("AccountIdentifier")]
+        [Newtonsoft.Json.JsonProperty("AccountIdentifier")]
         public string AccountIdentifier{ get; set; }
 
         /// <summary>
         /// The chain ID.
         /// </summary>
-        [JsonProperty("ChainID")]
+        [Newtonsoft.Json.JsonProperty("ChainID")]
         public string ChainID{ get; set; }
 
         /// <summary>
         /// The DID.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationMNPInfoResp : AbstractModel
+    public class DescribeApplicationMNPInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini program or mini game appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game icon.</p>
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game introduction.</p>
         /// </summary>
-        [JsonProperty("MNPIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPIntro")]
         public string MNPIntro{ get; set; }
 
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Last modifier.</p>
         /// </summary>
-        [JsonProperty("UpdateUser")]
+        [Newtonsoft.Json.JsonProperty("UpdateUser")]
         public string UpdateUser{ get; set; }
 
         /// <summary>
         /// <p>Last modified time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Available status. Valid value: 0: Not available; 1 Available; 2: In canary release.</p>
         /// </summary>
-        [JsonProperty("OnlineStatus")]
+        [Newtonsoft.Json.JsonProperty("OnlineStatus")]
         public long? OnlineStatus{ get; set; }
 
         /// <summary>
         /// <p>Engine type. Specifies the runtime engine by product type. Valid values: 0: Mini program; 1: Mini game.</p>
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public long? EngineType{ get; set; }
 
         /// <summary>
         /// <p>Category information.</p>
         /// </summary>
-        [JsonProperty("CategoryList")]
+        [Newtonsoft.Json.JsonProperty("CategoryList")]
         public CategoryInfo[] CategoryList{ get; set; }
 
         /// <summary>
         /// <p>Team ID.</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// <p>Team type ID.</p>
         /// </summary>
-        [JsonProperty("TeamTypeId")]
+        [Newtonsoft.Json.JsonProperty("TeamTypeId")]
         public long? TeamTypeId{ get; set; }
 
         /// <summary>
         /// <p>Age rating information.</p>
         /// </summary>
-        [JsonProperty("AgeRatings")]
+        [Newtonsoft.Json.JsonProperty("AgeRatings")]
         public AgeRatingItem[] AgeRatings{ get; set; }
 
 

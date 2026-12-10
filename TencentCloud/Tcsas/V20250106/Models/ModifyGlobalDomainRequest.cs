@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGlobalDomainRequest : AbstractModel
+    public class ModifyGlobalDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain ID.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public long? DomainId{ get; set; }
 
         /// <summary>
         /// Domain URL.
         /// </summary>
-        [JsonProperty("DomainUrl")]
+        [Newtonsoft.Json.JsonProperty("DomainUrl")]
         public string DomainUrl{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

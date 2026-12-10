@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioPipelineInputStatistics : AbstractModel
+    public class AudioPipelineInputStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio FPS.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
         /// <summary>
         /// Audio bitrate in bps.
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public ulong? Rate{ get; set; }
 
         /// <summary>
         /// Audio `Pid`, which is available only if the input is `rtp/udp`.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
 

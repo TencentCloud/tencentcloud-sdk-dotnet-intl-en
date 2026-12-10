@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetEmbeddingRequest : AbstractModel
+    public class GetEmbeddingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// Note: Optional [adp-text-embedding-0.5b]
         /// 
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// Text that requires embedding. The maximum length of a single text is 500 characters. The maximum total number of entries is 7.
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public string[] Inputs{ get; set; }
 
         /// <summary>
         /// The type of text vectorization. To achieve better retrieval performance, it is recommended to distinguish between query text and document text types. For symmetric tasks such as clustering and classification, there is no need for special specification simply use the system default value "document".
         /// </summary>
-        [JsonProperty("TextType")]
+        [Newtonsoft.Json.JsonProperty("TextType")]
         public string TextType{ get; set; }
 
         /// <summary>
         /// This field is not currently supported.
         /// </summary>
-        [JsonProperty("Instruction")]
+        [Newtonsoft.Json.JsonProperty("Instruction")]
         public string Instruction{ get; set; }
 
 

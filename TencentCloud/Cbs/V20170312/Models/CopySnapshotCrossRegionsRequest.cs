@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopySnapshotCrossRegionsRequest : AbstractModel
+    public class CopySnapshotCrossRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Destination regions of the replication task. You can query the value of regions by calling [DescribeRegions](https://www.tencentcloud.com/document/product/1271/71925) API. Note that you can only specify regions that support snapshots.
         /// </summary>
-        [JsonProperty("DestinationRegions")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegions")]
         public string[] DestinationRegions{ get; set; }
 
         /// <summary>
         /// Snapshot ID, which can be queried via the [DescribeSnapshots](https://intl.cloud.tencent.com/document/product/362/15647?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// Name of the snapshot replica. If it is not specified, it defaults to Copied [source snapshot ID from [region name]
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
 

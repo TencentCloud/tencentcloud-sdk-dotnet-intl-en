@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirtualPrivateCloud : AbstractModel
+    public class VirtualPrivateCloud : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID, such as `vpc-xxx`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID of the VPC, such as `subnet-xxx`.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 
         /// Default value: FALSE.
         /// </summary>
-        [JsonProperty("AsVpcGateway")]
+        [Newtonsoft.Json.JsonProperty("AsVpcGateway")]
         public bool? AsVpcGateway{ get; set; }
 
         /// <summary>
         /// Array of VPC subnet IPs. This parameter can be used to create instances or modify the VPC attributes of instances.
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// Number of the IPv6 addresses to be randomly generated for the ENI.
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public long? Ipv6AddressCount{ get; set; }
 
 

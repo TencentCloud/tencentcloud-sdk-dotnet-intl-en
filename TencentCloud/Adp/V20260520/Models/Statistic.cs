@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Statistic : AbstractModel
+    public class Statistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Time to first token</p>
         /// </summary>
-        [JsonProperty("FirstTokenCostMs")]
+        [Newtonsoft.Json.JsonProperty("FirstTokenCostMs")]
         public ulong? FirstTokenCostMs{ get; set; }
 
         /// <summary>
         /// <p>Input token count</p>
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public ulong? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>Model name</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>Output token count</p>
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public ulong? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>Total reasoning time</p>
         /// </summary>
-        [JsonProperty("TotalCostMs")]
+        [Newtonsoft.Json.JsonProperty("TotalCostMs")]
         public ulong? TotalCostMs{ get; set; }
 
         /// <summary>
         /// <p>Total input and output tokens</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
 

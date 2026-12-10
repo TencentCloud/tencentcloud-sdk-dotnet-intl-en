@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInfo : AbstractModel
+    public class ModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The model version ID is returned by the DescribeTrainingModelVersion API when querying the model.Enter the task ID of the Automated Machine Learning (AutoML) model.
         /// </summary>
-        [JsonProperty("ModelVersionId")]
+        [Newtonsoft.Json.JsonProperty("ModelVersionId")]
         public string ModelVersionId{ get; set; }
 
         /// <summary>
         /// Model ID.
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Model version.
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// Model source.
         /// </summary>
-        [JsonProperty("ModelSource")]
+        [Newtonsoft.Json.JsonProperty("ModelSource")]
         public string ModelSource{ get; set; }
 
         /// <summary>
         /// COS path information.
         /// </summary>
-        [JsonProperty("CosPathInfo")]
+        [Newtonsoft.Json.JsonProperty("CosPathInfo")]
         public CosPathInfo CosPathInfo{ get; set; }
 
         /// <summary>
         /// GooseFSx configuration. This parameter takes effect if ModelSource is GooseFSx.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GooseFSx")]
+        [Newtonsoft.Json.JsonProperty("GooseFSx")]
         public GooseFSx GooseFSx{ get; set; }
 
         /// <summary>
         /// Algorithm framework corresponding to the model (reserved field).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlgorithmFramework")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmFramework")]
         public string AlgorithmFramework{ get; set; }
 
         /// <summary>
         /// Default: NORMAL; accelerated model: ACCELERATE; automatic learning model: AUTO_ML.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// Model format.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModelFormat")]
+        [Newtonsoft.Json.JsonProperty("ModelFormat")]
         public string ModelFormat{ get; set; }
 
         /// <summary>
         /// Whether it is a private LLM.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsPrivateModel")]
+        [Newtonsoft.Json.JsonProperty("IsPrivateModel")]
         public bool? IsPrivateModel{ get; set; }
 
         /// <summary>
         /// Model category. Valid values: MultiModal (multi-modal) and LLM (text LLM).
         /// </summary>
-        [JsonProperty("ModelCategory")]
+        [Newtonsoft.Json.JsonProperty("ModelCategory")]
         public string ModelCategory{ get; set; }
 
         /// <summary>
         /// Data source configurations.
         /// </summary>
-        [JsonProperty("PublicDataSource")]
+        [Newtonsoft.Json.JsonProperty("PublicDataSource")]
         public PublicDataSourceFS PublicDataSource{ get; set; }
 
 

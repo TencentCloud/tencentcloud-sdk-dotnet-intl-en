@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcAdvancedCustomElementInput : AbstractModel
+    public class CreateAigcAdvancedCustomElementInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subject name.</p>
         /// </summary>
-        [JsonProperty("ElementName")]
+        [Newtonsoft.Json.JsonProperty("ElementName")]
         public string ElementName{ get; set; }
 
         /// <summary>
         /// <p>Subject description.</p>
         /// </summary>
-        [JsonProperty("ElementDescription")]
+        [Newtonsoft.Json.JsonProperty("ElementDescription")]
         public string ElementDescription{ get; set; }
 
         /// <summary>
         /// <p>Subject reference method.</p>
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
 
         /// <summary>
         /// <p>Main timbre.</p>
         /// </summary>
-        [JsonProperty("ElementVoiceId")]
+        [Newtonsoft.Json.JsonProperty("ElementVoiceId")]
         public string ElementVoiceId{ get; set; }
 
         /// <summary>
         /// <p>Subject reference video.</p>
         /// </summary>
-        [JsonProperty("ElementVideoList")]
+        [Newtonsoft.Json.JsonProperty("ElementVideoList")]
         public string ElementVideoList{ get; set; }
 
         /// <summary>
         /// <p>Main body reference image.</p>
         /// </summary>
-        [JsonProperty("ElementImageList")]
+        [Newtonsoft.Json.JsonProperty("ElementImageList")]
         public string ElementImageList{ get; set; }
 
         /// <summary>
         /// <p>Subject configuration tag.</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string TagList{ get; set; }
 
 

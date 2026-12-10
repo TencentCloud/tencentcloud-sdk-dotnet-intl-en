@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Partition : AbstractModel
+    public class Partition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PartitionType")]
+        [Newtonsoft.Json.JsonProperty("PartitionType")]
         public string PartitionType{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoPartition")]
+        [Newtonsoft.Json.JsonProperty("AutoPartition")]
         public bool? AutoPartition{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RangeInfos")]
+        [Newtonsoft.Json.JsonProperty("RangeInfos")]
         public RangeInfo[] RangeInfos{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ListInfos")]
+        [Newtonsoft.Json.JsonProperty("ListInfos")]
         public ListInfo[] ListInfos{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanVulRequest : AbstractModel
+    public class ScanVulRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to count only critical vulnerabilities. 1: only critical vulnerabilities; 0: all vulnerabilities.
         /// </summary>
-        [JsonProperty("VulLevels")]
+        [Newtonsoft.Json.JsonProperty("VulLevels")]
         public string VulLevels{ get; set; }
 
         /// <summary>
         /// Server type. 1: Pro Edition server; 2: selected server.
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public ulong? HostType{ get; set; }
 
         /// <summary>
         /// Vulnerability category. 1: web CMS vulnerability; 2: application vulnerability; 4: Linux software vulnerability; 5: Windows system vulnerability (separate multiple values by commas).
         /// </summary>
-        [JsonProperty("VulCategories")]
+        [Newtonsoft.Json.JsonProperty("VulCategories")]
         public string VulCategories{ get; set; }
 
         /// <summary>
         /// String array of host QUUIDs. This parameter is effective for selected servers.
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// Whether it is an emergency vulnerability. 0: no; 1: yes.
         /// </summary>
-        [JsonProperty("VulEmergency")]
+        [Newtonsoft.Json.JsonProperty("VulEmergency")]
         public ulong? VulEmergency{ get; set; }
 
         /// <summary>
         /// Scan duration, in seconds. Default duration: 3,600 second.
         /// </summary>
-        [JsonProperty("TimeoutPeriod")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPeriod")]
         public ulong? TimeoutPeriod{ get; set; }
 
         /// <summary>
         /// IDs of vulnerabilities to be scanned
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public ulong?[] VulIds{ get; set; }
 
         /// <summary>
         /// 0: version comparison, 2: version comparison + POC.
         /// </summary>
-        [JsonProperty("ScanMethod")]
+        [Newtonsoft.Json.JsonProperty("ScanMethod")]
         public ulong? ScanMethod{ get; set; }
 
         /// <summary>
         /// kb No.
         /// </summary>
-        [JsonProperty("KBNumber")]
+        [Newtonsoft.Json.JsonProperty("KBNumber")]
         public string[] KBNumber{ get; set; }
 
 

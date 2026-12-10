@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceNodeInfosRequest : AbstractModel
+    public class DescribeServiceNodeInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Page number.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Searching field.
         /// </summary>
-        [JsonProperty("SearchText")]
+        [Newtonsoft.Json.JsonProperty("SearchText")]
         public string SearchText{ get; set; }
 
         /// <summary>
         /// 'Configuration status. Valid values: -2 (configuration failed), -1 (configuration expired), 1 (synchronized)', and -99 '(all)'.
         /// </summary>
-        [JsonProperty("ConfStatus")]
+        [Newtonsoft.Json.JsonProperty("ConfStatus")]
         public long? ConfStatus{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 1: normal mode
         /// 2: maintenance mode
         /// </summary>
-        [JsonProperty("MaintainStateId")]
+        [Newtonsoft.Json.JsonProperty("MaintainStateId")]
         public long? MaintainStateId{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 1: started
         /// 2: stopped.
         /// </summary>
-        [JsonProperty("OperatorStateId")]
+        [Newtonsoft.Json.JsonProperty("OperatorStateId")]
         public long? OperatorStateId{ get; set; }
 
         /// <summary>
@@ -81,19 +79,19 @@ namespace TencentCloud.Emr.V20190103.Models
         /// -3: potential risk
         /// -4: undetected
         /// </summary>
-        [JsonProperty("HealthStateId")]
+        [Newtonsoft.Json.JsonProperty("HealthStateId")]
         public string HealthStateId{ get; set; }
 
         /// <summary>
         /// Service component name, which must be specified by using uppercase letters (for example, YARN). Select either the service component name or ServiceGroupType in an API call and ensure that the selected item is required.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Node name. Valid values: master, core, task, common, and router.
         /// </summary>
-        [JsonProperty("NodeTypeName")]
+        [Newtonsoft.Json.JsonProperty("NodeTypeName")]
         public string NodeTypeName{ get; set; }
 
         /// <summary>
@@ -101,13 +99,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 0: all statuses
         /// 1: maintenance status
         /// </summary>
-        [JsonProperty("DataNodeMaintenanceId")]
+        [Newtonsoft.Json.JsonProperty("DataNodeMaintenanceId")]
         public long? DataNodeMaintenanceId{ get; set; }
 
         /// <summary>
         /// Searchable fields (Currently, SearchType: ipv4 is supported).
         /// </summary>
-        [JsonProperty("SearchFields")]
+        [Newtonsoft.Json.JsonProperty("SearchFields")]
         public SearchItem[] SearchFields{ get; set; }
 
 

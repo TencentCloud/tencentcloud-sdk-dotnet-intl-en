@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNameSettings : AbstractModel
+    public class InstanceNameSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVM instance name. Value range: 2-108.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.As.V20180419.Models
         /// 
         /// `UNIQUE`: the input parameter `InstanceName` is the prefix of an instance name. Auto Scaling and CVM expand it. The `InstanceName` of an instance in the scaling group is unique.
         /// </summary>
-        [JsonProperty("InstanceNameStyle")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameStyle")]
         public string InstanceNameStyle{ get; set; }
 
         /// <summary>
         /// Name suffix of a CVM instance. The suffix length must be 1 to 105 characters, and the total length of the InstanceName value plus the suffix cannot exceed 107 characters.
         /// </summary>
-        [JsonProperty("InstanceNameSuffix")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameSuffix")]
         public string InstanceNameSuffix{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.As.V20180419.Models
         /// - Specifies the delimiter as a hyphen (-), with the final concatenation as testGpu4090-007-server.
         /// - Delimiter is an empty string, finally concatenated as testGpu4090007server.
         /// </summary>
-        [JsonProperty("InstanceNameDelimiter")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameDelimiter")]
         public string InstanceNameDelimiter{ get; set; }
 
 

@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationProxyRequest : AbstractModel
+    public class ModifyApplicationProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Proxy ID.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// When ProxyType=hostname, it indicates a domain name or subdomain.
         /// Proxy name when `ProxyType=instance`.
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
         /// Session persistence duration. Value range: 30-3600. Unit: second.
         /// Maintain the original configuration if not specified.
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
         /// L4 proxy mode. Valid values:
         /// <li>`instance`: Create by instance.</li>Use default value `instance` if not specified.
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
         /// <summary>
         /// Ipv6 access configuration. Maintain the original configuration if not specified.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Chinese mainland acceleration optimization configuration. Leave blank to indicate retaining the original configuration.
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainland AccelerateMainland{ get; set; }
 
 

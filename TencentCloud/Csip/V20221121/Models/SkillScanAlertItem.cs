@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillScanAlertItem : AbstractModel
+    public class SkillScanAlertItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm record ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Tenant AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>Host UUID</p>
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// <p>Host IP address</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>Instance ID<br>Parameter format: such as ins-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Asset type affiliation<br>Enumeration values:<br>HOST: Host<br>CONTAINER: Container</p>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>Skill name</p>
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// <p>Skill file path</p>
         /// </summary>
-        [JsonProperty("SkillPath")]
+        [Newtonsoft.Json.JsonProperty("SkillPath")]
         public string SkillPath{ get; set; }
 
         /// <summary>
         /// <p>Skill application scope</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// <p>Skill version number</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>SHA256 hash of file content<br>Parameter format: sha256:&lt;64-digit hex&gt;</p>
         /// </summary>
-        [JsonProperty("ContentHash")]
+        [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }
 
         /// <summary>
         /// <p>Risk level<br>Enumeration values:<br>malicious: Malicious<br>suspicious: Suspicious</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Security score<br>Value range: [0, 100]</p>
         /// </summary>
-        [JsonProperty("SecurityScore")]
+        [Newtonsoft.Json.JsonProperty("SecurityScore")]
         public long? SecurityScore{ get; set; }
 
         /// <summary>
         /// <p>Main matched rule ID</p>
         /// </summary>
-        [JsonProperty("PrimaryRuleID")]
+        [Newtonsoft.Json.JsonProperty("PrimaryRuleID")]
         public string PrimaryRuleID{ get; set; }
 
         /// <summary>
         /// <p>List of hit rule IDs (9xxxx), deduplicated by RuleID<br>The display name is translated using the RuleCatalog dictionary in the outer layer of the response<br>If historical alarms do not persist this field, an empty array is returned</p>
         /// </summary>
-        [JsonProperty("HitRules")]
+        [Newtonsoft.Json.JsonProperty("HitRules")]
         public string[] HitRules{ get; set; }
 
         /// <summary>
         /// <p>Detection engine version number</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public long? EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>Processing status<br>Enumeration values:<br>0: unprocessed<br>1: processed<br>2: ignored<br>3: trusted<br>4: deleted (soft deletion)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Alarm level<br>Enumeration values:<br>high: High risk<br>medium: Medium risk</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>First detection time<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Last update time<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

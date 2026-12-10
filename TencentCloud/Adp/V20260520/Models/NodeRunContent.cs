@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunContent : AbstractModel
+    public class NodeRunContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input variable information
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// Output variable information
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// Original output information. Only partial nodes have a value, such as tool nodes and code nodes.
         /// </summary>
-        [JsonProperty("OriginalOutput")]
+        [Newtonsoft.Json.JsonProperty("OriginalOutput")]
         public string OriginalOutput{ get; set; }
 
         /// <summary>
         /// URLs of the complete node Input content. (This field has a value only when the Input content exceeds the limit.)
         /// </summary>
-        [JsonProperty("InputRef")]
+        [Newtonsoft.Json.JsonProperty("InputRef")]
         public string InputRef{ get; set; }
 
         /// <summary>
         /// URLs of the complete node Output. This field has a value only when the Output exceeds the limit.
         /// </summary>
-        [JsonProperty("OutputRef")]
+        [Newtonsoft.Json.JsonProperty("OutputRef")]
         public string OutputRef{ get; set; }
 
         /// <summary>
         /// URLs of the complete original output content of the task. (This field has a value only when the TaskOutput content exceeds the limit.)
         /// </summary>
-        [JsonProperty("OriginalOutputRef")]
+        [Newtonsoft.Json.JsonProperty("OriginalOutputRef")]
         public string OriginalOutputRef{ get; set; }
 
 

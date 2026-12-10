@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotInfo : AbstractModel
+    public class SnapshotInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Snapshot creation time.</p>
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// <p>Snapshot name.</p>
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// <p>Snapshot ID.</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Region name.</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>File system ID</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Snapshot size</p><p>Unit: MiB</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>Retention period in days</p>
         /// </summary>
-        [JsonProperty("AliveDay")]
+        [Newtonsoft.Json.JsonProperty("AliveDay")]
         public ulong? AliveDay{ get; set; }
 
         /// <summary>
         /// <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// <p>Account ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Snapshot deletion time.</p>
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public string DeleteTime{ get; set; }
 
         /// <summary>
         /// <p>File system name</p>
         /// </summary>
-        [JsonProperty("FsName")]
+        [Newtonsoft.Json.JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
         /// <p>Snapshot tag</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
         /// </summary>
-        [JsonProperty("SnapshotType")]
+        [Newtonsoft.Json.JsonProperty("SnapshotType")]
         public string SnapshotType{ get; set; }
 
         /// <summary>
         /// <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// <p>Snapshot completion time.</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
 

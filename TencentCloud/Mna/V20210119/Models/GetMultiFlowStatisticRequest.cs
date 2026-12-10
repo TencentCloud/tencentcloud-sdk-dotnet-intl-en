@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMultiFlowStatisticRequest : AbstractModel
+    public class GetMultiFlowStatisticRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device id list, up to 10 devices at a time
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
         /// <summary>
         /// 1659514436
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// 1659515000
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Statistics traffic type (1: uplink traffic, 2: downstream traffic, 3: sum of upstream and downstream)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Statistical time granularity (1: hourly statistics, 2: daily statistics).
         /// </summary>
-        [JsonProperty("TimeGranularity")]
+        [Newtonsoft.Json.JsonProperty("TimeGranularity")]
         public long? TimeGranularity{ get; set; }
 
         /// <summary>
         /// Access region. Value ranges from 'MC' to 'AM'. MC=Chinese mainland AP=Asia Pacific EU=Europe AM=Americas. Leave it blank to represent all regions.
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// Gateway type. 0: public cloud gateway; 1: private gateway. Default is 0 if not specified.
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public long? GatewayType{ get; set; }
 
 

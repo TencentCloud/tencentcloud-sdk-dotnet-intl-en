@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInputHLSPullSettings : AbstractModel
+    public class CreateInputHLSPullSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HLS origin server address. Only one is allowed.
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public HLSPullSourceAddress[] SourceAddresses{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardSubscribeData : AbstractModel
+    public class DashboardSubscribeData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dashboard subscription notification method.
         /// </summary>
-        [JsonProperty("NoticeModes")]
+        [Newtonsoft.Json.JsonProperty("NoticeModes")]
         public DashboardNoticeMode[] NoticeModes{ get; set; }
 
         /// <summary>
         /// Dashboard subscription time. If this field is empty, the dashboard default time is used.
         /// </summary>
-        [JsonProperty("DashboardTime")]
+        [Newtonsoft.Json.JsonProperty("DashboardTime")]
         public string[] DashboardTime{ get; set; }
 
         /// <summary>
         /// Dashboard subscription template variable.
         /// </summary>
-        [JsonProperty("TemplateVariables")]
+        [Newtonsoft.Json.JsonProperty("TemplateVariables")]
         public DashboardTemplateVariable[] TemplateVariables{ get; set; }
 
         /// <summary>
         /// Time zone. Refer to: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#SHANGHAI.
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
         /// <summary>
         /// Language. zh: Chinese; en: English.
         /// </summary>
-        [JsonProperty("SubscribeLanguage")]
+        [Newtonsoft.Json.JsonProperty("SubscribeLanguage")]
         public string SubscribeLanguage{ get; set; }
 
         /// <summary>
         /// Call link domain name. It must start with http:// or https:// and must not end with /.
         /// </summary>
-        [JsonProperty("JumpDomain")]
+        [Newtonsoft.Json.JsonProperty("JumpDomain")]
         public string JumpDomain{ get; set; }
 
         /// <summary>
         /// Custom redirection link.
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         public string JumpUrl{ get; set; }
 
 

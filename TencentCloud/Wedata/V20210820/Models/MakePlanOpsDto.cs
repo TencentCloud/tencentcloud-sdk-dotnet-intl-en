@@ -17,178 +17,176 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MakePlanOpsDto : AbstractModel
+    public class MakePlanOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Supplement Plan ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Supplement Plan Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MakeName")]
+        [Newtonsoft.Json.JsonProperty("MakeName")]
         public string MakeName{ get; set; }
 
         /// <summary>
         /// Project ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Check Parent Task Status for Supplement
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CheckParent")]
+        [Newtonsoft.Json.JsonProperty("CheckParent")]
         public bool? CheckParent{ get; set; }
 
         /// <summary>
         /// Use Original Task Self-Dependency Configuration
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SameSelfDependType")]
+        [Newtonsoft.Json.JsonProperty("SameSelfDependType")]
         public bool? SameSelfDependType{ get; set; }
 
         /// <summary>
         /// Concurrency, effective when SameSelfDependType is false
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParallelNum")]
+        [Newtonsoft.Json.JsonProperty("ParallelNum")]
         public long? ParallelNum{ get; set; }
 
         /// <summary>
         /// Modify Supplement Instance Generation Period
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SameCycle")]
+        [Newtonsoft.Json.JsonProperty("SameCycle")]
         public bool? SameCycle{ get; set; }
 
         /// <summary>
         /// Scheduling Cycle Conversion Method - Original Cycle Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SourceTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("SourceTaskCycle")]
         public string SourceTaskCycle{ get; set; }
 
         /// <summary>
         /// Scheduling Cycle Conversion Method - Target Cycle Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TargetTaskCycle")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskCycle")]
         public string TargetTaskCycle{ get; set; }
 
         /// <summary>
         /// Scheduling Cycle Conversion Method - Specific Time for Target Cycle Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TargetTaskAction")]
+        [Newtonsoft.Json.JsonProperty("TargetTaskAction")]
         public long? TargetTaskAction{ get; set; }
 
         /// <summary>
         /// Supplement Instance From Definition Parameters
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MapParamList")]
+        [Newtonsoft.Json.JsonProperty("MapParamList")]
         public StrToStrMap[] MapParamList{ get; set; }
 
         /// <summary>
         /// Creator ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreatorId")]
+        [Newtonsoft.Json.JsonProperty("CreatorId")]
         public string CreatorId{ get; set; }
 
         /// <summary>
         /// Creator
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Supplementary Task ID Collection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// Supplementary Plan Date Range
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MakeDatetimeList")]
+        [Newtonsoft.Json.JsonProperty("MakeDatetimeList")]
         public CreateMakeDatetimeInfo[] MakeDatetimeList{ get; set; }
 
         /// <summary>
         /// Supplementary Plan Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Supplementary Designated Scheduling Resource Group (ID)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SchedulerResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroup")]
         public string SchedulerResourceGroup{ get; set; }
 
         /// <summary>
         /// Supplementary Scheduled Resource Group Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SchedulerResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroupName")]
         public string SchedulerResourceGroupName{ get; set; }
 
         /// <summary>
         /// Supplementary Designated Integration Resource Group (ID)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
         /// <summary>
         /// Supplementary Integrated Resource Group Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupName")]
         public string IntegrationResourceGroupName{ get; set; }
 
         /// <summary>
         /// Number of Supplementary Plan Tasks
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// Percentage of Supplementary Plan Instances Completed
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CompletePercent")]
+        [Newtonsoft.Json.JsonProperty("CompletePercent")]
         public long? CompletePercent{ get; set; }
 
         /// <summary>
         /// Percentage of Supplementary Plan Instances Successful
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public long? SuccessPercent{ get; set; }
 
         /// <summary>
@@ -198,7 +196,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// <li> MAKE_SCOPE: Check only within the selected tasks of (the current supplementary plan) </li>
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
 

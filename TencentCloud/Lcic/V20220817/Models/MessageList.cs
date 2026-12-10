@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageList : AbstractModel
+    public class MessageList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The message timestamp.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// The sender.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FromAccount")]
+        [Newtonsoft.Json.JsonProperty("FromAccount")]
         public string FromAccount{ get; set; }
 
         /// <summary>
         /// The message sequence, which is unique across a class. The earlier a message is sent, the lower the sequence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public long? Seq{ get; set; }
 
         /// <summary>
         /// The message content.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageBody")]
+        [Newtonsoft.Json.JsonProperty("MessageBody")]
         public MessageItem[] MessageBody{ get; set; }
 
 

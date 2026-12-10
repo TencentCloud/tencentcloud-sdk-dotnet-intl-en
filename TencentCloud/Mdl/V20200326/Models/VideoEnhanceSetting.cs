@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEnhanceSetting : AbstractModel
+    public class VideoEnhanceSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video enhancement type. Option: "GameEnhance", "ColorEnhance", "Debur", "Comprehensive", "Denoising", "SR", "OutdoorSportsCompetitions", "IndoorSportsCompetitions", "ShowEnhance".
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Video enhancement intensity, 0-1.0, granularity 0.1
         /// </summary>
-        [JsonProperty("Strength")]
+        [Newtonsoft.Json.JsonProperty("Strength")]
         public float? Strength{ get; set; }
 
 

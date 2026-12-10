@@ -17,111 +17,109 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Authority : AbstractModel
+    public class Authority : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The authority ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// The DID.
         /// </summary>
-        [JsonProperty("DidId")]
+        [Newtonsoft.Json.JsonProperty("DidId")]
         public ulong? DidId{ get; set; }
 
         /// <summary>
         /// The details of the DID.
         /// </summary>
-        [JsonProperty("Did")]
+        [Newtonsoft.Json.JsonProperty("Did")]
         public string Did{ get; set; }
 
         /// <summary>
         /// The authority name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether the authority is certified. `1`: Yes; `2`: No.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// The DID service ID.
         /// </summary>
-        [JsonProperty("DidServiceId")]
+        [Newtonsoft.Json.JsonProperty("DidServiceId")]
         public ulong? DidServiceId{ get; set; }
 
         /// <summary>
         /// The application ID.
         /// </summary>
-        [JsonProperty("ContractAppId")]
+        [Newtonsoft.Json.JsonProperty("ContractAppId")]
         public ulong? ContractAppId{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// The registration time.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegisterTime")]
+        [Newtonsoft.Json.JsonProperty("RegisterTime")]
         public string RegisterTime{ get; set; }
 
         /// <summary>
         /// The recognition time.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecognizeTime")]
+        [Newtonsoft.Json.JsonProperty("RecognizeTime")]
         public string RecognizeTime{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The last updated time.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The on-chain label.
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
 

@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkGroupInfo : AbstractModel
+    public class WorkGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the working group that have been queried
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// Working group name
         /// </summary>
-        [JsonProperty("WorkGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupName")]
         public string WorkGroupName{ get; set; }
 
         /// <summary>
         /// Working group description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupDescription")]
         public string WorkGroupDescription{ get; set; }
 
         /// <summary>
         /// Number of users associated with working groups
         /// </summary>
-        [JsonProperty("UserNum")]
+        [Newtonsoft.Json.JsonProperty("UserNum")]
         public long? UserNum{ get; set; }
 
         /// <summary>
         /// Collection of users associated with working groups
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserSet")]
+        [Newtonsoft.Json.JsonProperty("UserSet")]
         public UserMessage[] UserSet{ get; set; }
 
         /// <summary>
         /// Collections of permissions bound to working groups
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public Policy[] PolicySet{ get; set; }
 
         /// <summary>
         /// Creators of working groups
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// The creation time of the working group, e.g. at 16:19:32 on Jul 28, 2021
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

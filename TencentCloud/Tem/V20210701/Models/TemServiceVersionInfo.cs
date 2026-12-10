@@ -17,452 +17,450 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemServiceVersionInfo : AbstractModel
+    public class TemServiceVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version ID
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Deployment mode
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// JDK version
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Deployed version
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// Publish mode
         /// </summary>
-        [JsonProperty("PublishMode")]
+        [Newtonsoft.Json.JsonProperty("PublishMode")]
         public string PublishMode{ get; set; }
 
         /// <summary>
         /// Launch parameter
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
         /// Number of initial pods
         /// </summary>
-        [JsonProperty("InitPodNum")]
+        [Newtonsoft.Json.JsonProperty("InitPodNum")]
         public long? InitPodNum{ get; set; }
 
         /// <summary>
         /// CPU specification
         /// </summary>
-        [JsonProperty("CpuSpec")]
+        [Newtonsoft.Json.JsonProperty("CpuSpec")]
         public float? CpuSpec{ get; set; }
 
         /// <summary>
         /// Memory specification
         /// </summary>
-        [JsonProperty("MemorySpec")]
+        [Newtonsoft.Json.JsonProperty("MemorySpec")]
         public float? MemorySpec{ get; set; }
 
         /// <summary>
         /// Image path
         /// </summary>
-        [JsonProperty("ImgRepo")]
+        [Newtonsoft.Json.JsonProperty("ImgRepo")]
         public string ImgRepo{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImgName")]
+        [Newtonsoft.Json.JsonProperty("ImgName")]
         public string ImgName{ get; set; }
 
         /// <summary>
         /// Image version
         /// </summary>
-        [JsonProperty("ImgVersion")]
+        [Newtonsoft.Json.JsonProperty("ImgVersion")]
         public string ImgVersion{ get; set; }
 
         /// <summary>
         /// Scaling configuration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EsInfo")]
+        [Newtonsoft.Json.JsonProperty("EsInfo")]
         public EsInfo EsInfo{ get; set; }
 
         /// <summary>
         /// Environment configuration
         /// </summary>
-        [JsonProperty("EnvConf")]
+        [Newtonsoft.Json.JsonProperty("EnvConf")]
         public Pair[] EnvConf{ get; set; }
 
         /// <summary>
         /// Storage configuration
         /// </summary>
-        [JsonProperty("StorageConfs")]
+        [Newtonsoft.Json.JsonProperty("StorageConfs")]
         public StorageConf[] StorageConfs{ get; set; }
 
         /// <summary>
         /// Running status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// VPC
         /// </summary>
-        [JsonProperty("Vpc")]
+        [Newtonsoft.Json.JsonProperty("Vpc")]
         public string Vpc{ get; set; }
 
         /// <summary>
         /// Subnets
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyDate")]
+        [Newtonsoft.Json.JsonProperty("ModifyDate")]
         public string ModifyDate{ get; set; }
 
         /// <summary>
         /// Mounting configuration
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageMountConfs")]
+        [Newtonsoft.Json.JsonProperty("StorageMountConfs")]
         public StorageMountConf[] StorageMountConfs{ get; set; }
 
         /// <summary>
         /// Version name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// Log output configuration
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogOutputConf")]
+        [Newtonsoft.Json.JsonProperty("LogOutputConf")]
         public LogOutputConf LogOutputConf{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Application description
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationDescription")]
+        [Newtonsoft.Json.JsonProperty("ApplicationDescription")]
         public string ApplicationDescription{ get; set; }
 
         /// <summary>
         /// Environment name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// Environment ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Public network address
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicDomain")]
+        [Newtonsoft.Json.JsonProperty("PublicDomain")]
         public string PublicDomain{ get; set; }
 
         /// <summary>
         /// Whether to enable public network access
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnablePublicAccess")]
+        [Newtonsoft.Json.JsonProperty("EnablePublicAccess")]
         public bool? EnablePublicAccess{ get; set; }
 
         /// <summary>
         /// Number of current instances
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CurrentInstances")]
+        [Newtonsoft.Json.JsonProperty("CurrentInstances")]
         public long? CurrentInstances{ get; set; }
 
         /// <summary>
         /// Number of expected instances
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpectedInstances")]
+        [Newtonsoft.Json.JsonProperty("ExpectedInstances")]
         public long? ExpectedInstances{ get; set; }
 
         /// <summary>
         /// Programming Language
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CodingLanguage")]
+        [Newtonsoft.Json.JsonProperty("CodingLanguage")]
         public string CodingLanguage{ get; set; }
 
         /// <summary>
         /// Program package name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
         /// Whether to enable auto scaling
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EsEnable")]
+        [Newtonsoft.Json.JsonProperty("EsEnable")]
         public long? EsEnable{ get; set; }
 
         /// <summary>
         /// Auto scaling policy
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EsStrategy")]
+        [Newtonsoft.Json.JsonProperty("EsStrategy")]
         public long? EsStrategy{ get; set; }
 
         /// <summary>
         /// Image tag
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// Whether to enable logging
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public long? LogEnable{ get; set; }
 
         /// <summary>
         /// Minimum number of instances
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinAliveInstances")]
+        [Newtonsoft.Json.JsonProperty("MinAliveInstances")]
         public string MinAliveInstances{ get; set; }
 
         /// <summary>
         /// Security group IDs
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Image command
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageCommand")]
+        [Newtonsoft.Json.JsonProperty("ImageCommand")]
         public string ImageCommand{ get; set; }
 
         /// <summary>
         /// Image command parameters
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageArgs")]
+        [Newtonsoft.Json.JsonProperty("ImageArgs")]
         public string[] ImageArgs{ get; set; }
 
         /// <summary>
         /// Whether to use the default registry configurations
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UseRegistryDefaultConfig")]
+        [Newtonsoft.Json.JsonProperty("UseRegistryDefaultConfig")]
         public bool? UseRegistryDefaultConfig{ get; set; }
 
         /// <summary>
         /// EKS access configuration
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public EksService Service{ get; set; }
 
         /// <summary>
         /// Mounting configurations
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SettingConfs")]
+        [Newtonsoft.Json.JsonProperty("SettingConfs")]
         public MountedSettingConf[] SettingConfs{ get; set; }
 
         /// <summary>
         /// Log path information
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogConfs")]
+        [Newtonsoft.Json.JsonProperty("LogConfs")]
         public string[] LogConfs{ get; set; }
 
         /// <summary>
         /// The script to execute right after the startup
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PostStart")]
+        [Newtonsoft.Json.JsonProperty("PostStart")]
         public string PostStart{ get; set; }
 
         /// <summary>
         /// The script to run before stop
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PreStop")]
+        [Newtonsoft.Json.JsonProperty("PreStop")]
         public string PreStop{ get; set; }
 
         /// <summary>
         /// Configuration of aliveness probe
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Liveness")]
+        [Newtonsoft.Json.JsonProperty("Liveness")]
         public HealthCheckConfig Liveness{ get; set; }
 
         /// <summary>
         /// Configuration of readiness probe
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Readiness")]
+        [Newtonsoft.Json.JsonProperty("Readiness")]
         public HealthCheckConfig Readiness{ get; set; }
 
         /// <summary>
         /// Auto scaling policy
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HorizontalAutoscaler")]
+        [Newtonsoft.Json.JsonProperty("HorizontalAutoscaler")]
         public HorizontalAutoscaler[] HorizontalAutoscaler{ get; set; }
 
         /// <summary>
         /// Scheduled auto scaling policy
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CronHorizontalAutoscaler")]
+        [Newtonsoft.Json.JsonProperty("CronHorizontalAutoscaler")]
         public CronHorizontalAutoscaler[] CronHorizontalAutoscaler{ get; set; }
 
         /// <summary>
         /// Availability zone of the application
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// The latest deployment time
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastDeployDate")]
+        [Newtonsoft.Json.JsonProperty("LastDeployDate")]
         public string LastDeployDate{ get; set; }
 
         /// <summary>
         /// The latest successful deployment time
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastDeploySuccessDate")]
+        [Newtonsoft.Json.JsonProperty("LastDeploySuccessDate")]
         public string LastDeploySuccessDate{ get; set; }
 
         /// <summary>
         /// Information of the node whether the application is deployed
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeInfos")]
+        [Newtonsoft.Json.JsonProperty("NodeInfos")]
         public NodeInfo[] NodeInfos{ get; set; }
 
         /// <summary>
         /// Image type. Values: `0` (Demo image), `1` (Normal image)
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public long? ImageType{ get; set; }
 
         /// <summary>
         /// Whether to 
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableTracing")]
+        [Newtonsoft.Json.JsonProperty("EnableTracing")]
         public ulong? EnableTracing{ get; set; }
 
         /// <summary>
         /// (Disused) Whether to enable linkage tracing and report. It only takes effect when EnableTracing = `1`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableTracingReport")]
+        [Newtonsoft.Json.JsonProperty("EnableTracingReport")]
         public ulong? EnableTracingReport{ get; set; }
 
         /// <summary>
         /// Image type. `0`: Individual image; `1`: Enterprise image; `2`: Public image
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public ulong? RepoType{ get; set; }
 
         /// <summary>
         /// Status of batch deployment: `batch_updating`, `batch_updating_waiting_confirm`
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BatchDeployStatus")]
+        [Newtonsoft.Json.JsonProperty("BatchDeployStatus")]
         public string BatchDeployStatus{ get; set; }
 
         /// <summary>
         /// APM instance ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ApmInstanceId")]
         public string ApmInstanceId{ get; set; }
 
         /// <summary>
         /// Workload information 
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkloadInfo")]
+        [Newtonsoft.Json.JsonProperty("WorkloadInfo")]
         public WorkloadInfo WorkloadInfo{ get; set; }
 
         /// <summary>
         /// Whether to enable application acceleration
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpeedUp")]
+        [Newtonsoft.Json.JsonProperty("SpeedUp")]
         public bool? SpeedUp{ get; set; }
 
         /// <summary>
         /// Configuration of the startup probe
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartupProbe")]
+        [Newtonsoft.Json.JsonProperty("StartupProbe")]
         public HealthCheckConfig StartupProbe{ get; set; }
 
         /// <summary>
@@ -471,42 +469,42 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - CENTOS
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OsFlavour")]
+        [Newtonsoft.Json.JsonProperty("OsFlavour")]
         public string OsFlavour{ get; set; }
 
         /// <summary>
         /// Image repository server
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RepoServer")]
+        [Newtonsoft.Json.JsonProperty("RepoServer")]
         public string RepoServer{ get; set; }
 
         /// <summary>
         /// Whether the application is being deployed
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnderDeploying")]
+        [Newtonsoft.Json.JsonProperty("UnderDeploying")]
         public bool? UnderDeploying{ get; set; }
 
         /// <summary>
         /// Whether to enable application metric monitoring 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnablePrometheusConf")]
+        [Newtonsoft.Json.JsonProperty("EnablePrometheusConf")]
         public EnablePrometheusConf EnablePrometheusConf{ get; set; }
 
         /// <summary>
         /// Whether it’s stopped manually
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StoppedManually")]
+        [Newtonsoft.Json.JsonProperty("StoppedManually")]
         public bool? StoppedManually{ get; set; }
 
         /// <summary>
         /// TCR instance ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TcrInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TcrInstanceId")]
         public string TcrInstanceId{ get; set; }
 
         /// <summary>
@@ -514,112 +512,112 @@ namespace TencentCloud.Tem.V20210701.Models
         /// `0`: Disable metrics collection
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableMetrics")]
+        [Newtonsoft.Json.JsonProperty("EnableMetrics")]
         public long? EnableMetrics{ get; set; }
 
         /// <summary>
         /// User AppId
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Sub Account UIN
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// User UIN
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Region
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Application group ID
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Whether to enable registry
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EnableRegistry")]
+        [Newtonsoft.Json.JsonProperty("EnableRegistry")]
         public long? EnableRegistry{ get; set; }
 
         /// <summary>
         /// Array of scaling rules
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AutoscalerList")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerList")]
         public Autoscaler[] AutoscalerList{ get; set; }
 
         /// <summary>
         /// Modifier
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Modifier")]
+        [Newtonsoft.Json.JsonProperty("Modifier")]
         public string Modifier{ get; set; }
 
         /// <summary>
         /// Creator
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Deployment strategy
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("DeployStrategyConf")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyConf")]
         public DeployStrategyConf DeployStrategyConf{ get; set; }
 
         /// <summary>
         /// List of pods
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PodList")]
+        [Newtonsoft.Json.JsonProperty("PodList")]
         public DescribeRunPodPage PodList{ get; set; }
 
         /// <summary>
         /// Whether the configuration has been changed during deployment
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ConfEdited")]
+        [Newtonsoft.Json.JsonProperty("ConfEdited")]
         public bool? ConfEdited{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Whether to encode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PreStopEncoded")]
+        [Newtonsoft.Json.JsonProperty("PreStopEncoded")]
         public string PreStopEncoded{ get; set; }
 
         /// <summary>
         /// Whether to encode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PostStartEncoded")]
+        [Newtonsoft.Json.JsonProperty("PostStartEncoded")]
         public string PostStartEncoded{ get; set; }
 
 

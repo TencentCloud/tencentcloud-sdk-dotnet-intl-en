@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcPrivateIpAddressesRequest : AbstractModel
+    public class DescribeVpcPrivateIpAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `ID` of the `VPC`, such as `vpc-f49l6u0z`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The private `IP` address list. Each request supports a maximum of `10` batch querying.
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
 

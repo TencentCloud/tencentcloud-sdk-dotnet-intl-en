@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchLogErrors : AbstractModel
+    public class SearchLogErrors : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// Error code.
         /// </summary>
-        [JsonProperty("ErrorCodeStr")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeStr")]
         public string ErrorCodeStr{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldStyle : AbstractModel
+    public class FieldStyle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Type.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Whether copying is supported</p>
         /// </summary>
-        [JsonProperty("Copy")]
+        [Newtonsoft.Json.JsonProperty("Copy")]
         public bool? Copy{ get; set; }
 
         /// <summary>
         /// <p>Color</p>
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// <p>Redirect url</p>
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
 

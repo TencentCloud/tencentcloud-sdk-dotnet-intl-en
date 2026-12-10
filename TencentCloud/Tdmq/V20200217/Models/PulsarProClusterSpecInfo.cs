@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PulsarProClusterSpecInfo : AbstractModel
+    public class PulsarProClusterSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster specification name
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// Peak TPS
         /// </summary>
-        [JsonProperty("MaxTps")]
+        [Newtonsoft.Json.JsonProperty("MaxTps")]
         public ulong? MaxTps{ get; set; }
 
         /// <summary>
         /// Peak bandwidth in Mbps
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public ulong? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// Maximum number of namespaces
         /// </summary>
-        [JsonProperty("MaxNamespaces")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaces")]
         public ulong? MaxNamespaces{ get; set; }
 
         /// <summary>
         /// Maximum number of topics that can be created
         /// </summary>
-        [JsonProperty("MaxTopics")]
+        [Newtonsoft.Json.JsonProperty("MaxTopics")]
         public ulong? MaxTopics{ get; set; }
 
         /// <summary>
         /// Elastic TPS beyond the specification
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScalableTps")]
+        [Newtonsoft.Json.JsonProperty("ScalableTps")]
         public ulong? ScalableTps{ get; set; }
 
         /// <summary>
@@ -66,37 +64,37 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// Maximum number of partitions for topics in the current cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxPartitions")]
+        [Newtonsoft.Json.JsonProperty("MaxPartitions")]
         public ulong? MaxPartitions{ get; set; }
 
         /// <summary>
         /// Maximum delayed message count. 0 means no limit.	
         /// </summary>
-        [JsonProperty("MaxDelayedMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxDelayedMessages")]
         public long? MaxDelayedMessages{ get; set; }
 
         /// <summary>
         /// Maximum number of topic partitions that can be created
         /// </summary>
-        [JsonProperty("MaxTopicsPartitioned")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicsPartitioned")]
         public long? MaxTopicsPartitioned{ get; set; }
 
         /// <summary>
         /// Maximum number of connections per broker
         /// </summary>
-        [JsonProperty("BrokerMaxConnections")]
+        [Newtonsoft.Json.JsonProperty("BrokerMaxConnections")]
         public long? BrokerMaxConnections{ get; set; }
 
         /// <summary>
         /// Maximum number of connections per IP
         /// </summary>
-        [JsonProperty("BrokerMaxConnectionsPerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerMaxConnectionsPerIp")]
         public long? BrokerMaxConnectionsPerIp{ get; set; }
 
         /// <summary>
         /// Elastic storage cluster maximum storage specification; fixed storage is 0.
         /// </summary>
-        [JsonProperty("MaximumElasticStorage")]
+        [Newtonsoft.Json.JsonProperty("MaximumElasticStorage")]
         public long? MaximumElasticStorage{ get; set; }
 
 

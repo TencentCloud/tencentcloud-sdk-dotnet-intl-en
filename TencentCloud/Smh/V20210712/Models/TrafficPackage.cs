@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPackage : AbstractModel
+    public class TrafficPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID offset by the traffic package.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Dedicated domain name. if the instance has no dedicated domain name, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Source type of the traffic package. valid values: 0 (purchase), 1 (complimentary).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Total traffic in Bytes. since the number type has precision limitations, this field is a String type.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// Total traffic in GB.
         /// </summary>
-        [JsonProperty("SizeGB")]
+        [Newtonsoft.Json.JsonProperty("SizeGB")]
         public ulong? SizeGB{ get; set; }
 
         /// <summary>
         /// Remaining traffic in Bytes. this field is of String type due to precision limitations of numeric data types.
         /// </summary>
-        [JsonProperty("Remain")]
+        [Newtonsoft.Json.JsonProperty("Remain")]
         public string Remain{ get; set; }
 
         /// <summary>
         /// Used traffic in Bytes. since the number type has precision limitations, this field is a String type.
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public string Used{ get; set; }
 
         /// <summary>
         /// Usage percentage. since the String type is used due to precision limitations of the number type, this field is of String type.
         /// </summary>
-        [JsonProperty("UsedPercentage")]
+        [Newtonsoft.Json.JsonProperty("UsedPercentage")]
         public string UsedPercentage{ get; set; }
 
         /// <summary>
         /// Effective time, the order time of the traffic package.
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public string EffectiveTime{ get; set; }
 
         /// <summary>
         /// Expiration time, which is the expiration time of the offset instance. if the traffic package offsets a pay-as-you-go or permanently valid instance, this attribute is null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

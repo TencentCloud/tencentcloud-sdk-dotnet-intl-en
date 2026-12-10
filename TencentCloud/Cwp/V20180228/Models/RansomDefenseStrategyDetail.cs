@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RansomDefenseStrategyDetail : AbstractModel
+    public class RansomDefenseStrategyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Operating UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Policy Remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Enabling Status: 0 Disabled, 1 Enabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Whether it takes effect for all hosts.
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public ulong? IsAll{ get; set; }
 
         /// <summary>
         /// Includes directories, separated by semicolons (;).
         /// </summary>
-        [JsonProperty("IncludeDir")]
+        [Newtonsoft.Json.JsonProperty("IncludeDir")]
         public string IncludeDir{ get; set; }
 
         /// <summary>
         /// Includes directories, separated by semicolons (;).
         /// </summary>
-        [JsonProperty("ExcludeDir")]
+        [Newtonsoft.Json.JsonProperty("ExcludeDir")]
         public string ExcludeDir{ get; set; }
 
         /// <summary>
         /// Backup pattern: 0 weekly, 1 daily.
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public ulong? BackupType{ get; set; }
 
         /// <summary>
         /// Backup days in a week (1-7): 1; 2; 3; 4.
         /// </summary>
-        [JsonProperty("Weekday")]
+        [Newtonsoft.Json.JsonProperty("Weekday")]
         public string Weekday{ get; set; }
 
         /// <summary>
         /// Backup Execution Time Point (0-23): 11:00; 12:00
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
         /// Storage Days, 0 for Permanent
         /// </summary>
-        [JsonProperty("SaveDay")]
+        [Newtonsoft.Json.JsonProperty("SaveDay")]
         public ulong? SaveDay{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Number of Bound Machines
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public ulong? MachineCount{ get; set; }
 
         /// <summary>
         /// Policy Associated Event Count
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
 

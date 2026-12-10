@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMComprehendSummary : AbstractModel
+    public class LLMComprehendSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// - ON: Enable the segment summary task.
         /// - OFF: disables segment summary.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Extended parameter. Its value is a serialized json string. For details, see [Extended Parameter description](https://www.tencentcloud.com/document/product/862/104493?from_cn_redirect=1#note).
         /// </summary>
-        [JsonProperty("ExtendedParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtendedParameter")]
         public string ExtendedParameter{ get; set; }
 
 

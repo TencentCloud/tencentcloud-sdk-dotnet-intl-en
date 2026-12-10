@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulingDomain : AbstractModel
+    public class SchedulingDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduling domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// List of BGP IPs
         /// </summary>
-        [JsonProperty("BGPIpList")]
+        [Newtonsoft.Json.JsonProperty("BGPIpList")]
         public string[] BGPIpList{ get; set; }
 
         /// <summary>
         /// List of CTCC IPs
         /// </summary>
-        [JsonProperty("CTCCIpList")]
+        [Newtonsoft.Json.JsonProperty("CTCCIpList")]
         public string[] CTCCIpList{ get; set; }
 
         /// <summary>
         /// List of CUCC IPs
         /// </summary>
-        [JsonProperty("CUCCIpList")]
+        [Newtonsoft.Json.JsonProperty("CUCCIpList")]
         public string[] CUCCIpList{ get; set; }
 
         /// <summary>
         /// List of CMCC IPs
         /// </summary>
-        [JsonProperty("CMCCIpList")]
+        [Newtonsoft.Json.JsonProperty("CMCCIpList")]
         public string[] CMCCIpList{ get; set; }
 
         /// <summary>
         /// List of IPs outside Mainland China
         /// </summary>
-        [JsonProperty("OverseaIpList")]
+        [Newtonsoft.Json.JsonProperty("OverseaIpList")]
         public string[] OverseaIpList{ get; set; }
 
         /// <summary>
         /// Scheduling method. It only supports `priority` now.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// ttl
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimingSettingsReq : AbstractModel
+    public class TimingSettingsReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event trigger type. Valid values: `FIXED_TIME`, `IMMEDIATE`,`FIXED_PTS `. This parameter is required if `EventType` is `INPUT_SWITCH`.
         /// </summary>
-        [JsonProperty("StartType")]
+        [Newtonsoft.Json.JsonProperty("StartType")]
         public string StartType{ get; set; }
 
         /// <summary>
         /// This parameter is required if `EventType` is `INPUT_SWITCH` and `StartType` is `FIXED_TIME`.
         /// It must be in UTC format, e.g., `2020-01-01T12:00:00Z`.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// This parameter is required if `EventType` is `TIMED_RECORD`.
         /// It specifies the recording start time in UTC format (e.g., `2020-01-01T12:00:00Z`) and must be at least 1 minute later than the current time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// This parameter is required if `EventType` is `TIMED_RECORD`.
         /// It specifies the recording end time in UTC format (e.g., `2020-01-01T12:00:00Z`) and must be at least 1 minute later than the recording start time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Effective only when StartType is FIXED_PTS, with a range of 1-8589934592
         /// </summary>
-        [JsonProperty("PTS")]
+        [Newtonsoft.Json.JsonProperty("PTS")]
         public ulong? PTS{ get; set; }
 
 

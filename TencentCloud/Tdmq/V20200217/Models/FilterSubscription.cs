@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterSubscription : AbstractModel
+    public class FilterSubscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to only display subscriptions that include real consumers.
         /// </summary>
-        [JsonProperty("ConsumerHasCount")]
+        [Newtonsoft.Json.JsonProperty("ConsumerHasCount")]
         public bool? ConsumerHasCount{ get; set; }
 
         /// <summary>
         /// Whether to only display subscriptions with heaped messages.
         /// </summary>
-        [JsonProperty("ConsumerHasBacklog")]
+        [Newtonsoft.Json.JsonProperty("ConsumerHasBacklog")]
         public bool? ConsumerHasBacklog{ get; set; }
 
         /// <summary>
         /// Whether to only display subscriptions with messages discarded after expiration.
         /// </summary>
-        [JsonProperty("ConsumerHasExpired")]
+        [Newtonsoft.Json.JsonProperty("ConsumerHasExpired")]
         public bool? ConsumerHasExpired{ get; set; }
 
         /// <summary>
         /// Filter by subscription name for exact query.
         /// </summary>
-        [JsonProperty("SubscriptionNames")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionNames")]
         public string[] SubscriptionNames{ get; set; }
 
 

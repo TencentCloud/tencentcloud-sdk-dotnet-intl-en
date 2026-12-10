@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCReqLimitPolicyRecord : AbstractModel
+    public class CCReqLimitPolicyRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sampling interval (in seconds). Valid values: `1`, `10`, `30`, and `60`.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// Number of requests. Value range: 1-2000.
         /// </summary>
-        [JsonProperty("RequestNum")]
+        [Newtonsoft.Json.JsonProperty("RequestNum")]
         public ulong? RequestNum{ get; set; }
 
         /// <summary>
         /// Action of limiting request frequency. Valid values: `alg` (limit request frequency via verification codes) and `drop`(drop requests).
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Sets an interval of the frequency limit policy. Value range: 1-86400 (in seconds).
         /// </summary>
-        [JsonProperty("ExecuteDuration")]
+        [Newtonsoft.Json.JsonProperty("ExecuteDuration")]
         public ulong? ExecuteDuration{ get; set; }
 
         /// <summary>
         /// Filters values of configuration fields. `include`: The value is included. `equal`: The value matches the configuration field.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// URI, which cannot be used together with `User-Agent` and `Cookie`.
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// User-Agent, which cannot be used together with `Uri` and `Cookie`.
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// Cookie, which cannot be used together with `Uri` and `User-Agent`.
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public string Cookie{ get; set; }
 
 

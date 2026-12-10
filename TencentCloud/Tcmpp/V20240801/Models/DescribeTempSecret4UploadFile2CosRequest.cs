@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTempSecret4UploadFile2CosRequest : AbstractModel
+    public class DescribeTempSecret4UploadFile2CosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service name
         /// </summary>
-        [JsonProperty("BusinessName")]
+        [Newtonsoft.Json.JsonProperty("BusinessName")]
         public string BusinessName{ get; set; }
 
         /// <summary>
         /// File suffix
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public string Suffix{ get; set; }
 
 

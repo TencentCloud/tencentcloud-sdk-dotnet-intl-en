@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveConsoleUsersRsp : AbstractModel
+    public class RemoveConsoleUsersRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+        /// <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
-        /// <p>List of successfully deleted User UINs</p>
+        /// <p>List of UINs of users that are successfully deleted.</p>
         /// </summary>
-        [JsonProperty("SuccessUins")]
+        [Newtonsoft.Json.JsonProperty("SuccessUins")]
         public string[] SuccessUins{ get; set; }
 
         /// <summary>
         /// <p>List of failed items (Item is the user UIN, and FailReason is the failure reason).</p>
         /// </summary>
-        [JsonProperty("FailItems")]
+        [Newtonsoft.Json.JsonProperty("FailItems")]
         public CommonFailItem[] FailItems{ get; set; }
 
 

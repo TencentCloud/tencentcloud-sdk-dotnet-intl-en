@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoleRequest : AbstractModel
+    public class CreateRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role name
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Policy document
         /// </summary>
-        [JsonProperty("PolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("PolicyDocument")]
         public string PolicyDocument{ get; set; }
 
         /// <summary>
         /// Role description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether login is allowed. 1: yes, 0: no
         /// </summary>
-        [JsonProperty("ConsoleLogin")]
+        [Newtonsoft.Json.JsonProperty("ConsoleLogin")]
         public ulong? ConsoleLogin{ get; set; }
 
         /// <summary>
         /// The maximum validity period of the temporary key for creating a role (range: 0-43200)
         /// </summary>
-        [JsonProperty("SessionDuration")]
+        [Newtonsoft.Json.JsonProperty("SessionDuration")]
         public ulong? SessionDuration{ get; set; }
 
         /// <summary>
         /// Tags bound to the role.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RoleTags[] Tags{ get; set; }
 
 

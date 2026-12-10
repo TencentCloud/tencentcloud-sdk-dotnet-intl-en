@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateDBItem : AbstractModel
+    public class MigrateDBItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance VIP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Instance Vport
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// Whether the instance can be migrated. Valid values: `1 (yes); `0` (no).
         /// </summary>
-        [JsonProperty("Usable")]
+        [Newtonsoft.Json.JsonProperty("Usable")]
         public long? Usable{ get; set; }
 
         /// <summary>
         /// The cause why the instance cannot be migrated
         /// </summary>
-        [JsonProperty("Hint")]
+        [Newtonsoft.Json.JsonProperty("Hint")]
         public string Hint{ get; set; }
 
 

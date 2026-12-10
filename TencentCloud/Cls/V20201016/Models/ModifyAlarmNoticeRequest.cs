@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmNoticeRequest : AbstractModel
+    public class ModifyAlarmNoticeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notification channel group ID. Obtain the notification channel group ID by searching the notification channel group list (https://www.tencentcloud.com/document/api/614/56462?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("AlarmNoticeId")]
+        [Newtonsoft.Json.JsonProperty("AlarmNoticeId")]
         public string AlarmNoticeId{ get; set; }
 
         /// <summary>
         /// Tag description list. Tags can be bound to corresponding notification channel groups at the same time by specifying this parameter. It supports up to 10 tag key-value pairs, which cannot be duplicate.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Notification group name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -48,31 +46,31 @@ namespace TencentCloud.Cls.V20201016.Models
         /// <li> Recovery - Alarm recovery</li>
         /// <li> All - Alarm triggered and alarm recovery</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Notification recipient
         /// </summary>
-        [JsonProperty("NoticeReceivers")]
+        [Newtonsoft.Json.JsonProperty("NoticeReceivers")]
         public NoticeReceiver[] NoticeReceivers{ get; set; }
 
         /// <summary>
         /// API callback information (including WeCom).
         /// </summary>
-        [JsonProperty("WebCallbacks")]
+        [Newtonsoft.Json.JsonProperty("WebCallbacks")]
         public WebCallback[] WebCallbacks{ get; set; }
 
         /// <summary>
         /// Notification rulesNote: - Type, NoticeReceivers, and WebCallbacks are one set of configurations, while NoticeRules is another set of configurations. The two sets are mutually exclusive.- Submitting one set of data will nullify the other set.
         /// </summary>
-        [JsonProperty("NoticeRules")]
+        [Newtonsoft.Json.JsonProperty("NoticeRules")]
         public NoticeRule[] NoticeRules{ get; set; }
 
         /// <summary>
         /// Call link domain name. It must start with http:// or https:// and must not end with /.
         /// </summary>
-        [JsonProperty("JumpDomain")]
+        [Newtonsoft.Json.JsonProperty("JumpDomain")]
         public string JumpDomain{ get; set; }
 
         /// <summary>
@@ -83,13 +81,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 2: Enable 
         /// </summary>
-        [JsonProperty("DeliverStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliverStatus")]
         public ulong? DeliverStatus{ get; set; }
 
         /// <summary>
         /// Log shipping configuration.
         /// </summary>
-        [JsonProperty("DeliverConfig")]
+        [Newtonsoft.Json.JsonProperty("DeliverConfig")]
         public DeliverConfig DeliverConfig{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 1: disabled
         /// 2: Enable (enabled by default)
         /// </summary>
-        [JsonProperty("AlarmShieldStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmShieldStatus")]
         public ulong? AlarmShieldStatus{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -true: Use the custom callback parameters in the notification content template to override the request header and request body separately configured in the alarm policy.
         /// -false: Prioritize using the request header and request body separately configured in the alarm policy.
         /// </summary>
-        [JsonProperty("CallbackPrioritize")]
+        [Newtonsoft.Json.JsonProperty("CallbackPrioritize")]
         public bool? CallbackPrioritize{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Interrupt : AbstractModel
+    public class Interrupt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID.
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Number of video stream interruptions.
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

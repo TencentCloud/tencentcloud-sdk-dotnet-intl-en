@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnBindingPolicyObjectRequest : AbstractModel
+    public class UnBindingPolicyObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Policy group ID. If `PolicyId` is used, this parameter will be ignored, and any value, e.g., `0`, can be passed in.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// List of unique IDs of the object instances to be deleted. `UniqueId` can be obtained from the output parameter `List` of the [DescribeBindingPolicyObjectList](https://intl.cloud.tencent.com/document/api/248/40570?from_cn_redirect=1) API
         /// </summary>
-        [JsonProperty("UniqueId")]
+        [Newtonsoft.Json.JsonProperty("UniqueId")]
         public string[] UniqueId{ get; set; }
 
         /// <summary>
         /// Instance group ID. The `UniqueId` parameter is invalid if object instances are deleted by instance group.
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// Alarm policy ID. If this parameter is used, `GroupId` will be ignored.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// The alert configured for an event
         /// </summary>
-        [JsonProperty("EbSubject")]
+        [Newtonsoft.Json.JsonProperty("EbSubject")]
         public string EbSubject{ get; set; }
 
         /// <summary>
         /// Whether the event alert has been configured
         /// </summary>
-        [JsonProperty("EbEventFlag")]
+        [Newtonsoft.Json.JsonProperty("EbEventFlag")]
         public long? EbEventFlag{ get; set; }
 
 

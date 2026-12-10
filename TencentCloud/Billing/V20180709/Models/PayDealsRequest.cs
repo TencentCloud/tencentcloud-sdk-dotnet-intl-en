@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayDealsRequest : AbstractModel
+    public class PayDealsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies one or more Sub-order No. that need to pay. must pass either this parameter or the BigDealIds field, but not both.
         /// </summary>
-        [JsonProperty("OrderIds")]
+        [Newtonsoft.Json.JsonProperty("OrderIds")]
         public string[] OrderIds{ get; set; }
 
         /// <summary>
         /// Whether to automatically use a voucher. valid values: 1 (yes), 0 (no). default: 0.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Voucher ID list. currently only supports specifying one voucher.
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// Specifies one or more Order No. that need to pay. must pass either this parameter or the OrderIds field.
         /// </summary>
-        [JsonProperty("BigDealIds")]
+        [Newtonsoft.Json.JsonProperty("BigDealIds")]
         public string[] BigDealIds{ get; set; }
 
         /// <summary>
         /// 0 self pay, 3 group agent, 4 reseller places a product-level payment order for customers. default 0.
         /// </summary>
-        [JsonProperty("AgentPay")]
+        [Newtonsoft.Json.JsonProperty("AgentPay")]
         public long? AgentPay{ get; set; }
 
         /// <summary>
         /// Disregard it.
         /// </summary>
-        [JsonProperty("CpsUin")]
+        [Newtonsoft.Json.JsonProperty("CpsUin")]
         public string CpsUin{ get; set; }
 
 

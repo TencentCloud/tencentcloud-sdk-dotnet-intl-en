@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceModifyDiskBackupQuotaRequest : AbstractModel
+    public class InquirePriceModifyDiskBackupQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk ID, which can be queried by calling the [DescribeDisks](https://www.tencentcloud.com/document/product/362/16315?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Cloud disk backup point quota after the modification, i.e., the number of backup points that a cloud disk can have.
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public ulong? DiskBackupQuota{ get; set; }
 
 

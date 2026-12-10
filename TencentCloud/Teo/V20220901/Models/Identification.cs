@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Identification : AbstractModel
+    public class Identification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site name.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Verify a subdomain. This value is empty when verifying a site. A subdomain is verified for a specific subdomain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>pending: verifying.</li>
         /// <li> finished: verification complete.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Site ownership verification: Dns verification information.
         /// </summary>
-        [JsonProperty("Ascription")]
+        [Newtonsoft.Json.JsonProperty("Ascription")]
         public AscriptionInfo Ascription{ get; set; }
 
         /// <summary>
         /// Current NS record of the domain name.
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// Site ownership verification: file verification information.
         /// </summary>
-        [JsonProperty("FileAscription")]
+        [Newtonsoft.Json.JsonProperty("FileAscription")]
         public FileAscriptionInfo FileAscription{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAccessControl : AbstractModel
+    public class NetworkAccessControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access mode: Whitelist|Blacklist
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// List of allowlist
         /// </summary>
-        [JsonProperty("CidrWhiteList")]
+        [Newtonsoft.Json.JsonProperty("CidrWhiteList")]
         public string[] CidrWhiteList{ get; set; }
 
         /// <summary>
         /// blocklist
         /// </summary>
-        [JsonProperty("CidrBlackList")]
+        [Newtonsoft.Json.JsonProperty("CidrBlackList")]
         public string[] CidrBlackList{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application information
         /// </summary>
-        [JsonProperty("Application")]
+        [Newtonsoft.Json.JsonProperty("Application")]
         public Application Application{ get; set; }
 
         /// <summary>
         /// Task name, which should be unique within a job
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Number of running task instances
         /// </summary>
-        [JsonProperty("TaskInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceNum")]
         public ulong? TaskInstanceNum{ get; set; }
 
         /// <summary>
         /// Compute environment information. One (and only one) parameter must be specified for ComputeEnv and EnvId.
         /// </summary>
-        [JsonProperty("ComputeEnv")]
+        [Newtonsoft.Json.JsonProperty("ComputeEnv")]
         public AnonymousComputeEnv ComputeEnv{ get; set; }
 
         /// <summary>
         /// Compute environment ID. One (and only one) parameter must be specified for ComputeEnv and EnvId.
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Redirection information
         /// </summary>
-        [JsonProperty("RedirectInfo")]
+        [Newtonsoft.Json.JsonProperty("RedirectInfo")]
         public RedirectInfo RedirectInfo{ get; set; }
 
         /// <summary>
         /// Local redirection information
         /// </summary>
-        [JsonProperty("RedirectLocalInfo")]
+        [Newtonsoft.Json.JsonProperty("RedirectLocalInfo")]
         public RedirectLocalInfo RedirectLocalInfo{ get; set; }
 
         /// <summary>
         /// Input mapping
         /// </summary>
-        [JsonProperty("InputMappings")]
+        [Newtonsoft.Json.JsonProperty("InputMappings")]
         public InputMapping[] InputMappings{ get; set; }
 
         /// <summary>
         /// Output mapping
         /// </summary>
-        [JsonProperty("OutputMappings")]
+        [Newtonsoft.Json.JsonProperty("OutputMappings")]
         public OutputMapping[] OutputMappings{ get; set; }
 
         /// <summary>
         /// Output mapping configuration
         /// </summary>
-        [JsonProperty("OutputMappingConfigs")]
+        [Newtonsoft.Json.JsonProperty("OutputMappingConfigs")]
         public OutputMappingConfig[] OutputMappingConfigs{ get; set; }
 
         /// <summary>
         /// Custom environment variable
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvVar[] EnvVars{ get; set; }
 
         /// <summary>
         /// Authorization information
         /// </summary>
-        [JsonProperty("Authentications")]
+        [Newtonsoft.Json.JsonProperty("Authentications")]
         public Authentication[] Authentications{ get; set; }
 
         /// <summary>
         /// The processing method after the TaskInstance fails; Value range: `TERMINATE` (default), `INTERRUPT`, `FAST_INTERRUPT`.
         /// </summary>
-        [JsonProperty("FailedAction")]
+        [Newtonsoft.Json.JsonProperty("FailedAction")]
         public string FailedAction{ get; set; }
 
         /// <summary>
         /// The maximum number of retries after the task fails. Range: 0 - 5. Default value: 0
         /// </summary>
-        [JsonProperty("MaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryCount")]
         public ulong? MaxRetryCount{ get; set; }
 
         /// <summary>
         /// Timeout period of the task in seconds. Defaults value: 86400
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// The maximum number of concurrent tasks. Range: 0 - 200000. There is no limit by default.
         /// </summary>
-        [JsonProperty("MaxConcurrentNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentNum")]
         public ulong? MaxConcurrentNum{ get; set; }
 
         /// <summary>
         /// Restarts the compute node after the task is completed. This is suitable for specifying the compute environment for task execution.
         /// </summary>
-        [JsonProperty("RestartComputeNode")]
+        [Newtonsoft.Json.JsonProperty("RestartComputeNode")]
         public bool? RestartComputeNode{ get; set; }
 
         /// <summary>
         /// Maximum number of retry attempts after failing to create computing resources such as the CVM in the task launch process. Default: `0`; Maximum: `100`.
         /// </summary>
-        [JsonProperty("ResourceMaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceMaxRetryCount")]
         public ulong? ResourceMaxRetryCount{ get; set; }
 
 

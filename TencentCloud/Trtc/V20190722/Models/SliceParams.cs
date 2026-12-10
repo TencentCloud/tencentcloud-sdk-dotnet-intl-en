@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SliceParams : AbstractModel
+    public class SliceParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,38 +29,38 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 3: audio/video slicing + video frame extraction.
         /// Example value: 1.
         /// </summary>
-        [JsonProperty("SliceType")]
+        [Newtonsoft.Json.JsonProperty("SliceType")]
         public ulong? SliceType{ get; set; }
 
         /// <summary>
         /// Recording is stopped automatically when there is no anchor in the room for more than MaxIdleTime. Unit: seconds. Default value: 30 seconds. This value needs to be greater than or equal to 5 seconds and less than or equal to 86,400 seconds (24 hours).
         /// Example value: 30.
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// Audio slicing duration. Default value: 15s. Example value: 15.
         /// </summary>
-        [JsonProperty("SliceAudio")]
+        [Newtonsoft.Json.JsonProperty("SliceAudio")]
         public ulong? SliceAudio{ get; set; }
 
         /// <summary>
         /// Interval for video frame extraction. Default value: 5s. Example value: 5.
         /// </summary>
-        [JsonProperty("SliceVideo")]
+        [Newtonsoft.Json.JsonProperty("SliceVideo")]
         public ulong? SliceVideo{ get; set; }
 
         /// <summary>
         /// Specifies the allowlist or blocklist for the subscription stream.
         /// </summary>
-        [JsonProperty("SubscribeStreamUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeStreamUserIds")]
         public SubscribeStreamUserIds SubscribeStreamUserIds{ get; set; }
 
         /// <summary>
         /// Depreciated. The callback URL is configured in the console.
         /// </summary>
-        [JsonProperty("SliceCallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("SliceCallbackUrl")]
         public string SliceCallbackUrl{ get; set; }
 
 

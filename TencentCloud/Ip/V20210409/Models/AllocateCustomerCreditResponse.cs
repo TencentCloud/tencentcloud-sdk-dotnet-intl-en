@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ip.V20210409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateCustomerCreditResponse : AbstractModel
+    public class AllocateCustomerCreditResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The updated total credit
         /// </summary>
-        [JsonProperty("TotalCredit")]
+        [Newtonsoft.Json.JsonProperty("TotalCredit")]
         public float? TotalCredit{ get; set; }
 
         /// <summary>
         /// The updated available credit
         /// </summary>
-        [JsonProperty("RemainingCredit")]
+        [Newtonsoft.Json.JsonProperty("RemainingCredit")]
         public float? RemainingCredit{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

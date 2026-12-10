@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessGroupsRequest : AbstractModel
+    public class DescribeAccessGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID
         /// Note: either `VpcId` or `OwnerUin` can be specified as the input parameter
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Resource owner `Uin`
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
 

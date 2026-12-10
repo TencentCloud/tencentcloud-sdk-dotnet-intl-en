@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostingConfig : AbstractModel
+    public class HostingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hosted resource replacement time, defaults to 30 days before the certificate expiration if there is a renewal certificate, then replace.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReplaceTime")]
+        [Newtonsoft.Json.JsonProperty("ReplaceTime")]
         public long? ReplaceTime{ get; set; }
 
         /// <summary>
         /// Hosted send message type: 0, reminder message before hosted starts (you will receive this reminder message even if there is no renewal certificate); 1, reminder message when hosted starts (you will receive the message reminder only if there is a renewal certificate); 2, reminder message when hosted resource replacement fails; 3 reminder message when hosted resource replacement succeeds.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageTypes")]
+        [Newtonsoft.Json.JsonProperty("MessageTypes")]
         public long?[] MessageTypes{ get; set; }
 
         /// <summary>
         /// Resource replacement start time.
         /// </summary>
-        [JsonProperty("ReplaceStartTime")]
+        [Newtonsoft.Json.JsonProperty("ReplaceStartTime")]
         public string ReplaceStartTime{ get; set; }
 
         /// <summary>
         /// Resource replacement end time.
         /// </summary>
-        [JsonProperty("ReplaceEndTime")]
+        [Newtonsoft.Json.JsonProperty("ReplaceEndTime")]
         public string ReplaceEndTime{ get; set; }
 
 

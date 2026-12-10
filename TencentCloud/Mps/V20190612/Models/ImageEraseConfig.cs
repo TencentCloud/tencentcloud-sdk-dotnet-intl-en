@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageEraseConfig : AbstractModel
+    public class ImageEraseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Icon erasing configuration.
         /// </summary>
-        [JsonProperty("ImageEraseLogo")]
+        [Newtonsoft.Json.JsonProperty("ImageEraseLogo")]
         public ImageEraseLogoConfig ImageEraseLogo{ get; set; }
 
 

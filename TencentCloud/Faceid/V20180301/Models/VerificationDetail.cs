@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerificationDetail : AbstractModel
+    public class VerificationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Final result of this verification. 0 indicates that the verification is passed and the person is determined to be the same person.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Final result description of this verification
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// Liveness detection result of this verification. 0 indicates success.
         /// </summary>
-        [JsonProperty("LivenessErrorCode")]
+        [Newtonsoft.Json.JsonProperty("LivenessErrorCode")]
         public long? LivenessErrorCode{ get; set; }
 
         /// <summary>
         /// Description of the liveness detection result for this verification
         /// </summary>
-        [JsonProperty("LivenessErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("LivenessErrorMsg")]
         public string LivenessErrorMsg{ get; set; }
 
         /// <summary>
         /// Result of this verification comparison. 0 indicates that the best face photo collected from the video stream and the uploaded image for comparison are determined to be the same person.
         /// </summary>
-        [JsonProperty("CompareErrorCode")]
+        [Newtonsoft.Json.JsonProperty("CompareErrorCode")]
         public long? CompareErrorCode{ get; set; }
 
         /// <summary>
         /// Result description of this verification comparison
         /// </summary>
-        [JsonProperty("CompareErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("CompareErrorMsg")]
         public string CompareErrorMsg{ get; set; }
 
         /// <summary>
         /// Verification timestamp (ms) this time
         /// </summary>
-        [JsonProperty("ReqTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ReqTimestamp")]
         public ulong? ReqTimestamp{ get; set; }
 
         /// <summary>
         /// Similarity between the best face photo collected from the video stream in this verification and the uploaded image for comparison. Value range: [0.00, 100.00]. By default, the two are determined to be the same person when the similarity is at least 70.
         /// </summary>
-        [JsonProperty("Similarity")]
+        [Newtonsoft.Json.JsonProperty("Similarity")]
         public float? Similarity{ get; set; }
 
         /// <summary>
         /// Unique identifier for this verification
         /// </summary>
-        [JsonProperty("Seq")]
+        [Newtonsoft.Json.JsonProperty("Seq")]
         public string Seq{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// Example value: ["01"].
         /// </summary>
-        [JsonProperty("LivenessInfoTag")]
+        [Newtonsoft.Json.JsonProperty("LivenessInfoTag")]
         public string[] LivenessInfoTag{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAMLCustomerProfileRequest : AbstractModel
+    public class UpdateAMLCustomerProfileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User's unique identifier in the customer system, up to 256 characters.</p>
         /// </summary>
-        [JsonProperty("UniqueCustomerID")]
+        [Newtonsoft.Json.JsonProperty("UniqueCustomerID")]
         public string UniqueCustomerID{ get; set; }
 
         /// <summary>
         /// <p>Entity type. Enumeration values: PERSON / COMPANY</p><p>Enumeration values:</p><ul><li>PERSON: individual</li><li>COMPANY: company</li></ul>
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// <p>Personal information, required when EntityType=PERSON</p><p>Input limit: EntityType=PERSON</p>
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public Person Person{ get; set; }
 
         /// <summary>
         /// <p>Enterprise info. Required when EntityType=COMPANY</p><p>Input limitation: EntityType=COMPANY</p>
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public Company Company{ get; set; }
 
 

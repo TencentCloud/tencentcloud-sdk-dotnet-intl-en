@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectListRequest : AbstractModel
+    public class DescribeProjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page capacity. The initial version defaults to 20 and may change dynamically based on screen width in the future.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Page marker.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public ulong? PageNo{ get; set; }
 
         /// <summary>
         /// Fuzzy search field.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Whether to display all. If true, ignore pagination.
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// Role information.
         /// </summary>
-        [JsonProperty("ModuleCollection")]
+        [Newtonsoft.Json.JsonProperty("ModuleCollection")]
         public string ModuleCollection{ get; set; }
 
         /// <summary>
         /// moduleId set.
         /// </summary>
-        [JsonProperty("ModuleIdList")]
+        [Newtonsoft.Json.JsonProperty("ModuleIdList")]
         public string[] ModuleIdList{ get; set; }
 
 

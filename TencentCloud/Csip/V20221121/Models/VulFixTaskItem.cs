@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixTaskItem : AbstractModel
+    public class VulFixTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary key ID of the repair task
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Task ID, a hash flag for interaction.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// Task JobId, corresponding to the task ID in the task system.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// List of fixed vulnerability IDs
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public long?[] VulIds{ get; set; }
 
         /// <summary>
         /// List of repaired KB patch IDs
         /// </summary>
-        [JsonProperty("KBIds")]
+        [Newtonsoft.Json.JsonProperty("KBIds")]
         public long?[] KBIds{ get; set; }
 
         /// <summary>
         /// Total number of repaired assets
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// Number of successfully fixed hosts
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Number of hosts failed to be fixed
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
@@ -77,13 +75,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Valid values: [0, 100].
         /// Supplemental description: Calculation method: (SuccessCount+FailCount)/AssetCount×100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// Number of users for fix tasks
         /// </summary>
-        [JsonProperty("TargetAppIdsCount")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIdsCount")]
         public long? TargetAppIdsCount{ get; set; }
 
         /// <summary>
@@ -96,41 +94,41 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: All fix failures
         /// 5: Stop repair
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// Maximum repair time
         /// Unit: seconds.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Repair startup time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Repair end time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Record creation time.
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// List of names of repaired vulnerabilities, making it easy to show directly on the list page
         /// </summary>
-        [JsonProperty("VulNames")]
+        [Newtonsoft.Json.JsonProperty("VulNames")]
         public string[] VulNames{ get; set; }
 
         /// <summary>
@@ -142,13 +140,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// APPLICATION: Application vulnerability
         /// EMERGENCY: Urgent vulnerability
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string[] VulCategory{ get; set; }
 
         /// <summary>
         /// Creator `AppId`
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
 

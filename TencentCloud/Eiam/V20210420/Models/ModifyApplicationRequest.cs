@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationRequest : AbstractModel
+    public class ModifyApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID, which is globally unique.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Security level.
         /// </summary>
-        [JsonProperty("SecureLevel")]
+        [Newtonsoft.Json.JsonProperty("SecureLevel")]
         public string SecureLevel{ get; set; }
 
         /// <summary>
         /// Displayed application name, which can contain up to 32 characters and is the same as the application name by default.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Application status. Valid values: true: enabled; false: disabled.
         /// </summary>
-        [JsonProperty("AppStatus")]
+        [Newtonsoft.Json.JsonProperty("AppStatus")]
         public bool? AppStatus{ get; set; }
 
         /// <summary>
         /// Access address of the application icon image.
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// Description, which can contain up to 128 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

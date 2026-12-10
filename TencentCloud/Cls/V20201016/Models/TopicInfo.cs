@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicInfo : AbstractModel
+    public class TopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Logset ID</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>Topic ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Topic name</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>Topic partition count</p>
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public long? PartitionCount{ get; set; }
 
         /// <summary>
         /// <p>Whether the topic has indexing enabled (the topic type must be log topic)</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public bool? Index{ get; set; }
 
         /// <summary>
         /// <p>If AssumerUin is not empty, it indicates the Uin of the service provider creating the log topic</p>
         /// </summary>
-        [JsonProperty("AssumerUin")]
+        [Newtonsoft.Json.JsonProperty("AssumerUin")]
         public ulong? AssumerUin{ get; set; }
 
         /// <summary>
         /// <p>Cloud product identifier. When the topic is created by other cloud products, this field displays the cloud product name, such as CDN, TKE.</p>
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// <p>Creation time. Format: yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Whether the topic has log collection enabled. true: enable collection; false: disable collection.<br>Enabled by default during log topic creation. You can modify this field via SDK invocation of ModifyTopic.<br>The console currently does not support modification of this parameter.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>Tag information bound to the topic</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>If RoleName is not empty, it indicates the role used by the service provider creating the log topic</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>Whether the topic has auto-split enabled</p>
         /// </summary>
-        [JsonProperty("AutoSplit")]
+        [Newtonsoft.Json.JsonProperty("AutoSplit")]
         public bool? AutoSplit{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of partitions allowed for the topic if auto-split is enabled</p>
         /// </summary>
-        [JsonProperty("MaxSplitPartitions")]
+        [Newtonsoft.Json.JsonProperty("MaxSplitPartitions")]
         public long? MaxSplitPartitions{ get; set; }
 
         /// <summary>
         /// <p>Storage type of the topic</p><ul><li>hot: standard storage</li><li>cold: infrequent storage</li></ul>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle in days, valid values 1~3600. A value of 3640 indicates permanent retention.</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// <p>Cloud product sub-identifier. When the log topic is created by other cloud products, this field displays the cloud product name and its log type sub-category, such as TKE-Audit, TKE-Event. Some cloud products only have the cloud product identifier (AssumerName) without this field.</p>
         /// </summary>
-        [JsonProperty("SubAssumerName")]
+        [Newtonsoft.Json.JsonProperty("SubAssumerName")]
         public string SubAssumerName{ get; set; }
 
         /// <summary>
         /// <p>Topic description</p>
         /// </summary>
-        [JsonProperty("Describes")]
+        [Newtonsoft.Json.JsonProperty("Describes")]
         public string Describes{ get; set; }
 
         /// <summary>
         /// <p>Enable log settlement, lifecycle of standard storage, hotPeriod &lt; Period.<br>Standard storage is hotPeriod, infrequent storage is Period-hotPeriod. (Topic type must be log topic)<br>HotPeriod=0 means log settlement is not enabled.</p>
         /// </summary>
-        [JsonProperty("HotPeriod")]
+        [Newtonsoft.Json.JsonProperty("HotPeriod")]
         public ulong? HotPeriod{ get; set; }
 
         /// <summary>
         /// <p>kms-cls service key id</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// <p>Topic type.</p><ul><li>0: Log topic</li><li>1: Metric topic</li></ul>
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public ulong? BizType{ get; set; }
 
         /// <summary>
         /// <p>Free authentication switch. false: disabled; true: enabled.<br>Once enabled, designated operations will be supported for anonymous access to the log topic. See <a href="https://www.tencentcloud.com/document/product/614/41035?from_cn_redirect=1">log topic</a> for details.</p>
         /// </summary>
-        [JsonProperty("IsWebTracking")]
+        [Newtonsoft.Json.JsonProperty("IsWebTracking")]
         public bool? IsWebTracking{ get; set; }
 
         /// <summary>
         /// <p>Log topic extended information</p>
         /// </summary>
-        [JsonProperty("Extends")]
+        [Newtonsoft.Json.JsonProperty("Extends")]
         public TopicExtendInfo Extends{ get; set; }
 
         /// <summary>
         /// <p>Async migration task ID</p>
         /// </summary>
-        [JsonProperty("TopicAsyncTaskID")]
+        [Newtonsoft.Json.JsonProperty("TopicAsyncTaskID")]
         public string TopicAsyncTaskID{ get; set; }
 
         /// <summary>
         /// <p>Asynchronous migration status</p><ul><li>1: In progress</li><li>2: Completed</li><li>3: Failure</li><li>4: Canceled</li></ul>
         /// </summary>
-        [JsonProperty("MigrationStatus")]
+        [Newtonsoft.Json.JsonProperty("MigrationStatus")]
         public ulong? MigrationStatus{ get; set; }
 
         /// <summary>
         /// <p>After async migration, expected effective date<br>Time format: yyyy-MM-dd HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("EffectiveDate")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDate")]
         public string EffectiveDate{ get; set; }
 
         /// <summary>
         /// <p>IsSourceFrom Enable recording public network source IP and server receipt time</p>
         /// </summary>
-        [JsonProperty("IsSourceFrom")]
+        [Newtonsoft.Json.JsonProperty("IsSourceFrom")]
         public bool? IsSourceFrom{ get; set; }
 
         /// <summary>
         /// <p>Current billing mode</p><p>Enumeration value:</p><ul><li>0: Function billing by usage</li><li>1: Billing by raw log size (currently supported for some customers only)</li></ul>
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public ulong? BillingMode{ get; set; }
 
         /// <summary>
         /// <p>If there is an async task, the new billing model after the task succeeds</p><p>Enumeration value:</p><ul><li>0: Function billing by usage</li><li>1: Billing by raw log size (currently only supported for some customers)</li></ul>
         /// </summary>
-        [JsonProperty("NewBillingMode")]
+        [Newtonsoft.Json.JsonProperty("NewBillingMode")]
         public ulong? NewBillingMode{ get; set; }
 
 

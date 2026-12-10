@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutputHLSPullSettings : AbstractModel
+    public class DescribeOutputHLSPullSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of HLS pull addresses.
         /// </summary>
-        [JsonProperty("ServerUrls")]
+        [Newtonsoft.Json.JsonProperty("ServerUrls")]
         public DescribeOutputHLSPullServerUrl[] ServerUrls{ get; set; }
 
 

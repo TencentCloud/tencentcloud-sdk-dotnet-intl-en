@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeProxy : AbstractModel
+    public class UpgradeProxy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cpu
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// memory
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// Proxy node information
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
         /// <summary>
         /// Load rebalance
         /// </summary>
-        [JsonProperty("ReloadBalance")]
+        [Newtonsoft.Json.JsonProperty("ReloadBalance")]
         public string ReloadBalance{ get; set; }
 
 

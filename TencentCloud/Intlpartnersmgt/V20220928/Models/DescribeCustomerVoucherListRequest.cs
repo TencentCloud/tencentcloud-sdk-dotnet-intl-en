@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerVoucherListRequest : AbstractModel
+    public class DescribeCustomerVoucherListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Page number, starts from 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// Number of items per page. value range: 1-100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Customer UIN.
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public long? CustomerUin{ get; set; }
 
         /// <summary>
         /// Voucher status. valid values: Issued, Used, Expired, Invalidated.
         /// </summary>
-        [JsonProperty("VoucherStatus")]
+        [Newtonsoft.Json.JsonProperty("VoucherStatus")]
         public string VoucherStatus{ get; set; }
 
         /// <summary>
         /// Payment mode. valid values: AllPayment, Prepaid, Postpaid.
         /// </summary>
-        [JsonProperty("PaymentMode")]
+        [Newtonsoft.Json.JsonProperty("PaymentMode")]
         public string PaymentMode{ get; set; }
 
         /// <summary>
         /// valid values: ProductTrial, CustomerOffer.
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// Applicable product. valid values: AllProducts, SpecifyProducts, SpecifyProductsBlacklist.
         /// </summary>
-        [JsonProperty("ProductScope")]
+        [Newtonsoft.Json.JsonProperty("ProductScope")]
         public string ProductScope{ get; set; }
 
         /// <summary>
         /// Voucher ID.
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public long? VoucherId{ get; set; }
 
 

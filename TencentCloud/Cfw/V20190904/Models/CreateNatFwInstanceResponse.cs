@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNatFwInstanceResponse : AbstractModel
+    public class CreateNatFwInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Firewall instance ID
         /// </summary>
-        [JsonProperty("CfwInsId")]
+        [Newtonsoft.Json.JsonProperty("CfwInsId")]
         public string CfwInsId{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

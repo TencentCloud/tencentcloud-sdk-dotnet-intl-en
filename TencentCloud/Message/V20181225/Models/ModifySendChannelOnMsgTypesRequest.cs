@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Message.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySendChannelOnMsgTypesRequest : AbstractModel
+    public class ModifySendChannelOnMsgTypesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message sending channel
         /// </summary>
-        [JsonProperty("SendTypes")]
+        [Newtonsoft.Json.JsonProperty("SendTypes")]
         public SendType[] SendTypes{ get; set; }
 
 

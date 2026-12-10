@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceNewRequest : AbstractModel
+    public class CreateInstanceNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// FE specifications
         /// </summary>
-        [JsonProperty("FeSpec")]
+        [Newtonsoft.Json.JsonProperty("FeSpec")]
         public CreateInstanceSpec FeSpec{ get; set; }
 
         /// <summary>
         /// BE specifications.
         /// </summary>
-        [JsonProperty("BeSpec")]
+        [Newtonsoft.Json.JsonProperty("BeSpec")]
         public CreateInstanceSpec BeSpec{ get; set; }
 
         /// <summary>
         /// Whether it is highly available.
         /// </summary>
-        [JsonProperty("HaFlag")]
+        [Newtonsoft.Json.JsonProperty("HaFlag")]
         public bool? HaFlag{ get; set; }
 
         /// <summary>
         /// User VPCID
         /// </summary>
-        [JsonProperty("UserVPCId")]
+        [Newtonsoft.Json.JsonProperty("UserVPCId")]
         public string UserVPCId{ get; set; }
 
         /// <summary>
         /// User subnet ID
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// Product version number
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         /// Payment type
         /// </summary>
-        [JsonProperty("ChargeProperties")]
+        [Newtonsoft.Json.JsonProperty("ChargeProperties")]
         public ChargeProperties ChargeProperties{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Database password
         /// </summary>
-        [JsonProperty("DorisUserPwd")]
+        [Newtonsoft.Json.JsonProperty("DorisUserPwd")]
         public string DorisUserPwd{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
@@ -96,25 +94,25 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 1 indicates read high availability (at least 3 FEs must be deployed, FeSpec.CreateInstanceSpec.Count>=3, and it must be an odd number),
         /// 2 indicates read and write high availability (at least 5 FEs must be deployed, FeSpec.CreateInstanceSpec.Count>=5, and it must be an odd number).
         /// </summary>
-        [JsonProperty("HaType")]
+        [Newtonsoft.Json.JsonProperty("HaType")]
         public long? HaType{ get; set; }
 
         /// <summary>
         /// Whether the table name is case sensitive, 0 refers to sensitive, 1 refers to insensitive, compared in lowercase; 2 refers to insensitive, and the table name is changed to lowercase for storage.
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public long? CaseSensitive{ get; set; }
 
         /// <summary>
         /// Whether to enable multi-availability zone.
         /// </summary>
-        [JsonProperty("EnableMultiZones")]
+        [Newtonsoft.Json.JsonProperty("EnableMultiZones")]
         public bool? EnableMultiZones{ get; set; }
 
         /// <summary>
         /// After the Multi-AZ is enabled, all user's Availability Zones and Subnets information are shown.
         /// </summary>
-        [JsonProperty("UserMultiZoneInfos")]
+        [Newtonsoft.Json.JsonProperty("UserMultiZoneInfos")]
         public NetworkInfo UserMultiZoneInfos{ get; set; }
 
 

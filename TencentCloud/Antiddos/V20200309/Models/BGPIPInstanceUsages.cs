@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPIPInstanceUsages : AbstractModel
+    public class BGPIPInstanceUsages : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of used port rules
         /// </summary>
-        [JsonProperty("PortRulesUsage")]
+        [Newtonsoft.Json.JsonProperty("PortRulesUsage")]
         public ulong? PortRulesUsage{ get; set; }
 
         /// <summary>
         /// Number of used domain name rules
         /// </summary>
-        [JsonProperty("DomainRulesUsage")]
+        [Newtonsoft.Json.JsonProperty("DomainRulesUsage")]
         public ulong? DomainRulesUsage{ get; set; }
 
         /// <summary>
         /// Number of attack times in the last 7 days
         /// </summary>
-        [JsonProperty("Last7DayAttackCount")]
+        [Newtonsoft.Json.JsonProperty("Last7DayAttackCount")]
         public ulong? Last7DayAttackCount{ get; set; }
 
 

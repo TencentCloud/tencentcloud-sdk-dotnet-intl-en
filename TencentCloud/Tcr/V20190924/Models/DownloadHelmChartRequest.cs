@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadHelmChartRequest : AbstractModel
+    public class DownloadHelmChartRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// Helm chart name
         /// </summary>
-        [JsonProperty("ChartName")]
+        [Newtonsoft.Json.JsonProperty("ChartName")]
         public string ChartName{ get; set; }
 
         /// <summary>
         /// Helm chart version
         /// </summary>
-        [JsonProperty("ChartVersion")]
+        [Newtonsoft.Json.JsonProperty("ChartVersion")]
         public string ChartVersion{ get; set; }
 
 

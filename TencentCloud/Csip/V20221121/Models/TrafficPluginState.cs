@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPluginState : AbstractModel
+    public class TrafficPluginState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// INSTALLED: installed
         /// INSTALL_FAIL: installation failure
         /// </summary>
-        [JsonProperty("InstallStatus")]
+        [Newtonsoft.Json.JsonProperty("InstallStatus")]
         public string InstallStatus{ get; set; }
 
         /// <summary>
@@ -46,20 +44,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// IPTABLE_FAILED: iptables failed.
         /// REDIRECT_FAILED: Traffic redirection failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Status copywriting (an internationalized description derived from Status based on the request language)
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Recent activity time of the plug-in
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("ActivityTime")]
+        [Newtonsoft.Json.JsonProperty("ActivityTime")]
         public string ActivityTime{ get; set; }
 
 

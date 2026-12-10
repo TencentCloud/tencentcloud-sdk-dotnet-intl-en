@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TPartition : AbstractModel
+    public class TPartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The field name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The field type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The field description.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// The partition type.
         /// </summary>
-        [JsonProperty("PartitionType")]
+        [Newtonsoft.Json.JsonProperty("PartitionType")]
         public string PartitionType{ get; set; }
 
         /// <summary>
         /// The partition format.
         /// </summary>
-        [JsonProperty("PartitionFormat")]
+        [Newtonsoft.Json.JsonProperty("PartitionFormat")]
         public string PartitionFormat{ get; set; }
 
         /// <summary>
         /// The separator count of the partition conversion policy.
         /// </summary>
-        [JsonProperty("PartitionDot")]
+        [Newtonsoft.Json.JsonProperty("PartitionDot")]
         public long? PartitionDot{ get; set; }
 
         /// <summary>
         /// The partition conversion policy.
         /// </summary>
-        [JsonProperty("Transform")]
+        [Newtonsoft.Json.JsonProperty("Transform")]
         public string Transform{ get; set; }
 
         /// <summary>
         /// The policy parameters.
         /// </summary>
-        [JsonProperty("TransformArgs")]
+        [Newtonsoft.Json.JsonProperty("TransformArgs")]
         public string[] TransformArgs{ get; set; }
 
 

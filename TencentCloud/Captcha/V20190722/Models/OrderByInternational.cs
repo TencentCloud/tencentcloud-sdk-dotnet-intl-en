@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderByInternational : AbstractModel
+    public class OrderByInternational : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sort by creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

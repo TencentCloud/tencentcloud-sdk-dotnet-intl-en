@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAssetImageRegistryScanTaskOneKeyRequest : AbstractModel
+    public class CreateAssetImageRegistryScanTaskOneKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scan All Images (Deprecated)
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         [System.Obsolete]
         public bool? All{ get; set; }
 
         /// <summary>
         /// Scanned Image List
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public ImageInfo[] Images{ get; set; }
 
         /// <summary>
         /// Type Array for scanning
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
         /// <summary>
         /// Scanned Image List ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong?[] Id{ get; set; }
 
         /// <summary>
         /// List of image IDs excluded from scanning.
         /// </summary>
-        [JsonProperty("ExcludeIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIDs")]
         public ulong?[] ExcludeIDs{ get; set; }
 
         /// <summary>
         /// Whether the Latest Image
         /// </summary>
-        [JsonProperty("IsLatest")]
+        [Newtonsoft.Json.JsonProperty("IsLatest")]
         public bool? IsLatest{ get; set; }
 
         /// <summary>
         /// Scan Scope. 0: All Images; 1: Custom Images; 2: Recommended Scan Images
         /// </summary>
-        [JsonProperty("ScanScope")]
+        [Newtonsoft.Json.JsonProperty("ScanScope")]
         public ulong? ScanScope{ get; set; }
 
         /// <summary>
         /// Repository type
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string[] RegistryType{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string[] Namespace{ get; set; }
 
         /// <summary>
         /// Whether There Are Running Containers
         /// </summary>
-        [JsonProperty("ContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("ContainerRunning")]
         public bool? ContainerRunning{ get; set; }
 
         /// <summary>
         /// Task Timeout Duration Unit (s)
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
 

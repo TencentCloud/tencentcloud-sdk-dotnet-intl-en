@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewTokenPlanTeamOrderRequest : AbstractModel
+    public class RenewTokenPlanTeamOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package ID, which can be obtained through the DescribeTokenPlanList API.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Renewal duration. Unit: month. Must be greater than 0.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTKEEdgeClusterStatusRequest : AbstractModel
+    public class DescribeTKEEdgeClusterStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Edge compute cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationRequest : AbstractModel
+    public class CreateApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Logo address
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Team ID
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Application type. 1: Test; 2: Formal
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// Introduction
         /// </summary>
-        [JsonProperty("Intro")]
+        [Newtonsoft.Json.JsonProperty("Intro")]
         public string Intro{ get; set; }
 
         /// <summary>
         /// Android app package name
         /// </summary>
-        [JsonProperty("AndroidAppKey")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppKey")]
         public string AndroidAppKey{ get; set; }
 
         /// <summary>
         /// iOS App bundleId
         /// </summary>
-        [JsonProperty("IosAppKey")]
+        [Newtonsoft.Json.JsonProperty("IosAppKey")]
         public string IosAppKey{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

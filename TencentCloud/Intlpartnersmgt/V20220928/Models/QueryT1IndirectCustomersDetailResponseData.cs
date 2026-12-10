@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryT1IndirectCustomersDetailResponseData : AbstractModel
+    public class QueryT1IndirectCustomersDetailResponseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer uin.
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public long? ClientUin{ get; set; }
 
         /// <summary>
         /// Customer name.
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// The time when a sub-customer binds a second-level reseller, time zone: UTC+08:00.
         /// </summary>
-        [JsonProperty("ClientBindTime")]
+        [Newtonsoft.Json.JsonProperty("ClientBindTime")]
         public string ClientBindTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWebCallbackRequest : AbstractModel
+    public class CreateWebCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Notification content name. Supports a maximum of 255 bytes.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// WeCom: WeCom; DingTalk: DingTalk; Lark: Lark; Http: Custom Callback.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Webhook URL.
         /// </summary>
-        [JsonProperty("Webhook")]
+        [Newtonsoft.Json.JsonProperty("Webhook")]
         public string Webhook{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Required when Type is Http.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Secret key. Supports a maximum of 1024 bytes.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

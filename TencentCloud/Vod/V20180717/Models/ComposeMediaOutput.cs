@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeMediaOutput : AbstractModel
+    public class ComposeMediaOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filename, up to 64 characters.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Description. The maximum length is 128 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
         /// <li>Default value: 0, indicate other categories.</li>
         /// </summary>
-        [JsonProperty("ClassId")]
+        [Newtonsoft.Json.JsonProperty("ClassId")]
         public long? ClassId{ get; set; }
 
         /// <summary>
         /// Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// Output video information.
         /// </summary>
-        [JsonProperty("VideoStream")]
+        [Newtonsoft.Json.JsonProperty("VideoStream")]
         public OutputVideoStream VideoStream{ get; set; }
 
         /// <summary>
         /// Output audio content.
         /// </summary>
-        [JsonProperty("AudioStream")]
+        [Newtonsoft.Json.JsonProperty("AudioStream")]
         public OutputAudioStream AudioStream{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1: Remove</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1: Remove</li>
         /// Default value: 0.
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
 

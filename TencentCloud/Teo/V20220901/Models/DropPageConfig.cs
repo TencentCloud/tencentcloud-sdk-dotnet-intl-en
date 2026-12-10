@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropPageConfig : AbstractModel
+    public class DropPageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Interception page configuration of the Waf (managed rule) module. If null, the last set configuration is used by default.
         /// </summary>
-        [JsonProperty("WafDropPageDetail")]
+        [Newtonsoft.Json.JsonProperty("WafDropPageDetail")]
         public DropPageDetail WafDropPageDetail{ get; set; }
 
         /// <summary>
         /// Interception page configuration for custom pages. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("AclDropPageDetail")]
+        [Newtonsoft.Json.JsonProperty("AclDropPageDetail")]
         public DropPageDetail AclDropPageDetail{ get; set; }
 
 

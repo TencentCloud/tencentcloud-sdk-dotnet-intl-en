@@ -17,159 +17,157 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterInfo : AbstractModel
+    public class RocketMQClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Region information
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Creation time in milliseconds
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Cluster remarks
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Public network access address
         /// </summary>
-        [JsonProperty("PublicEndPoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndPoint")]
         public string PublicEndPoint{ get; set; }
 
         /// <summary>
         /// VPC access address
         /// </summary>
-        [JsonProperty("VpcEndPoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndPoint")]
         public string VpcEndPoint{ get; set; }
 
         /// <summary>
         /// Whether the namespace access point is supported.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportNamespaceEndpoint")]
+        [Newtonsoft.Json.JsonProperty("SupportNamespaceEndpoint")]
         public bool? SupportNamespaceEndpoint{ get; set; }
 
         /// <summary>
         /// VPC Information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Vpcs")]
+        [Newtonsoft.Json.JsonProperty("Vpcs")]
         public VpcConfig[] Vpcs{ get; set; }
 
         /// <summary>
         /// Whether it is an exclusive instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// TDMQ for RocketMQ cluster type flag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RocketMQFlag")]
+        [Newtonsoft.Json.JsonProperty("RocketMQFlag")]
         public bool? RocketMQFlag{ get; set; }
 
         /// <summary>
         /// Billing status (`1`: Normal; `2`: Service suspended; `3`: Terminated)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Service suspension time in milliseconds
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsolateTime")]
+        [Newtonsoft.Json.JsonProperty("IsolateTime")]
         public long? IsolateTime{ get; set; }
 
         /// <summary>
         /// HTTP-based public network access address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpPublicEndpoint")]
+        [Newtonsoft.Json.JsonProperty("HttpPublicEndpoint")]
         public string HttpPublicEndpoint{ get; set; }
 
         /// <summary>
         /// HTTP-based VPC access address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpVpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("HttpVpcEndpoint")]
         public string HttpVpcEndpoint{ get; set; }
 
         /// <summary>
         /// Internal TCP access address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternalEndpoint")]
         public string InternalEndpoint{ get; set; }
 
         /// <summary>
         /// Internal HTTP access address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpInternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("HttpInternalEndpoint")]
         public string HttpInternalEndpoint{ get; set; }
 
         /// <summary>
         /// Whether to enable ACL authentication. For Exclusive Edition instances, ACL authentication can be disabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AclEnabled")]
+        [Newtonsoft.Json.JsonProperty("AclEnabled")]
         public bool? AclEnabled{ get; set; }
 
         /// <summary>
         /// Public network CLB instance ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicClbId")]
+        [Newtonsoft.Json.JsonProperty("PublicClbId")]
         public string PublicClbId{ get; set; }
 
         /// <summary>
         /// vip
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Specifies the VPC it belongs to.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Whether migration is supported.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportMigration")]
+        [Newtonsoft.Json.JsonProperty("SupportMigration")]
         public bool? SupportMigration{ get; set; }
 
         /// <summary>
@@ -184,59 +182,59 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 7: Configuration change failed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
         /// <summary>
         /// Indicates the AZ to which the cluster belongs.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// The AZ where the cluster nodes are located. If the cluster is a cross-AZ cluster, it includes multiple AZs where the cluster nodes are located.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Whether it is frozen.
         /// </summary>
-        [JsonProperty("IsFrozen")]
+        [Newtonsoft.Json.JsonProperty("IsFrozen")]
         public bool? IsFrozen{ get; set; }
 
         /// <summary>
         /// Whether to enable automatic topic creation.
         /// </summary>
-        [JsonProperty("AutoCreateTopicEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateTopicEnabled")]
         public bool? AutoCreateTopicEnabled{ get; set; }
 
         /// <summary>
         /// Whether to enable the admin feature of the cluster.
         /// </summary>
-        [JsonProperty("AdminFeatureEnabled")]
+        [Newtonsoft.Json.JsonProperty("AdminFeatureEnabled")]
         public bool? AdminFeatureEnabled{ get; set; }
 
         /// <summary>
         /// Admin AK
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminAccessKey")]
+        [Newtonsoft.Json.JsonProperty("AdminAccessKey")]
         public string AdminAccessKey{ get; set; }
 
         /// <summary>
         /// Admin SK
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminSecretKey")]
+        [Newtonsoft.Json.JsonProperty("AdminSecretKey")]
         public string AdminSecretKey{ get; set; }
 
         /// <summary>
         /// Whether to enable deletion protection
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
 

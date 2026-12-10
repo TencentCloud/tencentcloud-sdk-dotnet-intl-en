@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceListRequest : AbstractModel
+    public class DescribeResourceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgp`: Anti-DDoS Pro (single IP), `bgp-multip`: Anti-DDoS Pro (multi-IP), `bgpip`: Anti-DDoS Advanced, `net`: Anti-DDoS Ultimate)
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Region code search, which is optional. If no regions are to be specified, enter an empty array. If a region is to be specified, enter a region code, such as ["gz", "sh"]
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public string[] RegionList{ get; set; }
 
         /// <summary>
         /// Line search. This field can be optionally entered only when getting the list of Anti-DDoS Advanced resources. Valid values: [1 (BGP line), 2 (Nanjing Telecom), 3 (Nanjing Unicom), 99 (third-party partner line)]. Please enter an empty array when getting other products;
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong?[] Line{ get; set; }
 
         /// <summary>
         /// Resource ID search, which is optional. If this field is not an empty array, it means to get the resource list of a specified resource;
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
         /// <summary>
         /// Resource name search, which is optional. If this field is not an empty string, it means to search for resources by name;
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// IP query list, which is optional. Resources will be queried by IP if the list is not empty.
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// Resource status search list, which is optional. Valid values: [0 (running), 1 (cleansing), 2 (blocking)]. No status search will be performed if an empty array is entered;
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong?[] Status{ get; set; }
 
         /// <summary>
         /// Expiring resource search, which is optional. Valid values: [0 (no search), 1 (search for expiring resources)]
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public ulong? Expire{ get; set; }
 
         /// <summary>
         /// Sort by field, which is optional
         /// </summary>
-        [JsonProperty("OderBy")]
+        [Newtonsoft.Json.JsonProperty("OderBy")]
         public OrderBy[] OderBy{ get; set; }
 
         /// <summary>
         /// Number of entries per page. A value of 0 means no pagination
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Page start offset, whose value is (page number - 1) * number of entries per page
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// CNAME of Anti-DDoS Ultimate resource, which is optional and only valid for the Anti-DDoS Ultimate resource list;
         /// </summary>
-        [JsonProperty("CName")]
+        [Newtonsoft.Json.JsonProperty("CName")]
         public string CName{ get; set; }
 
         /// <summary>
         /// Domain name of Anti-DDoS Ultimate resource, which is optional and only valid for the Anti-DDoS Ultimate resource list;
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class URLNotice : AbstractModel
+    public class URLNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Callback URL, which can contain up to 256 characters
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// Whether verification is passed. Valid values: 0 (no), 1 (yes)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsValid")]
+        [Newtonsoft.Json.JsonProperty("IsValid")]
         public long? IsValid{ get; set; }
 
         /// <summary>
         /// Verification code
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ValidationCode")]
+        [Newtonsoft.Json.JsonProperty("ValidationCode")]
         public string ValidationCode{ get; set; }
 
         /// <summary>
         /// Start time of the notification in seconds, which is calculated from 00:00:00.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time of the notification in seconds, which is calculated from 00:00:00.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Notification cycle. The values 1-7 indicate Monday to Sunday.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weekday")]
+        [Newtonsoft.Json.JsonProperty("Weekday")]
         public long?[] Weekday{ get; set; }
 
 

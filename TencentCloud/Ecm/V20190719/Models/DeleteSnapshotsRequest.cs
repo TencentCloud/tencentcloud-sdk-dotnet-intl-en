@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSnapshotsRequest : AbstractModel
+    public class DeleteSnapshotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the snapshots to be deleted, which can be queried through [DescribeSnapshots](https://intl.cloud.tencent.com/document/product/362/15647?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string[] SnapshotIds{ get; set; }
 
         /// <summary>
         /// Whether to force delete the images associated with the snapshot.
         /// </summary>
-        [JsonProperty("DeleteBindImages")]
+        [Newtonsoft.Json.JsonProperty("DeleteBindImages")]
         public bool? DeleteBindImages{ get; set; }
 
 

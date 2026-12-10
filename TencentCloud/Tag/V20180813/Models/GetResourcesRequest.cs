@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetResourcesRequest : AbstractModel
+    public class GetResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Tag.V20180813.Models
         /// If this parameter is passed in, the list of all matching resources will be returned, and the specified `MaxResults` will become invalid.
         /// Value range of N: 0–9
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public string[] ResourceList{ get; set; }
 
         /// <summary>
@@ -39,21 +37,21 @@ namespace TencentCloud.Tag.V20180813.Models
         /// Value range of N: 0–5
         /// There can be up to 10 `TagValues` in each `TagFilters`.
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
         /// The token value of the next page obtained from the response of the previous page.
         /// Leave it empty for the first request.
         /// </summary>
-        [JsonProperty("PaginationToken")]
+        [Newtonsoft.Json.JsonProperty("PaginationToken")]
         public string PaginationToken{ get; set; }
 
         /// <summary>
         /// Number of data entries to return per page (up to 200).
         /// Default value: 50.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
 

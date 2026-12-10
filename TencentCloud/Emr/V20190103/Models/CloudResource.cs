@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudResource : AbstractModel
+    public class CloudResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Component role name.</p>
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// <p>Number of Pod requests.</p>
         /// </summary>
-        [JsonProperty("PodNumber")]
+        [Newtonsoft.Json.JsonProperty("PodNumber")]
         public long? PodNumber{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of CPU requests.</p>
         /// </summary>
-        [JsonProperty("LimitCpu")]
+        [Newtonsoft.Json.JsonProperty("LimitCpu")]
         public long? LimitCpu{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of memory requests.</p>
         /// </summary>
-        [JsonProperty("LimitMemory")]
+        [Newtonsoft.Json.JsonProperty("LimitMemory")]
         public long? LimitMemory{ get; set; }
 
         /// <summary>
         /// <p>Service name, for example, HIVE.</p>
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// <p>Data volume directory settings.</p>
         /// </summary>
-        [JsonProperty("VolumeDir")]
+        [Newtonsoft.Json.JsonProperty("VolumeDir")]
         public VolumeSetting VolumeDir{ get; set; }
 
         /// <summary>
         /// <p>External access settings for the component.</p>
         /// </summary>
-        [JsonProperty("ExternalAccess")]
+        [Newtonsoft.Json.JsonProperty("ExternalAccess")]
         public ExternalAccess ExternalAccess{ get; set; }
 
         /// <summary>
         /// <p>Node affinity settings.</p>
         /// </summary>
-        [JsonProperty("Affinity")]
+        [Newtonsoft.Json.JsonProperty("Affinity")]
         public NodeAffinity Affinity{ get; set; }
 
         /// <summary>
         /// <p>Selected data disk information.</p>
         /// </summary>
-        [JsonProperty("Disks")]
+        [Newtonsoft.Json.JsonProperty("Disks")]
         public Disk[] Disks{ get; set; }
 
         /// <summary>
         /// <p>Toleration.</p>
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>Pod affinity.</p>
         /// </summary>
-        [JsonProperty("PodAffinity")]
+        [Newtonsoft.Json.JsonProperty("PodAffinity")]
         public PodAffinitySpec PodAffinity{ get; set; }
 
         /// <summary>
         /// <p>Pod anti-affinity.</p>
         /// </summary>
-        [JsonProperty("PodAntiAffinity")]
+        [Newtonsoft.Json.JsonProperty("PodAntiAffinity")]
         public PodAffinitySpec PodAntiAffinity{ get; set; }
 
         /// <summary>
         /// <p>Topology distribution constraint.</p>
         /// </summary>
-        [JsonProperty("TopologySpreadConstraints")]
+        [Newtonsoft.Json.JsonProperty("TopologySpreadConstraints")]
         public TopologySpreadConstraint[] TopologySpreadConstraints{ get; set; }
 
         /// <summary>
         /// <p>Pod tag.</p>
         /// </summary>
-        [JsonProperty("PodLabels")]
+        [Newtonsoft.Json.JsonProperty("PodLabels")]
         public StringMap[] PodLabels{ get; set; }
 
         /// <summary>
         /// <p>Whether the default Ray cluster is created.</p>
         /// </summary>
-        [JsonProperty("EnableDefaultRayCluster")]
+        [Newtonsoft.Json.JsonProperty("EnableDefaultRayCluster")]
         public bool? EnableDefaultRayCluster{ get; set; }
 
         /// <summary>
         /// <p>Custom image.</p>
         /// </summary>
-        [JsonProperty("ImageInfoV2")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoV2")]
         public ImageInfoV2 ImageInfoV2{ get; set; }
 
         /// <summary>
         /// <p>Specifies the dynamic instance parameter to be created.</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceForm")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceForm")]
         public DynamicInstanceForm DynamicInstanceForm{ get; set; }
 
 

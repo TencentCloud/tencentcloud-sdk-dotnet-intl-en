@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HandleFunctionRuntimeEnvironmentRequest : AbstractModel
+    public class HandleFunctionRuntimeEnvironmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Function ID.
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>clearEnvironmentVariable: Clear an environment variable.</li>
         /// <li>resetEnvironmentVariable: Reset an environment variable.</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Environment variable list. The runtime environment of a function supports up to 64 variables. This parameter is required when the value of Operation is setEnvironmentVariable, deleteEnvironmentVariable, or resetEnvironmentVariable.
         /// </summary>
-        [JsonProperty("EnvironmentVariables")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentVariables")]
         public FunctionEnvironmentVariable[] EnvironmentVariables{ get; set; }
 
 

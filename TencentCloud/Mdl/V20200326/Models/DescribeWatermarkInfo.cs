@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWatermarkInfo : AbstractModel
+    public class DescribeWatermarkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Watermark name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Watermark type. Valid values: STATIC_IMAGE, TEXT.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Watermark image settings. This parameter is valid if `Type` is `STATIC_IMAGE`.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ImageSettings")]
+        [Newtonsoft.Json.JsonProperty("ImageSettings")]
         public DescribeImageSettings ImageSettings{ get; set; }
 
         /// <summary>
         /// Watermark text settings. This parameter is valid if `Type` is `TEXT`.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("TextSettings")]
+        [Newtonsoft.Json.JsonProperty("TextSettings")]
         public DescribeTextSettings TextSettings{ get; set; }
 
         /// <summary>
         /// Last modified time (UTC+0) of the watermark, in the format of `2020-01-01T12:00:00Z`
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// List of channel IDs the watermark is bound to
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AttachedChannels")]
+        [Newtonsoft.Json.JsonProperty("AttachedChannels")]
         public string[] AttachedChannels{ get; set; }
 
         /// <summary>
         /// AB watermark configuration.
         /// </summary>
-        [JsonProperty("AbWatermarkSettings")]
+        [Newtonsoft.Json.JsonProperty("AbWatermarkSettings")]
         public AbWatermarkSettingsResp AbWatermarkSettings{ get; set; }
 
 

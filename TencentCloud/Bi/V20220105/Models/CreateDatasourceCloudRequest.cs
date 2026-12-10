@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDatasourceCloudRequest : AbstractModel
+    public class CreateDatasourceCloudRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The backend provides dictionaries: domain type. 1. Tencent Cloud, 2. local.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
@@ -39,127 +37,127 @@ namespace TencentCloud.Bi.V20220105.Models
         /// DLC: dlc database.
         /// MSSQL: microsoft SQL Server database.
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Database encoding.
         /// </summary>
-        [JsonProperty("Charset")]
+        [Newtonsoft.Json.JsonProperty("Charset")]
         public string Charset{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// Password.
         /// </summary>
-        [JsonProperty("DbPwd")]
+        [Newtonsoft.Json.JsonProperty("DbPwd")]
         public string DbPwd{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Database alias.
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Private network IP address of the public cloud.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Private network port of the public cloud.
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public string Vport{ get; set; }
 
         /// <summary>
         /// VPC identifier.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unified VPC identifier.
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Region identifier (gz, bj).
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Extension parameter.
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Product name of the data source.
         /// </summary>
-        [JsonProperty("ProdDbName")]
+        [Newtonsoft.Json.JsonProperty("ProdDbName")]
         public string ProdDbName{ get; set; }
 
         /// <summary>
         /// Third-party data source identifier.
         /// </summary>
-        [JsonProperty("DataOrigin")]
+        [Newtonsoft.Json.JsonProperty("DataOrigin")]
         public string DataOrigin{ get; set; }
 
         /// <summary>
         /// Third-party project ID.
         /// </summary>
-        [JsonProperty("DataOriginProjectId")]
+        [Newtonsoft.Json.JsonProperty("DataOriginProjectId")]
         public string DataOriginProjectId{ get; set; }
 
         /// <summary>
         /// Third-party data source ID.
         /// </summary>
-        [JsonProperty("DataOriginDatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DataOriginDatasourceId")]
         public string DataOriginDatasourceId{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Database schema.
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// Database version.
         /// </summary>
-        [JsonProperty("DbVersion")]
+        [Newtonsoft.Json.JsonProperty("DbVersion")]
         public string DbVersion{ get; set; }
 
 

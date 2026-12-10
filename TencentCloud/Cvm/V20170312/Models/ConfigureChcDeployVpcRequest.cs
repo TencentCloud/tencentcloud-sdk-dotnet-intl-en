@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigureChcDeployVpcRequest : AbstractModel
+    public class ConfigureChcDeployVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CHC instance ID
         /// </summary>
-        [JsonProperty("ChcIds")]
+        [Newtonsoft.Json.JsonProperty("ChcIds")]
         public string[] ChcIds{ get; set; }
 
         /// <summary>
         /// Deployment network information
         /// </summary>
-        [JsonProperty("DeployVirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("DeployVirtualPrivateCloud")]
         public VirtualPrivateCloud DeployVirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// Deployment network security group list
         /// </summary>
-        [JsonProperty("DeploySecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DeploySecurityGroupIds")]
         public string[] DeploySecurityGroupIds{ get; set; }
 
         /// <summary>
         /// dhcp option parameters required for deployment
         /// </summary>
-        [JsonProperty("ChcDeployExtraConfig")]
+        [Newtonsoft.Json.JsonProperty("ChcDeployExtraConfig")]
         public ChcDeployExtraConfig ChcDeployExtraConfig{ get; set; }
 
 

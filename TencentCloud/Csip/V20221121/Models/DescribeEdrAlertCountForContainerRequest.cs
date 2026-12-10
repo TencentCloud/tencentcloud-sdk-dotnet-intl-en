@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEdrAlertCountForContainerRequest : AbstractModel
+    public class DescribeEdrAlertCountForContainerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID list (≤500); group statistics by cluster when non-empty and ContainerIds is empty</p>
         /// </summary>
-        [JsonProperty("ClusterIds")]
+        [Newtonsoft.Json.JsonProperty("ClusterIds")]
         public string[] ClusterIds{ get; set; }
 
         /// <summary>
         /// <p>Container ID list (≤500); if not empty, group statistics by container (higher priority than ClusterIds)</p>
         /// </summary>
-        [JsonProperty("ContainerIds")]
+        [Newtonsoft.Json.JsonProperty("ContainerIds")]
         public string[] ContainerIds{ get; set; }
 
         /// <summary>
         /// <li>PolicyType - int - Required: No - policy type</li><li>PolicyName - string - Required: No - Policy Name</li><li>Domain - string - Required: No - domain name (urlencode the domain name first, then base64)</li><li>PolicyAction- int - Required: No - policy action</li><li>IsEnabled - int - Required: No - whether it takes effect</li><li>ContainerId - string - Required: No - container ID (exact/IN, dimension filtering)</li><li>ClusterId - string - Required: No - Cluster ID (exact/IN, dimension filtering)</li><li>ClusterName - string - Required: No - cluster name (prefix blurry)</li><li>ContainerName - string - Required: No - Container name (prefix blurry)</li><li>AlertSource - string - Required: No - alarm source: HOST-host alarm / CONTAINER-container alarm. If not specified, return all</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilter[] Filters{ get; set; }
 
 

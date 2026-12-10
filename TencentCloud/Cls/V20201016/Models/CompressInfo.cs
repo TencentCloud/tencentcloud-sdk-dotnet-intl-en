@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompressInfo : AbstractModel
+    public class CompressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compression format. Valid values: `gzip`; `lzop`; `snappy`; `none` (no compression)
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

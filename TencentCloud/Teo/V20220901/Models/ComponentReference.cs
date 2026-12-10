@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentReference : AbstractModel
+    public class ComponentReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance type to refer. Valid values:
         /// <li>edge-function: edge function.</li>
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
 
         /// <summary>
         /// ID of the referenced instance. Based on the value of ReferenceType, return the corresponding instance ID:
         /// <li>When ReferenceType is edge-function: return the edge function ID in the format of ef-2vc5oe9mzqhm.</li>
         /// </summary>
-        [JsonProperty("ReferenceId")]
+        [Newtonsoft.Json.JsonProperty("ReferenceId")]
         public string ReferenceId{ get; set; }
 
         /// <summary>
         /// Name of the referenced instance. Based on the value of ReferenceType, the corresponding instance name is returned:
         /// <li>When ReferenceType is edge-function: return the edge function name.</li>
         /// </summary>
-        [JsonProperty("ReferenceName")]
+        [Newtonsoft.Json.JsonProperty("ReferenceName")]
         public string ReferenceName{ get; set; }
 
         /// <summary>
         /// Zone ID. Site identifier of the instance that references the namespace.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Site name. The name of the site to which the instances in this namespace belong.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Alias of the site that the instance in the namespace belongs to. If no site alias is set, an empty string is returned.
         /// </summary>
-        [JsonProperty("AliasZoneName")]
+        [Newtonsoft.Json.JsonProperty("AliasZoneName")]
         public string AliasZoneName{ get; set; }
 
 

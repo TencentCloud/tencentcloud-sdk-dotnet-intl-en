@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateNatGatewayAddressRequest : AbstractModel
+    public class DisassociateNatGatewayAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the NAT gateway, such as `nat-df45454`.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// Array of the EIPs to be unbound from the NAT gateway.
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
 

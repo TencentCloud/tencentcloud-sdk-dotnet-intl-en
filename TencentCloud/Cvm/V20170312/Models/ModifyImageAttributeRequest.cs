@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageAttributeRequest : AbstractModel
+    public class ModifyImageAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID, such as `img-gvbnzy6f`. You can obtain the image ID in the following ways:<li>Call the [DescribeImages](https://www.tencentcloud.com/document/api/213/33272) API and find the value of `ImageId` in the response.</li><li>Obtain it in the [Image console](https://console.cloud.tencent.com/cvm/image).</li>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// New image name, which should meet the following requirements:<li>It should not exceed 60 characters.</li><li>It should be unique.</li>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// New image description, which should meet the following requirement:<li>It should not exceed 256 characters.</li>
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// Sets the image family;
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
         /// <summary>
         /// Sets whether the image is deprecated;
         /// </summary>
-        [JsonProperty("ImageDeprecated")]
+        [Newtonsoft.Json.JsonProperty("ImageDeprecated")]
         public bool? ImageDeprecated{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductEventListEventsGroupInfo : AbstractModel
+    public class DescribeProductEventListEventsGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Policy name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

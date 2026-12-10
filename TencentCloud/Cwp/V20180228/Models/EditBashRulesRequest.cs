@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditBashRulesRequest : AbstractModel
+    public class EditBashRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID (leave this parameter blank for addition)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Client ID array
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
         /// Host IP address
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Rule name, which cannot be modified during editing
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Risk level (0: none; 1: high-risk; 2: medium-risk; 3: low-risk)
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Regular expression, which cannot be modified during editing. Apply the QueryEscape function to the content and then perform Base64 encoding.
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// Whether the rule is global. 1: global; 0: not global (default value).
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// 0: blocklist; 1: allowlist
         /// </summary>
-        [JsonProperty("White")]
+        [Newtonsoft.Json.JsonProperty("White")]
         public ulong? White{ get; set; }
 
         /// <summary>
         /// When it is added to the allowlist, the event ID needs to be passed in.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// Whether to add existing events to the allowlist. 0: no; 1: yes.
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public ulong? DealOldEvents{ get; set; }
 
         /// <summary>
         /// Policy description
         /// </summary>
-        [JsonProperty("Descript")]
+        [Newtonsoft.Json.JsonProperty("Descript")]
         public string Descript{ get; set; }
 
         /// <summary>
         /// Effective or not [0: not effective, 1: effective]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 0: alarm; 1: allowlist; 2: intercept
         /// </summary>
-        [JsonProperty("BashAction")]
+        [Newtonsoft.Json.JsonProperty("BashAction")]
         public long? BashAction{ get; set; }
 
         /// <summary>
         /// Effective range (0: a set of quuid 1: all Pro edition hosts 2: all Pro edition and Ultimate edition hosts 3: all hosts)
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// QUUID set for effective hosts
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

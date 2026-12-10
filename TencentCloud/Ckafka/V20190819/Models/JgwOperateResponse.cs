@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JgwOperateResponse : AbstractModel
+    public class JgwOperateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Returned code. 0 as normal, non-0 as error.</p>
         /// </summary>
-        [JsonProperty("ReturnCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public string ReturnCode{ get; set; }
 
         /// <summary>
         /// <p>Success message</p>
         /// </summary>
-        [JsonProperty("ReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnMessage")]
         public string ReturnMessage{ get; set; }
 
         /// <summary>
         /// <p>The Data returned by the operation may include flowId.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public OperateResponseData Data{ get; set; }
 
 

@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneInstanceModel : AbstractModel
+    public class CloneInstanceModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Clone task end time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneEndTime")]
+        [Newtonsoft.Json.JsonProperty("CloneEndTime")]
         public string CloneEndTime{ get; set; }
 
         /// <summary>
         /// Clone record ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneId")]
+        [Newtonsoft.Json.JsonProperty("CloneId")]
         public long? CloneId{ get; set; }
 
         /// <summary>
         /// Clone instance type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneInsType")]
+        [Newtonsoft.Json.JsonProperty("CloneInsType")]
         public string CloneInsType{ get; set; }
 
         /// <summary>
         /// Clone instance ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CloneInstanceId")]
         public string CloneInstanceId{ get; set; }
 
         /// <summary>
         /// Whether the clone instance is deleted.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneInstanceIsDeleted")]
+        [Newtonsoft.Json.JsonProperty("CloneInstanceIsDeleted")]
         public bool? CloneInstanceIsDeleted{ get; set; }
 
         /// <summary>
         /// Task progress of clone.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneProgress")]
+        [Newtonsoft.Json.JsonProperty("CloneProgress")]
         public float? CloneProgress{ get; set; }
 
         /// <summary>
         /// Task start time of the clone.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneStartTime")]
+        [Newtonsoft.Json.JsonProperty("CloneStartTime")]
         public string CloneStartTime{ get; set; }
 
         /// <summary>
         /// Task status.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneStatus")]
+        [Newtonsoft.Json.JsonProperty("CloneStatus")]
         public string CloneStatus{ get; set; }
 
         /// <summary>
         /// Clone time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneTime")]
+        [Newtonsoft.Json.JsonProperty("CloneTime")]
         public string CloneTime{ get; set; }
 
         /// <summary>
         /// Clone type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloneType")]
+        [Newtonsoft.Json.JsonProperty("CloneType")]
         public string CloneType{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Engine type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DBType")]
+        [Newtonsoft.Json.JsonProperty("DBType")]
         public string DBType{ get; set; }
 
         /// <summary>
         /// Region.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Source instance ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
 

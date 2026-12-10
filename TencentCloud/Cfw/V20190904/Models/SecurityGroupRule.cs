@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupRule : AbstractModel
+    public class SecurityGroupRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,13 +31,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// tag: resource tag ({"Key":"tag key","Value":"tag value"})
         /// region: region (ap-gaungzhou)
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
         /// Access source type. Valid values: net|template|instance|resourcegroup|tag|region
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// tag: resource tag ({"Key":"tag key","Value":"tag value"})
         /// region: region (ap-gaungzhou)
         /// </summary>
-        [JsonProperty("DestContent")]
+        [Newtonsoft.Json.JsonProperty("DestContent")]
         public string DestContent{ get; set; }
 
         /// <summary>
         /// Access destination type. Valid values: net|template|instance|resourcegroup|tag|region
         /// </summary>
-        [JsonProperty("DestType")]
+        [Newtonsoft.Json.JsonProperty("DestType")]
         public string DestType{ get; set; }
 
         /// <summary>
@@ -65,26 +63,26 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// accept: allow
         /// drop: deny
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Rule priority. -1: lowest; 1: highest
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public string OrderIndex{ get; set; }
 
         /// <summary>
         /// Protocol. TCP/UDP/ICMP/ANY
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -93,26 +91,26 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 80: port 80
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Parameter template ID of port and protocol type; mutually exclusive with Protocol and Port
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ServiceTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateId")]
         public string ServiceTemplateId{ get; set; }
 
         /// <summary>
         /// The unique ID of the rule
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Rule status. true: enabled; false: disabled
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
 

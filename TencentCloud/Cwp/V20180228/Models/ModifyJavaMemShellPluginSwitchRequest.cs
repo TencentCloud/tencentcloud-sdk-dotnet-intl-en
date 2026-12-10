@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyJavaMemShellPluginSwitchRequest : AbstractModel
+    public class ModifyJavaMemShellPluginSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host QUUID array
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// Plugin target status. 0: off; 1: on
         /// </summary>
-        [JsonProperty("JavaShellStatus")]
+        [Newtonsoft.Json.JsonProperty("JavaShellStatus")]
         public ulong? JavaShellStatus{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFunctionCodeRequest : AbstractModel
+    public class UpdateFunctionCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the function to be modified
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Function handler name, which is in the `file name.function name` form. Use a period (.) to separate a file name and function name. The file name and function name must start and end with letters and contain 2-60 characters, including letters, digits, underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("Handler")]
+        [Newtonsoft.Json.JsonProperty("Handler")]
         public string Handler{ get; set; }
 
         /// <summary>
         /// COS bucket name
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// COS object path
         /// </summary>
-        [JsonProperty("CosObjectName")]
+        [Newtonsoft.Json.JsonProperty("CosObjectName")]
         public string CosObjectName{ get; set; }
 
         /// <summary>
         /// It contains a function code file and its dependencies in the ZIP format. When you use this API, the ZIP file needs to be encoded with Base64. Up to 20 MB is supported.
         /// </summary>
-        [JsonProperty("ZipFile")]
+        [Newtonsoft.Json.JsonProperty("ZipFile")]
         public string ZipFile{ get; set; }
 
         /// <summary>
         /// Function namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// COS region. Note: Beijing includes ap-beijing and ap-beijing-1.
         /// </summary>
-        [JsonProperty("CosBucketRegion")]
+        [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
         /// Whether to install dependencies automatically
         /// </summary>
-        [JsonProperty("InstallDependency")]
+        [Newtonsoft.Json.JsonProperty("InstallDependency")]
         public string InstallDependency{ get; set; }
 
         /// <summary>
         /// Function environment
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// It specifies whether to synchronously release a new version during the update. The default value is `FALSE`, indicating not to release a new version.
         /// </summary>
-        [JsonProperty("Publish")]
+        [Newtonsoft.Json.JsonProperty("Publish")]
         public string Publish{ get; set; }
 
         /// <summary>
         /// Function code
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public Code Code{ get; set; }
 
         /// <summary>
         /// Code source. Valid values: ZipFile, Cos, Inline
         /// </summary>
-        [JsonProperty("CodeSource")]
+        [Newtonsoft.Json.JsonProperty("CodeSource")]
         public string CodeSource{ get; set; }
 
 

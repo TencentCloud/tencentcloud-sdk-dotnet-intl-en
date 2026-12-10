@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetNFCResultRequest : AbstractModel
+    public class GetNFCResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID returned by the frontend NFC SDK
         /// </summary>
-        [JsonProperty("NFCToken")]
+        [Newtonsoft.Json.JsonProperty("NFCToken")]
         public string NFCToken{ get; set; }
 
         /// <summary>
         /// Identity card number / passport number / Hong Kong and Macao travel permit
         /// </summary>
-        [JsonProperty("IdNum")]
+        [Newtonsoft.Json.JsonProperty("IdNum")]
         public string IdNum{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Base64 value of the portrait photo
         /// </summary>
-        [JsonProperty("Picture")]
+        [Newtonsoft.Json.JsonProperty("Picture")]
         public string Picture{ get; set; }
 
         /// <summary>
         /// Date of birth (format: YYYYMMDD)
         /// </summary>
-        [JsonProperty("BirthDate")]
+        [Newtonsoft.Json.JsonProperty("BirthDate")]
         public string BirthDate{ get; set; }
 
         /// <summary>
         /// Validity start time of the document (format: YYYYMMDD)
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// Document validity end time (format: YYYYMMDD)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Address
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Ethnicity
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// Issuing authority
         /// </summary>
-        [JsonProperty("SigningOrganization")]
+        [Newtonsoft.Json.JsonProperty("SigningOrganization")]
         public string SigningOrganization{ get; set; }
 
         /// <summary>
         /// Nationality
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Country code
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// Machine-readable code of the passport
         /// </summary>
-        [JsonProperty("MachineReadCode")]
+        [Newtonsoft.Json.JsonProperty("MachineReadCode")]
         public string MachineReadCode{ get; set; }
 
 

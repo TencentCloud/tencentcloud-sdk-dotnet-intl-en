@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckSummary : AbstractModel
+    public class CheckSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Checkpoint name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Step name of the checkpoint.
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public string Step{ get; set; }
 
         /// <summary>
         /// Number of successful checks.
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Number of failed checks.
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// Error ratio.
         /// </summary>
-        [JsonProperty("ErrorRate")]
+        [Newtonsoft.Json.JsonProperty("ErrorRate")]
         public float? ErrorRate{ get; set; }
 
 

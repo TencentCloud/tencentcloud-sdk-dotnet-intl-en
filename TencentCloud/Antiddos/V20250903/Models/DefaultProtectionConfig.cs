@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultProtectionConfig : AbstractModel
+    public class DefaultProtectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DDoS protection sensitivity level configuration, which determines the sensitivity of the cleansing policy.</p><p>Valid values:</p><ul><li>high: High sensitivity. The cleansing policy is relatively strict. It is recommended when attack traffic passes through in normal mode.</li><li>medium: Medium sensitivity (default). The cleansing policy is suitable for most services and can effectively protect against common attacks.</li><li>low: Low sensitivity. The cleansing policy is relatively loose and only protects against attack packets with clear attack characteristics.</li></ul><p>For details, see <a href="https://www.tencentcloud.com/document/product/297/139103?from_cn_redirect=1">Protection Policies for Each Protection Sensitivity Level</a>.</p>
         /// </summary>
-        [JsonProperty("SensitivityLevel")]
+        [Newtonsoft.Json.JsonProperty("SensitivityLevel")]
         public string SensitivityLevel{ get; set; }
 
 

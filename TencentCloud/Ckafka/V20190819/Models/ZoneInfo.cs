@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Availability zone</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Whether the APP is internal</p><p>Enumeration value:</p><ul><li>0: Public</li><li>1: Internal</li></ul><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("IsInternalApp")]
+        [Newtonsoft.Json.JsonProperty("IsInternalApp")]
         public long? IsInternalApp{ get; set; }
 
         /// <summary>
         /// <p>AppID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Flag indicating whether the availability zone is sold out. true indicates sold out, false indicates not sold out.</p>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public bool? Flag{ get; set; }
 
         /// <summary>
         /// <p>Availability zone name</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>Availability zone status</p><p>Enumeration value:</p><ul><li>3: Enable</li><li>4: Disable</li></ul><p>AZ status is subject to SoldOut</p>
         /// </summary>
-        [JsonProperty("ZoneStatus")]
+        [Newtonsoft.Json.JsonProperty("ZoneStatus")]
         public long? ZoneStatus{ get; set; }
 
         /// <summary>
         /// <p>Additional flag</p>
         /// </summary>
-        [JsonProperty("Exflag")]
+        [Newtonsoft.Json.JsonProperty("Exflag")]
         [System.Obsolete]
         public string Exflag{ get; set; }
 
         /// <summary>
         /// <p>true indicates sold out, false indicates not sold out.</p>
         /// </summary>
-        [JsonProperty("SoldOut")]
+        [Newtonsoft.Json.JsonProperty("SoldOut")]
         public string SoldOut{ get; set; }
 
         /// <summary>
         /// <p>Standard version sell-out information</p>
         /// </summary>
-        [JsonProperty("SalesInfo")]
+        [Newtonsoft.Json.JsonProperty("SalesInfo")]
         public SaleInfo[] SalesInfo{ get; set; }
 
         /// <summary>
         /// <p>Additional flag</p>
         /// </summary>
-        [JsonProperty("ExtraFlag")]
+        [Newtonsoft.Json.JsonProperty("ExtraFlag")]
         public string ExtraFlag{ get; set; }
 
 

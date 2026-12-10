@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQInstanceConfig : AbstractModel
+    public class RocketMQInstanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum TPS per namespace
         /// </summary>
-        [JsonProperty("MaxTpsPerNamespace")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsPerNamespace")]
         public ulong? MaxTpsPerNamespace{ get; set; }
 
         /// <summary>
         /// Maximum number of namespaces
         /// </summary>
-        [JsonProperty("MaxNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaceNum")]
         public ulong? MaxNamespaceNum{ get; set; }
 
         /// <summary>
         /// Number of used namespaces
         /// </summary>
-        [JsonProperty("UsedNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNamespaceNum")]
         public ulong? UsedNamespaceNum{ get; set; }
 
         /// <summary>
         /// Maximum number of topics
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public ulong? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// Number of used topics
         /// </summary>
-        [JsonProperty("UsedTopicNum")]
+        [Newtonsoft.Json.JsonProperty("UsedTopicNum")]
         public ulong? UsedTopicNum{ get; set; }
 
         /// <summary>
         /// Maximum number of groups
         /// </summary>
-        [JsonProperty("MaxGroupNum")]
+        [Newtonsoft.Json.JsonProperty("MaxGroupNum")]
         public ulong? MaxGroupNum{ get; set; }
 
         /// <summary>
         /// Number of used groups
         /// </summary>
-        [JsonProperty("UsedGroupNum")]
+        [Newtonsoft.Json.JsonProperty("UsedGroupNum")]
         public ulong? UsedGroupNum{ get; set; }
 
         /// <summary>
         /// Cluster type
         /// </summary>
-        [JsonProperty("ConfigDisplay")]
+        [Newtonsoft.Json.JsonProperty("ConfigDisplay")]
         public string ConfigDisplay{ get; set; }
 
         /// <summary>
         /// Number of nodes in the cluster
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// Node distribution
         /// </summary>
-        [JsonProperty("NodeDistribution")]
+        [Newtonsoft.Json.JsonProperty("NodeDistribution")]
         public InstanceNodeDistribution[] NodeDistribution{ get; set; }
 
         /// <summary>
         /// Topic distribution
         /// </summary>
-        [JsonProperty("TopicDistribution")]
+        [Newtonsoft.Json.JsonProperty("TopicDistribution")]
         public RocketMQTopicDistribution[] TopicDistribution{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MaxQueuesPerTopic")]
+        [Newtonsoft.Json.JsonProperty("MaxQueuesPerTopic")]
         public ulong? MaxQueuesPerTopic{ get; set; }
 
         /// <summary>
         /// Maximum configurable message retention time, in hours	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRetention")]
+        [Newtonsoft.Json.JsonProperty("MaxRetention")]
         public long? MaxRetention{ get; set; }
 
         /// <summary>
         /// Minimum configurable message retention time, in hours
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinRetention")]
+        [Newtonsoft.Json.JsonProperty("MinRetention")]
         public long? MinRetention{ get; set; }
 
         /// <summary>
         /// Instance message retention time, in hours
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Retention")]
+        [Newtonsoft.Json.JsonProperty("Retention")]
         public long? Retention{ get; set; }
 
         /// <summary>
         /// Minimum quota for the number of topics, which is the free quota. The default number is the minimum quota per node in the cluster specification multiplied by the number of nodes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNumLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLowerLimit")]
         public long? TopicNumLowerLimit{ get; set; }
 
         /// <summary>
         /// Maximum quota for the number of topics. The default number is the maximum quota per node in the cluster specification multiplied by the number of nodes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
         /// <summary>
         /// Controls the TPS ratio for producing and consuming messages. Value range: 0–1. Default value: 0.5.
         /// </summary>
-        [JsonProperty("SendReceiveRatio")]
+        [Newtonsoft.Json.JsonProperty("SendReceiveRatio")]
         public float? SendReceiveRatio{ get; set; }
 
         /// <summary>
         /// Send and receive TPS peak cap
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// Generic cluster specification
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GeneralSkuCode")]
+        [Newtonsoft.Json.JsonProperty("GeneralSkuCode")]
         public string GeneralSkuCode{ get; set; }
 
 

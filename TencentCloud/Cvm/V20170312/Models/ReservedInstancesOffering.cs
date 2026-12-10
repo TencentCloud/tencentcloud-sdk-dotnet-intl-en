@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedInstancesOffering : AbstractModel
+    public class ReservedInstancesOffering : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The availability zones in which the Reserved Instance can be purchased, such as ap-guangzhou-1.
         /// Valid value: <a href="https://intl.cloud.tencent.com/document/product/213/6091?from_cn_redirect=1">Availability Zones</a>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The billing currency of the Reserved Instance you are purchasing. It's specified using ISO 4217 standard currency.
         /// Value: USD.
         /// </summary>
-        [JsonProperty("CurrencyCode")]
+        [Newtonsoft.Json.JsonProperty("CurrencyCode")]
         public string CurrencyCode{ get; set; }
 
         /// <summary>
         /// The **validity** of the Reserved Instance in seconds, which is the purchased usage period. For example, 31536000.
         /// Unit: second
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// The purchase price of the Reserved Instance, such as 4000.0.
         /// Unit: this field uses the currency code specified in `currencyCode`, and only supports “USD” at this time.
         /// </summary>
-        [JsonProperty("FixedPrice")]
+        [Newtonsoft.Json.JsonProperty("FixedPrice")]
         public float? FixedPrice{ get; set; }
 
         /// <summary>
         /// The instance model of the Reserved Instance, such as S3.MEDIUM4.
         /// Valid values: please see <a href="https://intl.cloud.tencent.com/document/product/213/11518">Reserved Instance Types</a>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// The payment term of the Reserved Instance, such as **All Upfront**.
         /// Valid value: All Upfront.
         /// </summary>
-        [JsonProperty("OfferingType")]
+        [Newtonsoft.Json.JsonProperty("OfferingType")]
         public string OfferingType{ get; set; }
 
         /// <summary>
         /// The ID of the Reserved Instance offering, such as 650c138f-ae7e-4750-952a-96841d6e9fc1.
         /// </summary>
-        [JsonProperty("ReservedInstancesOfferingId")]
+        [Newtonsoft.Json.JsonProperty("ReservedInstancesOfferingId")]
         public string ReservedInstancesOfferingId{ get; set; }
 
         /// <summary>
         /// The operating system of the Reserved Instance, such as **linux**.
         /// Valid value: linux.
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// Currently, the only supported payment mode is **All Upfront**, so the default value of `UsagePrice` is 0 USD/hr.
         /// Unit: USD/hr. This field uses the currency code specified in `currencyCode`, and only supports “USD” at this time.
         /// </summary>
-        [JsonProperty("UsagePrice")]
+        [Newtonsoft.Json.JsonProperty("UsagePrice")]
         public float? UsagePrice{ get; set; }
 
 

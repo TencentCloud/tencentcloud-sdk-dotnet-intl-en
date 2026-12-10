@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoReferenceImageInfo : AbstractModel
+    public class AigcVideoReferenceImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image URL for video generation. The URL must be accessible from the public network and must be accessible to crawlers.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note:
         /// 1. If the GV model is used, this serves as the reference method. Valid values are asset and style.
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
 
 

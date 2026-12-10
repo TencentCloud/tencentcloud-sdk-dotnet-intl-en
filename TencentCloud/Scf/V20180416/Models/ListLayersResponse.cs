@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLayersResponse : AbstractModel
+    public class ListLayersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer list
         /// </summary>
-        [JsonProperty("Layers")]
+        [Newtonsoft.Json.JsonProperty("Layers")]
         public LayerVersionInfo[] Layers{ get; set; }
 
         /// <summary>
         /// Total number of layers
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

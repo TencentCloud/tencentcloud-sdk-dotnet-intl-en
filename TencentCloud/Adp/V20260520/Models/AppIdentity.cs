@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppIdentity : AbstractModel
+    public class AppIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Application name.</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Application mode</p><p>Enumeration values:</p><ul><li>1: Standard mode</li><li>2: agent mode</li><li>3: Single workflow mode</li><li>4: ClawAgent mode</li></ul>
         /// </summary>
-        [JsonProperty("AppMode")]
+        [Newtonsoft.Json.JsonProperty("AppMode")]
         public long? AppMode{ get; set; }
 
 

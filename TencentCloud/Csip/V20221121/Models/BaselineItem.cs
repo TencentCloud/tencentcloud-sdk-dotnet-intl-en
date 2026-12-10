@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineItem : AbstractModel
+    public class BaselineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Baseline detection item ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Built-in rule ID.</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// <p>Detection target description, such as configuration file path, kernel parameter, Kubernetes Resources.</p>
         /// </summary>
-        [JsonProperty("CheckObject")]
+        [Newtonsoft.Json.JsonProperty("CheckObject")]
         public string[] CheckObject{ get; set; }
 
         /// <summary>
         /// <p>Risk level. Value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Detection item name (Chinese).</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Detection item description (Chinese, explaining the detection background and determination logic).</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Detection item repair advice (in Chinese, including recommended configuration reference values or hardening commands).</p>
         /// </summary>
-        [JsonProperty("FixSuggestion")]
+        [Newtonsoft.Json.JsonProperty("FixSuggestion")]
         public string FixSuggestion{ get; set; }
 
         /// <summary>
         /// <p>Detection item reference link list.</p>
         /// </summary>
-        [JsonProperty("ReferenceLink")]
+        [Newtonsoft.Json.JsonProperty("ReferenceLink")]
         public string ReferenceLink{ get; set; }
 
         /// <summary>
         /// <p>Parent classification information of the associated system.</p>
         /// </summary>
-        [JsonProperty("SystemCategory")]
+        [Newtonsoft.Json.JsonProperty("SystemCategory")]
         public BaselineCategory SystemCategory{ get; set; }
 
         /// <summary>
         /// <p>Belonging subcategory information.</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public BaselineCategory Category{ get; set; }
 
         /// <summary>
         /// <p>Whether one-click repair is supported. true: support, false: no support.</p>
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
         /// <p>Whether to support user customization of judgment values. true: support, false: no support.</p>
         /// </summary>
-        [JsonProperty("SupportCustomValue")]
+        [Newtonsoft.Json.JsonProperty("SupportCustomValue")]
         public bool? SupportCustomValue{ get; set; }
 
         /// <summary>
         /// <p>Applicable operating system/component version list for this detection item.</p>
         /// </summary>
-        [JsonProperty("AffectedVersionList")]
+        [Newtonsoft.Json.JsonProperty("AffectedVersionList")]
         public string[] AffectedVersionList{ get; set; }
 
         /// <summary>
         /// <p>Parameter definition when editing custom judgment values (such as value range, control type, etc.).</p>
         /// </summary>
-        [JsonProperty("WebEditParam")]
+        [Newtonsoft.Json.JsonProperty("WebEditParam")]
         public string WebEditParam{ get; set; }
 
         /// <summary>
         /// <p>Default judgment value list of the detection item.</p>
         /// </summary>
-        [JsonProperty("DefaultValueList")]
+        [Newtonsoft.Json.JsonProperty("DefaultValueList")]
         public string[] DefaultValueList{ get; set; }
 
         /// <summary>
         /// <p>Whether it has been customized by the user. true: customized, false: still use default values.</p>
         /// </summary>
-        [JsonProperty("IsCustomConf")]
+        [Newtonsoft.Json.JsonProperty("IsCustomConf")]
         public bool? IsCustomConf{ get; set; }
 
         /// <summary>
         /// <p>User-customized configuration record ID. 0 if not customized.</p>
         /// </summary>
-        [JsonProperty("CustomItemID")]
+        [Newtonsoft.Json.JsonProperty("CustomItemID")]
         public ulong? CustomItemID{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Choice : AbstractModel
+    public class Choice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// "Stop" indicates normal output end.
         /// "Content_filter" appears only when streaming output review is enabled, indicating that the security review has not passed.
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// Incremental return value, used when making streaming calls.
         /// </summary>
-        [JsonProperty("Delta")]
+        [Newtonsoft.Json.JsonProperty("Delta")]
         public Delta Delta{ get; set; }
 
         /// <summary>
         /// Return value, used when making non-streaming calls.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public Message Message{ get; set; }
 
         /// <summary>
         /// Index value, used when making streaming calls.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitleTaskAsrFullTextSegmentItem : AbstractModel
+    public class SmartSubtitleTaskAsrFullTextSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Confidence of the recognized segment. Value range: 0–100.</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>Start time offset of the recognized segment, in seconds.</p>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// <p>End time offset of the recognized segment, in seconds.</p>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// <p>Recognized text.</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>Word timestamp information.</p>
         /// </summary>
-        [JsonProperty("Wordlist")]
+        [Newtonsoft.Json.JsonProperty("Wordlist")]
         public WordResult[] Wordlist{ get; set; }
 
         /// <summary>
         /// <p>Speaker ID (if speaker recognition is enabled).</p>
         /// </summary>
-        [JsonProperty("SpeakerId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerId")]
         public string SpeakerId{ get; set; }
 
 

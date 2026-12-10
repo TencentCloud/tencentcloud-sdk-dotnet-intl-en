@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmQuietInterval : AbstractModel
+    public class AlarmQuietInterval : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ISO standard. 1 means monday, 7 means sunday.
         /// </summary>
-        [JsonProperty("DaysOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DaysOfWeek")]
         public ulong?[] DaysOfWeek{ get; set; }
 
         /// <summary>
         /// Start time. precision: hour/minute/second. format: HH:mm:ss.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time. precision: hour/minute/second. format: HH:mm:ss.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

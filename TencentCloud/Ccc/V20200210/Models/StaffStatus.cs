@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaffStatus : AbstractModel
+    public class StaffStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the cursor used for querying in pagination scenarios.
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// Status timestamp. Unix second-level timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Agent status free | busy | rest | notReady | afterCallWork | offline.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Specifies the session Id for status association.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Reason for break.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("StaffEmail")]
+        [Newtonsoft.Json.JsonProperty("StaffEmail")]
         public string StaffEmail{ get; set; }
 
         /// <summary>
         /// Agent id.
         /// </summary>
-        [JsonProperty("StaffNo")]
+        [Newtonsoft.Json.JsonProperty("StaffNo")]
         public string StaffNo{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrateCreateClusterConfig : AbstractModel
+    public class IntegrateCreateClusterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// binlog retention days [7,1830]
         /// </summary>
-        [JsonProperty("BinlogSaveDays")]
+        [Newtonsoft.Json.JsonProperty("BinlogSaveDays")]
         public long? BinlogSaveDays{ get; set; }
 
         /// <summary>
         /// Backup retention days [7,1830]
         /// </summary>
-        [JsonProperty("BackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("BackupSaveDays")]
         public long? BackupSaveDays{ get; set; }
 
         /// <summary>
         /// Semi-sync timeout period [1000,4294967295]
         /// </summary>
-        [JsonProperty("SemiSyncTimeout")]
+        [Newtonsoft.Json.JsonProperty("SemiSyncTimeout")]
         public long? SemiSyncTimeout{ get; set; }
 
         /// <summary>
         /// proxy connection address configuration message
         /// </summary>
-        [JsonProperty("ProxyEndPointConfigs")]
+        [Newtonsoft.Json.JsonProperty("ProxyEndPointConfigs")]
         public ProxyEndPointConfigInfo[] ProxyEndPointConfigs{ get; set; }
 
 

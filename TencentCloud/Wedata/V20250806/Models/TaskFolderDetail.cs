@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFolderDetail : AbstractModel
+    public class TaskFolderDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Folder ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskFolderId")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderId")]
         public string TaskFolderId{ get; set; }
 
         /// <summary>
         /// Absolute path of the folder.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderPath")]
         public string TaskFolderPath{ get; set; }
 
         /// <summary>
         /// Creator ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Parent folder absolute path.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParentTaskFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentTaskFolderPath")]
         public string ParentTaskFolderPath{ get; set; }
 
         /// <summary>
         /// Folder name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskFolderName")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderName")]
         public string TaskFolderName{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskFolderType")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderType")]
         public string TaskFolderType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopStreamIngestRequest : AbstractModel
+    public class StopStreamIngestRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The SDKAppId of TRTC, which is the same as the SDKAppId corresponding to the task's room.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The unique Task ID, which will be returned after the task is successfully started.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

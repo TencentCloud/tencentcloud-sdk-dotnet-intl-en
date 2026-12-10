@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewriteLocationMap : AbstractModel
+    public class RewriteLocationMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source forwarding rule ID
         /// </summary>
-        [JsonProperty("SourceLocationId")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationId")]
         public string SourceLocationId{ get; set; }
 
         /// <summary>
         /// ID of the forwarding rule of the destination
         /// </summary>
-        [JsonProperty("TargetLocationId")]
+        [Newtonsoft.Json.JsonProperty("TargetLocationId")]
         public string TargetLocationId{ get; set; }
 
         /// <summary>
         /// Redirection status code. Valid values: 301, 302, and 307.
         /// </summary>
-        [JsonProperty("RewriteCode")]
+        [Newtonsoft.Json.JsonProperty("RewriteCode")]
         public long? RewriteCode{ get; set; }
 
         /// <summary>
         /// Whether the matched URL is carried in redirection. It is required when configuring `RewriteCode`.
         /// </summary>
-        [JsonProperty("TakeUrl")]
+        [Newtonsoft.Json.JsonProperty("TakeUrl")]
         public bool? TakeUrl{ get; set; }
 
         /// <summary>
         /// Original domain name of redirection, which must be the corresponding domain name of `SourceLocationId`. It is required when configuring `RewriteCode`.
         /// </summary>
-        [JsonProperty("SourceDomain")]
+        [Newtonsoft.Json.JsonProperty("SourceDomain")]
         public string SourceDomain{ get; set; }
 
 

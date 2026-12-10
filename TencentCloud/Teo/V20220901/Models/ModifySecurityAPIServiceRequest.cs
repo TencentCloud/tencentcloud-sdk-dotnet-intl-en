@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityAPIServiceRequest : AbstractModel
+    public class ModifySecurityAPIServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.	
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// API service list.
         /// </summary>
-        [JsonProperty("APIServices")]
+        [Newtonsoft.Json.JsonProperty("APIServices")]
         public APIService[] APIServices{ get; set; }
 
 

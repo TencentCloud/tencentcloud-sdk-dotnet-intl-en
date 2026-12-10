@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNonlocalLoginPlacesRequest : AbstractModel
+    public class DeleteNonlocalLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Method for deleting cross-region log-in events, available values are Ids, Ip, and All. The default is Ids.
         /// </summary>
-        [JsonProperty("DelType")]
+        [Newtonsoft.Json.JsonProperty("DelType")]
         public string DelType{ get; set; }
 
         /// <summary>
         /// Array of cross-region log-in event IDs. Required if DelType is Ids or DelType is not filled.
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// IP of cross-region log-in event. Required if DelType is Ip.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string[] Ip{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

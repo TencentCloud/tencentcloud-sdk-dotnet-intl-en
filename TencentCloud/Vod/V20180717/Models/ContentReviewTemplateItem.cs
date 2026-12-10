@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentReviewTemplateItem : AbstractModel
+    public class ContentReviewTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of an audio and video review template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Audio/video moderation template name. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of the audio and video review template, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Control parameters for authentication involving offensive information.
         /// </summary>
-        [JsonProperty("PornConfigure")]
+        [Newtonsoft.Json.JsonProperty("PornConfigure")]
         public PornConfigureInfo PornConfigure{ get; set; }
 
         /// <summary>
         /// Authentication involves control parameters for unsafe information.
         /// </summary>
-        [JsonProperty("TerrorismConfigure")]
+        [Newtonsoft.Json.JsonProperty("TerrorismConfigure")]
         public TerrorismConfigureInfo TerrorismConfigure{ get; set; }
 
         /// <summary>
         /// Control parameters for authentication involving inappropriate information.
         /// </summary>
-        [JsonProperty("PoliticalConfigure")]
+        [Newtonsoft.Json.JsonProperty("PoliticalConfigure")]
         public PoliticalConfigureInfo PoliticalConfigure{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Abusive language;</li>
         /// <li>Drug-related violation.</li>
         /// </summary>
-        [JsonProperty("ProhibitedConfigure")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedConfigure")]
         public ProhibitedConfigureInfo ProhibitedConfigure{ get; set; }
 
         /// <summary>
         /// Control parameters of custom audio/video moderation.
         /// </summary>
-        [JsonProperty("UserDefineConfigure")]
+        [Newtonsoft.Json.JsonProperty("UserDefineConfigure")]
         public UserDefineConfigureInfo UserDefineConfigure{ get; set; }
 
         /// <summary>
@@ -79,25 +77,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: Yes;</li>
         /// <li>OFF: no</li>
         /// </summary>
-        [JsonProperty("ReviewWallSwitch")]
+        [Newtonsoft.Json.JsonProperty("ReviewWallSwitch")]
         public string ReviewWallSwitch{ get; set; }
 
         /// <summary>
         /// Frame interception interval in seconds. If not specified, the default frame interval is 1 second, with a minimum value of 0.5 seconds.
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
         /// <summary>
         /// Template creation time in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Template last modified time, use [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

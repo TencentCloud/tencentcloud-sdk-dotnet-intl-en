@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosSourceIpInfo : AbstractModel
+    public class CosSourceIpInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UA call
         /// </summary>
-        [JsonProperty("UA")]
+        [Newtonsoft.Json.JsonProperty("UA")]
         public string[] UA{ get; set; }
 
         /// <summary>
         /// API call for vpc information
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public CosInvokeIpVpcInfo VpcInfo{ get; set; }
 
 

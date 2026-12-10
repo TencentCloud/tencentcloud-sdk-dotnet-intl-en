@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyAccountPrivilegesRequest : AbstractModel
+    public class CopyAccountPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of dcdbt-ow728lmc.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Source username
         /// </summary>
-        [JsonProperty("SrcUserName")]
+        [Newtonsoft.Json.JsonProperty("SrcUserName")]
         public string SrcUserName{ get; set; }
 
         /// <summary>
         /// Access host allowed for a source user
         /// </summary>
-        [JsonProperty("SrcHost")]
+        [Newtonsoft.Json.JsonProperty("SrcHost")]
         public string SrcHost{ get; set; }
 
         /// <summary>
         /// Target username
         /// </summary>
-        [JsonProperty("DstUserName")]
+        [Newtonsoft.Json.JsonProperty("DstUserName")]
         public string DstUserName{ get; set; }
 
         /// <summary>
         /// Access host allowed for a target user
         /// </summary>
-        [JsonProperty("DstHost")]
+        [Newtonsoft.Json.JsonProperty("DstHost")]
         public string DstHost{ get; set; }
 
         /// <summary>
         /// `ReadOnly` attribute of a source account
         /// </summary>
-        [JsonProperty("SrcReadOnly")]
+        [Newtonsoft.Json.JsonProperty("SrcReadOnly")]
         public string SrcReadOnly{ get; set; }
 
         /// <summary>
         /// `ReadOnly` attribute of a target account
         /// </summary>
-        [JsonProperty("DstReadOnly")]
+        [Newtonsoft.Json.JsonProperty("DstReadOnly")]
         public string DstReadOnly{ get; set; }
 
 

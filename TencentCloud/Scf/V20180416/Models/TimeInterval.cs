@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeInterval : AbstractModel
+    public class TimeInterval : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time (inclusive) in the format of "%Y-%m-%d %H:%M:%S"
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public string Start{ get; set; }
 
         /// <summary>
         /// End time (exclusive) in the format of "%Y-%m-%d %H:%M:%S"
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public string End{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskSegmentSegmentItem : AbstractModel
+    public class AiRecognitionTaskSegmentSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File ID. Valid only when processing VOD files and the generated sub-segments are VOD files.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Video splitting segment Url.
         /// </summary>
-        [JsonProperty("SegmentUrl")]
+        [Newtonsoft.Json.JsonProperty("SegmentUrl")]
         public string SegmentUrl{ get; set; }
 
         /// <summary>
         /// Confidence of a split segment. Value range: 0-100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Start time offset of a split segment, in seconds.
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// End time offset of a split segment, in seconds.
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// Segment cover image Url.
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
         /// <summary>
         /// Special field. Ignore it.
         /// </summary>
-        [JsonProperty("SpecialInfo")]
+        [Newtonsoft.Json.JsonProperty("SpecialInfo")]
         public string SpecialInfo{ get; set; }
 
 

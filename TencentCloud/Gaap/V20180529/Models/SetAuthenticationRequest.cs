@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAuthenticationRequest : AbstractModel
+    public class SetAuthenticationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// The domain name requiring advanced configuration, i.e., the domain name of the listener's forwarding rules.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enable basic authentication.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("BasicAuth")]
+        [Newtonsoft.Json.JsonProperty("BasicAuth")]
         public long? BasicAuth{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enable.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("GaapAuth")]
+        [Newtonsoft.Json.JsonProperty("GaapAuth")]
         public long? GaapAuth{ get; set; }
 
         /// <summary>
@@ -60,37 +58,37 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enable.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("RealServerAuth")]
+        [Newtonsoft.Json.JsonProperty("RealServerAuth")]
         public long? RealServerAuth{ get; set; }
 
         /// <summary>
         /// Basic authentication configuration ID, which is obtained from the certificate management page.
         /// </summary>
-        [JsonProperty("BasicAuthConfId")]
+        [Newtonsoft.Json.JsonProperty("BasicAuthConfId")]
         public string BasicAuthConfId{ get; set; }
 
         /// <summary>
         /// Connection SSL certificate ID, which is obtained from the certificate management page.
         /// </summary>
-        [JsonProperty("GaapCertificateId")]
+        [Newtonsoft.Json.JsonProperty("GaapCertificateId")]
         public string GaapCertificateId{ get; set; }
 
         /// <summary>
         /// CA certificate ID of the origin server, which is obtained from the certificate management page. When authenticating the origin server, enter this parameter or the `RealServerCertificateIds` parameter.
         /// </summary>
-        [JsonProperty("RealServerCertificateId")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateId")]
         public string RealServerCertificateId{ get; set; }
 
         /// <summary>
         /// This field has been disused. Use ServerNameIndication instead.
         /// </summary>
-        [JsonProperty("RealServerCertificateDomain")]
+        [Newtonsoft.Json.JsonProperty("RealServerCertificateDomain")]
         public string RealServerCertificateDomain{ get; set; }
 
         /// <summary>
         /// CA certificate IDs of multiple origin servers, which are obtained from the certificate management page. When authenticating the origin servers, enter this parameter or the `RealServerCertificateId` parameter.
         /// </summary>
-        [JsonProperty("PolyRealServerCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyRealServerCertificateIds")]
         public string[] PolyRealServerCertificateIds{ get; set; }
 
 

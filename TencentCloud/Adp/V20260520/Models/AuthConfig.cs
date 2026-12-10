@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthConfig : AbstractModel
+    public class AuthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Authorization mode.</p><p>Enumeration values:</p><ul><li>0: No authentication</li><li>1: API Key authentication</li><li>2: CAM authorization</li><li>3: OAuth 2.0 authorization</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// <p>API Key Authorization Configuration</p>
         /// </summary>
-        [JsonProperty("ApiKeyAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyAuthConfig")]
         public ApiKeyAuthConfig ApiKeyAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>CAM Authorization Configuration</p>
         /// </summary>
-        [JsonProperty("CamAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("CamAuthConfig")]
         public CamAuthConfig CamAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>OAuth 2.0 authorization configuration</p>
         /// </summary>
-        [JsonProperty("OAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("OAuthConfig")]
         public OAuthConfig OAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>AccessKey authorization configuration</p>
         /// </summary>
-        [JsonProperty("AccessKeyAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyAuthConfig")]
         public AccessKeyAuthConfig AccessKeyAuthConfig{ get; set; }
 
 

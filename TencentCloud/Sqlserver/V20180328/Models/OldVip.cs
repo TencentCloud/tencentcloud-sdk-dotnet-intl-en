@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OldVip : AbstractModel
+    public class OldVip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unrecovered old IP addresses
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// IP recovery time
         /// </summary>
-        [JsonProperty("RecycleTime")]
+        [Newtonsoft.Json.JsonProperty("RecycleTime")]
         public string RecycleTime{ get; set; }
 
         /// <summary>
         /// Old IP retention time (hours)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OldIpRetainTime")]
+        [Newtonsoft.Json.JsonProperty("OldIpRetainTime")]
         public long? OldIpRetainTime{ get; set; }
 
 

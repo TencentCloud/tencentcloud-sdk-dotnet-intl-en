@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceMonitorTopNCmdRequest : AbstractModel
+    public class DescribeInstanceMonitorTopNCmdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 3: last 6 hours.
         /// - 4: last 24 hours.
         /// </summary>
-        [JsonProperty("SpanType")]
+        [Newtonsoft.Json.JsonProperty("SpanType")]
         public long? SpanType{ get; set; }
 
 

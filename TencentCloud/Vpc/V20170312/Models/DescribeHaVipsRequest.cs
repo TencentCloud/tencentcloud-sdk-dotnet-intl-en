@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHaVipsRequest : AbstractModel
+    public class DescribeHaVipsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique `ID` of the `HAVIP`, such as `havip-9o233uri`.
         /// </summary>
-        [JsonProperty("HaVipIds")]
+        [Newtonsoft.Json.JsonProperty("HaVipIds")]
         public string[] HaVipIds{ get; set; }
 
         /// <summary>
@@ -39,19 +37,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>vip - String - Virtual IP address of the HAVIP.</li>
         /// <li>address-ip - String - Bound EIP.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The returned quantity
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

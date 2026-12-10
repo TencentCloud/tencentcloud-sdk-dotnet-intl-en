@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIgnoreRuleEffectHostListRequest : AbstractModel
+    public class DescribeIgnoreRuleEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination parameters (The maximum quantity is 100)
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination parameter
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Detection Item ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Filter criteria
         /// <li>AliasName - String - host alias</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Host tag name
         /// </summary>
-        [JsonProperty("TagNames")]
+        [Newtonsoft.Json.JsonProperty("TagNames")]
         public string[] TagNames{ get; set; }
 
 

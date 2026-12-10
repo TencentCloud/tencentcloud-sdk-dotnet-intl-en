@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemovePermissionPolicyFromRoleConfigurationRequest : AbstractModel
+    public class RemovePermissionPolicyFromRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Permission configuration ID.
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// Permission policy type. Valid values: System: system policy, namely the CAM system policy reused; Custom: custom policy, namely the custom policy prepared according to the CAM permission policy syntax and structure.
         /// </summary>
-        [JsonProperty("RolePolicyType")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyType")]
         public string RolePolicyType{ get; set; }
 
         /// <summary>
         /// Permission policy name, which contains up to 32 characters.
         /// </summary>
-        [JsonProperty("RolePolicyName")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyName")]
         public string RolePolicyName{ get; set; }
 
         /// <summary>
         /// Policy ID.
         /// </summary>
-        [JsonProperty("RolePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RolePolicyId")]
         public long? RolePolicyId{ get; set; }
 
 

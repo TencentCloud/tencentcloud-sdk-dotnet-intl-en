@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcPrivateIpAddress : AbstractModel
+    public class VpcPrivateIpAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC` private `IP`.
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// The `CIDR` belonging to the subnet.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Private `IP` type.
         /// </summary>
-        [JsonProperty("PrivateIpAddressType")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddressType")]
         public string PrivateIpAddressType{ get; set; }
 
         /// <summary>
         /// `IP` application time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpcEndPointServiceRequest : AbstractModel
+    public class CreateVpcEndPointServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Endpoint service name
         /// </summary>
-        [JsonProperty("EndPointServiceName")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceName")]
         public string EndPointServiceName{ get; set; }
 
         /// <summary>
         /// Whether to automatically accept
         /// </summary>
-        [JsonProperty("AutoAcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoAcceptFlag")]
         public bool? AutoAcceptFlag{ get; set; }
 
         /// <summary>
         /// Real server ID, such as `lb-xxx`.
         /// </summary>
-        [JsonProperty("ServiceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstanceId")]
         public string ServiceInstanceId{ get; set; }
 
         /// <summary>
         /// (Disused) Whether it’s a PaaS service
         /// </summary>
-        [JsonProperty("IsPassService")]
+        [Newtonsoft.Json.JsonProperty("IsPassService")]
         public bool? IsPassService{ get; set; }
 
         /// <summary>
         /// Mounted PaaS service type. Values: `CLB` (default), `CDB`, `CRS`
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
 

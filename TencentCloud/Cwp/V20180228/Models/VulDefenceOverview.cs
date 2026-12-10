@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefenceOverview : AbstractModel
+    public class VulDefenceOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Defense switch: 0 - disable; 1 - enable
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Number of hosts with defense enabled
         /// </summary>
-        [JsonProperty("DefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCount")]
         public long? DefendHostCount{ get; set; }
 
         /// <summary>
         /// Number of plugin exceptions
         /// </summary>
-        [JsonProperty("ExceptionCount")]
+        [Newtonsoft.Json.JsonProperty("ExceptionCount")]
         public long? ExceptionCount{ get; set; }
 
         /// <summary>
         /// Daily attack trend
         /// </summary>
-        [JsonProperty("AttackCounts")]
+        [Newtonsoft.Json.JsonProperty("AttackCounts")]
         public long?[] AttackCounts{ get; set; }
 
         /// <summary>
         /// Daily defense trends
         /// </summary>
-        [JsonProperty("DefendCounts")]
+        [Newtonsoft.Json.JsonProperty("DefendCounts")]
         public long?[] DefendCounts{ get; set; }
 
         /// <summary>
         /// Date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string[] Date{ get; set; }
 
 

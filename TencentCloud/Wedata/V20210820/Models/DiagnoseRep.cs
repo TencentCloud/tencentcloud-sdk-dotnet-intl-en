@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseRep : AbstractModel
+    public class DiagnoseRep : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Diagnostic information content
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public Content Content{ get; set; }
 
         /// <summary>
         /// List of diagnostic result-related information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public Table Table{ get; set; }
 
 

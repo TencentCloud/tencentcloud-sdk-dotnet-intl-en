@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineLoginType : AbstractModel
+    public class MachineLoginType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Host Quuid</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Login method: 0-original login method, 1-scan code for password-free log-in, 2-enable scan code, 3-disable scan code</p>
         /// </summary>
-        [JsonProperty("LoginType")]
+        [Newtonsoft.Json.JsonProperty("LoginType")]
         public ulong? LoginType{ get; set; }
 
 

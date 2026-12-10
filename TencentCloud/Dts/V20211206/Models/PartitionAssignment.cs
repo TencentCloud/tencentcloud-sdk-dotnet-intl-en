@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartitionAssignment : AbstractModel
+    public class PartitionAssignment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The clientId of the consumer
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// The partition is being consumed by this consumer.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PartitionNo")]
+        [Newtonsoft.Json.JsonProperty("PartitionNo")]
         public ulong?[] PartitionNo{ get; set; }
 
 

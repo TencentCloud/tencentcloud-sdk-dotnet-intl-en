@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QAMetadata : AbstractModel
+    public class QAMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Answer</p>
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// <p>QA characters</p>
         /// </summary>
-        [JsonProperty("QaCharCount")]
+        [Newtonsoft.Json.JsonProperty("QaCharCount")]
         public string QaCharCount{ get; set; }
 
         /// <summary>
         /// <p>QA size (byte, including similar questions)</p>
         /// </summary>
-        [JsonProperty("QaSize")]
+        [Newtonsoft.Json.JsonProperty("QaSize")]
         public string QaSize{ get; set; }
 
         /// <summary>
         /// <p>Query</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>Metadata reference field name list (for displaying which QA categories and attributes are set as metadata)</p>
         /// </summary>
-        [JsonProperty("RefFieldNameList")]
+        [Newtonsoft.Json.JsonProperty("RefFieldNameList")]
         public string[] RefFieldNameList{ get; set; }
 
 

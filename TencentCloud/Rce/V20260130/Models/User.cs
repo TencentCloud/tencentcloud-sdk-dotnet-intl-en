@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class User : AbstractModel
+    public class User : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The level of the user in your system</p>
         /// </summary>
-        [JsonProperty("UserLevel")]
+        [Newtonsoft.Json.JsonProperty("UserLevel")]
         public string UserLevel{ get; set; }
 
         /// <summary>
         /// <p>The point of the user in your system</p>
         /// </summary>
-        [JsonProperty("UserPoint")]
+        [Newtonsoft.Json.JsonProperty("UserPoint")]
         public CreditPoint UserPoint{ get; set; }
 
         /// <summary>
         /// <p>The type of the user in your system</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
 

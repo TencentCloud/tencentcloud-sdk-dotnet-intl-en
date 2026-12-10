@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetIdentifyTaskStatus : AbstractModel
+    public class DspmAssetIdentifyTaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task status.</p><p>Enumeration values: </p><ul><li>0: Unrecognized</li><li>1: Recognizing</li><li>2: Recognition terminated</li><li>3: Recognition successful</li><li>4: Recognition failed</li><li>5: Suspended</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

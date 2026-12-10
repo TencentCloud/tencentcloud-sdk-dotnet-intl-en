@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemShellRule : AbstractModel
+    public class MemShellRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Client ID
         /// </summary>
-        [JsonProperty("UuidHostips")]
+        [Newtonsoft.Json.JsonProperty("UuidHostips")]
         public UuidHostip[] UuidHostips{ get; set; }
 
         /// <summary>
         /// Logical operator. 0: 5 valid regular expression logical ANDs; 1: logical OR.
         /// </summary>
-        [JsonProperty("LogicalSymbol")]
+        [Newtonsoft.Json.JsonProperty("LogicalSymbol")]
         public ulong? LogicalSymbol{ get; set; }
 
         /// <summary>
         /// Class name regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("ClassNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("ClassNameRegexp")]
         public string ClassNameRegexp{ get; set; }
 
         /// <summary>
         /// Parent class name regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("SuperClassNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("SuperClassNameRegexp")]
         public string SuperClassNameRegexp{ get; set; }
 
         /// <summary>
         /// Inherited interface regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("InterfacesRegexp")]
+        [Newtonsoft.Json.JsonProperty("InterfacesRegexp")]
         public string InterfacesRegexp{ get; set; }
 
         /// <summary>
         /// Annotation regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("AnnotationsRegexp")]
+        [Newtonsoft.Json.JsonProperty("AnnotationsRegexp")]
         public string AnnotationsRegexp{ get; set; }
 
         /// <summary>
         /// Associated class loader regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("LoaderClassNameRegexp")]
+        [Newtonsoft.Json.JsonProperty("LoaderClassNameRegexp")]
         public string LoaderClassNameRegexp{ get; set; }
 
         /// <summary>
         /// Operator
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Whether it is a global rule. (Whether it is effective for all hosts under appid. 0: single UUID; 1: global. The default value is no.)
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// Status (0: valid, 1: deleted, 2: invalid (enabling switch off)).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Whether to process historical events. 0: no, 1: yes.
         /// </summary>
-        [JsonProperty("HandleHistory")]
+        [Newtonsoft.Json.JsonProperty("HandleHistory")]
         public ulong? HandleHistory{ get; set; }
 
         /// <summary>
         /// Batch ID.
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
         /// <summary>
         /// Number of servers covered by a rule. When IsGlobal is set to 1, all servers are displayed.
         /// </summary>
-        [JsonProperty("MachinesNums")]
+        [Newtonsoft.Json.JsonProperty("MachinesNums")]
         public string MachinesNums{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Source code regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("CodeSourceRegexp")]
+        [Newtonsoft.Json.JsonProperty("CodeSourceRegexp")]
         public string CodeSourceRegexp{ get; set; }
 
         /// <summary>
         /// Call stack regular expression, which is not matched if empty.
         /// </summary>
-        [JsonProperty("CallStackRegexp")]
+        [Newtonsoft.Json.JsonProperty("CallStackRegexp")]
         public string CallStackRegexp{ get; set; }
 
         /// <summary>
         /// Whether a file exists. 0: Default value when a user does not select a rule. 1: File exists. 2: File does not exist.
         /// </summary>
-        [JsonProperty("FileExist")]
+        [Newtonsoft.Json.JsonProperty("FileExist")]
         public ulong? FileExist{ get; set; }
 
 

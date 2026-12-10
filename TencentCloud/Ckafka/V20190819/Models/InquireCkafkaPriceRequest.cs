@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquireCkafkaPriceRequest : AbstractModel
+    public class InquireCkafkaPriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Chinese site standard version fill in standards2 international site standard version fill in standard pro edition fill in profession advanced edition fill in premium.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Billing mode for instance purchase/renewal. If this parameter is left empty when you purchase an instance, the fees for one month under the yearly/monthly subscription mode will be displayed by default.
         /// </summary>
-        [JsonProperty("InstanceChargeParam")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeParam")]
         public InstanceChargeParam InstanceChargeParam{ get; set; }
 
         /// <summary>
         /// The number of instances to be purchased or renewed. If this parameter is left empty, the default value is `1`.
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// Specifies the internal network bandwidth size of the instance, in MB/s (required when purchased; bandwidth information is required for pro edition/advanced edition inquiries).
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Specifies the purchase type and size of the hard disk of the instance. required when purchased. disk information is required for pro edition or advanced edition inquiries.
         /// </summary>
-        [JsonProperty("InquiryDiskParam")]
+        [Newtonsoft.Json.JsonProperty("InquiryDiskParam")]
         public InquiryDiskParam InquiryDiskParam{ get; set; }
 
         /// <summary>
         /// Message retention period in hours, which is required when you purchase an instance.
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// The number of instance topics to be purchased, which is required when you purchase an instance.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public long? Topic{ get; set; }
 
         /// <summary>
@@ -71,37 +69,37 @@ namespace TencentCloud.Ckafka.V20190819.Models
         /// Partition upper limit. maximum value of 40000. step length of 100.
         /// Specifies the specifications and limits that can be viewed through the following link: https://www.tencentcloud.com/document/product/597/122563.?from_cn_redirect=1
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// The region for instance purchase, which can be obtained via the `DescribeCkafkaZone` API.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// Operation type flag. `purchase`: Making new purchases; `renew`: Renewing an instance. The default value is `purchase` if this parameter is left empty.
         /// </summary>
-        [JsonProperty("CategoryAction")]
+        [Newtonsoft.Json.JsonProperty("CategoryAction")]
         public string CategoryAction{ get; set; }
 
         /// <summary>
         /// This field is not required.
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// Public network bandwidth billing mode. currently only the pro edition supports public network bandwidth. required when purchasing public network bandwidth. value must be a multiple of 3.
         /// </summary>
-        [JsonProperty("PublicNetworkParam")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkParam")]
         public InquiryPublicNetworkParam PublicNetworkParam{ get; set; }
 
         /// <summary>
         /// ID of the instance to be renewed, which is required when you renew an instance.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

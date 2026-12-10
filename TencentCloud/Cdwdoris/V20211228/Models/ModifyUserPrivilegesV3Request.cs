@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserPrivilegesV3Request : AbstractModel
+    public class ModifyUserPrivilegesV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// User permission
         /// </summary>
-        [JsonProperty("UserPrivileges")]
+        [Newtonsoft.Json.JsonProperty("UserPrivileges")]
         public UpdateUserPrivileges UserPrivileges{ get; set; }
 
         /// <summary>
         /// The IP address of the user link	
         /// </summary>
-        [JsonProperty("WhiteHost")]
+        [Newtonsoft.Json.JsonProperty("WhiteHost")]
         public string WhiteHost{ get; set; }
 
 

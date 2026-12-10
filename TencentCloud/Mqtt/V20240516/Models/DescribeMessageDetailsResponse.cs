@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMessageDetailsResponse : AbstractModel
+    public class DescribeMessageDetailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message body.
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// Describes the user-customized attribute.
         /// </summary>
-        [JsonProperty("UserProperties")]
+        [Newtonsoft.Json.JsonProperty("UserProperties")]
         public UserProperty[] UserProperties{ get; set; }
 
         /// <summary>
         /// Specifies the message storage time. millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("StoreTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StoreTimestamp")]
         public long? StoreTimestamp{ get; set; }
 
         /// <summary>
         /// Message ID.
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Producer address.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Topic
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public string Qos{ get; set; }
 
         /// <summary>
         /// Specifies the source topic.
         /// </summary>
-        [JsonProperty("OriginTopic")]
+        [Newtonsoft.Json.JsonProperty("OriginTopic")]
         public string OriginTopic{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// Text/Plain: indicates the payload is plain text.
         /// application/octet-stream: indicates the payload is binary data.
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// Valid values: 0 indicates the payload is binary data, such as images or audio.
         /// Valid value 1: when the payload is UTF-8 encoded text, such as JSON string or XML.
         /// </summary>
-        [JsonProperty("PayloadFormatIndicator")]
+        [Newtonsoft.Json.JsonProperty("PayloadFormatIndicator")]
         public long? PayloadFormatIndicator{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// The value 60 indicates that the message is valid within 60 seconds after release. unreached messages will be dropped after expiry.
         /// A value of 0 indicates the message never expires and remains permanently valid until received or the session ends.
         /// </summary>
-        [JsonProperty("MessageExpiryInterval")]
+        [Newtonsoft.Json.JsonProperty("MessageExpiryInterval")]
         public long? MessageExpiryInterval{ get; set; }
 
         /// <summary>
@@ -104,7 +102,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// Sender publishes a request to the topic devices/device1/commands and sets ResponseTopic to devices/device1/responses.
         /// Specifies the topic where the response is published after the recipient processes the request.
         /// </summary>
-        [JsonProperty("ResponseTopic")]
+        [Newtonsoft.Json.JsonProperty("ResponseTopic")]
         public string ResponseTopic{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// The sender generates a unique ID (such as a byte[] of UUID) as CorrelationData and adds it to the request message.
         /// The recipient includes the same CorrelationData in the response message. the sender compares this value to match the response and the request.
         /// </summary>
-        [JsonProperty("CorrelationData")]
+        [Newtonsoft.Json.JsonProperty("CorrelationData")]
         public string CorrelationData{ get; set; }
 
         /// <summary>
@@ -124,13 +122,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// The client subscribes to the topic devices/+/temperature and sets SubscriptionIdentifier to 123.
         /// When the server sends a message of this topic to the client, the message will contain SubscriptionIdentifier: 123. the client can know which subscription the message is sent through based on this value.
         /// </summary>
-        [JsonProperty("SubscriptionIdentifier")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionIdentifier")]
         public string SubscriptionIdentifier{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

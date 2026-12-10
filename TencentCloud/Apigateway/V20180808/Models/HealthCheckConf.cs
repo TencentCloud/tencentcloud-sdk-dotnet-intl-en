@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConf : AbstractModel
+    public class HealthCheckConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether health check is enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("IsHealthCheck")]
         public bool? IsHealthCheck{ get; set; }
 
         /// <summary>
         /// Health check threshold. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestVolumeThreshold")]
+        [Newtonsoft.Json.JsonProperty("RequestVolumeThreshold")]
         public long? RequestVolumeThreshold{ get; set; }
 
         /// <summary>
         /// Window size. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SleepWindowInMilliseconds")]
+        [Newtonsoft.Json.JsonProperty("SleepWindowInMilliseconds")]
         public long? SleepWindowInMilliseconds{ get; set; }
 
         /// <summary>
         /// Threshold percentage.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorThresholdPercentage")]
+        [Newtonsoft.Json.JsonProperty("ErrorThresholdPercentage")]
         public long? ErrorThresholdPercentage{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSandboxFileRuleRequest : AbstractModel
+    public class DeleteSandboxFileRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Rule ID group</p>
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public long?[] IDList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifeCycleData : AbstractModel
+    public class LifeCycleData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hot storage duration of cloud files in days. Minimum value: 1. Maximum value: 3650.
         /// </summary>
-        [JsonProperty("Transition")]
+        [Newtonsoft.Json.JsonProperty("Transition")]
         public long? Transition{ get; set; }
 
         /// <summary>
         /// Cold storage duration of cloud files in days. 0 means leave unset. The minimum is 60 days when set. The sum of the Expiration and Transition fields is no more than 3650 days.
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public long? Expiration{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextToSpeechRequest : AbstractModel
+    public class TextToSpeechRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text to be converted to speech. length range: [1, 255].
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Audio configuration for text-to-speech.
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public Voice Voice{ get; set; }
 
         /// <summary>
         /// Specifies the SdkAppId of TRTC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Specifies the output audio format for text-to-speech.
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public AudioFormat AudioFormat{ get; set; }
 
         /// <summary>
         /// API key for TTS.
         /// </summary>
-        [JsonProperty("APIKey")]
+        [Newtonsoft.Json.JsonProperty("APIKey")]
         [System.Obsolete]
         public string APIKey{ get; set; }
 
         /// <summary>
         /// TTS model, current fixed value: flow_01_turbo.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// Language to be synthesised (ISO 639-1). supports zh (chinese), en (english), yue (cantonese), ja (japanese), and ko (korean). defaults to auto-identification.
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("PronunciationDict")]
+        [Newtonsoft.Json.JsonProperty("PronunciationDict")]
         public PronunciationDict[] PronunciationDict{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AlignmentMode")]
+        [Newtonsoft.Json.JsonProperty("AlignmentMode")]
         public ulong? AlignmentMode{ get; set; }
 
 

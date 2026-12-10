@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveTranscodeTotalInfoResponse : AbstractModel
+    public class DescribeLiveTranscodeTotalInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of transcoding data
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public TranscodeTotalInfo[] DataInfoList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

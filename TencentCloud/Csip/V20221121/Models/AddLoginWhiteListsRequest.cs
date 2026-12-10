@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddLoginWhiteListsRequest : AbstractModel
+    public class AddLoginWhiteListsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cross-region log-in allowlist entity</p>
         /// </summary>
-        [JsonProperty("HostLoginWhiteObj")]
+        [Newtonsoft.Json.JsonProperty("HostLoginWhiteObj")]
         public HostLoginWhiteObj HostLoginWhiteObj{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Event synchronization method: "" -- no operation. "All" -- add All event records that meet this configuration to the allowlist. "Id" -- add the event record corresponding to the EventId to the allowlist.</p>
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// <p>Cross-region log-in event ID. This parameter is required when ProcessType is set to Id.</p>
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
 

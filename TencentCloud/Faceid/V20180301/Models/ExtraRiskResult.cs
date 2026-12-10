@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraRiskResult : AbstractModel
+    public class ExtraRiskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Completion of the additional checks in this request, indicating whether the result can be trusted.</p><p>Valid values:</p><ul><li>Completed: Conclusions (matched or passed) have been given for all checks required by this request.</li><li>Partial: At least one check cannot reach a conclusion due to unavailable dependencies, insufficient data, or incomplete or invalid input parameters. The result is for reference only and does not indicate security.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Additional risk level, which may be an empty string.</p><p>Valid values:</p><ul><li>High: An effective risk match exists (RiskDetailList is not empty in this case).</li><li>Low: The check is completed and no match is confirmed.</li><li>&quot;&quot; (empty string): Unrecognized. No check in this request can reach a conclusion, or not all checks are completed. It indicates neither risk nor security.</li></ul>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>List of matched risk items. An empty array [] is returned if no risk item is matched.</p>
         /// </summary>
-        [JsonProperty("BlackListResult")]
+        [Newtonsoft.Json.JsonProperty("BlackListResult")]
         public BlackListItem[] BlackListResult{ get; set; }
 
         /// <summary>
         /// <p>Face blocklist match details. An empty array [] is returned if no match is found.</p>
         /// </summary>
-        [JsonProperty("RiskDetailList")]
+        [Newtonsoft.Json.JsonProperty("RiskDetailList")]
         public RiskDetailItem[] RiskDetailList{ get; set; }
 
 

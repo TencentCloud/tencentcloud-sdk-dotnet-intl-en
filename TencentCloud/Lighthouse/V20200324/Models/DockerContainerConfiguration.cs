@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerContainerConfiguration : AbstractModel
+    public class DockerContainerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Container image address
         /// </summary>
-        [JsonProperty("ContainerImage")]
+        [Newtonsoft.Json.JsonProperty("ContainerImage")]
         public string ContainerImage{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// List of environment variables
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public ContainerEnv[] Envs{ get; set; }
 
         /// <summary>
         /// List of mappings of container ports and host ports
         /// </summary>
-        [JsonProperty("PublishPorts")]
+        [Newtonsoft.Json.JsonProperty("PublishPorts")]
         public DockerContainerPublishPort[] PublishPorts{ get; set; }
 
         /// <summary>
         /// List of container mount volumes
         /// </summary>
-        [JsonProperty("Volumes")]
+        [Newtonsoft.Json.JsonProperty("Volumes")]
         public DockerContainerVolume[] Volumes{ get; set; }
 
         /// <summary>
         /// The command to run
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigResource : AbstractModel
+    public class ConfigResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// product
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource type name
         /// </summary>
-        [JsonProperty("ResourceTypeName")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypeName")]
         public string ResourceTypeName{ get; set; }
 
 

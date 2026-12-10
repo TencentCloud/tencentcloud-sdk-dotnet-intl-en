@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodeSpecRequest : AbstractModel
+    public class DescribeNodeSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>0: pay-as-you-go; 1: yearly/monthly subscription; 99: pay-as-you-go and yearly/monthly subscription. Incorrect values will not display billing information.</p>
         /// </summary>
-        [JsonProperty("CvmPayMode")]
+        [Newtonsoft.Json.JsonProperty("CvmPayMode")]
         public ulong? CvmPayMode{ get; set; }
 
         /// <summary>
         /// <p>Node type. Valid values: Master, Core, Task, Router, and All.</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>0: old billing page; 1: new billing page. If incorrectly filled, the old billing page is used by default.</p>
         /// </summary>
-        [JsonProperty("TradeType")]
+        [Newtonsoft.Json.JsonProperty("TradeType")]
         public ulong? TradeType{ get; set; }
 
         /// <summary>
         /// <p>Product ID. If not specified, the value is 0, indicating all product IDs. This parameter is required on the frontend.</p><p>44    EMR    V3.5.0<br>43    EMR    V3.4.0.tlinux<br>42    EMR    V2.7.0.tlinux<br>41    DRUID    V1.1.0<br>67    STARROCKS    V2.2.0<br>45    DRUID    V1.1.0.tlinux<br>40    EMRCLOUD    v3.2.0<br>47    EMR    V4.0.0<br>48    STARROCKS    V1.2.0<br>49    STARROCKS    V1.3.0<br>50    KAFKA    V2.0.0<br>51    STARROCKS    V1.4.0<br>52    EMR-TKE    V1.0.0<br>53    EMR    V3.6.0<br>54    STARROCKS    V2.0.0<br>55    EMR-TKE    V1.0.1<br>56    EMR-TKE    DLCV1.0.0<br>57    EMR    V2.8.0<br>58    EMR    V3.6.1<br>59    SERVERLESS    V1.0.0<br>60    EMR-TKE    V1.1.0<br>62    STARROCKS    V2.1.1<br>63    STARROCKS    V2.1.1.tlinux<br>64    EMR-TKE    TCCV1.0.0<br>65    EMR-TKE-AI    V1.0.0<br>66    RSS    V1.0.0<br>24    EMR    TianQiong-V1.0.0<br>3    EMR    V2.0.1.tlinux<br>4    EMR    V2.1.0<br>7    EMR    V3.0.0<br>8    EMR    V3.0.0.tlinux<br>9    EMR    V2.2.0<br>11    CLICKHOUSE    V1.0.0<br>12    CLICKHOUSE    V1.0.0.tlinux<br>16    EMR    V2.3.0<br>17    CLICKHOUSE    V1.1.0<br>18    CLICKHOUSE    V1.1.0.tlinux<br>19    EMR    V2.4.0<br>20    EMR    V2.5.0<br>21    USERCUSTOM    V1.0.0<br>22    CLICKHOUSE    V1.2.0<br>39    STARROCKS    V1.1.0<br>25    EMR    V3.1.0<br>26    DORIS    V1.0.0<br>27    KAFKA    V1.0.0<br>28    EMR    V3.2.0<br>29    EMR    V2.5.1<br>30    EMR    V2.6.0<br>32    DORIS    V1.1.0<br>33    EMR    V3.2.1<br>34    EMR    V3.3.0<br>35    DORIS    V1.2.0<br>36    STARROCKS    V1.0.0<br>37    EMR    V3.4.0<br>38    EMR    V2.7.0</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public ulong? ProductId{ get; set; }
 
         /// <summary>
         /// <p>Scenario name.</p>
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// <p>The type can be ComputeResource, EMR, or a default value. The default value is EMR.</p>
         /// </summary>
-        [JsonProperty("ResourceBaseType")]
+        [Newtonsoft.Json.JsonProperty("ResourceBaseType")]
         public string ResourceBaseType{ get; set; }
 
         /// <summary>
         /// <p>Computing resource ID.</p>
         /// </summary>
-        [JsonProperty("ComputeResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
         /// <summary>
         /// <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
         /// </summary>
-        [JsonProperty("NativeNodeType")]
+        [Newtonsoft.Json.JsonProperty("NativeNodeType")]
         public string NativeNodeType{ get; set; }
 
 

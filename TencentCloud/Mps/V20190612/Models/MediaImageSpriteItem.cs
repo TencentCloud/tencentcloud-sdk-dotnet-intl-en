@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaImageSpriteItem : AbstractModel
+    public class MediaImageSpriteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sprite screenshot specification. See [sprite sheet parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF).
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Height of small images in sprite image.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Width of a small image in the sprite sheet.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Number of small images in each sprite image.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Path of each sprite sheet.
         /// </summary>
-        [JsonProperty("ImagePathSet")]
+        [Newtonsoft.Json.JsonProperty("ImagePathSet")]
         public string[] ImagePathSet{ get; set; }
 
         /// <summary>
         /// Path of the WebVtt file that describes the temporal relationship between sprite sub-images and their positions. The WebVtt file indicates the time point corresponding to each sprite sub-image and its coordinate position in the sprite sheet. It is generally used by the player to implement preview.
         /// </summary>
-        [JsonProperty("WebVttPath")]
+        [Newtonsoft.Json.JsonProperty("WebVttPath")]
         public string WebVttPath{ get; set; }
 
         /// <summary>
         /// Storage location of the sprite sheet file.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public TaskOutputStorage Storage{ get; set; }
 
 

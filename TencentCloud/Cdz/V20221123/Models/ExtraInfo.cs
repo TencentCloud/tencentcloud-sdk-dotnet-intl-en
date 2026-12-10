@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraInfo : AbstractModel
+    public class ExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud dedicated zone local time this monday date.
         /// </summary>
-        [JsonProperty("ThisMondayLocalDate")]
+        [Newtonsoft.Json.JsonProperty("ThisMondayLocalDate")]
         public string ThisMondayLocalDate{ get; set; }
 
         /// <summary>
         /// Cloud dedicated zone local time last monday date.
         /// </summary>
-        [JsonProperty("LastMondayLocalDate")]
+        [Newtonsoft.Json.JsonProperty("LastMondayLocalDate")]
         public string LastMondayLocalDate{ get; set; }
 
 

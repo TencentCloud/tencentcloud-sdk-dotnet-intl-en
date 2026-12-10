@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaConfig : AbstractModel
+    public class KnowledgeQaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Welcome words, within 200 characters.
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public string Greeting{ get; set; }
 
         /// <summary>
@@ -42,91 +40,91 @@ namespace TencentCloud.Lke.V20231130.Models
         /// ##Intent Example:
         /// ##Intent Implementation:
         /// </summary>
-        [JsonProperty("RoleDescription")]
+        [Newtonsoft.Json.JsonProperty("RoleDescription")]
         public string RoleDescription{ get; set; }
 
         /// <summary>
         /// Generative model configuration.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModel Model{ get; set; }
 
         /// <summary>
         /// Knowledge search configuration.
         /// </summary>
-        [JsonProperty("Search")]
+        [Newtonsoft.Json.JsonProperty("Search")]
         public KnowledgeQaSearch[] Search{ get; set; }
 
         /// <summary>
         /// Knowledge management output configuration.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public KnowledgeQaOutput Output{ get; set; }
 
         /// <summary>
         /// Workflow configuration.
         /// </summary>
-        [JsonProperty("Workflow")]
+        [Newtonsoft.Json.JsonProperty("Workflow")]
         public KnowledgeWorkflow Workflow{ get; set; }
 
         /// <summary>
         /// Retrieval range.
         /// </summary>
-        [JsonProperty("SearchRange")]
+        [Newtonsoft.Json.JsonProperty("SearchRange")]
         public SearchRange SearchRange{ get; set; }
 
         /// <summary>
         /// Application modes: standard, agent, single_workflow.
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// Retrieve a policy.
         /// </summary>
-        [JsonProperty("SearchStrategy")]
+        [Newtonsoft.Json.JsonProperty("SearchStrategy")]
         public SearchStrategy SearchStrategy{ get; set; }
 
         /// <summary>
         /// Single workflow ID, which is entered when Pattern is single_workflow.
         /// </summary>
-        [JsonProperty("SingleWorkflow")]
+        [Newtonsoft.Json.JsonProperty("SingleWorkflow")]
         public KnowledgeQaSingleWorkflow SingleWorkflow{ get; set; }
 
         /// <summary>
         /// Application associated plug-in.
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public KnowledgeQaPlugin[] Plugins{ get; set; }
 
         /// <summary>
         /// Thinking model configuration.
         /// </summary>
-        [JsonProperty("ThoughtModel")]
+        [Newtonsoft.Json.JsonProperty("ThoughtModel")]
         public AppModel ThoughtModel{ get; set; }
 
         /// <summary>
         /// Priority of intent achievement methods.
         /// </summary>
-        [JsonProperty("IntentAchievements")]
+        [Newtonsoft.Json.JsonProperty("IntentAchievements")]
         public IntentAchievement[] IntentAchievements{ get; set; }
 
         /// <summary>
         /// Whether to enable Image-Text Search.
         /// </summary>
-        [JsonProperty("ImageTextRetrieval")]
+        [Newtonsoft.Json.JsonProperty("ImageTextRetrieval")]
         public bool? ImageTextRetrieval{ get; set; }
 
         /// <summary>
         /// Configure voice call parameters.
         /// </summary>
-        [JsonProperty("AiCall")]
+        [Newtonsoft.Json.JsonProperty("AiCall")]
         public AICallConfig AiCall{ get; set; }
 
         /// <summary>
         /// Session content moderation switch. Note: 1. This feature is enabled by default if no value is input. 2. Tencent Cloud provides a content pre-filtering feature to help filter high-risk or illegal content. If you do not use our filtering feature, you can disable it here. We hereby remind you that you are responsible for ensuring that your content complies with platform policies and laws and regulations, and that you should fulfill your content moderation obligations.
         /// </summary>
-        [JsonProperty("EnableAudit")]
+        [Newtonsoft.Json.JsonProperty("EnableAudit")]
         public bool? EnableAudit{ get; set; }
 
 

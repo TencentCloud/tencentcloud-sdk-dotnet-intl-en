@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegistryConnDetectResult : AbstractModel
+    public class RegistryConnDetectResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Link information</p>
         /// </summary>
-        [JsonProperty("ConnDetectMessage")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectMessage")]
         public string ConnDetectMessage{ get; set; }
 
         /// <summary>
         /// <p>Link status</p>
         /// </summary>
-        [JsonProperty("ConnDetectStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectStatus")]
         public string ConnDetectStatus{ get; set; }
 
         /// <summary>
         /// <p>Reason for failure</p>
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// <p>Host quuid</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Failure solution</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>Host UUID.</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

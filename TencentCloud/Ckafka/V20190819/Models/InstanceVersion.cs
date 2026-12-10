@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceVersion : AbstractModel
+    public class InstanceVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka cluster instance version</p>
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// <p>broker version info</p>
         /// </summary>
-        [JsonProperty("CurBrokerVersion")]
+        [Newtonsoft.Json.JsonProperty("CurBrokerVersion")]
         public string CurBrokerVersion{ get; set; }
 
         /// <summary>
         /// <p>latest version info</p>
         /// </summary>
-        [JsonProperty("LatestBrokerVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestBrokerVersion")]
         public LatestBrokerVersion[] LatestBrokerVersion{ get; set; }
 
         /// <summary>
         /// <p>Permission for cross-major version kernel upgrade</p>
         /// </summary>
-        [JsonProperty("AllowUpgradeHighVersion")]
+        [Newtonsoft.Json.JsonProperty("AllowUpgradeHighVersion")]
         public bool? AllowUpgradeHighVersion{ get; set; }
 
         /// <summary>
         /// <p>Permission for major version upgrade</p>
         /// </summary>
-        [JsonProperty("HighVersionSet")]
+        [Newtonsoft.Json.JsonProperty("HighVersionSet")]
         public string[] HighVersionSet{ get; set; }
 
         /// <summary>
         /// <p>Permission to configure auto deletion of consumer group for minor version number</p>
         /// </summary>
-        [JsonProperty("AllowAutoDeleteTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AllowAutoDeleteTimestamp")]
         public bool? AllowAutoDeleteTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Allow the modification of transaction ID expiration time configuration</p>
         /// </summary>
-        [JsonProperty("AllowModifyTxnIdExpiration")]
+        [Newtonsoft.Json.JsonProperty("AllowModifyTxnIdExpiration")]
         public bool? AllowModifyTxnIdExpiration{ get; set; }
 
 

@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataBackfill : AbstractModel
+    public class DataBackfill : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Data supplement plan id.
         /// </summary>
-        [JsonProperty("DataBackfillPlanId")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillPlanId")]
         public string DataBackfillPlanId{ get; set; }
 
         /// <summary>
         /// Data supplement plan name.
         /// </summary>
-        [JsonProperty("DataBackfillPlanName")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillPlanName")]
         public string DataBackfillPlanName{ get; set; }
 
         /// <summary>
         /// Supplementary task collection.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Backfill task data configuration list.
         /// </summary>
-        [JsonProperty("DataBackfillRangeList")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillRangeList")]
         public DataBackfillRange[] DataBackfillRangeList{ get; set; }
 
         /// <summary>
         /// Check parent task type. valid values: NONE (do not check ALL), ALL (check ALL upstream parent tasks), MAKE_SCOPE (check only in the selected tasks of the present replenishment plan).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
         /// <summary>
         /// Specifies whether to ignore event dependency during backfill.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SkipEventListening")]
+        [Newtonsoft.Json.JsonProperty("SkipEventListening")]
         public bool? SkipEventListening{ get; set; }
 
         /// <summary>
         /// Custom instance run degree of concurrency. return null or do not return indicates task original self-dependent.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RedefineParallelNum")]
+        [Newtonsoft.Json.JsonProperty("RedefineParallelNum")]
         public ulong? RedefineParallelNum{ get; set; }
 
         /// <summary>
         /// Custom workflow self-dependency, yes or no. if not configured, use the existing workflow self-dependency.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RedefineSelfWorkflowDependency")]
+        [Newtonsoft.Json.JsonProperty("RedefineSelfWorkflowDependency")]
         public string RedefineSelfWorkflowDependency{ get; set; }
 
         /// <summary>
         /// Scheduling resource group id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SchedulerResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroupId")]
         public string SchedulerResourceGroupId{ get; set; }
 
         /// <summary>
         /// Integration resource group id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupId")]
         public string IntegrationResourceGroupId{ get; set; }
 
         /// <summary>
         /// Backfill custom generation cycle.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RedefineCycleType")]
+        [Newtonsoft.Json.JsonProperty("RedefineCycleType")]
         public string RedefineCycleType{ get; set; }
 
         /// <summary>
         /// Custom parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RedefineParamList")]
+        [Newtonsoft.Json.JsonProperty("RedefineParamList")]
         public KVPair[] RedefineParamList{ get; set; }
 
         /// <summary>
         /// Execution start time of the backfill task.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Backfill task execution end time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Create a user id.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Percentage of supplementary plan instances completed.
         /// </summary>
-        [JsonProperty("CompletePercent")]
+        [Newtonsoft.Json.JsonProperty("CompletePercent")]
         public ulong? CompletePercent{ get; set; }
 
         /// <summary>
         /// Percentage of supplementary plan instances successful.
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public ulong? SuccessPercent{ get; set; }
 
         /// <summary>
         /// Backfill follows the instance data time sequence and must meet two conditions to take effect: 1. must be tasks in the same cycle 2. execute based on dependencies, or execute based on configured execution ORDER without dependency impact  available values: - NORMAL: leave unset - ORDER: sequence - REVERSE: descending ORDER  if not set, the default is NORMAL.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("DataTimeOrder")]
         public string DataTimeOrder{ get; set; }
 
 

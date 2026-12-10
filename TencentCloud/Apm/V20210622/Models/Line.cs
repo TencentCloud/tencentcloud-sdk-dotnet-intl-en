@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Line : AbstractModel
+    public class Line : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name.
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Metric chinese name.
         /// </summary>
-        [JsonProperty("MetricNameCN")]
+        [Newtonsoft.Json.JsonProperty("MetricNameCN")]
         public string MetricNameCN{ get; set; }
 
         /// <summary>
         /// Time series.
         /// </summary>
-        [JsonProperty("TimeSerial")]
+        [Newtonsoft.Json.JsonProperty("TimeSerial")]
         public long?[] TimeSerial{ get; set; }
 
         /// <summary>
         /// Data sequence.
         /// </summary>
-        [JsonProperty("DataSerial")]
+        [Newtonsoft.Json.JsonProperty("DataSerial")]
         public float?[] DataSerial{ get; set; }
 
         /// <summary>
         /// Dimension list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// Metric data unit
         /// </summary>
-        [JsonProperty("MetricUnit")]
+        [Newtonsoft.Json.JsonProperty("MetricUnit")]
         public string MetricUnit{ get; set; }
 
 

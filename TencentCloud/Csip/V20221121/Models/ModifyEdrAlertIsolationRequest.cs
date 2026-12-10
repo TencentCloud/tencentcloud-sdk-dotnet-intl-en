@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdrAlertIsolationRequest : AbstractModel
+    public class ModifyEdrAlertIsolationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm locating list (1-500)</p>
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public EdrAlertTarget[] Targets{ get; set; }
 
         /// <summary>
         /// <p>Operation type: Isolate / RestoreIsolate / KillProcess. Enumeration values: Isolate: isolate. RestoreIsolate: restore quarantine. KillProcess: kill process</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Whether to terminate the associated process. This parameter is valid only when Status=Isolate. It is ignored when Status=KillProcess.</p>
         /// </summary>
-        [JsonProperty("KillProcess")]
+        [Newtonsoft.Json.JsonProperty("KillProcess")]
         public bool? KillProcess{ get; set; }
 
 

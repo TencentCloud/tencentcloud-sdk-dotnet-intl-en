@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceleratorRegionSet : AbstractModel
+    public class AcceleratorRegionSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Chinese Name of Region.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Whether available; 0: unavailable, 1: available.</p>
         /// </summary>
-        [JsonProperty("IsAvailable")]
+        [Newtonsoft.Json.JsonProperty("IsAvailable")]
         public long? IsAvailable{ get; set; }
 
         /// <summary>
         /// <p>Regional information.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Zone name.</p>
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a China region.</p>
         /// </summary>
-        [JsonProperty("IsChinaMainland")]
+        [Newtonsoft.Json.JsonProperty("IsChinaMainland")]
         public ulong? IsChinaMainland{ get; set; }
 
         /// <summary>
         /// <p>Support the IspType type.</p>
         /// </summary>
-        [JsonProperty("SupportIspType")]
+        [Newtonsoft.Json.JsonProperty("SupportIspType")]
         public string[] SupportIspType{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a Tencent region.</p>
         /// </summary>
-        [JsonProperty("IsTencentRegion")]
+        [Newtonsoft.Json.JsonProperty("IsTencentRegion")]
         public ulong? IsTencentRegion{ get; set; }
 
 

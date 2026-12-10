@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLoadBalancerRequest : AbstractModel
+    public class DeleteLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID array to be deleted, which can be obtained by calling the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1) API. The array can include up to 20 elements.
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Clb.V20180317.Models
         /// 2. The instance with RS bound to the backend and the maximum peak inbound/outbound bandwidth exceeding 10 Mbps within 5 minutes is deleted.
         /// 3. Thirty or more instances are deleted within 5 minutes in a single region.
         /// </summary>
-        [JsonProperty("ForceDelete")]
+        [Newtonsoft.Json.JsonProperty("ForceDelete")]
         public bool? ForceDelete{ get; set; }
 
 

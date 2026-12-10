@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixLayoutParams : AbstractModel
+    public class CommonMixLayoutParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// (2) This parameter is required for audio-only stream mixing as well.
         /// Note that two inputs cannot have the same `ImageLayer` value.
         /// </summary>
-        [JsonProperty("ImageLayer")]
+        [Newtonsoft.Json.JsonProperty("ImageLayer")]
         public long? ImageLayer{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 4: the input stream is audio.
         /// 5: the input stream is pure video.
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public long? InputType{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// If this parameter is left empty, the input stream height will be used by default.
         /// If percentage is used, the expected output is (percentage * background height).
         /// </summary>
-        [JsonProperty("ImageHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageHeight")]
         public float? ImageHeight{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// If this parameter is left empty, the input stream width will be used by default.
         /// If percentage is used, the expected output is (percentage * background width).
         /// </summary>
-        [JsonProperty("ImageWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageWidth")]
         public float? ImageWidth{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Horizontal offset from the top-left corner of main host background video image. 
         /// If percentage is used, the expected output is (percentage * background width).
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public float? LocationX{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Vertical offset from the top-left corner of main host background video image. 
         /// If percentage is used, the expected output is (percentage * background width)
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public float? LocationY{ get; set; }
 
         /// <summary>
@@ -98,13 +96,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// White: 0xFFFFFF.
         /// Gray: 0x999999
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// When `InputType` is 2 (image), this value is the watermark ID.
         /// </summary>
-        [JsonProperty("WatermarkId")]
+        [Newtonsoft.Json.JsonProperty("WatermarkId")]
         public long? WatermarkId{ get; set; }
 
 

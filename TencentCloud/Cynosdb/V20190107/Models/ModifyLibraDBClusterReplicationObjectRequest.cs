@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLibraDBClusterReplicationObjectRequest : AbstractModel
+    public class ModifyLibraDBClusterReplicationObjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Analysis cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Read-only analysis engine instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Mapping mode
         /// </summary>
-        [JsonProperty("ForceDefaultMapRule")]
+        [Newtonsoft.Json.JsonProperty("ForceDefaultMapRule")]
         public string ForceDefaultMapRule{ get; set; }
 
         /// <summary>
         /// Synchronization object
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public ReplicationObject[] Objects{ get; set; }
 
         /// <summary>
         /// Automated mapping rule
         /// </summary>
-        [JsonProperty("AutoMapRules")]
+        [Newtonsoft.Json.JsonProperty("AutoMapRules")]
         public AutoMapRule[] AutoMapRules{ get; set; }
 
         /// <summary>
         /// Whether to update existing mapping relationships according to the latest mapping rule
         /// </summary>
-        [JsonProperty("RefreshMapping")]
+        [Newtonsoft.Json.JsonProperty("RefreshMapping")]
         public bool? RefreshMapping{ get; set; }
 
 

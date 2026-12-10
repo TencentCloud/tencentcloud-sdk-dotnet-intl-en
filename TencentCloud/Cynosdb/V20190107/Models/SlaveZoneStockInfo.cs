@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveZoneStockInfo : AbstractModel
+    public class SlaveZoneStockInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Secondary AZ
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string SlaveZone{ get; set; }
 
         /// <summary>
         /// Inventory quantity in spare availability zone	
         /// </summary>
-        [JsonProperty("StockCount")]
+        [Newtonsoft.Json.JsonProperty("StockCount")]
         public ulong? StockCount{ get; set; }
 
         /// <summary>
         /// Whether there is inventory in the spare AZ	
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheConfigParameters : AbstractModel
+    public class CacheConfigParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cache configuration follows the origin site. At most one of FollowOrigin, NoCache, and CustomTime can be configured with Switch on.
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public FollowOrigin FollowOrigin{ get; set; }
 
         /// <summary>
         /// No cache configuration. For FollowOrigin, NoCache, and CustomTime, at most one Switch can be set to on.
         /// </summary>
-        [JsonProperty("NoCache")]
+        [Newtonsoft.Json.JsonProperty("NoCache")]
         public NoCache NoCache{ get; set; }
 
         /// <summary>
         /// Custom cache time configuration. For FollowOrigin, NoCache, and CustomTime, at most one can have Switch set to on.
         /// </summary>
-        [JsonProperty("CustomTime")]
+        [Newtonsoft.Json.JsonProperty("CustomTime")]
         public CacheConfigCustomTime CustomTime{ get; set; }
 
 

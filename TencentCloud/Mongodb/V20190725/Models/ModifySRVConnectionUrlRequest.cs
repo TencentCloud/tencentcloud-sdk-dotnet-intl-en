@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySRVConnectionUrlRequest : AbstractModel
+    public class ModifySRVConnectionUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Custom instance access domain name.
         /// </summary>
-        [JsonProperty("CustomDomain")]
+        [Newtonsoft.Json.JsonProperty("CustomDomain")]
         public string CustomDomain{ get; set; }
 
 

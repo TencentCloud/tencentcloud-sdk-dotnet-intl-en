@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudTranscriptionRequest : AbstractModel
+    public class DeleteCloudTranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SDKAppId of TRTC, which is the same as the SDKAppId of the room being transcribed.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The unique Id of the task will be returned upon success.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

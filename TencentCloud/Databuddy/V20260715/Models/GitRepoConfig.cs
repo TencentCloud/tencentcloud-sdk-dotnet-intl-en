@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GitRepoConfig : AbstractModel
+    public class GitRepoConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Checkout rules</p>
         /// </summary>
-        [JsonProperty("SparseCheckout")]
+        [Newtonsoft.Json.JsonProperty("SparseCheckout")]
         public SparseCheckoutConfig SparseCheckout{ get; set; }
 
         /// <summary>
         /// <p>Git repository URL</p>
         /// </summary>
-        [JsonProperty("RepoUrl")]
+        [Newtonsoft.Json.JsonProperty("RepoUrl")]
         public string RepoUrl{ get; set; }
 
         /// <summary>
         /// <p>Branch name.</p>
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
         /// <summary>
         /// <p>Associated gitAuth configuration name</p>
         /// </summary>
-        [JsonProperty("AuthConfigName")]
+        [Newtonsoft.Json.JsonProperty("AuthConfigName")]
         public string AuthConfigName{ get; set; }
 
 

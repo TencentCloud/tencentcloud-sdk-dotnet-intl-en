@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeAPI : AbstractModel
+    public class InvokeAPI : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Request method, such as get/post.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Request address.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Header parameter.
         /// </summary>
-        [JsonProperty("HeaderValues")]
+        [Newtonsoft.Json.JsonProperty("HeaderValues")]
         public StrValue[] HeaderValues{ get; set; }
 
         /// <summary>
         /// Input parameter Query.
         /// </summary>
-        [JsonProperty("QueryValues")]
+        [Newtonsoft.Json.JsonProperty("QueryValues")]
         public StrValue[] QueryValues{ get; set; }
 
         /// <summary>
         /// Original data of a Post request.
         /// </summary>
-        [JsonProperty("RequestPostBody")]
+        [Newtonsoft.Json.JsonProperty("RequestPostBody")]
         public string RequestPostBody{ get; set; }
 
         /// <summary>
         /// Returned original data.
         /// </summary>
-        [JsonProperty("ResponseBody")]
+        [Newtonsoft.Json.JsonProperty("ResponseBody")]
         public string ResponseBody{ get; set; }
 
         /// <summary>
         /// Output parameter.
         /// </summary>
-        [JsonProperty("ResponseValues")]
+        [Newtonsoft.Json.JsonProperty("ResponseValues")]
         public ValueInfo[] ResponseValues{ get; set; }
 
         /// <summary>
         /// Exception information.
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
 

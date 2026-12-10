@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleFontConf : AbstractModel
+    public class SubtitleFontConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Line spacing.
         /// </summary>
-        [JsonProperty("LineSpacing")]
+        [Newtonsoft.Json.JsonProperty("LineSpacing")]
         public ulong? LineSpacing{ get; set; }
 
         /// <summary>
         /// Margin.
         /// </summary>
-        [JsonProperty("Margins")]
+        [Newtonsoft.Json.JsonProperty("Margins")]
         public ulong? Margins{ get; set; }
 
         /// <summary>
         /// Number of rows.
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public ulong? Lines{ get; set; }
 
         /// <summary>
         /// Number of characters per line.
         /// </summary>
-        [JsonProperty("CharactersPerLine")]
+        [Newtonsoft.Json.JsonProperty("CharactersPerLine")]
         public ulong? CharactersPerLine{ get; set; }
 
         /// <summary>
         /// Original font    Heiti: simhei.ttf    Song Typeface: simsun.ttc    Huakang Diamond Black (Dynacw Diamond Black): hkjgh.ttf    Helvetica: helvetica.ttf; Needs to be set in Source or Source+Target mode.
         /// </summary>
-        [JsonProperty("SourceTextFont")]
+        [Newtonsoft.Json.JsonProperty("SourceTextFont")]
         public string SourceTextFont{ get; set; }
 
         /// <summary>
         /// Font color, represented by 6 characters in hexadecimal RGB.
         /// </summary>
-        [JsonProperty("TextColor")]
+        [Newtonsoft.Json.JsonProperty("TextColor")]
         public string TextColor{ get; set; }
 
         /// <summary>
         /// Background color, represented by 6 characters in hexadecimal RGB.
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
         /// <summary>
         /// Background opacity. A number from 0 to 100.
         /// </summary>
-        [JsonProperty("BackgroundAlpha")]
+        [Newtonsoft.Json.JsonProperty("BackgroundAlpha")]
         public ulong? BackgroundAlpha{ get; set; }
 
         /// <summary>
         /// Preview the copywriting.
         /// </summary>
-        [JsonProperty("PreviewContent")]
+        [Newtonsoft.Json.JsonProperty("PreviewContent")]
         public string PreviewContent{ get; set; }
 
         /// <summary>
         /// Preview window height.
         /// </summary>
-        [JsonProperty("PreviewWindowHeight")]
+        [Newtonsoft.Json.JsonProperty("PreviewWindowHeight")]
         public ulong? PreviewWindowHeight{ get; set; }
 
         /// <summary>
         /// Preview window width.
         /// </summary>
-        [JsonProperty("PreviewWindowWidth")]
+        [Newtonsoft.Json.JsonProperty("PreviewWindowWidth")]
         public ulong? PreviewWindowWidth{ get; set; }
 
         /// <summary>
         /// Font for the target language. The enumeration value is the same as SourceTextFont. Case-sensitive language support for fonts. TextColor needs to be set in Target or Source+Target mode.
         /// </summary>
-        [JsonProperty("TranslatedTextFont")]
+        [Newtonsoft.Json.JsonProperty("TranslatedTextFont")]
         public string TranslatedTextFont{ get; set; }
 
 

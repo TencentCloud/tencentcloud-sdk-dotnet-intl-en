@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateSource : AbstractModel
+    public class MigrateSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source instance ID in the format of `mssql-si2823jyl`, which is used when `MigrateType` is 1 (TencentDB for SQL Server)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID of source CVM instance, which is used when `MigrateType` is 2 (CVM-based self-created SQL Server database)
         /// </summary>
-        [JsonProperty("CvmId")]
+        [Newtonsoft.Json.JsonProperty("CvmId")]
         public string CvmId{ get; set; }
 
         /// <summary>
         /// VPC ID of source CVM instance in the format of vpc-6ys9ont9, which is used when `MigrateType` is 2 (CVM-based self-created SQL Server database)
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID of source CVM instance in the format of subnet-h9extioi, which is used when `MigrateType` is 2 (CVM-based self-created SQL Server database)
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Username, which is used when `MigrateType` is 1 or 2
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password, which is used when `MigrateType` is 1 or 2
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Private IP of source CVM database, which is used when `MigrateType` is 2 (CVM-based self-created SQL Server database)
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Port number of source CVM database, which is used when `MigrateType` is 2 (CVM-based self-created SQL Server database)
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Source backup address for offline migration, which is used when `MigrateType` is 4 or 5
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string[] Url{ get; set; }
 
         /// <summary>
         /// Source backup password for offline migration, which is used when `MigrateType` is 4 or 5
         /// </summary>
-        [JsonProperty("UrlPassword")]
+        [Newtonsoft.Json.JsonProperty("UrlPassword")]
         public string UrlPassword{ get; set; }
 
 

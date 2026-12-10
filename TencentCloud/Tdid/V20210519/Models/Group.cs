@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Group : AbstractModel
+    public class Group : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The number of nodes.
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// The number of nodes of the organization.
         /// </summary>
-        [JsonProperty("NodeCountOfAgency")]
+        [Newtonsoft.Json.JsonProperty("NodeCountOfAgency")]
         public ulong? NodeCountOfAgency{ get; set; }
 
         /// <summary>
         /// The description of the group.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether you are the owner of the consortium or not.
         /// </summary>
-        [JsonProperty("RoleType")]
+        [Newtonsoft.Json.JsonProperty("RoleType")]
         public ulong? RoleType{ get; set; }
 
         /// <summary>
         /// The chain ID.
         /// </summary>
-        [JsonProperty("ChainId")]
+        [Newtonsoft.Json.JsonProperty("ChainId")]
         public string ChainId{ get; set; }
 
 

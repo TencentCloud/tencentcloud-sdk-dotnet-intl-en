@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageAttributeRequest : AbstractModel
+    public class ModifyImageAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID, such as `img-gvbnzy6f`
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// It can contain up to 20 characters.
         /// - The image name cannot be the same as existing image names.
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Image description, which must meet the following requirements:
         /// - It cannot exceed 60 characters.
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
 

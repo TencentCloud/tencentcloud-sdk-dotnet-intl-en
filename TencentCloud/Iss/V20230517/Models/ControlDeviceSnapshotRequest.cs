@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDeviceSnapshotRequest : AbstractModel
+    public class ControlDeviceSnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Number of burst shots. Range of optional values: 1–10.
         /// </summary>
-        [JsonProperty("SnapNum")]
+        [Newtonsoft.Json.JsonProperty("SnapNum")]
         public long? SnapNum{ get; set; }
 
         /// <summary>
         /// Snapshot interval. Range of optional values: 1–1800
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// Image storage period. Default value: 7 days. Only supports 7, 15, 30, 60, 90, 180, or 365 days.
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
 

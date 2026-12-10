@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplyContent : AbstractModel
+    public class ReplyContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Message content type<br>text: text<br>image: image<br>file: file<br>option_cards: tab<br>custom_params: user-customized business parameter<br>sandbox: cloud desktop<br>custom_variables: custom input parameter<br>web_search: web search content<br>file_collection: file collection info<br>widget: widget info<br>widget_action: client-side widget action information</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Text content</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>Tab information</p>
         /// </summary>
-        [JsonProperty("OptionCardList")]
+        [Newtonsoft.Json.JsonProperty("OptionCardList")]
         public string[] OptionCardList{ get; set; }
 
         /// <summary>
         /// <p>File collection info</p>
         /// </summary>
-        [JsonProperty("FileCollection")]
+        [Newtonsoft.Json.JsonProperty("FileCollection")]
         public ConversationFileCollection FileCollection{ get; set; }
 
         /// <summary>
         /// <p>Widget information.</p>
         /// </summary>
-        [JsonProperty("Widget")]
+        [Newtonsoft.Json.JsonProperty("Widget")]
         public ConversationWidget Widget{ get; set; }
 
 

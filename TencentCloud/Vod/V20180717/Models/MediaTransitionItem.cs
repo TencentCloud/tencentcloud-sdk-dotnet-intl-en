@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTransitionItem : AbstractModel
+    public class MediaTransitionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Transition duration in seconds. For two media segments with transition processing, the start time of the second segment on the track is automatically adjusted to the end time of the previous segment minus the transition duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Transition operation list. A maximum of one image transition operation and one audio transition operation are supported respectively.
         /// </summary>
-        [JsonProperty("Transitions")]
+        [Newtonsoft.Json.JsonProperty("Transitions")]
         [System.Obsolete]
         public TransitionOpertion[] Transitions{ get; set; }
 
         /// <summary>
         /// Transition operation list. A maximum of one image transition and one audio transition are supported respectively.
         /// </summary>
-        [JsonProperty("MediaTransitions")]
+        [Newtonsoft.Json.JsonProperty("MediaTransitions")]
         public TransitionOperation[] MediaTransitions{ get; set; }
 
 

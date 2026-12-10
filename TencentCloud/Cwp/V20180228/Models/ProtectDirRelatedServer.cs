@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectDirRelatedServer : AbstractModel
+    public class ProtectDirRelatedServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Server name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Server IP address
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// Server system
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// Number of associated directories
         /// </summary>
-        [JsonProperty("RelateDirNum")]
+        [Newtonsoft.Json.JsonProperty("RelateDirNum")]
         public ulong? RelateDirNum{ get; set; }
 
         /// <summary>
         /// Protection status
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public ulong? ProtectStatus{ get; set; }
 
         /// <summary>
         /// Protection switch
         /// </summary>
-        [JsonProperty("ProtectSwitch")]
+        [Newtonsoft.Json.JsonProperty("ProtectSwitch")]
         public ulong? ProtectSwitch{ get; set; }
 
         /// <summary>
         /// Auto recovery switch
         /// </summary>
-        [JsonProperty("AutoRestoreSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoRestoreSwitchStatus")]
         public ulong? AutoRestoreSwitchStatus{ get; set; }
 
         /// <summary>
         /// Unique server ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Whether it has been authorized
         /// </summary>
-        [JsonProperty("Authorization")]
+        [Newtonsoft.Json.JsonProperty("Authorization")]
         public bool? Authorization{ get; set; }
 
         /// <summary>
         /// Abnormal status
         /// </summary>
-        [JsonProperty("Exception")]
+        [Newtonsoft.Json.JsonProperty("Exception")]
         public ulong? Exception{ get; set; }
 
         /// <summary>
         /// Transition progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// Exception message
         /// </summary>
-        [JsonProperty("ExceptionMessage")]
+        [Newtonsoft.Json.JsonProperty("ExceptionMessage")]
         public string ExceptionMessage{ get; set; }
 
         /// <summary>
         /// Host Additional Information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

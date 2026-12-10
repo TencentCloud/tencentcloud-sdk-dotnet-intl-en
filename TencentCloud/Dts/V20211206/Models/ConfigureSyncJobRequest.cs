@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigureSyncJobRequest : AbstractModel
+    public class ConfigureSyncJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sync task instance ID in the format of `sync-werwfs23`, which is used to identify a sync task.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Source database access type. Valid values: `cdb` (database); `cvm` (self-build on CVM); `vpc` (VPC); `extranet` (public network); `vpncloud` (VPN access); `dcg` (Direct Connect); `ccn` (CCN); `intranet` (intranet). Note that the valid values are subject to the current link.
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string SrcAccessType{ get; set; }
 
         /// <summary>
         /// Target database access type. Valid values: `cdb` (database); `cvm` (self-build on CVM); `vpc` (VPC); `extranet` (public network); `vpncloud` (VPN access); `dcg` (Direct Connect); `ccn` (CCN); `intranet` (intranet); `ckafka` (CKafka instance). Note that the valid values are subject to the current link.
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string DstAccessType{ get; set; }
 
         /// <summary>
         /// Information of synced database/table objects
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public Objects Objects{ get; set; }
 
         /// <summary>
         /// Sync task name
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Enumerated values: `liteMode`: Lite mode; `fullMode`: Standard mode
         /// </summary>
-        [JsonProperty("JobMode")]
+        [Newtonsoft.Json.JsonProperty("JobMode")]
         public string JobMode{ get; set; }
 
         /// <summary>
         /// Running mode. Valid values: `Immediate`, `Timed`. Default value: `Immediate`.
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// Expected start time in the format of "2006-01-02 15:04:05", which is required if `RunMode` is `Timed`.
         /// </summary>
-        [JsonProperty("ExpectRunTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectRunTime")]
         public string ExpectRunTime{ get; set; }
 
         /// <summary>
         /// Source database information. This parameter only applies to single-node databases, and `SrcNodeType` must be `single`.
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public Endpoint SrcInfo{ get; set; }
 
         /// <summary>
         /// Source database information. This parameter is valid for multi-node databases, and the value of `SrcNodeType` must be `cluster`.
         /// </summary>
-        [JsonProperty("SrcInfos")]
+        [Newtonsoft.Json.JsonProperty("SrcInfos")]
         public SyncDBEndpointInfos SrcInfos{ get; set; }
 
         /// <summary>
         /// Enumerated values: `single` (for single-node source database), `cluster` (for multi-node source database).
         /// </summary>
-        [JsonProperty("SrcNodeType")]
+        [Newtonsoft.Json.JsonProperty("SrcNodeType")]
         public string SrcNodeType{ get; set; }
 
         /// <summary>
         /// Target database information. This parameter is used by single-node databases.
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public Endpoint DstInfo{ get; set; }
 
         /// <summary>
         /// Target database information. This parameter is valid for multi-node databases, and the value of `DstNodeType` must be `cluster`.
         /// </summary>
-        [JsonProperty("DstInfos")]
+        [Newtonsoft.Json.JsonProperty("DstInfos")]
         public SyncDBEndpointInfos DstInfos{ get; set; }
 
         /// <summary>
         /// Enumerated values: `single` (for single-node target database), `cluster` (for multi-node target database).
         /// </summary>
-        [JsonProperty("DstNodeType")]
+        [Newtonsoft.Json.JsonProperty("DstNodeType")]
         public string DstNodeType{ get; set; }
 
         /// <summary>
         /// Sync task options. The `RateLimitOption` option cannot take effect currently. To modify the speed limit settings, use the `ModifySyncRateLimit` API.
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public Options Options{ get; set; }
 
         /// <summary>
         /// Automatic retry time, which can be set to 5-720 minutes. 0 indicates that retry is disabled.
         /// </summary>
-        [JsonProperty("AutoRetryTimeRangeMinutes")]
+        [Newtonsoft.Json.JsonProperty("AutoRetryTimeRangeMinutes")]
         public long? AutoRetryTimeRangeMinutes{ get; set; }
 
 

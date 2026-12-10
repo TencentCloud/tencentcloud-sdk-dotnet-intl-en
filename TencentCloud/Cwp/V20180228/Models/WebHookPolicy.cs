@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookPolicy : AbstractModel
+    public class WebHookPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public WebHookEventKv[] Events{ get; set; }
 
         /// <summary>
         /// Host scope
         /// </summary>
-        [JsonProperty("HostLabels")]
+        [Newtonsoft.Json.JsonProperty("HostLabels")]
         public WebHookHostLabel[] HostLabels{ get; set; }
 
         /// <summary>
         /// Recipient
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public WebHookReceiver[] Receivers{ get; set; }
 
         /// <summary>
         /// Format. 0: text; 1: JSON.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public long? Format{ get; set; }
 
         /// <summary>
         /// Custom passthrough field
         /// </summary>
-        [JsonProperty("CustomFields")]
+        [Newtonsoft.Json.JsonProperty("CustomFields")]
         public WebHookCustomField[] CustomFields{ get; set; }
 
         /// <summary>
         /// Whether it is disabled [1: disabled|0: enabled]
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public long? IsDisabled{ get; set; }
 
         /// <summary>
         /// List of hosts
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// Number of hosts
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// List of machines to be excluded.
         /// </summary>
-        [JsonProperty("ExcludedQuuids")]
+        [Newtonsoft.Json.JsonProperty("ExcludedQuuids")]
         public string[] ExcludedQuuids{ get; set; }
 
         /// <summary>
         /// Push language type, Chinese zh, English en	
         /// </summary>
-        [JsonProperty("MsgLanguage")]
+        [Newtonsoft.Json.JsonProperty("MsgLanguage")]
         public string MsgLanguage{ get; set; }
 
 

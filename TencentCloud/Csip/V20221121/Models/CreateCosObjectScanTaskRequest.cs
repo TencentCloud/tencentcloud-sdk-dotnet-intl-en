@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosObjectScanTaskRequest : AbstractModel
+    public class CreateCosObjectScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>1: Sensitive data identification 2: Malicious file scanning 3: Batch scan sensitive data</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Bucket list</p>
         /// </summary>
-        [JsonProperty("BucketSet")]
+        [Newtonsoft.Json.JsonProperty("BucketSet")]
         public string[] BucketSet{ get; set; }
 
         /// <summary>
         /// <p>Task parameter</p>
         /// </summary>
-        [JsonProperty("TaskArgs")]
+        [Newtonsoft.Json.JsonProperty("TaskArgs")]
         public string TaskArgs{ get; set; }
 
         /// <summary>
         /// <p>Whether to scan all</p>
         /// </summary>
-        [JsonProperty("IsScanAll")]
+        [Newtonsoft.Json.JsonProperty("IsScanAll")]
         public bool? IsScanAll{ get; set; }
 
         /// <summary>
         /// <p>Buckets to remove during scanning</p>
         /// </summary>
-        [JsonProperty("DeleteBucketSet")]
+        [Newtonsoft.Json.JsonProperty("DeleteBucketSet")]
         public string[] DeleteBucketSet{ get; set; }
 
 

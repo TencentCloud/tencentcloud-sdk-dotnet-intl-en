@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFunctionEventInvokeConfigRequest : AbstractModel
+    public class UpdateFunctionEventInvokeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Async retry configuration information
         /// </summary>
-        [JsonProperty("AsyncTriggerConfig")]
+        [Newtonsoft.Json.JsonProperty("AsyncTriggerConfig")]
         public AsyncTriggerConfig AsyncTriggerConfig{ get; set; }
 
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Function namespace. Default value: default
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

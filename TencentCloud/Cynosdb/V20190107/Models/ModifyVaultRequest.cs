@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVaultRequest : AbstractModel
+    public class ModifyVaultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Safe ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// Safe name. Maximum length: 255 characters.
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// Safe description. Maximum length: 1024 characters.
         /// </summary>
-        [JsonProperty("VaultDescribe")]
+        [Newtonsoft.Json.JsonProperty("VaultDescribe")]
         public string VaultDescribe{ get; set; }
 
         /// <summary>
         /// Backup retention period in seconds. Value range: (0, 632448000]
         /// </summary>
-        [JsonProperty("BackupSaveSeconds")]
+        [Newtonsoft.Json.JsonProperty("BackupSaveSeconds")]
         public long? BackupSaveSeconds{ get; set; }
 
         /// <summary>
         /// Encryption key ID. Maximum length: 36 characters.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Key type. Available values: cloud, custom
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// Region of the key. Maximum length: 32 characters.
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
         /// <summary>
         /// Whether the safe is locked
         /// </summary>
-        [JsonProperty("IsLock")]
+        [Newtonsoft.Json.JsonProperty("IsLock")]
         public bool? IsLock{ get; set; }
 
         /// <summary>
         /// Lock expiration time. Format: 2006-01-02 15:04:05. The lock time can be up to 15 days from now.
         /// </summary>
-        [JsonProperty("LockedTime")]
+        [Newtonsoft.Json.JsonProperty("LockedTime")]
         public string LockedTime{ get; set; }
 
         /// <summary>
         /// Encrypted or not
         /// </summary>
-        [JsonProperty("IsEncryption")]
+        [Newtonsoft.Json.JsonProperty("IsEncryption")]
         public bool? IsEncryption{ get; set; }
 
 

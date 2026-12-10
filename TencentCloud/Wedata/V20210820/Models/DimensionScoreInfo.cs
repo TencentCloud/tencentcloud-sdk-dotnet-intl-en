@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionScoreInfo : AbstractModel
+    public class DimensionScoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dimension NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// WeightNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public float? Weight{ get; set; }
 
         /// <summary>
         /// Setter ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public long? UserId{ get; set; }
 
         /// <summary>
         /// Setter Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Update Time Timestamp
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Number of Evaluation Forms Involved
         /// </summary>
-        [JsonProperty("JoinTableNumber")]
+        [Newtonsoft.Json.JsonProperty("JoinTableNumber")]
         public long? JoinTableNumber{ get; set; }
 
         /// <summary>
         /// Scoring
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// Set by User ID Str
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserIdStr")]
+        [Newtonsoft.Json.JsonProperty("UserIdStr")]
         public string UserIdStr{ get; set; }
 
 

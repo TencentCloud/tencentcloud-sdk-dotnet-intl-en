@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineUserOtherConf : AbstractModel
+    public class BaselineUserOtherConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to allow the Group Administrator to sync the baseline configuration to this account. true means allowed, and false means not allowed.</p>
         /// </summary>
-        [JsonProperty("AllowSync")]
+        [Newtonsoft.Json.JsonProperty("AllowSync")]
         public bool? AllowSync{ get; set; }
 
         /// <summary>
         /// <p>Whether to automatically clear the historical risk results of an asset when it goes offline. true: clear; false: retain.</p>
         /// </summary>
-        [JsonProperty("CleanRiskWhenOffline")]
+        [Newtonsoft.Json.JsonProperty("CleanRiskWhenOffline")]
         public bool? CleanRiskWhenOffline{ get; set; }
 
         /// <summary>
         /// <p>Timeout period for a single scan by the Agent, in seconds. Value ranges from 60 to 86400. Default: 1800.</p>
         /// </summary>
-        [JsonProperty("AgentScanTimeout")]
+        [Newtonsoft.Json.JsonProperty("AgentScanTimeout")]
         public ulong? AgentScanTimeout{ get; set; }
 
 

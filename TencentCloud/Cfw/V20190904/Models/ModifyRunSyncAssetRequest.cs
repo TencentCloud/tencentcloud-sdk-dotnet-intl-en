@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRunSyncAssetRequest : AbstractModel
+    public class ModifyRunSyncAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: edge firewall toggle; 1: VPC firewall toggle
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

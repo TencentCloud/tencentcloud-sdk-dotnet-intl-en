@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLibraryRequest : AbstractModel
+    public class CreateLibraryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media library name. up to 50 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Specifies the remark, up to 250 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Specifies the full name of the bucket, which cannot be changed after creation. the current version no longer supports specified buckets.
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Bucket location cannot be changed after creation. the current version no longer supports specifying bucket location.
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// Media library configuration item. some parameters cannot be changed after creation.
         /// </summary>
-        [JsonProperty("LibraryExtension")]
+        [Newtonsoft.Json.JsonProperty("LibraryExtension")]
         public LibraryExtension LibraryExtension{ get; set; }
 
 

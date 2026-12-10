@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vm.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInput : AbstractModel
+    public class TaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is optional and indicates the data ID assigned by you to the object to be detected for easier file identification and management.<br>It **can contain up to 64 letters, digits, and special symbols (_-@#)**.
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// This field is optional and indicates the name of a moderation task for subsequent query and management of moderation tasks.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// This field is required and indicates the access parameter of the moderated file, which is used to get the moderated media file and contains the access type and address.
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public StorageInfo Input{ get; set; }
 
 

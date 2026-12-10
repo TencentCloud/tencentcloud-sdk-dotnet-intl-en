@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLifecycleDataTaskRequest : AbstractModel
+    public class DescribeLifecycleDataTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time. must be earlier than EndTime. only supports querying task data within the most recent 3 months.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time. must be later than StartTime. only supports querying task data within the most recent 3 months.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Offset paging number	
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Limit page size	
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Filter conditions, TaskName, FileSystemId, Type.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// File system version; v3.1: pcfs/hifs v4.0: Turbo.
         /// </summary>
-        [JsonProperty("CfsVersion")]
+        [Newtonsoft.Json.JsonProperty("CfsVersion")]
         public string CfsVersion{ get; set; }
 
 

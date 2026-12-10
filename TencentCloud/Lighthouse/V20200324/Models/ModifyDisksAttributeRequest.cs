@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDisksAttributeRequest : AbstractModel
+    public class ModifyDisksAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of cloud disk IDs.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Cloud disk name.
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
 

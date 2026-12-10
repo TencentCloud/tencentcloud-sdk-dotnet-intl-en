@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyRules : AbstractModel
+    public class PolicyRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Process
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public CommandLine Process{ get; set; }
 
         /// <summary>
         /// Parent process
         /// </summary>
-        [JsonProperty("PProcess")]
+        [Newtonsoft.Json.JsonProperty("PProcess")]
         public CommandLine PProcess{ get; set; }
 
         /// <summary>
         /// Ancestor process
         /// </summary>
-        [JsonProperty("AProcess")]
+        [Newtonsoft.Json.JsonProperty("AProcess")]
         public CommandLine AProcess{ get; set; }
 
 

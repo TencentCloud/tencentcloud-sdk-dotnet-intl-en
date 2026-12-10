@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceData : AbstractModel
+    public class DescribeDeviceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Device ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>Device code (for national standard devices, it is the 20-digit National Standard Encoding we generated for the device; for rtmp devices, it is the 10-digit device code)</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>Device name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Device access protocol. 1: RTMP, 2: GB, 3: GW</p>
         /// </summary>
-        [JsonProperty("AccessProtocol")]
+        [Newtonsoft.Json.JsonProperty("AccessProtocol")]
         public long? AccessProtocol{ get; set; }
 
         /// <summary>
         /// <p>Device type. 1: IPC. 2: NVR.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Device access service node id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Device access service node name</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Device streaming protocol. 1: UDP; 2: TCP</p>
         /// </summary>
-        [JsonProperty("TransportProtocol")]
+        [Newtonsoft.Json.JsonProperty("TransportProtocol")]
         public long? TransportProtocol{ get; set; }
 
         /// <summary>
         /// <p>Device password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Device description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>sip service ID</p>
         /// </summary>
-        [JsonProperty("SipId")]
+        [Newtonsoft.Json.JsonProperty("SipId")]
         public string SipId{ get; set; }
 
         /// <summary>
         /// <p>sip Service Domain</p>
         /// </summary>
-        [JsonProperty("SipDomain")]
+        [Newtonsoft.Json.JsonProperty("SipDomain")]
         public string SipDomain{ get; set; }
 
         /// <summary>
         /// <p>sip service IP address</p>
         /// </summary>
-        [JsonProperty("SipIp")]
+        [Newtonsoft.Json.JsonProperty("SipIp")]
         public string SipIp{ get; set; }
 
         /// <summary>
         /// <p>sip server port</p>
         /// </summary>
-        [JsonProperty("SipPort")]
+        [Newtonsoft.Json.JsonProperty("SipPort")]
         public long? SipPort{ get; set; }
 
         /// <summary>
         /// <p>Rtmp device streaming address (valid only for Rtmp devices)</p>
         /// </summary>
-        [JsonProperty("PushStreamUrl")]
+        [Newtonsoft.Json.JsonProperty("PushStreamUrl")]
         public string PushStreamUrl{ get; set; }
 
         /// <summary>
         /// <p>Device status. 0: unregistered, 1: online, 2: offline, 3: disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Organization ID of the device</p>
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// <p>Device gateway ID, obtained from the query gateway list API (required for gateway access only)</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>Gateway name of the device ownership</p>
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// <p>Device gateway protocol name</p>
         /// </summary>
-        [JsonProperty("ProtocolTypeName")]
+        [Newtonsoft.Json.JsonProperty("ProtocolTypeName")]
         public string ProtocolTypeName{ get; set; }
 
         /// <summary>
         /// <p>Gateway access protocol type. 1. Hikvision SDK, 2. Dahua SDK, 3. Uniview SDK, 4. Onvif (required for gateway access only)</p>
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public long? ProtocolType{ get; set; }
 
         /// <summary>
         /// <p>Device connectivity IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Device Port</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>Device username</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>Device region</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Device vendor</p>
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// <p>Audio on/off (0: off; 1: on). Audio is dropped when turned off.</p>
         /// </summary>
-        [JsonProperty("AudioSwitch")]
+        [Newtonsoft.Json.JsonProperty("AudioSwitch")]
         public long? AudioSwitch{ get; set; }
 
         /// <summary>
         /// <p>Subscription switch (0: off; 1: on), enabled by default. When enabled, it subscribes to device channel adjustments. Valid only for national standard NVR devices</p>
         /// </summary>
-        [JsonProperty("SubscribeSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubscribeSwitch")]
         public long? SubscribeSwitch{ get; set; }
 
         /// <summary>
         /// <p>Custom appName for RTMP publishing address</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Custom streamName for RTMP publishing address</p>
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable silent frames (0: disabled; 1: enabled)</p>
         /// </summary>
-        [JsonProperty("SilentFrameSwitch")]
+        [Newtonsoft.Json.JsonProperty("SilentFrameSwitch")]
         public long? SilentFrameSwitch{ get; set; }
 
         /// <summary>
         /// <p>Rtmp device secure authentication streaming address (valid only for Rtmp devices)</p>
         /// </summary>
-        [JsonProperty("PushStreamSecureUrl")]
+        [Newtonsoft.Json.JsonProperty("PushStreamSecureUrl")]
         public string PushStreamSecureUrl{ get; set; }
 
 

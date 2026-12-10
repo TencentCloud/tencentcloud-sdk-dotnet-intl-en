@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterNodePoolRequest : AbstractModel
+    public class ModifyClusterNodePoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Node pool ID
         /// </summary>
-        [JsonProperty("NodePoolId")]
+        [Newtonsoft.Json.JsonProperty("NodePoolId")]
         public string NodePoolId{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Maximum number of nodes
         /// </summary>
-        [JsonProperty("MaxNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodesNum")]
         public long? MaxNodesNum{ get; set; }
 
         /// <summary>
         /// Minimum number of nodes
         /// </summary>
-        [JsonProperty("MinNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodesNum")]
         public long? MinNodesNum{ get; set; }
 
         /// <summary>
         /// Labels
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// Taints
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// Node Annotation List
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public AnnotationValue[] Annotations{ get; set; }
 
         /// <summary>
         /// Indicates whether auto scaling is enabled.
         /// </summary>
-        [JsonProperty("EnableAutoscale")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoscale")]
         public bool? EnableAutoscale{ get; set; }
 
         /// <summary>
         /// Operating system name
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Image tag, `DOCKER_CUSTOMIZE` (container customized tag), `GENERAL` (general tag, default value)
         /// </summary>
-        [JsonProperty("OsCustomizeType")]
+        [Newtonsoft.Json.JsonProperty("OsCustomizeType")]
         public string OsCustomizeType{ get; set; }
 
         /// <summary>
         /// GPU driver version, CUDA version, cuDNN version and wether to enable MIG
         /// </summary>
-        [JsonProperty("GPUArgs")]
+        [Newtonsoft.Json.JsonProperty("GPUArgs")]
         public GPUArgs GPUArgs{ get; set; }
 
         /// <summary>
         /// Base64-encoded custom script
         /// </summary>
-        [JsonProperty("UserScript")]
+        [Newtonsoft.Json.JsonProperty("UserScript")]
         public string UserScript{ get; set; }
 
         /// <summary>
         /// Ignore existing nodes when update `Label` and `Taint`
         /// </summary>
-        [JsonProperty("IgnoreExistedNode")]
+        [Newtonsoft.Json.JsonProperty("IgnoreExistedNode")]
         public bool? IgnoreExistedNode{ get; set; }
 
         /// <summary>
         /// Node custom parameter
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public InstanceExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// Resource tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Sets whether the added node is schedulable. 0 (default): schedulable; other values: unschedulable. After node initialization is completed, you can run `kubectl uncordon nodename` to enable this node for scheduling.
         /// </summary>
-        [JsonProperty("Unschedulable")]
+        [Newtonsoft.Json.JsonProperty("Unschedulable")]
         public long? Unschedulable{ get; set; }
 
         /// <summary>
         /// Whether Deletion Protection is enabled
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// Specified value of dockerd --graph. Default value: /var/lib/docker
         /// </summary>
-        [JsonProperty("DockerGraphPath")]
+        [Newtonsoft.Json.JsonProperty("DockerGraphPath")]
         public string DockerGraphPath{ get; set; }
 
         /// <summary>
         /// Base64-encoded custom script
         /// </summary>
-        [JsonProperty("PreStartUserScript")]
+        [Newtonsoft.Json.JsonProperty("PreStartUserScript")]
         public string PreStartUserScript{ get; set; }
 
 

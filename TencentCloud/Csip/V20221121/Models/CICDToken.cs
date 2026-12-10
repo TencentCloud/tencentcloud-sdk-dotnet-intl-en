@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CICDToken : AbstractModel
+    public class CICDToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>CI/CD name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Token for integration</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>Result storage duration of scan</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>Scanned file.</p>
         /// </summary>
-        [JsonProperty("FileCnt")]
+        [Newtonsoft.Json.JsonProperty("FileCnt")]
         public ulong? FileCnt{ get; set; }
 
         /// <summary>
         /// <p>Latest scan status</p>
         /// </summary>
-        [JsonProperty("LastScanStatus")]
+        [Newtonsoft.Json.JsonProperty("LastScanStatus")]
         public string LastScanStatus{ get; set; }
 
         /// <summary>
         /// <p>Last scan time.</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
 

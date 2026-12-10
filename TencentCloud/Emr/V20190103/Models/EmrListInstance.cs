@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrListInstance : AbstractModel
+    public class EmrListInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Common status. Valid values: cluster in production, cluster running, cluster creating, cluster disabled, and cluster deleted.
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster region.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// User APPID.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Running time.
         /// </summary>
-        [JsonProperty("RunTime")]
+        [Newtonsoft.Json.JsonProperty("RunTime")]
         public string RunTime{ get; set; }
 
         /// <summary>
         /// Cluster IP address.
         /// </summary>
-        [JsonProperty("MasterIp")]
+        [Newtonsoft.Json.JsonProperty("MasterIp")]
         public string MasterIp{ get; set; }
 
         /// <summary>
         /// Cluster version.
         /// </summary>
-        [JsonProperty("EmrVersion")]
+        [Newtonsoft.Json.JsonProperty("EmrVersion")]
         public string EmrVersion{ get; set; }
 
         /// <summary>
         /// Cluster billing type.
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public ulong? ChargeType{ get; set; }
 
         /// <summary>
         /// emr ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Product ID.
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public ulong? ProductId{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Subnet ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public ulong? SubnetId{ get; set; }
 
         /// <summary>
         /// Network ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public ulong? VpcId{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Status code. Valid values: -2 (cluster deleted), -1 (cluster disabled), 0 (cluster in production), 2 (cluster running), 3 (cluster creating).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Instance tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Alarm information.
         /// </summary>
-        [JsonProperty("AlarmInfo")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfo")]
         public string AlarmInfo{ get; set; }
 
         /// <summary>
         /// Whether it is a Woodpecker cluster.
         /// </summary>
-        [JsonProperty("IsWoodpeckerCluster")]
+        [Newtonsoft.Json.JsonProperty("IsWoodpeckerCluster")]
         public ulong? IsWoodpeckerCluster{ get; set; }
 
         /// <summary>
         /// VPC.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Subnet.
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// VPC ID (string).
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Subnet (string).
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// Cluster type.
         /// </summary>
-        [JsonProperty("ClusterClass")]
+        [Newtonsoft.Json.JsonProperty("ClusterClass")]
         public string ClusterClass{ get; set; }
 
         /// <summary>
         /// Whether it is a cross-AZ cluster.
         /// </summary>
-        [JsonProperty("IsMultiZoneCluster")]
+        [Newtonsoft.Json.JsonProperty("IsMultiZoneCluster")]
         public bool? IsMultiZoneCluster{ get; set; }
 
         /// <summary>
         /// Whether it is a manually created cluster.
         /// </summary>
-        [JsonProperty("IsHandsCluster")]
+        [Newtonsoft.Json.JsonProperty("IsHandsCluster")]
         public bool? IsHandsCluster{ get; set; }
 
         /// <summary>
         /// External client component information.
         /// </summary>
-        [JsonProperty("OutSideSoftInfo")]
+        [Newtonsoft.Json.JsonProperty("OutSideSoftInfo")]
         public SoftDependInfo[] OutSideSoftInfo{ get; set; }
 
         /// <summary>
         /// Whether the current cluster's scenarios support external clients.
         /// </summary>
-        [JsonProperty("IsSupportOutsideCluster")]
+        [Newtonsoft.Json.JsonProperty("IsSupportOutsideCluster")]
         public bool? IsSupportOutsideCluster{ get; set; }
 
         /// <summary>
         /// Whether the cluster is used in a dedicated cluster scenario.
         /// </summary>
-        [JsonProperty("IsDedicatedCluster")]
+        [Newtonsoft.Json.JsonProperty("IsDedicatedCluster")]
         public bool? IsDedicatedCluster{ get; set; }
 
         /// <summary>
         /// Whether cloning is supported for the cluster.
         /// </summary>
-        [JsonProperty("IsSupportClone")]
+        [Newtonsoft.Json.JsonProperty("IsSupportClone")]
         public bool? IsSupportClone{ get; set; }
 
 

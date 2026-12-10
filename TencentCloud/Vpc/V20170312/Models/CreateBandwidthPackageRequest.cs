@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBandwidthPackageRequest : AbstractModel
+    public class CreateBandwidthPackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// `BGP`
         /// `HIGH_QUALITY_BGP`
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -41,50 +39,50 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`TOP5_POSTPAID_BY_MONTH`: Pay-as-you-go - Monthly top 5th, If you need to use this Bglling mode, please submit a ticket.</li>
         /// 
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// The name of the bandwidth package.
         /// </summary>
-        [JsonProperty("BandwidthPackageName")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageName")]
         public string BandwidthPackageName{ get; set; }
 
         /// <summary>
         /// The number of bandwidth packages to create. Valid range: 1-20. It can only be "1" for bill-by-CVM accounts.
         /// </summary>
-        [JsonProperty("BandwidthPackageCount")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageCount")]
         public ulong? BandwidthPackageCount{ get; set; }
 
         /// <summary>
         /// The limit of the bandwidth package in Mbps. The value '-1' indicates there is no limit. This feature is currently in beta.
         /// </summary>
-        [JsonProperty("InternetMaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidth")]
         public long? InternetMaxBandwidth{ get; set; }
 
         /// <summary>
         /// The list of tags to be bound.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// The protocol type of the bandwidth package. Valid values: 'ipv4' and 'ipv6'. Default value: 'ipv4'.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Purchase duration of the prepaid monthly bandwidth package, unit: month, value range: 1~60. Must be passed for prepaid billing type.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         ///     Network egress. It defaults to `center_egress1`. Valid values:
         /// center_egress1,center_egress2,center_egress3
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulInfoList : AbstractModel
+    public class VulInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of events corresponding to a vulnerability, separated by commas (,)
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string Ids{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 0: pending; 1: ignored; 3: fixed; 5: detecting; 6: fixing; 8: fixing failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability disclosure time
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// Last detection time
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// Number of affected hosts
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// Vulnerability level. 1: low-risk; 2: medium-risk; 3: high-risk; 4: critical.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Obsolete
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public ulong? From{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Descript")]
+        [Newtonsoft.Json.JsonProperty("Descript")]
         public string Descript{ get; set; }
 
         /// <summary>
         /// Obsolete
         /// </summary>
-        [JsonProperty("PublishTimeWisteria")]
+        [Newtonsoft.Json.JsonProperty("PublishTimeWisteria")]
         public string PublishTimeWisteria{ get; set; }
 
         /// <summary>
         /// Obsolete
         /// </summary>
-        [JsonProperty("NameWisteria")]
+        [Newtonsoft.Json.JsonProperty("NameWisteria")]
         public string NameWisteria{ get; set; }
 
         /// <summary>
         /// Obsolete
         /// </summary>
-        [JsonProperty("DescriptWisteria")]
+        [Newtonsoft.Json.JsonProperty("DescriptWisteria")]
         public string DescriptWisteria{ get; set; }
 
         /// <summary>
         /// Event status after aggregation
         /// </summary>
-        [JsonProperty("StatusStr")]
+        [Newtonsoft.Json.JsonProperty("StatusStr")]
         public string StatusStr{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
@@ -131,85 +129,85 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// POC exists: POC
         /// System RESTART
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string Labels{ get; set; }
 
         /// <summary>
         /// Whether automatic fixing is supported and hosts that support automatic fixing, 0=No 1=Yes
         /// </summary>
-        [JsonProperty("FixSwitch")]
+        [Newtonsoft.Json.JsonProperty("FixSwitch")]
         public ulong? FixSwitch{ get; set; }
 
         /// <summary>
         /// id of the last scan task
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Support defense, 0: no support 1: support
         /// </summary>
-        [JsonProperty("IsSupportDefense")]
+        [Newtonsoft.Json.JsonProperty("IsSupportDefense")]
         public ulong? IsSupportDefense{ get; set; }
 
         /// <summary>
         /// Number of Attacks Defended
         /// </summary>
-        [JsonProperty("DefenseAttackCount")]
+        [Newtonsoft.Json.JsonProperty("DefenseAttackCount")]
         public ulong? DefenseAttackCount{ get; set; }
 
         /// <summary>
         /// first occurrence time
         /// </summary>
-        [JsonProperty("FirstAppearTime")]
+        [Newtonsoft.Json.JsonProperty("FirstAppearTime")]
         public string FirstAppearTime{ get; set; }
 
         /// <summary>
         /// Vulnerability Category 1: web-cms Vulnerability 2: Application Vulnerability 4: Linux Software Vulnerability 5: Windows System Vulnerability
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// Attack intensity level.
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public ulong? AttackLevel{ get; set; }
 
         /// <summary>
         /// Whether a restart is required after vulnerability repair.
         /// </summary>
-        [JsonProperty("FixNoNeedRestart")]
+        [Newtonsoft.Json.JsonProperty("FixNoNeedRestart")]
         public bool? FixNoNeedRestart{ get; set; }
 
         /// <summary>
         /// Detection method. 0: version comparison, 1: POC verification.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// Whether vulnerability fixing is supported. 0: not supported; 1: supported.
         /// </summary>
-        [JsonProperty("VulFixSwitch")]
+        [Newtonsoft.Json.JsonProperty("VulFixSwitch")]
         public ulong? VulFixSwitch{ get; set; }
 
         /// <summary>
         /// Latest remediation time
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// Number of application protection activations for machines with vulnerability correspondence
         /// </summary>
-        [JsonProperty("RaspOpenNodeCount")]
+        [Newtonsoft.Json.JsonProperty("RaspOpenNodeCount")]
         public long? RaspOpenNodeCount{ get; set; }
 
         /// <summary>
         /// Number of application protection deactivations for machines with vulnerability correspondence
         /// </summary>
-        [JsonProperty("RaspClosedNodeCount")]
+        [Newtonsoft.Json.JsonProperty("RaspClosedNodeCount")]
         public long? RaspClosedNodeCount{ get; set; }
 
 

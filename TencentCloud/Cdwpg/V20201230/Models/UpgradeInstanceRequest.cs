@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceRequest : AbstractModel
+    public class UpgradeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// InstanceId.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Installation package version.
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
 

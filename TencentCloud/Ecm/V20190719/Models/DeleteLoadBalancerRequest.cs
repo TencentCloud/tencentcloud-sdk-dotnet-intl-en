@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLoadBalancerRequest : AbstractModel
+    public class DeleteLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of IDs of the CLB instances to be deleted. Array length limit: 20
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
 

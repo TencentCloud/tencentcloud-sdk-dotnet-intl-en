@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DesiredPlayerSession : AbstractModel
+    public class DesiredPlayerSession : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique player ID associated with player session
         /// </summary>
-        [JsonProperty("PlayerId")]
+        [Newtonsoft.Json.JsonProperty("PlayerId")]
         public string PlayerId{ get; set; }
 
         /// <summary>
         /// Developer-defined player data
         /// </summary>
-        [JsonProperty("PlayerData")]
+        [Newtonsoft.Json.JsonProperty("PlayerData")]
         public string PlayerData{ get; set; }
 
 

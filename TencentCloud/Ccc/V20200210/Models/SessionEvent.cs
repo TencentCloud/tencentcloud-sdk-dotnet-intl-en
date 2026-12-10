@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionEvent : AbstractModel
+    public class SessionEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event timestamp. Unix second-level timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Event type. currently supports StaffHold, StaffUnhold, StaffMute, StaffUnmute.
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Describes event details related to the agent.
         /// </summary>
-        [JsonProperty("StaffEventDetail")]
+        [Newtonsoft.Json.JsonProperty("StaffEventDetail")]
         public EventStaffDetail StaffEventDetail{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryFabricChaincodeRequest : AbstractModel
+    public class QueryFabricChaincodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID, which can be obtained from the blockchain cluster details.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Channel ID, which can be obtained from the channel list or channel details.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Contract name. it can be obtained from the contract list or contract details.
         /// </summary>
-        [JsonProperty("ChaincodeName")]
+        [Newtonsoft.Json.JsonProperty("ChaincodeName")]
         public string ChaincodeName{ get; set; }
 
         /// <summary>
         /// Contract method.
         /// </summary>
-        [JsonProperty("FuncName")]
+        [Newtonsoft.Json.JsonProperty("FuncName")]
         public string FuncName{ get; set; }
 
         /// <summary>
         /// Contract method input parameter.
         /// </summary>
-        [JsonProperty("FuncParam")]
+        [Newtonsoft.Json.JsonProperty("FuncParam")]
         public string[] FuncParam{ get; set; }
 
 

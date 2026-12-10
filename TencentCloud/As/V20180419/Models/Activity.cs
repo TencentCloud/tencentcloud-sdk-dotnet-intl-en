@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Activity : AbstractModel
+    public class Activity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto scaling group ID.
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Scaling activity ID.
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>STOP_INSTANCES: Stop instance(s).</li>
         /// <li>INVOKE_COMMAND: Execute a command in instance(s).</li>
         /// </summary>
-        [JsonProperty("ActivityType")]
+        [Newtonsoft.Json.JsonProperty("ActivityType")]
         public string ActivityType{ get; set; }
 
         /// <summary>
@@ -61,80 +59,80 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>FAILED: failed.</li>
         /// <li>CANCELLED: canceled.</li>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public string StatusCode{ get; set; }
 
         /// <summary>
         /// Description of the scaling activity status.
         /// </summary>
-        [JsonProperty("StatusMessage")]
+        [Newtonsoft.Json.JsonProperty("StatusMessage")]
         public string StatusMessage{ get; set; }
 
         /// <summary>
         /// Cause of the scaling activity.
         /// </summary>
-        [JsonProperty("Cause")]
+        [Newtonsoft.Json.JsonProperty("Cause")]
         public string Cause{ get; set; }
 
         /// <summary>
         /// Description of the scaling activity.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Start time of the auto scaling activity in UTC standard time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of the scaling activity in UTC standard time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Create time of the scaling activity in UTC standard time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("ActivityRelatedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("ActivityRelatedInstanceSet")]
         [System.Obsolete]
         public ActivtyRelatedInstance[] ActivityRelatedInstanceSet{ get; set; }
 
         /// <summary>
         /// Brief description of the scaling activity status.
         /// </summary>
-        [JsonProperty("StatusMessageSimplified")]
+        [Newtonsoft.Json.JsonProperty("StatusMessageSimplified")]
         public string StatusMessageSimplified{ get; set; }
 
         /// <summary>
         /// Result of the lifecycle hook action in the scaling activity
         /// </summary>
-        [JsonProperty("LifecycleActionResultSet")]
+        [Newtonsoft.Json.JsonProperty("LifecycleActionResultSet")]
         public LifecycleActionResultInfo[] LifecycleActionResultSet{ get; set; }
 
         /// <summary>
         /// Detailed description of the scaling activity status
         /// </summary>
-        [JsonProperty("DetailedStatusMessageSet")]
+        [Newtonsoft.Json.JsonProperty("DetailedStatusMessageSet")]
         public DetailedStatusMessage[] DetailedStatusMessageSet{ get; set; }
 
         /// <summary>
         /// Result of the command execution
         /// </summary>
-        [JsonProperty("InvocationResultSet")]
+        [Newtonsoft.Json.JsonProperty("InvocationResultSet")]
         public InvocationResult[] InvocationResultSet{ get; set; }
 
         /// <summary>
         /// Related instance information set of the scaling activity.
         /// </summary>
-        [JsonProperty("RelatedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstanceSet")]
         public RelatedInstance[] RelatedInstanceSet{ get; set; }
 
 

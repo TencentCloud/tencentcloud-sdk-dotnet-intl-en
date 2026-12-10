@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicTab : AbstractModel
+    public class DynamicTab : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>key</p>
         /// </summary>
-        [JsonProperty("TabKey")]
+        [Newtonsoft.Json.JsonProperty("TabKey")]
         public string TabKey{ get; set; }
 
         /// <summary>
         /// <p>Quantity.</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// <p>Associated asset configuration</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public AssetTypeCount[] AssetType{ get; set; }
 
 

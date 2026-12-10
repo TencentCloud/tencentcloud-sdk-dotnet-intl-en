@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceFingerprint : AbstractModel
+    public class DeviceFingerprint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
         /// </summary>
-        [JsonProperty("Identity")]
+        [Newtonsoft.Json.JsonProperty("Identity")]
         public string Identity{ get; set; }
 
         /// <summary>
         /// Description information, such as IP and device name, with a maximum of 1024 bytes.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

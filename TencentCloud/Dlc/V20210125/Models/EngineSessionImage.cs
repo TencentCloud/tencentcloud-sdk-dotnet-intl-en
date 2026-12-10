@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineSessionImage : AbstractModel
+    public class EngineSessionImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the unique id of the Spark mirror.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkImageId")]
+        [Newtonsoft.Json.JsonProperty("SparkImageId")]
         public string SparkImageId{ get; set; }
 
         /// <summary>
         /// Spark image version name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkImageVersion")]
+        [Newtonsoft.Json.JsonProperty("SparkImageVersion")]
         public string SparkImageVersion{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkImageType")]
+        [Newtonsoft.Json.JsonProperty("SparkImageType")]
         public long? SparkImageType{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkImageTag")]
+        [Newtonsoft.Json.JsonProperty("SparkImageTag")]
         public string SparkImageTag{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveStreamEventListRequest : AbstractModel
+    public class DescribeLiveStreamEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// In UTC format, such as 2018-12-29T19:00:00Z.
         /// This supports querying the history of 60 days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -37,26 +35,26 @@ namespace TencentCloud.Live.V20180801.Models
         /// In UTC format, such as 2018-12-29T20:00:00Z.
         /// This cannot be after the current time and cannot be more than 30 days after the start time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Push path, which is the same as the AppName in push and playback addresses and is "live" by default.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Stream name; query with wildcard (*) is not supported; fuzzy match by default.
         /// The IsStrict field can be used to change to exact query.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Default value: 1.
         /// Note: Currently, query for up to 10,000 entries is supported.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Default value: 10.
         /// Note: currently, query for up to 10,000 entries is supported.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: No filtering at all.
         /// 1: Filter out the failing streams and return only the successful ones.
         /// </summary>
-        [JsonProperty("IsFilter")]
+        [Newtonsoft.Json.JsonProperty("IsFilter")]
         public long? IsFilter{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1: Exact query.
         /// Note: This parameter takes effect when StreamName is used.
         /// </summary>
-        [JsonProperty("IsStrict")]
+        [Newtonsoft.Json.JsonProperty("IsStrict")]
         public long? IsStrict{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: Descending.
         /// 1: Ascending.
         /// </summary>
-        [JsonProperty("IsAsc")]
+        [Newtonsoft.Json.JsonProperty("IsAsc")]
         public long? IsAsc{ get; set; }
 
 

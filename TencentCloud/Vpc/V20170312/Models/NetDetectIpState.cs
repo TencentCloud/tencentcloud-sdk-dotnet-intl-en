@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetDetectIpState : AbstractModel
+    public class NetDetectIpState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The destination IPv4 address of network detection.
         /// </summary>
-        [JsonProperty("DetectDestinationIp")]
+        [Newtonsoft.Json.JsonProperty("DetectDestinationIp")]
         public string DetectDestinationIp{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// -3: packet loss occurred when inbound traffic is blocked by the ACL;
         /// -4: other errors.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// The latency. Unit: ms.
         /// </summary>
-        [JsonProperty("Delay")]
+        [Newtonsoft.Json.JsonProperty("Delay")]
         public ulong? Delay{ get; set; }
 
         /// <summary>
         /// The packet loss rate.
         /// </summary>
-        [JsonProperty("PacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("PacketLossRate")]
         public ulong? PacketLossRate{ get; set; }
 
 

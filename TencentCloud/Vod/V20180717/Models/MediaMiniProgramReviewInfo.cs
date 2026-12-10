@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaMiniProgramReviewInfo : AbstractModel
+    public class MediaMiniProgramReviewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio/video moderation information list.
         /// </summary>
-        [JsonProperty("MiniProgramReviewList")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramReviewList")]
         public MediaMiniProgramReviewInfoItem[] MiniProgramReviewList{ get; set; }
 
 

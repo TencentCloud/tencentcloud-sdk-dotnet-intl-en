@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCmqQueueAttributeRequest : AbstractModel
+    public class ModifyCmqQueueAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queue name, which must be unique under the same account in the same region. A queue name is a string of up to 64 characters, starting with a letter, and the remaining part can include letters, digits, and hyphens (-).
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Maximum number of heaped messages. The value range is 1,000,000–10,000,000 during the beta test and can be 1,000,000–1,000,000,000 after the product is officially released. The default value is 10,000,000 during the beta test and will be 100,000,000 after the product is officially released.
         /// </summary>
-        [JsonProperty("MaxMsgHeapNum")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgHeapNum")]
         public ulong? MaxMsgHeapNum{ get; set; }
 
         /// <summary>
         /// Long polling wait time for message reception. Value range: 0–30 seconds. Default value: 0.
         /// </summary>
-        [JsonProperty("PollingWaitSeconds")]
+        [Newtonsoft.Json.JsonProperty("PollingWaitSeconds")]
         public ulong? PollingWaitSeconds{ get; set; }
 
         /// <summary>
         /// Message visibility timeout period. Value range: 1–43200 seconds (i.e., 12 hours). Default value: 30.
         /// </summary>
-        [JsonProperty("VisibilityTimeout")]
+        [Newtonsoft.Json.JsonProperty("VisibilityTimeout")]
         public ulong? VisibilityTimeout{ get; set; }
 
         /// <summary>
         /// Max message size, which defaults to 1,024 KB for the queue of TDMQ for CMQ and cannot be modified.
         /// </summary>
-        [JsonProperty("MaxMsgSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgSize")]
         public ulong? MaxMsgSize{ get; set; }
 
         /// <summary>
         /// The max period during which a message is retained before it is automatically acknowledged. Value range: 30-43,200 seconds (30 seconds to 12 hours). Default value: 3600 seconds (1 hour).
         /// </summary>
-        [JsonProperty("MsgRetentionSeconds")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionSeconds")]
         public ulong? MsgRetentionSeconds{ get; set; }
 
         /// <summary>
         /// Rewindable time of messages in the queue. Value range: 0-1,296,000s (if message rewind is enabled). The value “0” indicates that message rewind is not enabled.
         /// </summary>
-        [JsonProperty("RewindSeconds")]
+        [Newtonsoft.Json.JsonProperty("RewindSeconds")]
         public ulong? RewindSeconds{ get; set; }
 
         /// <summary>
         /// First query time
         /// </summary>
-        [JsonProperty("FirstQueryInterval")]
+        [Newtonsoft.Json.JsonProperty("FirstQueryInterval")]
         public ulong? FirstQueryInterval{ get; set; }
 
         /// <summary>
         /// Maximum number of queries
         /// </summary>
-        [JsonProperty("MaxQueryCount")]
+        [Newtonsoft.Json.JsonProperty("MaxQueryCount")]
         public ulong? MaxQueryCount{ get; set; }
 
         /// <summary>
         /// Dead letter queue name
         /// </summary>
-        [JsonProperty("DeadLetterQueueName")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterQueueName")]
         public string DeadLetterQueueName{ get; set; }
 
         /// <summary>
         /// Specifies the essential parameter when policy is 1. maximum unconsumed expiration time. value range: 300-43200 in seconds, must be less than the maximum message retention time MsgRetentionSeconds.
         /// </summary>
-        [JsonProperty("MaxTimeToLive")]
+        [Newtonsoft.Json.JsonProperty("MaxTimeToLive")]
         public ulong? MaxTimeToLive{ get; set; }
 
         /// <summary>
         /// Maximum number of receipts
         /// </summary>
-        [JsonProperty("MaxReceiveCount")]
+        [Newtonsoft.Json.JsonProperty("MaxReceiveCount")]
         public ulong? MaxReceiveCount{ get; set; }
 
         /// <summary>
         /// Dead letter queue policy
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public ulong? Policy{ get; set; }
 
         /// <summary>
         /// Whether to enable message trace. true: yes; false: no. If this field is left empty, the feature will not be enabled.
         /// </summary>
-        [JsonProperty("Trace")]
+        [Newtonsoft.Json.JsonProperty("Trace")]
         public bool? Trace{ get; set; }
 
         /// <summary>
         /// Whether to enable transaction. 1: yes; 0: no
         /// </summary>
-        [JsonProperty("Transaction")]
+        [Newtonsoft.Json.JsonProperty("Transaction")]
         public ulong? Transaction{ get; set; }
 
         /// <summary>
         /// Queue storage space configured for message rewind. Value range: 10,240-512,000 MB (if message rewind is enabled). The value “0” indicates that message rewind is not enabled.
         /// </summary>
-        [JsonProperty("RetentionSizeInMB")]
+        [Newtonsoft.Json.JsonProperty("RetentionSizeInMB")]
         public ulong? RetentionSizeInMB{ get; set; }
 
 

@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDynamicInstanceDetailResponse : AbstractModel
+    public class DescribeDynamicInstanceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Ray cluster name.</p>
         /// </summary>
-        [JsonProperty("RayClusterName")]
+        [Newtonsoft.Json.JsonProperty("RayClusterName")]
         public string RayClusterName{ get; set; }
 
         /// <summary>
         /// <p>Ray cluster ID.</p>
         /// </summary>
-        [JsonProperty("RayClusterId")]
+        [Newtonsoft.Json.JsonProperty("RayClusterId")]
         public long? RayClusterId{ get; set; }
 
         /// <summary>
         /// <p>Creation type.</p><p>Enumeration values:</p><ul><li>1: form creation</li><li>2: YAML creation</li></ul>
         /// </summary>
-        [JsonProperty("SubmitType")]
+        [Newtonsoft.Json.JsonProperty("SubmitType")]
         public long? SubmitType{ get; set; }
 
         /// <summary>
         /// <p>Namespace.</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>labels</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public NameValue[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Tolerations</p>
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>Environment variable.</p>
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public NameValue[] Env{ get; set; }
 
         /// <summary>
         /// <p>Whether to rely on external Kerberos components.</p>
         /// </summary>
-        [JsonProperty("SupportExternalKerberosService")]
+        [Newtonsoft.Json.JsonProperty("SupportExternalKerberosService")]
         public bool? SupportExternalKerberosService{ get; set; }
 
         /// <summary>
         /// <p>Dependent Kerberos cluster.</p>
         /// </summary>
-        [JsonProperty("KerberosCluster")]
+        [Newtonsoft.Json.JsonProperty("KerberosCluster")]
         public string KerberosCluster{ get; set; }
 
         /// <summary>
         /// <p>token</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>HeadGroup</p>
         /// </summary>
-        [JsonProperty("HeadGroupSpec")]
+        [Newtonsoft.Json.JsonProperty("HeadGroupSpec")]
         public DynamicInstanceGroupSpec HeadGroupSpec{ get; set; }
 
         /// <summary>
         /// <p>WorkerGroup</p>
         /// </summary>
-        [JsonProperty("WorkerGroupSpecs")]
+        [Newtonsoft.Json.JsonProperty("WorkerGroupSpecs")]
         public DynamicInstanceGroupSpec[] WorkerGroupSpecs{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable storage configuration.</p>
         /// </summary>
-        [JsonProperty("StorageConfigEnabled")]
+        [Newtonsoft.Json.JsonProperty("StorageConfigEnabled")]
         public bool? StorageConfigEnabled{ get; set; }
 
         /// <summary>
         /// <p>Redis instance information.</p>
         /// </summary>
-        [JsonProperty("RedisInstance")]
+        [Newtonsoft.Json.JsonProperty("RedisInstance")]
         public RedisInstance RedisInstance{ get; set; }
 
         /// <summary>
         /// <p>Image information.</p>
         /// </summary>
-        [JsonProperty("CustomImage")]
+        [Newtonsoft.Json.JsonProperty("CustomImage")]
         public CustomImage CustomImage{ get; set; }
 
         /// <summary>
         /// <p>Dashboard link.</p>
         /// </summary>
-        [JsonProperty("DashboardUrl")]
+        [Newtonsoft.Json.JsonProperty("DashboardUrl")]
         public string DashboardUrl{ get; set; }
 
         /// <summary>
         /// <p>Total number of Pods.</p>
         /// </summary>
-        [JsonProperty("TotalPodCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPodCount")]
         public long? TotalPodCount{ get; set; }
 
         /// <summary>
         /// <p>Whether to support high availability.</p>
         /// </summary>
-        [JsonProperty("HighAvailability")]
+        [Newtonsoft.Json.JsonProperty("HighAvailability")]
         public bool? HighAvailability{ get; set; }
 
         /// <summary>
         /// <p>Storage information.</p>
         /// </summary>
-        [JsonProperty("PersistentVolume")]
+        [Newtonsoft.Json.JsonProperty("PersistentVolume")]
         public PersistentVolume PersistentVolume{ get; set; }
 
         /// <summary>
         /// <p>rayClusterYamlJson</p>
         /// </summary>
-        [JsonProperty("RayClusterYaml")]
+        [Newtonsoft.Json.JsonProperty("RayClusterYaml")]
         public string RayClusterYaml{ get; set; }
 
         /// <summary>
         /// <p>Image information.</p>
         /// </summary>
-        [JsonProperty("ImageInfoV2")]
+        [Newtonsoft.Json.JsonProperty("ImageInfoV2")]
         public ImageInfoV2 ImageInfoV2{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable log collection.</p>
         /// </summary>
-        [JsonProperty("EnableHistoryServer")]
+        [Newtonsoft.Json.JsonProperty("EnableHistoryServer")]
         public bool? EnableHistoryServer{ get; set; }
 
         /// <summary>
         /// <p>TensorBoard link.</p>
         /// </summary>
-        [JsonProperty("TensorBoardUrl")]
+        [Newtonsoft.Json.JsonProperty("TensorBoardUrl")]
         public string TensorBoardUrl{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationProxyRule : AbstractModel
+    public class ApplicationProxyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol. Valid values: `TCP` and `UDP`.
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `80`: Port 80
         /// `81-90`: Port range 81-90
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string[] Port{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `custom`: Specified origins
         /// `origins`: Origin group
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -55,14 +53,14 @@ namespace TencentCloud.Teo.V20220106.Models
         /// When `OriginType=origins`, it indicates an origin group ID. Example:
         /// OriginValue=["origin-xxx"]
         /// </summary>
-        [JsonProperty("OriginValue")]
+        [Newtonsoft.Json.JsonProperty("OriginValue")]
         public string[] OriginValue{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `stopping`: Disabling
         /// `fail`: Deployment/Disabling failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -86,13 +84,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `PPV2`: Pass the client IP via Proxy Protocol V2
         /// `OFF`: Do not pass the client IP.
         /// </summary>
-        [JsonProperty("ForwardClientIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardClientIp")]
         public string ForwardClientIp{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable session persistence
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public bool? SessionPersist{ get; set; }
 
 

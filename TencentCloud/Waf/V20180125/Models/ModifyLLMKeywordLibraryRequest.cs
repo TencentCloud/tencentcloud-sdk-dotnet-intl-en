@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLLMKeywordLibraryRequest : AbstractModel
+    public class ModifyLLMKeywordLibraryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of added keyword libraries
         /// </summary>
-        [JsonProperty("LibList")]
+        [Newtonsoft.Json.JsonProperty("LibList")]
         public LLMKeywordLibrary[] LibList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiAppRequest : AbstractModel
+    public class ModifyApiAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique application ID.
         /// </summary>
-        [JsonProperty("ApiAppId")]
+        [Newtonsoft.Json.JsonProperty("ApiAppId")]
         public string ApiAppId{ get; set; }
 
         /// <summary>
         /// Modified application name
         /// </summary>
-        [JsonProperty("ApiAppName")]
+        [Newtonsoft.Json.JsonProperty("ApiAppName")]
         public string ApiAppName{ get; set; }
 
         /// <summary>
         /// Modified application description
         /// </summary>
-        [JsonProperty("ApiAppDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiAppDesc")]
         public string ApiAppDesc{ get; set; }
 
 

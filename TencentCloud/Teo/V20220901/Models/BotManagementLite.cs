@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotManagementLite : AbstractModel
+    public class BotManagementLite : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration of the CAPTCHA page.
         /// </summary>
-        [JsonProperty("CAPTCHAPageChallenge")]
+        [Newtonsoft.Json.JsonProperty("CAPTCHAPageChallenge")]
         public CAPTCHAPageChallenge CAPTCHAPageChallenge{ get; set; }
 
         /// <summary>
         /// Specific configuration for AI crawler detection.
         /// </summary>
-        [JsonProperty("AICrawlerDetection")]
+        [Newtonsoft.Json.JsonProperty("AICrawlerDetection")]
         public AICrawlerDetection AICrawlerDetection{ get; set; }
 
 

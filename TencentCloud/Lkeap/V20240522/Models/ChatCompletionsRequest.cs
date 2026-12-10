@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatCompletionsRequest : AbstractModel
+    public class ChatCompletionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
@@ -37,31 +35,31 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// 2. Message.Role: system, user, assistant. Optional.
         /// Among them, the system role is optional. If it exists, it must be at the beginning of the list. User and assistant need to alternate, starting with a user question and ending with a user question. Content cannot be empty. An example of the order of roles: [system (optional) user assistant user assistant user...].
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public Message[] Messages{ get; set; }
 
         /// <summary>
         /// Whether it is streaming output.
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public bool? Stream{ get; set; }
 
         /// <summary>
         /// Controls the randomness of the generated content. a relatively high value generates more diversified output.
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
         /// Maximum number of generated tokens.
         /// </summary>
-        [JsonProperty("MaxTokens")]
+        [Newtonsoft.Json.JsonProperty("MaxTokens")]
         public long? MaxTokens{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("EnableSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableSearch")]
         public bool? EnableSearch{ get; set; }
 
 

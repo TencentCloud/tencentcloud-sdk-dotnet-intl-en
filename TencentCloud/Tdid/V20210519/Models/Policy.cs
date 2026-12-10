@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Policy : AbstractModel
+    public class Policy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The policy index.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// The policy name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The service ID.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public ulong? ServiceId{ get; set; }
 
         /// <summary>
         /// The application ID of the contract.
         /// </summary>
-        [JsonProperty("ContractAppId")]
+        [Newtonsoft.Json.JsonProperty("ContractAppId")]
         public ulong? ContractAppId{ get; set; }
 
         /// <summary>
         /// The policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// The claim protocol type (CPT) ID.
         /// </summary>
-        [JsonProperty("CptId")]
+        [Newtonsoft.Json.JsonProperty("CptId")]
         public ulong? CptId{ get; set; }
 
         /// <summary>
         /// The JSON data.
         /// </summary>
-        [JsonProperty("PolicyJson")]
+        [Newtonsoft.Json.JsonProperty("PolicyJson")]
         public string PolicyJson{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The last updated time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// The DID of the creator.
         /// </summary>
-        [JsonProperty("CreatorDid")]
+        [Newtonsoft.Json.JsonProperty("CreatorDid")]
         public string CreatorDid{ get; set; }
 
         /// <summary>
         /// The application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The claim protocol type (CPT) index.
         /// </summary>
-        [JsonProperty("CptIndex")]
+        [Newtonsoft.Json.JsonProperty("CptIndex")]
         public ulong? CptIndex{ get; set; }
 
 

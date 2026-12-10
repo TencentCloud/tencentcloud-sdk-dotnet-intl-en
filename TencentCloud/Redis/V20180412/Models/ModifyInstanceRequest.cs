@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceRequest : AbstractModel
+    public class ModifyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - modifyAutoRenew: modify the instance renewal flag.
         /// - modifyDeleteProtectionSwitch: modify the instance deletion protection switch status.
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list. The maximum number of instances per request is 10.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// New name of the instance. Only Chinese characters, letters, digits, underscores (_), and delimiters (-) are supported. The length can be up to 60 characters.
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// Project ID. Log in to the [Project Management](https://console.tencentcloud.com/project) page of the Redis console and copy the project ID in **Project Name**.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
@@ -59,33 +57,33 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1: automatic renewal.
         /// - 2: no automatic renewal.
         /// </summary>
-        [JsonProperty("AutoRenews")]
+        [Newtonsoft.Json.JsonProperty("AutoRenews")]
         public long?[] AutoRenews{ get; set; }
 
         /// <summary>
         /// Deletion protection switch. - 0: disabled by default; - 1: enabled.
         /// </summary>
-        [JsonProperty("DeleteProtectionSwitches")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtectionSwitches")]
         public long?[] DeleteProtectionSwitches{ get; set; }
 
         /// <summary>
         /// This parameter is currently being deprecated and can still be used by existing users. It is recommended that new users use InstanceIds.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         [System.Obsolete]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Disused
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         [System.Obsolete]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         [System.Obsolete]
         public long? AutoRenew{ get; set; }
 

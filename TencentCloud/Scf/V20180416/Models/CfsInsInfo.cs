@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CfsInsInfo : AbstractModel
+    public class CfsInsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User group id.
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
         /// <summary>
         /// File system instance id
         /// </summary>
-        [JsonProperty("CfsId")]
+        [Newtonsoft.Json.JsonProperty("CfsId")]
         public string CfsId{ get; set; }
 
         /// <summary>
         /// File system mount point id
         /// </summary>
-        [JsonProperty("MountInsId")]
+        [Newtonsoft.Json.JsonProperty("MountInsId")]
         public string MountInsId{ get; set; }
 
         /// <summary>
         /// Local mount point
         /// </summary>
-        [JsonProperty("LocalMountDir")]
+        [Newtonsoft.Json.JsonProperty("LocalMountDir")]
         public string LocalMountDir{ get; set; }
 
         /// <summary>
         /// Remote mount point.
         /// </summary>
-        [JsonProperty("RemoteMountDir")]
+        [Newtonsoft.Json.JsonProperty("RemoteMountDir")]
         public string RemoteMountDir{ get; set; }
 
         /// <summary>
         /// File system ip. No need to specify when configuring cfs.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// VPC id where the file system is located. Not required when configuring cfs.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MountVpcId")]
+        [Newtonsoft.Json.JsonProperty("MountVpcId")]
         public string MountVpcId{ get; set; }
 
         /// <summary>
         /// Subnet id of the private network where the file system resides. Not required when configuring cfs.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MountSubnetId")]
+        [Newtonsoft.Json.JsonProperty("MountSubnetId")]
         public string MountSubnetId{ get; set; }
 
 

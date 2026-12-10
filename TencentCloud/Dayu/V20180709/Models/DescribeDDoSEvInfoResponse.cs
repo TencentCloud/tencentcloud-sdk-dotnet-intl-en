@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSEvInfoResponse : AbstractModel
+    public class DescribeDDoSEvInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `bgp`: Anti-DDoS Pro (single IP); `bgp-multip`: Anti-DDoS Pro (multi-IP), `net`: Anti-DDoS Ultimate
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Resource IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Attack start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Attack end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Number of TCP attack packets
         /// </summary>
-        [JsonProperty("TcpPacketSum")]
+        [Newtonsoft.Json.JsonProperty("TcpPacketSum")]
         public ulong? TcpPacketSum{ get; set; }
 
         /// <summary>
         /// Traffic of TCP attacks in KB
         /// </summary>
-        [JsonProperty("TcpKBSum")]
+        [Newtonsoft.Json.JsonProperty("TcpKBSum")]
         public ulong? TcpKBSum{ get; set; }
 
         /// <summary>
         /// Number of UDP attack packets
         /// </summary>
-        [JsonProperty("UdpPacketSum")]
+        [Newtonsoft.Json.JsonProperty("UdpPacketSum")]
         public ulong? UdpPacketSum{ get; set; }
 
         /// <summary>
         /// Traffic of UDP attacks in KB
         /// </summary>
-        [JsonProperty("UdpKBSum")]
+        [Newtonsoft.Json.JsonProperty("UdpKBSum")]
         public ulong? UdpKBSum{ get; set; }
 
         /// <summary>
         /// Number of ICMP attack packets
         /// </summary>
-        [JsonProperty("IcmpPacketSum")]
+        [Newtonsoft.Json.JsonProperty("IcmpPacketSum")]
         public ulong? IcmpPacketSum{ get; set; }
 
         /// <summary>
         /// Traffic of ICMP attacks in KB
         /// </summary>
-        [JsonProperty("IcmpKBSum")]
+        [Newtonsoft.Json.JsonProperty("IcmpKBSum")]
         public ulong? IcmpKBSum{ get; set; }
 
         /// <summary>
         /// Number of other attack packets
         /// </summary>
-        [JsonProperty("OtherPacketSum")]
+        [Newtonsoft.Json.JsonProperty("OtherPacketSum")]
         public ulong? OtherPacketSum{ get; set; }
 
         /// <summary>
         /// Traffic of other attacks in KB
         /// </summary>
-        [JsonProperty("OtherKBSum")]
+        [Newtonsoft.Json.JsonProperty("OtherKBSum")]
         public ulong? OtherKBSum{ get; set; }
 
         /// <summary>
         /// Total attack traffic in KB
         /// </summary>
-        [JsonProperty("TotalTraffic")]
+        [Newtonsoft.Json.JsonProperty("TotalTraffic")]
         public ulong? TotalTraffic{ get; set; }
 
         /// <summary>
         /// Attack traffic bandwidth peak
         /// </summary>
-        [JsonProperty("Mbps")]
+        [Newtonsoft.Json.JsonProperty("Mbps")]
         public ulong? Mbps{ get; set; }
 
         /// <summary>
         /// Attack packet rate peak
         /// </summary>
-        [JsonProperty("Pps")]
+        [Newtonsoft.Json.JsonProperty("Pps")]
         public ulong? Pps{ get; set; }
 
         /// <summary>
         /// PCAP file download link
         /// </summary>
-        [JsonProperty("PcapUrl")]
+        [Newtonsoft.Json.JsonProperty("PcapUrl")]
         public string[] PcapUrl{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

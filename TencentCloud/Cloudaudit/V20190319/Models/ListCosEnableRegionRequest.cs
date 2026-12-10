@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCosEnableRegionRequest : AbstractModel
+    public class ListCosEnableRegionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Website type. zh: Chinese mainland (default); en: outside Chinese mainland.
         /// </summary>
-        [JsonProperty("WebsiteType")]
+        [Newtonsoft.Json.JsonProperty("WebsiteType")]
         public string WebsiteType{ get; set; }
 
 

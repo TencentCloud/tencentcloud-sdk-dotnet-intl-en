@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishVersionResponse : AbstractModel
+    public class PublishVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function version
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// Code size
         /// </summary>
-        [JsonProperty("CodeSize")]
+        [Newtonsoft.Json.JsonProperty("CodeSize")]
         public long? CodeSize{ get; set; }
 
         /// <summary>
         /// Maximum available memory
         /// </summary>
-        [JsonProperty("MemorySize")]
+        [Newtonsoft.Json.JsonProperty("MemorySize")]
         public long? MemorySize{ get; set; }
 
         /// <summary>
         /// Function description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Function entry
         /// </summary>
-        [JsonProperty("Handler")]
+        [Newtonsoft.Json.JsonProperty("Handler")]
         public string Handler{ get; set; }
 
         /// <summary>
         /// Function timeout
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Function running environment 
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// Function namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

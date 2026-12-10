@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWatermarkTemplateRequest : AbstractModel
+    public class CreateWatermarkTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>text: Text watermark;</li>
         /// <li>svg: SVG watermark.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Watermarking template name. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description. Length limit: 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>BottomRight: The origin of coordinates is in the bottom-right corner of the video, and the origin of the watermark is in the bottom-right corner of the image or text.</li>
         /// Default value: TopLeft.
         /// </summary>
-        [JsonProperty("CoordinateOrigin")]
+        [Newtonsoft.Json.JsonProperty("CoordinateOrigin")]
         public string CoordinateOrigin{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the string ends in px, the `XPos` of the watermark will be the specified px; for example, `100px` means that `XPos` is 100 px.</li>
         /// Default value: 0 px.
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -71,25 +69,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If the string ends in px, the `YPos` of the watermark will be the specified px; for example, `100px` means that `YPos` is 100 px.</li>
         /// Default value: 0 px.
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
         /// Image watermarking template. This field is required and valid only when `Type` is `image`.
         /// </summary>
-        [JsonProperty("ImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ImageTemplate")]
         public ImageWatermarkInput ImageTemplate{ get; set; }
 
         /// <summary>
         /// Text watermarking template. This field is required and valid only when `Type` is `text`.
         /// </summary>
-        [JsonProperty("TextTemplate")]
+        [Newtonsoft.Json.JsonProperty("TextTemplate")]
         public TextWatermarkTemplateInput TextTemplate{ get; set; }
 
         /// <summary>
         /// SVG watermarking template. This field is required and valid only when `Type` is `svg`.
         /// </summary>
-        [JsonProperty("SvgTemplate")]
+        [Newtonsoft.Json.JsonProperty("SvgTemplate")]
         public SvgWatermarkInput SvgTemplate{ get; set; }
 
 

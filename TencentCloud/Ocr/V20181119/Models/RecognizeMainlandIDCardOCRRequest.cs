@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeMainlandIDCardOCRRequest : AbstractModel
+    public class RecognizeMainlandIDCardOCRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Base64 value of the image. The image is required to be no larger than 7M after Base64 encoding, and the resolution is recommended to be 500*800 or above. PNG, JPG, JPEG, and BMP formats are supported. It is recommended that the card part occupies at least 2/3 of the picture. One of ImageUrl and ImageBase64 of the image must be provided. If both are provided, only ImageUrl will be used.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// The URL address of the image. The image is required to be no larger than 7M after Base64 encoding, and the resolution is recommended to be 500*800 or above. PNG, JPG, JPEG, and BMP formats are supported. It is recommended that the card part occupies at least 2/3 of the picture. It is recommended that images be stored in Tencent Cloud to ensure higher download speed and stability.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// FRONT: The side of the ID card with the photo (portrait side), BACK: The side of the ID card with the national emblem (national emblem side). If this parameter is not filled in, the front and back of the ID card will be automatically determined for you.
         /// </summary>
-        [JsonProperty("CardSide")]
+        [Newtonsoft.Json.JsonProperty("CardSide")]
         public string CardSide{ get; set; }
 
         /// <summary>
         /// Whether to return the ID card portrait, the default is false
         /// </summary>
-        [JsonProperty("CropPortrait")]
+        [Newtonsoft.Json.JsonProperty("CropPortrait")]
         public bool? CropPortrait{ get; set; }
 
         /// <summary>
         /// Whether to enable ID card photo cropping (removing excess edges outside the ID, automatically correcting the shooting angle), the default value is false
         /// </summary>
-        [JsonProperty("CropIdCard")]
+        [Newtonsoft.Json.JsonProperty("CropIdCard")]
         public bool? CropIdCard{ get; set; }
 
 

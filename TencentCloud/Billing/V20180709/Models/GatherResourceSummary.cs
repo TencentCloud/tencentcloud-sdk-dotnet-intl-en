@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatherResourceSummary : AbstractModel
+    public class GatherResourceSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Payer UIN: Account ID of the payer, which is the unique account identifier for the user in Tencent Cloud.
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public string PayerUin{ get; set; }
 
         /// <summary>
         /// User UIN: Account ID of the actual resource user
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Operator account ID (the resource account ID or role ID opened by prepaid resource ordering or postpaid operation)
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// Instance type code
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance type: The type of an instance corresponding to the product service purchased, including resource packages, RI, SP, and spot instances. It is displayed as "-" by default for regular instances.
         /// </summary>
-        [JsonProperty("InstanceTypeName")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeName")]
         public string InstanceTypeName{ get; set; }
 
         /// <summary>
         /// Resource ID: Resources vary by product, and the content is not identical. For example, Cloud Virtual Machine (CVM) corresponds to the instance ID. If the product is split, it shows the split item ID, such as COS bucket ID and CDN domain name.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Instance name: The name set by the user for the resource in the console, which is empty by default if not set. If the product is split, it shows the split resource alias.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Unique identifier of a cost allocation unit
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// Name of a cost allocation unit
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeyName")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeyName")]
         public string TreeNodeUniqKeyName{ get; set; }
 
         /// <summary>
         /// Allocation rule ID hit by the resource
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Allocation rule name hit by the resource
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Product code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Product name: Various cloud products purchased by users
         /// </summary>
-        [JsonProperty("BusinessCodeName")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodeName")]
         public string BusinessCodeName{ get; set; }
 
         /// <summary>
         /// Component name code
         /// </summary>
-        [JsonProperty("ItemCode")]
+        [Newtonsoft.Json.JsonProperty("ItemCode")]
         public string ItemCode{ get; set; }
 
         /// <summary>
         /// Component name: The specific component of a product or service purchased by the user
         /// </summary>
-        [JsonProperty("ItemCodeName")]
+        [Newtonsoft.Json.JsonProperty("ItemCodeName")]
         public string ItemCodeName{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// Region name: The region where the resource is located
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Allocation tag: The resource-bound tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public BillTag[] Tag{ get; set; }
 
         /// <summary>
         /// Discounted total: discounted total = (Original Price - Original Price Deducted by a Reserved Instance - Savings Plan Deduction from Original Price) * Discount Rate
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Cash account expenditure (CNY): The amount paid through the cash account
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Promo voucher expenditure (CNY): The amount paid using various vouchers (such as promo vouchers and cash vouchers)
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Gift account expenditure (CNY): The amount paid using free credits
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Royalty account expenditure (CNY): The amount paid through the royalty account
         /// </summary>
-        [JsonProperty("TransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
@@ -168,86 +166,86 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 1 - Collection
         /// -1 - Unallocated
         /// </summary>
-        [JsonProperty("AllocationType")]
+        [Newtonsoft.Json.JsonProperty("AllocationType")]
         public long? AllocationType{ get; set; }
 
         /// <summary>
         /// Information of the current allocation unit
         /// </summary>
-        [JsonProperty("BelongTreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("BelongTreeNodeUniqKey")]
         public AllocationTreeNode BelongTreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// Information on allocation rules hit by the current resource
         /// </summary>
-        [JsonProperty("BelongRule")]
+        [Newtonsoft.Json.JsonProperty("BelongRule")]
         public AllocationRule BelongRule{ get; set; }
 
         /// <summary>
         /// Information on other allocation units
         /// </summary>
-        [JsonProperty("OtherTreeNodeUniqKeys")]
+        [Newtonsoft.Json.JsonProperty("OtherTreeNodeUniqKeys")]
         public AllocationTreeNode[] OtherTreeNodeUniqKeys{ get; set; }
 
         /// <summary>
         /// Information on other hit rules
         /// </summary>
-        [JsonProperty("OtherRules")]
+        [Newtonsoft.Json.JsonProperty("OtherRules")]
         public AllocationRule[] OtherRules{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Project name: The Project to which a resource belongs, which is independently allocated by the user for the resource in the console. If a resource has not been allocated to an Project, it will be a default Project.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Subproduct name: Product subdivision type purchased by the user
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
         /// <summary>
         /// Billing mode code
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Billing mode: Resource billing mode, which can be yearly/monthly subscription or pay-as-you-go.
         /// </summary>
-        [JsonProperty("PayModeName")]
+        [Newtonsoft.Json.JsonProperty("PayModeName")]
         public string PayModeName{ get; set; }
 
         /// <summary>
         /// Transaction type code
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Transaction type: Detailed transaction type
         /// </summary>
-        [JsonProperty("ActionTypeName")]
+        [Newtonsoft.Json.JsonProperty("ActionTypeName")]
         public string ActionTypeName{ get; set; }
 
         /// <summary>
         /// Split item ID: The ID of the split item involved in the split product, such as COS bucket ID and CDN domain name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SplitItemId")]
+        [Newtonsoft.Json.JsonProperty("SplitItemId")]
         [System.Obsolete]
         public string SplitItemId{ get; set; }
 
@@ -255,7 +253,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Split item name: The split item involved in the split product
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SplitItemName")]
+        [Newtonsoft.Json.JsonProperty("SplitItemName")]
         [System.Obsolete]
         public string SplitItemName{ get; set; }
 

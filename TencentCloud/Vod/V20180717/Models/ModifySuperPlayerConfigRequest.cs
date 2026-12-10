@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySuperPlayerConfigRequest : AbstractModel
+    public class ModifySuperPlayerConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player configuration name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Transcode: transcode;</li>
         /// <li>Original: original audio/video.</li>
         /// </summary>
-        [JsonProperty("AudioVideoType")]
+        [Newtonsoft.Json.JsonProperty("AudioVideoType")]
         public string AudioVideoType{ get; set; }
 
         /// <summary>
@@ -50,43 +48,43 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enabled, indicates only playback of DRM protected adaptive bitrate output;</li>
         /// <li>OFF: Disable, indicates playback of unencrypted adaptive bitstream output.</li>
         /// </summary>
-        [JsonProperty("DrmSwitch")]
+        [Newtonsoft.Json.JsonProperty("DrmSwitch")]
         public string DrmSwitch{ get; set; }
 
         /// <summary>
         /// Allowed output of unencrypted adaptive bitstream template ID.
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingDefinition")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingDefinition")]
         public ulong? AdaptiveDynamicStreamingDefinition{ get; set; }
 
         /// <summary>
         /// Allowed output of DRM adaptive bitstream template content.
         /// </summary>
-        [JsonProperty("DrmStreamingsInfo")]
+        [Newtonsoft.Json.JsonProperty("DrmStreamingsInfo")]
         public DrmStreamingsInfoForUpdate DrmStreamingsInfo{ get; set; }
 
         /// <summary>
         /// Allowed output transcoding template ID.
         /// </summary>
-        [JsonProperty("TranscodeDefinition")]
+        [Newtonsoft.Json.JsonProperty("TranscodeDefinition")]
         public ulong? TranscodeDefinition{ get; set; }
 
         /// <summary>
         /// Allowed output sprite template ID.
         /// </summary>
-        [JsonProperty("ImageSpriteDefinition")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteDefinition")]
         public ulong? ImageSpriteDefinition{ get; set; }
 
         /// <summary>
         /// Player's display name for substreams of different resolutions.
         /// </summary>
-        [JsonProperty("ResolutionNames")]
+        [Newtonsoft.Json.JsonProperty("ResolutionNames")]
         public ResolutionNameInfo[] ResolutionNames{ get; set; }
 
         /// <summary>
         /// Domain name used during playback. Enter `Default` to indicate usage of the domain name in the default distribution configuration (https://www.tencentcloud.com/document/product/266/33373?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -95,13 +93,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>HTTP;</li>
         /// <li>HTTPS.</li>
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// Template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

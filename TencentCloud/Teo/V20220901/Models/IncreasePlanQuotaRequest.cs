@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncreasePlanQuotaRequest : AbstractModel
+    public class IncreasePlanQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plan ID, formatted as edgeone-2unuvzjmmn2q.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// The types of new plan quotas available include:<li> site: Number of sites;</li><li> precise_access_control_rule: the number of rules under "Web Protection - Custom Rules - Precision Matching Policy";</li><li> rate_limiting_rule: the number of rules under "Web Protection - Rate Limiting - Precision Rate Limiting Module". </li>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// Number of new quotas. The maximum number of quotas that can be added at one time is 100.
         /// </summary>
-        [JsonProperty("QuotaNumber")]
+        [Newtonsoft.Json.JsonProperty("QuotaNumber")]
         public long? QuotaNumber{ get; set; }
 
 

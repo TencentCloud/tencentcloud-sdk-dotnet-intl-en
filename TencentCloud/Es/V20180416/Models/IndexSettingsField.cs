@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexSettingsField : AbstractModel
+    public class IndexSettingsField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of index primary shards
         /// </summary>
-        [JsonProperty("NumberOfShards")]
+        [Newtonsoft.Json.JsonProperty("NumberOfShards")]
         public string NumberOfShards{ get; set; }
 
         /// <summary>
         /// Replica shard count of an index
         /// </summary>
-        [JsonProperty("NumberOfReplicas")]
+        [Newtonsoft.Json.JsonProperty("NumberOfReplicas")]
         public string NumberOfReplicas{ get; set; }
 
         /// <summary>
         /// Index refresh frequency
         /// </summary>
-        [JsonProperty("RefreshInterval")]
+        [Newtonsoft.Json.JsonProperty("RefreshInterval")]
         public string RefreshInterval{ get; set; }
 
 

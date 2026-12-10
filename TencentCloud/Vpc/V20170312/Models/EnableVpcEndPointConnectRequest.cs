@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableVpcEndPointConnectRequest : AbstractModel
+    public class EnableVpcEndPointConnectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint service ID
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// Endpoint ID
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string[] EndPointId{ get; set; }
 
         /// <summary>
         /// Whether to accept the request of connecting with an endpoint
         /// </summary>
-        [JsonProperty("AcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AcceptFlag")]
         public bool? AcceptFlag{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchGameServerSessionsRequest : AbstractModel
+    public class SearchGameServerSessionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alias ID
         /// </summary>
-        [JsonProperty("AliasId")]
+        [Newtonsoft.Json.JsonProperty("AliasId")]
         public string AliasId{ get; set; }
 
         /// <summary>
         /// Fleet ID
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Maximum number of entries in a single query
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset, which is used for querying the next page. It should contain 1 to 1024 ASCII characters.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Gse.V20191112.Models
         ///     ]
         /// }
         /// </summary>
-        [JsonProperty("FilterExpression")]
+        [Newtonsoft.Json.JsonProperty("FilterExpression")]
         public string FilterExpression{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Gse.V20191112.Models
         /// creationTimeMillis: creation time in milliseconds in `Number` type
         /// playerSessionCount: current number of player sessions in `Number` type
         /// </summary>
-        [JsonProperty("SortExpression")]
+        [Newtonsoft.Json.JsonProperty("SortExpression")]
         public string SortExpression{ get; set; }
 
 

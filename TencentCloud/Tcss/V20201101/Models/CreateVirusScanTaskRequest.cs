@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVirusScanTaskRequest : AbstractModel
+    public class CreateVirusScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to scan all paths
         /// </summary>
-        [JsonProperty("ScanPathAll")]
+        [Newtonsoft.Json.JsonProperty("ScanPathAll")]
         public bool? ScanPathAll{ get; set; }
 
         /// <summary>
         /// Scanning scope. Valid values: `0` (container); `1` (server).
         /// </summary>
-        [JsonProperty("ScanRangeType")]
+        [Newtonsoft.Json.JsonProperty("ScanRangeType")]
         public ulong? ScanRangeType{ get; set; }
 
         /// <summary>
         /// Valid values: `true` (all); `false` (specified).
         /// </summary>
-        [JsonProperty("ScanRangeAll")]
+        [Newtonsoft.Json.JsonProperty("ScanRangeAll")]
         public bool? ScanRangeAll{ get; set; }
 
         /// <summary>
         /// Timeout period in hours
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// Valid when `ScanPathAll` is `false`. Valid values: `0` (scan the following paths); `1` (scan all paths except the following).
         /// </summary>
-        [JsonProperty("ScanPathType")]
+        [Newtonsoft.Json.JsonProperty("ScanPathType")]
         public ulong? ScanPathType{ get; set; }
 
         /// <summary>
         /// ID of the specified container or server to be scanned, which is based on `ScanRangeType`.
         /// </summary>
-        [JsonProperty("ScanIds")]
+        [Newtonsoft.Json.JsonProperty("ScanIds")]
         public string[] ScanIds{ get; set; }
 
         /// <summary>
         /// Specified path to be excluded or scanned
         /// </summary>
-        [JsonProperty("ScanPath")]
+        [Newtonsoft.Json.JsonProperty("ScanPath")]
         public string[] ScanPath{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `SCAN_PATH_DEFAULT`: Scan the default path
         /// `SCAN_PATH_USER_DEFINE`: Scan the custom path
         /// </summary>
-        [JsonProperty("ScanPathMode")]
+        [Newtonsoft.Json.JsonProperty("ScanPathMode")]
         public string ScanPathMode{ get; set; }
 
 

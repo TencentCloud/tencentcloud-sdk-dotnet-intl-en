@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtensionInfo : AbstractModel
+    public class ExtensionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance id.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Extension full name.
         /// </summary>
-        [JsonProperty("FullExtensionId")]
+        [Newtonsoft.Json.JsonProperty("FullExtensionId")]
         public string FullExtensionId{ get; set; }
 
         /// <summary>
         /// Extension.
         /// </summary>
-        [JsonProperty("ExtensionId")]
+        [Newtonsoft.Json.JsonProperty("ExtensionId")]
         public string ExtensionId{ get; set; }
 
         /// <summary>
         /// Affiliated skill group list.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public string SkillGroupId{ get; set; }
 
         /// <summary>
         /// Extension name.
         /// </summary>
-        [JsonProperty("ExtensionName")]
+        [Newtonsoft.Json.JsonProperty("ExtensionName")]
         public string ExtensionName{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Last modification time.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public long? ModifyTime{ get; set; }
 
         /// <summary>
         /// Telephone status (0 offline, 100 free, 200 busy).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Whether to register.
         /// </summary>
-        [JsonProperty("Register")]
+        [Newtonsoft.Json.JsonProperty("Register")]
         public bool? Register{ get; set; }
 
         /// <summary>
         /// Bind agent email.
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public string Relation{ get; set; }
 
         /// <summary>
         /// Bind agent name.
         /// </summary>
-        [JsonProperty("RelationName")]
+        [Newtonsoft.Json.JsonProperty("RelationName")]
         public string RelationName{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAggregateConfigRuleEvaluationResultsRequest : AbstractModel
+    public class ListAggregateConfigRuleEvaluationResultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule ID.</p>
         /// </summary>
-        [JsonProperty("ConfigRuleId")]
+        [Newtonsoft.Json.JsonProperty("ConfigRuleId")]
         public string ConfigRuleId{ get; set; }
 
         /// <summary>
         /// <p>Offset.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Current page.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Account group ID.</p>
         /// </summary>
-        [JsonProperty("AccountGroupId")]
+        [Newtonsoft.Json.JsonProperty("AccountGroupId")]
         public string AccountGroupId{ get; set; }
 
         /// <summary>
         /// <p>Type.</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string[] ResourceType{ get; set; }
 
         /// <summary>
         /// <p>Evaluation result. Valid values: COMPLIANT and NON_COMPLIANT.</p>
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public string[] ComplianceType{ get; set; }
 
         /// <summary>
         /// <p>Resource owner ID.</p>
         /// </summary>
-        [JsonProperty("ResourceOwnerId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerId")]
         public ulong? ResourceOwnerId{ get; set; }
 
         /// <summary>
         /// <p>Filtered resource owner UIN collection.</p>
         /// </summary>
-        [JsonProperty("ResourceOwnerIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerIds")]
         public ulong?[] ResourceOwnerIds{ get; set; }
 
 

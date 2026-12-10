@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cache : AbstractModel
+    public class Cache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Caching configuration rule array.
         /// </summary>
-        [JsonProperty("CacheRules")]
+        [Newtonsoft.Json.JsonProperty("CacheRules")]
         public CacheRule[] CacheRules{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// If it is enabled, resources that do not match `CacheRules` will be cached on node according to the `max-age` value returned by the origin server, while resources that match `CacheRules` will be cached on node according to the cache expiration time set in `CacheRules`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
 

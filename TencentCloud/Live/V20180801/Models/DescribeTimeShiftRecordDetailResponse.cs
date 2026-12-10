@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeShiftRecordDetailResponse : AbstractModel
+    public class DescribeTimeShiftRecordDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of sessions recorded.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecordList")]
+        [Newtonsoft.Json.JsonProperty("RecordList")]
         public TimeShiftRecord[] RecordList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveTranscodeDetailInfoRequest : AbstractModel
+    public class DescribeLiveTranscodeDetailInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
@@ -41,21 +39,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// Format: yyyymmdd
         /// Note: you can query the statistics for a day in the past one month, with yesterday as the latest date allowed.
         /// </summary>
-        [JsonProperty("DayTime")]
+        [Newtonsoft.Json.JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
         /// Number of pages. Default value: 1.
         /// Up to 100 pages.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Default value: 20,
         /// Value range: [10,1000].
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Format: yyyymmdd
         /// Note: details for the last one month can be queried.
         /// </summary>
-        [JsonProperty("StartDayTime")]
+        [Newtonsoft.Json.JsonProperty("StartDayTime")]
         public string StartDayTime{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Format: yyyymmdd
         /// Note: you can query the statistics for a period in the past one month, with yesterday as the latest date allowed. You must specify either `DayTime`, or `StartDayTime` and `EndDayTime`. If you specify all three parameters, only `DayTime` will be applied.
         /// </summary>
-        [JsonProperty("EndDayTime")]
+        [Newtonsoft.Json.JsonProperty("EndDayTime")]
         public string EndDayTime{ get; set; }
 
 

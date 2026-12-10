@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelParams : AbstractModel
+    public class ModelParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable deep thinking</p>
         /// </summary>
-        [JsonProperty("DeepThinking")]
+        [Newtonsoft.Json.JsonProperty("DeepThinking")]
         public string DeepThinking{ get; set; }
 
         /// <summary>
         /// <p>Frequency penalty</p>
         /// </summary>
-        [JsonProperty("FrequencyPenalty")]
+        [Newtonsoft.Json.JsonProperty("FrequencyPenalty")]
         public float? FrequencyPenalty{ get; set; }
 
         /// <summary>
         /// <p>Maximum output length</p>
         /// </summary>
-        [JsonProperty("MaxTokens")]
+        [Newtonsoft.Json.JsonProperty("MaxTokens")]
         public long? MaxTokens{ get; set; }
 
         /// <summary>
         /// <p>Existence penalty</p>
         /// </summary>
-        [JsonProperty("PresencePenalty")]
+        [Newtonsoft.Json.JsonProperty("PresencePenalty")]
         public float? PresencePenalty{ get; set; }
 
         /// <summary>
         /// <p>Deep thinking effect</p>
         /// </summary>
-        [JsonProperty("ReasoningEffort")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEffort")]
         public string ReasoningEffort{ get; set; }
 
         /// <summary>
         /// <p>Repetition penalty</p>
         /// </summary>
-        [JsonProperty("RepetitionPenalty")]
+        [Newtonsoft.Json.JsonProperty("RepetitionPenalty")]
         public float? RepetitionPenalty{ get; set; }
 
         /// <summary>
         /// <p>Output format (text, json_object)</p>
         /// </summary>
-        [JsonProperty("ReplyFormat")]
+        [Newtonsoft.Json.JsonProperty("ReplyFormat")]
         public string ReplyFormat{ get; set; }
 
         /// <summary>
         /// <p>Random seed</p>
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public long? Seed{ get; set; }
 
         /// <summary>
         /// <p>Stop sequence</p>
         /// </summary>
-        [JsonProperty("StopSequenceList")]
+        [Newtonsoft.Json.JsonProperty("StopSequenceList")]
         public string[] StopSequenceList{ get; set; }
 
         /// <summary>
         /// <p>Temperature</p>
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
         /// <p>top_p</p>
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public float? TopP{ get; set; }
 
         /// <summary>
         /// <p>top_k</p>
         /// </summary>
-        [JsonProperty("TopK")]
+        [Newtonsoft.Json.JsonProperty("TopK")]
         public long? TopK{ get; set; }
 
 

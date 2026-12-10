@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrafficMirrorRequest : AbstractModel
+    public class CreateTrafficMirrorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Traffic mirroring name.
         /// </summary>
-        [JsonProperty("TrafficMirrorName")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorName")]
         public string TrafficMirrorName{ get; set; }
 
         /// <summary>
         /// Traffic mirroring description.
         /// </summary>
-        [JsonProperty("TrafficMirrorDescribe")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorDescribe")]
         public string TrafficMirrorDescribe{ get; set; }
 
         /// <summary>
         /// Traffic mirroring status. Valid values: RUNNING/STOPED (VPC) and RUNNING (public IP address). It is required when VPC traffic mirroring is collected.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Traffic mirroring collection direction. Valid values: EGRESS/INGRESS/ALL (VPC) and ALL (public IP address).
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// Traffic mirroring collection object.
         /// </summary>
-        [JsonProperty("CollectorSrcs")]
+        [Newtonsoft.Json.JsonProperty("CollectorSrcs")]
         public string[] CollectorSrcs{ get; set; }
 
         /// <summary>
         /// NAT gateway instance filtered by traffic mirroring.
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// Five tuple rule to be filtered.
         /// </summary>
-        [JsonProperty("CollectorNormalFilters")]
+        [Newtonsoft.Json.JsonProperty("CollectorNormalFilters")]
         public TrafficMirrorFilter[] CollectorNormalFilters{ get; set; }
 
         /// <summary>
         /// Traffic mirroring destination address.
         /// </summary>
-        [JsonProperty("CollectorTarget")]
+        [Newtonsoft.Json.JsonProperty("CollectorTarget")]
         public TrafficMirrorTarget CollectorTarget{ get; set; }
 
         /// <summary>
         /// Subnet ID of the sender of the traffic mirroring collection traffic.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Created traffic mirroring type. Valid values: VPC and PUBLICIP. Default value: VPC.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Specifies the list of bound tags. For example, [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

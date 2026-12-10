@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataPoint : AbstractModel
+    public class DataPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Combination of instance object dimensions
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public Dimension[] Dimensions{ get; set; }
 
         /// <summary>
         /// The array of timestamps indicating at which points in time there is data. Missing timestamps have no data points (i.e., missed)
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public float?[] Timestamps{ get; set; }
 
         /// <summary>
         /// The array of monitoring values, which is in one-to-one correspondence to Timestamps
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaInfo : AbstractModel
+    public class MediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Encoding format
         /// </summary>
-        [JsonProperty("Codecs")]
+        [Newtonsoft.Json.JsonProperty("Codecs")]
         public string Codecs{ get; set; }
 
         /// <summary>
         /// Segment duration during stream detection
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Width, in pixels
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Height, in pixels
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Cover
         /// </summary>
-        [JsonProperty("Thumbnail")]
+        [Newtonsoft.Json.JsonProperty("Thumbnail")]
         public string Thumbnail{ get; set; }
 
 

@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExposesItem : AbstractModel
+    public class ExposesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cloud service provider.</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>Cloud account name</p>
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// <p>Cloud account</p>
         /// </summary>
-        [JsonProperty("CloudAccountId")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountId")]
         public string CloudAccountId{ get; set; }
 
         /// <summary>
         /// <p>Domain Name.</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>IP</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Port or port range</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
-        /// <p>Open</p>
+        /// <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Risk type</p>
+        /// <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// <p>acl type</p>
         /// </summary>
-        [JsonProperty("AclType")]
+        [Newtonsoft.Json.JsonProperty("AclType")]
         public string AclType{ get; set; }
 
         /// <summary>
         /// <p>acl list</p>
         /// </summary>
-        [JsonProperty("AclList")]
+        [Newtonsoft.Json.JsonProperty("AclList")]
         public string AclList{ get; set; }
 
         /// <summary>
         /// <p>Asset ID.</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Number of port services</p>
         /// </summary>
-        [JsonProperty("PortServiceCount")]
+        [Newtonsoft.Json.JsonProperty("PortServiceCount")]
         public ulong? PortServiceCount{ get; set; }
 
         /// <summary>
         /// <p>Number of high-risk ports</p>
         /// </summary>
-        [JsonProperty("HighRiskPortServiceCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskPortServiceCount")]
         public ulong? HighRiskPortServiceCount{ get; set; }
 
         /// <summary>
         /// <p>Number of web applications</p>
         /// </summary>
-        [JsonProperty("WebAppCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppCount")]
         public ulong? WebAppCount{ get; set; }
 
         /// <summary>
         /// <p>Number of web applications at risk</p>
         /// </summary>
-        [JsonProperty("RiskWebAppCount")]
+        [Newtonsoft.Json.JsonProperty("RiskWebAppCount")]
         public ulong? RiskWebAppCount{ get; set; }
 
         /// <summary>
         /// <p>Number of weak passwords</p>
         /// </summary>
-        [JsonProperty("WeakPasswordCount")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordCount")]
         public ulong? WeakPasswordCount{ get; set; }
 
         /// <summary>
         /// <p>Number of vulnerabilities</p>
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// <p>First discovery time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Latest update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Instance Type Name</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>Open status</p>
         /// </summary>
-        [JsonProperty("DisplayStatus")]
+        [Newtonsoft.Json.JsonProperty("DisplayStatus")]
         public string DisplayStatus{ get; set; }
 
         /// <summary>
         /// <p>Port status</p>
         /// </summary>
-        [JsonProperty("DisplayRiskType")]
+        [Newtonsoft.Json.JsonProperty("DisplayRiskType")]
         public string DisplayRiskType{ get; set; }
 
         /// <summary>
-        /// <p>Scan task status</p>
+        /// <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
         /// </summary>
-        [JsonProperty("ScanTaskStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanTaskStatus")]
         public string ScanTaskStatus{ get; set; }
 
         /// <summary>
         /// <p>uuid</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>Whether a security check has been performed</p>
         /// </summary>
-        [JsonProperty("HasScan")]
+        [Newtonsoft.Json.JsonProperty("HasScan")]
         public string HasScan{ get; set; }
 
         /// <summary>
         /// <p>Tenant ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Tenant ID string</p>
         /// </summary>
-        [JsonProperty("AppIdStr")]
+        [Newtonsoft.Json.JsonProperty("AppIdStr")]
         public string AppIdStr{ get; set; }
 
         /// <summary>
         /// <p>Record ID</p>
         /// </summary>
-        [JsonProperty("ExposureID")]
+        [Newtonsoft.Json.JsonProperty("ExposureID")]
         public ulong? ExposureID{ get; set; }
 
         /// <summary>
         /// <p>Number of open ports</p>
         /// </summary>
-        [JsonProperty("PortDetectCount")]
+        [Newtonsoft.Json.JsonProperty("PortDetectCount")]
         public ulong? PortDetectCount{ get; set; }
 
         /// <summary>
         /// <p>Port exposure result</p>
         /// </summary>
-        [JsonProperty("PortDetectResult")]
+        [Newtonsoft.Json.JsonProperty("PortDetectResult")]
         public string PortDetectResult{ get; set; }
 
         /// <summary>
-        /// <p>Tag.</p>
+        /// <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Number of risks pending governance</p>
         /// </summary>
-        [JsonProperty("ToGovernedRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ToGovernedRiskCount")]
         public ulong? ToGovernedRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Risk content pending governance</p>
         /// </summary>
-        [JsonProperty("ToGovernedRiskContent")]
+        [Newtonsoft.Json.JsonProperty("ToGovernedRiskContent")]
         public string ToGovernedRiskContent{ get; set; }
 
         /// <summary>
         /// <p>Asset type icon</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
         /// <summary>
         /// <p>3D icon of asset type</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconSolidURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconSolidURL")]
         public string AssetTypeIconSolidURL{ get; set; }
 
 

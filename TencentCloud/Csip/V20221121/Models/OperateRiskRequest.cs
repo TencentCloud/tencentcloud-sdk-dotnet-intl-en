@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateRiskRequest : AbstractModel
+    public class OperateRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Risk rule ID</p>
         /// </summary>
-        [JsonProperty("RiskRuleId")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleId")]
         public string RiskRuleId{ get; set; }
 
         /// <summary>
         /// <p>Risk ID set</p>
         /// </summary>
-        [JsonProperty("RiskIdList")]
+        [Newtonsoft.Json.JsonProperty("RiskIdList")]
         public ulong?[] RiskIdList{ get; set; }
 
         /// <summary>
         /// <p>Operation type</p>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Reason for ignoring the risk</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

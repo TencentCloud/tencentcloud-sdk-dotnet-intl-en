@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryPolicyRequest : AbstractModel
+    public class QueryPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The policy index.
         /// </summary>
-        [JsonProperty("PolicyIndex")]
+        [Newtonsoft.Json.JsonProperty("PolicyIndex")]
         public long? PolicyIndex{ get; set; }
 
 

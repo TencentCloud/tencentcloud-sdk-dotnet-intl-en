@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventCaseDTO : AbstractModel
+    public class EventCaseDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event Instance ID
         /// </summary>
-        [JsonProperty("CaseId")]
+        [Newtonsoft.Json.JsonProperty("CaseId")]
         public string CaseId{ get; set; }
 
         /// <summary>
         /// Event
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Event Format
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// Creation Time
         /// </summary>
-        [JsonProperty("CreationTs")]
+        [Newtonsoft.Json.JsonProperty("CreationTs")]
         public string CreationTs{ get; set; }
 
         /// <summary>
         /// Consumer ID
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

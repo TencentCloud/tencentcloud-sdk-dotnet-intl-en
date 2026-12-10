@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsReplyStatusByPhoneNumberRequest : AbstractModel
+    public class PullSmsReplyStatusByPhoneNumberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pull start time in seconds in the format of UNIX timestamp.
         /// Note: the data for the last 7 days can be pulled at most.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public ulong? BeginTime{ get; set; }
 
         /// <summary>
         /// Offset.
         /// Note: this parameter is currently fixed at 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of pulled entries. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Target mobile number in the E.164 standard (+[country/region code][mobile number]), such as +8613711112222, which has a + sign followed by 86 (country/region code) and then by 13711112222 (mobile number).
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// The SMS `SdkAppId` generated after an application is added in the [SMS console](https://console.cloud.tencent.com/smsv2/app-manage), such as 1400006666.
         /// </summary>
-        [JsonProperty("SmsSdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppId")]
         public string SmsSdkAppId{ get; set; }
 
         /// <summary>
         /// Pull end time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
 

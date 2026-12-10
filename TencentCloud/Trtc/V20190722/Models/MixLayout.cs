@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixLayout : AbstractModel
+    public class MixLayout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Y axis of the window’s top-left corner. Value range: [0, 1920]. The value cannot be larger than the canvas height.
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public ulong? Top{ get; set; }
 
         /// <summary>
         /// The X axis of the window’s top-left corner. Value range: [0, 1920]. The value cannot be larger than the canvas width.
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public ulong? Left{ get; set; }
 
         /// <summary>
         /// The relative width of the window. Value range: [0, 1920]. The sum of the values of this parameter and `Left` cannot exceed the canvas width.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// The relative height of the window. Value range: [0, 1920]. The sum of the values of this parameter and `Top` cannot exceed the canvas height.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// The user ID (string) of the anchor whose video is shown in the window. If you do not set this parameter, anchors’ videos will be shown in their room entry sequence.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The degree of transparency of the canvas. Value range: [0, 255]. 0 means fully opaque, and 255 means fully transparent.
         /// </summary>
-        [JsonProperty("Alpha")]
+        [Newtonsoft.Json.JsonProperty("Alpha")]
         public ulong? Alpha{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 
         /// 3: Smart stretch. This mode is similar to the crop mode, except that it restricts cropping to 20% of the image’s width or height at most.
         /// </summary>
-        [JsonProperty("RenderMode")]
+        [Newtonsoft.Json.JsonProperty("RenderMode")]
         public ulong? RenderMode{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 0: Primary stream (default)
         /// 1: Substream
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public ulong? MediaId{ get; set; }
 
         /// <summary>
         /// The image layer. 0 is the default value and means the bottommost layer.
         /// </summary>
-        [JsonProperty("ImageLayer")]
+        [Newtonsoft.Json.JsonProperty("ImageLayer")]
         public ulong? ImageLayer{ get; set; }
 
         /// <summary>
         /// The image url supports only jpg, png, and jpeg formats. the resolution limitation is no more than 2K, and the image size limit is no more than 5MB. note that the url must carry the format extension. the url supports only specific strings within the range of a-z, a-z, 0-9, '-', '.', '_', '~', ':', '/', '?', '#', '[', ']', '@', '!', '&', '(', ')', '*', '+', ',', '%', and '='.
         /// </summary>
-        [JsonProperty("SubBackgroundImage")]
+        [Newtonsoft.Json.JsonProperty("SubBackgroundImage")]
         public string SubBackgroundImage{ get; set; }
 
 

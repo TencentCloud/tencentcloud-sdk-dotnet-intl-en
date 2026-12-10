@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveRecordTemplateRequest : AbstractModel
+    public class CreateLiveRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name. Only letters, digits, underscores, and hyphens can be contained.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Message description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// FLV recording parameter, which is set when FLV recording is enabled.
         /// </summary>
-        [JsonProperty("FlvParam")]
+        [Newtonsoft.Json.JsonProperty("FlvParam")]
         public RecordParam FlvParam{ get; set; }
 
         /// <summary>
         /// HLS recording parameter, which is set when HLS recording is enabled.
         /// </summary>
-        [JsonProperty("HlsParam")]
+        [Newtonsoft.Json.JsonProperty("HlsParam")]
         public RecordParam HlsParam{ get; set; }
 
         /// <summary>
         /// Mp4 recording parameter, which is set when Mp4 recording is enabled.
         /// </summary>
-        [JsonProperty("Mp4Param")]
+        [Newtonsoft.Json.JsonProperty("Mp4Param")]
         public RecordParam Mp4Param{ get; set; }
 
         /// <summary>
         /// AAC recording parameter, which is set when AAC recording is enabled.
         /// </summary>
-        [JsonProperty("AacParam")]
+        [Newtonsoft.Json.JsonProperty("AacParam")]
         public RecordParam AacParam{ get; set; }
 
         /// <summary>
@@ -65,31 +63,31 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0: LVB.
         /// 1: LCB.
         /// </summary>
-        [JsonProperty("IsDelayLive")]
+        [Newtonsoft.Json.JsonProperty("IsDelayLive")]
         public long? IsDelayLive{ get; set; }
 
         /// <summary>
         /// HLS-specific recording parameter.
         /// </summary>
-        [JsonProperty("HlsSpecialParam")]
+        [Newtonsoft.Json.JsonProperty("HlsSpecialParam")]
         public HlsSpecialParam HlsSpecialParam{ get; set; }
 
         /// <summary>
         /// Mp3 recording parameter, which is set when Mp3 recording is enabled.
         /// </summary>
-        [JsonProperty("Mp3Param")]
+        [Newtonsoft.Json.JsonProperty("Mp3Param")]
         public RecordParam Mp3Param{ get; set; }
 
         /// <summary>
         /// Whether to remove the watermark. This parameter is invalid if `IsDelayLive` is `1`.
         /// </summary>
-        [JsonProperty("RemoveWatermark")]
+        [Newtonsoft.Json.JsonProperty("RemoveWatermark")]
         public bool? RemoveWatermark{ get; set; }
 
         /// <summary>
         /// A special parameter for FLV recording.
         /// </summary>
-        [JsonProperty("FlvSpecialParam")]
+        [Newtonsoft.Json.JsonProperty("FlvSpecialParam")]
         public FlvSpecialParam FlvSpecialParam{ get; set; }
 
 

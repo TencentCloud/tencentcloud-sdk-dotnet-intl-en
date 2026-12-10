@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadApplicationConfigResp : AbstractModel
+    public class DownloadApplicationConfigResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration information in Base64 format
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public string File{ get; set; }
 
 

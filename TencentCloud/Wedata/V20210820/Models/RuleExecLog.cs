@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecLog : AbstractModel
+    public class RuleExecLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Completion Status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Finished")]
+        [Newtonsoft.Json.JsonProperty("Finished")]
         public bool? Finished{ get; set; }
 
         /// <summary>
         /// ContentNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
 

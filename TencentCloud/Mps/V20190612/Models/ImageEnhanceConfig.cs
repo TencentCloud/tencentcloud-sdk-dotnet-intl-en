@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageEnhanceConfig : AbstractModel
+    public class ImageEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Super-resolution configuration.
         /// </summary>
-        [JsonProperty("SuperResolution")]
+        [Newtonsoft.Json.JsonProperty("SuperResolution")]
         public SuperResolutionConfig SuperResolution{ get; set; }
 
         /// <summary>
         /// Advanced super-resolution configuration.
         /// </summary>
-        [JsonProperty("AdvancedSuperResolutionConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedSuperResolutionConfig")]
         public AdvancedSuperResolutionConfig AdvancedSuperResolutionConfig{ get; set; }
 
         /// <summary>
         /// Denoising configuration.
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public ImageDenoiseConfig Denoise{ get; set; }
 
         /// <summary>
         /// Comprehensive enhancement configuration.
         /// </summary>
-        [JsonProperty("ImageQualityEnhance")]
+        [Newtonsoft.Json.JsonProperty("ImageQualityEnhance")]
         public ImageQualityEnhanceConfig ImageQualityEnhance{ get; set; }
 
         /// <summary>
         /// Color enhancement configuration.
         /// </summary>
-        [JsonProperty("ColorEnhance")]
+        [Newtonsoft.Json.JsonProperty("ColorEnhance")]
         public ColorEnhanceConfig ColorEnhance{ get; set; }
 
         /// <summary>
         /// Detail enhancement configuration.
         /// </summary>
-        [JsonProperty("SharpEnhance")]
+        [Newtonsoft.Json.JsonProperty("SharpEnhance")]
         public SharpEnhanceConfig SharpEnhance{ get; set; }
 
         /// <summary>
         /// Face enhancement configuration.
         /// </summary>
-        [JsonProperty("FaceEnhance")]
+        [Newtonsoft.Json.JsonProperty("FaceEnhance")]
         public FaceEnhanceConfig FaceEnhance{ get; set; }
 
         /// <summary>
         /// Low-light enhancement configuration.
         /// </summary>
-        [JsonProperty("LowLightEnhance")]
+        [Newtonsoft.Json.JsonProperty("LowLightEnhance")]
         public LowLightEnhanceConfig LowLightEnhance{ get; set; }
 
 

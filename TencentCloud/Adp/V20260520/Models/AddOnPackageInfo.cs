@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOnPackageInfo : AbstractModel
+    public class AddOnPackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total value-added packages</p>
         /// </summary>
-        [JsonProperty("AddOnTotal")]
+        [Newtonsoft.Json.JsonProperty("AddOnTotal")]
         public float? AddOnTotal{ get; set; }
 
         /// <summary>
         /// <p>Value-added package amount</p>
         /// </summary>
-        [JsonProperty("AddOnUsage")]
+        [Newtonsoft.Json.JsonProperty("AddOnUsage")]
         public float? AddOnUsage{ get; set; }
 
         /// <summary>
         /// <p>Total number of exclusive concurrencies</p>
         /// </summary>
-        [JsonProperty("ExclusiveConcurrency")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveConcurrency")]
         public ulong? ExclusiveConcurrency{ get; set; }
 
         /// <summary>
         /// <p>Resource pack status</p><p>Enumeration values:</p><ul><li>1: Available</li><li>2: Exhausted</li><li>3: Expired</li></ul>
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
         /// <summary>
         /// <p>Exclusive concurrency status</p><p>Enumeration values:</p><ul><li>1: Available</li><li>3: Expired</li></ul>
         /// </summary>
-        [JsonProperty("ConcurrencyStatus")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyStatus")]
         public ulong? ConcurrencyStatus{ get; set; }
 
         /// <summary>
         /// <p>Exclusive tpm</p>
         /// </summary>
-        [JsonProperty("ExclusiveTpm")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveTpm")]
         public ulong? ExclusiveTpm{ get; set; }
 
         /// <summary>
         /// <p>Exclusive tpm status</p><p>Enumeration values:</p><ul><li>1: Available</li><li>3: Expired</li></ul>
         /// </summary>
-        [JsonProperty("ExclusiveTpmStatus")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveTpmStatus")]
         public ulong? ExclusiveTpmStatus{ get; set; }
 
         /// <summary>
         /// <p>Exclusive computing unit</p>
         /// </summary>
-        [JsonProperty("ExclusiveComputeUnit")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveComputeUnit")]
         public ulong? ExclusiveComputeUnit{ get; set; }
 
         /// <summary>
         /// <p>Exclusive computing unit status</p><p>Enumeration values:</p><ul><li>1: Available</li><li>3: Expired</li><li>4: Terminated</li><li>5: Isolated</li><li>6: Not effective</li><li>7: Unavailable (when the package expires)</li></ul>
         /// </summary>
-        [JsonProperty("ExclusiveComputeUnitStatus")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveComputeUnitStatus")]
         public ulong? ExclusiveComputeUnitStatus{ get; set; }
 
 

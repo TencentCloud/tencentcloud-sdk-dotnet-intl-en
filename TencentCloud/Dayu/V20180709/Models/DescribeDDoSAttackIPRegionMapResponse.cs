@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDDoSAttackIPRegionMapResponse : AbstractModel
+    public class DescribeDDoSAttackIPRegionMapResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global region distribution data
         /// </summary>
-        [JsonProperty("NationCount")]
+        [Newtonsoft.Json.JsonProperty("NationCount")]
         public KeyValueRecord[] NationCount{ get; set; }
 
         /// <summary>
         /// Chinese province distribution data
         /// </summary>
-        [JsonProperty("ProvinceCount")]
+        [Newtonsoft.Json.JsonProperty("ProvinceCount")]
         public KeyValueRecord[] ProvinceCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

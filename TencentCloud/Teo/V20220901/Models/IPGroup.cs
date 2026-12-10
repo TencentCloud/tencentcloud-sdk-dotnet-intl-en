@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPGroup : AbstractModel
+    public class IPGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>IP group Id. Enter 0 upon creation.</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// <p>IP group name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>IP group content. Only IP and IP range are supported.</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string[] Content{ get; set; }
 
         /// <summary>
         /// <p>Number of IPs or IP ranges currently effective in the IP group. Valid as an output parameter. As an input parameter, no need to specify this field.</p>
         /// </summary>
-        [JsonProperty("IPTotalCount")]
+        [Newtonsoft.Json.JsonProperty("IPTotalCount")]
         public long? IPTotalCount{ get; set; }
 
         /// <summary>
         /// <p>IP scheduled expiration info.<br>As an input parameter, it is used to specify a scheduled expiration time for an IP address or IP range.<br>As an output parameter, it includes the following two categories of info:</p><li>Current scheduled expiration info that has not expired: expiration configuration that has not been triggered.</li><li>Scheduled expiration info that has expired within a week: expiration configuration that has been triggered.</li>
         /// </summary>
-        [JsonProperty("IPExpireInfo")]
+        [Newtonsoft.Json.JsonProperty("IPExpireInfo")]
         public IPExpireInfo[] IPExpireInfo{ get; set; }
 
         /// <summary>
         /// <p>The number of times the IP group is referenced.</p>
         /// </summary>
-        [JsonProperty("RefCount")]
+        [Newtonsoft.Json.JsonProperty("RefCount")]
         public long? RefCount{ get; set; }
 
 

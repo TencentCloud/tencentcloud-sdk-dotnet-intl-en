@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadActiveDeviceCountRequest : AbstractModel
+    public class DownloadActiveDeviceCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query granularity. Valid values: 0: day, 1: week, 2: month. Default is day.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Start time. In seconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time. In seconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// device group, if not passed, query all
         /// </summary>
-        [JsonProperty("DevGroup")]
+        [Newtonsoft.Json.JsonProperty("DevGroup")]
         public string DevGroup{ get; set; }
 
         /// <summary>
         /// License type. If not passed, query all. 1: Tenant monthly payment, 2: Manufacturer monthly payment, 3: Permanent license.
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public long? LicenseType{ get; set; }
 
 

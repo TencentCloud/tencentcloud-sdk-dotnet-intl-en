@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryPolicyProductListByCodeRequest : AbstractModel
+    public class QueryPolicyProductListByCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy code.
         /// </summary>
-        [JsonProperty("PolicyCode")]
+        [Newtonsoft.Json.JsonProperty("PolicyCode")]
         public string PolicyCode{ get; set; }
 
         /// <summary>
         /// The code of the ProductName field in the  bill data.
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// The ProductName field value in the billing data.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// The code of the SubProductName field in the  bill data.
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// The SubProductName field value in the billing data.
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// Page parameter: current page number. The minimum value is 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// Page parameter: Indicates the number of entries per page. Value range: [1, 200], default is 200.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

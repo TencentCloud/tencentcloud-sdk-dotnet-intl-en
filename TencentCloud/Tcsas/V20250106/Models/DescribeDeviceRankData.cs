@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceRankData : AbstractModel
+    public class DescribeDeviceRankData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of active devices.</p>
         /// </summary>
-        [JsonProperty("DeviceNum")]
+        [Newtonsoft.Json.JsonProperty("DeviceNum")]
         public long? DeviceNum{ get; set; }
 
         /// <summary>
         /// <p>Mini program or mini game type.</p><p>Valid values:</p><ul><li>0: Mini program</li><li>1: Mini game</li><li>100: All.</li></ul>
         /// </summary>
-        [JsonProperty("MNPEngineType")]
+        [Newtonsoft.Json.JsonProperty("MNPEngineType")]
         public long? MNPEngineType{ get; set; }
 
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Mini program name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Rank.</p>
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
 

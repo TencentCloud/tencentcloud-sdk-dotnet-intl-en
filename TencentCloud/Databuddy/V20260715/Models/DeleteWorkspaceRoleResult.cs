@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkspaceRoleResult : AbstractModel
+    public class DeleteWorkspaceRoleResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the workspace role is deleted successfully
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotPassItemStatistic : AbstractModel
+    public class NotPassItemStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy type. Valid values: SYSTEM (system policy), SELF (custom policy).
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// Policy ID. 0 for a SYSTEM policy.
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong? PolicyID{ get; set; }
 
         /// <summary>
         /// Parent category ID. 0 for SELF policies.
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// Number of failed check items under this policy.
         /// </summary>
-        [JsonProperty("NotPassCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassCount")]
         public ulong? NotPassCount{ get; set; }
 
         /// <summary>
         /// Policy or category name. SYSTEM takes the parent category name, and SELF takes the policy name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

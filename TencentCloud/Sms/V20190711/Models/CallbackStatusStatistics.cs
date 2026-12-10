@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallbackStatusStatistics : AbstractModel
+    public class CallbackStatusStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SMS receipts.
         /// </summary>
-        [JsonProperty("CallbackCount")]
+        [Newtonsoft.Json.JsonProperty("CallbackCount")]
         public ulong? CallbackCount{ get; set; }
 
         /// <summary>
         /// Successfully submitted SMS messages.
         /// </summary>
-        [JsonProperty("RequestSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("RequestSuccessCount")]
         public ulong? RequestSuccessCount{ get; set; }
 
         /// <summary>
         /// Failed SMS receipts.
         /// </summary>
-        [JsonProperty("CallbackFailCount")]
+        [Newtonsoft.Json.JsonProperty("CallbackFailCount")]
         public ulong? CallbackFailCount{ get; set; }
 
         /// <summary>
         /// Successful SMS receipts.
         /// </summary>
-        [JsonProperty("CallbackSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("CallbackSuccessCount")]
         public ulong? CallbackSuccessCount{ get; set; }
 
         /// <summary>
         /// Internal carrier errors.
         /// </summary>
-        [JsonProperty("InternalErrorCount")]
+        [Newtonsoft.Json.JsonProperty("InternalErrorCount")]
         public ulong? InternalErrorCount{ get; set; }
 
         /// <summary>
         /// Invalid or empty mobile numbers.
         /// </summary>
-        [JsonProperty("InvalidNumberCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidNumberCount")]
         public ulong? InvalidNumberCount{ get; set; }
 
         /// <summary>
         /// Errors such as out-of-service or power-off.
         /// </summary>
-        [JsonProperty("ShutdownErrorCount")]
+        [Newtonsoft.Json.JsonProperty("ShutdownErrorCount")]
         public ulong? ShutdownErrorCount{ get; set; }
 
         /// <summary>
         /// Blacklisted mobile numbers.
         /// </summary>
-        [JsonProperty("BlackListCount")]
+        [Newtonsoft.Json.JsonProperty("BlackListCount")]
         public ulong? BlackListCount{ get; set; }
 
         /// <summary>
         /// Carrier frequency limit hits.
         /// </summary>
-        [JsonProperty("FrequencyLimitCount")]
+        [Newtonsoft.Json.JsonProperty("FrequencyLimitCount")]
         public ulong? FrequencyLimitCount{ get; set; }
 
 

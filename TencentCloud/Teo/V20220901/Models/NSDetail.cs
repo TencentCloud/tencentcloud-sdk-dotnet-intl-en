@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NSDetail : AbstractModel
+    public class NSDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> enabled: Enable;</li>
         /// <li> disabled: Disable.</li>
         /// </summary>
-        [JsonProperty("CnameSpeedUp")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedUp")]
         public string CnameSpeedUp{ get; set; }
 
         /// <summary>
@@ -37,37 +35,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 0: No site with the same name exists;</li>
         /// <li> 1: A site with the same name already exists.</li>
         /// </summary>
-        [JsonProperty("IsFake")]
+        [Newtonsoft.Json.JsonProperty("IsFake")]
         public long? IsFake{ get; set; }
 
         /// <summary>
         /// Ownership verification information. For sites with NS access type, switching the current NS server to the NS server designated by Tencent Cloud EdgeOne is deemed as passing ownership verification. For details, see [Site/Domain Ownership Verification](https://www.tencentcloud.com/document/product/1552/70789?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
         /// <summary>
         /// List of NS servers currently in use by the site detected by EdgeOne.
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// List of NS servers assigned by Tencent Cloud EdgeOne. Point the NS server of the current site to this address for the site to take effect.
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
         /// <summary>
         /// User-customized NS server domain info. If the custom NS service is enabled, the NS need to be pointed to this address at the domain name registered vendor.
         /// </summary>
-        [JsonProperty("VanityNameServers")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServers")]
         public VanityNameServers VanityNameServers{ get; set; }
 
         /// <summary>
         /// IP address information corresponding to the user-customized NS server.
         /// </summary>
-        [JsonProperty("VanityNameServersIps")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServersIps")]
         public VanityNameServersIps[] VanityNameServersIps{ get; set; }
 
 

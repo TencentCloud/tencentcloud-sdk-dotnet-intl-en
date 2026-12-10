@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsSendStatusRequest : AbstractModel
+    public class PullSmsSendStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum number of pulled entries. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// SMS `SdkAppid` actually generated after an application is added in the [SMS Console](https://console.cloud.tencent.com/sms/smslist), such as 1400006666.
         /// </summary>
-        [JsonProperty("SmsSdkAppid")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppid")]
         public string SmsSdkAppid{ get; set; }
 
 

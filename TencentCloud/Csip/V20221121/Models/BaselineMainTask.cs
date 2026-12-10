@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineMainTask : AbstractModel
+    public class BaselineMainTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Global task ID corresponding to the main task.</p>
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string JobID{ get; set; }
 
         /// <summary>
         /// <p>Main task ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Main task status. Values:</p><ul><li>INIT: initialization</li><li>SUBTASK_CREATING: creating subtasks</li><li>SCANNING: scanning</li><li>TIMEOUT: timeout</li><li>USER_CANCELED: canceled by the user</li><li>ALL_FAILED: all failed</li><li>SUCCESS: success</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Appid of the associated tenant of the main task.</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// <p>Main task type. Value:</p><ul><li>ONE_SHOT: one-click policy scan (manual triggering)</li><li>PERIODIC: period scanning (auto-trigger by CycleScanConf)</li><li>OTHER: other disperse scans (triggered by asset dimension, etc.)</li></ul>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>Main task start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time of the main task. Empty if not ended.</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>Detect asset major category, case-sensitive host baseline and container cluster baseline. Parameter values:</p><ul><li>HOST: Host</li><li>CLUSTER: Container cluster</li></ul>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
         /// <summary>
         /// <p>Failure error code. Empty if the request is successful.</p>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public string ErrCode{ get; set; }
 
         /// <summary>
         /// <p>Failure reason, empty if successful.</p>
         /// </summary>
-        [JsonProperty("ErrMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrMessage")]
         public string ErrMessage{ get; set; }
 
         /// <summary>
         /// <p>Solution (mapped according to ErrCode; empty on success)</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>Number of assets scanned successfully.</p>
         /// </summary>
-        [JsonProperty("ScanSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("ScanSuccessCount")]
         public ulong? ScanSuccessCount{ get; set; }
 
         /// <summary>
         /// <p>Number of assets with scan failure.</p>
         /// </summary>
-        [JsonProperty("ScanFailedCount")]
+        [Newtonsoft.Json.JsonProperty("ScanFailedCount")]
         public ulong? ScanFailedCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of subtasks</p>
         /// </summary>
-        [JsonProperty("ScanTotalCount")]
+        [Newtonsoft.Json.JsonProperty("ScanTotalCount")]
         public ulong? ScanTotalCount{ get; set; }
 
 

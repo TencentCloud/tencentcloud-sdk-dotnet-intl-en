@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceRequest : AbstractModel
+    public class CreateDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product ID, globally unique ID assigned by Tencent Cloud during product creation
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// Device name. It is a string of 1 to 48 characters. Letters, digits, and :_- are allowed.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Device attribute
         /// </summary>
-        [JsonProperty("Attribute")]
+        [Newtonsoft.Json.JsonProperty("Attribute")]
         public Attribute Attribute{ get; set; }
 
         /// <summary>
         /// Whether to use custom PSK, no by default
         /// </summary>
-        [JsonProperty("DefinedPsk")]
+        [Newtonsoft.Json.JsonProperty("DefinedPsk")]
         public string DefinedPsk{ get; set; }
 
         /// <summary>
         /// ISP, required for a NB-IoT product. `1`: China Telecom; `2`: China Mobile; `3`: China Unicom
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public ulong? Isp{ get; set; }
 
         /// <summary>
         /// IMEI, required for a NB-IoT product
         /// </summary>
-        [JsonProperty("Imei")]
+        [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
         /// DevEUI of a LoRa device, required when you create a LoRa device
         /// </summary>
-        [JsonProperty("LoraDevEui")]
+        [Newtonsoft.Json.JsonProperty("LoraDevEui")]
         public string LoraDevEui{ get; set; }
 
         /// <summary>
         /// MoteType of a LoRa device
         /// </summary>
-        [JsonProperty("LoraMoteType")]
+        [Newtonsoft.Json.JsonProperty("LoraMoteType")]
         public ulong? LoraMoteType{ get; set; }
 
         /// <summary>
         /// Skey, required when you create a LoRa device
         /// </summary>
-        [JsonProperty("Skey")]
+        [Newtonsoft.Json.JsonProperty("Skey")]
         public string Skey{ get; set; }
 
         /// <summary>
         /// AppKey of a LoRa device
         /// </summary>
-        [JsonProperty("LoraAppKey")]
+        [Newtonsoft.Json.JsonProperty("LoraAppKey")]
         public string LoraAppKey{ get; set; }
 
         /// <summary>
         /// Private CA certificate
         /// </summary>
-        [JsonProperty("TlsCrt")]
+        [Newtonsoft.Json.JsonProperty("TlsCrt")]
         public string TlsCrt{ get; set; }
 
 

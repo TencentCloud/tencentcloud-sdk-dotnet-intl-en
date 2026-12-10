@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyDetail : AbstractModel
+    public class PolicyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User discount.
         /// </summary>
-        [JsonProperty("UserDiscount")]
+        [Newtonsoft.Json.JsonProperty("UserDiscount")]
         public float? UserDiscount{ get; set; }
 
         /// <summary>
         /// Public discount.
         /// </summary>
-        [JsonProperty("CommonDiscount")]
+        [Newtonsoft.Json.JsonProperty("CommonDiscount")]
         public float? CommonDiscount{ get; set; }
 
         /// <summary>
         /// Final discount.
         /// </summary>
-        [JsonProperty("FinalDiscount")]
+        [Newtonsoft.Json.JsonProperty("FinalDiscount")]
         public float? FinalDiscount{ get; set; }
 
         /// <summary>
         /// Activity discount. The value `null` indicates no discount.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActivityDiscount")]
+        [Newtonsoft.Json.JsonProperty("ActivityDiscount")]
         public float? ActivityDiscount{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Valid values: `user` (user discount), `common` (discount displayed on the official website), `activity` (activity discount), `null` (no discount).
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiscountType")]
+        [Newtonsoft.Json.JsonProperty("DiscountType")]
         public string DiscountType{ get; set; }
 
 

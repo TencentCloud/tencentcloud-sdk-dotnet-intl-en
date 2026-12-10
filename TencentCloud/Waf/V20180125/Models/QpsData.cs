@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QpsData : AbstractModel
+    public class QpsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBillingDefault")]
+        [Newtonsoft.Json.JsonProperty("ElasticBillingDefault")]
         public ulong? ElasticBillingDefault{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBillingMin")]
+        [Newtonsoft.Json.JsonProperty("ElasticBillingMin")]
         public ulong? ElasticBillingMin{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBillingMax")]
+        [Newtonsoft.Json.JsonProperty("ElasticBillingMax")]
         public ulong? ElasticBillingMax{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QPSExtendMax")]
+        [Newtonsoft.Json.JsonProperty("QPSExtendMax")]
         public ulong? QPSExtendMax{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QPSExtendIntlMax")]
+        [Newtonsoft.Json.JsonProperty("QPSExtendIntlMax")]
         public ulong? QPSExtendIntlMax{ get; set; }
 
 

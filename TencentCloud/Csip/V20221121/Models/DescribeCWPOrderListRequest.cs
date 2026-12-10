@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCWPOrderListRequest : AbstractModel
+    public class DescribeCWPOrderListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Take the intersection when filtering with multiple conditions</p><li>ProductCode: product code, starting with p_</li><li>SubProductCode: subproduct code, starting with sp_</li><li>InquireKey: billing item, starting with sv_</li><li>Status: resource status. 1: normal, 2: isolated, 3: terminated</li><li>PayMode: payment mode. 0: pay-as-you-go billing, 1: monthly subscription</li><li>ResourceId: resource ID</li><li>RenewFlag: auto-renewal label. 0: not needed by default (major customers have the auto-renewal ability), 1: auto-renewal, 2: manually set not to automatically renew</li><li>DealNames: sub-order number</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Offset. Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Limit entries. Default: 10. Maximum: 100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

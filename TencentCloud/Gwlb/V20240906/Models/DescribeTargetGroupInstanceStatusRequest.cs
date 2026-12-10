@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetGroupInstanceStatusRequest : AbstractModel
+    public class DescribeTargetGroupInstanceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique target group ID
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// List of backend service IPs bound to the target group
         /// </summary>
-        [JsonProperty("TargetGroupInstanceIps")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupInstanceIps")]
         public string[] TargetGroupInstanceIps{ get; set; }
 
 

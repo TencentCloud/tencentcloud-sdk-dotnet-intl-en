@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowLogStorage : AbstractModel
+    public class FlowLogStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage instance ID, which is required when `StorageType` is `ckafka`.
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// Topic ID, which is required when `StorageType` is `ckafka`.
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("StorageTopic")]
+        [Newtonsoft.Json.JsonProperty("StorageTopic")]
         public string StorageTopic{ get; set; }
 
 

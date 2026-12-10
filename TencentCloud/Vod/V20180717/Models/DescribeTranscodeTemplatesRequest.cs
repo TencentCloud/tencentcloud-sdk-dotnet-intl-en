@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeTemplatesRequest : AbstractModel
+    public class DescribeTranscodeTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Filtering condition for the unique identifier of the transcoding template. The array length cannot exceed 100.
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public long?[] Definitions{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Preset: system-preset template;</li>
         /// <li>Custom: custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Video: Video format. A container format that can contain both video and audio streams.</li>
         /// <li>PureAudio: Pure audio format, a container format that can only contain audio streams.</li>
         /// </summary>
-        [JsonProperty("ContainerType")]
+        [Newtonsoft.Json.JsonProperty("ContainerType")]
         public string ContainerType{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Common: standard transcoding template;</li>
         /// <li>TEHD: Ultra-HD template.</li>
         /// </summary>
-        [JsonProperty("TEHDType")]
+        [Newtonsoft.Json.JsonProperty("TEHDType")]
         public string TEHDType{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -80,13 +78,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>AnyEnhance (including video enhancement only, audio enhancement only, and audio and video enhancement)</li>
         /// <li>None (non-enhanced)</li>
         /// </summary>
-        [JsonProperty("EnhanceType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceType")]
         public string EnhanceType{ get; set; }
 
         /// <summary>
         /// Enhancement scenario configuration. Available values: <li>common: general enhancement parameters, basic optimization parameters suitable for various video types to improve overall video quality.</li> <li>AIGC: overall resolution enhancement, using AI technology to improve the overall video resolution and enhance image clarity.</li> <li>short_play: enhance face and subtitle details, highlight facial expression details and subtitle clarity to improve the viewing experience.</li> <li>short_video: optimize complex and diverse image quality issues, optimize video quality for complex short video scenarios and address multiple visual issues.</li> <li>game: repair motion blur and enhance details, focusing on improving the clarity of game details, restoring motion blur areas, and making game screen content clearer and richer.</li> <li>HD_movie_series: obtain ultra-high-definition smooth effects, generate 4K 60fps HDR ultra-high-definition standard videos for UHD video demands in broadcasting and OTT. Support broadcasting scenario format standards.</li> <li>LQ_material: overall resolution enhancement, specially optimized for issues in old videos such as insufficient resolution, blur distortion, scratch damage, and color temperature caused by older shooting conditions.</li> <li>lecture: beautify and enhance face effects, specially optimized for face region, noise reduction, and burr processing in scenarios where people explain content, such as live shows, e-commerce, conferences, and lectures.</li>
         /// </summary>
-        [JsonProperty("EnhanceScenarioType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceScenarioType")]
         public string EnhanceScenarioType{ get; set; }
 
 

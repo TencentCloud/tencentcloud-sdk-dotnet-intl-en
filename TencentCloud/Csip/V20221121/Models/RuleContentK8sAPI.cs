@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentK8sAPI : AbstractModel
+    public class RuleContentK8sAPI : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RequestURI")]
+        [Newtonsoft.Json.JsonProperty("RequestURI")]
         public string RequestURI{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Verb")]
+        [Newtonsoft.Json.JsonProperty("Verb")]
         public string Verb{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RequestUser")]
+        [Newtonsoft.Json.JsonProperty("RequestUser")]
         public string RequestUser{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SourceIPS")]
+        [Newtonsoft.Json.JsonProperty("SourceIPS")]
         public string SourceIPS{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ResponseStatusCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseStatusCode")]
         public string ResponseStatusCode{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RequestObject")]
+        [Newtonsoft.Json.JsonProperty("RequestObject")]
         public string RequestObject{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ResponseObject")]
+        [Newtonsoft.Json.JsonProperty("ResponseObject")]
         public string ResponseObject{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MountHostDir")]
+        [Newtonsoft.Json.JsonProperty("MountHostDir")]
         public string MountHostDir{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("PodNameIP")]
+        [Newtonsoft.Json.JsonProperty("PodNameIP")]
         public string PodNameIP{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AuditID")]
+        [Newtonsoft.Json.JsonProperty("AuditID")]
         public string AuditID{ get; set; }
 
 

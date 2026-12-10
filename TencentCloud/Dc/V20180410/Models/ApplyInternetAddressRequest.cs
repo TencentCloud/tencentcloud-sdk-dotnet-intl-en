@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyInternetAddressRequest : AbstractModel
+    public class ApplyInternetAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mask length of a CIDR block
         /// </summary>
-        [JsonProperty("MaskLen")]
+        [Newtonsoft.Json.JsonProperty("MaskLen")]
         public long? MaskLen{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Dc.V20180410.Models
         /// 2: China Mobile
         /// 3: China Unicom
         /// </summary>
-        [JsonProperty("AddrType")]
+        [Newtonsoft.Json.JsonProperty("AddrType")]
         public long? AddrType{ get; set; }
 
         /// <summary>
         /// Address protocol. Valid values: 0: IPv4
         /// 1: IPv6
         /// </summary>
-        [JsonProperty("AddrProto")]
+        [Newtonsoft.Json.JsonProperty("AddrProto")]
         public long? AddrProto{ get; set; }
 
 

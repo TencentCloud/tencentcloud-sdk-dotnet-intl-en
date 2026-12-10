@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataEngineImageVersionsRequest : AbstractModel
+    public class DescribeDataEngineImageVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Types of engines: SQL, SparkBatch, StandardSpark, and StandardPresto
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// Sort field: InsertTime (Insertion time, default), UpdateTime (Update time)
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// Sort order: false (descending, default), true (ascending)
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public bool? Asc{ get; set; }
 
 

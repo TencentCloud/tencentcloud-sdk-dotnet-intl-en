@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserResourcesAuthorizationResponse : AbstractModel
+    public class DescribeUserResourcesAuthorizationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application account.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationAccounts")]
+        [Newtonsoft.Json.JsonProperty("ApplicationAccounts")]
         public string[] ApplicationAccounts{ get; set; }
 
         /// <summary>
         /// Unique ID of the authorized user.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Username of the authorized user.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Returned resource list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthorizationUserResourceList")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationUserResourceList")]
         public AuthorizationUserResouceInfo[] AuthorizationUserResourceList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

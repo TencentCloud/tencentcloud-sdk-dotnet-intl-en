@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostMaxSizeParameters : AbstractModel
+    public class PostMaxSizeParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable the upload file limit for POST requests, in bytes. The platform defaults to a limit of 32 * 2<sup>20</sup> bytes. Valid values: <li>on: enable the limit;</li><li>off: disable the limit.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Maximum limit for file streaming transmission in a POST request upload. This field is valid only when Switch is on. Value range: 1–800 MB, in bytes.
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
 

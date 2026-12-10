@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceFolderDetail : AbstractModel
+    public class ResourceFolderDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource folder ID.
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Creator ID.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Creator'S name.
         /// </summary>
-        [JsonProperty("CreateUserName")]
+        [Newtonsoft.Json.JsonProperty("CreateUserName")]
         public string CreateUserName{ get; set; }
 
         /// <summary>
         /// Folder path.
         /// </summary>
-        [JsonProperty("FolderPath")]
+        [Newtonsoft.Json.JsonProperty("FolderPath")]
         public string FolderPath{ get; set; }
 
         /// <summary>
         /// Folder name.
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// Absolute path of the parent folder, excluding the folder name.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

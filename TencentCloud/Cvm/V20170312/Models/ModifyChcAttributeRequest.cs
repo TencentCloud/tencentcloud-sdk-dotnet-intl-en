@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyChcAttributeRequest : AbstractModel
+    public class ModifyChcAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CHC host IDs
         /// </summary>
-        [JsonProperty("ChcIds")]
+        [Newtonsoft.Json.JsonProperty("ChcIds")]
         public string[] ChcIds{ get; set; }
 
         /// <summary>
         /// CHC host name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Server type
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// Valid characters: Letters, numbers, hyphens and underscores
         /// </summary>
-        [JsonProperty("BmcUser")]
+        [Newtonsoft.Json.JsonProperty("BmcUser")]
         public string BmcUser{ get; set; }
 
         /// <summary>
         /// The password can contain 8 to 16 characters, including letters, numbers and special symbols ()`~!@#$%^&*-+=_|{}[]:;'<>,.?/
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// BMC network security group list
         /// </summary>
-        [JsonProperty("BmcSecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("BmcSecurityGroupIds")]
         public string[] BmcSecurityGroupIds{ get; set; }
 
 

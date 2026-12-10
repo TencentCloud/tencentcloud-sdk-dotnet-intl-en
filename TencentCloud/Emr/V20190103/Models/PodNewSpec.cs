@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodNewSpec : AbstractModel
+    public class PodNewSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identifier of the external resource provider, for example, "cls-a1cd23fa".
         /// </summary>
-        [JsonProperty("ResourceProviderIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ResourceProviderIdentifier")]
         public string ResourceProviderIdentifier{ get; set; }
 
         /// <summary>
         /// Type of the external resource provider, for example, "tke". Currently, only "tke" is supported.
         /// </summary>
-        [JsonProperty("ResourceProviderType")]
+        [Newtonsoft.Json.JsonProperty("ResourceProviderType")]
         public string ResourceProviderType{ get; set; }
 
         /// <summary>
         /// Purpose of the resource, that is, the node type. Currently only "TASK" is supported.
         /// </summary>
-        [JsonProperty("NodeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodeFlag")]
         public string NodeFlag{ get; set; }
 
         /// <summary>
         /// Number of CPU cores.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size (GB).
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// CPU type for the EKS cluster, currently supporting intel and amd.
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// Mounting information of the node data directory on Pod.
         /// </summary>
-        [JsonProperty("PodVolumes")]
+        [Newtonsoft.Json.JsonProperty("PodVolumes")]
         public PodVolume[] PodVolumes{ get; set; }
 
         /// <summary>
@@ -71,37 +69,37 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>true: yes</li>
         /// <li>false: no</li>
         /// </summary>
-        [JsonProperty("EnableDynamicSpecFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableDynamicSpecFlag")]
         public bool? EnableDynamicSpecFlag{ get; set; }
 
         /// <summary>
         /// Floating specification.
         /// </summary>
-        [JsonProperty("DynamicPodSpec")]
+        [Newtonsoft.Json.JsonProperty("DynamicPodSpec")]
         public DynamicPodSpec DynamicPodSpec{ get; set; }
 
         /// <summary>
         /// Unique ID of the VPC.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unique ID of the VPC subnet.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// pod name
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// Other account authorization information.
         /// </summary>
-        [JsonProperty("OtherAccountInfo")]
+        [Newtonsoft.Json.JsonProperty("OtherAccountInfo")]
         public OtherAccountInfo OtherAccountInfo{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerStatus : AbstractModel
+    public class TriggerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Timer status.</p>
         /// </summary>
-        [JsonProperty("ScheduledStatus")]
+        [Newtonsoft.Json.JsonProperty("ScheduledStatus")]
         public AppTriggerScheduleStatus ScheduledStatus{ get; set; }
 
         /// <summary>
         /// <table> <tbody> <tr> <td>Enumeration item</td> <td>Enumeration value</td> <td>Description</td> </tr> <tr> <td>APP_TRIGGER_SCOPE_UNSPECIFIED</td> <td>0</td> <td>Unspecified</td> </tr> <tr> <td>APP_TRIGGER_SCOPE_APP</td> <td>1</td> <td>B-end admin</td> </tr> <tr> <td>APP_TRIGGER_SCOPE_USER</td> <td>2</td> <td>C-end visitor</td> </tr> </tbody> </table>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <p>Visitor id</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>Webhook status</p>
         /// </summary>
-        [JsonProperty("WebhookStatus")]
+        [Newtonsoft.Json.JsonProperty("WebhookStatus")]
         public AppTriggerWebhookStatus WebhookStatus{ get; set; }
 
 

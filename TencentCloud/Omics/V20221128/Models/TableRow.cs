@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableRow : AbstractModel
+    public class TableRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table row UUID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TableRowUuid")]
+        [Newtonsoft.Json.JsonProperty("TableRowUuid")]
         public string TableRowUuid{ get; set; }
 
         /// <summary>
         /// Table row content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string[] Content{ get; set; }
 
 

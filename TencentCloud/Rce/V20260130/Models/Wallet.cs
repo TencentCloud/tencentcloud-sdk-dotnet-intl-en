@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Wallet : AbstractModel
+    public class Wallet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Wallet type</p><p>Enumeration value:</p><ul><li>crypto: Crypto currency</li><li>digital: Digital currency</li><li>fiat: Fiat currency</li></ul>
         /// </summary>
-        [JsonProperty("WalletType")]
+        [Newtonsoft.Json.JsonProperty("WalletType")]
         public string WalletType{ get; set; }
 
         /// <summary>
         /// <p>The address of the wallet.Usually it is the ID of the wallet.</p>
         /// </summary>
-        [JsonProperty("WalletAddress")]
+        [Newtonsoft.Json.JsonProperty("WalletAddress")]
         public string WalletAddress{ get; set; }
 
         /// <summary>
         /// <p>The full name of the person who holds  the wallet</p>
         /// </summary>
-        [JsonProperty("WalletHolderName")]
+        [Newtonsoft.Json.JsonProperty("WalletHolderName")]
         public string WalletHolderName{ get; set; }
 
         /// <summary>
         /// <p>The provider of the wallet, such as wechat, alipay, paypal</p>
         /// </summary>
-        [JsonProperty("WalletProvider")]
+        [Newtonsoft.Json.JsonProperty("WalletProvider")]
         public string WalletProvider{ get; set; }
 
 

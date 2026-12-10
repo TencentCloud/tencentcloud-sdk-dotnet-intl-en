@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainsRequest : AbstractModel
+    public class DescribeLiveDomainsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter by domain name status. 0: disabled, 1: enabled.
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public ulong? DomainStatus{ get; set; }
 
         /// <summary>
         /// Filter by domain name type. 0: push. 1: playback
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public ulong? DomainType{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Value range: 10-100. Default value: 10.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Page number to get. Value range: 1-100000. Default value: 1.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// 0: LVB, 1: LCB. Default value: 0.
         /// </summary>
-        [JsonProperty("IsDelayLive")]
+        [Newtonsoft.Json.JsonProperty("IsDelayLive")]
         public ulong? IsDelayLive{ get; set; }
 
         /// <summary>
         /// Domain name prefix.
         /// </summary>
-        [JsonProperty("DomainPrefix")]
+        [Newtonsoft.Json.JsonProperty("DomainPrefix")]
         public string DomainPrefix{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `2`: global
         /// `3`: outside Chinese mainland
         /// </summary>
-        [JsonProperty("PlayType")]
+        [Newtonsoft.Json.JsonProperty("PlayType")]
         public ulong? PlayType{ get; set; }
 
 

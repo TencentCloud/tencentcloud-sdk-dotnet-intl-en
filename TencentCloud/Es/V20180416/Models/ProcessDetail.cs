@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessDetail : AbstractModel
+    public class ProcessDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of completed</p>
         /// </summary>
-        [JsonProperty("Completed")]
+        [Newtonsoft.Json.JsonProperty("Completed")]
         public long? Completed{ get; set; }
 
         /// <summary>
         /// <p>Remaining quantity</p>
         /// </summary>
-        [JsonProperty("Remain")]
+        [Newtonsoft.Json.JsonProperty("Remain")]
         public long? Remain{ get; set; }
 
         /// <summary>
         /// <p>Total quantity.</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>Task type:<br>60: Restart task<br>70: Shard migration task<br>80: Node configuration modification task</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// <p>Estimated remaining time</p><p>Unit: seconds</p>
         /// </summary>
-        [JsonProperty("EstimatedTimeRemaining")]
+        [Newtonsoft.Json.JsonProperty("EstimatedTimeRemaining")]
         public long? EstimatedTimeRemaining{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTeamDetailResp : AbstractModel
+    public class DescribeTeamDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// <p>Team role type. Valid values: 1: Mini program team; 2: Superapp team.</p>
         /// </summary>
-        [JsonProperty("TeamRoleType")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleType")]
         public long? TeamRoleType{ get; set; }
 
         /// <summary>
         /// <p>Administrator account.</p>
         /// </summary>
-        [JsonProperty("AdminUserAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminUserAccount")]
         public string AdminUserAccount{ get; set; }
 
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of team members.</p>
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// <p>Number of bound mini program teams.</p>
         /// </summary>
-        [JsonProperty("BindMiniTeamCount")]
+        [Newtonsoft.Json.JsonProperty("BindMiniTeamCount")]
         public long? BindMiniTeamCount{ get; set; }
 
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("BindTeamName")]
+        [Newtonsoft.Json.JsonProperty("BindTeamName")]
         public string BindTeamName{ get; set; }
 
         /// <summary>
         /// <p>Team registration link.</p>
         /// </summary>
-        [JsonProperty("RegisterLink")]
+        [Newtonsoft.Json.JsonProperty("RegisterLink")]
         public string RegisterLink{ get; set; }
 
         /// <summary>
         /// <p>Superapp name. Only returned for querying details of mini program teams.</p>
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// <p>Team expiration time. 0 indicates no expiration.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Team status. Valid values: 1: Active; 2: Disabled; 3: Expired.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Administrator name.</p>
         /// </summary>
-        [JsonProperty("AdminUserName")]
+        [Newtonsoft.Json.JsonProperty("AdminUserName")]
         public string AdminUserName{ get; set; }
 
 

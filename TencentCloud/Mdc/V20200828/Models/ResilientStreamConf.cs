@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResilientStreamConf : AbstractModel
+    public class ResilientStreamConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable smooth delivery during delayed streaming. true: enable; false: disable. Not enabled by default.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Delay time in seconds, ranging from 10 to 300 for the time being.
         /// </summary>
-        [JsonProperty("BufferTime")]
+        [Newtonsoft.Json.JsonProperty("BufferTime")]
         public ulong? BufferTime{ get; set; }
 
 

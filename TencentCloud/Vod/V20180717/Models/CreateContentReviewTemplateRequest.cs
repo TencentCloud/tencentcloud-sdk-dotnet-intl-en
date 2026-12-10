@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateContentReviewTemplateRequest : AbstractModel
+    public class CreateContentReviewTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,43 +27,43 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: yes;</li>
         /// <li>OFF: No.</li>
         /// </summary>
-        [JsonProperty("ReviewWallSwitch")]
+        [Newtonsoft.Json.JsonProperty("ReviewWallSwitch")]
         public string ReviewWallSwitch{ get; set; }
 
         /// <summary>
         /// <b>ID of the on-demand [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications, whether it is the default application or a newly created application.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Content review template name, with a length limit of 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Content review template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Control parameters for offensive information.
         /// </summary>
-        [JsonProperty("PornConfigure")]
+        [Newtonsoft.Json.JsonProperty("PornConfigure")]
         public PornConfigureInfo PornConfigure{ get; set; }
 
         /// <summary>
         /// Control parameters for unsafe information.
         /// </summary>
-        [JsonProperty("TerrorismConfigure")]
+        [Newtonsoft.Json.JsonProperty("TerrorismConfigure")]
         public TerrorismConfigureInfo TerrorismConfigure{ get; set; }
 
         /// <summary>
         /// Uncomfortable Control Parameters.
         /// </summary>
-        [JsonProperty("PoliticalConfigure")]
+        [Newtonsoft.Json.JsonProperty("PoliticalConfigure")]
         public PoliticalConfigureInfo PoliticalConfigure{ get; set; }
 
         /// <summary>
@@ -73,19 +71,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Abusive language;</li>
         /// <li>Drug-related violation.</li>
         /// </summary>
-        [JsonProperty("ProhibitedConfigure")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedConfigure")]
         public ProhibitedConfigureInfo ProhibitedConfigure{ get; set; }
 
         /// <summary>
         /// User-defined content review control parameters.
         /// </summary>
-        [JsonProperty("UserDefineConfigure")]
+        [Newtonsoft.Json.JsonProperty("UserDefineConfigure")]
         public UserDefineConfigureInfo UserDefineConfigure{ get; set; }
 
         /// <summary>
         /// Frame interception interval in seconds. If not specified, the default frame interval is 1 second. Minimum value: 0.5 seconds.
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
 

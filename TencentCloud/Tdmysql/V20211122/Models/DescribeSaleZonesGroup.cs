@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSaleZonesGroup : AbstractModel
+    public class DescribeSaleZonesGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of availability zones</p>
         /// </summary>
-        [JsonProperty("ZoneNum")]
+        [Newtonsoft.Json.JsonProperty("ZoneNum")]
         public long? ZoneNum{ get; set; }
 
         /// <summary>
         /// <p>Availability zone combination</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Supported types</p>
         /// </summary>
-        [JsonProperty("SupportTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportTypes")]
         public string[] SupportTypes{ get; set; }
 
         /// <summary>
         /// <p>Supported disk</p><p>Enumeration value:</p><ul><li>CLOUD_TCS: Local disk</li><li>CLOUD_HSSD: Enhanced cloud disk</li></ul>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableDiskTypes")]
+        [Newtonsoft.Json.JsonProperty("AvailableDiskTypes")]
         public string[] AvailableDiskTypes{ get; set; }
 
         /// <summary>
         /// <p>Whether serverless is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
 

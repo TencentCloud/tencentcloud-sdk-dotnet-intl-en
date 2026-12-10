@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMNPAppSecretResp : AbstractModel
+    public class CreateMNPAppSecretResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini program secret key.</p>
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

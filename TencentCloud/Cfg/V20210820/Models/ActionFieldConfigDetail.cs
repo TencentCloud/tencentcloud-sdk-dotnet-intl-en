@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionFieldConfigDetail : AbstractModel
+    public class ActionFieldConfigDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,26 +33,26 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// radio: single choice
         /// time: time selection
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Component label
         /// </summary>
-        [JsonProperty("Lable")]
+        [Newtonsoft.Json.JsonProperty("Lable")]
         public string Lable{ get; set; }
 
         /// <summary>
         /// Unique identifier of the component, key when it is sent back to the backend
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// Default value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
@@ -85,13 +83,13 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// }
         /// }
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// Whether it is required (0: no; 1: yes)
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public ulong? Required{ get; set; }
 
         /// <summary>
@@ -103,13 +101,13 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 
         /// ]
         /// </summary>
-        [JsonProperty("Validate")]
+        [Newtonsoft.Json.JsonProperty("Validate")]
         public string Validate{ get; set; }
 
         /// <summary>
         /// Whether it is visible
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public string Visible{ get; set; }
 
 

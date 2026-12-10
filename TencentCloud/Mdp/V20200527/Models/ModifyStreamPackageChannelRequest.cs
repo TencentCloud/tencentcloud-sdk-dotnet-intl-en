@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamPackageChannelRequest : AbstractModel
+    public class ModifyStreamPackageChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// New channel name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// New channel protocol. Valid values: HLS, DASH, CMAF.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Cache configuration.
         /// </summary>
-        [JsonProperty("CacheInfo")]
+        [Newtonsoft.Json.JsonProperty("CacheInfo")]
         [System.Obsolete]
         public CacheInfo CacheInfo{ get; set; }
 

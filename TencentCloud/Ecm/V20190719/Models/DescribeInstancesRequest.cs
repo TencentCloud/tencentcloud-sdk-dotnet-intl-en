@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -46,19 +44,19 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// If the `Filters` parameter is not specified, the information of all relevant instances will be queried.
         /// Each request can contain up to 5 `Filter.Values`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20 (if the number of query results is greater than or equal to 20). Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Note: you can sort only by creation time currently. More sort criteria may be supported in the future.
         /// If this parameter is not specified, instances will be sorted by creation time by default.
         /// </summary>
-        [JsonProperty("OrderByField")]
+        [Newtonsoft.Json.JsonProperty("OrderByField")]
         public string OrderByField{ get; set; }
 
         /// <summary>
         /// Sorting order. 0: descending; 1: ascending. If this parameter is not specified, it will be descending by default.
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public long? OrderDirection{ get; set; }
 
 

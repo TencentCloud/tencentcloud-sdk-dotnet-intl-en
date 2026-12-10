@@ -17,58 +17,56 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceStatisticInfo : AbstractModel
+    public class InstanceStatisticInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance Status Trend Statistics
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CountList")]
+        [Newtonsoft.Json.JsonProperty("CountList")]
         public ulong?[] CountList{ get; set; }
 
         /// <summary>
         /// Instance Status Trend Time Segmentation
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TimeList")]
+        [Newtonsoft.Json.JsonProperty("TimeList")]
         public string[] TimeList{ get; set; }
 
         /// <summary>
         /// Instance Status Identification: WAITING_RUNNING, KILLING, FAILED, FAILED_TRYING, SUCCEED, respectively indicate waiting for execution, terminating, failed, trying again, successful, used for Instance Status Distribution and Instance Status Trend
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Used for Instance Status Distribution Count
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// Current Display Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ShowTime")]
+        [Newtonsoft.Json.JsonProperty("ShowTime")]
         public string ShowTime{ get; set; }
 
         /// <summary>
         /// 1
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
         /// 1
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

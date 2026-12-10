@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAsrHotwordsRequest : AbstractModel
+    public class DeleteAsrHotwordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the hotword lexicon to be deleted.
         /// </summary>
-        [JsonProperty("HotwordsId")]
+        [Newtonsoft.Json.JsonProperty("HotwordsId")]
         public string HotwordsId{ get; set; }
 
 

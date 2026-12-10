@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Position : AbstractModel
+    public class Position : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node horizontal coordinate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// Node vertical coordinate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
 

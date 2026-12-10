@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectRequest : AbstractModel
+    public class ModifyProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Project name (optional, not empty, and up to 200 characters)
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Project webpage URL (optional and up to 256 characters)
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// Project repository address (optional and up to 256 characters)
         /// </summary>
-        [JsonProperty("Repo")]
+        [Newtonsoft.Json.JsonProperty("Repo")]
         public string Repo{ get; set; }
 
         /// <summary>
         /// ID of the instance to which to move the project (optional)
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Project sample rate (optional)
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public string Rate{ get; set; }
 
         /// <summary>
         /// Whether to enable aggregation (optional)
         /// </summary>
-        [JsonProperty("EnableURLGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableURLGroup")]
         public ulong? EnableURLGroup{ get; set; }
 
         /// <summary>
         /// Project type (valid values: "web", "mp", "android", "ios", "node", "hippy", "weex", "viola", "rn")
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Project description (optional and up to 1,000 characters)
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
 

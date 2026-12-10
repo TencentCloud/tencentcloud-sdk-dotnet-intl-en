@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4ProxyRemoteAuth : AbstractModel
+    public class L4ProxyRemoteAuth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Remote authentication service address, in the format of domain/ip:port, such as example.auth.com:8888.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>reject: Block and deny access;</li>
         /// <li>allow: Allow access.</li>
         /// </summary>
-        [JsonProperty("ServerFaultyBehavior")]
+        [Newtonsoft.Json.JsonProperty("ServerFaultyBehavior")]
         public string ServerFaultyBehavior{ get; set; }
 
 

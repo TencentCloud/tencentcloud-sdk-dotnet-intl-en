@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeSendGroup : AbstractModel
+    public class NoticeSendGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Send group type</p><p>Enumeration value:</p><ul><li>USER: User</li><li>GROUP: User group</li><li>OnCallForm: Duty schedule</li></ul>
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// <p>Notifier info</p>
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public NoticeUserInfo[] Users{ get; set; }
 
 

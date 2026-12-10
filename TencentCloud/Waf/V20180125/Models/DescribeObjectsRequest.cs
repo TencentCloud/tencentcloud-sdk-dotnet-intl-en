@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeObjectsRequest : AbstractModel
+    public class DescribeObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 	Status: WAF protection switch status. 0: disabled; 1: enabled
         /// 	ClsStatus: WAF log switch. 0: disabled; 1: enabled
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public FiltersItemNew[] Filters{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The unique id of device returned by RCE</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>The version of the application</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>Device brand</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>Client IP address</p>
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// <p>Device model</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>Network type of the device</p>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <p>The package name of the application</p>
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>Device platform</p><p>Enumeration value:</p><ul><li>2: Android</li><li>3: IOS</li><li>4: H5</li><li>5: WeChat Mini Program</li></ul>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>Device system version</p>
         /// </summary>
-        [JsonProperty("SystemVersion")]
+        [Newtonsoft.Json.JsonProperty("SystemVersion")]
         public string SystemVersion{ get; set; }
 
         /// <summary>
         /// <p>The build version of SDK</p>
         /// </summary>
-        [JsonProperty("SdkBuildVersion")]
+        [Newtonsoft.Json.JsonProperty("SdkBuildVersion")]
         public string SdkBuildVersion{ get; set; }
 
         /// <summary>
         /// <p>Signature verification token. Please contact us to enable signature verification</p>
         /// </summary>
-        [JsonProperty("SignToken")]
+        [Newtonsoft.Json.JsonProperty("SignToken")]
         public string SignToken{ get; set; }
 
         /// <summary>
         /// <p>Token generation timestamp, in milliseconds</p>
         /// </summary>
-        [JsonProperty("TokenTime")]
+        [Newtonsoft.Json.JsonProperty("TokenTime")]
         public string TokenTime{ get; set; }
 
 

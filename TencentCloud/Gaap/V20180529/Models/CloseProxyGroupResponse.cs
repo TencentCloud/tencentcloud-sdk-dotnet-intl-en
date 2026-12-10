@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseProxyGroupResponse : AbstractModel
+    public class CloseProxyGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the connection instances that are not running, which cannot be enabled.
         /// </summary>
-        [JsonProperty("InvalidStatusInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("InvalidStatusInstanceSet")]
         public string[] InvalidStatusInstanceSet{ get; set; }
 
         /// <summary>
         /// List of IDs of the connection instances failed to be enabled.
         /// </summary>
-        [JsonProperty("OperationFailedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("OperationFailedInstanceSet")]
         public string[] OperationFailedInstanceSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

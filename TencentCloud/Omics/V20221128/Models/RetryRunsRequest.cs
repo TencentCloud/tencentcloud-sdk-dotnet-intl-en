@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryRunsRequest : AbstractModel
+    public class RetryRunsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID. (If you leave it blank, the default item in the specified region will be used.)
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// The run group ID that needs to be retried
         /// </summary>
-        [JsonProperty("RunGroupId")]
+        [Newtonsoft.Json.JsonProperty("RunGroupId")]
         public string RunGroupId{ get; set; }
 
         /// <summary>
         /// The run UUID that needs to be retried
         /// </summary>
-        [JsonProperty("RunUuids")]
+        [Newtonsoft.Json.JsonProperty("RunUuids")]
         public string[] RunUuids{ get; set; }
 
         /// <summary>
         /// WDL running option. If you leave it blank, the retried run group running option will be used.
         /// </summary>
-        [JsonProperty("WDLOption")]
+        [Newtonsoft.Json.JsonProperty("WDLOption")]
         public RunOption WDLOption{ get; set; }
 
         /// <summary>
         /// Nextflow running option. If you leave it blank, the retried run group running option will be used.
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
 

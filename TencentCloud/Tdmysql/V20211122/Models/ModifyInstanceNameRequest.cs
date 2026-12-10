@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceNameRequest : AbstractModel
+    public class ModifyInstanceNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance id that needs to be modified.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Modified instance name. required length: 1-60. can contain chinese, english uppercase and lowercase letters, digits, -, _.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerLogs : AbstractModel
+    public class ConsumerLogs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record count.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Consumption log.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConsumerLogSets")]
+        [Newtonsoft.Json.JsonProperty("ConsumerLogSets")]
         public ConsumerLog[] ConsumerLogSets{ get; set; }
 
 

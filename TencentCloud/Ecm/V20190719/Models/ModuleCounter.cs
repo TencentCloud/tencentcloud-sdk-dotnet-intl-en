@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModuleCounter : AbstractModel
+    public class ModuleCounter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ISP statistics list
         /// </summary>
-        [JsonProperty("ISPCounterSet")]
+        [Newtonsoft.Json.JsonProperty("ISPCounterSet")]
         public ISPCounter[] ISPCounterSet{ get; set; }
 
         /// <summary>
         /// Number of provinces/states
         /// </summary>
-        [JsonProperty("ProvinceNum")]
+        [Newtonsoft.Json.JsonProperty("ProvinceNum")]
         public long? ProvinceNum{ get; set; }
 
         /// <summary>
         /// Number of cities
         /// </summary>
-        [JsonProperty("CityNum")]
+        [Newtonsoft.Json.JsonProperty("CityNum")]
         public long? CityNum{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// Number of instances
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
 

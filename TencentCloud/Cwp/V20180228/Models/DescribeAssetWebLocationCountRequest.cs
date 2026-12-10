@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetWebLocationCountRequest : AbstractModel
+    public class DescribeAssetWebLocationCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Search criteria: return a list of all web sites whose names contain Name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

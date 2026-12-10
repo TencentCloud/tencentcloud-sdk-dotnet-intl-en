@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDataItem : AbstractModel
+    public class UsageDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start date in the format of YYYY-MM-DD.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - sp_tiw_st: The number of pages statically transcoded.
         /// - sp_tiw_ric: The duration of real-time recording.
         /// </summary>
-        [JsonProperty("SubProduct")]
+        [Newtonsoft.Json.JsonProperty("SubProduct")]
         public string SubProduct{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - The unit of sp_tiw_dt and sp_tiw_st is pages.
         /// - The unit of sp_tiw_board and sp_tiw_ric is minutes.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertCategoryCount : AbstractModel
+    public class EdrAlertCategoryCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Major category of alarm</p>
         /// </summary>
-        [JsonProperty("AlertCategory")]
+        [Newtonsoft.Json.JsonProperty("AlertCategory")]
         public string AlertCategory{ get; set; }
 
         /// <summary>
         /// <p>Number of alarms.</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstancesRequest : AbstractModel
+    public class CreateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Availability zone code, such as ap-guangzhou-1.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Model specifications, such as BMS5.MEDIUM8.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Private network instance ID in the format of net-xxx.</p>
         /// </summary>
-        [JsonProperty("PrivateNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PrivateNetworkId")]
         public string PrivateNetworkId{ get; set; }
 
         /// <summary>
         /// <p>Public network instance ID, in the format of net-xxx.</p>
         /// </summary>
-        [JsonProperty("PublicNetworkId")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkId")]
         public string PublicNetworkId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Image ID, for example img-centos-7.9.</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Specify the quantity. Default is 1. Maximum is 50.</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>Login password. Either it or SSHKey is required.</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Public key string of the SSH key. Either this parameter or Password must be specified.</p>
         /// </summary>
-        [JsonProperty("SSHKey")]
+        [Newtonsoft.Json.JsonProperty("SSHKey")]
         public string SSHKey{ get; set; }
 
         /// <summary>
         /// <p>Image version number. Only public images have the concept of version.</p>
         /// </summary>
-        [JsonProperty("VersionNumber")]
+        [Newtonsoft.Json.JsonProperty("VersionNumber")]
         [System.Obsolete]
         public string VersionNumber{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable public IPv6, default false. Enabled, the system will allocate an additional IPv6 address after assigning an IPv4 address.</p>
         /// </summary>
-        [JsonProperty("EnableIpv6")]
+        [Newtonsoft.Json.JsonProperty("EnableIpv6")]
         [System.Obsolete]
         public bool? EnableIpv6{ get; set; }
 

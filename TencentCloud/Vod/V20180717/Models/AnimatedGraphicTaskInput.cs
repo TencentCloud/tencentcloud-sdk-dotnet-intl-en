@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnimatedGraphicTaskInput : AbstractModel
+    public class AnimatedGraphicTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video-to-GIF conversion template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When the value is greater than 0 (assuming n), it means starting from the nth second of the video;</li>
         /// <li>When the value is less than 0 (assuming -n), it means starting from the position n seconds before the video ends.</li>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When the value is greater than 0 (assuming n), it means the video ends at the nth second.</li>
         /// <li>When the value is less than 0 (assuming -n), it means termination n seconds before the video ends.</li>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparseBackupConfigInfo : AbstractModel
+    public class SparseBackupConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Operation type: add, modify, remove</p>
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public string OpType{ get; set; }
 
         /// <summary>
         /// <p>Configuration ID</p>
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// <p>Period policy type: weekly/monthly/yearly</p>
         /// </summary>
-        [JsonProperty("SparsePeriodConfig")]
+        [Newtonsoft.Json.JsonProperty("SparsePeriodConfig")]
         public string SparsePeriodConfig{ get; set; }
 
         /// <summary>
         /// <p>Periodic time configuration</p>
         /// </summary>
-        [JsonProperty("SparsePeriodTime")]
+        [Newtonsoft.Json.JsonProperty("SparsePeriodTime")]
         public SparsePeriodTime SparsePeriodTime{ get; set; }
 
         /// <summary>
         /// <p>Retention days (7-7320 days, up to 20 years)</p>
         /// </summary>
-        [JsonProperty("SparseBackupSaveDays")]
+        [Newtonsoft.Json.JsonProperty("SparseBackupSaveDays")]
         public long? SparseBackupSaveDays{ get; set; }
 
 

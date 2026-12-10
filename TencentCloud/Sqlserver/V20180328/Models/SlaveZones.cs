@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveZones : AbstractModel
+    public class SlaveZones : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Replica AZ region code
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string SlaveZone{ get; set; }
 
         /// <summary>
         /// Replica AZ
         /// </summary>
-        [JsonProperty("SlaveZoneName")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneName")]
         public string SlaveZoneName{ get; set; }
 
 

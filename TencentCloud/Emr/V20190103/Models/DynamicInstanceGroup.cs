@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicInstanceGroup : AbstractModel
+    public class DynamicInstanceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Resource group type.</p>
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>Resource group name.</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>Number of Pod CPU cores.</p>
         /// </summary>
-        [JsonProperty("PodCpu")]
+        [Newtonsoft.Json.JsonProperty("PodCpu")]
         public ulong? PodCpu{ get; set; }
 
         /// <summary>
         /// <p>Pod memory size (GB).</p>
         /// </summary>
-        [JsonProperty("PodMem")]
+        [Newtonsoft.Json.JsonProperty("PodMem")]
         public ulong? PodMem{ get; set; }
 
         /// <summary>
         /// <p>Pod GPU type.</p>
         /// </summary>
-        [JsonProperty("PodGpuType")]
+        [Newtonsoft.Json.JsonProperty("PodGpuType")]
         public string PodGpuType{ get; set; }
 
         /// <summary>
         /// <p>Number of Pod GPUs.</p>
         /// </summary>
-        [JsonProperty("PodGpu")]
+        [Newtonsoft.Json.JsonProperty("PodGpu")]
         public ulong? PodGpu{ get; set; }
 
         /// <summary>
         /// <p>Number of Pods.</p>
         /// </summary>
-        [JsonProperty("PodNum")]
+        [Newtonsoft.Json.JsonProperty("PodNum")]
         public ulong? PodNum{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of elastic Pods.</p>
         /// </summary>
-        [JsonProperty("MinPodNum")]
+        [Newtonsoft.Json.JsonProperty("MinPodNum")]
         public ulong? MinPodNum{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of elastic Pods. When MaxPodNum &gt; MinPodNum, auto scaling is enabled by default and scaling is performed within the range.</p>
         /// </summary>
-        [JsonProperty("MaxPodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxPodNum")]
         public ulong? MaxPodNum{ get; set; }
 
         /// <summary>
         /// <p>Whether to support storage configuration.</p>
         /// </summary>
-        [JsonProperty("SupportPV")]
+        [Newtonsoft.Json.JsonProperty("SupportPV")]
         public bool? SupportPV{ get; set; }
 
         /// <summary>
         /// <p>CBS storage volume list.</p>
         /// </summary>
-        [JsonProperty("CBSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CBSVolumes")]
         public CBSVolume[] CBSVolumes{ get; set; }
 
         /// <summary>
         /// <p>CFS storage volume list.</p>
         /// </summary>
-        [JsonProperty("CFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
         public CFSVolume[] CFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>COS storage volume list.</p>
         /// </summary>
-        [JsonProperty("COSVolumes")]
+        [Newtonsoft.Json.JsonProperty("COSVolumes")]
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
         /// <p>Mount volume list.</p>
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// <p>Pod label.</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public TkeLabel[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Tolerations definition.</p>
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>Environment variable.</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public NameValue[] Envs{ get; set; }
 
         /// <summary>
         /// <p>Node scheduling policy.</p>
         /// </summary>
-        [JsonProperty("SchedulingPolicy")]
+        [Newtonsoft.Json.JsonProperty("SchedulingPolicy")]
         public string SchedulingPolicy{ get; set; }
 
         /// <summary>
         /// <p>Resource label.</p>
         /// </summary>
-        [JsonProperty("ResourceLabel")]
+        [Newtonsoft.Json.JsonProperty("ResourceLabel")]
         public string ResourceLabel{ get; set; }
 
         /// <summary>
         /// <p>GPU resource vendor key.</p>
         /// </summary>
-        [JsonProperty("PodGpuResourceKey")]
+        [Newtonsoft.Json.JsonProperty("PodGpuResourceKey")]
         public string PodGpuResourceKey{ get; set; }
 
         /// <summary>
         /// <p>CFS Turbo mount list.</p>
         /// </summary>
-        [JsonProperty("CFSTurboVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboVolumes")]
         public CFSTurboVolume[] CFSTurboVolumes{ get; set; }
 
         /// <summary>
         /// <p>GooseFS disk.</p>
         /// </summary>
-        [JsonProperty("GooseFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("GooseFSVolumes")]
         public GooseFSVolume[] GooseFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>Pre-start command.</p>
         /// </summary>
-        [JsonProperty("PreStartCommand")]
+        [Newtonsoft.Json.JsonProperty("PreStartCommand")]
         public string PreStartCommand{ get; set; }
 
         /// <summary>
         /// <p>Ray pre-start command.</p>
         /// </summary>
-        [JsonProperty("RayStartParams")]
+        [Newtonsoft.Json.JsonProperty("RayStartParams")]
         public string RayStartParams{ get; set; }
 
 

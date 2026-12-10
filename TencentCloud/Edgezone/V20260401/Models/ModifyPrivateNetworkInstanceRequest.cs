@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrivateNetworkInstanceRequest : AbstractModel
+    public class ModifyPrivateNetworkInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private network instance Id
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// New instance name
         /// </summary>
-        [JsonProperty("NetworkInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
 

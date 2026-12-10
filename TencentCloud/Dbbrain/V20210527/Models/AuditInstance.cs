@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditInstance : AbstractModel
+    public class AuditInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audit status. Valid values: `ON` (Enabled), `OFF` (Not enabled).
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// Audit log size. This parameter is only used for the free trial edition of Database Audit.
         /// </summary>
-        [JsonProperty("BillingAmount")]
+        [Newtonsoft.Json.JsonProperty("BillingAmount")]
         public long? BillingAmount{ get; set; }
 
         /// <summary>
         /// Billing confirmation status. Valid values: `0` (Unconfirmed), `1` (Confirmed).
         /// </summary>
-        [JsonProperty("BillingConfirmed")]
+        [Newtonsoft.Json.JsonProperty("BillingConfirmed")]
         public long? BillingConfirmed{ get; set; }
 
         /// <summary>
         /// Infrequent access storage period
         /// </summary>
-        [JsonProperty("ColdLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ColdLogExpireDay")]
         public long? ColdLogExpireDay{ get; set; }
 
         /// <summary>
         /// Storage size of infrequently accessed logs in MB
         /// </summary>
-        [JsonProperty("ColdLogSize")]
+        [Newtonsoft.Json.JsonProperty("ColdLogSize")]
         public long? ColdLogSize{ get; set; }
 
         /// <summary>
         /// Storage period of frequently accessed logs in days
         /// </summary>
-        [JsonProperty("HotLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HotLogExpireDay")]
         public long? HotLogExpireDay{ get; set; }
 
         /// <summary>
         /// Storage size of frequently accessed logs in MB
         /// </summary>
-        [JsonProperty("HotLogSize")]
+        [Newtonsoft.Json.JsonProperty("HotLogSize")]
         public long? HotLogSize{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Log retention period in days, which is the sum of the frequent and infrequent access storage periods.
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// Instance creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Instance details
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public AuditInstanceInfo InstanceInfo{ get; set; }
 
 

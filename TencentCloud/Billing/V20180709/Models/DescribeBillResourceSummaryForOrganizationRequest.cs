@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillResourceSummaryForOrganizationRequest : AbstractModel
+    public class DescribeBillResourceSummaryForOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination offset. If `Offset` is `0`, it indicates the first page. When `Limit` is `100`, if `Offset` is `100`, it indicates the second page; if `Offset` is `200`, it indicates the third page, and so on.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The number of entries returned at a time. The maximum value is `1000`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Bill month in the format of "yyyy-mm". This value must be no earlier than the month when Bill 2.0 is activated.
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Cycle type, which can be `byUsedTime` (by billing cycle) or `byPayTime` (by deduction time). This value must be the same as the billing period type in Billing Center for that particular month. You can check your billing cycle at the top of the [Bill Overview](https://console.cloud.tencent.com/expense/bill/overview) page.
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         [System.Obsolete]
         public string PeriodType{ get; set; }
 
@@ -53,7 +51,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Indicates whether the total number of records is required, used for pagination.
         /// Valid values: `1` (required), `0` (not required).
         /// </summary>
-        [JsonProperty("NeedRecordNum")]
+        [Newtonsoft.Json.JsonProperty("NeedRecordNum")]
         public long? NeedRecordNum{ get; set; }
 
         /// <summary>
@@ -87,39 +85,39 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Minimum spend deduction 
         /// Hourly savings plan fee
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// ID of the instance to be queried.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Billing mode. Valid values: `prePay`, `postPay`.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Product code
         /// Note: To query the product codes (`BusinessCode`) used in the current month, call <a href="https://intl.cloud.tencent.com/document/product/555/35761?from_cn_redirect=1">DescribeBillSummaryByProduct</a>.
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Cost allocation tag key, which can be customized. This parameter can be used for querying bills after January 2021.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Resource tag value. If it is left empty, there are no records with tag values set under this tag key.
         /// This parameter can be used for querying bills after January 2021.
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
 

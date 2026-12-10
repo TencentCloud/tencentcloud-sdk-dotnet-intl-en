@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessRegionDetial : AbstractModel
+    public class AccessRegionDetial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Region name in Chinese or English
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Value array of the available concurrence
         /// </summary>
-        [JsonProperty("ConcurrentList")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentList")]
         public long?[] ConcurrentList{ get; set; }
 
         /// <summary>
         /// Value array of the available bandwidth
         /// </summary>
-        [JsonProperty("BandwidthList")]
+        [Newtonsoft.Json.JsonProperty("BandwidthList")]
         public long?[] BandwidthList{ get; set; }
 
         /// <summary>
         /// Region where the data center locates
         /// </summary>
-        [JsonProperty("RegionArea")]
+        [Newtonsoft.Json.JsonProperty("RegionArea")]
         public string RegionArea{ get; set; }
 
         /// <summary>
         /// Name of the region where the data center locates
         /// </summary>
-        [JsonProperty("RegionAreaName")]
+        [Newtonsoft.Json.JsonProperty("RegionAreaName")]
         public string RegionAreaName{ get; set; }
 
         /// <summary>
         /// Data center type. `dc`: data center; `ec`: edge server.
         /// </summary>
-        [JsonProperty("IDCType")]
+        [Newtonsoft.Json.JsonProperty("IDCType")]
         public string IDCType{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 7th bit: QoS acceleration.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FeatureBitmap")]
+        [Newtonsoft.Json.JsonProperty("FeatureBitmap")]
         public long? FeatureBitmap{ get; set; }
 
 

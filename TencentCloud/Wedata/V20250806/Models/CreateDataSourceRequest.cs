@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataSourceRequest : AbstractModel
+    public class CreateDataSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source item ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Data source name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - TDSQLC
         /// - FileSystem
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -216,37 +214,37 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// ```
         /// </summary>
-        [JsonProperty("ProdConProperties")]
+        [Newtonsoft.Json.JsonProperty("ProdConProperties")]
         public string ProdConProperties{ get; set; }
 
         /// <summary>
         /// Development environment data source configuration info. if the project is in standard mode, this field is required.
         /// </summary>
-        [JsonProperty("DevConProperties")]
+        [Newtonsoft.Json.JsonProperty("DevConProperties")]
         public string DevConProperties{ get; set; }
 
         /// <summary>
         /// Upload data source file in production environment.
         /// </summary>
-        [JsonProperty("ProdFileUpload")]
+        [Newtonsoft.Json.JsonProperty("ProdFileUpload")]
         public DataSourceFileUpload ProdFileUpload{ get; set; }
 
         /// <summary>
         /// Upload the data source file in the development environment.
         /// </summary>
-        [JsonProperty("DevFileUpload")]
+        [Newtonsoft.Json.JsonProperty("DevFileUpload")]
         public DataSourceFileUpload DevFileUpload{ get; set; }
 
         /// <summary>
         /// Data source display name for visual inspection.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Data source description information
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

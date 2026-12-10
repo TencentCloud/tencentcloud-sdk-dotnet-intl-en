@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataTableRequest : AbstractModel
+    public class CreateDataTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The backend provides a dictionary: table type, 1. database table creation, 2. SQL table creation, 3. Excel upload, 4. API connection, 5. Tencent documentation, 6. cloud database, 7. manually enter, 8. join query.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Data table name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// None.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// folder
         /// </summary>
-        [JsonProperty("FoldId")]
+        [Newtonsoft.Json.JsonProperty("FoldId")]
         public ulong? FoldId{ get; set; }
 
         /// <summary>
         /// data source Id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// physical table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// sql statement
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// excel address
         /// </summary>
-        [JsonProperty("ExcelUrl")]
+        [Newtonsoft.Json.JsonProperty("ExcelUrl")]
         public string ExcelUrl{ get; set; }
 
         /// <summary>
         /// configure field
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public TableField[] Fields{ get; set; }
 
         /// <summary>
         /// Multi-table join usage: 1: Data source original table, 2: Local table, 3: Excel table, 4: API table
         /// </summary>
-        [JsonProperty("TableNodeType")]
+        [Newtonsoft.Json.JsonProperty("TableNodeType")]
         public ulong? TableNodeType{ get; set; }
 
         /// <summary>
         /// Original table information for multi-table join
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public JoinSourceTable[] Tables{ get; set; }
 
         /// <summary>
         /// Multi-table join association information
         /// </summary>
-        [JsonProperty("Joins")]
+        [Newtonsoft.Json.JsonProperty("Joins")]
         public JoinRelation[] Joins{ get; set; }
 
         /// <summary>
         /// Additional info, such as api data source info and Tencent document access info
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// whether
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// dependent async transaction id
         /// </summary>
-        [JsonProperty("ParentTranId")]
+        [Newtonsoft.Json.JsonProperty("ParentTranId")]
         public string ParentTranId{ get; set; }
 
         /// <summary>
         /// API data source configuration
         /// </summary>
-        [JsonProperty("ApiDatasourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ApiDatasourceConfig")]
         public ApiDatasourceConfig ApiDatasourceConfig{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamCreateDTO[] ParamList{ get; set; }
 
         /// <summary>
         /// dlc advanced parameter
         /// </summary>
-        [JsonProperty("DlcExtInfo")]
+        [Newtonsoft.Json.JsonProperty("DlcExtInfo")]
         public string DlcExtInfo{ get; set; }
 
         /// <summary>
         /// Query database required or not
         /// </summary>
-        [JsonProperty("QueryDbData")]
+        [Newtonsoft.Json.JsonProperty("QueryDbData")]
         public string QueryDbData{ get; set; }
 
         /// <summary>
         /// Table remark
         /// </summary>
-        [JsonProperty("TableComment")]
+        [Newtonsoft.Json.JsonProperty("TableComment")]
         public string TableComment{ get; set; }
 
         /// <summary>
         /// Whether to query field remarks
         /// </summary>
-        [JsonProperty("QueryFieldRemark")]
+        [Newtonsoft.Json.JsonProperty("QueryFieldRemark")]
         public long? QueryFieldRemark{ get; set; }
 
         /// <summary>
         /// Field remarks list
         /// </summary>
-        [JsonProperty("FieldRemarkList")]
+        [Newtonsoft.Json.JsonProperty("FieldRemarkList")]
         public FieldRemarkDTO[] FieldRemarkList{ get; set; }
 
 

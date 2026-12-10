@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationOverviewNode : AbstractModel
+    public class AllocationOverviewNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cost allocation unit ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Name of a cost allocation unit
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Unique identifier of a cost allocation unit
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 2 - Only collection rules exist.
         /// 3 - Only allocation rules exist.
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public ulong? Symbol{ get; set; }
 
         /// <summary>
         /// Detailed monthly overview of a sub-unit
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public AllocationOverviewNode[] Children{ get; set; }
 
         /// <summary>
         /// Monthly overview amount details of a cost allocation bill
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public AllocationMonthOverviewDetail Detail{ get; set; }
 
 

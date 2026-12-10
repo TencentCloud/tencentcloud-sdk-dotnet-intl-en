@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageOperation : AbstractModel
+    public class ImageOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>CenterCut: image cropping;</li>
         /// <li>Blur: fuzzily process an image.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Image thumbnail processing. This parameter is valid only when Type is Scale.
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public ImageScale Scale{ get; set; }
 
         /// <summary>
         /// Image crop processing. Valid only when Type is CenterCut.
         /// </summary>
-        [JsonProperty("CenterCut")]
+        [Newtonsoft.Json.JsonProperty("CenterCut")]
         public ImageCenterCut CenterCut{ get; set; }
 
         /// <summary>
         /// Blur the image. This parameter is valid only when Type is Blur.
         /// </summary>
-        [JsonProperty("Blur")]
+        [Newtonsoft.Json.JsonProperty("Blur")]
         public ImageBlur Blur{ get; set; }
 
 

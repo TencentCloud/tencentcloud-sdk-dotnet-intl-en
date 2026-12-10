@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTopicRequest : AbstractModel
+    public class CreateTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment (namespace) name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic name, which can contain up to 64 letters, digits, hyphens, and underscores.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// The input parameter is 1, which means creating a non-partitioned topic with no partition. if the input parameter is greater than 1, it indicates the number of partitions for a partitioned topic, and the maximum cannot exceed 32.
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public ulong? Partitions{ get; set; }
 
         /// <summary>
         /// Pulsar cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters).
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 3: Retry letter topic;
         /// 4: Dead letter topic.
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public ulong? TopicType{ get; set; }
 
         /// <summary>
@@ -72,49 +70,49 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// `2`: Persistent and non-partitioned
         /// `3`: Persistent and partitioned
         /// </summary>
-        [JsonProperty("PulsarTopicType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicType")]
         public long? PulsarTopicType{ get; set; }
 
         /// <summary>
         /// Retention period for unconsumed messages in seconds. value ranges from 60 seconds to 15 days.
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public ulong? MsgTTL{ get; set; }
 
         /// <summary>
         /// Default if not passed is native policy. DefaultPolicy means when the subscription reaches the maximum unacknowledged messages of 5000, the server will stop pushing messages to all consumers under the current subscription. DynamicPolicy means dynamically adjust the maximum unacknowledged messages of the subscription, with the specific quota being the maximum between 5000 and the number of consumers multiplied by 20. the default maximum unacknowledged message count per consumer is 20. exceeding this limit only affects that consumer and does not affect other consumers.
         /// </summary>
-        [JsonProperty("UnackPolicy")]
+        [Newtonsoft.Json.JsonProperty("UnackPolicy")]
         public string UnackPolicy{ get; set; }
 
         /// <summary>
         /// Whether exception consumer isolation is enabled.
         /// </summary>
-        [JsonProperty("IsolateConsumerEnable")]
+        [Newtonsoft.Json.JsonProperty("IsolateConsumerEnable")]
         public bool? IsolateConsumerEnable{ get; set; }
 
         /// <summary>
         /// Specifies the consumer Ack timeout period in seconds. value range: 60-(3600*24).
         /// </summary>
-        [JsonProperty("AckTimeOut")]
+        [Newtonsoft.Json.JsonProperty("AckTimeOut")]
         public long? AckTimeOut{ get; set; }
 
         /// <summary>
         /// Pulsar topic message Type 0: composite message 1: regular message 2: delayed message
         /// </summary>
-        [JsonProperty("PulsarTopicMessageType")]
+        [Newtonsoft.Json.JsonProperty("PulsarTopicMessageType")]
         public long? PulsarTopicMessageType{ get; set; }
 
         /// <summary>
         /// Theme tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// defaultPolicy/timingwheelPolicy defaults to the community edition delayed message delivery policy if not passed
         /// </summary>
-        [JsonProperty("DelayMessagePolicy")]
+        [Newtonsoft.Json.JsonProperty("DelayMessagePolicy")]
         public string DelayMessagePolicy{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEnterpriseSecurityGroupRuleRequest : AbstractModel
+    public class ModifyEnterpriseSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UUID of the rule, which can be obtained by querying the rule list
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public ulong? RuleUuid{ get; set; }
 
         /// <summary>
         /// Modification type. Values: `0` (Modify rule content), `1` (Toggle on/off a rule) and `2` (Toggle on/off all rules)
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public ulong? ModifyType{ get; set; }
 
         /// <summary>
         /// The new rule content you want. It’s only required when you want to modify the rule content (`ModifyType=0`)
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SecurityGroupRule Data{ get; set; }
 
         /// <summary>
         /// `0`: Do not enable; `1`: Enable
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
 

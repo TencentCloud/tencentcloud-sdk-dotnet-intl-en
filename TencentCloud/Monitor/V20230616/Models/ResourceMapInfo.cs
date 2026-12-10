@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceMapInfo : AbstractModel
+    public class ResourceMapInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Resource map ID</p>
         /// </summary>
-        [JsonProperty("ResourceMapId")]
+        [Newtonsoft.Json.JsonProperty("ResourceMapId")]
         public string ResourceMapId{ get; set; }
 
         /// <summary>
         /// <p>Resource map name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Resource map description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Total number of instances</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
 

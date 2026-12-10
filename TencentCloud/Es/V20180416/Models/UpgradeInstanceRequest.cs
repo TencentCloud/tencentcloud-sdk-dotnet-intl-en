@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceRequest : AbstractModel
+    public class UpgradeInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Target ES version. Valid values: "6.4.3", "6.8.2", "7.5.1", "7.10.1", and "7.14.2".
         /// </summary>
-        [JsonProperty("EsVersion")]
+        [Newtonsoft.Json.JsonProperty("EsVersion")]
         public string EsVersion{ get; set; }
 
         /// <summary>
         /// Whether to perform an upgrade check only. Default value: false.
         /// </summary>
-        [JsonProperty("CheckOnly")]
+        [Newtonsoft.Json.JsonProperty("CheckOnly")]
         public bool? CheckOnly{ get; set; }
 
         /// <summary>
         /// Target business feature version: <li>oss open source edition</li><li>basic edition</li>Currently used only when upgrading from 5.6.4 to 6.x. Default value: basic
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// Whether xpack security authentication is enabled for basic version 6.8 (and above versions)<li>1: not enabled</li><li>2: enabled</li>
         /// </summary>
-        [JsonProperty("BasicSecurityType")]
+        [Newtonsoft.Json.JsonProperty("BasicSecurityType")]
         public ulong? BasicSecurityType{ get; set; }
 
         /// <summary>
         /// Upgrade method: <li>scale blue-green change</li><li>restart rolling restart</li>Default value: scale
         /// </summary>
-        [JsonProperty("UpgradeMode")]
+        [Newtonsoft.Json.JsonProperty("UpgradeMode")]
         public string UpgradeMode{ get; set; }
 
         /// <summary>
         /// Whether to back up the cluster before upgrading the version. By default, no backup is performed.
         /// </summary>
-        [JsonProperty("CosBackup")]
+        [Newtonsoft.Json.JsonProperty("CosBackup")]
         public bool? CosBackup{ get; set; }
 
         /// <summary>
         /// In rolling mode, whether to skip the check and perform a forced reboot. Default value: false
         /// </summary>
-        [JsonProperty("SkipCheckForceRestart")]
+        [Newtonsoft.Json.JsonProperty("SkipCheckForceRestart")]
         public bool? SkipCheckForceRestart{ get; set; }
 
         /// <summary>
         /// Parameter for delayed cvm launch
         /// </summary>
-        [JsonProperty("CvmDelayOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("CvmDelayOnlineTime")]
         public ulong? CvmDelayOnlineTime{ get; set; }
 
         /// <summary>
         /// Number of concurrent shard migrations
         /// </summary>
-        [JsonProperty("ShardAllocationConcurrents")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationConcurrents")]
         public ulong? ShardAllocationConcurrents{ get; set; }
 
         /// <summary>
         /// Shard migration concurrency speed
         /// </summary>
-        [JsonProperty("ShardAllocationBytes")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationBytes")]
         public ulong? ShardAllocationBytes{ get; set; }
 
         /// <summary>
         /// Whether to enable the placement group asynchronous task
         /// </summary>
-        [JsonProperty("EnableScheduleRecoverGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleRecoverGroup")]
         public bool? EnableScheduleRecoverGroup{ get; set; }
 
         /// <summary>
         /// Time period of the async task for the placement group
         /// </summary>
-        [JsonProperty("EnableScheduleOperationDuration")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleOperationDuration")]
         public EnableScheduleOperationDuration EnableScheduleOperationDuration{ get; set; }
 
 

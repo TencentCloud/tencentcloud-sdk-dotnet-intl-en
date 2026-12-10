@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetHealthStatusInfo : AbstractModel
+    public class TargetHealthStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backend service health status. If DescribeListenerHealthStatus returns only unhealthy backends, this value is UnHealthy.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Backend service instance ID. For a CVM instance, the format is "ins-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// Backend target service IP.
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
         /// <summary>
         /// Backend server port.
         /// </summary>
-        [JsonProperty("TargetPort")]
+        [Newtonsoft.Json.JsonProperty("TargetPort")]
         public ulong? TargetPort{ get; set; }
 
 

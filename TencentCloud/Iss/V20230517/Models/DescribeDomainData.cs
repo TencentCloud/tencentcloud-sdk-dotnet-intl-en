@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainData : AbstractModel
+    public class DescribeDomainData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Playback domain
         /// </summary>
-        [JsonProperty("PlayDomain")]
+        [Newtonsoft.Json.JsonProperty("PlayDomain")]
         public string PlayDomain{ get; set; }
 
         /// <summary>
         /// CNAME record value
         /// </summary>
-        [JsonProperty("InternalDomain")]
+        [Newtonsoft.Json.JsonProperty("InternalDomain")]
         public string InternalDomain{ get; set; }
 
         /// <summary>
         /// Whether to upload a certificate (0: No, 1: Yes)
         /// </summary>
-        [JsonProperty("HaveCert")]
+        [Newtonsoft.Json.JsonProperty("HaveCert")]
         public long? HaveCert{ get; set; }
 
         /// <summary>
         /// Service node ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Service node name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Certificate ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Domain type. 0: Pull streaming domain name; 1: Streaming domain
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
 

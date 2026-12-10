@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MatchCodeAttr : AbstractModel
+    public class MatchCodeAttr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchCode
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
 

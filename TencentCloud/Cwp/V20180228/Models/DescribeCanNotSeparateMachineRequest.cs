@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCanNotSeparateMachineRequest : AbstractModel
+    public class DescribeCanNotSeparateMachineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// An array of event IDs that need to be modified, and batch operation is supported.
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// Whether to update all, i.e. whether to operate on all events; this parameter is invalid when IDs are not left blank.
         /// </summary>
-        [JsonProperty("UpdateAll")]
+        [Newtonsoft.Json.JsonProperty("UpdateAll")]
         public bool? UpdateAll{ get; set; }
 
         /// <summary>
         /// Excluded event ID: When operating on all events, this ID needs to be excluded.
         /// </summary>
-        [JsonProperty("ExcludeId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeId")]
         public ulong?[] ExcludeId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>CreateEndTime - String - required: no - filter by creation time - end time</li>
         /// <li>Status - String - required: no - status for filtering: 4: pending; 5: trusted; 6: isolated; 10: isolating; 11: canceling isolation</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

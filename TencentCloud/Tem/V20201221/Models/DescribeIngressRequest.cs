@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIngressRequest : AbstractModel
+    public class DescribeIngressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tem namespaceId
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// EKS namespace name
         /// </summary>
-        [JsonProperty("EksNamespace")]
+        [Newtonsoft.Json.JsonProperty("EksNamespace")]
         public string EksNamespace{ get; set; }
 
         /// <summary>
         /// Ingress rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Source channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
 

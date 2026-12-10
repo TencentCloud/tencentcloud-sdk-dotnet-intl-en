@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetInfoResponse : AbstractModel
+    public class DescribeAssetInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of Hosts
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public ulong? MachineCount{ get; set; }
 
         /// <summary>
         /// Number of Accounts
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// Number of ports
         /// </summary>
-        [JsonProperty("PortCount")]
+        [Newtonsoft.Json.JsonProperty("PortCount")]
         public ulong? PortCount{ get; set; }
 
         /// <summary>
         /// Number of Processes
         /// </summary>
-        [JsonProperty("ProcessCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessCount")]
         public ulong? ProcessCount{ get; set; }
 
         /// <summary>
         /// Number of software
         /// </summary>
-        [JsonProperty("SoftwareCount")]
+        [Newtonsoft.Json.JsonProperty("SoftwareCount")]
         public ulong? SoftwareCount{ get; set; }
 
         /// <summary>
         /// Number of databases
         /// </summary>
-        [JsonProperty("DatabaseCount")]
+        [Newtonsoft.Json.JsonProperty("DatabaseCount")]
         public ulong? DatabaseCount{ get; set; }
 
         /// <summary>
         /// Number of web applications
         /// </summary>
-        [JsonProperty("WebAppCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppCount")]
         public ulong? WebAppCount{ get; set; }
 
         /// <summary>
         /// Number of web frameworks
         /// </summary>
-        [JsonProperty("WebFrameCount")]
+        [Newtonsoft.Json.JsonProperty("WebFrameCount")]
         public ulong? WebFrameCount{ get; set; }
 
         /// <summary>
         /// Number of web services
         /// </summary>
-        [JsonProperty("WebServiceCount")]
+        [Newtonsoft.Json.JsonProperty("WebServiceCount")]
         public ulong? WebServiceCount{ get; set; }
 
         /// <summary>
         /// Number of web sites
         /// </summary>
-        [JsonProperty("WebLocationCount")]
+        [Newtonsoft.Json.JsonProperty("WebLocationCount")]
         public ulong? WebLocationCount{ get; set; }
 
         /// <summary>
         /// New accounts today
         /// </summary>
-        [JsonProperty("AccountNewCount")]
+        [Newtonsoft.Json.JsonProperty("AccountNewCount")]
         public long? AccountNewCount{ get; set; }
 
         /// <summary>
         /// New ports today
         /// </summary>
-        [JsonProperty("PortNewCount")]
+        [Newtonsoft.Json.JsonProperty("PortNewCount")]
         public long? PortNewCount{ get; set; }
 
         /// <summary>
         /// New processes today
         /// </summary>
-        [JsonProperty("ProcessNewCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessNewCount")]
         public long? ProcessNewCount{ get; set; }
 
         /// <summary>
         /// New software today
         /// </summary>
-        [JsonProperty("SoftwareNewCount")]
+        [Newtonsoft.Json.JsonProperty("SoftwareNewCount")]
         public long? SoftwareNewCount{ get; set; }
 
         /// <summary>
         /// New databases today
         /// </summary>
-        [JsonProperty("DatabaseNewCount")]
+        [Newtonsoft.Json.JsonProperty("DatabaseNewCount")]
         public long? DatabaseNewCount{ get; set; }
 
         /// <summary>
         /// New web applications today
         /// </summary>
-        [JsonProperty("WebAppNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebAppNewCount")]
         public long? WebAppNewCount{ get; set; }
 
         /// <summary>
         /// New web frameworks today
         /// </summary>
-        [JsonProperty("WebFrameNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebFrameNewCount")]
         public long? WebFrameNewCount{ get; set; }
 
         /// <summary>
         /// New web services today
         /// </summary>
-        [JsonProperty("WebServiceNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebServiceNewCount")]
         public long? WebServiceNewCount{ get; set; }
 
         /// <summary>
         /// New web sites today
         /// </summary>
-        [JsonProperty("WebLocationNewCount")]
+        [Newtonsoft.Json.JsonProperty("WebLocationNewCount")]
         public long? WebLocationNewCount{ get; set; }
 
         /// <summary>
         /// New hosts today
         /// </summary>
-        [JsonProperty("MachineNewCount")]
+        [Newtonsoft.Json.JsonProperty("MachineNewCount")]
         public long? MachineNewCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginGroup : AbstractModel
+    public class OriginGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Origin server group name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,37 +39,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>GENERAL: general origin group;</li>
         /// <li>HTTP: HTTP-specific origin group.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Origin server record information.
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public OriginRecord[] Records{ get; set; }
 
         /// <summary>
         /// List of instances that reference the origin group.	
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public OriginGroupReference[] References{ get; set; }
 
         /// <summary>
         /// Origin group creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Origin-pull group update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Origin-pull Host Header.
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostNameSettings : AbstractModel
+    public class HostNameSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>Windows instances are not supported.</li> 
         /// <li>Instances of other types (e.g., Linux): The length of the character should be within the range of [2, 42]. Multiple dots (.) are allowed. Each segment between dot marks can consist of letters (case-insensitive), digits, and hyphens (-). Using only digits is not allowed.</li>
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>ORIGINAL: AS passes HostName filled in the input parameters to CVM. CVM may append serial numbers to HostName, which can result in conflicts with HostName of instances in the scaling group.</li> 
         /// <li> UNIQUE: HostName filled in the input parameters acts as a prefix for the HostName. AS and CVM will expand this prefix to ensure that HostName of the instance in the scaling group is unique.</li>
         /// </summary>
-        [JsonProperty("HostNameStyle")]
+        [Newtonsoft.Json.JsonProperty("HostNameStyle")]
         public string HostNameStyle{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>Windows instances are not supported.</li> 
         /// <li>Instances of other types (e.g., Linux): The length of the character should be within the range of [1, 39], and the combined length with HostName should not exceed 41. Multiple dots (.) are allowed. Each segment between dots can consist of letters (case-insensitive), digits, and hyphens (-).</li>
         /// </summary>
-        [JsonProperty("HostNameSuffix")]
+        [Newtonsoft.Json.JsonProperty("HostNameSuffix")]
         public string HostNameSuffix{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.As.V20180419.Models
         /// - Specifies the delimiter as a hyphen (-), with the final concatenation as testGpu4090-007-server.
         /// - Delimiter is an empty string, finally concatenated as testGpu4090007server.
         /// </summary>
-        [JsonProperty("HostNameDelimiter")]
+        [Newtonsoft.Json.JsonProperty("HostNameDelimiter")]
         public string HostNameDelimiter{ get; set; }
 
 

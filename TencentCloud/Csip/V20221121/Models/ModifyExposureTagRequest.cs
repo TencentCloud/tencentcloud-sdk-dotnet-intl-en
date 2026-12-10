@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyExposureTagRequest : AbstractModel
+    public class ModifyExposureTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Boundary analysis ID set
+        /// <p>Set of cloud boundary analysis IDs.</p>
         /// </summary>
-        [JsonProperty("ExposureIDs")]
+        [Newtonsoft.Json.JsonProperty("ExposureIDs")]
         public ulong?[] ExposureIDs{ get; set; }
 
         /// <summary>
-        /// Tag.
+        /// <p>Tag.</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
-        /// Remarks
+        /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

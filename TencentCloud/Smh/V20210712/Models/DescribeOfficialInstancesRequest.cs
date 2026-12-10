@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOfficialInstancesRequest : AbstractModel
+    public class DescribeOfficialInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies whether to query the super admin account bound to the instance. default value is false.
         /// </summary>
-        [JsonProperty("SuperAdminAccount")]
+        [Newtonsoft.Json.JsonProperty("SuperAdminAccount")]
         public bool? SuperAdminAccount{ get; set; }
 
         /// <summary>
         /// Specifies one or more instance ids for querying, with a maximum of 100 per request.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Page number, int, used in conjunction with PageSize. default value is 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page, integer, used in conjunction with PageNumber. default value is 20. maximum value is 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Specifies the column to sort.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting method.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// Specifies the filter type for renewal management.
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// Specifies whether the super admin account is bound to a mobile number.
         /// </summary>
-        [JsonProperty("BindPhone")]
+        [Newtonsoft.Json.JsonProperty("BindPhone")]
         public bool? BindPhone{ get; set; }
 
 

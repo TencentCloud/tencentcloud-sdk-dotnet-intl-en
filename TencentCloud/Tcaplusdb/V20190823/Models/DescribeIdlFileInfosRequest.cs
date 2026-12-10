@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdlFileInfosRequest : AbstractModel
+    public class DescribeIdlFileInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster where a file resides
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// ID of the table group where a file resides
         /// </summary>
-        [JsonProperty("TableGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TableGroupIds")]
         public string[] TableGroupIds{ get; set; }
 
         /// <summary>
         /// File ID list
         /// </summary>
-        [JsonProperty("IdlFileIds")]
+        [Newtonsoft.Json.JsonProperty("IdlFileIds")]
         public string[] IdlFileIds{ get; set; }
 
         /// <summary>
         /// Query list offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results in query list
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

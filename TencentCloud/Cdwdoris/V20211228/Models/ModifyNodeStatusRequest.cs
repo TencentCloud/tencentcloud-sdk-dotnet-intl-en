@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNodeStatusRequest : AbstractModel
+    public class ModifyNodeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID, such as cdwch-xxxx
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node information
         /// </summary>
-        [JsonProperty("NodeInfos")]
+        [Newtonsoft.Json.JsonProperty("NodeInfos")]
         public NodeInfos[] NodeInfos{ get; set; }
 
         /// <summary>
         /// Node operation
         /// </summary>
-        [JsonProperty("OperationCode")]
+        [Newtonsoft.Json.JsonProperty("OperationCode")]
         public string OperationCode{ get; set; }
 
         /// <summary>
         /// Timeout period (s)
         /// </summary>
-        [JsonProperty("RestartTimeOut")]
+        [Newtonsoft.Json.JsonProperty("RestartTimeOut")]
         public string RestartTimeOut{ get; set; }
 
 

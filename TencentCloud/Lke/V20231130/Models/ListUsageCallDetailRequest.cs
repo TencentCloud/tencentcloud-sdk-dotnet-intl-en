@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListUsageCallDetailRequest : AbstractModel
+    public class ListUsageCallDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model identifier.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Page number.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Uin list.
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string[] UinAccount{ get; set; }
 
         /// <summary>
         /// Application ID list.
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// Call type list.
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public string CallType{ get; set; }
 
         /// <summary>
         /// Filter sub-scenario.
         /// </summary>
-        [JsonProperty("SubScenes")]
+        [Newtonsoft.Json.JsonProperty("SubScenes")]
         public string[] SubScenes{ get; set; }
 
         /// <summary>
         /// Application Type (knowledge_qa: Knowledge Q&A Application Management, shared_knowledge: Shared Knowledge Base)
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Custom tag corresponding to bill details
         /// </summary>
-        [JsonProperty("BillingTag")]
+        [Newtonsoft.Json.JsonProperty("BillingTag")]
         public string BillingTag{ get; set; }
 
         /// <summary>
         /// Space ID
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// Start timestamp, unit: seconds
         /// </summary>
-        [JsonProperty("StatStartTime")]
+        [Newtonsoft.Json.JsonProperty("StatStartTime")]
         public long? StatStartTime{ get; set; }
 
         /// <summary>
         /// Start timestamp, unit: seconds
         /// </summary>
-        [JsonProperty("StatEndTime")]
+        [Newtonsoft.Json.JsonProperty("StatEndTime")]
         public long? StatEndTime{ get; set; }
 
 

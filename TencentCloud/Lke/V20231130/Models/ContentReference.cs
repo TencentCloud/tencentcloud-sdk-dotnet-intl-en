@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContentReference : AbstractModel
+    public class ContentReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source index ID
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
         /// <summary>
         /// Reference source name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 2: Document fragment
         /// 4: Online retrieved content
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Document fragment reference
         /// </summary>
-        [JsonProperty("DocRefer")]
+        [Newtonsoft.Json.JsonProperty("DocRefer")]
         public DocReference DocRefer{ get; set; }
 
         /// <summary>
         /// QA reference
         /// </summary>
-        [JsonProperty("QaRefer")]
+        [Newtonsoft.Json.JsonProperty("QaRefer")]
         public QaReference QaRefer{ get; set; }
 
         /// <summary>
         /// Reference information for online retrieval content
         /// </summary>
-        [JsonProperty("WebSearchRefer")]
+        [Newtonsoft.Json.JsonProperty("WebSearchRefer")]
         public WebSearchReference WebSearchRefer{ get; set; }
 
 

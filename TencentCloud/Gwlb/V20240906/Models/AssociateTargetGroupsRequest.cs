@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateTargetGroupsRequest : AbstractModel
+    public class AssociateTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Binding relationship array. A single request supports up to 20 items.
         /// </summary>
-        [JsonProperty("Associations")]
+        [Newtonsoft.Json.JsonProperty("Associations")]
         public TargetGroupAssociation[] Associations{ get; set; }
 
 

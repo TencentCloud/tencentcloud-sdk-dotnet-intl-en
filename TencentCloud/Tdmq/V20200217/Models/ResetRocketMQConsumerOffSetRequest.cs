@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetRocketMQConsumerOffSetRequest : AbstractModel
+    public class ResetRocketMQConsumerOffSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// namespace. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Consumer group name.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Reset method. 0: Start from the latest offset; 1: Start from specified time point.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Topic name.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Reset the specified timestamp. This parameter is valid only when Type is 1, in milliseconds.
         /// </summary>
-        [JsonProperty("ResetTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ResetTimestamp")]
         public ulong? ResetTimestamp{ get; set; }
 
         /// <summary>
         /// Whether the reset flag is retry topic.
         /// </summary>
-        [JsonProperty("RetryFlag")]
+        [Newtonsoft.Json.JsonProperty("RetryFlag")]
         public bool? RetryFlag{ get; set; }
 
 

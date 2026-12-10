@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetHealth : AbstractModel
+    public class TargetHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private IP of the target
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Port bound to the target
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Current health status. true: healthy; false: unhealthy.
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public bool? HealthStatus{ get; set; }
 
         /// <summary>
         /// Instance ID of the target, such as ins-12345678
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
         /// Describes the detailed information of the current health status. for example: Alive, Dead, Unknown, Close. Alive status is healthy, Dead state is abnormal, Unknown status includes not started, checking, Unknown status, Close means health check disabled or listener status stop.
         /// </summary>
-        [JsonProperty("HealthStatusDetail")]
+        [Newtonsoft.Json.JsonProperty("HealthStatusDetail")]
         public string HealthStatusDetail{ get; set; }
 
         /// <summary>
         /// (**This parameter will be disused soon. Please use `HealthStatusDetail` instead.**) Details of the current health status. Values: `Alive` (healthy), `Dead` (abnormal), `Unknown` (Health check not started/checking/unknown status)
         /// </summary>
-        [JsonProperty("HealthStatusDetial")]
+        [Newtonsoft.Json.JsonProperty("HealthStatusDetial")]
         [System.Obsolete]
         public string HealthStatusDetial{ get; set; }
 
         /// <summary>
         /// Target group unique ID.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// Specifies the weight of the Target.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

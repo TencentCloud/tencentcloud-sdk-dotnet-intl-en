@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTablesRequest : AbstractModel
+    public class DescribeTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster where the table to be queried resides
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// List of IDs of the table groups where the table to be queried resides
         /// </summary>
-        [JsonProperty("TableGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TableGroupIds")]
         public string[] TableGroupIds{ get; set; }
 
         /// <summary>
         /// Information list of tables to be queried. If you need to filter the tables, use the`Filter` parameter.
         /// </summary>
-        [JsonProperty("SelectedTables")]
+        [Newtonsoft.Json.JsonProperty("SelectedTables")]
         public SelectedTableInfoNew[] SelectedTables{ get; set; }
 
         /// <summary>
         /// Filter. Valid values: TableName, TableInstanceId
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Query result offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned query results
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupPlanRequest : AbstractModel
+    public class ModifyBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/api/409/16773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// The earliest time to start a backup
         /// </summary>
-        [JsonProperty("MinBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinBackupStartTime")]
         public string MinBackupStartTime{ get; set; }
 
         /// <summary>
         /// The latest time to start a backup
         /// </summary>
-        [JsonProperty("MaxBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxBackupStartTime")]
         public string MaxBackupStartTime{ get; set; }
 
         /// <summary>
         /// Backup retention period in days. Value range: 7-1830
         /// </summary>
-        [JsonProperty("BaseBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BaseBackupRetentionPeriod")]
         public ulong? BaseBackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// Instance backup period. if by week, format is lowercase english word of week and set at least two days for backup. if by month, format is digits such as ["1","2"].
         /// </summary>
-        [JsonProperty("BackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriod")]
         public string[] BackupPeriod{ get; set; }
 
         /// <summary>
         /// Instance log backup retention duration, with a value range of 7-1830 and a unit of day
         /// </summary>
-        [JsonProperty("LogBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("LogBackupRetentionPeriod")]
         public ulong? LogBackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// Backup plan ID. specifies which backup plan to modify. if left empty, the default backup plan will be modified.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Specifies the name of the backup plan to modify.
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
 

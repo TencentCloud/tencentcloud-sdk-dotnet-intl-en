@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetVpnGatewaysRenewFlagRequest : AbstractModel
+    public class SetVpnGatewaysRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN gateway IDs
         /// </summary>
-        [JsonProperty("VpnGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayIds")]
         public string[] VpnGatewayIds{ get; set; }
 
         /// <summary>
         /// Status of auto-renewal
         /// Values: `0` (Follow original), `1` (Enable auto-renewal), `2` (Disable auto-renewal) 
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// VPNGW type: `IPSEC`, `SSL`
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainRecordInfo : AbstractModel
+    public class DomainRecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Associated playback domain name.
         /// </summary>
-        [JsonProperty("CdnDomain")]
+        [Newtonsoft.Json.JsonProperty("CdnDomain")]
         public string CdnDomain{ get; set; }
 
         /// <summary>
         /// Belonging region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Channel ID.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// The ID of a record
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

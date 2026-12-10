@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APIResource : AbstractModel
+    public class APIResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Resource name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// List of API service IDs associated with the API resource.
         /// </summary>
-        [JsonProperty("APIServiceIds")]
+        [Newtonsoft.Json.JsonProperty("APIServiceIds")]
         public string[] APIServiceIds{ get; set; }
 
         /// <summary>
         /// Resource path.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Request method list. Supports the following values: GET, POST, PUT, HEAD, PATCH, OPTIONS, DELETE.
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// Specific content of the request content matching rule. It must comply with the expression syntax. For detailed specifications, see the product document.
         /// </summary>
-        [JsonProperty("RequestConstraint")]
+        [Newtonsoft.Json.JsonProperty("RequestConstraint")]
         public string RequestConstraint{ get; set; }
 
 

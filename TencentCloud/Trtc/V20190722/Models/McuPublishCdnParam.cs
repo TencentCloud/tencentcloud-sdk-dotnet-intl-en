@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuPublishCdnParam : AbstractModel
+    public class McuPublishCdnParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The URLs of the CDNs to relay to.
         /// </summary>
-        [JsonProperty("PublishCdnUrl")]
+        [Newtonsoft.Json.JsonProperty("PublishCdnUrl")]
         public string PublishCdnUrl{ get; set; }
 
         /// <summary>
         /// Whether to relay to Tencent Cloud’s CDN. `0`: Third-party CDN; `1` (default): Tencent Cloud’s CDN. Relaying to a third-party CDN will incur fees. To avoid unexpected charges, we recommend you pass in a specific value. For details, see the API document.
         /// </summary>
-        [JsonProperty("IsTencentCdn")]
+        [Newtonsoft.Json.JsonProperty("IsTencentCdn")]
         public ulong? IsTencentCdn{ get; set; }
 
 

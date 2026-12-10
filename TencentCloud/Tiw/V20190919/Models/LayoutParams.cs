@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LayoutParams : AbstractModel
+    public class LayoutParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream image width. Value range: [2,3000]
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Stream image height. Value range: [2,3000]
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Offset of the top point in the upper-left corner of the current image to the X axis of the top point in the upper-left corner of the canvas. Default value: 0. Value range: [0,3000].
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public long? X{ get; set; }
 
         /// <summary>
         /// Offset of the top point in the upper-left corner of the current image to the Y axis of the top point in the upper-left corner of the canvas. Default value: 0. Value range: [0,3000].
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public long? Y{ get; set; }
 
         /// <summary>
         /// Z-axis position of the image. The default value is 0.
         /// The Z axis determines the overlap sequence of images. The image with the largest z-axis value is at the top layer.
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public long? ZOrder{ get; set; }
 
 

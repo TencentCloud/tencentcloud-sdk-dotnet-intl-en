@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InboundPermission : AbstractModel
+    public class InboundPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start port number. Minimum value: 1025.
         /// </summary>
-        [JsonProperty("FromPort")]
+        [Newtonsoft.Json.JsonProperty("FromPort")]
         public ulong? FromPort{ get; set; }
 
         /// <summary>
         /// IP range. Valid range of the input IPv4 addresses in CIDR format; for example, 0.0.0.0.0/0.
         /// </summary>
-        [JsonProperty("IpRange")]
+        [Newtonsoft.Json.JsonProperty("IpRange")]
         public string IpRange{ get; set; }
 
         /// <summary>
         /// Protocol type: TCP or UDP.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// End port number. Maximum value: 60000.
         /// </summary>
-        [JsonProperty("ToPort")]
+        [Newtonsoft.Json.JsonProperty("ToPort")]
         public ulong? ToPort{ get; set; }
 
 

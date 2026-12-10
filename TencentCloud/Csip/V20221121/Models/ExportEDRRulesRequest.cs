@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportEDRRulesRequest : AbstractModel
+    public class ExportEDRRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria: Name, RuleContent, RuleType, ContentType, Action, Level, DetectMode, DetectType, AttackStage, Status</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Sorting method (case insensitive): ASC for ascending order; DESC for descending order</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Sort column: ModifyTime</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p>
         /// </summary>
-        [JsonProperty("FileOperationRules")]
+        [Newtonsoft.Json.JsonProperty("FileOperationRules")]
         public RuleContentFileOperation FileOperationRules{ get; set; }
 
 

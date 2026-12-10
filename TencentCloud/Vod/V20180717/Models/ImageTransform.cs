@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageTransform : AbstractModel
+    public class ImageTransform : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> Rotate: image rotation.</li>
         /// <li> Flip: image flipping.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
         /// </summary>
-        [JsonProperty("RotateAngle")]
+        [Newtonsoft.Json.JsonProperty("RotateAngle")]
         public float? RotateAngle{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Vertical: Flip vertically, that is, vertically mirrored.</li>
         /// Valid when Type is set to Flip.
         /// </summary>
-        [JsonProperty("Flip")]
+        [Newtonsoft.Json.JsonProperty("Flip")]
         public string Flip{ get; set; }
 
 

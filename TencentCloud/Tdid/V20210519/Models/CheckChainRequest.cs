@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckChainRequest : AbstractModel
+    public class CheckChainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The name of the DID organization.
         /// </summary>
-        [JsonProperty("AgencyName")]
+        [Newtonsoft.Json.JsonProperty("AgencyName")]
         public string AgencyName{ get; set; }
 
 

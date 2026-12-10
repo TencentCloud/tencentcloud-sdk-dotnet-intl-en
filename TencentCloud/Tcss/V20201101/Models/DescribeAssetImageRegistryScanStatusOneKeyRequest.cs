@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageRegistryScanStatusOneKeyRequest : AbstractModel
+    public class DescribeAssetImageRegistryScanStatusOneKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of images for which to get the progress
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public ImageInfo[] Images{ get; set; }
 
         /// <summary>
         /// Whether to get all images
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// List of IDs of images for which to get the progress
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong?[] Id{ get; set; }
 
 

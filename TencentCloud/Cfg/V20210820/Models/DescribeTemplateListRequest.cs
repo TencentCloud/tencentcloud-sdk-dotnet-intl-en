@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTemplateListRequest : AbstractModel
+    public class DescribeTemplateListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination limit.Maximum value:100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Experiment name
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Tag key
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// Status. 1: in use; 2: not in use.
         /// </summary>
-        [JsonProperty("IsUsed")]
+        [Newtonsoft.Json.JsonProperty("IsUsed")]
         public long? IsUsed{ get; set; }
 
         /// <summary>
         /// Tag pair
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// Template library source. 0: self-built; 1: recommended by experts.
         /// </summary>
-        [JsonProperty("TemplateSource")]
+        [Newtonsoft.Json.JsonProperty("TemplateSource")]
         public long? TemplateSource{ get; set; }
 
         /// <summary>
         /// Template ID
         /// </summary>
-        [JsonProperty("TemplateIdList")]
+        [Newtonsoft.Json.JsonProperty("TemplateIdList")]
         public long?[] TemplateIdList{ get; set; }
 
         /// <summary>
         /// Filter parameters
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ActionFilter[] Filters{ get; set; }
 
 

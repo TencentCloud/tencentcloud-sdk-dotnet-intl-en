@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSandboxLLMAuditRuleListRequest : AbstractModel
+    public class DescribeSandboxLLMAuditRuleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Offset. Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Number of items per page. Default value: 10. Maximum value: 200.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria<br>Supported filter items:<br>RuleID: rule ID, used for querying an individual rule<br>RuleName: search by rule name<br>Status: rule status, available values: ON (enable) / OFF (disable)<br>Level: rule level, available values: INFO (notification) / LOW (low risk) / MEDIUM (medium risk) / HIGH (high risk) / CRITICAL (critical)<br>RuleAction: rule action, available values: PASS (blocklist) / BLOCK (block and alarm) / MONITOR (alarm)<br>BelongAssetType: asset type, available values: HOST (host) / CONTAINER (container)</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

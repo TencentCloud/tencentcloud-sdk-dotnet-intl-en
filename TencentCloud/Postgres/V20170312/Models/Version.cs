@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Version : AbstractModel
+    public class Version : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,32 +27,32 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 1. `postgresql` (TencentDB for PostgreSQL)
         /// 2. `mssql_compatible` (MSSQL compatible-TencentDB for PostgreSQL)
         /// </summary>
-        [JsonProperty("DBEngine")]
+        [Newtonsoft.Json.JsonProperty("DBEngine")]
         public string DBEngine{ get; set; }
 
         /// <summary>
         /// Database version, such as 12.4.
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// Database major version, such as 12.
         /// </summary>
-        [JsonProperty("DBMajorVersion")]
+        [Newtonsoft.Json.JsonProperty("DBMajorVersion")]
         public string DBMajorVersion{ get; set; }
 
         /// <summary>
         /// Database kernel version, such as v12.4_r1.3.
         /// </summary>
-        [JsonProperty("DBKernelVersion")]
+        [Newtonsoft.Json.JsonProperty("DBKernelVersion")]
         public string DBKernelVersion{ get; set; }
 
         /// <summary>
         /// List of features supported by the database kernel, such as:
         /// TDE: Supports data encryption.
         /// </summary>
-        [JsonProperty("SupportedFeatureNames")]
+        [Newtonsoft.Json.JsonProperty("SupportedFeatureNames")]
         public string[] SupportedFeatureNames{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// UPGRADE_ONLY: specifies that creation is not allowed. this version is only available for upgrade to a higher version.
         /// DEPRECATED.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// List of versions to which this database version (`DBKernelVersion`) can be upgraded, including minor and major version numbers available for upgrade (complete kernel version format example: v15.1_v1.6).
         /// </summary>
-        [JsonProperty("AvailableUpgradeTarget")]
+        [Newtonsoft.Json.JsonProperty("AvailableUpgradeTarget")]
         public string[] AvailableUpgradeTarget{ get; set; }
 
 

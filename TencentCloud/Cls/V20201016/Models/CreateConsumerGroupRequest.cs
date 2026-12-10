@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsumerGroupRequest : AbstractModel
+    public class CreateConsumerGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the created consumer group
         /// Restriction: Alphanumeric underscore, numbers not allowed at the beginning, length limited to 256.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Consumer heartbeat timeout (seconds).
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// List of log topics included in the created consumer group.
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public string[] Topics{ get; set; }
 
         /// <summary>
         /// Logset ID (the logset to which a log topic belongs).
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
 

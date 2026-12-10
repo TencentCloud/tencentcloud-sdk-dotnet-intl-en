@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRaspRulesRequest : AbstractModel
+    public class ModifyRaspRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID. (Leave it blank during addition, and specify it during editing.)
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Vulnerability ID array.
         /// </summary>
-        [JsonProperty("VulVulsIDs")]
+        [Newtonsoft.Json.JsonProperty("VulVulsIDs")]
         public ulong?[] VulVulsIDs{ get; set; }
 
         /// <summary>
         /// Base64-encoded regular expression for allowlisting requests within a custom request scope. It cannot be left blank unless all requests are to be allowlisted.
         /// </summary>
-        [JsonProperty("URLRegexp")]
+        [Newtonsoft.Json.JsonProperty("URLRegexp")]
         public string URLRegexp{ get; set; }
 
         /// <summary>
         /// Allowlisting method. 0: allowlist requests within a custom request scope; 1: allowlist all requests.
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
 

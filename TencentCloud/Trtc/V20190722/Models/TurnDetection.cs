@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TurnDetection : AbstractModel
+    public class TurnDetection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// If you wish the AI to wait a moment when the user pauses, set SemanticEagerness to low.
         /// Regardless of the mode, it will eventually split and send to a large model for reply.
         /// </summary>
-        [JsonProperty("SemanticEagerness")]
+        [Newtonsoft.Json.JsonProperty("SemanticEagerness")]
         public string SemanticEagerness{ get; set; }
 
 

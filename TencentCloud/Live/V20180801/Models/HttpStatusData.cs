@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpStatusData : AbstractModel
+    public class HttpStatusData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data point in time,
         /// In the format of `yyyy-mm-dd HH:MM:SS`.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Playback status code details.
         /// </summary>
-        [JsonProperty("HttpStatusInfoList")]
+        [Newtonsoft.Json.JsonProperty("HttpStatusInfoList")]
         public HttpStatusInfo[] HttpStatusInfoList{ get; set; }
 
 

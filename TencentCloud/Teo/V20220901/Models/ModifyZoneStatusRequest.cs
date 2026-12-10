@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyZoneStatusRequest : AbstractModel
+    public class ModifyZoneStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> false: enable site;</li>
         /// <li> true: Disable the site.</li>
         /// </summary>
-        [JsonProperty("Paused")]
+        [Newtonsoft.Json.JsonProperty("Paused")]
         public bool? Paused{ get; set; }
 
 

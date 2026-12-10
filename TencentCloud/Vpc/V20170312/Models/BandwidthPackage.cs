@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BandwidthPackage : AbstractModel
+    public class BandwidthPackage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the bandwidth package.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>SINGLEISP_CTCC: CTCC bandwidth package</li>
         /// <li>SINGLEISP_CUCC: CUCC bandwidth package</li>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -50,44 +48,44 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>PEAK_BANDWIDTH_POSTPAID_BY_DAY: Static single-line, Pay-as-you-go - Daily billed</li>
         /// <li>TOP5_POSTPAID_BY_MONTH: Pay-as-you-go - Monthly top 5th, If you need to use this Bglling mode, please submit a ticket</li>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// The name of the bandwidth package.
         /// </summary>
-        [JsonProperty("BandwidthPackageName")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageName")]
         public string BandwidthPackageName{ get; set; }
 
         /// <summary>
         /// The creation time of the bandwidth package, which follows the `ISO8601` standard and uses `UTC` time in the format of `YYYY-MM-DDThh:mm:ssZ`.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// The status of the bandwidth package. Valid values: 'CREATING', 'CREATED', 'DELETING', and 'DELETED'.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The resource information of the bandwidth package.
         /// </summary>
-        [JsonProperty("ResourceSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceSet")]
         public Resource[] ResourceSet{ get; set; }
 
         /// <summary>
         /// The limit of the bandwidth package in Mbps. The value '-1' indicates there is no limit.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Network egress. It defaults to `center_egress1`. Valid values:
         /// center_egress1,center_egress2,center_egress3
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
 

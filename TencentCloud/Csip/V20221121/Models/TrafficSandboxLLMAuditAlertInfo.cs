@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxLLMAuditAlertInfo : AbstractModel
+    public class TrafficSandboxLLMAuditAlertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm record ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Affiliated asset type<br>Enumeration values:<br>HOST: Host<br>CONTAINER: Container</p>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>ID of the hit user rule</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// <p>Name of the hit user rule</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Name of the hit LLM audit system rule</p>
         /// </summary>
-        [JsonProperty("SystemRuleName")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleName")]
         public string SystemRuleName{ get; set; }
 
         /// <summary>
         /// <p>Instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Container ID</p>
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// <p>Container name</p>
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// <p>Risk description of the hit</p>
         /// </summary>
-        [JsonProperty("HitPayload")]
+        [Newtonsoft.Json.JsonProperty("HitPayload")]
         public string HitPayload{ get; set; }
 
         /// <summary>
         /// <p>Hit action<br>Enumeration values:<br>PASS: allowlist<br>BLOCK: block and alarm<br>MONITOR: alarm</p>
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// <p>Alarm level<br>Enumeration values:<br>INFO: notification<br>LOW: low risk<br>MEDIUM: medium risk<br>HIGH: high risk<br>CRITICAL: critical</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>Processing status<br>Enumeration values:<br>PENDING: unprocessed<br>HANDLED: processed<br>IGNORE: ignored<br>PASS: allowlisted<br>BLOCK: blocked</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>First alarm time</p>
         /// </summary>
-        [JsonProperty("FirstAlertTime")]
+        [Newtonsoft.Json.JsonProperty("FirstAlertTime")]
         public string FirstAlertTime{ get; set; }
 
         /// <summary>
         /// <p>Last alarm time</p>
         /// </summary>
-        [JsonProperty("LastAlertTime")]
+        [Newtonsoft.Json.JsonProperty("LastAlertTime")]
         public string LastAlertTime{ get; set; }
 
 

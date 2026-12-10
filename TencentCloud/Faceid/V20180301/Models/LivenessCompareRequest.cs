@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LivenessCompareRequest : AbstractModel
+    public class LivenessCompareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Liveness detection type. Valid values: LIP/ACTION/SILENT.
         /// LIP: numeric mode; ACTION: motion mode; SILENT: silent mode. You need to select a mode to input.
         /// </summary>
-        [JsonProperty("LivenessType")]
+        [Newtonsoft.Json.JsonProperty("LivenessType")]
         public string LivenessType{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 
         /// Either the `ImageUrl` or `ImageBase64` of the image must be provided. If both are provided, only `ImageBase64` will be used.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 
         /// We recommend you store the image in Tencent Cloud, as a Tencent Cloud URL can guarantee higher download speed and stability. The download speed and stability of non-Tencent Cloud URLs may be low.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// Action mode: set this parameter to a custom action sequence (e.g., `2,1` or `1,2`).
         /// Silent mode: do not pass in this parameter.
         /// </summary>
-        [JsonProperty("ValidateData")]
+        [Newtonsoft.Json.JsonProperty("ValidateData")]
         public string ValidateData{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// "BestFrameNum": 2  // Return multiple best screenshots. Value range: [2 10]
         /// }
         /// </summary>
-        [JsonProperty("Optional")]
+        [Newtonsoft.Json.JsonProperty("Optional")]
         public string Optional{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 
         /// Either the `VideoUrl` or `VideoBase64` of the video must be provided. If both are provided, only `VideoBase64` will be used.
         /// </summary>
-        [JsonProperty("VideoBase64")]
+        [Newtonsoft.Json.JsonProperty("VideoBase64")]
         public string VideoBase64{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 
         /// We recommend you store the video in Tencent Cloud, as a Tencent Cloud URL can guarantee higher download speed and stability. The download speed and stability of non-Tencent Cloud URLs may be low.
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
 

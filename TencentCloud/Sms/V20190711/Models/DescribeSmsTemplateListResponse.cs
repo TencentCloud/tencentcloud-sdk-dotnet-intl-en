@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsTemplateListResponse : AbstractModel
+    public class DescribeSmsTemplateListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Response for getting SMS signature information
         /// </summary>
-        [JsonProperty("DescribeTemplateStatusSet")]
+        [Newtonsoft.Json.JsonProperty("DescribeTemplateStatusSet")]
         public DescribeTemplateListStatus[] DescribeTemplateStatusSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionDetail : AbstractModel
+    public class ProtectionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enablement status of each configuration item
         /// </summary>
-        [JsonProperty("ConfigItems")]
+        [Newtonsoft.Json.JsonProperty("ConfigItems")]
         public ProtectionConfigItem[] ConfigItems{ get; set; }
 
         /// <summary>
         /// Number of assets to protect
         /// </summary>
-        [JsonProperty("EligibleAssetCount")]
+        [Newtonsoft.Json.JsonProperty("EligibleAssetCount")]
         public long? EligibleAssetCount{ get; set; }
 
         /// <summary>
         /// Number of protected assets
         /// </summary>
-        [JsonProperty("ProtectedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectedAssetCount")]
         public long? ProtectedAssetCount{ get; set; }
 
         /// <summary>
         /// Coverage percentage.
         /// Value range: [0, 100].
         /// </summary>
-        [JsonProperty("CoveragePercent")]
+        [Newtonsoft.Json.JsonProperty("CoveragePercent")]
         public long? CoveragePercent{ get; set; }
 
         /// <summary>
         /// List of products about to expire
         /// </summary>
-        [JsonProperty("ExpiringProducts")]
+        [Newtonsoft.Json.JsonProperty("ExpiringProducts")]
         public ExpiringProduct[] ExpiringProducts{ get; set; }
 
 

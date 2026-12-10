@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrgNodeRequest : AbstractModel
+    public class UpdateOrgNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization node ID, which is globally unique.
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// Organization node name, which can contain up to 64 characters.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Organization node description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// External ID of the organization node, which is optional and customizable. If this parameter is specified, its uniqueness will be verified.
         /// </summary>
-        [JsonProperty("CustomizedOrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("CustomizedOrgNodeId")]
         public string CustomizedOrgNodeId{ get; set; }
 
 

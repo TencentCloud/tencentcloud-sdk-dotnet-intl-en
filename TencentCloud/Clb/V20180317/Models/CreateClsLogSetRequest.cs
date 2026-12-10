@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClsLogSetRequest : AbstractModel
+    public class CreateClsLogSetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Logset name, which must be unique among all CLS logsets; default value: clb_logset
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// Logset retention period (in days)
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         [System.Obsolete]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// Logset type. Valid values: ACCESS (access logs; default value) and HEALTH (health check logs).
         /// </summary>
-        [JsonProperty("LogsetType")]
+        [Newtonsoft.Json.JsonProperty("LogsetType")]
         public string LogsetType{ get; set; }
 
 

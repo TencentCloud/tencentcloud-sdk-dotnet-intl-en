@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGSubscribeMessageTemplateLibraryKeywordData : AbstractModel
+    public class DescribeMNGSubscribeMessageTemplateLibraryKeywordData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subscription message template library keyword ID.</p>
         /// </summary>
-        [JsonProperty("KeywordId")]
+        [Newtonsoft.Json.JsonProperty("KeywordId")]
         public string KeywordId{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keyword.</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keyword type.</p>
         /// </summary>
-        [JsonProperty("KeywordType")]
+        [Newtonsoft.Json.JsonProperty("KeywordType")]
         public string KeywordType{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keyword default value.</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keyword multilingual list.</p>
         /// </summary>
-        [JsonProperty("KeywordList")]
+        [Newtonsoft.Json.JsonProperty("KeywordList")]
         public I18nItem[] KeywordList{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keywords in multiple languages.</p>
         /// </summary>
-        [JsonProperty("DefaultValueList")]
+        [Newtonsoft.Json.JsonProperty("DefaultValueList")]
         public I18nItem[] DefaultValueList{ get; set; }
 
 

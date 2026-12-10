@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterOrderItem : AbstractModel
+    public class DedicatedClusterOrderItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC type id
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeId")]
         public string DedicatedClusterTypeId{ get; set; }
 
         /// <summary>
         /// List of supported storage types
         /// </summary>
-        [JsonProperty("SupportedStorageType")]
+        [Newtonsoft.Json.JsonProperty("SupportedStorageType")]
         public string[] SupportedStorageType{ get; set; }
 
         /// <summary>
         /// Supported uplink switch transmission rate (GiB)
         /// </summary>
-        [JsonProperty("SupportedUplinkSpeed")]
+        [Newtonsoft.Json.JsonProperty("SupportedUplinkSpeed")]
         public long?[] SupportedUplinkSpeed{ get; set; }
 
         /// <summary>
         /// List of supported instance families
         /// </summary>
-        [JsonProperty("SupportedInstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("SupportedInstanceFamily")]
         public string[] SupportedInstanceFamily{ get; set; }
 
         /// <summary>
         /// Floor weight capacity (KG)
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Power requirements (KW)
         /// </summary>
-        [JsonProperty("PowerDraw")]
+        [Newtonsoft.Json.JsonProperty("PowerDraw")]
         public float? PowerDraw{ get; set; }
 
         /// <summary>
         /// Order status
         /// </summary>
-        [JsonProperty("SubOrderStatus")]
+        [Newtonsoft.Json.JsonProperty("SubOrderStatus")]
         public string SubOrderStatus{ get; set; }
 
         /// <summary>
         /// Order creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Sub-order ID
         /// </summary>
-        [JsonProperty("SubOrderId")]
+        [Newtonsoft.Json.JsonProperty("SubOrderId")]
         public string SubOrderId{ get; set; }
 
         /// <summary>
         /// Number of linked cluster types
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Brief description of type
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Detailed description of type
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Number of CPUs
         /// </summary>
-        [JsonProperty("TotalCpu")]
+        [Newtonsoft.Json.JsonProperty("TotalCpu")]
         public long? TotalCpu{ get; set; }
 
         /// <summary>
         /// Number of memories
         /// </summary>
-        [JsonProperty("TotalMem")]
+        [Newtonsoft.Json.JsonProperty("TotalMem")]
         public long? TotalMem{ get; set; }
 
         /// <summary>
         /// Total GPUs
         /// </summary>
-        [JsonProperty("TotalGpu")]
+        [Newtonsoft.Json.JsonProperty("TotalGpu")]
         public long? TotalGpu{ get; set; }
 
         /// <summary>
         /// English type name
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Type display 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ComputeFormat")]
+        [Newtonsoft.Json.JsonProperty("ComputeFormat")]
         public string ComputeFormat{ get; set; }
 
         /// <summary>
         /// Type family 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TypeFamily")]
+        [Newtonsoft.Json.JsonProperty("TypeFamily")]
         public string TypeFamily{ get; set; }
 
         /// <summary>
         /// 0 for unpaid, 1 for paid 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("SubOrderPayStatus")]
+        [Newtonsoft.Json.JsonProperty("SubOrderPayStatus")]
         public long? SubOrderPayStatus{ get; set; }
 
 

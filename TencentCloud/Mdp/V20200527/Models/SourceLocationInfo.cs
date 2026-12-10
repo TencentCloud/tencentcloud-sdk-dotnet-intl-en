@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceLocationInfo : AbstractModel
+    public class SourceLocationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID, unique identification.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// SourceLocation name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// area.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// BaseUrl information.
         /// </summary>
-        [JsonProperty("BaseUrl")]
+        [Newtonsoft.Json.JsonProperty("BaseUrl")]
         public string BaseUrl{ get; set; }
 
         /// <summary>
         /// Whether to enable patching.
         /// </summary>
-        [JsonProperty("SegmentDeliverEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverEnable")]
         public bool? SegmentDeliverEnable{ get; set; }
 
         /// <summary>
         /// Patch configuration.
         /// </summary>
-        [JsonProperty("SegmentDeliverConf")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverConf")]
         public SegmentDeliverInfo SegmentDeliverConf{ get; set; }
 
         /// <summary>
         /// List of bound live broadcast source ids.
         /// </summary>
-        [JsonProperty("AttachedLiveSources")]
+        [Newtonsoft.Json.JsonProperty("AttachedLiveSources")]
         public string[] AttachedLiveSources{ get; set; }
 
         /// <summary>
         /// List of bound on-demand source ids.
         /// </summary>
-        [JsonProperty("AttachedVodSources")]
+        [Newtonsoft.Json.JsonProperty("AttachedVodSources")]
         public string[] AttachedVodSources{ get; set; }
 
         /// <summary>
         /// Source location creation time, Unix timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Source location last modified time, Unix timestamp.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether to enable package distribution sharding, it is enabled by default.
         /// </summary>
-        [JsonProperty("SegmentDeliverUsePackageEnable")]
+        [Newtonsoft.Json.JsonProperty("SegmentDeliverUsePackageEnable")]
         public bool? SegmentDeliverUsePackageEnable{ get; set; }
 
 

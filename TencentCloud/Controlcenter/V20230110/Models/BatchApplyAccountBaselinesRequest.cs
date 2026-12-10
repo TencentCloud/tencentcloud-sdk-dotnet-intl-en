@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchApplyAccountBaselinesRequest : AbstractModel
+    public class BatchApplyAccountBaselinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member account UIN, which is also the UIN of the account to which the baseline is applied.
         /// </summary>
-        [JsonProperty("MemberUinList")]
+        [Newtonsoft.Json.JsonProperty("MemberUinList")]
         public long?[] MemberUinList{ get; set; }
 
         /// <summary>
         /// List of baseline item configuration information.
         /// </summary>
-        [JsonProperty("BaselineConfigItems")]
+        [Newtonsoft.Json.JsonProperty("BaselineConfigItems")]
         public BaselineConfigItem[] BaselineConfigItems{ get; set; }
 
 

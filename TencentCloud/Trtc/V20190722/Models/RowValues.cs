@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RowValues : AbstractModel
+    public class RowValues : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RowValue")]
+        [Newtonsoft.Json.JsonProperty("RowValue")]
         public long?[] RowValue{ get; set; }
 
         /// <summary>
         /// Data value.
         /// </summary>
-        [JsonProperty("RowValueFloat")]
+        [Newtonsoft.Json.JsonProperty("RowValueFloat")]
         public float?[] RowValueFloat{ get; set; }
 
 

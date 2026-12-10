@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseCDCRequest : AbstractModel
+    public class ModifyDatabaseCDCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of database names
         /// </summary>
-        [JsonProperty("DBNames")]
+        [Newtonsoft.Json.JsonProperty("DBNames")]
         public string[] DBNames{ get; set; }
 
         /// <summary>
         /// Enable or disable CDC. Valid values: `enable`, `disable`
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

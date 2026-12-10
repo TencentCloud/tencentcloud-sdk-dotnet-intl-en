@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlgDetectJS : AbstractModel
+    public class AlgDetectJS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>middle: Medium;</li>
         /// <li>high: high.</li>
         /// </summary>
-        [JsonProperty("WorkLevel")]
+        [Newtonsoft.Json.JsonProperty("WorkLevel")]
         public string WorkLevel{ get; set; }
 
         /// <summary>
         /// Execution mode. The time when js delay execution is triggered. Unit: ms. Default value: 500. Value range: 0–1000.
         /// </summary>
-        [JsonProperty("ExecuteMode")]
+        [Newtonsoft.Json.JsonProperty("ExecuteMode")]
         public long? ExecuteMode{ get; set; }
 
         /// <summary>
         /// Statistical cycle for clients that do not have JS enabled (test not completed). Unit: seconds. Default: 10. Value range: 5–3600.
         /// </summary>
-        [JsonProperty("InvalidStatTime")]
+        [Newtonsoft.Json.JsonProperty("InvalidStatTime")]
         public long? InvalidStatTime{ get; set; }
 
         /// <summary>
         /// Client JS not enabled (test not completed) trigger threshold. Count. Default: 300. Value: 1–100000000.
         /// </summary>
-        [JsonProperty("InvalidThreshold")]
+        [Newtonsoft.Json.JsonProperty("InvalidThreshold")]
         public long? InvalidThreshold{ get; set; }
 
         /// <summary>
         /// Bot proactive feature recognition client behavior validation result.
         /// </summary>
-        [JsonProperty("AlgDetectResults")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectResults")]
         public AlgDetectResult[] AlgDetectResults{ get; set; }
 
 

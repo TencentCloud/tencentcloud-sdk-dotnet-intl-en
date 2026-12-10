@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsymmetricRsaDecryptRequest : AbstractModel
+    public class AsymmetricRsaDecryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique CMK ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Base64-encoded ciphertext encrypted with `PublicKey`
         /// </summary>
-        [JsonProperty("Ciphertext")]
+        [Newtonsoft.Json.JsonProperty("Ciphertext")]
         public string Ciphertext{ get; set; }
 
         /// <summary>
         /// Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
 

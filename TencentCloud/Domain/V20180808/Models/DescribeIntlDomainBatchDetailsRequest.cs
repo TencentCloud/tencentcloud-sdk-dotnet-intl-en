@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlDomainBatchDetailsRequest : AbstractModel
+    public class DescribeIntlDomainBatchDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The log ID.
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public long? LogId{ get; set; }
 
         /// <summary>
         /// The offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// The sort key. Valid values: `Domain`, `UpdateOn`, `Status`
         /// </summary>
-        [JsonProperty("OrderByKey")]
+        [Newtonsoft.Json.JsonProperty("OrderByKey")]
         public string OrderByKey{ get; set; }
 
         /// <summary>
         /// Valid values: `0` (ascending), `1` (descending).
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public long? OrderBy{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnswerInfo : AbstractModel
+    public class AnswerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The username.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The answer. Bits are used to indicate the options chosen. For example, `0x1` indicates that option A is chosen; `0x11` indicates that A and B are chosen, and so on.
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public ulong? Answer{ get; set; }
 
         /// <summary>
         /// The time used.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public ulong? CostTime{ get; set; }
 
         /// <summary>
         /// The user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Whether the answer is correct. `1`: Correct; `0`: Incorrect.
         /// </summary>
-        [JsonProperty("IsCorrect")]
+        [Newtonsoft.Json.JsonProperty("IsCorrect")]
         public ulong? IsCorrect{ get; set; }
 
 

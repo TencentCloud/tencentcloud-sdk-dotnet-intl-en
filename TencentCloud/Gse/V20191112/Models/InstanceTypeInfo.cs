@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeInfo : AbstractModel
+    public class InstanceTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the server type, such as `Standard SA1`
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Specification of the server type, such as `SA1.SMALL1`
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// CPU, in core
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory, in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// The packet sending and receiving capability, in 10k PPS. 
         /// </summary>
-        [JsonProperty("NetworkCard")]
+        [Newtonsoft.Json.JsonProperty("NetworkCard")]
         public ulong? NetworkCard{ get; set; }
 
 

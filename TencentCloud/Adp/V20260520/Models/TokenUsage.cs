@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenUsage : AbstractModel
+    public class TokenUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of completion tokens</p>
         /// </summary>
-        [JsonProperty("CompletionTokens")]
+        [Newtonsoft.Json.JsonProperty("CompletionTokens")]
         public ulong? CompletionTokens{ get; set; }
 
         /// <summary>
         /// <p>Model name</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>prompt token count</p>
         /// </summary>
-        [JsonProperty("PromptTokens")]
+        [Newtonsoft.Json.JsonProperty("PromptTokens")]
         public ulong? PromptTokens{ get; set; }
 
         /// <summary>
         /// <p>Total token count</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
 

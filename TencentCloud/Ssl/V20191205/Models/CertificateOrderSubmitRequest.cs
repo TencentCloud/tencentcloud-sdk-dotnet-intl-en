@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateOrderSubmitRequest : AbstractModel
+    public class CertificateOrderSubmitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Paid SSL certificate ID of materials to be submitted.	
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Whether to delete automatic DNS validation: 0, do not delete; 1, delete; default is do not delete.
         /// </summary>
-        [JsonProperty("DeleteDnsAutoRecord")]
+        [Newtonsoft.Json.JsonProperty("DeleteDnsAutoRecord")]
         public ulong? DeleteDnsAutoRecord{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// DNS: Manually add domain DNS validation. The user needs to manually add the verification value at the DNS service provider.
         /// FILE: Manual domain addition via FILE verification. Users are advised to manually add the specified path FILE to the root directory of the domain site for FILE verification. Either http or https access is sufficient. The domain site must be accessible by overseas certificate authorities. For the specific access allowlist, refer to the console page.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

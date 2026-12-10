@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeSpecInstanceType : AbstractModel
+    public class NodeSpecInstanceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Specifications.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>4</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>8, unit: GB.</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>Sorting order. Smaller values come first.</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// <p>Quantity.</p>
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// <p>Sold-out reason.</p>
         /// </summary>
-        [JsonProperty("SellOutReason")]
+        [Newtonsoft.Json.JsonProperty("SellOutReason")]
         public string SellOutReason{ get; set; }
 
         /// <summary>
         /// <p>System disk.</p>
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public NodeSpecDisk[] SystemDisk{ get; set; }
 
         /// <summary>
         /// <p>Data disk.</p>
         /// </summary>
-        [JsonProperty("DataDisk")]
+        [Newtonsoft.Json.JsonProperty("DataDisk")]
         public NodeSpecDisk[] DataDisk{ get; set; }
 
         /// <summary>
         /// <p>Local data disk.</p>
         /// </summary>
-        [JsonProperty("LocalDataDisk")]
+        [Newtonsoft.Json.JsonProperty("LocalDataDisk")]
         public NodeSpecDisk[] LocalDataDisk{ get; set; }
 
         /// <summary>
         /// <p>Sold-out reason.</p>
         /// </summary>
-        [JsonProperty("SoldOutReason")]
+        [Newtonsoft.Json.JsonProperty("SoldOutReason")]
         public string SoldOutReason{ get; set; }
 
         /// <summary>
         /// <p>Instance family.</p>
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// <p>Node name.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>Node type.</p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>Category.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Category name.</p>
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// <p>Category classification.</p>
         /// </summary>
-        [JsonProperty("FamilyName")]
+        [Newtonsoft.Json.JsonProperty("FamilyName")]
         public string FamilyName{ get; set; }
 
         /// <summary>
         /// <p>CPU type.</p>
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// <p>RunOut: sold out; Less: low inventory; Enough: sufficient inventory</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Original price.</p>
         /// </summary>
-        [JsonProperty("OriginPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginPrice")]
         public float? OriginPrice{ get; set; }
 
         /// <summary>
         /// <p>Purchase duration supported by instance types using the committed use billing mode.</p>
         /// </summary>
-        [JsonProperty("PrepaidUnderwritePeriods")]
+        [Newtonsoft.Json.JsonProperty("PrepaidUnderwritePeriods")]
         public long?[] PrepaidUnderwritePeriods{ get; set; }
 
         /// <summary>
         /// <p>GPU information.</p>
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
         /// <summary>
         /// <p>Number of quotas.</p>
         /// </summary>
-        [JsonProperty("QuotaNum")]
+        [Newtonsoft.Json.JsonProperty("QuotaNum")]
         public long? QuotaNum{ get; set; }
 
         /// <summary>
         /// <p>Quota unit.</p>
         /// </summary>
-        [JsonProperty("QuotaUnit")]
+        [Newtonsoft.Json.JsonProperty("QuotaUnit")]
         public string QuotaUnit{ get; set; }
 
         /// <summary>
         /// <p>Whether a high-performance computing cluster needs to be provided.</p>
         /// </summary>
-        [JsonProperty("NeedHpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("NeedHpcClusterId")]
         public bool? NeedHpcClusterId{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a GPU instance type.</p>
         /// </summary>
-        [JsonProperty("IsGpuInstance")]
+        [Newtonsoft.Json.JsonProperty("IsGpuInstance")]
         public bool? IsGpuInstance{ get; set; }
 
         /// <summary>
         /// <p>GPU resource definition in the Kubernetes scenario.</p>
         /// </summary>
-        [JsonProperty("GpuResourceKey")]
+        [Newtonsoft.Json.JsonProperty("GpuResourceKey")]
         public string GpuResourceKey{ get; set; }
 
         /// <summary>
         /// <p>Number of GPU cards.</p>
         /// </summary>
-        [JsonProperty("GpuNum")]
+        [Newtonsoft.Json.JsonProperty("GpuNum")]
         public long? GpuNum{ get; set; }
 
 

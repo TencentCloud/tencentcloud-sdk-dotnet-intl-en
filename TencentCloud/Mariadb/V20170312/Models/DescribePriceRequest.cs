@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePriceRequest : AbstractModel
+    public class DescribePriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ ID of the purchased instance.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Number of instance nodes, which can be obtained 
         ///  by querying the instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Memory size in GB, which can be obtained 
         ///  by querying the instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Storage capacity in GB. The maximum and minimum storage space can be obtained 
         ///  by querying instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Purchase period in months
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// The number of instances to be purchased. Only one instance is queried for price by default.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Billing type. Valid values: `postpaid` (pay-as-you-go), `prepaid` (yearly/monthly subscription).
         /// </summary>
-        [JsonProperty("Paymode")]
+        [Newtonsoft.Json.JsonProperty("Paymode")]
         public string Paymode{ get; set; }
 
         /// <summary>
@@ -74,13 +72,13 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// `* pent` (cent), 
         /// `* microPent` (microcent).
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

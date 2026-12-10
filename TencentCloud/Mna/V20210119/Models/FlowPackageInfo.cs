@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowPackageInfo : AbstractModel
+    public class FlowPackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique resource ID of the data transfer plan
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// User AppId belonging to the data transfer plan
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
@@ -47,73 +45,73 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 100G: Bind up to 3 devices.
         /// 500G: Bind up to 5 devices.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Traffic packet status. 0: Inactive, 1: Within validity period, 2: Expired.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Purchase time, Unix timestamp format, unit: second
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Effective time, Unix Timestamp Format, unit: second
         /// </summary>
-        [JsonProperty("ActiveTime")]
+        [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public long? ActiveTime{ get; set; }
 
         /// <summary>
         /// Expiration time, Unix Timestamp Format, unit: second
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// Device ID list bound to the data transfer plan
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
         /// <summary>
         /// Total traffic plan capacity (unit: MB)
         /// </summary>
-        [JsonProperty("CapacitySize")]
+        [Newtonsoft.Json.JsonProperty("CapacitySize")]
         public ulong? CapacitySize{ get; set; }
 
         /// <summary>
         /// Remaining data transfer plan, unit: MB
         /// </summary>
-        [JsonProperty("CapacityRemain")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemain")]
         public ulong? CapacityRemain{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. true represents auto-renewal, false represents no auto-renewal.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public bool? RenewFlag{ get; set; }
 
         /// <summary>
         /// Resource package change status: 0: No change; 1: Changing; 2: Changed or renewed
         /// </summary>
-        [JsonProperty("ModifyStatus")]
+        [Newtonsoft.Json.JsonProperty("ModifyStatus")]
         public long? ModifyStatus{ get; set; }
 
         /// <summary>
         /// Traffic truncation flag. true to enable traffic truncation, false to disable traffic truncation.
         /// </summary>
-        [JsonProperty("TruncFlag")]
+        [Newtonsoft.Json.JsonProperty("TruncFlag")]
         public bool? TruncFlag{ get; set; }
 
         /// <summary>
         /// Precise remaining data transfer plan, unit: MB
         /// </summary>
-        [JsonProperty("CapacityRemainPrecise")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemainPrecise")]
         public ulong? CapacityRemainPrecise{ get; set; }
 
 

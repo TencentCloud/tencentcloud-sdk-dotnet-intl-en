@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkInput : AbstractModel
+    public class WatermarkInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Text content, up to 100 characters. Fill in only when the watermark type is text watermark.
         /// Text watermarks do not support watermarking screenshots.
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
         /// <summary>
         /// SVG content. Length not exceeding 2,000,000 characters. Fill in only when the watermark type is SVG watermark.
         /// SVG watermark does not support screenshot watermarking.
         /// </summary>
-        [JsonProperty("SvgContent")]
+        [Newtonsoft.Json.JsonProperty("SvgContent")]
         public string SvgContent{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If the value is greater than 0 (for example, n), a watermark will appear at second n of a video.</li>
         /// <li>When the value is less than 0 (assuming -n), the watermark appears n seconds before the end of the video.</li>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If the value is greater than 0 (for example, n), a watermark will disappear at second n.</li>
         /// <li>When the value is less than 0 (assuming -n), the watermark persists until n seconds before the end of a video.</li>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

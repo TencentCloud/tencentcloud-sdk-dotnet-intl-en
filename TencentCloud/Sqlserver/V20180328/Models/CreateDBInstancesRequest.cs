@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBInstancesRequest : AbstractModel
+    public class CreateDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance AZ, such as ap-guangzhou-1 (Guangzhou Zone 1). Purchasable AZs for an instance can be obtained through the `DescribeZones` API.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Instance memory size in GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Instance storage capacity in GB.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Billing mode. Valid value: POSTPAID (pay-as-you-go).
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Number of instances purchased this time. Default value: 1. Maximum value: 10.
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// VPC subnet ID in the format of subnet-bdoe83fa. `SubnetId` and `VpcId` should be set or ignored simultaneously.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VPC ID in the format of vpc-dsp338hz. `SubnetId` and `VpcId` should be set or ignored simultaneously.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Length of purchase of instance. The default value is 1, indicating one month. The value cannot exceed 48.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Whether to automatically use voucher. 0: no, 1: yes. Default value: no.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Array of voucher IDs (currently, only one voucher can be used per order).
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// SQL Server version. Valid values: `2008R2` (SQL Server 2008 R2 Enterprise), `2012SP3` (SQL Server 2012 Enterprise), `201202` (SQL Server 2012 Standard), `2014SP2` (SQL Server 2014 Enterprise), 201402 (SQL Server 2014 Standard), `2016SP1` (SQL Server 2016 Enterprise), `201602` (SQL Server 2016 Standard), `2017` (SQL Server 2017 Enterprise), `201702` (SQL Server 2017 Standard), `2019` (SQL Server 2019 Enterprise), `201902` (SQL Server 2019 Standard). Default value: `2008R2`. The available version varies by region, and you can pull the version information by calling the `DescribeProductConfig` API.
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// Auto-renewal flag. 0: normal renewal, 1: auto-renewal. Default value: 1.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Security group list, which contains security group IDs in the format of sg-xxx.
         /// </summary>
-        [JsonProperty("SecurityGroupList")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupList")]
         public string[] SecurityGroupList{ get; set; }
 
         /// <summary>
         /// Configuration of the maintenance window, which specifies the day of the week when maintenance can be performed. Valid values: 1 (Monday), 2 (Tuesday), 3 (Wednesday), 4 (Thursday), 5 (Friday), 6 (Saturday), 7 (Sunday).
         /// </summary>
-        [JsonProperty("Weekly")]
+        [Newtonsoft.Json.JsonProperty("Weekly")]
         public long?[] Weekly{ get; set; }
 
         /// <summary>
         /// Configuration of the maintenance window, which specifies the start time of daily maintenance.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Configuration of the maintenance window, which specifies the maintenance duration in hours.
         /// </summary>
-        [JsonProperty("Span")]
+        [Newtonsoft.Json.JsonProperty("Span")]
         public long? Span{ get; set; }
 
         /// <summary>
         /// The type of purchased high-availability instance. Valid values: DUAL (dual-server high availability), CLUSTER (cluster). Default value: DUAL.
         /// </summary>
-        [JsonProperty("HAType")]
+        [Newtonsoft.Json.JsonProperty("HAType")]
         public string HAType{ get; set; }
 
         /// <summary>
         /// Whether to deploy across availability zones. Default value: false.
         /// </summary>
-        [JsonProperty("MultiZones")]
+        [Newtonsoft.Json.JsonProperty("MultiZones")]
         public bool? MultiZones{ get; set; }
 
         /// <summary>
         /// Tags associated with the instances to be created.
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// Collation of system character sets. Default value: `Chinese_PRC_CI_AS`.
         /// </summary>
-        [JsonProperty("Collation")]
+        [Newtonsoft.Json.JsonProperty("Collation")]
         public string Collation{ get; set; }
 
         /// <summary>
         /// System time zone. Default value: `China Standard Time`.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// Whether it is a multi-node architecture instance. Default value: `false`.If MultiNodes = true, the value of the MultiZones parameter must be true.
         /// </summary>
-        [JsonProperty("MultiNodes")]
+        [Newtonsoft.Json.JsonProperty("MultiNodes")]
         public bool? MultiNodes{ get; set; }
 
         /// <summary>
         /// The zone in which the standby node is available. Default is empty. When MultiNodes = true, the availability zones of the primary and standby nodes cannot all be the same. The minimum number of availability zones for the standby nodes is 2, and the maximum is 5.
         /// </summary>
-        [JsonProperty("DrZones")]
+        [Newtonsoft.Json.JsonProperty("DrZones")]
         public string[] DrZones{ get; set; }
 
 

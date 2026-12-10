@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataRequest : AbstractModel
+    public class DescribeDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in seconds
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time in seconds
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Time granularity. Valid values: 1: 1 day, 2: 1 hour, 3: 1 minute, 4: 10 minutes, 5: 30 minutes
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public long? TimeType{ get; set; }
 
         /// <summary>
         /// MatchCode
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
 

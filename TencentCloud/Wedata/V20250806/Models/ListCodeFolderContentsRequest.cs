@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCodeFolderContentsRequest : AbstractModel
+    public class ListCodeFolderContentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Parent folder path, such as /aaa/bbb/ccc. path header must include a slash. pass / for the root directory.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Folder name or code file name.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Queries folder only.
         /// </summary>
-        [JsonProperty("OnlyFolderNode")]
+        [Newtonsoft.Json.JsonProperty("OnlyFolderNode")]
         public bool? OnlyFolderNode{ get; set; }
 
         /// <summary>
         /// Specifies whether to query only code script created by user themselves.
         /// </summary>
-        [JsonProperty("OnlyUserSelfScript")]
+        [Newtonsoft.Json.JsonProperty("OnlyUserSelfScript")]
         public bool? OnlyUserSelfScript{ get; set; }
 
 

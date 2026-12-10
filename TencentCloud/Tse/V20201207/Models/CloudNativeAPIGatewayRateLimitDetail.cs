@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayRateLimitDetail : AbstractModel
+    public class CloudNativeAPIGatewayRateLimitDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plug-in enable status
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// qps threshold
         /// </summary>
-        [JsonProperty("QpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("QpsThresholds")]
         public QpsThreshold[] QpsThresholds{ get; set; }
 
         /// <summary>
         /// Request path that requires traffic control
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Request header Key for traffic control
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public string Header{ get; set; }
 
         /// <summary>
         /// Traffic throttling basis
         /// ip service consumer credential path header
         /// </summary>
-        [JsonProperty("LimitBy")]
+        [Newtonsoft.Json.JsonProperty("LimitBy")]
         public string LimitBy{ get; set; }
 
         /// <summary>
         /// external redis configuration
         /// </summary>
-        [JsonProperty("ExternalRedis")]
+        [Newtonsoft.Json.JsonProperty("ExternalRedis")]
         public ExternalRedis ExternalRedis{ get; set; }
 
         /// <summary>
         /// redis configuration in global configuration
         /// </summary>
-        [JsonProperty("GlobalConfigId")]
+        [Newtonsoft.Json.JsonProperty("GlobalConfigId")]
         public string GlobalConfigId{ get; set; }
 
         /// <summary>
@@ -73,19 +71,19 @@ namespace TencentCloud.Tse.V20201207.Models
         /// default redis
         /// external redis
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// Response configuration, response policy is text
         /// </summary>
-        [JsonProperty("RateLimitResponse")]
+        [Newtonsoft.Json.JsonProperty("RateLimitResponse")]
         public RateLimitResponse RateLimitResponse{ get; set; }
 
         /// <summary>
         /// Request forwarding address
         /// </summary>
-        [JsonProperty("RateLimitResponseUrl")]
+        [Newtonsoft.Json.JsonProperty("RateLimitResponseUrl")]
         public string RateLimitResponseUrl{ get; set; }
 
         /// <summary>
@@ -94,39 +92,39 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Response configuration
         /// default mode: return directly.
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// Whether to hide the traffic throttling client response header
         /// </summary>
-        [JsonProperty("HideClientHeaders")]
+        [Newtonsoft.Json.JsonProperty("HideClientHeaders")]
         public bool? HideClientHeaders{ get; set; }
 
         /// <summary>
         /// queuing time
         /// </summary>
-        [JsonProperty("LineUpTime")]
+        [Newtonsoft.Json.JsonProperty("LineUpTime")]
         public long? LineUpTime{ get; set; }
 
         /// <summary>
         /// Whether request queuing is enabled
         /// </summary>
-        [JsonProperty("IsDelay")]
+        [Newtonsoft.Json.JsonProperty("IsDelay")]
         public bool? IsDelay{ get; set; }
 
         /// <summary>
         /// Basic throttling
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BasicLimitQpsThresholds")]
+        [Newtonsoft.Json.JsonProperty("BasicLimitQpsThresholds")]
         public QpsThreshold[] BasicLimitQpsThresholds{ get; set; }
 
         /// <summary>
         /// Parameter throttling policy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LimitRules")]
+        [Newtonsoft.Json.JsonProperty("LimitRules")]
         public LimitRule[] LimitRules{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulAffectedImageComponentInfo : AbstractModel
+    public class VulAffectedImageComponentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Component version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Component Repair Version
         /// </summary>
-        [JsonProperty("FixedVersion")]
+        [Newtonsoft.Json.JsonProperty("FixedVersion")]
         public string FixedVersion{ get; set; }
 
         /// <summary>
         /// Component path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

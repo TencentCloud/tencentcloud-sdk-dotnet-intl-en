@@ -17,43 +17,41 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshBatch : AbstractModel
+    public class RefreshBatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Refresh batch number. For example, a value of 2 indicates that the current batch of instances will be refreshed in the second batch.
         /// </summary>
-        [JsonProperty("RefreshBatchNum")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchNum")]
         public ulong? RefreshBatchNum{ get; set; }
 
         /// <summary>
         /// Refresh batch status. Valid values: <li>WAITING: pending refresh;</li> <li>INIT: initializing;</li> <li>RUNNING: refreshing;</li> <li>FAILED: refresh failed;</li> <li>PARTIALLY_SUCCESSFUL: partially successful in the batch;</li> <li>CANCELLED: cancelled;</li> <li>SUCCESSFUL: refresh successful.</li>
         /// </summary>
-        [JsonProperty("RefreshBatchStatus")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchStatus")]
         public string RefreshBatchStatus{ get; set; }
 
         /// <summary>
         /// List of instances linked to a refresh batch.
         /// </summary>
-        [JsonProperty("RefreshBatchRelatedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchRelatedInstanceSet")]
         public RefreshBatchRelatedInstance[] RefreshBatchRelatedInstanceSet{ get; set; }
 
         /// <summary>
         /// Refresh batch start time.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Refresh batch end time.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

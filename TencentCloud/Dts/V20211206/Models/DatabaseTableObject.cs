@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseTableObject : AbstractModel
+    public class DatabaseTableObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Migration object type. Valid values: `all`, `partial`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// Migration object, which is required if `ObjectMode` is `partial`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Databases")]
+        [Newtonsoft.Json.JsonProperty("Databases")]
         public DBItem[] Databases{ get; set; }
 
         /// <summary>
         /// Advanced object types, such as trigger, function, procedure, event. Note: If you want to migrate and synchronize advanced objects, the corresponding advanced object type should be included in this configuration.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdvancedObjects")]
+        [Newtonsoft.Json.JsonProperty("AdvancedObjects")]
         public string[] AdvancedObjects{ get; set; }
 
 

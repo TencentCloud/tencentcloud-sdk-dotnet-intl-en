@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FuseParam : AbstractModel
+    public class FuseParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image encoding parameter
         /// </summary>
-        [JsonProperty("ImageCodecParam")]
+        [Newtonsoft.Json.JsonProperty("ImageCodecParam")]
         public ImageCodecParam ImageCodecParam{ get; set; }
 
 

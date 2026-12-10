@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcQuotaItem : AbstractModel
+    public class AigcQuotaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// <p>Valid only when QuotaLimit is Text. It is used to select the ApiToken that needs a quota limit.</p>
         /// </summary>
-        [JsonProperty("ApiToken")]
+        [Newtonsoft.Json.JsonProperty("ApiToken")]
         public string ApiToken{ get; set; }
 
         /// <summary>
         /// <p>Number of task quotas</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public ulong? QuotaLimit{ get; set; }
 
         /// <summary>
         /// <p>Already used amount</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public ulong? Usage{ get; set; }
 
 

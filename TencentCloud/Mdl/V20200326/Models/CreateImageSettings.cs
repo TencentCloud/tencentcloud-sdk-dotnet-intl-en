@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageSettings : AbstractModel
+    public class CreateImageSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image file format. Valid values: png, jpg.
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// Base64 encoded image content
         /// </summary>
-        [JsonProperty("ImageContent")]
+        [Newtonsoft.Json.JsonProperty("ImageContent")]
         public string ImageContent{ get; set; }
 
         /// <summary>
         /// Origin. Valid values: TOP_LEFT, BOTTOM_LEFT, TOP_RIGHT, BOTTOM_RIGHT.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// The watermark's horizontal distance from the origin as a percentage of the video width. Value range: 0-100. Default: 10.
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public long? XPos{ get; set; }
 
         /// <summary>
         /// The watermark's vertical distance from the origin as a percentage of the video height. Value range: 0-100. Default: 10.
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public long? YPos{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// `0` means to scale the width proportionally to the height.
         /// You cannot set both `Width` and `Height` to `0`.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// `0` means to scale the height proportionally to the width.
         /// You cannot set both `Width` and `Height` to `0`.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

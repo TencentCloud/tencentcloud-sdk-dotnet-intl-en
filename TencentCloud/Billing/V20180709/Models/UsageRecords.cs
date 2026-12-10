@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageRecords : AbstractModel
+    public class UsageRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The amount used. The value of this parameter is the amount used (USD, rounded to 8 decimal places) multiplied by 100,000,000.
         /// </summary>
-        [JsonProperty("UsedAmount")]
+        [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public long? UsedAmount{ get; set; }
 
         /// <summary>
         /// The time when the voucher was used.
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public string UsedTime{ get; set; }
 
         /// <summary>
         /// Usage record details
         /// </summary>
-        [JsonProperty("UsageDetails")]
+        [Newtonsoft.Json.JsonProperty("UsageDetails")]
         public UsageDetails[] UsageDetails{ get; set; }
 
         /// <summary>
         /// Payment mode
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Queried coupon id
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// Transaction scene: (adjust: adjust accounts, common: normal transaction scene)
         /// </summary>
-        [JsonProperty("PayScene")]
+        [Newtonsoft.Json.JsonProperty("PayScene")]
         public string PayScene{ get; set; }
 
         /// <summary>
         /// Unique ID, corresponding to transaction: prepaid dealName, bill adjustment/postpaid outTradeNo
         /// </summary>
-        [JsonProperty("SeqId")]
+        [Newtonsoft.Json.JsonProperty("SeqId")]
         public string SeqId{ get; set; }
 
 

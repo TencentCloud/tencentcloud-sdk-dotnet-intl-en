@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusItem : AbstractModel
+    public class FlowRealtimeStatusItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type. Valid values: `Input`, `Output`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Input Id. If Type is Input, this field is not empty.
         /// </summary>
-        [JsonProperty("InputId")]
+        [Newtonsoft.Json.JsonProperty("InputId")]
         public string InputId{ get; set; }
 
         /// <summary>
         /// Output Id. If Type is Output, this field is not empty.
         /// </summary>
-        [JsonProperty("OutputId")]
+        [Newtonsoft.Json.JsonProperty("OutputId")]
         public string OutputId{ get; set; }
 
         /// <summary>
         /// Stream Id.
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// Protocol. SRT | RTMP.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Common status information.
         /// </summary>
-        [JsonProperty("CommonStatus")]
+        [Newtonsoft.Json.JsonProperty("CommonStatus")]
         public FlowRealtimeStatusCommon CommonStatus{ get; set; }
 
         /// <summary>
         /// If it is the SRT Protocol, this field will be present.
         /// </summary>
-        [JsonProperty("SRTStatus")]
+        [Newtonsoft.Json.JsonProperty("SRTStatus")]
         public FlowRealtimeStatusSRT SRTStatus{ get; set; }
 
         /// <summary>
         /// If it is the RTMP protocol, this field exists.
         /// </summary>
-        [JsonProperty("RTMPStatus")]
+        [Newtonsoft.Json.JsonProperty("RTMPStatus")]
         public FlowRealtimeStatusRTMP RTMPStatus{ get; set; }
 
         /// <summary>
         /// Server IP address.
         /// </summary>
-        [JsonProperty("ConnectServerIP")]
+        [Newtonsoft.Json.JsonProperty("ConnectServerIP")]
         public string ConnectServerIP{ get; set; }
 
         /// <summary>
         /// If it is the RTP protocol, this field exists.
         /// </summary>
-        [JsonProperty("RTPStatus")]
+        [Newtonsoft.Json.JsonProperty("RTPStatus")]
         public FlowRealtimeStatusRTP RTPStatus{ get; set; }
 
 

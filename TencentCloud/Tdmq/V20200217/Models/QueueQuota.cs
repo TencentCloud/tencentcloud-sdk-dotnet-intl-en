@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueueQuota : AbstractModel
+    public class QueueQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MaxQueue")]
+        [Newtonsoft.Json.JsonProperty("MaxQueue")]
         public long? MaxQueue{ get; set; }
 
         /// <summary>
         /// Number of created Queues.
         /// </summary>
-        [JsonProperty("UsedQueue")]
+        [Newtonsoft.Json.JsonProperty("UsedQueue")]
         public long? UsedQueue{ get; set; }
 
 

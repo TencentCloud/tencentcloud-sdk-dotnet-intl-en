@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticateDomainOwnerRequest : AbstractModel
+    public class AuthenticateDomainOwnerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain to verify.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// fileCheck: Check immediately whether the verification HTML file has been uploaded successfully. If so, record this verification result.
         /// dbCheck: Check whether the domain has already been successfully verified.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsTransferIntentRequest : AbstractModel
+    public class IsTransferIntentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Application appkey.
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
 

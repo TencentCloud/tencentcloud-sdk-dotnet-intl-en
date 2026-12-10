@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Subnet : AbstractModel
+    public class Subnet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `ID` of the `VPC` instance.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet instance `ID`, such as `subnet-bthucmmy`.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Subnet name.
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// The `IPv4` `CIDR` of the subnet.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Whether it is the default subnet.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// Whether to enable broadcast.
         /// </summary>
-        [JsonProperty("EnableBroadcast")]
+        [Newtonsoft.Json.JsonProperty("EnableBroadcast")]
         public bool? EnableBroadcast{ get; set; }
 
         /// <summary>
         /// Availability Zone.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The route table instance ID, such as `rtb-l2h8d7c2`.
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// Creation Time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// The number of available IPv4 addresses
         /// </summary>
-        [JsonProperty("AvailableIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpAddressCount")]
         public ulong? AvailableIpAddressCount{ get; set; }
 
         /// <summary>
         /// The `IPv6` `CIDR` of the subnet.
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// The associated `ACL`ID
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// Whether it is a `SNAT` address pool subnet.
         /// </summary>
-        [JsonProperty("IsRemoteVpcSnat")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteVpcSnat")]
         public bool? IsRemoteVpcSnat{ get; set; }
 
         /// <summary>
         /// The total number of IPv4 addresses in the subnet.
         /// </summary>
-        [JsonProperty("TotalIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("TotalIpAddressCount")]
         public ulong? TotalIpAddressCount{ get; set; }
 
         /// <summary>
         /// Tag key-value pairs
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// CDC instance ID.
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// Whether the subnet is associated with CDC. valid values: 0 (no), 1 (yes).
         /// </summary>
-        [JsonProperty("IsCdcSubnet")]
+        [Newtonsoft.Json.JsonProperty("IsCdcSubnet")]
         public long? IsCdcSubnet{ get; set; }
 
 

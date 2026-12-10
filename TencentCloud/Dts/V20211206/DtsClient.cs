@@ -18,25 +18,22 @@
 namespace TencentCloud.Dts.V20211206
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Dts.V20211206.Models;
 
-   public class DtsClient : AbstractClient{
+   public class DtsClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "dts.intl.tencentcloudapi.com";
        private const string version = "2021-12-06";
-       private const string sdkVersion = "SDK_NET_3.0.1427";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public DtsClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public DtsClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Dts.V20211206
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public DtsClient(Credential credential, string region, ClientProfile profile)
+        public DtsClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -478,6 +475,27 @@ namespace TencentCloud.Dts.V20211206
         public DescribeConsumerGroupsResponse DescribeConsumerGroupsSync(DescribeConsumerGroupsRequest req)
         {
             return InternalRequestAsync<DescribeConsumerGroupsResponse>(req, "DescribeConsumerGroups")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query all accounts and permissions of an instance.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeMigrateAccountListRequest"/></param>
+        /// <returns><see cref="DescribeMigrateAccountListResponse"/></returns>
+        public Task<DescribeMigrateAccountListResponse> DescribeMigrateAccountList(DescribeMigrateAccountListRequest req)
+        {
+            return InternalRequestAsync<DescribeMigrateAccountListResponse>(req, "DescribeMigrateAccountList");
+        }
+
+        /// <summary>
+        /// This API is used to query all accounts and permissions of an instance.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeMigrateAccountListRequest"/></param>
+        /// <returns><see cref="DescribeMigrateAccountListResponse"/></returns>
+        public DescribeMigrateAccountListResponse DescribeMigrateAccountListSync(DescribeMigrateAccountListRequest req)
+        {
+            return InternalRequestAsync<DescribeMigrateAccountListResponse>(req, "DescribeMigrateAccountList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

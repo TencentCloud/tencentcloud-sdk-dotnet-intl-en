@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseAccountCAMRequest : AbstractModel
+    public class CloseAccountCAMRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Account name of the CAM service to be disabled.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Specifies the new password necessary to log on to this account after CAM is disabled.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Indicates whether the password is encrypted.
         /// </summary>
-        [JsonProperty("PasswordEncrypt")]
+        [Newtonsoft.Json.JsonProperty("PasswordEncrypt")]
         public bool? PasswordEncrypt{ get; set; }
 
 

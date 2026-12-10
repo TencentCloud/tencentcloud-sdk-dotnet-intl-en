@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoDownloadTask : AbstractModel
+    public class VideoDownloadTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Download task ID
         /// </summary>
-        [JsonProperty("DownloadTaskId")]
+        [Newtonsoft.Json.JsonProperty("DownloadTaskId")]
         public string DownloadTaskId{ get; set; }
 
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Channel name
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// Channel encoding
         /// </summary>
-        [JsonProperty("ChannelCode")]
+        [Newtonsoft.Json.JsonProperty("ChannelCode")]
         public string ChannelCode{ get; set; }
 
         /// <summary>
         /// Device name.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Device code
         /// </summary>
-        [JsonProperty("DeviceCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceCode")]
         public string DeviceCode{ get; set; }
 
         /// <summary>
         /// Task status (0: pending; 1: executing; 2: task complete;
         /// 3: Task failure)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Download the recording time period
         /// </summary>
-        [JsonProperty("VideoTimeSection")]
+        [Newtonsoft.Json.JsonProperty("VideoTimeSection")]
         public string VideoTimeSection{ get; set; }
 
         /// <summary>
         /// Playback speed
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// Download duration.
         /// </summary>
-        [JsonProperty("DownloadTime")]
+        [Newtonsoft.Json.JsonProperty("DownloadTime")]
         public long? DownloadTime{ get; set; }
 
         /// <summary>
         /// Video recording size
         /// </summary>
-        [JsonProperty("VideoSize")]
+        [Newtonsoft.Json.JsonProperty("VideoSize")]
         public long? VideoSize{ get; set; }
 
         /// <summary>
         /// Task start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// File download address
         /// </summary>
-        [JsonProperty("FileDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("FileDownloadUrl")]
         public string FileDownloadUrl{ get; set; }
 
         /// <summary>
         /// Reason for failure
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// Lifecycle rule, number of days in hot storage
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
         /// <summary>
         /// mp4 preview address
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
 

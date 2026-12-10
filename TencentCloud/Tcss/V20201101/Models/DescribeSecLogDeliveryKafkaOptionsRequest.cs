@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecLogDeliveryKafkaOptionsRequest : AbstractModel
+    public class DescribeSecLogDeliveryKafkaOptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region. If this field was left blank, return all available regions.
         /// </summary>
-        [JsonProperty("RegionID")]
+        [Newtonsoft.Json.JsonProperty("RegionID")]
         public string RegionID{ get; set; }
 
 

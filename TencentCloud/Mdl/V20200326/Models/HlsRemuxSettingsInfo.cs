@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HlsRemuxSettingsInfo : AbstractModel
+    public class HlsRemuxSettingsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Segment duration in milliseconds. Input range is [1000, 30000], default 4000, can only be a multiple of 1000.
         /// </summary>
-        [JsonProperty("SegmentDuration")]
+        [Newtonsoft.Json.JsonProperty("SegmentDuration")]
         public ulong? SegmentDuration{ get; set; }
 
         /// <summary>
         /// Number of shards. Input range [3, 30]. Default is 5.
         /// </summary>
-        [JsonProperty("SegmentNumber")]
+        [Newtonsoft.Json.JsonProperty("SegmentNumber")]
         public ulong? SegmentNumber{ get; set; }
 
         /// <summary>
         /// Whether to enable Pdt insertion. CLOSE/OPEN. Default is CLOSE.
         /// </summary>
-        [JsonProperty("PdtInsertion")]
+        [Newtonsoft.Json.JsonProperty("PdtInsertion")]
         public string PdtInsertion{ get; set; }
 
         /// <summary>
         /// Pdt duration in seconds. Input range (0, 3000]. Default 600.
         /// </summary>
-        [JsonProperty("PdtDuration")]
+        [Newtonsoft.Json.JsonProperty("PdtDuration")]
         public ulong? PdtDuration{ get; set; }
 
         /// <summary>
         /// Video packaging type, selectable SEPARATE|MERGE.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// Segment type, supports [ts|fmp4], default ts.
         /// fmp4 does not currently support DRM and time shifting.
         /// </summary>
-        [JsonProperty("SegmentType")]
+        [Newtonsoft.Json.JsonProperty("SegmentType")]
         public string SegmentType{ get; set; }
 
         /// <summary>
         /// When the transcoding type is H265, the HLS H265 encapsulation type is selectable [hvc1|hev1], default is hev1.
         /// </summary>
-        [JsonProperty("H265PackageType")]
+        [Newtonsoft.Json.JsonProperty("H265PackageType")]
         public string H265PackageType{ get; set; }
 
         /// <summary>
         /// Whether to enable low delay. 0:CLOSE. Default is 0. 1:OPEN.
         /// </summary>
-        [JsonProperty("LowLatency")]
+        [Newtonsoft.Json.JsonProperty("LowLatency")]
         public ulong? LowLatency{ get; set; }
 
         /// <summary>
         /// Small slice size in milliseconds. Value ranges from 200 to SegmentDuration (integer). Default value: 500 ms.
         /// </summary>
-        [JsonProperty("PartialSegmentDuration")]
+        [Newtonsoft.Json.JsonProperty("PartialSegmentDuration")]
         public ulong? PartialSegmentDuration{ get; set; }
 
         /// <summary>
         /// Small slice playback position in milliseconds. Value ranges from 3*PartiSegmentDuration to 3*SegmentDuration (integer). Default value: 3*PartiSegmentDuration.
         /// </summary>
-        [JsonProperty("PartialSegmentPlaySite")]
+        [Newtonsoft.Json.JsonProperty("PartialSegmentPlaySite")]
         public ulong? PartialSegmentPlaySite{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// 1: Video bitrate ascending 2: Video bitrate descending
         /// Default value: 1
         /// </summary>
-        [JsonProperty("StreamOrder")]
+        [Newtonsoft.Json.JsonProperty("StreamOrder")]
         public ulong? StreamOrder{ get; set; }
 
         /// <summary>
@@ -98,19 +96,19 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// 1: INCLUDE includes video resolution 2: EXCLUDE excludes video resolution.
         /// Default value: 1.
         /// </summary>
-        [JsonProperty("VideoResolution")]
+        [Newtonsoft.Json.JsonProperty("VideoResolution")]
         public ulong? VideoResolution{ get; set; }
 
         /// <summary>
         /// Whether the content contains the `EXT-X-ENDLIST` tag. 1: contains; 2: does not contain. Default: 1.
         /// </summary>
-        [JsonProperty("EndListTag")]
+        [Newtonsoft.Json.JsonProperty("EndListTag")]
         public long? EndListTag{ get; set; }
 
         /// <summary>
         /// Option: `ENHANCED_SCTE35`, `DATERANGE`; default `ENHANCED_SCTE35`.
         /// </summary>
-        [JsonProperty("AdMarkupType")]
+        [Newtonsoft.Json.JsonProperty("AdMarkupType")]
         public string AdMarkupType{ get; set; }
 
 

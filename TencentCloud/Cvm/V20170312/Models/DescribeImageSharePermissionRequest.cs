@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageSharePermissionRequest : AbstractModel
+    public class DescribeImageSharePermissionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the image to be shared
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocRetrievalConfig : AbstractModel
+    public class DocRetrievalConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Confidence threshold</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>Return the top N entries</p>
         /// </summary>
-        [JsonProperty("TopN")]
+        [Newtonsoft.Json.JsonProperty("TopN")]
         public ulong? TopN{ get; set; }
 
 

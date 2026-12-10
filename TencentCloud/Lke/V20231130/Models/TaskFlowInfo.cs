@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFlowInfo : AbstractModel
+    public class TaskFlowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task flow ID.
         /// </summary>
-        [JsonProperty("TaskFlowId")]
+        [Newtonsoft.Json.JsonProperty("TaskFlowId")]
         public string TaskFlowId{ get; set; }
 
         /// <summary>
         /// Task flow name.
         /// </summary>
-        [JsonProperty("TaskFlowName")]
+        [Newtonsoft.Json.JsonProperty("TaskFlowName")]
         public string TaskFlowName{ get; set; }
 
         /// <summary>
         /// Rewrite results of query.
         /// </summary>
-        [JsonProperty("QueryRewrite")]
+        [Newtonsoft.Json.JsonProperty("QueryRewrite")]
         public string QueryRewrite{ get; set; }
 
         /// <summary>
         /// Hit intent.
         /// </summary>
-        [JsonProperty("HitIntent")]
+        [Newtonsoft.Json.JsonProperty("HitIntent")]
         public string HitIntent{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 2: Pull back script of workflow.
         /// 3: Custom response of task flow.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNotificationConfigurationRequest : AbstractModel
+    public class DeleteNotificationConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The notification ID to be deleted. this is currently a required parameter. you can obtain the notification ID by logging in to the [console](https://console.cloud.tencent.com/autoscaling/group) or calling the api [DescribeNotificationConfigurations](https://intl.cloud.tencent.com/document/api/377/33183?from_cn_redirect=1) and retrieving the AutoScalingNotificationId from the returned information.
         /// </summary>
-        [JsonProperty("AutoScalingNotificationId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingNotificationId")]
         public string AutoScalingNotificationId{ get; set; }
 
 

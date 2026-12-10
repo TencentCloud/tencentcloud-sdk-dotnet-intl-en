@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLogConfigsRequest : AbstractModel
+    public class DeleteLogConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Name of the collection rule to be deleted. For multiple collection rules, they are separated by ",".
         /// </summary>
-        [JsonProperty("LogConfigNames")]
+        [Newtonsoft.Json.JsonProperty("LogConfigNames")]
         public string LogConfigNames{ get; set; }
 
         /// <summary>
         /// Cluster type: tke/eks. The default is tke cluster.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CronHorizontalAutoscalerSchedule : AbstractModel
+    public class CronHorizontalAutoscalerSchedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Tem.V20210701.Models
         /// Example:
         /// 00:00 (Trigger at midnight)
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// Number of target pods (less than 50)
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public long? TargetReplicas{ get; set; }
 
 

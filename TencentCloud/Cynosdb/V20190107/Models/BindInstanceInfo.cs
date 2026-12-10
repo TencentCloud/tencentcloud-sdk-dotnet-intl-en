@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindInstanceInfo : AbstractModel
+    public class BindInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bound cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Region of the bound instance
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// Bound instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Instance ID under the bound cluster
         /// </summary>
-        [JsonProperty("ExtendIds")]
+        [Newtonsoft.Json.JsonProperty("ExtendIds")]
         public string[] ExtendIds{ get; set; }
 
 

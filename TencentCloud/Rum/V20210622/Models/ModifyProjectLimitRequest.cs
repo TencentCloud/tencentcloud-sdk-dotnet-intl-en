@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectLimitRequest : AbstractModel
+    public class ModifyProjectLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// Project API
         /// </summary>
-        [JsonProperty("ProjectInterface")]
+        [Newtonsoft.Json.JsonProperty("ProjectInterface")]
         public string ProjectInterface{ get; set; }
 
         /// <summary>
         /// Reporting rate. 10 means 10%
         /// </summary>
-        [JsonProperty("ReportRate")]
+        [Newtonsoft.Json.JsonProperty("ReportRate")]
         public long? ReportRate{ get; set; }
 
         /// <summary>
         /// Reporting type. 1: rate; 2: number of reported data entries
         /// </summary>
-        [JsonProperty("ReportType")]
+        [Newtonsoft.Json.JsonProperty("ReportType")]
         public long? ReportType{ get; set; }
 
         /// <summary>
         /// Primary key ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

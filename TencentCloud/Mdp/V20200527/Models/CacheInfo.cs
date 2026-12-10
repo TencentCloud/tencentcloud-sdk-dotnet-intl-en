@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheInfo : AbstractModel
+    public class CacheInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of timeout parameter configuration
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public CacheInfoInfo[] Info{ get; set; }
 
 

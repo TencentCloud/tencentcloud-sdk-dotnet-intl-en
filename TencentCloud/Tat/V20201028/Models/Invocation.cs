@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Invocation : AbstractModel
+    public class Invocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution activity ID.
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
         /// Command ID.
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
         /// Name of the executed command.
         /// </summary>
-        [JsonProperty("CommandName")]
+        [Newtonsoft.Json.JsonProperty("CommandName")]
         public string CommandName{ get; set; }
 
         /// <summary>
@@ -55,68 +53,68 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - PARTIAL_FAILED: the command partially failed.
         /// - PARTIAL_CANCELLED: the command is partially canceled.
         /// </summary>
-        [JsonProperty("InvocationStatus")]
+        [Newtonsoft.Json.JsonProperty("InvocationStatus")]
         public string InvocationStatus{ get; set; }
 
         /// <summary>
         /// Execution task information list.
         /// </summary>
-        [JsonProperty("InvocationTaskBasicInfoSet")]
+        [Newtonsoft.Json.JsonProperty("InvocationTaskBasicInfoSet")]
         public InvocationTaskBasicInfo[] InvocationTaskBasicInfoSet{ get; set; }
 
         /// <summary>
         /// Execution activity description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Execute the activity start time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Execute activity end time. format: YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Execution activity createtime. format: YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Update time of the execution activity. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// Values of custom parameters.
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// Default custom parameter value.
         /// </summary>
-        [JsonProperty("DefaultParameters")]
+        [Newtonsoft.Json.JsonProperty("DefaultParameters")]
         public string DefaultParameters{ get; set; }
 
         /// <summary>
         /// Type of the instance executing the command. Valid values: `CVM`, `LIGHTHOUSE`.
         /// </summary>
-        [JsonProperty("InstanceKind")]
+        [Newtonsoft.Json.JsonProperty("InstanceKind")]
         public string InstanceKind{ get; set; }
 
         /// <summary>
         /// The user who executes the command on the instance.
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
@@ -125,43 +123,43 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - USER: originate from user invocation.
         /// - INVOKER: originate from scheduled execution.
         /// </summary>
-        [JsonProperty("InvocationSource")]
+        [Newtonsoft.Json.JsonProperty("InvocationSource")]
         public string InvocationSource{ get; set; }
 
         /// <summary>
         /// Base64-encoded command
         /// </summary>
-        [JsonProperty("CommandContent")]
+        [Newtonsoft.Json.JsonProperty("CommandContent")]
         public string CommandContent{ get; set; }
 
         /// <summary>
         /// Command type
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// Command timeout period, in seconds.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// Working directory for executing the command.
         /// </summary>
-        [JsonProperty("WorkingDirectory")]
+        [Newtonsoft.Json.JsonProperty("WorkingDirectory")]
         public string WorkingDirectory{ get; set; }
 
         /// <summary>
         /// The COS bucket URL for uploading logs.
         /// </summary>
-        [JsonProperty("OutputCOSBucketUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSBucketUrl")]
         public string OutputCOSBucketUrl{ get; set; }
 
         /// <summary>
         /// The COS bucket directory where the logs are saved.
         /// </summary>
-        [JsonProperty("OutputCOSKeyPrefix")]
+        [Newtonsoft.Json.JsonProperty("OutputCOSKeyPrefix")]
         public string OutputCOSKeyPrefix{ get; set; }
 
 

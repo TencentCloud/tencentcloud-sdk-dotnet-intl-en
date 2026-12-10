@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageUnderstandingInfo : AbstractModel
+    public class ImageUnderstandingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Collection of image understanding items.
         /// </summary>
-        [JsonProperty("ImageUnderstandingSet")]
+        [Newtonsoft.Json.JsonProperty("ImageUnderstandingSet")]
         public ImageUnderstandingItem[] ImageUnderstandingSet{ get; set; }
 
 

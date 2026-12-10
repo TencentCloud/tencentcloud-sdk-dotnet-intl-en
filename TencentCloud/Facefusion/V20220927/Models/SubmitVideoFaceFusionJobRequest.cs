@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitVideoFaceFusionJobRequest : AbstractModel
+    public class SubmitVideoFaceFusionJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Activity ID. Check it in the video face fusion console.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Material ID. Check it in the video face fusion console.
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// Face position information on the user face image and material template image. Only one entry is allowed.
         /// </summary>
-        [JsonProperty("MergeInfos")]
+        [Newtonsoft.Json.JsonProperty("MergeInfos")]
         public MergeInfo[] MergeInfos{ get; set; }
 
         /// <summary>
@@ -47,32 +45,32 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// Note: Once the inappropriate content recognition service is enabled, you need to decide whether to adjust your business logic based on the returned results. For example, you need to replace the image if the system informs you that the image does not meet the requirements.
         /// **<font color=#1E90FF>Note: This field will be deprecated later due to business adjustments. It is not recommended for use.</font>**
         /// </summary>
-        [JsonProperty("CelebrityIdentify")]
+        [Newtonsoft.Json.JsonProperty("CelebrityIdentify")]
         public long? CelebrityIdentify{ get; set; }
 
         /// <summary>
         /// Video watermark logo parameter
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
         /// <summary>
         /// COS pre-signed URL (PUT method). If this parameter is specified, the video after fusion will be uploaded to this URL.
         /// **<font color=#1E90FF>Note: If upload to this URL fails, the video will be uploaded to the default address of Tencent Cloud.</font>**
         /// </summary>
-        [JsonProperty("UserDesignatedUrl")]
+        [Newtonsoft.Json.JsonProperty("UserDesignatedUrl")]
         public string UserDesignatedUrl{ get; set; }
 
         /// <summary>
         /// User IP address
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// Video metadata field
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MetaData[] MetaData{ get; set; }
 
 

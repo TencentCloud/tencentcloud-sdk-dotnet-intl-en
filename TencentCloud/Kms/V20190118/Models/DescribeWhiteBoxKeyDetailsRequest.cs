@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWhiteBoxKeyDetailsRequest : AbstractModel
+    public class DescribeWhiteBoxKeyDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter: key status. 0: disabled, 1: enabled
         /// </summary>
-        [JsonProperty("KeyStatus")]
+        [Newtonsoft.Json.JsonProperty("KeyStatus")]
         public long? KeyStatus{ get; set; }
 
         /// <summary>
         /// This parameter has the same meaning of the `Offset` in an SQL query, indicating that this acquisition starts from the "No. Offset value" element of the array arranged in a certain order. The default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// This parameter has the same meaning of the `Limit` in an SQL query, indicating that up to `Limit` value elements can be obtained in this request. The default value is 0, indicating not to paginate.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Tag filter condition
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

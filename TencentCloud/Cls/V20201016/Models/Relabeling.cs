@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Relabeling : AbstractModel
+    public class Relabeling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,28 +37,28 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -labelmap: Label map, required: Regex, Replacement
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// original label
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceLabels")]
+        [Newtonsoft.Json.JsonProperty("SourceLabels")]
         public string[] SourceLabels{ get; set; }
 
         /// <summary>
         /// Original label delimiter. This parameter cannot be an empty string when it is required. Its length cannot exceed 256 characters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Separator")]
+        [Newtonsoft.Json.JsonProperty("Separator")]
         public string Separator{ get; set; }
 
         /// <summary>
         /// Target label. This parameter cannot be an empty string when it is required. The verification format is ^[a-zA-Z_][a-zA-Z0-9_]*$, and its length cannot exceed 256 characters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetLabel")]
+        [Newtonsoft.Json.JsonProperty("TargetLabel")]
         public string TargetLabel{ get; set; }
 
         /// <summary>
@@ -69,21 +67,21 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -When the action is LabelMap, check format for Replacement: `^(?:(?:[a-zA-Z_]|\$(?:\{\w+\}|\w+))+\w*)+$`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Replacement")]
+        [Newtonsoft.Json.JsonProperty("Replacement")]
         public string Replacement{ get; set; }
 
         /// <summary>
         /// Regular expression. The matching value is extracted. This parameter cannot be an empty string when it is required. The regular expression should be a valid RE2. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
         /// <summary>
         /// Obtains the hash value of a label value. This parameter cannot be empty or 0 when it is required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Modulus")]
+        [Newtonsoft.Json.JsonProperty("Modulus")]
         public ulong? Modulus{ get; set; }
 
 

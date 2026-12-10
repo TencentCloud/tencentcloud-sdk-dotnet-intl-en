@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntegrationNodeRequest : AbstractModel
+    public class CreateIntegrationNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Integrated Node Information
         /// </summary>
-        [JsonProperty("NodeInfo")]
+        [Newtonsoft.Json.JsonProperty("NodeInfo")]
         public IntegrationNodeInfo NodeInfo{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task Type, 201 for real-time tasks, 202 for offline tasks
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
 

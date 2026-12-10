@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetIntlDomainAutoRenewRequest : AbstractModel
+    public class SetIntlDomainAutoRenewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain ID.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// Whether to enable auto-renewal. Valid values: `1` (enable), `2` (disable).
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusNotificationItem : AbstractModel
+    public class PrometheusNotificationItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -36,53 +34,53 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// `webhook`
         /// `alertmanager`
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// If `Type` is `webhook`, this field is required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WebHook")]
+        [Newtonsoft.Json.JsonProperty("WebHook")]
         public string WebHook{ get; set; }
 
         /// <summary>
         /// If `Type` is `alertmanager`, this field is required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertManager")]
+        [Newtonsoft.Json.JsonProperty("AlertManager")]
         public PrometheusAlertManagerConfig AlertManager{ get; set; }
 
         /// <summary>
         /// Convergence time
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// Effect start time
         /// </summary>
-        [JsonProperty("TimeRangeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeStart")]
         public string TimeRangeStart{ get; set; }
 
         /// <summary>
         /// Effect end time
         /// </summary>
-        [JsonProperty("TimeRangeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeEnd")]
         public string TimeRangeEnd{ get; set; }
 
         /// <summary>
         /// Alert notification channel. Valid values: `SMS`, `EMAIL`, `CALL`, `WECHAT`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// Alert recipient group (user group)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReceiverGroups")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroups")]
         public string[] ReceiverGroups{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// Note: If `NotifyWay` is `CALL`, this parameter will be used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneNotifyOrder")]
+        [Newtonsoft.Json.JsonProperty("PhoneNotifyOrder")]
         public ulong?[] PhoneNotifyOrder{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// Note: If `NotifyWay` is `CALL`, this parameter will be used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCircleTimes")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleTimes")]
         public long? PhoneCircleTimes{ get; set; }
 
         /// <summary>
@@ -106,7 +104,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// Note: If `NotifyWay` is `CALL`, this parameter will be used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneInnerInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneInnerInterval")]
         public long? PhoneInnerInterval{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// Note: If `NotifyWay` is `CALL`, this parameter will be used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCircleInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleInterval")]
         public long? PhoneCircleInterval{ get; set; }
 
         /// <summary>
@@ -122,7 +120,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// Note: If `NotifyWay` is `CALL`, this parameter will be used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneArriveNotice")]
+        [Newtonsoft.Json.JsonProperty("PhoneArriveNotice")]
         public bool? PhoneArriveNotice{ get; set; }
 
 

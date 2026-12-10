@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAPPDataDetailLineChartRequest : AbstractModel
+    public class DescribeAPPDataDetailLineChartRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Fixed value: mnp_data_analysis.
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
@@ -46,19 +44,19 @@ namespace TencentCloud.Tcsas.V20250106.Models
         /// app_active_device_num: Number of active devices
         /// app_new_device_num: Number of new devices.
         /// </summary>
-        [JsonProperty("IndexIds")]
+        [Newtonsoft.Json.JsonProperty("IndexIds")]
         public string[] IndexIds{ get; set; }
 
         /// <summary>
         /// Input parameter base64 string: {"BeginDate":"20251122","EndDate":"20251128"}.
         /// </summary>
-        [JsonProperty("QueryData")]
+        [Newtonsoft.Json.JsonProperty("QueryData")]
         public string QueryData{ get; set; }
 
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("ApplicationIds")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIds")]
         public string[] ApplicationIds{ get; set; }
 
 

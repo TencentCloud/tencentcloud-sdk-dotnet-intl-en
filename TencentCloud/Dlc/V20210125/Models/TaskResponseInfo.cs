@@ -17,269 +17,267 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResponseInfo : AbstractModel
+    public class TaskResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name of the task
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Data volume of the task
         /// </summary>
-        [JsonProperty("DataAmount")]
+        [Newtonsoft.Json.JsonProperty("DataAmount")]
         public long? DataAmount{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// The compute time in ms.
         /// </summary>
-        [JsonProperty("UsedTime")]
+        [Newtonsoft.Json.JsonProperty("UsedTime")]
         public long? UsedTime{ get; set; }
 
         /// <summary>
         /// Task output path
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The task status. Valid values: `0` (initializing), `1` (executing), `2` (executed), `3` (writing data), `4` (queuing), `-1` (failed), and `-3` (canceled).
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// SQL statement type of the task, such as DDL and DML.
         /// </summary>
-        [JsonProperty("SQLType")]
+        [Newtonsoft.Json.JsonProperty("SQLType")]
         public string SQLType{ get; set; }
 
         /// <summary>
         /// SQL statement of the task
         /// </summary>
-        [JsonProperty("SQL")]
+        [Newtonsoft.Json.JsonProperty("SQL")]
         public string SQL{ get; set; }
 
         /// <summary>
         /// Whether the result has expired
         /// </summary>
-        [JsonProperty("ResultExpired")]
+        [Newtonsoft.Json.JsonProperty("ResultExpired")]
         public bool? ResultExpired{ get; set; }
 
         /// <summary>
         /// Number of affected data rows
         /// </summary>
-        [JsonProperty("RowAffectInfo")]
+        [Newtonsoft.Json.JsonProperty("RowAffectInfo")]
         public string RowAffectInfo{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSet")]
+        [Newtonsoft.Json.JsonProperty("DataSet")]
         public string DataSet{ get; set; }
 
         /// <summary>
         /// Failure information, such as `errorMessage`. This field has been disused.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
         /// <summary>
         /// Task progress (%)
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public long? Percentage{ get; set; }
 
         /// <summary>
         /// Output information of task execution
         /// </summary>
-        [JsonProperty("OutputMessage")]
+        [Newtonsoft.Json.JsonProperty("OutputMessage")]
         public string OutputMessage{ get; set; }
 
         /// <summary>
         /// Type of the engine executing the SQL statement
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProgressDetail")]
+        [Newtonsoft.Json.JsonProperty("ProgressDetail")]
         public string ProgressDetail{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InputConf")]
+        [Newtonsoft.Json.JsonProperty("InputConf")]
         public string InputConf{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataNumber")]
+        [Newtonsoft.Json.JsonProperty("DataNumber")]
         public long? DataNumber{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CanDownload")]
+        [Newtonsoft.Json.JsonProperty("CanDownload")]
         public bool? CanDownload{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkJobName")]
+        [Newtonsoft.Json.JsonProperty("SparkJobName")]
         public string SparkJobName{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkJobId")]
+        [Newtonsoft.Json.JsonProperty("SparkJobId")]
         public string SparkJobId{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkJobFile")]
+        [Newtonsoft.Json.JsonProperty("SparkJobFile")]
         public string SparkJobFile{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UiUrl")]
+        [Newtonsoft.Json.JsonProperty("UiUrl")]
         public string UiUrl{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public long? TotalTime{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNums")]
         public ulong? ExecutorNums{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMaxNumbers")]
         public ulong? ExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CommonMetrics")]
+        [Newtonsoft.Json.JsonProperty("CommonMetrics")]
         public CommonMetrics CommonMetrics{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkMonitorMetrics")]
+        [Newtonsoft.Json.JsonProperty("SparkMonitorMetrics")]
         public SparkMonitorMetrics SparkMonitorMetrics{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrestoMonitorMetrics")]
+        [Newtonsoft.Json.JsonProperty("PrestoMonitorMetrics")]
         public PrestoMonitorMetrics PrestoMonitorMetrics{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResultFormat")]
+        [Newtonsoft.Json.JsonProperty("ResultFormat")]
         public string ResultFormat{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineTypeDetail")]
+        [Newtonsoft.Json.JsonProperty("EngineTypeDetail")]
         public string EngineTypeDetail{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
 

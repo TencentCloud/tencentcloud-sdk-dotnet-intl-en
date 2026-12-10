@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTeamListInfoResp : AbstractModel
+    public class DescribeTeamListInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Team ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Admin ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// Admin account
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminUserAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminUserAccount")]
         public string AdminUserAccount{ get; set; }
 
         /// <summary>
         /// Admin username
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminUserName")]
+        [Newtonsoft.Json.JsonProperty("AdminUserName")]
         public string AdminUserName{ get; set; }
 
         /// <summary>
         /// Number of team members
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// Team registration link
         /// </summary>
-        [JsonProperty("RegisterLink")]
+        [Newtonsoft.Json.JsonProperty("RegisterLink")]
         public string RegisterLink{ get; set; }
 
         /// <summary>
         /// Team permission type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamRoleTypeList")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleTypeList")]
         public long?[] TeamRoleTypeList{ get; set; }
 
         /// <summary>
         /// Associated team ID
         /// </summary>
-        [JsonProperty("RelatedTeamId")]
+        [Newtonsoft.Json.JsonProperty("RelatedTeamId")]
         public long? RelatedTeamId{ get; set; }
 
 

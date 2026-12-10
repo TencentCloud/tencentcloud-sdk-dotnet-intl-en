@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityGroupWithPoliciesRequest : AbstractModel
+    public class CreateSecurityGroupWithPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group can be named freely, but cannot exceed 60 characters.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The remarks for the security group. The maximum length is 100 characters.
         /// </summary>
-        [JsonProperty("GroupDescription")]
+        [Newtonsoft.Json.JsonProperty("GroupDescription")]
         public string GroupDescription{ get; set; }
 
         /// <summary>
         /// Project ID. Default value: 0. You can query it on the <a href="https://console.cloud.tencent.com/project">project management page</a> of the Tencent Cloud console.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Security group policy set.
         /// </summary>
-        [JsonProperty("SecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicySet")]
         public SecurityGroupPolicySet SecurityGroupPolicySet{ get; set; }
 
 

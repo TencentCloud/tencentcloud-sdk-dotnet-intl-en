@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivilegeResource : AbstractModel
+    public class PrivilegeResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type, Catalog, Schema.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource URI.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceUri")]
+        [Newtonsoft.Json.JsonProperty("ResourceUri")]
         public string ResourceUri{ get; set; }
 
 

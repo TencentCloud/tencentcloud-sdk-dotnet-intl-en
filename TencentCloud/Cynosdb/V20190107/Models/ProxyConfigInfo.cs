@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyConfigInfo : AbstractModel
+    public class ProxyConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.
         /// </summary>
-        [JsonProperty("ProxyCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyCount")]
         public long? ProxyCount{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// memory
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Database node information (either this parameter or ProxyCount is required)
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
 

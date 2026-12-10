@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcHunyuan3DTaskOutputFileInfo : AbstractModel
+    public class AigcHunyuan3DTaskOutputFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Storage mode. Valid values: <li>Permanent: permanent storage;</li> <li>Temporary: temporary storage;</li> Default value: Temporary</p>
         /// </summary>
-        [JsonProperty("StorageMode")]
+        [Newtonsoft.Json.JsonProperty("StorageMode")]
         public string StorageMode{ get; set; }
 
         /// <summary>
         /// <p>Expiry date of the output file. The file will be deleted after this time. By default, it never expires. The format follows the ISO 8601 standard. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>File type, such as OBJ, GLB, and FBX.</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>Output file address.</p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>Output file preview address.</p><p>Empty if no file preview address is available.</p>
         /// </summary>
-        [JsonProperty("PreviewFileUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewFileUrl")]
         public string PreviewFileUrl{ get; set; }
 
 

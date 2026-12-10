@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFolderRequest : AbstractModel
+    public class UpdateFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Folder to update</p>
         /// </summary>
-        [JsonProperty("Folder")]
+        [Newtonsoft.Json.JsonProperty("Folder")]
         public FolderLocator Folder{ get; set; }
 
         /// <summary>
         /// <p>Operation type</p><p>Enumeration values:</p><ul><li>1: Rename</li><li>2: Move</li></ul>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// <p>New file name. This parameter is valid only when OperationType = 1.</p>
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// <p>Destination folder to move to. This parameter is valid only when OperationType = 2.</p>
         /// </summary>
-        [JsonProperty("TargetParent")]
+        [Newtonsoft.Json.JsonProperty("TargetParent")]
         public FolderLocator TargetParent{ get; set; }
 
 

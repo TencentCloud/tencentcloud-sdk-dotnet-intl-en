@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainResponse : AbstractModel
+    public class DescribeLiveDomainResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name information.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("DomainInfo")]
+        [Newtonsoft.Json.JsonProperty("DomainInfo")]
         public DomainInfo DomainInfo{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

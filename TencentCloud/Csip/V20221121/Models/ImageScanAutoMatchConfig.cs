@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageScanAutoMatchConfig : AbstractModel
+    public class ImageScanAutoMatchConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
         /// </summary>
-        [JsonProperty("Modes")]
+        [Newtonsoft.Json.JsonProperty("Modes")]
         public string[] Modes{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("Clusters")]
+        [Newtonsoft.Json.JsonProperty("Clusters")]
         public string[] Clusters{ get; set; }
 
 

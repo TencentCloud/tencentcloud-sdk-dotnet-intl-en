@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrPrice : AbstractModel
+    public class EmrPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List price.
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public string OriginalCost{ get; set; }
 
         /// <summary>
         /// Discounted price.
         /// </summary>
-        [JsonProperty("DiscountCost")]
+        [Newtonsoft.Json.JsonProperty("DiscountCost")]
         public string DiscountCost{ get; set; }
 
         /// <summary>
         /// Unit.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Price inquiry configuration.
         /// </summary>
-        [JsonProperty("PriceSpec")]
+        [Newtonsoft.Json.JsonProperty("PriceSpec")]
         public PriceResource PriceSpec{ get; set; }
 
         /// <summary>
         /// Whether spot instances are supported.
         /// </summary>
-        [JsonProperty("SupportSpotPaid")]
+        [Newtonsoft.Json.JsonProperty("SupportSpotPaid")]
         public bool? SupportSpotPaid{ get; set; }
 
 

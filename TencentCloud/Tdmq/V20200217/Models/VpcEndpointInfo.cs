@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcEndpointInfo : AbstractModel
+    public class VpcEndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>vpc id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>vpc access point information</p>
         /// </summary>
-        [JsonProperty("VpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpoint")]
         public string VpcEndpoint{ get; set; }
 
         /// <summary>
         /// <p>vpc access point status OFF/ON/CREATING/DELETING</p>
         /// </summary>
-        [JsonProperty("VpcDataStreamEndpointStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcDataStreamEndpointStatus")]
         public string VpcDataStreamEndpointStatus{ get; set; }
 
         /// <summary>
         /// <p>TLS encrypted data stream access point</p>
         /// </summary>
-        [JsonProperty("VpcTlsEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcTlsEndpoint")]
         public string VpcTlsEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Error information of VPC access point operation failure</p>
         /// </summary>
-        [JsonProperty("VpcErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("VpcErrorMessage")]
         public string VpcErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>Access point ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>vpc Stream access point</p>
         /// </summary>
-        [JsonProperty("VpcStreamEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcStreamEndpoint")]
         public string VpcStreamEndpoint{ get; set; }
 
 

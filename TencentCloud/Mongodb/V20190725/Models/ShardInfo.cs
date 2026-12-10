@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShardInfo : AbstractModel
+    public class ShardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Used shard capacity
         /// </summary>
-        [JsonProperty("UsedVolume")]
+        [Newtonsoft.Json.JsonProperty("UsedVolume")]
         public float? UsedVolume{ get; set; }
 
         /// <summary>
         /// Shard ID
         /// </summary>
-        [JsonProperty("ReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetId")]
         public string ReplicaSetId{ get; set; }
 
         /// <summary>
         /// Shard name
         /// </summary>
-        [JsonProperty("ReplicaSetName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetName")]
         public string ReplicaSetName{ get; set; }
 
         /// <summary>
         /// Shard memory size in MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Shard disk size in MB
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// Shard oplog size in MB
         /// </summary>
-        [JsonProperty("OplogSize")]
+        [Newtonsoft.Json.JsonProperty("OplogSize")]
         public ulong? OplogSize{ get; set; }
 
         /// <summary>
         /// Number of secondary nodes of a shard
         /// </summary>
-        [JsonProperty("SecondaryNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryNum")]
         public ulong? SecondaryNum{ get; set; }
 
         /// <summary>
         /// Shard physical ID
         /// </summary>
-        [JsonProperty("RealReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("RealReplicaSetId")]
         public string RealReplicaSetId{ get; set; }
 
 

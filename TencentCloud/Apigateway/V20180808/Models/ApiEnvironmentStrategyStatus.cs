@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiEnvironmentStrategyStatus : AbstractModel
+    public class ApiEnvironmentStrategyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The quantity of rate limiting policies bound to APIs.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// API Binding Rate Limiting Policy List.
         /// </summary>
-        [JsonProperty("ApiEnvironmentStrategySet")]
+        [Newtonsoft.Json.JsonProperty("ApiEnvironmentStrategySet")]
         public ApiEnvironmentStrategy[] ApiEnvironmentStrategySet{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAuthorizationPolicyPriorityRequest : AbstractModel
+    public class UpdateAuthorizationPolicyPriorityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tencent cloud MQTT instance ID, obtained from the [DescribeInstanceList](https://www.tencentcloud.com/document/api/1778/111029?from_cn_redirect=1) api or console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Policy ID and priority.
         /// </summary>
-        [JsonProperty("Priorities")]
+        [Newtonsoft.Json.JsonProperty("Priorities")]
         public AuthorizationPolicyPriority[] Priorities{ get; set; }
 
 

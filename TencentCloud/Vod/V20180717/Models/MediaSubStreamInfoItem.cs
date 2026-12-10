@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSubStreamInfoItem : AbstractModel
+    public class MediaSubStreamInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,26 +27,26 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>audio: audio-only;</li>
         /// <li>video: video (may contain audio stream).</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Video image width when the substream is a video stream. Unit: px.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Video image height when the substream is a video stream. Measurement unit: px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// Substream media file size. Measurement unit: Byte.
         /// <font color=red>Note:</font> This field is 0 for adaptive bitrate stream files generated before 2023-02-09T16:00:00Z.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
 

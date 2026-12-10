@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Resource ID corresponding to the Instance, for billing usage
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string ResourceIds{ get; set; }
 
         /// <summary>
         /// Instance region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Payment mode
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// 1: enable
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// 1: enable
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
@@ -82,73 +80,73 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 4: Ultimate Edition.
         /// 6: Exclusive Edition
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Instance expiration time
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public string ValidTime{ get; set; }
 
         /// <summary>
         /// Instance Start Time
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// Configured Domain Count
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public ulong? DomainCount{ get; set; }
 
         /// <summary>
         /// Maximum Domain Count
         /// </summary>
-        [JsonProperty("SubDomainLimit")]
+        [Newtonsoft.Json.JsonProperty("SubDomainLimit")]
         public ulong? SubDomainLimit{ get; set; }
 
         /// <summary>
         /// Configured Primary Domain Count
         /// </summary>
-        [JsonProperty("MainDomainCount")]
+        [Newtonsoft.Json.JsonProperty("MainDomainCount")]
         public ulong? MainDomainCount{ get; set; }
 
         /// <summary>
         /// Maximum Number of Primary Domain Names
         /// </summary>
-        [JsonProperty("MainDomainLimit")]
+        [Newtonsoft.Json.JsonProperty("MainDomainLimit")]
         public ulong? MainDomainLimit{ get; set; }
 
         /// <summary>
         /// Instance QPS Peak within 30 Days
         /// </summary>
-        [JsonProperty("MaxQPS")]
+        [Newtonsoft.Json.JsonProperty("MaxQPS")]
         public ulong? MaxQPS{ get; set; }
 
         /// <summary>
         /// QPS Expansion Package Information
         /// </summary>
-        [JsonProperty("QPS")]
+        [Newtonsoft.Json.JsonProperty("QPS")]
         public QPSPackageNew QPS{ get; set; }
 
         /// <summary>
         /// Domain Extension Package Information
         /// </summary>
-        [JsonProperty("DomainPkg")]
+        [Newtonsoft.Json.JsonProperty("DomainPkg")]
         public DomainPackageNew DomainPkg{ get; set; }
 
         /// <summary>
         /// User appid.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// CLB or SaaS
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
@@ -156,7 +154,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FraudPkg")]
+        [Newtonsoft.Json.JsonProperty("FraudPkg")]
         public FraudPkg FraudPkg{ get; set; }
 
         /// <summary>
@@ -164,7 +162,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BotPkg")]
+        [Newtonsoft.Json.JsonProperty("BotPkg")]
         public BotPkg BotPkg{ get; set; }
 
         /// <summary>
@@ -172,7 +170,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BotQPS")]
+        [Newtonsoft.Json.JsonProperty("BotQPS")]
         public BotQPS BotQPS{ get; set; }
 
         /// <summary>
@@ -180,7 +178,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ElasticBilling")]
+        [Newtonsoft.Json.JsonProperty("ElasticBilling")]
         public ulong? ElasticBilling{ get; set; }
 
         /// <summary>
@@ -188,7 +186,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackLogPost")]
+        [Newtonsoft.Json.JsonProperty("AttackLogPost")]
         public long? AttackLogPost{ get; set; }
 
         /// <summary>
@@ -196,13 +194,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public ulong? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// Whether API security is purchased
         /// </summary>
-        [JsonProperty("APISecurity")]
+        [Newtonsoft.Json.JsonProperty("APISecurity")]
         public ulong? APISecurity{ get; set; }
 
         /// <summary>
@@ -210,7 +208,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QpsStandard")]
+        [Newtonsoft.Json.JsonProperty("QpsStandard")]
         public ulong? QpsStandard{ get; set; }
 
         /// <summary>
@@ -218,7 +216,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BandwidthStandard")]
+        [Newtonsoft.Json.JsonProperty("BandwidthStandard")]
         public ulong? BandwidthStandard{ get; set; }
 
         /// <summary>
@@ -226,7 +224,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -234,7 +232,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SandboxQps")]
+        [Newtonsoft.Json.JsonProperty("SandboxQps")]
         public ulong? SandboxQps{ get; set; }
 
         /// <summary>
@@ -242,7 +240,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsAPISecurityTrial")]
+        [Newtonsoft.Json.JsonProperty("IsAPISecurityTrial")]
         public ulong? IsAPISecurityTrial{ get; set; }
 
         /// <summary>
@@ -250,7 +248,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MajorEventsPkg")]
+        [Newtonsoft.Json.JsonProperty("MajorEventsPkg")]
         public MajorEventsPkg MajorEventsPkg{ get; set; }
 
         /// <summary>
@@ -258,7 +256,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HybridPkg")]
+        [Newtonsoft.Json.JsonProperty("HybridPkg")]
         public HybridPkg HybridPkg{ get; set; }
 
         /// <summary>
@@ -266,7 +264,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiPkg")]
+        [Newtonsoft.Json.JsonProperty("ApiPkg")]
         public ApiPkg ApiPkg{ get; set; }
 
         /// <summary>
@@ -274,7 +272,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MiniPkg")]
+        [Newtonsoft.Json.JsonProperty("MiniPkg")]
         public MiniPkg MiniPkg{ get; set; }
 
         /// <summary>
@@ -282,7 +280,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MiniQpsStandard")]
+        [Newtonsoft.Json.JsonProperty("MiniQpsStandard")]
         public ulong? MiniQpsStandard{ get; set; }
 
         /// <summary>
@@ -290,14 +288,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MiniMaxQPS")]
+        [Newtonsoft.Json.JsonProperty("MiniMaxQPS")]
         public ulong? MiniMaxQPS{ get; set; }
 
         /// <summary>
         /// Last overage time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastQpsExceedTime")]
+        [Newtonsoft.Json.JsonProperty("LastQpsExceedTime")]
         public string LastQpsExceedTime{ get; set; }
 
         /// <summary>
@@ -305,14 +303,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MiniExtendPkg")]
+        [Newtonsoft.Json.JsonProperty("MiniExtendPkg")]
         public MiniExtendPkg MiniExtendPkg{ get; set; }
 
         /// <summary>
         /// Billing item.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
@@ -320,7 +318,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FreeDelayFlag")]
+        [Newtonsoft.Json.JsonProperty("FreeDelayFlag")]
         public ulong? FreeDelayFlag{ get; set; }
 
 

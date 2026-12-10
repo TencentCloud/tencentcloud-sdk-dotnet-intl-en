@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSensitiveApiAuthListParam : AbstractModel
+    public class DescribeSensitiveApiAuthListParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIId")]
+        [Newtonsoft.Json.JsonProperty("APIId")]
         public string APIId{ get; set; }
 
         /// <summary>
         /// API name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIName")]
+        [Newtonsoft.Json.JsonProperty("APIName")]
         public string APIName{ get; set; }
 
         /// <summary>
         /// API method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIMethod")]
+        [Newtonsoft.Json.JsonProperty("APIMethod")]
         public string APIMethod{ get; set; }
 
         /// <summary>
         /// API status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIStatus")]
+        [Newtonsoft.Json.JsonProperty("APIStatus")]
         public long? APIStatus{ get; set; }
 
         /// <summary>
         /// API application status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIApplyStatus")]
+        [Newtonsoft.Json.JsonProperty("APIApplyStatus")]
         public long? APIApplyStatus{ get; set; }
 
         /// <summary>
         /// Reason for rejection
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
         /// <summary>
         /// Approval ticket ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditNo")]
+        [Newtonsoft.Json.JsonProperty("AuditNo")]
         public string AuditNo{ get; set; }
 
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationIcon")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIcon")]
         public string ApplicationIcon{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// API type 1 - System API 2 - Custom API
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
         /// <summary>
         /// API feature description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
 

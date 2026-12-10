@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInferenceServiceRequest : AbstractModel
+    public class CreateInferenceServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Zone ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Name of the reasoning service. Length limited to 30 characters. Only lowercase letters, digits, and hyphens are supported. It must start with a letter and end with a number or letter. Repetition is not supported.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
         /// </summary>
-        [JsonProperty("ListenPort")]
+        [Newtonsoft.Json.JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }
 
         /// <summary>
         /// <p>Container configuration for the inference service. Currently, only support setting 1 container.</p>
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public InferenceContainerConfig[] Containers{ get; set; }
 
         /// <summary>
         /// <p>Resource configuration of the inference service.</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public InferenceResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>Inference service affinity configuration.</p>
         /// </summary>
-        [JsonProperty("AffinityConfig")]
+        [Newtonsoft.Json.JsonProperty("AffinityConfig")]
         public InferenceAffinityConfig AffinityConfig{ get; set; }
 
         /// <summary>
         /// <p>List of request paths for the inference service. Supports up to 20 paths.</p>
         /// </summary>
-        [JsonProperty("RequestPaths")]
+        [Newtonsoft.Json.JsonProperty("RequestPaths")]
         public string[] RequestPaths{ get; set; }
 
         /// <summary>
         /// <p>Description. Length limit: no more than 60 characters.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

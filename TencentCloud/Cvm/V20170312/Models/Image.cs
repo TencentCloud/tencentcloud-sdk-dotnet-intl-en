@@ -17,129 +17,127 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Image : AbstractModel
+    public class Image : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Operating system of the image
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Image type
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// Creation time of the image
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Image description
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// Image size
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
         /// Image architecture
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// Image state
         /// </summary>
-        [JsonProperty("ImageState")]
+        [Newtonsoft.Json.JsonProperty("ImageState")]
         public string ImageState{ get; set; }
 
         /// <summary>
         /// Source platform of the image
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// Image creator
         /// </summary>
-        [JsonProperty("ImageCreator")]
+        [Newtonsoft.Json.JsonProperty("ImageCreator")]
         public string ImageCreator{ get; set; }
 
         /// <summary>
         /// Image source
         /// </summary>
-        [JsonProperty("ImageSource")]
+        [Newtonsoft.Json.JsonProperty("ImageSource")]
         public string ImageSource{ get; set; }
 
         /// <summary>
         /// Synchronization percentage
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("SyncPercent")]
+        [Newtonsoft.Json.JsonProperty("SyncPercent")]
         public long? SyncPercent{ get; set; }
 
         /// <summary>
         /// Whether the image supports cloud-init
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("IsSupportCloudinit")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCloudinit")]
         public bool? IsSupportCloudinit{ get; set; }
 
         /// <summary>
         /// Information on the snapshots associated with the image
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("SnapshotSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSet")]
         public Snapshot[] SnapshotSet{ get; set; }
 
         /// <summary>
         /// The list of tags bound to the image.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Image license type
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// Image family, Note: This field may return empty
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
         /// <summary>
         /// Whether the image is deprecated
         /// </summary>
-        [JsonProperty("ImageDeprecated")]
+        [Newtonsoft.Json.JsonProperty("ImageDeprecated")]
         public bool? ImageDeprecated{ get; set; }
 
 

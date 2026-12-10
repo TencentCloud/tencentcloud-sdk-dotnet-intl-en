@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiAppInfo : AbstractModel
+    public class ApiAppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiAppName")]
+        [Newtonsoft.Json.JsonProperty("ApiAppName")]
         public string ApiAppName{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApiAppId")]
+        [Newtonsoft.Json.JsonProperty("ApiAppId")]
         public string ApiAppId{ get; set; }
 
         /// <summary>
         /// Application SECRET
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiAppSecret")]
+        [Newtonsoft.Json.JsonProperty("ApiAppSecret")]
         public string ApiAppSecret{ get; set; }
 
         /// <summary>
         /// Application description
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiAppDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiAppDesc")]
         public string ApiAppDesc{ get; set; }
 
         /// <summary>
         /// Creation time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Modification time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// Application KEY
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiAppKey")]
+        [Newtonsoft.Json.JsonProperty("ApiAppKey")]
         public string ApiAppKey{ get; set; }
 
 

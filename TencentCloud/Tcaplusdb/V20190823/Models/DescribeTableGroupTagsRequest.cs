@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableGroupTagsRequest : AbstractModel
+    public class DescribeTableGroupTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the cluster where table group tags need to be queried
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The list of IDs of the table groups whose tags need to be queried
         /// </summary>
-        [JsonProperty("TableGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TableGroupIds")]
         public string[] TableGroupIds{ get; set; }
 
 

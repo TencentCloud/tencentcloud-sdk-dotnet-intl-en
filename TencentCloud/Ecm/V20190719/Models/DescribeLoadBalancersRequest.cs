@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancersRequest : AbstractModel
+    public class DescribeLoadBalancersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region. If this parameter is not specified, the information of all regions will be queried by default.
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// CLB instance ID.
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
         /// CLB instance name.
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// VIP address of the CLB instance. There can be multiple addresses.
         /// </summary>
-        [JsonProperty("LoadBalancerVips")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVips")]
         public string[] LoadBalancerVips{ get; set; }
 
         /// <summary>
         /// Private IP of the real server bound to the CLB.
         /// </summary>
-        [JsonProperty("BackendPrivateIps")]
+        [Newtonsoft.Json.JsonProperty("BackendPrivateIps")]
         public string[] BackendPrivateIps{ get; set; }
 
         /// <summary>
         /// Data offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned CLB instances. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Whether the CLB instance is bound to a real server. 0: no; 1: yes; -1: query all. 
         /// If this parameter is not specified, all will be queried by default.
         /// </summary>
-        [JsonProperty("WithBackend")]
+        [Newtonsoft.Json.JsonProperty("WithBackend")]
         public long? WithBackend{ get; set; }
 
         /// <summary>
         /// Unique VPC ID of the CLB instance, such as `vpc-bhqkbhdx`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Each request can contain up to 10 `Filters` and 100 `Filter.Values`. The detailed filters are as follows:
         /// tag-key - String - Required: no - (Filter) Filter by tag key.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Security group.
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
 
 

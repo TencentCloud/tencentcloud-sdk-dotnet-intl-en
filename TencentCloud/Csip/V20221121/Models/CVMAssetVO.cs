@@ -17,401 +17,399 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CVMAssetVO : AbstractModel
+    public class CVMAssetVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Protection status
         /// </summary>
-        [JsonProperty("CWPStatus")]
+        [Newtonsoft.Json.JsonProperty("CWPStatus")]
         public ulong? CWPStatus{ get; set; }
 
         /// <summary>
         /// Asset creation time
         /// </summary>
-        [JsonProperty("AssetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AssetCreateTime")]
         public string AssetCreateTime{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Private IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC Name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// App ID information
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Nickname.
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("AvailableArea")]
+        [Newtonsoft.Json.JsonProperty("AvailableArea")]
         public string AvailableArea{ get; set; }
 
         /// <summary>
         /// Core or Not
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Subnet Name
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// Host security Agent UUID
         /// </summary>
-        [JsonProperty("InstanceUuid")]
+        [Newtonsoft.Json.JsonProperty("InstanceUuid")]
         public string InstanceUuid{ get; set; }
 
         /// <summary>
         /// CVM UUID
         /// </summary>
-        [JsonProperty("InstanceQUuid")]
+        [Newtonsoft.Json.JsonProperty("InstanceQUuid")]
         public string InstanceQUuid{ get; set; }
 
         /// <summary>
         /// OS Name
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Partition
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public ulong? PartitionCount{ get; set; }
 
         /// <summary>
         /// CPU Information
         /// </summary>
-        [JsonProperty("CPUInfo")]
+        [Newtonsoft.Json.JsonProperty("CPUInfo")]
         public string CPUInfo{ get; set; }
 
         /// <summary>
         /// CPU Size
         /// </summary>
-        [JsonProperty("CPUSize")]
+        [Newtonsoft.Json.JsonProperty("CPUSize")]
         public ulong? CPUSize{ get; set; }
 
         /// <summary>
         /// CPU Load
         /// </summary>
-        [JsonProperty("CPULoad")]
+        [Newtonsoft.Json.JsonProperty("CPULoad")]
         public string CPULoad{ get; set; }
 
         /// <summary>
         /// Memory size.
         /// </summary>
-        [JsonProperty("MemorySize")]
+        [Newtonsoft.Json.JsonProperty("MemorySize")]
         public string MemorySize{ get; set; }
 
         /// <summary>
         /// Memory Load
         /// </summary>
-        [JsonProperty("MemoryLoad")]
+        [Newtonsoft.Json.JsonProperty("MemoryLoad")]
         public string MemoryLoad{ get; set; }
 
         /// <summary>
         /// Hard disk size.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public string DiskSize{ get; set; }
 
         /// <summary>
         /// Hard Disk Load
         /// </summary>
-        [JsonProperty("DiskLoad")]
+        [Newtonsoft.Json.JsonProperty("DiskLoad")]
         public string DiskLoad{ get; set; }
 
         /// <summary>
         /// Number of Accounts
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public string AccountCount{ get; set; }
 
         /// <summary>
         /// Number of Processes
         /// </summary>
-        [JsonProperty("ProcessCount")]
+        [Newtonsoft.Json.JsonProperty("ProcessCount")]
         public string ProcessCount{ get; set; }
 
         /// <summary>
         /// Software application
         /// </summary>
-        [JsonProperty("AppCount")]
+        [Newtonsoft.Json.JsonProperty("AppCount")]
         public string AppCount{ get; set; }
 
         /// <summary>
         /// Listening port
         /// </summary>
-        [JsonProperty("PortCount")]
+        [Newtonsoft.Json.JsonProperty("PortCount")]
         public ulong? PortCount{ get; set; }
 
         /// <summary>
         /// Network attack
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// Network access
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// Network Interception
         /// </summary>
-        [JsonProperty("Intercept")]
+        [Newtonsoft.Json.JsonProperty("Intercept")]
         public ulong? Intercept{ get; set; }
 
         /// <summary>
         /// Inbound peak bandwidth
         /// </summary>
-        [JsonProperty("InBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InBandwidth")]
         public string InBandwidth{ get; set; }
 
         /// <summary>
         /// Outbound peak bandwidth
         /// </summary>
-        [JsonProperty("OutBandwidth")]
+        [Newtonsoft.Json.JsonProperty("OutBandwidth")]
         public string OutBandwidth{ get; set; }
 
         /// <summary>
         /// Total inbound traffic
         /// </summary>
-        [JsonProperty("InFlow")]
+        [Newtonsoft.Json.JsonProperty("InFlow")]
         public string InFlow{ get; set; }
 
         /// <summary>
         /// Outbound cumulative traffic
         /// </summary>
-        [JsonProperty("OutFlow")]
+        [Newtonsoft.Json.JsonProperty("OutFlow")]
         public string OutFlow{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Malicious outgoing request
         /// </summary>
-        [JsonProperty("NetWorkOut")]
+        [Newtonsoft.Json.JsonProperty("NetWorkOut")]
         public ulong? NetWorkOut{ get; set; }
 
         /// <summary>
         /// Port risk
         /// </summary>
-        [JsonProperty("PortRisk")]
+        [Newtonsoft.Json.JsonProperty("PortRisk")]
         public ulong? PortRisk{ get; set; }
 
         /// <summary>
         /// Vulnerability risk
         /// </summary>
-        [JsonProperty("VulnerabilityRisk")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityRisk")]
         public ulong? VulnerabilityRisk{ get; set; }
 
         /// <summary>
         /// Configuration risk
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         public ulong? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// Scan Task Count
         /// </summary>
-        [JsonProperty("ScanTask")]
+        [Newtonsoft.Json.JsonProperty("ScanTask")]
         public ulong? ScanTask{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// memberId
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// Full OS Name
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// Risk service exposure
         /// </summary>
-        [JsonProperty("RiskExposure")]
+        [Newtonsoft.Json.JsonProperty("RiskExposure")]
         public long? RiskExposure{ get; set; }
 
         /// <summary>
         /// Simulated Attack Tool Status. 0 indicates not installed. 1 indicates installed. 2 indicates offline.
         /// </summary>
-        [JsonProperty("BASAgentStatus")]
+        [Newtonsoft.Json.JsonProperty("BASAgentStatus")]
         public long? BASAgentStatus{ get; set; }
 
         /// <summary>
         /// 1-New Asset; 0-Not a New Asset
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// 0: not installed; 1: installed; 2: installing
         /// </summary>
-        [JsonProperty("CVMAgentStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMAgentStatus")]
         public long? CVMAgentStatus{ get; set; }
 
         /// <summary>
         /// 1: Enable; 0: Not enabled
         /// </summary>
-        [JsonProperty("CVMStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMStatus")]
         public long? CVMStatus{ get; set; }
 
         /// <summary>
         /// 1: Installed on the client 0: Not installed 2: Agentless
         /// </summary>
-        [JsonProperty("DefenseModel")]
+        [Newtonsoft.Json.JsonProperty("DefenseModel")]
         public long? DefenseModel{ get; set; }
 
         /// <summary>
         /// 1: installed; 0: not installed
         /// </summary>
-        [JsonProperty("TatStatus")]
+        [Newtonsoft.Json.JsonProperty("TatStatus")]
         public long? TatStatus{ get; set; }
 
         /// <summary>
         /// cpu trend chart
         /// </summary>
-        [JsonProperty("CpuTrend")]
+        [Newtonsoft.Json.JsonProperty("CpuTrend")]
         public Element[] CpuTrend{ get; set; }
 
         /// <summary>
         /// Memory trend chart
         /// </summary>
-        [JsonProperty("MemoryTrend")]
+        [Newtonsoft.Json.JsonProperty("MemoryTrend")]
         public Element[] MemoryTrend{ get; set; }
 
         /// <summary>
         /// 1: agent online 0: agent offline 2: Host offline
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public long? AgentStatus{ get; set; }
 
         /// <summary>
         /// Number of protection shutdowns this month
         /// </summary>
-        [JsonProperty("CloseDefenseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseDefenseCount")]
         public long? CloseDefenseCount{ get; set; }
 
         /// <summary>
         /// Running status.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Security group data
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Physical memory usage in KB
         /// </summary>
-        [JsonProperty("AgentMemRss")]
+        [Newtonsoft.Json.JsonProperty("AgentMemRss")]
         public long? AgentMemRss{ get; set; }
 
         /// <summary>
         /// CPU utilization percentage
         /// </summary>
-        [JsonProperty("AgentCpuPer")]
+        [Newtonsoft.Json.JsonProperty("AgentCpuPer")]
         public float? AgentCpuPer{ get; set; }
 
         /// <summary>
         /// appid that the cvm actually belongs to
         /// </summary>
-        [JsonProperty("RealAppid")]
+        [Newtonsoft.Json.JsonProperty("RealAppid")]
         public long? RealAppid{ get; set; }
 
         /// <summary>
         /// Cloud asset type: 0: Tencent Cloud, 1: aws, 2: azure
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
@@ -424,13 +422,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 5: offline
         /// 6: Shutdown
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public long? ProtectStatus{ get; set; }
 
         /// <summary>
         /// Last offline time
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
 

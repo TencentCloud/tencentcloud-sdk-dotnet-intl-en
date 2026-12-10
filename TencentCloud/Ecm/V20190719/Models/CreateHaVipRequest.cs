@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHaVipRequest : AbstractModel
+    public class CreateHaVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID of the HAVIP.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID of the HAVIP.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// HAVIP name.
         /// </summary>
-        [JsonProperty("HaVipName")]
+        [Newtonsoft.Json.JsonProperty("HaVipName")]
         public string HaVipName{ get; set; }
 
         /// <summary>
         /// The specified virtual IP address, which must be within the IP range of the VPC and not in use. It will be automatically assigned if not specified.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

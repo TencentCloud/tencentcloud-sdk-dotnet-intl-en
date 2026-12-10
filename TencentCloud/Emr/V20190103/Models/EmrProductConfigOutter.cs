@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmrProductConfigOutter : AbstractModel
+    public class EmrProductConfigOutter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Software information.
         /// </summary>
-        [JsonProperty("SoftInfo")]
+        [Newtonsoft.Json.JsonProperty("SoftInfo")]
         public string[] SoftInfo{ get; set; }
 
         /// <summary>
         /// Number of Master nodes.
         /// </summary>
-        [JsonProperty("MasterNodeSize")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeSize")]
         public long? MasterNodeSize{ get; set; }
 
         /// <summary>
         /// Number of Core nodes.
         /// </summary>
-        [JsonProperty("CoreNodeSize")]
+        [Newtonsoft.Json.JsonProperty("CoreNodeSize")]
         public long? CoreNodeSize{ get; set; }
 
         /// <summary>
         /// Number of Task nodes.
         /// </summary>
-        [JsonProperty("TaskNodeSize")]
+        [Newtonsoft.Json.JsonProperty("TaskNodeSize")]
         public long? TaskNodeSize{ get; set; }
 
         /// <summary>
         /// Number of Common nodes.
         /// </summary>
-        [JsonProperty("ComNodeSize")]
+        [Newtonsoft.Json.JsonProperty("ComNodeSize")]
         public long? ComNodeSize{ get; set; }
 
         /// <summary>
         /// Master node resources.
         /// </summary>
-        [JsonProperty("MasterResource")]
+        [Newtonsoft.Json.JsonProperty("MasterResource")]
         public OutterResource MasterResource{ get; set; }
 
         /// <summary>
         /// Core node resources.
         /// </summary>
-        [JsonProperty("CoreResource")]
+        [Newtonsoft.Json.JsonProperty("CoreResource")]
         public OutterResource CoreResource{ get; set; }
 
         /// <summary>
         /// Task node resources.
         /// </summary>
-        [JsonProperty("TaskResource")]
+        [Newtonsoft.Json.JsonProperty("TaskResource")]
         public OutterResource TaskResource{ get; set; }
 
         /// <summary>
         /// Common node resources.
         /// </summary>
-        [JsonProperty("ComResource")]
+        [Newtonsoft.Json.JsonProperty("ComResource")]
         public OutterResource ComResource{ get; set; }
 
         /// <summary>
         /// Whether COS is used.
         /// </summary>
-        [JsonProperty("OnCos")]
+        [Newtonsoft.Json.JsonProperty("OnCos")]
         public bool? OnCos{ get; set; }
 
         /// <summary>
         /// Charge type.
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// Number of Router nodes.
         /// </summary>
-        [JsonProperty("RouterNodeSize")]
+        [Newtonsoft.Json.JsonProperty("RouterNodeSize")]
         public long? RouterNodeSize{ get; set; }
 
         /// <summary>
         /// Whether HA is supported.
         /// </summary>
-        [JsonProperty("SupportHA")]
+        [Newtonsoft.Json.JsonProperty("SupportHA")]
         public bool? SupportHA{ get; set; }
 
         /// <summary>
         /// Whether security mode is supported.
         /// </summary>
-        [JsonProperty("SecurityOn")]
+        [Newtonsoft.Json.JsonProperty("SecurityOn")]
         public bool? SecurityOn{ get; set; }
 
         /// <summary>
         /// Initial security group ID of the cluster.
         /// </summary>
-        [JsonProperty("SecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
 
         /// <summary>
         /// Whether CBS encryption is enabled.
         /// </summary>
-        [JsonProperty("CbsEncrypt")]
+        [Newtonsoft.Json.JsonProperty("CbsEncrypt")]
         public long? CbsEncrypt{ get; set; }
 
         /// <summary>
         /// Custom application role.
         /// </summary>
-        [JsonProperty("ApplicationRole")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRole")]
         public string ApplicationRole{ get; set; }
 
         /// <summary>
         /// Security group ID.
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
         /// <summary>
         /// SSH key ID.
         /// </summary>
-        [JsonProperty("PublicKeyId")]
+        [Newtonsoft.Json.JsonProperty("PublicKeyId")]
         public string PublicKeyId{ get; set; }
 
 

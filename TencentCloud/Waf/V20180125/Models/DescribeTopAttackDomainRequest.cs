@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopAttackDomainRequest : AbstractModel
+    public class DescribeTopAttackDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query start time
         /// </summary>
-        [JsonProperty("FromTime")]
+        [Newtonsoft.Json.JsonProperty("FromTime")]
         public string FromTime{ get; set; }
 
         /// <summary>
         /// Query end time
         /// </summary>
-        [JsonProperty("ToTime")]
+        [Newtonsoft.Json.JsonProperty("ToTime")]
         public string ToTime{ get; set; }
 
         /// <summary>
         /// Top N, selectable from 0-10. The default is 10.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Only two values are valid: sparta-waf, clb-waf. No filtering if not input.
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// WAF instance ID. No filter will be carried out if it is not input.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

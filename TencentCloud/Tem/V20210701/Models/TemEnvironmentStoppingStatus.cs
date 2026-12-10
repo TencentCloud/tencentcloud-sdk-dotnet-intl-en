@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemEnvironmentStoppingStatus : AbstractModel
+    public class TemEnvironmentStoppingStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of applications to stop
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationNumNeedToStop")]
+        [Newtonsoft.Json.JsonProperty("ApplicationNumNeedToStop")]
         public long? ApplicationNumNeedToStop{ get; set; }
 
         /// <summary>
         /// Number of stopped applications
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StoppedApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("StoppedApplicationNum")]
         public long? StoppedApplicationNum{ get; set; }
 
         /// <summary>
         /// Number of applications failed to be stopped
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StopFailedApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("StopFailedApplicationNum")]
         public long? StopFailedApplicationNum{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionAlterUserRequest : AbstractModel
+    public class ActionAlterUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User information
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public UserInfo UserInfo{ get; set; }
 
         /// <summary>
         /// API type
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// User permission type. 0: ordinary user; 1: administrator.
         /// </summary>
-        [JsonProperty("UserPrivilege")]
+        [Newtonsoft.Json.JsonProperty("UserPrivilege")]
         public long? UserPrivilege{ get; set; }
 
 

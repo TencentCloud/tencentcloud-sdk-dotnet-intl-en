@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Disk : AbstractModel
+    public class Disk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Disk ID
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Disk name
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
         /// <summary>
         /// Disk type
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Disk media type
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Disk payment type
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// Disk size
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Renewal flag
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
@@ -91,37 +89,37 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>`DELETING`: Deleting</li>
         /// <li>`FREEZING`: Freezing</li>
         /// </summary>
-        [JsonProperty("DiskState")]
+        [Newtonsoft.Json.JsonProperty("DiskState")]
         public string DiskState{ get; set; }
 
         /// <summary>
         /// Whether the disk is attached to an instance
         /// </summary>
-        [JsonProperty("Attached")]
+        [Newtonsoft.Json.JsonProperty("Attached")]
         public bool? Attached{ get; set; }
 
         /// <summary>
         /// Whether to release the disk along with the instance
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// Last operation
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
         /// Last operation status
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// Last request ID
         /// </summary>
-        [JsonProperty("LatestOperationRequestId")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationRequestId")]
         public string LatestOperationRequestId{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
@@ -137,7 +135,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
@@ -145,19 +143,19 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// Format: YYYY-MM-DDThh:mm:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
         /// Total disk backups
         /// </summary>
-        [JsonProperty("DiskBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupCount")]
         public long? DiskBackupCount{ get; set; }
 
         /// <summary>
         /// Disk backup quota
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public long? DiskBackupQuota{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PassWordRule : AbstractModel
+    public class PassWordRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinimumLength")]
+        [Newtonsoft.Json.JsonProperty("MinimumLength")]
         public long? MinimumLength{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MustContain")]
+        [Newtonsoft.Json.JsonProperty("MustContain")]
         public string MustContain{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ForcePasswordChange")]
+        [Newtonsoft.Json.JsonProperty("ForcePasswordChange")]
         public long? ForcePasswordChange{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReusePasswordLimit")]
+        [Newtonsoft.Json.JsonProperty("ReusePasswordLimit")]
         public long? ReusePasswordLimit{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetryPasswordLimit")]
+        [Newtonsoft.Json.JsonProperty("RetryPasswordLimit")]
         public long? RetryPasswordLimit{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Cam.V20190116.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PasswordExpirationInvalidation")]
+        [Newtonsoft.Json.JsonProperty("PasswordExpirationInvalidation")]
         public long? PasswordExpirationInvalidation{ get; set; }
 
 

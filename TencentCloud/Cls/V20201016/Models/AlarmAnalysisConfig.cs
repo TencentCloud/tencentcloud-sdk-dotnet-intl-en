@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmAnalysisConfig : AbstractModel
+    public class AlarmAnalysisConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Format: Display Format. value supports 1: one log per line; 2: one field per line for each log entry.
         /// Limit: Maximum number of logs. Example of value: 5.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Format: Display Format. value supports 1: one log per line; 2: one field per line for each log entry.
         /// Limit: Maximum number of logs. Example of value: 5.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

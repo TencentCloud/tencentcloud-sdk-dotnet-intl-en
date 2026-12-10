@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionPlanDetail : AbstractModel
+    public class ExecutionPlanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template ID</p>
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public string TemplateID{ get; set; }
 
         /// <summary>
         /// <p>Database name.</p>
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// <p>Original SQL sample.</p>
         /// </summary>
-        [JsonProperty("SQLSample")]
+        [Newtonsoft.Json.JsonProperty("SQLSample")]
         public string SQLSample{ get; set; }
 
         /// <summary>
         /// <p>Sample SQL after rewrite</p>
         /// </summary>
-        [JsonProperty("SQLSampleRewritten")]
+        [Newtonsoft.Json.JsonProperty("SQLSampleRewritten")]
         public string SQLSampleRewritten{ get; set; }
 
         /// <summary>
         /// <p>Execution plan before optimization - List</p>
         /// </summary>
-        [JsonProperty("TablePlanBefore")]
+        [Newtonsoft.Json.JsonProperty("TablePlanBefore")]
         public ExplainRow[] TablePlanBefore{ get; set; }
 
         /// <summary>
         /// <p>Execution plan after optimization - list</p>
         /// </summary>
-        [JsonProperty("TablePlanAfter")]
+        [Newtonsoft.Json.JsonProperty("TablePlanAfter")]
         public ExplainRow[] TablePlanAfter{ get; set; }
 
         /// <summary>
         /// <p>Tree execution plan before optimization</p>
         /// </summary>
-        [JsonProperty("TreePlanBefore")]
+        [Newtonsoft.Json.JsonProperty("TreePlanBefore")]
         public string TreePlanBefore{ get; set; }
 
         /// <summary>
         /// <p>Tree execution plan after optimization</p>
         /// </summary>
-        [JsonProperty("TreePlanAfter")]
+        [Newtonsoft.Json.JsonProperty("TreePlanAfter")]
         public string TreePlanAfter{ get; set; }
 
         /// <summary>
         /// <p>Query time before optimization</p>
         /// </summary>
-        [JsonProperty("QueryTimeBefore")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeBefore")]
         public float? QueryTimeBefore{ get; set; }
 
         /// <summary>
         /// <p>Query time after optimization</p>
         /// </summary>
-        [JsonProperty("QueryTimeAfter")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAfter")]
         public float? QueryTimeAfter{ get; set; }
 
         /// <summary>
         /// <p>Scanned rows before optimization</p>
         /// </summary>
-        [JsonProperty("SQLScanRowsBefore")]
+        [Newtonsoft.Json.JsonProperty("SQLScanRowsBefore")]
         public long? SQLScanRowsBefore{ get; set; }
 
         /// <summary>
         /// <p>Number of scanned rows after optimization</p>
         /// </summary>
-        [JsonProperty("SQLScanRowsAfter")]
+        [Newtonsoft.Json.JsonProperty("SQLScanRowsAfter")]
         public long? SQLScanRowsAfter{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaradData : AbstractModel
+    public class BaradData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,19 +32,19 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// inpkg: inbound packet rate;
         /// outpkg: outbound packet rate;)
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Value array
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public float?[] Data{ get; set; }
 
         /// <summary>
         /// Value array size
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVirusFileStatusRequest : AbstractModel
+    public class ModifyVirusFileStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of events
         /// </summary>
-        [JsonProperty("EventIdSet")]
+        [Newtonsoft.Json.JsonProperty("EventIdSet")]
         public string[] EventIdSet{ get; set; }
 
         /// <summary>
         /// Identifies the event status.       EVENT_DEALED: event handled; EVENT_IGNORE: event ignored; EVENT_DEL: event deleted; EVENT_ADD_WHITE: event allowlisted; EVENT_PENDING: event pending handling;	EVENT_ISOLATE_CONTAINER: container isolated;	EVENT_RESOTRE_CONTAINER: container restored.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Event remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether to automatically isolate files with the same MD5 checksum
         /// </summary>
-        [JsonProperty("AutoIsolate")]
+        [Newtonsoft.Json.JsonProperty("AutoIsolate")]
         public bool? AutoIsolate{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshActivity : AbstractModel
+    public class RefreshActivity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scaling group ID.
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Refresh activity ID.
         /// </summary>
-        [JsonProperty("RefreshActivityId")]
+        [Newtonsoft.Json.JsonProperty("RefreshActivityId")]
         public string RefreshActivityId{ get; set; }
 
         /// <summary>
         /// Original refresh activity ID. exists only in rollback refresh activity.
         /// </summary>
-        [JsonProperty("OriginRefreshActivityId")]
+        [Newtonsoft.Json.JsonProperty("OriginRefreshActivityId")]
         public string OriginRefreshActivityId{ get; set; }
 
         /// <summary>
         /// Refresh batch information list.
         /// </summary>
-        [JsonProperty("RefreshBatchSet")]
+        [Newtonsoft.Json.JsonProperty("RefreshBatchSet")]
         public RefreshBatch[] RefreshBatchSet{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>ROLLING_UPDATE_RESET: reinstall the system for rolling updates.</li>.
         /// <li>ROLLING_UPDATE_REPLACE: Create an instance and replace the old instance with it for rolling updates. This mode does not support the rollback API currently.</li>
         /// </summary>
-        [JsonProperty("RefreshMode")]
+        [Newtonsoft.Json.JsonProperty("RefreshMode")]
         public string RefreshMode{ get; set; }
 
         /// <summary>
         /// Instance update setting parameters.
         /// </summary>
-        [JsonProperty("RefreshSettings")]
+        [Newtonsoft.Json.JsonProperty("RefreshSettings")]
         public RefreshSettings RefreshSettings{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>NORMAL: normal refresh activity.</li>
         /// <li>ROLLBACK: rollback refresh activity.</li>
         /// </summary>
-        [JsonProperty("ActivityType")]
+        [Newtonsoft.Json.JsonProperty("ActivityType")]
         public string ActivityType{ get; set; }
 
         /// <summary>
@@ -81,33 +79,33 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>CANCELLED: canceled.</li>
         /// <li>FAILED: failed.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Current refresh batch number. for example, 2 indicates the second batch of instances is being refreshed by the current activity.
         /// </summary>
-        [JsonProperty("CurrentRefreshBatchNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentRefreshBatchNum")]
         public ulong? CurrentRefreshBatchNum{ get; set; }
 
         /// <summary>
         /// The activity start time is refreshed in standard `UTC` time, in the format `YYYY-MM-DDTHH:MM:ssZ`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Refresh activity end time, in standard UTC time, in the format YYYY-MM-DDTHH:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Refresh activity creation time, in standard UTC time, in the format YYYY-MM-DDTHH:MM:ssZ.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

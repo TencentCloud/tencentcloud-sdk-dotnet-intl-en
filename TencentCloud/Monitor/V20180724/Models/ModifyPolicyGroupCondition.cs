@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPolicyGroupCondition : AbstractModel
+    public class ModifyPolicyGroupCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric ID.
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// Comparative type. The value 1 indicates greater than. The value 2 indicates greater than or equal to. The value 3 indicates smaller than. The value 4 indicates smaller than or equal to. The value 5 indicates equal to. The value 6 indicates not equal to.
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public long? CalcType{ get; set; }
 
         /// <summary>
         /// Threshold.
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public string CalcValue{ get; set; }
 
         /// <summary>
         /// Data period of the detected metric.
         /// </summary>
-        [JsonProperty("CalcPeriod")]
+        [Newtonsoft.Json.JsonProperty("CalcPeriod")]
         public long? CalcPeriod{ get; set; }
 
         /// <summary>
         /// Number of consecutive periods.
         /// </summary>
-        [JsonProperty("ContinuePeriod")]
+        [Newtonsoft.Json.JsonProperty("ContinuePeriod")]
         public long? ContinuePeriod{ get; set; }
 
         /// <summary>
         /// Alarm sending and convergence type. The value 0 indicates that alarms are sent consecutively. The value 1 indicates that alarms are sent exponentially.
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public long? AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// Alarm sending period in seconds. If the value is less than 0, no alarm will be triggered. If the value is 0, an alarm will be triggered only once. If the value is greater than 0, an alarm will be triggered at the interval of triggerTime.
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public long? AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// Rule ID. No filling means new addition while filling in ruleId means to modify existing rules.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
 

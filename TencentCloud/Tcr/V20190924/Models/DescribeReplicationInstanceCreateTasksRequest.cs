@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReplicationInstanceCreateTasksRequest : AbstractModel
+    public class DescribeReplicationInstanceCreateTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Replication instance ID
         /// </summary>
-        [JsonProperty("ReplicationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegistryId")]
         public string ReplicationRegistryId{ get; set; }
 
         /// <summary>
         /// Region ID of the replication instance
         /// </summary>
-        [JsonProperty("ReplicationRegionId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionId")]
         public ulong? ReplicationRegionId{ get; set; }
 
 

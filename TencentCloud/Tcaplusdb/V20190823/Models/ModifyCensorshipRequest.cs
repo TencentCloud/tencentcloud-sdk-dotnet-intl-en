@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCensorshipRequest : AbstractModel
+    public class ModifyCensorshipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Whether to enable the operation approval feature for this cluster. Valid values: `0` (disable), `1` (enable)
         /// </summary>
-        [JsonProperty("Censorship")]
+        [Newtonsoft.Json.JsonProperty("Censorship")]
         public long? Censorship{ get; set; }
 
         /// <summary>
         /// Approver UIN list
         /// </summary>
-        [JsonProperty("Uins")]
+        [Newtonsoft.Json.JsonProperty("Uins")]
         public string[] Uins{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicy : AbstractModel
+    public class SecurityPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy index
         /// </summary>
-        [JsonProperty("PolicyIndex")]
+        [Newtonsoft.Json.JsonProperty("PolicyIndex")]
         public long? PolicyIndex{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// The public network IP address of the access source
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// The version of the security policy
         /// </summary>
-        [JsonProperty("PolicyVersion")]
+        [Newtonsoft.Json.JsonProperty("PolicyVersion")]
         public string PolicyVersion{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtocolBlockingConfig : AbstractModel
+    public class ProtocolBlockingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TCP protocol blocking.</p><p>Valid values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul>
         /// </summary>
-        [JsonProperty("TCPProtocol")]
+        [Newtonsoft.Json.JsonProperty("TCPProtocol")]
         public string TCPProtocol{ get; set; }
 
         /// <summary>
         /// <p>UDP protocol blocking.</p><p>Valid values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul>
         /// </summary>
-        [JsonProperty("UDPProtocol")]
+        [Newtonsoft.Json.JsonProperty("UDPProtocol")]
         public string UDPProtocol{ get; set; }
 
         /// <summary>
         /// <p>ICMP protocol blocking.</p><p>Valid values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul>
         /// </summary>
-        [JsonProperty("ICMPProtocol")]
+        [Newtonsoft.Json.JsonProperty("ICMPProtocol")]
         public string ICMPProtocol{ get; set; }
 
         /// <summary>
         /// <p>Blocking of other protocols (protocols other than TCP/UDP/ICMP).</p><p>Valid values:</p><ul><li>on: Enable</li><li>off: Disable</li></ul>
         /// </summary>
-        [JsonProperty("OtherProtocol")]
+        [Newtonsoft.Json.JsonProperty("OtherProtocol")]
         public string OtherProtocol{ get; set; }
 
 

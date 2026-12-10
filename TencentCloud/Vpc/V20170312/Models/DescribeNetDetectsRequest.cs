@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetDetectsRequest : AbstractModel
+    public class DescribeNetDetectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The array of network probe IDs, such as [`netd-12345678`].
         /// </summary>
-        [JsonProperty("NetDetectIds")]
+        [Newtonsoft.Json.JsonProperty("NetDetectIds")]
         public string[] NetDetectIds{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>subnet-id - String - (Filter condition) The subnet instance ID, such as subnet-12345678.</li>
         /// <li>net-detect-name - String - (Filter condition) The network detection name.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The offset. Default: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The number of returned values. Default: 20. Maximum: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

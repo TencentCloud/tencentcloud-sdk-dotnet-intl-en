@@ -17,76 +17,74 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MatchTicket : AbstractModel
+    public class MatchTicket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchTicket ID. It can contain up to 128 characters, supporting [a-zA-Z0-9-\.]*.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// MatchCode
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
         /// <summary>
         /// Different structure serialized results will be returned according to the MatchType.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchResult")]
+        [Newtonsoft.Json.JsonProperty("MatchResult")]
         public string MatchResult{ get; set; }
 
         /// <summary>
         /// Matchmaking type. Valid values: NORMAL, GSE
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// Player information list
         /// </summary>
-        [JsonProperty("Players")]
+        [Newtonsoft.Json.JsonProperty("Players")]
         public Player[] Players{ get; set; }
 
         /// <summary>
         /// Matching status. Valid values: SEARCHING (matching), PLACING (pending match), COMPLETED (match completed), CANCELLED (match cancelled), TIMEDOUT (match timeouts), FAILED (match failed)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Matching status descriptions
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("StatusMessage")]
+        [Newtonsoft.Json.JsonProperty("StatusMessage")]
         public string StatusMessage{ get; set; }
 
         /// <summary>
         /// Reason for the matching status
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public string StatusReason{ get; set; }
 
         /// <summary>
         /// The time when the GPM received the matchmaking request, for example "2020-08-17T08:14:38.077Z".
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// The time when the matchmaking request stopped executing due to the completion, failure, timeout, or cancellation, for example "2020-08-17T08:14:38.077Z".
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

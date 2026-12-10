@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterInstanceType : AbstractModel
+    public class DedicatedClusterInstanceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Type name
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// NIC type, e.g., 25 represents a 25 GB NIC.
         /// </summary>
-        [JsonProperty("NetworkCard")]
+        [Newtonsoft.Json.JsonProperty("NetworkCard")]
         public long? NetworkCard{ get; set; }
 
         /// <summary>
         /// Number of CPU cores of instance, in cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Memory capacity of instance, in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Instance family
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// Type name
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Local storage block count
         /// </summary>
-        [JsonProperty("StorageBlockAmount")]
+        [Newtonsoft.Json.JsonProperty("StorageBlockAmount")]
         public long? StorageBlockAmount{ get; set; }
 
         /// <summary>
         /// LAN bandwidth, in GB/s
         /// </summary>
-        [JsonProperty("InstanceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("InstanceBandwidth")]
         public float? InstanceBandwidth{ get; set; }
 
         /// <summary>
         /// Network packet receiving/sending capacity, in 10,000 PPS
         /// </summary>
-        [JsonProperty("InstancePps")]
+        [Newtonsoft.Json.JsonProperty("InstancePps")]
         public long? InstancePps{ get; set; }
 
         /// <summary>
         /// Processor type
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// Number of GPUs of instance
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public long? Gpu{ get; set; }
 
         /// <summary>
         /// Number of FPGAs of instance.
         /// </summary>
-        [JsonProperty("Fpga")]
+        [Newtonsoft.Json.JsonProperty("Fpga")]
         public long? Fpga{ get; set; }
 
         /// <summary>
         /// Type description
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether the instance is for sale? Value values: <br><li>SELL: Indicates that the instance is for sale. <br><li>SOLD_OUT: Indicates that the instance has been sold out.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

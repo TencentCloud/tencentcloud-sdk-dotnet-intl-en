@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientSubscriptionInfo : AbstractModel
+    public class ClientSubscriptionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client ID
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Client ip address.
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// Specifies the subscribed topic.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Subscription expression.
         /// </summary>
-        [JsonProperty("SubString")]
+        [Newtonsoft.Json.JsonProperty("SubString")]
         public string SubString{ get; set; }
 
         /// <summary>
         /// Specifies the subscription method.
         /// </summary>
-        [JsonProperty("ExpressionType")]
+        [Newtonsoft.Json.JsonProperty("ExpressionType")]
         public string ExpressionType{ get; set; }
 
 

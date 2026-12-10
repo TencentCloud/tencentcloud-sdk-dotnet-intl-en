@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableRegion : AbstractModel
+    public class AvailableRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone name, for example, ap-beijing
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Zone name, for example, bj
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
         /// </summary>
-        [JsonProperty("RegionStatus")]
+        [Newtonsoft.Json.JsonProperty("RegionStatus")]
         public string RegionStatus{ get; set; }
 
         /// <summary>
         /// Availability Zone Array
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public AvailableZone[] Zones{ get; set; }
 
         /// <summary>
         /// Zone name (Chinese), for example, Guangzhou
         /// </summary>
-        [JsonProperty("RegionCnName")]
+        [Newtonsoft.Json.JsonProperty("RegionCnName")]
         public string RegionCnName{ get; set; }
 
 

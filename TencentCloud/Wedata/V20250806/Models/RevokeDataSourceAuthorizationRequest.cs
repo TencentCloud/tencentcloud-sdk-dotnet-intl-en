@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokeDataSourceAuthorizationRequest : AbstractModel
+    public class RevokeDataSourceAuthorizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source ID.
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// Reclaim the project id or the UserUin parameter. only one can be filled in.
         /// </summary>
-        [JsonProperty("RevokeProjectId")]
+        [Newtonsoft.Json.JsonProperty("RevokeProjectId")]
         public string RevokeProjectId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Specifies that only one of the parameters can be filled in with RevokeProjectId.
         /// 
         /// </summary>
-        [JsonProperty("RevokeUser")]
+        [Newtonsoft.Json.JsonProperty("RevokeUser")]
         public string RevokeUser{ get; set; }
 
 

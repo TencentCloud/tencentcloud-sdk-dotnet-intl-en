@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputInfo : AbstractModel
+    public class OutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Audio transcoding template name array.
         /// RTMP limit [0, 1], other limits [0, 20].
         /// </summary>
-        [JsonProperty("AudioTemplateNames")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplateNames")]
         public string[] AudioTemplateNames{ get; set; }
 
         /// <summary>
         /// Video transcoding template name array, with the maximum number of [0, 1].
         /// </summary>
-        [JsonProperty("VideoTemplateNames")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplateNames")]
         public string[] VideoTemplateNames{ get; set; }
 
         /// <summary>
         /// Scte-35 information configuration.
         /// </summary>
-        [JsonProperty("Scte35Settings")]
+        [Newtonsoft.Json.JsonProperty("Scte35Settings")]
         public Scte35SettingsInfo Scte35Settings{ get; set; }
 
         /// <summary>
         /// Audio/video transcoding template name array, with the maximum number of 1.
         /// </summary>
-        [JsonProperty("AVTemplateNames")]
+        [Newtonsoft.Json.JsonProperty("AVTemplateNames")]
         public string[] AVTemplateNames{ get; set; }
 
         /// <summary>
         /// The used subtitle template is only valid for merge template.
         /// </summary>
-        [JsonProperty("CaptionTemplateNames")]
+        [Newtonsoft.Json.JsonProperty("CaptionTemplateNames")]
         public string[] CaptionTemplateNames{ get; set; }
 
         /// <summary>
         /// Meta-information control configuration.
         /// </summary>
-        [JsonProperty("TimedMetadataSettings")]
+        [Newtonsoft.Json.JsonProperty("TimedMetadataSettings")]
         public TimedMetadataSettingInfo TimedMetadataSettings{ get; set; }
 
         /// <summary>
         /// Screenshot transcode template name array. Limit: 1.
         /// </summary>
-        [JsonProperty("FrameCaptureTemplateNames")]
+        [Newtonsoft.Json.JsonProperty("FrameCaptureTemplateNames")]
         public string[] FrameCaptureTemplateNames{ get; set; }
 
         /// <summary>
         /// Modify the name of the sub-m3u8.
         /// </summary>
-        [JsonProperty("NameModifier")]
+        [Newtonsoft.Json.JsonProperty("NameModifier")]
         public string NameModifier{ get; set; }
 
 

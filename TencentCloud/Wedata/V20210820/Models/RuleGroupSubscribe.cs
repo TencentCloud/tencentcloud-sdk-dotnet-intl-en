@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroupSubscribe : AbstractModel
+    public class RuleGroupSubscribe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Group ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// Subscription Recipient List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Receivers")]
+        [Newtonsoft.Json.JsonProperty("Receivers")]
         public SubscribeReceiver[] Receivers{ get; set; }
 
         /// <summary>
         /// Subscription Method 1. Email  2. SMS
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SubscribeType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeType")]
         public ulong?[] SubscribeType{ get; set; }
 
         /// <summary>
         /// Group Robot Configuration's Webhook Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WebHooks")]
+        [Newtonsoft.Json.JsonProperty("WebHooks")]
         public SubscribeWebHook[] WebHooks{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// Rule nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
 

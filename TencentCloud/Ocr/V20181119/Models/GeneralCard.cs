@@ -17,244 +17,242 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralCard : AbstractModel
+    public class GeneralCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID number</p>
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// <p>Personal number, returned when the identity document type is passport</p>
         /// </summary>
-        [JsonProperty("PersonalNumber")]
+        [Newtonsoft.Json.JsonProperty("PersonalNumber")]
         public string PersonalNumber{ get; set; }
 
         /// <summary>
         /// <p>Name</p>
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// <p>Localized name</p>
         /// </summary>
-        [JsonProperty("FullNameLocal")]
+        [Newtonsoft.Json.JsonProperty("FullNameLocal")]
         public string FullNameLocal{ get; set; }
 
         /// <summary>
         /// <p>Name</p>
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// <p>Localized name</p>
         /// </summary>
-        [JsonProperty("FirstNameLocal")]
+        [Newtonsoft.Json.JsonProperty("FirstNameLocal")]
         public string FirstNameLocal{ get; set; }
 
         /// <summary>
         /// <p>Middle name</p>
         /// </summary>
-        [JsonProperty("MiddleName")]
+        [Newtonsoft.Json.JsonProperty("MiddleName")]
         public string MiddleName{ get; set; }
 
         /// <summary>
         /// <p>Localized middle name</p>
         /// </summary>
-        [JsonProperty("MiddleNameLocal")]
+        [Newtonsoft.Json.JsonProperty("MiddleNameLocal")]
         public string MiddleNameLocal{ get; set; }
 
         /// <summary>
         /// <p>Surname</p>
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// <p>Localized last name</p>
         /// </summary>
-        [JsonProperty("LastNameLocal")]
+        [Newtonsoft.Json.JsonProperty("LastNameLocal")]
         public string LastNameLocal{ get; set; }
 
         /// <summary>
         /// <p>Gender on the document</p><ul><li>M: Man</li><li>F: Woman</li><li>X: Other gender identity</li></ul>
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// <p>Date of birth</p>
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// <p>Birth place</p>
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// <p>Issue date, in YYYY-MM-DD format</p>
         /// </summary>
-        [JsonProperty("IssuedDate")]
+        [Newtonsoft.Json.JsonProperty("IssuedDate")]
         public string IssuedDate{ get; set; }
 
         /// <summary>
         /// <p>Issuing authority</p>
         /// </summary>
-        [JsonProperty("IssuedAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuedAuthority")]
         public string IssuedAuthority{ get; set; }
 
         /// <summary>
         /// <p>Place where the file is issued.</p>
         /// </summary>
-        [JsonProperty("IssuedPlace")]
+        [Newtonsoft.Json.JsonProperty("IssuedPlace")]
         public string IssuedPlace{ get; set; }
 
         /// <summary>
         /// <p>Issuing country</p>
         /// </summary>
-        [JsonProperty("IssuedCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuedCountry")]
         public string IssuedCountry{ get; set; }
 
         /// <summary>
         /// <p>Country code of the country that issued the file, ISO ALPHA-3 country/region code</p>
         /// </summary>
-        [JsonProperty("IssuedCountryCode")]
+        [Newtonsoft.Json.JsonProperty("IssuedCountryCode")]
         public string IssuedCountryCode{ get; set; }
 
         /// <summary>
         /// <p>Expiration date, in YYYY-MM-DD format</p>
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// <p>Content of the single-line machine-readable zone (MRZ) on the document. The number represents the line count in the order of the MRZ</p>
         /// </summary>
-        [JsonProperty("MRZLine1")]
+        [Newtonsoft.Json.JsonProperty("MRZLine1")]
         public string MRZLine1{ get; set; }
 
         /// <summary>
         /// <p>Content of the single-line machine-readable zone (MRZ) on the document. The number represents the line count in the order of the MRZ</p>
         /// </summary>
-        [JsonProperty("MRZLine2")]
+        [Newtonsoft.Json.JsonProperty("MRZLine2")]
         public string MRZLine2{ get; set; }
 
         /// <summary>
         /// <p>Document nationality, returned following the ISO 3166 country coding specification</p>
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// <p>Document address information</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public AddressInfo Address{ get; set; }
 
         /// <summary>
         /// <p>Religious belief</p>
         /// </summary>
-        [JsonProperty("Religion")]
+        [Newtonsoft.Json.JsonProperty("Religion")]
         public string Religion{ get; set; }
 
         /// <summary>
         /// <p>Document type</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Blood type</p>
         /// </summary>
-        [JsonProperty("BloodType")]
+        [Newtonsoft.Json.JsonProperty("BloodType")]
         public string BloodType{ get; set; }
 
         /// <summary>
         /// <p>Height</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// <p>Weight.</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public string Weight{ get; set; }
 
         /// <summary>
         /// <p>Driver's license vehicle type (for example, A/B/C)</p>
         /// </summary>
-        [JsonProperty("VehicleClass")]
+        [Newtonsoft.Json.JsonProperty("VehicleClass")]
         public string VehicleClass{ get; set; }
 
         /// <summary>
         /// <p>Driver's license restrictions</p>
         /// </summary>
-        [JsonProperty("Restrictions")]
+        [Newtonsoft.Json.JsonProperty("Restrictions")]
         public string Restrictions{ get; set; }
 
         /// <summary>
         /// <p>Additional driver's license records</p>
         /// </summary>
-        [JsonProperty("Endorsement")]
+        [Newtonsoft.Json.JsonProperty("Endorsement")]
         public string Endorsement{ get; set; }
 
         /// <summary>
         /// <p>Additional field</p>
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public string Others{ get; set; }
 
         /// <summary>
         /// <p>MRZ line 1 of the passport</p>
         /// </summary>
-        [JsonProperty("PassportCodeFirst")]
+        [Newtonsoft.Json.JsonProperty("PassportCodeFirst")]
         [System.Obsolete]
         public string PassportCodeFirst{ get; set; }
 
         /// <summary>
         /// <p>MRZ line 2 of the passport</p>
         /// </summary>
-        [JsonProperty("PassportCodeSecond")]
+        [Newtonsoft.Json.JsonProperty("PassportCodeSecond")]
         [System.Obsolete]
         public string PassportCodeSecond{ get; set; }
 
         /// <summary>
         /// <p>Validity period, in YYYY-MM-DD format</p>
         /// </summary>
-        [JsonProperty("DueDate")]
+        [Newtonsoft.Json.JsonProperty("DueDate")]
         [System.Obsolete]
         public string DueDate{ get; set; }
 
         /// <summary>
         /// <p>Age. 0 means no valid info is obtained</p>
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         [System.Obsolete]
         public string Age{ get; set; }
 
         /// <summary>
         /// <p>Registration number</p>
         /// </summary>
-        [JsonProperty("RegistrationNumber")]
+        [Newtonsoft.Json.JsonProperty("RegistrationNumber")]
         [System.Obsolete]
         public string RegistrationNumber{ get; set; }
 
         /// <summary>
         /// <p>Complete enumeration of specific card types confirmed by server-side classification (for example, THA_ID_CARD). Wildcards are not returned.</p>
         /// </summary>
-        [JsonProperty("DetectedCardType")]
+        [Newtonsoft.Json.JsonProperty("DetectedCardType")]
         public string DetectedCardType{ get; set; }
 
 

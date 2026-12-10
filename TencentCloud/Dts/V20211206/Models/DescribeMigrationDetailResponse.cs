@@ -17,169 +17,167 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationDetailResponse : AbstractModel
+    public class DescribeMigrationDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Data migration task name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Task creation (submission) time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Task update time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Task start time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Task end time in the format of `yyyy-mm-dd hh:mm:ss`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Migration task error message
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BriefMsg")]
+        [Newtonsoft.Json.JsonProperty("BriefMsg")]
         public string BriefMsg{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: `created`(Created), `checking` (Checking), `checkPass` (Check passed), `checkNotPass` (Check not passed), `readyRun` (Ready for running), `running` (Running), `readyComplete` (Preparation completed), `success` (Successful), `failed` (Failed), `stopping` (Stopping), `completing` (Completing), `pausing` (Pausing), `manualPaused` (Paused). Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Task operation information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public MigrateAction Action{ get; set; }
 
         /// <summary>
         /// Information of the migration task execution process. The check and migration step information will be displayed in the check and migration stages respectively.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public MigrateDetailInfo StepInfo{ get; set; }
 
         /// <summary>
         /// Source instance information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public DBEndpointInfo SrcInfo{ get; set; }
 
         /// <summary>
         /// Target database information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public DBEndpointInfo DstInfo{ get; set; }
 
         /// <summary>
         /// Data consistency check result
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CompareTask")]
+        [Newtonsoft.Json.JsonProperty("CompareTask")]
         public CompareTaskInfo CompareTask{ get; set; }
 
         /// <summary>
         /// Tag information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// Running mode. Valid values: `immediate`, `timed`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// Expected start time in the format of "2006-01-02 15:04:05", which is required if `RunMode` is `timed`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpectRunTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectRunTime")]
         public string ExpectRunTime{ get; set; }
 
         /// <summary>
         /// Migration options, which describe how the task performs migration.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MigrateOption")]
+        [Newtonsoft.Json.JsonProperty("MigrateOption")]
         public MigrateOption MigrateOption{ get; set; }
 
         /// <summary>
         /// Check task running details
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CheckStepInfo")]
+        [Newtonsoft.Json.JsonProperty("CheckStepInfo")]
         public CheckStepInfo CheckStepInfo{ get; set; }
 
         /// <summary>
         /// Billing information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TradeInfo")]
+        [Newtonsoft.Json.JsonProperty("TradeInfo")]
         public TradeInfo TradeInfo{ get; set; }
 
         /// <summary>
         /// Task error information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public ErrorInfoItem[] ErrorInfo{ get; set; }
 
         /// <summary>
         /// Whether the task can be reentered in the full export stage. Valid values: `yes`, `no`. `yes`: The current task can be reentered. `no`: The current task is in the full export stage which cannot be reentered. If the value of this parameter is `no`, the checkpoint restart is not supported when the task is restarted in the export stage.
         /// </summary>
-        [JsonProperty("DumperResumeCtrl")]
+        [Newtonsoft.Json.JsonProperty("DumperResumeCtrl")]
         public string DumperResumeCtrl{ get; set; }
 
         /// <summary>
         /// Task throttling information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RateLimitOption")]
+        [Newtonsoft.Json.JsonProperty("RateLimitOption")]
         public RateLimitOption RateLimitOption{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

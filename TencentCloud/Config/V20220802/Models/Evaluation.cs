@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Evaluation : AbstractModel
+    public class Evaluation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Evaluated resource ID, which is 0 to 256 characters in length.
         /// </summary>
-        [JsonProperty("ComplianceResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResourceId")]
         public string ComplianceResourceId{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Config.V20220802.Models
         /// Support
         /// QCS::CVM::Instance, QCS::CBS::Disk,QCS::VPC::Vpc,QCS::VPC::Subnet,QCS::VPC::SecurityGroup, QCS::CAM::User,QCS::CAM::Group,QCS::CAM::Policy,QCS::CAM::Role,QCS::COS::Bucket
         /// </summary>
-        [JsonProperty("ComplianceResourceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResourceType")]
         public string ComplianceResourceType{ get; set; }
 
         /// <summary>
         /// Evaluated resource region.
         /// 0 to 32 characters in length.
         /// </summary>
-        [JsonProperty("ComplianceRegion")]
+        [Newtonsoft.Json.JsonProperty("ComplianceRegion")]
         public string ComplianceRegion{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Config.V20220802.Models
         /// COMPLIANT: compliant
         /// NON_COMPLIANT: non-compliance
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public string ComplianceType{ get; set; }
 
         /// <summary>
         /// Supplementary information of non-compliant resources.
         /// </summary>
-        [JsonProperty("Annotation")]
+        [Newtonsoft.Json.JsonProperty("Annotation")]
         public Annotation Annotation{ get; set; }
 
 

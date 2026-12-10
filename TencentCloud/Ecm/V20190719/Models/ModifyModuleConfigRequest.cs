@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleConfigRequest : AbstractModel
+    public class ModifyModuleConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module ID.
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// Model ID.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Default data disk size in GB. It cannot exceed the system disk size range. For more information, see `DescribeConfig`.
         /// </summary>
-        [JsonProperty("DefaultDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataDiskSize")]
         public long? DefaultDataDiskSize{ get; set; }
 
         /// <summary>
         /// Default system disk size in GB. It cannot exceed the system disk size range. For more information, see `DescribeConfig`.
         /// </summary>
-        [JsonProperty("DefaultSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultSystemDiskSize")]
         public long? DefaultSystemDiskSize{ get; set; }
 
         /// <summary>
         /// System disk
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// Data disk
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
 

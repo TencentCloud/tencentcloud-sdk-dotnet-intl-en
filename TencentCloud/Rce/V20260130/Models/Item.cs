@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Item : AbstractModel
+    public class Item : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The unique ID of the item</p>
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// <p>The name of the item</p>
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// <p>The category of the item</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>The price of the item</p>
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public Amount Price{ get; set; }
 
         /// <summary>
         /// <p>If the item has a UPC (Universal Product Code), please provide it here.</p>
         /// </summary>
-        [JsonProperty("UPC")]
+        [Newtonsoft.Json.JsonProperty("UPC")]
         public string UPC{ get; set; }
 
         /// <summary>
         /// <p>If the item has an EAN (European Article Number), please provide it here.</p>
         /// </summary>
-        [JsonProperty("EAN")]
+        [Newtonsoft.Json.JsonProperty("EAN")]
         public string EAN{ get; set; }
 
         /// <summary>
         /// <p>If the item has an SKU (Stock Keeping Unit), please provide it here.</p>
         /// </summary>
-        [JsonProperty("SKU")]
+        [Newtonsoft.Json.JsonProperty("SKU")]
         public string SKU{ get; set; }
 
         /// <summary>
         /// <p>If the item has an ISBN (International Standard Book Number), please provide it here.</p>
         /// </summary>
-        [JsonProperty("ISBN")]
+        [Newtonsoft.Json.JsonProperty("ISBN")]
         public string ISBN{ get; set; }
 
         /// <summary>
         /// <p>The brand of the item</p>
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
         /// <p>The quantity of the item</p>
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public long? Quantity{ get; set; }
 
         /// <summary>
         /// <p>The manufacture of the item</p>
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// <p>The tags of the item in your system</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

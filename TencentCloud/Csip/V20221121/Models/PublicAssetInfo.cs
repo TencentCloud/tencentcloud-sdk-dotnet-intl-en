@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicAssetInfo : AbstractModel
+    public class PublicAssetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tenant ID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Cloud service provider</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>Cloud vendor name.</p>
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// <p>Cloud Account ID</p>
         /// </summary>
-        [JsonProperty("CloudAccountID")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountID")]
         public string CloudAccountID{ get; set; }
 
         /// <summary>
         /// <p>Cloud account name</p>
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// <p>Asset ID.</p>
         /// </summary>
-        [JsonProperty("AssetID")]
+        [Newtonsoft.Json.JsonProperty("AssetID")]
         public string AssetID{ get; set; }
 
         /// <summary>
         /// <p>Asset name</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Asset type name</p>
         /// </summary>
-        [JsonProperty("AssetTypeName")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeName")]
         public string AssetTypeName{ get; set; }
 
         /// <summary>
         /// <p>Asset tag.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Public network address</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// <p>Public address type</p>
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// <p>Resolution address</p>
         /// </summary>
-        [JsonProperty("ResolvedAddress")]
+        [Newtonsoft.Json.JsonProperty("ResolvedAddress")]
         public string[] ResolvedAddress{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Protection status</p>
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public ulong? ProtectStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of risks</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public ulong? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>Number of alarms.</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// <p>Instance creation time</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>First sync time</p>
         /// </summary>
-        [JsonProperty("FirstSyncTime")]
+        [Newtonsoft.Json.JsonProperty("FirstSyncTime")]
         public string FirstSyncTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Total number of severe risks</p>
         /// </summary>
-        [JsonProperty("CriticalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalRiskCount")]
         public ulong? CriticalRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of high risks</p>
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public ulong? HighRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of medium risks</p>
         /// </summary>
-        [JsonProperty("MediumRiskCount")]
+        [Newtonsoft.Json.JsonProperty("MediumRiskCount")]
         public ulong? MediumRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of low risks</p>
         /// </summary>
-        [JsonProperty("LowRiskCount")]
+        [Newtonsoft.Json.JsonProperty("LowRiskCount")]
         public ulong? LowRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Unique asset ID</p>
         /// </summary>
-        [JsonProperty("AssetRID")]
+        [Newtonsoft.Json.JsonProperty("AssetRID")]
         public string AssetRID{ get; set; }
 
         /// <summary>
         /// <p>CSC tag</p>
         /// </summary>
-        [JsonProperty("CustomTags")]
+        [Newtonsoft.Json.JsonProperty("CustomTags")]
         public CustomTag[] CustomTags{ get; set; }
 
         /// <summary>
         /// <p>Asset type icon</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
 

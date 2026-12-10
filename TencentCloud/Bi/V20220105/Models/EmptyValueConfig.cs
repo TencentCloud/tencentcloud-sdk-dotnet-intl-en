@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmptyValueConfig : AbstractModel
+    public class EmptyValueConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Numeric value field null style configuration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public EmptyValue Number{ get; set; }
 
         /// <summary>
         /// Style configuration for empty string fields
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public EmptyValue String{ get; set; }
 
 

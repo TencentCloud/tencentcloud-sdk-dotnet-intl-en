@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyTableDatasRequest : AbstractModel
+    public class CopyTableDatasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID, which is the TCHouse-D resource ID used for table creation.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Name of the database where the source table is located.
         /// </summary>
-        [JsonProperty("CopiedFromDb")]
+        [Newtonsoft.Json.JsonProperty("CopiedFromDb")]
         public string CopiedFromDb{ get; set; }
 
         /// <summary>
         /// Source table name
         /// </summary>
-        [JsonProperty("CopiedFromTable")]
+        [Newtonsoft.Json.JsonProperty("CopiedFromTable")]
         public string CopiedFromTable{ get; set; }
 
         /// <summary>
         /// Name of the database where the target table is located
         /// </summary>
-        [JsonProperty("CopyToDb")]
+        [Newtonsoft.Json.JsonProperty("CopyToDb")]
         public string CopyToDb{ get; set; }
 
         /// <summary>
         /// Target table name. If the table already exists, the structure of the source table and target table should be the same.
         /// </summary>
-        [JsonProperty("CopyToTable")]
+        [Newtonsoft.Json.JsonProperty("CopyToTable")]
         public string CopyToTable{ get; set; }
 
         /// <summary>
         /// Use the user who has corresponding permissions for operations. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password corresponding to the user. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// Whether the data in the target table is overwritten. The default value is False.
         /// </summary>
-        [JsonProperty("IsDataOverwrite")]
+        [Newtonsoft.Json.JsonProperty("IsDataOverwrite")]
         public bool? IsDataOverwrite{ get; set; }
 
 

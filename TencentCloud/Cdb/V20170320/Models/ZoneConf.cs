@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneConf : AbstractModel
+    public class ZoneConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ deployment mode. Value range: 0 (single-AZ), 1 (multi-AZ)
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public long?[] DeployMode{ get; set; }
 
         /// <summary>
         /// AZ where the primary instance is located
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string[] MasterZone{ get; set; }
 
         /// <summary>
         /// AZ where salve database 1 is located when the instance is deployed in multi-AZ mode
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string[] SlaveZone{ get; set; }
 
         /// <summary>
         /// AZ where salve database 2 is located when the instance is deployed in multi-AZ mode
         /// </summary>
-        [JsonProperty("BackupZone")]
+        [Newtonsoft.Json.JsonProperty("BackupZone")]
         public string[] BackupZone{ get; set; }
 
 

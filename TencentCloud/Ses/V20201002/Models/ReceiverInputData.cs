@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiverInputData : AbstractModel
+    public class ReceiverInputData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recipient email.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// For variable parameters in template, please use json.dump to format the json object into string type. the object is a set of Key-value pairs. each Key represents a variable in template. variable usage in template is represented by {{Key}}. the appropriate value will be replaced with {{value}} when sent.
         /// Note: the parameter value cannot be data of complex type such as html. the entire JSON structure of TemplateData has a length limit of 800 bytes.
         /// </summary>
-        [JsonProperty("TemplateData")]
+        [Newtonsoft.Json.JsonProperty("TemplateData")]
         public string TemplateData{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMultiPathGatewayRequest : AbstractModel
+    public class CreateMultiPathGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> cloud: Cloud Gateway, a gateway created and managed by Tencent Cloud;</li>
         /// <li> private: Private gateway, a private gateway deployed by the user.</li>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// Gateway name, up to 16 characters. Available characters: a-z, A-Z, 0-9, -, _.
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// Gateway port. Range: 1–65535 (excluding 8888).
         /// </summary>
-        [JsonProperty("GatewayPort")]
+        [Newtonsoft.Json.JsonProperty("GatewayPort")]
         public long? GatewayPort{ get; set; }
 
         /// <summary>
         /// Gateway region. Required when the GatewayType value is cloud (Cloud Gateway). You can query the RegionId list via the DescribeMultiPathGatewayRegions API.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Gateway address. Required when GatewayType is private. When using this address, please ensure it has been entered into the Tencent Cloud multi-channel security acceleration gateway system. If not entered, the gateway IP address needs to be entered into the Tencent Cloud multi-channel security acceleration gateway system in advance through a ticket or by contacting the architect before calling this API.
         /// </summary>
-        [JsonProperty("GatewayIP")]
+        [Newtonsoft.Json.JsonProperty("GatewayIP")]
         public string GatewayIP{ get; set; }
 
 

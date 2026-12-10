@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourcePackageClustersRequest : AbstractModel
+    public class ModifyResourcePackageClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the resource package
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Cluster ID for which a binding relationship needs to be established.
         /// </summary>
-        [JsonProperty("BindClusterIds")]
+        [Newtonsoft.Json.JsonProperty("BindClusterIds")]
         public string[] BindClusterIds{ get; set; }
 
         /// <summary>
         /// Cluster ID for which the binding relationship needs to be unbound.
         /// </summary>
-        [JsonProperty("UnbindClusterIds")]
+        [Newtonsoft.Json.JsonProperty("UnbindClusterIds")]
         public string[] UnbindClusterIds{ get; set; }
 
 

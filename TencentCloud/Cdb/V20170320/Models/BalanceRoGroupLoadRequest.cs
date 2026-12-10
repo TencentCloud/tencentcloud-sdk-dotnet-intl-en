@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BalanceRoGroupLoadRequest : AbstractModel
+    public class BalanceRoGroupLoadRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the RO group, in the format of cdbrg-c1nl9rpv. You can obtain it via [DescribeRoGroups](https://www.tencentcloud.com/document/api/236/40939?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("RoGroupId")]
+        [Newtonsoft.Json.JsonProperty("RoGroupId")]
         public string RoGroupId{ get; set; }
 
 

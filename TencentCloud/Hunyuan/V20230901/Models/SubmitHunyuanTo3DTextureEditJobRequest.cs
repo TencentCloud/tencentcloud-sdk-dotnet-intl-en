@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DTextureEditJobRequest : AbstractModel
+    public class SubmitHunyuanTo3DTextureEditJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Supported formats: FBX
         /// 3D model limit: less than 200MB
         /// </summary>
-        [JsonProperty("File3D")]
+        [Newtonsoft.Json.JsonProperty("File3D")]
         public InputFile3D File3D{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Image restrictions: unilateral resolution less than 4096 and greater than 128, converted into Base64 string less than 10MB
         /// Format support: jpg, jpeg, png
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public ImageInfo Image{ get; set; }
 
         /// <summary>
@@ -47,14 +45,14 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Either image or prompt is required, and prompt and image cannot coexist
         /// Example value: a kitten
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// Whether to enable the PBR texture parameter, only supports enabling when entering the Prompt
         /// Example value: true
         /// </summary>
-        [JsonProperty("EnablePBR")]
+        [Newtonsoft.Json.JsonProperty("EnablePBR")]
         public bool? EnablePBR{ get; set; }
 
 

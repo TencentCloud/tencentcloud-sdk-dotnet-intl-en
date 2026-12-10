@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDetailInfo : AbstractModel
+    public class VulDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVE No.
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// vulnerability tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Vulnerability type
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
         /// <summary>
         /// Vulnerability threat level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Vulnerability disclosure time
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// Vulnerability description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// CVSS V3 description
         /// </summary>
-        [JsonProperty("CVSSV3Desc")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Desc")]
         public string CVSSV3Desc{ get; set; }
 
         /// <summary>
         /// Vulnerability fix suggestion
         /// </summary>
-        [JsonProperty("OfficialSolution")]
+        [Newtonsoft.Json.JsonProperty("OfficialSolution")]
         public string OfficialSolution{ get; set; }
 
         /// <summary>
         /// Mitigation measure
         /// </summary>
-        [JsonProperty("DefenseSolution")]
+        [Newtonsoft.Json.JsonProperty("DefenseSolution")]
         public string DefenseSolution{ get; set; }
 
         /// <summary>
         /// Reference link
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string[] Reference{ get; set; }
 
         /// <summary>
         /// CVSS V3 score
         /// </summary>
-        [JsonProperty("CVSSV3Score")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Score")]
         public float? CVSSV3Score{ get; set; }
 
         /// <summary>
         /// List of components affected by vulnerabilities
         /// </summary>
-        [JsonProperty("ComponentList")]
+        [Newtonsoft.Json.JsonProperty("ComponentList")]
         public VulAffectedComponentInfo[] ComponentList{ get; set; }
 
         /// <summary>
         /// Number of affected local images
         /// </summary>
-        [JsonProperty("LocalImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalImageCount")]
         public long? LocalImageCount{ get; set; }
 
         /// <summary>
         /// Number of affected containers
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
         /// <summary>
         /// Number of affected repository images
         /// </summary>
-        [JsonProperty("RegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageCount")]
         public long? RegistryImageCount{ get; set; }
 
         /// <summary>
         /// Vulnerability sub-category
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Number of affected local images on the latest version
         /// </summary>
-        [JsonProperty("LocalNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalNewestImageCount")]
         public long? LocalNewestImageCount{ get; set; }
 
         /// <summary>
         /// Number of affected repository images on the latest version
         /// </summary>
-        [JsonProperty("RegistryNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryNewestImageCount")]
         public long? RegistryNewestImageCount{ get; set; }
 
         /// <summary>
         /// POC ID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// Defense Status. NO_DEFENDED: Not Defended; DEFENDED: Defended
         /// </summary>
-        [JsonProperty("DefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenceStatus")]
         public string DefenceStatus{ get; set; }
 
         /// <summary>
         /// Vulnerability Defense Host Range. MANUAL: Selected Host Nodes; ALL: All
         /// </summary>
-        [JsonProperty("DefenceScope")]
+        [Newtonsoft.Json.JsonProperty("DefenceScope")]
         public string DefenceScope{ get; set; }
 
         /// <summary>
         /// Number of Hosts Defended Against Vulnerabilities
         /// </summary>
-        [JsonProperty("DefenceHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefenceHostCount")]
         public long? DefenceHostCount{ get; set; }
 
         /// <summary>
         /// Number of Attacks Defended
         /// </summary>
-        [JsonProperty("DefendedCount")]
+        [Newtonsoft.Json.JsonProperty("DefendedCount")]
         public long? DefendedCount{ get; set; }
 
         /// <summary>
         /// Scanned. NOT_SCAN: Not Scanned; SCANNED: Scanned
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
 

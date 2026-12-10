@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStandbyDBInstanceRequest : AbstractModel
+    public class CreateStandbyDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Primary instance id</p>
         /// </summary>
-        [JsonProperty("PrimaryInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PrimaryInstanceId")]
         public string PrimaryInstanceId{ get; set; }
 
         /// <summary>
         /// <p>Creating an Instance Region</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Character type vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Character type subnetid</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Purchase specification</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>Node disk capacity (unit: GB)</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>Number of storage nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Number of node replicas for storage, up to 5, must be an odd number</p>
         /// </summary>
-        [JsonProperty("Replications")]
+        [Newtonsoft.Json.JsonProperty("Replications")]
         public long? Replications{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>Instance name. The required length is 1-60. It can contain Chinese characters, English case, digits, hyphens (-), and underscores (_).</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Time unit. y: year, m: month, d: day</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>Commodity duration size</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>CPU cores of the storage node</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Storage node memory size</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Payment mode. 0 means pay-as-you-go/postpaid, 1 means prepaid.</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>Custom port</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>Multi-AZ availability zone list</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Whether to use a coupon.</p>
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// <p>Coupon list</p>
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// <p>Instance Architecture Type. "hybrid" is supported since v19.0.0</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Disk Type, CLOUD_HSSD enhanced SSD, CLOUD_TCS local SSD disk</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Tag key-value pair array</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Region of the primary instance</p>
         /// </summary>
-        [JsonProperty("PrimaryInstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("PrimaryInstanceRegion")]
         public string PrimaryInstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>Instance mode, normal: standard type; enhanced: enhanced</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>dbaadmin password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Bind the security group id list</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

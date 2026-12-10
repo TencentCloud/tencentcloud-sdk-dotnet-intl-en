@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordingRuleYamlTaskRequest : AbstractModel
+    public class ModifyRecordingRuleYamlTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Yaml configuration id</p>
         /// </summary>
-        [JsonProperty("YamlID")]
+        [Newtonsoft.Json.JsonProperty("YamlID")]
         public string YamlID{ get; set; }
 
         /// <summary>
         /// <p>Source metric topic id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Target metric topic id</p>
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// <p>Task status: 1: Enabled; 2: Disabled</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public ulong? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>Schedule start time, Unix timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public ulong? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// <p>Scheduling period (minutes). Supported range (0,1440] minutes.</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>Execution Delay (Seconds)</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>yaml configuration name</p>
         /// </summary>
-        [JsonProperty("YamlConfigName")]
+        [Newtonsoft.Json.JsonProperty("YamlConfigName")]
         public string YamlConfigName{ get; set; }
 
         /// <summary>
         /// <p>yaml configuration content</p>
         /// </summary>
-        [JsonProperty("YamlContent")]
+        [Newtonsoft.Json.JsonProperty("YamlContent")]
         public string YamlContent{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable service log shipping. Valid values: 1: disable; 2: enable.</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

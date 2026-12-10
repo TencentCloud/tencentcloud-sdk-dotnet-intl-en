@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRuleAttributeRequest : AbstractModel
+    public class ModifyRuleAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Forwarding rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// The strategy used by the listener to access the origin server. Values: `rr` (round-robin), `wrr` (weighted round-robin), `lc` (the least-connections strategy), `lrtt` (the least-response-time strategy).
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
@@ -47,51 +45,51 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1: enable;
         /// 0: disable.
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// Health check configuration parameters
         /// </summary>
-        [JsonProperty("CheckParams")]
+        [Newtonsoft.Json.JsonProperty("CheckParams")]
         public RuleCheckParams CheckParams{ get; set; }
 
         /// <summary>
         /// Forwarding rule path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Protocol types of the forwarding from acceleration connection to origin server, which supports default, HTTP and HTTPS.
         /// If `ForwardProtocol=default`, the `ForwardProtocol` of the listener will be used.
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// The forwarding host, which is carried in the request forwarded from the acceleration connection to the origin server.
         /// If `ForwardHost=default`, the domain name configured with the forwarding rule will be used. For other cases, the value set in this field will be used.
         /// </summary>
-        [JsonProperty("ForwardHost")]
+        [Newtonsoft.Json.JsonProperty("ForwardHost")]
         public string ForwardHost{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable Server Name Indication (SNI). Valid values: `ON` (enable) and `OFF` (disable).
         /// </summary>
-        [JsonProperty("ServerNameIndicationSwitch")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndicationSwitch")]
         public string ServerNameIndicationSwitch{ get; set; }
 
         /// <summary>
         /// Server Name Indication (SNI). This field is required when `ServerNameIndicationSwitch` is `ON`.
         /// </summary>
-        [JsonProperty("ServerNameIndication")]
+        [Newtonsoft.Json.JsonProperty("ServerNameIndication")]
         public string ServerNameIndication{ get; set; }
 
         /// <summary>
         /// Enables HTTP-to-HTTPS force redirect for a forwarding rule. Enter a hostname and path of the current forwarding rule.
         /// </summary>
-        [JsonProperty("ForcedRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForcedRedirect")]
         public string ForcedRedirect{ get; set; }
 
 

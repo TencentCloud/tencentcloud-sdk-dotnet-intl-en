@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTrackChannelInfo : AbstractModel
+    public class AudioTrackChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1: Whether to enable audio mixing
         /// Default value: 0
         /// </summary>
-        [JsonProperty("ChannelsRemix")]
+        [Newtonsoft.Json.JsonProperty("ChannelsRemix")]
         public long? ChannelsRemix{ get; set; }
 
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Default value: track.
         /// Note: If the original video is multichannel, recommend using track_channel.
         /// </summary>
-        [JsonProperty("SelectType")]
+        [Newtonsoft.Json.JsonProperty("SelectType")]
         public string SelectType{ get; set; }
 
         /// <summary>
         /// Audio track information.
         /// </summary>
-        [JsonProperty("InputTrackInfo")]
+        [Newtonsoft.Json.JsonProperty("InputTrackInfo")]
         public TrackInfo[] InputTrackInfo{ get; set; }
 
 

@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PulsarNetworkAccessPointInfo : AbstractModel
+    public class PulsarNetworkAccessPointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID. This field is left empty for supporting network and public network access points.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID. This field is left empty for supporting network and public network access points.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Access address
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// `1`: VPC access point 
         /// `2`: Public network access point
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public ulong? RouteType{ get; set; }
 
         /// <summary>
@@ -67,60 +65,60 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// Cross-Region access. the target cluster has completed offsite switchback and is in the state of waiting for deletion.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public ulong? OperationType{ get; set; }
 
         /// <summary>
         /// Access point type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessPointsType")]
+        [Newtonsoft.Json.JsonProperty("AccessPointsType")]
         public string AccessPointsType{ get; set; }
 
         /// <summary>
         /// Bandwidth. currently only public network has this value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Class.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecurityPolicy")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicy")]
         public SecurityPolicy[] SecurityPolicy{ get; set; }
 
         /// <summary>
         /// Indicates whether it is a standard access point. valid values: true (standard), false (not standard).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StandardAccessPoint")]
+        [Newtonsoft.Json.JsonProperty("StandardAccessPoint")]
         public bool? StandardAccessPoint{ get; set; }
 
         /// <summary>
         /// AZ information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Specifies whether TLS encryption is enabled.
         /// </summary>
-        [JsonProperty("Tls")]
+        [Newtonsoft.Json.JsonProperty("Tls")]
         public bool? Tls{ get; set; }
 
         /// <summary>
         /// Access point custom domain name.
         /// </summary>
-        [JsonProperty("CustomUrl")]
+        [Newtonsoft.Json.JsonProperty("CustomUrl")]
         public string CustomUrl{ get; set; }
 
         /// <summary>
         /// id list of the bound security group for the access point. Only valid for vpc access points.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
 

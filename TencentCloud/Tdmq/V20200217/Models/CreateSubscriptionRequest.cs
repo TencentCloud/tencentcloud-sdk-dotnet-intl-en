@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubscriptionRequest : AbstractModel
+    public class CreateSubscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment (namespace) name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic name.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Subscriber name, which can contain up to 128 characters.
         /// </summary>
-        [JsonProperty("SubscriptionName")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionName")]
         public string SubscriptionName{ get; set; }
 
         /// <summary>
         /// Whether the creation is idempotent; if not, you cannot create subscriptions with the same name.
         /// </summary>
-        [JsonProperty("IsIdempotent")]
+        [Newtonsoft.Json.JsonProperty("IsIdempotent")]
         public bool? IsIdempotent{ get; set; }
 
         /// <summary>
         /// Pulsar cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters).
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether to automatically create a dead letter topic and a retry letter topic. true: yes (default value); false: no.
         /// </summary>
-        [JsonProperty("AutoCreatePolicyTopic")]
+        [Newtonsoft.Json.JsonProperty("AutoCreatePolicyTopic")]
         public bool? AutoCreatePolicyTopic{ get; set; }
 
         /// <summary>
         /// Naming convention for dead letter and retry letter topics. `LEGACY` indicates to use the legacy naming convention, and `COMMUNITY` indicates to use the naming convention in the Pulsar community.
         /// </summary>
-        [JsonProperty("PostFixPattern")]
+        [Newtonsoft.Json.JsonProperty("PostFixPattern")]
         public string PostFixPattern{ get; set; }
 
 

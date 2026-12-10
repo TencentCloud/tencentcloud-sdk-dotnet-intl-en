@@ -17,263 +17,261 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkJobInfo : AbstractModel
+    public class SparkJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Spark job ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Spark job name
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// Spark job type. Valid values: `1` (batch job), `2` (streaming job).
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
         /// <summary>
         /// Engine name
         /// </summary>
-        [JsonProperty("DataEngine")]
+        [Newtonsoft.Json.JsonProperty("DataEngine")]
         public string DataEngine{ get; set; }
 
         /// <summary>
         /// This field has been disused. Use the `Datasource` field instead.
         /// </summary>
-        [JsonProperty("Eni")]
+        [Newtonsoft.Json.JsonProperty("Eni")]
         public string Eni{ get; set; }
 
         /// <summary>
         /// Whether the program package is uploaded locally. Valid values: `cos`, `lakefs`.
         /// </summary>
-        [JsonProperty("IsLocal")]
+        [Newtonsoft.Json.JsonProperty("IsLocal")]
         public string IsLocal{ get; set; }
 
         /// <summary>
         /// Program package path
         /// </summary>
-        [JsonProperty("JobFile")]
+        [Newtonsoft.Json.JsonProperty("JobFile")]
         public string JobFile{ get; set; }
 
         /// <summary>
         /// Role ID
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public long? RoleArn{ get; set; }
 
         /// <summary>
         /// Main class of Spark job execution
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// Command line parameters of the Spark job separated by space
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
         /// <summary>
         /// Native Spark configurations separated by line break
         /// </summary>
-        [JsonProperty("JobConf")]
+        [Newtonsoft.Json.JsonProperty("JobConf")]
         public string JobConf{ get; set; }
 
         /// <summary>
         /// Whether the dependency JAR packages are uploaded locally. Valid values: `cos`, `lakefs`.
         /// </summary>
-        [JsonProperty("IsLocalJars")]
+        [Newtonsoft.Json.JsonProperty("IsLocalJars")]
         public string IsLocalJars{ get; set; }
 
         /// <summary>
         /// Dependency JAR packages of the Spark job separated by comma
         /// </summary>
-        [JsonProperty("JobJars")]
+        [Newtonsoft.Json.JsonProperty("JobJars")]
         public string JobJars{ get; set; }
 
         /// <summary>
         /// Whether the dependency file is uploaded locally. Valid values: `cos`, `lakefs`.
         /// </summary>
-        [JsonProperty("IsLocalFiles")]
+        [Newtonsoft.Json.JsonProperty("IsLocalFiles")]
         public string IsLocalFiles{ get; set; }
 
         /// <summary>
         /// Dependency files of the Spark job separated by comma
         /// </summary>
-        [JsonProperty("JobFiles")]
+        [Newtonsoft.Json.JsonProperty("JobFiles")]
         public string JobFiles{ get; set; }
 
         /// <summary>
         /// Driver resource size of the Spark job
         /// </summary>
-        [JsonProperty("JobDriverSize")]
+        [Newtonsoft.Json.JsonProperty("JobDriverSize")]
         public string JobDriverSize{ get; set; }
 
         /// <summary>
         /// Executor resource size of the Spark job
         /// </summary>
-        [JsonProperty("JobExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("JobExecutorSize")]
         public string JobExecutorSize{ get; set; }
 
         /// <summary>
         /// Number of Spark job executors
         /// </summary>
-        [JsonProperty("JobExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("JobExecutorNums")]
         public long? JobExecutorNums{ get; set; }
 
         /// <summary>
         /// Maximum number of retries of the Spark flow task
         /// </summary>
-        [JsonProperty("JobMaxAttempts")]
+        [Newtonsoft.Json.JsonProperty("JobMaxAttempts")]
         public long? JobMaxAttempts{ get; set; }
 
         /// <summary>
         /// Spark job creator
         /// </summary>
-        [JsonProperty("JobCreator")]
+        [Newtonsoft.Json.JsonProperty("JobCreator")]
         public string JobCreator{ get; set; }
 
         /// <summary>
         /// Spark job creation time
         /// </summary>
-        [JsonProperty("JobCreateTime")]
+        [Newtonsoft.Json.JsonProperty("JobCreateTime")]
         public long? JobCreateTime{ get; set; }
 
         /// <summary>
         /// Spark job update time
         /// </summary>
-        [JsonProperty("JobUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("JobUpdateTime")]
         public ulong? JobUpdateTime{ get; set; }
 
         /// <summary>
         /// Last task ID of the Spark job
         /// </summary>
-        [JsonProperty("CurrentTaskId")]
+        [Newtonsoft.Json.JsonProperty("CurrentTaskId")]
         public string CurrentTaskId{ get; set; }
 
         /// <summary>
         /// Last status of the Spark job
         /// </summary>
-        [JsonProperty("JobStatus")]
+        [Newtonsoft.Json.JsonProperty("JobStatus")]
         public long? JobStatus{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StreamingStat")]
+        [Newtonsoft.Json.JsonProperty("StreamingStat")]
         public StreamingStatistics StreamingStat{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsLocalPythonFiles")]
+        [Newtonsoft.Json.JsonProperty("IsLocalPythonFiles")]
         public string IsLocalPythonFiles{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppPythonFiles")]
+        [Newtonsoft.Json.JsonProperty("AppPythonFiles")]
         public string AppPythonFiles{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsLocalArchives")]
+        [Newtonsoft.Json.JsonProperty("IsLocalArchives")]
         public string IsLocalArchives{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobArchives")]
+        [Newtonsoft.Json.JsonProperty("JobArchives")]
         public string JobArchives{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkImage")]
+        [Newtonsoft.Json.JsonProperty("SparkImage")]
         public string SparkImage{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobPythonFiles")]
+        [Newtonsoft.Json.JsonProperty("JobPythonFiles")]
         public string JobPythonFiles{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskNum")]
+        [Newtonsoft.Json.JsonProperty("TaskNum")]
         public long? TaskNum{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineStatus")]
+        [Newtonsoft.Json.JsonProperty("DataEngineStatus")]
         public long? DataEngineStatus{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("JobExecutorMaxNumbers")]
         public long? JobExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SparkImageVersion")]
+        [Newtonsoft.Json.JsonProperty("SparkImageVersion")]
         public string SparkImageVersion{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineClusterType")]
+        [Newtonsoft.Json.JsonProperty("DataEngineClusterType")]
         public string DataEngineClusterType{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineImageVersion")]
+        [Newtonsoft.Json.JsonProperty("DataEngineImageVersion")]
         public string DataEngineImageVersion{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public ulong? IsInherit{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsSessionStarted")]
+        [Newtonsoft.Json.JsonProperty("IsSessionStarted")]
         public bool? IsSessionStarted{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineTypeDetail")]
+        [Newtonsoft.Json.JsonProperty("EngineTypeDetail")]
         public string EngineTypeDetail{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDetailedSlowLogsRequest : AbstractModel
+    public class DescribeDetailedSlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/mongodb), and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the start time for querying slow logs. - Format: yyyy-mm-dd hh:mm:ss. For example, 2019-06-01 10:00:00. - The query start and end time interval cannot exceed 24 hours. Only slow logs within the last 7 days can be queried.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -41,49 +39,49 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Format: yyyy-mm-dd hh:mm:ss. For example, 2019-06-02 12:00:00.
         /// - The query start and end time interval cannot exceed 24 hours. Only slow logs within the last 7 days can be queried.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Specifies the threshold for querying slow logs, in milliseconds. It indicates that the execution time of the slow log query exceeds this value. The default value is 100.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// Specifies the command type for querying slow logs.
         /// </summary>
-        [JsonProperty("Commands")]
+        [Newtonsoft.Json.JsonProperty("Commands")]
         public string[] Commands{ get; set; }
 
         /// <summary>
         /// Full-text search keyword. The logical operator among multiple keywords is OR.
         /// </summary>
-        [JsonProperty("Texts")]
+        [Newtonsoft.Json.JsonProperty("Texts")]
         public string[] Texts{ get; set; }
 
         /// <summary>
         /// Specifies the node name for querying slow logs. The [DescribeDBInstanceNodeProperty](https://www.tencentcloud.com/document/product/240/82022?from_cn_redirect=1) API can be called to query the node name.
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
         /// Specifies the queryHash value to be queried.
         /// </summary>
-        [JsonProperty("QueryHash")]
+        [Newtonsoft.Json.JsonProperty("QueryHash")]
         public string[] QueryHash{ get; set; }
 
         /// <summary>
         /// Pagination offset. The default value is 0, and the value range is [0, 100].
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned entries. The default value is 20, and the value range is [0, 10000].
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - StartTime: sort by the generation time of slow logs.
         /// - ExecTime: sort by the execution time of slow logs.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - desc: descending order.
         /// - asc: ascending order.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

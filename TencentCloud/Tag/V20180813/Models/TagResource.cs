@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagResource : AbstractModel
+    public class TagResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// Tag value.
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// Resource ID.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Tag key MD5 value.
         /// </summary>
-        [JsonProperty("TagKeyMd5")]
+        [Newtonsoft.Json.JsonProperty("TagKeyMd5")]
         public string TagKeyMd5{ get; set; }
 
         /// <summary>
         /// Tag value MD5 value.
         /// </summary>
-        [JsonProperty("TagValueMd5")]
+        [Newtonsoft.Json.JsonProperty("TagValueMd5")]
         public string TagValueMd5{ get; set; }
 
         /// <summary>
         /// Resource type
         /// Note: this field may return null, indicating that no valid values found.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Tag type. Valid values: Custom: custom tag; System: system tag.Note: This field may return null, indicating that no value is obtained.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

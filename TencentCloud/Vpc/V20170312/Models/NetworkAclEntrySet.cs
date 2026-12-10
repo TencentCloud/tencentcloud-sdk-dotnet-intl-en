@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkAclEntrySet : AbstractModel
+    public class NetworkAclEntrySet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Inbound rules.
         /// </summary>
-        [JsonProperty("Ingress")]
+        [Newtonsoft.Json.JsonProperty("Ingress")]
         public NetworkAclEntry[] Ingress{ get; set; }
 
         /// <summary>
         /// Outbound rules.
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public NetworkAclEntry[] Egress{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Advisor.V20200721.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskFieldsDesc : AbstractModel
+    public class RiskFieldsDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field ID
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// Field name
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Advisor.V20200721.Models
         /// stringSlice : String array type, such as ["a", "b"]
         /// tags: Tag type, for example: [{"Key":"kkk","Value":"vvv"},{"Key":"kkk2","Value":"vvv2"}]
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// Dictionary corresponding to the field value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FieldDict")]
+        [Newtonsoft.Json.JsonProperty("FieldDict")]
         public KeyValue[] FieldDict{ get; set; }
 
 

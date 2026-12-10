@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginPullTimeout : AbstractModel
+    public class OriginPullTimeout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The origin-pull connection timeout (in seconds). Valid range: 5-60.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// The origin-pull receipt timeout (in seconds). Valid range: 10-300.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ReceiveTimeout")]
+        [Newtonsoft.Json.JsonProperty("ReceiveTimeout")]
         public ulong? ReceiveTimeout{ get; set; }
 
 

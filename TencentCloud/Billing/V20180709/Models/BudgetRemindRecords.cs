@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetRemindRecords : AbstractModel
+    public class BudgetRemindRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// budget period
         /// </summary>
-        [JsonProperty("DateDesc")]
+        [Newtonsoft.Json.JsonProperty("DateDesc")]
         public string DateDesc{ get; set; }
 
         /// <summary>
         /// actual fee
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// Budget amount limit
         /// </summary>
-        [JsonProperty("BudgetQuota")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
 
         /// <summary>
@@ -49,28 +47,28 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Fluctuation alert
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// message content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageContent")]
+        [Newtonsoft.Json.JsonProperty("MessageContent")]
         public string MessageContent{ get; set; }
 
         /// <summary>
         /// Send time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SendTime")]
+        [Newtonsoft.Json.JsonProperty("SendTime")]
         public long? SendTime{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

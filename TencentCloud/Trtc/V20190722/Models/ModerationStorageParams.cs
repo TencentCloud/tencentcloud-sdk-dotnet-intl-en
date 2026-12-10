@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModerationStorageParams : AbstractModel
+    public class ModerationStorageParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information about Tencent COS and third-party cloud storage accounts.
         /// </summary>
-        [JsonProperty("CloudModerationStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudModerationStorage")]
         public CloudModerationStorage CloudModerationStorage{ get; set; }
 
 

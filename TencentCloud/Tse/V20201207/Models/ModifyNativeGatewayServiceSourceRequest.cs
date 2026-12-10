@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNativeGatewayServiceSourceRequest : AbstractModel
+    public class ModifyNativeGatewayServiceSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway instance ID
         /// </summary>
-        [JsonProperty("GatewayID")]
+        [Newtonsoft.Json.JsonProperty("GatewayID")]
         public string GatewayID{ get; set; }
 
         /// <summary>
         /// Service Source Instance ID
         /// </summary>
-        [JsonProperty("SourceID")]
+        [Newtonsoft.Json.JsonProperty("SourceID")]
         public string SourceID{ get; set; }
 
         /// <summary>
         /// Service Source Name
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// Service source instance additional information
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public SourceInfo SourceInfo{ get; set; }
 
 

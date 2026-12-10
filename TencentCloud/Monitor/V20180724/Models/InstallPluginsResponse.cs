@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallPluginsResponse : AbstractModel
+    public class InstallPluginsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the installed plugin
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PluginIds")]
+        [Newtonsoft.Json.JsonProperty("PluginIds")]
         public string[] PluginIds{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

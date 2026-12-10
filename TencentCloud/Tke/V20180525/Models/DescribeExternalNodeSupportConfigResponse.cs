@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExternalNodeSupportConfigResponse : AbstractModel
+    public class DescribeExternalNodeSupportConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// Cluster network plugin type, support: CiliumBGP, CiliumVXLan
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
@@ -44,87 +42,87 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Whether to enable third-party node direct connect support
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// BGP AS number of the switch to which the node belongs
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AS")]
+        [Newtonsoft.Json.JsonProperty("AS")]
         public string AS{ get; set; }
 
         /// <summary>
         /// Switch IP of the switch to which the node belongs
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SwitchIP")]
+        [Newtonsoft.Json.JsonProperty("SwitchIP")]
         public string SwitchIP{ get; set; }
 
         /// <summary>
         /// Enabling third-party node pool status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Reason if enabling failed
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// Private Network Access Address
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Master")]
+        [Newtonsoft.Json.JsonProperty("Master")]
         public string Master{ get; set; }
 
         /// <summary>
         /// Image Repository Proxy Address
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Proxy")]
+        [Newtonsoft.Json.JsonProperty("Proxy")]
         public string Proxy{ get; set; }
 
         /// <summary>
         /// Used to record which step the enabling of external nodes process is at
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public Step[] Progress{ get; set; }
 
         /// <summary>
         /// Whether to enable third-party node public network connection support
         /// </summary>
-        [JsonProperty("EnabledPublicConnect")]
+        [Newtonsoft.Json.JsonProperty("EnabledPublicConnect")]
         public bool? EnabledPublicConnect{ get; set; }
 
         /// <summary>
         /// Public Network Connection Address of the registered node public network version
         /// </summary>
-        [JsonProperty("PublicConnectUrl")]
+        [Newtonsoft.Json.JsonProperty("PublicConnectUrl")]
         public string PublicConnectUrl{ get; set; }
 
         /// <summary>
         /// Custom Domain Name of the registered node public network version
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PublicCustomDomain")]
+        [Newtonsoft.Json.JsonProperty("PublicCustomDomain")]
         public string PublicCustomDomain{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

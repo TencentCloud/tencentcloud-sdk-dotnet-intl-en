@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackingQuotaInfo : AbstractModel
+    public class PackingQuotaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance type
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Packing quota
         /// </summary>
-        [JsonProperty("PackingQuota")]
+        [Newtonsoft.Json.JsonProperty("PackingQuota")]
         public long? PackingQuota{ get; set; }
 
 

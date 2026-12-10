@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiveMessageRequest : AbstractModel
+    public class ReceiveMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the topic which receives the message. It is better to be the full path of the topic, such as `tenant/namespace/topic`. If it is not specified, `public/default` will be used by default.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Subscriber name
         /// </summary>
-        [JsonProperty("SubscriptionName")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionName")]
         public string SubscriptionName{ get; set; }
 
         /// <summary>
         /// Default value: 1000. Messages received by the consumer will first be stored in the `receiverQueueSize` queue to tune the message receiving rate.
         /// </summary>
-        [JsonProperty("ReceiverQueueSize")]
+        [Newtonsoft.Json.JsonProperty("ReceiverQueueSize")]
         public long? ReceiverQueueSize{ get; set; }
 
         /// <summary>
         /// A parameter used to determine the position where the consumer initially receives messages. Valid values: `Earliest` (default), `Latest`.
         /// </summary>
-        [JsonProperty("SubInitialPosition")]
+        [Newtonsoft.Json.JsonProperty("SubInitialPosition")]
         public string SubInitialPosition{ get; set; }
 
         /// <summary>
         /// This parameter is used to specify the maximum number of received messages in a batch for `BatchReceivePolicy`. The default value is 0, indicating that `BatchReceivePolicy` is disabled.
         /// </summary>
-        [JsonProperty("MaxNumMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxNumMessages")]
         public long? MaxNumMessages{ get; set; }
 
         /// <summary>
         /// This parameter is used to specify the maximum body size (in bytes) of received messages in a batch for `BatchReceivePolicy`. The default value is 0, indicating that `BatchReceivePolicy` is disabled.
         /// </summary>
-        [JsonProperty("MaxNumBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxNumBytes")]
         public long? MaxNumBytes{ get; set; }
 
         /// <summary>
         /// This parameter is used to specify the maximum wait timeout (in milliseconds) for receiving a batch of messages for `BatchReceivePolicy`. The default value is 0, indicating that `BatchReceivePolicy` is disabled.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
 

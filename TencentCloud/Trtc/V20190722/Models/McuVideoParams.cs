@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuVideoParams : AbstractModel
+    public class McuVideoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video encoding parameter for the output stream.
         /// </summary>
-        [JsonProperty("VideoEncode")]
+        [Newtonsoft.Json.JsonProperty("VideoEncode")]
         public VideoEncode VideoEncode{ get; set; }
 
         /// <summary>
         /// Stream mixing layout parameter.
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public McuLayoutParams LayoutParams{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// White: 0xFFFFFF.
         /// Gray: 0x999999.
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1. make sure the image link is accessible. the backend download timeout is 10 seconds with a maximum of 3 retries. if the image download fails eventually, the background image will not take effect.
         /// 2. url supported character sets: ['0-9','a-z','a-z','-', '.', '_', '~', ':', '/', '?', '#', '[', ']','@', '!', '&', '(', ')', '*', '+', ',', '%', '=', ';', '|']. make sure url characters are within the supported character sets. if any character outside the supported character sets exists, the background image will not take effect.
         /// </summary>
-        [JsonProperty("BackgroundImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageUrl")]
         public string BackgroundImageUrl{ get; set; }
 
         /// <summary>
         /// Watermark parameters for the stream mixing layout.
         /// </summary>
-        [JsonProperty("WaterMarkList")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkList")]
         public McuWaterMarkParams[] WaterMarkList{ get; set; }
 
         /// <summary>
         /// The display mode of the background image in the output: 0 for crop, 1 for scale and display black background, 2 for variable-scale scaling. the backend defaults to variable-scale scaling.
         /// </summary>
-        [JsonProperty("BackgroundRenderMode")]
+        [Newtonsoft.Json.JsonProperty("BackgroundRenderMode")]
         public ulong? BackgroundRenderMode{ get; set; }
 
 

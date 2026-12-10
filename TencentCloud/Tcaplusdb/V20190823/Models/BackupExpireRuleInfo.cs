@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupExpireRuleInfo : AbstractModel
+    public class BackupExpireRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the table group where the table resides
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// file tag, which is described above.
         /// </summary>
-        [JsonProperty("FileTag")]
+        [Newtonsoft.Json.JsonProperty("FileTag")]
         public ulong? FileTag{ get; set; }
 
         /// <summary>
         /// Retention days, which is described above.
         /// </summary>
-        [JsonProperty("ExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ExpireDay")]
         public ulong? ExpireDay{ get; set; }
 
         /// <summary>
         /// Operation type, which is described above.
         /// </summary>
-        [JsonProperty("OperType")]
+        [Newtonsoft.Json.JsonProperty("OperType")]
         public ulong? OperType{ get; set; }
 
 

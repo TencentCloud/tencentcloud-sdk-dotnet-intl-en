@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeMigrateJobRequest : AbstractModel
+    public class ResumeMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data migration task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Task resumption mode. Valid values: `clearData` (Clearing the target instance data); `overwrite` (Executing the task in overwrite mode); `normal` (Following the normal process without additional operations). `clearData` and `overwrite` are only valid for Redis links and `normal` for non-Redis links.
         /// </summary>
-        [JsonProperty("ResumeOption")]
+        [Newtonsoft.Json.JsonProperty("ResumeOption")]
         public string ResumeOption{ get; set; }
 
 

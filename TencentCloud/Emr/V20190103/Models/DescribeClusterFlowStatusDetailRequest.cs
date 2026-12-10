@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterFlowStatusDetailRequest : AbstractModel
+    public class DescribeClusterFlowStatusDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EMR instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Process-related parameters.
         /// </summary>
-        [JsonProperty("FlowParam")]
+        [Newtonsoft.Json.JsonProperty("FlowParam")]
         public FlowParam FlowParam{ get; set; }
 
         /// <summary>
         /// Whether additional task information is returned.
         /// Default value: false.
         /// </summary>
-        [JsonProperty("NeedExtraDetail")]
+        [Newtonsoft.Json.JsonProperty("NeedExtraDetail")]
         public bool? NeedExtraDetail{ get; set; }
 
 

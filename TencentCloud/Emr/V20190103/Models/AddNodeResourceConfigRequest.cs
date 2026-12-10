@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddNodeResourceConfigRequest : AbstractModel
+    public class AddNodeResourceConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node type. Valid values: CORE, TASK, and ROUTER.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource details.
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public Resource ResourceConfig{ get; set; }
 
         /// <summary>
         /// Payment mode.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Whether default configuration applies. Valid values: DEFAULT and BACKUP. If it is not specified, the default configuration does not apply.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public string IsDefault{ get; set; }
 
         /// <summary>
         /// Region ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// When multiple specifications are added, details of the first specifications are in the ResourceConfig parameter, and those of the second to n-th are in the MultipleResourceConfig parameter.
         /// </summary>
-        [JsonProperty("MultipleResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("MultipleResourceConfig")]
         public Resource[] MultipleResourceConfig{ get; set; }
 
         /// <summary>
         /// Type. Valid values: ComputeResource and EMR. Default value: EMR.
         /// </summary>
-        [JsonProperty("ResourceBaseType")]
+        [Newtonsoft.Json.JsonProperty("ResourceBaseType")]
         public string ResourceBaseType{ get; set; }
 
         /// <summary>
         /// Computing resource ID.
         /// </summary>
-        [JsonProperty("ComputeResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
         /// <summary>
         /// Hardware type.
         /// </summary>
-        [JsonProperty("HardwareResourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
 
 

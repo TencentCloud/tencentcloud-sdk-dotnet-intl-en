@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompanyInfo : AbstractModel
+    public class CompanyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Company Name
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// company ID
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// Country of residence
         /// </summary>
-        [JsonProperty("CompanyCountry")]
+        [Newtonsoft.Json.JsonProperty("CompanyCountry")]
         public string CompanyCountry{ get; set; }
 
         /// <summary>
         /// Company province
         /// </summary>
-        [JsonProperty("CompanyProvince")]
+        [Newtonsoft.Json.JsonProperty("CompanyProvince")]
         public string CompanyProvince{ get; set; }
 
         /// <summary>
         /// Company located city
         /// </summary>
-        [JsonProperty("CompanyCity")]
+        [Newtonsoft.Json.JsonProperty("CompanyCity")]
         public string CompanyCity{ get; set; }
 
         /// <summary>
         /// Company's detailed address
         /// </summary>
-        [JsonProperty("CompanyAddress")]
+        [Newtonsoft.Json.JsonProperty("CompanyAddress")]
         public string CompanyAddress{ get; set; }
 
         /// <summary>
         /// company phone number
         /// </summary>
-        [JsonProperty("CompanyPhone")]
+        [Newtonsoft.Json.JsonProperty("CompanyPhone")]
         public string CompanyPhone{ get; set; }
 
         /// <summary>
@@ -71,20 +69,20 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// TYDMZ (unified social credit code): This field is required only for CFCA certs and not required for other types.
         /// OTHERS
         /// </summary>
-        [JsonProperty("IdType")]
+        [Newtonsoft.Json.JsonProperty("IdType")]
         public string IdType{ get; set; }
 
         /// <summary>
         /// Company identification number, value ranges from...to...
         /// TYDMZ (unified social credit code): 11532xxxxxxxx24820
         /// </summary>
-        [JsonProperty("IdNumber")]
+        [Newtonsoft.Json.JsonProperty("IdNumber")]
         public string IdNumber{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
 

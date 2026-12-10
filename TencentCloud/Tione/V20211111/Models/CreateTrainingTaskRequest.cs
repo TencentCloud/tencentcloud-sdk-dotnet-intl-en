@@ -17,192 +17,190 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrainingTaskRequest : AbstractModel
+    public class CreateTrainingTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Training task name. The name cannot exceed 60 characters in length, and can contain only Chinese characters, letters, digits, underscores (_), and hyphens (-). It must start with a Chinese character, letter, or digit.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Billing mode. For example, PREPAID indicates yearly/monthly subscription (resource group).
         /// POSTPAID_BY_HOUR indicates pay-as-you-go mode.
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// Resource configuration. Specify the CVM instance specification ID and number of nodes. The API for querying the CVM instance specification ID is DescribeBillingSpecsPrice. For example, [{"Role":"WORKER", "InstanceType": "TI.S.MEDIUM.POST", "InstanceNum": 1}].
         /// </summary>
-        [JsonProperty("ResourceConfigInfos")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigInfos")]
         public ResourceConfigInfo[] ResourceConfigInfos{ get; set; }
 
         /// <summary>
         /// TI Workspace ID. Used solely for the "Workspace" allowlist feature. To use this feature, please contact a TI administrator to enable allowlisting.
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// Training framework name, which can be queried via the DescribeTrainingFrameworks API. For example, SPARK, PYSPARK, TENSORFLOW, and PYTORCH.
         /// </summary>
-        [JsonProperty("FrameworkName")]
+        [Newtonsoft.Json.JsonProperty("FrameworkName")]
         public string FrameworkName{ get; set; }
 
         /// <summary>
         /// Training framework version, which can be queried via the DescribeTrainingFrameworks API. For example, 1.15 and 1.9.
         /// </summary>
-        [JsonProperty("FrameworkVersion")]
+        [Newtonsoft.Json.JsonProperty("FrameworkVersion")]
         public string FrameworkVersion{ get; set; }
 
         /// <summary>
         /// Training framework environment, which can be queried via the DescribeTrainingFrameworks API. For example, tf1.15-py3.7-cpu and torch1.9-py3.8-cuda11.1-gpu.
         /// </summary>
-        [JsonProperty("FrameworkEnvironment")]
+        [Newtonsoft.Json.JsonProperty("FrameworkEnvironment")]
         public string FrameworkEnvironment{ get; set; }
 
         /// <summary>
         /// ID of the prepaid dedicated resource group, which can be queried via the DescribeBillingResourceGroups API.
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// Tag configuration.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Custom image information.
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// COS code package path.
         /// </summary>
-        [JsonProperty("CodePackagePath")]
+        [Newtonsoft.Json.JsonProperty("CodePackagePath")]
         public CosPathInfo CodePackagePath{ get; set; }
 
         /// <summary>
         /// Task startup command. Specify this parameter based on the task training mode. If the configuration fails due to special characters, use the EncodedStartCmdInfo parameter instead.
         /// </summary>
-        [JsonProperty("StartCmdInfo")]
+        [Newtonsoft.Json.JsonProperty("StartCmdInfo")]
         public StartCmdInfo StartCmdInfo{ get; set; }
 
         /// <summary>
         /// Training mode, which can be queried via the DescribeTrainingFrameworks API. For example, PS_WORKER, DDP, MPI, and HOROVOD.
         /// </summary>
-        [JsonProperty("TrainingMode")]
+        [Newtonsoft.Json.JsonProperty("TrainingMode")]
         public string TrainingMode{ get; set; }
 
         /// <summary>
         /// Data configurations. This parameter depends on the DataSource field. The maximum number of configurations is 10.
         /// </summary>
-        [JsonProperty("DataConfigs")]
+        [Newtonsoft.Json.JsonProperty("DataConfigs")]
         public DataConfig[] DataConfigs{ get; set; }
 
         /// <summary>
         /// VPC Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// COS training output path.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public CosPathInfo Output{ get; set; }
 
         /// <summary>
         /// CLS logging configuration.
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public LogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// Tuning parameters. The value of this parameter cannot exceed 2048 characters in length.
         /// </summary>
-        [JsonProperty("TuningParameters")]
+        [Newtonsoft.Json.JsonProperty("TuningParameters")]
         public string TuningParameters{ get; set; }
 
         /// <summary>
         /// Indicates whether to report logs.
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public bool? LogEnable{ get; set; }
 
         /// <summary>
         /// Remarks. The value of this parameter cannot exceed 1024 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Data source. For example, DATASET, COS, CFS, CFSTurbo, HDFS, and GooseFSx.
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// Callback URL. This parameter is used for the asynchronous callback to create, start, or stop training tasks. For the callback format and content, see [[TI-ONE API Callback Description]](https://www.tencentcloud.com/document/product/851/84292?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// Encoded task startup command. If StartCmdInfo is also configured, only this parameter takes effect.
         /// </summary>
-        [JsonProperty("EncodedStartCmdInfo")]
+        [Newtonsoft.Json.JsonProperty("EncodedStartCmdInfo")]
         public EncodedStartCmdInfo EncodedStartCmdInfo{ get; set; }
 
         /// <summary>
         /// Code repository configuration.
         /// </summary>
-        [JsonProperty("CodeRepos")]
+        [Newtonsoft.Json.JsonProperty("CodeRepos")]
         public CodeRepoConfig[] CodeRepos{ get; set; }
 
         /// <summary>
         /// Network exposure configuration.
         /// </summary>
-        [JsonProperty("ExposeNetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("ExposeNetworkConfig")]
         public ExposeNetworkConfig ExposeNetworkConfig{ get; set; }
 
         /// <summary>
         /// Environment Variables.
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public EnvVar[] Envs{ get; set; }
 
         /// <summary>
         /// Train tool configuration.
         /// </summary>
-        [JsonProperty("TrainToolConfig")]
+        [Newtonsoft.Json.JsonProperty("TrainToolConfig")]
         public TrainToolConfig TrainToolConfig{ get; set; }
 
         /// <summary>
         /// Training Diagnostic Tool Configuration.
         /// </summary>
-        [JsonProperty("ResourceSupplyAttribute")]
+        [Newtonsoft.Json.JsonProperty("ResourceSupplyAttribute")]
         public ResourceSupplyAttribute ResourceSupplyAttribute{ get; set; }
 
         /// <summary>
         /// Queue ID.
         /// </summary>
-        [JsonProperty("Queues")]
+        [Newtonsoft.Json.JsonProperty("Queues")]
         public string[] Queues{ get; set; }
 
 

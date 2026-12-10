@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayerDataMap : AbstractModel
+    public class PlayerDataMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The key of player custom data. It should contain 1 to 1024 ASCII characters.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// The value of player custom data. It should contain 1 to 2048 ASCII characters.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

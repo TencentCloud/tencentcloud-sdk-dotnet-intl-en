@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetAccount : AbstractModel
+    public class DspmAssetAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account name.
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// Host address
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Account type. 0-Undefined 1-Service account 2-Personal account 3-Temporary account
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// Associated object. uin or personal id.
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// Permission information
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public DspmDbAccountPrivilege Privilege{ get; set; }
 
         /// <summary>
         /// Status. 0: inactive, 1: active, 2: deleted
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Account creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Access permission effective time.
         /// </summary>
-        [JsonProperty("ValidateFrom")]
+        [Newtonsoft.Json.JsonProperty("ValidateFrom")]
         public string ValidateFrom{ get; set; }
 
         /// <summary>
         /// Access privilege expiration time.
         /// </summary>
-        [JsonProperty("ValidateTo")]
+        [Newtonsoft.Json.JsonProperty("ValidateTo")]
         public string ValidateTo{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Whether it is a new account
         /// </summary>
-        [JsonProperty("IsNewAccount")]
+        [Newtonsoft.Json.JsonProperty("IsNewAccount")]
         public long? IsNewAccount{ get; set; }
 
         /// <summary>
         /// Identity type. null for non-identity accounts. 0-Undefined 2-Long-term identity 3-Temporary identity
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
         /// <summary>
         /// The user that the cloud account uin belongs to.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public DspmUinUser OwnerUin{ get; set; }
 
         /// <summary>
         /// Information about the personal user it belongs to.
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// Risk statistical information
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public DspmRiskCount RiskCount{ get; set; }
 
         /// <summary>
         /// Preset permission.
         /// </summary>
-        [JsonProperty("PresetPrivilege")]
+        [Newtonsoft.Json.JsonProperty("PresetPrivilege")]
         public DspmDbAccountPrivilege PresetPrivilege{ get; set; }
 
 

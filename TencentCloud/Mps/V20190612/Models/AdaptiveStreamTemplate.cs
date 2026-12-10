@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveStreamTemplate : AbstractModel
+    public class AdaptiveStreamTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio parameter information.
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public AudioTemplateInfo Audio{ get; set; }
 
         /// <summary>
         /// Video parameter information.
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public VideoTemplateInfo Video{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`0`: no,</li>
         /// <li>1: Yes.</li>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public ulong? RemoveAudio{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`0`: no,</li>
         /// <li>1: Yes.</li>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public ulong? RemoveVideo{ get; set; }
 
         /// <summary>
         /// Audio parameter information list.
         /// Note: This parameter is used only when audio tracks are merged in self-adaptive transcoding. The maximum length of the parameter array is 64.
         /// </summary>
-        [JsonProperty("AudioList")]
+        [Newtonsoft.Json.JsonProperty("AudioList")]
         public AudioTemplateInfo[] AudioList{ get; set; }
 
 

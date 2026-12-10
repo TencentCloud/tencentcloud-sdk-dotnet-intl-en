@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySiteDeviceInfoRequest : AbstractModel
+    public class ModifySiteDeviceInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Equipment room ID
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
         /// <summary>
         /// You are using optical fiber type to connect the CDC device to the network Single-mode or multi-mode fibers are available.
         /// </summary>
-        [JsonProperty("FiberType")]
+        [Newtonsoft.Json.JsonProperty("FiberType")]
         public string FiberType{ get; set; }
 
         /// <summary>
         /// Optical standard used to connect the CDC device to the network This field depends on the uplink speed, optical fiber type, and distance to upstream equipment.
         /// </summary>
-        [JsonProperty("OpticalStandard")]
+        [Newtonsoft.Json.JsonProperty("OpticalStandard")]
         public string OpticalStandard{ get; set; }
 
         /// <summary>
         /// Type of power connector
         /// </summary>
-        [JsonProperty("PowerConnectors")]
+        [Newtonsoft.Json.JsonProperty("PowerConnectors")]
         public string PowerConnectors{ get; set; }
 
         /// <summary>
         /// Whether power is supplied from above or below the rack
         /// </summary>
-        [JsonProperty("PowerFeedDrop")]
+        [Newtonsoft.Json.JsonProperty("PowerFeedDrop")]
         public string PowerFeedDrop{ get; set; }
 
         /// <summary>
         /// Maximum weight capacity (KG)
         /// </summary>
-        [JsonProperty("MaxWeight")]
+        [Newtonsoft.Json.JsonProperty("MaxWeight")]
         public long? MaxWeight{ get; set; }
 
         /// <summary>
         /// Power consumption (KW)
         /// </summary>
-        [JsonProperty("PowerDrawKva")]
+        [Newtonsoft.Json.JsonProperty("PowerDrawKva")]
         public long? PowerDrawKva{ get; set; }
 
         /// <summary>
         /// Uplink speed from the network to Tencent Cloud Region
         /// </summary>
-        [JsonProperty("UplinkSpeedGbps")]
+        [Newtonsoft.Json.JsonProperty("UplinkSpeedGbps")]
         public long? UplinkSpeedGbps{ get; set; }
 
         /// <summary>
         /// Number of uplinks used by each CDC device (2 devices per rack) when connected to the network
         /// </summary>
-        [JsonProperty("UplinkCount")]
+        [Newtonsoft.Json.JsonProperty("UplinkCount")]
         public long? UplinkCount{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Cdc.V20201214.Models
         /// Humidity ranges from 10°F (-12°C) to 70°F (21°C) and relative humidity ranges from 8% RH to 80% RH. 
         /// Air flows from front to back at the rack position and there is sufficient air in CFM (cubic feet per minute). The air quantity in CFM must be 145.8 times the power consumption (in KVA) of CDC.
         /// </summary>
-        [JsonProperty("ConditionRequirement")]
+        [Newtonsoft.Json.JsonProperty("ConditionRequirement")]
         public bool? ConditionRequirement{ get; set; }
 
         /// <summary>
@@ -95,31 +93,31 @@ namespace TencentCloud.Cdc.V20201214.Models
         /// You can provide a clear route from the delivery point of your rack (H x W x D = 80" x 24" x 48") to its final installation location. You should consider platforms, corridors, doors, turns, ramps, freight elevators as well as other access restrictions when measuring the depth. 
         /// There shall be a 48" or greater front clearance and a 24" or greater rear clearance where the CDC is finally installed.
         /// </summary>
-        [JsonProperty("DimensionRequirement")]
+        [Newtonsoft.Json.JsonProperty("DimensionRequirement")]
         public bool? DimensionRequirement{ get; set; }
 
         /// <summary>
         /// Whether redundant upstream equipment (switch or router) is provided so that both network devices can be connected to the network.
         /// </summary>
-        [JsonProperty("RedundantNetworking")]
+        [Newtonsoft.Json.JsonProperty("RedundantNetworking")]
         public bool? RedundantNetworking{ get; set; }
 
         /// <summary>
         /// Whether you need help from Tencent Cloud for rack installation?
         /// </summary>
-        [JsonProperty("NeedHelp")]
+        [Newtonsoft.Json.JsonProperty("NeedHelp")]
         public bool? NeedHelp{ get; set; }
 
         /// <summary>
         /// Whether there is power redundancy?
         /// </summary>
-        [JsonProperty("RedundantPower")]
+        [Newtonsoft.Json.JsonProperty("RedundantPower")]
         public bool? RedundantPower{ get; set; }
 
         /// <summary>
         /// Whether there is an upstream circuit breaker?
         /// </summary>
-        [JsonProperty("BreakerRequirement")]
+        [Newtonsoft.Json.JsonProperty("BreakerRequirement")]
         public bool? BreakerRequirement{ get; set; }
 
 

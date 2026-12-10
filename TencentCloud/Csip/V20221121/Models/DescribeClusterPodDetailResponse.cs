@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterPodDetailResponse : AbstractModel
+    public class DescribeClusterPodDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Pod unique ID</p>
         /// </summary>
-        [JsonProperty("UniqueID")]
+        [Newtonsoft.Json.JsonProperty("UniqueID")]
         public string UniqueID{ get; set; }
 
         /// <summary>
         /// <p>Primary Account AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Pod name</p>
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// <p>Pod IP address</p>
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// <p>Pod running state</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>Pod Labels list</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public AssetTag[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Pod startup time</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Start time (seconds)</p>
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public ulong? StartupTime{ get; set; }
 
         /// <summary>
         /// <p>Pod restart count</p>
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public ulong? RestartCount{ get; set; }
 
         /// <summary>
         /// <p>Cluster Name</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID</p>
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// <p>Cluster type</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>Cluster operation status</p>
         /// </summary>
-        [JsonProperty("ClusterRunStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterRunStatus")]
         public string ClusterRunStatus{ get; set; }
 
         /// <summary>
         /// <p>Namespace</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>Node name where it resides.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>Current node ID</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>Name of the associated Workload</p>
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
         /// <summary>
         /// <p>Workload type</p>
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
         /// <summary>
         /// <p>Number of critical risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         public ulong? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of high-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         public ulong? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>Number of medium-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         public ulong? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         public ulong? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>Number of critical alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventCriticalCount")]
         public ulong? AlarmEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of high-risk alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventHighCount")]
         public ulong? AlarmEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>Number of medium-risk alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventMiddleCount")]
         public ulong? AlarmEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventLowCount")]
         public ulong? AlarmEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>Region</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Node private IP</p>
         /// </summary>
-        [JsonProperty("NodeInternalIP")]
+        [Newtonsoft.Json.JsonProperty("NodeInternalIP")]
         public string NodeInternalIP{ get; set; }
 
         /// <summary>
         /// <p>Node public IP</p>
         /// </summary>
-        [JsonProperty("NodeExternalIP")]
+        [Newtonsoft.Json.JsonProperty("NodeExternalIP")]
         public string NodeExternalIP{ get; set; }
 
         /// <summary>
         /// <p>Number of associated containers</p>
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public ulong? ContainerCount{ get; set; }
 
         /// <summary>
         /// <p>Number of associated services</p>
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public ulong? ServiceCount{ get; set; }
 
         /// <summary>
         /// <p>Region Chinese Name</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>Region English name</p>
         /// </summary>
-        [JsonProperty("RegionNameEn")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEn")]
         public string RegionNameEn{ get; set; }
 
         /// <summary>
         /// <p>Number of alarms.</p>
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

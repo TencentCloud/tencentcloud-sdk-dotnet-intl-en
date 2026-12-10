@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSEraseArea : AbstractModel
+    public class MPSEraseArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Top-left X-axis coordinate of the region. For example, when Unit is 1, that is, using percentage as the measurement unit, 0.05 means the horizontal distance from the top-left corner of the region to the top-left corner of the entire frame is 5% of the frame width.</p>
         /// </summary>
-        [JsonProperty("LeftTopX")]
+        [Newtonsoft.Json.JsonProperty("LeftTopX")]
         public float? LeftTopX{ get; set; }
 
         /// <summary>
         /// <p>Y-axis coordinate of the region's top-left corner. For example, when Unit is 1, meaning usage percentage, 0.1 indicates the vertical distance between the region's top-left corner and the frame's top-left corner is 10% of the screen height.</p>
         /// </summary>
-        [JsonProperty("LeftTopY")]
+        [Newtonsoft.Json.JsonProperty("LeftTopY")]
         public float? LeftTopY{ get; set; }
 
         /// <summary>
         /// <p>X coordinate of the region's bottom-right corner. For example, when Unit is 1, using percentage as the unit, 0.75 means the horizontal distance from the bottom-right corner of the region to the upper left of the entire frame is 75% of the frame width.</p>
         /// </summary>
-        [JsonProperty("RightBottomX")]
+        [Newtonsoft.Json.JsonProperty("RightBottomX")]
         public float? RightBottomX{ get; set; }
 
         /// <summary>
         /// <p>Y-coordinate of the region's bottom-right corner. For example, when Unit is 1, meaning percentage is used, 0.9 indicates the vertical distance from the bottom-right corner of the region to the upper left corner of the entire frame is 90% of the screen height.</p>
         /// </summary>
-        [JsonProperty("RightBottomY")]
+        [Newtonsoft.Json.JsonProperty("RightBottomY")]
         public float? RightBottomY{ get; set; }
 
         /// <summary>
         /// <p>Coordinate unit - 1 Percentage - 2 Pixel values</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public ulong? Unit{ get; set; }
 
 

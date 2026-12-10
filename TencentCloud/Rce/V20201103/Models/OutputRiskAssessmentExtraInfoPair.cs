@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputRiskAssessmentExtraInfoPair : AbstractModel
+    public class OutputRiskAssessmentExtraInfoPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Value.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupGlobalConfs : AbstractModel
+    public class GroupGlobalConfs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scaling group information.
         /// </summary>
-        [JsonProperty("GroupGlobalConf")]
+        [Newtonsoft.Json.JsonProperty("GroupGlobalConf")]
         public AutoScaleResourceConf GroupGlobalConf{ get; set; }
 
         /// <summary>
         /// Number of nodes scaled out in the current scaling group.
         /// </summary>
-        [JsonProperty("CurrentNodes")]
+        [Newtonsoft.Json.JsonProperty("CurrentNodes")]
         public long? CurrentNodes{ get; set; }
 
         /// <summary>
         /// Number of postpaid nodes scaled out in the current scaling group.
         /// </summary>
-        [JsonProperty("CurrentPostPaidNodes")]
+        [Newtonsoft.Json.JsonProperty("CurrentPostPaidNodes")]
         public long? CurrentPostPaidNodes{ get; set; }
 
         /// <summary>
         /// Number of spot instance nodes scaled out in the current scaling group.
         /// </summary>
-        [JsonProperty("CurrentSpotPaidNodes")]
+        [Newtonsoft.Json.JsonProperty("CurrentSpotPaidNodes")]
         public long? CurrentSpotPaidNodes{ get; set; }
 
 

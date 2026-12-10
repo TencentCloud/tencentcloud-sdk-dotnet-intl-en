@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVul : AbstractModel
+    public class ImageVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// viewpoint validation program ID
         /// </summary>
-        [JsonProperty("POCID")]
+        [Newtonsoft.Json.JsonProperty("POCID")]
         public string POCID{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Component Information
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public ComponentsInfo[] Components{ get; set; }
 
         /// <summary>
         /// category
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Category 2
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Des")]
+        [Newtonsoft.Json.JsonProperty("Des")]
         public string Des{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("OfficialSolution")]
+        [Newtonsoft.Json.JsonProperty("OfficialSolution")]
         public string OfficialSolution{ get; set; }
 
         /// <summary>
         /// Refer
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// defense solution
         /// </summary>
-        [JsonProperty("DefenseSolution")]
+        [Newtonsoft.Json.JsonProperty("DefenseSolution")]
         public string DefenseSolution{ get; set; }
 
         /// <summary>
         /// Submission time
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// CVSS Score
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public string CvssScore{ get; set; }
 
         /// <summary>
         /// CVSS information.
         /// </summary>
-        [JsonProperty("CvssVector")]
+        [Newtonsoft.Json.JsonProperty("CvssVector")]
         public string CvssVector{ get; set; }
 
         /// <summary>
         /// Whether repair is suggested.
         /// </summary>
-        [JsonProperty("IsSuggest")]
+        [Newtonsoft.Json.JsonProperty("IsSuggest")]
         public string IsSuggest{ get; set; }
 
         /// <summary>
         /// Repair Version Number
         /// </summary>
-        [JsonProperty("FixedVersions")]
+        [Newtonsoft.Json.JsonProperty("FixedVersions")]
         public string FixedVersions{ get; set; }
 
         /// <summary>
         /// Vulnerability Tag: "CanBeFixed", "DynamicLevelPoc", and "DynamicLevelExp"
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// Component name.
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// Component version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Attack Heat 0-3
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public long? AttackLevel{ get; set; }
 
         /// <summary>
         /// Image Layer Information List
         /// </summary>
-        [JsonProperty("LayerInfos")]
+        [Newtonsoft.Json.JsonProperty("LayerInfos")]
         public ImageVulLayerInfo[] LayerInfos{ get; set; }
 
 

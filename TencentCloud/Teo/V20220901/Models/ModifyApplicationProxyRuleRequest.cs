@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationProxyRuleRequest : AbstractModel
+    public class ModifyApplicationProxyRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Proxy ID.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`custom`: Manually added;</li>
         /// <li>origins: origin server group.</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>80: port 80;</li>
         /// <li>81-90: ports 81 to 90.</li>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string[] Port{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>TCP: TCP protocol;</li>
         /// <li>UDP: UDP protocol.</li>Leave it blank to keep the original value.
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// If not specified, the original value is retained.
         /// </summary>
-        [JsonProperty("OriginValue")]
+        [Newtonsoft.Json.JsonProperty("OriginValue")]
         public string[] OriginValue{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>PPV2: passing via Proxy Protocol V2;</li>
         /// <li>OFF: no passing.</li>Leave it blank to keep the original value.
         /// </summary>
-        [JsonProperty("ForwardClientIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardClientIp")]
         public string ForwardClientIp{ get; set; }
 
         /// <summary>
@@ -91,13 +89,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true: Enable;</li>
         /// <li>false: Disable.</li>If not specified, false.
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public bool? SessionPersist{ get; set; }
 
         /// <summary>
         /// Duration for session persistence, in seconds. The value takes effect only when SessionPersist is true.
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -105,13 +103,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>Single port: 80;</li>
         /// <li>Port range: 81-90, ports 81 to 90.</li>
         /// </summary>
-        [JsonProperty("OriginPort")]
+        [Newtonsoft.Json.JsonProperty("OriginPort")]
         public string OriginPort{ get; set; }
 
         /// <summary>
         /// Rule tag. If not specified, the original value is retained.
         /// </summary>
-        [JsonProperty("RuleTag")]
+        [Newtonsoft.Json.JsonProperty("RuleTag")]
         public string RuleTag{ get; set; }
 
 

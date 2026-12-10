@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamInfo : AbstractModel
+    public class ParamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current value
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// Default value
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// Available option list when the parameter is enum, string, or bool.
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// Maximum value when the parameter type is float/integer.
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public string Max{ get; set; }
 
         /// <summary>
         /// Minimum value when the parameter type is float/integer
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public string Min{ get; set; }
 
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// Whether a restart is required.
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public long? NeedReboot{ get; set; }
 
         /// <summary>
         /// Parameter type: integer, float, string, enum, or bool.
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// Match type. multiVal and regex are used when the parameter type is string.
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// Match the target value. For multiVal, separate each key with a semicolon (;).
         /// </summary>
-        [JsonProperty("MatchValue")]
+        [Newtonsoft.Json.JsonProperty("MatchValue")]
         public string MatchValue{ get; set; }
 
         /// <summary>
         /// Parameter description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether it is a global parameter
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public long? IsGlobal{ get; set; }
 
         /// <summary>
         /// Whether the parameter is modifiable
         /// </summary>
-        [JsonProperty("ModifiableInfo")]
+        [Newtonsoft.Json.JsonProperty("ModifiableInfo")]
         public ModifiableInfo ModifiableInfo{ get; set; }
 
         /// <summary>
         /// Whether it is a function
         /// </summary>
-        [JsonProperty("IsFunc")]
+        [Newtonsoft.Json.JsonProperty("IsFunc")]
         public bool? IsFunc{ get; set; }
 
         /// <summary>
         /// Function
         /// </summary>
-        [JsonProperty("Func")]
+        [Newtonsoft.Json.JsonProperty("Func")]
         public string Func{ get; set; }
 
         /// <summary>
         /// Default formula style for parameters that support formulas
         /// </summary>
-        [JsonProperty("FuncPattern")]
+        [Newtonsoft.Json.JsonProperty("FuncPattern")]
         public string FuncPattern{ get; set; }
 
 

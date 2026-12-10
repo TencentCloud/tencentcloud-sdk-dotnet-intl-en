@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyCredentialRequest : AbstractModel
+    public class VerifyCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A parameter set.
         /// </summary>
-        [JsonProperty("FunctionArg")]
+        [Newtonsoft.Json.JsonProperty("FunctionArg")]
         public VerifyFunctionArg FunctionArg{ get; set; }
 
 

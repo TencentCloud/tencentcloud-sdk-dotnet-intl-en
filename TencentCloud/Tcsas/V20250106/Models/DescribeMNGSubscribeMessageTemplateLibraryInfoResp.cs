@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGSubscribeMessageTemplateLibraryInfoResp : AbstractModel
+    public class DescribeMNGSubscribeMessageTemplateLibraryInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subscription message template library title.</p>
         /// </summary>
-        [JsonProperty("TemplateTitle")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitle")]
         public string TemplateTitle{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library title in multiple languages.</p>
         /// </summary>
-        [JsonProperty("TemplateTitleI18nList")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitleI18nList")]
         public I18nItem[] TemplateTitleI18nList{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library default language.</p>
         /// </summary>
-        [JsonProperty("DefaultLang")]
+        [Newtonsoft.Json.JsonProperty("DefaultLang")]
         public string DefaultLang{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library supported languages.</p>
         /// </summary>
-        [JsonProperty("SupportLang")]
+        [Newtonsoft.Json.JsonProperty("SupportLang")]
         public string SupportLang{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keywords.</p>
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library keyword in multiple languages.</p>
         /// </summary>
-        [JsonProperty("KeywordI18nList")]
+        [Newtonsoft.Json.JsonProperty("KeywordI18nList")]
         public SubscribeMessageTemplateLibraryKeywordI18nInfoResp[] KeywordI18nList{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template library ID.</p>
         /// </summary>
-        [JsonProperty("TemplateLibraryId")]
+        [Newtonsoft.Json.JsonProperty("TemplateLibraryId")]
         public string TemplateLibraryId{ get; set; }
 
         /// <summary>
         /// <p>Template type. Valid values: 2: One-time message; 3: Long-term subscription message.</p>
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public long? TemplateType{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedOriginRoutingParameters : AbstractModel
+    public class AdvancedOriginRoutingParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Origin optimization direction. Valid values:</p><li>MainlandChinaAndGlobalAdaptive: self-adaptation. The domain name needs to enable "smart acceleration" simultaneously to take effect. EdgeOne will automatically match the optimal origin-pull optimization direction based on the actual geographical locations of the client and the origin server, with no need to manually specify. For example, if www.example.com enables "advanced origin optimization", but "smart acceleration" is turned off or only partially enabled for match conditions, "advanced origin optimization" will not be effective.</li>
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
 

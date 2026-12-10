@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DbTablesInfo : AbstractModel
+    public class DbTablesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// The corresponding table list under this database.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TablesName")]
+        [Newtonsoft.Json.JsonProperty("TablesName")]
         public string[] TablesName{ get; set; }
 
 

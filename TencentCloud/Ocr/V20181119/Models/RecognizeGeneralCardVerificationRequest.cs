@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeGeneralCardVerificationRequest : AbstractModel
+    public class RecognizeGeneralCardVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64 value of the front document image. Supported formats: PNG, JPG, JPEG. The Base64 encoded size shall not exceed 7 MB. One of ImageUrl, ImageBase64, BackImageUrl, BackImageBase64 must be provided. If both URL and Base64 are passed, URL will be used preferentially. Image download timeout is 3 seconds.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// URL address of the front side image of the card. Refer to the description of ImageBase64 for image requirements.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// Base64-encoded value of the back side image of the card. Refer to the description of ImageBase64 for image requirements.
         /// </summary>
-        [JsonProperty("BackImageBase64")]
+        [Newtonsoft.Json.JsonProperty("BackImageBase64")]
         public string BackImageBase64{ get; set; }
 
         /// <summary>
         /// URL address of the back side image of the card. Refer to the description of ImageBase64 for image requirements.
         /// </summary>
-        [JsonProperty("BackImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackImageUrl")]
         public string BackImageUrl{ get; set; }
 
         /// <summary>
         /// Specifies the target document type for this verification. Each element is a full card type enum in the format {CountryOrRegionCode}_{CardType}, such as THA_ID_CARD and PHL_UMID. For passports, use the single value PASSPORT regardless of the issuing country. Wildcards are supported: * indicates all supported card types, and {CountryCode}_* indicates all card types of a country/region, such as PHL_*. If this parameter is not specified or an empty array is passed, the server performs automatic classification across all supported card types. An unsupported card type returns InvalidParameterValueLimit, and the unsupported values are listed in the error message.
         /// </summary>
-        [JsonProperty("CardTypes")]
+        [Newtonsoft.Json.JsonProperty("CardTypes")]
         public string[] CardTypes{ get; set; }
 
         /// <summary>
         /// Whether to return the Base64-encoded portrait image of the card. Default: false.
         /// </summary>
-        [JsonProperty("ReturnHeadImage")]
+        [Newtonsoft.Json.JsonProperty("ReturnHeadImage")]
         public bool? ReturnHeadImage{ get; set; }
 
         /// <summary>
         /// Card verification configuration.
         /// </summary>
-        [JsonProperty("VerificationConfig")]
+        [Newtonsoft.Json.JsonProperty("VerificationConfig")]
         public CardVerificationConfig VerificationConfig{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserApplicationStore : AbstractModel
+    public class UserApplicationStore : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cos bucket name</p>
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// <p>Cos Bucket Region</p>
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// <p>Repository type. LOG: application logs; ARCHIVE: application archive.</p>
         /// </summary>
-        [JsonProperty("StoreType")]
+        [Newtonsoft.Json.JsonProperty("StoreType")]
         public string StoreType{ get; set; }
 
         /// <summary>
         /// <p>Repository status. ON: enabled; OFF: disabled.</p>
         /// </summary>
-        [JsonProperty("StoreState")]
+        [Newtonsoft.Json.JsonProperty("StoreState")]
         public string StoreState{ get; set; }
 
         /// <summary>
         /// <p>Repository path</p><p>Primary path data. If StoreType is ARCHIVE and SubStorePaths is configured, the system default value will be used.</p>
         /// </summary>
-        [JsonProperty("StorePath")]
+        [Newtonsoft.Json.JsonProperty("StorePath")]
         public string StorePath{ get; set; }
 
         /// <summary>
         /// <p>Subpath list</p><p>Subpath data (multi-path pattern) supports only ARCHIVE StoreType; up to 25 data entries.</p>
         /// </summary>
-        [JsonProperty("SubStorePaths")]
+        [Newtonsoft.Json.JsonProperty("SubStorePaths")]
         public string[] SubStorePaths{ get; set; }
 
 

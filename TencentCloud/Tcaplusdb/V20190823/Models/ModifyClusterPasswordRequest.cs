@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterPasswordRequest : AbstractModel
+    public class ModifyClusterPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster for which to modify the password
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Old cluster password
         /// </summary>
-        [JsonProperty("OldPassword")]
+        [Newtonsoft.Json.JsonProperty("OldPassword")]
         public string OldPassword{ get; set; }
 
         /// <summary>
         /// Expected expiration time of old cluster password
         /// </summary>
-        [JsonProperty("OldPasswordExpireTime")]
+        [Newtonsoft.Json.JsonProperty("OldPasswordExpireTime")]
         public string OldPasswordExpireTime{ get; set; }
 
         /// <summary>
         /// New cluster password, which must contain lowercase letters (a-z), uppercase letters (A-Z), and digits (0-9).
         /// </summary>
-        [JsonProperty("NewPassword")]
+        [Newtonsoft.Json.JsonProperty("NewPassword")]
         public string NewPassword{ get; set; }
 
         /// <summary>
         /// Update mode. 1: updates password, 2: updates old password expiration time. Default value: 1
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

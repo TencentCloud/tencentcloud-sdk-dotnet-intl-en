@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeletePrometheusAlertPolicyRequest : AbstractModel
+    public class DeletePrometheusAlertPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of alerting rule IDs
         /// </summary>
-        [JsonProperty("AlertIds")]
+        [Newtonsoft.Json.JsonProperty("AlertIds")]
         public string[] AlertIds{ get; set; }
 
         /// <summary>
         /// Alerting rule name
         /// </summary>
-        [JsonProperty("Names")]
+        [Newtonsoft.Json.JsonProperty("Names")]
         public string[] Names{ get; set; }
 
 

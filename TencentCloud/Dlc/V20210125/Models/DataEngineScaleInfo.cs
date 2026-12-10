@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineScaleInfo : AbstractModel
+    public class DataEngineScaleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// Engine name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Engine specification details
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScaleDetail")]
+        [Newtonsoft.Json.JsonProperty("ScaleDetail")]
         public DataEngineScaleInfoDetail[] ScaleDetail{ get; set; }
 
 

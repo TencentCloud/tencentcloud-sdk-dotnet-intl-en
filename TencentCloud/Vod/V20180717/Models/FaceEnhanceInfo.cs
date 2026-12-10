@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceEnhanceInfo : AbstractModel
+    public class FaceEnhanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable face enhancement;</li>
         /// <li>OFF: disables face enhancement.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Face enhancement strength. Valid only when the face enhancement control switch is ON. Value range: 0.0-1.0.
         /// Default value: 0.0.
         /// </summary>
-        [JsonProperty("Intensity")]
+        [Newtonsoft.Json.JsonProperty("Intensity")]
         public float? Intensity{ get; set; }
 
 

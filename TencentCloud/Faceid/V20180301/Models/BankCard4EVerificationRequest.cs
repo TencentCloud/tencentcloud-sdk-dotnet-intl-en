@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BankCard4EVerificationRequest : AbstractModel
+    public class BankCard4EVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Bank card.
         /// </summary>
-        [JsonProperty("BankCard")]
+        [Newtonsoft.Json.JsonProperty("BankCard")]
         public string BankCard{ get; set; }
 
         /// <summary>
         /// Mobile number.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// ID number for account opening.
         /// -The document type must match the Type parameter, for example: input the ID card number for an identity card.
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
@@ -54,14 +52,14 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -Please confirm this document is the document type used when opening an account. Document information not used for account opening is not supported for verification.
         /// -Currently defaults to 0: ID card. Other document types are not currently supported.
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// Sensitive data encryption info.
         /// -Users with encryption requirements for incoming information (name, identity card number, mobile number, bank card number) can use this parameter. For details, please click the left-side link.
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
 

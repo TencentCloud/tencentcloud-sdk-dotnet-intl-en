@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskSchedulerConfiguration : AbstractModel
+    public class TriggerTaskSchedulerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Upstream dependency array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpstreamDependencyConfigList")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDependencyConfigList")]
         public DependencyTriggerTaskBrief[] UpstreamDependencyConfigList{ get; set; }
 
         /// <summary>
         /// Task scheduling priority. execution priority. valid values: 4 (high), 5 (medium), 6 (low). default: 6.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunPriorityType")]
+        [Newtonsoft.Json.JsonProperty("RunPriorityType")]
         public long? RunPriorityType{ get; set; }
 
         /// <summary>
         /// Retry policy retry wait time, in minutes: default: 5.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetryWaitMinute")]
+        [Newtonsoft.Json.JsonProperty("RetryWaitMinute")]
         public long? RetryWaitMinute{ get; set; }
 
         /// <summary>
         /// Retry policy maximum attempts. default: 4.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRetryNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryNumber")]
         public long? MaxRetryNumber{ get; set; }
 
         /// <summary>
         /// Timeout handling strategy runtime timeout (unit: minutes) defaults to -1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutionTTLMinute")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTTLMinute")]
         public long? ExecutionTTLMinute{ get; set; }
 
         /// <summary>
         /// Timeout handling strategy wait duration timeout (unit: minutes) defaults to -1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WaitExecutionTotalTTLMinute")]
+        [Newtonsoft.Json.JsonProperty("WaitExecutionTotalTTLMinute")]
         public long? WaitExecutionTotalTTLMinute{ get; set; }
 
         /// <summary>
         /// Rerun & replenishment configuration, defaults to ALL. ALL allows rerun or replenishment after successful or failed running. FAILURE does not allow rerun or replenishment after successful running but allows after failed running. NONE does not allow rerun or replenishment after either successful or failed running.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllowRedoType")]
+        [Newtonsoft.Json.JsonProperty("AllowRedoType")]
         public string AllowRedoType{ get; set; }
 
         /// <summary>
         /// Output parameter array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamTaskOutList")]
+        [Newtonsoft.Json.JsonProperty("ParamTaskOutList")]
         public OutTaskParameter[] ParamTaskOutList{ get; set; }
 
         /// <summary>
         /// Input parameter array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamTaskInList")]
+        [Newtonsoft.Json.JsonProperty("ParamTaskInList")]
         public InTaskParameter[] ParamTaskInList{ get; set; }
 
         /// <summary>
         /// Output registration.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskOutputRegistryList")]
+        [Newtonsoft.Json.JsonProperty("TaskOutputRegistryList")]
         public TaskDataRegistry[] TaskOutputRegistryList{ get; set; }
 
 

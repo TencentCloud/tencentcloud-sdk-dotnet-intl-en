@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelModifyFields : AbstractModel
+    public class LabelModifyFields : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>List of incremental modifications to standard words (add/modify/delete)</p>
         /// </summary>
-        [JsonProperty("TermModifyList")]
+        [Newtonsoft.Json.JsonProperty("TermModifyList")]
         public LabelTermModifyItem[] TermModifyList{ get; set; }
 
 

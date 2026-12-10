@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppStatisticsResp : AbstractModel
+    public class DescribeAppStatisticsResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application usage statistics
         /// </summary>
-        [JsonProperty("AppStatistics")]
+        [Newtonsoft.Json.JsonProperty("AppStatistics")]
         public AppStatisticsItem[] AppStatistics{ get; set; }
 
 

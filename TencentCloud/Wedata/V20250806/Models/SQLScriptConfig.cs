@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SQLScriptConfig : AbstractModel
+    public class SQLScriptConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source Id.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Specifies the data source environment.
         /// </summary>
-        [JsonProperty("DatasourceEnv")]
+        [Newtonsoft.Json.JsonProperty("DatasourceEnv")]
         public string DatasourceEnv{ get; set; }
 
         /// <summary>
         /// Computational resource.
         /// </summary>
-        [JsonProperty("ComputeResource")]
+        [Newtonsoft.Json.JsonProperty("ComputeResource")]
         public string ComputeResource{ get; set; }
 
         /// <summary>
         /// Specifies the execution resource group.
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
         /// <summary>
         /// Advanced running parameter variable replacement map-json String,String.
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// Advanced setting. executes configuration parameters. map-json String,String. use Base64 encode.
         /// </summary>
-        [JsonProperty("AdvanceConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvanceConfig")]
         public string AdvanceConfig{ get; set; }
 
 

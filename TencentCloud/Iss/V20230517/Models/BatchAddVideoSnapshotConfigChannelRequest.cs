@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchAddVideoSnapshotConfigChannelRequest : AbstractModel
+    public class BatchAddVideoSnapshotConfigChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Screenshot configuration Id</p>
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// <p>Channel Id list</p>
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public string[] Channels{ get; set; }
 
 

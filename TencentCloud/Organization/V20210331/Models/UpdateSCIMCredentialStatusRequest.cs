@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSCIMCredentialStatusRequest : AbstractModel
+    public class UpdateSCIMCredentialStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID, which starts with the z- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// SCIM key ID, which starts with the scimcred- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// SCIM key status. Enabled: enabled. Disabled: disabled.
         /// </summary>
-        [JsonProperty("NewStatus")]
+        [Newtonsoft.Json.JsonProperty("NewStatus")]
         public string NewStatus{ get; set; }
 
 

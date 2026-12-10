@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Column : AbstractModel
+    public class Column : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Column name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Column type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         ///  ●MIN: retain the minimum value. ●REPLACE_IF_NOT_NULL: non-null values replacement. The difference from REPLACE is that null values are not replaced. ●HLL_UNION: aggregation method for HLL type columns, which is aggregated by HyperLogLog algorithm. ●BITMAP_UNION: aggregation method for BIMTAP type columns; bitmap union aggregation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AggType")]
+        [Newtonsoft.Json.JsonProperty("AggType")]
         public string AggType{ get; set; }
 
         /// <summary>
         /// Whether the column value is allowed to be Null
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsNull")]
+        [Newtonsoft.Json.JsonProperty("IsNull")]
         public bool? IsNull{ get; set; }
 
         /// <summary>
@@ -60,14 +58,14 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// ●UNI_KEY: The column specified afterward is the primary key column.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsKey")]
+        [Newtonsoft.Json.JsonProperty("IsKey")]
         public bool? IsKey{ get; set; }
 
         /// <summary>
         /// Column's default value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsPartition")]
+        [Newtonsoft.Json.JsonProperty("IsPartition")]
         public bool? IsPartition{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsDistribution")]
+        [Newtonsoft.Json.JsonProperty("IsDistribution")]
         public bool? IsDistribution{ get; set; }
 
         /// <summary>
@@ -94,14 +92,14 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 3. The type of the auto-increment column must be BIGINT type and cannot be null.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoInc")]
+        [Newtonsoft.Json.JsonProperty("AutoInc")]
         public bool? AutoInc{ get; set; }
 
         /// <summary>
         /// Column description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

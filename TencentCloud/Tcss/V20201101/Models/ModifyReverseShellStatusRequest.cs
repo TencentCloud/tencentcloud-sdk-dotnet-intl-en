@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReverseShellStatusRequest : AbstractModel
+    public class ModifyReverseShellStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of event IDs
         /// </summary>
-        [JsonProperty("EventIdSet")]
+        [Newtonsoft.Json.JsonProperty("EventIdSet")]
         public string[] EventIdSet{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///      `EVENT_DEL`: Deleted.
         ///      `EVENT_ADD_WHITE`: Allowed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Event remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

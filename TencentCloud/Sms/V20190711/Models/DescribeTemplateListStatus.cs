@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTemplateListStatus : AbstractModel
+    public class DescribeTemplateListStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Sms.V20190711.Models
         /// 0: approved.
         /// -1: rejected or failed.
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// Review reply, i.e., response given by the reviewer, which is usually the reason for rejection.
         /// </summary>
-        [JsonProperty("ReviewReply")]
+        [Newtonsoft.Json.JsonProperty("ReviewReply")]
         public string ReviewReply{ get; set; }
 
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Application submission time in the format of UNIX timestamp in seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
 

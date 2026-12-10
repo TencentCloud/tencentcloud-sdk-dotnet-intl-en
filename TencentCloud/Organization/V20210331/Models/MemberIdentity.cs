@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemberIdentity : AbstractModel
+    public class MemberIdentity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity ID.
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public long? IdentityId{ get; set; }
 
         /// <summary>
         /// Identity name.
         /// </summary>
-        [JsonProperty("IdentityAliasName")]
+        [Newtonsoft.Json.JsonProperty("IdentityAliasName")]
         public string IdentityAliasName{ get; set; }
 
 

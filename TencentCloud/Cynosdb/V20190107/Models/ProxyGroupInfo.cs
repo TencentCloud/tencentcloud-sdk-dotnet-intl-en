@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupInfo : AbstractModel
+    public class ProxyGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database Proxy Group
         /// </summary>
-        [JsonProperty("ProxyGroup")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroup")]
         public ProxyGroup ProxyGroup{ get; set; }
 
         /// <summary>
         /// Read-write separation info of the Database Proxy Group
         /// </summary>
-        [JsonProperty("ProxyGroupRwInfo")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupRwInfo")]
         public ProxyGroupRwInfo ProxyGroupRwInfo{ get; set; }
 
         /// <summary>
         /// Database proxy node info
         /// </summary>
-        [JsonProperty("ProxyNodes")]
+        [Newtonsoft.Json.JsonProperty("ProxyNodes")]
         public ProxyNodeInfo[] ProxyNodes{ get; set; }
 
         /// <summary>
         /// Database proxy connection pool information
         /// </summary>
-        [JsonProperty("ConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPool")]
         public ProxyConnectionPoolInfo ConnectionPool{ get; set; }
 
         /// <summary>
         /// Database proxy network info
         /// </summary>
-        [JsonProperty("NetAddrInfos")]
+        [Newtonsoft.Json.JsonProperty("NetAddrInfos")]
         public NetAddr[] NetAddrInfos{ get; set; }
 
         /// <summary>
         /// Task set of the database proxy
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ObjectTask[] Tasks{ get; set; }
 
 

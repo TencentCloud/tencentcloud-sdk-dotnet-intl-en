@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotStatistics : AbstractModel
+    public class SnapshotStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Total Number of Snapshots
         /// </summary>
-        [JsonProperty("SnapshotNumber")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNumber")]
         public ulong? SnapshotNumber{ get; set; }
 
         /// <summary>
         /// Total snapshot capacity, in MiB.
         /// </summary>
-        [JsonProperty("SnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSize")]
         public ulong? SnapshotSize{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rows : AbstractModel
+    public class Rows : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A row of data
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataRow")]
+        [Newtonsoft.Json.JsonProperty("DataRow")]
         public string[] DataRow{ get; set; }
 
 

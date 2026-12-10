@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamObjectRecognitionResult : AbstractModel
+    public class LiveStreamObjectRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of a recognized object.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Start PTS time of a recognized segment, in seconds.
         /// </summary>
-        [JsonProperty("StartPtsOffset")]
+        [Newtonsoft.Json.JsonProperty("StartPtsOffset")]
         public float? StartPtsOffset{ get; set; }
 
         /// <summary>
         /// End PTS time of a recognized segment, in seconds.
         /// </summary>
-        [JsonProperty("EndPtsOffset")]
+        [Newtonsoft.Json.JsonProperty("EndPtsOffset")]
         public float? EndPtsOffset{ get; set; }
 
         /// <summary>
         /// Confidence of a recognized segment. Value range: 0-100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Zone coordinates of the recognition result. An array contains four elements: [x1, y1, x2, y2], representing the horizontal and vertical coordinates of the top-left and bottom-right corners, respectively.
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// Screenshot link.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

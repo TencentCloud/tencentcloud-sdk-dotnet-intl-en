@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CpuTopology : AbstractModel
+    public class CpuTopology : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of physical CPU cores to enable.
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public long? CoreCount{ get; set; }
 
         /// <summary>
         /// Number of threads per core. This parameter determines whether to enable or disable hyper-threading.<br><li>1: Disable hyper-threading.</li><br><li>2: Enable hyper-threading.</li>
         /// If not set, an instance uses the default hyper-threading policy. For how to enable or disable hyper-threading, refer to [Enabling and Disabling Hyper-Threading](https://intl.cloud.tencent.com/document/product/213/103798?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ThreadPerCore")]
+        [Newtonsoft.Json.JsonProperty("ThreadPerCore")]
         public long? ThreadPerCore{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOnCallFormRequest : AbstractModel
+    public class UpdateOnCallFormRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The fixed value is monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// On-call schedule ID.
         /// </summary>
-        [JsonProperty("OnCallFormID")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormID")]
         public string OnCallFormID{ get; set; }
 
         /// <summary>
         /// On-call schedule name.
         /// </summary>
-        [JsonProperty("OnCallFormName")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormName")]
         public string OnCallFormName{ get; set; }
 
         /// <summary>
         /// On-call personnel ID group.
         /// </summary>
-        [JsonProperty("StaffInfos")]
+        [Newtonsoft.Json.JsonProperty("StaffInfos")]
         public StaffInfo[] StaffInfos{ get; set; }
 
         /// <summary>
         /// Rotation type.
         /// </summary>
-        [JsonProperty("RotationType")]
+        [Newtonsoft.Json.JsonProperty("RotationType")]
         public string RotationType{ get; set; }
 
         /// <summary>
         /// Shift change time.
         /// </summary>
-        [JsonProperty("ShiftTime")]
+        [Newtonsoft.Json.JsonProperty("ShiftTime")]
         public string ShiftTime{ get; set; }
 
         /// <summary>
         /// Effect time. Unit: seconds.
         /// </summary>
-        [JsonProperty("EffectiveStartTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveStartTime")]
         public long? EffectiveStartTime{ get; set; }
 
         /// <summary>
         /// End time of the validity period (in seconds).
         /// </summary>
-        [JsonProperty("EffectiveEndTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveEndTime")]
         public long? EffectiveEndTime{ get; set; }
 
         /// <summary>
         /// Time zone (-12 to 12).
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public float? TimeZone{ get; set; }
 
         /// <summary>
         /// Description of the shift schedule.
         /// </summary>
-        [JsonProperty("OnCallFormDesc")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormDesc")]
         public string OnCallFormDesc{ get; set; }
 
         /// <summary>
         /// Shift information.
         /// </summary>
-        [JsonProperty("CoverStaffInfos")]
+        [Newtonsoft.Json.JsonProperty("CoverStaffInfos")]
         public CoverStaffInfo[] CoverStaffInfos{ get; set; }
 
 

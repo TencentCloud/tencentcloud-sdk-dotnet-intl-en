@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmPrometheusRules : AbstractModel
+    public class ApmPrometheusRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric match rule ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Metric match rule name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Applications where the rule takes effect. input an empty string for all applications.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Specifies the metric match rule status: 1 (enabled), 2 (disabled).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Specifies the metric match rule.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricNameRule")]
+        [Newtonsoft.Json.JsonProperty("MetricNameRule")]
         public string MetricNameRule{ get; set; }
 
         /// <summary>
         /// Match type: 0 - precision match, 1 - prefix match, 2 - suffix match.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricMatchType")]
+        [Newtonsoft.Json.JsonProperty("MetricMatchType")]
         public long? MetricMatchType{ get; set; }
 
 

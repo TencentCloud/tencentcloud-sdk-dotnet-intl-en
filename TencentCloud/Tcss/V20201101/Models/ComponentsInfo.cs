@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentsInfo : AbstractModel
+    public class ComponentsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component name
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         [System.Obsolete]
         public string Component{ get; set; }
 
         /// <summary>
         /// Component version information
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Repairable Version
         /// </summary>
-        [JsonProperty("FixedVersion")]
+        [Newtonsoft.Json.JsonProperty("FixedVersion")]
         public string FixedVersion{ get; set; }
 
         /// <summary>
         /// Path.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Component name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

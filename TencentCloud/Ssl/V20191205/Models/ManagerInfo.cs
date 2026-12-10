@@ -17,112 +17,110 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagerInfo : AbstractModel
+    public class ManagerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status: audit: under review ok: pass invalid: invalid expiring: expiring soon expired: expired
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Manager name
         /// </summary>
-        [JsonProperty("ManagerFirstName")]
+        [Newtonsoft.Json.JsonProperty("ManagerFirstName")]
         public string ManagerFirstName{ get; set; }
 
         /// <summary>
         /// Manager name
         /// </summary>
-        [JsonProperty("ManagerLastName")]
+        [Newtonsoft.Json.JsonProperty("ManagerLastName")]
         public string ManagerLastName{ get; set; }
 
         /// <summary>
         /// manager position
         /// </summary>
-        [JsonProperty("ManagerPosition")]
+        [Newtonsoft.Json.JsonProperty("ManagerPosition")]
         public string ManagerPosition{ get; set; }
 
         /// <summary>
         /// Manager phone
         /// </summary>
-        [JsonProperty("ManagerPhone")]
+        [Newtonsoft.Json.JsonProperty("ManagerPhone")]
         public string ManagerPhone{ get; set; }
 
         /// <summary>
         /// Manager mailbox
         /// </summary>
-        [JsonProperty("ManagerMail")]
+        [Newtonsoft.Json.JsonProperty("ManagerMail")]
         public string ManagerMail{ get; set; }
 
         /// <summary>
         /// department of the manager
         /// </summary>
-        [JsonProperty("ManagerDepartment")]
+        [Newtonsoft.Json.JsonProperty("ManagerDepartment")]
         public string ManagerDepartment{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Number of domains for manager
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public long? DomainCount{ get; set; }
 
         /// <summary>
         /// Number of manager certificates
         /// </summary>
-        [JsonProperty("CertCount")]
+        [Newtonsoft.Json.JsonProperty("CertCount")]
         public long? CertCount{ get; set; }
 
         /// <summary>
         /// Manager ID
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public long? ManagerId{ get; set; }
 
         /// <summary>
         /// Review valid expiry time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Last submission review time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubmitAuditTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitAuditTime")]
         public string SubmitAuditTime{ get; set; }
 
         /// <summary>
         /// Approval Time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyTime")]
+        [Newtonsoft.Json.JsonProperty("VerifyTime")]
         public string VerifyTime{ get; set; }
 
         /// <summary>
         /// Review status info
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusInfo")]
         public ManagerStatusInfo[] StatusInfo{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationFileCollection : AbstractModel
+    public class ConversationFileCollection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Maximum number of files</p>
         /// </summary>
-        [JsonProperty("MaxFileCount")]
+        [Newtonsoft.Json.JsonProperty("MaxFileCount")]
         public long? MaxFileCount{ get; set; }
 
         /// <summary>
         /// <p>Supported file type list</p>
         /// </summary>
-        [JsonProperty("SupportedFileTypeList")]
+        [Newtonsoft.Json.JsonProperty("SupportedFileTypeList")]
         public string[] SupportedFileTypeList{ get; set; }
 
         /// <summary>
         /// <p>Supported file type list</p>
         /// </summary>
-        [JsonProperty("SupportedFileTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportedFileTypes")]
         public string[] SupportedFileTypes{ get; set; }
 
 

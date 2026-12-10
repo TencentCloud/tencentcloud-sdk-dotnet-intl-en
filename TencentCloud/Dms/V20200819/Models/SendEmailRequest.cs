@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dms.V20200819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendEmailRequest : AbstractModel
+    public class SendEmailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sender
         /// </summary>
-        [JsonProperty("FromAddress")]
+        [Newtonsoft.Json.JsonProperty("FromAddress")]
         public string FromAddress{ get; set; }
 
         /// <summary>
         /// Recipient
         /// </summary>
-        [JsonProperty("ToAddress")]
+        [Newtonsoft.Json.JsonProperty("ToAddress")]
         public string ToAddress{ get; set; }
 
         /// <summary>
         /// Email summary
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// Sender name
         /// </summary>
-        [JsonProperty("FromName")]
+        [Newtonsoft.Json.JsonProperty("FromName")]
         public string FromName{ get; set; }
 
         /// <summary>
         /// Reply-to address
         /// </summary>
-        [JsonProperty("ReplyAddress")]
+        [Newtonsoft.Json.JsonProperty("ReplyAddress")]
         public string ReplyAddress{ get; set; }
 
         /// <summary>
         /// The body of an HTML email
         /// </summary>
-        [JsonProperty("HtmlContent")]
+        [Newtonsoft.Json.JsonProperty("HtmlContent")]
         public string HtmlContent{ get; set; }
 
         /// <summary>
         /// The body of a plain-text email
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
 

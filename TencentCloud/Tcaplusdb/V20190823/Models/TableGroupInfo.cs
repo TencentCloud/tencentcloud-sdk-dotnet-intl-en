@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableGroupInfo : AbstractModel
+    public class TableGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table group ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Table group name
         /// </summary>
-        [JsonProperty("TableGroupName")]
+        [Newtonsoft.Json.JsonProperty("TableGroupName")]
         public string TableGroupName{ get; set; }
 
         /// <summary>
         /// Table group creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Number of tables in table group
         /// </summary>
-        [JsonProperty("TableCount")]
+        [Newtonsoft.Json.JsonProperty("TableCount")]
         public ulong? TableCount{ get; set; }
 
         /// <summary>
         /// Total table storage capacity in MB in table group
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public ulong? TotalSize{ get; set; }
 
         /// <summary>
         /// The number of days before the backup files of the Txh tables expire and are deleted.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TxhBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("TxhBackupExpireDay")]
         public ulong? TxhBackupExpireDay{ get; set; }
 
         /// <summary>
         /// Whether MySQL load rebalancing is enabled. Valid values: `0` (Disabled), `1` (Enabling), `2` (Enabled).
         /// </summary>
-        [JsonProperty("EnableMysql")]
+        [Newtonsoft.Json.JsonProperty("EnableMysql")]
         public ulong? EnableMysql{ get; set; }
 
         /// <summary>
         /// MySQL load rebalancing vip
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MysqlConnIp")]
+        [Newtonsoft.Json.JsonProperty("MysqlConnIp")]
         public string MysqlConnIp{ get; set; }
 
         /// <summary>
         /// MySQL load rebalancing vport
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MysqlConnPort")]
+        [Newtonsoft.Json.JsonProperty("MysqlConnPort")]
         public ulong? MysqlConnPort{ get; set; }
 
 

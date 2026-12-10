@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAlertStatusListRequest : AbstractModel
+    public class UpdateAlertStatusListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of alarm IDs
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public NewAlertKey[] ID{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: Cancel tag disposal
         /// 5: Untag and ignore
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public long? OperateType{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Member ID of the Called Group Account
         /// </summary>
-        [JsonProperty("OperatedMemberId")]
+        [Newtonsoft.Json.JsonProperty("OperatedMemberId")]
         public string[] OperatedMemberId{ get; set; }
 
 

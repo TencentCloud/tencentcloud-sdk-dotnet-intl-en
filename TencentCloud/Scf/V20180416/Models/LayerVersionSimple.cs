@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LayerVersionSimple : AbstractModel
+    public class LayerVersionSimple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the bound layer. Pass an empty string to unbind the layer.
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// Bind or unbind a layer version. To unbind the last layer version associated with a function version, set LayerVersion to 0.
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadUserRestrictionRequest : AbstractModel
+    public class DescribeBackupDownloadUserRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination size.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Whether to query only user-level download limits. true: yes; false: no
         /// </summary>
-        [JsonProperty("OnlyUserRestriction")]
+        [Newtonsoft.Json.JsonProperty("OnlyUserRestriction")]
         public bool? OnlyUserRestriction{ get; set; }
 
 

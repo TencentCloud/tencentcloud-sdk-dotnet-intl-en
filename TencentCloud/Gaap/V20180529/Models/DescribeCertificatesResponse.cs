@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificatesResponse : AbstractModel
+    public class DescribeCertificatesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server certificate list, which includes certificate ID and certificate name.
         /// </summary>
-        [JsonProperty("CertificateSet")]
+        [Newtonsoft.Json.JsonProperty("CertificateSet")]
         public Certificate[] CertificateSet{ get; set; }
 
         /// <summary>
         /// Total quantity of server certificates that match the query conditions.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveSnapshotTemplateRequest : AbstractModel
+    public class CreateLiveSnapshotTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,26 +27,26 @@ namespace TencentCloud.Live.V20180801.Models
         /// Maximum length: 255 bytes.
         /// Only letters, digits, underscores, and hyphens can be contained.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// COS application ID.
         /// </summary>
-        [JsonProperty("CosAppId")]
+        [Newtonsoft.Json.JsonProperty("CosAppId")]
         public long? CosAppId{ get; set; }
 
         /// <summary>
         /// COS bucket name.
         /// Note: the value of `CosBucket` cannot contain `-[appid]`.
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// COS region.
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
@@ -56,34 +54,34 @@ namespace TencentCloud.Live.V20180801.Models
         /// Maximum length: 1,024 bytes.
         /// Only letters, digits, underscores, and hyphens can be contained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Screencapturing interval (s). Default value: 10
         /// Value range: 2-300
         /// </summary>
-        [JsonProperty("SnapshotInterval")]
+        [Newtonsoft.Json.JsonProperty("SnapshotInterval")]
         public long? SnapshotInterval{ get; set; }
 
         /// <summary>
         /// Screenshot width. Default value: `0` (original width)
         /// Value range: 0-3000
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Screenshot height. Default value: `0` (original height)
         /// Value range: 0-2000
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Whether to enable porn detection. 0: no, 1: yes. Default value: 0
         /// </summary>
-        [JsonProperty("PornFlag")]
+        [Newtonsoft.Json.JsonProperty("PornFlag")]
         public long? PornFlag{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `/{Year}-{Month}-{Day}`
         /// will be used.
         /// </summary>
-        [JsonProperty("CosPrefix")]
+        [Newtonsoft.Json.JsonProperty("CosPrefix")]
         public string CosPrefix{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// `{StreamID}-screenshot-{Hour}-{Minute}-{Second}-{Width}x{Height}{Ext}`
         /// will be used.
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
 

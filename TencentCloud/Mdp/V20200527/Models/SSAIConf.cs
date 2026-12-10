@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSAIConf : AbstractModel
+    public class SSAIConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Advertising Decision Server URL (ADS).
         /// </summary>
-        [JsonProperty("AdsUrl")]
+        [Newtonsoft.Json.JsonProperty("AdsUrl")]
         public string AdsUrl{ get; set; }
 
         /// <summary>
         /// Parameter configuration.
         /// </summary>
-        [JsonProperty("ConfigAliases")]
+        [Newtonsoft.Json.JsonProperty("ConfigAliases")]
         public ConfigAliasesInfo[] ConfigAliases{ get; set; }
 
         /// <summary>
         /// Whether to enable transparent transmission of advertising tags.
         /// </summary>
-        [JsonProperty("AdMarkerPassthrough")]
+        [Newtonsoft.Json.JsonProperty("AdMarkerPassthrough")]
         public bool? AdMarkerPassthrough{ get; set; }
 
         /// <summary>
@@ -47,25 +45,25 @@ namespace TencentCloud.Mdp.V20200527.Models
         /// 1: Process all SCTE-35 type tags - all (default) 
         /// 2: SCTE-35enhanced, parse some types.
         /// </summary>
-        [JsonProperty("SCTE35AdType")]
+        [Newtonsoft.Json.JsonProperty("SCTE35AdType")]
         public ulong? SCTE35AdType{ get; set; }
 
         /// <summary>
         /// Default advertising url.
         /// </summary>
-        [JsonProperty("SlateAd")]
+        [Newtonsoft.Json.JsonProperty("SlateAd")]
         public string SlateAd{ get; set; }
 
         /// <summary>
         /// Maximum unfilled duration, unit: seconds.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// Whether to enable mpd location, true corresponds to enable, false corresponds to disable.
         /// </summary>
-        [JsonProperty("DashMPDLocation")]
+        [Newtonsoft.Json.JsonProperty("DashMPDLocation")]
         public bool? DashMPDLocation{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Mdp.V20200527.Models
         /// 7. Provider overlay placement opportunity 
         /// 8. Distributor overlay placement opportunity.
         /// </summary>
-        [JsonProperty("AdTriggers")]
+        [Newtonsoft.Json.JsonProperty("AdTriggers")]
         public ulong?[] AdTriggers{ get; set; }
 
         /// <summary>
@@ -89,31 +87,31 @@ namespace TencentCloud.Mdp.V20200527.Models
         /// 3:Unrestricted 
         /// 4.Both.
         /// </summary>
-        [JsonProperty("DeliveryRestrictions")]
+        [Newtonsoft.Json.JsonProperty("DeliveryRestrictions")]
         public ulong? DeliveryRestrictions{ get; set; }
 
         /// <summary>
         /// Source CDN prefix, needs to start with http:// or https://
         /// </summary>
-        [JsonProperty("SourceCDNPrefix")]
+        [Newtonsoft.Json.JsonProperty("SourceCDNPrefix")]
         public string SourceCDNPrefix{ get; set; }
 
         /// <summary>
         /// Advertising CDN prefix needs to start with http:// or https://
         /// </summary>
-        [JsonProperty("AdCDNPrefix")]
+        [Newtonsoft.Json.JsonProperty("AdCDNPrefix")]
         public string AdCDNPrefix{ get; set; }
 
         /// <summary>
         /// Pre-roll ad decision service address.
         /// </summary>
-        [JsonProperty("PreRollAdsUrl")]
+        [Newtonsoft.Json.JsonProperty("PreRollAdsUrl")]
         public string PreRollAdsUrl{ get; set; }
 
         /// <summary>
         /// The maximum allowed duration of pre-roll ads, (0, 3600].
         /// </summary>
-        [JsonProperty("PreRollMaxAllowedDuration")]
+        [Newtonsoft.Json.JsonProperty("PreRollMaxAllowedDuration")]
         public long? PreRollMaxAllowedDuration{ get; set; }
 
 

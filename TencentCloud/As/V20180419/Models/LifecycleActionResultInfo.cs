@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleActionResultInfo : AbstractModel
+    public class LifecycleActionResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the lifecycle hook
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
         /// ID of the instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Execution task ID. You can query the result by using the [DescribeInvocations](https://intl.cloud.tencent.com/document/api/1340/52679?from_cn_redirect=1) API of TAT. 
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>`FAILED`: Failed to invoke the command</li>
         /// <li>`NONE`</li>
         /// </summary>
-        [JsonProperty("InvokeCommandResult")]
+        [Newtonsoft.Json.JsonProperty("InvokeCommandResult")]
         public string InvokeCommandResult{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>FAILED: It is failed to notify CMQ/TDMQ.</li>
         /// <li>NONE</li>
         /// </summary>
-        [JsonProperty("NotificationResult")]
+        [Newtonsoft.Json.JsonProperty("NotificationResult")]
         public string NotificationResult{ get; set; }
 
         /// <summary>
         /// Result of the lifecyle hook action. Values: CONTINUE, ABANDON
         /// </summary>
-        [JsonProperty("LifecycleActionResult")]
+        [Newtonsoft.Json.JsonProperty("LifecycleActionResult")]
         public string LifecycleActionResult{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>COMMAND_CALL_FAILURE: Failed to execute the command. The DefaultResult is applied.</li>
         /// <li>COMMAND_EXEC_RESULT_CHECK_FAILURE: Failed to check the command result. The DefaultResult is applied.</li>
         /// </summary>
-        [JsonProperty("ResultReason")]
+        [Newtonsoft.Json.JsonProperty("ResultReason")]
         public string ResultReason{ get; set; }
 
 

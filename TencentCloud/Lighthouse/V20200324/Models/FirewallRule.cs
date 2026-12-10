@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FirewallRule : AbstractModel
+    public class FirewallRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol. Valid values: TCP, UDP, ICMP, ALL.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port. Valid values: ALL, one single port, multiple ports separated by commas, or port range indicated by a minus sign
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// IP range or IP (mutually exclusive). Default value: 0.0.0.0/0, which indicates all sources.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Valid values: ACCEPT, DROP. Default value: ACCEPT.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Firewall rule description.
         /// </summary>
-        [JsonProperty("FirewallRuleDescription")]
+        [Newtonsoft.Json.JsonProperty("FirewallRuleDescription")]
         public string FirewallRuleDescription{ get; set; }
 
 

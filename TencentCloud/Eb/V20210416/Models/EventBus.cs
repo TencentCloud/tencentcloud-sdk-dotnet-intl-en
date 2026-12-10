@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventBus : AbstractModel
+    public class EventBus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// Event bus description, which can contain up to 200 characters of any type
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Event bus name, which can contain 2–60 letters, digits, underscores, and hyphens and must start with a letter and end with a digit or letter
         /// </summary>
-        [JsonProperty("EventBusName")]
+        [Newtonsoft.Json.JsonProperty("EventBusName")]
         public string EventBusName{ get; set; }
 
         /// <summary>
         /// Event bus ID
         /// </summary>
-        [JsonProperty("EventBusId")]
+        [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }
 
         /// <summary>
         /// Event bus type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Billing Mode
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Connector basic information
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConnectionBriefs")]
+        [Newtonsoft.Json.JsonProperty("ConnectionBriefs")]
         public ConnectionBrief[] ConnectionBriefs{ get; set; }
 
         /// <summary>
         /// Target information
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetBriefs")]
+        [Newtonsoft.Json.JsonProperty("TargetBriefs")]
         public TargetBrief[] TargetBriefs{ get; set; }
 
 

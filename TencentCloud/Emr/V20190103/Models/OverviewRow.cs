@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewRow : AbstractModel
+    public class OverviewRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name.
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// Number of read requests.
         /// </summary>
-        [JsonProperty("ReadRequestCount")]
+        [Newtonsoft.Json.JsonProperty("ReadRequestCount")]
         public float? ReadRequestCount{ get; set; }
 
         /// <summary>
         /// Number of write requests.
         /// </summary>
-        [JsonProperty("WriteRequestCount")]
+        [Newtonsoft.Json.JsonProperty("WriteRequestCount")]
         public float? WriteRequestCount{ get; set; }
 
         /// <summary>
         /// Size of the current MemStore.
         /// </summary>
-        [JsonProperty("MemstoreSize")]
+        [Newtonsoft.Json.JsonProperty("MemstoreSize")]
         public float? MemstoreSize{ get; set; }
 
         /// <summary>
         /// Size of the StoreFile in the current region.
         /// </summary>
-        [JsonProperty("StoreFileSize")]
+        [Newtonsoft.Json.JsonProperty("StoreFileSize")]
         public float? StoreFileSize{ get; set; }
 
         /// <summary>
         /// Regions. Click to jump.
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Number of StoreFiles.
         /// </summary>
-        [JsonProperty("StoreFileNum")]
+        [Newtonsoft.Json.JsonProperty("StoreFileNum")]
         public float? StoreFileNum{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CanaryPriorityRule : AbstractModel
+    public class CanaryPriorityRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Priority
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Grayscale rule configuration
         /// </summary>
-        [JsonProperty("CanaryRule")]
+        [Newtonsoft.Json.JsonProperty("CanaryRule")]
         public CloudNativeAPIGatewayCanaryRule CanaryRule{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPStrategyApi : AbstractModel
+    public class IPStrategyApi : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique API ID.
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// Custom API name.
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API type. Valid values: NORMAL (general API), TSF (microservice API).
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API path, such as `/path`.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// API request method, such as `GET`.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Unique ID of another policy bound to API.
         /// </summary>
-        [JsonProperty("OtherIPStrategyId")]
+        [Newtonsoft.Json.JsonProperty("OtherIPStrategyId")]
         public string OtherIPStrategyId{ get; set; }
 
         /// <summary>
         /// Environment bound to API.
         /// </summary>
-        [JsonProperty("OtherEnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("OtherEnvironmentName")]
         public string OtherEnvironmentName{ get; set; }
 
 

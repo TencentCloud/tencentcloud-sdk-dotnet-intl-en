@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartLivePadStreamRequest : AbstractModel
+    public class StartLivePadStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ensure the streaming path uses the same AppName as the push/play URLs (default: 'live').
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Your RTMP push domain.
         /// </summary>
-        [JsonProperty("PushDomainName")]
+        [Newtonsoft.Json.JsonProperty("PushDomainName")]
         public string PushDomainName{ get; set; }
 
         /// <summary>
         /// Your stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Operator notes.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

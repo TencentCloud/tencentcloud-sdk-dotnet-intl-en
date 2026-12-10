@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskHorizontalToVerticalInput : AbstractModel
+    public class AiAnalysisTaskHorizontalToVerticalInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the horizontal-to-vertical video transformation template.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>Extended parameter.</p>
         /// </summary>
-        [JsonProperty("ExtendedParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtendedParameter")]
         public string ExtendedParameter{ get; set; }
 
 

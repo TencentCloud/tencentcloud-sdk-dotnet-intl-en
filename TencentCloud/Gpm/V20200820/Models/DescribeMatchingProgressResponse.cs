@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMatchingProgressResponse : AbstractModel
+    public class DescribeMatchingProgressResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchTicket list
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchTickets")]
+        [Newtonsoft.Json.JsonProperty("MatchTickets")]
         public MatchTicket[] MatchTickets{ get; set; }
 
         /// <summary>
         /// Error code
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public ulong? ErrCode{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

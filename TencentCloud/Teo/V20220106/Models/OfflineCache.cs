@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OfflineCache : AbstractModel
+    public class OfflineCache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable offline cache. Valid values: `on` and `off`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

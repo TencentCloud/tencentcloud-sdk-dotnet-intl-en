@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTopicRequest : AbstractModel
+    public class ModifyTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Topic ID - Obtain the topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">Get Topic List</a>.</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Topic name<br>Input restrictions:</p><ul><li>Cannot be an empty string</li><li>Cannot contain character '|'</li><li>Cannot use the following names ["cls_service_log","loglistener_status","loglistener_alarm","loglistener_business","cls_service_metric"]</li></ul>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>List of tag descriptions. By specifying this parameter, you can bind tags to the appropriate topic simultaneously. Supports up to 10 tag key-value pairs, and no duplicate key-value pairs are allowed.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Whether the topic has log collection enabled. true: start collection; false: disable collection.<br>The console currently does not support modification of this parameter.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable auto-split</p>
         /// </summary>
-        [JsonProperty("AutoSplit")]
+        [Newtonsoft.Json.JsonProperty("AutoSplit")]
         public bool? AutoSplit{ get; set; }
 
         /// <summary>
         /// <p>If maximum split is enabled, the maximum number of partitions allowed for this topic;<br>default is 50; must be a positive number</p>
         /// </summary>
-        [JsonProperty("MaxSplitPartitions")]
+        [Newtonsoft.Json.JsonProperty("MaxSplitPartitions")]
         public long? MaxSplitPartitions{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle in days. Standard storage value range is 1-3600. Infrequent storage value range is 7-3600. A value of 3640 indicates permanent retention.</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// <p>Storage type: cold infrequent storage, hot standard storage</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Topic description</p>
         /// </summary>
-        [JsonProperty("Describes")]
+        [Newtonsoft.Json.JsonProperty("Describes")]
         public string Describes{ get; set; }
 
         /// <summary>
         /// <p>0: The log topic disables log settlement.<br>Non-0: Number of days for standard storage after log settlement is enabled for the log topic. HotPeriod needs to be greater than or equal to 7 and less than Period.<br>Effective only when StorageType is hot. This configuration is not supported for metric topics.</p>
         /// </summary>
-        [JsonProperty("HotPeriod")]
+        [Newtonsoft.Json.JsonProperty("HotPeriod")]
         public ulong? HotPeriod{ get; set; }
 
         /// <summary>
         /// <p>Free authentication switch. false: disabled; true: enabled.<br>Once enabled, anonymous access to the log topic will be supported for specified operations. For details, please see <a href="https://www.tencentcloud.com/document/product/614/41035?from_cn_redirect=1">log topic</a>.</p>
         /// </summary>
-        [JsonProperty("IsWebTracking")]
+        [Newtonsoft.Json.JsonProperty("IsWebTracking")]
         public bool? IsWebTracking{ get; set; }
 
         /// <summary>
         /// <p>Topic extended information</p>
         /// </summary>
-        [JsonProperty("Extends")]
+        [Newtonsoft.Json.JsonProperty("Extends")]
         public TopicExtendInfo Extends{ get; set; }
 
         /// <summary>
         /// <p>Number of topic partitions.<br>Defaults to 1.<br>Value ranges and constraints:</p><ul><li>When the input value &lt;=0, the system automatically adjusts it to 1.</li><li>If MaxSplitPartitions is not passed, PartitionCount must be &lt;=50.</li><li>If MaxSplitPartitions is passed, PartitionCount must be &lt;=MaxSplitPartitions.</li></ul>
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public ulong? PartitionCount{ get; set; }
 
         /// <summary>
         /// <p>id of the cancel switch storage task</p><ul><li>Obtain the id of the cancel switch storage task [TopicAsyncTaskID field in Topics] by <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">get log topic list</a>.</li></ul>
         /// </summary>
-        [JsonProperty("CancelTopicAsyncTaskID")]
+        [Newtonsoft.Json.JsonProperty("CancelTopicAsyncTaskID")]
         public string CancelTopicAsyncTaskID{ get; set; }
 
         /// <summary>
         /// <p>Encryption-related parameters. Encrypted regions are supported and can be passed for allowlisted users. Cannot be passed in other scenarios.<br>Only support passing in 1: kms-cls secret key for cloud product encryption.</p>
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public ulong? Encryption{ get; set; }
 
         /// <summary>
         /// <p>Enable logging of public network source IP and server receipt time</p>
         /// </summary>
-        [JsonProperty("IsSourceFrom")]
+        [Newtonsoft.Json.JsonProperty("IsSourceFrom")]
         public bool? IsSourceFrom{ get; set; }
 
         /// <summary>
         /// <p>Billing mode</p><p>Enumeration value:</p><ul><li>0: Function billing by usage</li><li>1: Raw log size billing (currently only supports some customers)</li></ul><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public ulong? BillingMode{ get; set; }
 
 

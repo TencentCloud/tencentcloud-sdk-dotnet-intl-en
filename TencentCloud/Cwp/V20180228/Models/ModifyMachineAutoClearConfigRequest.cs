@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMachineAutoClearConfigRequest : AbstractModel
+    public class ModifyMachineAutoClearConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cleanup rule retention period. 0: Disabled. Unit: day. Maximum: 30 days</p>
         /// </summary>
-        [JsonProperty("ClearRule")]
+        [Newtonsoft.Json.JsonProperty("ClearRule")]
         public ulong? ClearRule{ get; set; }
 
 

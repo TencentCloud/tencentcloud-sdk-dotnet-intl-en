@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupMembers : AbstractModel
+    public class GroupMembers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queried username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Display name of the user.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// User description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Email address of the user, which must be unique within the directory.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// User status: Enabled, Disabled.
         /// </summary>
-        [JsonProperty("UserStatus")]
+        [Newtonsoft.Json.JsonProperty("UserStatus")]
         public string UserStatus{ get; set; }
 
         /// <summary>
         /// User type. Manual: manually created; Synchronized: externally imported.
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Time when the user joins the user group.
         /// </summary>
-        [JsonProperty("JoinTime")]
+        [Newtonsoft.Json.JsonProperty("JoinTime")]
         public string JoinTime{ get; set; }
 
 

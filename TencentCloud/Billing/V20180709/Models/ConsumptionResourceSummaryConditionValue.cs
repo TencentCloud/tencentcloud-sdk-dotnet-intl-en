@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumptionResourceSummaryConditionValue : AbstractModel
+    public class ConsumptionResourceSummaryConditionValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product list
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public ConditionBusiness[] Business{ get; set; }
 
         /// <summary>
         /// Project list
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public ConditionProject[] Project{ get; set; }
 
         /// <summary>
         /// Region list
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public ConditionRegion[] Region{ get; set; }
 
         /// <summary>
         /// Payment mode list
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ConditionPayMode[] PayMode{ get; set; }
 
 

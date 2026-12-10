@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSearchBug : AbstractModel
+    public class DataSearchBug : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Return to Query Status
         /// </summary>
-        [JsonProperty("StateCode")]
+        [Newtonsoft.Json.JsonProperty("StateCode")]
         public string StateCode{ get; set; }
 
         /// <summary>
         /// Vulnerability details
         /// </summary>
-        [JsonProperty("DataBug")]
+        [Newtonsoft.Json.JsonProperty("DataBug")]
         public BugInfoDetail[] DataBug{ get; set; }
 
         /// <summary>
         /// Vulnerability impact asset details
         /// </summary>
-        [JsonProperty("DataAsset")]
+        [Newtonsoft.Json.JsonProperty("DataAsset")]
         public AssetInfoDetail[] DataAsset{ get; set; }
 
         /// <summary>
         /// True supports scanning. False does not support scanning.
         /// </summary>
-        [JsonProperty("VSSScan")]
+        [Newtonsoft.Json.JsonProperty("VSSScan")]
         public bool? VSSScan{ get; set; }
 
         /// <summary>
         /// 0-Not Supported; 1-Supported
         /// </summary>
-        [JsonProperty("CWPScan")]
+        [Newtonsoft.Json.JsonProperty("CWPScan")]
         public string CWPScan{ get; set; }
 
         /// <summary>
         /// 1 indicates virtual patches supported, 0 or null indicates not supported.
         /// </summary>
-        [JsonProperty("CFWPatch")]
+        [Newtonsoft.Json.JsonProperty("CFWPatch")]
         public string CFWPatch{ get; set; }
 
         /// <summary>
         /// 0-Not Supported; 1-Supported
         /// </summary>
-        [JsonProperty("WafPatch")]
+        [Newtonsoft.Json.JsonProperty("WafPatch")]
         public long? WafPatch{ get; set; }
 
         /// <summary>
         /// 0-Not Supported; 1-Supported
         /// </summary>
-        [JsonProperty("CWPFix")]
+        [Newtonsoft.Json.JsonProperty("CWPFix")]
         public long? CWPFix{ get; set; }
 
         /// <summary>
         /// Product support status
         /// </summary>
-        [JsonProperty("DataSupport")]
+        [Newtonsoft.Json.JsonProperty("DataSupport")]
         public ProductSupport[] DataSupport{ get; set; }
 
         /// <summary>
         /// cveId
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
 

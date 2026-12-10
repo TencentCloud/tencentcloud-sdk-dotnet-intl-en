@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeSpecDiskV2 : AbstractModel
+    public class NodeSpecDiskV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Disk type.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Specified disk size.
         /// </summary>
-        [JsonProperty("DefaultDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDiskSize")]
         public long? DefaultDiskSize{ get; set; }
 
 

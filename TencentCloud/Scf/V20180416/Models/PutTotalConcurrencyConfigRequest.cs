@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutTotalConcurrencyConfigRequest : AbstractModel
+    public class PutTotalConcurrencyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account concurrency memory quota. Note: the lower limit for the account concurrency memory quota is the user's total concurrency memory used + 12800
         /// </summary>
-        [JsonProperty("TotalConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalConcurrencyMem")]
         public ulong? TotalConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Namespace. Default value: `default`
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
 

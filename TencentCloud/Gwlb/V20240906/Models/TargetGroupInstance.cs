@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstance : AbstractModel
+    public class TargetGroupInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private network IP of target group instance.
         /// </summary>
-        [JsonProperty("BindIP")]
+        [Newtonsoft.Json.JsonProperty("BindIP")]
         public string BindIP{ get; set; }
 
         /// <summary>
         /// Port of target group instance. Only 6081 is supported.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Weight of target group instance. Only 0 or 16 is supported, and non-0 is uniformly treated as 16.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlowLogDataRequest : AbstractModel
+    public class DescribeSlowLogDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Session start timestamp. For example, 1585142640.
         /// Description: This parameter is a timestamp in seconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp. Example: 1585142640.
         /// Description: This parameter is a timestamp in seconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Client `Host` list.
         /// </summary>
-        [JsonProperty("UserHosts")]
+        [Newtonsoft.Json.JsonProperty("UserHosts")]
         public string[] UserHosts{ get; set; }
 
         /// <summary>
         /// Client username list.
         /// </summary>
-        [JsonProperty("UserNames")]
+        [Newtonsoft.Json.JsonProperty("UserNames")]
         public string[] UserNames{ get; set; }
 
         /// <summary>
         /// Accessed database list.
         /// </summary>
-        [JsonProperty("DataBases")]
+        [Newtonsoft.Json.JsonProperty("DataBases")]
         public string[] DataBases{ get; set; }
 
         /// <summary>
@@ -70,37 +68,37 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// 4. RowsExamined: Number of scanned rows
         /// 5. RowsSent: Result set row count
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// Ascending or descending order. Valid values: "ASC" - Ascending order, "DESC" - Descending order. Default value: "ASC".
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Offset. The default is 0, and the maximum is 9999.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The number of records returned in a single use, default is 100, maximum is 800.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// This parameter is valid only for source or disaster recovery instances. Valid value: `slave`, which indicates pulling logs from the replica.
         /// </summary>
-        [JsonProperty("InstType")]
+        [Newtonsoft.Json.JsonProperty("InstType")]
         public string InstType{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("OpResourceId")]
+        [Newtonsoft.Json.JsonProperty("OpResourceId")]
         public string OpResourceId{ get; set; }
 
 

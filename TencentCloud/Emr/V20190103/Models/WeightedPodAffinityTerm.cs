@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WeightedPodAffinityTerm : AbstractModel
+    public class WeightedPodAffinityTerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Weight.</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// <p>Pod affinity condition.</p>
         /// </summary>
-        [JsonProperty("PodAffinityTerm")]
+        [Newtonsoft.Json.JsonProperty("PodAffinityTerm")]
         public PodAffinityTerm PodAffinityTerm{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineRiskCntRequest : AbstractModel
+    public class DescribeMachineRiskCntRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter criteria
         /// <li>Uuids- String - required: no - host uuid</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

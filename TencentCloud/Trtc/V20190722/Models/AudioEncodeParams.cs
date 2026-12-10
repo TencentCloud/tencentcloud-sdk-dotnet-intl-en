@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioEncodeParams : AbstractModel
+    public class AudioEncodeParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio Sample rate, Value range [48000, 44100], unit is Hz.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
         /// <summary>
         /// Audio Channel number, Value range [1,2], 1 means Audio is Mono-channel, 2 means Audio is Dual-channel.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public ulong? Channel{ get; set; }
 
         /// <summary>
         /// Audio Bitrate, Value range [8,500], unit is kbps.
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public ulong? BitRate{ get; set; }
 
 

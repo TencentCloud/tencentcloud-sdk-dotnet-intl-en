@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionInfo : AbstractModel
+    public class VersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Version number</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>Creation time, unix timestamp.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
         /// </summary>
-        [JsonProperty("VersionStages")]
+        [Newtonsoft.Json.JsonProperty("VersionStages")]
         public string[] VersionStages{ get; set; }
 
 

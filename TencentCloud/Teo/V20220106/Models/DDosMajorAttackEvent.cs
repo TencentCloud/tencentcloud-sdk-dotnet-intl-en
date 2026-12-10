@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosMajorAttackEvent : AbstractModel
+    public class DDosMajorAttackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS policy group ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Maximum attack bandwidth
         /// </summary>
-        [JsonProperty("AttackMaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("AttackMaxBandWidth")]
         public long? AttackMaxBandWidth{ get; set; }
 
         /// <summary>
         /// Attack time in seconds
         /// </summary>
-        [JsonProperty("AttackTime")]
+        [Newtonsoft.Json.JsonProperty("AttackTime")]
         public long? AttackTime{ get; set; }
 
 

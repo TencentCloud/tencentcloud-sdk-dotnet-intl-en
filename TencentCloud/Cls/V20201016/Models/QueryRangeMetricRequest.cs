@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryRangeMetricRequest : AbstractModel
+    public class QueryRangeMetricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric Topic ID
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Queries statements; using PromQL syntax
         /// -Refer to the [syntax rules](https://www.tencentcloud.com/document/product/614/90334?from_cn_redirect=1) document.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Queries start time; unix timestamp in seconds
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public ulong? Start{ get; set; }
 
         /// <summary>
         /// Queries end time; unix timestamp in seconds
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public ulong? End{ get; set; }
 
         /// <summary>
         /// Queries time interval, in seconds
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public ulong? Step{ get; set; }
 
 

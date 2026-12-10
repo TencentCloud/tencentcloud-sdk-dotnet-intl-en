@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptByWhiteBoxRequest : AbstractModel
+    public class EncryptByWhiteBoxRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Globally unique white-box key ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Base64-encoded text to be encrypted. The size of the original text cannot exceed 4 KB.
         /// </summary>
-        [JsonProperty("PlainText")]
+        [Newtonsoft.Json.JsonProperty("PlainText")]
         public string PlainText{ get; set; }
 
         /// <summary>
         /// Base64-encoded initialization vector of 16 bytes, which will be used by the encryption algorithm. If this parameter is not passed in, the backend service will generate a random one. You should save this value as a parameter for decryption.
         /// </summary>
-        [JsonProperty("InitializationVector")]
+        [Newtonsoft.Json.JsonProperty("InitializationVector")]
         public string InitializationVector{ get; set; }
 
 

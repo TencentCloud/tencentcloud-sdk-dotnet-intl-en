@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawAgentChannelContextTimeoutConfig : AbstractModel
+    public class ClawAgentChannelContextTimeoutConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable channel context timeout clearing</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>Channel context timeout duration</p><p>Value range: [1, 99]</p>
         /// </summary>
-        [JsonProperty("TimeoutHour")]
+        [Newtonsoft.Json.JsonProperty("TimeoutHour")]
         public long? TimeoutHour{ get; set; }
 
 

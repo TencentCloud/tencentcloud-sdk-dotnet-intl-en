@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginWhitePlaceInput : AbstractModel
+    public class LoginWhitePlaceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Country ID. Currently, only 1 is supported, indicating China.</p>
         /// </summary>
-        [JsonProperty("CountryId")]
+        [Newtonsoft.Json.JsonProperty("CountryId")]
         public long? CountryId{ get; set; }
 
         /// <summary>
         /// <p>Province ID; 99999 means all provinces</p>
         /// </summary>
-        [JsonProperty("ProvinceId")]
+        [Newtonsoft.Json.JsonProperty("ProvinceId")]
         public long? ProvinceId{ get; set; }
 
         /// <summary>
         /// <p>City ID; 99999 means all cities</p>
         /// </summary>
-        [JsonProperty("CityId")]
+        [Newtonsoft.Json.JsonProperty("CityId")]
         public long? CityId{ get; set; }
 
 

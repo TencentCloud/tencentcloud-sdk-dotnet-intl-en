@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdrAlertCountItem : AbstractModel
+    public class EdrAlertCountItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Query instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Total number of alarms</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of viruses and trojans (VIRUS_TROJAN)</p>
         /// </summary>
-        [JsonProperty("VirusTrojanCount")]
+        [Newtonsoft.Json.JsonProperty("VirusTrojanCount")]
         public long? VirusTrojanCount{ get; set; }
 
         /// <summary>
         /// <p>Number of abnormal logins (ABNORMAL_LOGIN)</p>
         /// </summary>
-        [JsonProperty("AbnormalLoginCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalLoginCount")]
         public long? AbnormalLoginCount{ get; set; }
 
         /// <summary>
         /// <p>Number of server behaviors (HOST_BEHAVIOR)</p>
         /// </summary>
-        [JsonProperty("HostBehaviorCount")]
+        [Newtonsoft.Json.JsonProperty("HostBehaviorCount")]
         public long? HostBehaviorCount{ get; set; }
 
         /// <summary>
         /// <p>Number of network behaviors (NETWORK_BEHAVIOR)</p>
         /// </summary>
-        [JsonProperty("NetworkBehaviorCount")]
+        [Newtonsoft.Json.JsonProperty("NetworkBehaviorCount")]
         public long? NetworkBehaviorCount{ get; set; }
 
         /// <summary>
         /// <p>Number of hosts with alarms (only available in GlobalCount mode)</p>
         /// </summary>
-        [JsonProperty("InstancesCount")]
+        [Newtonsoft.Json.JsonProperty("InstancesCount")]
         public ulong? InstancesCount{ get; set; }
 
 

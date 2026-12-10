@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityGroupsRequest : AbstractModel
+    public class ModifySecurityGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Security group information before modification
         /// </summary>
-        [JsonProperty("OldSecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("OldSecurityGroupIds")]
         public string[] OldSecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Modified security group information
         /// </summary>
-        [JsonProperty("ModifySecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ModifySecurityGroupIds")]
         public string[] ModifySecurityGroupIds{ get; set; }
 
 

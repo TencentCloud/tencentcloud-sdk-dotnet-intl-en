@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityScoreTrend : AbstractModel
+    public class QualityScoreTrend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Periodic Average Score
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AverageScore")]
+        [Newtonsoft.Json.JsonProperty("AverageScore")]
         public float? AverageScore{ get; set; }
 
         /// <summary>
         /// Daily Score List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DailyScoreList")]
+        [Newtonsoft.Json.JsonProperty("DailyScoreList")]
         public DailyScoreInfo[] DailyScoreList{ get; set; }
 
 

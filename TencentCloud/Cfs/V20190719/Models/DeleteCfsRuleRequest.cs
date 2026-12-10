@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCfsRuleRequest : AbstractModel
+    public class DeleteCfsRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("PGroupId")]
+        [Newtonsoft.Json.JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
         /// Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckIntlDomainNewRequest : AbstractModel
+    public class CheckIntlDomainNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the domain to be checked.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Period, in years. If this parameter is left empty, premium domains cannot be queried.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlVoiceConversationRequest : AbstractModel
+    public class ControlVoiceConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The TRTC [SdkAppId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#sdkappid). It must be the same SdkAppId as the conversation room.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Unique ID of the conversation task. Returned when the conversation task starts successfully.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -44,19 +42,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - `invokellm`: Inject text into the current conversation context to trigger one LLM response. Not supported in `S2S` mode.
         /// - `invoketts`: Inject text into the current TTS so the AI bot broadcasts it. Not supported in `S2S` mode.
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Configuration for injecting text into the LLM. Required when `Command` is `invokellm`.
         /// </summary>
-        [JsonProperty("InvokeLLM")]
+        [Newtonsoft.Json.JsonProperty("InvokeLLM")]
         public VoiceConversationInvokeLLM InvokeLLM{ get; set; }
 
         /// <summary>
         /// Configuration for injecting text into TTS. Required when `Command` is `invoketts`.
         /// </summary>
-        [JsonProperty("InvokeTTS")]
+        [Newtonsoft.Json.JsonProperty("InvokeTTS")]
         public VoiceConversationInvokeTTS InvokeTTS{ get; set; }
 
 

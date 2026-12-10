@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGatewayLoadBalancerAttributeRequest : AbstractModel
+    public class ModifyGatewayLoadBalancerAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique GWLB ID.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// GWLB instance name. It supports input of 1 to 60 characters.
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DeleteProtect")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtect")]
         public bool? DeleteProtect{ get; set; }
 
 

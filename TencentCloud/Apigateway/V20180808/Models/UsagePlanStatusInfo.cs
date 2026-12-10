@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsagePlanStatusInfo : AbstractModel
+    public class UsagePlanStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique usage plan ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// Custom usage plan name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanName")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanName")]
         public string UsagePlanName{ get; set; }
 
         /// <summary>
         /// Custom usage plan description.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanDesc")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanDesc")]
         public string UsagePlanDesc{ get; set; }
 
         /// <summary>
         /// Maximum number of requests per second.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRequestNumPreSec")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNumPreSec")]
         public long? MaxRequestNumPreSec{ get; set; }
 
         /// <summary>
         /// Total number of requests allowed. `-1` indicates no limit.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRequestNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNum")]
         public long? MaxRequestNum{ get; set; }
 
         /// <summary>
         /// Creation time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Last modified time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
 

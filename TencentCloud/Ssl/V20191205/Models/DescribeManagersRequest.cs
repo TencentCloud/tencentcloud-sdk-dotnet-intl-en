@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeManagersRequest : AbstractModel
+    public class DescribeManagersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Company ID, obtain through the API DescribeCompanies
         /// </summary>
-        [JsonProperty("CompanyId")]
+        [Newtonsoft.Json.JsonProperty("CompanyId")]
         public long? CompanyId{ get; set; }
 
         /// <summary>
         /// Pagination offset. If not provided, default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination quantity per page. If not provided, the default value is 10. Maximum value is 1000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Manager name (deprecated). Please use SearchKey.
         /// </summary>
-        [JsonProperty("ManagerName")]
+        [Newtonsoft.Json.JsonProperty("ManagerName")]
         public string ManagerName{ get; set; }
 
         /// <summary>
         /// Fuzzy query manager mailbox (deprecated), please use SearchKey
         /// </summary>
-        [JsonProperty("ManagerMail")]
+        [Newtonsoft.Json.JsonProperty("ManagerMail")]
         public string ManagerMail{ get; set; }
 
         /// <summary>
@@ -64,13 +62,13 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// expiring soon
         /// expired
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Based on the format: manager surname|manager name|mailbox|department, perform accurate matching
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
 

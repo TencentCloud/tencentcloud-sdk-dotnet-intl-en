@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileInfo : AbstractModel
+    public class FileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Root account AppId</p>
+        /// <p>Main account AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Workspace ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>File ID</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
-        /// <p>File name, including suffix</p>
+        /// <p>File name, including the extension</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
-        /// <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+        /// <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
-        /// <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+        /// <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// <p>File operation configuration.</p>
+        /// <p>File running configuration</p>
         /// </summary>
-        [JsonProperty("FileConfig")]
+        [Newtonsoft.Json.JsonProperty("FileConfig")]
         public FileConfig FileConfig{ get; set; }
 
         /// <summary>
         /// <p>Bound BundleId</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
-        /// <p>Bound BundleInfo, JSON string</p>
+        /// <p>Bound BundleInfo, a JSON string</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
         /// <p>File status. active=normal, deleted=deleted</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>File owner userName</p>
+        /// <p>Username of the file owner</p>
         /// </summary>
-        [JsonProperty("OwnerUserName")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserName")]
         public string OwnerUserName{ get; set; }
 
         /// <summary>
-        /// <p>Creator sub-account Uin.</p>
+        /// <p>Creator sub-account Uin</p>
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
-        /// <p>Last updated by sub-account Uin</p>
+        /// <p>Uin of the sub-account that last updated the file</p>
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
-        /// <p>Creation time, millisecond-level timestamp</p>
+        /// <p>Creation time, a millisecond timestamp</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// <p>Latest update time, millisecond-level timestamp</p>
+        /// <p>Last update time, a millisecond timestamp</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+        /// <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public FileStorage Storage{ get; set; }
 
         /// <summary>
-        /// <p>Permission point list of the current caller for the file</p>
+        /// <p>List of permission points that the current caller has on the file</p>
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string Permissions{ get; set; }
 
         /// <summary>
-        /// <p>Whether it is released</p>
+        /// <p>Whether it is published</p>
         /// </summary>
-        [JsonProperty("ReleaseStatus")]
+        [Newtonsoft.Json.JsonProperty("ReleaseStatus")]
         public bool? ReleaseStatus{ get; set; }
 
         /// <summary>
         /// <p>Resource mode. 1=distributed, 2=single-node</p>
         /// </summary>
-        [JsonProperty("ResourceMode")]
+        [Newtonsoft.Json.JsonProperty("ResourceMode")]
         public long? ResourceMode{ get; set; }
 
         /// <summary>
-        /// <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+        /// <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
         /// </summary>
-        [JsonProperty("AsyncOperation")]
+        [Newtonsoft.Json.JsonProperty("AsyncOperation")]
         public AsyncOperation AsyncOperation{ get; set; }
 
         /// <summary>
-        /// <p>Script version ID.</p>
+        /// <p>Script version ID</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
 

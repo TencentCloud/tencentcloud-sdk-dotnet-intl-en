@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryVoucherListByUinRequest : AbstractModel
+    public class QueryVoucherListByUinRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer UIN list. Array length value: 1-20.
         /// </summary>
-        [JsonProperty("ClientUins")]
+        [Newtonsoft.Json.JsonProperty("ClientUins")]
         public ulong?[] ClientUins{ get; set; }
 
         /// <summary>
         /// Voucher status. If this parameter is not passed in, all status will be queried by default. Valid values: `Unused`, `Used`, `Expired`.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

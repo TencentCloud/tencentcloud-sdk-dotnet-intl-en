@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOrganizationMemberRequest : AbstractModel
+    public class GetOrganizationMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization member UIN
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public ulong? MemberUin{ get; set; }
 
 

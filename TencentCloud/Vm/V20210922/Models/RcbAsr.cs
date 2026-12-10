@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RcbAsr : AbstractModel
+    public class RcbAsr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is used to return the recognized text content of an audio file. **Up to the first 1,000 characters** can be recognized.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// This field is used to return the creation time of the queried task in ISO 8601 format.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

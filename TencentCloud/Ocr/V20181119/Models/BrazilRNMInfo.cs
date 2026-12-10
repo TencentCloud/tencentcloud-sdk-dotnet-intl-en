@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrazilRNMInfo : AbstractModel
+    public class BrazilRNMInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SOBRENOME Type
         /// </summary>
-        [JsonProperty("SOBRENOME")]
+        [Newtonsoft.Json.JsonProperty("SOBRENOME")]
         public string SOBRENOME{ get; set; }
 
         /// <summary>
         /// NOME Type
         /// </summary>
-        [JsonProperty("NOME")]
+        [Newtonsoft.Json.JsonProperty("NOME")]
         public string NOME{ get; set; }
 
         /// <summary>
         /// DATA DE NASCIMENTO
         /// </summary>
-        [JsonProperty("DATADENASCIMENTO")]
+        [Newtonsoft.Json.JsonProperty("DATADENASCIMENTO")]
         public string DATADENASCIMENTO{ get; set; }
 
         /// <summary>
         /// SEXO F
         /// </summary>
-        [JsonProperty("SEXO")]
+        [Newtonsoft.Json.JsonProperty("SEXO")]
         public string SEXO{ get; set; }
 
         /// <summary>
         /// FILIAÇÃO(MEMBERSHIP)
         /// </summary>
-        [JsonProperty("MEMBERSHIP")]
+        [Newtonsoft.Json.JsonProperty("MEMBERSHIP")]
         public string MEMBERSHIP{ get; set; }
 
         /// <summary>
         /// NACIONALIDADE Type
         /// </summary>
-        [JsonProperty("NACIONALIDADE")]
+        [Newtonsoft.Json.JsonProperty("NACIONALIDADE")]
         public string NACIONALIDADE{ get; set; }
 
         /// <summary>
         /// VALIDADE Type
         /// </summary>
-        [JsonProperty("VALIDADE")]
+        [Newtonsoft.Json.JsonProperty("VALIDADE")]
         public string VALIDADE{ get; set; }
 
         /// <summary>
         /// RNM Type
         /// </summary>
-        [JsonProperty("RNM")]
+        [Newtonsoft.Json.JsonProperty("RNM")]
         public string RNM{ get; set; }
 
         /// <summary>
         /// CPF Type
         /// </summary>
-        [JsonProperty("CPF")]
+        [Newtonsoft.Json.JsonProperty("CPF")]
         public string CPF{ get; set; }
 
         /// <summary>
         /// CLASSIFICAÇÃO(CLASSIFICATION)
         /// </summary>
-        [JsonProperty("CLASSIFICATION")]
+        [Newtonsoft.Json.JsonProperty("CLASSIFICATION")]
         public string CLASSIFICATION{ get; set; }
 
         /// <summary>
         /// PRAZO DE RESIDENCIA
         /// </summary>
-        [JsonProperty("PRAZODERESIDENCIA")]
+        [Newtonsoft.Json.JsonProperty("PRAZODERESIDENCIA")]
         public string PRAZODERESIDENCIA{ get; set; }
 
         /// <summary>
         /// EMISSÃO(ISSUANCE)
         /// </summary>
-        [JsonProperty("ISSUANCE")]
+        [Newtonsoft.Json.JsonProperty("ISSUANCE")]
         public string ISSUANCE{ get; set; }
 
         /// <summary>
         /// AMPARO LEGAL(LegalHelp)
         /// </summary>
-        [JsonProperty("AMPAROLEGAL")]
+        [Newtonsoft.Json.JsonProperty("AMPAROLEGAL")]
         public string AMPAROLEGAL{ get; set; }
 
         /// <summary>
         /// MRZCode
         /// </summary>
-        [JsonProperty("MRZ")]
+        [Newtonsoft.Json.JsonProperty("MRZ")]
         public string MRZ{ get; set; }
 
         /// <summary>
         /// Portrait Image
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
         /// <summary>
         /// PortraitImage(Back)
         /// </summary>
-        [JsonProperty("PortraitImageBack")]
+        [Newtonsoft.Json.JsonProperty("PortraitImageBack")]
         public string PortraitImageBack{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileContent : AbstractModel
+    public class FileContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Object key.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Last modification time of the object in ISO 8601 format, for example, 2019-05-24T10:56:40Z.
         /// </summary>
-        [JsonProperty("LastModified")]
+        [Newtonsoft.Json.JsonProperty("LastModified")]
         public string LastModified{ get; set; }
 
         /// <summary>
         /// Entity Tag is an information Tag that identifies the object content upon creation. It can be used to check whether the object content has changed.
         /// </summary>
-        [JsonProperty("ETag")]
+        [Newtonsoft.Json.JsonProperty("ETag")]
         public string ETag{ get; set; }
 
         /// <summary>
         /// Object size in bytes.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// For enumeration values, please refer to the [storage type](https://www.tencentcloud.com/document/product/436/33417?from_cn_redirect=1) document, for example, STANDARD_IA and ARCHIVE.
         /// </summary>
-        [JsonProperty("StorageClass")]
+        [Newtonsoft.Json.JsonProperty("StorageClass")]
         public string StorageClass{ get; set; }
 
         /// <summary>
         /// Unique identifier of the media file corresponding to this file.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// File category: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li> <li>Other: other files</li>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -76,20 +74,20 @@ namespace TencentCloud.Vod.V20180717.Models
         /// - ImageSpriteFiles: image sprite screenshot files
         /// - SnapshotByTimeOffsetFiles: time point screenshot files.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// Video template ID. For template definition, see Transcoding Template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Subtitle ID.
         /// Value only when FileType is SubtitleFiles.
         /// </summary>
-        [JsonProperty("SubtitleID")]
+        [Newtonsoft.Json.JsonProperty("SubtitleID")]
         public string SubtitleID{ get; set; }
 
 

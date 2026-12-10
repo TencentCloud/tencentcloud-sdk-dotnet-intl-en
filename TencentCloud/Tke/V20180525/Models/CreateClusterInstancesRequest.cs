@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterInstancesRequest : AbstractModel
+    public class CreateClusterInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID. Enter the ClusterId field returned by the DescribeClusters API
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Pass-through parameter for CVM creation in the format of a JSON string. To ensure the idempotence of requests for adding cluster nodes, you need to add the ClientToken field in this parameter. For more information, see the documentation for [RunInstances](https://intl.cloud.tencent.com/document/product/213/15730?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RunInstancePara")]
+        [Newtonsoft.Json.JsonProperty("RunInstancePara")]
         public string RunInstancePara{ get; set; }
 
         /// <summary>
         /// Additional parameter to be set for the instance
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
         /// <summary>
         /// Skips the specified verification. Valid values: GlobalRouteCIDRCheck, VpcCniCIDRCheck
         /// </summary>
-        [JsonProperty("SkipValidateOptions")]
+        [Newtonsoft.Json.JsonProperty("SkipValidateOptions")]
         public string[] SkipValidateOptions{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupRwInfo : AbstractModel
+    public class ProxyGroupRwInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Consistency type: eventual - final consistency, global - global consistency, session - session consistency</p>
         /// </summary>
-        [JsonProperty("ConsistencyType")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyType")]
         public string ConsistencyType{ get; set; }
 
         /// <summary>
         /// <p>Consistency timeout</p>
         /// </summary>
-        [JsonProperty("ConsistencyTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyTimeOut")]
         public long? ConsistencyTimeOut{ get; set; }
 
         /// <summary>
         /// <p>Weight mode: system - system-assigned, custom - custom</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>Whether fault migration is enabled</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// <p>Whether to automatically add a read-only instance. yes: add automatically; no: do not add automatically</p>
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public string AutoAddRo{ get; set; }
 
         /// <summary>
         /// <p>Instance weight array</p>
         /// </summary>
-        [JsonProperty("InstanceWeights")]
+        [Newtonsoft.Json.JsonProperty("InstanceWeights")]
         public ProxyInstanceWeight[] InstanceWeights{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable read-write node. yes: enable, no: disable</p>
         /// </summary>
-        [JsonProperty("OpenRw")]
+        [Newtonsoft.Json.JsonProperty("OpenRw")]
         public string OpenRw{ get; set; }
 
         /// <summary>
         /// <p>Read-write attribute. Available values: READWRITE, READONLY</p>
         /// </summary>
-        [JsonProperty("RwType")]
+        [Newtonsoft.Json.JsonProperty("RwType")]
         public string RwType{ get; set; }
 
         /// <summary>
         /// <p>Transaction split</p>
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// <p>Connection mode. Available values: balance, nearby</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to treat the libra node as an ordinary RO node</p>
         /// </summary>
-        [JsonProperty("ApNodeAsRoNode")]
+        [Newtonsoft.Json.JsonProperty("ApNodeAsRoNode")]
         public bool? ApNodeAsRoNode{ get; set; }
 
         /// <summary>
         /// <p>Whether to forward to other nodes when a libra node fault occurs</p>
         /// </summary>
-        [JsonProperty("ApQueryToOtherNode")]
+        [Newtonsoft.Json.JsonProperty("ApQueryToOtherNode")]
         public bool? ApQueryToOtherNode{ get; set; }
 
         /// <summary>
         /// <p>Auto load</p><p>Enumeration values:</p><ul><li>static: Static load</li><li>dynamic: Dynamic load</li></ul>
         /// </summary>
-        [JsonProperty("LoadBalanceMode")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceMode")]
         public string LoadBalanceMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable full transaction split. In a transaction, split the reads before and after the transaction write to different instances for execution.</p>
         /// </summary>
-        [JsonProperty("TransAllSplit")]
+        [Newtonsoft.Json.JsonProperty("TransAllSplit")]
         public bool? TransAllSplit{ get; set; }
 
 

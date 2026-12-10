@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEndPointAndEndPointServiceRequest : AbstractModel
+    public class CreateEndPointAndEndPointServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC instance ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Whether automatic forwarding is supported.
         /// </summary>
-        [JsonProperty("AutoAcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoAcceptFlag")]
         public bool? AutoAcceptFlag{ get; set; }
 
         /// <summary>
         /// Backend service ID.
         /// </summary>
-        [JsonProperty("ServiceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstanceId")]
         public string ServiceInstanceId{ get; set; }
 
         /// <summary>
         /// Endpoint name.
         /// </summary>
-        [JsonProperty("EndPointName")]
+        [Newtonsoft.Json.JsonProperty("EndPointName")]
         public string EndPointName{ get; set; }
 
         /// <summary>
         /// Endpoint region, which should be consistent with the region of the endpoint service.
         /// </summary>
-        [JsonProperty("EndPointRegion")]
+        [Newtonsoft.Json.JsonProperty("EndPointRegion")]
         public string EndPointRegion{ get; set; }
 
         /// <summary>
         /// Endpoint service name.
         /// </summary>
-        [JsonProperty("EndPointServiceName")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceName")]
         public string EndPointServiceName{ get; set; }
 
         /// <summary>
         /// Mounted PaaS service type. Valid values: CLB, CDB, and CRS.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Number of endpoint IP addresses.
         /// </summary>
-        [JsonProperty("IpNum")]
+        [Newtonsoft.Json.JsonProperty("IpNum")]
         public long? IpNum{ get; set; }
 
 

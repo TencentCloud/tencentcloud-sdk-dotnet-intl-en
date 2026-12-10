@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyProductList : AbstractModel
+    public class PolicyProductList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         ///  Policy code.
         /// </summary>
-        [JsonProperty("PolicyCode")]
+        [Newtonsoft.Json.JsonProperty("PolicyCode")]
         public string PolicyCode{ get; set; }
 
         /// <summary>
         /// The code of the ProductName field in the  bill data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// The ProductName field value in the billing data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// The code of the SubProduct field in the  bill data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// The SubProduct field value in the billing data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// The code of the ComponentType field in the  bill data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("ComponentTypeCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentTypeCode")]
         public string ComponentTypeCode{ get; set; }
 
         /// <summary>
         /// The ComponentType field value in the billing data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("ComponentTypeName")]
+        [Newtonsoft.Json.JsonProperty("ComponentTypeName")]
         public string ComponentTypeName{ get; set; }
 
         /// <summary>
         /// The code of the Component field in the  bill data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// The Component field value in the billing data. If the return value is *, any item at this level is included in the policy product range.
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// Policy effective time.
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// Policy expiration time.
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
 

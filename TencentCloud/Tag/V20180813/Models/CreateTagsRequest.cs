@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagsRequest : AbstractModel
+    public class CreateTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag list.
         /// Value range of N: 0–9
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

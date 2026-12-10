@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableQualityDetail : AbstractModel
+    public class TableQualityDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Table Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table Owner ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUserId")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserId")]
         public long? OwnerUserId{ get; set; }
 
         /// <summary>
         /// Table Owner Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUserName")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserName")]
         public string OwnerUserName{ get; set; }
 
         /// <summary>
         /// Database Score
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseScore")]
+        [Newtonsoft.Json.JsonProperty("DatabaseScore")]
         public float? DatabaseScore{ get; set; }
 
         /// <summary>
         /// Table Score
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableScore")]
+        [Newtonsoft.Json.JsonProperty("TableScore")]
         public float? TableScore{ get; set; }
 
         /// <summary>
         /// Table Month-over-Month Growth
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastPeriodRatio")]
+        [Newtonsoft.Json.JsonProperty("LastPeriodRatio")]
         public float? LastPeriodRatio{ get; set; }
 
         /// <summary>
         /// 0 or not returned or null: Undefined, 1: Production, 2: Development
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DsEnvType")]
+        [Newtonsoft.Json.JsonProperty("DsEnvType")]
         public long? DsEnvType{ get; set; }
 
 

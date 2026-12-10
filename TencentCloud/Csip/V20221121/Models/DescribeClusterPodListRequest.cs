@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterPodListRequest : AbstractModel
+    public class DescribeClusterPodListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster asset id</p>
         /// </summary>
-        [JsonProperty("ClusterAssetId")]
+        [Newtonsoft.Json.JsonProperty("ClusterAssetId")]
         [System.Obsolete]
         public string ClusterAssetId{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Common filter criteria list. Supported filter fields:<br>PodName: Pod Name, fuzzy matching.<br>PodIPs: Pod IP, fuzzy matching.<br>RunStatus: Pod running state, exact matching. Values: Pending, Running, Succeeded, Failed, Unknown.<br>NodeUniqueID: node unique ID, exact matching.<br>InstanceId: node instance ID, exact matching.<br>WorkloadName: Load Name, fuzzy matching.<br>WorkloadType: workload type, exact matching (for example, DaemonSet/Deployment/StatefulSet/Job/CronJob/ReplicaSet).<br>Namespace: namespace, exact matching.</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>Cluster ca certificate md5 value, unique cluster id</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
 

@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainAttributesRequest : AbstractModel
+    public class ModifyDomainAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the CLB instance. You can call the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1) API to query the ID.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// ID of the CLB instance listener. You can call the [DescribeListeners](https://www.tencentcloud.com/document/product/214/30686?from_cn_redirect=1) API to query the ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Domain name (must be a domain name under a created forwarding rule). if it is multiple domains, you can specify any one of the domain name list. it can be accessed through the [DescribeListeners](https://www.tencentcloud.com/document/product/214/30686?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The one domain name to modify. `NewDomain` and `NewDomains` can not be both specified.
         /// </summary>
-        [JsonProperty("NewDomain")]
+        [Newtonsoft.Json.JsonProperty("NewDomain")]
         public string NewDomain{ get; set; }
 
         /// <summary>
         /// Certificate information of the domain name. It is only applicable to listeners with SNI enabled. `Certificate` and `MultiCertInfo` cannot be specified at the same time. 
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public CertificateInput Certificate{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable HTTP/2. note that only HTTPS domain names support HTTP/2.
         /// True: enable HTTP2. false: disable HTTP2.
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public bool? Http2{ get; set; }
 
         /// <summary>
         /// Whether to set as the default domain name. Note: Only one default domain name can be set under a listener.
         /// True: set as default domain name. false: do not set as default domain name.
         /// </summary>
-        [JsonProperty("DefaultServer")]
+        [Newtonsoft.Json.JsonProperty("DefaultServer")]
         public bool? DefaultServer{ get; set; }
 
         /// <summary>
         /// Specifies whether QUIC is enabled. note that QUIC can only be enabled for HTTPS domains.
         /// True: enable QUIC. False: disable.
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public bool? Quic{ get; set; }
 
         /// <summary>
         /// Specifies a new default domain name for the listener. This field is used when the original default domain name is disabled. If there are multiple domain names, specify one of them.
         /// </summary>
-        [JsonProperty("NewDefaultServerDomain")]
+        [Newtonsoft.Json.JsonProperty("NewDefaultServerDomain")]
         public string NewDefaultServerDomain{ get; set; }
 
         /// <summary>
         /// The new domain names to modify. `NewDomain` and `NewDomains` can not be both specified.
         /// </summary>
-        [JsonProperty("NewDomains")]
+        [Newtonsoft.Json.JsonProperty("NewDomains")]
         public string[] NewDomains{ get; set; }
 
         /// <summary>
         /// Certificate information related to the domain name. Note: This applies only to listeners with SNI enabled. Multiple server certificates with different algorithm types can be input simultaneously, but this parameter cannot be input together with the Certificate.
         /// </summary>
-        [JsonProperty("MultiCertInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiCertInfo")]
         public MultiCertInfo MultiCertInfo{ get; set; }
 
 

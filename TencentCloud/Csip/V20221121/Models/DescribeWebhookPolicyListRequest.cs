@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebhookPolicyListRequest : AbstractModel
+    public class DescribeWebhookPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Number of results per page<br>Value range: [1, 200]<br>Default value: 20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria<br>Supported filter items:<br>Name: fuzzy search by policy name<br>Status: enable status, available values: ON / OFF<br>ReceiveFormat: accept format, available values: TEXT / JSON<br>Module: notification item module, available values: Vul / Alert / AkSk / Agent / LogAnalysis<br>ReceiverID: ID of the associated receiving robot</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Sorting field<br>Enumeration values:<br>InsertTime: creation time<br>UpdateTime: update time<br>Default value: UpdateTime</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Sorting method<br>Enumeration values:<br>asc: ascending<br>desc: descending<br>Default value: desc</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

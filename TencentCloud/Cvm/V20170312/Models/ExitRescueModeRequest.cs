@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExitRescueModeRequest : AbstractModel
+    public class ExitRescueModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID Exiting Rescue Mode
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

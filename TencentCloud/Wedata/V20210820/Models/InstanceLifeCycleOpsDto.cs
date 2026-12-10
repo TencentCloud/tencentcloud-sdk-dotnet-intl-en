@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceLifeCycleOpsDto : AbstractModel
+    public class InstanceLifeCycleOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Data Timestamp
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// Instance Lifecycle Count
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LifeRound")]
+        [Newtonsoft.Json.JsonProperty("LifeRound")]
         public long? LifeRound{ get; set; }
 
         /// <summary>
         /// Run Type Rerun/Supplement/Periodic/Non-periodic
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// Number of Reruns
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public long? Tries{ get; set; }
 
         /// <summary>
         /// Instance LifecycleNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceLifeDetailDtoList")]
+        [Newtonsoft.Json.JsonProperty("InstanceLifeDetailDtoList")]
         public InstanceLifeDetailDto[] InstanceLifeDetailDtoList{ get; set; }
 
         /// <summary>
         /// Runner Status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RunnerState")]
+        [Newtonsoft.Json.JsonProperty("RunnerState")]
         public string RunnerState{ get; set; }
 
         /// <summary>
         /// Error codeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// Error Alert Level
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorCodeLevel")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeLevel")]
         public string ErrorCodeLevel{ get; set; }
 
         /// <summary>
         /// Instance Log Summary
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceLogListOpsDto")]
+        [Newtonsoft.Json.JsonProperty("InstanceLogListOpsDto")]
         public InstanceLogInfo InstanceLogListOpsDto{ get; set; }
 
         /// <summary>
         /// Instance StatusNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
 

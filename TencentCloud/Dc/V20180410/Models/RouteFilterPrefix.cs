@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RouteFilterPrefix : AbstractModel
+    public class RouteFilterPrefix : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User-side IP range.
         /// </summary>
-        [JsonProperty("Cidr")]
+        [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
 

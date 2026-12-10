@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertCustomReceiver : AbstractModel
+    public class PrometheusAlertCustomReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,35 +28,35 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// webhook - webhook address in the vpc.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// alertmanager/webhook url (ip in the same vpc as the prometheus instance).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Specifies the time range for allowing Alert sending.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AllowedTimeRanges")]
+        [Newtonsoft.Json.JsonProperty("AllowedTimeRanges")]
         public PrometheusAlertAllowTimeRange[] AllowedTimeRanges{ get; set; }
 
         /// <summary>
         /// alertmanager intranet cluster ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// alertmanager resides in the private network cluster type (tke/eks/tdcc).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

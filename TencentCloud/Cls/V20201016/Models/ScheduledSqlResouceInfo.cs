@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduledSqlResouceInfo : AbstractModel
+    public class ScheduledSqlResouceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Regional information of the topic. Cross-region selection is not supported currently. For supported regions, see the region list (https://www.tencentcloud.com/document/api/614/56474?from_cn_redirect=1#.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8) document.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Topic type: 0 for log topic, and 1 for metric topic
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public long? BizType{ get; set; }
 
         /// <summary>
         /// Metric name. When BizType is 1, MetricName needs to be specified.
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Metric NameWhen BizType is 1, prioritize using the MetricNames field. Multiple metrics can only be filled in the MetricNames field, while it's recommended to fill a single metric in the MetricName field.
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// Metric dimension. Not accept time type.
         /// </summary>
-        [JsonProperty("MetricLabels")]
+        [Newtonsoft.Json.JsonProperty("MetricLabels")]
         public string[] MetricLabels{ get; set; }
 
         /// <summary>
         /// Metric timestamp. The default value is the left time point of the SQL query time range, but you can also specify other fields (The type is uinx time, TimeStamp, and precision millisecond) as the metric timestamp.
         /// </summary>
-        [JsonProperty("CustomTime")]
+        [Newtonsoft.Json.JsonProperty("CustomTime")]
         public string CustomTime{ get; set; }
 
         /// <summary>
         /// In addition to MetricLabels, this parameter can be used to supplement static dimensions for the metric.
         /// Dimension names must start with a letter or underscore, followed by letters, digits, or underscores, with a length less than or equal to 1024 bytes.
         /// </summary>
-        [JsonProperty("CustomMetricLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomMetricLabels")]
         public MetricLabel[] CustomMetricLabels{ get; set; }
 
 

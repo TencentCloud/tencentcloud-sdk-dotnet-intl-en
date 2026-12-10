@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDlcDeliverRequest : AbstractModel
+    public class CreateDlcDeliverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log topic id.</p><ul><li>Obtain the log topic Id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">Get Log Topic List</a>.</li></ul>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Name: Length not exceeding 64 characters, starts with a letter, accepts 0-9, a-z, A-Z, _, -, Chinese character.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Delivery Type. 0: Batch delivery, 1: Real-time delivery</p>
         /// </summary>
-        [JsonProperty("DeliverType")]
+        [Newtonsoft.Json.JsonProperty("DeliverType")]
         public ulong? DeliverType{ get; set; }
 
         /// <summary>
         /// <p>Start time of the delivery time range</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// <p>dlc configuration message</p>
         /// </summary>
-        [JsonProperty("DlcInfo")]
+        [Newtonsoft.Json.JsonProperty("DlcInfo")]
         public DlcInfo DlcInfo{ get; set; }
 
         /// <summary>
         /// <p>Delivery file size in MB. Required when DeliverType=0. Range: 5&lt;= MaxSize &lt;= 256.</p>
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public ulong? MaxSize{ get; set; }
 
         /// <summary>
         /// <p>Delivery interval in seconds. Required when DeliverType=0. Valid range: 300 &lt;= Interval &lt;= 900.</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// <p>End time of the delivery time range. If empty, it means unlimited time. When EndTime is not empty, it must be greater than StartTime.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable delivery service log. Valid values: 1: disable; 2: enable. Enabled by default.</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>Auto-create dlc field</p><p>Default value: false</p><p>When there are additional fields in your log, the system will automatically ship them to DLC.</p>
         /// </summary>
-        [JsonProperty("AutoCreateField")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateField")]
         public bool? AutoCreateField{ get; set; }
 
         /// <summary>
         /// <p>Store delivery failure logs in DLC tables</p>
         /// </summary>
-        [JsonProperty("DlcFailHandle")]
+        [Newtonsoft.Json.JsonProperty("DlcFailHandle")]
         public DlcFailHandle DlcFailHandle{ get; set; }
 
         /// <summary>
         /// <p>Log pre-filtering - Perform pre-filtering on original data for data ingestion into Splunk</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
 

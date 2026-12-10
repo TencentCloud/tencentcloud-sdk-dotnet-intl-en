@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAccountCount : AbstractModel
+    public class DspmAccountCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of cloud accounts
         /// </summary>
-        [JsonProperty("UinAccountCount")]
+        [Newtonsoft.Json.JsonProperty("UinAccountCount")]
         public long? UinAccountCount{ get; set; }
 
         /// <summary>
         /// Guest account count
         /// </summary>
-        [JsonProperty("PersonCount")]
+        [Newtonsoft.Json.JsonProperty("PersonCount")]
         public long? PersonCount{ get; set; }
 
         /// <summary>
         /// Number of unmanaged accounts
         /// </summary>
-        [JsonProperty("UncontrolledAccountCount")]
+        [Newtonsoft.Json.JsonProperty("UncontrolledAccountCount")]
         public long? UncontrolledAccountCount{ get; set; }
 
         /// <summary>
         /// Total number of accounts
         /// </summary>
-        [JsonProperty("TotalAccountCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAccountCount")]
         public long? TotalAccountCount{ get; set; }
 
 

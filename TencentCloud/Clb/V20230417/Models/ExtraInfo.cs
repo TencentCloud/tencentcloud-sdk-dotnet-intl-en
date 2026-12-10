@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraInfo : AbstractModel
+    public class ExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable VIP Direct Connect
         /// </summary>
-        [JsonProperty("Dnat")]
+        [Newtonsoft.Json.JsonProperty("Dnat")]
         public bool? Dnat{ get; set; }
 
         /// <summary>
         /// TgwGroup name
         /// </summary>
-        [JsonProperty("TgwGroupName")]
+        [Newtonsoft.Json.JsonProperty("TgwGroupName")]
         public string TgwGroupName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceRenewDisksRequest : AbstractModel
+    public class InquirePriceRenewDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of cloud disk IDs.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Parameter settings for renewing the yearly/monthly subscribed cloud disk.
         /// </summary>
-        [JsonProperty("RenewDiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RenewDiskChargePrepaid")]
         public RenewDiskChargePrepaid RenewDiskChargePrepaid{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSensitiveApiAuthPageParam : AbstractModel
+    public class DescribeSensitiveApiAuthPageParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of entries
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// List data
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public DescribeSensitiveApiAuthListParam[] DataList{ get; set; }
 
 

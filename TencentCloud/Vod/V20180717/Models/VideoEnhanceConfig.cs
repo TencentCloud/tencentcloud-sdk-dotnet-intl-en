@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEnhanceConfig : AbstractModel
+    public class VideoEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,67 +34,67 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>lecture: live shows, e-commerce, conferences, and lectures. It improves the face display effect and performs specific optimizations, including face region enhancement, noise reduction, and artifacts removal, for scenarios involving human explanation, such as live shows, e-commerce, conferences, and lectures.</li>
         /// <li>Input of a null string indicates that the enhancement scenario is not used.</li>
         /// </summary>
-        [JsonProperty("EnhanceScenarioType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceScenarioType")]
         public string EnhanceScenarioType{ get; set; }
 
         /// <summary>
         /// Super-resolution configuration. If the source resolution is higher than the target resolution, the video will not be processed. Note that it cannot be enabled simultaneously with large model enhancement.
         /// </summary>
-        [JsonProperty("SuperResolution")]
+        [Newtonsoft.Json.JsonProperty("SuperResolution")]
         public SuperResolutionInfo SuperResolution{ get; set; }
 
         /// <summary>
         /// HDR configuration.
         /// </summary>
-        [JsonProperty("Hdr")]
+        [Newtonsoft.Json.JsonProperty("Hdr")]
         public HDRInfo Hdr{ get; set; }
 
         /// <summary>
         /// Video noise reduction configuration. Note that it cannot be enabled simultaneously with large model enhancement.
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public VideoDenoiseInfo Denoise{ get; set; }
 
         /// <summary>
         /// Comprehensive enhancement configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured.
         /// </summary>
-        [JsonProperty("ImageQualityEnhance")]
+        [Newtonsoft.Json.JsonProperty("ImageQualityEnhance")]
         public ImageQualityEnhanceInfo ImageQualityEnhance{ get; set; }
 
         /// <summary>
         /// Color enhancement configuration.
         /// </summary>
-        [JsonProperty("ColorEnhance")]
+        [Newtonsoft.Json.JsonProperty("ColorEnhance")]
         public ColorEnhanceInfo ColorEnhance{ get; set; }
 
         /// <summary>
         /// Low-light enhancement configuration.
         /// </summary>
-        [JsonProperty("LowLightEnhance")]
+        [Newtonsoft.Json.JsonProperty("LowLightEnhance")]
         public LowLightEnhanceInfo LowLightEnhance{ get; set; }
 
         /// <summary>
         /// Scratch configuration.
         /// </summary>
-        [JsonProperty("ScratchRepair")]
+        [Newtonsoft.Json.JsonProperty("ScratchRepair")]
         public ScratchRepairInfo ScratchRepair{ get; set; }
 
         /// <summary>
         /// Artifacts removal configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured.
         /// </summary>
-        [JsonProperty("ArtifactRepair")]
+        [Newtonsoft.Json.JsonProperty("ArtifactRepair")]
         public ArtifactRepairInfo ArtifactRepair{ get; set; }
 
         /// <summary>
         /// LLM enhancement configuration. Note that only one of the three items, LLM enhancement, comprehensive enhancement, and artifacts removal, can be configured. It cannot be enabled simultaneously with super resolution or noise reduction.
         /// </summary>
-        [JsonProperty("DiffusionEnhance")]
+        [Newtonsoft.Json.JsonProperty("DiffusionEnhance")]
         public DiffusionEnhanceInfo DiffusionEnhance{ get; set; }
 
         /// <summary>
         /// Frame interpolation frame rate configuration. Fractions are supported. Note that you can only specify either this parameter or FrameRate. The capacity will not take effect when the source frame rate is equal to or greater than the target frame rate.
         /// </summary>
-        [JsonProperty("FrameRateWithDen")]
+        [Newtonsoft.Json.JsonProperty("FrameRateWithDen")]
         public FrameRateWithDenInfo FrameRateWithDen{ get; set; }
 
 

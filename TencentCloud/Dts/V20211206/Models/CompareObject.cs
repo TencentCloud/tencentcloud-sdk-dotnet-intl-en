@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareObject : AbstractModel
+    public class CompareObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data comparison object mode (`all`: Entire instance; `partial`: Some objects)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectMode")]
+        [Newtonsoft.Json.JsonProperty("ObjectMode")]
         public string ObjectMode{ get; set; }
 
         /// <summary>
         /// Object list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectItems")]
+        [Newtonsoft.Json.JsonProperty("ObjectItems")]
         public CompareObjectItem[] ObjectItems{ get; set; }
 
         /// <summary>
         /// Advanced object types, such as account, index, shardkey, schema.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdvancedObjects")]
+        [Newtonsoft.Json.JsonProperty("AdvancedObjects")]
         public string[] AdvancedObjects{ get; set; }
 
 

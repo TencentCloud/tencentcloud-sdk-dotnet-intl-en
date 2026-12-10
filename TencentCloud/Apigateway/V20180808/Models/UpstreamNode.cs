@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamNode : AbstractModel
+    public class UpstreamNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP or domain name
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// The port number. Range: [0, 65535]
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Value range: [0, 100]. `0` refers to disable it.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// CVM Instance ID
         /// Note: This field may return `NULL`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("VmInstanceId")]
         public string VmInstanceId{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Health status of the node. Values: `OFF`, `HEALTHY`, `UNHEALTHY` and `NO_DATA`. It’s not required for creating and editing actions. It only supports VPC upstreams.
         /// Note: This field may return `NULL`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public string Healthy{ get; set; }
 
         /// <summary>
         /// TKE container name
         /// Note: This field may return `NULL`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// TKE namespace
         /// Note: This field may return `NULL`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NameSpace")]
+        [Newtonsoft.Json.JsonProperty("NameSpace")]
         public string NameSpace{ get; set; }
 
         /// <summary>
         /// ID of the TKE cluster
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Node source. Valid value: `K8S`
         /// Note: This field may return `NULL`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// The unique service name in API Gateway
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UniqueServiceName")]
+        [Newtonsoft.Json.JsonProperty("UniqueServiceName")]
         public string UniqueServiceName{ get; set; }
 
 

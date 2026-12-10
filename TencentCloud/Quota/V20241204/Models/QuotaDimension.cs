@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Quota.V20241204.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaDimension : AbstractModel
+    public class QuotaDimension : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota dimension
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DimensionName")]
+        [Newtonsoft.Json.JsonProperty("DimensionName")]
         public string DimensionName{ get; set; }
 
         /// <summary>
         /// Dimension value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrimaryValue")]
+        [Newtonsoft.Json.JsonProperty("PrimaryValue")]
         public string PrimaryValue{ get; set; }
 
 

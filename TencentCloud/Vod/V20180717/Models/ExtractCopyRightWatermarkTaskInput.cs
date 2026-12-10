@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractCopyRightWatermarkTaskInput : AbstractModel
+    public class ExtractCopyRightWatermarkTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL of the media requiring watermark extraction.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

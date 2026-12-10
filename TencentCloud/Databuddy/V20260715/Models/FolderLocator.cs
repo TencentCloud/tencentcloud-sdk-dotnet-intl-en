@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FolderLocator : AbstractModel
+    public class FolderLocator : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Node ID.</p>
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// <p>Node path</p>
         /// </summary>
-        [JsonProperty("PathName")]
+        [Newtonsoft.Json.JsonProperty("PathName")]
         public string PathName{ get; set; }
 
 

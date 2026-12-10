@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7RuleHealth : AbstractModel
+    public class L7RuleHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration status. Values: `0` (normal), `1` (configuration in progress) and `2` (configuration failed).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Switch. Values: `1`: Enable; `0`: Disable.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// ID of the rule
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// HTTP request path. The default value is /.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Health check interval. Unit: second.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// Healthy threshold, which specifies the number of consecutive successful health checks.
         /// </summary>
-        [JsonProperty("AliveNum")]
+        [Newtonsoft.Json.JsonProperty("AliveNum")]
         public ulong? AliveNum{ get; set; }
 
         /// <summary>
         /// Unhealthy threshold, which specifies the number of consecutive failed health checks.
         /// </summary>
-        [JsonProperty("KickNum")]
+        [Newtonsoft.Json.JsonProperty("KickNum")]
         public ulong? KickNum{ get; set; }
 
         /// <summary>
         /// HTTP request method. Values: `HEAD` and `GET`.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Status code that signifies a normal state. Values: `1` (1xx), `2` (2xx), `4` (3xx), `8` (4xx), and `16` (5xx).
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public ulong? StatusCode{ get; set; }
 
         /// <summary>
         /// Whether to deploy both HTTP and HTTPS health check rules
         /// </summary>
-        [JsonProperty("ProtocolFlag")]
+        [Newtonsoft.Json.JsonProperty("ProtocolFlag")]
         public ulong? ProtocolFlag{ get; set; }
 
         /// <summary>
         /// Enables passive detection. Values: `1` (enable) and `0` (disable).
         /// </summary>
-        [JsonProperty("PassiveEnable")]
+        [Newtonsoft.Json.JsonProperty("PassiveEnable")]
         public ulong? PassiveEnable{ get; set; }
 
         /// <summary>
         /// Blocking period in the passive detection configuration
         /// </summary>
-        [JsonProperty("BlockInter")]
+        [Newtonsoft.Json.JsonProperty("BlockInter")]
         public ulong? BlockInter{ get; set; }
 
         /// <summary>
         /// Time interval between passive detections
         /// </summary>
-        [JsonProperty("FailedCountInter")]
+        [Newtonsoft.Json.JsonProperty("FailedCountInter")]
         public ulong? FailedCountInter{ get; set; }
 
         /// <summary>
         /// Unhealthy threshold in the passive detection configuration
         /// </summary>
-        [JsonProperty("FailedThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailedThreshold")]
         public ulong? FailedThreshold{ get; set; }
 
         /// <summary>
         /// Status code that signals that the passive detection considers the status normal. Values: `1` (1xx), `2` (2xx), `4` (3xx), `8` (4xx), and `16` (5xx).
         /// </summary>
-        [JsonProperty("PassiveStatusCode")]
+        [Newtonsoft.Json.JsonProperty("PassiveStatusCode")]
         public ulong? PassiveStatusCode{ get; set; }
 
         /// <summary>
         /// Configuration status of the passive health check. Values: `0` (Normal), `1` (configuration in progress) and `2` (configuration failed).
         /// </summary>
-        [JsonProperty("PassiveStatus")]
+        [Newtonsoft.Json.JsonProperty("PassiveStatus")]
         public ulong? PassiveStatus{ get; set; }
 
 

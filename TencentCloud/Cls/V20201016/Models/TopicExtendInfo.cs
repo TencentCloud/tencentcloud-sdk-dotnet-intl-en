@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicExtendInfo : AbstractModel
+    public class TopicExtendInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic authentication-free configuration information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AnonymousAccess")]
+        [Newtonsoft.Json.JsonProperty("AnonymousAccess")]
         public AnonymousInfo AnonymousAccess{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComponentLogConfig : AbstractModel
+    public class ComponentLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Log level. for components that support dynamic adjustment, you can specify this parameter when enabling logs.
         /// </summary>
-        [JsonProperty("LogLevel")]
+        [Newtonsoft.Json.JsonProperty("LogLevel")]
         public long? LogLevel{ get; set; }
 
         /// <summary>
         /// Logset ID. if not specified, auto-create.
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// Log topic ID. if not specified, auto-create.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// topic region. this parameter enables cross-region shipping of logs.
         /// </summary>
-        [JsonProperty("TopicRegion")]
+        [Newtonsoft.Json.JsonProperty("TopicRegion")]
         public string TopicRegion{ get; set; }
 
 

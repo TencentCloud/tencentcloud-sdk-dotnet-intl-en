@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageDetail : AbstractModel
+    public class PackageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AppId account ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Unique ID of the resource package
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Capacity deducted successfully
         /// </summary>
-        [JsonProperty("SuccessDeductSpec")]
+        [Newtonsoft.Json.JsonProperty("SuccessDeductSpec")]
         public float? SuccessDeductSpec{ get; set; }
 
         /// <summary>
         /// Used capacity of the resource package as of now.
         /// </summary>
-        [JsonProperty("PackageTotalUsedSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageTotalUsedSpec")]
         public float? PackageTotalUsedSpec{ get; set; }
 
         /// <summary>
         /// Deduction start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Offset end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Extension Information
         /// </summary>
-        [JsonProperty("ExtendInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtendInfo")]
         public string ExtendInfo{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginOperation : AbstractModel
+    public class PluginOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether external calls are allowed
         /// </summary>
-        [JsonProperty("AllowExternalAccess")]
+        [Newtonsoft.Json.JsonProperty("AllowExternalAccess")]
         public bool? AllowExternalAccess{ get; set; }
 
         /// <summary>
         /// <p>Billing type.</p><p>Valid values:</p><ul><li>0: free</li><li>1: open beta</li><li>2: official fees</li></ul>
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// Plug-in category identifier
         /// </summary>
-        [JsonProperty("CategoryKey")]
+        [Newtonsoft.Json.JsonProperty("CategoryKey")]
         public string CategoryKey{ get; set; }
 
         /// <summary>
         /// Plug-in overview
         /// </summary>
-        [JsonProperty("Introduction")]
+        [Newtonsoft.Json.JsonProperty("Introduction")]
         public string Introduction{ get; set; }
 
         /// <summary>
         /// Whether it is a selection
         /// </summary>
-        [JsonProperty("IsRecommended")]
+        [Newtonsoft.Json.JsonProperty("IsRecommended")]
         public bool? IsRecommended{ get; set; }
 
 

@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSAIUsageInfo : AbstractModel
+    public class SSAIUsageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of successful ad requests.
         /// </summary>
-        [JsonProperty("AdRequestSuccess")]
+        [Newtonsoft.Json.JsonProperty("AdRequestSuccess")]
         public ulong? AdRequestSuccess{ get; set; }
 
         /// <summary>
         /// Number of failed ad requests.
         /// </summary>
-        [JsonProperty("AdRequestFail")]
+        [Newtonsoft.Json.JsonProperty("AdRequestFail")]
         public ulong? AdRequestFail{ get; set; }
 
         /// <summary>
         /// Exposure count.
         /// </summary>
-        [JsonProperty("Impression")]
+        [Newtonsoft.Json.JsonProperty("Impression")]
         public ulong? Impression{ get; set; }
 
         /// <summary>
         /// Fill factor for personalized ads.
         /// </summary>
-        [JsonProperty("MidFillRate")]
+        [Newtonsoft.Json.JsonProperty("MidFillRate")]
         public float? MidFillRate{ get; set; }
 
         /// <summary>
         /// Advertising tag time.
         /// </summary>
-        [JsonProperty("AdMarkerTime")]
+        [Newtonsoft.Json.JsonProperty("AdMarkerTime")]
         public float? AdMarkerTime{ get; set; }
 
         /// <summary>
         /// Personalization replacement time.
         /// </summary>
-        [JsonProperty("ReplacedTime")]
+        [Newtonsoft.Json.JsonProperty("ReplacedTime")]
         public float? ReplacedTime{ get; set; }
 
         /// <summary>
         /// Ad replacement rate.
         /// </summary>
-        [JsonProperty("PreReplaceRate")]
+        [Newtonsoft.Json.JsonProperty("PreReplaceRate")]
         public float? PreReplaceRate{ get; set; }
 
         /// <summary>
         /// Number of pre-roll ad requests.
         /// </summary>
-        [JsonProperty("PreReqNum")]
+        [Newtonsoft.Json.JsonProperty("PreReqNum")]
         public ulong? PreReqNum{ get; set; }
 
         /// <summary>
         /// Number of pre-roll ad replacements.
         /// </summary>
-        [JsonProperty("PreReplacedNum")]
+        [Newtonsoft.Json.JsonProperty("PreReplacedNum")]
         public ulong? PreReplacedNum{ get; set; }
 
         /// <summary>
         /// Configures usage for each ad.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsageDetails")]
+        [Newtonsoft.Json.JsonProperty("UsageDetails")]
         public UsageDetail[] UsageDetails{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRestoreTaskRequest : AbstractModel
+    public class DeleteRestoreTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Rollback task record ID set. Up to 10 records can be deleted once.
         /// </summary>
-        [JsonProperty("RestoreIds")]
+        [Newtonsoft.Json.JsonProperty("RestoreIds")]
         public long?[] RestoreIds{ get; set; }
 
 

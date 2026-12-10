@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmptyValue : AbstractModel
+    public class EmptyValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Empty value display style type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Display style type for null values corresponds to specific display string
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Custom")]
+        [Newtonsoft.Json.JsonProperty("Custom")]
         public string Custom{ get; set; }
 
 

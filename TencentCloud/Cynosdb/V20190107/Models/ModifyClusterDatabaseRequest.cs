@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterDatabaseRequest : AbstractModel
+    public class ModifyClusterDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Host permissions for new authorized users
         /// </summary>
-        [JsonProperty("NewUserHostPrivileges")]
+        [Newtonsoft.Json.JsonProperty("NewUserHostPrivileges")]
         public UserHostPrivilege[] NewUserHostPrivileges{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Historical authorization of user host permissions
         /// </summary>
-        [JsonProperty("OldUserHostPrivileges")]
+        [Newtonsoft.Json.JsonProperty("OldUserHostPrivileges")]
         public UserHostPrivilege[] OldUserHostPrivileges{ get; set; }
 
 

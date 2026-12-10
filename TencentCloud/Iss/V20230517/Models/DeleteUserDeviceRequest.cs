@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserDeviceRequest : AbstractModel
+    public class DeleteUserDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device ID (obtain from the ListDevices API for getting the device list)
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
 

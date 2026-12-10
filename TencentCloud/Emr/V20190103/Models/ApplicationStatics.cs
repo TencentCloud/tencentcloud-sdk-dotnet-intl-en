@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationStatics : AbstractModel
+    public class ApplicationStatics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queue name.
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Job type.
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// Meaning of SumMemorySeconds.
         /// </summary>
-        [JsonProperty("SumMemorySeconds")]
+        [Newtonsoft.Json.JsonProperty("SumMemorySeconds")]
         public long? SumMemorySeconds{ get; set; }
 
         /// <summary>
         /// Meaning of SumVCoreSeconds.
         /// </summary>
-        [JsonProperty("SumVCoreSeconds")]
+        [Newtonsoft.Json.JsonProperty("SumVCoreSeconds")]
         public long? SumVCoreSeconds{ get; set; }
 
         /// <summary>
         /// SumHDFSBytesWritten (with the unit).
         /// </summary>
-        [JsonProperty("SumHDFSBytesWritten")]
+        [Newtonsoft.Json.JsonProperty("SumHDFSBytesWritten")]
         public string SumHDFSBytesWritten{ get; set; }
 
         /// <summary>
         /// SumHDFSBytesRead (with the unit).
         /// </summary>
-        [JsonProperty("SumHDFSBytesRead")]
+        [Newtonsoft.Json.JsonProperty("SumHDFSBytesRead")]
         public string SumHDFSBytesRead{ get; set; }
 
         /// <summary>
         /// Number of jobs.
         /// </summary>
-        [JsonProperty("CountApps")]
+        [Newtonsoft.Json.JsonProperty("CountApps")]
         public long? CountApps{ get; set; }
 
 

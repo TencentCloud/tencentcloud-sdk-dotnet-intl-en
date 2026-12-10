@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostStatistic : AbstractModel
+    public class HostStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host type
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// Host model family
         /// </summary>
-        [JsonProperty("HostFamily")]
+        [Newtonsoft.Json.JsonProperty("HostFamily")]
         public string HostFamily{ get; set; }
 
         /// <summary>
         /// Number of CPU cores of host, in cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Host memory, in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Number of hosts of this type
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Average CPU load percentage 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CpuAverage")]
+        [Newtonsoft.Json.JsonProperty("CpuAverage")]
         public float? CpuAverage{ get; set; }
 
         /// <summary>
         /// Average memory usage percentage 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MemAverage")]
+        [Newtonsoft.Json.JsonProperty("MemAverage")]
         public float? MemAverage{ get; set; }
 
         /// <summary>
         /// Average network traffic 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("NetAverage")]
+        [Newtonsoft.Json.JsonProperty("NetAverage")]
         public float? NetAverage{ get; set; }
 
         /// <summary>
         /// Detailed CPU monitoring data 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CpuDetailData")]
+        [Newtonsoft.Json.JsonProperty("CpuDetailData")]
         public DetailData CpuDetailData{ get; set; }
 
         /// <summary>
         /// Memory details 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MemDetailData")]
+        [Newtonsoft.Json.JsonProperty("MemDetailData")]
         public DetailData MemDetailData{ get; set; }
 
         /// <summary>
         /// Network rate details 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("NetRateDetailData")]
+        [Newtonsoft.Json.JsonProperty("NetRateDetailData")]
         public DetailData NetRateDetailData{ get; set; }
 
         /// <summary>
         /// Network packet details 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("NetPacketDetailData")]
+        [Newtonsoft.Json.JsonProperty("NetPacketDetailData")]
         public DetailData NetPacketDetailData{ get; set; }
 
 

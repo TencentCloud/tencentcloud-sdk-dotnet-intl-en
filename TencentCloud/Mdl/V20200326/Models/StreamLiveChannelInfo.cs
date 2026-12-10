@@ -17,118 +17,116 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamLiveChannelInfo : AbstractModel
+    public class StreamLiveChannelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Channel status
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Information of attached inputs
         /// </summary>
-        [JsonProperty("AttachedInputs")]
+        [Newtonsoft.Json.JsonProperty("AttachedInputs")]
         public AttachedInput[] AttachedInputs{ get; set; }
 
         /// <summary>
         /// Information of output groups
         /// </summary>
-        [JsonProperty("OutputGroups")]
+        [Newtonsoft.Json.JsonProperty("OutputGroups")]
         public StreamLiveOutputGroupsInfo[] OutputGroups{ get; set; }
 
         /// <summary>
         /// Channel name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Audio transcoding templates
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AudioTemplates")]
+        [Newtonsoft.Json.JsonProperty("AudioTemplates")]
         public AudioTemplateInfo[] AudioTemplates{ get; set; }
 
         /// <summary>
         /// Video transcoding templates
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VideoTemplates")]
+        [Newtonsoft.Json.JsonProperty("VideoTemplates")]
         public VideoTemplateInfo[] VideoTemplates{ get; set; }
 
         /// <summary>
         /// Audio/Video transcoding templates
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AVTemplates")]
+        [Newtonsoft.Json.JsonProperty("AVTemplates")]
         public AVTemplate[] AVTemplates{ get; set; }
 
         /// <summary>
         /// Caption templates.
         /// </summary>
-        [JsonProperty("CaptionTemplates")]
+        [Newtonsoft.Json.JsonProperty("CaptionTemplates")]
         public SubtitleConf[] CaptionTemplates{ get; set; }
 
         /// <summary>
         /// Event settings
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PlanSettings")]
+        [Newtonsoft.Json.JsonProperty("PlanSettings")]
         public PlanSettings PlanSettings{ get; set; }
 
         /// <summary>
         /// The callback settings.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventNotifySettings")]
+        [Newtonsoft.Json.JsonProperty("EventNotifySettings")]
         public EventNotifySetting EventNotifySettings{ get; set; }
 
         /// <summary>
         /// Supplement the last video frame configuration settings.
         /// </summary>
-        [JsonProperty("InputLossBehavior")]
+        [Newtonsoft.Json.JsonProperty("InputLossBehavior")]
         public InputLossBehaviorInfo InputLossBehavior{ get; set; }
 
         /// <summary>
         /// Pipeline configuration.
         /// </summary>
-        [JsonProperty("PipelineInputSettings")]
+        [Newtonsoft.Json.JsonProperty("PipelineInputSettings")]
         public PipelineInputSettingsInfo PipelineInputSettings{ get; set; }
 
         /// <summary>
         /// Recognition configuration for input content.
         /// </summary>
-        [JsonProperty("InputAnalysisSettings")]
+        [Newtonsoft.Json.JsonProperty("InputAnalysisSettings")]
         public InputAnalysisInfo InputAnalysisSettings{ get; set; }
 
         /// <summary>
         /// Console tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Frame capture templates.
         /// </summary>
-        [JsonProperty("FrameCaptureTemplates")]
+        [Newtonsoft.Json.JsonProperty("FrameCaptureTemplates")]
         public FrameCaptureTemplate[] FrameCaptureTemplates{ get; set; }
 
         /// <summary>
         /// General settings.
         /// </summary>
-        [JsonProperty("GeneralSettings")]
+        [Newtonsoft.Json.JsonProperty("GeneralSettings")]
         public GeneralSetting GeneralSettings{ get; set; }
 
 

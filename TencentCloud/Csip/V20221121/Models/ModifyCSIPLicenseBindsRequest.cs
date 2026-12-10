@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCSIPLicenseBindsRequest : AbstractModel
+    public class ModifyCSIPLicenseBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Resource ID (designated binding to which order)</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>List of instance IDs to be bound (optional when IsAll=true)</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Whether to bind all unbound machines (when true, the difference is automatically calculated)</p>
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
         /// <summary>
         /// <p>Authorized version. Enumeration values: ENTERPRISE_HP (flagship edition) / ADVANCED_HP (pro edition) / RASP (RASP). It is recommended to use this parameter. Choose either this parameter or InquireKey.</p>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
 

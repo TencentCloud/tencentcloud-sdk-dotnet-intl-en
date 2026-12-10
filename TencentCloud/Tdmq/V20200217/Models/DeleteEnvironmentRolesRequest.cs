@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEnvironmentRolesRequest : AbstractModel
+    public class DeleteEnvironmentRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment (namespace) name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Array of role names.
         /// </summary>
-        [JsonProperty("RoleNames")]
+        [Newtonsoft.Json.JsonProperty("RoleNames")]
         public string[] RoleNames{ get; set; }
 
         /// <summary>
         /// Cluster ID (required)
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

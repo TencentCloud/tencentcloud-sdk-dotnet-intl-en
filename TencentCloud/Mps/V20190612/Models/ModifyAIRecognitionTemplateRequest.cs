@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIRecognitionTemplateRequest : AbstractModel
+    public class ModifyAIRecognitionTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a video content recognition template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Video content recognition template name, length limited to 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Video Content Recognition template description, length limited to 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Face Recognition Control Parameter.
         /// </summary>
-        [JsonProperty("FaceConfigure")]
+        [Newtonsoft.Json.JsonProperty("FaceConfigure")]
         public FaceConfigureInfoForUpdate FaceConfigure{ get; set; }
 
         /// <summary>
         /// Text Full-text Recognition Control Parameters.
         /// </summary>
-        [JsonProperty("OcrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextConfigure")]
         public OcrFullTextConfigureInfoForUpdate OcrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// Text keyword recognition control parameters.
         /// </summary>
-        [JsonProperty("OcrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsConfigure")]
         public OcrWordsConfigureInfoForUpdate OcrWordsConfigure{ get; set; }
 
         /// <summary>
         /// Voice full-text recognition control parameters.
         /// </summary>
-        [JsonProperty("AsrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextConfigure")]
         public AsrFullTextConfigureInfoForUpdate AsrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// Voice keyword recognition control parameters.
         /// </summary>
-        [JsonProperty("AsrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsConfigure")]
         public AsrWordsConfigureInfoForUpdate AsrWordsConfigure{ get; set; }
 
         /// <summary>
         /// Voice translation control parameters.
         /// </summary>
-        [JsonProperty("TranslateConfigure")]
+        [Newtonsoft.Json.JsonProperty("TranslateConfigure")]
         public TranslateConfigureInfoForUpdate TranslateConfigure{ get; set; }
 
 

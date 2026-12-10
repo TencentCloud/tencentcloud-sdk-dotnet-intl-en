@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindNumberCallOutSkillGroupRequest : AbstractModel
+    public class BindNumberCallOutSkillGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Number to be bound.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// Skill group id list to be bound.
         /// </summary>
-        [JsonProperty("SkillGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupIds")]
         public ulong?[] SkillGroupIds{ get; set; }
 
 

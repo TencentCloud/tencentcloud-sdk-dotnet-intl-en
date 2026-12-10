@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpnGatewayRequest : AbstractModel
+    public class DeleteVpnGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the VPN gateway instance.
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
 

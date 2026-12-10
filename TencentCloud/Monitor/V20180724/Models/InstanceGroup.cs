@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceGroup : AbstractModel
+    public class InstanceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance group ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public long? InstanceGroupId{ get; set; }
 
         /// <summary>
         /// Instance group name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceGroupName")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupName")]
         public string InstanceGroupName{ get; set; }
 
 

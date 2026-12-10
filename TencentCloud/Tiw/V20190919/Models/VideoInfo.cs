@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoInfo : AbstractModel
+    public class VideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video playback start time, in milliseconds
         /// </summary>
-        [JsonProperty("VideoPlayTime")]
+        [Newtonsoft.Json.JsonProperty("VideoPlayTime")]
         public long? VideoPlayTime{ get; set; }
 
         /// <summary>
         /// Video size, in bytes
         /// </summary>
-        [JsonProperty("VideoSize")]
+        [Newtonsoft.Json.JsonProperty("VideoSize")]
         public long? VideoSize{ get; set; }
 
         /// <summary>
         /// Video format
         /// </summary>
-        [JsonProperty("VideoFormat")]
+        [Newtonsoft.Json.JsonProperty("VideoFormat")]
         public string VideoFormat{ get; set; }
 
         /// <summary>
         /// Video playback duration, in milliseconds
         /// </summary>
-        [JsonProperty("VideoDuration")]
+        [Newtonsoft.Json.JsonProperty("VideoDuration")]
         public long? VideoDuration{ get; set; }
 
         /// <summary>
         /// Video file URL
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// Video file ID
         /// </summary>
-        [JsonProperty("VideoId")]
+        [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }
 
         /// <summary>
         /// Video stream type - 0: camera video - 1: screen-sharing video - 2: whiteboard video - 3: mixed stream video - 4: audio-only (mp3)
         /// </summary>
-        [JsonProperty("VideoType")]
+        [Newtonsoft.Json.JsonProperty("VideoType")]
         public long? VideoType{ get; set; }
 
         /// <summary>
         /// ID of the user to which the camera video or screen-sharing video belongs (whiteboard video: null, mixed stream video: tic_mixstream_<Room ID>_<Mixed stream layout type>, auxiliary video: tic_substream_user ID)
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Width of the video resolution.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Height of the video resolution.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

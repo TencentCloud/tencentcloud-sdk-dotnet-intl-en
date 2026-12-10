@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInputRTSPPullSettings : AbstractModel
+    public class CreateInputRTSPPullSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server address of the RTSP origin server. Only one is allowed.
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public RTSPPullSourceAddress[] SourceAddresses{ get; set; }
 
 

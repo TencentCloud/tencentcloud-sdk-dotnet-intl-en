@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManifestInfo : AbstractModel
+    public class ManifestInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time window, in seconds.
         /// </summary>
-        [JsonProperty("Windows")]
+        [Newtonsoft.Json.JsonProperty("Windows")]
         public ulong? Windows{ get; set; }
 
         /// <summary>
         /// Enter the format of the output advertising tag. Optional values are: Date Range and Enhanced SCTE-35.
         /// </summary>
-        [JsonProperty("AdMarkupType")]
+        [Newtonsoft.Json.JsonProperty("AdMarkupType")]
         public string AdMarkupType{ get; set; }
 
 

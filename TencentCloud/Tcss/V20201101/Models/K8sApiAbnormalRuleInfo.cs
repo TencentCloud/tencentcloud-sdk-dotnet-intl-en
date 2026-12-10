@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalRuleInfo : AbstractModel
+    public class K8sApiAbnormalRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// Rule information list
         /// </summary>
-        [JsonProperty("RuleInfoList")]
+        [Newtonsoft.Json.JsonProperty("RuleInfoList")]
         public K8sApiAbnormalRuleScopeInfo[] RuleInfoList{ get; set; }
 
         /// <summary>
         /// Effective cluster IDSet
         /// </summary>
-        [JsonProperty("EffectClusterIDSet")]
+        [Newtonsoft.Json.JsonProperty("EffectClusterIDSet")]
         public string[] EffectClusterIDSet{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RT_SYSTEM: System rules
         /// RT_USER: User-defined rules
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Whether all clusters are effective
         /// </summary>
-        [JsonProperty("EffectAllCluster")]
+        [Newtonsoft.Json.JsonProperty("EffectAllCluster")]
         public bool? EffectAllCluster{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
 

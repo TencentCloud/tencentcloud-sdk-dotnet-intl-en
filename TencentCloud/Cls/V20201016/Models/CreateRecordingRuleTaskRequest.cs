@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRecordingRuleTaskRequest : AbstractModel
+    public class CreateRecordingRuleTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Source metric topic id</p><p>For reference:</p><ul><li><a href="https://www.tencentcloud.com/document/api/614/56454?from_cn_redirect=1">DescribeTopics</a></li><li><a href="https://console.cloud.tencent.com/cls/metric">metric topic</a></li></ul>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Target metric topic id, which can be the same as TopicId.</p>
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// <p>Pre-aggregation task name</p><p>Input parameter restrictions: Only letters, numbers, and underscores are allowed. Cannot begin with an underscore. Less than 256 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Task status. Valid values: 1: enabled; 2: disabled.</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public ulong? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>Execution start time, Unix timestamp.</p><p>Unit: ms.</p>
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public ulong? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// <p>Scheduling period (minutes). Supported range (0,1440] minutes.</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>Execution delay. Set it to 30 seconds to avoid inaccuracy in pre-aggregation task calculation results due to latency in metric reporting.</p><p>Unit: seconds</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>Execution statement (PromQL)</p>
         /// </summary>
-        [JsonProperty("RecordingRuleContent")]
+        [Newtonsoft.Json.JsonProperty("RecordingRuleContent")]
         public string RecordingRuleContent{ get; set; }
 
         /// <summary>
         /// <p>Metric name</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>Metric custom dimension</p>
         /// </summary>
-        [JsonProperty("CustomMetricLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomMetricLabels")]
         public MetricLabel[] CustomMetricLabels{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the delivery service log. 1: Disabled, 2: Enabled.</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

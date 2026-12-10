@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StatisticItem : AbstractModel
+    public class StatisticItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type of usage limit. `total`: Cumulative usage; `moment`: Instantaneous usage.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Unblocking time
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UnBlockTime")]
+        [Newtonsoft.Json.JsonProperty("UnBlockTime")]
         public ulong? UnBlockTime{ get; set; }
 
         /// <summary>
         /// Bandwidth/Traffic threshold
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BpsThreshold")]
+        [Newtonsoft.Json.JsonProperty("BpsThreshold")]
         public ulong? BpsThreshold{ get; set; }
 
         /// <summary>
         /// Shutdown method RETURN 404: RETURN_404.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CounterMeasure")]
+        [Newtonsoft.Json.JsonProperty("CounterMeasure")]
         public string CounterMeasure{ get; set; }
 
         /// <summary>
         /// Threshold (in percentage) that triggers alarms
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlertPercentage")]
+        [Newtonsoft.Json.JsonProperty("AlertPercentage")]
         public ulong? AlertPercentage{ get; set; }
 
         /// <summary>
@@ -65,20 +63,20 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertSwitch")]
+        [Newtonsoft.Json.JsonProperty("AlertSwitch")]
         public string AlertSwitch{ get; set; }
 
         /// <summary>
         /// Metric type. `flux`: Traffic; `bandwidth`: Bandwidth.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Cycle")]
+        [Newtonsoft.Json.JsonProperty("Cycle")]
         public ulong? Cycle{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationMembersAuthPolicyRequest : AbstractModel
+    public class DescribeOrganizationMembersAuthPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset. Its value must be an integer multiple of the limit. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Limit. Value range: 1-50. Default value: 10.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Member UIN.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Organization administrator sub-account UIN.
         /// </summary>
-        [JsonProperty("OrgSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("OrgSubAccountUin")]
         public long? OrgSubAccountUin{ get; set; }
 
         /// <summary>
         /// Member access policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
 

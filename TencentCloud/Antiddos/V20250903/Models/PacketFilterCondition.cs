@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PacketFilterCondition : AbstractModel
+    public class PacketFilterCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start position of packet matching.</p><p>Valid values:</p><ul><li>ip_header: Match from the IP header.</li><li>transport_header: Match from the TCP/UDP header.</li><li>payload: Match from the application-layer payload.</li></ul>
         /// </summary>
-        [JsonProperty("MatchBegin")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin")]
         public string MatchBegin{ get; set; }
 
         /// <summary>
         /// <p>Packet matching content.</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public PacketMatchContent Content{ get; set; }
 
 

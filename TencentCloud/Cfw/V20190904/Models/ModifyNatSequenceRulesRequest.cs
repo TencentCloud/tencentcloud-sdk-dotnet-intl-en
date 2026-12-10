@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatSequenceRulesRequest : AbstractModel
+    public class ModifyNatSequenceRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule sequence number. Values: `OrderIndex` (Original sequence number), `NewOrderIndex` (New sequence number)
         /// </summary>
-        [JsonProperty("RuleChangeItems")]
+        [Newtonsoft.Json.JsonProperty("RuleChangeItems")]
         public RuleChangeItem[] RuleChangeItems{ get; set; }
 
         /// <summary>
         /// Rule direction. Values: `1` (Inbound) and `0` (Outbound)
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

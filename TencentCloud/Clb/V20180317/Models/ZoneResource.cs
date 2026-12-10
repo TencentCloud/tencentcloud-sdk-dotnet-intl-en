@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResource : AbstractModel
+    public class ZoneResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary AZ, such as "ap-guangzhou-1".
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string MasterZone{ get; set; }
 
         /// <summary>
         /// Resource list.
         /// </summary>
-        [JsonProperty("ResourceSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceSet")]
         public Resource[] ResourceSet{ get; set; }
 
         /// <summary>
         /// Secondary AZ, such as "ap-guangzhou-2". 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string SlaveZone{ get; set; }
 
         /// <summary>
         /// IP version. Values: `IPv4`, `IPv6`, and `IPv6_Nat`.
         /// </summary>
-        [JsonProperty("IPVersion")]
+        [Newtonsoft.Json.JsonProperty("IPVersion")]
         public string IPVersion{ get; set; }
 
         /// <summary>
         /// Region of the AZ, such as `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("ZoneRegion")]
+        [Newtonsoft.Json.JsonProperty("ZoneRegion")]
         public string ZoneRegion{ get; set; }
 
         /// <summary>
         /// Whether the AZ is a `LocalZone`. Values: `true`, `false`.
         /// </summary>
-        [JsonProperty("LocalZone")]
+        [Newtonsoft.Json.JsonProperty("LocalZone")]
         public bool? LocalZone{ get; set; }
 
         /// <summary>
         /// Type of resources in the zone. Values: `SHARED`, `EXCLUSIVE`
         /// </summary>
-        [JsonProperty("ZoneResourceType")]
+        [Newtonsoft.Json.JsonProperty("ZoneResourceType")]
         public string ZoneResourceType{ get; set; }
 
         /// <summary>
         /// Whether the AZ is an edge zone. Values: `true`, `false`.
         /// </summary>
-        [JsonProperty("EdgeZone")]
+        [Newtonsoft.Json.JsonProperty("EdgeZone")]
         public bool? EdgeZone{ get; set; }
 
         /// <summary>
         /// Specifies the network outbound.
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
 

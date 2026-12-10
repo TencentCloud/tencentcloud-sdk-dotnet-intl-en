@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarningRule : AbstractModel
+    public class WarningRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// Runtime security - Reverse shell: `RUNTIME_REVERSE_SHELL`.
         /// Runtime security - Trojan: `RUNTIME_VIRUS`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `ON`: On.
         /// `OFF`: Off.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Alert start time in the format of "HH:mm"
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// Alert end time in the format of "HH:mm"
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// For example, if the high and medium levels indicate to enable the alert and the low level indicates to disable it, the binary value is `110`.
         /// If level control does not take effect for the alert type, pass in `1`.
         /// </summary>
-        [JsonProperty("ControlBits")]
+        [Newtonsoft.Json.JsonProperty("ControlBits")]
         public string ControlBits{ get; set; }
 
 

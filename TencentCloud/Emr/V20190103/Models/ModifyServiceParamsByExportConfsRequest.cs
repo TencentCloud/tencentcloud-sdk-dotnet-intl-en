@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceParamsByExportConfsRequest : AbstractModel
+    public class ModifyServiceParamsByExportConfsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ExportConfParamList")]
+        [Newtonsoft.Json.JsonProperty("ExportConfParamList")]
         public ExportConfMeta[] ExportConfParamList{ get; set; }
 
         /// <summary>
         /// <p>ip</p>
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConfGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupName")]
         public string ConfGroupName{ get; set; }
 
 

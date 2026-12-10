@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClsLogTopicRequest : AbstractModel
+    public class CreateClsLogTopicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Specifies whether to access CDN or ECDN. Valid values: `cdn` (default) and `ecdn`.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// Domain name region information
         /// </summary>
-        [JsonProperty("DomainAreaConfigs")]
+        [Newtonsoft.Json.JsonProperty("DomainAreaConfigs")]
         public DomainAreaConfig[] DomainAreaConfigs{ get; set; }
 
         /// <summary>
         /// Specifies whether to inherit the domain name tag. default false.
         /// </summary>
-        [JsonProperty("InheritDomainTags")]
+        [Newtonsoft.Json.JsonProperty("InheritDomainTags")]
         public bool? InheritDomainTags{ get; set; }
 
 

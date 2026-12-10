@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulingDomainInfo : AbstractModel
+    public class SchedulingDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduling domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// List of line IPs
         /// </summary>
-        [JsonProperty("LineIPList")]
+        [Newtonsoft.Json.JsonProperty("LineIPList")]
         public IPLineInfo[] LineIPList{ get; set; }
 
         /// <summary>
         /// Scheduling mode. Valid value: `priority` (priority scheduling).
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// TTL value recorded from the scheduling domain name resolution
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
@@ -55,26 +53,26 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `2`: abnormal
         /// ]
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Last modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Domain name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UsrDomainName")]
+        [Newtonsoft.Json.JsonProperty("UsrDomainName")]
         public string UsrDomainName{ get; set; }
 
 

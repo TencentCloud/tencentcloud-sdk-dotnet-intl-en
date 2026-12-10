@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVpcIpv6AddressesRequest : AbstractModel
+    public class DescribeVpcIpv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `ID` of the `VPC`, such as `vpc-f49l6u0z`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The `IP` address list. Each request supports a maximum of `10` batch querying.
         /// </summary>
-        [JsonProperty("Ipv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Addresses")]
         public string[] Ipv6Addresses{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The returned quantity.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

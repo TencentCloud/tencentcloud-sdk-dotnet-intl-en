@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserAgentFilterRule : AbstractModel
+    public class UserAgentFilterRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,28 +30,28 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `path`: Effective by full access path
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Effective access paths
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
         /// UserAgent list. the count cannot exceed 10.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserAgents")]
+        [Newtonsoft.Json.JsonProperty("UserAgents")]
         public string[] UserAgents{ get; set; }
 
         /// <summary>
         /// Blocklist or allowlist. Valid values: `blacklist`, `whitelist`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string FilterType{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicRetentionTime : AbstractModel
+    public class DynamicRetentionTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the dynamic message retention time configuration is enabled. 0: disabled; 1: enabled
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Disk quota threshold (in percentage) for triggering the message retention time change event
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskQuotaPercentage")]
+        [Newtonsoft.Json.JsonProperty("DiskQuotaPercentage")]
         public long? DiskQuotaPercentage{ get; set; }
 
         /// <summary>
         /// Percentage by which the message retention time is shortened each time
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepForwardPercentage")]
+        [Newtonsoft.Json.JsonProperty("StepForwardPercentage")]
         public long? StepForwardPercentage{ get; set; }
 
         /// <summary>
         /// Minimum retention time, in minutes
         /// Note: `null` may be returned for this field, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BottomRetention")]
+        [Newtonsoft.Json.JsonProperty("BottomRetention")]
         public long? BottomRetention{ get; set; }
 
 

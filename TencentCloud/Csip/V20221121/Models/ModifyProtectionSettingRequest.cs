@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProtectionSettingRequest : AbstractModel
+    public class ModifyProtectionSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// - TCSS_HOST container host node
         /// -TCSS_EKS container super node
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Protection configuration
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public ModifyProtectionSetting[] Config{ get; set; }
 
         /// <summary>
         /// Whether to include all. This field must be used in conjunction with Filters.
         /// </summary>
-        [JsonProperty("IsALL")]
+        [Newtonsoft.Json.JsonProperty("IsALL")]
         public bool? IsALL{ get; set; }
 
         /// <summary>
         /// Filter parameter. This parameter takes effect when IsALL is set to true, indicating that the filtered results apply to Config.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

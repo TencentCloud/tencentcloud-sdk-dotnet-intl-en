@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHostsCertificateRequest : AbstractModel
+    public class ModifyHostsCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Acceleration domain name whose certificate configuration needs to be modified.
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <ul><li>Note: When deploying a free certificate, ensure that a successfully applied free certificate already exists. You can check whether a successfully applied free certificate already exists through the <a href = 'https://www.tencentcloud.com/document/product/1552/124806?from_cn_redirect=1'>Check Free Certificate Application Result</a> API.</li>
         /// </ul><li>sslcert: Configure an SSL managed service side certificate.</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// SSL certificate configuration. This parameter is effective only when the mode is sslcert. You only need to provide the CertId of the corresponding certificate. You can check the CertId from the [SSL Certificate List](https://console.cloud.tencent.com/ssl).
         /// </summary>
-        [JsonProperty("ServerCertInfo")]
+        [Newtonsoft.Json.JsonProperty("ServerCertInfo")]
         public ServerCertInfo[] ServerCertInfo{ get; set; }
 
         /// <summary>
@@ -62,20 +60,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>apply: manage EO</li>
         /// If this field is not specified, the default value 'none' will be used.
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         [System.Obsolete]
         public string ApplyType{ get; set; }
 
         /// <summary>
         /// In the mutual authentication scenario, this field represents the client's CA certificate, which is deployed inside the EO node and used for the client to authenticate the EO node. By default, it is disabled. If it is left blank, it indicates retaining the original configuration.
         /// </summary>
-        [JsonProperty("ClientCertInfo")]
+        [Newtonsoft.Json.JsonProperty("ClientCertInfo")]
         public MutualTLS ClientCertInfo{ get; set; }
 
         /// <summary>
         /// Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
         /// </summary>
-        [JsonProperty("UpstreamCertInfo")]
+        [Newtonsoft.Json.JsonProperty("UpstreamCertInfo")]
         public UpstreamCertInfo UpstreamCertInfo{ get; set; }
 
 

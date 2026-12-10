@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceData : AbstractModel
+    public class ResourceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Project ID: Queries domain name details by a project ID. The aggregated details of the domain names of the project will be displayed.
         /// `all`: Account-level data, which is aggregated details of all domain names of an account.
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Data details of a resource
         /// </summary>
-        [JsonProperty("CdnData")]
+        [Newtonsoft.Json.JsonProperty("CdnData")]
         public CdnData[] CdnData{ get; set; }
 
 

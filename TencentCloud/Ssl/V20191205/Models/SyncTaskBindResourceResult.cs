@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncTaskBindResourceResult : AbstractModel
+    public class SyncTaskBindResourceResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The associated cloud resources.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindResourceResult")]
+        [Newtonsoft.Json.JsonProperty("BindResourceResult")]
         public BindResourceResult[] BindResourceResult{ get; set; }
 
         /// <summary>
         /// The status of the async task. Valid values: `0` for querying, `1` for successful, and `2` for abnormal. If the status is `1`, the result of `BindResourceResult` will be displayed; if the status is `2`, the error causes will be displayed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// The error occurred when querying the associated cloud resources.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public Error Error{ get; set; }
 
         /// <summary>
         /// The cache time of the current result.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public string CacheTime{ get; set; }
 
 

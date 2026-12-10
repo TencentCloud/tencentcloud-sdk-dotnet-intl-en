@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlayRecordRequest : AbstractModel
+    public class PlayRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID (obtain from the DescribeDeviceChannel API)
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         ///  End time.
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
         /// <summary>
         /// Stream type (1: main stream; 2: sub-stream (not allowed to be delivered at the same time as Resolution))
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public long? StreamType{ get; set; }
 
         /// <summary>
         /// Resolution (1: QCIF; 2: CIF; 3: 4CIF; 4: D1; 5: 720P; 6: 1080P/I; custom 19201080, etc. (device support required) (not allowed to be delivered at the same time as StreamType))
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Whether it is a private network
         /// </summary>
-        [JsonProperty("IsInternal")]
+        [Newtonsoft.Json.JsonProperty("IsInternal")]
         public bool? IsInternal{ get; set; }
 
 

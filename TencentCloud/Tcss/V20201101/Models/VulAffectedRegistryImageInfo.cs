@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulAffectedRegistryImageInfo : AbstractModel
+    public class VulAffectedRegistryImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// Image Name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Mirror version
         /// </summary>
-        [JsonProperty("ImageTag")]
+        [Newtonsoft.Json.JsonProperty("ImageTag")]
         public string ImageTag{ get; set; }
 
         /// <summary>
         /// Image Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Image address.
         /// </summary>
-        [JsonProperty("ImageRepoAddress")]
+        [Newtonsoft.Json.JsonProperty("ImageRepoAddress")]
         public string ImageRepoAddress{ get; set; }
 
         /// <summary>
         /// Component List
         /// </summary>
-        [JsonProperty("ComponentList")]
+        [Newtonsoft.Json.JsonProperty("ComponentList")]
         public VulAffectedImageComponentInfo[] ComponentList{ get; set; }
 
         /// <summary>
         /// Whether the Latest Version of the Image
         /// </summary>
-        [JsonProperty("IsLatestImage")]
+        [Newtonsoft.Json.JsonProperty("IsLatestImage")]
         public bool? IsLatestImage{ get; set; }
 
         /// <summary>
         /// Internal Image Asset ID
         /// </summary>
-        [JsonProperty("ImageAssetId")]
+        [Newtonsoft.Json.JsonProperty("ImageAssetId")]
         public long? ImageAssetId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetImageRegistryScanStopRequest : AbstractModel
+    public class ModifyAssetImageRegistryScanStopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to scan all images
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// List of scanned images
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public ImageInfo[] Images{ get; set; }
 
         /// <summary>
         /// List of scanned images
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong?[] Id{ get; set; }
 
         /// <summary>
         /// Filter
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// List of images not to be scanned, which is used together with `Filters`.
         /// </summary>
-        [JsonProperty("ExcludeImageList")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImageList")]
         public ulong?[] ExcludeImageList{ get; set; }
 
         /// <summary>
         /// Whether to scan only the latest repository images
         /// </summary>
-        [JsonProperty("OnlyScanLatest")]
+        [Newtonsoft.Json.JsonProperty("OnlyScanLatest")]
         public bool? OnlyScanLatest{ get; set; }
 
 

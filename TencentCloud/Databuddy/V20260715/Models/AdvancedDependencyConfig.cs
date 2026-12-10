@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedDependencyConfig : AbstractModel
+    public class AdvancedDependencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Logical operation symbols OR / AND
+        /// Logical operator OR/AND
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
-        /// List of conditional rules for task running
+        /// List of task execution condition rules
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public TaskRunConditionRule[] Conditions{ get; set; }
 
 

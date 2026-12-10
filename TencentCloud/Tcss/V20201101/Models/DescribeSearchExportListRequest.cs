@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSearchExportListRequest : AbstractModel
+    public class DescribeSearchExportListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES query condition in JSON
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Log Type List
         /// </summary>
-        [JsonProperty("LogTypes")]
+        [Newtonsoft.Json.JsonProperty("LogTypes")]
         public string[] LogTypes{ get; set; }
 
 

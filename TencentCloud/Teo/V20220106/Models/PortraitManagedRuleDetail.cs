@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortraitManagedRuleDetail : AbstractModel
+    public class PortraitManagedRuleDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique rule ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Rule type name: botdb (user profile)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleTypeName")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeName")]
         public string RuleTypeName{ get; set; }
 
         /// <summary>
         /// Rule feature category ID (scanner, bot behavior, etc.)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClassificationId")]
+        [Newtonsoft.Json.JsonProperty("ClassificationId")]
         public long? ClassificationId{ get; set; }
 
         /// <summary>
         /// Current rule action status (block, alg, etc.)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

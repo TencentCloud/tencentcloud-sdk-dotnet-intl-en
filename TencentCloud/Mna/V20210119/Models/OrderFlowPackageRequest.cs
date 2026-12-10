@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderFlowPackageRequest : AbstractModel
+    public class OrderFlowPackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 100G: Bind up to 3 devices.
         /// 500G: Bind up to 5 devices.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
@@ -45,39 +43,39 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 100G: Bind up to 3 devices.
         /// 500G: Bind up to 5 devices.
         /// </summary>
-        [JsonProperty("DeviceList")]
+        [Newtonsoft.Json.JsonProperty("DeviceList")]
         public string[] DeviceList{ get; set; }
 
         /// <summary>
         /// Whether the service is automatically renewed conflicts with traffic truncation. You can only enable one option.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public bool? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Region flag. 0: Chinese mainland, 1: outside the Chinese mainland
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public long? PackageRegion{ get; set; }
 
         /// <summary>
         /// Whether traffic truncation is enabled. This option conflicts with auto renewal.
         /// </summary>
-        [JsonProperty("FlowTruncFlag")]
+        [Newtonsoft.Json.JsonProperty("FlowTruncFlag")]
         public bool? FlowTruncFlag{ get; set; }
 
         /// <summary>
         /// Whether to automatically select voucher. Default false.
         /// Selection strategy for multiple vouchers: Deduct vouchers by this priority - voucher that can offset the total amount of the Payment Order, voucher with the earliest Expiration, voucher with the maximum deductible amount, voucher with the minimum balance, cash voucher. Only one voucher can be deducted at most.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Designated voucher ID. This parameter is invalid when selecting voucher automatically. Only one voucher can be input.
         /// Note: If the designated voucher does not meet the order deduction conditions, proceed with normal payment without deducting the voucher.
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
 

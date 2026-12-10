@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterObject : AbstractModel
+    public class FilterObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The attribute name. If more than one Filter exists, the logical relation between these Filters is `AND`.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The attribute value. If there are multiple Values for one Filter, the logical relation between these Values under the same Filter is `OR`.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductEventListRequest : AbstractModel
+    public class DescribeProductEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API component name. It is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Filter by product type. For example, "cvm" indicates Cloud Virtual Machine.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string[] ProductName{ get; set; }
 
         /// <summary>
         /// Filter by event name. For example, "guest_reboot" indicates instance restart.
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string[] EventName{ get; set; }
 
         /// <summary>
         /// Affected object, such as "ins-19708ino".
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string[] InstanceId{ get; set; }
 
         /// <summary>
         /// Filter by dimension, such as by public IP: 10.0.0.1.
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public DescribeProductEventListDimensions[] Dimensions{ get; set; }
 
         /// <summary>
         /// Region filter parameter for service events.
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public string[] RegionList{ get; set; }
 
         /// <summary>
         /// Filter by event type. Valid values: ["status_change","abnormal"], which indicate events whose statuses have changed and events with exceptions respectively.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// Filter by event status. Valid values: ["recover","alarm","-"], which indicate that an event has been recovered, has not been recovered, and has no status respectively.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// Filter by project ID.
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public string[] Project{ get; set; }
 
         /// <summary>
         /// Filter by alarm status configuration. The value 1 indicates that the alarm status has been configured. The value 0 indicates that the alarm status has not been configured.
         /// </summary>
-        [JsonProperty("IsAlarmConfig")]
+        [Newtonsoft.Json.JsonProperty("IsAlarmConfig")]
         public long? IsAlarmConfig{ get; set; }
 
         /// <summary>
         /// Sorting by update time. The value ASC indicates the ascending order. The value DESC indicates the descending order. The default value is DESC.
         /// </summary>
-        [JsonProperty("TimeOrder")]
+        [Newtonsoft.Json.JsonProperty("TimeOrder")]
         public string TimeOrder{ get; set; }
 
         /// <summary>
         /// Start time, which is the timestamp one day prior by default.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time, which is the current timestamp by default.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Page offset. The default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The number of parameters that can be returned on each page. The default value is 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

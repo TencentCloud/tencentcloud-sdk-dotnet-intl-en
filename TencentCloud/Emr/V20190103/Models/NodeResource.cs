@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeResource : AbstractModel
+    public class NodeResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Configuration ID.</p>
         /// </summary>
-        [JsonProperty("ResourceConfigId")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigId")]
         public ulong? ResourceConfigId{ get; set; }
 
         /// <summary>
         /// <p>Resource</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public Resource Resource{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Whether the default configuration applies. Valid values: DEFAULT and BACKUP.</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public string IsDefault{ get; set; }
 
         /// <summary>
         /// <p>Remaining of this type.</p>
         /// </summary>
-        [JsonProperty("MaxResourceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxResourceNum")]
         public ulong? MaxResourceNum{ get; set; }
 
         /// <summary>
         /// <p>Supported committed use duration.</p>
         /// </summary>
-        [JsonProperty("PrepaidUnderwritePeriods")]
+        [Newtonsoft.Json.JsonProperty("PrepaidUnderwritePeriods")]
         public long?[] PrepaidUnderwritePeriods{ get; set; }
 
         /// <summary>
         /// <p>Number of quotas.</p>
         /// </summary>
-        [JsonProperty("QuotaNum")]
+        [Newtonsoft.Json.JsonProperty("QuotaNum")]
         public long? QuotaNum{ get; set; }
 
         /// <summary>
         /// <p>Quota unit.</p>
         /// </summary>
-        [JsonProperty("QuotaUnit")]
+        [Newtonsoft.Json.JsonProperty("QuotaUnit")]
         public string QuotaUnit{ get; set; }
 
 

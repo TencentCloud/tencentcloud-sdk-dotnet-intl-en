@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyWhiteList : AbstractModel
+    public class AccessKeyWhiteList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Allowlist ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Allowlist policy name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ak allowlist
         /// </summary>
-        [JsonProperty("AKList")]
+        [Newtonsoft.Json.JsonProperty("AKList")]
         public string[] AKList{ get; set; }
 
         /// <summary>
         /// ip allowlist
         /// </summary>
-        [JsonProperty("IPList")]
+        [Newtonsoft.Json.JsonProperty("IPList")]
         public string[] IPList{ get; set; }
 
         /// <summary>
         /// ip type list IP type. 0: within the account (no remark). 1: outside the account (no remark). 2: within the account (remarked). 3: outside the account (remarked). 4: LAN (no remark). 5: LAN (remarked)
         /// </summary>
-        [JsonProperty("IPTypeList")]
+        [Newtonsoft.Json.JsonProperty("IPTypeList")]
         public long?[] IPTypeList{ get; set; }
 
         /// <summary>
         /// API allowlist
         /// </summary>
-        [JsonProperty("ActionList")]
+        [Newtonsoft.Json.JsonProperty("ActionList")]
         public string[] ActionList{ get; set; }
 
         /// <summary>
@@ -67,32 +65,32 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2 API
         /// -1 Nonexistent
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// Error code allowlist (other error codes to be supplemented)
         /// 0: successful.
         /// </summary>
-        [JsonProperty("ErrorCodeList")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeList")]
         public long?[] ErrorCodeList{ get; set; }
 
         /// <summary>
         /// Policy content/description
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -104,31 +102,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: All keys
         /// -1: None
         /// </summary>
-        [JsonProperty("AkImportType")]
+        [Newtonsoft.Json.JsonProperty("AkImportType")]
         public long? AkImportType{ get; set; }
 
         /// <summary>
         /// Main account AppID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// uin of the main account
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Main account Nickname
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Whether to process past alarms
         /// </summary>
-        [JsonProperty("NeedDealPastAlarm")]
+        [Newtonsoft.Json.JsonProperty("NeedDealPastAlarm")]
         public bool? NeedDealPastAlarm{ get; set; }
 
         /// <summary>
@@ -136,7 +134,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: Processing completed
         /// 1 Currently processing
         /// </summary>
-        [JsonProperty("DealStatus")]
+        [Newtonsoft.Json.JsonProperty("DealStatus")]
         public long? DealStatus{ get; set; }
 
         /// <summary>
@@ -145,13 +143,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1: Select product+api format interaction
         /// 2: All interfaces
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public long? ActionType{ get; set; }
 
         /// <summary>
         /// List of binding policy IDs. If this parameter is empty, the policy takes effect globally.
         /// </summary>
-        [JsonProperty("AlarmPolicyID")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyID")]
         public long?[] AlarmPolicyID{ get; set; }
 
 

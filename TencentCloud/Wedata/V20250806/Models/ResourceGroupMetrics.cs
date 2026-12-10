@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceGroupMetrics : AbstractModel
+    public class ResourceGroupMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource group specification, indicates the number of cpus.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public ulong? CpuNum{ get; set; }
 
         /// <summary>
         /// Resource group specification related to disk specification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskVolume")]
+        [Newtonsoft.Json.JsonProperty("DiskVolume")]
         public ulong? DiskVolume{ get; set; }
 
         /// <summary>
         /// Resource group specification related to memory size. unit: gb.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public ulong? MemSize{ get; set; }
 
         /// <summary>
         /// Resource group lifecycle. unit: day.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public ulong? LifeCycle{ get; set; }
 
         /// <summary>
         /// Resource group specification related to highest concurrency.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaximumConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaximumConcurrency")]
         public ulong? MaximumConcurrency{ get; set; }
 
         /// <summary>
@@ -77,13 +75,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -12 --- inactive.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Metric detail.
         /// </summary>
-        [JsonProperty("MetricSnapshots")]
+        [Newtonsoft.Json.JsonProperty("MetricSnapshots")]
         public MetricData[] MetricSnapshots{ get; set; }
 
 

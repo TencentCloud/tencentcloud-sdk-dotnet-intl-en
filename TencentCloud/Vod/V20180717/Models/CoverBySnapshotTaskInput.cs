@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoverBySnapshotTaskInput : AbstractModel
+    public class CoverBySnapshotTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time point screenshot template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Time: screenshot by time point</li>
         /// <li>Percent: screenshot by percentage</li>
         /// </summary>
-        [JsonProperty("PositionType")]
+        [Newtonsoft.Json.JsonProperty("PositionType")]
         public string PositionType{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For time point screenshots, this value indicates the second of the specified video to use as the cover</li>
         /// <li>For screenshot by percentage, this value indicates the percentage of the video used as the cover.</li>
         /// </summary>
-        [JsonProperty("PositionValue")]
+        [Newtonsoft.Json.JsonProperty("PositionValue")]
         public float? PositionValue{ get; set; }
 
         /// <summary>
         /// Watermark list. Multiple image or text watermarks up to a maximum of 10 are supported.
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
 

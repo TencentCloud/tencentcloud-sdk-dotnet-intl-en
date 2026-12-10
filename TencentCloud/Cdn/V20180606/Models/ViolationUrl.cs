@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViolationUrl : AbstractModel
+    public class ViolationUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Origin access URL of the resource in violation
         /// </summary>
-        [JsonProperty("RealUrl")]
+        [Newtonsoft.Json.JsonProperty("RealUrl")]
         public string RealUrl{ get; set; }
 
         /// <summary>
         /// Snapshot path. This is used to display a snapshot of the content in violation on the console.
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
@@ -50,19 +48,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `reject`: Appeal dismissed. It is still in `forbid` status.
         /// `complain`: Appeal in process
         /// </summary>
-        [JsonProperty("UrlStatus")]
+        [Newtonsoft.Json.JsonProperty("UrlStatus")]
         public string UrlStatus{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

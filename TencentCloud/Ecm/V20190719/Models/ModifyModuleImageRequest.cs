@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleImageRequest : AbstractModel
+    public class ModifyModuleImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Default image ID
         /// </summary>
-        [JsonProperty("DefaultImageId")]
+        [Newtonsoft.Json.JsonProperty("DefaultImageId")]
         public string DefaultImageId{ get; set; }
 
         /// <summary>
         /// Module ID
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
 

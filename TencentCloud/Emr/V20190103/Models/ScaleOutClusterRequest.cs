@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutClusterRequest : AbstractModel
+    public class ScaleOutClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Node billing mode. Valid values:</p><li>PREPAID: prepaid, that is, yearly/monthly subscription</li><li>POSTPAID_BY_HOUR: pay-as-you-go on an hourly basis</li><li>SPOTPAID: spot billing (for Task nodes only)</li>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Type and number of nodes for the scale-out.</p>
         /// </summary>
-        [JsonProperty("ScaleOutNodeConfig")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutNodeConfig")]
         public ScaleOutNodeConfig ScaleOutNodeConfig{ get; set; }
 
         /// <summary>
         /// <p>Unique random identifier, which is valid for five minutes and needs to be specified by the caller. This prevents the client from repeatedly creating resources. Example value: a9a90aa6-<strong><strong>-</strong></strong>-****-fae36063280.</p>
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// <p>Parameter settings related to yearly/monthly subscription. This parameter can be used to specify the purchase duration of a yearly/monthly subscription instance, whether to enable auto-renewal, and other attributes. This parameter is required if the billing mode of the specified instance is prepaid.</p>
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// <p><a href="https://www.tencentcloud.com/document/product/589/35656?from_cn_redirect=1">Bootstrap operation</a> script settings.</p>
         /// </summary>
-        [JsonProperty("ScriptBootstrapActionConfig")]
+        [Newtonsoft.Json.JsonProperty("ScriptBootstrapActionConfig")]
         public ScriptBootstrapActionConfig[] ScriptBootstrapActionConfig{ get; set; }
 
         /// <summary>
         /// <p>To scale out deployment services, new nodes will inherit the services deployed on the current node type by default. The deployment service includes default optional services. This parameter is supported only when optional services are used. For example, if existing task nodes have HDFS, YARN, and impala deployed, when using the API to scale out Task nodes without deploying impala, fill in only HDFS and YARN for the deployment service. For details, see <a href="https://www.tencentcloud.com/document/product/589/98760?from_cn_redirect=1">Component Name Mapping Table</a>.</p>
         /// </summary>
-        [JsonProperty("SoftDeployInfo")]
+        [Newtonsoft.Json.JsonProperty("SoftDeployInfo")]
         public long?[] SoftDeployInfo{ get; set; }
 
         /// <summary>
         /// <p>Deployment processes. By default, all processes of the scaled‑out service are deployed. Deployment processes can be modified. For example, if the deployed services for the current task node are HDFS, YARN, and impala, the default deployment services are DataNode, NodeManager, and ImpalaServer. If you need to modify deployment process information, the deployment processes can be DataNode, NodeManager, and ImpalaServerCoordinator or DataNode, NodeManager, and ImpalaServerExecutor. For details, see <a href="https://www.tencentcloud.com/document/product/589/98760?from_cn_redirect=1">Process Name Mapping Table</a>.</p>
         /// </summary>
-        [JsonProperty("ServiceNodeInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceNodeInfo")]
         public long?[] ServiceNodeInfo{ get; set; }
 
         /// <summary>
         /// <p>List of dispersed placement group IDs. Currently, only one ID can be specified.<br>This parameter can be obtained by calling the DisasterRecoverGroupId field in the response result of <a href="https://www.tencentcloud.com/document/product/213/17810?from_cn_redirect=1">DescribeDisasterRecoverGroups</a>.</p>
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
         /// <summary>
         /// <p>List of tags bound to nodes for the scale-out.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Resource type selected for the scale-out. Valid values: &quot;HOST&quot;, &quot;POD&quot;, and &quot;MNode&quot;. HOST indicates ordinary CVM resources, POD indicates resources provided by a TKE cluster or an EKS cluster, and MNode indicates fully managed resources.</p>
         /// </summary>
-        [JsonProperty("HardwareSourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareSourceType")]
         public string HardwareSourceType{ get; set; }
 
         /// <summary>
         /// <p>Pod-related resource information.</p>
         /// </summary>
-        [JsonProperty("PodSpecInfo")]
+        [Newtonsoft.Json.JsonProperty("PodSpecInfo")]
         public PodSpecInfo PodSpecInfo{ get; set; }
 
         /// <summary>
         /// <p>Machine group name selected for the ClickHouse cluster scale-out.</p>
         /// </summary>
-        [JsonProperty("ClickHouseClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClickHouseClusterName")]
         public string ClickHouseClusterName{ get; set; }
 
         /// <summary>
         /// <p>Machine group type selected for the ClickHouse cluster scale-out. Valid values: new (adds a group) and old (selects an existing group).</p>
         /// </summary>
-        [JsonProperty("ClickHouseClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClickHouseClusterType")]
         public string ClickHouseClusterType{ get; set; }
 
         /// <summary>
         /// <p>YARN node label specified for the scale-out.</p>
         /// </summary>
-        [JsonProperty("YarnNodeLabel")]
+        [Newtonsoft.Json.JsonProperty("YarnNodeLabel")]
         public string YarnNodeLabel{ get; set; }
 
         /// <summary>
         /// <p>Whether to start the service after a scale-out. Default value: false. Valid values:</p><li>true: yes</li><li>false: no</li>
         /// </summary>
-        [JsonProperty("EnableStartServiceFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableStartServiceFlag")]
         public bool? EnableStartServiceFlag{ get; set; }
 
         /// <summary>
         /// <p>Specification settings.</p>
         /// </summary>
-        [JsonProperty("ResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("ResourceSpec")]
         public NodeResourceSpec ResourceSpec{ get; set; }
 
         /// <summary>
         /// <p>AZ to which the instance belongs, for example, ap-guangzhou-1. This parameter can be obtained from the Zone field in the response of <a href="https://www.tencentcloud.com/document/product/213/15707?from_cn_redirect=1">DescribeZones</a>.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Subnet. The subnet used during cluster creation is selected by default.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Configuration group specified for the scale-out.</p>
         /// </summary>
-        [JsonProperty("ScaleOutServiceConfGroupsInfo")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutServiceConfGroupsInfo")]
         public ScaleOutServiceConfGroupsInfo[] ScaleOutServiceConfGroupsInfo{ get; set; }
 
         /// <summary>
         /// <p>Node flag information, which is currently only provided for the Terraform platform.</p>
         /// </summary>
-        [JsonProperty("NodeMarks")]
+        [Newtonsoft.Json.JsonProperty("NodeMarks")]
         public NodeMark NodeMarks{ get; set; }
 
         /// <summary>
         /// <p>Name of the compute group specified for the scale-out.</p>
         /// </summary>
-        [JsonProperty("WarehouseName")]
+        [Newtonsoft.Json.JsonProperty("WarehouseName")]
         public string WarehouseName{ get; set; }
 
         /// <summary>
         /// <p>Partition of a partition placement group.</p>
         /// </summary>
-        [JsonProperty("PartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("PartitionNumber")]
         public long? PartitionNumber{ get; set; }
 
 

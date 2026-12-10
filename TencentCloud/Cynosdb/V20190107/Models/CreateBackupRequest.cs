@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBackupRequest : AbstractModel
+    public class CreateBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Backup type. Available values: logic (logical backup); snapshot (physical backup).
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// Database to be backed up. This parameter is valid only when BackupType is logic.
         /// </summary>
-        [JsonProperty("BackupDatabases")]
+        [Newtonsoft.Json.JsonProperty("BackupDatabases")]
         public string[] BackupDatabases{ get; set; }
 
         /// <summary>
         /// Tables to be backed up. This parameter is valid only when BackupType is logic.
         /// </summary>
-        [JsonProperty("BackupTables")]
+        [Newtonsoft.Json.JsonProperty("BackupTables")]
         public DatabaseTables[] BackupTables{ get; set; }
 
         /// <summary>
         /// Alias name
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// 	Information sent to the safe
         /// </summary>
-        [JsonProperty("Vaults")]
+        [Newtonsoft.Json.JsonProperty("Vaults")]
         public CreateBackupVaultItem[] Vaults{ get; set; }
 
 

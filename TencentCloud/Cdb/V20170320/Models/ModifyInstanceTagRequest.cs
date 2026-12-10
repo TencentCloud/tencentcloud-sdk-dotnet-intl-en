@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceTagRequest : AbstractModel
+    public class ModifyInstanceTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Tags to add or modify. ReplaceTags or DeleteTags is mandatory to fill in one.
         /// </summary>
-        [JsonProperty("ReplaceTags")]
+        [Newtonsoft.Json.JsonProperty("ReplaceTags")]
         public TagInfo[] ReplaceTags{ get; set; }
 
         /// <summary>
         /// Tag to delete. ReplaceTags or DeleteTags is mandatory to fill in one.
         /// </summary>
-        [JsonProperty("DeleteTags")]
+        [Newtonsoft.Json.JsonProperty("DeleteTags")]
         public TagInfo[] DeleteTags{ get; set; }
 
 

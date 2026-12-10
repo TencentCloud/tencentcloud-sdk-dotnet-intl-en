@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTrackInfo : AbstractModel
+    public class AudioTrackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User input, limited to letters and digits, length not exceeding 20, non-repeating in the same channel.
         /// </summary>
-        [JsonProperty("TrackName")]
+        [Newtonsoft.Json.JsonProperty("TrackName")]
         public string TrackName{ get; set; }
 
         /// <summary>
         /// Audio encoding format, can only be `AAC` or `PASSTHROUGH`. Default is AAC.
         /// </summary>
-        [JsonProperty("AudioCodec")]
+        [Newtonsoft.Json.JsonProperty("AudioCodec")]
         public string AudioCodec{ get; set; }
 
         /// <summary>
         /// Audio bitrate.
         /// </summary>
-        [JsonProperty("AudioBitrate")]
+        [Newtonsoft.Json.JsonProperty("AudioBitrate")]
         public ulong? AudioBitrate{ get; set; }
 
         /// <summary>
         /// Audio sample rate.
         /// </summary>
-        [JsonProperty("AudioSampleRate")]
+        [Newtonsoft.Json.JsonProperty("AudioSampleRate")]
         public ulong? AudioSampleRate{ get; set; }
 
         /// <summary>
         /// Input Only the value defined in AttachedInputs.$.AudioSelectors.$.audioPidSelection.pid.
         /// </summary>
-        [JsonProperty("AudioSelectorName")]
+        [Newtonsoft.Json.JsonProperty("AudioSelectorName")]
         public string AudioSelectorName{ get; set; }
 
         /// <summary>
         /// Audio loudness configuration.
         /// </summary>
-        [JsonProperty("AudioNormalization")]
+        [Newtonsoft.Json.JsonProperty("AudioNormalization")]
         public AudioNormalizationSettings AudioNormalization{ get; set; }
 
         /// <summary>
         /// Additional audio mode and sound channel configuration.
         /// </summary>
-        [JsonProperty("AudioCodecDetails")]
+        [Newtonsoft.Json.JsonProperty("AudioCodecDetails")]
         public AudioCodecDetail AudioCodecDetails{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationRequest : AbstractModel
+    public class DeleteOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization ID (obtain from the DescribeOrganization API for querying organizations)
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
 

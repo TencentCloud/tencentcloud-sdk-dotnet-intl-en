@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataResponse : AbstractModel
+    public class DescribeDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Matchmaking statistics overview
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("OverviewData")]
+        [Newtonsoft.Json.JsonProperty("OverviewData")]
         public ReportOverviewData OverviewData{ get; set; }
 
         /// <summary>
         /// Trend data of the number of matchmaking requests
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TrendData")]
+        [Newtonsoft.Json.JsonProperty("TrendData")]
         public ReportTrendData TrendData{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

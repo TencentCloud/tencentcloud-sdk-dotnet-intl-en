@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ISAPIOutputData : AbstractModel
+    public class ISAPIOutputData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output parameter
         /// </summary>
-        [JsonProperty("OutputData")]
+        [Newtonsoft.Json.JsonProperty("OutputData")]
         public string OutputData{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL7CCRuleResponse : AbstractModel
+    public class CreateL7CCRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom layer-7 CC protection rule parameters. If custom CC protection rule is not enabled, an empty array will be returned.
         /// </summary>
-        [JsonProperty("RuleConfig")]
+        [Newtonsoft.Json.JsonProperty("RuleConfig")]
         public CCRuleConfig[] RuleConfig{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

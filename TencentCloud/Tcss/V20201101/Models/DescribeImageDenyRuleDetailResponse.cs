@@ -17,192 +17,190 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageDenyRuleDetailResponse : AbstractModel
+    public class DescribeImageDenyRuleDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule Type. RULE_RISK: Risk; RULE_PRIVILEGE: Privilege
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Number of Effective Images
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public long? EffectImageCount{ get; set; }
 
         /// <summary>
         /// Application to All Scanned Images. 0: Select All Images; 1: Custom Images
         /// </summary>
-        [JsonProperty("IsEffectAllImage")]
+        [Newtonsoft.Json.JsonProperty("IsEffectAllImage")]
         public long? IsEffectAllImage{ get; set; }
 
         /// <summary>
         /// Rule Effective Start Time
         /// </summary>
-        [JsonProperty("EffectTime")]
+        [Newtonsoft.Json.JsonProperty("EffectTime")]
         public string EffectTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Operator
         /// </summary>
-        [JsonProperty("OperationUin")]
+        [Newtonsoft.Json.JsonProperty("OperationUin")]
         public string OperationUin{ get; set; }
 
         /// <summary>
         /// Effective Status. IN_THE_TEST: Observing; IN_EFFECT: Effective
         /// </summary>
-        [JsonProperty("EffectStatus")]
+        [Newtonsoft.Json.JsonProperty("EffectStatus")]
         public string EffectStatus{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("RuleDescription")]
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
         public string RuleDescription{ get; set; }
 
         /// <summary>
         /// Enable Status. 0: Enabled; 1: Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Vulnerability. 0: Not Selected; 1: Selected
         /// </summary>
-        [JsonProperty("Vul")]
+        [Newtonsoft.Json.JsonProperty("Vul")]
         public long? Vul{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CVEIDSet")]
+        [Newtonsoft.Json.JsonProperty("CVEIDSet")]
         public string[] CVEIDSet{ get; set; }
 
         /// <summary>
         /// Component ID
         /// </summary>
-        [JsonProperty("ComponentSet")]
+        [Newtonsoft.Json.JsonProperty("ComponentSet")]
         public string[] ComponentSet{ get; set; }
 
         /// <summary>
         /// Vulnerability category
         /// </summary>
-        [JsonProperty("VulClassSet")]
+        [Newtonsoft.Json.JsonProperty("VulClassSet")]
         public string[] VulClassSet{ get; set; }
 
         /// <summary>
         /// Vulnerability level
         /// </summary>
-        [JsonProperty("VulLevelSet")]
+        [Newtonsoft.Json.JsonProperty("VulLevelSet")]
         public string[] VulLevelSet{ get; set; }
 
         /// <summary>
         /// vulnerability tag
         /// </summary>
-        [JsonProperty("VulLabelSet")]
+        [Newtonsoft.Json.JsonProperty("VulLabelSet")]
         public string[] VulLabelSet{ get; set; }
 
         /// <summary>
         /// Trojan. 0: Not Selected; 1: Selected
         /// </summary>
-        [JsonProperty("Virus")]
+        [Newtonsoft.Json.JsonProperty("Virus")]
         public long? Virus{ get; set; }
 
         /// <summary>
         /// Trojan MD5 List
         /// </summary>
-        [JsonProperty("VirusMD5Set")]
+        [Newtonsoft.Json.JsonProperty("VirusMD5Set")]
         public string[] VirusMD5Set{ get; set; }
 
         /// <summary>
         /// Trojan Level
         /// </summary>
-        [JsonProperty("VirusLevelSet")]
+        [Newtonsoft.Json.JsonProperty("VirusLevelSet")]
         public string[] VirusLevelSet{ get; set; }
 
         /// <summary>
         /// Virus name
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string[] VirusName{ get; set; }
 
         /// <summary>
         /// Sensitive Information. 0: Not Selected; 1: Selected
         /// </summary>
-        [JsonProperty("Risk")]
+        [Newtonsoft.Json.JsonProperty("Risk")]
         public long? Risk{ get; set; }
 
         /// <summary>
         /// Sensitivity Level
         /// </summary>
-        [JsonProperty("RiskLevelSet")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelSet")]
         public string[] RiskLevelSet{ get; set; }
 
         /// <summary>
         /// Sensitive Information Classification
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string[] RiskType{ get; set; }
 
         /// <summary>
         /// Privileged Startup. 0: Not Allowed; 1: Allowed
         /// </summary>
-        [JsonProperty("PrivilegeRun")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeRun")]
         public long? PrivilegeRun{ get; set; }
 
         /// <summary>
         /// Privilege type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivilegeDetail")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeDetail")]
         public string[] PrivilegeDetail{ get; set; }
 
         /// <summary>
         /// Image ID List
         /// </summary>
-        [JsonProperty("EffectImageSet")]
+        [Newtonsoft.Json.JsonProperty("EffectImageSet")]
         public string[] EffectImageSet{ get; set; }
 
         /// <summary>
         /// Effective After X Days
         /// </summary>
-        [JsonProperty("EffectDay")]
+        [Newtonsoft.Json.JsonProperty("EffectDay")]
         public ulong? EffectDay{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

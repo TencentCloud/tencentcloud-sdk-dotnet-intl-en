@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputMappingOption : AbstractModel
+    public class OutputMappingOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Batch.V20170312.Models
         /// `GLOBAL_WORKSPACE`: The workspace is the instance OS space..
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Workspace")]
+        [Newtonsoft.Json.JsonProperty("Workspace")]
         public string Workspace{ get; set; }
 
 

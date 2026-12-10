@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMNPVersionPreviewRequest : AbstractModel
+    public class ModifyMNPVersionPreviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program ID
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// 1 Set 2 Cancel
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public long? ActionType{ get; set; }
 
         /// <summary>
         /// Mini program version ID
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Path to the demo page
         /// </summary>
-        [JsonProperty("TestEntrancePath")]
+        [Newtonsoft.Json.JsonProperty("TestEntrancePath")]
         public string TestEntrancePath{ get; set; }
 
 

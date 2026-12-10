@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachDisksRequest : AbstractModel
+    public class AttachDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the EMR cluster.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID of the cloud disk to be mounted.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
@@ -41,49 +39,49 @@ namespace TencentCloud.Emr.V20190103.Models
         /// AUTO_RENEW: auto-renewal
         /// ALIGN_DEADLINE: automatic alignment with the expiration time
         /// </summary>
-        [JsonProperty("AlignType")]
+        [Newtonsoft.Json.JsonProperty("AlignType")]
         public string AlignType{ get; set; }
 
         /// <summary>
         /// ID list of the CVM instances to which disks are to be mounted.
         /// </summary>
-        [JsonProperty("CvmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
         /// Whether to mount newly purchased cloud disks.
         /// </summary>
-        [JsonProperty("CreateDisk")]
+        [Newtonsoft.Json.JsonProperty("CreateDisk")]
         public bool? CreateDisk{ get; set; }
 
         /// <summary>
         /// Specifications of newly purchased cloud disks.
         /// </summary>
-        [JsonProperty("DiskSpec")]
+        [Newtonsoft.Json.JsonProperty("DiskSpec")]
         public NodeSpecDiskV2 DiskSpec{ get; set; }
 
         /// <summary>
         /// Optional parameter. If this parameter is not passed, only the mounting operation is performed. If True is passed, the cloud disk is set to be terminated with the CVM upon successful mounting. This parameter is applicable only to pay-as-you-go cloud disks.
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// Name list of services that can be configured when a new disk is mounted.
         /// </summary>
-        [JsonProperty("SelectiveConfServices")]
+        [Newtonsoft.Json.JsonProperty("SelectiveConfServices")]
         public string[] SelectiveConfServices{ get; set; }
 
         /// <summary>
         /// Disk billing type. Valid values: 1 (monthly subscription) and 3 (committed use).
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// Disk committed use and purchase duration. Valid values: 12, 24, 36, 48, and 60.
         /// </summary>
-        [JsonProperty("UnderWriteDuration")]
+        [Newtonsoft.Json.JsonProperty("UnderWriteDuration")]
         public long? UnderWriteDuration{ get; set; }
 
 

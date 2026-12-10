@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOpsWorkflowsRequest : AbstractModel
+    public class DescribeOpsWorkflowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task Product Type Name List, separated by ','
         /// </summary>
-        [JsonProperty("ProductNameList")]
+        [Newtonsoft.Json.JsonProperty("ProductNameList")]
         public string ProductNameList{ get; set; }
 
         /// <summary>
         /// File ID list, separated by ','
         /// </summary>
-        [JsonProperty("FolderIdList")]
+        [Newtonsoft.Json.JsonProperty("FolderIdList")]
         public string FolderIdList{ get; set; }
 
         /// <summary>
         /// Workflow ID, separated by ','
         /// </summary>
-        [JsonProperty("WorkFlowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowIdList")]
         public string WorkFlowIdList{ get; set; }
 
         /// <summary>
         /// Workflow Name List, separated by ','
         /// </summary>
-        [JsonProperty("WorkFlowNameList")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowNameList")]
         public string WorkFlowNameList{ get; set; }
 
         /// <summary>
         /// Task Name List, separated by ','
         /// </summary>
-        [JsonProperty("TaskNameList")]
+        [Newtonsoft.Json.JsonProperty("TaskNameList")]
         public string TaskNameList{ get; set; }
 
         /// <summary>
         /// Task ID list, separated by ','
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string TaskIdList{ get; set; }
 
         /// <summary>
         /// Status List, separated by ','
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string StatusList{ get; set; }
 
         /// <summary>
         /// Person in Charge List, separated by ','
         /// </summary>
-        [JsonProperty("InChargeList")]
+        [Newtonsoft.Json.JsonProperty("InChargeList")]
         public string InChargeList{ get; set; }
 
         /// <summary>
         /// Page number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Page size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Sorting Item
         /// </summary>
-        [JsonProperty("SortItem")]
+        [Newtonsoft.Json.JsonProperty("SortItem")]
         public string SortItem{ get; set; }
 
         /// <summary>
         /// Sort Method, DESC or ASC
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public string SortType{ get; set; }
 
 

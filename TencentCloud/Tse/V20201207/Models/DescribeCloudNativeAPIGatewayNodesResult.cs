@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayNodesResult : AbstractModel
+    public class DescribeCloudNativeAPIGatewayNodesResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Retrieve the cloud native API gateway node list response result.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway node list.
         /// </summary>
-        [JsonProperty("NodeList")]
+        [Newtonsoft.Json.JsonProperty("NodeList")]
         public CloudNativeAPIGatewayNode[] NodeList{ get; set; }
 
 

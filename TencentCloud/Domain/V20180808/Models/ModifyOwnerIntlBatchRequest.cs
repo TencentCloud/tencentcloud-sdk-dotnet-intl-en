@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOwnerIntlBatchRequest : AbstractModel
+    public class ModifyOwnerIntlBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domains.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// The user ID.
         /// </summary>
-        [JsonProperty("ToUin")]
+        [Newtonsoft.Json.JsonProperty("ToUin")]
         public string ToUin{ get; set; }
 
         /// <summary>
         /// Whether to transfer the DNS service.
         /// </summary>
-        [JsonProperty("DnsTransfer")]
+        [Newtonsoft.Json.JsonProperty("DnsTransfer")]
         public bool? DnsTransfer{ get; set; }
 
 

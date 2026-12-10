@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedisNode : AbstractModel
+    public class RedisNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of keys on Redis nodes
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long? Keys{ get; set; }
 
         /// <summary>
         /// Slot distribution range for Redis node.  Value range:  0-5460.
         /// </summary>
-        [JsonProperty("Slot")]
+        [Newtonsoft.Json.JsonProperty("Slot")]
         public string Slot{ get; set; }
 
         /// <summary>
         /// Node sequence ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Node status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Node role
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
 

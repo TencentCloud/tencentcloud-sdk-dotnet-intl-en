@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportMediaKnowledgeTaskInput : AbstractModel
+    public class ImportMediaKnowledgeTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Large Model Understanding Template</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>List of knowledge base IDs. If left empty, the default knowledge base will be used.</p>
         /// </summary>
-        [JsonProperty("KnowledgeBaseIds")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBaseIds")]
         public string[] KnowledgeBaseIds{ get; set; }
 
 

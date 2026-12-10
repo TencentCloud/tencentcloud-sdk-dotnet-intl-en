@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupConfig : AbstractModel
+    public class BackupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Replication mode of secondary database 2. Value range: async, semi-sync
         /// </summary>
-        [JsonProperty("ReplicationMode")]
+        [Newtonsoft.Json.JsonProperty("ReplicationMode")]
         public string ReplicationMode{ get; set; }
 
         /// <summary>
         /// The canonical name of the second secondary availability zone, for example ap-shanghai-2
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Private IP address of secondary database 2
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Access port of secondary database 2
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public ulong? Vport{ get; set; }
 
 

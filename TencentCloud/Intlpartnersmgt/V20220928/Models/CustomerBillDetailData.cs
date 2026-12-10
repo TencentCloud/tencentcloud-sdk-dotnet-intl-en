@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerBillDetailData : AbstractModel
+    public class CustomerBillDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Distributor account.
         /// </summary>
-        [JsonProperty("PayerAccountId")]
+        [Newtonsoft.Json.JsonProperty("PayerAccountId")]
         public long? PayerAccountId{ get; set; }
 
         /// <summary>
         /// Sub-Customer account.
         /// </summary>
-        [JsonProperty("OwnerAccountId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountId")]
         public long? OwnerAccountId{ get; set; }
 
         /// <summary>
         /// Operator account.
         /// </summary>
-        [JsonProperty("OperatorAccountId")]
+        [Newtonsoft.Json.JsonProperty("OperatorAccountId")]
         public long? OperatorAccountId{ get; set; }
 
         /// <summary>
         /// Product name.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
@@ -55,178 +53,178 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// Pay-As-You-Go resources.
         /// Standard ri reserved instances.
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public string BillingMode{ get; set; }
 
         /// <summary>
         /// Project name.
         /// .
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Resource region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Resource availability zone.
         /// </summary>
-        [JsonProperty("AvailabilityZone")]
+        [Newtonsoft.Json.JsonProperty("AvailabilityZone")]
         public string AvailabilityZone{ get; set; }
 
         /// <summary>
         /// Instance id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Sub-Product name
         /// .
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// Settlement type.
         /// </summary>
-        [JsonProperty("TransactionType")]
+        [Newtonsoft.Json.JsonProperty("TransactionType")]
         public string TransactionType{ get; set; }
 
         /// <summary>
         /// Transaction flow id.
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// Settlement time.
         /// </summary>
-        [JsonProperty("TransactionTime")]
+        [Newtonsoft.Json.JsonProperty("TransactionTime")]
         public string TransactionTime{ get; set; }
 
         /// <summary>
         /// Resource start time.
         /// </summary>
-        [JsonProperty("UsageStartTime")]
+        [Newtonsoft.Json.JsonProperty("UsageStartTime")]
         public string UsageStartTime{ get; set; }
 
         /// <summary>
         /// Resource end time.
         /// </summary>
-        [JsonProperty("UsageEndTime")]
+        [Newtonsoft.Json.JsonProperty("UsageEndTime")]
         public string UsageEndTime{ get; set; }
 
         /// <summary>
         /// Component.
         /// </summary>
-        [JsonProperty("ComponentType")]
+        [Newtonsoft.Json.JsonProperty("ComponentType")]
         public string ComponentType{ get; set; }
 
         /// <summary>
         /// Component name.
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         public string ComponentName{ get; set; }
 
         /// <summary>
         /// Component list price.
         /// </summary>
-        [JsonProperty("ComponentListPrice")]
+        [Newtonsoft.Json.JsonProperty("ComponentListPrice")]
         public string ComponentListPrice{ get; set; }
 
         /// <summary>
         /// Price unit.
         /// </summary>
-        [JsonProperty("ComponentPriceMeasurementUnit")]
+        [Newtonsoft.Json.JsonProperty("ComponentPriceMeasurementUnit")]
         public string ComponentPriceMeasurementUnit{ get; set; }
 
         /// <summary>
         /// Component usage.
         /// </summary>
-        [JsonProperty("ComponentUsage")]
+        [Newtonsoft.Json.JsonProperty("ComponentUsage")]
         public string ComponentUsage{ get; set; }
 
         /// <summary>
         /// Component usage unit.
         /// </summary>
-        [JsonProperty("ComponentUsageUnit")]
+        [Newtonsoft.Json.JsonProperty("ComponentUsageUnit")]
         public string ComponentUsageUnit{ get; set; }
 
         /// <summary>
         /// Resource usage duration.
         /// </summary>
-        [JsonProperty("UsageDuration")]
+        [Newtonsoft.Json.JsonProperty("UsageDuration")]
         public string UsageDuration{ get; set; }
 
         /// <summary>
         /// duration unit.
         /// </summary>
-        [JsonProperty("DurationUnit")]
+        [Newtonsoft.Json.JsonProperty("DurationUnit")]
         public string DurationUnit{ get; set; }
 
         /// <summary>
         /// Total original price.
         /// Original cost = component list price * component usage * usage duration.
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public string OriginalCost{ get; set; }
 
         /// <summary>
         /// Currency.
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// = Total Amount After Discount - Voucher Deduction
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// Id identifier.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Product code
         /// </summary>
-        [JsonProperty("BusinessCode")]
+        [Newtonsoft.Json.JsonProperty("BusinessCode")]
         public string BusinessCode{ get; set; }
 
         /// <summary>
         /// Subproduct code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Component type code
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// Component code
         /// </summary>
-        [JsonProperty("ItemCode")]
+        [Newtonsoft.Json.JsonProperty("ItemCode")]
         public string ItemCode{ get; set; }
 
 

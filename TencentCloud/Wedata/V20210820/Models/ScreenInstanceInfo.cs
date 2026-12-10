@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenInstanceInfo : AbstractModel
+    public class ScreenInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistical Indicator 0: All Instances, 1: Current Day, 2: YesterdayNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CountTag")]
+        [Newtonsoft.Json.JsonProperty("CountTag")]
         public ulong? CountTag{ get; set; }
 
         /// <summary>
         /// Total numberNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// RunningNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RunningNum")]
+        [Newtonsoft.Json.JsonProperty("RunningNum")]
         public ulong? RunningNum{ get; set; }
 
         /// <summary>
         /// Pending Execution
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WaitRunningNum")]
+        [Newtonsoft.Json.JsonProperty("WaitRunningNum")]
         public ulong? WaitRunningNum{ get; set; }
 
         /// <summary>
         /// Wait for Upstream
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DependencyNum")]
+        [Newtonsoft.Json.JsonProperty("DependencyNum")]
         public ulong? DependencyNum{ get; set; }
 
         /// <summary>
         /// Waiting for Event
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WaitEventNum")]
+        [Newtonsoft.Json.JsonProperty("WaitEventNum")]
         public string WaitEventNum{ get; set; }
 
         /// <summary>
         /// Terminating
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StoppingNum")]
+        [Newtonsoft.Json.JsonProperty("StoppingNum")]
         public ulong? StoppingNum{ get; set; }
 
         /// <summary>
         /// SuccessNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SucceedNum")]
+        [Newtonsoft.Json.JsonProperty("SucceedNum")]
         public ulong? SucceedNum{ get; set; }
 
         /// <summary>
         /// Failed
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FailedNum")]
+        [Newtonsoft.Json.JsonProperty("FailedNum")]
         public ulong? FailedNum{ get; set; }
 
 

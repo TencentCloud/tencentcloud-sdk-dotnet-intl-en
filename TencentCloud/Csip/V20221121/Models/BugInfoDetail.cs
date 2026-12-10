@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BugInfoDetail : AbstractModel
+    public class BugInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// PocId Corresponding to Vulnerability
         /// </summary>
-        [JsonProperty("PatchId")]
+        [Newtonsoft.Json.JsonProperty("PatchId")]
         public string PatchId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// Vulnerability Severity: High, Middle, Low, Info.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// CVSS Score
         /// </summary>
-        [JsonProperty("CVSSScore")]
+        [Newtonsoft.Json.JsonProperty("CVSSScore")]
         public string CVSSScore{ get; set; }
 
         /// <summary>
         /// CVE ID
         /// </summary>
-        [JsonProperty("CVEId")]
+        [Newtonsoft.Json.JsonProperty("CVEId")]
         public string CVEId{ get; set; }
 
         /// <summary>
         /// Vulnerability tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// Vulnerability Type. 1: Web Application; 2: System Component Vulnerabilities; 3: Configuration Risk.
         /// </summary>
-        [JsonProperty("VULCategory")]
+        [Newtonsoft.Json.JsonProperty("VULCategory")]
         public ulong? VULCategory{ get; set; }
 
         /// <summary>
         /// Vulnerability Affected System
         /// </summary>
-        [JsonProperty("ImpactOs")]
+        [Newtonsoft.Json.JsonProperty("ImpactOs")]
         public string ImpactOs{ get; set; }
 
         /// <summary>
         /// Components affected by the vulnerability
         /// </summary>
-        [JsonProperty("ImpactCOMPENT")]
+        [Newtonsoft.Json.JsonProperty("ImpactCOMPENT")]
         public string ImpactCOMPENT{ get; set; }
 
         /// <summary>
         /// Vulnerability affected version
         /// </summary>
-        [JsonProperty("ImpactVersion")]
+        [Newtonsoft.Json.JsonProperty("ImpactVersion")]
         public string ImpactVersion{ get; set; }
 
         /// <summary>
         /// Link
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string Reference{ get; set; }
 
         /// <summary>
         /// Vulnerability description
         /// </summary>
-        [JsonProperty("VULDescribe")]
+        [Newtonsoft.Json.JsonProperty("VULDescribe")]
         public string VULDescribe{ get; set; }
 
         /// <summary>
         /// Fixing suggestion
         /// </summary>
-        [JsonProperty("Fix")]
+        [Newtonsoft.Json.JsonProperty("Fix")]
         public string Fix{ get; set; }
 
         /// <summary>
         /// Product Support Status, returned in real time.
         /// </summary>
-        [JsonProperty("ProSupport")]
+        [Newtonsoft.Json.JsonProperty("ProSupport")]
         public ulong? ProSupport{ get; set; }
 
         /// <summary>
         /// Published or Not. 0 for No, 1 for Yes.
         /// </summary>
-        [JsonProperty("IsPublish")]
+        [Newtonsoft.Json.JsonProperty("IsPublish")]
         public ulong? IsPublish{ get; set; }
 
         /// <summary>
         /// Release time.
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Vulnerability Subcategory
         /// </summary>
-        [JsonProperty("SubCategory")]
+        [Newtonsoft.Json.JsonProperty("SubCategory")]
         public string SubCategory{ get; set; }
 
 

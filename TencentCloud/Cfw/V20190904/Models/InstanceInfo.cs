@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// App ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC name
         /// </summary>
-        [JsonProperty("VPCName")]
+        [Newtonsoft.Json.JsonProperty("VPCName")]
         public string VPCName{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Asset type
         ///  3: CVM instance; 4: CLB instance; 5: ENI instance; 6: MySQL; 7: Redis; 8: NAT; 9: VPN; 10: ES; 11: MariaDB; 12: Kafka; 13: NATFW
         /// </summary>
-        [JsonProperty("InsType")]
+        [Newtonsoft.Json.JsonProperty("InsType")]
         public long? InsType{ get; set; }
 
         /// <summary>
         /// Public IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Private IP
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// Number of ports
         /// </summary>
-        [JsonProperty("PortNum")]
+        [Newtonsoft.Json.JsonProperty("PortNum")]
         public string PortNum{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities
         /// </summary>
-        [JsonProperty("LeakNum")]
+        [Newtonsoft.Json.JsonProperty("LeakNum")]
         public string LeakNum{ get; set; }
 
         /// <summary>
         /// 1: public network; 2: private network
         /// </summary>
-        [JsonProperty("InsSource")]
+        [Newtonsoft.Json.JsonProperty("InsSource")]
         public string InsSource{ get; set; }
 
         /// <summary>
         /// [a,b]
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ResourcePath")]
+        [Newtonsoft.Json.JsonProperty("ResourcePath")]
         public string[] ResourcePath{ get; set; }
 
 

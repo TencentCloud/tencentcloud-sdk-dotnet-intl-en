@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionArg : AbstractModel
+    public class FunctionArg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The claim protocol type (CPT) ID.
         /// </summary>
-        [JsonProperty("CptId")]
+        [Newtonsoft.Json.JsonProperty("CptId")]
         public ulong? CptId{ get; set; }
 
         /// <summary>
         /// The DID of the issuer.
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// The expiration time.
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// The claim.
         /// </summary>
-        [JsonProperty("ClaimJson")]
+        [Newtonsoft.Json.JsonProperty("ClaimJson")]
         public string ClaimJson{ get; set; }
 
 

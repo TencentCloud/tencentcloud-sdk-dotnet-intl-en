@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSubTasksData : AbstractModel
+    public class ListSubTasksData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subtask List
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public SubTaskData[] List{ get; set; }
 
         /// <summary>
         /// Subtask quantity
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

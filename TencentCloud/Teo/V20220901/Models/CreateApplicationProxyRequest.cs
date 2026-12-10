@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationProxyRequest : AbstractModel
+    public class CreateApplicationProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// When ProxyType=hostname, it indicates a domain name or subdomain.
         /// When ProxyType=instance, it indicates the proxy name.
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`ip`: Anycast IP;</li>
         /// <li>`domain`: CNAME.</li>
         /// </summary>
-        [JsonProperty("PlatType")]
+        [Newtonsoft.Json.JsonProperty("PlatType")]
         public string PlatType{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0: security off;</li>
         /// <li>1: Enable security.</li>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public long? SecurityType{ get; set; }
 
         /// <summary>
@@ -58,40 +56,40 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0: disable acceleration;</li>
         /// <li>1: Enable acceleration.</li>
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public long? AccelerateType{ get; set; }
 
         /// <summary>
         /// Layer 4 proxy mode. Valid values: <li>instance: instance mode.</li>Use default value instance if not specified.
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
         /// <summary>
         /// Session persistence duration. Value range: 30-3600. Unit: second.
         /// If this field is not specified, the default value '600' will be used.
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
         /// Ipv6 access configuration.
         /// Not specified means disabling Ipv6 access.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Rule details.
         /// If not specified, no rules are created.
         /// </summary>
-        [JsonProperty("ApplicationProxyRules")]
+        [Newtonsoft.Json.JsonProperty("ApplicationProxyRules")]
         public ApplicationProxyRule[] ApplicationProxyRules{ get; set; }
 
         /// <summary>
         /// Acceleration optimization configuration for the Chinese mainland. Not specified means disabling acceleration optimization for the Chinese mainland.
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainland AccelerateMainland{ get; set; }
 
 

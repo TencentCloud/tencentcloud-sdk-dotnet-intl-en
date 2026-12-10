@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIPStrategyRequest : AbstractModel
+    public class CreateIPStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique service ID.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Custom policy name.
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// Policy type. Valid values: WHITE (allowlist), BLACK (blocklist).
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// Policy details. Multiple IPs are separated with \n.
         /// </summary>
-        [JsonProperty("StrategyData")]
+        [Newtonsoft.Json.JsonProperty("StrategyData")]
         public string StrategyData{ get; set; }
 
 

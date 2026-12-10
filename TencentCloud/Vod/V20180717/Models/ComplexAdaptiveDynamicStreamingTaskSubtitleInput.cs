@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexAdaptiveDynamicStreamingTaskSubtitleInput : AbstractModel
+    public class ComplexAdaptiveDynamicStreamingTaskSubtitleInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subtitle ID. This subtitle must belong to the input main media of the adaptive bitrate task.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>YES: set as default subtitle;</li>
         /// <li>NO: not set as default subtitle (default value).</li>
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
 

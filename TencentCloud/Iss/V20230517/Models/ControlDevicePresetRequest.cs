@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDevicePresetRequest : AbstractModel
+    public class ControlDevicePresetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID (obtain from the channel query API DescribeDeviceChannel)
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Iss.V20230517.Models
         /// Set: preset position settings
         /// del: Delete preset position)
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// Preset position index (supports only index positions 1-10; an error is reported if exceeded)
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

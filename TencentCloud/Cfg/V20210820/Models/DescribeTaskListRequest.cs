@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskListRequest : AbstractModel
+    public class DescribeTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Experiment name
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// Tag key
         /// </summary>
-        [JsonProperty("TaskTag")]
+        [Newtonsoft.Json.JsonProperty("TaskTag")]
         public string[] TaskTag{ get; set; }
 
         /// <summary>
         /// Task status (1001: not started; 1002: in progress; 1003: paused; 1004: ended)
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// Start time, in fixed format: %Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("TaskStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskStartTime")]
         public string TaskStartTime{ get; set; }
 
         /// <summary>
         /// End time, in fixed format: %Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("TaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskEndTime")]
         public string TaskEndTime{ get; set; }
 
         /// <summary>
         /// Update time, in fixed format: %Y-%m-%d %H:%M:%S
         /// </summary>
-        [JsonProperty("TaskUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskUpdateTime")]
         public string TaskUpdateTime{ get; set; }
 
         /// <summary>
         /// Tag pair
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// Filtering criteria
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ActionFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Experiment ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong?[] TaskId{ get; set; }
 
         /// <summary>
         /// ID of the associated application for filtering
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string[] ApplicationId{ get; set; }
 
         /// <summary>
         /// Associated application for filtering
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string[] ApplicationName{ get; set; }
 
         /// <summary>
         /// Task status for filtering, supporting multiple states (1001: not started; 1002: in progress; 1003: paused; 1004: ended)
         /// </summary>
-        [JsonProperty("TaskStatusList")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusList")]
         public ulong?[] TaskStatusList{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ArchId")]
+        [Newtonsoft.Json.JsonProperty("ArchId")]
         public string ArchId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ArchName")]
+        [Newtonsoft.Json.JsonProperty("ArchName")]
         public string ArchName{ get; set; }
 
 

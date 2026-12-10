@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResumeSnapshotInstanceRequest : AbstractModel
+    public class ResumeSnapshotInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot policy IDs
         /// </summary>
-        [JsonProperty("SnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyId")]
         public string SnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// Snapshot file ID
         /// </summary>
-        [JsonProperty("SnapshotFileId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFileId")]
         public string SnapshotFileId{ get; set; }
 
         /// <summary>
         /// ID of the instance.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

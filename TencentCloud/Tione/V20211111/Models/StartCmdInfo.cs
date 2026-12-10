@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartCmdInfo : AbstractModel
+    public class StartCmdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Startup command.
         /// </summary>
-        [JsonProperty("StartCmd")]
+        [Newtonsoft.Json.JsonProperty("StartCmd")]
         public string StartCmd{ get; set; }
 
         /// <summary>
         /// Startup command for ps nodes.
         /// </summary>
-        [JsonProperty("PsStartCmd")]
+        [Newtonsoft.Json.JsonProperty("PsStartCmd")]
         public string PsStartCmd{ get; set; }
 
         /// <summary>
         /// Startup command for Worker nodes.
         /// </summary>
-        [JsonProperty("WorkerStartCmd")]
+        [Newtonsoft.Json.JsonProperty("WorkerStartCmd")]
         public string WorkerStartCmd{ get; set; }
 
 

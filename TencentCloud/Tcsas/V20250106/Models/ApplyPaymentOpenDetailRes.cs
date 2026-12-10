@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyPaymentOpenDetailRes : AbstractModel
+    public class ApplyPaymentOpenDetailRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Approval status. Valid values: 0: In progress; 10: Approved; 20: Rejected.</p>
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// <p>Application time.</p><p>Unit: Milliseconds.</p>
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public long? ApplyTime{ get; set; }
 
         /// <summary>
         /// <p>Approval time.</p><p>Unit: milliseconds.</p>
         /// </summary>
-        [JsonProperty("ApprovalTime")]
+        [Newtonsoft.Json.JsonProperty("ApprovalTime")]
         public long? ApprovalTime{ get; set; }
 
         /// <summary>
         /// <p>Approval note.</p>
         /// </summary>
-        [JsonProperty("ApprovalNote")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNote")]
         public string ApprovalNote{ get; set; }
 
         /// <summary>
         /// <p>Specifies whether to display the approval records. Valid values: 0: No; 1: Yes.</p>
         /// </summary>
-        [JsonProperty("ApprovalShow")]
+        [Newtonsoft.Json.JsonProperty("ApprovalShow")]
         public long? ApprovalShow{ get; set; }
 
         /// <summary>
         /// <p>Specifies whether the activation of mini program payment can be requested again. Valid values: 0: No; 1: Yes.</p>
         /// </summary>
-        [JsonProperty("ApplyShow")]
+        [Newtonsoft.Json.JsonProperty("ApplyShow")]
         public long? ApplyShow{ get; set; }
 
 

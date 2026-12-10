@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleAction : AbstractModel
+    public class RuleAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forward action execution sequence. Must be unique and in ascending order. Value range: 1-50000.
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
@@ -40,43 +38,43 @@ namespace TencentCloud.Alb.V20251030.Models
         /// RemoveHeader: Delete HTTP Header.
         /// The forward action must include one of TargetGroup, Redirect, or FixedResponse, and the execution order must be placed last.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Fixed response content configuration.
         /// </summary>
-        [JsonProperty("FixedResponseConfig")]
+        [Newtonsoft.Json.JsonProperty("FixedResponseConfig")]
         public FixedResponseInfo FixedResponseConfig{ get; set; }
 
         /// <summary>
         /// Insert HTTP Header configuration.
         /// </summary>
-        [JsonProperty("InsertHeaderConfig")]
+        [Newtonsoft.Json.JsonProperty("InsertHeaderConfig")]
         public InsertHTTPHeaderInfo InsertHeaderConfig{ get; set; }
 
         /// <summary>
         /// Redirection configuration. Except for HttpCode, other configuration cannot all use default values.
         /// </summary>
-        [JsonProperty("RedirectConfig")]
+        [Newtonsoft.Json.JsonProperty("RedirectConfig")]
         public HTTPRedirectInfo RedirectConfig{ get; set; }
 
         /// <summary>
         /// Delete HTTP Header configuration.
         /// </summary>
-        [JsonProperty("RemoveHeaderConfig")]
+        [Newtonsoft.Json.JsonProperty("RemoveHeaderConfig")]
         public RemoveHTTPHeaderInfo RemoveHeaderConfig{ get; set; }
 
         /// <summary>
         /// Rewrite the configuration.
         /// </summary>
-        [JsonProperty("RewriteConfig")]
+        [Newtonsoft.Json.JsonProperty("RewriteConfig")]
         public HTTPRewriteInfo RewriteConfig{ get; set; }
 
         /// <summary>
         /// Forwarding target group configuration.
         /// </summary>
-        [JsonProperty("TargetGroupConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupConfig")]
         public TargetGroupConfig TargetGroupConfig{ get; set; }
 
 

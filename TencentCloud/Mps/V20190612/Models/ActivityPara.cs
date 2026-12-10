@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivityPara : AbstractModel
+    public class ActivityPara : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Video transcoding task</p>
         /// </summary>
-        [JsonProperty("TranscodeTask")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTask")]
         public TranscodeTaskInput TranscodeTask{ get; set; }
 
         /// <summary>
         /// <p>Video-to-GIF task</p>
         /// </summary>
-        [JsonProperty("AnimatedGraphicTask")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTask")]
         public AnimatedGraphicTaskInput AnimatedGraphicTask{ get; set; }
 
         /// <summary>
         /// <p>Video time point screenshot task</p>
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTask")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTask")]
         public SnapshotByTimeOffsetTaskInput SnapshotByTimeOffsetTask{ get; set; }
 
         /// <summary>
         /// <p>Video sampling screenshot task</p>
         /// </summary>
-        [JsonProperty("SampleSnapshotTask")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTask")]
         public SampleSnapshotTaskInput SampleSnapshotTask{ get; set; }
 
         /// <summary>
         /// <p>Video image sprite task</p>
         /// </summary>
-        [JsonProperty("ImageSpriteTask")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTask")]
         public ImageSpriteTaskInput ImageSpriteTask{ get; set; }
 
         /// <summary>
         /// <p>Adaptive bitrate streaming task</p>
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTask")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTask")]
         public AdaptiveDynamicStreamingTaskInput AdaptiveDynamicStreamingTask{ get; set; }
 
         /// <summary>
         /// <p>Video content review task</p>
         /// </summary>
-        [JsonProperty("AiContentReviewTask")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
         /// <p>Video content analysis task</p>
         /// </summary>
-        [JsonProperty("AiAnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
         /// <p>Video content recognition task</p>
         /// </summary>
-        [JsonProperty("AiRecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTask")]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
         /// <p>Media quality inspection task</p>
         /// </summary>
-        [JsonProperty("QualityControlTask")]
+        [Newtonsoft.Json.JsonProperty("QualityControlTask")]
         public AiQualityControlTaskInput QualityControlTask{ get; set; }
 
         /// <summary>
         /// <p>Conditional judgment of the task.</p>
         /// </summary>
-        [JsonProperty("ExecRulesTask")]
+        [Newtonsoft.Json.JsonProperty("ExecRulesTask")]
         public ExecRulesTask ExecRulesTask{ get; set; }
 
         /// <summary>
         /// <p>Smart subtitle task.</p>
         /// </summary>
-        [JsonProperty("SmartSubtitlesTask")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitlesTask")]
         public SmartSubtitlesTaskInput SmartSubtitlesTask{ get; set; }
 
         /// <summary>
         /// <p>Intelligent erasure task</p>
         /// </summary>
-        [JsonProperty("SmartEraseTask")]
+        [Newtonsoft.Json.JsonProperty("SmartEraseTask")]
         public SmartEraseTaskInput SmartEraseTask{ get; set; }
 
         /// <summary>
         /// <p>AI Dubbing task.</p>
         /// </summary>
-        [JsonProperty("AIDubbingTask")]
+        [Newtonsoft.Json.JsonProperty("AIDubbingTask")]
         public AIDubbingTaskInput AIDubbingTask{ get; set; }
 
 

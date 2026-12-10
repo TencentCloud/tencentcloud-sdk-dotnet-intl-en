@@ -17,36 +17,46 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetaOwner : AbstractModel
+    public class MetaOwner : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metadata name (full name): catalog.schema.table
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Owner type: User
         /// </summary>
-        [JsonProperty("OwnerType")]
+        [Newtonsoft.Json.JsonProperty("OwnerType")]
         public string OwnerType{ get; set; }
 
         /// <summary>
         /// Owner: Unique ID (uin)
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Owner name.
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
+
+        /// <summary>
+        /// Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
+        public string CatalogSource{ get; set; }
+
+        /// <summary>
+        /// Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
+        public string ConnectionId{ get; set; }
 
 
         /// <summary>
@@ -58,6 +68,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "OwnerType", this.OwnerType);
             this.SetParamSimple(map, prefix + "Owner", this.Owner);
             this.SetParamSimple(map, prefix + "OwnerName", this.OwnerName);
+            this.SetParamSimple(map, prefix + "CatalogSource", this.CatalogSource);
+            this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
         }
     }
 }

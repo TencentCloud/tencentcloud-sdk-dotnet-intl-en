@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReserveIpAddressesRequest : AbstractModel
+    public class DeleteReserveIpAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the VPC.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// List of reserved private IP addresses.
         /// </summary>
-        [JsonProperty("ReserveIpIds")]
+        [Newtonsoft.Json.JsonProperty("ReserveIpIds")]
         public string[] ReserveIpIds{ get; set; }
 
 

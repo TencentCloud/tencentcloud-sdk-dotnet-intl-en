@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveTargetsFromTargetGroupRequest : AbstractModel
+    public class RemoveTargetsFromTargetGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target group ID. The format is `lbtg-` followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// List of backend services to remove from the target group. A single request can remove up to **50** backend services.
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public TargetToRemove[] Targets{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false** (default): Send a normal request and directly remove the backend service. 
         /// - **true**: Send a preview request to check whether the parameters, format, and service limits for removing the backend service meet the requirements.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

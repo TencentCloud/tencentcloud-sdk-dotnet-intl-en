@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndSendClientInvitationMailRequest : AbstractModel
+    public class CreateAndSendClientInvitationMailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Email address that receives the customer invitation link.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// Client: customer.
         /// SubAgent: second-level reseller.
         /// </summary>
-        [JsonProperty("InvitationRole")]
+        [Newtonsoft.Json.JsonProperty("InvitationRole")]
         public string InvitationRole{ get; set; }
 
         /// <summary>
         /// Specifies the application material.
         /// Note: this field takes effect only in the scenario of inviting a second-level reseller.
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
 

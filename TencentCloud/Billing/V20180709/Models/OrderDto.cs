@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderDto : AbstractModel
+    public class OrderDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Column")]
+        [Newtonsoft.Json.JsonProperty("Column")]
         public string Column{ get; set; }
 
         /// <summary>
         /// whether in ascending order
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Asc")]
+        [Newtonsoft.Json.JsonProperty("Asc")]
         public bool? Asc{ get; set; }
 
 

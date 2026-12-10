@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosBucketBillingInfo : AbstractModel
+    public class CosBucketBillingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Nickname</p>
         /// </summary>
-        [JsonProperty("OwnerNickName")]
+        [Newtonsoft.Json.JsonProperty("OwnerNickName")]
         public string OwnerNickName{ get; set; }
 
         /// <summary>
         /// <p>Number of buckets</p>
         /// </summary>
-        [JsonProperty("BucketCount")]
+        [Newtonsoft.Json.JsonProperty("BucketCount")]
         public ulong? BucketCount{ get; set; }
 
         /// <summary>
         /// <p>0 Not purchased 1 Purchased separately 2 Shared</p>
         /// </summary>
-        [JsonProperty("BuyStatus")]
+        [Newtonsoft.Json.JsonProperty("BuyStatus")]
         public ulong? BuyStatus{ get; set; }
 
         /// <summary>
         /// <p>Shared account appid.</p>
         /// </summary>
-        [JsonProperty("ShareFromAppId")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppId")]
         public ulong? ShareFromAppId{ get; set; }
 
         /// <summary>
         /// <p>uin of the shared account</p>
         /// </summary>
-        [JsonProperty("ShareFromUin")]
+        [Newtonsoft.Json.JsonProperty("ShareFromUin")]
         public string ShareFromUin{ get; set; }
 
         /// <summary>
         /// <p>Shared account nickname</p>
         /// </summary>
-        [JsonProperty("ShareFromNickName")]
+        [Newtonsoft.Json.JsonProperty("ShareFromNickName")]
         public string ShareFromNickName{ get; set; }
 
         /// <summary>
         /// <p>Number of monitored buckets</p>
         /// </summary>
-        [JsonProperty("MonitorBucketCount")]
+        [Newtonsoft.Json.JsonProperty("MonitorBucketCount")]
         public ulong? MonitorBucketCount{ get; set; }
 
         /// <summary>
         /// <p>0: disable; 1: enable</p>
         /// </summary>
-        [JsonProperty("IsAutoMonitor")]
+        [Newtonsoft.Json.JsonProperty("IsAutoMonitor")]
         public ulong? IsAutoMonitor{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable the allowlist log feature</p>
         /// </summary>
-        [JsonProperty("LogFeatureWhitelist")]
+        [Newtonsoft.Json.JsonProperty("LogFeatureWhitelist")]
         public bool? LogFeatureWhitelist{ get; set; }
 
         /// <summary>
         /// <p>Existence of new postpaid orders</p>
         /// </summary>
-        [JsonProperty("IsHaveNewPostOrder")]
+        [Newtonsoft.Json.JsonProperty("IsHaveNewPostOrder")]
         public bool? IsHaveNewPostOrder{ get; set; }
 
         /// <summary>
         /// <p>Existence of legacy postpaid orders</p>
         /// </summary>
-        [JsonProperty("IsHaveOldPostOrder")]
+        [Newtonsoft.Json.JsonProperty("IsHaveOldPostOrder")]
         public bool? IsHaveOldPostOrder{ get; set; }
 
         /// <summary>
         /// <p>Postpaid Product List</p>
         /// </summary>
-        [JsonProperty("PostProductList")]
+        [Newtonsoft.Json.JsonProperty("PostProductList")]
         public long?[] PostProductList{ get; set; }
 
         /// <summary>
         /// <p>Default sampling rate for newly-added buckets under this AppId, unit: ratio from 0 to 1</p><p>Value range: [0.001, 1]</p>
         /// </summary>
-        [JsonProperty("DefaultSampleRate")]
+        [Newtonsoft.Json.JsonProperty("DefaultSampleRate")]
         public float? DefaultSampleRate{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a whitelist, used only to control the frontend range and accuracy</p>
         /// </summary>
-        [JsonProperty("BucketSamplingRateWhitelist")]
+        [Newtonsoft.Json.JsonProperty("BucketSamplingRateWhitelist")]
         public bool? BucketSamplingRateWhitelist{ get; set; }
 
 

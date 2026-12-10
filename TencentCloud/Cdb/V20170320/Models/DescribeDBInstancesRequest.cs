@@ -17,227 +17,225 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstancesRequest : AbstractModel
+    public class DescribeDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Instance type. Valid values: 1 - Primary instance, 2 - Disaster recovery instance, 3 - Read-only instance.</p>
         /// </summary>
-        [JsonProperty("InstanceTypes")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypes")]
         public ulong?[] InstanceTypes{ get; set; }
 
         /// <summary>
         /// <p>Private IP address of the instance.</p>
         /// </summary>
-        [JsonProperty("Vips")]
+        [Newtonsoft.Json.JsonProperty("Vips")]
         public string[] Vips{ get; set; }
 
         /// <summary>
         /// <p>Instance status. Valid values:<br>0 - Creating<br>1 - Running<br>4 - Isolation operation in progress<br>5 - Isolated (can be restored from the Recycle Bin)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong?[] Status{ get; set; }
 
         /// <summary>
         /// <p>Offset. Default value is 0.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Number of items returned per request. Default value: 20. Maximum value: 2000.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Security group ID. When using security group ID as the filter condition, the WithSecurityGroup parameter needs to be specified as 1.</p>
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// <p>Payment type. Valid values: 0 - yearly/monthly subscription; 1 - bill by hour.</p>
         /// </summary>
-        [JsonProperty("PayTypes")]
+        [Newtonsoft.Json.JsonProperty("PayTypes")]
         public ulong?[] PayTypes{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// <p>Instance task status, possible values:<br>0 - No tasks<br>1 - Upgrading<br>2 - Data import in progress<br>3 - Enabling Slave<br>4 - Enabling public network access<br>5 - Batch operation in progress<br>6 - Rolling back<br>7 - Disabling public network access<br>8 - Password change in progress<br>9 - Renaming instance<br>10 - Restarting<br>12 - Self-built migration in progress<br>13 - Deleting database table<br>14 - Disaster recovery instance creation sync in progress<br>15 - Upgrade pending switch<br>16 - Upgrade and switch in progress<br>17 - Switch completed<br>19 - Parameter setting pending execution<br>34 - Node in-place upgrade to be executed</p>
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong?[] TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>Database engine version of the instance. Possible values: 5.1, 5.5, 5.6, and 5.7.</p>
         /// </summary>
-        [JsonProperty("EngineVersions")]
+        [Newtonsoft.Json.JsonProperty("EngineVersions")]
         public string[] EngineVersions{ get; set; }
 
         /// <summary>
         /// <p>VPC ID.</p>
         /// </summary>
-        [JsonProperty("VpcIds")]
+        [Newtonsoft.Json.JsonProperty("VpcIds")]
         public ulong?[] VpcIds{ get; set; }
 
         /// <summary>
         /// <p>Availability zone ID.</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public ulong?[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID.</p>
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public ulong?[] SubnetIds{ get; set; }
 
         /// <summary>
         /// <p>Whether to set the lock flag. Available values: 0 - not lock, 1 - lock. Default is 0.</p>
         /// </summary>
-        [JsonProperty("CdbErrors")]
+        [Newtonsoft.Json.JsonProperty("CdbErrors")]
         public long?[] CdbErrors{ get; set; }
 
         /// <summary>
         /// <p>Sorting field of the returned result set. Currently supports: "instanceId", "instanceName", "createTime", and "deadlineTime".</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// <p>Sorting method of the returned result set. Valid values: "ASC" - ascending order; "DESC" - descending order. The default is "DESC".</p>
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// <p>Whether to use security group ID as the filter condition.<br>Description: 0 indicates no, 1 indicates yes.</p>
         /// </summary>
-        [JsonProperty("WithSecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("WithSecurityGroup")]
         public long? WithSecurityGroup{ get; set; }
 
         /// <summary>
         /// <p>Whether the exclusive cluster detail is included. Value range: 0 - not contained, 1 - contained.</p>
         /// </summary>
-        [JsonProperty("WithExCluster")]
+        [Newtonsoft.Json.JsonProperty("WithExCluster")]
         public long? WithExCluster{ get; set; }
 
         /// <summary>
         /// <p>Dedicated cluster ID.</p>
         /// </summary>
-        [JsonProperty("ExClusterId")]
+        [Newtonsoft.Json.JsonProperty("ExClusterId")]
         public string ExClusterId{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Initialization flag. Valid values: 0 - uninitialized, 1 - initialized.</p>
         /// </summary>
-        [JsonProperty("InitFlag")]
+        [Newtonsoft.Json.JsonProperty("InitFlag")]
         public long? InitFlag{ get; set; }
 
         /// <summary>
         /// <p>Whether the corresponding instance in the disaster recovery relationship is included. Valid values: 0 - excluding, 1 - included. Default value: 1. If pulling the primary instance, the data of the disaster recovery relationship is in the DrInfo field. If pulling the disaster recovery instance, the data of the disaster recovery relationship is in the MasterInfo field. The disaster recovery relationship only contains partial basic data. Detailed data must be pulled manually via the interface.</p>
         /// </summary>
-        [JsonProperty("WithDr")]
+        [Newtonsoft.Json.JsonProperty("WithDr")]
         public long? WithDr{ get; set; }
 
         /// <summary>
         /// <p>Whether it contains read-only instances. Valid values: 0 - does not include, 1 - includes. Default value is 1.</p>
         /// </summary>
-        [JsonProperty("WithRo")]
+        [Newtonsoft.Json.JsonProperty("WithRo")]
         public long? WithRo{ get; set; }
 
         /// <summary>
         /// <p>Whether the primary instance is included. Valid values: 0 - does not include, 1 - includes. Default value is 1.</p>
         /// </summary>
-        [JsonProperty("WithMaster")]
+        [Newtonsoft.Json.JsonProperty("WithMaster")]
         public long? WithMaster{ get; set; }
 
         /// <summary>
         /// <p>Placement group ID list.</p>
         /// </summary>
-        [JsonProperty("DeployGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupIds")]
         public string[] DeployGroupIds{ get; set; }
 
         /// <summary>
         /// <p>Filter by tag key.</p>
         /// </summary>
-        [JsonProperty("TagKeysForSearch")]
+        [Newtonsoft.Json.JsonProperty("TagKeysForSearch")]
         public string[] TagKeysForSearch{ get; set; }
 
         /// <summary>
         /// <p>Financial Enclosure ID.</p>
         /// </summary>
-        [JsonProperty("CageIds")]
+        [Newtonsoft.Json.JsonProperty("CageIds")]
         public string[] CageIds{ get; set; }
 
         /// <summary>
         /// <p>Tag value</p>
         /// </summary>
-        [JsonProperty("TagValues")]
+        [Newtonsoft.Json.JsonProperty("TagValues")]
         public string[] TagValues{ get; set; }
 
         /// <summary>
         /// <p>Character type VPC ID</p>
         /// </summary>
-        [JsonProperty("UniqueVpcIds")]
+        [Newtonsoft.Json.JsonProperty("UniqueVpcIds")]
         public string[] UniqueVpcIds{ get; set; }
 
         /// <summary>
         /// <p>VPC character type subnetId</p>
         /// </summary>
-        [JsonProperty("UniqSubnetIds")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetIds")]
         public string[] UniqSubnetIds{ get; set; }
 
         /// <summary>
         /// <p>Tag key value<br>Please note, tags of the instance being created are unable to query.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Database proxy IP.</p>
         /// </summary>
-        [JsonProperty("ProxyVips")]
+        [Newtonsoft.Json.JsonProperty("ProxyVips")]
         public string[] ProxyVips{ get; set; }
 
         /// <summary>
         /// <p>Database proxy ID.</p>
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
         /// <summary>
         /// <p>Database engine type. Valid values: InnoDB, RocksDB.</p>
         /// </summary>
-        [JsonProperty("EngineTypes")]
+        [Newtonsoft.Json.JsonProperty("EngineTypes")]
         public string[] EngineTypes{ get; set; }
 
         /// <summary>
         /// <p>Whether to obtain the Cluster Edition instance node information. Valid values: true or false. The default value is false.</p>
         /// </summary>
-        [JsonProperty("QueryClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("QueryClusterInfo")]
         public bool? QueryClusterInfo{ get; set; }
 
 

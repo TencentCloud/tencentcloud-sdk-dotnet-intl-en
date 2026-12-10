@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionMatch : AbstractModel
+    public class VersionMatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function version name
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// Header method:
         /// Enter "invoke.headers.User" for `key` and pass in `RoutingKey:{"User":"value"}` when invoking a function through `invoke` for invocation based on rule matching
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// range: range match
         /// exact: exact string match
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// Rule requirements for exact match:
         /// Exact string match
         /// </summary>
-        [JsonProperty("Expression")]
+        [Newtonsoft.Json.JsonProperty("Expression")]
         public string Expression{ get; set; }
 
 

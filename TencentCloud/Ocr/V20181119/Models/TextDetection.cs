@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextDetection : AbstractModel
+    public class TextDetection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recognized text line content.
         /// </summary>
-        [JsonProperty("DetectedText")]
+        [Newtonsoft.Json.JsonProperty("DetectedText")]
         public string DetectedText{ get; set; }
 
         /// <summary>
         /// Confidence. Value range: 0–100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// Text line coordinates, which are represented as 4 vertex coordinates.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Coord[] Polygon{ get; set; }
 
         /// <summary>
         /// Extended field.
         /// The paragraph information `Parag` returned by the `GeneralBasicOcr` API contains `ParagNo`.
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// Pixel coordinates of the text line in the image after rotation correction, which is in the format of `(X-coordinate of top-left point, Y-coordinate of top-left point, width, height)`.
         /// </summary>
-        [JsonProperty("ItemPolygon")]
+        [Newtonsoft.Json.JsonProperty("ItemPolygon")]
         public ItemCoord ItemPolygon{ get; set; }
 
         /// <summary>
         /// Information about a character, including the character itself and its confidence. Supported APIs: `GeneralBasicOCR`, `GeneralAccurateOCR`
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public DetectedWords[] Words{ get; set; }
 
         /// <summary>
         /// Coordinates of a word’s four corners on the input image. Supported APIs: `GeneralBasicOCR`, `GeneralAccurateOCR`
         /// </summary>
-        [JsonProperty("WordCoordPoint")]
+        [Newtonsoft.Json.JsonProperty("WordCoordPoint")]
         public DetectedWordCoordPoint[] WordCoordPoint{ get; set; }
 
 

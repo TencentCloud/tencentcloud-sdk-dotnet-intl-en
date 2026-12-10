@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecLogJoinInfo : AbstractModel
+    public class SecLogJoinInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of connected general nodes
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Number of connected super nodes
         /// </summary>
-        [JsonProperty("SuperNodeCount")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCount")]
         public ulong? SuperNodeCount{ get; set; }
 
         /// <summary>
         /// Whether it is accessed. Valid values: `true` (accessed); `false` (not accessed).
         /// </summary>
-        [JsonProperty("IsJoined")]
+        [Newtonsoft.Json.JsonProperty("IsJoined")]
         public bool? IsJoined{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// K8s API: "k8s_api"
         /// )
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// Number of accessed clusters.
         /// </summary>
-        [JsonProperty("ClusterCount")]
+        [Newtonsoft.Json.JsonProperty("ClusterCount")]
         public ulong? ClusterCount{ get; set; }
 
 

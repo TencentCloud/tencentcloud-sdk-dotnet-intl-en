@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLLMSdkAccessRequest : AbstractModel
+    public class DeleteLLMSdkAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id of the application to delete
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

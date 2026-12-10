@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamDesc : AbstractModel
+    public class ParamDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// Current parameter value
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Previously set value, which is the same as `value` after the parameter takes effect.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SetValue")]
+        [Newtonsoft.Json.JsonProperty("SetValue")]
         public string SetValue{ get; set; }
 
         /// <summary>
         /// Default value
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// Parameter constraint
         /// </summary>
-        [JsonProperty("Constraint")]
+        [Newtonsoft.Json.JsonProperty("Constraint")]
         public ParamConstraint Constraint{ get; set; }
 
         /// <summary>
         /// Whether a value has been set. false: no, true: yes
         /// </summary>
-        [JsonProperty("HaveSetValue")]
+        [Newtonsoft.Json.JsonProperty("HaveSetValue")]
         public bool? HaveSetValue{ get; set; }
 
         /// <summary>
         /// Whether restart is required. false: no;
         /// true: yes.
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
 

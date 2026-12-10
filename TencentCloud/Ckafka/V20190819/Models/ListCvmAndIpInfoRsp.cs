@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCvmAndIpInfoRsp : AbstractModel
+    public class ListCvmAndIpInfoRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cvm and IP list.
         /// </summary>
-        [JsonProperty("CvmList")]
+        [Newtonsoft.Json.JsonProperty("CvmList")]
         public CvmAndIpInfo[] CvmList{ get; set; }
 
         /// <summary>
         /// Specifies the instance data volume.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

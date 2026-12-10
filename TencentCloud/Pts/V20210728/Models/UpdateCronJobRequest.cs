@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCronJobRequest : AbstractModel
+    public class UpdateCronJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Cron job ID.
         /// </summary>
-        [JsonProperty("CronJobId")]
+        [Newtonsoft.Json.JsonProperty("CronJobId")]
         public string CronJobId{ get; set; }
 
         /// <summary>
         /// Note.
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// Cron expression.
         /// </summary>
-        [JsonProperty("CronExpression")]
+        [Newtonsoft.Json.JsonProperty("CronExpression")]
         public string CronExpression{ get; set; }
 
         /// <summary>
         /// Execution frequency type: 1, execute once only; 2, Daily; 3, Weekly; 4, Advanced mode using cron expression.
         /// </summary>
-        [JsonProperty("FrequencyType")]
+        [Newtonsoft.Json.JsonProperty("FrequencyType")]
         public long? FrequencyType{ get; set; }
 
         /// <summary>
         /// Cron job Name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Scenario ID.
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
         /// Scenario name.
         /// </summary>
-        [JsonProperty("ScenarioName")]
+        [Newtonsoft.Json.JsonProperty("ScenarioName")]
         public string ScenarioName{ get; set; }
 
         /// <summary>
         /// Cron job Initiator.
         /// </summary>
-        [JsonProperty("JobOwner")]
+        [Newtonsoft.Json.JsonProperty("JobOwner")]
         public string JobOwner{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Notice ID.
         /// </summary>
-        [JsonProperty("NoticeId")]
+        [Newtonsoft.Json.JsonProperty("NoticeId")]
         public string NoticeId{ get; set; }
 
 

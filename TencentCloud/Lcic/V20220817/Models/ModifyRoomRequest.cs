@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoomRequest : AbstractModel
+    public class ModifyRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The room ID.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The room start time (Unix timestamp).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// The room end time (Unix timestamp).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// The user ID of the teacher. User IDs are returned by the user registration APIs.
         /// </summary>
-        [JsonProperty("TeacherId")]
+        [Newtonsoft.Json.JsonProperty("TeacherId")]
         public string TeacherId{ get; set; }
 
         /// <summary>
         /// The room name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The resolution. Valid values: 1: SD; 2: HD; 3: FHD.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public ulong? Resolution{ get; set; }
 
         /// <summary>
         /// The maximum number of mic-on users (excluding the teacher). Value range: 0-16.
         /// </summary>
-        [JsonProperty("MaxMicNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxMicNumber")]
         public ulong? MaxMicNumber{ get; set; }
 
         /// <summary>
         /// Whether to automatically turn the mic on when a user enters the room. Valid values: 0: No (default value); 1: Yes.
         /// </summary>
-        [JsonProperty("AutoMic")]
+        [Newtonsoft.Json.JsonProperty("AutoMic")]
         public ulong? AutoMic{ get; set; }
 
         /// <summary>
         /// Whether to enable the high audio quality mode. Valid values: 0: No (default value); 1: Yes.
         /// </summary>
-        [JsonProperty("AudioQuality")]
+        [Newtonsoft.Json.JsonProperty("AudioQuality")]
         public ulong? AudioQuality{ get; set; }
 
         /// <summary>
         /// The room subtype. Valid values: videodoc: Document + Video; video: Video only; coteaching: Dual-teacher.
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// Whether to disable auto recording. Valid values: 0: No (default); 1: Yes. If this parameter is 0, recording will start when the class starts and stops when the class ends.
         /// </summary>
-        [JsonProperty("DisableRecord")]
+        [Newtonsoft.Json.JsonProperty("DisableRecord")]
         public ulong? DisableRecord{ get; set; }
 
         /// <summary>
         /// The user IDs of the teacher assistants. User IDs are returned by the user registration APIs.
         /// </summary>
-        [JsonProperty("Assistants")]
+        [Newtonsoft.Json.JsonProperty("Assistants")]
         public string[] Assistants{ get; set; }
 
         /// <summary>
         /// The ID of the group to bind.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Whether the students' consent is required to control their cameras/microphones.
         /// </summary>
-        [JsonProperty("EnableDirectControl")]
+        [Newtonsoft.Json.JsonProperty("EnableDirectControl")]
         public ulong? EnableDirectControl{ get; set; }
 
 

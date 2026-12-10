@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchInstanceVipRequest : AbstractModel
+    public class SwitchInstanceVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list.
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// Target instance ID. Log in to the [Redis console](https://console.tencentcloud.com/redis/instance) and copy it in the instance list.
         /// </summary>
-        [JsonProperty("DstInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceId")]
         public string DstInstanceId{ get; set; }
 
         /// <summary>
         /// DTS disconnection time between the source instance and target instance. Unit: second. If the DTS disconnection time exceeds TimeDelay, the VIP will not be switched. It is recommended to set an acceptable value based on business needs.
         /// </summary>
-        [JsonProperty("TimeDelay")]
+        [Newtonsoft.Json.JsonProperty("TimeDelay")]
         public long? TimeDelay{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1: Force the switch.
         /// - 0: Do not force the switch.
         /// </summary>
-        [JsonProperty("ForceSwitch")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitch")]
         public long? ForceSwitch{ get; set; }
 
         /// <summary>
         /// now: switch now; syncComplete: switch after sync is completed
         /// </summary>
-        [JsonProperty("SwitchTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchTime")]
         public string SwitchTime{ get; set; }
 
 

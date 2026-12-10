@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutboundEndpoint : AbstractModel
+    public class OutboundEndpoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Outbound endpoint ID.
         /// </summary>
-        [JsonProperty("EndpointId")]
+        [Newtonsoft.Json.JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
         /// Outbound endpoint name.
         /// </summary>
-        [JsonProperty("EndpointName")]
+        [Newtonsoft.Json.JsonProperty("EndpointName")]
         public string EndpointName{ get; set; }
 
         /// <summary>
         /// The region of the outbound endpoint.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Outbound endpoint information.
         /// Returned only when the forwarding architecture is V2R.
         /// </summary>
-        [JsonProperty("EndpointServiceSet")]
+        [Newtonsoft.Json.JsonProperty("EndpointServiceSet")]
         public EndpointService[] EndpointServiceSet{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Privatedns.V20201028.Models
         /// V2V: privatelink
         /// V2R: jnsgw
         /// </summary>
-        [JsonProperty("ForwardLinkArch")]
+        [Newtonsoft.Json.JsonProperty("ForwardLinkArch")]
         public string ForwardLinkArch{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Privatedns.V20201028.Models
         /// 
         /// Returned only when the forwarding architecture is V2V.
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Privatedns.V20201028.Models
         /// 
         /// Returned only when the forwarding architecture is V2V.
         /// </summary>
-        [JsonProperty("EndPointVipSet")]
+        [Newtonsoft.Json.JsonProperty("EndPointVipSet")]
         public string[] EndPointVipSet{ get; set; }
 
 

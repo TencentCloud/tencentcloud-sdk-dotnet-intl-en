@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceRoutesWithRoutePolicyRoute : AbstractModel
+    public class ReplaceRoutesWithRoutePolicyRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Route unique policy ID.
         /// </summary>
-        [JsonProperty("RouteItemId")]
+        [Newtonsoft.Json.JsonProperty("RouteItemId")]
         public string RouteItemId{ get; set; }
 
         /// <summary>
         /// Match the route reception policy tag.
         /// </summary>
-        [JsonProperty("ForceMatchPolicy")]
+        [Newtonsoft.Json.JsonProperty("ForceMatchPolicy")]
         public bool? ForceMatchPolicy{ get; set; }
 
 

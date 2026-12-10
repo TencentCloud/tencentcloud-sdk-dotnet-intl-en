@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceProxySlowlogDetail : AbstractModel
+    public class InstanceProxySlowlogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Slow query duration. Measurement unit: ms.</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>Client address.</p>
         /// </summary>
-        [JsonProperty("Client")]
+        [Newtonsoft.Json.JsonProperty("Client")]
         public string Client{ get; set; }
 
         /// <summary>
         /// <p>Slow query command.</p>
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// <p>Slow query command line information.</p>
         /// </summary>
-        [JsonProperty("CommandLine")]
+        [Newtonsoft.Json.JsonProperty("CommandLine")]
         public string CommandLine{ get; set; }
 
         /// <summary>
         /// <p>Execution time.</p>
         /// </summary>
-        [JsonProperty("ExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("ExecuteTime")]
         public string ExecuteTime{ get; set; }
 
         /// <summary>
         /// <p>Duration of receiving client requests (ms)</p>
         /// </summary>
-        [JsonProperty("RecvClientEnd")]
+        [Newtonsoft.Json.JsonProperty("RecvClientEnd")]
         public long? RecvClientEnd{ get; set; }
 
         /// <summary>
         /// <p>Duration of sending client requests (ms)</p>
         /// </summary>
-        [JsonProperty("SendClientEnd")]
+        [Newtonsoft.Json.JsonProperty("SendClientEnd")]
         public long? SendClientEnd{ get; set; }
 
         /// <summary>
         /// <p>Proxy node ID.</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
 

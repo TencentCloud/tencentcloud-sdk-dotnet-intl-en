@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackgroundImage : AbstractModel
+    public class BackgroundImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the COS file.
         /// </summary>
-        [JsonProperty("COSFileId")]
+        [Newtonsoft.Json.JsonProperty("COSFileId")]
         public string COSFileId{ get; set; }
 
         /// <summary>
         /// Download URL.
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Creation Time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

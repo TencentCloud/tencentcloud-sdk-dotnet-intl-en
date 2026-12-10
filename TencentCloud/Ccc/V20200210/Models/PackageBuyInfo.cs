@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageBuyInfo : AbstractModel
+    public class PackageBuyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package id.
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Package type, 0 - outbound call package | 1 - 400 inbound call package.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <TOTAL_PACKAGE>.
         /// </summary>
-        [JsonProperty("CapacitySize")]
+        [Newtonsoft.Json.JsonProperty("CapacitySize")]
         public long? CapacitySize{ get; set; }
 
         /// <summary>
         /// Remaining package balance.
         /// </summary>
-        [JsonProperty("CapacityRemain")]
+        [Newtonsoft.Json.JsonProperty("CapacityRemain")]
         public long? CapacityRemain{ get; set; }
 
         /// <summary>
         /// Purchased timestamp.
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public long? BuyTime{ get; set; }
 
         /// <summary>
         /// Deadline timestamp.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

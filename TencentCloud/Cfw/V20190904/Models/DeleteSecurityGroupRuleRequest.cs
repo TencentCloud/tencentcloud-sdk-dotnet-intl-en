@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityGroupRuleRequest : AbstractModel
+    public class DeleteSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the rule to delete
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Tencent Cloud region (abbreviation)
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Direction. 0: outbound; 1: inbound
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// Indicates whether to delete the reverse rule. 0: no; 1: yes
         /// </summary>
-        [JsonProperty("IsDelReverse")]
+        [Newtonsoft.Json.JsonProperty("IsDelReverse")]
         public ulong? IsDelReverse{ get; set; }
 
 

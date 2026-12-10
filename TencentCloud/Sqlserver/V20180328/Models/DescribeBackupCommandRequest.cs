@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupCommandRequest : AbstractModel
+    public class DescribeBackupCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup file type. Full: full backup. FULL_LOG: full backup which needs log increments. FULL_DIFF: full backup which needs differential increments. LOG: log backup. DIFF: differential backup.
         /// </summary>
-        [JsonProperty("BackupFileType")]
+        [Newtonsoft.Json.JsonProperty("BackupFileType")]
         public string BackupFileType{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DataBaseName")]
+        [Newtonsoft.Json.JsonProperty("DataBaseName")]
         public string DataBaseName{ get; set; }
 
         /// <summary>
         /// Whether restoration is required. No: not required. Yes: required.
         /// </summary>
-        [JsonProperty("IsRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsRecovery")]
         public string IsRecovery{ get; set; }
 
         /// <summary>
         /// Storage path of backup files. If this parameter is left empty, the default storage path will be D:\\.
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
 

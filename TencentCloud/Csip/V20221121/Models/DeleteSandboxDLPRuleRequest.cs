@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSandboxDLPRuleRequest : AbstractModel
+    public class DeleteSandboxDLPRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of rule IDs.
         /// Input parameter limit: non-empty, length 1-100, takes effect after deduplication.
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public long?[] IDList{ get; set; }
 
 

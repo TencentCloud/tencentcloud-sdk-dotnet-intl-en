@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportAssetMachineListRequest : AbstractModel
+    public class ExportAssetMachineListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 2: 20%~50%  3: 50%~80%
         /// 4: 80%~100%</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting method: asc for ascending order or desc for descending order
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Optional sorting method [FirstTime|PartitionCount]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

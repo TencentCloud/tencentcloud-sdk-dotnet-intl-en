@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeL7RulesBySSLCertIdRequest : AbstractModel
+    public class DescribeL7RulesBySSLCertIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name status. Valid values: `bindable`, `binded`, `opened`, `closed`, `all` (all states).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// List of certificate IDs
         /// </summary>
-        [JsonProperty("CertIds")]
+        [Newtonsoft.Json.JsonProperty("CertIds")]
         public string[] CertIds{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIgnoreVul : AbstractModel
+    public class ModifyIgnoreVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// POC ID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// IDs of images to be ignored. If it is not specified, it indicates to ignore all.
         /// </summary>
-        [JsonProperty("ImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ImageIDs")]
         public string[] ImageIDs{ get; set; }
 
         /// <summary>
         /// When there is an image
         /// Image type. Valid values: `LOCAL` (local image); `REGISTRY` (repository image).
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
 

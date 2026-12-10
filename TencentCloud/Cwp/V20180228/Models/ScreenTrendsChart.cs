@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenTrendsChart : AbstractModel
+    public class ScreenTrendsChart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time on the X-axis
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public string X{ get; set; }
 
         /// <summary>
         /// Numerical value on the Y-axis
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public ulong? Y{ get; set; }
 
         /// <summary>
         /// Statistical type: defense count, attack count
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

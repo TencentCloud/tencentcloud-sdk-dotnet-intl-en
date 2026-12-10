@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAsyncEventsResponse : AbstractModel
+    public class ListAsyncEventsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of events that meet the filter
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Async event list
         /// </summary>
-        [JsonProperty("EventList")]
+        [Newtonsoft.Json.JsonProperty("EventList")]
         public AsyncEvent[] EventList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

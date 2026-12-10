@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ims.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field indicates the IP address of the business user's device and supports recording both **IPv4 and IPv6** addresses. It needs to be used together with the `IpType` parameter.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// This field indicates the MAC address of the business user, which makes it easier to identify and manage devices. Its format and value are the same as those of a standard MAC address.
         /// </summary>
-        [JsonProperty("Mac")]
+        [Newtonsoft.Json.JsonProperty("Mac")]
         public string Mac{ get; set; }
 
         /// <summary>
         /// *In beta test. Stay tuned.*
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// *In beta test. Stay tuned.*
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// This field indicates the international mobile equipment identity **(IMEI)** number of the business user's device, which can be used to identify each mobile communication device such as mobile phone for easier device identification and management.<br>Note: the format is **15–17 digits**.
         /// </summary>
-        [JsonProperty("IMEI")]
+        [Newtonsoft.Json.JsonProperty("IMEI")]
         public string IMEI{ get; set; }
 
         /// <summary>
         /// **For iOS devices**: this field indicates the identifier for advertisers **(IDFA)** of the business user, which is provided by Apple to identify the user and contains a hexadecimal string of 32 digits and letters.<br>
         /// Note: as iOS 14 has been updated by Apple to allow users to manually enable or disable IDFA since 2021, the validity of this string may be reduced.
         /// </summary>
-        [JsonProperty("IDFA")]
+        [Newtonsoft.Json.JsonProperty("IDFA")]
         public string IDFA{ get; set; }
 
         /// <summary>
         /// **For iOS devices**: this field indicates the identifier for vendors **(IDFV)** of the business user, which is provided by Apple to identify the app vendor and contains a hexadecimal string of 32 digits and letters. It can be used to uniquely identify a device.
         /// </summary>
-        [JsonProperty("IDFV")]
+        [Newtonsoft.Json.JsonProperty("IDFV")]
         public string IDFV{ get; set; }
 
         /// <summary>
         /// This field indicates the type of the recorded IP address. Valid values: **0** (IPv4 address), **1** (IPv6 address). It needs to be used together with the `IpType` parameter.
         /// </summary>
-        [JsonProperty("IpType")]
+        [Newtonsoft.Json.JsonProperty("IpType")]
         public ulong? IpType{ get; set; }
 
 

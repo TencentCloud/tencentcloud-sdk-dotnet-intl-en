@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreMediaRequest : AbstractModel
+    public class RestoreMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier list of media files. Maximum length: 100.
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
         /// <summary>
         /// Accessible duration of thawed temporary media files. Must be greater than 0. Unit: day.
         /// </summary>
-        [JsonProperty("RestoreDay")]
+        [Newtonsoft.Json.JsonProperty("RestoreDay")]
         public ulong? RestoreDay{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services on or after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Standard mode: Standard. The unfreeze task is completed after 24 hours.</li>
         /// <li>Batch mode: Bulk. The unfreeze task will be completed after 48 hours.</li>
         /// </summary>
-        [JsonProperty("RestoreTier")]
+        [Newtonsoft.Json.JsonProperty("RestoreTier")]
         public string RestoreTier{ get; set; }
 
 

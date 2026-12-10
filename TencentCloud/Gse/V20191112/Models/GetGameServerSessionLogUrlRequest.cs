@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGameServerSessionLogUrlRequest : AbstractModel
+    public class GetGameServerSessionLogUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game server session ID. It should contain 1 to 48 ASCII characters.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
 

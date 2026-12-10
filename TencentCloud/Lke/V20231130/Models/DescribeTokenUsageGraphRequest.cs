@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenUsageGraphRequest : AbstractModel
+    public class DescribeTokenUsageGraphRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Root account of Tencent Cloud.
         /// </summary>
-        [JsonProperty("UinAccount")]
+        [Newtonsoft.Json.JsonProperty("UinAccount")]
         public string[] UinAccount{ get; set; }
 
         /// <summary>
         /// Sub-business types of Tencent Cloud Agent Development Platform/ADP: fileparse (document parsing), Embedding, Rewrite (multi-round rewriting), Concurrency, KnowledgeSummary (knowledge summary), KnowledgeQA (knowledge Q&A), KnowledgeCapacity (knowledge base capacity), SearchEngine (search engine).
         /// </summary>
-        [JsonProperty("SubBizType")]
+        [Newtonsoft.Json.JsonProperty("SubBizType")]
         public string SubBizType{ get; set; }
 
         /// <summary>
         /// Model identifier.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Start timestamp, in seconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         [System.Obsolete]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp, in seconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         [System.Obsolete]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Application ID list.
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SubScenes")]
+        [Newtonsoft.Json.JsonProperty("SubScenes")]
         public string[] SubScenes{ get; set; }
 
 

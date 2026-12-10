@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListIPAlarmConfigRequest : AbstractModel
+    public class DescribeListIPAlarmConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Starting offset of the page. Value: (number of pages – 1) * items per page.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of items per page. The default value is 20 when Limit = 0. The maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID filter. Anti-DDoS instance prefix wildcard search is supported. For example, you can filter Anti-DDoS Pro instances by `bgp-*`.
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `2`: alarm threshold for cleansing attack traffic
         /// ]
         /// </summary>
-        [JsonProperty("FilterAlarmType")]
+        [Newtonsoft.Json.JsonProperty("FilterAlarmType")]
         public long? FilterAlarmType{ get; set; }
 
         /// <summary>
         /// IP filter
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// CNAME of the Anti-DDoS Advanced instance
         /// </summary>
-        [JsonProperty("FilterCname")]
+        [Newtonsoft.Json.JsonProperty("FilterCname")]
         public string FilterCname{ get; set; }
 
 

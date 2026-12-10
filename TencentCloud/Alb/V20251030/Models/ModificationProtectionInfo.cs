@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModificationProtectionInfo : AbstractModel
+    public class ModificationProtectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,20 +27,20 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - true: enable modification protection
         /// - false: disable modification protection
         /// </summary>
-        [JsonProperty("ModificationProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("ModificationProtectionEnabled")]
         public bool? ModificationProtectionEnabled{ get; set; }
 
         /// <summary>
         /// 1238716123
         /// </summary>
-        [JsonProperty("OperatorUin")]
+        [Newtonsoft.Json.JsonProperty("OperatorUin")]
         public string OperatorUin{ get; set; }
 
         /// <summary>
         /// Reason explanation for enabling modification protection.
         /// Length: 1 to 255 characters. It must contain Chinese and characters from harmless strings. It can contain Chinese, letters, digits, hyphens (-), forward slashes (/), half-width periods (.), and underscores (_).
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

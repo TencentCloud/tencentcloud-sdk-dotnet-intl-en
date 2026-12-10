@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeEnvCreateInfo : AbstractModel
+    public class ComputeEnvCreateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compute environment ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Compute environment name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// Compute environment description
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EnvDescription")]
+        [Newtonsoft.Json.JsonProperty("EnvDescription")]
         public string EnvDescription{ get; set; }
 
         /// <summary>
         /// Compute environment type. Only "MANAGED" type is supported
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// Compute environment parameter
         /// </summary>
-        [JsonProperty("EnvData")]
+        [Newtonsoft.Json.JsonProperty("EnvData")]
         public EnvData EnvData{ get; set; }
 
         /// <summary>
         /// Data disk mounting option
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("MountDataDisks")]
+        [Newtonsoft.Json.JsonProperty("MountDataDisks")]
         public MountDataDisk[] MountDataDisks{ get; set; }
 
         /// <summary>
         /// Input mapping
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InputMappings")]
+        [Newtonsoft.Json.JsonProperty("InputMappings")]
         public InputMapping[] InputMappings{ get; set; }
 
         /// <summary>
         /// Authorization information
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Authentications")]
+        [Newtonsoft.Json.JsonProperty("Authentications")]
         public Authentication[] Authentications{ get; set; }
 
         /// <summary>
         /// Notification information
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Notifications")]
+        [Newtonsoft.Json.JsonProperty("Notifications")]
         public Notification[] Notifications{ get; set; }
 
         /// <summary>
         /// Number of desired compute nodes
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public ulong? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// Tag list of the compute environment.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

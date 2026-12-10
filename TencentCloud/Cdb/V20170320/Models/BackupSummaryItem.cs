@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupSummaryItem : AbstractModel
+    public class BackupSummaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Number of automatic data backups of an instance.
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public long? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// Capacity of automatic data backups of an instance.
         /// </summary>
-        [JsonProperty("AutoBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupVolume")]
         public long? AutoBackupVolume{ get; set; }
 
         /// <summary>
         /// Number of manual data backups of an instance.
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public long? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// Capacity of manual data backups of an instance.
         /// </summary>
-        [JsonProperty("ManualBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupVolume")]
         public long? ManualBackupVolume{ get; set; }
 
         /// <summary>
         /// Total number of data backups of an instance (including automatic backups and manual backups).
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public long? DataBackupCount{ get; set; }
 
         /// <summary>
         /// Total capacity of data backups of an instance.
         /// </summary>
-        [JsonProperty("DataBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("DataBackupVolume")]
         public long? DataBackupVolume{ get; set; }
 
         /// <summary>
         /// Number of log backups of an instance.
         /// </summary>
-        [JsonProperty("BinlogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("BinlogBackupCount")]
         public long? BinlogBackupCount{ get; set; }
 
         /// <summary>
         /// Capacity of log backups of an instance.
         /// </summary>
-        [JsonProperty("BinlogBackupVolume")]
+        [Newtonsoft.Json.JsonProperty("BinlogBackupVolume")]
         public long? BinlogBackupVolume{ get; set; }
 
         /// <summary>
         /// Total capacity of backups of an instance (including data backups and log backups).
         /// </summary>
-        [JsonProperty("BackupVolume")]
+        [Newtonsoft.Json.JsonProperty("BackupVolume")]
         public long? BackupVolume{ get; set; }
 
 

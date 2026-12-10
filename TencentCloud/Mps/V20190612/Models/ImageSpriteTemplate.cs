@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageSpriteTemplate : AbstractModel
+    public class ImageSpriteTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of an image sprite generating template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Preset: Preset template;</li>
         /// <li>Custom: Custom template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Name of an image sprite generating template.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Subimage width of an image sprite.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Subimage height of an image sprite.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -62,43 +60,43 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>close: disabled. In this case, `Width` represents the width of a video, while `Height` the height.</li>
         /// Default value: open.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
         /// Sampling type.
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
         /// Sampling interval.
         /// </summary>
-        [JsonProperty("SampleInterval")]
+        [Newtonsoft.Json.JsonProperty("SampleInterval")]
         public ulong? SampleInterval{ get; set; }
 
         /// <summary>
         /// Subimage row count of an image sprite.
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public ulong? RowCount{ get; set; }
 
         /// <summary>
         /// Subimage column count of an image sprite.
         /// </summary>
-        [JsonProperty("ColumnCount")]
+        [Newtonsoft.Json.JsonProperty("ColumnCount")]
         public ulong? ColumnCount{ get; set; }
 
         /// <summary>
         /// Creation time of a template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#iso-.E6.97.A5.E6.9C.9F.E6.A0.BC.E5.BC.8F).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Last modified time of a template in [ISO date format](https://intl.cloud.tencent.com/document/product/266/11732?from_cn_redirect=1#iso-.E6.97.A5.E6.9C.9F.E6.A0.BC.E5.BC.8F).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -107,19 +105,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>black: Fill with black. This option retains the aspect ratio of the source video for the screenshot and fills the unmatched area with black color blocks.</li>
         /// Default value: black.
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
         /// Template description.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// The image format.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLog : AbstractModel
+    public class AuditLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of affected rows.
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// Error code.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// SQL type.
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// Table name.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Audit policy name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// SQL statement.
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// Client address.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Execution time, in microseconds.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// Time.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// Number of rows returned.
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// Execution thread ID.
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public long? ThreadId{ get; set; }
 
         /// <summary>
         /// Number of scanned rows.
         /// </summary>
-        [JsonProperty("CheckRows")]
+        [Newtonsoft.Json.JsonProperty("CheckRows")]
         public long? CheckRows{ get; set; }
 
         /// <summary>
         /// cpu execution time, in microseconds.
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public float? CpuTime{ get; set; }
 
         /// <summary>
         /// IO wait time, in microseconds.
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public long? IoWaitTime{ get; set; }
 
         /// <summary>
         /// Lock waiting time in microseconds.
         /// </summary>
-        [JsonProperty("LockWaitTime")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTime")]
         public long? LockWaitTime{ get; set; }
 
         /// <summary>
         /// Transaction continuous waiting time, in µs.
         /// </summary>
-        [JsonProperty("TrxLivingTime")]
+        [Newtonsoft.Json.JsonProperty("TrxLivingTime")]
         public long? TrxLivingTime{ get; set; }
 
         /// <summary>
         /// Start time. Together with timestamp, it forms a nanosecond-precision time.
         /// </summary>
-        [JsonProperty("NsTime")]
+        [Newtonsoft.Json.JsonProperty("NsTime")]
         public long? NsTime{ get; set; }
 
         /// <summary>
         /// Basic information of the log hit rule template
         /// </summary>
-        [JsonProperty("TemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TemplateInfo")]
         public LogRuleTemplateInfo[] TemplateInfo{ get; set; }
 
         /// <summary>
         /// Transaction ID
         /// </summary>
-        [JsonProperty("TrxId")]
+        [Newtonsoft.Json.JsonProperty("TrxId")]
         public long? TrxId{ get; set; }
 
         /// <summary>
         /// Client port.
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
 

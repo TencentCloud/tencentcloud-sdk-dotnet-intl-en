@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyLevelGroupItem : AbstractModel
+    public class DspmIdentifyLevelGroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Level group id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Level group name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Level group description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Level group type</p><p>Enumeration values:</p><ul><li>0: Built-in</li><li>1: Custom</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// <p>Level information</p>
         /// </summary>
-        [JsonProperty("LevelItems")]
+        [Newtonsoft.Json.JsonProperty("LevelItems")]
         public DspmIdentifyLevelItem[] LevelItems{ get; set; }
 
         /// <summary>
         /// <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Associated identification template information</p>
         /// </summary>
-        [JsonProperty("ComplianceRelations")]
+        [Newtonsoft.Json.JsonProperty("ComplianceRelations")]
         public DspmIdentifyRefComplianceInfo[] ComplianceRelations{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceIdStringInfo : AbstractModel
+    public class ResourceIdStringInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID returned by the operation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseConfigs : AbstractModel
+    public class ReleaseConfigs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration item description.
         /// </summary>
-        [JsonProperty("ConfigItem")]
+        [Newtonsoft.Json.JsonProperty("ConfigItem")]
         public string ConfigItem{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// Content after modification.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Content before modification.
         /// </summary>
-        [JsonProperty("LastValue")]
+        [Newtonsoft.Json.JsonProperty("LastValue")]
         public string LastValue{ get; set; }
 
         /// <summary>
         /// Modified content (display "content" with priority. If "content" is empty, take "value").
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Reason for failure.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

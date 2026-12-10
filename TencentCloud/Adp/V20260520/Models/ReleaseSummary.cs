@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseSummary : AbstractModel
+    public class ReleaseSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Creation time (Unix timestamp, in seconds)</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Release description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Release ID</p>
         /// </summary>
-        [JsonProperty("ReleaseId")]
+        [Newtonsoft.Json.JsonProperty("ReleaseId")]
         public string ReleaseId{ get; set; }
 
         /// <summary>
         /// <p>Released status. Enumeration values: 1: To be released, 2: Releasing, 3: Released successfully, 4: Release failure, 5: Under review, 6: Review successful, 7: Review failed, 8: Callback processing for successful release, 9: Release suspension, 10: Appeal under review, 11: Appeal passed, 12: Appeal not approved</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Status description.</p>
         /// </summary>
-        [JsonProperty("StatusDescription")]
+        [Newtonsoft.Json.JsonProperty("StatusDescription")]
         public string StatusDescription{ get; set; }
 
         /// <summary>
         /// <p>Application sharing access control</p>
         /// </summary>
-        [JsonProperty("AppShareAccessControl")]
+        [Newtonsoft.Json.JsonProperty("AppShareAccessControl")]
         public AppShareAccessControl AppShareAccessControl{ get; set; }
 
         /// <summary>
         /// <p>Release channel ID list</p>
         /// </summary>
-        [JsonProperty("ChannelIdList")]
+        [Newtonsoft.Json.JsonProperty("ChannelIdList")]
         public string[] ChannelIdList{ get; set; }
 
         /// <summary>
         /// <p>Business shared configuration</p>
         /// </summary>
-        [JsonProperty("CorpShareConfig")]
+        [Newtonsoft.Json.JsonProperty("CorpShareConfig")]
         public CorpShareConfig CorpShareConfig{ get; set; }
 
         /// <summary>
         /// <p>portal configuration</p>
         /// </summary>
-        [JsonProperty("PortalShareConfig")]
+        [Newtonsoft.Json.JsonProperty("PortalShareConfig")]
         public PortalShareConfig PortalShareConfig{ get; set; }
 
 

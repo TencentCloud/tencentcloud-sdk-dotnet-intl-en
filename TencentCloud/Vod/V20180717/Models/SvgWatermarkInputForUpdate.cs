@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SvgWatermarkInputForUpdate : AbstractModel
+    public class SvgWatermarkInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When the string ends with %, it has the same meaning as W%.</li>
         /// Default value: 10W%.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When the string ends with %, it has the same meaning as H%.</li>
         /// Default value: 0px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// You can see that A, B, C, and D are all displayed for 5 seconds and hidden for 15 seconds periodically, and they have a fixed display order.
         /// This configuration item is used to describe the periodic configuration of each watermark.
         /// </summary>
-        [JsonProperty("CycleConfig")]
+        [Newtonsoft.Json.JsonProperty("CycleConfig")]
         [System.Obsolete]
         public WatermarkCycleConfigForUpdate CycleConfig{ get; set; }
 

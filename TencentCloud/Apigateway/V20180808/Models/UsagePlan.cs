@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsagePlan : AbstractModel
+    public class UsagePlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Environment name.
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// Unique usage plan ID.
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// Usage plan name.
         /// </summary>
-        [JsonProperty("UsagePlanName")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanName")]
         public string UsagePlanName{ get; set; }
 
         /// <summary>
         /// Usage plan description. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanDesc")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanDesc")]
         public string UsagePlanDesc{ get; set; }
 
         /// <summary>
         /// Usage plan QPS. `-1` indicates no limit.
         /// </summary>
-        [JsonProperty("MaxRequestNumPreSec")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNumPreSec")]
         public long? MaxRequestNumPreSec{ get; set; }
 
         /// <summary>
         /// Usage plan time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Usage plan modification time.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
 

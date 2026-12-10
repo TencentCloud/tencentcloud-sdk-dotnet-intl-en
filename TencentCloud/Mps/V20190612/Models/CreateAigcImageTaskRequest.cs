@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcImageTaskRequest : AbstractModel
+    public class CreateAigcImageTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public string ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>Used for scene-based image generation; only supported by some models.</p><p>Enumeration value:</p><ul><li>3d_panorama: panoramic view. Only Hunyuan supports this.</li></ul>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>Description of the generated image. This parameter is required when no reference image is specified.</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>Specifies the content you want to prevent the model from generating. Note: Not all models support this.</p><p>For example: top lighting, bright colors, people, animals, multiple vehicles, and wind.</p>
         /// </summary>
-        [JsonProperty("NegativePrompt")]
+        [Newtonsoft.Json.JsonProperty("NegativePrompt")]
         public string NegativePrompt{ get; set; }
 
         /// <summary>
         /// <p>The default value is False, meaning the model follows instructions strictly.<br>For better results with more nuanced prompts, set this parameter to True to automatically optimize the input prompt and improve generation quality.</p>
         /// </summary>
-        [JsonProperty("EnhancePrompt")]
+        [Newtonsoft.Json.JsonProperty("EnhancePrompt")]
         public bool? EnhancePrompt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ImageInfos")]
+        [Newtonsoft.Json.JsonProperty("ImageInfos")]
         public AigcImageInfo[] ImageInfos{ get; set; }
 
         /// <summary>
         /// <p>Specifies the number of output images. One image is supported by default.</p>
         /// </summary>
-        [JsonProperty("OutputImageCount")]
+        [Newtonsoft.Json.JsonProperty("OutputImageCount")]
         public long? OutputImageCount{ get; set; }
 
         /// <summary>
         /// <p>Additional parameters required for the model.</p>
         /// </summary>
-        [JsonProperty("ExtraParameters")]
+        [Newtonsoft.Json.JsonProperty("ExtraParameters")]
         public AigcImageExtraParam ExtraParameters{ get; set; }
 
         /// <summary>
         /// <p>Special scenario parameters required by the model, formatted as a JSON serialized string.</p><ol><li>Hunyuan 3.0 supports freely setting resolution width and height within [512, 2048] pixels, with the product of width and height less than or equal to 1024x1024 pixels.</li><li>Qwen 0925 supports freely setting resolution width and height, with a valid total pixel range of [512x512=261632, 2048x2048=4194304].</li></ol><p>Example: {"size":"1024x1024"}.</p>
         /// </summary>
-        [JsonProperty("AdditionalParameters")]
+        [Newtonsoft.Json.JsonProperty("AdditionalParameters")]
         public string AdditionalParameters{ get; set; }
 
         /// <summary>
         /// <p>COS bucket information for the file result. Note: COS is required and the MPS_QcsRole role needs to be created and authorized.</p>
         /// </summary>
-        [JsonProperty("StoreCosParam")]
+        [Newtonsoft.Json.JsonProperty("StoreCosParam")]
         public AigcStoreCosParam StoreCosParam{ get; set; }
 
         /// <summary>
         /// <p>API operator name.</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

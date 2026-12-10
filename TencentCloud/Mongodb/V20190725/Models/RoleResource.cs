@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoleResource : AbstractModel
+    public class RoleResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether cluster-level resource</p>
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public bool? Cluster{ get; set; }
 
         /// <summary>
         /// <p>Database name.</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>collection name.</p>
         /// </summary>
-        [JsonProperty("Collection")]
+        [Newtonsoft.Json.JsonProperty("Collection")]
         public string Collection{ get; set; }
 
 

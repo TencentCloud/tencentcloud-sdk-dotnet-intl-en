@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDocumentRequest : AbstractModel
+    public class CreateDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LCIC SdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Document URL	
         /// </summary>
-        [JsonProperty("DocumentUrl")]
+        [Newtonsoft.Json.JsonProperty("DocumentUrl")]
         public string DocumentUrl{ get; set; }
 
         /// <summary>
         /// Document name	
         /// </summary>
-        [JsonProperty("DocumentName")]
+        [Newtonsoft.Json.JsonProperty("DocumentName")]
         public string DocumentName{ get; set; }
 
         /// <summary>
         /// Document owner ID	
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Transcoding type. Valid values: `0`: No transcoding required (default); `1`: Documents that need to be transcoded: ppt, pptx, pdf, doc, docx; `2`: Videos that need to be transcoded: mp4, 3pg, mpeg, avi, flv, wmv, rm, h264, etc.; `2`: Audio that needs to be transcoded: mp3, wav, wma, aac, flac, opus
         /// </summary>
-        [JsonProperty("TranscodeType")]
+        [Newtonsoft.Json.JsonProperty("TranscodeType")]
         public ulong? TranscodeType{ get; set; }
 
         /// <summary>
         /// Permission. Valid values: `0`: Private document (default); `1`: Public document
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public ulong? Permission{ get; set; }
 
         /// <summary>
         /// Document extension
         /// </summary>
-        [JsonProperty("DocumentType")]
+        [Newtonsoft.Json.JsonProperty("DocumentType")]
         public string DocumentType{ get; set; }
 
         /// <summary>
         /// Document size, in bytes
         /// </summary>
-        [JsonProperty("DocumentSize")]
+        [Newtonsoft.Json.JsonProperty("DocumentSize")]
         public ulong? DocumentSize{ get; set; }
 
         /// <summary>
         /// Whether or not to enable automatic processing for unsupported elements. Default: off. The automatically processed elements are as follows: 1. Ink: Remove unsupported ink (e.g. WPS Ink) 2. Auto Page Turn: Remove all auto page turn settings on the PPT and set it to mouse click to turn the page 3. Corrupted Audio/Video: Remove references to corrupted audio/video on the PPT
         /// </summary>
-        [JsonProperty("AutoHandleUnsupportedElement")]
+        [Newtonsoft.Json.JsonProperty("AutoHandleUnsupportedElement")]
         public bool? AutoHandleUnsupportedElement{ get; set; }
 
 

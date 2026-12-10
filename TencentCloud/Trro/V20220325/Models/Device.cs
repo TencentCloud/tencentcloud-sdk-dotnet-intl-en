@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device id.
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Device name.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Number of bound licenses.
         /// </summary>
-        [JsonProperty("LicenseCount")]
+        [Newtonsoft.Json.JsonProperty("LicenseCount")]
         public long? LicenseCount{ get; set; }
 
         /// <summary>
         /// Remaining days: days.
         /// </summary>
-        [JsonProperty("RemainDay")]
+        [Newtonsoft.Json.JsonProperty("RemainDay")]
         public long? RemainDay{ get; set; }
 
         /// <summary>
         /// Expiration time: s.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Service duration: s.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// List of bound license ids.
         /// </summary>
-        [JsonProperty("LicenseIds")]
+        [Newtonsoft.Json.JsonProperty("LicenseIds")]
         public string[] LicenseIds{ get; set; }
 
         /// <summary>
         /// Monthly license duration limit.
         /// </summary>
-        [JsonProperty("MonthlyRemainTime")]
+        [Newtonsoft.Json.JsonProperty("MonthlyRemainTime")]
         public long? MonthlyRemainTime{ get; set; }
 
         /// <summary>
         /// Monthly maximum duration (minutes).
         /// </summary>
-        [JsonProperty("LimitedTime")]
+        [Newtonsoft.Json.JsonProperty("LimitedTime")]
         public long? LimitedTime{ get; set; }
 
 

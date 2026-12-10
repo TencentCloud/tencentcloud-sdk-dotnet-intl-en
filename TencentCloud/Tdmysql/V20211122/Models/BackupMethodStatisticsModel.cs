@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupMethodStatisticsModel : AbstractModel
+    public class BackupMethodStatisticsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Auto-backup size in Byte</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoBackupSize")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSize")]
         public long? AutoBackupSize{ get; set; }
 
         /// <summary>
         /// <p>Average size of total backup per day in Byte</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AverageSizePerDay")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerDay")]
         public long? AverageSizePerDay{ get; set; }
 
         /// <summary>
         /// <p>Manual backup size, unit Byte</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ManualBackupSize")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSize")]
         public long? ManualBackupSize{ get; set; }
 
         /// <summary>
         /// <p>Total backup size in Byte</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
 

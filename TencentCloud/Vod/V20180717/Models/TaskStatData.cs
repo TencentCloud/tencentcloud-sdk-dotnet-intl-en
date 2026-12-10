@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatData : AbstractModel
+    public class TaskStatData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>VideoSnapshot: video screenshot.</li>
         /// <li>JITEncryption: real-time encryption</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Statistical data overview of the number of tasks. Amount unit: seconds.
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public TaskStatDataItem[] Summary{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>SampleSnapshot: sampled screenshot</li>
         /// <li>ImageSprite: sprite.</li>
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public SpecificationDataItem[] Details{ get; set; }
 
 

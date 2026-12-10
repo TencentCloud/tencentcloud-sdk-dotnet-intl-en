@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageDenyRule : AbstractModel
+    public class ImageDenyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Rule Type. RULE_RISK: Risk; RULE_PRIVILEGE: Privilege
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Number of Effective Images
         /// </summary>
-        [JsonProperty("EffectImageCount")]
+        [Newtonsoft.Json.JsonProperty("EffectImageCount")]
         public long? EffectImageCount{ get; set; }
 
         /// <summary>
         /// Application to All Scanned Images. 0: Select All Images; 1: Custom Images
         /// </summary>
-        [JsonProperty("IsEffectAllImage")]
+        [Newtonsoft.Json.JsonProperty("IsEffectAllImage")]
         public long? IsEffectAllImage{ get; set; }
 
         /// <summary>
         /// Rule Effective Start Time
         /// </summary>
-        [JsonProperty("EffectTime")]
+        [Newtonsoft.Json.JsonProperty("EffectTime")]
         public string EffectTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Operator
         /// </summary>
-        [JsonProperty("OperationUin")]
+        [Newtonsoft.Json.JsonProperty("OperationUin")]
         public string OperationUin{ get; set; }
 
         /// <summary>
         /// Enabled status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Effective Status. IN_THE_TEST: Observing; IN_EFFECT: Effective
         /// </summary>
-        [JsonProperty("EffectStatus")]
+        [Newtonsoft.Json.JsonProperty("EffectStatus")]
         public string EffectStatus{ get; set; }
 
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

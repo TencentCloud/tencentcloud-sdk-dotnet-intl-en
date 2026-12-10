@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationProjectRequest : AbstractModel
+    public class ModifyApplicationProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID returned by cloud.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Concurrency type required for project operation.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Whether to Enable Pre-launch.
         /// </summary>
-        [JsonProperty("IsPreload")]
+        [Newtonsoft.Json.JsonProperty("IsPreload")]
         public bool? IsPreload{ get; set; }
 
         /// <summary>
         /// Application startup parameters.
         /// </summary>
-        [JsonProperty("ApplicationParams")]
+        [Newtonsoft.Json.JsonProperty("ApplicationParams")]
         public string ApplicationParams{ get; set; }
 
         /// <summary>
         /// Cloud application project description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Resolution, in the format of widthxheight, such as 1920x1080.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Frame rate.
         /// </summary>
-        [JsonProperty("FPS")]
+        [Newtonsoft.Json.JsonProperty("FPS")]
         public long? FPS{ get; set; }
 
         /// <summary>
         /// Waiting time for pre-launch.
         /// </summary>
-        [JsonProperty("PreloadDuration")]
+        [Newtonsoft.Json.JsonProperty("PreloadDuration")]
         public string PreloadDuration{ get; set; }
 
         /// <summary>
         /// Waiting time for reconnection.
         /// </summary>
-        [JsonProperty("ReconnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ReconnectTimeout")]
         public string ReconnectTimeout{ get; set; }
 
         /// <summary>
         /// Minimum bitrate, in Mbps.
         /// </summary>
-        [JsonProperty("MinBitrate")]
+        [Newtonsoft.Json.JsonProperty("MinBitrate")]
         public long? MinBitrate{ get; set; }
 
         /// <summary>
         /// Maximum bitrate, in Mbps.
         /// </summary>
-        [JsonProperty("MaxBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxBitrate")]
         public long? MaxBitrate{ get; set; }
 
         /// <summary>
         /// Upstream audio options.DisableMixIntoStreamPush: not mixing upstream audio in streaming.
         /// </summary>
-        [JsonProperty("UpstreamAudioOption")]
+        [Newtonsoft.Json.JsonProperty("UpstreamAudioOption")]
         public string UpstreamAudioOption{ get; set; }
 
         /// <summary>
         /// Video encoding configuration.
         /// </summary>
-        [JsonProperty("VideoEncodeConfig")]
+        [Newtonsoft.Json.JsonProperty("VideoEncodeConfig")]
         public VideoEncodeConfig VideoEncodeConfig{ get; set; }
 
         /// <summary>
         /// Upper limit of the XR application resolution.If the project concurrency type is L or L2, the upper limit is 5000; if the project concurrency type is XL2, the upper limit is 6000.
         /// </summary>
-        [JsonProperty("XRMaxWidth")]
+        [Newtonsoft.Json.JsonProperty("XRMaxWidth")]
         public ulong? XRMaxWidth{ get; set; }
 
         /// <summary>
         /// ID of the background image COS file.
         /// </summary>
-        [JsonProperty("BackgroundImageCOSFileId")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageCOSFileId")]
         public string BackgroundImageCOSFileId{ get; set; }
 
         /// <summary>
         /// Disabled code list.
         /// </summary>
-        [JsonProperty("DisableVideoCodecs")]
+        [Newtonsoft.Json.JsonProperty("DisableVideoCodecs")]
         public string[] DisableVideoCodecs{ get; set; }
 
 

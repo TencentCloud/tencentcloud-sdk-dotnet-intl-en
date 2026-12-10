@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainAccessRegionDict : AbstractModel
+    public class DomainAccessRegionDict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Nearest access region
         /// </summary>
-        [JsonProperty("NationCountryInnerList")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerList")]
         public NationCountryInnerInfo[] NationCountryInnerList{ get; set; }
 
         /// <summary>
         /// Acceleration region connection list
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public ProxyIdDict[] ProxyList{ get; set; }
 
         /// <summary>
         /// Acceleration region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Acceleration region internal code
         /// </summary>
-        [JsonProperty("GeographicalZoneInnerCode")]
+        [Newtonsoft.Json.JsonProperty("GeographicalZoneInnerCode")]
         public string GeographicalZoneInnerCode{ get; set; }
 
         /// <summary>
         /// Internal code of the continent to which the acceleration region belongs
         /// </summary>
-        [JsonProperty("ContinentInnerCode")]
+        [Newtonsoft.Json.JsonProperty("ContinentInnerCode")]
         public string ContinentInnerCode{ get; set; }
 
         /// <summary>
         /// Acceleration region alias
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

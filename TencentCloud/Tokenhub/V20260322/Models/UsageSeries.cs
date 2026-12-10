@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageSeries : AbstractModel
+    public class UsageSeries : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         public string TotalToken{ get; set; }
 
         /// <summary>
         /// <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
         /// </summary>
-        [JsonProperty("InputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("InputTotalToken")]
         public string InputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
         /// </summary>
-        [JsonProperty("OutputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("OutputTotalToken")]
         public string OutputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
         /// </summary>
-        [JsonProperty("CacheTotalToken")]
+        [Newtonsoft.Json.JsonProperty("CacheTotalToken")]
         public string CacheTotalToken{ get; set; }
 
         /// <summary>
         /// <p>Usage of search requests in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
         /// </summary>
-        [JsonProperty("SearchRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SearchRequestCount")]
         public string SearchRequestCount{ get; set; }
 
         /// <summary>
         /// <p>Usage of search engine call count in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
         /// </summary>
-        [JsonProperty("SearchCount")]
+        [Newtonsoft.Json.JsonProperty("SearchCount")]
         public string SearchCount{ get; set; }
 
 

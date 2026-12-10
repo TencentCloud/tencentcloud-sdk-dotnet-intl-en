@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud native API gateway name supports up to 60 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway type, currently only support kong.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -41,37 +39,37 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - 2.4.1
         /// - 2.5.1
         /// </summary>
-        [JsonProperty("GatewayVersion")]
+        [Newtonsoft.Json.JsonProperty("GatewayVersion")]
         public string GatewayVersion{ get; set; }
 
         /// <summary>
         /// Cloud Native API gateway node configuration.
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway vpc configuration.
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public CloudNativeAPIGatewayVpcConfig VpcConfig{ get; set; }
 
         /// <summary>
         /// Cloud native API gateway description supports up to 120 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public InstanceTagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Whether CLS log is enabled. Default value: false.
         /// </summary>
-        [JsonProperty("EnableCls")]
+        [Newtonsoft.Json.JsonProperty("EnableCls")]
         public bool? EnableCls{ get; set; }
 
         /// <summary>
@@ -80,25 +78,25 @@ namespace TencentCloud.Tse.V20201207.Models
         /// -STANDARD: Standard version (default value)
         /// -PROFESSIONAL: Pro Edition
         /// </summary>
-        [JsonProperty("FeatureVersion")]
+        [Newtonsoft.Json.JsonProperty("FeatureVersion")]
         public string FeatureVersion{ get; set; }
 
         /// <summary>
         /// Public network outbound traffic bandwidth, [1,2048]Mbps
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Actual region information of the instance. Default value: ap-guangzhou.
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// ingress Class name
         /// </summary>
-        [JsonProperty("IngressClassName")]
+        [Newtonsoft.Json.JsonProperty("IngressClassName")]
         public string IngressClassName{ get; set; }
 
         /// <summary>
@@ -106,19 +104,19 @@ namespace TencentCloud.Tse.V20201207.Models
         /// 0: Postpaid (default value)
         /// 1: Prepayment (The API does not currently support creating prepaid instances)
         /// </summary>
-        [JsonProperty("TradeType")]
+        [Newtonsoft.Json.JsonProperty("TradeType")]
         public long? TradeType{ get; set; }
 
         /// <summary>
         /// Public network configuration
         /// </summary>
-        [JsonProperty("InternetConfig")]
+        [Newtonsoft.Json.JsonProperty("InternetConfig")]
         public InternetConfig InternetConfig{ get; set; }
 
         /// <summary>
         /// Associated prometheus ID
         /// </summary>
-        [JsonProperty("PromId")]
+        [Newtonsoft.Json.JsonProperty("PromId")]
         public string PromId{ get; set; }
 
 

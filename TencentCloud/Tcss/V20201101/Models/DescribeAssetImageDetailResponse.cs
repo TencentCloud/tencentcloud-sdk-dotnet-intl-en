@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageDetailResponse : AbstractModel
+    public class DescribeAssetImageDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// <p>Image name.</p>
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// <p>Image digests.</p>
         /// </summary>
-        [JsonProperty("ImageDigest")]
+        [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Image size.</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// <p>Number of associated hosts (including normal nodes and super nodes).</p>
         /// </summary>
-        [JsonProperty("HostCnt")]
+        [Newtonsoft.Json.JsonProperty("HostCnt")]
         public ulong? HostCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of associated containers.</p>
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of super nodes.</p>
         /// </summary>
-        [JsonProperty("SuperNodeCnt")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeCnt")]
         public ulong? SuperNodeCnt{ get; set; }
 
         /// <summary>
         /// <p>Last scan time.</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// <p>Number of vulnerabilities.</p>
         /// </summary>
-        [JsonProperty("VulCnt")]
+        [Newtonsoft.Json.JsonProperty("VulCnt")]
         public ulong? VulCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of risky behaviors.</p>
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of sensitive information entries.</p>
         /// </summary>
-        [JsonProperty("SensitiveInfoCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveInfoCnt")]
         public ulong? SensitiveInfoCnt{ get; set; }
 
         /// <summary>
         /// <p>Whether the image is trusted.</p>
         /// </summary>
-        [JsonProperty("IsTrustImage")]
+        [Newtonsoft.Json.JsonProperty("IsTrustImage")]
         public bool? IsTrustImage{ get; set; }
 
         /// <summary>
         /// <p>Image OS.</p>
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// <p>Agent image scan error.</p>
         /// </summary>
-        [JsonProperty("AgentError")]
+        [Newtonsoft.Json.JsonProperty("AgentError")]
         public string AgentError{ get; set; }
 
         /// <summary>
         /// <p>Backend image scan error.</p>
         /// </summary>
-        [JsonProperty("ScanError")]
+        [Newtonsoft.Json.JsonProperty("ScanError")]
         public string ScanError{ get; set; }
 
         /// <summary>
         /// <p>System architecture.</p>
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// <p>Author.</p>
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// <p>Build history.</p>
         /// </summary>
-        [JsonProperty("BuildHistory")]
+        [Newtonsoft.Json.JsonProperty("BuildHistory")]
         public string BuildHistory{ get; set; }
 
         /// <summary>
         /// <p>Trojan scan progress.</p>
         /// </summary>
-        [JsonProperty("ScanVirusProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusProgress")]
         public ulong? ScanVirusProgress{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability scan progress.</p>
         /// </summary>
-        [JsonProperty("ScanVulProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanVulProgress")]
         public ulong? ScanVulProgress{ get; set; }
 
         /// <summary>
         /// <p>Sensitive information scan progress.</p>
         /// </summary>
-        [JsonProperty("ScanRiskProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskProgress")]
         public ulong? ScanRiskProgress{ get; set; }
 
         /// <summary>
         /// <p>Trojan scan error.</p>
         /// </summary>
-        [JsonProperty("ScanVirusError")]
+        [Newtonsoft.Json.JsonProperty("ScanVirusError")]
         public string ScanVirusError{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability scan error.</p>
         /// </summary>
-        [JsonProperty("ScanVulError")]
+        [Newtonsoft.Json.JsonProperty("ScanVulError")]
         public string ScanVulError{ get; set; }
 
         /// <summary>
         /// <p>Sensitive information error.</p>
         /// </summary>
-        [JsonProperty("ScanRiskError")]
+        [Newtonsoft.Json.JsonProperty("ScanRiskError")]
         public string ScanRiskError{ get; set; }
 
         /// <summary>
         /// <p>Image scan status.</p>
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of Trojans and viruses.</p>
         /// </summary>
-        [JsonProperty("VirusCnt")]
+        [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
 
         /// <summary>
         /// <p>Image scan status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Remaining scan time.</p>
         /// </summary>
-        [JsonProperty("RemainScanTime")]
+        [Newtonsoft.Json.JsonProperty("RemainScanTime")]
         public ulong? RemainScanTime{ get; set; }
 
         /// <summary>
         /// <p>Whether authorization is performed. 1 indicates authorized and 0 indicates unauthorized.</p>
         /// </summary>
-        [JsonProperty("IsAuthorized")]
+        [Newtonsoft.Json.JsonProperty("IsAuthorized")]
         public long? IsAuthorized{ get; set; }
 
         /// <summary>
         /// <p>Solution.</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// <p>Reason.</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// <p>Repository digests.</p>
         /// </summary>
-        [JsonProperty("RepoDigests")]
+        [Newtonsoft.Json.JsonProperty("RepoDigests")]
         public string[] RepoDigests{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

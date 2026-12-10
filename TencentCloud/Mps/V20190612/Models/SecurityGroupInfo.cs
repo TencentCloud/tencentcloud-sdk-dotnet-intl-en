@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupInfo : AbstractModel
+    public class SecurityGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Security group name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Allowlist list.
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
         /// <summary>
         /// List of bound input streams.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OccupiedInputs")]
+        [Newtonsoft.Json.JsonProperty("OccupiedInputs")]
         public string[] OccupiedInputs{ get; set; }
 
         /// <summary>
         /// Security group address.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// List of bound output streams.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OccupiedOutputs")]
+        [Newtonsoft.Json.JsonProperty("OccupiedOutputs")]
         public string[] OccupiedOutputs{ get; set; }
 
 

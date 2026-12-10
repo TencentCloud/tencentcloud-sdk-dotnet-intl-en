@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanBaselineRequest : AbstractModel
+    public class ScanBaselineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID array (Either StrategyIdList, CategoryIdList, or RuleIdList must be selected.)
         /// </summary>
-        [JsonProperty("StrategyIdList")]
+        [Newtonsoft.Json.JsonProperty("StrategyIdList")]
         public ulong?[] StrategyIdList{ get; set; }
 
         /// <summary>
         /// Baseline ID array (Either StrategyIdList, CategoryIdList, or RuleIdList must be selected.)
         /// </summary>
-        [JsonProperty("CategoryIdList")]
+        [Newtonsoft.Json.JsonProperty("CategoryIdList")]
         public ulong?[] CategoryIdList{ get; set; }
 
         /// <summary>
         /// Detection item ID array (Either StrategyIdList, CategoryIdList, or RuleIdList must be selected.)
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public ulong?[] RuleIdList{ get; set; }
 
         /// <summary>
         /// Not required when StrategyIdList is selected, but required in other cases.
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
         /// <summary>
         /// Host UUID array
         /// </summary>
-        [JsonProperty("UuidList")]
+        [Newtonsoft.Json.JsonProperty("UuidList")]
         public string[] UuidList{ get; set; }
 
 

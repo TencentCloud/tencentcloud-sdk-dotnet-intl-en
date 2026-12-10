@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGatewayFlowQosRequest : AbstractModel
+    public class ModifyGatewayFlowQosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// NAT gateway instance, such as `nat-ltjahce6`;
         /// VPN gateway instance, such as `vpn-ltjahce6`.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Bandwidth limit value in Mbps. Valid values: >0: Set the limit to the specified value. 0: Block all traffic. -1: No bandwidth limit.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// CVM private IP addresses with limited bandwidth.
         /// </summary>
-        [JsonProperty("IpAddresses")]
+        [Newtonsoft.Json.JsonProperty("IpAddresses")]
         public string[] IpAddresses{ get; set; }
 
 

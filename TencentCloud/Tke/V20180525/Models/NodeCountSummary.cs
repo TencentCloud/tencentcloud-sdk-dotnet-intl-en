@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeCountSummary : AbstractModel
+    public class NodeCountSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Nodes that are manually managed
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ManuallyAdded")]
+        [Newtonsoft.Json.JsonProperty("ManuallyAdded")]
         public ManuallyAdded ManuallyAdded{ get; set; }
 
         /// <summary>
         /// Nodes that are automatically managed
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoscalingAdded")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingAdded")]
         public AutoscalingAdded AutoscalingAdded{ get; set; }
 
 

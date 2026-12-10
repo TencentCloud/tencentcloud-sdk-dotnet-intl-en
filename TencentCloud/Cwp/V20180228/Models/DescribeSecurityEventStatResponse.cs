@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityEventStatResponse : AbstractModel
+    public class DescribeSecurityEventStatResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trojan event statistics
         /// </summary>
-        [JsonProperty("MalwareStat")]
+        [Newtonsoft.Json.JsonProperty("MalwareStat")]
         public EventStat MalwareStat{ get; set; }
 
         /// <summary>
         /// Statistics of cross-region log-in events
         /// </summary>
-        [JsonProperty("HostLoginStat")]
+        [Newtonsoft.Json.JsonProperty("HostLoginStat")]
         public EventStat HostLoginStat{ get; set; }
 
         /// <summary>
         /// Statistics of brute force cracking events
         /// </summary>
-        [JsonProperty("BruteAttackStat")]
+        [Newtonsoft.Json.JsonProperty("BruteAttackStat")]
         public EventStat BruteAttackStat{ get; set; }
 
         /// <summary>
         /// Malicious request event statistics
         /// </summary>
-        [JsonProperty("MaliciousRequestStat")]
+        [Newtonsoft.Json.JsonProperty("MaliciousRequestStat")]
         public EventStat MaliciousRequestStat{ get; set; }
 
         /// <summary>
         /// Statistics of local privilege escalation events
         /// </summary>
-        [JsonProperty("PrivilegeStat")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeStat")]
         public EventStat PrivilegeStat{ get; set; }
 
         /// <summary>
         /// Reverse shell event statistics
         /// </summary>
-        [JsonProperty("ReverseShellStat")]
+        [Newtonsoft.Json.JsonProperty("ReverseShellStat")]
         public EventStat ReverseShellStat{ get; set; }
 
         /// <summary>
         /// Statistics of high-risk command events
         /// </summary>
-        [JsonProperty("HighRiskBashStat")]
+        [Newtonsoft.Json.JsonProperty("HighRiskBashStat")]
         public EventStat HighRiskBashStat{ get; set; }
 
         /// <summary>
         /// Network attack event statistics
         /// </summary>
-        [JsonProperty("AttackLogsStat")]
+        [Newtonsoft.Json.JsonProperty("AttackLogsStat")]
         public EventStat AttackLogsStat{ get; set; }
 
         /// <summary>
         /// Statistics of high-risk vulnerability events
         /// </summary>
-        [JsonProperty("VulHighStat")]
+        [Newtonsoft.Json.JsonProperty("VulHighStat")]
         public EventStat VulHighStat{ get; set; }
 
         /// <summary>
         /// Statistics of medium-risk vulnerability events
         /// </summary>
-        [JsonProperty("VulNormalStat")]
+        [Newtonsoft.Json.JsonProperty("VulNormalStat")]
         public EventStat VulNormalStat{ get; set; }
 
         /// <summary>
         /// Statistics of low-risk vulnerability events
         /// </summary>
-        [JsonProperty("VulLowStat")]
+        [Newtonsoft.Json.JsonProperty("VulLowStat")]
         public EventStat VulLowStat{ get; set; }
 
         /// <summary>
         /// Statistics of high-risk baseline vulnerability events
         /// </summary>
-        [JsonProperty("BaselineHighStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineHighStat")]
         public EventStat BaselineHighStat{ get; set; }
 
         /// <summary>
         /// Statistics of medium-risk baseline vulnerability events
         /// </summary>
-        [JsonProperty("BaselineNormalStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineNormalStat")]
         public EventStat BaselineNormalStat{ get; set; }
 
         /// <summary>
         /// Statistics of low-risk baseline vulnerability events
         /// </summary>
-        [JsonProperty("BaselineLowStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineLowStat")]
         public EventStat BaselineLowStat{ get; set; }
 
         /// <summary>
         /// Total number of machines with unfixed security events
         /// </summary>
-        [JsonProperty("MachineTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("MachineTotalAffectNum")]
         public ulong? MachineTotalAffectNum{ get; set; }
 
         /// <summary>
         /// Total number of machines with unfixed intrusion security events
         /// </summary>
-        [JsonProperty("InvasionTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionTotalAffectNum")]
         public ulong? InvasionTotalAffectNum{ get; set; }
 
         /// <summary>
         /// Total number of machines with unfixed vulnerability security events
         /// </summary>
-        [JsonProperty("VulTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("VulTotalAffectNum")]
         public ulong? VulTotalAffectNum{ get; set; }
 
         /// <summary>
         /// Total number of machines with unfixed baseline security events
         /// </summary>
-        [JsonProperty("BaseLineTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("BaseLineTotalAffectNum")]
         public ulong? BaseLineTotalAffectNum{ get; set; }
 
         /// <summary>
         /// Total number of machines with unfixed network attack security events
         /// </summary>
-        [JsonProperty("CyberAttackTotalAffectNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackTotalAffectNum")]
         public ulong? CyberAttackTotalAffectNum{ get; set; }
 
         /// <summary>
         /// Critical vulnerability event statistics
         /// </summary>
-        [JsonProperty("VulRiskStat")]
+        [Newtonsoft.Json.JsonProperty("VulRiskStat")]
         public EventStat VulRiskStat{ get; set; }
 
         /// <summary>
         /// Statistics of critical baseline vulnerability events
         /// </summary>
-        [JsonProperty("BaselineRiskStat")]
+        [Newtonsoft.Json.JsonProperty("BaselineRiskStat")]
         public EventStat BaselineRiskStat{ get; set; }
 
         /// <summary>
         /// Statistics on the number of vulnerabilities
         /// </summary>
-        [JsonProperty("VulStat")]
+        [Newtonsoft.Json.JsonProperty("VulStat")]
         public EventStat VulStat{ get; set; }
 
         /// <summary>
         /// Security score
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

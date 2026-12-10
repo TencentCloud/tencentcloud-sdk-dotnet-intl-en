@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRequest : AbstractModel
+    public class CreateClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster data description language type, such as `PROTO`, `TDR`, or `MIX`
         /// </summary>
-        [JsonProperty("IdlType")]
+        [Newtonsoft.Json.JsonProperty("IdlType")]
         public string IdlType{ get; set; }
 
         /// <summary>
         /// Cluster name, which can contain up to 32 letters and digits
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// ID of the VPC instance bound to a cluster in the format of `vpc-f49l6u0z`
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// ID of the subnet instance bound to a cluster in the format of `subnet-pxir56ns`
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Cluster access password, which must contain lowercase letters (a-z), uppercase letters (A-Z), and digits (0-9).
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Cluster tag list
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public TagInfoUnit[] ResourceTags{ get; set; }
 
         /// <summary>
         /// Whether to enable IPv6 address access for clusters
         /// </summary>
-        [JsonProperty("Ipv6Enable")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Enable")]
         public long? Ipv6Enable{ get; set; }
 
         /// <summary>
         /// Information of the machine at the storage layer (tcapsvr) in a dedicated cluster
         /// </summary>
-        [JsonProperty("ServerList")]
+        [Newtonsoft.Json.JsonProperty("ServerList")]
         public MachineInfo[] ServerList{ get; set; }
 
         /// <summary>
         /// Information of the machine at the access layer (tcaproxy) in a dedicated cluster
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public MachineInfo[] ProxyList{ get; set; }
 
         /// <summary>
         /// Cluster type. Valid values: `1` (standard), `2` (dedicated)
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// Authentication type. Valid values: `0` (static password), `1` (signature)
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
 

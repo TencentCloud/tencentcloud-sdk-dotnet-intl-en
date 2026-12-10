@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulFixRequest : AbstractModel
+    public class CreateVulFixRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of hosts for which the vulnerability should be fixed
         /// </summary>
-        [JsonProperty("CreateVulFixTaskQuuids")]
+        [Newtonsoft.Json.JsonProperty("CreateVulFixTaskQuuids")]
         public CreateVulFixTaskQuuids[] CreateVulFixTaskQuuids{ get; set; }
 
         /// <summary>
         /// Snapshot retention days: 0 days indicates that no snapshot will be created. Hosts without a snapshot for 24 hours must have a snapshot created to be restored.
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public ulong? SaveDays{ get; set; }
 
         /// <summary>
         /// Snapshot name
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
 

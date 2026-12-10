@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BigKeyInfo : AbstractModel
+    public class BigKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database
         /// </summary>
-        [JsonProperty("DB")]
+        [Newtonsoft.Json.JsonProperty("DB")]
         public long? DB{ get; set; }
 
         /// <summary>
         /// Big key
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Size
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Data timestamp
         /// </summary>
-        [JsonProperty("Updatetime")]
+        [Newtonsoft.Json.JsonProperty("Updatetime")]
         public long? Updatetime{ get; set; }
 
 

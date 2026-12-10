@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProcessImageTemplateRequest : AbstractModel
+    public class CreateProcessImageTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image processing template.
         /// </summary>
-        [JsonProperty("ProcessImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ProcessImageTemplate")]
         public ImageTaskInput ProcessImageTemplate{ get; set; }
 
         /// <summary>
         /// Image processing template name. The length cannot exceed 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description information of the image processing template. The length cannot exceed 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Extended parameters for the image processing template.
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
 

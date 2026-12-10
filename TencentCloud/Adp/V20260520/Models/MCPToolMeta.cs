@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPToolMeta : AbstractModel
+    public class MCPToolMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>UI extended meta information of the tool, corresponding to _meta.UI in the MCP protocol, declaring the interactive UI resource (ResourceUri) associated with the tool and the caller Visibility. Returned only when the tool supports MCP Apps or declares Visibility; this field is empty for text tools. For details, see the MCPToolUIMeta structure definition.</p>
         /// </summary>
-        [JsonProperty("Ui")]
+        [Newtonsoft.Json.JsonProperty("Ui")]
         public MCPToolUIMeta Ui{ get; set; }
 
 

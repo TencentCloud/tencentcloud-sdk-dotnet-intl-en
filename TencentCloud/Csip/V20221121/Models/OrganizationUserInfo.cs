@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationUserInfo : AbstractModel
+    public class OrganizationUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member Account UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Member account name
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Department Node Name, Account's Department
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Number of assets
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// Number of risks
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// Number of Attacks
         /// </summary>
-        [JsonProperty("AttackCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCount")]
         public long? AttackCount{ get; set; }
 
         /// <summary>
         /// Member/Admin/; Member or Administrator
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// Member Account ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// Member Account AppID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Account Joining Method: Create/Invite.
         /// </summary>
-        [JsonProperty("JoinType")]
+        [Newtonsoft.Json.JsonProperty("JoinType")]
         public string JoinType{ get; set; }
 
         /// <summary>
         /// Not enabled if empty. Otherwise, different strings correspond to different versions. Common for General, regardless of version.
         /// </summary>
-        [JsonProperty("CFWProtect")]
+        [Newtonsoft.Json.JsonProperty("CFWProtect")]
         public string CFWProtect{ get; set; }
 
         /// <summary>
         /// Not enabled if empty. Otherwise, different strings correspond to different versions. Common for General, regardless of version.
         /// </summary>
-        [JsonProperty("WAFProtect")]
+        [Newtonsoft.Json.JsonProperty("WAFProtect")]
         public string WAFProtect{ get; set; }
 
         /// <summary>
         /// Not enabled if empty. Otherwise, different strings correspond to different versions. Common for General, regardless of version.
         /// </summary>
-        [JsonProperty("CWPProtect")]
+        [Newtonsoft.Json.JsonProperty("CWPProtect")]
         public string CWPProtect{ get; set; }
 
         /// <summary>
         /// 1-Enabled; 0-Not Enabled.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Free       // Free Edition  Advanced   //Advanced Edition Enterprise //Enterprise Edition Ultimate   //Premium Edition
         /// </summary>
-        [JsonProperty("CSIPProtect")]
+        [Newtonsoft.Json.JsonProperty("CSIPProtect")]
         public string CSIPProtect{ get; set; }
 
         /// <summary>
         /// 1 for quota consumer.
         /// </summary>
-        [JsonProperty("QuotaConsumer")]
+        [Newtonsoft.Json.JsonProperty("QuotaConsumer")]
         public long? QuotaConsumer{ get; set; }
 
         /// <summary>
         /// Account Type. 0 for Tencent Cloud account; 1 for AWS account.
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// 0 for default value, 1 for 10 minutes, 2 for 1 hour, 3 for 24 hours.
         /// </summary>
-        [JsonProperty("SyncFrequency")]
+        [Newtonsoft.Json.JsonProperty("SyncFrequency")]
         public long? SyncFrequency{ get; set; }
 
         /// <summary>
         /// Whether the multi-cloud account is expired.
         /// </summary>
-        [JsonProperty("IsExpired")]
+        [Newtonsoft.Json.JsonProperty("IsExpired")]
         public bool? IsExpired{ get; set; }
 
         /// <summary>
         /// Multi-Cloud Account Permission List
         /// </summary>
-        [JsonProperty("PermissionList")]
+        [Newtonsoft.Json.JsonProperty("PermissionList")]
         public string[] PermissionList{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
@@ -155,19 +153,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1 Tencent Cloud access account
         /// 2. Non-Tencent Cloud
         /// </summary>
-        [JsonProperty("TcMemberType")]
+        [Newtonsoft.Json.JsonProperty("TcMemberType")]
         public long? TcMemberType{ get; set; }
 
         /// <summary>
         /// Number of sub-accounts.
         /// </summary>
-        [JsonProperty("SubUserCount")]
+        [Newtonsoft.Json.JsonProperty("SubUserCount")]
         public long? SubUserCount{ get; set; }
 
         /// <summary>
         /// Joining method details
         /// </summary>
-        [JsonProperty("JoinTypeInfo")]
+        [Newtonsoft.Json.JsonProperty("JoinTypeInfo")]
         public string JoinTypeInfo{ get; set; }
 
 

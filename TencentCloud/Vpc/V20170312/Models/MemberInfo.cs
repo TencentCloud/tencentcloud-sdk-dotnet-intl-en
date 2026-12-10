@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemberInfo : AbstractModel
+    public class MemberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template.
         /// </summary>
-        [JsonProperty("Member")]
+        [Newtonsoft.Json.JsonProperty("Member")]
         public string Member{ get; set; }
 
         /// <summary>
         /// Parameter template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

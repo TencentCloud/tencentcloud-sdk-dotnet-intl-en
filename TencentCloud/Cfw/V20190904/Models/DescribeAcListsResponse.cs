@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAcListsResponse : AbstractModel
+    public class DescribeAcListsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total entries
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// Access control list data
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public AcListsData[] Data{ get; set; }
 
         /// <summary>
         /// Total entries excluding the filtered ones
         /// </summary>
-        [JsonProperty("AllTotal")]
+        [Newtonsoft.Json.JsonProperty("AllTotal")]
         public ulong? AllTotal{ get; set; }
 
         /// <summary>
         /// All access control rules enabled/disabled
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

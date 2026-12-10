@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeMount : AbstractModel
+    public class VolumeMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud File Storage (CFS) configuration information.
         /// </summary>
-        [JsonProperty("CFSConfig")]
+        [Newtonsoft.Json.JsonProperty("CFSConfig")]
         public CFSConfig CFSConfig{ get; set; }
 
         /// <summary>
         /// Mounting source type. Valid values: CFS and COS. The default value is CFS.
         /// </summary>
-        [JsonProperty("VolumeSourceType")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceType")]
         public string VolumeSourceType{ get; set; }
 
         /// <summary>
         /// Mounting path in the custom container.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
 

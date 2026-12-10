@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListProjectsRequest : AbstractModel
+    public class ListProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID List
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// Project name or unique id, supports fuzzy search.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Project status, available values: 0 (disabled), 1 (normal).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Project mode. available values: SIMPLE, STANDARD.
         /// </summary>
-        [JsonProperty("ProjectModel")]
+        [Newtonsoft.Json.JsonProperty("ProjectModel")]
         public string ProjectModel{ get; set; }
 
         /// <summary>
         /// Number of requested data pages for pagination.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page. default value is `10`.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

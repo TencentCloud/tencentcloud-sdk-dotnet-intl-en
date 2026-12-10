@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportScreenPageRequest : AbstractModel
+    public class ExportScreenPageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Page ID.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public string PageId{ get; set; }
 
         /// <summary>
         /// Canvas type. Grid canvas: GRID; Free canvas: FREE.
         /// </summary>
-        [JsonProperty("CanvasType")]
+        [Newtonsoft.Json.JsonProperty("CanvasType")]
         public string CanvasType{ get; set; }
 
         /// <summary>
         /// Image export type. Valid values: Base64, and URL (valid period: 1 day).
         /// </summary>
-        [JsonProperty("PicType")]
+        [Newtonsoft.Json.JsonProperty("PicType")]
         public string PicType{ get; set; }
 
         /// <summary>
         /// Component IDs. When empty, export the entire page.
         /// </summary>
-        [JsonProperty("WidgetIds")]
+        [Newtonsoft.Json.JsonProperty("WidgetIds")]
         public string[] WidgetIds{ get; set; }
 
         /// <summary>
         /// Whether it is an async request.
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// Transaction ID.
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
 

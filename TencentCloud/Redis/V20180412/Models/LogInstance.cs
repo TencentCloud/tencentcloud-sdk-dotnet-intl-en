@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogInstance : AbstractModel
+    public class LogInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Log status, create: creating; normal: enabled; close: turning off.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Is it possible to switch log query - Value: yes - allowed, no - not allowed. This parameter mainly controls migration of existing logs to the log platform for query usage. Only when the status is yes can you call the log API.</p>
         /// </summary>
-        [JsonProperty("EnableQuery")]
+        [Newtonsoft.Json.JsonProperty("EnableQuery")]
         public string EnableQuery{ get; set; }
 
         /// <summary>
         /// <p>Start time</p>
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// <p>High frequency storage days</p>
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public long? HighLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>Infrequent storage days</p>
         /// </summary>
-        [JsonProperty("LowLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LowLogExpireDay")]
         public long? LowLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>Total storage duration</p>
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public long? LogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>High-frequency storage volume (in MB)</p>
         /// </summary>
-        [JsonProperty("HighStorage")]
+        [Newtonsoft.Json.JsonProperty("HighStorage")]
         public float? HighStorage{ get; set; }
 
         /// <summary>
         /// <p>Infrequent access storage, unit: MB</p>
         /// </summary>
-        [JsonProperty("LowStorage")]
+        [Newtonsoft.Json.JsonProperty("LowStorage")]
         public float? LowStorage{ get; set; }
 
         /// <summary>
         /// <p>Total storage</p>
         /// </summary>
-        [JsonProperty("LogStorage")]
+        [Newtonsoft.Json.JsonProperty("LogStorage")]
         public float? LogStorage{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable delivery: ON, OFF</p>
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public string Deliver{ get; set; }
 
         /// <summary>
         /// <p>Log shipping information</p>
         /// </summary>
-        [JsonProperty("DeliverSummary")]
+        [Newtonsoft.Json.JsonProperty("DeliverSummary")]
         public DeliverSummary[] DeliverSummary{ get; set; }
 
         /// <summary>
         /// <p>Instance-related information on the business side varies according to business and returns different information.</p>
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public InstanceInfo InstanceInfo{ get; set; }
 
         /// <summary>
         /// <p>Audit sub-type.</p>
         /// </summary>
-        [JsonProperty("LogSubType")]
+        [Newtonsoft.Json.JsonProperty("LogSubType")]
         public string LogSubType{ get; set; }
 
 

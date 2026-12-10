@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExchangeQuota : AbstractModel
+    public class ExchangeQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the maximum number of exchanges that can be created.
         /// </summary>
-        [JsonProperty("MaxExchange")]
+        [Newtonsoft.Json.JsonProperty("MaxExchange")]
         public long? MaxExchange{ get; set; }
 
         /// <summary>
         /// Specifies the number of exchanges that have been created.
         /// </summary>
-        [JsonProperty("UsedExchange")]
+        [Newtonsoft.Json.JsonProperty("UsedExchange")]
         public long? UsedExchange{ get; set; }
 
 

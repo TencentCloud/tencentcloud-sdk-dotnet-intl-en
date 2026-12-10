@@ -17,82 +17,80 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInstanceView : AbstractModel
+    public class TaskInstanceView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task instance index
         /// </summary>
-        [JsonProperty("TaskInstanceIndex")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndex")]
         public long? TaskInstanceIndex{ get; set; }
 
         /// <summary>
         /// Task instance state
         /// </summary>
-        [JsonProperty("TaskInstanceState")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceState")]
         public string TaskInstanceState{ get; set; }
 
         /// <summary>
         /// Exit code after application execution is completed
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ExitCode")]
+        [Newtonsoft.Json.JsonProperty("ExitCode")]
         public long? ExitCode{ get; set; }
 
         /// <summary>
         /// Task instance state reason. If the task instance fails, the reason for the failure will be logged.
         /// </summary>
-        [JsonProperty("StateReason")]
+        [Newtonsoft.Json.JsonProperty("StateReason")]
         public string StateReason{ get; set; }
 
         /// <summary>
         /// The `InstanceId` of the compute node (e.g., CVM instance) where the task instance is running. This field is empty if the task instance is not running or has already been completed and will change when the task instance is retried.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ComputeNodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeInstanceId")]
         public string ComputeNodeInstanceId{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Start time
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("LaunchTime")]
+        [Newtonsoft.Json.JsonProperty("LaunchTime")]
         public string LaunchTime{ get; set; }
 
         /// <summary>
         /// Running start time
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RunningTime")]
+        [Newtonsoft.Json.JsonProperty("RunningTime")]
         public string RunningTime{ get; set; }
 
         /// <summary>
         /// Task end time
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Redirection information
         /// </summary>
-        [JsonProperty("RedirectInfo")]
+        [Newtonsoft.Json.JsonProperty("RedirectInfo")]
         public RedirectInfo RedirectInfo{ get; set; }
 
         /// <summary>
         /// Task instance state reason details. If the task instance fails, the reason for the failure will be logged
         /// </summary>
-        [JsonProperty("StateDetailedReason")]
+        [Newtonsoft.Json.JsonProperty("StateDetailedReason")]
         public string StateDetailedReason{ get; set; }
 
 

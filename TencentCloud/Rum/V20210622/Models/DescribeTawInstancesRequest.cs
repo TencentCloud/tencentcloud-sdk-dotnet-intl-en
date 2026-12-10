@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTawInstancesRequest : AbstractModel
+    public class DescribeTawInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing status
         /// </summary>
-        [JsonProperty("ChargeStatuses")]
+        [Newtonsoft.Json.JsonProperty("ChargeStatuses")]
         public long?[] ChargeStatuses{ get; set; }
 
         /// <summary>
         /// Billing type
         /// </summary>
-        [JsonProperty("ChargeTypes")]
+        [Newtonsoft.Json.JsonProperty("ChargeTypes")]
         public long?[] ChargeTypes{ get; set; }
 
         /// <summary>
         /// Pagination limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Region Id
         /// </summary>
-        [JsonProperty("AreaIds")]
+        [Newtonsoft.Json.JsonProperty("AreaIds")]
         public long?[] AreaIds{ get; set; }
 
         /// <summary>
         /// Instance status (1=creating, 2=running, 3=abnormal, 4=restarting, 5=stopping, 6=stopped, 7=being destroyed, 8=terminated). Deprecated. Please note in Filters.
         /// </summary>
-        [JsonProperty("InstanceStatuses")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatuses")]
         [System.Obsolete]
         public long?[] InstanceStatuses{ get; set; }
 
         /// <summary>
         /// Instance Id, deprecated. Please note in Filters.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         [System.Obsolete]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Filter parameters; In demo mode, pass {"Name": "IsDemo", "Values":["1"]}.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Deprecated. For demo mode, please note in Filters.
         /// </summary>
-        [JsonProperty("IsDemo")]
+        [Newtonsoft.Json.JsonProperty("IsDemo")]
         [System.Obsolete]
         public long? IsDemo{ get; set; }
 

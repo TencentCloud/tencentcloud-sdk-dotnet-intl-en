@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoteAuthenticationRule : AbstractModel
+    public class RemoteAuthenticationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Remote authentication server
         /// The server configured in `RemoteAutherntication` is used by default.
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `all`: the remote authentication server follows the client request method.
         /// Default: `all`
         /// </summary>
-        [JsonProperty("AuthMethod")]
+        [Newtonsoft.Json.JsonProperty("AuthMethod")]
         public string AuthMethod{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `path`: apply to the specified absolute paths
         /// Default: `all`.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `index`, enter a forward slash `/`.
         /// Default: `*`
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Value range: [1, 30,000]
         /// Default: 20000
         /// </summary>
-        [JsonProperty("AuthTimeout")]
+        [Newtonsoft.Json.JsonProperty("AuthTimeout")]
         public long? AuthTimeout{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `RETURN_403`: the request is denied when the remote authentication server is timed out.
         /// Default: `RETURN_200`
         /// </summary>
-        [JsonProperty("AuthTimeoutAction")]
+        [Newtonsoft.Json.JsonProperty("AuthTimeoutAction")]
         public string AuthTimeoutAction{ get; set; }
 
 

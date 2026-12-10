@@ -1,0 +1,160 @@
+/*
+ * Copyright (c) 2018-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+namespace TencentCloud.Databuddy.V20260715.Models
+{
+    using System.Collections.Generic;
+
+    public class ScheduledTaskDetail : TencentCloud.Common.AbstractModel
+    {
+        
+        /// <summary>
+        /// <p>Unique identifier of the scheduled task.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduledTaskId")]
+        public string ScheduledTaskId{ get; set; }
+
+        /// <summary>
+        /// <p>Task name.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Name")]
+        public string Name{ get; set; }
+
+        /// <summary>
+        /// <p>Task prompt.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Prompt")]
+        public string Prompt{ get; set; }
+
+        /// <summary>
+        /// <p>Six-field cron expression.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Schedule")]
+        public string Schedule{ get; set; }
+
+        /// <summary>
+        /// <p>Task status: 1=ACTIVE, 2=PAUSED.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public long? Status{ get; set; }
+
+        /// <summary>
+        /// <p>Session type: 1=data analysis, 2=data engineering.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionType")]
+        public long? SessionType{ get; set; }
+
+        /// <summary>
+        /// <p>Analytic space ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
+        public string AnalysisSpaceId{ get; set; }
+
+        /// <summary>
+        /// <p>Workspace ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
+        public string WorkspaceId{ get; set; }
+
+        /// <summary>
+        /// <p>Creator UIN.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
+        public string CreateUserUin{ get; set; }
+
+        /// <summary>
+        /// <p>Creation time, a millisecond Unix timestamp string.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
+        public string CreateTime{ get; set; }
+
+        /// <summary>
+        /// <p>Last modification time, a millisecond Unix timestamp string.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
+        public string ModifyTime{ get; set; }
+
+        /// <summary>
+        /// <p>Effective start time, a millisecond timestamp string of local midnight in the Shanghai time zone; 0 indicates not passing this parameter.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartTime")]
+        public string StartTime{ get; set; }
+
+        /// <summary>
+        /// <p>Effective end time, a millisecond timestamp string of local midnight in the Shanghai time zone; 0 indicates not passing this parameter.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EndTime")]
+        public string EndTime{ get; set; }
+
+        /// <summary>
+        /// <p>List of skill IDs.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SkillIds")]
+        public string SkillIds{ get; set; }
+
+        /// <summary>
+        /// <p>Model ID.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelId")]
+        public string ModelId{ get; set; }
+
+        /// <summary>
+        /// <p>Scheduling type: 1=daily, 2=interval, 3=once.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
+        public long? ScheduleType{ get; set; }
+
+        /// <summary>
+        /// <p>Last modified by UIN.</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
+        public string UpdateUserUin{ get; set; }
+
+        /// <summary>
+        /// <p>List of mcpIds (comma-separated).</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MCPIds")]
+        public string MCPIds{ get; set; }
+
+
+        /// <summary>
+        /// For internal usage only. DO NOT USE IT.
+        /// </summary>
+        public override void ToMap(Dictionary<string, string> map, string prefix)
+        {
+            this.SetParamSimple(map, prefix + "ScheduledTaskId", this.ScheduledTaskId);
+            this.SetParamSimple(map, prefix + "Name", this.Name);
+            this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
+            this.SetParamSimple(map, prefix + "Schedule", this.Schedule);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamSimple(map, prefix + "SessionType", this.SessionType);
+            this.SetParamSimple(map, prefix + "AnalysisSpaceId", this.AnalysisSpaceId);
+            this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
+            this.SetParamSimple(map, prefix + "CreateUserUin", this.CreateUserUin);
+            this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
+            this.SetParamSimple(map, prefix + "ModifyTime", this.ModifyTime);
+            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
+            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
+            this.SetParamSimple(map, prefix + "SkillIds", this.SkillIds);
+            this.SetParamSimple(map, prefix + "ModelId", this.ModelId);
+            this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
+            this.SetParamSimple(map, prefix + "UpdateUserUin", this.UpdateUserUin);
+            this.SetParamSimple(map, prefix + "MCPIds", this.MCPIds);
+        }
+    }
+}
+

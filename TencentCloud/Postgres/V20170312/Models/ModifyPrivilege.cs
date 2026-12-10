@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrivilege : AbstractModel
+    public class ModifyPrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the database object and permission list to be modified.
         /// </summary>
-        [JsonProperty("DatabasePrivilege")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivilege")]
         public DatabasePrivilege DatabasePrivilege{ get; set; }
 
         /// <summary>
         /// Modifies via grantObject, revokeObject, or alterRole. grantObject represents authorization, revokeObject represents withdraw, alterRole represents modify account type.
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// This parameter is required only when ModifyType is revokeObject. when set to true, the permission will be revoked with cascading effect. default false.
         /// </summary>
-        [JsonProperty("IsCascade")]
+        [Newtonsoft.Json.JsonProperty("IsCascade")]
         public bool? IsCascade{ get; set; }
 
 

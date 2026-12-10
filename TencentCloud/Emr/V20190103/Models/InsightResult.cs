@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InsightResult : AbstractModel
+    public class InsightResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// When Type is set to HIVE, the value is the Hive query ID; when Type is set to MAPREDUCE, SPARK or TEZ, the value is YarnAppID.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Insight application type. Valid values: HIVE, SPARK, MAPREDUCE, and TEZ.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -66,67 +64,67 @@ namespace TencentCloud.Emr.V20190103.Models
         /// TEZ-TezSlowTask: slow task
         /// TEZ-TezTaskGC:TasksGC
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// Insight rule name. Refer to the description of RuleID.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Insight rule interpretation.
         /// </summary>
-        [JsonProperty("RuleExplain")]
+        [Newtonsoft.Json.JsonProperty("RuleExplain")]
         public string RuleExplain{ get; set; }
 
         /// <summary>
         /// Details.
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// Recommended message.
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Insight anomaly metric value. For insight items of the same type, a larger value indicates higher severity. Insight items of different types are not comparable.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// Scheduling task execution ID.
         /// </summary>
-        [JsonProperty("ScheduleTaskExecID")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTaskExecID")]
         public string ScheduleTaskExecID{ get; set; }
 
         /// <summary>
         /// Scheduling flow (DAG).
         /// </summary>
-        [JsonProperty("ScheduleFlowName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleFlowName")]
         public string ScheduleFlowName{ get; set; }
 
         /// <summary>
         /// Task node in the scheduling flow.
         /// </summary>
-        [JsonProperty("ScheduleTaskName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTaskName")]
         public string ScheduleTaskName{ get; set; }
 
         /// <summary>
         /// Some core configurations of the YARN task.
         /// </summary>
-        [JsonProperty("JobConf")]
+        [Newtonsoft.Json.JsonProperty("JobConf")]
         public string JobConf{ get; set; }
 
         /// <summary>
         /// Insight into structured information.
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
 

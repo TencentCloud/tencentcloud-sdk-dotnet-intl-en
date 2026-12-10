@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenRegionMachines : AbstractModel
+    public class ScreenRegionMachines : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// All regions
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Region description in Chinese
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Host list
         /// </summary>
-        [JsonProperty("Machines")]
+        [Newtonsoft.Json.JsonProperty("Machines")]
         public ScreenMachine[] Machines{ get; set; }
 
         /// <summary>
         /// Total number of hosts in this region
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Number of risky hosts
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// Number of potentially risky hosts
         /// </summary>
-        [JsonProperty("AttackCnt")]
+        [Newtonsoft.Json.JsonProperty("AttackCnt")]
         public ulong? AttackCnt{ get; set; }
 
         /// <summary>
         /// Number of risk-free hosts
         /// </summary>
-        [JsonProperty("SafetyCnt")]
+        [Newtonsoft.Json.JsonProperty("SafetyCnt")]
         public ulong? SafetyCnt{ get; set; }
 
         /// <summary>
         /// Number of hosts in offline/uninstalled status
         /// </summary>
-        [JsonProperty("UnAgentOfflineCnt")]
+        [Newtonsoft.Json.JsonProperty("UnAgentOfflineCnt")]
         public ulong? UnAgentOfflineCnt{ get; set; }
 
         /// <summary>
         /// Number of hosts that are omitted from displaying. When it is equal to 0, no hosts are omitted.
         /// </summary>
-        [JsonProperty("IgnoreCnt")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCnt")]
         public ulong? IgnoreCnt{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetrievalLivenessExtraInfo : AbstractModel
+    public class RetrievalLivenessExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Type of the matched template. Common: public library; Auto: automatic clustering library; Owner: custom template library.</p>
         /// </summary>
-        [JsonProperty("HitGroup")]
+        [Newtonsoft.Json.JsonProperty("HitGroup")]
         public string HitGroup{ get; set; }
 
         /// <summary>
         /// <p>Similarity between the request image and the matched attack template. The value range is [0,2]. A smaller value indicates a higher probability of matching an attack template. The default threshold is 0.6. A SimilarityScore ≥ 0.6 indicates normal, and a SimilarityScore &lt; 0.6 indicates an attack.</p>
         /// </summary>
-        [JsonProperty("SimilarityScore")]
+        [Newtonsoft.Json.JsonProperty("SimilarityScore")]
         public float? SimilarityScore{ get; set; }
 
         /// <summary>
         /// <p>id of the matched template</p>
         /// </summary>
-        [JsonProperty("HitTemplate")]
+        [Newtonsoft.Json.JsonProperty("HitTemplate")]
         public string HitTemplate{ get; set; }
 
 

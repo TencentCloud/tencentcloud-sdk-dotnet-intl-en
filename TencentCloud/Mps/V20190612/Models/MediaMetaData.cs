@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaMetaData : AbstractModel
+    public class MediaMetaData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Container type, for example, m4a and mp4.
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// Sum of the average video stream bitrate and average audio stream bitrate. Unit: bps.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// Maximum height of the video stream. Measurement unit: px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Maximum video stream width in px.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Video duration, unit: seconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Selection angle during video shooting. Measurement unit: degree.
         /// </summary>
-        [JsonProperty("Rotate")]
+        [Newtonsoft.Json.JsonProperty("Rotate")]
         public long? Rotate{ get; set; }
 
         /// <summary>
         /// Video stream information.
         /// </summary>
-        [JsonProperty("VideoStreamSet")]
+        [Newtonsoft.Json.JsonProperty("VideoStreamSet")]
         public MediaVideoStreamItem[] VideoStreamSet{ get; set; }
 
         /// <summary>
         /// Audio stream information.
         /// </summary>
-        [JsonProperty("AudioStreamSet")]
+        [Newtonsoft.Json.JsonProperty("AudioStreamSet")]
         public MediaAudioStreamItem[] AudioStreamSet{ get; set; }
 
         /// <summary>
         /// Video duration, unit: seconds.
         /// </summary>
-        [JsonProperty("VideoDuration")]
+        [Newtonsoft.Json.JsonProperty("VideoDuration")]
         public float? VideoDuration{ get; set; }
 
         /// <summary>
         /// Audio duration, in seconds.
         /// </summary>
-        [JsonProperty("AudioDuration")]
+        [Newtonsoft.Json.JsonProperty("AudioDuration")]
         public float? AudioDuration{ get; set; }
 
 

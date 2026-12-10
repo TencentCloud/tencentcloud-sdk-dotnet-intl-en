@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaInfo : AbstractModel
+    public class QuotaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota package ID.
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
         /// </summary>
-        [JsonProperty("CycleCredits")]
+        [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
 
         /// <summary>
         /// Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
         /// </summary>
-        [JsonProperty("CycleUsed")]
+        [Newtonsoft.Json.JsonProperty("CycleUsed")]
         public string CycleUsed{ get; set; }
 
         /// <summary>
         /// Quota effective start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Quota expiration time.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

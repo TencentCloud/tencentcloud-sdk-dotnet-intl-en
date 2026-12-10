@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetNatGatewayConnectionRequest : AbstractModel
+    public class ResetNatGatewayConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The NAT gateway ID.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// Concurrent connections cap of the NAT gateway, such as 1000000, 3000000, 10000000.
         /// </summary>
-        [JsonProperty("MaxConcurrentConnection")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentConnection")]
         public ulong? MaxConcurrentConnection{ get; set; }
 
 

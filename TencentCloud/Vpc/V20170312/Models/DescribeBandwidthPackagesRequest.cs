@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBandwidthPackagesRequest : AbstractModel
+    public class DescribeBandwidthPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID list of bandwidth packages.
         /// </summary>
-        [JsonProperty("BandwidthPackageIds")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageIds")]
         public string[] BandwidthPackageIds{ get; set; }
 
         /// <summary>
@@ -44,19 +42,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// <li>tag:tag-key - String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.</li>.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. This value defaults to 0. For more information on Offset, see the relevant section in the API [Introduction](https://www.tencentcloud.com/document/api/213/15688).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of bandwidth packages returned. This value defaults to 20. The maximum is 100. For more information on Limit, see the relevant section in the API [Introduction](https://www.tencentcloud.com/document/api/213/15688).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

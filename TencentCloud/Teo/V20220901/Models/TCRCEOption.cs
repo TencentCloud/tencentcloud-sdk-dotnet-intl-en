@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCRCEOption : AbstractModel
+    public class TCRCEOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel info.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// Enabled regions for RCE Channel. Currently optional values: <li>ap-beijing: North China (Beijing);</li><li>ap-jakarta: Southeast Asia Pacific (Jakarta);</li><li>ap-singapore: Southeast Asia Pacific (Singapore);</li><li>eu-frankfurt: Europe (Frankfurt);</li><li>na-siliconvalley: West US (Silicon Valley).</li>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

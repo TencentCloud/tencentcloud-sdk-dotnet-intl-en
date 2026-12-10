@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstancePasswordComplexityRequest : AbstractModel
+    public class ModifyInstancePasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID of the instance for which the password complexity needs to be modified. The [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API can be called to obtain it.
         /// Description: Support multiple instance IDs for modification.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// Option validate_password_number_count means the minimum number of digits.
         /// Option validate_password_special_char_count indicates the minimum number of special characters.
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public Parameter[] ParamList{ get; set; }
 
 

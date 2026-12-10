@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanAlertDetailRequest : AbstractModel
+    public class DescribeSkillScanAlertDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm record ID<br>For reference on obtaining the value: obtain through the DescribeSkillScanAlertList API</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Group account member id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileVolumeMount : AbstractModel
+    public class FileVolumeMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access mode: RO=read-only, RW=read-write; required. Only RW can be used when mounting to /workdir.</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Absolute mount directory in the sandbox; /workdir can be mounted at most once and only RW can be used.</p>
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// <p>Cloud disk identification</p>
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
         /// <summary>
         /// <p>Server-side generated mount flag. Reserved for modification, optional for new additions.</p>
         /// </summary>
-        [JsonProperty("MountId")]
+        [Newtonsoft.Json.JsonProperty("MountId")]
         public string MountId{ get; set; }
 
         /// <summary>
         /// <p>Path relative to the root directory of cloud disk data; an empty string indicates mounting the entire data root directory.</p>
         /// </summary>
-        [JsonProperty("RelativePath")]
+        [Newtonsoft.Json.JsonProperty("RelativePath")]
         public string RelativePath{ get; set; }
 
         /// <summary>
         /// <p>Cloud disk name. It is supplemented by the server only when querying the application configuration and ignored during modification. It is empty when it cannot be obtained and does not impact the mount configuration.</p>
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
 

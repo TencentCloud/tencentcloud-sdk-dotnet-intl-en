@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotWhiteboard : AbstractModel
+    public class SnapshotWhiteboard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whiteboard width. Valid range: [0,2560]. Default value: 1280.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Whiteboard height. Valid range: [0,2560]. Default value: 720.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// Escaped JSON string of the whiteboard initial parameters, which is passed through to the Tencent Interactive Whiteboard SDK.
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public string InitParams{ get; set; }
 
 

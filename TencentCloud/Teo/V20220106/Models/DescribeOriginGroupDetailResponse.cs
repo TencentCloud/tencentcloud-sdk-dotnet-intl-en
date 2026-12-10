@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOriginGroupDetailResponse : AbstractModel
+    public class DescribeOriginGroupDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin group ID
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
         /// <summary>
         /// Origin group name
         /// </summary>
-        [JsonProperty("OriginName")]
+        [Newtonsoft.Json.JsonProperty("OriginName")]
         public string OriginName{ get; set; }
 
         /// <summary>
@@ -41,52 +39,52 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `area`: Origin-pull by the client IP’s region specified by `Area` in OriginRecord.
         /// `weight`: Origin-pull by the weight specified by `Weight` in OriginRecord.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Record
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public OriginRecord[] Record{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Site name
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Origin type
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// Whether the origin group uses layer-4 proxy.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationProxyUsed")]
+        [Newtonsoft.Json.JsonProperty("ApplicationProxyUsed")]
         public bool? ApplicationProxyUsed{ get; set; }
 
         /// <summary>
         /// Whether the origin group is used for load balancing.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoadBalancingUsed")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancingUsed")]
         public bool? LoadBalancingUsed{ get; set; }
 
         /// <summary>
@@ -97,13 +95,13 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `both`: Used for both DNS-only and proxied load balancing.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoadBalancingUsedType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancingUsedType")]
         public string LoadBalancingUsedType{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

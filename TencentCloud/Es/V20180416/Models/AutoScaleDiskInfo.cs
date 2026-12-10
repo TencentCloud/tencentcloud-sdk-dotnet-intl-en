@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScaleDiskInfo : AbstractModel
+    public class AutoScaleDiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node type. Valid values: `hotData`, `warmData`.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 0: Percentage-based scale-out; 1: Absolute value-based scale-out
         /// </summary>
-        [JsonProperty("ScaleType")]
+        [Newtonsoft.Json.JsonProperty("ScaleType")]
         public ulong? ScaleType{ get; set; }
 
         /// <summary>
         /// Trigger threshold. Unit: %. For example, 80%.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }
 
         /// <summary>
         /// Trigger duration in minutes, for example, 60
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// Expansion ratio per time, unit: %, for example, 20%
         /// </summary>
-        [JsonProperty("PercentSize")]
+        [Newtonsoft.Json.JsonProperty("PercentSize")]
         public ulong? PercentSize{ get; set; }
 
         /// <summary>
         /// Absolute value-based scale-out, in GB, for example, 100 GB
         /// </summary>
-        [JsonProperty("FixSize")]
+        [Newtonsoft.Json.JsonProperty("FixSize")]
         public ulong? FixSize{ get; set; }
 
         /// <summary>
         /// Capacity limit for scale-out, in GB, for example, 500 GB
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public ulong? MaxSize{ get; set; }
 
 

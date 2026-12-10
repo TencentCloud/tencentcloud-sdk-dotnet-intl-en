@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixNodeConfig : AbstractModel
+    public class MixNodeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// GPU model name
         /// </summary>
-        [JsonProperty("NodeSpec")]
+        [Newtonsoft.Json.JsonProperty("NodeSpec")]
         public string NodeSpec{ get; set; }
 
         /// <summary>
         /// Number of concurrencies
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
 

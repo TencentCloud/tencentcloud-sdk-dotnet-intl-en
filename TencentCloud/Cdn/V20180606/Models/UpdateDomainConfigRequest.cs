@@ -17,168 +17,166 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDomainConfigRequest : AbstractModel
+    public class UpdateDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Origin server configuration
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist configuration
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public IpFilter IpFilter{ get; set; }
 
         /// <summary>
         /// IP access limit configuration
         /// </summary>
-        [JsonProperty("IpFreqLimit")]
+        [Newtonsoft.Json.JsonProperty("IpFreqLimit")]
         public IpFreqLimit IpFreqLimit{ get; set; }
 
         /// <summary>
         /// Status code cache configuration
         /// </summary>
-        [JsonProperty("StatusCodeCache")]
+        [Newtonsoft.Json.JsonProperty("StatusCodeCache")]
         public StatusCodeCache StatusCodeCache{ get; set; }
 
         /// <summary>
         /// Smart compression configuration
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Bandwidth cap configuration
         /// </summary>
-        [JsonProperty("BandwidthAlert")]
+        [Newtonsoft.Json.JsonProperty("BandwidthAlert")]
         public BandwidthAlert BandwidthAlert{ get; set; }
 
         /// <summary>
         /// Range GETs configuration
         /// </summary>
-        [JsonProperty("RangeOriginPull")]
+        [Newtonsoft.Json.JsonProperty("RangeOriginPull")]
         public RangeOriginPull RangeOriginPull{ get; set; }
 
         /// <summary>
         /// 301/302 origin-pull follow-redirect configuration
         /// </summary>
-        [JsonProperty("FollowRedirect")]
+        [Newtonsoft.Json.JsonProperty("FollowRedirect")]
         public FollowRedirect FollowRedirect{ get; set; }
 
         /// <summary>
         /// Error code redirect configuration (This feature is in beta and not generally available yet.)
         /// </summary>
-        [JsonProperty("ErrorPage")]
+        [Newtonsoft.Json.JsonProperty("ErrorPage")]
         public ErrorPage ErrorPage{ get; set; }
 
         /// <summary>
         /// Origin-pull request header configuration.
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public RequestHeader RequestHeader{ get; set; }
 
         /// <summary>
         /// Response header configuration
         /// </summary>
-        [JsonProperty("ResponseHeader")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeader")]
         public ResponseHeader ResponseHeader{ get; set; }
 
         /// <summary>
         /// Download speed configuration
         /// </summary>
-        [JsonProperty("DownstreamCapping")]
+        [Newtonsoft.Json.JsonProperty("DownstreamCapping")]
         public DownstreamCapping DownstreamCapping{ get; set; }
 
         /// <summary>
         /// Node cache key configuration
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// Header cache configuration
         /// </summary>
-        [JsonProperty("ResponseHeaderCache")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaderCache")]
         public ResponseHeaderCache ResponseHeaderCache{ get; set; }
 
         /// <summary>
         /// Video dragging configuration
         /// </summary>
-        [JsonProperty("VideoSeek")]
+        [Newtonsoft.Json.JsonProperty("VideoSeek")]
         public VideoSeek VideoSeek{ get; set; }
 
         /// <summary>
         /// Cache expiration time configuration
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public Cache Cache{ get; set; }
 
         /// <summary>
         /// (Disused) Cross-border linkage optimization\
         /// </summary>
-        [JsonProperty("OriginPullOptimization")]
+        [Newtonsoft.Json.JsonProperty("OriginPullOptimization")]
         public OriginPullOptimization OriginPullOptimization{ get; set; }
 
         /// <summary>
         /// HTTPS acceleration configuration
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection configuration
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public Authentication Authentication{ get; set; }
 
         /// <summary>
         /// SEO configuration
         /// </summary>
-        [JsonProperty("Seo")]
+        [Newtonsoft.Json.JsonProperty("Seo")]
         public Seo Seo{ get; set; }
 
         /// <summary>
         /// Protocol redirect configuration
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Referer configuration
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public Referer Referer{ get; set; }
 
         /// <summary>
         /// Browser cache configuration (This feature is in beta and not generally available yet.)
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// Specific-region special configuration
         /// Applicable to cases where the acceleration domain name configuration differs for regions in and outside the Chinese mainland.
         /// </summary>
-        [JsonProperty("SpecificConfig")]
+        [Newtonsoft.Json.JsonProperty("SpecificConfig")]
         public SpecificConfig SpecificConfig{ get; set; }
 
         /// <summary>
@@ -187,7 +185,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `download`: Download acceleration
         /// `media`: Streaming media VOD acceleration
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
@@ -197,145 +195,145 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `global`: Acceleration over the globe
         /// After switching to global acceleration, configurations of the domain name will be deployed to the region inside or outside the Chinese mainland. The deployment will take some time as this domain name has special settings.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Origin-pull timeout configuration
         /// </summary>
-        [JsonProperty("OriginPullTimeout")]
+        [Newtonsoft.Json.JsonProperty("OriginPullTimeout")]
         public OriginPullTimeout OriginPullTimeout{ get; set; }
 
         /// <summary>
         /// Access authentication for S3 origin
         /// </summary>
-        [JsonProperty("AwsPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("AwsPrivateAccess")]
         public AwsPrivateAccess AwsPrivateAccess{ get; set; }
 
         /// <summary>
         /// UA blocklist/allowlist configuration
         /// </summary>
-        [JsonProperty("UserAgentFilter")]
+        [Newtonsoft.Json.JsonProperty("UserAgentFilter")]
         public UserAgentFilter UserAgentFilter{ get; set; }
 
         /// <summary>
         /// Access control
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public AccessControl AccessControl{ get; set; }
 
         /// <summary>
         /// URL rewriting configuration
         /// </summary>
-        [JsonProperty("UrlRedirect")]
+        [Newtonsoft.Json.JsonProperty("UrlRedirect")]
         public UrlRedirect UrlRedirect{ get; set; }
 
         /// <summary>
         /// Access port configuration
         /// </summary>
-        [JsonProperty("AccessPort")]
+        [Newtonsoft.Json.JsonProperty("AccessPort")]
         public long?[] AccessPort{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection advanced configuration (allowlist feature)
         /// </summary>
-        [JsonProperty("AdvancedAuthentication")]
+        [Newtonsoft.Json.JsonProperty("AdvancedAuthentication")]
         public AdvancedAuthentication AdvancedAuthentication{ get; set; }
 
         /// <summary>
         /// Origin-pull authentication advanced configuration (allowlist feature)
         /// </summary>
-        [JsonProperty("OriginAuthentication")]
+        [Newtonsoft.Json.JsonProperty("OriginAuthentication")]
         public OriginAuthentication OriginAuthentication{ get; set; }
 
         /// <summary>
         /// IPv6 access configuration
         /// </summary>
-        [JsonProperty("Ipv6Access")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Access")]
         public Ipv6Access Ipv6Access{ get; set; }
 
         /// <summary>
         /// Offline cache
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCache OfflineCache{ get; set; }
 
         /// <summary>
         /// Merging pull requests
         /// </summary>
-        [JsonProperty("OriginCombine")]
+        [Newtonsoft.Json.JsonProperty("OriginCombine")]
         public OriginCombine OriginCombine{ get; set; }
 
         /// <summary>
         /// Post transport configuration
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostSize PostMaxSize{ get; set; }
 
         /// <summary>
         /// QUIC access, which is a paid service. You can check the product document and Billing Overview for more information.
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// Access authentication for OSS origin
         /// </summary>
-        [JsonProperty("OssPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OssPrivateAccess")]
         public OssPrivateAccess OssPrivateAccess{ get; set; }
 
         /// <summary>
         /// WebSocket configuration
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
         /// <summary>
         /// Remote authentication configuration
         /// </summary>
-        [JsonProperty("RemoteAuthentication")]
+        [Newtonsoft.Json.JsonProperty("RemoteAuthentication")]
         public RemoteAuthentication RemoteAuthentication{ get; set; }
 
         /// <summary>
         /// Shared CNAME configuration (only available to beta users)
         /// </summary>
-        [JsonProperty("ShareCname")]
+        [Newtonsoft.Json.JsonProperty("ShareCname")]
         public ShareCname ShareCname{ get; set; }
 
         /// <summary>
         /// Access authentication for Huawei Cloud OBS origin
         /// </summary>
-        [JsonProperty("HwPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("HwPrivateAccess")]
         public HwPrivateAccess HwPrivateAccess{ get; set; }
 
         /// <summary>
         /// Access authentication for QiNiu Cloud Kodo origin
         /// </summary>
-        [JsonProperty("QnPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("QnPrivateAccess")]
         public QnPrivateAccess QnPrivateAccess{ get; set; }
 
         /// <summary>
         /// Origin-pull authentication for other origins
         /// </summary>
-        [JsonProperty("OthersPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OthersPrivateAccess")]
         public OthersPrivateAccess OthersPrivateAccess{ get; set; }
 
         /// <summary>
         /// HTTPS, which is a paid service. You can check the product document and Billing Overview for more information.
         /// </summary>
-        [JsonProperty("HttpsBilling")]
+        [Newtonsoft.Json.JsonProperty("HttpsBilling")]
         public HttpsBilling HttpsBilling{ get; set; }
 
         /// <summary>
         /// Specifies the blocklist parameter.
         /// </summary>
-        [JsonProperty("ParamFilter")]
+        [Newtonsoft.Json.JsonProperty("ParamFilter")]
         public ParamFilter ParamFilter{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AutoGuard")]
+        [Newtonsoft.Json.JsonProperty("AutoGuard")]
         public AutoGuard AutoGuard{ get; set; }
 
 

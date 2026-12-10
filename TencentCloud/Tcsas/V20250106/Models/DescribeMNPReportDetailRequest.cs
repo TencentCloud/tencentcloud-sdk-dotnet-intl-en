@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPReportDetailRequest : AbstractModel
+    public class DescribeMNPReportDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("TimeBegin")]
+        [Newtonsoft.Json.JsonProperty("TimeBegin")]
         public long? TimeBegin{ get; set; }
 
         /// <summary>
         /// Mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Data type. Valid values: 0: Non-production data; 1: Production data.
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Operating system. Valid values: 0: All; 2: Android; 3: iOS.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public long? Platform{ get; set; }
 
         /// <summary>
         /// End time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public long? TimeEnd{ get; set; }
 
 

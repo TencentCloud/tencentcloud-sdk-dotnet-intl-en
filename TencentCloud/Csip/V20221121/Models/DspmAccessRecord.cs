@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAccessRecord : AbstractModel
+    public class DspmAccessRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset information
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public DspmDbAsset Asset{ get; set; }
 
         /// <summary>
         /// Account
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public DspmAssetAccount[] Accounts{ get; set; }
 
         /// <summary>
         /// Source ip information
         /// </summary>
-        [JsonProperty("SourceIpList")]
+        [Newtonsoft.Json.JsonProperty("SourceIpList")]
         public DspmIp[] SourceIpList{ get; set; }
 
         /// <summary>
         /// Recording time
         /// </summary>
-        [JsonProperty("RecordTime")]
+        [Newtonsoft.Json.JsonProperty("RecordTime")]
         public string RecordTime{ get; set; }
 
         /// <summary>
         /// Number of successful logins
         /// </summary>
-        [JsonProperty("LoginSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("LoginSuccessCount")]
         public long? LoginSuccessCount{ get; set; }
 
         /// <summary>
         /// Login failure count
         /// </summary>
-        [JsonProperty("LoginFailedCount")]
+        [Newtonsoft.Json.JsonProperty("LoginFailedCount")]
         public long? LoginFailedCount{ get; set; }
 
 

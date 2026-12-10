@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReconstructDocumentFlowConfig : AbstractModel
+    public class CreateReconstructDocumentFlowConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - 1: returned as HTML.
         /// The default is 0.
         /// </summary>
-        [JsonProperty("TableResultType")]
+        [Newtonsoft.Json.JsonProperty("TableResultType")]
         public string TableResultType{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// - 4: returns full-text MD and MD of each page.
         /// The default value is 3 (returns the full-text MD and the original OCR Json of each page).
         /// </summary>
-        [JsonProperty("ResultType")]
+        [Newtonsoft.Json.JsonProperty("ResultType")]
         public string ResultType{ get; set; }
 
 

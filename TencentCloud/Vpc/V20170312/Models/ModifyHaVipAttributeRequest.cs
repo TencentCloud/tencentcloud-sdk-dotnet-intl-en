@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHaVipAttributeRequest : AbstractModel
+    public class ModifyHaVipAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique `ID` of the `HAVIP`, such as `havip-9o233uri`.
         /// </summary>
-        [JsonProperty("HaVipId")]
+        [Newtonsoft.Json.JsonProperty("HaVipId")]
         public string HaVipId{ get; set; }
 
         /// <summary>
         /// `HAVIP` can be named freely, but the maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("HaVipName")]
+        [Newtonsoft.Json.JsonProperty("HaVipName")]
         public string HaVipName{ get; set; }
 
 

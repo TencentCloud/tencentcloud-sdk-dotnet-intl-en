@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceSecurityGroupPolicyRequest : AbstractModel
+    public class ReplaceSecurityGroupPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The security group instance ID, such as `sg-33ocnj9n`. This can be obtained through DescribeSecurityGroups.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Security group policy set object.
         /// </summary>
-        [JsonProperty("SecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicySet")]
         public SecurityGroupPolicySet SecurityGroupPolicySet{ get; set; }
 
         /// <summary>
         /// (Optional) The old policy set of the security group, which is used for log records.
         /// </summary>
-        [JsonProperty("OriginalSecurityGroupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("OriginalSecurityGroupPolicySet")]
         public SecurityGroupPolicySet OriginalSecurityGroupPolicySet{ get; set; }
 
 

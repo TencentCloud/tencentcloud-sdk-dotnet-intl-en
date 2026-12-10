@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCustomPolicyForRoleConfigurationRequest : AbstractModel
+    public class UpdateCustomPolicyForRoleConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Permission configuration ID.
         /// </summary>
-        [JsonProperty("RoleConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationId")]
         public string RoleConfigurationId{ get; set; }
 
         /// <summary>
         /// Permission policy name, which contains up to 32 characters.
         /// </summary>
-        [JsonProperty("CustomPolicyName")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicyName")]
         public string CustomPolicyName{ get; set; }
 
         /// <summary>
         /// Custom policy content, which contains up to 4096 characters. When RolePolicyType is Inline, this parameter must be configured. For details, see the permission policy syntax and structure.
         /// </summary>
-        [JsonProperty("NewCustomPolicyDocument")]
+        [Newtonsoft.Json.JsonProperty("NewCustomPolicyDocument")]
         public string NewCustomPolicyDocument{ get; set; }
 
 

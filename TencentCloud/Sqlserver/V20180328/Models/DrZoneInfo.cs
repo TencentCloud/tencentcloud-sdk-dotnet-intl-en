@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrZoneInfo : AbstractModel
+    public class DrZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource ID of the secondary node.
         /// </summary>
-        [JsonProperty("DrInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DrInstanceId")]
         public string DrInstanceId{ get; set; }
 
         /// <summary>
         /// AZ of the secondary node.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

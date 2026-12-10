@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeCDBProxyVersionRequest : AbstractModel
+    public class UpgradeCDBProxyVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Database proxy ID, which can be obtained through the [DescribeCdbProxyInfo](https://www.tencentcloud.com/document/api/236/90585?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// Current version of database proxy
         /// </summary>
-        [JsonProperty("SrcProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("SrcProxyVersion")]
         public string SrcProxyVersion{ get; set; }
 
         /// <summary>
         /// Target version of database proxy
         /// </summary>
-        [JsonProperty("DstProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("DstProxyVersion")]
         public string DstProxyVersion{ get; set; }
 
         /// <summary>
         /// Upgrade time. Valid values: `nowTime` (upgrade immediately), `timeWindow` (upgrade during instance maintenance time)
         /// </summary>
-        [JsonProperty("UpgradeTime")]
+        [Newtonsoft.Json.JsonProperty("UpgradeTime")]
         public string UpgradeTime{ get; set; }
 
 

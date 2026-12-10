@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineInputStatistics : AbstractModel
+    public class PipelineInputStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data timestamp in seconds.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// Input bandwidth in bps.
         /// </summary>
-        [JsonProperty("NetworkIn")]
+        [Newtonsoft.Json.JsonProperty("NetworkIn")]
         public ulong? NetworkIn{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// For `rtp/udp` input, the quantity is the number of `Pid` of the input video.
         /// For other inputs, the quantity is 1.
         /// </summary>
-        [JsonProperty("Video")]
+        [Newtonsoft.Json.JsonProperty("Video")]
         public VideoPipelineInputStatistics[] Video{ get; set; }
 
         /// <summary>
@@ -49,25 +47,25 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// For `rtp/udp` input, the quantity is the number of `Pid` of the input audio.
         /// For other inputs, the quantity is 1.
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public AudioPipelineInputStatistics[] Audio{ get; set; }
 
         /// <summary>
         /// Session ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Rtt time, in milliseconds
         /// </summary>
-        [JsonProperty("RTT")]
+        [Newtonsoft.Json.JsonProperty("RTT")]
         public long? RTT{ get; set; }
 
         /// <summary>
         /// Is the Network parameter valid? 0 indicates invalid, 1 indicates valid
         /// </summary>
-        [JsonProperty("NetworkValid")]
+        [Newtonsoft.Json.JsonProperty("NetworkValid")]
         public long? NetworkValid{ get; set; }
 
 

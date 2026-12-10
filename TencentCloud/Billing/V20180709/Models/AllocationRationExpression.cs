@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationRationExpression : AbstractModel
+    public class AllocationRationExpression : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cost allocation unit ID that the sharing rule belongs to.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public ulong? NodeId{ get; set; }
 
         /// <summary>
         /// Sharing proportion occupied by allocation unit, pass 0 for allocation by proportion.
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public float? Ratio{ get; set; }
 
 

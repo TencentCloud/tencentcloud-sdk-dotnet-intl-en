@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPSubscribeMessageTemplateDetailResp : AbstractModel
+    public class DescribeMNPSubscribeMessageTemplateDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Creator.</p>
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Scenario description.</p>
         /// </summary>
-        [JsonProperty("ScenarioDescription")]
+        [Newtonsoft.Json.JsonProperty("ScenarioDescription")]
         public string ScenarioDescription{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template information.</p>
         /// </summary>
-        [JsonProperty("TemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TemplateInfo")]
         public MNPSubscribeMessageTemplateDetailResp TemplateInfo{ get; set; }
 
 

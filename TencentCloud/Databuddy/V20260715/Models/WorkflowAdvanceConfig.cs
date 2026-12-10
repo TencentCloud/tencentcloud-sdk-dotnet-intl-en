@@ -17,26 +17,24 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowAdvanceConfig : AbstractModel
+    public class WorkflowAdvanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Queue mode. ON (default) and OFF.
+        /// Queueing mode. ON (default) or OFF.
         /// </summary>
-        [JsonProperty("QueuingMode")]
+        [Newtonsoft.Json.JsonProperty("QueuingMode")]
         public string QueuingMode{ get; set; }
 
         /// <summary>
         /// 	
         /// The default value is 1.
         /// 
-        /// When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+        /// MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
         /// </summary>
-        [JsonProperty("MaxConcurrentNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentNum")]
         public long? MaxConcurrentNum{ get; set; }
 
 

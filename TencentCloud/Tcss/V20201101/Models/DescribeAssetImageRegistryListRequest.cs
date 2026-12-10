@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageRegistryListRequest : AbstractModel
+    public class DescribeAssetImageRegistryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of items to return. The default number is 10, and the maximum number is 100.</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>Filter field.<br>IsAuthorized can be set to all, 0 (unauthorized), and 1 (authorized).</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Sorting field.</p>
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// <p>Sorting method. Valid values: asc and desc.</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// <p>Whether to display only the latest image of each repository. Default value: false.</p>
         /// </summary>
-        [JsonProperty("OnlyShowLatest")]
+        [Newtonsoft.Json.JsonProperty("OnlyShowLatest")]
         public bool? OnlyShowLatest{ get; set; }
 
         /// <summary>
         /// <p>Whether to display only running container images.</p>
         /// </summary>
-        [JsonProperty("IsRunning")]
+        [Newtonsoft.Json.JsonProperty("IsRunning")]
         public bool? IsRunning{ get; set; }
 
 

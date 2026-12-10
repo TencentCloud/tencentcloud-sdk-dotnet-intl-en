@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySharedCNAMERequest : AbstractModel
+    public class ModifySharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the site associated with the shared CNAME.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Shared CNAME.
         /// </summary>
-        [JsonProperty("SharedCNAME")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAME")]
         public string SharedCNAME{ get; set; }
 
         /// <summary>
         /// Enter the adjusted description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Set the IP SSL info of the shared CNAME of IP SSL type.
         /// </summary>
-        [JsonProperty("IPSSLSetting")]
+        [Newtonsoft.Json.JsonProperty("IPSSLSetting")]
         public IPSSLSetting IPSSLSetting{ get; set; }
 
 

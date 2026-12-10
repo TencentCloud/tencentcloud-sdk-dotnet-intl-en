@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiQualityControlTaskInput : AbstractModel
+    public class AiQualityControlTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - 30: Only enable quality inspection items corresponding to no-reference scoring.
         /// - 40: Only enable quality inspection items corresponding to screen quality.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Channel expansion parameter, json serialized string.
         /// </summary>
-        [JsonProperty("ChannelExtPara")]
+        [Newtonsoft.Json.JsonProperty("ChannelExtPara")]
         public string ChannelExtPara{ get; set; }
 
 

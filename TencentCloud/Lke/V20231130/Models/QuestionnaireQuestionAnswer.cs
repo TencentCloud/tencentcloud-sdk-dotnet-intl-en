@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuestionnaireQuestionAnswer : AbstractModel
+    public class QuestionnaireQuestionAnswer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Issue.</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>Selected answer tag.</p>
         /// </summary>
-        [JsonProperty("SelectedLabels")]
+        [Newtonsoft.Json.JsonProperty("SelectedLabels")]
         public string[] SelectedLabels{ get; set; }
 
 

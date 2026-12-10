@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceAccountAuthenticationOptions : AbstractModel
+    public class ServiceAccountAuthenticationOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Use TKE default issuer and jwksuri
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UseTKEDefault")]
+        [Newtonsoft.Json.JsonProperty("UseTKEDefault")]
         public bool? UseTKEDefault{ get; set; }
 
         /// <summary>
         /// service-account-issuer
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Issuer")]
+        [Newtonsoft.Json.JsonProperty("Issuer")]
         public string Issuer{ get; set; }
 
         /// <summary>
         /// service-account-jwks-uri
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JWKSURI")]
+        [Newtonsoft.Json.JsonProperty("JWKSURI")]
         public string JWKSURI{ get; set; }
 
         /// <summary>
         /// If it is set to `true`, a RABC rule is automatically created to allow anonymous users to access `/.well-known/openid-configuration` and `/openid/v1/jwks`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoCreateDiscoveryAnonymousAuth")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateDiscoveryAnonymousAuth")]
         public bool? AutoCreateDiscoveryAnonymousAuth{ get; set; }
 
 

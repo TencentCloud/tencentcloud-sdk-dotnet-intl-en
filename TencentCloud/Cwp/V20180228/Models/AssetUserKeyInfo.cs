@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetUserKeyInfo : AbstractModel
+    public class AssetUserKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public key value
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Public key remarks
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Encryption method
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public string EncryptType{ get; set; }
 
 

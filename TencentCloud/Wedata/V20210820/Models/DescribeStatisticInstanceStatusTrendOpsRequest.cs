@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStatisticInstanceStatusTrendOpsRequest : AbstractModel
+    public class DescribeStatisticInstanceStatusTrendOpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task Type Id
         /// </summary>
-        [JsonProperty("TaskTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeId")]
         public string TaskTypeId{ get; set; }
 
         /// <summary>
         /// Time Type
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public string TimeType{ get; set; }
 
         /// <summary>
         /// Task Type Name
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Resource Group ID
         /// </summary>
-        [JsonProperty("ExecutionGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionGroupId")]
         public string ExecutionGroupId{ get; set; }
 
         /// <summary>
         /// Resource Group Name
         /// </summary>
-        [JsonProperty("ExecutionGroupName")]
+        [Newtonsoft.Json.JsonProperty("ExecutionGroupName")]
         public string ExecutionGroupName{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("StateList")]
+        [Newtonsoft.Json.JsonProperty("StateList")]
         public long?[] StateList{ get; set; }
 
         /// <summary>
         /// D represents days, H represents hours
         /// </summary>
-        [JsonProperty("AggregationUnit")]
+        [Newtonsoft.Json.JsonProperty("AggregationUnit")]
         public string AggregationUnit{ get; set; }
 
         /// <summary>
         /// 1
         /// </summary>
-        [JsonProperty("AverageWindowSize")]
+        [Newtonsoft.Json.JsonProperty("AverageWindowSize")]
         public long? AverageWindowSize{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
 

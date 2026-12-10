@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFacesReturnsByGroupRequest : AbstractModel
+    public class SearchFacesReturnsByGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of groups to be searched in (up to 60). The array element value is the `GroupId` in the `CreateGroup` API.
         /// You cannot search for groups using different algorithm model versions (`FaceModelVersion`) at a time.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The long side cannot exceed 4,000 px for images in JPG format or 2,000 px for images in other formats.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The download speed and stability of non-Tencent Cloud URLs may be low.
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -55,26 +53,26 @@ namespace TencentCloud.Iai.V20200303.Models
         /// `MaxFaceNum` is used to control the number of faces to be searched for if there are multiple faces in the input image to be recognized.
         /// For example, if the input image in `Image` or `Url` contains multiple faces and `MaxFaceNum` is 5, top 5 faces with the largest size in the image will be recognized.
         /// </summary>
-        [JsonProperty("MaxFaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxFaceNum")]
         public ulong? MaxFaceNum{ get; set; }
 
         /// <summary>
         /// Minimum height and width of face in px. Default value: 34. A value below 34 will affect the search accuracy. We recommend setting this parameter to 80.
         /// </summary>
-        [JsonProperty("MinFaceSize")]
+        [Newtonsoft.Json.JsonProperty("MinFaceSize")]
         public ulong? MinFaceSize{ get; set; }
 
         /// <summary>
         /// Detected faces, which is corresponding to the maximum number of returned most matching persons. Default value: 5. Maximum value: 10.  
         /// For example, if `MaxFaceNum` is 3, `MaxPersonNumPerGroup` is 5, and the `GroupIds` length is 3, up to 45 (3 * 5 * 3) persons will be returned.
         /// </summary>
-        [JsonProperty("MaxPersonNumPerGroup")]
+        [Newtonsoft.Json.JsonProperty("MaxPersonNumPerGroup")]
         public ulong? MaxPersonNumPerGroup{ get; set; }
 
         /// <summary>
         /// Whether to return person details. 0: no; 1: yes. Default value: 0. Other values will be considered as 0 by default.
         /// </summary>
-        [JsonProperty("NeedPersonInfo")]
+        [Newtonsoft.Json.JsonProperty("NeedPersonInfo")]
         public long? NeedPersonInfo{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Default value: 0. 
         /// If the image quality does not meet the requirement, the returned result will prompt that the detected image quality is unsatisfactory.
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
@@ -95,13 +93,13 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Default value: 0.
         /// Value range: [0.0,100.0).
         /// </summary>
-        [JsonProperty("FaceMatchThreshold")]
+        [Newtonsoft.Json.JsonProperty("FaceMatchThreshold")]
         public float? FaceMatchThreshold{ get; set; }
 
         /// <summary>
         /// Whether to enable the support for rotated image recognition. 0: no; 1: yes. Default value: 0. When the face in the image is rotated and the image has no EXIF information, if this parameter is not enabled, the face in the image cannot be correctly detected and recognized. If you are sure that the input image contains EXIF information or the face in the image will not be rotated, do not enable this parameter, as the overall time consumption may increase by hundreds of milliseconds after it is enabled.
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
 

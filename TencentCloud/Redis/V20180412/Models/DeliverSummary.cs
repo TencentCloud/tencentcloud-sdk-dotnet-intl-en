@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverSummary : AbstractModel
+    public class DeliverSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Delivery Type, store (storage class), mq (message channel)</p>
         /// </summary>
-        [JsonProperty("DeliverType")]
+        [Newtonsoft.Json.JsonProperty("DeliverType")]
         public string DeliverType{ get; set; }
 
         /// <summary>
         /// <p>Delivery subtype: cls, ckafka.</p>
         /// </summary>
-        [JsonProperty("DeliverSubType")]
+        [Newtonsoft.Json.JsonProperty("DeliverSubType")]
         public string DeliverSubType{ get; set; }
 
         /// <summary>
         /// <p>Subscriber</p>
         /// </summary>
-        [JsonProperty("DeliverConsumer")]
+        [Newtonsoft.Json.JsonProperty("DeliverConsumer")]
         public string DeliverConsumer{ get; set; }
 
         /// <summary>
         /// <p>Subscriber name</p>
         /// </summary>
-        [JsonProperty("DeliverConsumerName")]
+        [Newtonsoft.Json.JsonProperty("DeliverConsumerName")]
         public string DeliverConsumerName{ get; set; }
 
         /// <summary>
         /// <p>Delivery</p>
         /// </summary>
-        [JsonProperty("DeliverError")]
+        [Newtonsoft.Json.JsonProperty("DeliverError")]
         public string DeliverError{ get; set; }
 
 

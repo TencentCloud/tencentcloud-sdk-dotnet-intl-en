@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefererAuthPolicy : AbstractModel
+    public class RefererAuthPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Enabled: enable;</li>
         /// <li>Disabled: Disabled.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>White: whitelist method validation. HTTP requests are allowed only when they carry a Referer in the Referers list.</li>
         /// When Status is Enabled, AuthType must be assigned a value.
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// List of Referer fields used for verification. Supports up to 400 Referer fields. When Status is Enabled, Referers cannot be an empty array. The format of Referer follows the reference domain format.
         /// </summary>
-        [JsonProperty("Referers")]
+        [Newtonsoft.Json.JsonProperty("Referers")]
         public string[] Referers{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>No: no.</li>
         /// When Status is Enabled, BlankRefererAllowed must be assigned a value.
         /// </summary>
-        [JsonProperty("BlankRefererAllowed")]
+        [Newtonsoft.Json.JsonProperty("BlankRefererAllowed")]
         public string BlankRefererAllowed{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputTrack : AbstractModel
+    public class InputTrack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio track index  1-based index mapping to the specified audio track  Integer starting from 1.
         /// </summary>
-        [JsonProperty("TrackIndex")]
+        [Newtonsoft.Json.JsonProperty("TrackIndex")]
         public ulong? TrackIndex{ get; set; }
 
 

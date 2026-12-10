@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessUserRequest : AbstractModel
+    public class CreateRabbitMQServerlessUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the username used when logging in.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Password. specifies the password used when logging in.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// The serverless instance field is invalid.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of connections for this user. if not specified, there is no limit.
         /// </summary>
-        [JsonProperty("MaxConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxConnections")]
         public long? MaxConnections{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of channels for the user. if not specified, there is no limit.
         /// </summary>
-        [JsonProperty("MaxChannels")]
+        [Newtonsoft.Json.JsonProperty("MaxChannels")]
         public long? MaxChannels{ get; set; }
 
 

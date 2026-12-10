@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartStreamLinkFlowRequest : AbstractModel
+    public class StartStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Stream Id.</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
 

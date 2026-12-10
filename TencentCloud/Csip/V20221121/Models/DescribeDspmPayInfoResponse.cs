@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmPayInfoResponse : AbstractModel
+    public class DescribeDspmPayInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// APPID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// Order status. 0: not purchased. 1: normal. 2: isolated. 3: terminated. 6: in trial. 7: expired.
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public long? OrderStatus{ get; set; }
 
         /// <summary>
         /// Number of purchased database instances
         /// </summary>
-        [JsonProperty("AssetNum")]
+        [Newtonsoft.Json.JsonProperty("AssetNum")]
         public long? AssetNum{ get; set; }
 
         /// <summary>
         /// Purchased audit log volume (TB)
         /// </summary>
-        [JsonProperty("LogStorage")]
+        [Newtonsoft.Json.JsonProperty("LogStorage")]
         public float? LogStorage{ get; set; }
 
         /// <summary>
         /// Number of database instances in use
         /// </summary>
-        [JsonProperty("UsedAssetNum")]
+        [Newtonsoft.Json.JsonProperty("UsedAssetNum")]
         public long? UsedAssetNum{ get; set; }
 
         /// <summary>
         /// Used audit log volume (TB)
         /// </summary>
-        [JsonProperty("UsedLogStorage")]
+        [Newtonsoft.Json.JsonProperty("UsedLogStorage")]
         public float? UsedLogStorage{ get; set; }
 
         /// <summary>
         /// Total purchased sql storage (unit: million)
         /// </summary>
-        [JsonProperty("SqlTotal")]
+        [Newtonsoft.Json.JsonProperty("SqlTotal")]
         public ulong? SqlTotal{ get; set; }
 
         /// <summary>
         /// Purchased sql qps
         /// </summary>
-        [JsonProperty("SqlQps")]
+        [Newtonsoft.Json.JsonProperty("SqlQps")]
         public ulong? SqlQps{ get; set; }
 
         /// <summary>
         /// Payment mode. 0: pay-as-you-go; 1: prepaid
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Whether to purchase separately. 1: separate purchase; 2: shared by other accounts
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// Order start time.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// Order expiration time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 0: user not set; 1: set auto-renewal by user; 2: set not to auto-renew by user
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// Order duration
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// Duration unit.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Open beta end time
         /// </summary>
-        [JsonProperty("BetaEndTime")]
+        [Newtonsoft.Json.JsonProperty("BetaEndTime")]
         public string BetaEndTime{ get; set; }
 
         /// <summary>
         /// Current system time.
         /// </summary>
-        [JsonProperty("TimeNow")]
+        [Newtonsoft.Json.JsonProperty("TimeNow")]
         public string TimeNow{ get; set; }
 
         /// <summary>
         /// Whether to share with other accounts. 1: yes; 2: no
         /// </summary>
-        [JsonProperty("IsShareToOther")]
+        [Newtonsoft.Json.JsonProperty("IsShareToOther")]
         public long? IsShareToOther{ get; set; }
 
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Purchase information
         /// </summary>
-        [JsonProperty("InquireData")]
+        [Newtonsoft.Json.JsonProperty("InquireData")]
         public InquireInfo[] InquireData{ get; set; }
 
         /// <summary>
         /// Edition (Professional: professional; Trial: trial)
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

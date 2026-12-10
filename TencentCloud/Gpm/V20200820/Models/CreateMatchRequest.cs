@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMatchRequest : AbstractModel
+    public class CreateMatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Match name. It can contain up to 128 bytes, supporting [a-zA-Z0-9-\.]*.
         /// </summary>
-        [JsonProperty("MatchName")]
+        [Newtonsoft.Json.JsonProperty("MatchName")]
         public string MatchName{ get; set; }
 
         /// <summary>
         /// RuleCode
         /// </summary>
-        [JsonProperty("RuleCode")]
+        [Newtonsoft.Json.JsonProperty("RuleCode")]
         public string RuleCode{ get; set; }
 
         /// <summary>
         /// Timeout period in seconds. Value range: 1 600
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Whether to request server resources for the matchmaking results. 0: no, 1: request GSE resources
         /// </summary>
-        [JsonProperty("ServerType")]
+        [Newtonsoft.Json.JsonProperty("ServerType")]
         public long? ServerType{ get; set; }
 
         /// <summary>
         /// Matchmaking description. Up to 1024 bytes are allowed.
         /// </summary>
-        [JsonProperty("MatchDesc")]
+        [Newtonsoft.Json.JsonProperty("MatchDesc")]
         public string MatchDesc{ get; set; }
 
         /// <summary>
         /// Only HTTP and HTTPS protocols are supported.
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// Region of the game server queue
         /// </summary>
-        [JsonProperty("ServerRegion")]
+        [Newtonsoft.Json.JsonProperty("ServerRegion")]
         public string ServerRegion{ get; set; }
 
         /// <summary>
         /// Game server queue
         /// </summary>
-        [JsonProperty("ServerQueue")]
+        [Newtonsoft.Json.JsonProperty("ServerQueue")]
         public string ServerQueue{ get; set; }
 
         /// <summary>
         /// Custom push data
         /// </summary>
-        [JsonProperty("CustomPushData")]
+        [Newtonsoft.Json.JsonProperty("CustomPushData")]
         public string CustomPushData{ get; set; }
 
         /// <summary>
         /// Game server session data
         /// </summary>
-        [JsonProperty("ServerSessionData")]
+        [Newtonsoft.Json.JsonProperty("ServerSessionData")]
         public string ServerSessionData{ get; set; }
 
         /// <summary>
         /// Game attribute. It is an array of key-value structure.
         /// </summary>
-        [JsonProperty("GameProperties")]
+        [Newtonsoft.Json.JsonProperty("GameProperties")]
         public StringKV[] GameProperties{ get; set; }
 
         /// <summary>
         /// Enable or disable the log. 0: disable, 1: enable
         /// </summary>
-        [JsonProperty("LogSwitch")]
+        [Newtonsoft.Json.JsonProperty("LogSwitch")]
         public long? LogSwitch{ get; set; }
 
         /// <summary>
         /// Tag. It is an array of key-value structure.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public StringKV[] Tags{ get; set; }
 
 

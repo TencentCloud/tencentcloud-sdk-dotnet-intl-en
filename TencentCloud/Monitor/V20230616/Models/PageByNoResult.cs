@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageByNoResult : AbstractModel
+    public class PageByNoResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total data.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Total number of pages.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }
 
         /// <summary>
         /// Current page number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CurrentPageNo")]
+        [Newtonsoft.Json.JsonProperty("CurrentPageNo")]
         public long? CurrentPageNo{ get; set; }
 
         /// <summary>
         /// [Deprecated] Whether it has reached the end.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         [System.Obsolete]
         public bool? IsEnd{ get; set; }
 
         /// <summary>
         /// Whether it has traversed to the end.
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public bool? End{ get; set; }
 
 

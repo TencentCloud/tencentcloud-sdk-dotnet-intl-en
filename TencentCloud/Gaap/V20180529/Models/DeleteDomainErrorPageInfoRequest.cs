@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainErrorPageInfoRequest : AbstractModel
+    public class DeleteDomainErrorPageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of a custom error page. For more information, please see the response to CreateDomainErrorPageInfo.
         /// </summary>
-        [JsonProperty("ErrorPageId")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageId")]
         public string ErrorPageId{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupInfo : AbstractModel
+    public class ProxyGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Proxy group ID
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// proxy version
         /// </summary>
-        [JsonProperty("ProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("ProxyVersion")]
         public string ProxyVersion{ get; set; }
 
         /// <summary>
         /// Proxy supports edition upgrade
         /// </summary>
-        [JsonProperty("SupportUpgradeProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("SupportUpgradeProxyVersion")]
         public string SupportUpgradeProxyVersion{ get; set; }
 
         /// <summary>
         /// Agent status. 0 - Initializing, 1 - Online, 2 - Online - Read-write separation, 3 - Offline, 4 - Terminated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Agent task status, Upgrading - upgrading, UpgradeTo - upgrade pending switch, UpgradeSwitching - upgrade and switch in progress, ProxyCreateAddress - configuring address, ProxyModifyAddress - changing address, ProxyCloseAddress - closing address.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// Proxy group node information
         /// </summary>
-        [JsonProperty("ProxyNode")]
+        [Newtonsoft.Json.JsonProperty("ProxyNode")]
         public ProxyNode[] ProxyNode{ get; set; }
 
         /// <summary>
         /// Proxy group address information
         /// </summary>
-        [JsonProperty("ProxyAddress")]
+        [Newtonsoft.Json.JsonProperty("ProxyAddress")]
         public ProxyAddress[] ProxyAddress{ get; set; }
 
         /// <summary>
         /// Connection pool threshold
         /// </summary>
-        [JsonProperty("ConnectionPoolLimit")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolLimit")]
         public ulong? ConnectionPoolLimit{ get; set; }
 
         /// <summary>
         /// Support creating an address
         /// </summary>
-        [JsonProperty("SupportCreateProxyAddress")]
+        [Newtonsoft.Json.JsonProperty("SupportCreateProxyAddress")]
         public bool? SupportCreateProxyAddress{ get; set; }
 
         /// <summary>
         /// cdb version required for proxy version upgrade
         /// </summary>
-        [JsonProperty("SupportUpgradeProxyMysqlVersion")]
+        [Newtonsoft.Json.JsonProperty("SupportUpgradeProxyMysqlVersion")]
         public string SupportUpgradeProxyMysqlVersion{ get; set; }
 
 

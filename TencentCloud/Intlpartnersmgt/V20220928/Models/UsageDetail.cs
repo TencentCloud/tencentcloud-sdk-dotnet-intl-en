@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetail : AbstractModel
+    public class UsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Voucher log ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Voucher ID.
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// Order ID
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// Billing ID
         /// </summary>
-        [JsonProperty("BillId")]
+        [Newtonsoft.Json.JsonProperty("BillId")]
         public string BillId{ get; set; }
 
         /// <summary>
         /// Amount
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public float? Amount{ get; set; }
 
         /// <summary>
         /// Payment mode
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Order product code
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Sub-product code
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// Product name of the order
         /// </summary>
-        [JsonProperty("ProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("ProductCodeName")]
         public string ProductCodeName{ get; set; }
 
         /// <summary>
         /// Subproduct name of the order
         /// </summary>
-        [JsonProperty("SubProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("SubProductCodeName")]
         public string SubProductCodeName{ get; set; }
 
         /// <summary>
         /// Order payment time
         /// </summary>
-        [JsonProperty("PayTime")]
+        [Newtonsoft.Json.JsonProperty("PayTime")]
         public string PayTime{ get; set; }
 
         /// <summary>
         /// Order completion time
         /// </summary>
-        [JsonProperty("CompletionTime")]
+        [Newtonsoft.Json.JsonProperty("CompletionTime")]
         public string CompletionTime{ get; set; }
 
         /// <summary>
         /// Order owner uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public long? OwnerUin{ get; set; }
 
 

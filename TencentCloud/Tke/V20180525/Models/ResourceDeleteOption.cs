@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceDeleteOption : AbstractModel
+    public class ResourceDeleteOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type, such as CBS, CLB, CVM
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Deletion mode for CBS resources when the cluster is deleted: terminate, retain. Other resources are terminated by default.
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public string DeleteMode{ get; set; }
 
         /// <summary>
         /// Whether to skip the resources with deletion protection enabled. It is false by default. When set to true, the resources with deletion protection enabled are not cleaned up. CLB with terminal nodes also belongs to the resources with deletion protection enabled.
         /// </summary>
-        [JsonProperty("SkipDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("SkipDeletionProtection")]
         public bool? SkipDeletionProtection{ get; set; }
 
 

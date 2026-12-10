@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ArchiveLogInterval : AbstractModel
+    public class ArchiveLogInterval : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// End time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Major version.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MajorVersion")]
+        [Newtonsoft.Json.JsonProperty("MajorVersion")]
         public string MajorVersion{ get; set; }
 
         /// <summary>
         /// Minor version.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinorVersion")]
+        [Newtonsoft.Json.JsonProperty("MinorVersion")]
         public string MinorVersion{ get; set; }
 
         /// <summary>
         /// Start time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

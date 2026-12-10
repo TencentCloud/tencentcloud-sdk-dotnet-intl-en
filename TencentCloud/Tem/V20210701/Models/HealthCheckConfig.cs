@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConfig : AbstractModel
+    public class HealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Health check type. Valid values: `HttpGet`, `TcpSocket`, `Exec`
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The protocol type. It’s only valid when the health check type is `HttpGet`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// The request path. It’s only valid when the health check type is `HttpGet`.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// The script to be executed. It’s only valid when the health check type is `Exec`.
         /// </summary>
-        [JsonProperty("Exec")]
+        [Newtonsoft.Json.JsonProperty("Exec")]
         public string Exec{ get; set; }
 
         /// <summary>
         /// The request port. It’s only valid when the health check type is `HttpGet` or `TcpSocket `.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// The initial delay for health check in seconds. Default: `0`
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// Timeout period in seconds. Default: `1`
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public long? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// Interval period in seconds. Default: `10`
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
 

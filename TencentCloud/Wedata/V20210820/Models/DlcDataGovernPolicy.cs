@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcDataGovernPolicy : AbstractModel
+    public class DlcDataGovernPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data Layout Governance Item
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RewriteDataPolicy")]
+        [Newtonsoft.Json.JsonProperty("RewriteDataPolicy")]
         public DlcRewriteDataInfo RewriteDataPolicy{ get; set; }
 
         /// <summary>
         /// Snapshot Expiration Governance Item
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredSnapshotsPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSnapshotsPolicy")]
         public DlcExpiredSnapshotsInfo ExpiredSnapshotsPolicy{ get; set; }
 
         /// <summary>
         /// Remove Isolated Files Governance Item
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RemoveOrphanFilesPolicy")]
+        [Newtonsoft.Json.JsonProperty("RemoveOrphanFilesPolicy")]
         public DlcRemoveOrphanFilesInfo RemoveOrphanFilesPolicy{ get; set; }
 
         /// <summary>
         /// Merge Metadata Manifests Governance Item
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MergeManifestsPolicy")]
+        [Newtonsoft.Json.JsonProperty("MergeManifestsPolicy")]
         public DlcMergeManifestsInfo MergeManifestsPolicy{ get; set; }
 
         /// <summary>
         /// Integration Library Rules: default (Default Inheritance), none (No Inheritance)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InheritDataBase")]
+        [Newtonsoft.Json.JsonProperty("InheritDataBase")]
         public string InheritDataBase{ get; set; }
 
         /// <summary>
         /// Governance Rule Types, Customize: Custom Definition; Intelligence: Intelligent Governance
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Governance Engine
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("GovernEngine")]
+        [Newtonsoft.Json.JsonProperty("GovernEngine")]
         public string GovernEngine{ get; set; }
 
 

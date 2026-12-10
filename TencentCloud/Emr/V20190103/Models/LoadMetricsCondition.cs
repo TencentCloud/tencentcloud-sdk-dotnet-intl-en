@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadMetricsCondition : AbstractModel
+    public class LoadMetricsCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule statistics cycle. One, three, and five minutes are supported.
         /// </summary>
-        [JsonProperty("StatisticPeriod")]
+        [Newtonsoft.Json.JsonProperty("StatisticPeriod")]
         public long? StatisticPeriod{ get; set; }
 
         /// <summary>
         /// Number of triggering times. Scaling begins only after it has been triggered continuously for more than TriggerThreshold times.
         /// </summary>
-        [JsonProperty("TriggerThreshold")]
+        [Newtonsoft.Json.JsonProperty("TriggerThreshold")]
         public long? TriggerThreshold{ get; set; }
 
         /// <summary>
         /// Scaling load metric.
         /// </summary>
-        [JsonProperty("LoadMetrics")]
+        [Newtonsoft.Json.JsonProperty("LoadMetrics")]
         public string LoadMetrics{ get; set; }
 
         /// <summary>
         /// Rule metadata record ID.
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// Triggering condition.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public TriggerCondition[] Conditions{ get; set; }
 
 

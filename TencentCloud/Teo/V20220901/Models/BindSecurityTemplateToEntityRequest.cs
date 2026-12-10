@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindSecurityTemplateToEntityRequest : AbstractModel
+    public class BindSecurityTemplateToEntityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID of the policy template to be bound or unbound.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Domain name list bound to the policy template (or unbound from it).
         /// </summary>
-        [JsonProperty("Entities")]
+        [Newtonsoft.Json.JsonProperty("Entities")]
         public string[] Entities{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>unbind-keep-policy: Unbind the domain name from the policy template while retaining the current policy.</li>
         /// <li>unbind-use-default: Unbind the domain name from the policy template and use the default blank policy.</li>Note: The unbinding operation currently only supports unbinding a single domain name. That is, when the Operate parameter value is unbind-keep-policy or unbind-use-default, the Entities parameter list supports filling in only one domain name.
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public string Operate{ get; set; }
 
         /// <summary>
@@ -52,13 +50,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// Note: After unbinding, the domain name will use an independent policy and rule quota will be calculated separately. Please make sure there is sufficient rule quota before unbinding.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// If the imported domain name is already bound to a policy template (including a site-level protection strategy), setting this parameter indicates whether to replace the template. Default value: true. Valid values: <li>true: Replace the template currently bound to the domain name.</li><li>false: Do not replace the template currently bound to the domain name.</li>Note: When set to false, if the imported domain name is already bound to a policy template, an error will be returned. A site-level protection strategy is also a type of policy template.
         /// </summary>
-        [JsonProperty("OverWrite")]
+        [Newtonsoft.Json.JsonProperty("OverWrite")]
         public bool? OverWrite{ get; set; }
 
 

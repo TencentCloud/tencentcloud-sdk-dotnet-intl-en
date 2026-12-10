@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadRestriction : AbstractModel
+    public class BackupDownloadRestriction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup file download limit type. valid values: NONE (unlimited, allows download from both private and public networks), INTRANET (only allows private network download), CUSTOMIZE (custom limits for download by vpc or ip). when the parameter value is CUSTOMIZE, at least one item must be filled in for vpc or ip information.
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// Whether VPC is allowed. Valid values: `ALLOW` (allow), `DENY` (deny).
         /// </summary>
-        [JsonProperty("VpcRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("VpcRestrictionEffect")]
         public string VpcRestrictionEffect{ get; set; }
 
         /// <summary>
         /// Whether it is allowed to download the VPC ID list of the backup files.
         /// </summary>
-        [JsonProperty("VpcIdSet")]
+        [Newtonsoft.Json.JsonProperty("VpcIdSet")]
         public string[] VpcIdSet{ get; set; }
 
         /// <summary>
         /// Whether IP is allowed. Valid values: `ALLOW` (allow), `DENY` (deny).
         /// </summary>
-        [JsonProperty("IpRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("IpRestrictionEffect")]
         public string IpRestrictionEffect{ get; set; }
 
         /// <summary>
         /// Whether it is allowed to download IP list of the backup files.
         /// </summary>
-        [JsonProperty("IpSet")]
+        [Newtonsoft.Json.JsonProperty("IpSet")]
         public string[] IpSet{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAgentAsset : AbstractModel
+    public class AIAgentAsset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID identifier</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>agent name</p>
         /// </summary>
-        [JsonProperty("AgentName")]
+        [Newtonsoft.Json.JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
         /// <p>Model name used by the agent</p>
         /// </summary>
-        [JsonProperty("AgentModel")]
+        [Newtonsoft.Json.JsonProperty("AgentModel")]
         public string[] AgentModel{ get; set; }
 
         /// <summary>
         /// <p>Instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>metadata risk list. It has the following enumeration values: 1. AK_TMP  2. USER_DATA</p>
         /// </summary>
-        [JsonProperty("MetadataRiskList")]
+        [Newtonsoft.Json.JsonProperty("MetadataRiskList")]
         public string[] MetadataRiskList{ get; set; }
 
         /// <summary>
         /// <p>First detection time</p>
         /// </summary>
-        [JsonProperty("IdentityTimeFirst")]
+        [Newtonsoft.Json.JsonProperty("IdentityTimeFirst")]
         public string IdentityTimeFirst{ get; set; }
 
         /// <summary>
         /// <p>Latest detected time</p>
         /// </summary>
-        [JsonProperty("IdentityTimeLast")]
+        [Newtonsoft.Json.JsonProperty("IdentityTimeLast")]
         public string IdentityTimeLast{ get; set; }
 
         /// <summary>
         /// <p>Detection method. It has the following enumeration values: 1. FINGER: detected by asset fingerprinting. 2. NETWORK: detected by network access mode</p>
         /// </summary>
-        [JsonProperty("IdentityMethod")]
+        [Newtonsoft.Json.JsonProperty("IdentityMethod")]
         public string IdentityMethod{ get; set; }
 
         /// <summary>
         /// <p>Exposure status. It has the following enumeration values: 1. EXPOSED; 2. UNEXPOSED;</p><ol start="3"><li>UNKNOWN;</li></ol>
         /// </summary>
-        [JsonProperty("ExposureStatus")]
+        [Newtonsoft.Json.JsonProperty("ExposureStatus")]
         public string ExposureStatus{ get; set; }
 
         /// <summary>
         /// <p>Corresponding path when metadata is at risk</p>
         /// </summary>
-        [JsonProperty("MetadataRiskURL")]
+        [Newtonsoft.Json.JsonProperty("MetadataRiskURL")]
         public string MetadataRiskURL{ get; set; }
 
         /// <summary>
         /// <p>Credential Skill installation status</p>
         /// </summary>
-        [JsonProperty("SkillState")]
+        [Newtonsoft.Json.JsonProperty("SkillState")]
         public SkillState SkillState{ get; set; }
 
         /// <summary>
         /// <p>Traffic sandbox plug-in status</p>
         /// </summary>
-        [JsonProperty("TrafficPluginState")]
+        [Newtonsoft.Json.JsonProperty("TrafficPluginState")]
         public TrafficPluginState TrafficPluginState{ get; set; }
 
         /// <summary>
         /// <p>Traffic sandbox rule status</p>
         /// </summary>
-        [JsonProperty("TrafficRuleState")]
+        [Newtonsoft.Json.JsonProperty("TrafficRuleState")]
         public TrafficRuleState[] TrafficRuleState{ get; set; }
 
         /// <summary>
         /// <p>Command sandbox plug-in status</p>
         /// </summary>
-        [JsonProperty("CommandPluginState")]
+        [Newtonsoft.Json.JsonProperty("CommandPluginState")]
         public CommandPluginState CommandPluginState{ get; set; }
 
 

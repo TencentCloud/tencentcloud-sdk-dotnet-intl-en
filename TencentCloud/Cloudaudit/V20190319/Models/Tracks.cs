@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tracks : AbstractModel
+    public class Tracks : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tracking set name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Tracking set event type (`Read`: Read; `Write`: Write; `*`: All)
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// The product to which the tracking set event belongs, such as `cos`, or `*` that indicates all products
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Tracking set status (0: Not enabled; 1: Enabled)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// The list of API names of tracking set events (`*`: All)
         /// </summary>
-        [JsonProperty("EventNames")]
+        [Newtonsoft.Json.JsonProperty("EventNames")]
         public string[] EventNames{ get; set; }
 
         /// <summary>
         /// Storage type of shipped data. Valid values: `cos`, `cls`.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public Storage Storage{ get; set; }
 
         /// <summary>
         /// Creation time of the tracking set
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Tracking set ID
         /// </summary>
-        [JsonProperty("TrackId")]
+        [Newtonsoft.Json.JsonProperty("TrackId")]
         public ulong? TrackId{ get; set; }
 
 

@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormQueryItem : AbstractModel
+    public class NormQueryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of calls.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CallTimes")]
+        [Newtonsoft.Json.JsonProperty("CallTimes")]
         public long? CallTimes{ get; set; }
 
         /// <summary>
         /// Number of read-only shared memory blocks.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SharedReadBlocks")]
+        [Newtonsoft.Json.JsonProperty("SharedReadBlocks")]
         public long? SharedReadBlocks{ get; set; }
 
         /// <summary>
         /// Number of write-only shared memory blocks.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SharedWriteBlocks")]
+        [Newtonsoft.Json.JsonProperty("SharedWriteBlocks")]
         public long? SharedWriteBlocks{ get; set; }
 
         /// <summary>
         /// Database.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Statement after masking.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NormalQuery")]
+        [Newtonsoft.Json.JsonProperty("NormalQuery")]
         public string NormalQuery{ get; set; }
 
         /// <summary>
         /// The statement with the longest execution time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxElapsedQuery")]
+        [Newtonsoft.Json.JsonProperty("MaxElapsedQuery")]
         public string MaxElapsedQuery{ get; set; }
 
         /// <summary>
         /// Total consumption time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public float? CostTime{ get; set; }
 
         /// <summary>
         /// Client IP address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Username.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Proportion of total count.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCallTimesPercent")]
+        [Newtonsoft.Json.JsonProperty("TotalCallTimesPercent")]
         public float? TotalCallTimesPercent{ get; set; }
 
         /// <summary>
         /// Proportion of total consumption time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCostTimePercent")]
+        [Newtonsoft.Json.JsonProperty("TotalCostTimePercent")]
         public float? TotalCostTimePercent{ get; set; }
 
         /// <summary>
         /// Minimum consumption time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinCostTime")]
+        [Newtonsoft.Json.JsonProperty("MinCostTime")]
         public float? MinCostTime{ get; set; }
 
         /// <summary>
         /// Maximum consumption time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxCostTime")]
+        [Newtonsoft.Json.JsonProperty("MaxCostTime")]
         public float? MaxCostTime{ get; set; }
 
         /// <summary>
         /// Time of the earliest item.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Time of the latest item.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// Total consumption time of I/O reading.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReadCostTime")]
+        [Newtonsoft.Json.JsonProperty("ReadCostTime")]
         public float? ReadCostTime{ get; set; }
 
         /// <summary>
         /// Total consumption time I/O writing.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WriteCostTime")]
+        [Newtonsoft.Json.JsonProperty("WriteCostTime")]
         public float? WriteCostTime{ get; set; }
 
 

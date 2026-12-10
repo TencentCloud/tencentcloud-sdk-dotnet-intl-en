@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServicePortMapping : AbstractModel
+    public class ServicePortMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies how a layer-4 proxy is created.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// VIP for access within the environment
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterIp")]
+        [Newtonsoft.Json.JsonProperty("ClusterIp")]
         public string ClusterIp{ get; set; }
 
         /// <summary>
         /// Cluster external IP
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExternalIp")]
+        [Newtonsoft.Json.JsonProperty("ExternalIp")]
         public string ExternalIp{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Load balancer ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LoadBalanceId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceId")]
         public string LoadBalanceId{ get; set; }
 
         /// <summary>
         /// YAML contents
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
         /// <summary>
         /// List of exposed ports
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public long?[] Ports{ get; set; }
 
         /// <summary>
         /// Port mapping array 
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PortMappingItemList")]
+        [Newtonsoft.Json.JsonProperty("PortMappingItemList")]
         public ServicePortMappingItem[] PortMappingItemList{ get; set; }
 
         /// <summary>
         /// CLB domain name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExternalDomain")]
+        [Newtonsoft.Json.JsonProperty("ExternalDomain")]
         public string ExternalDomain{ get; set; }
 
 

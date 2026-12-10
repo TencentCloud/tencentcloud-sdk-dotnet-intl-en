@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradePlanRequest : AbstractModel
+    public class UpgradePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plan ID, formatted as edgeone-2unuvzjmmn2q.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Target plan version for upgrade. Valid values: <li>basic: Basic Edition Plan;</li><li>standard: Standard Edition Plan. </li>
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// Whether to automatically use a voucher. Valid values: <li>true: Yes;</li><li>false: No. </li> If this field is not specified, the default value 'false' will be used.
         /// </summary>
-        [JsonProperty("AutoUseVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoUseVoucher")]
         public string AutoUseVoucher{ get; set; }
 
 

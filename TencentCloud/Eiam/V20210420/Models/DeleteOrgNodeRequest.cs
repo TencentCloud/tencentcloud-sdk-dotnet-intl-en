@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrgNodeRequest : AbstractModel
+    public class DeleteOrgNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization node ID, which is globally unique.
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
 

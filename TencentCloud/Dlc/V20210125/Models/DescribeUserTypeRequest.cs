@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserTypeRequest : AbstractModel
+    public class DescribeUserTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID (UIN). If it is not specified, it will be the sub-UIN of the caller by default.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartInstanceRefreshRequest : AbstractModel
+    public class StartInstanceRefreshRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scaling group ID. obtain the scaling group ID by logging in to the console (https://console.cloud.tencent.com/autoscaling/group) or calling the api [DescribeAutoScalingGroups](https://www.tencentcloud.com/document/api/377/20438?from_cn_redirect=1) and retrieving the AutoScalingGroupId from the returned information.
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Refresh settings.
         /// </summary>
-        [JsonProperty("RefreshSettings")]
+        [Newtonsoft.Json.JsonProperty("RefreshSettings")]
         public RefreshSettings RefreshSettings{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>ROLLING_UPDATE_RESET: reinstall the system for rolling updates.</li>.
         /// <li>ROLLING_UPDATE_REPLACE: Create an instance and replace the old instance with it for rolling updates. This mode does not support the rollback API currently.</li>
         /// </summary>
-        [JsonProperty("RefreshMode")]
+        [Newtonsoft.Json.JsonProperty("RefreshMode")]
         public string RefreshMode{ get; set; }
 
 

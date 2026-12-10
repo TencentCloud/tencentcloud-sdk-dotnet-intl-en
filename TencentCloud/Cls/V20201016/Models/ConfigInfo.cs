@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigInfo : AbstractModel
+    public class ConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Collection rule configuration ID
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// Collection rule configuration name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Log formatting method
         /// </summary>
-        [JsonProperty("LogFormat")]
+        [Newtonsoft.Json.JsonProperty("LogFormat")]
         public string LogFormat{ get; set; }
 
         /// <summary>
         /// log collection path
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
@@ -60,46 +58,46 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -service_syslog represents syslog collection (see [Collect Syslog](https://www.tencentcloud.com/document/product/614/81454?from_cn_redirect=1)).
         /// - windows_event_log: Windows event log (see [Collecting Windows Event Logs](https://www.tencentcloud.com/document/product/614/96678?from_cn_redirect=1)).
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// Extraction rule. If ExtractRule is set, then LogType must be set.
         /// </summary>
-        [JsonProperty("ExtractRule")]
+        [Newtonsoft.Json.JsonProperty("ExtractRule")]
         public ExtractRuleInfo ExtractRule{ get; set; }
 
         /// <summary>
         /// Collection path blocklist
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExcludePaths")]
+        [Newtonsoft.Json.JsonProperty("ExcludePaths")]
         public ExcludePathInfo[] ExcludePaths{ get; set; }
 
         /// <summary>
         /// Log topic ID (TopicId) of collection configuration
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// Update time
         /// -Time format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// -Time format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Custom parsing string. For more information, see [Collecting logs using combined parsing extraction mode](https://www.tencentcloud.com/document/product/614/61310?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("UserDefineRule")]
+        [Newtonsoft.Json.JsonProperty("UserDefineRule")]
         public string UserDefineRule{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Default placeholder value in console: `{\"ClsAgentDefault\":0}`
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public string AdvancedConfig{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -windows event collection
         /// -syslog: System log collection
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
 

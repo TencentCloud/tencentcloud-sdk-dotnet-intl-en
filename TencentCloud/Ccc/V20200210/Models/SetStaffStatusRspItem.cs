@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetStaffStatusRspItem : AbstractModel
+    public class SetStaffStatusRspItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent account.
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// Error code. see the overall error code in the protocol.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// Current status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Status if it is on break. specifies the reason.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Previous status.
         /// </summary>
-        [JsonProperty("PreviousStatus")]
+        [Newtonsoft.Json.JsonProperty("PreviousStatus")]
         public string PreviousStatus{ get; set; }
 
         /// <summary>
         /// If the earlier status is on break, this is the reason.
         /// </summary>
-        [JsonProperty("PreviousReason")]
+        [Newtonsoft.Json.JsonProperty("PreviousReason")]
         public string PreviousReason{ get; set; }
 
 

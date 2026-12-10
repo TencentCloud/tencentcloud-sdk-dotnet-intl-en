@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssumeRoleWithWebIdentityRequest : AbstractModel
+    public class AssumeRoleWithWebIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity provider name
         /// </summary>
-        [JsonProperty("ProviderId")]
+        [Newtonsoft.Json.JsonProperty("ProviderId")]
         public string ProviderId{ get; set; }
 
         /// <summary>
         /// OIDC token issued by the IdP
         /// </summary>
-        [JsonProperty("WebIdentityToken")]
+        [Newtonsoft.Json.JsonProperty("WebIdentityToken")]
         public string WebIdentityToken{ get; set; }
 
         /// <summary>
         /// Role access description name
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// Session name
         /// </summary>
-        [JsonProperty("RoleSessionName")]
+        [Newtonsoft.Json.JsonProperty("RoleSessionName")]
         public string RoleSessionName{ get; set; }
 
         /// <summary>
         /// Specifies the validity period of the temporary access credentials in seconds. Default value: 7,200s. Maximum value: 43,200s.
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
 

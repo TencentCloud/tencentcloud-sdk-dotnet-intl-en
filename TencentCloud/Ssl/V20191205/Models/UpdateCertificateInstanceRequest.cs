@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCertificateInstanceRequest : AbstractModel
+    public class UpdateCertificateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The old certificate id for one-click update. by querying the cloud resources bound to this certificate id, and then updating these cloud resources with the new certificate.
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// Resource types that need to be deployed, with optional parameter values (lowercase): clb, cdn, waf, live, ddos, teo, apigateway, vod, tke, tcb, tse, cos.
         /// </summary>
-        [JsonProperty("ResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypes")]
         public string[] ResourceTypes{ get; set; }
 
         /// <summary>
         /// New certificate id for one-click update. if this parameter is not provided, the public key certificate and private key certificate must be provided.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// List of regions that need to be deployed (deprecated)
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         [System.Obsolete]
         public string[] Regions{ get; set; }
 
         /// <summary>
         /// List of regions where cloud resources need to be deployed. the cloud resource type of the supported region must be passed. valid values: clb, tke, apigateway, waf, tcb, tse, cos.
         /// </summary>
-        [JsonProperty("ResourceTypesRegions")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypesRegions")]
         public ResourceTypeRegions[] ResourceTypesRegions{ get; set; }
 
         /// <summary>
         /// If a public key certificate is uploaded, the private key certificate must also be uploaded, and the CertificateId does not need to be transmitted.
         /// </summary>
-        [JsonProperty("CertificatePublicKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePublicKey")]
         public string CertificatePublicKey{ get; set; }
 
         /// <summary>
         /// If a private key certificate is uploaded, then a public key certificate must be uploaded; CertificateId is not required.
         /// </summary>
-        [JsonProperty("CertificatePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePrivateKey")]
         public string CertificatePrivateKey{ get; set; }
 
         /// <summary>
         /// Whether to ignore expiration reminder for old certificate  0: do not ignore the notification. 1: ignore the notification, ignore the expiration reminder of OldCertificateId.
         /// </summary>
-        [JsonProperty("ExpiringNotificationSwitch")]
+        [Newtonsoft.Json.JsonProperty("ExpiringNotificationSwitch")]
         public ulong? ExpiringNotificationSwitch{ get; set; }
 
         /// <summary>
         /// It specifies whether the same certificate is allowed to be uploaded repeatedly. If the public key and private key certificates are selected for upload, this parameter can be configured. If there are duplicate certificates, the update task will fail.
         /// </summary>
-        [JsonProperty("Repeatable")]
+        [Newtonsoft.Json.JsonProperty("Repeatable")]
         public bool? Repeatable{ get; set; }
 
         /// <summary>
         /// Whether to allow downloading. If you choose to upload a public/private key certificate, this parameter can be configured.
         /// </summary>
-        [JsonProperty("AllowDownload")]
+        [Newtonsoft.Json.JsonProperty("AllowDownload")]
         public bool? AllowDownload{ get; set; }
 
         /// <summary>
         /// Tag list. If you choose to upload a public/private key certificate, you can configure this parameter.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Project id. If you choose to upload a public/private key certificate, you can configure this parameter.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceNetInfo : AbstractModel
+    public class DeviceNetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of TCP connections
         /// </summary>
-        [JsonProperty("Conn")]
+        [Newtonsoft.Json.JsonProperty("Conn")]
         public long?[] Conn{ get; set; }
 
         /// <summary>
         /// ENI inbound packets per second
         /// </summary>
-        [JsonProperty("PackageIn")]
+        [Newtonsoft.Json.JsonProperty("PackageIn")]
         public long?[] PackageIn{ get; set; }
 
         /// <summary>
         /// ENI outbound packets per second
         /// </summary>
-        [JsonProperty("PackageOut")]
+        [Newtonsoft.Json.JsonProperty("PackageOut")]
         public long?[] PackageOut{ get; set; }
 
         /// <summary>
         /// Inbound traffic in Kbps
         /// </summary>
-        [JsonProperty("FlowIn")]
+        [Newtonsoft.Json.JsonProperty("FlowIn")]
         public long?[] FlowIn{ get; set; }
 
         /// <summary>
         /// Outbound traffic in Kbps
         /// </summary>
-        [JsonProperty("FlowOut")]
+        [Newtonsoft.Json.JsonProperty("FlowOut")]
         public long?[] FlowOut{ get; set; }
 
 

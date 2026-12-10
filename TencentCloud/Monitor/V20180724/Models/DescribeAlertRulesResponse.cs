@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlertRulesResponse : AbstractModel
+    public class DescribeAlertRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of alerting rules
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Alerting rule details
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertRuleSet")]
+        [Newtonsoft.Json.JsonProperty("AlertRuleSet")]
         public PrometheusRuleSet[] AlertRuleSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

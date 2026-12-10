@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageInfoV2 : AbstractModel
+    public class ImageInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image type.</p><p>Enumeration values:</p><ul><li>official: official image</li><li>custom: custom image</li><li>imageUrl: image URL</li></ul>
         /// </summary>
-        [JsonProperty("ImageMode")]
+        [Newtonsoft.Json.JsonProperty("ImageMode")]
         public string ImageMode{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an existing image.</p>
         /// </summary>
-        [JsonProperty("LegacyCCR")]
+        [Newtonsoft.Json.JsonProperty("LegacyCCR")]
         public bool? LegacyCCR{ get; set; }
 
         /// <summary>
         /// <p>Image URL.</p>
         /// </summary>
-        [JsonProperty("FullImageUrl")]
+        [Newtonsoft.Json.JsonProperty("FullImageUrl")]
         public string FullImageUrl{ get; set; }
 
         /// <summary>
         /// <p>Version.</p>
         /// </summary>
-        [JsonProperty("MainVersion")]
+        [Newtonsoft.Json.JsonProperty("MainVersion")]
         public string MainVersion{ get; set; }
 
         /// <summary>
         /// <p>Image URL domain name.</p>
         /// </summary>
-        [JsonProperty("RegistryUrl")]
+        [Newtonsoft.Json.JsonProperty("RegistryUrl")]
         public string RegistryUrl{ get; set; }
 
         /// <summary>
         /// <p>Image namespace.</p>
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>Image repository name.</p>
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// <p>Image version tag.</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>Password.</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Image pull secret.</p>
         /// </summary>
-        [JsonProperty("ImagePullSecret")]
+        [Newtonsoft.Json.JsonProperty("ImagePullSecret")]
         public ImagePullSecret ImagePullSecret{ get; set; }
 
         /// <summary>
         /// <p>Image pull policy.</p>
         /// </summary>
-        [JsonProperty("ImagePullPolicy")]
+        [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
 

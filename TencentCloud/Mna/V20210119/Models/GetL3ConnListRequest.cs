@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetL3ConnListRequest : AbstractModel
+    public class GetL3ConnListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Display records per page. When both PageSize and PageNumber are -1, match all devices with unlimited entries on one page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Currently viewed page number. When PageSize and PageNumber are both -1, match all devices with unlimited entries on one page.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Search for groups by DeviceId. Match all groups when empty.
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
 

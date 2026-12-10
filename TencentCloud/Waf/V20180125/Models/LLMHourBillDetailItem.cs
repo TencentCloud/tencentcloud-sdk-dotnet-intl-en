@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMHourBillDetailItem : AbstractModel
+    public class LLMHourBillDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hour range, for example, 00:00-01:00.
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public string TimeRange{ get; set; }
 
         /// <summary>
         /// Prompt attack protection metering value (in tokens)
         /// </summary>
-        [JsonProperty("PromptAttackUsage")]
+        [Newtonsoft.Json.JsonProperty("PromptAttackUsage")]
         public long? PromptAttackUsage{ get; set; }
 
         /// <summary>
         /// Content compliance detection (text) metering value (in tokens)
         /// </summary>
-        [JsonProperty("ContentTextUsage")]
+        [Newtonsoft.Json.JsonProperty("ContentTextUsage")]
         public long? ContentTextUsage{ get; set; }
 
         /// <summary>
         /// Content compliance detection (image) metering value (in images)
         /// </summary>
-        [JsonProperty("ContentImageUsage")]
+        [Newtonsoft.Json.JsonProperty("ContentImageUsage")]
         public long? ContentImageUsage{ get; set; }
 
         /// <summary>
         /// Sensitive data detection metering value (in tokens)
         /// </summary>
-        [JsonProperty("SensitiveDataUsage")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataUsage")]
         public long? SensitiveDataUsage{ get; set; }
 
         /// <summary>
         /// Prompt attack protection cost for the hour (in CNY)
         /// </summary>
-        [JsonProperty("PromptAttackFee")]
+        [Newtonsoft.Json.JsonProperty("PromptAttackFee")]
         public string PromptAttackFee{ get; set; }
 
         /// <summary>
         /// Content compliance detection (text) cost for the hour (in CNY)
         /// </summary>
-        [JsonProperty("ContentTextFee")]
+        [Newtonsoft.Json.JsonProperty("ContentTextFee")]
         public string ContentTextFee{ get; set; }
 
         /// <summary>
         /// Content compliance detection (image) cost for the hour (in CNY)
         /// </summary>
-        [JsonProperty("ContentImageFee")]
+        [Newtonsoft.Json.JsonProperty("ContentImageFee")]
         public string ContentImageFee{ get; set; }
 
         /// <summary>
         /// Sensitive data detection cost for the hour (in CNY)
         /// </summary>
-        [JsonProperty("SensitiveDataFee")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataFee")]
         public string SensitiveDataFee{ get; set; }
 
         /// <summary>
         /// Total bill amount for the hour (in CNY, net cost)
         /// </summary>
-        [JsonProperty("TotalFee")]
+        [Newtonsoft.Json.JsonProperty("TotalFee")]
         public string TotalFee{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportBaselineItemListRequest : AbstractModel
+    public class ExportBaselineItemListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>StartTime - string - required: no - start time</li>
         /// <li>EndTime - string - required: no - end time</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 0: Filtered Result Export; 1: Export All
         /// </summary>
-        [JsonProperty("ExportAll")]
+        [Newtonsoft.Json.JsonProperty("ExportAll")]
         public long? ExportAll{ get; set; }
 
 

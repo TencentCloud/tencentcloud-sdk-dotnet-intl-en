@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatAcRuleRequest : AbstractModel
+    public class ModifyNatAcRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of rules to be modified.
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public CreateNatRuleItem[] Rules{ get; set; }
 
 

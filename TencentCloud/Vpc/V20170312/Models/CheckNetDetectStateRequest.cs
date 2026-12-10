@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckNetDetectStateRequest : AbstractModel
+    public class CheckNetDetectStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The array of detection destination IPv4 addresses, which contains at most two IP addresses.
         /// </summary>
-        [JsonProperty("DetectDestinationIp")]
+        [Newtonsoft.Json.JsonProperty("DetectDestinationIp")]
         public string[] DetectDestinationIp{ get; set; }
 
         /// <summary>
         /// ID of a network inspector instance, e.g. netd-12345678. Enter at least one of this parameter, VpcId, SubnetId, and NetDetectName. Use NetDetectId if it is present.
         /// </summary>
-        [JsonProperty("NetDetectId")]
+        [Newtonsoft.Json.JsonProperty("NetDetectId")]
         public string NetDetectId{ get; set; }
 
         /// <summary>
         /// ID of a `VPC` instance, e.g. `vpc-12345678`, which is used together with SubnetId and NetDetectName. You should enter either this parameter or NetDetectId, or both. Use NetDetectId if it is present.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// ID of a subnet instance, e.g. `subnet-12345678`, which is used together with VpcId and NetDetectName. You should enter either this parameter or NetDetectId, or both. Use NetDetectId if it is present.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// The name of a network inspector, up to 60 bytes in length. It is used together with VpcId and NetDetectName. You should enter either this parameter or NetDetectId, or both. Use NetDetectId if it is present.
         /// </summary>
-        [JsonProperty("NetDetectName")]
+        [Newtonsoft.Json.JsonProperty("NetDetectName")]
         public string NetDetectName{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// NAT: NAT gateway;
         /// NORMAL_CVM: normal CVM.
         /// </summary>
-        [JsonProperty("NextHopType")]
+        [Newtonsoft.Json.JsonProperty("NextHopType")]
         public string NextHopType{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// If NextHopType is set to NAT, the value of this parameter is the NAT gateway ID, such as nat-12345678.
         /// If NextHopType is set to NORMAL_CVM, the value of this parameter is the IPv4 address of the CVM, such as 10.0.0.12.
         /// </summary>
-        [JsonProperty("NextHopDestination")]
+        [Newtonsoft.Json.JsonProperty("NextHopDestination")]
         public string NextHopDestination{ get; set; }
 
 

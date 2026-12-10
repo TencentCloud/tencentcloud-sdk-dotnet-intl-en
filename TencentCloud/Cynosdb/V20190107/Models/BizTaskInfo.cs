@@ -17,259 +17,257 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BizTaskInfo : AbstractModel
+    public class BizTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>User AppID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Task creation time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Delayed execution time</p>
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public string DelayTime{ get; set; }
 
         /// <summary>
         /// <p>Task failure information</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>Asynchronous task flow id</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
         /// <summary>
         /// <p>Task input information</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// <p>Instance group id</p>
         /// </summary>
-        [JsonProperty("InstanceGrpId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGrpId")]
         [System.Obsolete]
         public string InstanceGrpId{ get; set; }
 
         /// <summary>
         /// <p>Instance group id</p>
         /// </summary>
-        [JsonProperty("InstanceGroupId")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public string InstanceGroupId{ get; set; }
 
         /// <summary>
         /// <p>Instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Task operation object id.</p>
         /// </summary>
-        [JsonProperty("ObjectId")]
+        [Newtonsoft.Json.JsonProperty("ObjectId")]
         public string ObjectId{ get; set; }
 
         /// <summary>
         /// <p>Task operation object type</p>
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// <p>Operator uin</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>Task output information</p>
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// <p>Task status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Task type</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>ID of the parent task that triggers this task</p>
         /// </summary>
-        [JsonProperty("TriggerTaskId")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskId")]
         public long? TriggerTaskId{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Task start time</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Task end time</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Task Progress</p>
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public long? Process{ get; set; }
 
         /// <summary>
         /// <p>Modify parameter task information</p>
         /// </summary>
-        [JsonProperty("ModifyParamsData")]
+        [Newtonsoft.Json.JsonProperty("ModifyParamsData")]
         [System.Obsolete]
         public ModifyParamsData[] ModifyParamsData{ get; set; }
 
         /// <summary>
         /// <p>Create cluster task information</p>
         /// </summary>
-        [JsonProperty("CreateClustersData")]
+        [Newtonsoft.Json.JsonProperty("CreateClustersData")]
         public CreateClustersData CreateClustersData{ get; set; }
 
         /// <summary>
         /// <p>Cluster rollback task information</p>
         /// </summary>
-        [JsonProperty("RollbackData")]
+        [Newtonsoft.Json.JsonProperty("RollbackData")]
         public RollbackData RollbackData{ get; set; }
 
         /// <summary>
         /// <p>Instance configuration change task information</p>
         /// </summary>
-        [JsonProperty("ModifyInstanceData")]
+        [Newtonsoft.Json.JsonProperty("ModifyInstanceData")]
         public ModifyInstanceData ModifyInstanceData{ get; set; }
 
         /// <summary>
         /// <p>Manual backup task information</p>
         /// </summary>
-        [JsonProperty("ManualBackupData")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupData")]
         public ManualBackupData ManualBackupData{ get; set; }
 
         /// <summary>
         /// <p>Modify kernel version task information</p>
         /// </summary>
-        [JsonProperty("ModifyDbVersionData")]
+        [Newtonsoft.Json.JsonProperty("ModifyDbVersionData")]
         public ModifyDbVersionData ModifyDbVersionData{ get; set; }
 
         /// <summary>
         /// <p>Cluster Availability Zone Information</p>
         /// </summary>
-        [JsonProperty("ClusterSlaveData")]
+        [Newtonsoft.Json.JsonProperty("ClusterSlaveData")]
         public ClusterSlaveData ClusterSlaveData{ get; set; }
 
         /// <summary>
         /// <p>Convert cluster logs</p>
         /// </summary>
-        [JsonProperty("SwitchClusterLogBin")]
+        [Newtonsoft.Json.JsonProperty("SwitchClusterLogBin")]
         public SwitchClusterLogBin SwitchClusterLogBin{ get; set; }
 
         /// <summary>
         /// <p>Modify instance parameter data</p>
         /// </summary>
-        [JsonProperty("ModifyInstanceParamsData")]
+        [Newtonsoft.Json.JsonProperty("ModifyInstanceParamsData")]
         public BizTaskModifyParamsData ModifyInstanceParamsData{ get; set; }
 
         /// <summary>
         /// <p>Maintenance time.</p>
         /// </summary>
-        [JsonProperty("TaskMaintainInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskMaintainInfo")]
         public TaskMaintainInfo TaskMaintainInfo{ get; set; }
 
         /// <summary>
         /// <p>Instance Log Delivery Information</p>
         /// </summary>
-        [JsonProperty("InstanceCLSDeliveryInfos")]
+        [Newtonsoft.Json.JsonProperty("InstanceCLSDeliveryInfos")]
         public InstanceCLSDeliveryInfo[] InstanceCLSDeliveryInfos{ get; set; }
 
         /// <summary>
         /// <p>Task progress information</p>
         /// </summary>
-        [JsonProperty("TaskProgressInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskProgressInfo")]
         public TaskProgressInfo TaskProgressInfo{ get; set; }
 
         /// <summary>
         /// <p>Global database network task</p>
         /// </summary>
-        [JsonProperty("GdnTaskInfo")]
+        [Newtonsoft.Json.JsonProperty("GdnTaskInfo")]
         public GdnTaskInfo GdnTaskInfo{ get; set; }
 
         /// <summary>
         /// <p>Safe id</p>
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// <p>Safe name</p>
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// <p>AI optimizer task information</p>
         /// </summary>
-        [JsonProperty("AIOptimizerTaskData")]
+        [Newtonsoft.Json.JsonProperty("AIOptimizerTaskData")]
         public AIOptimizerTaskData AIOptimizerTaskData{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanAssetRequest : AbstractModel
+    public class ScanAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset fingerprint type id list
         /// </summary>
-        [JsonProperty("AssetTypeIds")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIds")]
         public ulong?[] AssetTypeIds{ get; set; }
 
         /// <summary>
         /// Quuid list
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

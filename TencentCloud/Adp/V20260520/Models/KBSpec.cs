@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBSpec : AbstractModel
+    public class KBSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>ES configuration</p>
         /// </summary>
-        [JsonProperty("EsConfig")]
+        [Newtonsoft.Json.JsonProperty("EsConfig")]
         public ESConfig EsConfig{ get; set; }
 
         /// <summary>
         /// <p>Model configuration</p>
         /// </summary>
-        [JsonProperty("ModelConfig")]
+        [Newtonsoft.Json.JsonProperty("ModelConfig")]
         public KBModelConfig ModelConfig{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Owner ID</p>
         /// </summary>
-        [JsonProperty("OwnerId")]
+        [Newtonsoft.Json.JsonProperty("OwnerId")]
         public string OwnerId{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IdCardVerificationRequest : AbstractModel
+    public class IdCardVerificationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity card number.
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Sensitive data encryption info.
         /// -Users with encryption requirements for incoming information (name, identity card number) can use this parameter. For details, please click the left-side link.
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
 

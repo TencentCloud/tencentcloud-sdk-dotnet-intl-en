@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstanceStatus : AbstractModel
+    public class TargetGroupInstanceStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP of backend RS
         /// </summary>
-        [JsonProperty("InstanceIp")]
+        [Newtonsoft.Json.JsonProperty("InstanceIp")]
         public string InstanceIp{ get; set; }
 
         /// <summary>
         /// Health check status, with parameter values and meanings as follows:● on: indicates being under detection.● off: indicates that the health check is disabled.● health: indicates being healthy.● unhealth: indicates being abnormal.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

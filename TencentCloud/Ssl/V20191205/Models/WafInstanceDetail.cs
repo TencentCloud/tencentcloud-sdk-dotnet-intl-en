@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafInstanceDetail : AbstractModel
+    public class WafInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The certificate ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Whether to keep the persistent connection.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Keepalive")]
+        [Newtonsoft.Json.JsonProperty("Keepalive")]
         public ulong? Keepalive{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDbAuditStatus : AbstractModel
+    public class InstanceDbAuditStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Audit status. ON - Audit is enabled, OFF - Audit is disabled.
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: 0 - No task; 1 - Enabling audit; 2 - Disabling audit.
         /// </summary>
-        [JsonProperty("AuditTask")]
+        [Newtonsoft.Json.JsonProperty("AuditTask")]
         public ulong? AuditTask{ get; set; }
 
         /// <summary>
         /// Log retention period. Valid values:7 - One week;30 - One month;90 - Three months;180 - Six months;365 - One year;1095 - Three years;1825 - Five years.
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public ulong? LogExpireDay{ get; set; }
 
         /// <summary>
         /// High-frequency storage period. Valid values:3 - 3 days;7 - One week;30 - One month;90 - Three months;180 - Six months;365 - One year;1095 - Three years;1825 - Five years.
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public ulong? HighLogExpireDay{ get; set; }
 
         /// <summary>
         /// Low-frequency storage period (in days). This equals the log retention period minus the high-frequency storage period.
         /// </summary>
-        [JsonProperty("LowLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LowLogExpireDay")]
         public ulong? LowLogExpireDay{ get; set; }
 
         /// <summary>
         /// Log storage volume (in GB).
         /// </summary>
-        [JsonProperty("BillingAmount")]
+        [Newtonsoft.Json.JsonProperty("BillingAmount")]
         public float? BillingAmount{ get; set; }
 
         /// <summary>
         /// High-frequency storage volume (in GB).
         /// </summary>
-        [JsonProperty("HighRealStorage")]
+        [Newtonsoft.Json.JsonProperty("HighRealStorage")]
         public float? HighRealStorage{ get; set; }
 
         /// <summary>
         /// Low-frequency storage volume (in GB).
         /// </summary>
-        [JsonProperty("LowRealStorage")]
+        [Newtonsoft.Json.JsonProperty("LowRealStorage")]
         public float? LowRealStorage{ get; set; }
 
         /// <summary>
         /// Whether full audit is enabled. true - Full audit.
         /// </summary>
-        [JsonProperty("AuditAll")]
+        [Newtonsoft.Json.JsonProperty("AuditAll")]
         public bool? AuditAll{ get; set; }
 
         /// <summary>
         /// Time when the audit service was activated.
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// Related information about the instance.
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public AuditInstanceInfo InstanceInfo{ get; set; }
 
         /// <summary>
         /// Total storage volume (in GB).
         /// </summary>
-        [JsonProperty("RealStorage")]
+        [Newtonsoft.Json.JsonProperty("RealStorage")]
         public float? RealStorage{ get; set; }
 
         /// <summary>
         /// Whether an audit policy is configured.
         /// </summary>
-        [JsonProperty("OldRule")]
+        [Newtonsoft.Json.JsonProperty("OldRule")]
         public bool? OldRule{ get; set; }
 
         /// <summary>
         /// Rule template applied to the instance.
         /// </summary>
-        [JsonProperty("RuleTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateIds")]
         public string[] RuleTemplateIds{ get; set; }
 
         /// <summary>
         /// Trial status.
         /// </summary>
-        [JsonProperty("TrialStatus")]
+        [Newtonsoft.Json.JsonProperty("TrialStatus")]
         public string TrialStatus{ get; set; }
 
         /// <summary>
         /// Trial start time.
         /// </summary>
-        [JsonProperty("TrialStartTime")]
+        [Newtonsoft.Json.JsonProperty("TrialStartTime")]
         public long? TrialStartTime{ get; set; }
 
         /// <summary>
         /// Trial duration.
         /// </summary>
-        [JsonProperty("TrialDuration")]
+        [Newtonsoft.Json.JsonProperty("TrialDuration")]
         public long? TrialDuration{ get; set; }
 
         /// <summary>
         /// Trial end time.
         /// </summary>
-        [JsonProperty("TrialCloseTime")]
+        [Newtonsoft.Json.JsonProperty("TrialCloseTime")]
         public long? TrialCloseTime{ get; set; }
 
         /// <summary>
         /// Log query time limit during the trial period.
         /// </summary>
-        [JsonProperty("TrialDescribeLogHours")]
+        [Newtonsoft.Json.JsonProperty("TrialDescribeLogHours")]
         public long? TrialDescribeLogHours{ get; set; }
 
 

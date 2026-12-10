@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DifferenceItem : AbstractModel
+    public class DifferenceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// Table name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// Chunk ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Chunk")]
+        [Newtonsoft.Json.JsonProperty("Chunk")]
         public long? Chunk{ get; set; }
 
         /// <summary>
         /// Source database value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcItem")]
+        [Newtonsoft.Json.JsonProperty("SrcItem")]
         public string SrcItem{ get; set; }
 
         /// <summary>
         /// Target database value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstItem")]
+        [Newtonsoft.Json.JsonProperty("DstItem")]
         public string DstItem{ get; set; }
 
         /// <summary>
         /// Index name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// First index key
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LowerBoundary")]
+        [Newtonsoft.Json.JsonProperty("LowerBoundary")]
         public string LowerBoundary{ get; set; }
 
         /// <summary>
         /// Last index key
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpperBoundary")]
+        [Newtonsoft.Json.JsonProperty("UpperBoundary")]
         public string UpperBoundary{ get; set; }
 
         /// <summary>
         /// Comparison time in ms
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public float? CostTime{ get; set; }
 
         /// <summary>
         /// Completion time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FinishedAt")]
+        [Newtonsoft.Json.JsonProperty("FinishedAt")]
         public string FinishedAt{ get; set; }
 
 

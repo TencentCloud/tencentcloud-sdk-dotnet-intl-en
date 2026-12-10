@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatus : AbstractModel
+    public class TaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scanning (including initializing)
         /// </summary>
-        [JsonProperty("Scanning")]
+        [Newtonsoft.Json.JsonProperty("Scanning")]
         public string Scanning{ get; set; }
 
         /// <summary>
         /// Scan terminated (including terminating)
         /// </summary>
-        [JsonProperty("Ok")]
+        [Newtonsoft.Json.JsonProperty("Ok")]
         public string Ok{ get; set; }
 
         /// <summary>
         /// Scan failed
         /// </summary>
-        [JsonProperty("Fail")]
+        [Newtonsoft.Json.JsonProperty("Fail")]
         public string Fail{ get; set; }
 
         /// <summary>
         /// Scan failed, with specific reason displayed: scan timeout, low client version, or client offline.
         /// </summary>
-        [JsonProperty("Stop")]
+        [Newtonsoft.Json.JsonProperty("Stop")]
         public string Stop{ get; set; }
 
 

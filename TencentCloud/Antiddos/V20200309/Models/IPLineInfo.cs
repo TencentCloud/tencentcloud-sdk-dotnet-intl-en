@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPLineInfo : AbstractModel
+    public class IPLineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `abroad`: IP outside the Chinese mainland
         /// ]
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// line IP
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// CNAME of the instance
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// Flag of the instance. `0`: Anti-DDoS Pro instance; `1`: Anti-DDoS Advanced instance; `2`: Non-Anti-DDoS Advanced instance.
         /// </summary>
-        [JsonProperty("ResourceFlag")]
+        [Newtonsoft.Json.JsonProperty("ResourceFlag")]
         public long? ResourceFlag{ get; set; }
 
 

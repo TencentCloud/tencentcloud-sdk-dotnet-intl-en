@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodesSummary : AbstractModel
+    public class NodesSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model, such as S1
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("NodeSize")]
+        [Newtonsoft.Json.JsonProperty("NodeSize")]
         public long? NodeSize{ get; set; }
 
         /// <summary>
         /// Number of CPU cores, in counts
         /// </summary>
-        [JsonProperty("Core")]
+        [Newtonsoft.Json.JsonProperty("Core")]
         public long? Core{ get; set; }
 
         /// <summary>
         /// Memory size, in GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Disk size, in GB
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// Disk type
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Disk description
         /// </summary>
-        [JsonProperty("DiskDesc")]
+        [Newtonsoft.Json.JsonProperty("DiskDesc")]
         public string DiskDesc{ get; set; }
 
         /// <summary>
         /// Information of mounted cloud disks
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachCBSSpec")]
+        [Newtonsoft.Json.JsonProperty("AttachCBSSpec")]
         public AttachCBSSpec AttachCBSSpec{ get; set; }
 
         /// <summary>
         /// Sub-product name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubProductType")]
+        [Newtonsoft.Json.JsonProperty("SubProductType")]
         public string SubProductType{ get; set; }
 
         /// <summary>
         /// Specified cores
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpecCore")]
+        [Newtonsoft.Json.JsonProperty("SpecCore")]
         public long? SpecCore{ get; set; }
 
         /// <summary>
         /// Specified memory
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpecMemory")]
+        [Newtonsoft.Json.JsonProperty("SpecMemory")]
         public long? SpecMemory{ get; set; }
 
         /// <summary>
         /// Disk size
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public long? DiskCount{ get; set; }
 
         /// <summary>
         /// Whether it is encrypted.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public long? Encrypt{ get; set; }
 
         /// <summary>
         /// Maximum disk
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
 

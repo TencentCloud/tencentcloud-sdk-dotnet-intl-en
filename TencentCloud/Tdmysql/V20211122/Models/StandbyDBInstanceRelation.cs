@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StandbyDBInstanceRelation : AbstractModel
+    public class StandbyDBInstanceRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary instance ID
         /// </summary>
-        [JsonProperty("PrimaryInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PrimaryInstanceId")]
         public string PrimaryInstanceId{ get; set; }
 
         /// <summary>
         /// Primary instance name
         /// </summary>
-        [JsonProperty("PrimaryInstanceName")]
+        [Newtonsoft.Json.JsonProperty("PrimaryInstanceName")]
         public string PrimaryInstanceName{ get; set; }
 
         /// <summary>
         /// Region of the primary instance
         /// </summary>
-        [JsonProperty("PrimaryRegion")]
+        [Newtonsoft.Json.JsonProperty("PrimaryRegion")]
         public string PrimaryRegion{ get; set; }
 
         /// <summary>
         /// Subnet IP of the primary instance
         /// </summary>
-        [JsonProperty("PrimaryVip")]
+        [Newtonsoft.Json.JsonProperty("PrimaryVip")]
         public string PrimaryVip{ get; set; }
 
         /// <summary>
         /// Port of the primary instance subnet
         /// </summary>
-        [JsonProperty("PrimaryVport")]
+        [Newtonsoft.Json.JsonProperty("PrimaryVport")]
         public long? PrimaryVport{ get; set; }
 
         /// <summary>
         /// Primary instance AZ
         /// </summary>
-        [JsonProperty("PrimaryZones")]
+        [Newtonsoft.Json.JsonProperty("PrimaryZones")]
         public string[] PrimaryZones{ get; set; }
 
         /// <summary>
         /// Primary instance running status
         /// </summary>
-        [JsonProperty("PrimaryStatus")]
+        [Newtonsoft.Json.JsonProperty("PrimaryStatus")]
         public string PrimaryStatus{ get; set; }
 
         /// <summary>
         /// Disaster Recovery instance ID
         /// </summary>
-        [JsonProperty("SecondaryInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SecondaryInstanceId")]
         public string SecondaryInstanceId{ get; set; }
 
         /// <summary>
         /// Disaster Recovery instance name
         /// </summary>
-        [JsonProperty("SecondaryInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SecondaryInstanceName")]
         public string SecondaryInstanceName{ get; set; }
 
         /// <summary>
         /// Region of the standby instance
         /// </summary>
-        [JsonProperty("SecondaryRegion")]
+        [Newtonsoft.Json.JsonProperty("SecondaryRegion")]
         public string SecondaryRegion{ get; set; }
 
         /// <summary>
         /// Subnet IP of the Disaster Recovery instance
         /// </summary>
-        [JsonProperty("SecondaryVip")]
+        [Newtonsoft.Json.JsonProperty("SecondaryVip")]
         public string SecondaryVip{ get; set; }
 
         /// <summary>
         /// Port of the Disaster Recovery instance subnet
         /// </summary>
-        [JsonProperty("SecondaryVport")]
+        [Newtonsoft.Json.JsonProperty("SecondaryVport")]
         public long? SecondaryVport{ get; set; }
 
         /// <summary>
         /// Disaster Recovery instance availability zone
         /// </summary>
-        [JsonProperty("SecondaryZones")]
+        [Newtonsoft.Json.JsonProperty("SecondaryZones")]
         public string[] SecondaryZones{ get; set; }
 
         /// <summary>
         /// Disaster Recovery instance running status
         /// </summary>
-        [JsonProperty("SecondaryStatus")]
+        [Newtonsoft.Json.JsonProperty("SecondaryStatus")]
         public string SecondaryStatus{ get; set; }
 
         /// <summary>
         /// Connection type. Valid values: `log_service`, `raft`.
         /// </summary>
-        [JsonProperty("ConnType")]
+        [Newtonsoft.Json.JsonProperty("ConnType")]
         public string ConnType{ get; set; }
 
         /// <summary>
         /// Synchronization type. Valid values: `sync` and `async`.
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public string SyncMode{ get; set; }
 
         /// <summary>
         /// Synchronization status. 1: synchronizing; 2: sync exception
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public long? SyncStatus{ get; set; }
 
         /// <summary>
         /// Synchronization status description. Error information when the synchronization status is abnormal.
         /// </summary>
-        [JsonProperty("SyncStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("SyncStatusDesc")]
         public string SyncStatusDesc{ get; set; }
 
         /// <summary>
         /// Disaster recovery status description. Valid values: "creating", "running", "modifying". Empty if no disaster recovery relationship exists.
         /// </summary>
-        [JsonProperty("StandbyStatus")]
+        [Newtonsoft.Json.JsonProperty("StandbyStatus")]
         public string StandbyStatus{ get; set; }
 
         /// <summary>
         /// Primary instance version
         /// </summary>
-        [JsonProperty("PrimaryCreateVersion")]
+        [Newtonsoft.Json.JsonProperty("PrimaryCreateVersion")]
         public string PrimaryCreateVersion{ get; set; }
 
         /// <summary>
         /// Disaster Recovery instance version
         /// </summary>
-        [JsonProperty("SecondaryCreateVersion")]
+        [Newtonsoft.Json.JsonProperty("SecondaryCreateVersion")]
         public string SecondaryCreateVersion{ get; set; }
 
         /// <summary>
         /// Latency in seconds
         /// </summary>
-        [JsonProperty("SyncDelay")]
+        [Newtonsoft.Json.JsonProperty("SyncDelay")]
         public long? SyncDelay{ get; set; }
 
 

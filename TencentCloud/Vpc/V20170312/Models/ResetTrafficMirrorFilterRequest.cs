@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetTrafficMirrorFilterRequest : AbstractModel
+    public class ResetTrafficMirrorFilterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic mirroring instance ID.
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// NAT gateway instance ID to be filtered by traffic mirroring.
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// Five tuple rule to be filtered by traffic mirroring.
         /// </summary>
-        [JsonProperty("CollectorNormalFilters")]
+        [Newtonsoft.Json.JsonProperty("CollectorNormalFilters")]
         public TrafficMirrorFilter[] CollectorNormalFilters{ get; set; }
 
 

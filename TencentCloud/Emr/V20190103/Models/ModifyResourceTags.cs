@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceTags : AbstractModel
+    public class ModifyResourceTags : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID or CVM ID.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Six-segment resource expression.
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Resource prefix.
         /// </summary>
-        [JsonProperty("ResourcePrefix")]
+        [Newtonsoft.Json.JsonProperty("ResourcePrefix")]
         public string ResourcePrefix{ get; set; }
 
         /// <summary>
         /// ap-beijing
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// emr
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// List of deleted tags.
         /// </summary>
-        [JsonProperty("DeleteTags")]
+        [Newtonsoft.Json.JsonProperty("DeleteTags")]
         public Tag[] DeleteTags{ get; set; }
 
         /// <summary>
         /// List of added tags.
         /// </summary>
-        [JsonProperty("AddTags")]
+        [Newtonsoft.Json.JsonProperty("AddTags")]
         public Tag[] AddTags{ get; set; }
 
         /// <summary>
         /// List of modified tags.
         /// </summary>
-        [JsonProperty("ModifyTags")]
+        [Newtonsoft.Json.JsonProperty("ModifyTags")]
         public Tag[] ModifyTags{ get; set; }
 
 

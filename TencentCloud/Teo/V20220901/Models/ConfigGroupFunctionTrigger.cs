@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigGroupFunctionTrigger : AbstractModel
+    public class ConfigGroupFunctionTrigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><a href="https://www.tencentcloud.com/document/product/1552/90438?from_cn_redirect=1#33f65828-c6c6-4b66-a011-25a20b548d5d">Match condition.</a></p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// <p>Function selection configuration type:</p><p>Enumeration values:</p><ul><li>direct: directly specify the execution function</li><li>weight: select a function based on weight ratio</li><li>region: select a function based on the client IP country/region</li></ul>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Specify the function executed. The value is the unique identifier of the function in the site. This parameter is valid only when TriggerType is direct.</p>
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public string Function{ get; set; }
 
         /// <summary>
         /// <p>Function selection configuration based on client IP country/region.</p>
         /// </summary>
-        [JsonProperty("RegionMappingSelections")]
+        [Newtonsoft.Json.JsonProperty("RegionMappingSelections")]
         public ConfigGroupFunctionRegionSelection[] RegionMappingSelections{ get; set; }
 
         /// <summary>
         /// <p>Weight-based function selection configuration.</p>
         /// </summary>
-        [JsonProperty("WeightedSelections")]
+        [Newtonsoft.Json.JsonProperty("WeightedSelections")]
         public ConfigGroupFunctionWeightedSelection[] WeightedSelections{ get; set; }
 
         /// <summary>
         /// <p>Rule description.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

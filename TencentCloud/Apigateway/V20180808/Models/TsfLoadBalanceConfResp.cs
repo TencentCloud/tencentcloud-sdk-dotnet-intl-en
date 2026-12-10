@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfLoadBalanceConfResp : AbstractModel
+    public class TsfLoadBalanceConfResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether load balancing is enabled.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsLoadBalance")]
+        [Newtonsoft.Json.JsonProperty("IsLoadBalance")]
         public bool? IsLoadBalance{ get; set; }
 
         /// <summary>
         /// Load balancing method.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// Whether session persistence is enabled.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionStickRequired")]
+        [Newtonsoft.Json.JsonProperty("SessionStickRequired")]
         public bool? SessionStickRequired{ get; set; }
 
         /// <summary>
         /// Session persistence timeout period.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionStickTimeout")]
+        [Newtonsoft.Json.JsonProperty("SessionStickTimeout")]
         public long? SessionStickTimeout{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIpWhiteListInternationalRequest : AbstractModel
+    public class DeleteIpWhiteListInternationalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Captcha appid</p>
         /// </summary>
-        [JsonProperty("CaptchaAppid")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppid")]
         public long? CaptchaAppid{ get; set; }
 
         /// <summary>
         /// <p>Record number</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

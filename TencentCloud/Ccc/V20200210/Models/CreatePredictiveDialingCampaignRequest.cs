@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePredictiveDialingCampaignRequest : AbstractModel
+    public class CreatePredictiveDialingCampaignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <Task name>.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Called list supporting e.164 or number formats without country code.
         /// </summary>
-        [JsonProperty("Callees")]
+        [Newtonsoft.Json.JsonProperty("Callees")]
         public string[] Callees{ get; set; }
 
         /// <summary>
         /// Calling list using the number formats displayed on the management side.
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Being called sequence: 0 for random 1 for in order.
         /// </summary>
-        [JsonProperty("CallOrder")]
+        [Newtonsoft.Json.JsonProperty("CallOrder")]
         public long? CallOrder{ get; set; }
 
         /// <summary>
         /// ID of the used skill group of agents.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// Running priority of multiple tasks in the same application, from high to low 1 - 5.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Expected call drop rate. value range: 0-50%.
         /// </summary>
-        [JsonProperty("ExpectedAbandonRate")]
+        [Newtonsoft.Json.JsonProperty("ExpectedAbandonRate")]
         public long? ExpectedAbandonRate{ get; set; }
 
         /// <summary>
         /// Call retry interval, in seconds, [60 - 86,400].
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public long? RetryInterval{ get; set; }
 
         /// <summary>
         /// Task start time. unix timestamp. the task will automatically start after this time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Task termination time. unix timestamp. the task will automatically terminate after this time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Specified ivr id.
         /// </summary>
-        [JsonProperty("IVRId")]
+        [Newtonsoft.Json.JsonProperty("IVRId")]
         public long? IVRId{ get; set; }
 
         /// <summary>
         /// Number of call retries, 0 - 2.
         /// </summary>
-        [JsonProperty("RetryTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryTimes")]
         public long? RetryTimes{ get; set; }
 
         /// <summary>
         /// Custom variable.
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// UUI
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// Property of the called.
         /// </summary>
-        [JsonProperty("CalleeAttributes")]
+        [Newtonsoft.Json.JsonProperty("CalleeAttributes")]
         public CalleeAttribute[] CalleeAttributes{ get; set; }
 
         /// <summary>
         /// IANA time zone name. see https://datatracker.ietf.org/doc/html/draft-ietf-netmod-iana-timezones.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// Value range of available time.
         /// </summary>
-        [JsonProperty("AvailableTime")]
+        [Newtonsoft.Json.JsonProperty("AvailableTime")]
         public TimeRange[] AvailableTime{ get; set; }
 
 

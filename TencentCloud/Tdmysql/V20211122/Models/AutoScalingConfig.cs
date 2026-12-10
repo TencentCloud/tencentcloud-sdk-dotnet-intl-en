@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalingConfig : AbstractModel
+    public class AutoScalingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Minimum value</p>
         /// </summary>
-        [JsonProperty("RangeMin")]
+        [Newtonsoft.Json.JsonProperty("RangeMin")]
         public float? RangeMin{ get; set; }
 
         /// <summary>
         /// <p>Maximum value</p>
         /// </summary>
-        [JsonProperty("RangeMax")]
+        [Newtonsoft.Json.JsonProperty("RangeMax")]
         public float? RangeMax{ get; set; }
 
         /// <summary>
         /// <p>Resource type corresponding to the returned range parameter</p><p>Enumeration values:</p><ul><li>cpu: Returns the CPU adjustment return limit. When no mem limit exists, it represents ccu.</li><li>nodecount: Returns the limit range of the number of nodes for horizontal scaling.</li><li>datadisk: Returns the capacity limit range for disk scale-out.</li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>Whether upgrade is allowed</p>
         /// </summary>
-        [JsonProperty("ScaleUpEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScaleUpEnabled")]
         public bool? ScaleUpEnabled{ get; set; }
 
         /// <summary>
         /// <p>Whether to allow downgrade</p>
         /// </summary>
-        [JsonProperty("ScaleDownEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownEnabled")]
         public bool? ScaleDownEnabled{ get; set; }
 
         /// <summary>
         /// <p>Trigger threshold (%)</p>
         /// </summary>
-        [JsonProperty("ThresholdPercent")]
+        [Newtonsoft.Json.JsonProperty("ThresholdPercent")]
         public long? ThresholdPercent{ get; set; }
 
         /// <summary>
         /// <p>Configuration change step length</p>
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public float? Step{ get; set; }
 
 

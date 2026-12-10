@@ -17,389 +17,387 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeHardwareInfo : AbstractModel
+    public class NodeHardwareInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User APPID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Serial number.</p>
         /// </summary>
-        [JsonProperty("SerialNo")]
+        [Newtonsoft.Json.JsonProperty("SerialNo")]
         public string SerialNo{ get; set; }
 
         /// <summary>
         /// <p>Machine instance ID.</p>
         /// </summary>
-        [JsonProperty("OrderNo")]
+        [Newtonsoft.Json.JsonProperty("OrderNo")]
         public string OrderNo{ get; set; }
 
         /// <summary>
         /// <p>Public IP address bound to the Master node.</p>
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// <p>Node type. Valid values: 0 (Common node), 1 (Master node)<br>2 (Core node) and 3 (Task node).</p>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
         /// <summary>
         /// <p>Node specifications.</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// <p>Number of node cores.</p>
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// <p>Node memory (bytes).</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>Node memory description (GB).</p>
         /// </summary>
-        [JsonProperty("MemDesc")]
+        [Newtonsoft.Json.JsonProperty("MemDesc")]
         public string MemDesc{ get; set; }
 
         /// <summary>
         /// <p>Region where the node is located.</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>Zone where the node is located.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Application time.</p>
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// <p>Release time.</p>
         /// </summary>
-        [JsonProperty("FreeTime")]
+        [Newtonsoft.Json.JsonProperty("FreeTime")]
         public string FreeTime{ get; set; }
 
         /// <summary>
         /// <p>Hard disk size.</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public string DiskSize{ get; set; }
 
         /// <summary>
         /// <p>Node description.</p>
         /// </summary>
-        [JsonProperty("NameTag")]
+        [Newtonsoft.Json.JsonProperty("NameTag")]
         public string NameTag{ get; set; }
 
         /// <summary>
         /// <p>Services deployed on the node.</p>
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public string Services{ get; set; }
 
         /// <summary>
         /// <p>Disk type. Valid values: 1 (Local Basic Disk), 2 (Cloud Basic Disk), 3 (Local SSD), 4 (Cloud SSD), 5 (Premium Disk), 6 (Enhanced SSD), 11 (Throughput-Optimized Cloud Disk), 12 (Tremendous SSD), 13 (Balanced SSD), 14 (Big Data Cloud Disk), 15 (High-IO Cloud Disk), and 16 (Remote SSD Disk).</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// <p>System disk size (GB).</p>
         /// </summary>
-        [JsonProperty("RootSize")]
+        [Newtonsoft.Json.JsonProperty("RootSize")]
         public long? RootSize{ get; set; }
 
         /// <summary>
         /// <p>Payment type. Valid values: 0 (pay-as-you-go) and 1 (yearly/monthly subscription).</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// <p>Database IP address.</p>
         /// </summary>
-        [JsonProperty("CdbIp")]
+        [Newtonsoft.Json.JsonProperty("CdbIp")]
         public string CdbIp{ get; set; }
 
         /// <summary>
         /// <p>Database port.</p>
         /// </summary>
-        [JsonProperty("CdbPort")]
+        [Newtonsoft.Json.JsonProperty("CdbPort")]
         public long? CdbPort{ get; set; }
 
         /// <summary>
         /// <p>Hard disk capacity (bytes).</p>
         /// </summary>
-        [JsonProperty("HwDiskSize")]
+        [Newtonsoft.Json.JsonProperty("HwDiskSize")]
         public long? HwDiskSize{ get; set; }
 
         /// <summary>
         /// <p>Hard disk capacity description.</p>
         /// </summary>
-        [JsonProperty("HwDiskSizeDesc")]
+        [Newtonsoft.Json.JsonProperty("HwDiskSizeDesc")]
         public string HwDiskSizeDesc{ get; set; }
 
         /// <summary>
         /// <p>Memory capacity (bytes).</p>
         /// </summary>
-        [JsonProperty("HwMemSize")]
+        [Newtonsoft.Json.JsonProperty("HwMemSize")]
         public long? HwMemSize{ get; set; }
 
         /// <summary>
         /// <p>Memory capacity description.</p>
         /// </summary>
-        [JsonProperty("HwMemSizeDesc")]
+        [Newtonsoft.Json.JsonProperty("HwMemSizeDesc")]
         public string HwMemSizeDesc{ get; set; }
 
         /// <summary>
         /// <p>Expiration time.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Node resource ID.</p>
         /// </summary>
-        [JsonProperty("EmrResourceId")]
+        [Newtonsoft.Json.JsonProperty("EmrResourceId")]
         public string EmrResourceId{ get; set; }
 
         /// <summary>
         /// <p>Renewal flag.</p>
         /// </summary>
-        [JsonProperty("IsAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("IsAutoRenew")]
         public long? IsAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>Device identifier.</p>
         /// </summary>
-        [JsonProperty("DeviceClass")]
+        [Newtonsoft.Json.JsonProperty("DeviceClass")]
         public string DeviceClass{ get; set; }
 
         /// <summary>
         /// <p>Supports configuration change.</p>
         /// </summary>
-        [JsonProperty("Mutable")]
+        [Newtonsoft.Json.JsonProperty("Mutable")]
         public long? Mutable{ get; set; }
 
         /// <summary>
         /// <p>Multi-cloud disk.</p>
         /// </summary>
-        [JsonProperty("MCMultiDisk")]
+        [Newtonsoft.Json.JsonProperty("MCMultiDisk")]
         public MultiDiskMC[] MCMultiDisk{ get; set; }
 
         /// <summary>
         /// <p>Database information.</p>
         /// </summary>
-        [JsonProperty("CdbNodeInfo")]
+        [Newtonsoft.Json.JsonProperty("CdbNodeInfo")]
         public CdbInfo CdbNodeInfo{ get; set; }
 
         /// <summary>
         /// <p>Private IP address.</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Whether this node can be terminated. Valid values: 1 (yes) and 0 (no).</p>
         /// </summary>
-        [JsonProperty("Destroyable")]
+        [Newtonsoft.Json.JsonProperty("Destroyable")]
         public long? Destroyable{ get; set; }
 
         /// <summary>
         /// <p>Tag bound to the node.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an auto scaling node. Valid values: 0 (regular node) and 1 (auto scaling node).</p>
         /// </summary>
-        [JsonProperty("AutoFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoFlag")]
         public long? AutoFlag{ get; set; }
 
         /// <summary>
         /// <p>Resource type. Valid values: host and pod.</p>
         /// </summary>
-        [JsonProperty("HardwareResourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a floating specification. Valid values: 1 (yes) and 0 (no).</p>
         /// </summary>
-        [JsonProperty("IsDynamicSpec")]
+        [Newtonsoft.Json.JsonProperty("IsDynamicSpec")]
         public long? IsDynamicSpec{ get; set; }
 
         /// <summary>
         /// <p>JSON string of the floating specification value.</p>
         /// </summary>
-        [JsonProperty("DynamicPodSpec")]
+        [Newtonsoft.Json.JsonProperty("DynamicPodSpec")]
         public string DynamicPodSpec{ get; set; }
 
         /// <summary>
         /// <p>Whether changing the billing mode is supported. Valid values: 1 (yes) and 0 (no).</p>
         /// </summary>
-        [JsonProperty("SupportModifyPayMode")]
+        [Newtonsoft.Json.JsonProperty("SupportModifyPayMode")]
         public long? SupportModifyPayMode{ get; set; }
 
         /// <summary>
         /// <p>System disk type. Valid values: 1 (Local Basic Disk), 2 (Cloud Basic Disk), 3 (Local SSD), 4 (Cloud SSD), 5 (Premium Disk), 6 (Enhanced SSD), 11 (Throughput-Optimized Cloud Disk), 12 (Tremendous SSD), 13 (Balanced SSD), 14 (Big Data Cloud Disk), 15 (High-IO Cloud Disk), and 16 (Remote SSD Disk).</p>
         /// </summary>
-        [JsonProperty("RootStorageType")]
+        [Newtonsoft.Json.JsonProperty("RootStorageType")]
         public long? RootStorageType{ get; set; }
 
         /// <summary>
         /// <p>AZ information.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Subnet.</p>
         /// </summary>
-        [JsonProperty("SubnetInfo")]
+        [Newtonsoft.Json.JsonProperty("SubnetInfo")]
         public SubnetInfo SubnetInfo{ get; set; }
 
         /// <summary>
         /// <p>Client.</p>
         /// </summary>
-        [JsonProperty("Clients")]
+        [Newtonsoft.Json.JsonProperty("Clients")]
         public string Clients{ get; set; }
 
         /// <summary>
         /// <p>Current system time.</p>
         /// </summary>
-        [JsonProperty("CurrentTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentTime")]
         public string CurrentTime{ get; set; }
 
         /// <summary>
         /// <p>Whether it is used for federation. Valid values: 1 (yes) and 0 (no).</p>
         /// </summary>
-        [JsonProperty("IsFederation")]
+        [Newtonsoft.Json.JsonProperty("IsFederation")]
         public long? IsFederation{ get; set; }
 
         /// <summary>
         /// <p>Device name.</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>Service.</p>
         /// </summary>
-        [JsonProperty("ServiceClient")]
+        [Newtonsoft.Json.JsonProperty("ServiceClient")]
         public string ServiceClient{ get; set; }
 
         /// <summary>
         /// <p>Whether instance protection is enabled for this instance. Valid values: true (enabled) and false (disabled).</p>
         /// </summary>
-        [JsonProperty("DisableApiTermination")]
+        [Newtonsoft.Json.JsonProperty("DisableApiTermination")]
         public bool? DisableApiTermination{ get; set; }
 
         /// <summary>
         /// <p>0 indicates the old billing mode, and 1 indicates the new billing mode.</p>
         /// </summary>
-        [JsonProperty("TradeVersion")]
+        [Newtonsoft.Json.JsonProperty("TradeVersion")]
         public long? TradeVersion{ get; set; }
 
         /// <summary>
         /// <p>Status of each component. ZooKeeper: STARTED; ResourceManager: STARTED. STARTED means started, and STOPPED means stopped.</p>
         /// </summary>
-        [JsonProperty("ServicesStatus")]
+        [Newtonsoft.Json.JsonProperty("ServicesStatus")]
         public string ServicesStatus{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Shared cluster ID.</p>
         /// </summary>
-        [JsonProperty("SharedClusterId")]
+        [Newtonsoft.Json.JsonProperty("SharedClusterId")]
         public string SharedClusterId{ get; set; }
 
         /// <summary>
         /// <p>Description of the shared cluster ID.</p>
         /// </summary>
-        [JsonProperty("SharedClusterIdDesc")]
+        [Newtonsoft.Json.JsonProperty("SharedClusterIdDesc")]
         public string SharedClusterIdDesc{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a scheduled termination resource.</p>
         /// </summary>
-        [JsonProperty("TimingResource")]
+        [Newtonsoft.Json.JsonProperty("TimingResource")]
         public bool? TimingResource{ get; set; }
 
         /// <summary>
         /// <p>TKE cluster ID when the resource type (HardwareResourceType) is pod.</p>
         /// </summary>
-        [JsonProperty("TkeClusterId")]
+        [Newtonsoft.Json.JsonProperty("TkeClusterId")]
         public string TkeClusterId{ get; set; }
 
         /// <summary>
         /// <p>Name list of services that can be configured when a new disk is mounted.</p>
         /// </summary>
-        [JsonProperty("ConfigurableServices")]
+        [Newtonsoft.Json.JsonProperty("ConfigurableServices")]
         public string[] ConfigurableServices{ get; set; }
 
         /// <summary>
         /// <p>Node annotation information, which is currently only provided for the Terraform platform.</p>
         /// </summary>
-        [JsonProperty("NodeMark")]
+        [Newtonsoft.Json.JsonProperty("NodeMark")]
         public string NodeMark{ get; set; }
 
         /// <summary>
         /// <p>Whether the committed use resource supports setting auto-renewal.</p>
         /// </summary>
-        [JsonProperty("UnderwriteSetAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteSetAutoRenew")]
         public bool? UnderwriteSetAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>GPU information.</p>
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
         /// <summary>
         /// <p>Disk issue description.</p>
         /// </summary>
-        [JsonProperty("DiskHealthIssues")]
+        [Newtonsoft.Json.JsonProperty("DiskHealthIssues")]
         public DiskHealthIssue[] DiskHealthIssues{ get; set; }
 
         /// <summary>
         /// <p>ID of the node group where the node resides.</p>
         /// </summary>
-        [JsonProperty("NodeGroupId")]
+        [Newtonsoft.Json.JsonProperty("NodeGroupId")]
         public string NodeGroupId{ get; set; }
 
         /// <summary>
         /// <p>Name of the node group where the node resides.</p>
         /// </summary>
-        [JsonProperty("NodeGroupName")]
+        [Newtonsoft.Json.JsonProperty("NodeGroupName")]
         public string NodeGroupName{ get; set; }
 
 

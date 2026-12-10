@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskDnsPolicy : AbstractModel
+    public class RiskDnsPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy type [0: system; 1: user]
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// Policy action [0: alarm; 1: allow; 2:intercept + alarm]
         /// </summary>
-        [JsonProperty("PolicyAction")]
+        [Newtonsoft.Json.JsonProperty("PolicyAction")]
         public long? PolicyAction{ get; set; }
 
         /// <summary>
         /// Host range [1: all Professional + Ultimate Editions|2: all Ultimate Editions|0: partial hosts]
         /// </summary>
-        [JsonProperty("HostScope")]
+        [Newtonsoft.Json.JsonProperty("HostScope")]
         public long? HostScope{ get; set; }
 
         /// <summary>
         /// Host ID
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
         /// <summary>
         /// Domain name (when used as an input parameter, it needs base64 encode.)
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Whether effective [0: effective,1: not effective]
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy description
         /// </summary>
-        [JsonProperty("PolicyDesc")]
+        [Newtonsoft.Json.JsonProperty("PolicyDesc")]
         public string PolicyDesc{ get; set; }
 
         /// <summary>
         /// Whether to process previous events [0: no|1: yes]
         /// </summary>
-        [JsonProperty("IsDealOldEvent")]
+        [Newtonsoft.Json.JsonProperty("IsDealOldEvent")]
         public long? IsDealOldEvent{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
 

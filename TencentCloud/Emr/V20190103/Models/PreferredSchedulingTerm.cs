@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreferredSchedulingTerm : AbstractModel
+    public class PreferredSchedulingTerm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Weight. Value range: 1–100.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Node selection expression.
         /// </summary>
-        [JsonProperty("Preference")]
+        [Newtonsoft.Json.JsonProperty("Preference")]
         public NodeSelectorTerm Preference{ get; set; }
 
 

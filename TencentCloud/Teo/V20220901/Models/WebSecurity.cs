@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebSecurity : AbstractModel
+    public class WebSecurity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Configuration details of the site-level policy.</p>
         /// </summary>
-        [JsonProperty("ZoneDefaultPolicy")]
+        [Newtonsoft.Json.JsonProperty("ZoneDefaultPolicy")]
         public SecurityPolicy ZoneDefaultPolicy{ get; set; }
 
         /// <summary>
         /// <p>Configuration details of the domain-level policy.</p>
         /// </summary>
-        [JsonProperty("HostPolicy")]
+        [Newtonsoft.Json.JsonProperty("HostPolicy")]
         public HostPolicy[] HostPolicy{ get; set; }
 
         /// <summary>
         /// <p>Configuration details of the policy template.</p>
         /// </summary>
-        [JsonProperty("Templates")]
+        [Newtonsoft.Json.JsonProperty("Templates")]
         public WebSecurityTemplates[] Templates{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPInstance : AbstractModel
+    public class BGPInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Details of the Anti-DDoS Pro instance
         /// </summary>
-        [JsonProperty("InstanceDetail")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetail")]
         public InstanceRelation InstanceDetail{ get; set; }
 
         /// <summary>
         /// Specifications of the Anti-DDoS Pro instance
         /// </summary>
-        [JsonProperty("SpecificationLimit")]
+        [Newtonsoft.Json.JsonProperty("SpecificationLimit")]
         public BGPInstanceSpecification SpecificationLimit{ get; set; }
 
         /// <summary>
         /// Usage statistics of the Anti-DDoS Pro instance
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public BGPInstanceUsages Usage{ get; set; }
 
         /// <summary>
         /// Region of the Anti-DDoS Pro instance
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public RegionInfo Region{ get; set; }
 
         /// <summary>
@@ -57,25 +55,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `deblocking`: Unblocking the instance
         /// `isolate`: The instance is being isolated.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Purchase time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// Name of the Anti-DDoS Pro instance
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -83,13 +81,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// When the package provided is not used by the instance, this field is `null`.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PackInfo")]
+        [Newtonsoft.Json.JsonProperty("PackInfo")]
         public PackInfo PackInfo{ get; set; }
 
         /// <summary>
         /// Details of the cloud product used by the EIP bound to the Anti-DDoS Pro instance
         /// </summary>
-        [JsonProperty("EipProductInfos")]
+        [Newtonsoft.Json.JsonProperty("EipProductInfos")]
         public EipProductInfo[] EipProductInfos{ get; set; }
 
         /// <summary>
@@ -99,56 +97,56 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `failed`: Failed to bind
         /// ]
         /// </summary>
-        [JsonProperty("BoundStatus")]
+        [Newtonsoft.Json.JsonProperty("BoundStatus")]
         public string BoundStatus{ get; set; }
 
         /// <summary>
         /// Layer-4 protection level
         /// </summary>
-        [JsonProperty("DDoSLevel")]
+        [Newtonsoft.Json.JsonProperty("DDoSLevel")]
         public string DDoSLevel{ get; set; }
 
         /// <summary>
         /// Status of CC protection
         /// </summary>
-        [JsonProperty("CCEnable")]
+        [Newtonsoft.Json.JsonProperty("CCEnable")]
         public long? CCEnable{ get; set; }
 
         /// <summary>
         /// Tags associated with the resource
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
         /// New edition of Anti-DDoS Pro
         /// </summary>
-        [JsonProperty("IpCountNewFlag")]
+        [Newtonsoft.Json.JsonProperty("IpCountNewFlag")]
         public ulong? IpCountNewFlag{ get; set; }
 
         /// <summary>
         /// The version of attack defense package
         /// </summary>
-        [JsonProperty("VitalityVersion")]
+        [Newtonsoft.Json.JsonProperty("VitalityVersion")]
         public ulong? VitalityVersion{ get; set; }
 
         /// <summary>
         /// Network line
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong? Line{ get; set; }
 
         /// <summary>
         /// Whether to enable elastic bandwidth
         /// </summary>
-        [JsonProperty("ElasticServiceBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticServiceBandwidth")]
         public ulong? ElasticServiceBandwidth{ get; set; }
 
         /// <summary>
         /// Bandwidth quota given away by Tencent Cloud
         /// </summary>
-        [JsonProperty("GiftServiceBandWidth")]
+        [Newtonsoft.Json.JsonProperty("GiftServiceBandWidth")]
         public long? GiftServiceBandWidth{ get; set; }
 
 

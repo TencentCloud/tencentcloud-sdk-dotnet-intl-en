@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveWatermarkRequest : AbstractModel
+    public class DescribeLiveWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark ID returned by the `DescribeLiveWatermarks` API.
         /// </summary>
-        [JsonProperty("WatermarkId")]
+        [Newtonsoft.Json.JsonProperty("WatermarkId")]
         public ulong? WatermarkId{ get; set; }
 
 

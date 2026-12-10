@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImportImageOsResponse : AbstractModel
+    public class DescribeImportImageOsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Supported OS types of imported images.
         /// </summary>
-        [JsonProperty("ImportImageOsListSupported")]
+        [Newtonsoft.Json.JsonProperty("ImportImageOsListSupported")]
         public ImageOsList ImportImageOsListSupported{ get; set; }
 
         /// <summary>
         /// Supported OS versions of imported images.
         /// </summary>
-        [JsonProperty("ImportImageOsVersionSet")]
+        [Newtonsoft.Json.JsonProperty("ImportImageOsVersionSet")]
         public OsVersion[] ImportImageOsVersionSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

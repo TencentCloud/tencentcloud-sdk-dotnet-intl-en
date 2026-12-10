@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPReputation : AbstractModel
+    public class IPReputation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP Intelligence Library (formerly client profile analysis). Valid values: <li>on: enable;</li><li>off: disable.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Specific configuration content of the IP Intelligence Library (formerly client profile analysis).
         /// </summary>
-        [JsonProperty("IPReputationGroup")]
+        [Newtonsoft.Json.JsonProperty("IPReputationGroup")]
         public IPReputationGroup IPReputationGroup{ get; set; }
 
 

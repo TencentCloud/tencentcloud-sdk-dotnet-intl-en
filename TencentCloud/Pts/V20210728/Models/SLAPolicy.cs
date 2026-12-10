@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SLAPolicy : AbstractModel
+    public class SLAPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("SLARules")]
+        [Newtonsoft.Json.JsonProperty("SLARules")]
         public SLARule[] SLARules{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("AlertChannel")]
+        [Newtonsoft.Json.JsonProperty("AlertChannel")]
         public AlertChannel AlertChannel{ get; set; }
 
 

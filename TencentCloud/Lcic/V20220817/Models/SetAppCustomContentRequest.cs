@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetAppCustomContentRequest : AbstractModel
+    public class SetAppCustomContentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom content
         /// </summary>
-        [JsonProperty("CustomContent")]
+        [Newtonsoft.Json.JsonProperty("CustomContent")]
         public AppCustomContent[] CustomContent{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEmrOverviewMetricsRequest : AbstractModel
+    public class DescribeEmrOverviewMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
         /// <summary>
         /// Metric name. Valid values: NODE.CPU (average CPU utilization and number of cores of the node), NODE.CPU.SLHBASE (average CPU utilization and total number of CPU cores of the Serverless instance), and HDFS.NN.CAPACITY (storage capacity utilization and total capacity).
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Granularity, for example, 30s-max, 1m-max, and 1h-max.
         /// </summary>
-        [JsonProperty("Downsample")]
+        [Newtonsoft.Json.JsonProperty("Downsample")]
         public string Downsample{ get; set; }
 
         /// <summary>
         /// Start time, which is not required for pie charts.
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public long? Start{ get; set; }
 
         /// <summary>
         /// Aggregation method, which is reserved for scale-out purposes. Currently, this parameter does not need to be passed.
         /// </summary>
-        [JsonProperty("Aggregator")]
+        [Newtonsoft.Json.JsonProperty("Aggregator")]
         public string Aggregator{ get; set; }
 
         /// <summary>
         /// Specific type of metrics to be queried, for example, "{"type":"CapacityTotal|CapacityRemaining"}".
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaProcessTaskInput : AbstractModel
+    public class MediaProcessTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video transcoding task list.
         /// </summary>
-        [JsonProperty("TranscodeTaskSet")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTaskSet")]
         public TranscodeTaskInput[] TranscodeTaskSet{ get; set; }
 
         /// <summary>
         /// List of video-to-GIF tasks.
         /// </summary>
-        [JsonProperty("AnimatedGraphicTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTaskSet")]
         public AnimatedGraphicTaskInput[] AnimatedGraphicTaskSet{ get; set; }
 
         /// <summary>
         /// List of time point screenshot tasks for videos.
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTaskSet")]
         public SnapshotByTimeOffsetTaskInput[] SnapshotByTimeOffsetTaskSet{ get; set; }
 
         /// <summary>
         /// List of sampled screenshot tasks for videos.
         /// </summary>
-        [JsonProperty("SampleSnapshotTaskSet")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTaskSet")]
         public SampleSnapshotTaskInput[] SampleSnapshotTaskSet{ get; set; }
 
         /// <summary>
         /// List of image sprite tasks for videos.
         /// </summary>
-        [JsonProperty("ImageSpriteTaskSet")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTaskSet")]
         public ImageSpriteTaskInput[] ImageSpriteTaskSet{ get; set; }
 
         /// <summary>
         /// List of adaptive bitrate streaming tasks.
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTaskSet")]
         public AdaptiveDynamicStreamingTaskInput[] AdaptiveDynamicStreamingTaskSet{ get; set; }
 
 

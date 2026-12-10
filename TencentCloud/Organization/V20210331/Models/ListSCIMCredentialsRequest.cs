@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSCIMCredentialsRequest : AbstractModel
+    public class ListSCIMCredentialsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID, which starts with the z- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// SCIM key ID.
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
 

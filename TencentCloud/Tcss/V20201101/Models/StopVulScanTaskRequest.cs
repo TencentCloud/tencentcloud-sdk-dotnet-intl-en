@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopVulScanTaskRequest : AbstractModel
+    public class StopVulScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the task to scan local images for vulnerabilities
         /// </summary>
-        [JsonProperty("LocalTaskID")]
+        [Newtonsoft.Json.JsonProperty("LocalTaskID")]
         public long? LocalTaskID{ get; set; }
 
         /// <summary>
         /// Local image ID. If it is not specified, it indicates all.
         /// </summary>
-        [JsonProperty("LocalImageIDs")]
+        [Newtonsoft.Json.JsonProperty("LocalImageIDs")]
         public string[] LocalImageIDs{ get; set; }
 
         /// <summary>
         /// Repository image ID. If it is not specified, it indicates all.
         /// </summary>
-        [JsonProperty("RegistryImageIDs")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageIDs")]
         public ulong?[] RegistryImageIDs{ get; set; }
 
         /// <summary>
         /// ID of the task to scan repository images for vulnerabilities
         /// </summary>
-        [JsonProperty("RegistryTaskID")]
+        [Newtonsoft.Json.JsonProperty("RegistryTaskID")]
         public long? RegistryTaskID{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindSSAICDNDomainWithChannelRequest : AbstractModel
+    public class UnbindSSAICDNDomainWithChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel Id.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Specifies the playback domain of CDN.
         /// </summary>
-        [JsonProperty("CdnDomain")]
+        [Newtonsoft.Json.JsonProperty("CdnDomain")]
         public string CdnDomain{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisDescriptionItem : AbstractModel
+    public class MediaAiAnalysisDescriptionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intelligent description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Confidence of the intelligent description, with a value range from 0 to 100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Intelligent description title.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Intelligent description keywords.
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// Segmentation result.
         /// </summary>
-        [JsonProperty("Paragraphs")]
+        [Newtonsoft.Json.JsonProperty("Paragraphs")]
         public AiParagraphInfo[] Paragraphs{ get; set; }
 
         /// <summary>
         /// Address of the mind map of a summary task.
         /// </summary>
-        [JsonProperty("MindMapUrl")]
+        [Newtonsoft.Json.JsonProperty("MindMapUrl")]
         public string MindMapUrl{ get; set; }
 
         /// <summary>
         /// Path of the mind map of a summary task.
         /// </summary>
-        [JsonProperty("MindMapPath")]
+        [Newtonsoft.Json.JsonProperty("MindMapPath")]
         public string MindMapPath{ get; set; }
 
         /// <summary>
         /// Subtitle file path of the video.
         /// </summary>
-        [JsonProperty("SubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("SubtitlePath")]
         public string SubtitlePath{ get; set; }
 
         /// <summary>
         /// Storage location of the summary file.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

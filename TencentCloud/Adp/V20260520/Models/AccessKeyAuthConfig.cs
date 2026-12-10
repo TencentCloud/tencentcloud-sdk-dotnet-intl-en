@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyAuthConfig : AbstractModel
+    public class AccessKeyAuthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access Key field configuration</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public AccessKeyParamConfig[] ParamList{ get; set; }
 
         /// <summary>
         /// <p>Access Key passthrough configuration</p>
         /// </summary>
-        [JsonProperty("PassThroughConfig")]
+        [Newtonsoft.Json.JsonProperty("PassThroughConfig")]
         public AccessKeyPassThroughConfig PassThroughConfig{ get; set; }
 
         /// <summary>
         /// <p>Access Key usage mode</p><p>Enumeration values:</p><ul><li>1: Access Key pass-through</li></ul>
         /// </summary>
-        [JsonProperty("UsageMode")]
+        [Newtonsoft.Json.JsonProperty("UsageMode")]
         public long? UsageMode{ get; set; }
 
 

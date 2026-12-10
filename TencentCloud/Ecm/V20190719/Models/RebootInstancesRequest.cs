@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebootInstancesRequest : AbstractModel
+    public class RebootInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the instances to be restarted. You can request up to 100 instances in a region at a time.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// FALSE: no;
         /// Default value: FALSE.
         /// </summary>
-        [JsonProperty("ForceReboot")]
+        [Newtonsoft.Json.JsonProperty("ForceReboot")]
         public bool? ForceReboot{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 
         /// Default value: SOFT.
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public string StopType{ get; set; }
 
 

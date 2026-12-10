@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePolicyGroupCondition : AbstractModel
+    public class CreatePolicyGroupCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric ID.
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// Alarm sending and converging type. The value 0 indicates that alarms are sent consecutively. The value 1 indicates that alarms are sent exponentially.
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         public long? AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// Alarm sending period in seconds. The value <0 indicates that no alarm will be triggered. The value 0 indicates that an alarm is triggered only once. The value >0 indicates that an alarm is triggered at the interval of triggerTime.
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         public long? AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// Comparative type. The value 1 indicates greater than. The value 2 indicates greater than or equal to. The value 3 indicates smaller than. The value 4 indicates smaller than or equal to. The value 5 indicates equal to. The value 6 indicates not equal to. This parameter is optional if a default comparative type is configured for the metric.
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public long? CalcType{ get; set; }
 
         /// <summary>
         /// Comparative value. This parameter is optional if the metric has no requirement.
         /// </summary>
-        [JsonProperty("CalcValue")]
+        [Newtonsoft.Json.JsonProperty("CalcValue")]
         public float? CalcValue{ get; set; }
 
         /// <summary>
         /// Data aggregation period in seconds. This parameter is optional if the metric has a default value.
         /// </summary>
-        [JsonProperty("CalcPeriod")]
+        [Newtonsoft.Json.JsonProperty("CalcPeriod")]
         public long? CalcPeriod{ get; set; }
 
         /// <summary>
         /// Number of consecutive periods after which an alarm will be triggered.
         /// </summary>
-        [JsonProperty("ContinuePeriod")]
+        [Newtonsoft.Json.JsonProperty("ContinuePeriod")]
         public long? ContinuePeriod{ get; set; }
 
         /// <summary>
         /// If a metric is created based on a template, the `RuleId` of the metric in the template must be passed in.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
 

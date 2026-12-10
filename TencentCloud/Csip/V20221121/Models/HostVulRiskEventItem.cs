@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulRiskEventItem : AbstractModel
+    public class HostVulRiskEventItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a vulnerability risk record.
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// Risk record ID
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public ulong? RiskID{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulID")]
+        [Newtonsoft.Json.JsonProperty("VulID")]
         public ulong? VulID{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// CVE No.
         /// Parameter format: such as CVE-2024-12345
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// APPLICATION: Application vulnerability
         /// EMERGENCY: Urgent vulnerability
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH: High risk
         /// CRITICAL: Critical
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// SOON: Fix as soon as possible
         /// URGENT: urgent repair
         /// </summary>
-        [JsonProperty("VPRLevel")]
+        [Newtonsoft.Json.JsonProperty("VPRLevel")]
         public string VPRLevel{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// POC: POC detection
         /// VersionComparePOC: version comparison + POC
         /// </summary>
-        [JsonProperty("CheckMethod")]
+        [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
 
         /// <summary>
@@ -114,33 +112,33 @@ namespace TencentCloud.Csip.V20221121.Models
         /// NEED_REBOOT: Fixed and pending restart
         /// FIX_FAILURE: FIX failure
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// Whether one-click repair is supported
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// Cloud host instance ID
         /// Parameter format: such as ins-xxxxxxxx
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Account AppID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
 

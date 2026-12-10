@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShipperTaskInfo : AbstractModel
+    public class ShipperTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shipping task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Shipping information ID
         /// </summary>
-        [JsonProperty("ShipperId")]
+        [Newtonsoft.Json.JsonProperty("ShipperId")]
         public string ShipperId{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Start timestamp of the current batch of shipped logs in milliseconds
         /// </summary>
-        [JsonProperty("RangeStart")]
+        [Newtonsoft.Json.JsonProperty("RangeStart")]
         public long? RangeStart{ get; set; }
 
         /// <summary>
         /// End timestamp of the current batch of shipped logs in milliseconds
         /// </summary>
-        [JsonProperty("RangeEnd")]
+        [Newtonsoft.Json.JsonProperty("RangeEnd")]
         public long? RangeEnd{ get; set; }
 
         /// <summary>
         /// Start timestamp of the current shipping task in milliseconds
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp of the current shipping task in milliseconds
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - running: Task processing.
         /// - failed: Task failure.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Result details
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerVoucherItem : AbstractModel
+    public class DescribeCustomerVoucherItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Voucher ID.
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public long? VoucherId{ get; set; }
 
         /// <summary>
         /// Sub-account UIN
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public long? CustomerUin{ get; set; }
 
         /// <summary>
         /// Voucher status: Issued/Used/Expired/Invalidated.
         /// </summary>
-        [JsonProperty("VoucherStatus")]
+        [Newtonsoft.Json.JsonProperty("VoucherStatus")]
         public string VoucherStatus{ get; set; }
 
         /// <summary>
         /// Remaining amount.
         /// </summary>
-        [JsonProperty("RemainingAmount")]
+        [Newtonsoft.Json.JsonProperty("RemainingAmount")]
         public float? RemainingAmount{ get; set; }
 
         /// <summary>
         /// Denomination.
         /// </summary>
-        [JsonProperty("TotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalAmount")]
         public float? TotalAmount{ get; set; }
 
         /// <summary>
         /// Purpose: ProductTrial/CustomerOffer.
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// Payment mode. valid values: AllPayment, Prepaid, and Postpaid.
         /// </summary>
-        [JsonProperty("PaymentMode")]
+        [Newtonsoft.Json.JsonProperty("PaymentMode")]
         public string PaymentMode{ get; set; }
 
         /// <summary>
         /// Applicable product: AllProducts/SpecifyProducts/SpecifyProductsBlacklist.
         /// </summary>
-        [JsonProperty("ProductScope")]
+        [Newtonsoft.Json.JsonProperty("ProductScope")]
         public string ProductScope{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public string EffectiveTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Application notes
         /// </summary>
-        [JsonProperty("ApplyReason")]
+        [Newtonsoft.Json.JsonProperty("ApplyReason")]
         public string ApplyReason{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSVolume : AbstractModel
+    public class GooseFSVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Storage volume name.</p>
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// <p>GooseFS instance ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>GooseFS namespace.</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>Mount path in the namespace.</p>
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
         /// <summary>
         /// <p>FuseVERSION description.</p>
         /// </summary>
-        [JsonProperty("FuseVersion")]
+        [Newtonsoft.Json.JsonProperty("FuseVersion")]
         public string FuseVersion{ get; set; }
 
         /// <summary>
         /// <p>Client version description, for example, GOOSE-1.5.2.</p>
         /// </summary>
-        [JsonProperty("ClientVersion")]
+        [Newtonsoft.Json.JsonProperty("ClientVersion")]
         public string ClientVersion{ get; set; }
 
         /// <summary>
         /// <p>Default mount parameter.</p>
         /// </summary>
-        [JsonProperty("MountOptions")]
+        [Newtonsoft.Json.JsonProperty("MountOptions")]
         public string MountOptions{ get; set; }
 
         /// <summary>
         /// <p>Default JVM parameter.</p>
         /// </summary>
-        [JsonProperty("JvmOptions")]
+        [Newtonsoft.Json.JsonProperty("JvmOptions")]
         public string JvmOptions{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvanceCacheRule : AbstractModel
+    public class AdvanceCacheRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `default`: the cache rules when the origin server has not returned max-age
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheType")]
+        [Newtonsoft.Json.JsonProperty("CacheType")]
         public string CacheType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `default`, enter "no max-age".
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheContents")]
+        [Newtonsoft.Json.JsonProperty("CacheContents")]
         public string[] CacheContents{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Unit: second. The maximum value is 365 days.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportKeyMaterialRequest : AbstractModel
+    public class ImportKeyMaterialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>base64-encoded encrypted key material using the PublicKey returned by GetParametersForImport. For KMS in national cryptography version regions, the length requirement for imported key material is 128 bit. For KMS in FIPS 140-2 version regions, the length requirement for imported key material is 256 bit.</p>
         /// </summary>
-        [JsonProperty("EncryptedKeyMaterial")]
+        [Newtonsoft.Json.JsonProperty("EncryptedKeyMaterial")]
         public string EncryptedKeyMaterial{ get; set; }
 
         /// <summary>
         /// <p>Import token obtained by calling GetParametersForImport.</p>
         /// </summary>
-        [JsonProperty("ImportToken")]
+        [Newtonsoft.Json.JsonProperty("ImportToken")]
         public string ImportToken{ get; set; }
 
         /// <summary>
         /// <p>The CMK designated for importing key material must be identical to the CMK specified in GetParametersForImport.</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// <p>Expiration time of the key material in unix timestamp. If unspecified or 0, the key material does not expire. If specified, the expiration time must be greater than the current time and supports up to 2147443200.</p>
         /// </summary>
-        [JsonProperty("ValidTo")]
+        [Newtonsoft.Json.JsonProperty("ValidTo")]
         public ulong? ValidTo{ get; set; }
 
 

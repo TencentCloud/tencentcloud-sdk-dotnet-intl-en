@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskOutputStorage : AbstractModel
+    public class TaskOutputStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AWS-S3: AWS storage, only suitable for AWS tasks and requires the same region</li>
         /// <li> VOD: VOD Pro Edition </li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Required when `Type` is `COS`. It refers to the COS output location for media processing.
         /// </summary>
-        [JsonProperty("CosOutputStorage")]
+        [Newtonsoft.Json.JsonProperty("CosOutputStorage")]
         public CosOutputStorage CosOutputStorage{ get; set; }
 
         /// <summary>
         /// Valid when Type is AWS-S3. Required. Indicates the AWS S3 output location for media processing.
         /// </summary>
-        [JsonProperty("S3OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("S3OutputStorage")]
         public S3OutputStorage S3OutputStorage{ get; set; }
 
         /// <summary>
         /// Valid when Type is VOD. This item is required and indicates the output location of MPS VOD Pro Edition.
         /// </summary>
-        [JsonProperty("VODOutputStorage")]
+        [Newtonsoft.Json.JsonProperty("VODOutputStorage")]
         public VODOutputStorage VODOutputStorage{ get; set; }
 
 

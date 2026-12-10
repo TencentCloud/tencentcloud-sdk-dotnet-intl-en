@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallInMetrics : AbstractModel
+    public class CallInMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of ivr residency.
         /// </summary>
-        [JsonProperty("IvrCount")]
+        [Newtonsoft.Json.JsonProperty("IvrCount")]
         public long? IvrCount{ get; set; }
 
         /// <summary>
         /// Number in queue.
         /// </summary>
-        [JsonProperty("QueueCount")]
+        [Newtonsoft.Json.JsonProperty("QueueCount")]
         public long? QueueCount{ get; set; }
 
         /// <summary>
         /// Number in ringing.
         /// </summary>
-        [JsonProperty("RingCount")]
+        [Newtonsoft.Json.JsonProperty("RingCount")]
         public long? RingCount{ get; set; }
 
         /// <summary>
         /// Number of connections.
         /// </summary>
-        [JsonProperty("AcceptCount")]
+        [Newtonsoft.Json.JsonProperty("AcceptCount")]
         public long? AcceptCount{ get; set; }
 
         /// <summary>
         /// Number of customer service transferring to the external line.
         /// </summary>
-        [JsonProperty("TransferOuterCount")]
+        [Newtonsoft.Json.JsonProperty("TransferOuterCount")]
         public long? TransferOuterCount{ get; set; }
 
         /// <summary>
         /// Maximum queue duration.
         /// </summary>
-        [JsonProperty("MaxQueueDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxQueueDuration")]
         public long? MaxQueueDuration{ get; set; }
 
         /// <summary>
         /// Average queue duration.
         /// </summary>
-        [JsonProperty("AvgQueueDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgQueueDuration")]
         public long? AvgQueueDuration{ get; set; }
 
         /// <summary>
         /// Maximum ringing duration.
         /// </summary>
-        [JsonProperty("MaxRingDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxRingDuration")]
         public long? MaxRingDuration{ get; set; }
 
         /// <summary>
         /// Average ringing duration.
         /// </summary>
-        [JsonProperty("AvgRingDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgRingDuration")]
         public long? AvgRingDuration{ get; set; }
 
         /// <summary>
         /// Maximum connection duration.
         /// </summary>
-        [JsonProperty("MaxAcceptDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxAcceptDuration")]
         public long? MaxAcceptDuration{ get; set; }
 
         /// <summary>
         /// Average connection duration.
         /// </summary>
-        [JsonProperty("AvgAcceptDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgAcceptDuration")]
         public long? AvgAcceptDuration{ get; set; }
 
 

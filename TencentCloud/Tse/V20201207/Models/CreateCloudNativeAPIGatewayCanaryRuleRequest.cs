@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewayCanaryRuleRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewayCanaryRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Grayscale rule configuration
         /// </summary>
-        [JsonProperty("CanaryRule")]
+        [Newtonsoft.Json.JsonProperty("CanaryRule")]
         public CloudNativeAPIGatewayCanaryRule CanaryRule{ get; set; }
 
         /// <summary>
         /// Grayscale rule configuration list. If configured, this parameter takes precedence and the CanaryRule parameter is ignored.
         /// </summary>
-        [JsonProperty("CanaryRuleList")]
+        [Newtonsoft.Json.JsonProperty("CanaryRuleList")]
         public CloudNativeAPIGatewayCanaryRule[] CanaryRuleList{ get; set; }
 
 

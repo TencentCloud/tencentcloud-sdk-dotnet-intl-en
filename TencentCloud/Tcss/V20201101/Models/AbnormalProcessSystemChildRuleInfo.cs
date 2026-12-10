@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessSystemChildRuleInfo : AbstractModel
+    public class AbnormalProcessSystemChildRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-policy status. Valid values: `true` (enabled); `false` (disabled).
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// Sub-policy ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    `RULE_MODE_ALERT`: Alert.
         ///    `RULE_MODE_HOLDUP`: Block.
         /// </summary>
-        [JsonProperty("RuleMode")]
+        [Newtonsoft.Json.JsonProperty("RuleMode")]
         public string RuleMode{ get; set; }
 
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `RISK_CMD`: High-risk command.
         /// `ABNORMAL_CHILD_PROC`: Unusual start found in the child process of the sensitive service.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Threat Level. HIGH: High; MIDDLE: Medium; LOW: Low
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public string RuleLevel{ get; set; }
 
 

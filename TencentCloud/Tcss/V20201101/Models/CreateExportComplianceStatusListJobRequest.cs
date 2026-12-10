@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExportComplianceStatusListJobRequest : AbstractModel
+    public class CreateExportComplianceStatusListJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset type of the information to be exported
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Export by check item or asset. Valid values: `true` (export by asset); `false` (export by check item).
         /// </summary>
-        [JsonProperty("ExportByAsset")]
+        [Newtonsoft.Json.JsonProperty("ExportByAsset")]
         public bool? ExportByAsset{ get; set; }
 
         /// <summary>
         /// Valid values: `true` (export all); `false` (export based on the `IdList`).
         /// </summary>
-        [JsonProperty("ExportAll")]
+        [Newtonsoft.Json.JsonProperty("ExportAll")]
         public bool? ExportAll{ get; set; }
 
         /// <summary>
         /// List of IDs of assets or check items to be exported, which is determined by the value of `ExportByAsset`.
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public ulong?[] IdList{ get; set; }
 
         /// <summary>
         /// filter
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public RunTimeFilters[] Filters{ get; set; }
 
 

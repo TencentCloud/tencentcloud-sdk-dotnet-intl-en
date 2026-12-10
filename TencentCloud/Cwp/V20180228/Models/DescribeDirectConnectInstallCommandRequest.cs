@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDirectConnectInstallCommandRequest : AbstractModel
+    public class DescribeDirectConnectInstallCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region identifier
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Command expiration time
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
 

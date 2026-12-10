@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBlockIPTaskRequest : AbstractModel
+    public class DescribeBlockIPTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Async task ID returned by the `ModifyBlockIPList` API
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

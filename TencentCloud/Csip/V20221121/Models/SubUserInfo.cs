@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubUserInfo : AbstractModel
+    public class SubUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Primary key ID, no business significance, used only as a unique key</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Sub-account Appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// <p>Sub-account UIn</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Sub-account name</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>Root Account Appid</p>
         /// </summary>
-        [JsonProperty("OwnerAppID")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppID")]
         public string OwnerAppID{ get; set; }
 
         /// <summary>
         /// <p>Root account Uin</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Root account name</p>
         /// </summary>
-        [JsonProperty("OwnerNickName")]
+        [Newtonsoft.Json.JsonProperty("OwnerNickName")]
         public string OwnerNickName{ get; set; }
 
         /// <summary>
         /// <p>memberId information belonging to main account</p>
         /// </summary>
-        [JsonProperty("OwnerMemberID")]
+        [Newtonsoft.Json.JsonProperty("OwnerMemberID")]
         public string OwnerMemberID{ get; set; }
 
         /// <summary>
         /// <p>Account type. 0: Tencent Cloud account; 1: AWS account</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>Number of accessible services</p>
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// <p>Number of accessible APIs</p>
         /// </summary>
-        [JsonProperty("InterfaceCount")]
+        [Newtonsoft.Json.JsonProperty("InterfaceCount")]
         public long? InterfaceCount{ get; set; }
 
         /// <summary>
         /// <p>Number of accessible resources</p>
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of access/behavior logs</p>
         /// </summary>
-        [JsonProperty("LogCount")]
+        [Newtonsoft.Json.JsonProperty("LogCount")]
         public long? LogCount{ get; set; }
 
         /// <summary>
         /// <p>Permission configuration risk</p>
         /// </summary>
-        [JsonProperty("ConfigRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ConfigRiskCount")]
         public long? ConfigRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Dangerous behavior alarm</p>
         /// </summary>
-        [JsonProperty("ActionRiskCount")]
+        [Newtonsoft.Json.JsonProperty("ActionRiskCount")]
         public long? ActionRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Whether to access operation audit log</p>
         /// </summary>
-        [JsonProperty("IsAccessCloudAudit")]
+        [Newtonsoft.Json.JsonProperty("IsAccessCloudAudit")]
         public bool? IsAccessCloudAudit{ get; set; }
 
         /// <summary>
         /// <p>Whether to configure a security check for risks</p>
         /// </summary>
-        [JsonProperty("IsAccessCheck")]
+        [Newtonsoft.Json.JsonProperty("IsAccessCheck")]
         public bool? IsAccessCheck{ get; set; }
 
         /// <summary>
         /// <p>Whether to configure a user behavior management policy</p>
         /// </summary>
-        [JsonProperty("IsAccessUeba")]
+        [Newtonsoft.Json.JsonProperty("IsAccessUeba")]
         public bool? IsAccessUeba{ get; set; }
 
         /// <summary>
         /// <p>Creation time (Unix timestamp).</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

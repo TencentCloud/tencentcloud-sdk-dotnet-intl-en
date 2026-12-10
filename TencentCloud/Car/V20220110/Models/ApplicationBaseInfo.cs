@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationBaseInfo : AbstractModel
+    public class ApplicationBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application window usage mode (ApplicationDesktop: Captures the entire desktop; ApplicationWindow: Captures only the application window).
         /// </summary>
-        [JsonProperty("WindowUseType")]
+        [Newtonsoft.Json.JsonProperty("WindowUseType")]
         public string WindowUseType{ get; set; }
 
         /// <summary>
         /// Application window name.
         /// </summary>
-        [JsonProperty("WindowName")]
+        [Newtonsoft.Json.JsonProperty("WindowName")]
         public string WindowName{ get; set; }
 
         /// <summary>
         /// Application window class name.
         /// </summary>
-        [JsonProperty("WindowClassName")]
+        [Newtonsoft.Json.JsonProperty("WindowClassName")]
         public string WindowClassName{ get; set; }
 
         /// <summary>
         /// Application window capture mode (HOOK: default mode; DDA_CUT: compatible mode).
         /// </summary>
-        [JsonProperty("WindowCaptureMode")]
+        [Newtonsoft.Json.JsonProperty("WindowCaptureMode")]
         public string WindowCaptureMode{ get; set; }
 
 

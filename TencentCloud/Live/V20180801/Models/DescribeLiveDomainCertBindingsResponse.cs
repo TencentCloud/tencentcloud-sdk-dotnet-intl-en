@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainCertBindingsResponse : AbstractModel
+    public class DescribeLiveDomainCertBindingsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The information of domains that meet the query criteria.
         /// </summary>
-        [JsonProperty("LiveDomainCertBindings")]
+        [Newtonsoft.Json.JsonProperty("LiveDomainCertBindings")]
         public LiveDomainCertBindings[] LiveDomainCertBindings{ get; set; }
 
         /// <summary>
         /// The number of records returned, which is needed for pagination.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public long? TotalNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

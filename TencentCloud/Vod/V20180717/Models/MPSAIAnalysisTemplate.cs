@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSAIAnalysisTemplate : AbstractModel
+    public class MPSAIAnalysisTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Video analysis template name. Length limit: 64 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Video analysis template description. Length limit: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Intelligent Classification Task Control Parameters.</p>
         /// </summary>
-        [JsonProperty("ClassificationConfigure")]
+        [Newtonsoft.Json.JsonProperty("ClassificationConfigure")]
         public MPSAIAnalysisConfigureInfo ClassificationConfigure{ get; set; }
 
         /// <summary>
         /// <p>Control parameters for the intelligent tag task.</p>
         /// </summary>
-        [JsonProperty("TagConfigure")]
+        [Newtonsoft.Json.JsonProperty("TagConfigure")]
         public MPSAIAnalysisConfigureInfo TagConfigure{ get; set; }
 
         /// <summary>
         /// <p>Intelligent Cover Task Control Parameters.</p>
         /// </summary>
-        [JsonProperty("CoverConfigure")]
+        [Newtonsoft.Json.JsonProperty("CoverConfigure")]
         public MPSAIAnalysisConfigureInfo CoverConfigure{ get; set; }
 
         /// <summary>
         /// <p>Control parameters for the intelligent frame-specific tagging task.</p>
         /// </summary>
-        [JsonProperty("FrameTagConfigure")]
+        [Newtonsoft.Json.JsonProperty("FrameTagConfigure")]
         public MPSAIAnalysisConfigureInfo FrameTagConfigure{ get; set; }
 
         /// <summary>
         /// <p>Intelligent splitting task control parameters.</p>
         /// </summary>
-        [JsonProperty("SplitConfigure")]
+        [Newtonsoft.Json.JsonProperty("SplitConfigure")]
         public MPSAIAnalysisConfigureInfo SplitConfigure{ get; set; }
 
         /// <summary>
         /// <p>Control parameters for the intelligent highlights task.</p>
         /// </summary>
-        [JsonProperty("HighlightConfigure")]
+        [Newtonsoft.Json.JsonProperty("HighlightConfigure")]
         public MPSAIAnalysisConfigureInfo HighlightConfigure{ get; set; }
 
         /// <summary>
         /// <p>Intelligent opening and closing credits task control parameters.</p>
         /// </summary>
-        [JsonProperty("OpeningAndEndingConfigure")]
+        [Newtonsoft.Json.JsonProperty("OpeningAndEndingConfigure")]
         public MPSAIAnalysisConfigureInfo OpeningAndEndingConfigure{ get; set; }
 
 

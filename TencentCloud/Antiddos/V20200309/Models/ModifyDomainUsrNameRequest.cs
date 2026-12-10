@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainUsrNameRequest : AbstractModel
+    public class ModifyDomainUsrNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User CNAME
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("DomainUserName")]
+        [Newtonsoft.Json.JsonProperty("DomainUserName")]
         public string DomainUserName{ get; set; }
 
 

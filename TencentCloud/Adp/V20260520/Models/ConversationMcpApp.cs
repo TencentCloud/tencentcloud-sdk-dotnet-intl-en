@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationMcpApp : AbstractModel
+    public class ConversationMcpApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Capacity boundary: A single request is read-only for resources belonging to this plugin</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>ui:// resource, based on which the frontend calls ReadMCPResource to pull HTML</p>
         /// </summary>
-        [JsonProperty("ResourceUri")]
+        [Newtonsoft.Json.JsonProperty("ResourceUri")]
         public string ResourceUri{ get; set; }
 
         /// <summary>
         /// <p>thread on the agent-exec side</p>
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// <p>JSON: The complete original CallToolResult for replay when rebuilding historical sessions</p>
         /// </summary>
-        [JsonProperty("ToolResult")]
+        [Newtonsoft.Json.JsonProperty("ToolResult")]
         public string ToolResult{ get; set; }
 
 

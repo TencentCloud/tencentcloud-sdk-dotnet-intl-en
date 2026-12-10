@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseLiveStreamProcessNotificationResponse : AbstractModel
+    public class ParseLiveStreamProcessNotificationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,85 +32,85 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AiSmartSubtitleResult: smart subtitle result;</li>
         /// <li>ProcessEof: end of live stream processing.</li>
         /// </summary>
-        [JsonProperty("NotificationType")]
+        [Newtonsoft.Json.JsonProperty("NotificationType")]
         public string NotificationType{ get; set; }
 
         /// <summary>
         /// Video processing task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Error information of live stream processing. Valid when NotificationType is ProcessEof.
         /// </summary>
-        [JsonProperty("ProcessEofInfo")]
+        [Newtonsoft.Json.JsonProperty("ProcessEofInfo")]
         public LiveStreamProcessErrorInfo ProcessEofInfo{ get; set; }
 
         /// <summary>
         /// Content moderation result. Valid when NotificationType is AiReviewResult.
         /// </summary>
-        [JsonProperty("AiReviewResultInfo")]
+        [Newtonsoft.Json.JsonProperty("AiReviewResultInfo")]
         public LiveStreamAiReviewResultInfo AiReviewResultInfo{ get; set; }
 
         /// <summary>
         /// Content recognition result. Valid when NotificationType is AiRecognitionResult.
         /// </summary>
-        [JsonProperty("AiRecognitionResultInfo")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionResultInfo")]
         public LiveStreamAiRecognitionResultInfo AiRecognitionResultInfo{ get; set; }
 
         /// <summary>
         /// Content analysis result. Valid when NotificationType is AiAnalysisResult.
         /// </summary>
-        [JsonProperty("AiAnalysisResultInfo")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisResultInfo")]
         public LiveStreamAiAnalysisResultInfo AiAnalysisResultInfo{ get; set; }
 
         /// <summary>
         /// Media quality inspection result. Valid when NotificationType is AiQualityControlResult.
         /// </summary>
-        [JsonProperty("AiQualityControlResultInfo")]
+        [Newtonsoft.Json.JsonProperty("AiQualityControlResultInfo")]
         public LiveStreamAiQualityControlResultInfo AiQualityControlResultInfo{ get; set; }
 
         /// <summary>
         /// Live streaming result is valid when NotificationType is LiveRecordResult.
         /// </summary>
-        [JsonProperty("LiveRecordResultInfo")]
+        [Newtonsoft.Json.JsonProperty("LiveRecordResultInfo")]
         public LiveStreamRecordResultInfo LiveRecordResultInfo{ get; set; }
 
         /// <summary>
         /// Smart subtitle result. Valid when NotificationType is AiSmartSubtitleResult.
         /// </summary>
-        [JsonProperty("AiSmartSubtitleResultInfo")]
+        [Newtonsoft.Json.JsonProperty("AiSmartSubtitleResultInfo")]
         public LiveStreamAiSmartSubtitleResultInfo AiSmartSubtitleResultInfo{ get; set; }
 
         /// <summary>
         /// An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Source context, which is used to pass through user request information. The callback for task flow status changes will return the value of this field. The maximum length is 1,000 characters.
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
         /// - Expiration time: the UNIX Timestamp when the event notification signature expires. - Message notifications from media processing expire after 10 minutes by default. If the time specified by the Timestamp value in a message notification has expired, the notification is deemed invalid, which prevents network replay attacks. - Timestamp is in decimal UNIX Timestamp format, which is the seconds elapsed since January 1, 1970 (UTC/GMT midnight).
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Event notification security signature. Sign = MD5 (Timestamp + NotifyKey). Note: Media Processing Service concatenates Timestamp and NotifyKey from TaskNotifyConfig as a string and calculates the Sign value through MD5. This value is included in the notification message. Your backend server can verify whether the Sign is correct using the same algorithm, to confirm whether the message is indeed from the Media Processing Service backend.
         /// </summary>
-        [JsonProperty("Sign")]
+        [Newtonsoft.Json.JsonProperty("Sign")]
         public string Sign{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

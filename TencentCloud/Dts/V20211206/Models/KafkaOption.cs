@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KafkaOption : AbstractModel
+    public class KafkaOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data type delivered to kafka, such as Avro, Json, canal-pb, canal-Json, debezium</p>
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string DataType{ get; set; }
 
         /// <summary>
         /// <p>Synchronize topic policies, for example, Single (Deliver to a single topic), Multi (Custom topic name)</p>
         /// </summary>
-        [JsonProperty("TopicType")]
+        [Newtonsoft.Json.JsonProperty("TopicType")]
         public string TopicType{ get; set; }
 
         /// <summary>
         /// <p>topic used to store ddl</p>
         /// </summary>
-        [JsonProperty("DDLTopicName")]
+        [Newtonsoft.Json.JsonProperty("DDLTopicName")]
         public string DDLTopicName{ get; set; }
 
         /// <summary>
         /// <p>Description of single topic and custom topic</p>
         /// </summary>
-        [JsonProperty("TopicRules")]
+        [Newtonsoft.Json.JsonProperty("TopicRules")]
         public TopicRule[] TopicRules{ get; set; }
 
         /// <summary>
         /// <p>Additional information, for specific data types, additional parameters can be set. For example, for Canal-compatible feature support: "canalOfficialFormat":"on" means to enable the Canal-compatible feature, not included by default. For large message skipping feature support: "skipLargeMessage":"on" means to enable skipping large messages, not included by default; when enabled, "maxMessageSizeMB" must be simultaneously set to a positive integer string from 1 to 100, representing the max message size threshold (MB), messages exceeding this size will be skipped, not included by default.</p>
         /// </summary>
-        [JsonProperty("DataOption")]
+        [Newtonsoft.Json.JsonProperty("DataOption")]
         public KeyValuePairOption[] DataOption{ get; set; }
 
 

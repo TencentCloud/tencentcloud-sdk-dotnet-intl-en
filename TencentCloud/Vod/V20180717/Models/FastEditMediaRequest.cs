@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FastEditMediaRequest : AbstractModel
+    public class FastEditMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input media file information. Supports up to 100 media inputs.
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public FastEditMediaFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// ClipMode indicates whether to include a TS shard when the editing time point falls in the middle of it. There are two values: <li>StartInclusiveEndInclusive: When both the start time point and end time point fall in the middle of a shard, the shard is included.</li> <li>StartInclusiveEndExclusive: When the start time point falls in the middle of a shard, the shard is included; when the end time point falls in the middle of a shard, the shard is not included.</li> If not specified, it defaults to StartInclusiveEndInclusive.
         /// </summary>
-        [JsonProperty("ClipMode")]
+        [Newtonsoft.Json.JsonProperty("ClipMode")]
         public string ClipMode{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications, whether in the default application or a newly created application.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcInfo : AbstractModel
+    public class DlcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dlc table information
         /// </summary>
-        [JsonProperty("TableInfo")]
+        [Newtonsoft.Json.JsonProperty("TableInfo")]
         public DlcTableInfo TableInfo{ get; set; }
 
         /// <summary>
         /// dlc data field information
         /// </summary>
-        [JsonProperty("FieldInfos")]
+        [Newtonsoft.Json.JsonProperty("FieldInfos")]
         public DlcFiledInfo[] FieldInfos{ get; set; }
 
         /// <summary>
         /// dlc partition information
         /// </summary>
-        [JsonProperty("PartitionInfos")]
+        [Newtonsoft.Json.JsonProperty("PartitionInfos")]
         public DlcPartitionInfo[] PartitionInfos{ get; set; }
 
         /// <summary>
         /// dlc partition additional information
         /// </summary>
-        [JsonProperty("PartitionExtra")]
+        [Newtonsoft.Json.JsonProperty("PartitionExtra")]
         public DlcPartitionExtra PartitionExtra{ get; set; }
 
 

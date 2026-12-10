@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupLimitSet : AbstractModel
+    public class SecurityGroupLimitSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of security groups that can be created
         /// </summary>
-        [JsonProperty("SecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupLimit")]
         public long? SecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// Maximum number of rules under the security group
         /// </summary>
-        [JsonProperty("SecurityGroupPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupPolicyLimit")]
         public long? SecurityGroupPolicyLimit{ get; set; }
 
         /// <summary>
         /// Number of nested security group rules under the security group
         /// </summary>
-        [JsonProperty("ReferedSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("ReferedSecurityGroupLimit")]
         public long? ReferedSecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// Number of instances associated with the security group
         /// </summary>
-        [JsonProperty("SecurityGroupInstanceLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupInstanceLimit")]
         public long? SecurityGroupInstanceLimit{ get; set; }
 
         /// <summary>
         /// Number of security groups associated with the instance
         /// </summary>
-        [JsonProperty("InstanceSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceSecurityGroupLimit")]
         public long? InstanceSecurityGroupLimit{ get; set; }
 
         /// <summary>
         /// Number of modules associated with the security group
         /// </summary>
-        [JsonProperty("SecurityGroupModuleLimit")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupModuleLimit")]
         public long? SecurityGroupModuleLimit{ get; set; }
 
         /// <summary>
         /// Number of security groups associated with the module
         /// </summary>
-        [JsonProperty("ModuleSecurityGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("ModuleSecurityGroupLimit")]
         public long? ModuleSecurityGroupLimit{ get; set; }
 
 

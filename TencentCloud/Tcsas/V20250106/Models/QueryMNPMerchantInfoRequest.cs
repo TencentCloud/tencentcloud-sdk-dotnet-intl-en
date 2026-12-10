@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMNPMerchantInfoRequest : AbstractModel
+    public class QueryMNPMerchantInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("QueryTeamID")]
+        [Newtonsoft.Json.JsonProperty("QueryTeamID")]
         public string QueryTeamID{ get; set; }
 
 

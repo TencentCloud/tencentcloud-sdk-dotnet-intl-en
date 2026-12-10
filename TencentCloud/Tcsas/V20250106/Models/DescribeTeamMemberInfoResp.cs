@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTeamMemberInfoResp : AbstractModel
+    public class DescribeTeamMemberInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User account.
         /// </summary>
-        [JsonProperty("UserAccount")]
+        [Newtonsoft.Json.JsonProperty("UserAccount")]
         public string UserAccount{ get; set; }
 
         /// <summary>
         /// User name.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Team ID.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Team role name.
         /// </summary>
-        [JsonProperty("TeamRoleName")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleName")]
         public string TeamRoleName{ get; set; }
 
         /// <summary>
         /// Team role ID.
         /// </summary>
-        [JsonProperty("TeamRoleId")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleId")]
         public long? TeamRoleId{ get; set; }
 
         /// <summary>
         /// Whether it can be edited.
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
 

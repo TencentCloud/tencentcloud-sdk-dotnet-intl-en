@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPStrategiesStatus : AbstractModel
+    public class IPStrategiesStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of policies.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Policy List.
         /// </summary>
-        [JsonProperty("StrategySet")]
+        [Newtonsoft.Json.JsonProperty("StrategySet")]
         public IPStrategy[] StrategySet{ get; set; }
 
 

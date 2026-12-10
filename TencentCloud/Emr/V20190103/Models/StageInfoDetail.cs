@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StageInfoDetail : AbstractModel
+    public class StageInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Step.
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// Step name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether it is displayed.
         /// </summary>
-        [JsonProperty("IsShow")]
+        [Newtonsoft.Json.JsonProperty("IsShow")]
         public bool? IsShow{ get; set; }
 
         /// <summary>
         /// Whether it is a sub-flow.
         /// </summary>
-        [JsonProperty("IsSubFlow")]
+        [Newtonsoft.Json.JsonProperty("IsSubFlow")]
         public bool? IsSubFlow{ get; set; }
 
         /// <summary>
         /// Sub-flow tag.
         /// </summary>
-        [JsonProperty("SubFlowFlag")]
+        [Newtonsoft.Json.JsonProperty("SubFlowFlag")]
         public string SubFlowFlag{ get; set; }
 
         /// <summary>
         /// Step running status. Valid values: 0 (not started), 1 (in progress), 2 (completed), 3 (partially completed), and -1 (failed).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Step running status description.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Running progress.
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("Starttime")]
+        [Newtonsoft.Json.JsonProperty("Starttime")]
         public string Starttime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("Endtime")]
+        [Newtonsoft.Json.JsonProperty("Endtime")]
         public string Endtime{ get; set; }
 
         /// <summary>
         /// Whether detailed information is included.
         /// </summary>
-        [JsonProperty("HadWoodDetail")]
+        [Newtonsoft.Json.JsonProperty("HadWoodDetail")]
         public bool? HadWoodDetail{ get; set; }
 
         /// <summary>
         /// Wood sub-flow ID.
         /// </summary>
-        [JsonProperty("WoodJobId")]
+        [Newtonsoft.Json.JsonProperty("WoodJobId")]
         public ulong? WoodJobId{ get; set; }
 
         /// <summary>
         /// Multi-language version key.
         /// </summary>
-        [JsonProperty("LanguageKey")]
+        [Newtonsoft.Json.JsonProperty("LanguageKey")]
         public string LanguageKey{ get; set; }
 
         /// <summary>
         /// Reason for the stage failure.
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// Step duration.
         /// </summary>
-        [JsonProperty("TimeConsuming")]
+        [Newtonsoft.Json.JsonProperty("TimeConsuming")]
         public string TimeConsuming{ get; set; }
 
         /// <summary>
         /// ID used by the frontend.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

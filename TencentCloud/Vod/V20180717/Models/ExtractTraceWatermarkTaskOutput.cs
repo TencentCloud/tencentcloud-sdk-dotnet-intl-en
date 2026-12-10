@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractTraceWatermarkTaskOutput : AbstractModel
+    public class ExtractTraceWatermarkTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player's ID, represented in hexadecimal, 6 digits in total.
         /// </summary>
-        [JsonProperty("Uv")]
+        [Newtonsoft.Json.JsonProperty("Uv")]
         public string Uv{ get; set; }
 
         /// <summary>
         /// Deprecated.
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         [System.Obsolete]
         public string Uid{ get; set; }
 

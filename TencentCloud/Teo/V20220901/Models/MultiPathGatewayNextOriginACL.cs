@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayNextOriginACL : AbstractModel
+    public class MultiPathGatewayNextOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// Origin-pull IP range details.
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// Latest origin-pull IP range compared with the newly-added part of the origin-pull IP range in MultiPathGatewayCurrentOrginACL.
         /// </summary>
-        [JsonProperty("AddedAddresses")]
+        [Newtonsoft.Json.JsonProperty("AddedAddresses")]
         public Addresses AddedAddresses{ get; set; }
 
         /// <summary>
         /// Latest origin IP range compared with the part deleted from the origin IP range in MultiPathGatewayCurrentOrginACL.
         /// </summary>
-        [JsonProperty("RemovedAddresses")]
+        [Newtonsoft.Json.JsonProperty("RemovedAddresses")]
         public Addresses RemovedAddresses{ get; set; }
 
         /// <summary>
         /// The part of the latest origin-pull IP range that is unchanged compared with the origin-pull IP range in MultiPathGatewayCurrentOrginACL.
         /// </summary>
-        [JsonProperty("NoChangeAddresses")]
+        [Newtonsoft.Json.JsonProperty("NoChangeAddresses")]
         public Addresses NoChangeAddresses{ get; set; }
 
 

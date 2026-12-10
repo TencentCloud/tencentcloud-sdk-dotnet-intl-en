@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrategyForAntiInfoLeak : AbstractModel
+    public class StrategyForAntiInfoLeak : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Matching Criteria, returncode (Response Code), keywords (Keywords), information (Sensitive Information)
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// Logical operator, fixed value: contains
         /// </summary>
-        [JsonProperty("CompareFunc")]
+        [Newtonsoft.Json.JsonProperty("CompareFunc")]
         public string CompareFunc{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 400 (status code 400), 403 (status code 403), 404 (status code 404), 4xx (other 4xx status codes), 500 (status code 500), 501 (status code 501), 502 (status code 502), 504 (status code 504), and 5xx (other 5xx status codes).
         /// When Field is set to keywords, users need to input the matching content themselves.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

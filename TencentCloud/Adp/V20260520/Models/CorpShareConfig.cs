@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CorpShareConfig : AbstractModel
+    public class CorpShareConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Business shared switch</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>Share scope type. 1: all business staff, 2: designated account, 3: designated space</p>
         /// </summary>
-        [JsonProperty("ShareScope")]
+        [Newtonsoft.Json.JsonProperty("ShareScope")]
         public long? ShareScope{ get; set; }
 
         /// <summary>
         /// <p>Business shared application tag</p>
         /// </summary>
-        [JsonProperty("TagIdList")]
+        [Newtonsoft.Json.JsonProperty("TagIdList")]
         public string[] TagIdList{ get; set; }
 
         /// <summary>
         /// <p>Shared range information (for users, StrId is uin and Name is username; for spaces, StrId is space ID and Name is space Name)</p>
         /// </summary>
-        [JsonProperty("ShareScopeList")]
+        [Newtonsoft.Json.JsonProperty("ShareScopeList")]
         public Identity[] ShareScopeList{ get; set; }
 
 

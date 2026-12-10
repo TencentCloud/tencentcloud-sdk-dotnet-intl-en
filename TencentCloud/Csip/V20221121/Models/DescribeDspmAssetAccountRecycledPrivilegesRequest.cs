@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmAssetAccountRecycledPrivilegesRequest : AbstractModel
+    public class DescribeDspmAssetAccountRecycledPrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risk id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
 

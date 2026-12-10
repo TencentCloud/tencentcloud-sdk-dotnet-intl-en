@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolOutputParameter : AbstractModel
+    public class AgentToolOutputParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Parameter name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Variable description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Parameter type</p><p>Enumeration values:</p><ul><li>0: STRING</li><li>1: INT</li><li>2: FLOAT</li><li>3: BOOL</li><li>4: OBJECT</li><li>5: ARRAY_STRING</li><li>6: ARRAY_INT</li><li>7: ARRAY_FLOAT</li><li>8: ARRAY_BOOL</li><li>9: ARRAY_OBJECT</li><li>20: ARRAY_ARRAY</li><li>99: NULL</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Sub-parameter, used only when the data type is OBJECT or ARRAY_OBJECT</p>
         /// </summary>
-        [JsonProperty("SubParameterList")]
+        [Newtonsoft.Json.JsonProperty("SubParameterList")]
         public AgentToolOutputParameter[] SubParameterList{ get; set; }
 
         /// <summary>
         /// <p>Parsing method</p>
         /// </summary>
-        [JsonProperty("RenderMode")]
+        [Newtonsoft.Json.JsonProperty("RenderMode")]
         public long? RenderMode{ get; set; }
 
 

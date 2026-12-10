@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupDownloadTask : AbstractModel
+    public class BackupDownloadTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Backup file name.
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// Shard name.
         /// </summary>
-        [JsonProperty("ReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetId")]
         public string ReplicaSetId{ get; set; }
 
         /// <summary>
         /// Backup data size, in bytes.
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
@@ -56,25 +54,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3: download failed.
         /// - 4: wait for retry.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Task progress percentage.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// Duration, in seconds.
         /// </summary>
-        [JsonProperty("TimeSpend")]
+        [Newtonsoft.Json.JsonProperty("TimeSpend")]
         public long? TimeSpend{ get; set; }
 
         /// <summary>
         /// Download link for backup data.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -86,25 +84,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// 1. The General Edition instance supports logical and physical backup. The Cloud Disk Edition instance supports physical and snapshot backup, but does not support logical backup currently.
         /// 2. Physical backup is not supported when storage encryption is enabled for the instance.
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public long? BackupMethod{ get; set; }
 
         /// <summary>
         /// Specified remarks for initiating backup tasks.
         /// </summary>
-        [JsonProperty("BackupDesc")]
+        [Newtonsoft.Json.JsonProperty("BackupDesc")]
         public string BackupDesc{ get; set; }
 
         /// <summary>
         /// Region information.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Bucket information.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoutingDestinationRuleLabel : AbstractModel
+    public class RoutingDestinationRuleLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LabelKey")]
+        [Newtonsoft.Json.JsonProperty("LabelKey")]
         public string LabelKey{ get; set; }
 
         /// <summary>
         /// Tag value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
         /// <summary>
         /// expression type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LabelType")]
+        [Newtonsoft.Json.JsonProperty("LabelType")]
         public string LabelType{ get; set; }
 
         /// <summary>
         /// value type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LabelValueType")]
+        [Newtonsoft.Json.JsonProperty("LabelValueType")]
         public string LabelValueType{ get; set; }
 
 

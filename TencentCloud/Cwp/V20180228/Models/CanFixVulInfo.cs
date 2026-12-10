@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CanFixVulInfo : AbstractModel
+    public class CanFixVulInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Information on hosts where this vulnerability can be fixed
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public VulInfoHostInfo[] HostList{ get; set; }
 
         /// <summary>
         /// Fixing prompt tag
         /// </summary>
-        [JsonProperty("FixTag")]
+        [Newtonsoft.Json.JsonProperty("FixTag")]
         public string[] FixTag{ get; set; }
 
         /// <summary>
         /// Vulnerability category. 1: web CMS vulnerability, 2: application vulnerability, 4: Linux software vulnerability, 5 Windows system vulnerability.
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
 

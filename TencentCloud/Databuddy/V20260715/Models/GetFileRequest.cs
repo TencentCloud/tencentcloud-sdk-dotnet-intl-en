@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFileRequest : AbstractModel
+    public class GetFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID. Source: WorkspaceId returned by the ListWorkspaces API.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+        /// <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
-        /// <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+        /// <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
-        /// <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+        /// <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
         /// </summary>
-        [JsonProperty("IncludeContent")]
+        [Newtonsoft.Json.JsonProperty("IncludeContent")]
         public bool? IncludeContent{ get; set; }
 
         /// <summary>
         /// <p>File version ID. Source: VersionId returned by the ListFileVersions API. If not specified, the latest version is read.</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
-        /// <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+        /// <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
 

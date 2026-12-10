@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateParamTemplateRequest : AbstractModel
+    public class CreateParamTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template name, which can contain [2, 64] characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parameter template description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 17: Redis 7.0 Memory Edition (standard architecture).
         /// - 18: Redis 7.0 Memory Edition (cluster architecture).
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public ulong? ProductType{ get; set; }
 
         /// <summary>
         /// ID of the source parameter template.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Parameter list.
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public InstanceParam[] ParamList{ get; set; }
 
 

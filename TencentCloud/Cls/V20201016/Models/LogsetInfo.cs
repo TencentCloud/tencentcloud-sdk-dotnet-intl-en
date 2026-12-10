@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogsetInfo : AbstractModel
+    public class LogsetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Logset ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Logset name
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// Creation time. Format `YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// If AssumerUin is not empty, it indicates the Uin of the service provider that created the log set.
         /// </summary>
-        [JsonProperty("AssumerUin")]
+        [Newtonsoft.Json.JsonProperty("AssumerUin")]
         public ulong? AssumerUin{ get; set; }
 
         /// <summary>
         /// Cloud product identifier. When the logset is created by other cloud products, this field displays the cloud product name, such as CDN and TKE.
         /// </summary>
-        [JsonProperty("AssumerName")]
+        [Newtonsoft.Json.JsonProperty("AssumerName")]
         public string AssumerName{ get; set; }
 
         /// <summary>
         /// Tag bound to log set
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Number of log topics in logset
         /// </summary>
-        [JsonProperty("TopicCount")]
+        [Newtonsoft.Json.JsonProperty("TopicCount")]
         public long? TopicCount{ get; set; }
 
         /// <summary>
         /// If `AssumerName` is not empty, it indicates the service provider who creates the logset.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Number of metric topics under log sets
         /// </summary>
-        [JsonProperty("MetricTopicCount")]
+        [Newtonsoft.Json.JsonProperty("MetricTopicCount")]
         public long? MetricTopicCount{ get; set; }
 
 

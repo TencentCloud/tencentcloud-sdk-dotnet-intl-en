@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupConfigRequest : AbstractModel
+    public class ModifyBackupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Indicates the full backup start time, [0-24*3600], for example, 0:00, 1:00, 2:00 are 0, 3600, 7200 respectively</p>
         /// </summary>
-        [JsonProperty("BackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeBeg")]
         public ulong? BackupTimeBeg{ get; set; }
 
         /// <summary>
         /// <p>Refers to the full backup end time, [0-24*3600], for example, 0:00, 1:00, 2:00 correspond to 0, 3600, 7200 respectively</p>
         /// </summary>
-        [JsonProperty("BackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeEnd")]
         public ulong? BackupTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>Indicates the backup retention period, in seconds. Data older than this period will be cleaned up. Seven days is represented as 3600<em>24</em>7=604800, with a maximum of 158112000.</p>
         /// </summary>
-        [JsonProperty("ReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("ReserveDuration")]
         public ulong? ReserveDuration{ get; set; }
 
         /// <summary>
         /// <p>Currently this parameter cannot be modified and is not required. Backup frequency, an array of length 7, corresponding to Monday to Sunday backup methods, full-full backup, increment-incremental backup</p>
         /// </summary>
-        [JsonProperty("BackupFreq")]
+        [Newtonsoft.Json.JsonProperty("BackupFreq")]
         public string[] BackupFreq{ get; set; }
 
         /// <summary>
         /// <p>Currently this parameter does not support modification and is not required.</p>
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// <p>Logical backup configuration</p>
         /// </summary>
-        [JsonProperty("LogicBackupConfig")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupConfig")]
         public LogicBackupConfigInfo LogicBackupConfig{ get; set; }
 
         /// <summary>
         /// <p>Delete or not automatic logical backup</p>
         /// </summary>
-        [JsonProperty("DeleteAutoLogicBackup")]
+        [Newtonsoft.Json.JsonProperty("DeleteAutoLogicBackup")]
         public bool? DeleteAutoLogicBackup{ get; set; }
 
         /// <summary>
         /// <p>Level-2 snapshot backup parameter</p>
         /// </summary>
-        [JsonProperty("SnapshotSecondaryBackupConfig")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSecondaryBackupConfig")]
         public SnapshotBackupConfig SnapshotSecondaryBackupConfig{ get; set; }
 
         /// <summary>
         /// <p>Sparse backup configuration</p>
         /// </summary>
-        [JsonProperty("SparseBackupConfig")]
+        [Newtonsoft.Json.JsonProperty("SparseBackupConfig")]
         public SparseBackupConfig SparseBackupConfig{ get; set; }
 
 

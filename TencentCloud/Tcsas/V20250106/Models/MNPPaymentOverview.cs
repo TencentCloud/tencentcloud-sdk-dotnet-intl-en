@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MNPPaymentOverview : AbstractModel
+    public class MNPPaymentOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program count with orders.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderMNPNum")]
+        [Newtonsoft.Json.JsonProperty("OrderMNPNum")]
         public long? OrderMNPNum{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tcsas.V20250106.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderNum")]
+        [Newtonsoft.Json.JsonProperty("OrderNum")]
         public long? OrderNum{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tcsas.V20250106.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderPaidNum")]
+        [Newtonsoft.Json.JsonProperty("OrderPaidNum")]
         public long? OrderPaidNum{ get; set; }
 
         /// <summary>
@@ -52,70 +50,70 @@ namespace TencentCloud.Tcsas.V20250106.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderRefundNum")]
+        [Newtonsoft.Json.JsonProperty("OrderRefundNum")]
         public long? OrderRefundNum{ get; set; }
 
         /// <summary>
         /// Total unpaid orders.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderUnpaidNum")]
+        [Newtonsoft.Json.JsonProperty("OrderUnpaidNum")]
         public long? OrderUnpaidNum{ get; set; }
 
         /// <summary>
         /// Total order users.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderUserNum")]
+        [Newtonsoft.Json.JsonProperty("OrderUserNum")]
         public long? OrderUserNum{ get; set; }
 
         /// <summary>
         /// Total paying users.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PaidUserNum")]
+        [Newtonsoft.Json.JsonProperty("PaidUserNum")]
         public long? PaidUserNum{ get; set; }
 
         /// <summary>
         /// Amount paid.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PaidAmount")]
+        [Newtonsoft.Json.JsonProperty("PaidAmount")]
         public string PaidAmount{ get; set; }
 
         /// <summary>
         /// Total amount refunded.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RefundAmount")]
+        [Newtonsoft.Json.JsonProperty("RefundAmount")]
         public string RefundAmount{ get; set; }
 
         /// <summary>
         /// Total order amount.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalAmount")]
         public string TotalAmount{ get; set; }
 
         /// <summary>
         /// Unpaid amount.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UnpaidAmount")]
+        [Newtonsoft.Json.JsonProperty("UnpaidAmount")]
         public string UnpaidAmount{ get; set; }
 
         /// <summary>
         /// Timestamp.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Data time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
 

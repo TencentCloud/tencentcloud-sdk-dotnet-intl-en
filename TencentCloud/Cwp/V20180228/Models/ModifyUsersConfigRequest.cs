@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUsersConfigRequest : AbstractModel
+    public class ModifyUsersConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration name
         /// <li>license_monitor new authorization monitoring configuration: 0 - disable, 1 - enable</li>
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// Configuration value
         /// </summary>
-        [JsonProperty("ConfigValue")]
+        [Newtonsoft.Json.JsonProperty("ConfigValue")]
         public string ConfigValue{ get; set; }
 
 

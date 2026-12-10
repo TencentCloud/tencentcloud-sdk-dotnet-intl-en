@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCheckItem : AbstractModel
+    public class ClusterCheckItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique Check Item ID
         /// </summary>
-        [JsonProperty("CheckItemId")]
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
         public long? CheckItemId{ get; set; }
 
         /// <summary>
         /// Name of the risk item
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Check Item Details
         /// </summary>
-        [JsonProperty("ItemDetail")]
+        [Newtonsoft.Json.JsonProperty("ItemDetail")]
         public string ItemDetail{ get; set; }
 
         /// <summary>
         /// Threat Level: Serious, High, Medium, Hint
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Check Object and Risk Object: Runc, Kubelet, Containerd, and Pods
         /// </summary>
-        [JsonProperty("RiskTarget")]
+        [Newtonsoft.Json.JsonProperty("RiskTarget")]
         public string RiskTarget{ get; set; }
 
         /// <summary>
         /// Risk Category. CVERisk: Vulnerability Risk; ConfigRisk: Configuration Risk
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// Risk Type of Check Item. PrivilegePromotion: Privilege Promotion; RefuseService: Refuse of Service; DirectoryEscape: Directory Traversal; UnauthorizedAccess: Unauthorized Access; PrivilegeAndAccessControl: Permission and Access Control Issues; SensitiveInfoLeak: Sensitive Information Leakage
         /// </summary>
-        [JsonProperty("RiskAttribute")]
+        [Newtonsoft.Json.JsonProperty("RiskAttribute")]
         public string RiskAttribute{ get; set; }
 
         /// <summary>
@@ -77,73 +75,73 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RemoteExploit: Remote Exploitation
         /// RemoteExecute: Remote Execution
         /// </summary>
-        [JsonProperty("RiskProperty")]
+        [Newtonsoft.Json.JsonProperty("RiskProperty")]
         public string RiskProperty{ get; set; }
 
         /// <summary>
         /// CVE id
         /// </summary>
-        [JsonProperty("CVENumber")]
+        [Newtonsoft.Json.JsonProperty("CVENumber")]
         public string CVENumber{ get; set; }
 
         /// <summary>
         /// Disclosure time
         /// </summary>
-        [JsonProperty("DiscoverTime")]
+        [Newtonsoft.Json.JsonProperty("DiscoverTime")]
         public string DiscoverTime{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// CVSS Information, Used for Drawing
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public string CVSS{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// </summary>
-        [JsonProperty("CVSSScore")]
+        [Newtonsoft.Json.JsonProperty("CVSSScore")]
         public string CVSSScore{ get; set; }
 
         /// <summary>
         /// Reference link
         /// </summary>
-        [JsonProperty("RelateLink")]
+        [Newtonsoft.Json.JsonProperty("RelateLink")]
         public string RelateLink{ get; set; }
 
         /// <summary>
         /// Impact Type: Node or Workload
         /// </summary>
-        [JsonProperty("AffectedType")]
+        [Newtonsoft.Json.JsonProperty("AffectedType")]
         public string AffectedType{ get; set; }
 
         /// <summary>
         /// Affected Version Information
         /// </summary>
-        [JsonProperty("AffectedVersion")]
+        [Newtonsoft.Json.JsonProperty("AffectedVersion")]
         public string AffectedVersion{ get; set; }
 
         /// <summary>
         /// Number of Ignored Assets
         /// </summary>
-        [JsonProperty("IgnoredAssetNum")]
+        [Newtonsoft.Json.JsonProperty("IgnoredAssetNum")]
         public long? IgnoredAssetNum{ get; set; }
 
         /// <summary>
         /// Whether to Ignore the Check Item
         /// </summary>
-        [JsonProperty("IsIgnored")]
+        [Newtonsoft.Json.JsonProperty("IsIgnored")]
         public bool? IsIgnored{ get; set; }
 
         /// <summary>
         /// Affected Critique
         /// </summary>
-        [JsonProperty("RiskAssessment")]
+        [Newtonsoft.Json.JsonProperty("RiskAssessment")]
         public string RiskAssessment{ get; set; }
 
 

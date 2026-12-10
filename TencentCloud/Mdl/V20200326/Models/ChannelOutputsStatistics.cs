@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelOutputsStatistics : AbstractModel
+    public class ChannelOutputsStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output group name.
         /// </summary>
-        [JsonProperty("OutputGroupName")]
+        [Newtonsoft.Json.JsonProperty("OutputGroupName")]
         public string OutputGroupName{ get; set; }
 
         /// <summary>
         /// Output group statistics.
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public OutputsStatistics Statistics{ get; set; }
 
 

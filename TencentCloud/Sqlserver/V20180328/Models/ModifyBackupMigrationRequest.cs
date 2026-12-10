@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupMigrationRequest : AbstractModel
+    public class ModifyBackupMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of imported target instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Backup import task ID, which is returned through the API CreateBackupMigration
         /// </summary>
-        [JsonProperty("BackupMigrationId")]
+        [Newtonsoft.Json.JsonProperty("BackupMigrationId")]
         public string BackupMigrationId{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("MigrationName")]
+        [Newtonsoft.Json.JsonProperty("MigrationName")]
         public string MigrationName{ get; set; }
 
         /// <summary>
         /// Migration task restoration type: FULL,FULL_LOG,FULL_DIFF
         /// </summary>
-        [JsonProperty("RecoveryType")]
+        [Newtonsoft.Json.JsonProperty("RecoveryType")]
         public string RecoveryType{ get; set; }
 
         /// <summary>
         /// COS_URL: the backup is stored in user’s Cloud Object Storage, with URL provided. COS_UPLOAD: the backup is stored in the application’s Cloud Object Storage and needs to be uploaded by the user.
         /// </summary>
-        [JsonProperty("UploadType")]
+        [Newtonsoft.Json.JsonProperty("UploadType")]
         public string UploadType{ get; set; }
 
         /// <summary>
         /// If the UploadType is COS_URL, fill in URL here. If the UploadType is COS_UPLOAD, fill in the name of the backup file here. Only 1 backup file is supported, but a backup file can involve multiple databases.
         /// </summary>
-        [JsonProperty("BackupFiles")]
+        [Newtonsoft.Json.JsonProperty("BackupFiles")]
         public string[] BackupFiles{ get; set; }
 
         /// <summary>
         /// Name set of databases to be renamed
         /// </summary>
-        [JsonProperty("DBRename")]
+        [Newtonsoft.Json.JsonProperty("DBRename")]
         public RenameRestoreDatabase[] DBRename{ get; set; }
 
 

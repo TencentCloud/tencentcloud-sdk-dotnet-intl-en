@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosToken : AbstractModel
+    public class CosToken : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique request ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// Bucket name
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// Bucket region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// `SecretId` of temporary key
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// `SecretKey` of temporary key
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
         /// <summary>
         /// `sessionToken` of temporary key
         /// </summary>
-        [JsonProperty("SessionToken")]
+        [Newtonsoft.Json.JsonProperty("SessionToken")]
         public string SessionToken{ get; set; }
 
         /// <summary>
         /// `StartTime` of temporary key acquisition
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// `ExpiredTime` of temporary key
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// Full package path
         /// </summary>
-        [JsonProperty("FullPath")]
+        [Newtonsoft.Json.JsonProperty("FullPath")]
         public string FullPath{ get; set; }
 
 

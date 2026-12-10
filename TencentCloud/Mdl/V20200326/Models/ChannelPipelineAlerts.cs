@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelPipelineAlerts : AbstractModel
+    public class ChannelPipelineAlerts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm start time in UTC time.
         /// </summary>
-        [JsonProperty("SetTime")]
+        [Newtonsoft.Json.JsonProperty("SetTime")]
         public string SetTime{ get; set; }
 
         /// <summary>
         /// Alarm end time in UTC time.
         /// This time is available only after the alarm ends.
         /// </summary>
-        [JsonProperty("ClearTime")]
+        [Newtonsoft.Json.JsonProperty("ClearTime")]
         public string ClearTime{ get; set; }
 
         /// <summary>
         /// Alarm type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Alarm details.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InnerWorkflowTaskRunListOption : AbstractModel
+    public class InnerWorkflowTaskRunListOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Iterative running state, exact matching. Optional, multiple selection (multiple values are in an OR relationship).</p><p>You can enter SUCCESS / FAILED, for example. For details, refer to the return value of the InnerWorkflowTaskRunIteration.RunState field in the API output parameter.</p>
         /// </summary>
-        [JsonProperty("RunStates")]
+        [Newtonsoft.Json.JsonProperty("RunStates")]
         public string[] RunStates{ get; set; }
 
 

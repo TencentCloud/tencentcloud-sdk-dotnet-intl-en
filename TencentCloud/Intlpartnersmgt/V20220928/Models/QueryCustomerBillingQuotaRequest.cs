@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCustomerBillingQuotaRequest : AbstractModel
+    public class QueryCustomerBillingQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event id, used to tag the request event, usually a random number.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         [System.Obsolete]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// Source of the request.
         /// </summary>
-        [JsonProperty("ComponentName")]
+        [Newtonsoft.Json.JsonProperty("ComponentName")]
         [System.Obsolete]
         public string ComponentName{ get; set; }
 

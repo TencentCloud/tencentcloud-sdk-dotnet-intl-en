@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderQuotaInfo : AbstractModel
+    public class OrderQuotaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota Key
         /// </summary>
-        [JsonProperty("QuotaKey")]
+        [Newtonsoft.Json.JsonProperty("QuotaKey")]
         public string QuotaKey{ get; set; }
 
         /// <summary>
         /// Total Quota
         /// </summary>
-        [JsonProperty("QuotaNum")]
+        [Newtonsoft.Json.JsonProperty("QuotaNum")]
         public long? QuotaNum{ get; set; }
 
         /// <summary>
         /// Quota Usage
         /// </summary>
-        [JsonProperty("QuotaUsed")]
+        [Newtonsoft.Json.JsonProperty("QuotaUsed")]
         public long? QuotaUsed{ get; set; }
 
 

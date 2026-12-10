@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartMatchingResponse : AbstractModel
+    public class StartMatchingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error code
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public ulong? ErrCode{ get; set; }
 
         /// <summary>
         /// MatchTicket ID. Up to 128 characters are allowed.
         /// </summary>
-        [JsonProperty("MatchTicketId")]
+        [Newtonsoft.Json.JsonProperty("MatchTicketId")]
         public string MatchTicketId{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

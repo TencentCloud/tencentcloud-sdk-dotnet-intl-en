@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTargetGroupAttributesRequest : AbstractModel
+    public class ModifyTargetGroupAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to preview this request.</p><ul><li><strong>false</strong> (default): Send a normal request to directly modify the target group.</li><li><strong>true</strong>: Send a preview request to check whether the parameters, format, and service limits for modifying the target group meet the requirements.</li></ul>
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// <p>Health check configuration.</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public HealthCheckConfig HealthCheckConfig{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable long connections.</p>
         /// </summary>
-        [JsonProperty("KeepaliveEnabled")]
+        [Newtonsoft.Json.JsonProperty("KeepaliveEnabled")]
         public bool? KeepaliveEnabled{ get; set; }
 
         /// <summary>
         /// <p>Scheduling algorithm. Values:</p><ul><li><strong>wrr</strong>: weighted polling. Real servers are selected by weight. The higher the weight, the more chances a server stands to be polled.</li><li><strong>wlc</strong>: number of weighted least connections. When weight values of different real servers are the same, the server with fewer current connections stands more chances to be polled.</li></ul>
         /// </summary>
-        [JsonProperty("SchedulerAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SchedulerAlgorithm")]
         public string SchedulerAlgorithm{ get; set; }
 
         /// <summary>
         /// <p>Session persistence configuration.</p>
         /// </summary>
-        [JsonProperty("StickySessionConfig")]
+        [Newtonsoft.Json.JsonProperty("StickySessionConfig")]
         public StickySessionConfig StickySessionConfig{ get; set; }
 
         /// <summary>
         /// <p>Target group ID, format: lbtg- followed by 8 alphanumeric characters.</p>
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// <p>Target group name. It can contain 1–255 characters, consisting of digits, upper- and lower-case letters, Chinese characters, half-width periods (.), underscores (_), and dashes (-). If no target group name is specified, the ID is used as the target group name by default.</p>
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
 

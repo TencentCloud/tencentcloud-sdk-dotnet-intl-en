@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkQuery : AbstractModel
+    public class SparkQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution statement.
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// Execution duration (ms).
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Execution status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Query ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Number of scanned partitions.
         /// </summary>
-        [JsonProperty("ScanPartitionNum")]
+        [Newtonsoft.Json.JsonProperty("ScanPartitionNum")]
         public long? ScanPartitionNum{ get; set; }
 
         /// <summary>
         /// Total number of scanned rows.
         /// </summary>
-        [JsonProperty("ScanRowNum")]
+        [Newtonsoft.Json.JsonProperty("ScanRowNum")]
         public long? ScanRowNum{ get; set; }
 
         /// <summary>
         /// Total number of scanned files.
         /// </summary>
-        [JsonProperty("ScanFileNum")]
+        [Newtonsoft.Json.JsonProperty("ScanFileNum")]
         public long? ScanFileNum{ get; set; }
 
         /// <summary>
         /// Total scanned and queried data volume (bytes).
         /// </summary>
-        [JsonProperty("ScanTotalData")]
+        [Newtonsoft.Json.JsonProperty("ScanTotalData")]
         public long? ScanTotalData{ get; set; }
 
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string[] ApplicationId{ get; set; }
 
         /// <summary>
         /// Total number of output rows.
         /// </summary>
-        [JsonProperty("OutputRowNum")]
+        [Newtonsoft.Json.JsonProperty("OutputRowNum")]
         public long? OutputRowNum{ get; set; }
 
         /// <summary>
         /// Total number of output files.
         /// </summary>
-        [JsonProperty("OutputFileNum")]
+        [Newtonsoft.Json.JsonProperty("OutputFileNum")]
         public long? OutputFileNum{ get; set; }
 
         /// <summary>
         /// Number of output partitions.
         /// </summary>
-        [JsonProperty("OutputPartitionNum")]
+        [Newtonsoft.Json.JsonProperty("OutputPartitionNum")]
         public long? OutputPartitionNum{ get; set; }
 
         /// <summary>
         /// Total output data volume (bytes).
         /// </summary>
-        [JsonProperty("OutputTotalData")]
+        [Newtonsoft.Json.JsonProperty("OutputTotalData")]
         public long? OutputTotalData{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

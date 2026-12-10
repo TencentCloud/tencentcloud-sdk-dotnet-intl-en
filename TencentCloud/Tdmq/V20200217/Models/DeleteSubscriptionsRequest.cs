@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSubscriptionsRequest : AbstractModel
+    public class DeleteSubscriptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscription set. Up to 20 subscriptions can be deleted at a time.
         /// </summary>
-        [JsonProperty("SubscriptionTopicSets")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionTopicSets")]
         public SubscriptionTopic[] SubscriptionTopicSets{ get; set; }
 
         /// <summary>
         /// Pulsar cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Environment (namespace) name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Whether to forcibly delete a subscription. Default value: `false`.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

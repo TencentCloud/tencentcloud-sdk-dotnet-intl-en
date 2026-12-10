@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimedMetadataInfo : AbstractModel
+    public class TimedMetadataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64-encoded ID3 metadata information, with a maximum limit of 1024 characters. When both ID3 and Tag have values, the ID3 value takes precedence
         /// </summary>
-        [JsonProperty("ID3")]
+        [Newtonsoft.Json.JsonProperty("ID3")]
         public string ID3{ get; set; }
 
         /// <summary>
         /// Label, the maximum supported length is 1024 characters for the label, 
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
 

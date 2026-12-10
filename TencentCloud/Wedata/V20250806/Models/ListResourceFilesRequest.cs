@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListResourceFilesRequest : AbstractModel
+    public class ListResourceFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Data page number, equal to or greater than 1. default 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Specifies the number of data records displayed per page. valid values: 10 to 200. default: 10.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Resource file name (fuzzy search keyword).
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Specifies the path of the file's parent folder (for example /a/b/c, querying resource files under the folder c).
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Creator ID. obtain through the DescribeCurrentUserInfo API.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Update time range. specifies the start time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("ModifyTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ModifyTimeStart")]
         public string ModifyTimeStart{ get; set; }
 
         /// <summary>
         /// Update time range. specifies the end time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("ModifyTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ModifyTimeEnd")]
         public string ModifyTimeEnd{ get; set; }
 
         /// <summary>
         /// Create time range. specifies the start time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("CreateTimeStart")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStart")]
         public string CreateTimeStart{ get; set; }
 
         /// <summary>
         /// Create time range. specifies the termination time in yyyy-MM-dd HH:MM:ss format.
         /// </summary>
-        [JsonProperty("CreateTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeEnd")]
         public string CreateTimeEnd{ get; set; }
 
 

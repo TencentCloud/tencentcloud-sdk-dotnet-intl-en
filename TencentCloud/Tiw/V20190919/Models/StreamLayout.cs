@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamLayout : AbstractModel
+    public class StreamLayout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream layout configuration
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public LayoutParams LayoutParams{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 3. Specific user ID: the current picture is used to display the video stream of a specific user.
         /// 4.Left empty: the current picture is vacant for new video stream.
         /// </summary>
-        [JsonProperty("InputStreamId")]
+        [Newtonsoft.Json.JsonProperty("InputStreamId")]
         public string InputStreamId{ get; set; }
 
         /// <summary>
         /// Background color in RGB format, such as "#FF0000" for red. The default color is black. 
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 0: self-adaption mode. Scales the video proportionally to completely display it in the specified area. In this mode, there may be black bars.
         /// 1: full-screen mode. Scales the video to make it fill the entire specified area. In this mode, no black bars will appear, but the video may not be displayed fully.
         /// </summary>
-        [JsonProperty("FillMode")]
+        [Newtonsoft.Json.JsonProperty("FillMode")]
         public long? FillMode{ get; set; }
 
 

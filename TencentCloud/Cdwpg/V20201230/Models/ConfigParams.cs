@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigParams : AbstractModel
+    public class ConfigParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdwpg.V20201230.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Cdwpg.V20201230.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParameterValue")]
+        [Newtonsoft.Json.JsonProperty("ParameterValue")]
         public string ParameterValue{ get; set; }
 
         /// <summary>
         /// Value before modification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParameterOldValue")]
+        [Newtonsoft.Json.JsonProperty("ParameterOldValue")]
         public string ParameterOldValue{ get; set; }
 
 

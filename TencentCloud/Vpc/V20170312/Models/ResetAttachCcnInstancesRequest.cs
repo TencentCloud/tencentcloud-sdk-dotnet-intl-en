@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetAttachCcnInstancesRequest : AbstractModel
+    public class ResetAttachCcnInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CCN instance ID, such as `ccn-f49l6u0z`.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// The UIN (root account) to which the CCN belongs.
         /// </summary>
-        [JsonProperty("CcnUin")]
+        [Newtonsoft.Json.JsonProperty("CcnUin")]
         public string CcnUin{ get; set; }
 
         /// <summary>
         /// The list of network instances that re-apply for association.
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public CcnInstance[] Instances{ get; set; }
 
 

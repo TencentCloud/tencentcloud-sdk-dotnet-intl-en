@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunDetail : AbstractModel
+    public class NodeRunDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Node running information</p>
         /// </summary>
-        [JsonProperty("NodeRun")]
+        [Newtonsoft.Json.JsonProperty("NodeRun")]
         public NodeRun NodeRun{ get; set; }
 
         /// <summary>
         /// <p>Node operation content.</p>
         /// </summary>
-        [JsonProperty("NodeRunContent")]
+        [Newtonsoft.Json.JsonProperty("NodeRunContent")]
         public NodeRunContent NodeRunContent{ get; set; }
 
         /// <summary>
         /// <p>Node operation process</p>
         /// </summary>
-        [JsonProperty("NodeRunExecution")]
+        [Newtonsoft.Json.JsonProperty("NodeRunExecution")]
         public NodeRunExecution NodeRunExecution{ get; set; }
 
         /// <summary>
         /// <p>Node operation logs</p>
         /// </summary>
-        [JsonProperty("NodeRunLog")]
+        [Newtonsoft.Json.JsonProperty("NodeRunLog")]
         public NodeRunLog NodeRunLog{ get; set; }
 
         /// <summary>
         /// <p>Statistical information.</p>
         /// </summary>
-        [JsonProperty("StatisticList")]
+        [Newtonsoft.Json.JsonProperty("StatisticList")]
         public Statistic[] StatisticList{ get; set; }
 
 

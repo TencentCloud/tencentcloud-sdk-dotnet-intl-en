@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingInfoItem : AbstractModel
+    public class AdaptiveDynamicStreamingInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Adaptive bitstreaming specification.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Packaging format. Possible values: HLS and MPEG-DASH.
         /// </summary>
-        [JsonProperty("Package")]
+        [Newtonsoft.Json.JsonProperty("Package")]
         public string Package{ get; set; }
 
         /// <summary>
         /// Playback path.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Storage location of the adaptive bitrate stream file.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public TaskOutputStorage Storage{ get; set; }
 
 

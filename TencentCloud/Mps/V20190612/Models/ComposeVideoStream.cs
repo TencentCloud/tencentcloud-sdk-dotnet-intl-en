@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeVideoStream : AbstractModel
+    public class ComposeVideoStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The codec. Valid values:
         /// <li>`H.264` (default) </li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// The video frame rate (Hz). Value range: 0–60.  
         /// The default value is `0`, which means that the frame rate will be the same as that of the first video.
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// If set, the encoder will try to encode at this bitrate.
         /// If not set, the service will automatically adopt a suitable bitrate based on the complexity of an image.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
 

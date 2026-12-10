@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MsgRecord : AbstractModel
+    public class MsgRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// The Session ID corresponding to the current record.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Record ID.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Associated record ID.
         /// </summary>
-        [JsonProperty("RelatedRecordId")]
+        [Newtonsoft.Json.JsonProperty("RelatedRecordId")]
         public string RelatedRecordId{ get; set; }
 
         /// <summary>
         /// Whether it is from oneself.
         /// </summary>
-        [JsonProperty("IsFromSelf")]
+        [Newtonsoft.Json.JsonProperty("IsFromSelf")]
         public bool? IsFromSelf{ get; set; }
 
         /// <summary>
         /// Sender name.
         /// </summary>
-        [JsonProperty("FromName")]
+        [Newtonsoft.Json.JsonProperty("FromName")]
         public string FromName{ get; set; }
 
         /// <summary>
         /// Avatar of the sender.
         /// </summary>
-        [JsonProperty("FromAvatar")]
+        [Newtonsoft.Json.JsonProperty("FromAvatar")]
         public string FromAvatar{ get; set; }
 
         /// <summary>
         /// Timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// Whether it is read.
         /// </summary>
-        [JsonProperty("HasRead")]
+        [Newtonsoft.Json.JsonProperty("HasRead")]
         public bool? HasRead{ get; set; }
 
         /// <summary>
         /// Evaluation.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public ulong? Score{ get; set; }
 
         /// <summary>
         /// Whether to rate.
         /// </summary>
-        [JsonProperty("CanRating")]
+        [Newtonsoft.Json.JsonProperty("CanRating")]
         public bool? CanRating{ get; set; }
 
         /// <summary>
         /// Whether to display the feedback button.
         /// </summary>
-        [JsonProperty("CanFeedback")]
+        [Newtonsoft.Json.JsonProperty("CanFeedback")]
         public bool? CanFeedback{ get; set; }
 
         /// <summary>
         /// Record type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Reference source.
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public MsgRecordReference[] References{ get; set; }
 
         /// <summary>
         /// Reason for evaluation.
         /// </summary>
-        [JsonProperty("Reasons")]
+        [Newtonsoft.Json.JsonProperty("Reasons")]
         public string[] Reasons{ get; set; }
 
         /// <summary>
         /// Whether it is a large model.
         /// </summary>
-        [JsonProperty("IsLlmGenerated")]
+        [Newtonsoft.Json.JsonProperty("IsLlmGenerated")]
         public bool? IsLlmGenerated{ get; set; }
 
         /// <summary>
         /// Image URL, which can be public read.
         /// </summary>
-        [JsonProperty("ImageUrls")]
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
         public string[] ImageUrls{ get; set; }
 
         /// <summary>
         /// Statistical information of the current token.
         /// </summary>
-        [JsonProperty("TokenStat")]
+        [Newtonsoft.Json.JsonProperty("TokenStat")]
         public TokenStat TokenStat{ get; set; }
 
         /// <summary>
@@ -149,49 +147,49 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 13: Reply with image understanding.
         /// 14: Reply based on real-time document.
         /// </summary>
-        [JsonProperty("ReplyMethod")]
+        [Newtonsoft.Json.JsonProperty("ReplyMethod")]
         public ulong? ReplyMethod{ get; set; }
 
         /// <summary>
         /// Option tab, used for multi-round dialogue.
         /// </summary>
-        [JsonProperty("OptionCards")]
+        [Newtonsoft.Json.JsonProperty("OptionCards")]
         public string[] OptionCards{ get; set; }
 
         /// <summary>
         /// Task information.
         /// </summary>
-        [JsonProperty("TaskFlow")]
+        [Newtonsoft.Json.JsonProperty("TaskFlow")]
         public TaskFlowInfo TaskFlow{ get; set; }
 
         /// <summary>
         /// File information passed in by the user.
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public FileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// Location information of reference source .
         /// </summary>
-        [JsonProperty("QuoteInfos")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfos")]
         public QuoteInfo[] QuoteInfos{ get; set; }
 
         /// <summary>
         /// Information on the thinking process of the agent.
         /// </summary>
-        [JsonProperty("AgentThought")]
+        [Newtonsoft.Json.JsonProperty("AgentThought")]
         public AgentThought AgentThought{ get; set; }
 
         /// <summary>
         /// Expanded information.
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public ExtraInfo ExtraInfo{ get; set; }
 
         /// <summary>
         /// Workflow information.
         /// </summary>
-        [JsonProperty("WorkFlow")]
+        [Newtonsoft.Json.JsonProperty("WorkFlow")]
         public WorkflowInfo WorkFlow{ get; set; }
 
 

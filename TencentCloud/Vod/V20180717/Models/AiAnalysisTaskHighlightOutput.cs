@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskHighlightOutput : AbstractModel
+    public class AiAnalysisTaskHighlightOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intelligent video highlight list.
         /// <font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to HighlightSetFileUrl.
         /// </summary>
-        [JsonProperty("HighlightSet")]
+        [Newtonsoft.Json.JsonProperty("HighlightSet")]
         public MediaAiAnalysisHighlightItem[] HighlightSet{ get; set; }
 
         /// <summary>
         /// URL of the video intelligent highlight segment list file. The file content is in JSON format, and its data structure is consistent with the HighlightSet field. (The file will not be retained permanently and will be deleted after reaching the HighlightSetFileUrlExpireTime time point.)
         /// </summary>
-        [JsonProperty("HighlightSetFileUrl")]
+        [Newtonsoft.Json.JsonProperty("HighlightSetFileUrl")]
         public string HighlightSetFileUrl{ get; set; }
 
         /// <summary>
         /// Expiration time of the video intelligent striking segment list file URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("HighlightSetFileUrlExpireTime")]
+        [Newtonsoft.Json.JsonProperty("HighlightSetFileUrlExpireTime")]
         public string HighlightSetFileUrlExpireTime{ get; set; }
 
 

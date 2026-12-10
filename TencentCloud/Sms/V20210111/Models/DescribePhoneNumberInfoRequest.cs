@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePhoneNumberInfoRequest : AbstractModel
+    public class DescribePhoneNumberInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A parameter used to query mobile numbers in E.164 format (+[country/region code][subscriber number]). Up to 200 mobile numbers can be queried at a time.
         /// Take the number +8613711112222 as an example. “86” is the country code (with a “+” sign in its front) and “13711112222” is the subscriber number.
         /// </summary>
-        [JsonProperty("PhoneNumberSet")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumberSet")]
         public string[] PhoneNumberSet{ get; set; }
 
 

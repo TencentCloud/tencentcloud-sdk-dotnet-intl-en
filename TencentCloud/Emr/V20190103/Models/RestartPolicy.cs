@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartPolicy : AbstractModel
+    public class RestartPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Restart policy name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Policy display name.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Policy description.
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Optional range for the number of nodes restarted in batches.
         /// </summary>
-        [JsonProperty("BatchSizeRange")]
+        [Newtonsoft.Json.JsonProperty("BatchSizeRange")]
         public long?[] BatchSizeRange{ get; set; }
 
         /// <summary>
         /// Whether it is the default policy.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public string IsDefault{ get; set; }
 
 

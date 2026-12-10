@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Certificate : AbstractModel
+    public class Certificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The certificate ID.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// The list of domains bound to the certificate.
         /// </summary>
-        [JsonProperty("DnsNames")]
+        [Newtonsoft.Json.JsonProperty("DnsNames")]
         public string[] DnsNames{ get; set; }
 
         /// <summary>
         /// Root certificate id.
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// Certificate authentication mode: unidirectional one-way authentication, mutual mutual authentication.
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
 

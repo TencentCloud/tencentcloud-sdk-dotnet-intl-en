@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeakFamilyInfo : AbstractModel
+    public class PeakFamilyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model type information.
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public InstanceFamilyTypeConfig InstanceFamily{ get; set; }
 
         /// <summary>
         /// Peak information of basic data.
         /// </summary>
-        [JsonProperty("PeakBaseSet")]
+        [Newtonsoft.Json.JsonProperty("PeakBaseSet")]
         public PeakBase[] PeakBaseSet{ get; set; }
 
 

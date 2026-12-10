@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportUser : AbstractModel
+    public class ImportUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Mobile number
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Email address
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// ID card number
         /// </summary>
-        [JsonProperty("ResidentIdentityCard")]
+        [Newtonsoft.Json.JsonProperty("ResidentIdentityCard")]
         public string ResidentIdentityCard{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Address
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// User group ID
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string[] UserGroup{ get; set; }
 
         /// <summary>
         /// `qqOpenId` on QQ
         /// </summary>
-        [JsonProperty("QqOpenId")]
+        [Newtonsoft.Json.JsonProperty("QqOpenId")]
         public string QqOpenId{ get; set; }
 
         /// <summary>
         /// `qqUnionId` on QQ
         /// </summary>
-        [JsonProperty("QqUnionId")]
+        [Newtonsoft.Json.JsonProperty("QqUnionId")]
         public string QqUnionId{ get; set; }
 
         /// <summary>
         /// `wechatOpenId` on WeChat
         /// </summary>
-        [JsonProperty("WechatOpenId")]
+        [Newtonsoft.Json.JsonProperty("WechatOpenId")]
         public string WechatOpenId{ get; set; }
 
         /// <summary>
         /// `wechatUnionId` on WeChat
         /// </summary>
-        [JsonProperty("WechatUnionId")]
+        [Newtonsoft.Json.JsonProperty("WechatUnionId")]
         public string WechatUnionId{ get; set; }
 
         /// <summary>
         /// `alipayUserId` on Alipay
         /// </summary>
-        [JsonProperty("AlipayUserId")]
+        [Newtonsoft.Json.JsonProperty("AlipayUserId")]
         public string AlipayUserId{ get; set; }
 
         /// <summary>
         /// WeCom user ID.
         /// </summary>
-        [JsonProperty("WeComUserId")]
+        [Newtonsoft.Json.JsonProperty("WeComUserId")]
         public string WeComUserId{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthdate")]
+        [Newtonsoft.Json.JsonProperty("Birthdate")]
         public string Birthdate{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Coordinate
         /// </summary>
-        [JsonProperty("Locale")]
+        [Newtonsoft.Json.JsonProperty("Locale")]
         public string Locale{ get; set; }
 
         /// <summary>
         /// Gender. Valid values: `MALE`, `FEMALE`, `UNKNOWN`.
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// Identity verification method
         /// </summary>
-        [JsonProperty("IdentityVerificationMethod")]
+        [Newtonsoft.Json.JsonProperty("IdentityVerificationMethod")]
         public string IdentityVerificationMethod{ get; set; }
 
         /// <summary>
         /// Whether the identity is verified
         /// </summary>
-        [JsonProperty("IdentityVerified")]
+        [Newtonsoft.Json.JsonProperty("IdentityVerified")]
         public bool? IdentityVerified{ get; set; }
 
         /// <summary>
         /// Job
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public string Job{ get; set; }
 
         /// <summary>
         /// Country/Region
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Time zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Password ciphertext
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Custom attribute
         /// </summary>
-        [JsonProperty("CustomizationAttributes")]
+        [Newtonsoft.Json.JsonProperty("CustomizationAttributes")]
         public MemberMap[] CustomizationAttributes{ get; set; }
 
         /// <summary>
         /// Password salt
         /// </summary>
-        [JsonProperty("Salt")]
+        [Newtonsoft.Json.JsonProperty("Salt")]
         public Salt Salt{ get; set; }
 
         /// <summary>
         /// Password encryption method. Valid values: `SHA1`, `BCRYPT`.
         /// </summary>
-        [JsonProperty("PasswordEncryptTypeEnum")]
+        [Newtonsoft.Json.JsonProperty("PasswordEncryptTypeEnum")]
         public string PasswordEncryptTypeEnum{ get; set; }
 
         /// <summary>
         /// Index field 1
         /// </summary>
-        [JsonProperty("IndexedAttribute1")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute1")]
         public string IndexedAttribute1{ get; set; }
 
         /// <summary>
         /// Index field 2
         /// </summary>
-        [JsonProperty("IndexedAttribute2")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute2")]
         public string IndexedAttribute2{ get; set; }
 
         /// <summary>
         /// Index field 3
         /// </summary>
-        [JsonProperty("IndexedAttribute3")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute3")]
         public string IndexedAttribute3{ get; set; }
 
         /// <summary>
         /// Index field 4
         /// </summary>
-        [JsonProperty("IndexedAttribute4")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute4")]
         public string IndexedAttribute4{ get; set; }
 
         /// <summary>
         /// Index field 5
         /// </summary>
-        [JsonProperty("IndexedAttribute5")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute5")]
         public string IndexedAttribute5{ get; set; }
 
 

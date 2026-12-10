@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCfsRuleRequest : AbstractModel
+    public class UpdateCfsRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("PGroupId")]
+        [Newtonsoft.Json.JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
         /// Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
         /// </summary>
-        [JsonProperty("AuthClientIp")]
+        [Newtonsoft.Json.JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
         /// Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
         /// </summary>
-        [JsonProperty("RWPermission")]
+        [Newtonsoft.Json.JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Cfs.V20190719.Models
         /// root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
         /// no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
         /// </summary>
-        [JsonProperty("UserPermission")]
+        [Newtonsoft.Json.JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
         /// Rule priority. The parameter range is 1-100. "1" indicates the highest and "100" indicates the lowest. The default value is 100.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

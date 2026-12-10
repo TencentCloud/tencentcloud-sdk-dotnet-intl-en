@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageWatermarkInputForUpdate : AbstractModel
+    public class ImageWatermarkInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
         /// </summary>
-        [JsonProperty("ImageContent")]
+        [Newtonsoft.Json.JsonProperty("ImageContent")]
         public string ImageContent{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with %, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10%` means that `Width` is 10% of a video's width.</li>
         /// <li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels. Value range: [8, 4096].</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
         /// <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
         /// <li>repeat: Watermark loops until the video ends.</li>
         /// </summary>
-        [JsonProperty("RepeatType")]
+        [Newtonsoft.Json.JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0: completely opaque.</li>
         /// <li>100: completely transparent.</li>
         /// </summary>
-        [JsonProperty("Transparency")]
+        [Newtonsoft.Json.JsonProperty("Transparency")]
         public long? Transparency{ get; set; }
 
 

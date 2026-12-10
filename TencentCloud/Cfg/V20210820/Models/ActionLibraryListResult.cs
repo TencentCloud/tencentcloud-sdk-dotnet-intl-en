@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionLibraryListResult : AbstractModel
+    public class ActionLibraryListResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Action name
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// Action description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Action type: ["platform" and "custom"]
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Action risk description
         /// </summary>
-        [JsonProperty("RiskDesc")]
+        [Newtonsoft.Json.JsonProperty("RiskDesc")]
         public string RiskDesc{ get; set; }
 
         /// <summary>
         /// Action ID
         /// </summary>
-        [JsonProperty("ActionId")]
+        [Newtonsoft.Json.JsonProperty("ActionId")]
         public ulong? ActionId{ get; set; }
 
         /// <summary>
         /// Action attribute (1: fault; 2: recovery)
         /// </summary>
-        [JsonProperty("AttributeId")]
+        [Newtonsoft.Json.JsonProperty("AttributeId")]
         public ulong? AttributeId{ get; set; }
 
         /// <summary>
         /// ID of the associated action
         /// </summary>
-        [JsonProperty("RelationActionId")]
+        [Newtonsoft.Json.JsonProperty("RelationActionId")]
         public ulong? RelationActionId{ get; set; }
 
         /// <summary>
         /// Operation command
         /// </summary>
-        [JsonProperty("ActionCommand")]
+        [Newtonsoft.Json.JsonProperty("ActionCommand")]
         public string ActionCommand{ get; set; }
 
         /// <summary>
         /// Action type (0: tat; 1: cloud API)
         /// </summary>
-        [JsonProperty("ActionCommandType")]
+        [Newtonsoft.Json.JsonProperty("ActionCommandType")]
         public ulong? ActionCommandType{ get; set; }
 
         /// <summary>
         /// Parameters of the custom action, in JSON string format
         /// </summary>
-        [JsonProperty("ActionContent")]
+        [Newtonsoft.Json.JsonProperty("ActionContent")]
         public string ActionContent{ get; set; }
 
         /// <summary>
         /// Level-2 type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Action description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionDetail")]
+        [Newtonsoft.Json.JsonProperty("ActionDetail")]
         public string ActionDetail{ get; set; }
 
         /// <summary>
         /// Whether to allow usage by the current account
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsAllowed")]
+        [Newtonsoft.Json.JsonProperty("IsAllowed")]
         public bool? IsAllowed{ get; set; }
 
         /// <summary>
         /// Link to best practices
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionBestCase")]
+        [Newtonsoft.Json.JsonProperty("ActionBestCase")]
         public string ActionBestCase{ get; set; }
 
         /// <summary>
         /// Object type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectType")]
+        [Newtonsoft.Json.JsonProperty("ObjectType")]
         public string ObjectType{ get; set; }
 
         /// <summary>
         /// Monitoring metric ID list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricIdList")]
+        [Newtonsoft.Json.JsonProperty("MetricIdList")]
         public ulong?[] MetricIdList{ get; set; }
 
         /// <summary>
         /// Whether the action is new
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsNewAction")]
+        [Newtonsoft.Json.JsonProperty("IsNewAction")]
         public bool? IsNewAction{ get; set; }
 
 

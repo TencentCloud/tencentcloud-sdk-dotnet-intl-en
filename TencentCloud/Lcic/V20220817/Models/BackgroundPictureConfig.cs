@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackgroundPictureConfig : AbstractModel
+    public class BackgroundPictureConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The URL of the background image.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

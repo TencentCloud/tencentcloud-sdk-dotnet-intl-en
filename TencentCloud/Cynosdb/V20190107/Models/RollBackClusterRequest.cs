@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollBackClusterRequest : AbstractModel
+    public class RollBackClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
         /// </summary>
-        [JsonProperty("RollbackStrategy")]
+        [Newtonsoft.Json.JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
         /// Backup file ID.
         /// Required when the rollback policy is rollback by backup file.
         /// </summary>
-        [JsonProperty("RollbackId")]
+        [Newtonsoft.Json.JsonProperty("RollbackId")]
         public ulong? RollbackId{ get; set; }
 
         /// <summary>
         /// Expected restore time.
         /// Required if the rollback policy is timeRollback for rollback by time point.
         /// </summary>
-        [JsonProperty("ExpectTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectTime")]
         public string ExpectTime{ get; set; }
 
         /// <summary>
         /// Expected threshold (abandoned)
         /// </summary>
-        [JsonProperty("ExpectTimeThresh")]
+        [Newtonsoft.Json.JsonProperty("ExpectTimeThresh")]
         public ulong? ExpectTimeThresh{ get; set; }
 
         /// <summary>
         /// Database list for rollback
         /// </summary>
-        [JsonProperty("RollbackDatabases")]
+        [Newtonsoft.Json.JsonProperty("RollbackDatabases")]
         public RollbackDatabase[] RollbackDatabases{ get; set; }
 
         /// <summary>
         /// List of rollback database tables
         /// </summary>
-        [JsonProperty("RollbackTables")]
+        [Newtonsoft.Json.JsonProperty("RollbackTables")]
         public RollbackTable[] RollbackTables{ get; set; }
 
         /// <summary>
         /// Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
         /// </summary>
-        [JsonProperty("RollbackMode")]
+        [Newtonsoft.Json.JsonProperty("RollbackMode")]
         public string RollbackMode{ get; set; }
 
         /// <summary>
         /// Safe id
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
 

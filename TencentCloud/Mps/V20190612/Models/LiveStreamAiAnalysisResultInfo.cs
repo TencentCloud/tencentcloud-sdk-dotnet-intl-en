@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiAnalysisResultInfo : AbstractModel
+    public class LiveStreamAiAnalysisResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Live streaming highlight.</li>
         /// <li>Live streaming summary.</li>
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public LiveStreamAiAnalysisResultItem[] ResultSet{ get; set; }
 
 

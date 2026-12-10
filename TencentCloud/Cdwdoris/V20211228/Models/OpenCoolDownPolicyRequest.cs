@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenCoolDownPolicyRequest : AbstractModel
+    public class OpenCoolDownPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// DB name
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Operation type
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// Separate with commas. The DB name is required, for example, db1.tb1,db1.tb2,db2.tb1.
         /// </summary>
-        [JsonProperty("BatchOpenCoolDownTables")]
+        [Newtonsoft.Json.JsonProperty("BatchOpenCoolDownTables")]
         public string BatchOpenCoolDownTables{ get; set; }
 
         /// <summary>
         /// Policy name required for binding
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Separate with commas, for example, p1,p2,p3.
         /// </summary>
-        [JsonProperty("BatchOpenCoolDownPartitions")]
+        [Newtonsoft.Json.JsonProperty("BatchOpenCoolDownPartitions")]
         public string BatchOpenCoolDownPartitions{ get; set; }
 
 

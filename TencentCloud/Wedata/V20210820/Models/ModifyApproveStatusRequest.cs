@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApproveStatusRequest : AbstractModel
+    public class ModifyApproveStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval Form IDs
         /// </summary>
-        [JsonProperty("ApproveIds")]
+        [Newtonsoft.Json.JsonProperty("ApproveIds")]
         public string[] ApproveIds{ get; set; }
 
         /// <summary>
         /// Approval Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

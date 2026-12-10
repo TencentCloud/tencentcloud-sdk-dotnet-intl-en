@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Stat : AbstractModel
+    public class Stat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// X-axis: time zone; return three interval ranges of "minute/hour/day" according to the granularity of the query condition.
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public string X{ get; set; }
 
         /// <summary>
         /// Y-axis: statistical values in this time period, such as token consumption, call count, or usage information.
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
 

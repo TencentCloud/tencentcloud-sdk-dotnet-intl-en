@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordPlanBaseInfo : AbstractModel
+    public class RecordPlanBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud migration plan ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Cloud migration plan name
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Cloud template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Cloud migration plan description
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Stream type. default: default stream type of the device. main: main stream. sub: substream. Other stream types can be customized based on the device capacity.
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public string StreamType{ get; set; }
 
         /// <summary>
         /// Cloud file lifecycle
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public LifeCycleData LifeCycle{ get; set; }
 
         /// <summary>
         /// Recording schedule status. 1: In normal use. 0: Deleting, cannot be used.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Total number of channels
         /// </summary>
-        [JsonProperty("ChannelCount")]
+        [Newtonsoft.Json.JsonProperty("ChannelCount")]
         public long? ChannelCount{ get; set; }
 
         /// <summary>
         /// Video recording supplement mode (0: not enabled, 1: enabled)
         /// </summary>
-        [JsonProperty("RepairMode")]
+        [Newtonsoft.Json.JsonProperty("RepairMode")]
         public long? RepairMode{ get; set; }
 
 

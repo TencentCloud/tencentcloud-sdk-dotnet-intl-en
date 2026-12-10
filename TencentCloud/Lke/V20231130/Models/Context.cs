@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Context : AbstractModel
+    public class Context : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message record ID.
         /// </summary>
-        [JsonProperty("RecordBizId")]
+        [Newtonsoft.Json.JsonProperty("RecordBizId")]
         public string RecordBizId{ get; set; }
 
         /// <summary>
         /// Whether it is a user.
         /// </summary>
-        [JsonProperty("IsVisitor")]
+        [Newtonsoft.Json.JsonProperty("IsVisitor")]
         public bool? IsVisitor{ get; set; }
 
         /// <summary>
         /// Nickname.
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Avatar.
         /// </summary>
-        [JsonProperty("Avatar")]
+        [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
         /// <summary>
         /// Message content.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Document information.
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public MsgFileInfo[] FileInfos{ get; set; }
 
         /// <summary>
         /// Response method, 15: clarification confirmation response.
         /// </summary>
-        [JsonProperty("ReplyMethod")]
+        [Newtonsoft.Json.JsonProperty("ReplyMethod")]
         public ulong? ReplyMethod{ get; set; }
 
 

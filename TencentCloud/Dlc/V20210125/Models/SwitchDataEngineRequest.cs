@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchDataEngineRequest : AbstractModel
+    public class SwitchDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the primary cluster.
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Whether to start the standby cluster.
         /// </summary>
-        [JsonProperty("StartStandbyCluster")]
+        [Newtonsoft.Json.JsonProperty("StartStandbyCluster")]
         public bool? StartStandbyCluster{ get; set; }
 
 

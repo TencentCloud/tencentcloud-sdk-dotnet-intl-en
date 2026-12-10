@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAndPublishNetworkFirewallPolicyYamlDetailRequest : AbstractModel
+    public class UpdateAndPublishNetworkFirewallPolicyYamlDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Base64-encoded NetworkPolicy YAML string
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
         /// <summary>
         /// Policy description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

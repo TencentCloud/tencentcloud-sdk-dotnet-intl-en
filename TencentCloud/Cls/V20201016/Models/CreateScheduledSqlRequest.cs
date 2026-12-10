@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateScheduledSqlRequest : AbstractModel
+    public class CreateScheduledSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Source log topic ID - Obtain the log topic ID by <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">searching the log topic list</a>.</p>
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
         /// <summary>
         /// <p>Task name, 0-255 characters</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Task start status. 1: Enabled, 2: Disabled</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>Target log topic for scheduled SQL analysis</p>
         /// </summary>
-        [JsonProperty("DstResource")]
+        [Newtonsoft.Json.JsonProperty("DstResource")]
         public ScheduledSqlResouceInfo DstResource{ get; set; }
 
         /// <summary>
         /// <p>Query statement</p>
         /// </summary>
-        [JsonProperty("ScheduledSqlContent")]
+        [Newtonsoft.Json.JsonProperty("ScheduledSqlContent")]
         public string ScheduledSqlContent{ get; set; }
 
         /// <summary>
         /// <p>Schedule start time, Unix timestamp, in milliseconds</p>
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public ulong? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// <p>Schedule Type: 1 Continuous Running 2 Specified Time Range</p>
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public long? ProcessType{ get; set; }
 
         /// <summary>
         /// <p>Scheduling Interval (Minutes), 1-1440 minutes</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>Time window for a single query. If your target topic is a metric topic, it is recommended that the size of this parameter not exceed 30 minutes, otherwise, metric conversion may fail.</p>
         /// </summary>
-        [JsonProperty("ProcessTimeWindow")]
+        [Newtonsoft.Json.JsonProperty("ProcessTimeWindow")]
         public string ProcessTimeWindow{ get; set; }
 
         /// <summary>
         /// <p>Execution delay (seconds), 0-120 seconds, default 60 seconds</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>Regional information of the source topicId. For supported regions, see the <a href="https://www.tencentcloud.com/document/api/614/56474?from_cn_redirect=1#.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8">region list</a> document.</p>
         /// </summary>
-        [JsonProperty("SrcTopicRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicRegion")]
         public string SrcTopicRegion{ get; set; }
 
         /// <summary>
         /// <p>Scheduling Time Unit</p><p>Value ranges from 1 to 2</p><p>Default value: 1</p><p>The default value is 1 (minute), and the additional value is 2 (second).</p>
         /// </summary>
-        [JsonProperty("ProcessPeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriodUnit")]
         public long? ProcessPeriodUnit{ get; set; }
 
         /// <summary>
         /// <p>Schedule End Time, required when ProcessType=2, Unix timestamp, in milliseconds</p>
         /// </summary>
-        [JsonProperty("ProcessEndTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessEndTime")]
         public ulong? ProcessEndTime{ get; set; }
 
         /// <summary>
         /// <p>Query syntax rules. Default value: 0. 0: Lucene syntax, 1: CQL syntax</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable delivery service log. 1: Disabled, 2: Enabled.</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>Full-text search tag. 1: Off, 2: On. Default: 1</p>
         /// </summary>
-        [JsonProperty("FullQuery")]
+        [Newtonsoft.Json.JsonProperty("FullQuery")]
         public ulong? FullQuery{ get; set; }
 
 

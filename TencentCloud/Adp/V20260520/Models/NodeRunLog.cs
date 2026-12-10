@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunLog : AbstractModel
+    public class NodeRunLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Logs of node.</p>
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// <p>URLs of the complete content of logs of node (has a value only when the Log content exceeds the limit)</p>
         /// </summary>
-        [JsonProperty("LogRef")]
+        [Newtonsoft.Json.JsonProperty("LogRef")]
         public string LogRef{ get; set; }
 
 

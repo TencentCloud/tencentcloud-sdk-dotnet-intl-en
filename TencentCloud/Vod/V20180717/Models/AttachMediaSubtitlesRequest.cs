@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachMediaSubtitlesRequest : AbstractModel
+    public class AttachMediaSubtitlesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a media file.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Attach: Associate subtitles.</li>
         /// <li>Detach: remove associated subtitles.</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// [Adaptive bitrate streaming template ID](https://www.tencentcloud.com/document/product/266/34071?from_cn_redirect=1#zsy).
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingDefinition")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingDefinition")]
         public ulong? AdaptiveDynamicStreamingDefinition{ get; set; }
 
         /// <summary>
         /// Unique identifier of the subtitle.
         /// </summary>
-        [JsonProperty("SubtitleIds")]
+        [Newtonsoft.Json.JsonProperty("SubtitleIds")]
         public string[] SubtitleIds{ get; set; }
 
         /// <summary>
         /// Unique identifier for default subtitle. If not specified, no default subtitle is set.
         /// </summary>
-        [JsonProperty("DefaultSubtitleId")]
+        [Newtonsoft.Json.JsonProperty("DefaultSubtitleId")]
         public string DefaultSubtitleId{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD from December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

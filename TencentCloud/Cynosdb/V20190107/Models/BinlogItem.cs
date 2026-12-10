@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogItem : AbstractModel
+    public class BinlogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Binlog file name</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>File size, unit: byte</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// <p>Earliest transaction time</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Latest transaction time</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>Binlog file ID</p>
         /// </summary>
-        [JsonProperty("BinlogId")]
+        [Newtonsoft.Json.JsonProperty("BinlogId")]
         public long? BinlogId{ get; set; }
 
         /// <summary>
         /// <p>Cross-region of binlog</p>
         /// </summary>
-        [JsonProperty("CrossRegions")]
+        [Newtonsoft.Json.JsonProperty("CrossRegions")]
         public string[] CrossRegions{ get; set; }
 
         /// <summary>
         /// <p>Backup delivery status</p>
         /// </summary>
-        [JsonProperty("CopyStatus")]
+        [Newtonsoft.Json.JsonProperty("CopyStatus")]
         public string CopyStatus{ get; set; }
 
         /// <summary>
         /// <p>Safe information.</p>
         /// </summary>
-        [JsonProperty("VaultInfos")]
+        [Newtonsoft.Json.JsonProperty("VaultInfos")]
         public VaultInfo[] VaultInfos{ get; set; }
 
         /// <summary>
         /// <p>Encryption key</p>
         /// </summary>
-        [JsonProperty("EncryptKeyId")]
+        [Newtonsoft.Json.JsonProperty("EncryptKeyId")]
         public string EncryptKeyId{ get; set; }
 
         /// <summary>
         /// <p>Key region for encryption</p>
         /// </summary>
-        [JsonProperty("EncryptRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptRegion")]
         public string EncryptRegion{ get; set; }
 
         /// <summary>
         /// <p>Geographical distribution information of backups</p>
         /// </summary>
-        [JsonProperty("ExistRegions")]
+        [Newtonsoft.Json.JsonProperty("ExistRegions")]
         public BinlogRegionInfo[] ExistRegions{ get; set; }
 
 

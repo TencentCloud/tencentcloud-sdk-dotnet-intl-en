@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompliancePeriodTask : AbstractModel
+    public class CompliancePeriodTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduled task ID
         /// </summary>
-        [JsonProperty("PeriodTaskId")]
+        [Newtonsoft.Json.JsonProperty("PeriodTaskId")]
         public ulong? PeriodTaskId{ get; set; }
 
         /// <summary>
@@ -37,31 +35,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `ASSET_HOST`: Server.
         /// `ASSET_K8S`: K8s asset.
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Last trigger time
         /// </summary>
-        [JsonProperty("LastTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerTime")]
         public string LastTriggerTime{ get; set; }
 
         /// <summary>
         /// Total number of check items
         /// </summary>
-        [JsonProperty("TotalPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPolicyItemCount")]
         public ulong? TotalPolicyItemCount{ get; set; }
 
         /// <summary>
         /// Cycle settings
         /// </summary>
-        [JsonProperty("PeriodRule")]
+        [Newtonsoft.Json.JsonProperty("PeriodRule")]
         public CompliancePeriodTaskRule PeriodRule{ get; set; }
 
         /// <summary>
         /// List of compliance standards
         /// </summary>
-        [JsonProperty("BenchmarkStandardSet")]
+        [Newtonsoft.Json.JsonProperty("BenchmarkStandardSet")]
         public ComplianceBenchmarkStandard[] BenchmarkStandardSet{ get; set; }
 
 

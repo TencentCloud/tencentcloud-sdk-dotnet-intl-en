@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotificationFatigue : AbstractModel
+    public class NotificationFatigue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of alarms.
         /// </summary>
-        [JsonProperty("NotifyCount")]
+        [Newtonsoft.Json.JsonProperty("NotifyCount")]
         public ulong? NotifyCount{ get; set; }
 
         /// <summary>
         /// Alarm interval, in minutes.
         /// </summary>
-        [JsonProperty("NotifyInterval")]
+        [Newtonsoft.Json.JsonProperty("NotifyInterval")]
         public ulong? NotifyInterval{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// [{DaysOfWeek: [1, 2], StartTime: "00:00:00", EndTime: "09:00:00"}]	
         /// Specifies notification muting from 00:00 to 09:00 every monday and tuesday.
         /// </summary>
-        [JsonProperty("QuietIntervals")]
+        [Newtonsoft.Json.JsonProperty("QuietIntervals")]
         public AlarmQuietInterval[] QuietIntervals{ get; set; }
 
 

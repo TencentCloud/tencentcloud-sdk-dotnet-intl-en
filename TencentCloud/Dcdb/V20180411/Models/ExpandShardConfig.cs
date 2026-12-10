@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpandShardConfig : AbstractModel
+    public class ExpandShardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shard IDs in array
         /// </summary>
-        [JsonProperty("ShardInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceIds")]
         public string[] ShardInstanceIds{ get; set; }
 
         /// <summary>
         /// Shard memory capacity in GB
         /// </summary>
-        [JsonProperty("ShardMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardMemory")]
         public long? ShardMemory{ get; set; }
 
         /// <summary>
         /// Shard storage capacity in GB
         /// </summary>
-        [JsonProperty("ShardStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardStorage")]
         public long? ShardStorage{ get; set; }
 
         /// <summary>
         /// Number of shard nodes
         /// </summary>
-        [JsonProperty("ShardNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeCount")]
         public long? ShardNodeCount{ get; set; }
 
 

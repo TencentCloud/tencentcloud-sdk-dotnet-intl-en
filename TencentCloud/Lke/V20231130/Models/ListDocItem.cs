@@ -17,216 +17,214 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDocItem : AbstractModel
+    public class ListDocItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
         /// <summary>
         /// File name.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// The new document name after renaming. This name remains until the document is published after the renaming submission.
         /// </summary>
-        [JsonProperty("NewName")]
+        [Newtonsoft.Json.JsonProperty("NewName")]
         public string NewName{ get; set; }
 
         /// <summary>
         /// File type.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// COS path.
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Document status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Document status description.
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Reason.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Whether to refer to an answer.
         /// </summary>
-        [JsonProperty("IsRefer")]
+        [Newtonsoft.Json.JsonProperty("IsRefer")]
         public bool? IsRefer{ get; set; }
 
         /// <summary>
         /// Quantity of Q&A pairs.
         /// </summary>
-        [JsonProperty("QaNum")]
+        [Newtonsoft.Json.JsonProperty("QaNum")]
         public long? QaNum{ get; set; }
 
         /// <summary>
         /// Whether it has been deleted.
         /// </summary>
-        [JsonProperty("IsDeleted")]
+        [Newtonsoft.Json.JsonProperty("IsDeleted")]
         public bool? IsDeleted{ get; set; }
 
         /// <summary>
         /// Document source.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// Document source description.
         /// </summary>
-        [JsonProperty("SourceDesc")]
+        [Newtonsoft.Json.JsonProperty("SourceDesc")]
         public string SourceDesc{ get; set; }
 
         /// <summary>
         /// Whether regeneration is allowed.
         /// </summary>
-        [JsonProperty("IsAllowRestart")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRestart")]
         public bool? IsAllowRestart{ get; set; }
 
         /// <summary>
         /// Whether the Q&A has been deleted.
         /// </summary>
-        [JsonProperty("IsDeletedQa")]
+        [Newtonsoft.Json.JsonProperty("IsDeletedQa")]
         public bool? IsDeletedQa{ get; set; }
 
         /// <summary>
         /// Whether the Q&A is being generated.
         /// </summary>
-        [JsonProperty("IsCreatingQa")]
+        [Newtonsoft.Json.JsonProperty("IsCreatingQa")]
         public bool? IsCreatingQa{ get; set; }
 
         /// <summary>
         /// Whether deletion is allowed.
         /// </summary>
-        [JsonProperty("IsAllowDelete")]
+        [Newtonsoft.Json.JsonProperty("IsAllowDelete")]
         public bool? IsAllowDelete{ get; set; }
 
         /// <summary>
         /// Whether to allow operation reference switch.
         /// </summary>
-        [JsonProperty("IsAllowRefer")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRefer")]
         public bool? IsAllowRefer{ get; set; }
 
         /// <summary>
         /// Whether Q&A has been generated.
         /// </summary>
-        [JsonProperty("IsCreatedQa")]
+        [Newtonsoft.Json.JsonProperty("IsCreatedQa")]
         public bool? IsCreatedQa{ get; set; }
 
         /// <summary>
         /// Document character count.
         /// </summary>
-        [JsonProperty("DocCharSize")]
+        [Newtonsoft.Json.JsonProperty("DocCharSize")]
         public string DocCharSize{ get; set; }
 
         /// <summary>
         /// Applicable range of attribute label.
         /// </summary>
-        [JsonProperty("AttrRange")]
+        [Newtonsoft.Json.JsonProperty("AttrRange")]
         public ulong? AttrRange{ get; set; }
 
         /// <summary>
         /// Attribute label.
         /// </summary>
-        [JsonProperty("AttrLabels")]
+        [Newtonsoft.Json.JsonProperty("AttrLabels")]
         public AttrLabel[] AttrLabels{ get; set; }
 
         /// <summary>
         /// Whether editing is allowed.
         /// </summary>
-        [JsonProperty("IsAllowEdit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowEdit")]
         public bool? IsAllowEdit{ get; set; }
 
         /// <summary>
         /// External reference URL type, 0: system URL; 1: custom URL.
         /// When the value is 1, the WebUrl field cannot be empty; otherwise, it will not take effect.
         /// </summary>
-        [JsonProperty("ReferUrlType")]
+        [Newtonsoft.Json.JsonProperty("ReferUrlType")]
         public ulong? ReferUrlType{ get; set; }
 
         /// <summary>
         /// Web page URL (or custom URL) .
         /// </summary>
-        [JsonProperty("WebUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }
 
         /// <summary>
         /// Effective start time, unix timestamp.
         /// </summary>
-        [JsonProperty("ExpireStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireStart")]
         public string ExpireStart{ get; set; }
 
         /// <summary>
         /// Effective end time, unix timestamp. 0 indicates permanent validity.
         /// </summary>
-        [JsonProperty("ExpireEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireEnd")]
         public string ExpireEnd{ get; set; }
 
         /// <summary>
         /// Whether retries are allowed, 0: no, 1: yes.
         /// </summary>
-        [JsonProperty("IsAllowRetry")]
+        [Newtonsoft.Json.JsonProperty("IsAllowRetry")]
         public bool? IsAllowRetry{ get; set; }
 
         /// <summary>
         /// 0: document comparison processing; 1: Q&A generation from document.
         /// </summary>
-        [JsonProperty("Processing")]
+        [Newtonsoft.Json.JsonProperty("Processing")]
         public long?[] Processing{ get; set; }
 
         /// <summary>
         /// Time when the document was created and stored into the database.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// ID of the document's category.
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
         /// <summary>
         /// User-defined ID of the document.
         /// </summary>
-        [JsonProperty("CustomerKnowledgeId")]
+        [Newtonsoft.Json.JsonProperty("CustomerKnowledgeId")]
         public string CustomerKnowledgeId{ get; set; }
 
         /// <summary>
         /// Attribute label of the document. 0: Do not perform external user permission verification.
         /// </summary>
-        [JsonProperty("AttributeFlags")]
+        [Newtonsoft.Json.JsonProperty("AttributeFlags")]
         public ulong?[] AttributeFlags{ get; set; }
 
 

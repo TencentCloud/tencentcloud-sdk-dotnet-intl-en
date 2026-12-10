@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApiKeyRequest : AbstractModel
+    public class CreateApiKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom key name.
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// Key type. Valid values: auto, manual (custom key). Default value: auto.
         /// </summary>
-        [JsonProperty("AccessKeyType")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyType")]
         public string AccessKeyType{ get; set; }
 
         /// <summary>
         /// Custom key ID, which is required if `AccessKeyType` is `manual`. It can contain 5-50 letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("AccessKeyId")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyId")]
         public string AccessKeyId{ get; set; }
 
         /// <summary>
         /// Custom key, which is required if `AccessKeyType` is `manual`. It can contain 10-50 letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("AccessKeySecret")]
+        [Newtonsoft.Json.JsonProperty("AccessKeySecret")]
         public string AccessKeySecret{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

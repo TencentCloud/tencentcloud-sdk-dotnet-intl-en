@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGroupInfoRequest : AbstractModel
+    public class DescribeGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka cluster instance Id. obtain through the API [DescribeInstances](https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Kafka group list. obtain through the API [DescribeConsumerGroup](https://www.tencentcloud.com/document/product/597/40841?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("GroupList")]
+        [Newtonsoft.Json.JsonProperty("GroupList")]
         public string[] GroupList{ get; set; }
 
 

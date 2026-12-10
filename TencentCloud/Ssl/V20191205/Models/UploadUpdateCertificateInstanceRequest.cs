@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadUpdateCertificateInstanceRequest : AbstractModel
+    public class UploadUpdateCertificateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Old Certificate ID for One-Click Update. Query the tencent cloud resources bound to this certificate ID and use the new certificate to update these resources.
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// Resource type that needs to be deployed, parameter value (lowercase): clb.
         /// </summary>
-        [JsonProperty("ResourceTypes")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypes")]
         public string[] ResourceTypes{ get; set; }
 
         /// <summary>
         /// Public key certificate.
         /// </summary>
-        [JsonProperty("CertificatePublicKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePublicKey")]
         public string CertificatePublicKey{ get; set; }
 
         /// <summary>
         /// Private key certificate.
         /// </summary>
-        [JsonProperty("CertificatePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePrivateKey")]
         public string CertificatePrivateKey{ get; set; }
 
         /// <summary>
         /// The list of regions where cloud resources need to be deployed. The cloud resource type supported in the region is required. Value: clb.
         /// </summary>
-        [JsonProperty("ResourceTypesRegions")]
+        [Newtonsoft.Json.JsonProperty("ResourceTypesRegions")]
         public ResourceTypeRegions[] ResourceTypesRegions{ get; set; }
 
 

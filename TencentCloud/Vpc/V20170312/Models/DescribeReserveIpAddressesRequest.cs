@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReserveIpAddressesRequest : AbstractModel
+    public class DescribeReserveIpAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of unique IDs of reserved private IP addresses.
         /// </summary>
-        [JsonProperty("ReserveIpIds")]
+        [Newtonsoft.Json.JsonProperty("ReserveIpIds")]
         public string[] ReserveIpIds{ get; set; }
 
         /// <summary>
@@ -44,19 +42,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// tag-key - String - (Filter criteria) Tag key.
         /// tag:tag-key - String - (Filter criteria) Tag key-value pair. Replace tag-key with the specific tag key.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of request objects.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

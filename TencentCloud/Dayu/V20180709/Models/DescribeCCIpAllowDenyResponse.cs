@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCIpAllowDenyResponse : AbstractModel
+    public class DescribeCCIpAllowDenyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field has been replaced by `RecordList` and should not be used
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public KeyValue[] Data{ get; set; }
 
         /// <summary>
         /// Number of records
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// If "Key":"type", "Value" can be `white` (allowlist) or `black` (blocklist).
         /// If "Key":"protocol", "Value": CC protection protocol (HTTP or HTTPS);
         /// </summary>
-        [JsonProperty("RecordList")]
+        [Newtonsoft.Json.JsonProperty("RecordList")]
         public KeyValueRecord[] RecordList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

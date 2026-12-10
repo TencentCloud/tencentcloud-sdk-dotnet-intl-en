@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataEnginePythonSparkImagesRequest : AbstractModel
+    public class DescribeDataEnginePythonSparkImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the minor version of the cluster image
         /// </summary>
-        [JsonProperty("ChildImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ChildImageVersionId")]
         public string ChildImageVersionId{ get; set; }
 
 

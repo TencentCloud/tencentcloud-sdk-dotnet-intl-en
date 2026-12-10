@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySparkAppRequest : AbstractModel
+    public class ModifySparkAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Spark job name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The Spark job type. Valid values: `1` for Spark JAR job and `2` for Spark streaming job.
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public long? AppType{ get; set; }
 
         /// <summary>
         /// The data engine executing the Spark job.
         /// </summary>
-        [JsonProperty("DataEngine")]
+        [Newtonsoft.Json.JsonProperty("DataEngine")]
         public string DataEngine{ get; set; }
 
         /// <summary>
         /// The path of the Spark job package.
         /// </summary>
-        [JsonProperty("AppFile")]
+        [Newtonsoft.Json.JsonProperty("AppFile")]
         public string AppFile{ get; set; }
 
         /// <summary>
         /// The data access policy (CAM role arn).
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public long? RoleArn{ get; set; }
 
         /// <summary>
         /// The driver size. Valid values: `small` (default, 1 CU), `medium` (2 CUs), `large` (4 CUs), and `xlarge` (8 CUs).
         /// </summary>
-        [JsonProperty("AppDriverSize")]
+        [Newtonsoft.Json.JsonProperty("AppDriverSize")]
         public string AppDriverSize{ get; set; }
 
         /// <summary>
         /// The executor size. Valid values: `small` (default, 1 CU), `medium` (2 CUs), `large` (4 CUs), and `xlarge` (8 CUs).
         /// </summary>
-        [JsonProperty("AppExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorSize")]
         public string AppExecutorSize{ get; set; }
 
         /// <summary>
         /// Number of Spark job executors
         /// </summary>
-        [JsonProperty("AppExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorNums")]
         public long? AppExecutorNums{ get; set; }
 
         /// <summary>
         /// The Spark job ID.
         /// </summary>
-        [JsonProperty("SparkAppId")]
+        [Newtonsoft.Json.JsonProperty("SparkAppId")]
         public string SparkAppId{ get; set; }
 
         /// <summary>
         /// This field has been disused. Use the `Datasource` field instead.
         /// </summary>
-        [JsonProperty("Eni")]
+        [Newtonsoft.Json.JsonProperty("Eni")]
         public string Eni{ get; set; }
 
         /// <summary>
         /// The source of the Spark job package. Valid values: `cos` for COS and `lakefs` for the local system (for use in the console, but this method does not support direct API calls).
         /// </summary>
-        [JsonProperty("IsLocal")]
+        [Newtonsoft.Json.JsonProperty("IsLocal")]
         public string IsLocal{ get; set; }
 
         /// <summary>
         /// The main class of the Spark job.
         /// </summary>
-        [JsonProperty("MainClass")]
+        [Newtonsoft.Json.JsonProperty("MainClass")]
         public string MainClass{ get; set; }
 
         /// <summary>
         /// Spark configurations separated by line break
         /// </summary>
-        [JsonProperty("AppConf")]
+        [Newtonsoft.Json.JsonProperty("AppConf")]
         public string AppConf{ get; set; }
 
         /// <summary>
         /// The source of the dependency JAR packages of the Spark job. Valid values: `cos` for COS and `lakefs` for the local system (for use in the console, but this method does not support direct API calls).
         /// </summary>
-        [JsonProperty("IsLocalJars")]
+        [Newtonsoft.Json.JsonProperty("IsLocalJars")]
         public string IsLocalJars{ get; set; }
 
         /// <summary>
         /// The dependency JAR packages of the Spark JAR job (JAR packages), separated by comma.
         /// </summary>
-        [JsonProperty("AppJars")]
+        [Newtonsoft.Json.JsonProperty("AppJars")]
         public string AppJars{ get; set; }
 
         /// <summary>
         /// The source of the dependency files of the Spark job. Valid values: `cos` for COS and `lakefs` for the local system (for use in the console, but this method does not support direct API calls).
         /// </summary>
-        [JsonProperty("IsLocalFiles")]
+        [Newtonsoft.Json.JsonProperty("IsLocalFiles")]
         public string IsLocalFiles{ get; set; }
 
         /// <summary>
         /// The dependency files of the Spark job (files other than JAR and ZIP packages), separated by comma.
         /// </summary>
-        [JsonProperty("AppFiles")]
+        [Newtonsoft.Json.JsonProperty("AppFiles")]
         public string AppFiles{ get; set; }
 
         /// <summary>
         /// The source of the PySpark dependencies. Valid values: `cos` for COS and `lakefs` for the local system (for use in the console, but this method does not support direct API calls).
         /// </summary>
-        [JsonProperty("IsLocalPythonFiles")]
+        [Newtonsoft.Json.JsonProperty("IsLocalPythonFiles")]
         public string IsLocalPythonFiles{ get; set; }
 
         /// <summary>
         /// The PySpark dependencies (Python files), separated by comma, with .py, .zip, and .egg formats supported.
         /// </summary>
-        [JsonProperty("AppPythonFiles")]
+        [Newtonsoft.Json.JsonProperty("AppPythonFiles")]
         public string AppPythonFiles{ get; set; }
 
         /// <summary>
         /// The input parameters of the Spark job, separated by comma.
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
         /// <summary>
         /// The maximum number of retries, valid for Spark streaming tasks only.
         /// </summary>
-        [JsonProperty("MaxRetries")]
+        [Newtonsoft.Json.JsonProperty("MaxRetries")]
         public long? MaxRetries{ get; set; }
 
         /// <summary>
         /// Data source name
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public string DataSource{ get; set; }
 
         /// <summary>
         /// The source of the dependency archives of the Spark job. Valid values: `cos` for COS and `lakefs` for the local system (for use in the console, but this method does not support direct API calls).
         /// </summary>
-        [JsonProperty("IsLocalArchives")]
+        [Newtonsoft.Json.JsonProperty("IsLocalArchives")]
         public string IsLocalArchives{ get; set; }
 
         /// <summary>
         /// The dependency archives of the Spark job, separated by comma, with tar.gz, .tgz, and .tar formats supported.
         /// </summary>
-        [JsonProperty("AppArchives")]
+        [Newtonsoft.Json.JsonProperty("AppArchives")]
         public string AppArchives{ get; set; }
 
         /// <summary>
         /// The Spark image version.
         /// </summary>
-        [JsonProperty("SparkImage")]
+        [Newtonsoft.Json.JsonProperty("SparkImage")]
         public string SparkImage{ get; set; }
 
         /// <summary>
         /// The Spark image version name.
         /// </summary>
-        [JsonProperty("SparkImageVersion")]
+        [Newtonsoft.Json.JsonProperty("SparkImageVersion")]
         public string SparkImageVersion{ get; set; }
 
         /// <summary>
         /// The specified executor count (max), which defaults to 1. This parameter applies if the "Dynamic" mode is selected. If the "Dynamic" mode is not selected, the executor count is equal to `AppExecutorNums`.
         /// </summary>
-        [JsonProperty("AppExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorMaxNumbers")]
         public long? AppExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// The associated Data Lake Compute query script.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Whether to inherit the task resource configuration from the cluster configuration template. Valid values: `0` (default): No; `1`: Yes.
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public ulong? IsInherit{ get; set; }
 
         /// <summary>
         /// Whether to run the task with the session SQLs. Valid values: `false` for no and `true` for yes.
         /// </summary>
-        [JsonProperty("IsSessionStarted")]
+        [Newtonsoft.Json.JsonProperty("IsSessionStarted")]
         public bool? IsSessionStarted{ get; set; }
 
 

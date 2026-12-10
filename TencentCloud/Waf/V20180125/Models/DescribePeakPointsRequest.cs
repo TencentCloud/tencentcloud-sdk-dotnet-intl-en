@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePeakPointsRequest : AbstractModel
+    public class DescribePeakPointsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query start time
         /// </summary>
-        [JsonProperty("FromTime")]
+        [Newtonsoft.Json.JsonProperty("FromTime")]
         public string FromTime{ get; set; }
 
         /// <summary>
         /// Query End Time
         /// </summary>
-        [JsonProperty("ToTime")]
+        [Newtonsoft.Json.JsonProperty("ToTime")]
         public string ToTime{ get; set; }
 
         /// <summary>
         /// The domain to query, leave this parameter blank if querying data for all domains
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Only two values are valid: sparta-waf, clb-waf. No filtering if not input.
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// WAF instance ID. No filter will be carried out if it is not input.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// http_status: status code trend chart
         /// wx_access: trend chart of peak WeChat mini program QPS
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
 

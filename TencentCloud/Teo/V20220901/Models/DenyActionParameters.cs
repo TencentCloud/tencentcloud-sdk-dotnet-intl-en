@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DenyActionParameters : AbstractModel
+    public class DenyActionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// After enabled, the client IP that triggers the rule will be continuously blocked. When this option is enabled, the BlockIpDuration parameter must be specified simultaneously.
         /// Note: This option cannot intersect with ReturnCustomPage or Stall.
         /// </summary>
-        [JsonProperty("BlockIp")]
+        [Newtonsoft.Json.JsonProperty("BlockIp")]
         public string BlockIp{ get; set; }
 
         /// <summary>
         /// IP ban duration when BlockIP is on.
         /// </summary>
-        [JsonProperty("BlockIpDuration")]
+        [Newtonsoft.Json.JsonProperty("BlockIpDuration")]
         public string BlockIpDuration{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// Enabled. Use custom page content to intercept (respond to) requests. When this option is enabled, you must specify the ResponseCode and ErrorPageId parameters simultaneously.
         /// Note: This option cannot intersect with BlockIp or Stall.
         /// </summary>
-        [JsonProperty("ReturnCustomPage")]
+        [Newtonsoft.Json.JsonProperty("ReturnCustomPage")]
         public string ReturnCustomPage{ get; set; }
 
         /// <summary>
         /// Status code of the custom page.
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public string ResponseCode{ get; set; }
 
         /// <summary>
         /// PageId of the custom page.
         /// </summary>
-        [JsonProperty("ErrorPageId")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageId")]
         public string ErrorPageId{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// Enabled. It no longer responds to requests in the current connection session and does not actively disconnect. When used for crawler counteraction, it consumes client connection resources.
         /// Note: This option cannot intersect with BlockIp or ReturnCustomPage.
         /// </summary>
-        [JsonProperty("Stall")]
+        [Newtonsoft.Json.JsonProperty("Stall")]
         public string Stall{ get; set; }
 
 

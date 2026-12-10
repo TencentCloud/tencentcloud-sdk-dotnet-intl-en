@@ -17,104 +17,102 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowLog : AbstractModel
+    public class FlowLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the VPC instance.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The unique ID of the flow log.
         /// </summary>
-        [JsonProperty("FlowLogId")]
+        [Newtonsoft.Json.JsonProperty("FlowLogId")]
         public string FlowLogId{ get; set; }
 
         /// <summary>
         /// The name of the flow log instance.
         /// </summary>
-        [JsonProperty("FlowLogName")]
+        [Newtonsoft.Json.JsonProperty("FlowLogName")]
         public string FlowLogName{ get; set; }
 
         /// <summary>
         /// The type of resource associated with the flow log. Valid values: `VPC`, `SUBNET`, `NETWORKINTERFACE`, `CCN`, `NAT`, and `DCG`.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// The unique ID of the resource
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Type of flow logs to be collected. Valid values: `ACCEPT`, `REJECT` and `ALL`.
         /// </summary>
-        [JsonProperty("TrafficType")]
+        [Newtonsoft.Json.JsonProperty("TrafficType")]
         public string TrafficType{ get; set; }
 
         /// <summary>
         /// The storage ID of the flow log
         /// </summary>
-        [JsonProperty("CloudLogId")]
+        [Newtonsoft.Json.JsonProperty("CloudLogId")]
         public string CloudLogId{ get; set; }
 
         /// <summary>
         /// Flow log storage ID status.
         /// </summary>
-        [JsonProperty("CloudLogState")]
+        [Newtonsoft.Json.JsonProperty("CloudLogState")]
         public string CloudLogState{ get; set; }
 
         /// <summary>
         /// The flow log description.
         /// </summary>
-        [JsonProperty("FlowLogDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowLogDescription")]
         public string FlowLogDescription{ get; set; }
 
         /// <summary>
         /// The creation time of the flow log.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Tag list, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Whether to enable. `true`: yes; `false`: no.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Consumer end types: cls and ckafka
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Information of the consumer, which is returned when the consumer type is `ckafka`.
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("FlowLogStorage")]
+        [Newtonsoft.Json.JsonProperty("FlowLogStorage")]
         public FlowLogStorage FlowLogStorage{ get; set; }
 
         /// <summary>
         /// The region corresponding to the flow log storage ID.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloudLogRegion")]
+        [Newtonsoft.Json.JsonProperty("CloudLogRegion")]
         public string CloudLogRegion{ get; set; }
 
 

@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateMonitor : AbstractModel
+    public class TemplateMonitor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pk
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public long? MonitorId{ get; set; }
 
         /// <summary>
         /// Monitoring metric ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public long? MetricId{ get; set; }
 
         /// <summary>
         /// Object type ID of the monitoring metric
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// Metric name
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Metric in Chinese
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricChineseName")]
+        [Newtonsoft.Json.JsonProperty("MetricChineseName")]
         public string MetricChineseName{ get; set; }
 
 

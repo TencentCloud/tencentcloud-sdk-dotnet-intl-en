@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupRoute : AbstractModel
+    public class SecurityGroupRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the routing information.
         /// </summary>
-        [JsonProperty("InstanceRoute")]
+        [Newtonsoft.Json.JsonProperty("InstanceRoute")]
         public InstanceRoute InstanceRoute{ get; set; }
 
         /// <summary>
         /// Specifies the security group list to associate.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// CKafka cluster instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Specifies the route vpcId.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Route vip.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

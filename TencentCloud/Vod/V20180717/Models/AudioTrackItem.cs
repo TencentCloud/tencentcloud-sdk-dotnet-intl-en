@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTrackItem : AbstractModel
+    public class AudioTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Download URL of other media files.</li>
         /// Note: When using the download URL of another media file as the material source and access control (such as hotlink protection) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public string SourceMedia{ get; set; }
 
         /// <summary>
         /// Start time of the audio clip in the material file, in seconds. 0 means capturing from the start position of the material. Default value: 0.
         /// </summary>
-        [JsonProperty("SourceMediaStartTime")]
+        [Newtonsoft.Json.JsonProperty("SourceMediaStartTime")]
         public float? SourceMediaStartTime{ get; set; }
 
         /// <summary>
         /// Duration of the audio clip in seconds. Default: same as the material length, which means the entire material is captured.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
@@ -50,13 +48,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
         /// <li>When TargetDuration is set to a value more than 0, the audio clip will be fast-forwarded or slowed down to make the output segment duration equal to TargetDuration.</li>
         /// </summary>
-        [JsonProperty("TargetDuration")]
+        [Newtonsoft.Json.JsonProperty("TargetDuration")]
         public float? TargetDuration{ get; set; }
 
         /// <summary>
         /// Operation performed on the audio clip, for example, audio volume adjustment.
         /// </summary>
-        [JsonProperty("AudioOperations")]
+        [Newtonsoft.Json.JsonProperty("AudioOperations")]
         public AudioTransform[] AudioOperations{ get; set; }
 
 

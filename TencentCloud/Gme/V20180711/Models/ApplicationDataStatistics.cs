@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationDataStatistics : AbstractModel
+    public class ApplicationDataStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// Number of DAU metrics
         /// </summary>
-        [JsonProperty("DauDataNum")]
+        [Newtonsoft.Json.JsonProperty("DauDataNum")]
         public ulong? DauDataNum{ get; set; }
 
         /// <summary>
         /// DAUs in the Chinese mainland
         /// </summary>
-        [JsonProperty("DauDataMainland")]
+        [Newtonsoft.Json.JsonProperty("DauDataMainland")]
         public StatisticsItem[] DauDataMainland{ get; set; }
 
         /// <summary>
         /// DAUs outside the Chinese mainland
         /// </summary>
-        [JsonProperty("DauDataOversea")]
+        [Newtonsoft.Json.JsonProperty("DauDataOversea")]
         public StatisticsItem[] DauDataOversea{ get; set; }
 
         /// <summary>
         /// Total DAUs
         /// </summary>
-        [JsonProperty("DauDataSum")]
+        [Newtonsoft.Json.JsonProperty("DauDataSum")]
         public StatisticsItem[] DauDataSum{ get; set; }
 
         /// <summary>
         /// Number of Voice Chat metrics
         /// </summary>
-        [JsonProperty("DurationDataNum")]
+        [Newtonsoft.Json.JsonProperty("DurationDataNum")]
         public ulong? DurationDataNum{ get; set; }
 
         /// <summary>
         /// Duration of Voice Chat in the Chinese mainland (in minutes)
         /// </summary>
-        [JsonProperty("DurationDataMainland")]
+        [Newtonsoft.Json.JsonProperty("DurationDataMainland")]
         public StatisticsItem[] DurationDataMainland{ get; set; }
 
         /// <summary>
         /// Duration of Voice Chat outside the Chinese mainland (in minutes)
         /// </summary>
-        [JsonProperty("DurationDataOversea")]
+        [Newtonsoft.Json.JsonProperty("DurationDataOversea")]
         public StatisticsItem[] DurationDataOversea{ get; set; }
 
         /// <summary>
         /// Total duration of Voice Chat (in minutes)
         /// </summary>
-        [JsonProperty("DurationDataSum")]
+        [Newtonsoft.Json.JsonProperty("DurationDataSum")]
         public StatisticsItem[] DurationDataSum{ get; set; }
 
         /// <summary>
         /// Number of PCU metrics
         /// </summary>
-        [JsonProperty("PcuDataNum")]
+        [Newtonsoft.Json.JsonProperty("PcuDataNum")]
         public ulong? PcuDataNum{ get; set; }
 
         /// <summary>
         /// PCUs in the Chinese mainland
         /// </summary>
-        [JsonProperty("PcuDataMainland")]
+        [Newtonsoft.Json.JsonProperty("PcuDataMainland")]
         public StatisticsItem[] PcuDataMainland{ get; set; }
 
         /// <summary>
         /// PCUs outside the Chinese mainland
         /// </summary>
-        [JsonProperty("PcuDataOversea")]
+        [Newtonsoft.Json.JsonProperty("PcuDataOversea")]
         public StatisticsItem[] PcuDataOversea{ get; set; }
 
         /// <summary>
         /// Total PCUs
         /// </summary>
-        [JsonProperty("PcuDataSum")]
+        [Newtonsoft.Json.JsonProperty("PcuDataSum")]
         public StatisticsItem[] PcuDataSum{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVaultBackupClusterInfo : AbstractModel
+    public class DescribeVaultBackupClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster status.
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// Region of the cluster
         /// </summary>
-        [JsonProperty("ClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("ClusterRegion")]
         public string ClusterRegion{ get; set; }
 
         /// <summary>
         /// AZ of the cluster
         /// </summary>
-        [JsonProperty("ClusterZone")]
+        [Newtonsoft.Json.JsonProperty("ClusterZone")]
         public string ClusterZone{ get; set; }
 
 

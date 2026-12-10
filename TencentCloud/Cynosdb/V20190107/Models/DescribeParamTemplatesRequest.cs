@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeParamTemplatesRequest : AbstractModel
+    public class DescribeParamTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database engine version
         /// </summary>
-        [JsonProperty("EngineVersions")]
+        [Newtonsoft.Json.JsonProperty("EngineVersions")]
         public string[] EngineVersions{ get; set; }
 
         /// <summary>
         /// Template name
         /// </summary>
-        [JsonProperty("TemplateNames")]
+        [Newtonsoft.Json.JsonProperty("TemplateNames")]
         public string[] TemplateNames{ get; set; }
 
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("TemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TemplateIds")]
         public long?[] TemplateIds{ get; set; }
 
         /// <summary>
         /// Database type. Available values: NORMAL, SERVERLESS
         /// </summary>
-        [JsonProperty("DbModes")]
+        [Newtonsoft.Json.JsonProperty("DbModes")]
         public string[] DbModes{ get; set; }
 
         /// <summary>
         /// Query offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Query limit count
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Product type corresponding to the queried template.
         /// </summary>
-        [JsonProperty("Products")]
+        [Newtonsoft.Json.JsonProperty("Products")]
         public string[] Products{ get; set; }
 
         /// <summary>
         /// Template type
         /// </summary>
-        [JsonProperty("TemplateTypes")]
+        [Newtonsoft.Json.JsonProperty("TemplateTypes")]
         public string[] TemplateTypes{ get; set; }
 
         /// <summary>
         /// Version type
         /// </summary>
-        [JsonProperty("EngineTypes")]
+        [Newtonsoft.Json.JsonProperty("EngineTypes")]
         public string[] EngineTypes{ get; set; }
 
         /// <summary>
         /// Sorting field of returned results
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting method (asc, desc)
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

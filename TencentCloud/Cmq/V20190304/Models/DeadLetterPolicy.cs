@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cmq.V20190304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadLetterPolicy : AbstractModel
+    public class DeadLetterPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DeadLetterQueueName
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterQueueName")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterQueueName")]
         public string DeadLetterQueueName{ get; set; }
 
         /// <summary>
         /// DeadLetterQueue
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadLetterQueue")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterQueue")]
         public string DeadLetterQueue{ get; set; }
 
         /// <summary>
         /// Policy
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public ulong? Policy{ get; set; }
 
         /// <summary>
         /// MaxTimeToLive
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxTimeToLive")]
+        [Newtonsoft.Json.JsonProperty("MaxTimeToLive")]
         public ulong? MaxTimeToLive{ get; set; }
 
         /// <summary>
         /// MaxReceiveCount
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxReceiveCount")]
+        [Newtonsoft.Json.JsonProperty("MaxReceiveCount")]
         public ulong? MaxReceiveCount{ get; set; }
 
 

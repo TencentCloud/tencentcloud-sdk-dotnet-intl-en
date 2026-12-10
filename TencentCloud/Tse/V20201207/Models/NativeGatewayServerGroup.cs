@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NativeGatewayServerGroup : AbstractModel
+    public class NativeGatewayServerGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud-Native Gateway Group Unique id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Group name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description information
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Node specification, number of nodes info
         /// </summary>
-        [JsonProperty("NodeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodeConfig")]
         public CloudNativeAPIGatewayNodeConfig NodeConfig{ get; set; }
 
         /// <summary>
         /// Gateway group status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -65,61 +63,61 @@ namespace TencentCloud.Tse.V20201207.Models
         /// 0: No.
         /// 1: Yes.
         /// </summary>
-        [JsonProperty("IsFirstGroup")]
+        [Newtonsoft.Json.JsonProperty("IsFirstGroup")]
         public long? IsFirstGroup{ get; set; }
 
         /// <summary>
         /// Associate policy information
         /// </summary>
-        [JsonProperty("BindingStrategy")]
+        [Newtonsoft.Json.JsonProperty("BindingStrategy")]
         public CloudNativeAPIGatewayStrategy BindingStrategy{ get; set; }
 
         /// <summary>
         /// Gateway instance ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Bandwidth
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Modification time.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string SubnetIds{ get; set; }
 
         /// <summary>
         /// Default weight of the group
         /// </summary>
-        [JsonProperty("DefaultWeight")]
+        [Newtonsoft.Json.JsonProperty("DefaultWeight")]
         public long? DefaultWeight{ get; set; }
 
         /// <summary>
         /// elastic node
         /// </summary>
-        [JsonProperty("ElasticNumber")]
+        [Newtonsoft.Json.JsonProperty("ElasticNumber")]
         public ulong? ElasticNumber{ get; set; }
 
         /// <summary>
         /// Whether TOA is supported
         /// </summary>
-        [JsonProperty("SupportTOA")]
+        [Newtonsoft.Json.JsonProperty("SupportTOA")]
         public bool? SupportTOA{ get; set; }
 
         /// <summary>
         /// Whether IPV6 is supported
         /// </summary>
-        [JsonProperty("SupportIPV6")]
+        [Newtonsoft.Json.JsonProperty("SupportIPV6")]
         public bool? SupportIPV6{ get; set; }
 
 

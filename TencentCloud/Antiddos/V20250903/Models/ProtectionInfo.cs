@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectionInfo : AbstractModel
+    public class ProtectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the protection instance.</p>
         /// </summary>
-        [JsonProperty("ProtectionId")]
+        [Newtonsoft.Json.JsonProperty("ProtectionId")]
         public string ProtectionId{ get; set; }
 
         /// <summary>
         /// <p>Name of the protection instance.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Protection level of the protection instance.</p><p>Valid values:</p><ul><li>advanced: Advanced protection;</li><li>ultimate: Ultimate protection.</li></ul>
         /// </summary>
-        [JsonProperty("ProtectionLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectionLevel")]
         public string ProtectionLevel{ get; set; }
 
         /// <summary>
         /// <p>Status of the protection instance.</p><p>Valid values:</p><ul><li>protecting: Protecting;</li><li>processing: Processing;</li><li>disabling: Disabling;</li><li>disabled: Disabled.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>List of resource tags.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Number of protected resources in the protection instance.</p>
         /// </summary>
-        [JsonProperty("ResourceCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceCount")]
         public long? ResourceCount{ get; set; }
 
 

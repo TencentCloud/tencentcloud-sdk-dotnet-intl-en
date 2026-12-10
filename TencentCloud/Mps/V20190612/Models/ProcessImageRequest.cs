@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessImageRequest : AbstractModel
+    public class ProcessImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File input information for image processing.
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// Target storage for image processing output files. If left blank, it inherits the storage location in InputInfo.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// Output file path for image processing. If left blank, it is the directory of the file in InputInfo. If it is a directory, such as `/image/201907/`, it means inheriting the original filename and outputting to this directory.
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
@@ -52,32 +50,32 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>/Custom path/Filename_{Variable name}.{format}</li>
         /// If not filled in, the default relative path is: {inputName}.{format}.
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
         /// <summary>
         /// Unique identifier of the image processing template.
         /// The image template feature is in beta testing. If you want to use it, submit a ticket for application.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Resource ID. Ensure that the corresponding resource is enabled. The default value is the primary resource ID of the account.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Image processing parameter.
         /// </summary>
-        [JsonProperty("ImageTask")]
+        [Newtonsoft.Json.JsonProperty("ImageTask")]
         public ImageTaskInput ImageTask{ get; set; }
 
         /// <summary>
         /// Extended parameters for image processing.
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenStat : AbstractModel
+    public class TokenStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session ID.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Request ID.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// It corresponds to a session, session id, used for storing messages for answering. It can be generated in advance, used when saving messages.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Number of consumed tokens.
         /// </summary>
-        [JsonProperty("UsedCount")]
+        [Newtonsoft.Json.JsonProperty("UsedCount")]
         public ulong? UsedCount{ get; set; }
 
         /// <summary>
         /// Number of free tokens.
         /// </summary>
-        [JsonProperty("FreeCount")]
+        [Newtonsoft.Json.JsonProperty("FreeCount")]
         public ulong? FreeCount{ get; set; }
 
         /// <summary>
         /// Total number of tokens for orders.
         /// </summary>
-        [JsonProperty("OrderCount")]
+        [Newtonsoft.Json.JsonProperty("OrderCount")]
         public ulong? OrderCount{ get; set; }
 
         /// <summary>
         /// Current execution status summary. Constant: processing, success., failed.
         /// </summary>
-        [JsonProperty("StatusSummary")]
+        [Newtonsoft.Json.JsonProperty("StatusSummary")]
         public string StatusSummary{ get; set; }
 
         /// <summary>
         /// Chinese display after summarizing the current execution status.
         /// </summary>
-        [JsonProperty("StatusSummaryTitle")]
+        [Newtonsoft.Json.JsonProperty("StatusSummaryTitle")]
         public string StatusSummaryTitle{ get; set; }
 
         /// <summary>
         /// Current request execution time, in milliseconds.
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public ulong? Elapsed{ get; set; }
 
         /// <summary>
         /// Number of tokens consumed by the current request.
         /// </summary>
-        [JsonProperty("TokenCount")]
+        [Newtonsoft.Json.JsonProperty("TokenCount")]
         public ulong? TokenCount{ get; set; }
 
         /// <summary>
         /// Execution information.
         /// </summary>
-        [JsonProperty("Procedures")]
+        [Newtonsoft.Json.JsonProperty("Procedures")]
         public Procedure[] Procedures{ get; set; }
 
         /// <summary>
         /// Execution process information TraceId.
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
 

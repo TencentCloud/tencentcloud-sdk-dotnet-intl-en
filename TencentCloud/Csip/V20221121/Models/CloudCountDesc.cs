@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudCountDesc : AbstractModel
+    public class CloudCountDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0 indicates Tencent Cloud
         /// 1 indicates AWS
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// Account Quantity
         /// </summary>
-        [JsonProperty("CloudCount")]
+        [Newtonsoft.Json.JsonProperty("CloudCount")]
         public long? CloudCount{ get; set; }
 
         /// <summary>
         /// Description of The Cloud Account Type
         /// </summary>
-        [JsonProperty("CloudDesc")]
+        [Newtonsoft.Json.JsonProperty("CloudDesc")]
         public string CloudDesc{ get; set; }
 
 

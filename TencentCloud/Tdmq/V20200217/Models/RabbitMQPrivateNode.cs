@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQPrivateNode : AbstractModel
+    public class RabbitMQPrivateNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Node status. running indicates the node is active. down indicates an exception.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeStatus")]
+        [Newtonsoft.Json.JsonProperty("NodeStatus")]
         public string NodeStatus{ get; set; }
 
         /// <summary>
         /// CPU utilization
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CPUUsage")]
+        [Newtonsoft.Json.JsonProperty("CPUUsage")]
         public string CPUUsage{ get; set; }
 
         /// <summary>
         /// Memory usage in MB
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Disk utilization
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// The number of RabbitMQ Erlang processes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessNumber")]
+        [Newtonsoft.Json.JsonProperty("ProcessNumber")]
         public ulong? ProcessNumber{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeDetail : AbstractModel
+    public class KnowledgeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Number of used characters.
         /// </summary>
-        [JsonProperty("UsedCharSize")]
+        [Newtonsoft.Json.JsonProperty("UsedCharSize")]
         public string UsedCharSize{ get; set; }
 
         /// <summary>
         /// Usage proportion.
         /// </summary>
-        [JsonProperty("Proportion")]
+        [Newtonsoft.Json.JsonProperty("Proportion")]
         public float? Proportion{ get; set; }
 
         /// <summary>
         /// Exceeding character count.
         /// </summary>
-        [JsonProperty("ExceedCharSize")]
+        [Newtonsoft.Json.JsonProperty("ExceedCharSize")]
         public string ExceedCharSize{ get; set; }
 
 

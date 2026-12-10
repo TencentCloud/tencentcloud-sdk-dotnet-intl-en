@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplySnapshotGroupRequest : AbstractModel
+    public class ApplySnapshotGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the snapshot group ID rolled back.
         /// </summary>
-        [JsonProperty("SnapshotGroupId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupId")]
         public string SnapshotGroupId{ get; set; }
 
         /// <summary>
         /// Specifies the snapshot ID associated with the rollback snapshot group and the original cloud disk ID list of the corresponding snapshot.
         /// </summary>
-        [JsonProperty("ApplyDisks")]
+        [Newtonsoft.Json.JsonProperty("ApplyDisks")]
         public ApplyDisk[] ApplyDisks{ get; set; }
 
         /// <summary>
         /// Specifies whether to perform automatic shutdown before rollback.
         /// </summary>
-        [JsonProperty("AutoStopInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStopInstance")]
         public bool? AutoStopInstance{ get; set; }
 
         /// <summary>
         /// Specifies whether to automatically start after completion.
         /// </summary>
-        [JsonProperty("AutoStartInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStartInstance")]
         public bool? AutoStartInstance{ get; set; }
 
 

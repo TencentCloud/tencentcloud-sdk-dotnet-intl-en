@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemNames : AbstractModel
+    public class ItemNames : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public long? KeyType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("KeyPrompt")]
+        [Newtonsoft.Json.JsonProperty("KeyPrompt")]
         public string KeyPrompt{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("KeyExpectedValue")]
+        [Newtonsoft.Json.JsonProperty("KeyExpectedValue")]
         public string KeyExpectedValue{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("KeyAuditPrompt")]
+        [Newtonsoft.Json.JsonProperty("KeyAuditPrompt")]
         public string KeyAuditPrompt{ get; set; }
 
 

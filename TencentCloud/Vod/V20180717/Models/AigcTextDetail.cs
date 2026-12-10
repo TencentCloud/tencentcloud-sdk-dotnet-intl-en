@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcTextDetail : AbstractModel
+    public class AigcTextDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Entries per page</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// <p>scroll_token returned in the previous page response, used for turning to the next page</p>
         /// </summary>
-        [JsonProperty("ScrollToken")]
+        [Newtonsoft.Json.JsonProperty("ScrollToken")]
         public string ScrollToken{ get; set; }
 
         /// <summary>
         /// <p>Detailed data for text generation</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public AigcTextDetailData[] Data{ get; set; }
 
 

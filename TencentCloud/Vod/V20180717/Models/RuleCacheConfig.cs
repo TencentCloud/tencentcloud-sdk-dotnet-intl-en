@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCacheConfig : AbstractModel
+    public class RuleCacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cache configuration.
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public CacheConfigCache Cache{ get; set; }
 
         /// <summary>
         /// No cache configuration.
         /// </summary>
-        [JsonProperty("NoCache")]
+        [Newtonsoft.Json.JsonProperty("NoCache")]
         public CacheConfigNoCache NoCache{ get; set; }
 
         /// <summary>
         /// Follow the origin site configuration.
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public CacheConfigFollowOrigin FollowOrigin{ get; set; }
 
 

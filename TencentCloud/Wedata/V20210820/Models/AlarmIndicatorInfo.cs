@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmIndicatorInfo : AbstractModel
+    public class AlarmIndicatorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Alert Metrics, 0 for task failure, 1 for task execution timeout, 2 for task stop, 3 for task pause, 4 read speed, 5 write speed, 6 read throughput, 7 write throughput, 8 dirty data byte count, 9 number of dirty data entries, 10 task exception, 11 task detection anomaly, 12 restart times, 13 task delay, 14 number of restarts within the last 20 minutes, 15 transmission delay, 16 business delay, 50 offline package CPU usage rate, 51 offline package memory usage rate, 52 offline package parallelism utilization, 53 number of instances queued for offline packages, 54 real-time package resource utilization, 55 number of tasks running in real-time packages
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlarmIndicator")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicator")]
         public ulong? AlarmIndicator{ get; set; }
 
         /// <summary>
         /// Alert Metric Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlarmIndicatorDesc")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicatorDesc")]
         public string AlarmIndicatorDesc{ get; set; }
 
         /// <summary>
         /// Metric Threshold, 1 for the first run failure of an offline task, 2 for all retries failed of an offline task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// Estimated timeout duration, minute level
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EstimatedTime")]
+        [Newtonsoft.Json.JsonProperty("EstimatedTime")]
         public ulong? EstimatedTime{ get; set; }
 
         /// <summary>
         /// Alert threshold operator, 1 Greater than, 2 Less than
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public ulong? Operator{ get; set; }
 
         /// <summary>
         /// Alert metric threshold unit: ms (milliseconds), s (seconds), min (minutes)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AlarmIndicatorUnit")]
+        [Newtonsoft.Json.JsonProperty("AlarmIndicatorUnit")]
         public string AlarmIndicatorUnit{ get; set; }
 
         /// <summary>
         /// Alert Interval
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Alert interval unit: hour, minute, day
         /// </summary>
-        [JsonProperty("DurationUnit")]
+        [Newtonsoft.Json.JsonProperty("DurationUnit")]
         public string DurationUnit{ get; set; }
 
         /// <summary>
         /// Maximum number of alerts within a cycle
         /// </summary>
-        [JsonProperty("MaxTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxTimes")]
         public long? MaxTimes{ get; set; }
 
         /// <summary>
         /// Metric Threshold
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public float? Threshold{ get; set; }
 
 

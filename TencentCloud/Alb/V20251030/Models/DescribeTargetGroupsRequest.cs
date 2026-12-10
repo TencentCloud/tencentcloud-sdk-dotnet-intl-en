@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTargetGroupsRequest : AbstractModel
+    public class DescribeTargetGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,26 +30,26 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - The value of `Name` is **Protocol**. Filter target groups by the backend service protocol of the target group. The value of `Values` is a list of backend service protocols of target groups.
         /// -Filter by tag.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Number of returned entries. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// Token for the next query. Not required for the first query or when there are no more queries.
         /// If there is a next query, the value is the NextToken value returned from the last API call.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// Target group ID list. The ID format is `lbtg-` followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupIds")]
         public string[] TargetGroupIds{ get; set; }
 
 

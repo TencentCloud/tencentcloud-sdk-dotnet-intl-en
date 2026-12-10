@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeNodeMetrics : AbstractModel
+    public class ComputeNodeMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of compute nodes that have been submitted
         /// </summary>
-        [JsonProperty("SubmittedCount")]
+        [Newtonsoft.Json.JsonProperty("SubmittedCount")]
         public ulong? SubmittedCount{ get; set; }
 
         /// <summary>
         /// Number of compute nodes that are being created
         /// </summary>
-        [JsonProperty("CreatingCount")]
+        [Newtonsoft.Json.JsonProperty("CreatingCount")]
         public ulong? CreatingCount{ get; set; }
 
         /// <summary>
         /// Number of compute nodes that failed to be created
         /// </summary>
-        [JsonProperty("CreationFailedCount")]
+        [Newtonsoft.Json.JsonProperty("CreationFailedCount")]
         public ulong? CreationFailedCount{ get; set; }
 
         /// <summary>
         /// Number of compute nodes that have been created
         /// </summary>
-        [JsonProperty("CreatedCount")]
+        [Newtonsoft.Json.JsonProperty("CreatedCount")]
         public ulong? CreatedCount{ get; set; }
 
         /// <summary>
         /// Number of running compute nodes
         /// </summary>
-        [JsonProperty("RunningCount")]
+        [Newtonsoft.Json.JsonProperty("RunningCount")]
         public ulong? RunningCount{ get; set; }
 
         /// <summary>
         /// Number of compute nodes that are being terminated
         /// </summary>
-        [JsonProperty("DeletingCount")]
+        [Newtonsoft.Json.JsonProperty("DeletingCount")]
         public ulong? DeletingCount{ get; set; }
 
         /// <summary>
         /// Number of exceptional compute nodes
         /// </summary>
-        [JsonProperty("AbnormalCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalCount")]
         public ulong? AbnormalCount{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationInfosRequest : AbstractModel
+    public class DescribeApplicationInfosRequest : TencentCloud.Common.AbstractModel
     {
         
 

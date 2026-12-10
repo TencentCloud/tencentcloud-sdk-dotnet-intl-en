@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VLPlanInfo : AbstractModel
+    public class VLPlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plan ID</p>
         /// </summary>
-        [JsonProperty("VLPlanId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanId")]
         public string VLPlanId{ get; set; }
 
         /// <summary>
         /// <p>Plan name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Plan description.</p>
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// <p>ID of the visual understanding template</p>
         /// </summary>
-        [JsonProperty("VLTemplateId")]
+        [Newtonsoft.Json.JsonProperty("VLTemplateId")]
         public string VLTemplateId{ get; set; }
 
         /// <summary>
         /// <p>Callback notification configuration</p>
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public CallbackURL Callback{ get; set; }
 
         /// <summary>
         /// <p>File expiration time (seconds)</p>
         /// </summary>
-        [JsonProperty("FileExpires")]
+        [Newtonsoft.Json.JsonProperty("FileExpires")]
         public long? FileExpires{ get; set; }
 
         /// <summary>
         /// <p>Number of channels included in the plan</p>
         /// </summary>
-        [JsonProperty("ChannelCount")]
+        [Newtonsoft.Json.JsonProperty("ChannelCount")]
         public long? ChannelCount{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>Last update time</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

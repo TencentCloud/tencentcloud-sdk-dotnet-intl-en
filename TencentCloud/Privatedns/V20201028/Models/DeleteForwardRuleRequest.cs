@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteForwardRuleRequest : AbstractModel
+    public class DeleteForwardRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of forwarding rule IDs.
         /// </summary>
-        [JsonProperty("RuleIdSet")]
+        [Newtonsoft.Json.JsonProperty("RuleIdSet")]
         public string[] RuleIdSet{ get; set; }
 
 

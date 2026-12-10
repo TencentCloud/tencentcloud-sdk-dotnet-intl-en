@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmDictionaryListRequest : AbstractModel
+    public class DescribeDspmDictionaryListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Dictionary type (RootCategory: level-1 category, IdentifyRule: sensitive identification data item)</p>
         /// </summary>
-        [JsonProperty("DictType")]
+        [Newtonsoft.Json.JsonProperty("DictType")]
         public string DictType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public WhereFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Operation source: null/dspm=database risk monitoring entry, cos=object storage risk monitoring entry</p>
         /// </summary>
-        [JsonProperty("OperationSource")]
+        [Newtonsoft.Json.JsonProperty("OperationSource")]
         public string OperationSource{ get; set; }
 
 

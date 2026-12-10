@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MacaoIDCard : AbstractModel
+    public class MacaoIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// First name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// Birthday
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Expiration date
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// Identity number
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Age
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// Issuing country
         /// </summary>
-        [JsonProperty("IssuedCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuedCountry")]
         public string IssuedCountry{ get; set; }
 
         /// <summary>
         /// mrz field 1
         /// </summary>
-        [JsonProperty("Field1")]
+        [Newtonsoft.Json.JsonProperty("Field1")]
         public string Field1{ get; set; }
 
         /// <summary>
         /// mrz field 2
         /// </summary>
-        [JsonProperty("Field2")]
+        [Newtonsoft.Json.JsonProperty("Field2")]
         public string Field2{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MergeInfo : AbstractModel
+    public class MergeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●Material image limitation: face size in the image greater than 34×34 pixels; image size greater than 64×64 pixels. (After encoding, the image size may increase by about 30%. It is recommended to control the image size reasonably.)
         /// ●Supported image format: JPG or PNG
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -39,27 +37,27 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●Material image limitation: face size in the image greater than 34×34 pixels; image size greater than 64×64 pixels. (After encoding, the image size may increase by about 30%. It is recommended to control the image size reasonably.)
         /// ●Supported image format: JPG or PNG
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Face position information (face box) on the uploaded image
         /// Width and height are no less than 30.
         /// </summary>
-        [JsonProperty("InputImageFaceRect")]
+        [Newtonsoft.Json.JsonProperty("InputImageFaceRect")]
         public FaceRect InputImageFaceRect{ get; set; }
 
         /// <summary>
         /// Material face ID. If this parameter is left blank, the largest face is used by default.
         /// </summary>
-        [JsonProperty("TemplateFaceID")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceID")]
         public string TemplateFaceID{ get; set; }
 
         /// <summary>
         /// Face position information (face box) on the template. If this parameter is left blank, the largest face is used by default. This parameter applies to scenes where custom material templates are used for fusion.
         /// Width and height are no less than 30.
         /// </summary>
-        [JsonProperty("TemplateFaceRect")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceRect")]
         public FaceRect TemplateFaceRect{ get; set; }
 
 

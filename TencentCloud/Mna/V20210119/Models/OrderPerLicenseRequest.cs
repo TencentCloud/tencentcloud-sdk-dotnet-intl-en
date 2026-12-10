@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderPerLicenseRequest : AbstractModel
+    public class OrderPerLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device ID for purchasing a permanent License. If it is an unactivated device from the manufacturer, use HardwareId.
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Device type. 0: SDK, 1: CPE. Enter 0 when creating or activating a device as a user. Enter 1 when creating a device to be activated as a manufacturer.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Rollback or not (delete device) after purchase fail, default false. If the device is bound to a currently effective traffic package, rollback is not allowed.
         /// </summary>
-        [JsonProperty("RollBack")]
+        [Newtonsoft.Json.JsonProperty("RollBack")]
         public bool? RollBack{ get; set; }
 
         /// <summary>
         /// Whether to automatically select voucher. Default false.
         /// Selection strategy for multiple vouchers: Deduct vouchers by this priority - voucher that can offset the total amount of the Payment Order, voucher with the earliest Expiration, voucher with the maximum deductible amount, voucher with the minimum balance, cash voucher. Only one voucher can be deducted at most.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Designated voucher ID. This parameter is invalid when selecting voucher automatically. Only one voucher can be input.
         /// Note: If the designated voucher does not meet the order deduction conditions, proceed with normal payment without deducting the voucher.
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
 

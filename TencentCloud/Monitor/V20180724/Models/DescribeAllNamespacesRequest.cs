@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllNamespacesRequest : AbstractModel
+    public class DescribeAllNamespacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter by use case. Currently, the only valid value is `ST_ALARM` (alarm type).
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// Value fixed at "monitor"
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Filter by monitor type. Valid values: MT_QCE (Tencent Cloud service monitoring). If this parameter is left empty, all will be queried by default
         /// </summary>
-        [JsonProperty("MonitorTypes")]
+        [Newtonsoft.Json.JsonProperty("MonitorTypes")]
         public string[] MonitorTypes{ get; set; }
 
         /// <summary>
         /// Filter by namespace ID. If this parameter is left empty, all will be queried
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

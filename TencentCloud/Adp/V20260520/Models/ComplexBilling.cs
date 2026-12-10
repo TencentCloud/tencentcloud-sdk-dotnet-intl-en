@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexBilling : AbstractModel
+    public class ComplexBilling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Composite Billing List</p>
         /// </summary>
-        [JsonProperty("ComplexList")]
+        [Newtonsoft.Json.JsonProperty("ComplexList")]
         public ComplexBillingItem[] ComplexList{ get; set; }
 
 

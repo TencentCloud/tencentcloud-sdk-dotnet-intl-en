@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployStrategyConf : AbstractModel
+    public class DeployStrategyConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total batches
         /// </summary>
-        [JsonProperty("TotalBatchCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBatchCount")]
         public long? TotalBatchCount{ get; set; }
 
         /// <summary>
         /// Number of pods for the beta batch
         /// </summary>
-        [JsonProperty("BetaBatchNum")]
+        [Newtonsoft.Json.JsonProperty("BetaBatchNum")]
         public long? BetaBatchNum{ get; set; }
 
         /// <summary>
         /// Batch deployment policy. `0`: automatically; `1`: manually; `2`: beta batch (manual), `3`: initial release
         /// </summary>
-        [JsonProperty("DeployStrategyType")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyType")]
         public long? DeployStrategyType{ get; set; }
 
         /// <summary>
         /// Interval between batches
         /// </summary>
-        [JsonProperty("BatchInterval")]
+        [Newtonsoft.Json.JsonProperty("BatchInterval")]
         public long? BatchInterval{ get; set; }
 
         /// <summary>
         /// The minimum number of available pods
         /// </summary>
-        [JsonProperty("MinAvailable")]
+        [Newtonsoft.Json.JsonProperty("MinAvailable")]
         public long? MinAvailable{ get; set; }
 
         /// <summary>
         /// Whether to enable force release
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

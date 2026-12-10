@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWhiteboardBucketConfigRequest : AbstractModel
+    public class ModifyWhiteboardBucketConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// recording: Real-time recording.
         /// transcode: Document transcoding.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Name of the COS bucket.
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Region of the COS bucket.
         /// </summary>
-        [JsonProperty("BucketLocation")]
+        [Newtonsoft.Json.JsonProperty("BucketLocation")]
         public string BucketLocation{ get; set; }
 
         /// <summary>
         /// Resource prefix of the bucket.
         /// </summary>
-        [JsonProperty("BucketPrefix")]
+        [Newtonsoft.Json.JsonProperty("BucketPrefix")]
         public string BucketPrefix{ get; set; }
 
         /// <summary>
         /// Domain name of the URL of the bucket.
         /// </summary>
-        [JsonProperty("ResultDomain")]
+        [Newtonsoft.Json.JsonProperty("ResultDomain")]
         public string ResultDomain{ get; set; }
 
 

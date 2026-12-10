@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationMembersPolicyRequest : AbstractModel
+    public class UpdateOrganizationMembersPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member UIN list, including up to 10 items.
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// Member access policy ID, which can be obtained by calling DescribeOrganizationMemberPolicies.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// Member access identity ID, which can be obtained by calling ListOrganizationIdentity.
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public long? IdentityId{ get; set; }
 
         /// <summary>
         /// Policy description, which contains up to 128 characters.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Convert3DFormatRequest : AbstractModel
+    public class Convert3DFormatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 3D file url address. model file size not greater than 60 mb
         /// Supports fbx, obj, and glb format 3d file input
         /// </summary>
-        [JsonProperty("File3D")]
+        [Newtonsoft.Json.JsonProperty("File3D")]
         public string File3D{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// Recommended input models below 50W, may timeout when selecting USDZ, MP4, or GIF format
         /// Example value: STL.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

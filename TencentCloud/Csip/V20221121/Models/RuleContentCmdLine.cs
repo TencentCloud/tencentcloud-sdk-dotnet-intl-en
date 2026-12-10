@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentCmdLine : AbstractModel
+    public class RuleContentCmdLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Process command line information</p>
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
         /// <p>Command line information of the parent process</p>
         /// </summary>
-        [JsonProperty("ParentProcess")]
+        [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
         /// <p>Command line information of the ancestor process</p>
         /// </summary>
-        [JsonProperty("AncestorProcess")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcess")]
         public RuleContentProcessInfo AncestorProcess{ get; set; }
 
 

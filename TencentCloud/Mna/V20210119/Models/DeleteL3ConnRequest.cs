@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteL3ConnRequest : AbstractModel
+    public class DeleteL3ConnRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of interconnection rule IDs
         /// </summary>
-        [JsonProperty("L3ConnIdList")]
+        [Newtonsoft.Json.JsonProperty("L3ConnIdList")]
         public string[] L3ConnIdList{ get; set; }
 
 

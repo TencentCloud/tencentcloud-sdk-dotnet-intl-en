@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainInfoParam : AbstractModel
+    public class DescribeDomainInfoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Multiple domain separators ';'
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainUrl")]
+        [Newtonsoft.Json.JsonProperty("DomainUrl")]
         public string DomainUrl{ get; set; }
 
         /// <summary>
         /// Domain type 1-requests domain 2-WebView load domain
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
 

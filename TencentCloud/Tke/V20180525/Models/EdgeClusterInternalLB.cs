@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeClusterInternalLB : AbstractModel
+    public class EdgeClusterInternalLB : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the private LB is enabled
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// ID of the subnet associated with the private LB
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string[] SubnetId{ get; set; }
 
 

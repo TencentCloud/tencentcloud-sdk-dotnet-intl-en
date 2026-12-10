@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceLaneRule : AbstractModel
+    public class GovernanceLaneRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lane rule ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// lane name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Swimlane group of the lane
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaneGroup")]
+        [Newtonsoft.Json.JsonProperty("LaneGroup")]
         public string LaneGroup{ get; set; }
 
         /// <summary>
         /// Rule Enable Status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Traffic Tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TrafficLabels")]
+        [Newtonsoft.Json.JsonProperty("TrafficLabels")]
         public Argument[] TrafficLabels{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// OR
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TrafficMatchMode")]
+        [Newtonsoft.Json.JsonProperty("TrafficMatchMode")]
         public string TrafficMatchMode{ get; set; }
 
         /// <summary>
@@ -74,62 +72,62 @@ namespace TencentCloud.Tse.V20201207.Models
         /// PERMISSIVE: Loose match
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaneMatchMode")]
+        [Newtonsoft.Json.JsonProperty("LaneMatchMode")]
         public string LaneMatchMode{ get; set; }
 
         /// <summary>
         /// Lane grayscale rule
         /// </summary>
-        [JsonProperty("TrafficGray")]
+        [Newtonsoft.Json.JsonProperty("TrafficGray")]
         public TrafficGray TrafficGray{ get; set; }
 
         /// <summary>
         /// Lane rule description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Lane tag content
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaneLabelValue")]
+        [Newtonsoft.Json.JsonProperty("LaneLabelValue")]
         public string LaneLabelValue{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Enabling time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public string EnableTime{ get; set; }
 
         /// <summary>
         /// Modification time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Lane rule priority
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Rule abstract
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Revision")]
+        [Newtonsoft.Json.JsonProperty("Revision")]
         public string Revision{ get; set; }
 
 

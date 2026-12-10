@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosPolicyInfo : AbstractModel
+    public class CosPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy name.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy type
         /// PolicyType: 1 alarm policy 2 risk policy 3 allowlist policy 4 ip hiding policy
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// system: system built-in user: user-customized
         /// </summary>
-        [JsonProperty("PolicySource")]
+        [Newtonsoft.Json.JsonProperty("PolicySource")]
         public long? PolicySource{ get; set; }
 
         /// <summary>
         /// Policy content
         /// </summary>
-        [JsonProperty("PolicyContent")]
+        [Newtonsoft.Json.JsonProperty("PolicyContent")]
         public string PolicyContent{ get; set; }
 
         /// <summary>
         /// 0: disabled
         /// 1: enabled.
         /// </summary>
-        [JsonProperty("PolicyStatus")]
+        [Newtonsoft.Json.JsonProperty("PolicyStatus")]
         public long? PolicyStatus{ get; set; }
 
         /// <summary>
         /// Policy classification
         /// </summary>
-        [JsonProperty("PolicyAbnormalType")]
+        [Newtonsoft.Json.JsonProperty("PolicyAbnormalType")]
         public long? PolicyAbnormalType{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("PolicyCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyCreateTime")]
         public long? PolicyCreateTime{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("PolicyUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyUpdateTime")]
         public long? PolicyUpdateTime{ get; set; }
 
         /// <summary>
         /// Number of policy hits in the last 7 days
         /// </summary>
-        [JsonProperty("PolicyHitCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyHitCount")]
         public long? PolicyHitCount{ get; set; }
 
         /// <summary>
         /// Alarm content hash
         /// </summary>
-        [JsonProperty("PolicyContentHash")]
+        [Newtonsoft.Json.JsonProperty("PolicyContentHash")]
         public string PolicyContentHash{ get; set; }
 
         /// <summary>
         /// Number of associated accounts.
         /// </summary>
-        [JsonProperty("RelAccountCount")]
+        [Newtonsoft.Json.JsonProperty("RelAccountCount")]
         public long? RelAccountCount{ get; set; }
 
         /// <summary>
         /// Associated account UIN
         /// </summary>
-        [JsonProperty("RelAccountUin")]
+        [Newtonsoft.Json.JsonProperty("RelAccountUin")]
         public string RelAccountUin{ get; set; }
 
         /// <summary>
         /// Name of the associated account
         /// </summary>
-        [JsonProperty("RelAccountName")]
+        [Newtonsoft.Json.JsonProperty("RelAccountName")]
         public string RelAccountName{ get; set; }
 
         /// <summary>
         /// Description information
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("PolicyMarker")]
+        [Newtonsoft.Json.JsonProperty("PolicyMarker")]
         public string PolicyMarker{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// id set in a multi-account scenario
         /// </summary>
-        [JsonProperty("PolicyIdSet")]
+        [Newtonsoft.Json.JsonProperty("PolicyIdSet")]
         public long?[] PolicyIdSet{ get; set; }
 
         /// <summary>
         /// Whether to dispose of historical data status. 0: no disposal required. 1: disposal required. 2: processed
         /// </summary>
-        [JsonProperty("PolicyHistoryHandleStatus")]
+        [Newtonsoft.Json.JsonProperty("PolicyHistoryHandleStatus")]
         public ulong? PolicyHistoryHandleStatus{ get; set; }
 
         /// <summary>
         /// System policy edit status
         /// </summary>
-        [JsonProperty("SystemPolicyEditStatus")]
+        [Newtonsoft.Json.JsonProperty("SystemPolicyEditStatus")]
         public long? SystemPolicyEditStatus{ get; set; }
 
 

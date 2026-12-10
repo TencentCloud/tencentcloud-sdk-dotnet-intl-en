@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotBackupConfig : AbstractModel
+    public class SnapshotBackupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// System automation time.
         /// </summary>
-        [JsonProperty("BackupCustomAutoTime")]
+        [Newtonsoft.Json.JsonProperty("BackupCustomAutoTime")]
         public bool? BackupCustomAutoTime{ get; set; }
 
         /// <summary>
         /// Indicates the full backup start time. Value range: [0-24*3600]. For example, 0:00, 1:00, and 2:00 correspond to 0, 3600, and 7200 respectively.
         /// </summary>
-        [JsonProperty("BackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeBeg")]
         public ulong? BackupTimeBeg{ get; set; }
 
         /// <summary>
         /// Indicates the full backup end time, [0-24*3600]. For example, 0:00, 1:00, and 2:00 correspond to 0, 3600, and 7200 respectively.
         /// </summary>
-        [JsonProperty("BackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("BackupTimeEnd")]
         public ulong? BackupTimeEnd{ get; set; }
 
         /// <summary>
         /// Currently this parameter cannot be modified and is not required. Backup frequency, an array of length 7, corresponds to the backup method from Sunday to Saturday. full: full backup, increment: incremental backup.
         /// </summary>
-        [JsonProperty("BackupWeekDays")]
+        [Newtonsoft.Json.JsonProperty("BackupWeekDays")]
         public string[] BackupWeekDays{ get; set; }
 
         /// <summary>
         /// Interval
         /// </summary>
-        [JsonProperty("BackupIntervalTime")]
+        [Newtonsoft.Json.JsonProperty("BackupIntervalTime")]
         public long? BackupIntervalTime{ get; set; }
 
         /// <summary>
         /// Indicates the backup retention period in seconds. Data is cleaned up after this time. Seven days means 3600 × 24 × 7 = 604800. The maximum value is 158112000.
         /// </summary>
-        [JsonProperty("ReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("ReserveDuration")]
         public ulong? ReserveDuration{ get; set; }
 
         /// <summary>
         /// Automatic data backup trigger policy. periodically: automatic periodic backup. frequent: high-frequency backup.
         /// </summary>
-        [JsonProperty("BackupTriggerStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupTriggerStrategy")]
         public string BackupTriggerStrategy{ get; set; }
 
         /// <summary>
         /// Safe information.
         /// </summary>
-        [JsonProperty("AutoCopyVaults")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyVaults")]
         public CreateBackupVaultItem[] AutoCopyVaults{ get; set; }
 
 

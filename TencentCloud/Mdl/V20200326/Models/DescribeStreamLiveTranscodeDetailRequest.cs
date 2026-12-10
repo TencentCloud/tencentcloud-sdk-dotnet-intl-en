@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLiveTranscodeDetailRequest : AbstractModel
+    public class DescribeStreamLiveTranscodeDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The query start time (UTC+8) in the format of yyyy-MM-dd.
         /// You can only query data in the last month (not including the current day).
         /// </summary>
-        [JsonProperty("StartDayTime")]
+        [Newtonsoft.Json.JsonProperty("StartDayTime")]
         public string StartDayTime{ get; set; }
 
         /// <summary>
         /// The query end time (UTC+8) in the format of yyyy-MM-dd.
         /// You can only query data in the last month (not including the current day).
         /// </summary>
-        [JsonProperty("EndDayTime")]
+        [Newtonsoft.Json.JsonProperty("EndDayTime")]
         public string EndDayTime{ get; set; }
 
         /// <summary>
         /// The channel ID (optional).
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// The number of pages. Default value: 1.
         /// The value cannot exceed 100.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// The number of records per page. Default value: 10.
         /// Value range: 1-1000.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

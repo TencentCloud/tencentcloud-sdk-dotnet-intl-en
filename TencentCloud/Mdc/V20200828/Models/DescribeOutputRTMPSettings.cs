@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutputRTMPSettings : AbstractModel
+    public class DescribeOutputRTMPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Idle timeout period.
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public long? IdleTimeout{ get; set; }
 
         /// <summary>
         /// Chunk size.
         /// </summary>
-        [JsonProperty("ChunkSize")]
+        [Newtonsoft.Json.JsonProperty("ChunkSize")]
         public long? ChunkSize{ get; set; }
 
         /// <summary>
         /// List of target address information for RTMP repush.
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public RTMPAddressDestination[] Destinations{ get; set; }
 
 

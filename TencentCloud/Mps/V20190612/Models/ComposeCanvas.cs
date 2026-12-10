@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeCanvas : AbstractModel
+    public class ComposeCanvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The RGB value of the background color. The format is #RRGGBB, such as `#F0F0F0`. 
         /// Default value: `#000000` (black).
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
         /// <summary>
         /// The canvas width (px), which is the width of the output video. Value range: 0–3840.  
         /// The default value is `0`, which means that the canvas is as wide as the first video.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// The canvas height (px), which is the height of the output video. Value range: 0–3840.  
         /// The default value is `0`, which means that the canvas is as high as the first video.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
 

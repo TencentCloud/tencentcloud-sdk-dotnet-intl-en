@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VLPlanResultDetailInfo : AbstractModel
+    public class VLPlanResultDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Analysis result ID</p>
         /// </summary>
-        [JsonProperty("VLPlanResultId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanResultId")]
         public string VLPlanResultId{ get; set; }
 
         /// <summary>
         /// <p>Media type. The current fixed value is image</p>
         /// </summary>
-        [JsonProperty("MediaType")]
+        [Newtonsoft.Json.JsonProperty("MediaType")]
         public string MediaType{ get; set; }
 
         /// <summary>
         /// <p>ID of the associated analysis plan</p>
         /// </summary>
-        [JsonProperty("VLPlanId")]
+        [Newtonsoft.Json.JsonProperty("VLPlanId")]
         public string VLPlanId{ get; set; }
 
         /// <summary>
         /// <p>Plan name</p>
         /// </summary>
-        [JsonProperty("VLPlanName")]
+        [Newtonsoft.Json.JsonProperty("VLPlanName")]
         public string VLPlanName{ get; set; }
 
         /// <summary>
         /// <p>Channel ID</p>
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// <p>Channel name</p>
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// <p>Device ID</p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>Device name</p>
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>Affiliated organization ID</p>
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// <p>Affiliated organization name</p>
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// <p>Analysis timestamp (seconds)</p>
         /// </summary>
-        [JsonProperty("VLResultTimestamp")]
+        [Newtonsoft.Json.JsonProperty("VLResultTimestamp")]
         public long? VLResultTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Image mode screenshot timestamp (seconds)</p>
         /// </summary>
-        [JsonProperty("SnapshotTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTimestamp")]
         public long? SnapshotTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Video clip start timestamp (seconds)</p>
         /// </summary>
-        [JsonProperty("VideoStartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("VideoStartTimestamp")]
         public long? VideoStartTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Video segment end timestamp (seconds)</p>
         /// </summary>
-        [JsonProperty("VideoEndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("VideoEndTimestamp")]
         public long? VideoEndTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Billing method for the number of frames in video mode</p>
         /// </summary>
-        [JsonProperty("BilledFrameCount")]
+        [Newtonsoft.Json.JsonProperty("BilledFrameCount")]
         public long? BilledFrameCount{ get; set; }
 
         /// <summary>
         /// <p>AI analysis result content (JSON string)</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>Temporary screenshot download URL (valid for 300 seconds)</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>Screenshot URL validity period (seconds)</p>
         /// </summary>
-        [JsonProperty("ImageUrlExpire")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlExpire")]
         public long? ImageUrlExpire{ get; set; }
 
         /// <summary>
         /// <p>Creation time, format: 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>Update time, format 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

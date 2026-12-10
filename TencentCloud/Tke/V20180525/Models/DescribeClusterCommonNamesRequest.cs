@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterCommonNamesRequest : AbstractModel
+    public class DescribeClusterCommonNamesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Sub-account. Up to 50 sub-accounts can be passed in at a time.
         /// </summary>
-        [JsonProperty("SubaccountUins")]
+        [Newtonsoft.Json.JsonProperty("SubaccountUins")]
         public string[] SubaccountUins{ get; set; }
 
         /// <summary>
         /// Role ID. Up to 50 role IDs can be passed in at a time.
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
 

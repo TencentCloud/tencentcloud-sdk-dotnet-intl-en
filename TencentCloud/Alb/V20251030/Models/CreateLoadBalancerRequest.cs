@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoadBalancerRequest : AbstractModel
+    public class CreateLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - **Intranet**: The load balancer has only a private IP address, and the DNS domain name is resolved to the private IP, so it can only be accessed from the private network environment of the VPC where the load balancer resides.
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// Billing configuration of an application CLB instance.
         /// </summary>
-        [JsonProperty("LoadBalancerBillingConfig")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerBillingConfig")]
         public LoadBalancerBillingConfig LoadBalancerBillingConfig{ get; set; }
 
         /// <summary>
         /// Virtual Private Cloud (VPC) ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// AZ and private network subnet mapping list. A maximum of 10 AZs can be added. If the current region supports 2 or more AZs, a minimum of 2 AZs are required.
         /// </summary>
-        [JsonProperty("ZoneMappings")]
+        [Newtonsoft.Json.JsonProperty("ZoneMappings")]
         public ZoneMappingsItem[] ZoneMappings{ get; set; }
 
         /// <summary>
         /// IP address version. Value: IPv4 or IPv6.
         /// </summary>
-        [JsonProperty("AddressIpVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIpVersion")]
         public string AddressIpVersion{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// Generate a parameter value from your client to underwrite the uniqueness of the value for different requests. ClientToken supports only ASCII characters.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// Deletion protection configuration.
         /// </summary>
-        [JsonProperty("DeleteProtection")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtection")]
         public DeletionProtectionConfig DeleteProtection{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - **false** (default value): Send a normal request. After the check is passed, return HTTP 2xx status code and directly perform the operation.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
@@ -92,19 +90,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// Default if not passed: EIP.
         /// </summary>
-        [JsonProperty("InternetAddressType")]
+        [Newtonsoft.Json.JsonProperty("InternetAddressType")]
         public string InternetAddressType{ get; set; }
 
         /// <summary>
         /// Application CLB instance name. It contains 1-80 characters, including Chinese characters, letters, digits, dashes (-), forward slashes (/), half-width periods (.), and underscores (_).
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogFilter : AbstractModel
+    public class AuditLogFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client address
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string[] DBName{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string[] TableName{ get; set; }
 
         /// <summary>
         /// Audit policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string[] PolicyName{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// Execution time in ms, which is used to filter the audit log with execution time greater than this value.
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long? ExecTime{ get; set; }
 
         /// <summary>
         /// Number of affected rows, which is used to filter the audit log with affected rows greater than this value.
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// SQL type (Multiple types can be queried at same time). Valid values: `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE`, `DROP`, `ALTER`, `SET`, `REPLACE`, `EXECUTE`.
         /// </summary>
-        [JsonProperty("SqlTypes")]
+        [Newtonsoft.Json.JsonProperty("SqlTypes")]
         public string[] SqlTypes{ get; set; }
 
         /// <summary>
         /// SQL statement. Multiple SQL statements can be passed in.
         /// </summary>
-        [JsonProperty("Sqls")]
+        [Newtonsoft.Json.JsonProperty("Sqls")]
         public string[] Sqls{ get; set; }
 
         /// <summary>
         /// Number of rows affected in the format of M-N, such as 10-200.
         /// </summary>
-        [JsonProperty("AffectRowsSection")]
+        [Newtonsoft.Json.JsonProperty("AffectRowsSection")]
         public string AffectRowsSection{ get; set; }
 
         /// <summary>
         /// Number of rows returned in the format of M-N, such as 10-200.
         /// </summary>
-        [JsonProperty("SentRowsSection")]
+        [Newtonsoft.Json.JsonProperty("SentRowsSection")]
         public string SentRowsSection{ get; set; }
 
         /// <summary>
         /// Execution time in the format of M-N, such as 10-200.
         /// </summary>
-        [JsonProperty("ExecTimeSection")]
+        [Newtonsoft.Json.JsonProperty("ExecTimeSection")]
         public string ExecTimeSection{ get; set; }
 
         /// <summary>
         /// Lock wait time in the format of M-N, such as 10-200.
         /// </summary>
-        [JsonProperty("LockWaitTimeSection")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTimeSection")]
         public string LockWaitTimeSection{ get; set; }
 
         /// <summary>
         /// IO wait time in the format of M-N, such as 10-200.
         /// </summary>
-        [JsonProperty("IoWaitTimeSection")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTimeSection")]
         public string IoWaitTimeSection{ get; set; }
 
         /// <summary>
         /// Transaction duration in the format of M-N, such as 10-200.
         /// </summary>
-        [JsonProperty("TransactionLivingTimeSection")]
+        [Newtonsoft.Json.JsonProperty("TransactionLivingTimeSection")]
         public string TransactionLivingTimeSection{ get; set; }
 
         /// <summary>
         /// Thread ID
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string[] ThreadId{ get; set; }
 
         /// <summary>
         /// Number of returned rows,  which is used to filter the audit log with affected rows greater than this value.
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// MySQL error codes
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long?[] ErrCode{ get; set; }
 
 

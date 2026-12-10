@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataSourceRequest : AbstractModel
+    public class ModifyDataSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data Source Name, cannot be empty under the same SpaceName
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Data Source Category: Binding Engine, Binding Database
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Data Source Type: enumerated values
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Configuration Information Extension of Business Data Source
         /// </summary>
-        [JsonProperty("BizParams")]
+        [Newtonsoft.Json.JsonProperty("BizParams")]
         public string BizParams{ get; set; }
 
         /// <summary>
         /// Data source configuration information, stored as JSON KV. The KV storage information varies according to the data source type
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// Data source description information
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Data Source Display Name, for visual inspection
         /// </summary>
-        [JsonProperty("Display")]
+        [Newtonsoft.Json.JsonProperty("Display")]
         public string Display{ get; set; }
 
         /// <summary>
         /// If the data source list is bound to a database, then it is the database name
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Instance ID of the data source engine, e.g., CDB Instance ID
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// Visibility of the data source, where 1 is visible and 0 is not visible. Default is 1
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Name of the business space to which the data source belongs
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Collection Status
         /// </summary>
-        [JsonProperty("Collect")]
+        [Newtonsoft.Json.JsonProperty("Collect")]
         public string Collect{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("OwnerProjectId")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectId")]
         public string OwnerProjectId{ get; set; }
 
         /// <summary>
         /// Project name
         /// </summary>
-        [JsonProperty("OwnerProjectName")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectName")]
         public string OwnerProjectName{ get; set; }
 
         /// <summary>
         /// Project Chinese Name
         /// </summary>
-        [JsonProperty("OwnerProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectIdent")]
         public string OwnerProjectIdent{ get; set; }
 
         /// <summary>
         /// cos bucket
         /// </summary>
-        [JsonProperty("COSBucket")]
+        [Newtonsoft.Json.JsonProperty("COSBucket")]
         public string COSBucket{ get; set; }
 
         /// <summary>
         /// cos region
         /// </summary>
-        [JsonProperty("COSRegion")]
+        [Newtonsoft.Json.JsonProperty("COSRegion")]
         public string COSRegion{ get; set; }
 
         /// <summary>
         /// Operation Item ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Data Source Development Environment Configuration
         /// </summary>
-        [JsonProperty("DevelopmentParams")]
+        [Newtonsoft.Json.JsonProperty("DevelopmentParams")]
         public string DevelopmentParams{ get; set; }
 
 

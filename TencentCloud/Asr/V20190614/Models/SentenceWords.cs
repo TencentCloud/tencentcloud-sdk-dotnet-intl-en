@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceWords : AbstractModel
+    public class SentenceWords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Word text.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// Start time offset in the sentence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OffsetStartMs")]
+        [Newtonsoft.Json.JsonProperty("OffsetStartMs")]
         public long? OffsetStartMs{ get; set; }
 
         /// <summary>
         /// End time offset in the sentence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OffsetEndMs")]
+        [Newtonsoft.Json.JsonProperty("OffsetEndMs")]
         public long? OffsetEndMs{ get; set; }
 
 

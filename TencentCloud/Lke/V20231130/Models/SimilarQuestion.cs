@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimilarQuestion : AbstractModel
+    public class SimilarQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Similar question ID.
         /// </summary>
-        [JsonProperty("SimBizId")]
+        [Newtonsoft.Json.JsonProperty("SimBizId")]
         public string SimBizId{ get; set; }
 
         /// <summary>
         /// Similar question content.
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Similar question review status, 1: audit failure.
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public ulong? AuditStatus{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationMembersRequest : AbstractModel
+    public class DeleteOrganizationMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of UINs of members to be deleted
         /// </summary>
-        [JsonProperty("Uins")]
+        [Newtonsoft.Json.JsonProperty("Uins")]
         public ulong?[] Uins{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrTranslateConfigureInfo : AbstractModel
+    public class AsrTranslateConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enabled</li>
         /// <li>OFF: disable.</li><font color=red>Note:</font> The voice translation recognition task itself will return ASR full text recognition results. To avoid duplicate charges, enabling voice translation recognition and ASR full text recognition feature items simultaneously is forbidden.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>hi: Hindi;</li>
         /// <li>fr: French.</li>
         /// </summary>
-        [JsonProperty("SrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("SrcLanguage")]
         public string SrcLanguage{ get; set; }
 
         /// <summary>
@@ -137,7 +135,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ru: Russian;</li>
         /// <li>pt: Portuguese.</li>
         /// </summary>
-        [JsonProperty("DstLanguage")]
+        [Newtonsoft.Json.JsonProperty("DstLanguage")]
         public string DstLanguage{ get; set; }
 
         /// <summary>
@@ -145,14 +143,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>vtt: Generate a WebVTT subtitle file;</li>
         /// <li>srt: generate SRT subtitle file.</li><font color=red>Note:</font> VOD media asset information only supports adding vtt subtitles. Therefore, when and only when SubtitleFormats includes vtt, VOD will add the generated subtitles to media assets.
         /// </summary>
-        [JsonProperty("SubtitleFormats")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormats")]
         public string[] SubtitleFormats{ get; set; }
 
         /// <summary>
         /// Specify subtitle name. Length limited to 64 characters. This value will be used for player display. If left blank, VOD will automatically generate it.
         /// <font color=red>Note:</font> This field is valid only when SubtitleFormats includes vtt.
         /// </summary>
-        [JsonProperty("SubtitleName")]
+        [Newtonsoft.Json.JsonProperty("SubtitleName")]
         public string SubtitleName{ get; set; }
 
 

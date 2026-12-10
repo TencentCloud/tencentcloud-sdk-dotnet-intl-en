@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryDetailPrice : AbstractModel
+    public class InquiryDetailPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Price of additional private network bandwidth
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPrice")]
         public InquiryBasePrice BandwidthPrice{ get; set; }
 
         /// <summary>
         /// Disk price
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskPrice")]
+        [Newtonsoft.Json.JsonProperty("DiskPrice")]
         public InquiryBasePrice DiskPrice{ get; set; }
 
         /// <summary>
         /// Price of additional partitions
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PartitionPrice")]
+        [Newtonsoft.Json.JsonProperty("PartitionPrice")]
         public InquiryBasePrice PartitionPrice{ get; set; }
 
         /// <summary>
         /// Price of additional topics
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicPrice")]
+        [Newtonsoft.Json.JsonProperty("TopicPrice")]
         public InquiryBasePrice TopicPrice{ get; set; }
 
         /// <summary>
         /// Instance package price.
         /// </summary>
-        [JsonProperty("InstanceTypePrice")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypePrice")]
         public InquiryBasePrice InstanceTypePrice{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RelatedCcnInfo : AbstractModel
+    public class RelatedCcnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account of the CCN instance owner
         /// </summary>
-        [JsonProperty("AccountId")]
+        [Newtonsoft.Json.JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
         /// <summary>
         /// CCN instance ID
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// Status of associated CCN instance
         /// </summary>
-        [JsonProperty("AttachType")]
+        [Newtonsoft.Json.JsonProperty("AttachType")]
         public string AttachType{ get; set; }
 
 

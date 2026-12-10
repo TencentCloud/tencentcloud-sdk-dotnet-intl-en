@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppModelConfig : AbstractModel
+    public class AppModelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AI one-click optimization model
         /// </summary>
-        [JsonProperty("AiOptimizeModel")]
+        [Newtonsoft.Json.JsonProperty("AiOptimizeModel")]
         public AIOptimizeModel AiOptimizeModel{ get; set; }
 
         /// <summary>
         /// Real-time file parsing model
         /// </summary>
-        [JsonProperty("FileParseModel")]
+        [Newtonsoft.Json.JsonProperty("FileParseModel")]
         public FileParseModel FileParseModel{ get; set; }
 
         /// <summary>
         /// Generate model configuration
         /// </summary>
-        [JsonProperty("GenerateModel")]
+        [Newtonsoft.Json.JsonProperty("GenerateModel")]
         public GenerateModel GenerateModel{ get; set; }
 
         /// <summary>
         /// Multimodal QA model
         /// </summary>
-        [JsonProperty("MultiModalQaModel")]
+        [Newtonsoft.Json.JsonProperty("MultiModalQaModel")]
         public MultiModalQAModel MultiModalQaModel{ get; set; }
 
         /// <summary>
         /// Multimodal understanding model
         /// </summary>
-        [JsonProperty("MultiModalUnderstandingModel")]
+        [Newtonsoft.Json.JsonProperty("MultiModalUnderstandingModel")]
         public MultiModalUnderstandingModel MultiModalUnderstandingModel{ get; set; }
 
         /// <summary>
         /// Prompt rewrite model
         /// </summary>
-        [JsonProperty("PromptRewriteModel")]
+        [Newtonsoft.Json.JsonProperty("PromptRewriteModel")]
         public PromptRewriteModel PromptRewriteModel{ get; set; }
 
         /// <summary>
         /// Thinking model configuration
         /// </summary>
-        [JsonProperty("ThinkModel")]
+        [Newtonsoft.Json.JsonProperty("ThinkModel")]
         public ThinkModel ThinkModel{ get; set; }
 
 

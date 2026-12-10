@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartPublishStreamWithURLRequest : AbstractModel
+    public class StartPublishStreamWithURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique user ID, which is customized by you and is not parsed by CAR.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Streaming address. Only RTMP is supported for streaming currently.
         /// </summary>
-        [JsonProperty("PublishStreamURL")]
+        [Newtonsoft.Json.JsonProperty("PublishStreamURL")]
         public string PublishStreamURL{ get; set; }
 
 

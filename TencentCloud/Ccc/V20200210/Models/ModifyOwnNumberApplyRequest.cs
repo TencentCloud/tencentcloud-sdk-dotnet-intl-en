@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOwnNumberApplyRequest : AbstractModel
+    public class ModifyOwnNumberApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Circuit-Related parameters.
         /// </summary>
-        [JsonProperty("DetailList")]
+        [Newtonsoft.Json.JsonProperty("DetailList")]
         public OwnNumberApplyDetailItem[] DetailList{ get; set; }
 
         /// <summary>
         /// Approval id.
         /// </summary>
-        [JsonProperty("ApplyId")]
+        [Newtonsoft.Json.JsonProperty("ApplyId")]
         public ulong? ApplyId{ get; set; }
 
         /// <summary>
         /// Prefix for sending numbers.
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
         /// <summary>
         /// Domestic long-distance mobile phone prefix.
         /// </summary>
-        [JsonProperty("MobileNddPrefix")]
+        [Newtonsoft.Json.JsonProperty("MobileNddPrefix")]
         public string MobileNddPrefix{ get; set; }
 
         /// <summary>
         /// Removes the area code for local calls.
         /// </summary>
-        [JsonProperty("LocalNumberTrimAC")]
+        [Newtonsoft.Json.JsonProperty("LocalNumberTrimAC")]
         public bool? LocalNumberTrimAC{ get; set; }
 
 

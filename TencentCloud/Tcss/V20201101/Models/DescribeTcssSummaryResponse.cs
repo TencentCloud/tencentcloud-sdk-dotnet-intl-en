@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTcssSummaryResponse : AbstractModel
+    public class DescribeTcssSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of images
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// Number of scanned images
         /// </summary>
-        [JsonProperty("ScannedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ScannedImageCnt")]
         public ulong? ScannedImageCnt{ get; set; }
 
         /// <summary>
         /// Number of images to be scanned
         /// </summary>
-        [JsonProperty("UnScannedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("UnScannedImageCnt")]
         public ulong? UnScannedImageCnt{ get; set; }
 
         /// <summary>
         /// Number of local images
         /// </summary>
-        [JsonProperty("LocalImageCnt")]
+        [Newtonsoft.Json.JsonProperty("LocalImageCnt")]
         public ulong? LocalImageCnt{ get; set; }
 
         /// <summary>
         /// Number of repository images
         /// </summary>
-        [JsonProperty("RepositoryImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RepositoryImageCnt")]
         public ulong? RepositoryImageCnt{ get; set; }
 
         /// <summary>
         /// Number of local images at risk
         /// </summary>
-        [JsonProperty("RiskLocalImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskLocalImageCnt")]
         public ulong? RiskLocalImageCnt{ get; set; }
 
         /// <summary>
         /// Number of repository images at risk
         /// </summary>
-        [JsonProperty("RiskRepositoryImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskRepositoryImageCnt")]
         public ulong? RiskRepositoryImageCnt{ get; set; }
 
         /// <summary>
         /// Number of containers
         /// </summary>
-        [JsonProperty("ContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("ContainerCnt")]
         public ulong? ContainerCnt{ get; set; }
 
         /// <summary>
         /// Number of containers at risk
         /// </summary>
-        [JsonProperty("RiskContainerCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskContainerCnt")]
         public ulong? RiskContainerCnt{ get; set; }
 
         /// <summary>
         /// Number of clusters
         /// </summary>
-        [JsonProperty("ClusterCnt")]
+        [Newtonsoft.Json.JsonProperty("ClusterCnt")]
         public ulong? ClusterCnt{ get; set; }
 
         /// <summary>
         /// Number of clusters at risk
         /// </summary>
-        [JsonProperty("RiskClusterCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskClusterCnt")]
         public ulong? RiskClusterCnt{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities to be scanned
         /// </summary>
-        [JsonProperty("UnScannedVulCnt")]
+        [Newtonsoft.Json.JsonProperty("UnScannedVulCnt")]
         public ulong? UnScannedVulCnt{ get; set; }
 
         /// <summary>
         /// Number of risk vulnerabilities
         /// </summary>
-        [JsonProperty("RiskVulCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskVulCnt")]
         public ulong? RiskVulCnt{ get; set; }
 
         /// <summary>
         /// Number of security baseline items to be scanned
         /// </summary>
-        [JsonProperty("UnScannedBaseLineCnt")]
+        [Newtonsoft.Json.JsonProperty("UnScannedBaseLineCnt")]
         public ulong? UnScannedBaseLineCnt{ get; set; }
 
         /// <summary>
         /// Number of security baseline risks
         /// </summary>
-        [JsonProperty("RiskBaseLineCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskBaseLineCnt")]
         public ulong? RiskBaseLineCnt{ get; set; }
 
         /// <summary>
         /// Number of pending (high-risk) events at runtime
         /// </summary>
-        [JsonProperty("RuntimeUnhandleEventCnt")]
+        [Newtonsoft.Json.JsonProperty("RuntimeUnhandleEventCnt")]
         public ulong? RuntimeUnhandleEventCnt{ get; set; }
 
         /// <summary>
         /// Number of clusters to be scanned
         /// </summary>
-        [JsonProperty("UnScannedClusterCnt")]
+        [Newtonsoft.Json.JsonProperty("UnScannedClusterCnt")]
         public ulong? UnScannedClusterCnt{ get; set; }
 
         /// <summary>
         /// Whether images are scanned
         /// </summary>
-        [JsonProperty("ScanImageStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanImageStatus")]
         public bool? ScanImageStatus{ get; set; }
 
         /// <summary>
         /// Whether clusters are scanned
         /// </summary>
-        [JsonProperty("ScanClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanClusterStatus")]
         public bool? ScanClusterStatus{ get; set; }
 
         /// <summary>
         /// Whether baseline items are scanned
         /// </summary>
-        [JsonProperty("ScanBaseLineStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanBaseLineStatus")]
         public bool? ScanBaseLineStatus{ get; set; }
 
         /// <summary>
         /// Whether vulnerabilities are scanned for
         /// </summary>
-        [JsonProperty("ScanVulStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanVulStatus")]
         public bool? ScanVulStatus{ get; set; }
 
         /// <summary>
         /// Number of images affected by vulnerabilities
         /// </summary>
-        [JsonProperty("VulRiskImageCnt")]
+        [Newtonsoft.Json.JsonProperty("VulRiskImageCnt")]
         public ulong? VulRiskImageCnt{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

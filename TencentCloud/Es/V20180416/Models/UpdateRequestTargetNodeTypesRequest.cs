@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRequestTargetNodeTypesRequest : AbstractModel
+    public class UpdateRequestTargetNodeTypesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of target node types that receive requests
         /// </summary>
-        [JsonProperty("TargetNodeTypes")]
+        [Newtonsoft.Json.JsonProperty("TargetNodeTypes")]
         public string[] TargetNodeTypes{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccelerateAreasRequest : AbstractModel
+    public class ModifyAccelerateAreasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Global acceleration instance ID.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Acceleration region info.</p><p>Input limit: array length cannot exceed 10.</p>
         /// </summary>
-        [JsonProperty("AcceleratorAreas")]
+        [Newtonsoft.Json.JsonProperty("AcceleratorAreas")]
         public AcceleratorAreas[] AcceleratorAreas{ get; set; }
 
 

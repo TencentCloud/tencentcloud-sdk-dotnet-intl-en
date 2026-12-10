@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateRoomRequest : AbstractModel
+    public class BatchCreateRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The SDKAppID assigned by LCIC.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The information of the rooms to create.
         /// </summary>
-        [JsonProperty("RoomInfos")]
+        [Newtonsoft.Json.JsonProperty("RoomInfos")]
         public RoomInfo[] RoomInfos{ get; set; }
 
 

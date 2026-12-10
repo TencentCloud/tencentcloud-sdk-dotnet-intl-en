@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveRecordTemplateRequest : AbstractModel
+    public class CreateLiveRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HLS configuration parameter. Either this parameter or MP4Configure should be specified.
         /// </summary>
-        [JsonProperty("HLSConfigure")]
+        [Newtonsoft.Json.JsonProperty("HLSConfigure")]
         public HLSConfigureInfo HLSConfigure{ get; set; }
 
         /// <summary>
         /// MP4 configuration parameter. Either this parameter or HLSConfigure should be specified.
         /// </summary>
-        [JsonProperty("MP4Configure")]
+        [Newtonsoft.Json.JsonProperty("MP4Configure")]
         public MP4ConfigureInfo MP4Configure{ get; set; }
 
         /// <summary>
         /// Recording template name. The length cannot exceed 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Recording type. Valid values: video: audio and video recording; audio: audio recording; auto: automatic detection. If it is left blank, the default value video is used.
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public string RecordType{ get; set; }
 
 

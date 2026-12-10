@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Message.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendType : AbstractModel
+    public class SendType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message type.
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public ulong? MsgType{ get; set; }
 
         /// <summary>
         /// Delivery channel.
         /// </summary>
-        [JsonProperty("SendChannel")]
+        [Newtonsoft.Json.JsonProperty("SendChannel")]
         public ulong? SendChannel{ get; set; }
 
 

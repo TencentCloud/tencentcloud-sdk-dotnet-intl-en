@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenClusterPasswordComplexityRequest : AbstractModel
+    public class OpenClusterPasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Password length
         /// </summary>
-        [JsonProperty("ValidatePasswordLength")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordLength")]
         public long? ValidatePasswordLength{ get; set; }
 
         /// <summary>
         /// Number of uppercase/lowercase characters
         /// </summary>
-        [JsonProperty("ValidatePasswordMixedCaseCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordMixedCaseCount")]
         public long? ValidatePasswordMixedCaseCount{ get; set; }
 
         /// <summary>
         /// Number of special characters
         /// </summary>
-        [JsonProperty("ValidatePasswordSpecialCharCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordSpecialCharCount")]
         public long? ValidatePasswordSpecialCharCount{ get; set; }
 
         /// <summary>
         /// Number of digits
         /// </summary>
-        [JsonProperty("ValidatePasswordNumberCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordNumberCount")]
         public long? ValidatePasswordNumberCount{ get; set; }
 
         /// <summary>
         /// Password strength ("MEDIUM", "STRONG")
         /// </summary>
-        [JsonProperty("ValidatePasswordPolicy")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordPolicy")]
         public string ValidatePasswordPolicy{ get; set; }
 
         /// <summary>
         /// Data dictionary
         /// </summary>
-        [JsonProperty("ValidatePasswordDictionary")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordDictionary")]
         public string[] ValidatePasswordDictionary{ get; set; }
 
 

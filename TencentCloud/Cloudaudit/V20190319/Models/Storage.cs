@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Storage : AbstractModel
+    public class Storage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage type (Valid values: cos, cls)
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Storage region
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// Storage name. For COS, the storage name is the custom bucket name, which can contain up to 50 lowercase letters, digits, and hyphens. It cannot contain "-APPID" and cannot start or end with a hyphen. For CLS, the storage name is the log topic ID, which can contain 1-50 characters.
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
         /// Storage directory prefix. The COS log file prefix can only contain 3-40 letters and digits.
         /// </summary>
-        [JsonProperty("StoragePrefix")]
+        [Newtonsoft.Json.JsonProperty("StoragePrefix")]
         public string StoragePrefix{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginConfiguration : AbstractModel
+    public class LoginConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>`YES`: Random password. In this case, `Password` cannot be specified. </li>
         /// <li>`No`: Custom. `Password` must be specified. </li>
         /// </summary>
-        [JsonProperty("AutoGeneratePassword")]
+        [Newtonsoft.Json.JsonProperty("AutoGeneratePassword")]
         public string AutoGeneratePassword{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>Digits: 0-9</li>
         /// <li>Symbols: ()`~!@#$%^&*-+=_|{}[]:;'<>,.?/</li>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
 

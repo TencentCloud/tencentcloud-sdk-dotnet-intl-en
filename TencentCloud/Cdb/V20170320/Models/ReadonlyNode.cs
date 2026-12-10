@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadonlyNode : AbstractModel
+    public class ReadonlyNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether distributed in a random availability Zone. Import YES means random availability Zone. Otherwise used specified availability Zone.
         /// </summary>
-        [JsonProperty("IsRandomZone")]
+        [Newtonsoft.Json.JsonProperty("IsRandomZone")]
         public string IsRandomZone{ get; set; }
 
         /// <summary>
         /// Specify the availability zone for node distribution.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// When upgrading a cloud disk edition instance, if you need to adjust the Availability Zone of Read-Only Nodes, you must specify the node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
 

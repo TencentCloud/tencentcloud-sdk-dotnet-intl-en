@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateGroup : AbstractModel
+    public class TemplateGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template library action ID
         /// </summary>
-        [JsonProperty("TemplateGroupId")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroupId")]
         public long? TemplateGroupId{ get; set; }
 
         /// <summary>
         /// List of actions in the template library action group
         /// </summary>
-        [JsonProperty("TemplateGroupActions")]
+        [Newtonsoft.Json.JsonProperty("TemplateGroupActions")]
         public TemplateGroupAction[] TemplateGroupActions{ get; set; }
 
         /// <summary>
         /// Group name
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Group description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Group order
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// Execution mode. 1: sequential execution; 2: execution by stage.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// Object type ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// Group creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Group update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

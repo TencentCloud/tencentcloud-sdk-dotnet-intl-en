@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTransmitStatisResponse : AbstractModel
+    public class DescribeTransmitStatisResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// If `MetricName` is `traffic`, this field indicates the inbound traffic bandwidth in bps;
         /// If `MetricName` is `pkg`, this field indicates the inbound packet rate in pps;
         /// </summary>
-        [JsonProperty("InDataList")]
+        [Newtonsoft.Json.JsonProperty("InDataList")]
         public float?[] InDataList{ get; set; }
 
         /// <summary>
         /// If `MetricName` is `traffic`, this field indicates the outbound traffic bandwidth in bps;
         /// If `MetricName` is `pkg`, this field indicates the outbound packet rate in pps;
         /// </summary>
-        [JsonProperty("OutDataList")]
+        [Newtonsoft.Json.JsonProperty("OutDataList")]
         public float?[] OutDataList{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// traffic: traffic bandwidth;
         /// pkg: packet rate;
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

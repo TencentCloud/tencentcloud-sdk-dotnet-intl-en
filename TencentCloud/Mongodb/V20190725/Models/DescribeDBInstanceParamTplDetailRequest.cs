@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceParamTplDetailRequest : AbstractModel
+    public class DescribeDBInstanceParamTplDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template ID. Use the [DescribeDBInstanceParamTpl](https://www.tencentcloud.com/document/product/240/109155?from_cn_redirect=1) interface to obtain template ID.
         /// </summary>
-        [JsonProperty("TplId")]
+        [Newtonsoft.Json.JsonProperty("TplId")]
         public string TplId{ get; set; }
 
         /// <summary>
         /// Parameter name. Pass in this value to retrieve parameter details of this field. Leave it empty to return all parameters.
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
 

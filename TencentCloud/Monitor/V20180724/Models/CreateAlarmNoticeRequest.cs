@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlarmNoticeRequest : AbstractModel
+    public class CreateAlarmNoticeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module name. Enter "monitor" here
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Notification template name, which can contain up to 60 characters
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Notification type. Valid values: ALARM (for unresolved alarms), OK (for resolved alarms), ALL (for all alarms)
         /// </summary>
-        [JsonProperty("NoticeType")]
+        [Newtonsoft.Json.JsonProperty("NoticeType")]
         public string NoticeType{ get; set; }
 
         /// <summary>
         /// Notification language. Valid values: zh-CN (Chinese), en-US (English)
         /// </summary>
-        [JsonProperty("NoticeLanguage")]
+        [Newtonsoft.Json.JsonProperty("NoticeLanguage")]
         public string NoticeLanguage{ get; set; }
 
         /// <summary>
         /// User notifications (up to 5)
         /// </summary>
-        [JsonProperty("UserNotices")]
+        [Newtonsoft.Json.JsonProperty("UserNotices")]
         public UserNotice[] UserNotices{ get; set; }
 
         /// <summary>
         /// Callback notifications (up to 3)
         /// </summary>
-        [JsonProperty("URLNotices")]
+        [Newtonsoft.Json.JsonProperty("URLNotices")]
         public URLNotice[] URLNotices{ get; set; }
 
         /// <summary>
         /// The operation of pushing alarm notifications to CLS. Up to one CLS log topic can be configured.
         /// </summary>
-        [JsonProperty("CLSNotices")]
+        [Newtonsoft.Json.JsonProperty("CLSNotices")]
         public CLSNotice[] CLSNotices{ get; set; }
 
         /// <summary>
         /// Tags bound to a template
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

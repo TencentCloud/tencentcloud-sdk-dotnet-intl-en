@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SegmentSpecificInfo : AbstractModel
+    public class SegmentSpecificInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// off: Turn off the switch
         /// Default value: off
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Segment duration at startup. Unit: second
         /// </summary>
-        [JsonProperty("FragmentTime")]
+        [Newtonsoft.Json.JsonProperty("FragmentTime")]
         public long? FragmentTime{ get; set; }
 
         /// <summary>
         /// Number of effective segments, indicating the first FragmentEndNum segments with FragmentTime. Value range: >=1
         /// </summary>
-        [JsonProperty("FragmentEndNum")]
+        [Newtonsoft.Json.JsonProperty("FragmentEndNum")]
         public long? FragmentEndNum{ get; set; }
 
 

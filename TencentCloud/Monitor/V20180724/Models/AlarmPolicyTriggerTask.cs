@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmPolicyTriggerTask : AbstractModel
+    public class AlarmPolicyTriggerTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Triggered task type. Valid value: AS (auto scaling)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Configuration information in JSON format, such as {"Key1":"Value1","Key2":"Value2"}
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskConfig")]
         public string TaskConfig{ get; set; }
 
 

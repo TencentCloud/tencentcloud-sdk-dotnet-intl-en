@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCanFixVulMachineRequest : AbstractModel
+    public class DescribeCanFixVulMachineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability IDs
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public ulong?[] VulIds{ get; set; }
 
         /// <summary>
         /// Hosts requiring fixing. This parameter has an AND relationship with VulIds.
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

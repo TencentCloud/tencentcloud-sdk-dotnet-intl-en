@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessAnalysisDetail : AbstractModel
+    public class AccessAnalysisDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of new devices.
         /// </summary>
-        [JsonProperty("ActiveCount")]
+        [Newtonsoft.Json.JsonProperty("ActiveCount")]
         public long? ActiveCount{ get; set; }
 
         /// <summary>
         /// Average visit duration per user.
         /// </summary>
-        [JsonProperty("AvgDevice")]
+        [Newtonsoft.Json.JsonProperty("AvgDevice")]
         public string AvgDevice{ get; set; }
 
         /// <summary>
         /// Average visit duration per session.
         /// </summary>
-        [JsonProperty("AvgOnce")]
+        [Newtonsoft.Json.JsonProperty("AvgOnce")]
         public string AvgOnce{ get; set; }
 
         /// <summary>
         /// Average opens per user.
         /// </summary>
-        [JsonProperty("AvgOpenCount")]
+        [Newtonsoft.Json.JsonProperty("AvgOpenCount")]
         public string AvgOpenCount{ get; set; }
 
         /// <summary>
         /// Date.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
         /// <summary>
         /// Data refresh time.
         /// </summary>
-        [JsonProperty("FlushTime")]
+        [Newtonsoft.Json.JsonProperty("FlushTime")]
         public string FlushTime{ get; set; }
 
         /// <summary>
         /// Number of active devices.
         /// </summary>
-        [JsonProperty("NewCount")]
+        [Newtonsoft.Json.JsonProperty("NewCount")]
         public long? NewCount{ get; set; }
 
         /// <summary>
         /// Number of opens.
         /// </summary>
-        [JsonProperty("OpenCount")]
+        [Newtonsoft.Json.JsonProperty("OpenCount")]
         public long? OpenCount{ get; set; }
 
         /// <summary>
         /// Number of shares.
         /// </summary>
-        [JsonProperty("TotalShareNum")]
+        [Newtonsoft.Json.JsonProperty("TotalShareNum")]
         public long? TotalShareNum{ get; set; }
 
         /// <summary>
         /// Cumulative users.
         /// </summary>
-        [JsonProperty("TotalUserNum")]
+        [Newtonsoft.Json.JsonProperty("TotalUserNum")]
         public long? TotalUserNum{ get; set; }
 
 

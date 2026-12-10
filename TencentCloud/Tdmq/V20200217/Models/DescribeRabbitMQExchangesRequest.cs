@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQExchangesRequest : AbstractModel
+    public class DescribeRabbitMQExchangesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, such as amqp-xxxxxxxx. valid InstanceId can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// VirtualHost name, such as testvhost. effective VirtualHost names can be queried by logging in to the TDMQ RabbitMQ console (https://console.cloud.tencent.com/trabbitmq/cluster?rid=1), clicking Vhost in the left sidebar, and finding the Vhost name in the Vhost list.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Specifies the pagination offset. default is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination limit. default is 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Search keyword, supports fuzzy matching.  
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// Filters the exchange type. each element in the array is a selected filter type. only direct, fanout, topic, and header are supported.
         /// </summary>
-        [JsonProperty("ExchangeTypeFilters")]
+        [Newtonsoft.Json.JsonProperty("ExchangeTypeFilters")]
         public string[] ExchangeTypeFilters{ get; set; }
 
         /// <summary>
         /// Filter exchange creation source, "system": "system created", "user": "user created".
         /// </summary>
-        [JsonProperty("ExchangeCreatorFilters")]
+        [Newtonsoft.Json.JsonProperty("ExchangeCreatorFilters")]
         public string[] ExchangeCreatorFilters{ get; set; }
 
         /// <summary>
         /// Exchange name, used for exact matching.
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// MessageRateIn - Production rate.
         /// MessageRateOut - Consumption rate: Specifies the message consumption rate.
         /// </summary>
-        [JsonProperty("SortElement")]
+        [Newtonsoft.Json.JsonProperty("SortElement")]
         public string SortElement{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// Specifies the ascending order.
         /// Desc - descending.
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
 

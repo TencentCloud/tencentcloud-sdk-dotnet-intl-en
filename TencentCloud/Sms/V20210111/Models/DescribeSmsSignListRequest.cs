@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsSignListRequest : AbstractModel
+    public class DescribeSmsSignListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,28 +27,28 @@ namespace TencentCloud.Sms.V20210111.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// Signature ID array.
         /// Note: the maximum length of the array is 100 by default.
         /// </summary>
-        [JsonProperty("SignIdSet")]
+        [Newtonsoft.Json.JsonProperty("SignIdSet")]
         public ulong?[] SignIdSet{ get; set; }
 
         /// <summary>
         /// Upper limit. Maximum value: 100.
         /// Note: it is 10 by default and is enabled when SignIdSet is empty.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// Note: it is 0 by default and is enabled when SignIdSet is empty.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemberRecord : AbstractModel
+    public class MemberRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Online duration, in seconds
         /// </summary>
-        [JsonProperty("PresentTime")]
+        [Newtonsoft.Json.JsonProperty("PresentTime")]
         public ulong? PresentTime{ get; set; }
 
         /// <summary>
         /// Whether the camera is enabled
         /// </summary>
-        [JsonProperty("Camera")]
+        [Newtonsoft.Json.JsonProperty("Camera")]
         public ulong? Camera{ get; set; }
 
         /// <summary>
         /// Whether the mic is enabled
         /// </summary>
-        [JsonProperty("Mic")]
+        [Newtonsoft.Json.JsonProperty("Mic")]
         public ulong? Mic{ get; set; }
 
         /// <summary>
         /// Whether the user is muted
         /// </summary>
-        [JsonProperty("Silence")]
+        [Newtonsoft.Json.JsonProperty("Silence")]
         public ulong? Silence{ get; set; }
 
         /// <summary>
         /// Number of questions answered by the user
         /// </summary>
-        [JsonProperty("AnswerQuestions")]
+        [Newtonsoft.Json.JsonProperty("AnswerQuestions")]
         public ulong? AnswerQuestions{ get; set; }
 
         /// <summary>
         /// Number of hand raising times
         /// </summary>
-        [JsonProperty("HandUps")]
+        [Newtonsoft.Json.JsonProperty("HandUps")]
         public ulong? HandUps{ get; set; }
 
         /// <summary>
         /// First time that the user entered the room, in UNIX timestamp format
         /// </summary>
-        [JsonProperty("FirstJoinTimestamp")]
+        [Newtonsoft.Json.JsonProperty("FirstJoinTimestamp")]
         public ulong? FirstJoinTimestamp{ get; set; }
 
         /// <summary>
         /// Last time that the user left the room, in UNIX timestamp format
         /// </summary>
-        [JsonProperty("LastQuitTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastQuitTimestamp")]
         public ulong? LastQuitTimestamp{ get; set; }
 
         /// <summary>
         /// Number of rewards received
         /// </summary>
-        [JsonProperty("Rewords")]
+        [Newtonsoft.Json.JsonProperty("Rewords")]
         public ulong? Rewords{ get; set; }
 
         /// <summary>
         /// The user's IP address.
         /// </summary>
-        [JsonProperty("IPAddress")]
+        [Newtonsoft.Json.JsonProperty("IPAddress")]
         public string IPAddress{ get; set; }
 
         /// <summary>
         /// The user's location.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// The user's device type. 0: Unknown; 1: Windows; 2: macOS; 3: Android; 4: iOS; 5: Web; 6: Mobile webpage; 7: Weixin Mini Program.
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public long? Device{ get; set; }
 
         /// <summary>
         /// The number of times a user turned their mic on.
         /// </summary>
-        [JsonProperty("PerMemberMicCount")]
+        [Newtonsoft.Json.JsonProperty("PerMemberMicCount")]
         public long? PerMemberMicCount{ get; set; }
 
         /// <summary>
         /// The number of messages sent by a user.
         /// </summary>
-        [JsonProperty("PerMemberMessageCount")]
+        [Newtonsoft.Json.JsonProperty("PerMemberMessageCount")]
         public long? PerMemberMessageCount{ get; set; }
 
         /// <summary>
         /// The user role. `0`: Student; `1`: Teacher; `2`: Teaching Assistant; `3`: Spectator.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public ulong? Role{ get; set; }
 
         /// <summary>
         /// The class number.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// The sub-class number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubGroupId")]
+        [Newtonsoft.Json.JsonProperty("SubGroupId")]
         public string[] SubGroupId{ get; set; }
 
         /// <summary>
         /// Whether the user is on the stage.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public long? Stage{ get; set; }
 
         /// <summary>
         /// User status. 0 is not present, 1 is online, 2 is offline, 3 is kicked, 4 is permanently kicked, 5 is temporarily offline
         /// </summary>
-        [JsonProperty("CurrentState")]
+        [Newtonsoft.Json.JsonProperty("CurrentState")]
         public ulong? CurrentState{ get; set; }
 
 

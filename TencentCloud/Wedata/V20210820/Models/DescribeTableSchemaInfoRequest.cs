@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTableSchemaInfoRequest : AbstractModel
+    public class DescribeTableSchemaInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Data Source Types (e.g., MYSQL, HIVE, KAFKA, etc.)
         /// </summary>
-        [JsonProperty("MsType")]
+        [Newtonsoft.Json.JsonProperty("MsType")]
         public string MsType{ get; set; }
 
         /// <summary>
         /// Data source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Connection Type (example value: rpc)
         /// </summary>
-        [JsonProperty("ConnectionType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionType")]
         public string ConnectionType{ get; set; }
 
         /// <summary>
         /// Schema Name under Metadata Database
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
 

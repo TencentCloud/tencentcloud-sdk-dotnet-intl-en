@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyTaskBrief : AbstractModel
+    public class DependencyTaskBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// * WEEK
         /// * YEAR
         /// </summary>
-        [JsonProperty("MainCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("MainCyclicConfig")]
         public string MainCyclicConfig{ get; set; }
 
         /// <summary>
@@ -76,19 +74,19 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// * PREVIOUS_WEEKEND
         /// * RECENT_DATE
         /// </summary>
-        [JsonProperty("SubordinateCyclicConfig")]
+        [Newtonsoft.Json.JsonProperty("SubordinateCyclicConfig")]
         public string SubordinateCyclicConfig{ get; set; }
 
         /// <summary>
         /// Offset in Range/List Mode
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public string Offset{ get; set; }
 
         /// <summary>
         /// Dependency Execution Policy
         /// </summary>
-        [JsonProperty("DependencyStrategy")]
+        [Newtonsoft.Json.JsonProperty("DependencyStrategy")]
         public DependencyStrategyTask DependencyStrategy{ get; set; }
 
 

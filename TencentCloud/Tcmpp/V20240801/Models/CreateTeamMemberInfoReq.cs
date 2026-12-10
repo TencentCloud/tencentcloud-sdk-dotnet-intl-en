@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTeamMemberInfoReq : AbstractModel
+    public class CreateTeamMemberInfoReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// User role ID
         /// </summary>
-        [JsonProperty("UserRoleId")]
+        [Newtonsoft.Json.JsonProperty("UserRoleId")]
         public long? UserRoleId{ get; set; }
 
 

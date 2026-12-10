@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessAnalysisOverview : AbstractModel
+    public class AccessAnalysisOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access analysis overview data. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BaseData")]
+        [Newtonsoft.Json.JsonProperty("BaseData")]
         public AccessAnalysisDetail BaseData{ get; set; }
 
         /// <summary>
         /// Not returned by this API.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Overview")]
+        [Newtonsoft.Json.JsonProperty("Overview")]
         public Overview Overview{ get; set; }
 
         /// <summary>
         /// Not returned by this API.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PageData")]
+        [Newtonsoft.Json.JsonProperty("PageData")]
         public AccessAnalysisDetail PageData{ get; set; }
 
         /// <summary>
         /// Not returned by this API.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Payment")]
+        [Newtonsoft.Json.JsonProperty("Payment")]
         public AccessAnalysisDetail Payment{ get; set; }
 
 

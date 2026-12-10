@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagementCommand : AbstractModel
+    public class ManagementCommand : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent installation command
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Install")]
+        [Newtonsoft.Json.JsonProperty("Install")]
         public string Install{ get; set; }
 
         /// <summary>
         /// Agent restart command
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Restart")]
+        [Newtonsoft.Json.JsonProperty("Restart")]
         public string Restart{ get; set; }
 
         /// <summary>
         /// Agent stop command
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Stop")]
+        [Newtonsoft.Json.JsonProperty("Stop")]
         public string Stop{ get; set; }
 
         /// <summary>
         /// Agent status detection command
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusCheck")]
+        [Newtonsoft.Json.JsonProperty("StatusCheck")]
         public string StatusCheck{ get; set; }
 
         /// <summary>
         /// Agent log detection command
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogCheck")]
+        [Newtonsoft.Json.JsonProperty("LogCheck")]
         public string LogCheck{ get; set; }
 
 

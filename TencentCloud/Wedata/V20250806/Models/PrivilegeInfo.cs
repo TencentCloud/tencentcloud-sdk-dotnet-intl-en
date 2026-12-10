@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivilegeInfo : AbstractModel
+    public class PrivilegeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Display name of the permission.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Permission description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether read permission.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsRead")]
+        [Newtonsoft.Json.JsonProperty("IsRead")]
         public bool? IsRead{ get; set; }
 
         /// <summary>
         /// Whether it is a management permission.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsManage")]
+        [Newtonsoft.Json.JsonProperty("IsManage")]
         public bool? IsManage{ get; set; }
 
         /// <summary>
         /// Checks whether the permission is available. used when checking permissions.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Granted")]
+        [Newtonsoft.Json.JsonProperty("Granted")]
         public bool? Granted{ get; set; }
 
         /// <summary>
         /// Specifies the resource it inherits from. used when querying permission details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InheritedObject")]
+        [Newtonsoft.Json.JsonProperty("InheritedObject")]
         public PrivilegeResource InheritedObject{ get; set; }
 
         /// <summary>
         /// Not inheritable, used when querying permission details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Inherited")]
+        [Newtonsoft.Json.JsonProperty("Inherited")]
         public bool? Inherited{ get; set; }
 
         /// <summary>
         /// Whether edit permission.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsEdit")]
+        [Newtonsoft.Json.JsonProperty("IsEdit")]
         public bool? IsEdit{ get; set; }
 
         /// <summary>
         /// Whether metadata permissions (displayed on the front-end).
         /// </summary>
-        [JsonProperty("IsMetaDataPermission")]
+        [Newtonsoft.Json.JsonProperty("IsMetaDataPermission")]
         public bool? IsMetaDataPermission{ get; set; }
 
         /// <summary>
         /// CatalogID (deprecated).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CatalogID")]
+        [Newtonsoft.Json.JsonProperty("CatalogID")]
         public string CatalogID{ get; set; }
 
         /// <summary>
         /// catalog name (deprecated).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// Space ID (deprecated).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkSpaceID")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceID")]
         public string WorkSpaceID{ get; set; }
 
         /// <summary>
         /// Space name (deprecated).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
 

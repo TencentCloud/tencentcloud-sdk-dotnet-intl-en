@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccountRequest : AbstractModel
+    public class CreateAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account type of a new customer.
         /// Valid values: `personal`, `company`.
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// Registered email address, which should be valid and correct.
         /// such as "account@qq.com"
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
@@ -43,13 +41,13 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// Length limit: 8-20 characters
         /// A password must contain numbers, letters, and symbols (!@#$%^&*()). Space is not allowed.
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// The confirmed password, which must be the same as that entered in the `Password` field.
         /// </summary>
-        [JsonProperty("ConfirmPassword")]
+        [Newtonsoft.Json.JsonProperty("ConfirmPassword")]
         public string ConfirmPassword{ get; set; }
 
         /// <summary>
@@ -57,47 +55,47 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// The caller needs to ensure the validity and correctness of the mobile number. A global mobile number within a range of 1-32 digits is allowed.
         /// The system will perform binding limit verification of the mobile number you provide, allowing a maximum of 5 accounts per mobile number.
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// Customer's country/region code, which can be obtained via the  [GetCountryCodes API](https://www.tencentcloud.com/document/product/1085/51416), such as "852".
         /// Parameter value is not allowed to be 7,380,86.
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// Customer's ISO2 standard country/region code, which can be obtained via the [GetCountryCodes API](https://www.tencentcloud.com/document/product/1085/51416). It should correspond to the `CountryCode` field, such as `HK`.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// VerifyCode. This parameter is required. 
         /// Use the [SendVerifyCode API](https://www.tencentcloud.com/document/product/1085/65907) to obtain the verifycode.The SendVerifyCode API sends a 6-digit verifycode to your specified mobile number via SMS. After receiving it, you need to pass it along with other parameters.
         /// </summary>
-        [JsonProperty("VerifyCode")]
+        [Newtonsoft.Json.JsonProperty("VerifyCode")]
         public string VerifyCode{ get; set; }
 
         /// <summary>
         /// Layer-1 industry id. This is a required item and can be obtained via the [ GetTradeConfigList  API](https://www.tencentcloud.com/zh/document/product/1085/68181),
         /// such as "kghy_01".
         /// </summary>
-        [JsonProperty("TradeOne")]
+        [Newtonsoft.Json.JsonProperty("TradeOne")]
         public string TradeOne{ get; set; }
 
         /// <summary>
         /// Layer-2 industry id. This is a required item and can be obtained via the [ GetTradeConfigList API](https://www.tencentcloud.com/zh/document/product/1085/68181),
         /// such as "kghy_0101"
         /// </summary>
-        [JsonProperty("TradeTwo")]
+        [Newtonsoft.Json.JsonProperty("TradeTwo")]
         public string TradeTwo{ get; set; }
 
         /// <summary>
         /// Extension field, which is left empty by default.
         /// </summary>
-        [JsonProperty("Extended")]
+        [Newtonsoft.Json.JsonProperty("Extended")]
         public string Extended{ get; set; }
 
         /// <summary>
@@ -105,7 +103,7 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// 1. Length: 2~200 characters
         /// 2. Customer name cannot be pure numbers
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
 

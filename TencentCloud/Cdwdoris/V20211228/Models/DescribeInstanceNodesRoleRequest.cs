@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceNodesRoleRequest : AbstractModel
+    public class DescribeInstanceNodesRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Filter IP addresses
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public string IpFilter{ get; set; }
 
 

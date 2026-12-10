@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePolicyGroupRequest : AbstractModel
+    public class CreatePolicyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Name of the view to which the policy group belongs. If the policy group is created based on a template, this parameter is optional.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// ID of the project to which the policy group belongs, which will be used for authentication.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// ID of a template-based policy group. This parameter is required only when the policy group is created based on a template.
         /// </summary>
-        [JsonProperty("ConditionTempGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTempGroupId")]
         public long? ConditionTempGroupId{ get; set; }
 
         /// <summary>
         /// Whether the policy group is shielded. The value 0 indicates that the policy group is not shielded. The value 1 indicates that the policy group is shielded. The default value is 0.
         /// </summary>
-        [JsonProperty("IsShielded")]
+        [Newtonsoft.Json.JsonProperty("IsShielded")]
         public long? IsShielded{ get; set; }
 
         /// <summary>
         /// Remarks of the policy group.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Insertion time in the format of Unix timestamp. If this parameter is not configured, the backend processing time is used.
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public long? InsertTime{ get; set; }
 
         /// <summary>
         /// Alarm threshold rules in the policy group.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public CreatePolicyGroupCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// Event alarm rules in the policy group.
         /// </summary>
-        [JsonProperty("EventConditions")]
+        [Newtonsoft.Json.JsonProperty("EventConditions")]
         public CreatePolicyGroupEventCondition[] EventConditions{ get; set; }
 
         /// <summary>
         /// Whether it is a backend call. Rules pulled from the policy template will be used to fill in the `Conditions` and `EventConditions` fields only when the value of this parameter is `1`.
         /// </summary>
-        [JsonProperty("BackEndCall")]
+        [Newtonsoft.Json.JsonProperty("BackEndCall")]
         public long? BackEndCall{ get; set; }
 
         /// <summary>
         /// The 'AND' and 'OR' rules for alarm metrics. The value 0 indicates 'OR', which means that an alarm will be triggered when any rule is met. The value 1 indicates 'AND', which means that an alarm will be triggered only when all rules are met.
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
 

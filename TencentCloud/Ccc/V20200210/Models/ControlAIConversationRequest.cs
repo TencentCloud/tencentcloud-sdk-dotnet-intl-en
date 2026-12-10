@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlAIConversationRequest : AbstractModel
+    public class ControlAIConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the session ID.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// App ID (required). can be used to view https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// -ServerPushText. specifies the text sent by the server to the AI robot for broadcast.
         /// -InvokeLLM. specifies the server sends text to the large model to trigger a dialogue.
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Specifies the server-sent broadcast text Command. required when Command is ServerPushText.
         /// </summary>
-        [JsonProperty("ServerPushText")]
+        [Newtonsoft.Json.JsonProperty("ServerPushText")]
         public ServerPushText ServerPushText{ get; set; }
 
         /// <summary>
         /// The server sends a Command to proactively request the large model. when Command is InvokeLLM, it sends the content to the large model and adds X-Invoke-LLM="1" to the header.
         /// </summary>
-        [JsonProperty("InvokeLLM")]
+        [Newtonsoft.Json.JsonProperty("InvokeLLM")]
         public InvokeLLM InvokeLLM{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersistentVolume : AbstractModel
+    public class PersistentVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CBS storage volume.</p>
         /// </summary>
-        [JsonProperty("CBSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CBSVolumes")]
         public CBSVolume[] CBSVolumes{ get; set; }
 
         /// <summary>
         /// <p>CFS storage volume.</p>
         /// </summary>
-        [JsonProperty("CFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
         public CFSVolume[] CFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>COS storage volume.</p>
         /// </summary>
-        [JsonProperty("COSVolumes")]
+        [Newtonsoft.Json.JsonProperty("COSVolumes")]
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
         /// <p>Storage volume name (the YAML submission has no storage volume type).</p>
         /// </summary>
-        [JsonProperty("StorageVolumeName")]
+        [Newtonsoft.Json.JsonProperty("StorageVolumeName")]
         public string[] StorageVolumeName{ get; set; }
 
         /// <summary>
         /// <p>Storage volume list.</p>
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// <p>Storage volume details.</p>
         /// </summary>
-        [JsonProperty("StorageVolumeDetail")]
+        [Newtonsoft.Json.JsonProperty("StorageVolumeDetail")]
         public StorageVolumeDetail[] StorageVolumeDetail{ get; set; }
 
         /// <summary>
         /// <p>CFS Turbo storage volume.</p>
         /// </summary>
-        [JsonProperty("CFSTurboVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboVolumes")]
         public CFSTurboVolume[] CFSTurboVolumes{ get; set; }
 
         /// <summary>
         /// <p>GooseFS volume mount information.</p>
         /// </summary>
-        [JsonProperty("GooseFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("GooseFSVolumes")]
         public GooseFSVolume[] GooseFSVolumes{ get; set; }
 
 

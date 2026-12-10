@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookReceiver : AbstractModel
+    public class WebhookReceiver : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Robot ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Bot name<br>Input limit: 1-20 characters in length</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Robot type<br>Enumeration values:<br>WEBHOOK: webhook type<br>SCF: function type</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Webhook address, returned only if Type=WEBHOOK; otherwise empty</p>
         /// </summary>
-        [JsonProperty("WebhookAddr")]
+        [Newtonsoft.Json.JsonProperty("WebhookAddr")]
         public string WebhookAddr{ get; set; }
 
         /// <summary>
         /// <p>Function region. It is returned only when Type is SCF.</p>
         /// </summary>
-        [JsonProperty("SCFRegion")]
+        [Newtonsoft.Json.JsonProperty("SCFRegion")]
         public string SCFRegion{ get; set; }
 
         /// <summary>
         /// <p>Function namespace, returned only when Type is SCF</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>SCF function name. It is returned only when Type is SCF.</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>Function version of the cloud function. It is returned only when Type is SCF.</p>
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// <p>SCF function alias, returned only when Type is SCF</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

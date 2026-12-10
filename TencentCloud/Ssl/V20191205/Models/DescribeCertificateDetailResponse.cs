@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificateDetailResponse : AbstractModel
+    public class DescribeCertificateDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate belonging to user main account uin.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Project ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -46,14 +44,14 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// sheca.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// Certificate type. `CA`: client certificate; `SVR`: server certificate
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
@@ -144,35 +142,35 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 101: cfca enhanced (ev) ssl certificate.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Certificate product name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProductZhName")]
+        [Newtonsoft.Json.JsonProperty("ProductZhName")]
         public string ProductZhName{ get; set; }
 
         /// <summary>
         /// Certificate binds to a common name domain.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Alias
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Certificate status: 0 = under review, 1 = approved, 2 = review failed, 3 = expired, 4 = automatically added dns records, 5 = enterprise certificate, pending document submission, 6 = order cancellation in progress, 7 = canceled, 8 = documents submitted, pending upload of confirmation letter, 9 = certificate revocation in progress, 10 = revoked, 11 = reissue in progress, 12 = pending upload of revocation confirmation letter, 13 = free certificate pending document submission, 14 = certificate has been refunded, 15 = certificate migration in progress.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -191,237 +189,237 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// To be continuously improved.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusMsg")]
+        [Newtonsoft.Json.JsonProperty("StatusMsg")]
         public string StatusMsg{ get; set; }
 
         /// <summary>
         /// Validation type. `DNS_AUTO`: automatic DNS validation; `DNS`: manual DNS validation; `FILE`: file validation; `EMAIL`: email validation
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
         /// <summary>
         /// Vulnerability scanning status
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VulnerabilityStatus")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityStatus")]
         public string VulnerabilityStatus{ get; set; }
 
         /// <summary>
         /// Time when the certificate takes effect
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertBeginTime")]
+        [Newtonsoft.Json.JsonProperty("CertBeginTime")]
         public string CertBeginTime{ get; set; }
 
         /// <summary>
         /// Time when the certificate expires
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertEndTime")]
+        [Newtonsoft.Json.JsonProperty("CertEndTime")]
         public string CertEndTime{ get; set; }
 
         /// <summary>
         /// Validity period of the certificate, in months
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public string ValidityPeriod{ get; set; }
 
         /// <summary>
         /// Certificate application time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// CA order id.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// Extended information of the certificate
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateExtra")]
+        [Newtonsoft.Json.JsonProperty("CertificateExtra")]
         public CertificateExtra CertificateExtra{ get; set; }
 
         /// <summary>
         /// Private key certificate; for Chinese SM certificates, it refers to the private key certificate in the signature certificate.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificatePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePrivateKey")]
         public string CertificatePrivateKey{ get; set; }
 
         /// <summary>
         /// Public key certificate; for Chinese SM certificate, it refers to the public key certificate in the signature certificate.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificatePublicKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePublicKey")]
         public string CertificatePublicKey{ get; set; }
 
         /// <summary>
         /// Certificate domain name verification information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvAuthDetail")]
+        [Newtonsoft.Json.JsonProperty("DvAuthDetail")]
         public DvAuthDetail DvAuthDetail{ get; set; }
 
         /// <summary>
         /// Vulnerability scanning assessment report
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VulnerabilityReport")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityReport")]
         public string VulnerabilityReport{ get; set; }
 
         /// <summary>
         /// Certificate ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Certificate type name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// Status description
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusName")]
+        [Newtonsoft.Json.JsonProperty("StatusName")]
         public string StatusName{ get; set; }
 
         /// <summary>
         /// Multiple domain names included in the certificate (excluding the primary domain name, which uses the `Domain` field)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubjectAltName")]
+        [Newtonsoft.Json.JsonProperty("SubjectAltName")]
         public string[] SubjectAltName{ get; set; }
 
         /// <summary>
         /// Whether the certificate is a paid one.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsVip")]
+        [Newtonsoft.Json.JsonProperty("IsVip")]
         public bool? IsVip{ get; set; }
 
         /// <summary>
         /// Whether the certificate is a wildcard certificate
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsWildcard")]
+        [Newtonsoft.Json.JsonProperty("IsWildcard")]
         public bool? IsWildcard{ get; set; }
 
         /// <summary>
         /// Whether the certificate is a DV certificate
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsDv")]
+        [Newtonsoft.Json.JsonProperty("IsDv")]
         public bool? IsDv{ get; set; }
 
         /// <summary>
         /// Whether the vulnerability scanning feature is enabled
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsVulnerability")]
+        [Newtonsoft.Json.JsonProperty("IsVulnerability")]
         public bool? IsVulnerability{ get; set; }
 
         /// <summary>
         /// Profile information submitted for paid certificates.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubmittedData")]
+        [Newtonsoft.Json.JsonProperty("SubmittedData")]
         public SubmittedData SubmittedData{ get; set; }
 
         /// <summary>
         /// Whether the certificate can be renewed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RenewAble")]
+        [Newtonsoft.Json.JsonProperty("RenewAble")]
         public bool? RenewAble{ get; set; }
 
         /// <summary>
         /// Whether the certificate can be deployed
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Deployable")]
+        [Newtonsoft.Json.JsonProperty("Deployable")]
         public bool? Deployable{ get; set; }
 
         /// <summary>
         /// List of associated tags
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Root certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RootCert")]
+        [Newtonsoft.Json.JsonProperty("RootCert")]
         public RootCertificates RootCert{ get; set; }
 
         /// <summary>
         /// Chinese SM certificate public key, only has value for national cryptography certificates.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EncryptCert")]
+        [Newtonsoft.Json.JsonProperty("EncryptCert")]
         public string EncryptCert{ get; set; }
 
         /// <summary>
         /// Chinese SM certificate private key certificate, only has value for national cryptography certificates.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EncryptPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptPrivateKey")]
         public string EncryptPrivateKey{ get; set; }
 
         /// <summary>
         /// SHA1 fingerprint of the signature certificate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertFingerprint")]
+        [Newtonsoft.Json.JsonProperty("CertFingerprint")]
         public string CertFingerprint{ get; set; }
 
         /// <summary>
         /// SHA1 fingerprint of the encryption certificate (for Chinese SM certificates only)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EncryptCertFingerprint")]
+        [Newtonsoft.Json.JsonProperty("EncryptCertFingerprint")]
         public string EncryptCertFingerprint{ get; set; }
 
         /// <summary>
         /// Certificate encryption algorithm (or Chinese SM certificates only).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EncryptAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgorithm")]
         public string EncryptAlgorithm{ get; set; }
 
         /// <summary>
         /// The authentication value for DV certificate revocation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DvRevokeAuthDetail")]
+        [Newtonsoft.Json.JsonProperty("DvRevokeAuthDetail")]
         public DvAuths[] DvRevokeAuthDetail{ get; set; }
 
         /// <summary>
         /// Certificate chain information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CertChainInfo")]
+        [Newtonsoft.Json.JsonProperty("CertChainInfo")]
         public CertBasicInfo[] CertChainInfo{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

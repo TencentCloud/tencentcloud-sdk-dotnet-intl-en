@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleExecLogRequest : AbstractModel
+    public class DescribeRuleExecLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Execution ID
         /// </summary>
-        [JsonProperty("RuleExecId")]
+        [Newtonsoft.Json.JsonProperty("RuleExecId")]
         public ulong? RuleExecId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Rule Group Execution ID
         /// </summary>
-        [JsonProperty("RuleGroupExecId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupExecId")]
         public ulong? RuleGroupExecId{ get; set; }
 
 

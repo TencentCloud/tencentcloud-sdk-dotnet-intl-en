@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterSlaveZoneRequest : AbstractModel
+    public class ModifyClusterSlaveZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster Id.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Old secondary AZ</p>
         /// </summary>
-        [JsonProperty("OldSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("OldSlaveZone")]
         public string OldSlaveZone{ get; set; }
 
         /// <summary>
         /// <p>New secondary AZ</p>
         /// </summary>
-        [JsonProperty("NewSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("NewSlaveZone")]
         public string NewSlaveZone{ get; set; }
 
         /// <summary>
         /// <p>binlog synchronization mode. Default value: async. Available values: sync, semisync, async</p>
         /// </summary>
-        [JsonProperty("BinlogSyncWay")]
+        [Newtonsoft.Json.JsonProperty("BinlogSyncWay")]
         public string BinlogSyncWay{ get; set; }
 
         /// <summary>
         /// <p>Semi-sync timeout period, in milliseconds. To ensure business stability, semi-sync replication has a degradation logic. If the primary AZ cluster exceeds this timeout period while waiting for the standby AZ cluster to confirm a transaction, the replication method degrades to asynchronous replication. The minimum is set to 1000 ms, with support up to 4294967295 ms. Default: 10000 ms.</p>
         /// </summary>
-        [JsonProperty("SemiSyncTimeout")]
+        [Newtonsoft.Json.JsonProperty("SemiSyncTimeout")]
         public long? SemiSyncTimeout{ get; set; }
 
 

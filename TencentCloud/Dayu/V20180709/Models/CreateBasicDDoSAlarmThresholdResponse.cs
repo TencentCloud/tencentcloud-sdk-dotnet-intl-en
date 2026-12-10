@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBasicDDoSAlarmThresholdResponse : AbstractModel
+    public class CreateBasicDDoSAlarmThresholdResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// If there is an alarm threshold configuration, the returned alarm threshold will be greater than 0; otherwise, the returned alarm threshold will be 0;
         /// </summary>
-        [JsonProperty("AlarmThreshold")]
+        [Newtonsoft.Json.JsonProperty("AlarmThreshold")]
         public ulong? AlarmThreshold{ get; set; }
 
         /// <summary>
         /// Alarm threshold type. 1: inbound traffic, 2: cleansed traffic. This field is valid if `AlarmThreshold` is above 0;
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public ulong? AlarmType{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

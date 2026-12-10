@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigSubmitContext : AbstractModel
+    public class ConfigSubmitContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration file's name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// New Base64-encoded content of the configuration file
         /// </summary>
-        [JsonProperty("NewConfValue")]
+        [Newtonsoft.Json.JsonProperty("NewConfValue")]
         public string NewConfValue{ get; set; }
 
         /// <summary>
         /// Original Base64-encoded content of the configuration file
         /// </summary>
-        [JsonProperty("OldConfValue")]
+        [Newtonsoft.Json.JsonProperty("OldConfValue")]
         public string OldConfValue{ get; set; }
 
         /// <summary>
         /// File path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
 

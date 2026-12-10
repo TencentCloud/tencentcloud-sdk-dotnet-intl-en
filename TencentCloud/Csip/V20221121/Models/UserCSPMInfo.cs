@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCSPMInfo : AbstractModel
+    public class UserCSPMInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>UIN</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Account nickname</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>CSPM scan quota</p>
         /// </summary>
-        [JsonProperty("CSPMNum")]
+        [Newtonsoft.Json.JsonProperty("CSPMNum")]
         public long? CSPMNum{ get; set; }
 
         /// <summary>
         /// <p>Consumed CSPM scan quota</p>
         /// </summary>
-        [JsonProperty("UsedCount")]
+        [Newtonsoft.Json.JsonProperty("UsedCount")]
         public long? UsedCount{ get; set; }
 
         /// <summary>
         /// <p>Complimentary CSPM scan quota</p>
         /// </summary>
-        [JsonProperty("GrantedCSPMNum")]
+        [Newtonsoft.Json.JsonProperty("GrantedCSPMNum")]
         public long? GrantedCSPMNum{ get; set; }
 
         /// <summary>
         /// <p>Whether it is shared. 1: shared, 2: not shared</p>
         /// </summary>
-        [JsonProperty("IsShared")]
+        [Newtonsoft.Json.JsonProperty("IsShared")]
         public long? IsShared{ get; set; }
 
         /// <summary>
         /// <p>Whether to purchase separately. 1: purchase separately, 2: not purchased separately</p>
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public long? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// <p>Quota source account</p>
         /// </summary>
-        [JsonProperty("ShareFromAppID")]
+        [Newtonsoft.Json.JsonProperty("ShareFromAppID")]
         public long? ShareFromAppID{ get; set; }
 
         /// <summary>
         /// <p>Role: member; admin; delegatedAdmin</p>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// <p>Department</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public string Department{ get; set; }
 
 

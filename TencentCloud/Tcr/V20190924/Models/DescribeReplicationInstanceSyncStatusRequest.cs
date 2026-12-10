@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReplicationInstanceSyncStatusRequest : AbstractModel
+    public class DescribeReplicationInstanceSyncStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Master instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Replication instance ID
         /// </summary>
-        [JsonProperty("ReplicationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegistryId")]
         public string ReplicationRegistryId{ get; set; }
 
         /// <summary>
         /// Region ID of the replication instance
         /// </summary>
-        [JsonProperty("ReplicationRegionId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionId")]
         public ulong? ReplicationRegionId{ get; set; }
 
         /// <summary>
         /// Whether to show the synchronization log
         /// </summary>
-        [JsonProperty("ShowReplicationLog")]
+        [Newtonsoft.Json.JsonProperty("ShowReplicationLog")]
         public bool? ShowReplicationLog{ get; set; }
 
         /// <summary>
         /// Page offset for log display. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of output entries. Default value: 5, maximum value: 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

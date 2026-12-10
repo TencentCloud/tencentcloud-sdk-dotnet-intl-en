@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateIntegrationTaskAlarmsRequest : AbstractModel
+    public class BatchCreateIntegrationTaskAlarmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Alert Configuration Information
         /// </summary>
-        [JsonProperty("TaskAlarmInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskAlarmInfo")]
         public TaskAlarmInfo TaskAlarmInfo{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

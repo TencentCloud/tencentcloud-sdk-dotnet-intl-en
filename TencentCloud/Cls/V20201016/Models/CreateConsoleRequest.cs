@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsoleRequest : AbstractModel
+    public class CreateConsoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access method: public - public network, internal - private network</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string[] AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Login method</p><p>Enumeration value:</p><ul><li>0: Account password authentication</li><li>1: Anonymous login</li><li>2: Third-party authentication login</li></ul>
         /// </summary>
-        [JsonProperty("LoginMode")]
+        [Newtonsoft.Json.JsonProperty("LoginMode")]
         public ulong? LoginMode{ get; set; }
 
         /// <summary>
         /// <p>Custom domain name prefix</p>
         /// </summary>
-        [JsonProperty("DomainPrefix")]
+        [Newtonsoft.Json.JsonProperty("DomainPrefix")]
         public string DomainPrefix{ get; set; }
 
         /// <summary>
         /// <p>User account information</p><p>"Account password authentication" is required for login method</p>
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public ConsoleAccount[] Accounts{ get; set; }
 
         /// <summary>
         /// <p>Anonymous login account information</p><p>"Anonymous login" is a required login method.</p>
         /// </summary>
-        [JsonProperty("AnonymousLogin")]
+        [Newtonsoft.Json.JsonProperty("AnonymousLogin")]
         public AnonymousLoginInfo AnonymousLogin{ get; set; }
 
         /// <summary>
         /// <p>Private network type, defaults to 0</p>
         /// </summary>
-        [JsonProperty("IntranetType")]
+        [Newtonsoft.Json.JsonProperty("IntranetType")]
         public ulong? IntranetType{ get; set; }
 
         /// <summary>
         /// <p>Private network region</p>
         /// </summary>
-        [JsonProperty("IntranetRegion")]
+        [Newtonsoft.Json.JsonProperty("IntranetRegion")]
         public string IntranetRegion{ get; set; }
 
         /// <summary>
         /// <p>Private network VpcId</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Private subnet SubnetId</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Auth role information</p><p>"Third-party authentication login" is a required login method.</p>
         /// </summary>
-        [JsonProperty("AuthRoles")]
+        [Newtonsoft.Json.JsonProperty("AuthRoles")]
         public AuthRoleInfo[] AuthRoles{ get; set; }
 
         /// <summary>
         /// <p>Tag description list. By specifying this parameter, you can simultaneously bind tags to the corresponding log topic. Supports up to 10 tag key-value pairs. The same resource can only be bound to the same tag key.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Custom hidden parameter</p>
         /// </summary>
-        [JsonProperty("HideParams")]
+        [Newtonsoft.Json.JsonProperty("HideParams")]
         public string[] HideParams{ get; set; }
 
         /// <summary>
         /// <p>Access Control Rule</p><p>The "third-party authentication login" login method requires the AccessMode: internal && Action: ACCEPT rule.</p>
         /// </summary>
-        [JsonProperty("AccessControlRules")]
+        [Newtonsoft.Json.JsonProperty("AccessControlRules")]
         public AccessControlRule[] AccessControlRules{ get; set; }
 
         /// <summary>
         /// <p>Remark</p>
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
         /// <summary>
         /// <p>Customize menu</p>
         /// </summary>
-        [JsonProperty("Menus")]
+        [Newtonsoft.Json.JsonProperty("Menus")]
         public string[] Menus{ get; set; }
 
 

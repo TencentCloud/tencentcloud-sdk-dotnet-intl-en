@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainsCLSStatusRequest : AbstractModel
+    public class ModifyDomainsCLSStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name list to be modified
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public DomainURI[] Domains{ get; set; }
 
         /// <summary>
         /// Change the access log switch of the domain to Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

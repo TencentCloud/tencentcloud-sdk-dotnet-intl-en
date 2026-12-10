@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMultiPathGatewayStatusRequest : AbstractModel
+    public class ModifyMultiPathGatewayStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Modify the enabled/disabled status of the gateway. Valid values: <li> offline: disabled;</li><li> online: enabled.</li>
         /// </summary>
-        [JsonProperty("GatewayStatus")]
+        [Newtonsoft.Json.JsonProperty("GatewayStatus")]
         public string GatewayStatus{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RootCertificates : AbstractModel
+    public class RootCertificates : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Chinese SM signature certificate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Sign")]
+        [Newtonsoft.Json.JsonProperty("Sign")]
         public string Sign{ get; set; }
 
         /// <summary>
         /// Chinese SM encryption certificate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public string Encrypt{ get; set; }
 
         /// <summary>
         /// Standard certificate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Standard")]
+        [Newtonsoft.Json.JsonProperty("Standard")]
         public string Standard{ get; set; }
 
 

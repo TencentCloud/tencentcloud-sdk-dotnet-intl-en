@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulComponentSummary : AbstractModel
+    public class VulComponentSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Component name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Number of associated hosts</p>
         /// </summary>
-        [JsonProperty("RelateHostCount")]
+        [Newtonsoft.Json.JsonProperty("RelateHostCount")]
         public ulong? RelateHostCount{ get; set; }
 
 

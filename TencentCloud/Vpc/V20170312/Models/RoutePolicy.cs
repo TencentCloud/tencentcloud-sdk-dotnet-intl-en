@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoutePolicy : AbstractModel
+    public class RoutePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RoutePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyId")]
         public string RoutePolicyId{ get; set; }
 
         /// <summary>
         /// Specifies the routing strategy name.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RoutePolicyName")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyName")]
         public string RoutePolicyName{ get; set; }
 
         /// <summary>
@@ -44,21 +42,21 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RoutePolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyDescription")]
         public string RoutePolicyDescription{ get; set; }
 
         /// <summary>
         /// Routing policy rule list.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RoutePolicyEntrySet")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyEntrySet")]
         public RoutePolicyEntry[] RoutePolicyEntrySet{ get; set; }
 
         /// <summary>
         /// Specifies the routing strategy binding.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RoutePolicyAssociationSet")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyAssociationSet")]
         public RoutePolicyAssociation[] RoutePolicyAssociationSet{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Tag key-value pair.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTokenPlanTeamOrderAndBuyRequest : AbstractModel
+    public class CreateTokenPlanTeamOrderAndBuyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Package type. Value: enterprise (enterprise edition professional package), enterprise-auto (enterprise edition lite package).</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>Package name. It can only contain Chinese, letters, digits, underscores, and hyphens. It must start with a Chinese character or a letter and end with a Chinese character, letter, or digit. The length should be 2-50 characters.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// <p>Purchase duration. Unit: Month. It must be greater than 0, supporting 1 to 12 months.</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>Specification of the purchased package. If the package type is enterprise, the measurement unit is point; if the package type is enterprise-auto, the measurement unit is tokens.</p>
         /// </summary>
-        [JsonProperty("CreditOrToken")]
+        [Newtonsoft.Json.JsonProperty("CreditOrToken")]
         public long? CreditOrToken{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable auto-renewal. Not enabled by default.</p>
         /// </summary>
-        [JsonProperty("EnableAutoRenew")]
+        [Newtonsoft.Json.JsonProperty("EnableAutoRenew")]
         public bool? EnableAutoRenew{ get; set; }
 
         /// <summary>
         /// <p>Existing package ID (if not empty, the renewal process is performed; if empty, a new purchase is performed)</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
 

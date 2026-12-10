@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BruteAttackRule : AbstractModel
+    public class BruteAttackRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timeframe of the brute force event (unit: second)
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// Number of failed attempts during the brute force event
         /// </summary>
-        [JsonProperty("LoginFailTimes")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimes")]
         public ulong? LoginFailTimes{ get; set; }
 
 

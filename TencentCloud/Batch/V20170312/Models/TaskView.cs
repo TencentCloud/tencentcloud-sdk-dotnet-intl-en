@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskView : AbstractModel
+    public class TaskView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Task status
         /// </summary>
-        [JsonProperty("TaskState")]
+        [Newtonsoft.Json.JsonProperty("TaskState")]
         public string TaskState{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// End time
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

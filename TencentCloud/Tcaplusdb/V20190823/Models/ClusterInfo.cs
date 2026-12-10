@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInfo : AbstractModel
+    public class ClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Cluster data description language type, such as `PROTO`, `TDR`, or `MIX`
         /// </summary>
-        [JsonProperty("IdlType")]
+        [Newtonsoft.Json.JsonProperty("IdlType")]
         public string IdlType{ get; set; }
 
         /// <summary>
         /// Network type
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// ID of the VPC instance with which a cluster is associated
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// ID of the subnet instance with which a cluster is associated
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Cluster password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Password status
         /// </summary>
-        [JsonProperty("PasswordStatus")]
+        [Newtonsoft.Json.JsonProperty("PasswordStatus")]
         public string PasswordStatus{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK connection parameter: access ID
         /// </summary>
-        [JsonProperty("ApiAccessId")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessId")]
         public string ApiAccessId{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK connection parameter: access address
         /// </summary>
-        [JsonProperty("ApiAccessIp")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessIp")]
         public string ApiAccessIp{ get; set; }
 
         /// <summary>
         /// TcaplusDB SDK connection parameter: access port
         /// </summary>
-        [JsonProperty("ApiAccessPort")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessPort")]
         public long? ApiAccessPort{ get; set; }
 
         /// <summary>
         /// If the value of PasswordStatus is unmodifiable, it indicates that the old password has not expired. This field will display the expiration time of the old password; otherwise, the value is null.
         /// </summary>
-        [JsonProperty("OldPasswordExpireTime")]
+        [Newtonsoft.Json.JsonProperty("OldPasswordExpireTime")]
         public string OldPasswordExpireTime{ get; set; }
 
         /// <summary>
         /// TencentDB for TcaplusDB (TcaplusDB) SDK connection parameters, which are used to access the IPv6 address.
         /// </summary>
-        [JsonProperty("ApiAccessIpv6")]
+        [Newtonsoft.Json.JsonProperty("ApiAccessIpv6")]
         public string ApiAccessIpv6{ get; set; }
 
         /// <summary>
         /// Cluster type. 0,1: shared cluster; 2: independent cluster.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public long? ClusterType{ get; set; }
 
         /// <summary>
         /// Cluster status. 0: indicates normal operation; 1: indicates frozen isolation (usually due to arrears); 2: indicates to be recycled (usually when the user proactively triggers deletion); 3: pending release (indicating that resources occupied by this table can be released); 4: changing.
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// Read CU.
         /// </summary>
-        [JsonProperty("ReadCapacityUnit")]
+        [Newtonsoft.Json.JsonProperty("ReadCapacityUnit")]
         public long? ReadCapacityUnit{ get; set; }
 
         /// <summary>
         /// Write CU.
         /// </summary>
-        [JsonProperty("WriteCapacityUnit")]
+        [Newtonsoft.Json.JsonProperty("WriteCapacityUnit")]
         public long? WriteCapacityUnit{ get; set; }
 
         /// <summary>
         /// Disk capacity.
         /// </summary>
-        [JsonProperty("DiskVolume")]
+        [Newtonsoft.Json.JsonProperty("DiskVolume")]
         public long? DiskVolume{ get; set; }
 
         /// <summary>
         /// Information about the dedicated server.
         /// </summary>
-        [JsonProperty("ServerList")]
+        [Newtonsoft.Json.JsonProperty("ServerList")]
         public ServerDetailInfo[] ServerList{ get; set; }
 
         /// <summary>
         /// Information about the dedicated proxy server.
         /// </summary>
-        [JsonProperty("ProxyList")]
+        [Newtonsoft.Json.JsonProperty("ProxyList")]
         public ProxyDetailInfo[] ProxyList{ get; set; }
 
         /// <summary>
         /// Whether the cluster operation approval feature is enabled. Valid values: `0` (disabled), `1` (enabled)
         /// </summary>
-        [JsonProperty("Censorship")]
+        [Newtonsoft.Json.JsonProperty("Censorship")]
         public long? Censorship{ get; set; }
 
         /// <summary>
         /// Approver UIN list.
         /// </summary>
-        [JsonProperty("DbaUins")]
+        [Newtonsoft.Json.JsonProperty("DbaUins")]
         public string[] DbaUins{ get; set; }
 
         /// <summary>
         /// Whether data subscription is enabled.
         /// </summary>
-        [JsonProperty("DataFlowStatus")]
+        [Newtonsoft.Json.JsonProperty("DataFlowStatus")]
         public long? DataFlowStatus{ get; set; }
 
         /// <summary>
         /// Kafka information for data subscription.
         /// </summary>
-        [JsonProperty("KafkaInfo")]
+        [Newtonsoft.Json.JsonProperty("KafkaInfo")]
         public KafkaInfo KafkaInfo{ get; set; }
 
         /// <summary>
         /// Retention period for the Txh backup file of the cluster before expiration and deletion.
         /// </summary>
-        [JsonProperty("TxhBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("TxhBackupExpireDay")]
         public ulong? TxhBackupExpireDay{ get; set; }
 
         /// <summary>
         /// Retention period for the Ulog backup file of the cluster before expiration and deletion.
         /// </summary>
-        [JsonProperty("UlogBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("UlogBackupExpireDay")]
         public ulong? UlogBackupExpireDay{ get; set; }
 
         /// <summary>
         /// Whether the expiration policy for the Ulog backup file of the cluster is read-only. 0: UlogBackupExpire is read-only and cannot be modified; 1: UlogBackupExpire can be modified.
         /// </summary>
-        [JsonProperty("IsReadOnlyUlogBackupExpireDay")]
+        [Newtonsoft.Json.JsonProperty("IsReadOnlyUlogBackupExpireDay")]
         public ulong? IsReadOnlyUlogBackupExpireDay{ get; set; }
 
         /// <summary>
         /// restproxy status.
         /// </summary>
-        [JsonProperty("RestProxyStatus")]
+        [Newtonsoft.Json.JsonProperty("RestProxyStatus")]
         public long? RestProxyStatus{ get; set; }
 
         /// <summary>
         /// Total number of shards in the cluster.
         /// </summary>
-        [JsonProperty("ShardTotalNum")]
+        [Newtonsoft.Json.JsonProperty("ShardTotalNum")]
         public long? ShardTotalNum{ get; set; }
 
         /// <summary>
         /// Total number of used shards.
         /// </summary>
-        [JsonProperty("ShardUsedNum")]
+        [Newtonsoft.Json.JsonProperty("ShardUsedNum")]
         public long? ShardUsedNum{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Player : AbstractModel
+    public class Player : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player ID. It can contain up to 128 characters, supporting [a-zA-Z\d-\._]*.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Player nickname. Up to 128 characters are allowed.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Player attribute for matching. Up to 10 attributes are supported.
         /// </summary>
-        [JsonProperty("MatchAttributes")]
+        [Newtonsoft.Json.JsonProperty("MatchAttributes")]
         public MatchAttribute[] MatchAttributes{ get; set; }
 
         /// <summary>
         /// Team name. A player can pass in a different team name, which can contain up to 128 characters, and support [a-zA-Z0-9-\.]*.
         /// </summary>
-        [JsonProperty("Team")]
+        [Newtonsoft.Json.JsonProperty("Team")]
         public string Team{ get; set; }
 
         /// <summary>
         /// Custom player status. This parameter will be passed through. Value range: [0, 99999]
         /// </summary>
-        [JsonProperty("CustomPlayerStatus")]
+        [Newtonsoft.Json.JsonProperty("CustomPlayerStatus")]
         public ulong? CustomPlayerStatus{ get; set; }
 
         /// <summary>
         /// Custom player information. Up to 1024 characters are allowed. This parameter will be passed through.
         /// </summary>
-        [JsonProperty("CustomProfile")]
+        [Newtonsoft.Json.JsonProperty("CustomProfile")]
         public string CustomProfile{ get; set; }
 
         /// <summary>
         /// Number of delays in each area. Up to 20 delays are supported.
         /// </summary>
-        [JsonProperty("RegionLatencies")]
+        [Newtonsoft.Json.JsonProperty("RegionLatencies")]
         public RegionLatency[] RegionLatencies{ get; set; }
 
 

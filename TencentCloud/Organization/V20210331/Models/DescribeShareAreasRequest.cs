@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShareAreasRequest : AbstractModel
+    public class DescribeShareAreasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid values: en (Tencent Cloud International); zh (Tencent Cloud).
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
 

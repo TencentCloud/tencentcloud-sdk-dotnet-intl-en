@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeregisterTargetsResponse : AbstractModel
+    public class BatchDeregisterTargetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of the listeners failed to be unbound
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailListenerIdSet")]
+        [Newtonsoft.Json.JsonProperty("FailListenerIdSet")]
         public string[] FailListenerIdSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

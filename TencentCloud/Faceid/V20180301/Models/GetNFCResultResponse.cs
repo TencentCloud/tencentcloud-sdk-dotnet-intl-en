@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetNFCResultResponse : AbstractModel
+    public class GetNFCResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 0: Read successful, billed. 
         /// -1: Read failed, not billed.
         /// </summary>
-        [JsonProperty("ChargeCode")]
+        [Newtonsoft.Json.JsonProperty("ChargeCode")]
         public string ChargeCode{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 99: Other document. 
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IdType")]
+        [Newtonsoft.Json.JsonProperty("IdType")]
         public string IdType{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// Value range: 0: verification passed 1: verification failed 2: unverified 3: partially passed 
         /// When all four verification results are 0, the document is genuine.
         /// </summary>
-        [JsonProperty("CheckMRTD")]
+        [Newtonsoft.Json.JsonProperty("CheckMRTD")]
         public string CheckMRTD{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("IdNumCompareResult")]
+        [Newtonsoft.Json.JsonProperty("IdNumCompareResult")]
         public string IdNumCompareResult{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("NameCompareResult")]
+        [Newtonsoft.Json.JsonProperty("NameCompareResult")]
         public string NameCompareResult{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - Value range: [0.00, 100.00].
         /// - It is recommended to determine the same person when the similarity is equal to or greater than 70. Customers can also self-adjust the threshold based on specific scenarios (with a threshold of 70, the false pass rate is one in a thousand; with a threshold of 80, the false pass rate is one in ten thousand).
         /// </summary>
-        [JsonProperty("PictureCompareSim")]
+        [Newtonsoft.Json.JsonProperty("PictureCompareSim")]
         public float? PictureCompareSim{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 6: Comparison failed (no input image data) 
         /// 7: Comparison failed (other reason)
         /// </summary>
-        [JsonProperty("PictureCompareResult")]
+        [Newtonsoft.Json.JsonProperty("PictureCompareResult")]
         public string PictureCompareResult{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("BirthDateCompareResult")]
+        [Newtonsoft.Json.JsonProperty("BirthDateCompareResult")]
         public string BirthDateCompareResult{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("BeginTimeCompareResult")]
+        [Newtonsoft.Json.JsonProperty("BeginTimeCompareResult")]
         public string BeginTimeCompareResult{ get; set; }
 
         /// <summary>
@@ -120,7 +118,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("EndTimeCompareResult")]
+        [Newtonsoft.Json.JsonProperty("EndTimeCompareResult")]
         public string EndTimeCompareResult{ get; set; }
 
         /// <summary>
@@ -129,7 +127,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("AddressCompareResult")]
+        [Newtonsoft.Json.JsonProperty("AddressCompareResult")]
         public string AddressCompareResult{ get; set; }
 
         /// <summary>
@@ -138,7 +136,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("NationCompareResult")]
+        [Newtonsoft.Json.JsonProperty("NationCompareResult")]
         public string NationCompareResult{ get; set; }
 
         /// <summary>
@@ -147,7 +145,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("SexCompareResult")]
+        [Newtonsoft.Json.JsonProperty("SexCompareResult")]
         public string SexCompareResult{ get; set; }
 
         /// <summary>
@@ -156,7 +154,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("EnNameCompareResult")]
+        [Newtonsoft.Json.JsonProperty("EnNameCompareResult")]
         public string EnNameCompareResult{ get; set; }
 
         /// <summary>
@@ -165,7 +163,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("SigningOrganizationCompareResult")]
+        [Newtonsoft.Json.JsonProperty("SigningOrganizationCompareResult")]
         public string SigningOrganizationCompareResult{ get; set; }
 
         /// <summary>
@@ -174,7 +172,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("NationalityCompareResult")]
+        [Newtonsoft.Json.JsonProperty("NationalityCompareResult")]
         public string NationalityCompareResult{ get; set; }
 
         /// <summary>
@@ -183,7 +181,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("CountryCodeCompareResult")]
+        [Newtonsoft.Json.JsonProperty("CountryCodeCompareResult")]
         public string CountryCodeCompareResult{ get; set; }
 
         /// <summary>
@@ -192,13 +190,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -1: Not the same 
         /// -2: NFC recognition failed, unable to compare
         /// </summary>
-        [JsonProperty("MachineReadCodeCompareResult")]
+        [Newtonsoft.Json.JsonProperty("MachineReadCodeCompareResult")]
         public string MachineReadCodeCompareResult{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

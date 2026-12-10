@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainFilter : AbstractModel
+    public class DomainFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// - `area`: Acceleration region, which can be `mainland`，`overseas` or `global`.
         /// - `tagKey`: Tag key.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Filter field value.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }
 
         /// <summary>
         /// Whether to enable fuzzy query, which is supported only for filter fields `origin` and `domain`.
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDocumentsRequest : AbstractModel
+    public class DescribeDocumentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The school ID.
         /// </summary>
-        [JsonProperty("SchoolId")]
+        [Newtonsoft.Json.JsonProperty("SchoolId")]
         public ulong? SchoolId{ get; set; }
 
         /// <summary>
         /// The page to return records from. Pagination starts from 1.
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
         /// <summary>
         /// The maximum number of records per page. The value of this parameter cannot exceed `1000`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// The courseware access. [0]: The private courseware of the specified user (`Owner`) will be returned; [1]: The public courseware of the specified user will be returned; [0,1]: Both the private and public courseware of the specified user will be returned; [2]: The private courseware of the specified user and the public courseware of all users (including `Owner`) will be returned.
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public ulong?[] Permission{ get; set; }
 
         /// <summary>
         /// The user ID of the courseware owner. If you do not specify this parameter, all courseware under the school ID will be returned.
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// The filename keyword.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// The courseware IDs. Non-existent IDs will be ignored.
         /// </summary>
-        [JsonProperty("DocumentId")]
+        [Newtonsoft.Json.JsonProperty("DocumentId")]
         public string[] DocumentId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeakNetwork : AbstractModel
+    public class PeakNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recording time.
         /// </summary>
-        [JsonProperty("RecordTime")]
+        [Newtonsoft.Json.JsonProperty("RecordTime")]
         public string RecordTime{ get; set; }
 
         /// <summary>
         /// Inbound bandwidth data.
         /// </summary>
-        [JsonProperty("PeakInNetwork")]
+        [Newtonsoft.Json.JsonProperty("PeakInNetwork")]
         public string PeakInNetwork{ get; set; }
 
         /// <summary>
         /// Outbound bandwidth data.
         /// </summary>
-        [JsonProperty("PeakOutNetwork")]
+        [Newtonsoft.Json.JsonProperty("PeakOutNetwork")]
         public string PeakOutNetwork{ get; set; }
 
         /// <summary>
         /// Billable bandwidth in bps
         /// </summary>
-        [JsonProperty("ChargeNetwork")]
+        [Newtonsoft.Json.JsonProperty("ChargeNetwork")]
         public string ChargeNetwork{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebhookReceiverRequest : AbstractModel
+    public class ModifyWebhookReceiverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Bot name<br>Input limits: 1-20 characters in length, tenant-unique</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Robot type<br>Enumeration values:<br>WEBHOOK: webhook type<br>SCF: function type</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Robot ID. More than 0 means modifying existing records; equal to 0 or not passed means adding new<br>Default value: 0</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Webhook address<br>Input parameter limit: required when Type=WEBHOOK, length 1-2048, must be a valid http(s) URL, and intranet addresses are not allowed</p>
         /// </summary>
-        [JsonProperty("WebhookAddr")]
+        [Newtonsoft.Json.JsonProperty("WebhookAddr")]
         public string WebhookAddr{ get; set; }
 
         /// <summary>
         /// <p>Function region, for example, ap-guangzhou<br>Input limit: required when Type is SCF</p>
         /// </summary>
-        [JsonProperty("SCFRegion")]
+        [Newtonsoft.Json.JsonProperty("SCFRegion")]
         public string SCFRegion{ get; set; }
 
         /// <summary>
         /// <p>Function namespace<br>Input parameter limit: required when Type=SCF<br>Value for reference: obtain through the DescribeSCFNamespaceList API</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>SCF function name<br>Input parameter limit: required when Type=SCF<br>Parameter value reference: obtain through the DescribeSCFFunctionList API</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>Function version<br>Input parameter limit: required when Type is SCF, for example $LATEST<br>Parameter value for reference: obtain through the DescribeSCFFunctionVersionList API</p>
         /// </summary>
-        [JsonProperty("FunctionVersion")]
+        [Newtonsoft.Json.JsonProperty("FunctionVersion")]
         public string FunctionVersion{ get; set; }
 
         /// <summary>
         /// <p>Function alias<br>Input parameter limit: required when Type=SCF, for example, $DEFAULT<br>Parameter value for reference: obtain through the DescribeSCFAliasList API</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipAddressRelation : AbstractModel
+    public class EipAddressRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region of the Anti-DDoS instance bound to the EIP. For example, hk indicates Hong Kong.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipAddressRegion")]
+        [Newtonsoft.Json.JsonProperty("EipAddressRegion")]
         public string EipAddressRegion{ get; set; }
 
         /// <summary>
         /// ID of the bound resource. For example, an ID may be bound to an CVM instance.
         /// Note: This is field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipBoundRscIns")]
+        [Newtonsoft.Json.JsonProperty("EipBoundRscIns")]
         public string EipBoundRscIns{ get; set; }
 
         /// <summary>
         /// ID of the bound ENI
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipBoundRscEni")]
+        [Newtonsoft.Json.JsonProperty("EipBoundRscEni")]
         public string EipBoundRscEni{ get; set; }
 
         /// <summary>
         /// Private IP of the bound resource
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EipBoundRscVip")]
+        [Newtonsoft.Json.JsonProperty("EipBoundRscVip")]
         public string EipBoundRscVip{ get; set; }
 
         /// <summary>
         /// Modification time
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

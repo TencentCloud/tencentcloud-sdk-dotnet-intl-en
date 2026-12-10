@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomGroupsRequest : AbstractModel
+    public class DescribeCustomGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>List of custom group types. If not specified, all types are queried.</p>
         /// </summary>
-        [JsonProperty("GroupTypes")]
+        [Newtonsoft.Json.JsonProperty("GroupTypes")]
         public string[] GroupTypes{ get; set; }
 
         /// <summary>
         /// <p>Number limit of paginated query.</p><p>Valid range: [1, 100]</p><p>Default value: 10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Offset of paginated query.</p><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

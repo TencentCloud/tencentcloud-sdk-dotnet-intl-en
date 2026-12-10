@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationMNPVersionAuditListInfoResp : AbstractModel
+    public class DescribeApplicationMNPVersionAuditListInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval ticket ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditNo")]
+        [Newtonsoft.Json.JsonProperty("AuditNo")]
         public string AuditNo{ get; set; }
 
         /// <summary>
         /// Application ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Approval status : 1: Processing; 2: Rejected; 3: Approved; 4: Cancelled
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// Mini program ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// Mini program version ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// Applicant
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplyUser")]
+        [Newtonsoft.Json.JsonProperty("ApplyUser")]
         public string ApplyUser{ get; set; }
 
         /// <summary>
         /// Application time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// Mini program name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// Mini program icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Application icon
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationLogo")]
+        [Newtonsoft.Json.JsonProperty("ApplicationLogo")]
         public string ApplicationLogo{ get; set; }
 
         /// <summary>
         /// Team ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Team name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Android app download address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationAndUrl")]
+        [Newtonsoft.Json.JsonProperty("ApplicationAndUrl")]
         public string ApplicationAndUrl{ get; set; }
 
         /// <summary>
         /// iOS app download address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationIOSUrl")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIOSUrl")]
         public string ApplicationIOSUrl{ get; set; }
 
         /// <summary>
         /// Mini Program QR code
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPQrCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("MNPQrCodeUrl")]
         public string MNPQrCodeUrl{ get; set; }
 
         /// <summary>
         /// Mini program type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MNPType")]
+        [Newtonsoft.Json.JsonProperty("MNPType")]
         public string MNPType{ get; set; }
 
         /// <summary>
         /// Approver
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditUser")]
+        [Newtonsoft.Json.JsonProperty("AuditUser")]
         public string AuditUser{ get; set; }
 
         /// <summary>
         /// Approval time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditTime")]
+        [Newtonsoft.Json.JsonProperty("AuditTime")]
         public string AuditTime{ get; set; }
 
         /// <summary>
         /// Approval notes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuditNote")]
+        [Newtonsoft.Json.JsonProperty("AuditNote")]
         public string AuditNote{ get; set; }
 
         /// <summary>
         /// Scan result. 0: Scanning, 1: Healthy; 2: Unhealthy; 3: Task failed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public long? ScanStatus{ get; set; }
 
         /// <summary>
         /// Scan score
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScanScore")]
+        [Newtonsoft.Json.JsonProperty("ScanScore")]
         public long? ScanScore{ get; set; }
 
         /// <summary>
         /// Address scanned
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScanHtmlPath")]
+        [Newtonsoft.Json.JsonProperty("ScanHtmlPath")]
         public string ScanHtmlPath{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageInfo : AbstractModel
+    public class StorageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bucket ID.
         /// </summary>
-        [JsonProperty("BucketId")]
+        [Newtonsoft.Json.JsonProperty("BucketId")]
         public string BucketId{ get; set; }
 
         /// <summary>
         /// Storage name.
         /// </summary>
-        [JsonProperty("StorageName")]
+        [Newtonsoft.Json.JsonProperty("StorageName")]
         public string StorageName{ get; set; }
 
         /// <summary>
         /// Storage region.
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
@@ -47,19 +45,19 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>ONLINE: in effect;</li>
         /// <li>DEPLOYING: Deployment in progress.</li>
         /// </summary>
-        [JsonProperty("InternetAccessDomainStatus")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessDomainStatus")]
         public string InternetAccessDomainStatus{ get; set; }
 
         /// <summary>
         /// Access domain of the public network origin server.
         /// </summary>
-        [JsonProperty("InternetAccessDomain")]
+        [Newtonsoft.Json.JsonProperty("InternetAccessDomain")]
         public string InternetAccessDomain{ get; set; }
 
         /// <summary>
         /// Creation time of the storage.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

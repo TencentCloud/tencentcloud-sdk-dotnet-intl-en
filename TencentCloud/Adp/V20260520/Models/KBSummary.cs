@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBSummary : AbstractModel
+    public class KBSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of associated applications. Returned only for shared knowledge base.</p>
         /// </summary>
-        [JsonProperty("AppList")]
+        [Newtonsoft.Json.JsonProperty("AppList")]
         public Identity[] AppList{ get; set; }
 
         /// <summary>
         /// <p>Creation time (Unix seconds).</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Creator</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public Operator Creator{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Number of documents</p>
         /// </summary>
-        [JsonProperty("DocCount")]
+        [Newtonsoft.Json.JsonProperty("DocCount")]
         public ulong? DocCount{ get; set; }
 
         /// <summary>
         /// <p>Whether it is excessive</p>
         /// </summary>
-        [JsonProperty("IsExceeded")]
+        [Newtonsoft.Json.JsonProperty("IsExceeded")]
         public bool? IsExceeded{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>Type: 1=default knowledge base, 2=shared knowledge base<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>KB_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KB_TYPE_DEFAULT</td><td>1</td><td>Default knowledge base</td></tr><tr><td>KB_TYPE_SHARED</td><td>2</td><td>Shared knowledge base</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("KbType")]
+        [Newtonsoft.Json.JsonProperty("KbType")]
         public long? KbType{ get; set; }
 
         /// <summary>
         /// <p>Last operator. Returned only for shared knowledge bases.</p>
         /// </summary>
-        [JsonProperty("LatestOperator")]
+        [Newtonsoft.Json.JsonProperty("LatestOperator")]
         public Operator LatestOperator{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Operation permission.</p>
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public KBPermission Permission{ get; set; }
 
         /// <summary>
         /// <p>List of in-processing statuses</p>
         /// </summary>
-        [JsonProperty("ProcessingFlagList")]
+        [Newtonsoft.Json.JsonProperty("ProcessingFlagList")]
         public long?[] ProcessingFlagList{ get; set; }
 
         /// <summary>
         /// <p>Share sub-type: 1=ordinary, 2=wechat official account<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>SHARED_KB_SUB_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SHARED_KB_SUB_TYPE_NORMAL</td><td>1</td><td>Ordinary</td></tr><tr><td>SHARED_KB_SUB_TYPE_PUBLIC_ACCOUNT</td><td>2</td><td>WeChat official account</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("SharedSubType")]
+        [Newtonsoft.Json.JsonProperty("SharedSubType")]
         public long? SharedSubType{ get; set; }
 
         /// <summary>
         /// <p>Update time (Unix seconds)</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Knowledge base space share information</p>
         /// </summary>
-        [JsonProperty("SpaceShare")]
+        [Newtonsoft.Json.JsonProperty("SpaceShare")]
         public KBSpaceShare SpaceShare{ get; set; }
 
 

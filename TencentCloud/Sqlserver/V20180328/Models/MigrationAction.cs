@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationAction : AbstractModel
+    public class MigrationAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// All the allowed operations. Values include: view (viewing a task), modify (modifying a task), start (starting a task), incremental (creating an incremental task), delete (deleting a task), and upload (obtaining the upload permission).
         /// </summary>
-        [JsonProperty("AllAction")]
+        [Newtonsoft.Json.JsonProperty("AllAction")]
         public string[] AllAction{ get; set; }
 
         /// <summary>
         /// Operation allowed in the current status. If the subset of AllAction is left empty, no operations will be allowed.
         /// </summary>
-        [JsonProperty("AllowedAction")]
+        [Newtonsoft.Json.JsonProperty("AllowedAction")]
         public string[] AllowedAction{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecificationInfo : AbstractModel
+    public class SpecificationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region information.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// AZ information.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Sales specification information.
         /// </summary>
-        [JsonProperty("SpecItems")]
+        [Newtonsoft.Json.JsonProperty("SpecItems")]
         public SpecItem[] SpecItems{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1: supported.
         /// - 0: not supported.
         /// </summary>
-        [JsonProperty("SupportMultiAZ")]
+        [Newtonsoft.Json.JsonProperty("SupportMultiAZ")]
         public long? SupportMultiAZ{ get; set; }
 
 

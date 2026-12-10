@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceTermItem : AbstractModel
+    public class ComplianceTermItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Clause ID</p>
         /// </summary>
-        [JsonProperty("TermID")]
+        [Newtonsoft.Json.JsonProperty("TermID")]
         public ulong? TermID{ get; set; }
 
         /// <summary>
         /// <p>Clause description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Term name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Number of association rules</p>
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public ulong? RuleCount{ get; set; }
 
         /// <summary>
         /// <p>Clause principle</p>
         /// </summary>
-        [JsonProperty("Rationale")]
+        [Newtonsoft.Json.JsonProperty("Rationale")]
         public string Rationale{ get; set; }
 
         /// <summary>
         /// <p>No.</p>
         /// </summary>
-        [JsonProperty("Sn")]
+        [Newtonsoft.Json.JsonProperty("Sn")]
         public string Sn{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckRepeatAssetImageRegistryRequest : AbstractModel
+    public class CheckRepeatAssetImageRegistryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Repository name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

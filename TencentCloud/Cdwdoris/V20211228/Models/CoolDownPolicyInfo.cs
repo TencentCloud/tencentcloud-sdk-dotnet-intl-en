@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoolDownPolicyInfo : AbstractModel
+    public class CoolDownPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// cooldown_ttl
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CooldownDatetime")]
+        [Newtonsoft.Json.JsonProperty("CooldownDatetime")]
         public string CooldownDatetime{ get; set; }
 
         /// <summary>
         /// cooldown_datetime
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CooldownTtl")]
+        [Newtonsoft.Json.JsonProperty("CooldownTtl")]
         public string CooldownTtl{ get; set; }
 
 

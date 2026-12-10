@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplatePolicy : AbstractModel
+    public class TemplatePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protection policy ID list
         /// </summary>
-        [JsonProperty("TemplatePolicyIdList")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicyIdList")]
         public string[] TemplatePolicyIdList{ get; set; }
 
         /// <summary>
         /// Policy rules
         /// </summary>
-        [JsonProperty("TemplatePolicyRule")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicyRule")]
         public string TemplatePolicyRule{ get; set; }
 
         /// <summary>
         /// Process method when the guardrail policy takes effect. 1: sequential execution, 2: pausing.
         /// </summary>
-        [JsonProperty("TemplatePolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("TemplatePolicyDealType")]
         public long? TemplatePolicyDealType{ get; set; }
 
 

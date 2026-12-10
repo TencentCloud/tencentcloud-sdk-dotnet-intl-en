@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLastScanTaskInfoRequest : AbstractModel
+    public class DescribeLastScanTaskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Task source</p>
         /// </summary>
-        [JsonProperty("TaskSource")]
+        [Newtonsoft.Json.JsonProperty("TaskSource")]
         public string TaskSource{ get; set; }
 
 

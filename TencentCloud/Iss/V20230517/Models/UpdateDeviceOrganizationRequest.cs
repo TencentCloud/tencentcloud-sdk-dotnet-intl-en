@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceOrganizationRequest : AbstractModel
+    public class UpdateDeviceOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device ID array (obtain from the ListDevices API for getting device list)
         /// </summary>
-        [JsonProperty("DeviceIds")]
+        [Newtonsoft.Json.JsonProperty("DeviceIds")]
         public string[] DeviceIds{ get; set; }
 
         /// <summary>
         /// Organization ID (obtain from the DescribeOrganization API)
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
 

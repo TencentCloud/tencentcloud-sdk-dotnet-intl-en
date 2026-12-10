@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsagePlanBindSecretStatus : AbstractModel
+    public class UsagePlanBindSecretStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of keys bound to usage plan.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// List of key details.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessKeyList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyList")]
         public UsagePlanBindSecret[] AccessKeyList{ get; set; }
 
 

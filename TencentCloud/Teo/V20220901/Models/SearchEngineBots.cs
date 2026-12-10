@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchEngineBots : AbstractModel
+    public class SearchEngineBots : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution action for requests from search engine crawlers. Supported values of SecurityAction Name: <li>Deny: block;</li><li>Monitor: observe;</li><li>Disabled: not enabled, disable the specified rule;</li><li>Challenge: challenge. ChallengeOption in ChallengeActionParameters supports JSChallenge and ManagedChallenge;</li><li>Allow: allow (to be deprecated).</li>
         /// </summary>
-        [JsonProperty("BaseAction")]
+        [Newtonsoft.Json.JsonProperty("BaseAction")]
         public SecurityAction BaseAction{ get; set; }
 
         /// <summary>
         /// Specify the handling method for search engine crawler requests.
         /// </summary>
-        [JsonProperty("BotManagementActionOverrides")]
+        [Newtonsoft.Json.JsonProperty("BotManagementActionOverrides")]
         public BotManagementActionOverrides[] BotManagementActionOverrides{ get; set; }
 
 

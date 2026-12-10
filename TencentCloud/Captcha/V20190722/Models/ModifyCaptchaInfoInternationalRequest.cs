@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCaptchaInfoInternationalRequest : AbstractModel
+    public class ModifyCaptchaInfoInternationalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Captcha appid</p>
         /// </summary>
-        [JsonProperty("CaptchaAppId")]
+        [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public string CaptchaAppId{ get; set; }
 
         /// <summary>
         /// <p>Captcha name</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Verification level</p><p>Enumeration values:</p><ul><li>1: Experience-oriented</li><li>2: Balanced</li><li>3: Security-focused</li></ul><p>Default value: 1</p>
         /// </summary>
-        [JsonProperty("VerifyRank")]
+        [Newtonsoft.Json.JsonProperty("VerifyRank")]
         public string VerifyRank{ get; set; }
 
         /// <summary>
         /// <p>Verification method</p><p>Enumeration values:</p><ul><li>1: Invisible verification. UserSetCapType input 1, DisableInvisibleSwitch must</li><li>2: Slide verification</li><li>8: Graphical verification</li><li>9: Voice verification</li></ul>
         /// </summary>
-        [JsonProperty("UserSetCapType")]
+        [Newtonsoft.Json.JsonProperty("UserSetCapType")]
         public string UserSetCapType{ get; set; }
 
         /// <summary>
         /// <p>Interception mode</p><p>Enumeration values:</p><ul><li>notify: perception mode</li><li>block: interception mode</li></ul>
         /// </summary>
-        [JsonProperty("DefendMode")]
+        [Newtonsoft.Json.JsonProperty("DefendMode")]
         public string DefendMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable captcha encryption. 0: Off. 1: On</p>
         /// </summary>
-        [JsonProperty("CheckAppidSwitch")]
+        [Newtonsoft.Json.JsonProperty("CheckAppidSwitch")]
         public long? CheckAppidSwitch{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable Non-repeating IV</p><p>Enumeration values:</p><ul><li>0: Off</li><li>1: On</li></ul><p>Input 1 is allowed only when CheckAppidSwitch is 1</p>
         /// </summary>
-        [JsonProperty("CheckIvSwitch")]
+        [Newtonsoft.Json.JsonProperty("CheckIvSwitch")]
         public long? CheckIvSwitch{ get; set; }
 
         /// <summary>
         /// <p>Verification mechanism: '0' One-Click Verification, '1' Always verify, '2' Invisible verification</p><p>Enumeration values:</p><ul><li>0: One-Click Verification</li><li>1: Always verify</li><li>2: Invisible verification. DisableInvisibleSwitch input 2, UserSetCapType must be 1</li></ul>
         /// </summary>
-        [JsonProperty("DisableInvisibleSwitch")]
+        [Newtonsoft.Json.JsonProperty("DisableInvisibleSwitch")]
         public string DisableInvisibleSwitch{ get; set; }
 
         /// <summary>
         /// <p>Web domain name</p><p>Only valid when ChannelInfo is web</p>
         /// </summary>
-        [JsonProperty("VerifyDomain")]
+        [Newtonsoft.Json.JsonProperty("VerifyDomain")]
         public string VerifyDomain{ get; set; }
 
         /// <summary>
         /// <p>app BundleId</p><p>Valid only when ChannelInfo is ios</p>
         /// </summary>
-        [JsonProperty("VerifyBundleId")]
+        [Newtonsoft.Json.JsonProperty("VerifyBundleId")]
         public string VerifyBundleId{ get; set; }
 
         /// <summary>
         /// <p>app package</p><p>Valid only when ChannelInfo is android</p>
         /// </summary>
-        [JsonProperty("VerifyPackage")]
+        [Newtonsoft.Json.JsonProperty("VerifyPackage")]
         public string VerifyPackage{ get; set; }
 
         /// <summary>
         /// <p>Resource tag, key&amp;value format</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Checkbox display method. '0': minimalist mode, '1': full mode, '2': not set</p>
         /// </summary>
-        [JsonProperty("CheckBoxStyle")]
+        [Newtonsoft.Json.JsonProperty("CheckBoxStyle")]
         public string CheckBoxStyle{ get; set; }
 
 

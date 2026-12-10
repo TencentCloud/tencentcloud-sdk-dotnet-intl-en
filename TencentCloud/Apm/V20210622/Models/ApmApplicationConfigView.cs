@@ -17,317 +17,315 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmApplicationConfigView : AbstractModel
+    public class ApmApplicationConfigView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Business system ID</p>
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// <p>Application name</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>Interface Filtering</p>
         /// </summary>
-        [JsonProperty("OperationNameFilter")]
+        [Newtonsoft.Json.JsonProperty("OperationNameFilter")]
         public string OperationNameFilter{ get; set; }
 
         /// <summary>
         /// <p>Error type filtering</p>
         /// </summary>
-        [JsonProperty("ExceptionFilter")]
+        [Newtonsoft.Json.JsonProperty("ExceptionFilter")]
         public string ExceptionFilter{ get; set; }
 
         /// <summary>
         /// <p>HTTP status code filtering</p>
         /// </summary>
-        [JsonProperty("ErrorCodeFilter")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeFilter")]
         public string ErrorCodeFilter{ get; set; }
 
         /// <summary>
         /// <p>Application diagnosis switch (abandoned)</p>
         /// </summary>
-        [JsonProperty("EventEnable")]
+        [Newtonsoft.Json.JsonProperty("EventEnable")]
         public bool? EventEnable{ get; set; }
 
         /// <summary>
         /// <p>URL convergence switch 0 Off 1 On</p>
         /// </summary>
-        [JsonProperty("UrlConvergenceSwitch")]
+        [Newtonsoft.Json.JsonProperty("UrlConvergenceSwitch")]
         public long? UrlConvergenceSwitch{ get; set; }
 
         /// <summary>
         /// <p>URL convergence threshold</p>
         /// </summary>
-        [JsonProperty("UrlConvergenceThreshold")]
+        [Newtonsoft.Json.JsonProperty("UrlConvergenceThreshold")]
         public long? UrlConvergenceThreshold{ get; set; }
 
         /// <summary>
         /// <p>URL regular convergence rules</p>
         /// </summary>
-        [JsonProperty("UrlConvergence")]
+        [Newtonsoft.Json.JsonProperty("UrlConvergence")]
         public string UrlConvergence{ get; set; }
 
         /// <summary>
         /// <p>URL exclusion rule regex</p>
         /// </summary>
-        [JsonProperty("UrlExclude")]
+        [Newtonsoft.Json.JsonProperty("UrlExclude")]
         public string UrlExclude{ get; set; }
 
         /// <summary>
         /// <p>Whether logging is enabled 0 Disabled 1 Enabled</p>
         /// </summary>
-        [JsonProperty("IsRelatedLog")]
+        [Newtonsoft.Json.JsonProperty("IsRelatedLog")]
         public long? IsRelatedLog{ get; set; }
 
         /// <summary>
         /// <p>Log source</p>
         /// </summary>
-        [JsonProperty("LogSource")]
+        [Newtonsoft.Json.JsonProperty("LogSource")]
         public string LogSource{ get; set; }
 
         /// <summary>
         /// <p>Logset</p>
         /// </summary>
-        [JsonProperty("LogSet")]
+        [Newtonsoft.Json.JsonProperty("LogSet")]
         public string LogSet{ get; set; }
 
         /// <summary>
         /// <p>Log topic</p>
         /// </summary>
-        [JsonProperty("LogTopicID")]
+        [Newtonsoft.Json.JsonProperty("LogTopicID")]
         public string LogTopicID{ get; set; }
 
         /// <summary>
         /// <p>Method stack snapshot switch. Enabled indicates true. false indicates disabled.</p>
         /// </summary>
-        [JsonProperty("SnapshotEnable")]
+        [Newtonsoft.Json.JsonProperty("SnapshotEnable")]
         public bool? SnapshotEnable{ get; set; }
 
         /// <summary>
         /// <p>Slow call monitoring trigger threshold</p>
         /// </summary>
-        [JsonProperty("SnapshotTimeout")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTimeout")]
         public long? SnapshotTimeout{ get; set; }
 
         /// <summary>
         /// <p>Master switch for probes</p>
         /// </summary>
-        [JsonProperty("AgentEnable")]
+        [Newtonsoft.Json.JsonProperty("AgentEnable")]
         public bool? AgentEnable{ get; set; }
 
         /// <summary>
         /// <p>Component list toggle (abandoned)</p>
         /// </summary>
-        [JsonProperty("InstrumentList")]
+        [Newtonsoft.Json.JsonProperty("InstrumentList")]
         public Instrument[] InstrumentList{ get; set; }
 
         /// <summary>
         /// <p>Link compression switch (abandoned)</p>
         /// </summary>
-        [JsonProperty("TraceSquash")]
+        [Newtonsoft.Json.JsonProperty("TraceSquash")]
         public bool? TraceSquash{ get; set; }
 
         /// <summary>
         /// <p>Link filtering configuration</p>
         /// </summary>
-        [JsonProperty("AgentIgnoreOperation")]
+        [Newtonsoft.Json.JsonProperty("AgentIgnoreOperation")]
         public string AgentIgnoreOperation{ get; set; }
 
         /// <summary>
         /// <p>Enable the application security switch</p>
         /// </summary>
-        [JsonProperty("EnableSecurityConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableSecurityConfig")]
         public bool? EnableSecurityConfig{ get; set; }
 
         /// <summary>
         /// <p>Whether SQL injection detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsSqlInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsSqlInjectionAnalysis")]
         public long? IsSqlInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether component vulnerability detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsInstrumentationVulnerabilityScan")]
+        [Newtonsoft.Json.JsonProperty("IsInstrumentationVulnerabilityScan")]
         public long? IsInstrumentationVulnerabilityScan{ get; set; }
 
         /// <summary>
         /// <p>Whether remote command execution detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsRemoteCommandExecutionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteCommandExecutionAnalysis")]
         public long? IsRemoteCommandExecutionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether memory leakage detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsMemoryHijackingAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsMemoryHijackingAnalysis")]
         public long? IsMemoryHijackingAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable detection of any file deletion</p>
         /// </summary>
-        [JsonProperty("IsDeleteAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteAnyFileAnalysis")]
         public long? IsDeleteAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable arbitrary file read detection</p>
         /// </summary>
-        [JsonProperty("IsReadAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsReadAnyFileAnalysis")]
         public long? IsReadAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable arbitrary file upload detection</p>
         /// </summary>
-        [JsonProperty("IsUploadAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsUploadAnyFileAnalysis")]
         public long? IsUploadAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable detection of arbitrary files</p>
         /// </summary>
-        [JsonProperty("IsIncludeAnyFileAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsIncludeAnyFileAnalysis")]
         public long? IsIncludeAnyFileAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether path traversal detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsDirectoryTraversalAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDirectoryTraversalAnalysis")]
         public long? IsDirectoryTraversalAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable template engine injection detection</p>
         /// </summary>
-        [JsonProperty("IsTemplateEngineInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsTemplateEngineInjectionAnalysis")]
         public long? IsTemplateEngineInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether script engine injection detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsScriptEngineInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsScriptEngineInjectionAnalysis")]
         public long? IsScriptEngineInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether expression injection detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsExpressionInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsExpressionInjectionAnalysis")]
         public long? IsExpressionInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether JNDI injection detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsJndiInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJndiInjectionAnalysis")]
         public long? IsJndiInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether JNI injection detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsJniInjectionAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsJniInjectionAnalysis")]
         public long? IsJniInjectionAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether Webshell backdoor detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsWebshellBackdoorAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsWebshellBackdoorAnalysis")]
         public long? IsWebshellBackdoorAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether deserialization detection is enabled</p>
         /// </summary>
-        [JsonProperty("IsDeserializationAnalysis")]
+        [Newtonsoft.Json.JsonProperty("IsDeserializationAnalysis")]
         public long? IsDeserializationAnalysis{ get; set; }
 
         /// <summary>
         /// <p>Whether the console switch is enabled</p>
         /// </summary>
-        [JsonProperty("EnableDashboardConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableDashboardConfig")]
         public bool? EnableDashboardConfig{ get; set; }
 
         /// <summary>
         /// <p>Whether to associate with Dashboard</p>
         /// </summary>
-        [JsonProperty("IsRelatedDashboard")]
+        [Newtonsoft.Json.JsonProperty("IsRelatedDashboard")]
         public long? IsRelatedDashboard{ get; set; }
 
         /// <summary>
         /// <p>Dashboard topic</p>
         /// </summary>
-        [JsonProperty("DashboardTopicID")]
+        [Newtonsoft.Json.JsonProperty("DashboardTopicID")]
         public string DashboardTopicID{ get; set; }
 
         /// <summary>
         /// <p>Fuse memory threshold of the probe</p>
         /// </summary>
-        [JsonProperty("DisableMemoryUsed")]
+        [Newtonsoft.Json.JsonProperty("DisableMemoryUsed")]
         public long? DisableMemoryUsed{ get; set; }
 
         /// <summary>
         /// <p>Probe fuse CPU threshold</p>
         /// </summary>
-        [JsonProperty("DisableCpuUsed")]
+        [Newtonsoft.Json.JsonProperty("DisableCpuUsed")]
         public long? DisableCpuUsed{ get; set; }
 
         /// <summary>
         /// <p>Whether SQL parameter access is enabled</p>
         /// </summary>
-        [JsonProperty("DbStatementParametersEnabled")]
+        [Newtonsoft.Json.JsonProperty("DbStatementParametersEnabled")]
         public bool? DbStatementParametersEnabled{ get; set; }
 
         /// <summary>
         /// <p>Slow SQL threshold</p>
         /// </summary>
-        [JsonProperty("SlowSQLThresholds")]
+        [Newtonsoft.Json.JsonProperty("SlowSQLThresholds")]
         public ApmTag[] SlowSQLThresholds{ get; set; }
 
         /// <summary>
         /// <p>Whether the masking rule is enabled</p>
         /// </summary>
-        [JsonProperty("EnableDesensitizationRule")]
+        [Newtonsoft.Json.JsonProperty("EnableDesensitizationRule")]
         public long? EnableDesensitizationRule{ get; set; }
 
         /// <summary>
         /// <p>Masking rule</p>
         /// </summary>
-        [JsonProperty("DesensitizationRule")]
+        [Newtonsoft.Json.JsonProperty("DesensitizationRule")]
         public string DesensitizationRule{ get; set; }
 
         /// <summary>
         /// <p>Automated performance analysis task configuration</p>
         /// </summary>
-        [JsonProperty("AutoProfilingConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoProfilingConfig")]
         public AutoProfilingConfig AutoProfilingConfig{ get; set; }
 
         /// <summary>
         /// <p>Threshold configuration switch</p>
         /// </summary>
-        [JsonProperty("EnableThresholdConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableThresholdConfig")]
         public bool? EnableThresholdConfig{ get; set; }
 
         /// <summary>
         /// <p>Error rate threshold</p><p>Unit: %</p>
         /// </summary>
-        [JsonProperty("ErrRateThreshold")]
+        [Newtonsoft.Json.JsonProperty("ErrRateThreshold")]
         public long? ErrRateThreshold{ get; set; }
 
         /// <summary>
         /// <p>Alert threshold of response time</p><p>Unit: ms</p>
         /// </summary>
-        [JsonProperty("ResponseDurationWarningThreshold")]
+        [Newtonsoft.Json.JsonProperty("ResponseDurationWarningThreshold")]
         public long? ResponseDurationWarningThreshold{ get; set; }
 
         /// <summary>
         /// <p>Whether to use the default fuse threshold of the probe</p>
         /// </summary>
-        [JsonProperty("UseDefaultFuseConfig")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultFuseConfig")]
         public bool? UseDefaultFuseConfig{ get; set; }
 
 

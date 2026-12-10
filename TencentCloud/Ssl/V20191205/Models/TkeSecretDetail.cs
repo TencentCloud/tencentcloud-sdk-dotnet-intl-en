@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TkeSecretDetail : AbstractModel
+    public class TkeSecretDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The secret name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The certificate ID.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// The Ingress list.
         /// </summary>
-        [JsonProperty("IngressList")]
+        [Newtonsoft.Json.JsonProperty("IngressList")]
         public TkeIngressDetail[] IngressList{ get; set; }
 
         /// <summary>
         /// The list of domains that do not match the new certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NoMatchDomains")]
+        [Newtonsoft.Json.JsonProperty("NoMatchDomains")]
         public string[] NoMatchDomains{ get; set; }
 
 

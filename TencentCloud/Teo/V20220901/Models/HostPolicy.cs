@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostPolicy : AbstractModel
+    public class HostPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Site-level policy, a policy that takes effect for all domain names under the site. For details, see Site-level Policy.</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>Policy type used by the current domain. Valid values: <li>ZoneDefault: use a site-level policy, which is the policy settings defined in ZoneDefaultPolicy.</li><li>Custom: use a domain-level policy. When using this option, the Policy field must also be configured to specify the detailed policy settings.</li><li>Template: use a policy template. When using this option, the TemplateId field must also be configured to specify the policy template used by the current domain.</li></p>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>Optional. When PolicyType is Custom, this field is the detailed policy configuration of the current domain name, which takes effect on the current domain.</p>
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public SecurityPolicy Policy{ get; set; }
 
         /// <summary>
         /// <p>Optional. When PolicyType is Template, this field is used to specify the Id of the policy Template used by the current domain.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

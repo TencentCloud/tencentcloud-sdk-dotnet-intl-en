@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseConditions : AbstractModel
+    public class AnalyseConditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name code
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string BusinessCodes{ get; set; }
 
         /// <summary>
         /// Subproduct name code
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string ProductCodes{ get; set; }
 
         /// <summary>
         /// Component type code
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// Availability zone ID: The availability zone ID where the resource is located.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string ZoneIds{ get; set; }
 
         /// <summary>
         /// Region ID: Resource region ID
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string RegionIds{ get; set; }
 
         /// <summary>
         /// Project ID: Project ID of the resource
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string ProjectIds{ get; set; }
 
         /// <summary>
         /// Billing mode prePay (yearly/monthly subscription)/postPay (pay-as-you-go billing)
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string PayModes{ get; set; }
 
         /// <summary>
         /// Transaction type. Query transaction type (please use transaction type code as input parameter).
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string ActionTypes{ get; set; }
 
         /// <summary>
         /// Cost allocation tag key and value
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
@@ -86,25 +84,25 @@ namespace TencentCloud.Billing.V20180709.Models
         /// tax: tax
         /// amountBeforeTax: pre-tax price
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// User UIN for querying cost analysis data
         /// </summary>
-        [JsonProperty("PayerUins")]
+        [Newtonsoft.Json.JsonProperty("PayerUins")]
         public string PayerUins{ get; set; }
 
         /// <summary>
         /// User UIN for using resources
         /// </summary>
-        [JsonProperty("OwnerUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUins")]
         public string OwnerUins{ get; set; }
 
         /// <summary>
         /// Consumption type. Query consumption type (please use consumption type code input parameter).
         /// </summary>
-        [JsonProperty("ConsumptionTypes")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionTypes")]
         public string ConsumptionTypes{ get; set; }
 
 

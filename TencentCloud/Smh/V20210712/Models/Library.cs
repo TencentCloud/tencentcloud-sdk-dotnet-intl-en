@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Library : AbstractModel
+    public class Library : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media library ID.
         /// </summary>
-        [JsonProperty("LibraryId")]
+        [Newtonsoft.Json.JsonProperty("LibraryId")]
         public string LibraryId{ get; set; }
 
         /// <summary>
         /// Specifies the friendly name of the media library.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Specifies the COS storage bucket bound to the media library.
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Specifies the region where the COS bucket bound to the media library is located.
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// Specifies the access domain of the business API for the media library.
         /// </summary>
-        [JsonProperty("AccessDomain")]
+        [Newtonsoft.Json.JsonProperty("AccessDomain")]
         public string AccessDomain{ get; set; }
 
         /// <summary>
         /// Creation time of the media library.
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Media library configuration item.
         /// </summary>
-        [JsonProperty("LibraryExtension")]
+        [Newtonsoft.Json.JsonProperty("LibraryExtension")]
         public LibraryExtension LibraryExtension{ get; set; }
 
         /// <summary>
         /// Media library amount in Bytes. since the number type has precision limitations, this field is a String type.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public string Size{ get; set; }
 
         /// <summary>
         /// Number of media library directories. since the String type is used due to precision limitations of the number type, this field is of String type.
         /// </summary>
-        [JsonProperty("DirNum")]
+        [Newtonsoft.Json.JsonProperty("DirNum")]
         public string DirNum{ get; set; }
 
         /// <summary>
         /// Number of files in the media library. since the String type is used due to precision limitations of the number type, this field is of String type.
         /// </summary>
-        [JsonProperty("FileNum")]
+        [Newtonsoft.Json.JsonProperty("FileNum")]
         public string FileNum{ get; set; }
 
 

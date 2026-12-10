@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAccessInfo : AbstractModel
+    public class CosAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access account uin
         /// </summary>
-        [JsonProperty("AccessUin")]
+        [Newtonsoft.Json.JsonProperty("AccessUin")]
         public string AccessUin{ get; set; }
 
         /// <summary>
         /// Accessible account uid
         /// </summary>
-        [JsonProperty("AccessUid")]
+        [Newtonsoft.Json.JsonProperty("AccessUid")]
         public string AccessUid{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
@@ -47,31 +45,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1 Root account
         /// 2 Sub-account
         /// </summary>
-        [JsonProperty("Identity")]
+        [Newtonsoft.Json.JsonProperty("Identity")]
         public long? Identity{ get; set; }
 
         /// <summary>
         /// Root Account Name
         /// </summary>
-        [JsonProperty("MainNickName")]
+        [Newtonsoft.Json.JsonProperty("MainNickName")]
         public string MainNickName{ get; set; }
 
         /// <summary>
         /// List of accessible AKs
         /// </summary>
-        [JsonProperty("AkList")]
+        [Newtonsoft.Json.JsonProperty("AkList")]
         public string[] AkList{ get; set; }
 
         /// <summary>
         /// Number of accessible permissions
         /// </summary>
-        [JsonProperty("CamPolicyCount")]
+        [Newtonsoft.Json.JsonProperty("CamPolicyCount")]
         public long? CamPolicyCount{ get; set; }
 
         /// <summary>
         /// Last modified Unix timestamp in milliseconds
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

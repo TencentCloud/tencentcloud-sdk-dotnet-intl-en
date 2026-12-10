@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DCNReplicaStatus : AbstractModel
+    public class DCNReplicaStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DCN running status. Valid values: `START` (running), `STOP` (pause).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The current delay, which takes the delay value of the replica instance.
         /// </summary>
-        [JsonProperty("Delay")]
+        [Newtonsoft.Json.JsonProperty("Delay")]
         public long? Delay{ get; set; }
 
 

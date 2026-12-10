@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityGroupRequest : AbstractModel
+    public class CreateSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group name, which can be customized with up to 60 characters.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Security group remarks, which can contain up to 100 characters.
         /// </summary>
-        [JsonProperty("GroupDescription")]
+        [Newtonsoft.Json.JsonProperty("GroupDescription")]
         public string GroupDescription{ get; set; }
 
         /// <summary>
         /// List of bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

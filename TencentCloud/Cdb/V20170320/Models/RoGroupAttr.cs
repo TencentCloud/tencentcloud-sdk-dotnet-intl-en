@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoGroupAttr : AbstractModel
+    public class RoGroupAttr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RO group name.
         /// </summary>
-        [JsonProperty("RoGroupName")]
+        [Newtonsoft.Json.JsonProperty("RoGroupName")]
         public string RoGroupName{ get; set; }
 
         /// <summary>
         /// Maximum delay threshold for the RO instance. Unit: seconds, minimum value is 1. Range: [1,10000], integer.
         /// Note: The RO group must have enabled the instance latency removal policy for this value to be valid.
         /// </summary>
-        [JsonProperty("RoMaxDelayTime")]
+        [Newtonsoft.Json.JsonProperty("RoMaxDelayTime")]
         public long? RoMaxDelayTime{ get; set; }
 
         /// <summary>
         /// Whether to enable instance removal. Valid values: 1 (enabled), 0 (not enabled). Please note that if instance removal is enabled, the delay threshold parameter (`RoMaxDelayTime`) must be set.
         /// </summary>
-        [JsonProperty("RoOfflineDelay")]
+        [Newtonsoft.Json.JsonProperty("RoOfflineDelay")]
         public long? RoOfflineDelay{ get; set; }
 
         /// <summary>
         /// Minimum reserved instances. Can be set to any value ≤ the number of instances in the RO group. Default value: 1.
         /// Note: If the set value is larger than the RO instance count, do not remove. If set to 0, all instances with delay above the limit will be excluded.
         /// </summary>
-        [JsonProperty("MinRoInGroup")]
+        [Newtonsoft.Json.JsonProperty("MinRoInGroup")]
         public long? MinRoInGroup{ get; set; }
 
         /// <summary>
         /// Weighting mode. Supported values include `system` (automatically assigned by the system) and `custom` (defined by user). Please note that if the `custom` mode is selected, the RO instance weight configuration parameter (RoWeightValues) must be set.
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// Delayed replication time. Unit: second, range: 1 - 259200 seconds, not required to enable delayed replication for the instance.
         /// </summary>
-        [JsonProperty("ReplicationDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReplicationDelayTime")]
         public long? ReplicationDelayTime{ get; set; }
 
 

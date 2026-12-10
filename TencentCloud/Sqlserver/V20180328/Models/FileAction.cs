@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileAction : AbstractModel
+    public class FileAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Allowed operations. Valid values: `view` (view list), `remark` (modify remark), `deploy` (deploy files), `delete` (delete files).
         /// </summary>
-        [JsonProperty("AllAction")]
+        [Newtonsoft.Json.JsonProperty("AllAction")]
         public string[] AllAction{ get; set; }
 
         /// <summary>
         /// Operation allowed in the current status. If the subset of `AllAction` is empty, no operations will be allowed.
         /// </summary>
-        [JsonProperty("AllowedAction")]
+        [Newtonsoft.Json.JsonProperty("AllowedAction")]
         public string[] AllowedAction{ get; set; }
 
 

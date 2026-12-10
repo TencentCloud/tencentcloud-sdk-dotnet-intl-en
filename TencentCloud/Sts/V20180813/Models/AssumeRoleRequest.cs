@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssumeRoleRequest : AbstractModel
+    public class AssumeRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,20 +29,20 @@ namespace TencentCloud.Sts.V20180813.Models
         /// Service role:
         /// qcs::cam::uin/12345678:role/tencentcloudServiceRole/4611686018427397920, qcs::cam::uin/12345678:role/tencentcloudServiceRoleName/testServiceRoleName
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// User-defined temporary session name.
         /// It can contain 2-128 letters, digits, and symbols (=,.@_-). Regex: [\w+=,.@_-]*
         /// </summary>
-        [JsonProperty("RoleSessionName")]
+        [Newtonsoft.Json.JsonProperty("RoleSessionName")]
         public string RoleSessionName{ get; set; }
 
         /// <summary>
         /// Specifies the validity period of the temporary access credentials in seconds. Default value: 7,200s. Maximum value: 43,200s.
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public ulong? DurationSeconds{ get; set; }
 
         /// <summary>
@@ -56,38 +54,38 @@ namespace TencentCloud.Sts.V20180813.Models
         /// The policy syntax refers to [CAM's Syntax Logic](https://intl.cloud.tencent.com/document/product/598/10603?from_cn_redirect=1).
         /// 3. The policy cannot contain the `principal` element.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// External role ID, which can be obtained by clicking the role name in the [CAM console](https://console.cloud.tencent.com/cam/role).
         /// It can contain 2-128 letters, digits, and symbols (=,.@:/-). Regex: [\w+=,.@:\/-]*
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
         /// <summary>
         /// List of session tags. Up to 50 tags are allowed. The tag keys can not duplicate.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// UIN of the initiator
         /// </summary>
-        [JsonProperty("SourceIdentity")]
+        [Newtonsoft.Json.JsonProperty("SourceIdentity")]
         public string SourceIdentity{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TokenCode")]
+        [Newtonsoft.Json.JsonProperty("TokenCode")]
         public string TokenCode{ get; set; }
 
 

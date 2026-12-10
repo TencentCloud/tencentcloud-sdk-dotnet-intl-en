@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileSystemRequest : AbstractModel
+    public class CreateFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File system name
         /// </summary>
-        [JsonProperty("FileSystemName")]
+        [Newtonsoft.Json.JsonProperty("FileSystemName")]
         public string FileSystemName{ get; set; }
 
         /// <summary>
         /// Whether to verify POSIX ACL
         /// </summary>
-        [JsonProperty("PosixAcl")]
+        [Newtonsoft.Json.JsonProperty("PosixAcl")]
         public bool? PosixAcl{ get; set; }
 
         /// <summary>
         /// File system description, which is an empty string by default
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// File system capacity (in bytes), which can range from 1 GB to 1 PB and must be an integer multiple of 1 GB
         /// </summary>
-        [JsonProperty("CapacityQuota")]
+        [Newtonsoft.Json.JsonProperty("CapacityQuota")]
         public ulong? CapacityQuota{ get; set; }
 
         /// <summary>
         /// List of superuser names, which is an empty array by default
         /// </summary>
-        [JsonProperty("SuperUsers")]
+        [Newtonsoft.Json.JsonProperty("SuperUsers")]
         public string[] SuperUsers{ get; set; }
 
         /// <summary>
         /// Username of the root directory Inode, which is `hadoop` by default
         /// </summary>
-        [JsonProperty("RootInodeUser")]
+        [Newtonsoft.Json.JsonProperty("RootInodeUser")]
         public string RootInodeUser{ get; set; }
 
         /// <summary>
         /// Group name of the root directory Inode, which is `supergroup` by default
         /// </summary>
-        [JsonProperty("RootInodeGroup")]
+        [Newtonsoft.Json.JsonProperty("RootInodeGroup")]
         public string RootInodeGroup{ get; set; }
 
         /// <summary>
         /// Whether to enable verification of Ranger service addresses
         /// </summary>
-        [JsonProperty("EnableRanger")]
+        [Newtonsoft.Json.JsonProperty("EnableRanger")]
         public bool? EnableRanger{ get; set; }
 
         /// <summary>
         /// List of Ranger service addresses (empty array by default)
         /// </summary>
-        [JsonProperty("RangerServiceAddresses")]
+        [Newtonsoft.Json.JsonProperty("RangerServiceAddresses")]
         public string[] RangerServiceAddresses{ get; set; }
 
         /// <summary>
         /// Multiple resource tags, which can be an empty array
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalingGroup : AbstractModel
+    public class AutoScalingGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto scaling group ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Auto scaling group name
         /// </summary>
-        [JsonProperty("AutoScalingGroupName")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupName")]
         public string AutoScalingGroupName{ get; set; }
 
         /// <summary>
@@ -49,91 +47,91 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>LB_BACKEND_REGION_NOT_MATCH: The region of the CLB instance backend does not match that of the AS service.</li>
         /// <li>LB_BACKEND_VPC_NOT_MATCH: The VPC of the CLB instance does not match that of the scaling group.</li>
         /// </summary>
-        [JsonProperty("AutoScalingGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupStatus")]
         public string AutoScalingGroupStatus{ get; set; }
 
         /// <summary>
         /// Creation time in UTC format
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Default cooldown period in seconds
         /// </summary>
-        [JsonProperty("DefaultCooldown")]
+        [Newtonsoft.Json.JsonProperty("DefaultCooldown")]
         public long? DefaultCooldown{ get; set; }
 
         /// <summary>
         /// Desired number of instances
         /// </summary>
-        [JsonProperty("DesiredCapacity")]
+        [Newtonsoft.Json.JsonProperty("DesiredCapacity")]
         public long? DesiredCapacity{ get; set; }
 
         /// <summary>
         /// Enabled status. Value range: `ENABLED`, `DISABLED`
         /// </summary>
-        [JsonProperty("EnabledStatus")]
+        [Newtonsoft.Json.JsonProperty("EnabledStatus")]
         public string EnabledStatus{ get; set; }
 
         /// <summary>
         /// List of application load balancers
         /// </summary>
-        [JsonProperty("ForwardLoadBalancerSet")]
+        [Newtonsoft.Json.JsonProperty("ForwardLoadBalancerSet")]
         public ForwardLoadBalancer[] ForwardLoadBalancerSet{ get; set; }
 
         /// <summary>
         /// Number of instances
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// Number of instances in `IN_SERVICE` status
         /// </summary>
-        [JsonProperty("InServiceInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InServiceInstanceCount")]
         public long? InServiceInstanceCount{ get; set; }
 
         /// <summary>
         /// Launch configuration ID
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// Launch configuration name
         /// </summary>
-        [JsonProperty("LaunchConfigurationName")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationName")]
         public string LaunchConfigurationName{ get; set; }
 
         /// <summary>
         /// List of Classic load balancer IDs
         /// </summary>
-        [JsonProperty("LoadBalancerIdSet")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIdSet")]
         public string[] LoadBalancerIdSet{ get; set; }
 
         /// <summary>
         /// Maximum number of instances
         /// </summary>
-        [JsonProperty("MaxSize")]
+        [Newtonsoft.Json.JsonProperty("MaxSize")]
         public long? MaxSize{ get; set; }
 
         /// <summary>
         /// Minimum number of instances
         /// </summary>
-        [JsonProperty("MinSize")]
+        [Newtonsoft.Json.JsonProperty("MinSize")]
         public long? MinSize{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// List of subnet IDs
         /// </summary>
-        [JsonProperty("SubnetIdSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetIdSet")]
         public string[] SubnetIdSet{ get; set; }
 
         /// <summary>
@@ -141,19 +139,19 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>OLDEST_INSTANCE: terminate the oldest instance in the scaling group first, default value.</li>.
         /// <Li>NEWEST_INSTANCE: terminate the newest instance in the scaling group first.</li>.
         /// </summary>
-        [JsonProperty("TerminationPolicySet")]
+        [Newtonsoft.Json.JsonProperty("TerminationPolicySet")]
         public string[] TerminationPolicySet{ get; set; }
 
         /// <summary>
         /// VPC ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// List of availability zones
         /// </summary>
-        [JsonProperty("ZoneSet")]
+        [Newtonsoft.Json.JsonProperty("ZoneSet")]
         public string[] ZoneSet{ get; set; }
 
         /// <summary>
@@ -162,31 +160,31 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>INCREMENTAL_INTERVALS: specifies incremental interval retry. with the number of consecutive failures, the retry interval gradually increases. the first 10 retries are quick retry, and the follow-up retry interval gradually expands to 10 minutes, 30 minutes, 60 minutes, and one day.</li>.
         /// <Li>NO_RETRY: there will be no retry until another user call or Alarm information is received.</li>.
         /// </summary>
-        [JsonProperty("RetryPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetryPolicy")]
         public string RetryPolicy{ get; set; }
 
         /// <summary>
         /// Whether the auto scaling group is performing a scaling activity. `IN_ACTIVITY` indicates yes, and `NOT_IN_ACTIVITY` indicates no.
         /// </summary>
-        [JsonProperty("InActivityStatus")]
+        [Newtonsoft.Json.JsonProperty("InActivityStatus")]
         public string InActivityStatus{ get; set; }
 
         /// <summary>
         /// List of auto scaling group tags
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Service settings
         /// </summary>
-        [JsonProperty("ServiceSettings")]
+        [Newtonsoft.Json.JsonProperty("ServiceSettings")]
         public ServiceSettings ServiceSettings{ get; set; }
 
         /// <summary>
         /// The number of IPv6 addresses that an instance has. valid values: 0 and 1. default value: 0, which means the instance does not allocate an IPv6 address. use a private network that supports ip and enable IPv6 CIDR in the subnet. for usage restrictions, see [IPv6 usage limits](https://www.tencentcloud.com/zh/document/product/215/78469).
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public long? Ipv6AddressCount{ get; set; }
 
         /// <summary>
@@ -194,7 +192,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>PRIORITY: The instances are attempted to be created taking the order of the AZ/subnet list as the priority. If the highest-priority AZ/subnet can create instances successfully, instances can always be created in that AZ/subnet.</li>
         /// <li>EQUALITY: Select the AZ/subnet with the least number of instances for scale-out. In this way, each AZ/subnet has an opportunity for scale-out. Instances produced from multiple scale-out operations will be distributed to multiple AZs/subnets.</li>
         /// </summary>
-        [JsonProperty("MultiZoneSubnetPolicy")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneSubnetPolicy")]
         public string MultiZoneSubnetPolicy{ get; set; }
 
         /// <summary>
@@ -202,14 +200,14 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>CVM: Determine whether an instance is unhealthy based on its network status. An unhealthy network status is indicated by an event where instances become unreachable via PING. Detailed criteria of judgment can be found in [Instance Health Check](https://intl.cloud.tencent.com/document/product/377/8553?from_cn_redirect=1).</li>
         /// <li>CLB: Determine whether an instance is unhealthy based on the health check status of CLB. For principles behind CLB health checks, see [Health Check](https://intl.cloud.tencent.com/document/product/214/6097?from_cn_redirect=1).</li>
         /// </summary>
-        [JsonProperty("HealthCheckType")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckType")]
         public string HealthCheckType{ get; set; }
 
         /// <summary>
         /// Grace period of the CLB health check. the scaled-out instances IN `IN_SERVICE` will not be marked as `CLB_UNHEALTHY` within the specified time range.
         /// Default value: 0. value range: [0, 7200]. measurement unit: seconds.
         /// </summary>
-        [JsonProperty("LoadBalancerHealthCheckGracePeriod")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerHealthCheckGracePeriod")]
         public ulong? LoadBalancerHealthCheckGracePeriod{ get; set; }
 
         /// <summary>
@@ -217,14 +215,14 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>LAUNCH_CONFIGURATION: Represent the traditional mode of assigning instances according to the launch configuration.</li>
         /// <li>SPOT_MIXED: Represent the spot mixed mode. Currently, this mode is supported only when the launch configuration is set to the pay-as-you-go billing mode. In the mixed mode, the scaling group will scale out pay-as-you-go models or spot models based on the predefined settings. When the mixed mode is used, the billing type of the associated launch configuration cannot be modified.</li>
         /// </summary>
-        [JsonProperty("InstanceAllocationPolicy")]
+        [Newtonsoft.Json.JsonProperty("InstanceAllocationPolicy")]
         public string InstanceAllocationPolicy{ get; set; }
 
         /// <summary>
         /// Specifies how to assign pay-as-you-go instances and spot instances.
         /// A valid value will be returned only when `InstanceAllocationPolicy` is set to `SPOT_MIXED`.
         /// </summary>
-        [JsonProperty("SpotMixedAllocationPolicy")]
+        [Newtonsoft.Json.JsonProperty("SpotMixedAllocationPolicy")]
         public SpotMixedAllocationPolicy SpotMixedAllocationPolicy{ get; set; }
 
         /// <summary>
@@ -232,19 +230,19 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>TRUE: Enable this feature. When spot instances in the scaling group are about to be automatically recycled by the spot instance service, AS proactively initiates the termination process of the spot instances. If there is a configured scale-in hook, it will be triggered before termination. After the termination process starts, AS asynchronously initiates the scale-out to reach the expected number of instances.</li>
         /// <li>FALSE: Disable this feature. AS waits for the spot instance to be terminated before scaling out to reach the number of instances expected by the scaling group.</li>
         /// </summary>
-        [JsonProperty("CapacityRebalance")]
+        [Newtonsoft.Json.JsonProperty("CapacityRebalance")]
         public bool? CapacityRebalance{ get; set; }
 
         /// <summary>
         /// Instance name index settings.
         /// </summary>
-        [JsonProperty("InstanceNameIndexSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceNameIndexSettings")]
         public InstanceNameIndexSettings InstanceNameIndexSettings{ get; set; }
 
         /// <summary>
         /// Instance host name index settings.
         /// </summary>
-        [JsonProperty("HostNameIndexSettings")]
+        [Newtonsoft.Json.JsonProperty("HostNameIndexSettings")]
         public HostNameIndexSettings HostNameIndexSettings{ get; set; }
 
         /// <summary>
@@ -255,7 +253,7 @@ namespace TencentCloud.As.V20180419.Models
         /// - Operation Restrictions: Other scaling actions such as scaling to a specific instance count or performing scale in, cannot be executed concurrently.
         /// Default: FALSE(indicating that concurrent scaling is disabled).
         /// </summary>
-        [JsonProperty("ConcurrentScaleOutForDesiredCapacity")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentScaleOutForDesiredCapacity")]
         public bool? ConcurrentScaleOutForDesiredCapacity{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRegionInfo : AbstractModel
+    public class CosRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS region
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// Region description
         /// </summary>
-        [JsonProperty("CosRegionName")]
+        [Newtonsoft.Json.JsonProperty("CosRegionName")]
         public string CosRegionName{ get; set; }
 
 

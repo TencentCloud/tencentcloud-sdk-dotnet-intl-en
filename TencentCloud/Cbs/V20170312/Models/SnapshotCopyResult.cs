@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotCopyResult : AbstractModel
+    public class SnapshotCopyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the snapshot replica
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// Error message. It’s null if the request succeeds.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Error code. It’s `Success` if the request succeeds.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// Destination region of the replication task
         /// </summary>
-        [JsonProperty("DestinationRegion")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegion")]
         public string DestinationRegion{ get; set; }
 
 

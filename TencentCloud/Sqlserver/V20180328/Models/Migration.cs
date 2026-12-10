@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Migration : AbstractModel
+    public class Migration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup import task ID or incremental import task ID
         /// </summary>
-        [JsonProperty("MigrationId")]
+        [Newtonsoft.Json.JsonProperty("MigrationId")]
         public string MigrationId{ get; set; }
 
         /// <summary>
         /// Backup import task name. For an incremental import task, this field will be left empty.
         /// Note: this field may return ‘null’, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MigrationName")]
+        [Newtonsoft.Json.JsonProperty("MigrationName")]
         public string MigrationName{ get; set; }
 
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// ID of migrated target instance
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Migration task restoration type
         /// </summary>
-        [JsonProperty("RecoveryType")]
+        [Newtonsoft.Json.JsonProperty("RecoveryType")]
         public string RecoveryType{ get; set; }
 
         /// <summary>
         /// Backup user upload type. COS_URL: the backup is stored in user’s Cloud Object Storage, with URL provided. COS_UPLOAD: the backup is stored in the application’s Cloud Object Storage and needs to be uploaded by the user.
         /// </summary>
-        [JsonProperty("UploadType")]
+        [Newtonsoft.Json.JsonProperty("UploadType")]
         public string UploadType{ get; set; }
 
         /// <summary>
         /// Backup file list, which is determined by UploadType. If the upload type is COS_URL, URL will be saved. If the upload type is COS_UPLOAD, the backup name will be saved.
         /// </summary>
-        [JsonProperty("BackupFiles")]
+        [Newtonsoft.Json.JsonProperty("BackupFiles")]
         public string[] BackupFiles{ get; set; }
 
         /// <summary>
         /// Migration task status. Valid values: `2` (Creation completed), `7` (Importing full backups), `8` (Waiting for incremental backups), `9` (Import success), `10` (Import failure), `12` (Importing incremental backups).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Migration task creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Migration task start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Migration task end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// More information
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Migration detail
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public MigrationDetail Detail{ get; set; }
 
         /// <summary>
         /// Operation allowed in the current status
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public MigrationAction Action{ get; set; }
 
         /// <summary>
         /// Whether this is the final restoration. For a full import task, this field will be left empty.
         /// Note: this field may return ‘null’, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsRecovery")]
         public string IsRecovery{ get; set; }
 
         /// <summary>
         /// Name set of renamed databases
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DBRename")]
+        [Newtonsoft.Json.JsonProperty("DBRename")]
         public DBRenameRes[] DBRename{ get; set; }
 
 

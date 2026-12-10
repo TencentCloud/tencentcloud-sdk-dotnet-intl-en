@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyDetailInfo : AbstractModel
+    public class ProxyDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the access layer (tcaproxy)
         /// </summary>
-        [JsonProperty("ProxyUid")]
+        [Newtonsoft.Json.JsonProperty("ProxyUid")]
         public string ProxyUid{ get; set; }
 
         /// <summary>
         /// Machine type
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// The speed of processing request packets
         /// </summary>
-        [JsonProperty("ProcessSpeed")]
+        [Newtonsoft.Json.JsonProperty("ProcessSpeed")]
         public long? ProcessSpeed{ get; set; }
 
         /// <summary>
         /// Request packet delay
         /// </summary>
-        [JsonProperty("AverageProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("AverageProcessDelay")]
         public long? AverageProcessDelay{ get; set; }
 
         /// <summary>
         /// The speed of processing delayed request packets
         /// </summary>
-        [JsonProperty("SlowProcessSpeed")]
+        [Newtonsoft.Json.JsonProperty("SlowProcessSpeed")]
         public long? SlowProcessSpeed{ get; set; }
 
         /// <summary>
         /// Version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

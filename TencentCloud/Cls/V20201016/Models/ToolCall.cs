@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolCall : AbstractModel
+    public class ToolCall : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tool call id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Tool call type. Currently, only function is supported.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Specific function call</p>
         /// </summary>
-        [JsonProperty("Function")]
+        [Newtonsoft.Json.JsonProperty("Function")]
         public ToolCallFunction Function{ get; set; }
 
         /// <summary>
         /// <p>Index value</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public ulong? Index{ get; set; }
 
         /// <summary>
         /// <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
         /// </summary>
-        [JsonProperty("ThoughtSignature")]
+        [Newtonsoft.Json.JsonProperty("ThoughtSignature")]
         public string ThoughtSignature{ get; set; }
 
 

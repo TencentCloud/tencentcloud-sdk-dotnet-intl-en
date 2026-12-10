@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteTablesRequest : AbstractModel
+    public class DescribeRouteTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Route table instance ID, such as `rtb-azd4dt1c`.
         /// </summary>
-        [JsonProperty("RouteTableIds")]
+        [Newtonsoft.Json.JsonProperty("RouteTableIds")]
         public string[] RouteTableIds{ get; set; }
 
         /// <summary>
@@ -37,25 +35,25 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// vpc-id - String - (Filter) VPC instance ID, such as `vpc-f49l6u0z`.
         /// association.main - String - (Filter) Whether it is the main route table.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// ECM region. If this parameter is left empty or not specified, it will indicate all regions.
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

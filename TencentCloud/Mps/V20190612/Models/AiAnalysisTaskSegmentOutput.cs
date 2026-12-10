@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskSegmentOutput : AbstractModel
+    public class AiAnalysisTaskSegmentOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intelligent splitting sub-segment list.
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public SegmentRecognitionItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// Video summary, used for offline scenarios.
         /// </summary>
-        [JsonProperty("Abstract")]
+        [Newtonsoft.Json.JsonProperty("Abstract")]
         public string Abstract{ get; set; }
 
 

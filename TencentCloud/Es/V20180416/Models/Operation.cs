@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Operation : AbstractModel
+    public class Operation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique id of the operation</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Operation start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Operation type.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Operation details.</p>
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public OperationDetail Detail{ get; set; }
 
         /// <summary>
         /// <p>Operation result.</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// <p>Process task info</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public TaskDetail[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>Operation progress.</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>Rollback tag. 0: not rolled back, 1: rolling back, 2: rolled back</p>
         /// </summary>
-        [JsonProperty("RollbackTag")]
+        [Newtonsoft.Json.JsonProperty("RollbackTag")]
         public long? RollbackTag{ get; set; }
 
         /// <summary>
         /// <p>Operator Uin</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>Auto scaling flag. Valid values: 0 (non-auto) and 1 (auto).</p>
         /// </summary>
-        [JsonProperty("AutoScaleTag")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleTag")]
         public ulong? AutoScaleTag{ get; set; }
 
         /// <summary>
         /// <p>Process exception cause</p>
         /// </summary>
-        [JsonProperty("SuspendedReason")]
+        [Newtonsoft.Json.JsonProperty("SuspendedReason")]
         public string SuspendedReason{ get; set; }
 
 

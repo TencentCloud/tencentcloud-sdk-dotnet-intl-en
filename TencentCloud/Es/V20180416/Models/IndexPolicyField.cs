@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexPolicyField : AbstractModel
+    public class IndexPolicyField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the warm phase is enabled
         /// </summary>
-        [JsonProperty("WarmEnable")]
+        [Newtonsoft.Json.JsonProperty("WarmEnable")]
         public string WarmEnable{ get; set; }
 
         /// <summary>
         /// Transfer time to the warm phase
         /// </summary>
-        [JsonProperty("WarmMinAge")]
+        [Newtonsoft.Json.JsonProperty("WarmMinAge")]
         public string WarmMinAge{ get; set; }
 
         /// <summary>
         /// Whether the cold phase is enabled
         /// </summary>
-        [JsonProperty("ColdEnable")]
+        [Newtonsoft.Json.JsonProperty("ColdEnable")]
         public string ColdEnable{ get; set; }
 
         /// <summary>
         /// Transfer time to the cold phase
         /// </summary>
-        [JsonProperty("ColdMinAge")]
+        [Newtonsoft.Json.JsonProperty("ColdMinAge")]
         public string ColdMinAge{ get; set; }
 
         /// <summary>
         /// Whether the frozen phase is enabled
         /// </summary>
-        [JsonProperty("FrozenEnable")]
+        [Newtonsoft.Json.JsonProperty("FrozenEnable")]
         public string FrozenEnable{ get; set; }
 
         /// <summary>
         /// Time of transfer to the frozen stage
         /// </summary>
-        [JsonProperty("FrozenMinAge")]
+        [Newtonsoft.Json.JsonProperty("FrozenMinAge")]
         public string FrozenMinAge{ get; set; }
 
         /// <summary>
         /// /
         /// </summary>
-        [JsonProperty("ColdAction")]
+        [Newtonsoft.Json.JsonProperty("ColdAction")]
         public string ColdAction{ get; set; }
 
 

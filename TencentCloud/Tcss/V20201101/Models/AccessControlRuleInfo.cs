@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessControlRuleInfo : AbstractModel
+    public class AccessControlRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of sub-policies of the user policy
         /// </summary>
-        [JsonProperty("ChildRules")]
+        [Newtonsoft.Json.JsonProperty("ChildRules")]
         public AccessControlChildRuleInfo[] ChildRules{ get; set; }
 
         /// <summary>
         /// IDs of associated images. An empty array indicates all images.
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// Switch. Valid values: `true` (on); `false` (off).
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Whether it is the default preset policy
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// true: all images, false: specified images. When IsGlobal=true, ImageIds returns an empty array.
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public bool? IsGlobal{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Array of sub-policies of the preset policy
         /// </summary>
-        [JsonProperty("SystemChildRules")]
+        [Newtonsoft.Json.JsonProperty("SystemChildRules")]
         public AccessControlSystemChildRuleInfo[] SystemChildRules{ get; set; }
 
 

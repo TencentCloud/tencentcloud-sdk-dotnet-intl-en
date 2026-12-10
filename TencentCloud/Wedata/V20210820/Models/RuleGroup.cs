@@ -17,157 +17,155 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleGroup : AbstractModel
+    public class RuleGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule Group ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// Data Source IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Data Source Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Data source typeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public ulong? DatasourceType{ get; set; }
 
         /// <summary>
         /// Monitoring Type: 1. Not Configured, 2. Associate Production Scheduling, 3. Offline Period Detection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public ulong? MonitorType{ get; set; }
 
         /// <summary>
         /// Update timeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Associated Data Table Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Associated Data Table Id
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Associated Data Table Owner
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// Execution policyNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExecStrategy")]
+        [Newtonsoft.Json.JsonProperty("ExecStrategy")]
         public RuleGroupExecStrategy ExecStrategy{ get; set; }
 
         /// <summary>
         /// Execution policyNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Subscription")]
+        [Newtonsoft.Json.JsonProperty("Subscription")]
         public RuleGroupSubscribe Subscription{ get; set; }
 
         /// <summary>
         /// Database ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Permission Granted
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public bool? Permission{ get; set; }
 
         /// <summary>
         /// Number of Rules Configured
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleCount")]
+        [Newtonsoft.Json.JsonProperty("RuleCount")]
         public ulong? RuleCount{ get; set; }
 
         /// <summary>
         /// Monitoring Status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public bool? MonitorStatus{ get; set; }
 
         /// <summary>
         /// Table Leader UserId
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerUserId")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerUserId")]
         public ulong? TableOwnerUserId{ get; set; }
 
         /// <summary>
         /// Instance IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Execution Strategy Configured?
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StrategyConfig")]
+        [Newtonsoft.Json.JsonProperty("StrategyConfig")]
         public bool? StrategyConfig{ get; set; }
 
         /// <summary>
         /// Execution Strategy Configured?
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SubscribeConfig")]
+        [Newtonsoft.Json.JsonProperty("SubscribeConfig")]
         public bool? SubscribeConfig{ get; set; }
 
         /// <summary>
         /// Data Source Environment: 0 or not returned. Undefined, 1. Production, 2. Development
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DsEnvType")]
+        [Newtonsoft.Json.JsonProperty("DsEnvType")]
         public long? DsEnvType{ get; set; }
 
 

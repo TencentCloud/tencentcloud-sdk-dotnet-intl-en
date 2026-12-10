@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunActionBrief : AbstractModel
+    public class RunActionBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Workflow ID
+        /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
-        /// Operation action ID, used to trace the specific executed action.
+        /// Operation action ID, used to track the specific execution action.
         /// </summary>
-        [JsonProperty("RunActionId")]
+        [Newtonsoft.Json.JsonProperty("RunActionId")]
         public string RunActionId{ get; set; }
 
         /// <summary>
-        /// Failure error message. When the operation fails, a specific error description is returned.
+        /// Error message returned when the operation fails.
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
-        /// Operation status. `true` indicates success, and `false` indicates failure.
+        /// Operation status. true indicates success, and false indicates failure.
         /// </summary>
-        [JsonProperty("OpStatus")]
+        [Newtonsoft.Json.JsonProperty("OpStatus")]
         public bool? OpStatus{ get; set; }
 
         /// <summary>
-        /// Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+        /// Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
 

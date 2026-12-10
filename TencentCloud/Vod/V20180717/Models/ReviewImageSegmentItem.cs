@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReviewImageSegmentItem : AbstractModel
+    public class ReviewImageSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Score of offensive information involved in suspected clips.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>review: suspected violation, suggest re-examination;</li>
         /// <li>block: confirmed violation, suggest banning.</li>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Illegal: illegal;</li>
         /// <li>Abuse: abusive language.</li>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Rule-violating subtag.
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
@@ -61,25 +59,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Image: people or icons on the screen;</li>
         /// <li>OCR: text in the image.</li>
         /// </summary>
-        [JsonProperty("Form")]
+        [Newtonsoft.Json.JsonProperty("Form")]
         public string Form{ get; set; }
 
         /// <summary>
         /// Coordinates of the area where the suspected object, icon, or text appears (pixel-level), [x1, y1, x2, y2], which are the coordinates of the top-left corner and bottom-right corner.
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// Valid when Form is OCR. It indicates the recognized OCR text content.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Valid when Form is OCR. It indicates the list of violation keywords hit by suspicious fragments.
         /// </summary>
-        [JsonProperty("KeywordSet")]
+        [Newtonsoft.Json.JsonProperty("KeywordSet")]
         public string[] KeywordSet{ get; set; }
 
 

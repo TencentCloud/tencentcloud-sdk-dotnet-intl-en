@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainRefererResponse : AbstractModel
+    public class DescribeLiveDomainRefererResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Referer allowlist/blocklist configuration of a domain name
         /// </summary>
-        [JsonProperty("RefererAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("RefererAuthConfig")]
         public RefererAuthConfig RefererAuthConfig{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

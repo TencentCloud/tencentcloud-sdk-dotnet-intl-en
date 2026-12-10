@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosIdentifyFileListRequest : AbstractModel
+    public class DescribeCosIdentifyFileListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Bucket name</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Filter item</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
         /// <summary>
         /// <p>0: No recognition result. 1: Recognition result available.</p>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public long? ResultStatus{ get; set; }
 
 

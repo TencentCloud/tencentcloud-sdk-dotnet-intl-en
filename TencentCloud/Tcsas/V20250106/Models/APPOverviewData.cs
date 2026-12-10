@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class APPOverviewData : AbstractModel
+    public class APPOverviewData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Superapp active device count.
         /// </summary>
-        [JsonProperty("AllActiveDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("AllActiveDeviceNum")]
         public long? AllActiveDeviceNum{ get; set; }
 
         /// <summary>
         /// Superapp new device count.
         /// </summary>
-        [JsonProperty("AllNewDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("AllNewDeviceNum")]
         public long? AllNewDeviceNum{ get; set; }
 
         /// <summary>
         /// Mini program team count.
         /// </summary>
-        [JsonProperty("CorpNum")]
+        [Newtonsoft.Json.JsonProperty("CorpNum")]
         public long? CorpNum{ get; set; }
 
         /// <summary>
         /// Mini game active device count.
         /// </summary>
-        [JsonProperty("GameActiveDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("GameActiveDeviceNum")]
         public long? GameActiveDeviceNum{ get; set; }
 
         /// <summary>
         /// Mini game new device count.
         /// </summary>
-        [JsonProperty("GameNewDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("GameNewDeviceNum")]
         public long? GameNewDeviceNum{ get; set; }
 
         /// <summary>
         /// Created mini program count.
         /// </summary>
-        [JsonProperty("MiniAppNum")]
+        [Newtonsoft.Json.JsonProperty("MiniAppNum")]
         public long? MiniAppNum{ get; set; }
 
         /// <summary>
         /// Created mini game count.
         /// </summary>
-        [JsonProperty("MngNum")]
+        [Newtonsoft.Json.JsonProperty("MngNum")]
         public long? MngNum{ get; set; }
 
         /// <summary>
         /// Mini program new device count.
         /// </summary>
-        [JsonProperty("NewDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("NewDeviceNum")]
         public long? NewDeviceNum{ get; set; }
 
         /// <summary>
         /// Released mini program count.
         /// </summary>
-        [JsonProperty("OnlineMiniAppNum")]
+        [Newtonsoft.Json.JsonProperty("OnlineMiniAppNum")]
         public long? OnlineMiniAppNum{ get; set; }
 
         /// <summary>
         /// Released mini game count.
         /// </summary>
-        [JsonProperty("OnlineMngNum")]
+        [Newtonsoft.Json.JsonProperty("OnlineMngNum")]
         public long? OnlineMngNum{ get; set; }
 
         /// <summary>
         /// Mini program active device count.
         /// </summary>
-        [JsonProperty("VisitNum")]
+        [Newtonsoft.Json.JsonProperty("VisitNum")]
         public long? VisitNum{ get; set; }
 
         /// <summary>
         /// Data refresh timestamp.
         /// </summary>
-        [JsonProperty("FlushTime")]
+        [Newtonsoft.Json.JsonProperty("FlushTime")]
         public string FlushTime{ get; set; }
 
 

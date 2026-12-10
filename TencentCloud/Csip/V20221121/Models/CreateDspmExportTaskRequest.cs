@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDspmExportTaskRequest : AbstractModel
+    public class CreateDspmExportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Risk level (0-Safe, 1-Low risk, 2-Medium-risk, 3-High-risk, -1-All)</p>
         /// </summary>
-        [JsonProperty("DangerLevel")]
+        [Newtonsoft.Json.JsonProperty("DangerLevel")]
         public long? DangerLevel{ get; set; }
 
         /// <summary>
         /// <p>Database name</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>Database port</p>
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public long? DbPort{ get; set; }
 
         /// <summary>
         /// <p>Database IP</p>
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// <p>Asset ID.</p>
         /// </summary>
-        [JsonProperty("AssetsId")]
+        [Newtonsoft.Json.JsonProperty("AssetsId")]
         public long? AssetsId{ get; set; }
 
         /// <summary>
         /// <p>Session ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Client IP address</p>
         /// </summary>
-        [JsonProperty("ClientSideIp")]
+        [Newtonsoft.Json.JsonProperty("ClientSideIp")]
         public string ClientSideIp{ get; set; }
 
         /// <summary>
         /// <p>End time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Hit rule.</p>
         /// </summary>
-        [JsonProperty("HitRule")]
+        [Newtonsoft.Json.JsonProperty("HitRule")]
         public long? HitRule{ get; set; }
 
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>Fuzzy query</p>
         /// </summary>
-        [JsonProperty("FuzzySearch")]
+        [Newtonsoft.Json.JsonProperty("FuzzySearch")]
         public string FuzzySearch{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Client</p>
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// <p>Traffic source. Parameter value: Agent/Proxy/empty. If Agent is passed, agent logs will be returned. If Proxy is passed, proxy logs will be returned. If both or neither are passed, return all.</p>
         /// </summary>
-        [JsonProperty("SourceTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceTypes")]
         public string[] SourceTypes{ get; set; }
 
         /// <summary>
         /// <p>Table name, length limited to 64. For multiple table name queries, use space-separated.</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>Field name, length limited to 64. For multiple field name queries, use space-separated.</p>
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// <p>Main SQL types: DDL, DML, DCL, TCL</p>
         /// </summary>
-        [JsonProperty("SqlMainTypes")]
+        [Newtonsoft.Json.JsonProperty("SqlMainTypes")]
         public string[] SqlMainTypes{ get; set; }
 
         /// <summary>
         /// <p>Operation type</p>
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of affected rows</p>
         /// </summary>
-        [JsonProperty("RowNumMin")]
+        [Newtonsoft.Json.JsonProperty("RowNumMin")]
         public long? RowNumMin{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of affected rows</p>
         /// </summary>
-        [JsonProperty("RowNumMax")]
+        [Newtonsoft.Json.JsonProperty("RowNumMax")]
         public long? RowNumMax{ get; set; }
 
         /// <summary>
         /// <p>Database type</p>
         /// </summary>
-        [JsonProperty("DbTypes")]
+        [Newtonsoft.Json.JsonProperty("DbTypes")]
         public string[] DbTypes{ get; set; }
 
         /// <summary>
         /// <p>Response code</p>
         /// </summary>
-        [JsonProperty("RetNo")]
+        [Newtonsoft.Json.JsonProperty("RetNo")]
         public long? RetNo{ get; set; }
 
         /// <summary>
         /// <p>Client tool</p>
         /// </summary>
-        [JsonProperty("ClientDriverName")]
+        [Newtonsoft.Json.JsonProperty("ClientDriverName")]
         public string ClientDriverName{ get; set; }
 
         /// <summary>
         /// <p>Client port</p>
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
         /// <summary>
         /// <p>Audit log ID.</p>
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
         /// <summary>
         /// <p>Risk level array (0-secure, 1-low risk, 2-medium-risk, 3-high-risk). To select all, import all values. If empty, see the DangerLevel input parameter.</p>
         /// </summary>
-        [JsonProperty("DangerLevels")]
+        [Newtonsoft.Json.JsonProperty("DangerLevels")]
         public long?[] DangerLevels{ get; set; }
 
         /// <summary>
         /// <p>Field classification</p>
         /// </summary>
-        [JsonProperty("SensitiveCategoryRule")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCategoryRule")]
         public string SensitiveCategoryRule{ get; set; }
 
         /// <summary>
         /// <p>Field classification</p>
         /// </summary>
-        [JsonProperty("SensitiveLevelRisk")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevelRisk")]
         public string SensitiveLevelRisk{ get; set; }
 
         /// <summary>
         /// <p>Transaction Id.</p>
         /// </summary>
-        [JsonProperty("TrxId")]
+        [Newtonsoft.Json.JsonProperty("TrxId")]
         public long? TrxId{ get; set; }
 
         /// <summary>
         /// <p>clientMac</p>
         /// </summary>
-        [JsonProperty("ClientMac")]
+        [Newtonsoft.Json.JsonProperty("ClientMac")]
         public string ClientMac{ get; set; }
 
 

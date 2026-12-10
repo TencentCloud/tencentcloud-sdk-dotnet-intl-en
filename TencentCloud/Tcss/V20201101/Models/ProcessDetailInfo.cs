@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessDetailInfo : AbstractModel
+    public class ProcessDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process permission
         /// </summary>
-        [JsonProperty("ProcessAuthority")]
+        [Newtonsoft.Json.JsonProperty("ProcessAuthority")]
         public string ProcessAuthority{ get; set; }
 
         /// <summary>
         /// Process PID
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public ulong? ProcessId{ get; set; }
 
         /// <summary>
         /// Process initiator
         /// </summary>
-        [JsonProperty("ProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartUser")]
         public string ProcessStartUser{ get; set; }
 
         /// <summary>
         /// Process user group
         /// </summary>
-        [JsonProperty("ProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("ProcessUserGroup")]
         public string ProcessUserGroup{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Process tree
         /// </summary>
-        [JsonProperty("ProcessTree")]
+        [Newtonsoft.Json.JsonProperty("ProcessTree")]
         public string ProcessTree{ get; set; }
 
         /// <summary>
         /// Process MD5
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// Process command line parameter
         /// </summary>
-        [JsonProperty("ProcessParam")]
+        [Newtonsoft.Json.JsonProperty("ProcessParam")]
         public string ProcessParam{ get; set; }
 
 

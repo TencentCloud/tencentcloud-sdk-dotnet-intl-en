@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxVideoUser : AbstractModel
+    public class MaxVideoUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The stream information.
         /// </summary>
-        [JsonProperty("UserMediaStream")]
+        [Newtonsoft.Json.JsonProperty("UserMediaStream")]
         public UserMediaStream UserMediaStream{ get; set; }
 
 

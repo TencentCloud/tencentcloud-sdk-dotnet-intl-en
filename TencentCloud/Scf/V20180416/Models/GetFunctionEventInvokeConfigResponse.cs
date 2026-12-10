@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFunctionEventInvokeConfigResponse : AbstractModel
+    public class GetFunctionEventInvokeConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Async retry configuration information
         /// </summary>
-        [JsonProperty("AsyncTriggerConfig")]
+        [Newtonsoft.Json.JsonProperty("AsyncTriggerConfig")]
         public AsyncTriggerConfig AsyncTriggerConfig{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserNotice : AbstractModel
+    public class UserNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recipient type. Valid values: USER (user), GROUP (user group)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// Notification start time, which is expressed by the number of seconds since 00:00:00. Value range: 0-86399
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Notification end time, which is expressed by the number of seconds since 00:00:00. Value range: 0-86399
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Notification channel list. Valid values: `EMAIL` (email), `SMS` (SMS), `CALL` (phone), `WECHAT` (WeChat), `RTX` (WeCom)
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NoticeWay")]
+        [Newtonsoft.Json.JsonProperty("NoticeWay")]
         public string[] NoticeWay{ get; set; }
 
         /// <summary>
         /// User `uid` list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public long?[] UserIds{ get; set; }
 
         /// <summary>
         /// User group ID list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
         /// <summary>
         /// Phone polling list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneOrder")]
+        [Newtonsoft.Json.JsonProperty("PhoneOrder")]
         public long?[] PhoneOrder{ get; set; }
 
         /// <summary>
         /// Number of phone pollings. Value range: 1-5
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCircleTimes")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleTimes")]
         public long? PhoneCircleTimes{ get; set; }
 
         /// <summary>
         /// Call interval in seconds within one polling. Value range: 60-900
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneInnerInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneInnerInterval")]
         public long? PhoneInnerInterval{ get; set; }
 
         /// <summary>
         /// Polling interval in seconds. Value range: 60-900
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCircleInterval")]
+        [Newtonsoft.Json.JsonProperty("PhoneCircleInterval")]
         public long? PhoneCircleInterval{ get; set; }
 
         /// <summary>
         /// Whether receipt notification is required. Valid values: 0 (no), 1 (yes)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NeedPhoneArriveNotice")]
+        [Newtonsoft.Json.JsonProperty("NeedPhoneArriveNotice")]
         public long? NeedPhoneArriveNotice{ get; set; }
 
         /// <summary>
         /// Dial type. `SYNC` (simultaneous dial), `CIRCLE` (polled dial). Default value: `CIRCLE`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneCallType")]
+        [Newtonsoft.Json.JsonProperty("PhoneCallType")]
         public string PhoneCallType{ get; set; }
 
         /// <summary>
         /// Notification cycle. The values 1-7 indicate Monday to Sunday.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weekday")]
+        [Newtonsoft.Json.JsonProperty("Weekday")]
         public long?[] Weekday{ get; set; }
 
         /// <summary>
         /// List of schedule IDs
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OnCallFormIDs")]
+        [Newtonsoft.Json.JsonProperty("OnCallFormIDs")]
         public string[] OnCallFormIDs{ get; set; }
 
 

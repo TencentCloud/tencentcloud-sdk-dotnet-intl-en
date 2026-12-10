@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterPrintKey : AbstractModel
+    public class WaterPrintKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark key ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Watermark key value
         /// </summary>
-        [JsonProperty("KeyContent")]
+        [Newtonsoft.Json.JsonProperty("KeyContent")]
         public string KeyContent{ get; set; }
 
         /// <summary>
         /// Watermark key version number
         /// </summary>
-        [JsonProperty("KeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KeyVersion")]
         public string KeyVersion{ get; set; }
 
         /// <summary>
         /// Whether it is enabled. Valid values: [0 (no), 1 (yes)]
         /// </summary>
-        [JsonProperty("OpenStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenStatus")]
         public ulong? OpenStatus{ get; set; }
 
         /// <summary>
         /// Key generation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

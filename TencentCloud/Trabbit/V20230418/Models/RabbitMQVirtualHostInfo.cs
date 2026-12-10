@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQVirtualHostInfo : AbstractModel
+    public class RabbitMQVirtualHostInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Vhost name.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Specifies the description information of the vhost.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Specifies the Tag of the vhost.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Specifies the overview statistics information of the vhost.
         /// </summary>
-        [JsonProperty("VirtualHostStatistics")]
+        [Newtonsoft.Json.JsonProperty("VirtualHostStatistics")]
         public RabbitMQVirtualHostStatistics VirtualHostStatistics{ get; set; }
 
         /// <summary>
         /// vhost status. specifies the status that corresponds to the native console and can be running, partial, stopped, or unknown.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Specifies the number of message backlogs.
         /// </summary>
-        [JsonProperty("MessageHeapCount")]
+        [Newtonsoft.Json.JsonProperty("MessageHeapCount")]
         public long? MessageHeapCount{ get; set; }
 
         /// <summary>
         /// Input message rate.
         /// </summary>
-        [JsonProperty("MessageRateIn")]
+        [Newtonsoft.Json.JsonProperty("MessageRateIn")]
         public float? MessageRateIn{ get; set; }
 
         /// <summary>
         /// Output message rate.
         /// </summary>
-        [JsonProperty("MessageRateOut")]
+        [Newtonsoft.Json.JsonProperty("MessageRateOut")]
         public float? MessageRateOut{ get; set; }
 
         /// <summary>
         /// Specifies whether a mirrored queue policy exists. true indicates existence, and false indicates non-existence.
         /// </summary>
-        [JsonProperty("MirrorQueuePolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("MirrorQueuePolicyFlag")]
         public bool? MirrorQueuePolicyFlag{ get; set; }
 
 

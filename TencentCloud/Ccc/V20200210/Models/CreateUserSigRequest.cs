@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserSigRequest : AbstractModel
+    public class CreateUserSigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// App ID (required). can be used to view https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// User ID, must be consistent with the Uid value in the ClientData field.
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// Signature data of the user. required field. standard JSON format.
         /// </summary>
-        [JsonProperty("ClientData")]
+        [Newtonsoft.Json.JsonProperty("ClientData")]
         public string ClientData{ get; set; }
 
         /// <summary>
         /// Valid period, in seconds, no more than 1 hr.
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
 

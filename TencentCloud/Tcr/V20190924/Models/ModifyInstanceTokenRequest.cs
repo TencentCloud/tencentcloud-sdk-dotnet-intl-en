@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceTokenRequest : AbstractModel
+    public class ModifyInstanceTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the long-term access credential of the instance
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Whether to enable the long-term access credential of the instance
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Access credential description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Valid values: 1: Modify the description; 2: Enable/Disable. Default value: 2.
         /// </summary>
-        [JsonProperty("ModifyFlag")]
+        [Newtonsoft.Json.JsonProperty("ModifyFlag")]
         public long? ModifyFlag{ get; set; }
 
 

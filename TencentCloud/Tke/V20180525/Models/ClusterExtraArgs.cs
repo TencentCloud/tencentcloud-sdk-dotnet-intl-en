@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterExtraArgs : AbstractModel
+    public class ClusterExtraArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kube-apiserver custom parameter, in the format of ["k1=v1", "k1=v2"], for example: ["max-requests-inflight=500","feature-gates=PodShareProcessNamespace=true,DynamicKubeletConfig=true"].
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("KubeAPIServer")]
+        [Newtonsoft.Json.JsonProperty("KubeAPIServer")]
         public string[] KubeAPIServer{ get; set; }
 
         /// <summary>
         /// kube-controller-manager custom parameter
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("KubeControllerManager")]
+        [Newtonsoft.Json.JsonProperty("KubeControllerManager")]
         public string[] KubeControllerManager{ get; set; }
 
         /// <summary>
         /// kube-scheduler custom parameter
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("KubeScheduler")]
+        [Newtonsoft.Json.JsonProperty("KubeScheduler")]
         public string[] KubeScheduler{ get; set; }
 
         /// <summary>
         /// etcd custom parameter, which is only effective for self-deployed cluster.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Etcd")]
+        [Newtonsoft.Json.JsonProperty("Etcd")]
         public string[] Etcd{ get; set; }
 
 

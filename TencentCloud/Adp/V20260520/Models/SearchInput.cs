@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchInput : AbstractModel
+    public class SearchInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of image URLs</p>
         /// </summary>
-        [JsonProperty("ImageUrlList")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlList")]
         public string[] ImageUrlList{ get; set; }
 
         /// <summary>
         /// <p>Query</p>
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// <p>Deconstructed sub-problem list</p>
         /// </summary>
-        [JsonProperty("SubQuestionList")]
+        [Newtonsoft.Json.JsonProperty("SubQuestionList")]
         public string[] SubQuestionList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleAesDrm : AbstractModel
+    public class SimpleAesDrm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Request decryption key uri address.
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// Encryption key (32-byte hexadecimal string).
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Encryption initialization vector (32-byte hexadecimal string).
         /// </summary>
-        [JsonProperty("Vector")]
+        [Newtonsoft.Json.JsonProperty("Vector")]
         public string Vector{ get; set; }
 
 

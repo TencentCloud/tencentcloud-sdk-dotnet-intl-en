@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogQueryFilter : AbstractModel
+    public class AuditLogQueryFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>SQL type list, with values such as SELECT, INSERT, UPDATE, and DELETE.</p>
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string[] SqlType{ get; set; }
 
         /// <summary>
         /// <p>Execution duration range (ms), an array of length 2: [minimum value, maximum value].</p>
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public long?[] ExecTime{ get; set; }
 
         /// <summary>
         /// <p>IO waiting duration range (ms), an array with a length of 2.</p>
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public long?[] IoWaitTime{ get; set; }
 
         /// <summary>
         /// <p>CPU duration range (ms), an array of length 2.</p>
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public long?[] CpuTime{ get; set; }
 
         /// <summary>
         /// <p>Lock wait time range (ms), an array with a length of 2.</p>
         /// </summary>
-        [JsonProperty("LockWaitTime")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTime")]
         public long?[] LockWaitTime{ get; set; }
 
         /// <summary>
         /// <p>SQL execution error code. For example, 0 indicates success.</p>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public string ErrCode{ get; set; }
 
         /// <summary>
         /// <p>Error message.</p>
         /// </summary>
-        [JsonProperty("ErrInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrInfo")]
         public string ErrInfo{ get; set; }
 
         /// <summary>
         /// <p>Database name list.</p>
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string[] DBName{ get; set; }
 
         /// <summary>
         /// <p>Username list.</p>
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string[] User{ get; set; }
 
         /// <summary>
         /// <p>Source IP list.</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
         /// <summary>
         /// <p>List of thread IDs.</p>
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string[] ThreadId{ get; set; }
 
         /// <summary>
         /// <p>List of proxy node hosts.</p>
         /// </summary>
-        [JsonProperty("ProxyHostList")]
+        [Newtonsoft.Json.JsonProperty("ProxyHostList")]
         public string[] ProxyHostList{ get; set; }
 
         /// <summary>
         /// <p>Backend Set Host list.</p>
         /// </summary>
-        [JsonProperty("SetHostList")]
+        [Newtonsoft.Json.JsonProperty("SetHostList")]
         public string[] SetHostList{ get; set; }
 
         /// <summary>
         /// <p>Backend Set ID list.</p>
         /// </summary>
-        [JsonProperty("SetIdList")]
+        [Newtonsoft.Json.JsonProperty("SetIdList")]
         public string[] SetIdList{ get; set; }
 
         /// <summary>
         /// <p>Multiple SQL keyword conditions, JSON string, internally a two-dimensional array: level 1 is AND, the second level is OR. Note that the cloud API platform does not support two-dimensional arrays. Here, a string is used to carry it, and the server automatically parses it.</p>
         /// </summary>
-        [JsonProperty("MultiSql")]
+        [Newtonsoft.Json.JsonProperty("MultiSql")]
         public string MultiSql{ get; set; }
 
         /// <summary>
         /// <p>Excluded multiple SQL keyword conditions, JSON string, with the same structure as MultiSql.</p>
         /// </summary>
-        [JsonProperty("ExcludeMultiSql")]
+        [Newtonsoft.Json.JsonProperty("ExcludeMultiSql")]
         public string ExcludeMultiSql{ get; set; }
 
         /// <summary>
         /// <p>SQL Template ID.</p>
         /// </summary>
-        [JsonProperty("SqlTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplateId")]
         public string SqlTemplateId{ get; set; }
 
         /// <summary>
         /// <p>SQL start time, for example: 2026-10-10 11:05:06.002211</p><p>Parameter format: YYYY-MM-DD hh:mm:ss.SSSSSS</p>
         /// </summary>
-        [JsonProperty("SqlStartTime")]
+        [Newtonsoft.Json.JsonProperty("SqlStartTime")]
         public string SqlStartTime{ get; set; }
 
         /// <summary>
         /// <p>Query ID, used for join queries (required when LogType=All).</p>
         /// </summary>
-        [JsonProperty("QueryId")]
+        [Newtonsoft.Json.JsonProperty("QueryId")]
         public string QueryId{ get; set; }
 
 

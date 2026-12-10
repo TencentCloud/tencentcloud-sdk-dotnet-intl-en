@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskOcrFullTextResultInput : AbstractModel
+    public class AiRecognitionTaskOcrFullTextResultInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Full text recognition template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
 

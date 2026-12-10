@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAnimatedGraphicsInfo : AbstractModel
+    public class MediaAnimatedGraphicsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video motion graphic result information
         /// </summary>
-        [JsonProperty("AnimatedGraphicsSet")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicsSet")]
         public MediaAnimatedGraphicsItem[] AnimatedGraphicsSet{ get; set; }
 
 

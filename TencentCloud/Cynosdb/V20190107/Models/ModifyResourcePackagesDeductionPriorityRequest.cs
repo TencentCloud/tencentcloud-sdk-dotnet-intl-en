@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourcePackagesDeductionPriorityRequest : AbstractModel
+    public class ModifyResourcePackagesDeductionPriorityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource package type whose priority needs to be modified. CCU: compute resource package. DISK: storage resource package.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Which cynos resource does the modified deduction priority take effect for?
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Resource package deduction priority
         /// </summary>
-        [JsonProperty("DeductionPriorities")]
+        [Newtonsoft.Json.JsonProperty("DeductionPriorities")]
         public PackagePriority[] DeductionPriorities{ get; set; }
 
 

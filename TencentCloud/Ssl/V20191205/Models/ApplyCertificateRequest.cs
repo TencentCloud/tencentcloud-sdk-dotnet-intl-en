@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyCertificateRequest : AbstractModel
+    public class ApplyCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,91 +31,91 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 
         /// FILE: Manually add domain file validation. Requires the user to manually add a specified path file in the root directory of the domain site for file validation. Either HTTP or HTTPS validation will suffice; the domain site must be accessible by overseas CA institutions. The specific access whitelist is: 64.78.193.238, 216.168.247.9, 216.168.249.9, 54.189.196.217.
         /// </summary>
-        [JsonProperty("DvAuthMethod")]
+        [Newtonsoft.Json.JsonProperty("DvAuthMethod")]
         public string DvAuthMethod{ get; set; }
 
         /// <summary>
         /// The domain bound to the certificate.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// The project ID associated with the certificate. Default is 0 (default project)
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Certificate type, optional, currently only type 83 is supported. 83 = trustasia c1 dv free.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// The email associated with the certificate order, By default, it uses the Tencent Cloud account email. If it does not exist, a fixed email address will be used.
         /// </summary>
-        [JsonProperty("ContactEmail")]
+        [Newtonsoft.Json.JsonProperty("ContactEmail")]
         public string ContactEmail{ get; set; }
 
         /// <summary>
         /// The mobile phone number associated with the certificate. If it does not exist, a fixed mobile phone number will be used.
         /// </summary>
-        [JsonProperty("ContactPhone")]
+        [Newtonsoft.Json.JsonProperty("ContactPhone")]
         public string ContactPhone{ get; set; }
 
         /// <summary>
         /// Certificate valid period, 3 months by default, currently only 3 months is supported.
         /// </summary>
-        [JsonProperty("ValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidityPeriod")]
         public string ValidityPeriod{ get; set; }
 
         /// <summary>
         /// Encryption algorithm, values can be ECC or RSA, default is RSA.
         /// </summary>
-        [JsonProperty("CsrEncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("CsrEncryptAlgo")]
         public string CsrEncryptAlgo{ get; set; }
 
         /// <summary>
         /// Key pair parameters. RSA supports only 2048. ECC supports only prime256v1. When the encryption algorithm is set to ECC, this parameter is mandatory.
         /// </summary>
-        [JsonProperty("CsrKeyParameter")]
+        [Newtonsoft.Json.JsonProperty("CsrKeyParameter")]
         public string CsrKeyParameter{ get; set; }
 
         /// <summary>
         /// Private key password, currently only used when generating jks, pfx format certificates; private key certificates of other formats are not encrypted.
         /// </summary>
-        [JsonProperty("CsrKeyPassword")]
+        [Newtonsoft.Json.JsonProperty("CsrKeyPassword")]
         public string CsrKeyPassword{ get; set; }
 
         /// <summary>
         /// Certificate alias.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Old certificate id, used for certificate renewal (the certificate valid period is within 30 days and not expired), a renewal relationship will be established, which can be hosted; not providing it means applying for a new certificate.
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// Benefit package ID, used for free certificate expansion package, the free certificate expansion package has been discontinued.
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// Whether to delete the automatic domain name verification record after issuance, which is fasle by default. This parameter can be passed in only for domain names of the DNS_AUTO verification type.
         /// </summary>
-        [JsonProperty("DeleteDnsAutoRecord")]
+        [Newtonsoft.Json.JsonProperty("DeleteDnsAutoRecord")]
         public bool? DeleteDnsAutoRecord{ get; set; }
 
         /// <summary>
         /// Other domains bound to the certificate, to be opened. This parameter is not currently supported.
         /// </summary>
-        [JsonProperty("DnsNames")]
+        [Newtonsoft.Json.JsonProperty("DnsNames")]
         public string[] DnsNames{ get; set; }
 
 

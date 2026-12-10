@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplySdkVerificationTokenRequest : AbstractModel
+    public class ApplySdkVerificationTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 4: OCR
         /// Default value: 1
         /// </summary>
-        [JsonProperty("CheckMode")]
+        [Newtonsoft.Json.JsonProperty("CheckMode")]
         public long? CheckMode{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 4: Motion- and reflection-based liveness detection
         /// Default value: 4
         /// </summary>
-        [JsonProperty("SecurityLevel")]
+        [Newtonsoft.Json.JsonProperty("SecurityLevel")]
         public long? SecurityLevel{ get; set; }
 
         /// <summary>
@@ -63,45 +61,45 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// 12. SingaporeIDCard: Singapore Identity Card.
         /// 13. HMTPermit: Travel Permit for Hong Kong (China), Macao (China), and Taiwan (China).
         /// </summary>
-        [JsonProperty("IdCardType")]
+        [Newtonsoft.Json.JsonProperty("IdCardType")]
         public string IdCardType{ get; set; }
 
         /// <summary>
         /// The Base64-encoded value of the photo to compare, which is required only when `CheckMode` is set to `2`.
         /// </summary>
-        [JsonProperty("CompareImage")]
+        [Newtonsoft.Json.JsonProperty("CompareImage")]
         public string CompareImage{ get; set; }
 
         /// <summary>
         /// Whether ID card authentication is required. If not, only document OCR will be performed. Currently, authentication is available only when the value of `IdCardType` is `HK`.
         /// </summary>
-        [JsonProperty("NeedVerifyIdCard")]
+        [Newtonsoft.Json.JsonProperty("NeedVerifyIdCard")]
         [System.Obsolete]
         public bool? NeedVerifyIdCard{ get; set; }
 
         /// <summary>
         /// Whether to forbid the modification of the OCR result by users. Default value: `false` (modification allowed). 
         /// </summary>
-        [JsonProperty("DisableChangeOcrResult")]
+        [Newtonsoft.Json.JsonProperty("DisableChangeOcrResult")]
         public bool? DisableChangeOcrResult{ get; set; }
 
         /// <summary>
         /// Whether to disable the OCR warnings. Default value: `false` (not disable), where OCR warnings are enabled and the OCR result will not be returned if there is a warning.
         /// </summary>
-        [JsonProperty("DisableCheckOcrWarnings")]
+        [Newtonsoft.Json.JsonProperty("DisableCheckOcrWarnings")]
         public bool? DisableCheckOcrWarnings{ get; set; }
 
         /// <summary>
         /// Customize which alarm codes to block. If left blank, all alarm codes will be blocked by default.
         /// Optional alarm codes are: -9101 (occlusion or incomplete border), -9102 (photocopying), -9103 (screen capture by camera), -9104 (image editing/PS modification), -9107 (glare/reflection), -9108 (blurriness), -8101 (information format check),-8102(information consistency check).
         /// </summary>
-        [JsonProperty("SelectedWarningCodes")]
+        [Newtonsoft.Json.JsonProperty("SelectedWarningCodes")]
         public long?[] SelectedWarningCodes{ get; set; }
 
         /// <summary>
         /// A passthrough field, which is returned together with the verification result and can contain up to 1,024 bits.
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// PLUS: Plus version, enable additional output of device risk level and attack type fields.
         /// Please contact us to access enhance version & plus version.	
         /// </summary>
-        [JsonProperty("SdkVersion")]
+        [Newtonsoft.Json.JsonProperty("SdkVersion")]
         public string SdkVersion{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// Multiple action example: "blink,mouth"
         /// The default value is blink. The different action types passed in this parameter take effect only when the SecurityLevel is 2 or 4; otherwise, the interface reports an error.
         /// </summary>
-        [JsonProperty("ActionList")]
+        [Newtonsoft.Json.JsonProperty("ActionList")]
         public string ActionList{ get; set; }
 
         /// <summary>
@@ -134,68 +132,68 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// true (default value): Expired HKID is allowed to enter the liveness process.
         /// false : Expired HKID is rejected and cannot enter the liveness process.
         /// </summary>
-        [JsonProperty("AllowExpiredDocument")]
+        [Newtonsoft.Json.JsonProperty("AllowExpiredDocument")]
         public bool? AllowExpiredDocument{ get; set; }
 
         /// <summary>
         /// <p>Controls visibility of the final result page</p><p>Enumeration values:</p><ul><li>true: Do not display the result page</li><li>false: Display the result page</li></ul><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("SkipResultPage")]
+        [Newtonsoft.Json.JsonProperty("SkipResultPage")]
         public bool? SkipResultPage{ get; set; }
 
         /// <summary>
         /// <p>Identified fields displayed during document OCR</p><p>Parameter format: ["ChineseName","FullName"]</p><p>Input constraints: <strong>Supported field names by document type:</strong><br><strong>HK (Hong Kong Identity Card):</strong> "ChineseName","FullName","LicenseNumber","Birthday","Sex", "IssuedDate", "Permanent", "Symbol", "CurrentIssueDate"<br><strong>ML (Malaysia Identity Card):</strong> "FullName","LicenseNumber","Sex", "Birthday", "Type", "FormattedAddress"<br><strong>IndonesiaIDCard (Indonesia Identity Card):</strong> "LicenseNumber","FullName","Sex", "Birthday", "FormattedAddress", "Nationality", "DueDate", "IssuedDate", "Street", "Village","Area","Province","City","MaritalStatus", "BloodType", "Religion", "Occupation"<br><strong>PhilippinesVoteID (Philippines Voter's ID):</strong> "FirstName","LastName","Birthday"<br><strong>PhilippinesDrivingLicense (Philippines Driving License):</strong> "LastName","FirstName","MiddleName","Sex","Birthday"<br><strong>PhilippinesTinID (Philippines TIN ID):</strong> "LicenseNumber", "FullName", "Birthday"<br><strong>PhilippinesSSSID (Philippines SSS ID):</strong> "LicenseNumber", "FullName", "Birthday"<br><strong>PhilippinesUMID (Philippines UMID):</strong> "Surname", "MiddleName", "GivenName", "Sex", "Birthday"<br><strong>MLIDPassport (Passports of Hong Kong, Macao, Taiwan and overseas regions):</strong> "LicenseNumber","FullName", "Surname", "GivenName", "Birthday", "Sex","DateOfExpiration","IssuingCountry"<br><strong>ThailandIDCard (Thailand Identity Card):</strong> "FullName", "LastName", "FirstName", "FormattedAddress", "LicenseNumber", "Birthday", "ExpirationDate", "IssuedDate", "RegistrationNumber", "Religion", "ThaiBirthday", "ThaiExpirationDate", "ThaiIssueDate"<br><strong>MainlandIDCard (Chinese Mainland Identity Card):</strong> "LicenseNumber", "FullName", "Sex", "Nation", "Birthday", "FormattedAddress"<br><strong>SingaporeIDCard (Singapore Identity Card):</strong> "ChineseName","Sex","Birthday","LicenseNumber","Nationality","FullName","Address"<br><strong>HMTPermit (Mainland Travel Permit for Hong Kong and Macao Residents / Mainland Travel Permit for Taiwan Residents):</strong> "Name", "EnglishName", "Sex", "Number", "ValidDate", "Birthday"</p><p>If no fields are specified, all identified fields will be displayed by default.</p>
         /// </summary>
-        [JsonProperty("CardOcrDisplayFields")]
+        [Newtonsoft.Json.JsonProperty("CardOcrDisplayFields")]
         public string[] CardOcrDisplayFields{ get; set; }
 
         /// <summary>
         /// <p>Liveness retry attempts</p><p>Value range: [1, 5]</p><p>Default value: 5</p>
         /// </summary>
-        [JsonProperty("RetryLimit")]
+        [Newtonsoft.Json.JsonProperty("RetryLimit")]
         public long? RetryLimit{ get; set; }
 
         /// <summary>
         /// <p>Enable multi-image anti-spoofing for single-angle Identity Document Recognition</p><p>Default value: false</p><p>true - Enabled; false - Disabled</p>
         /// </summary>
-        [JsonProperty("EnableForgeryDetectionImages")]
+        [Newtonsoft.Json.JsonProperty("EnableForgeryDetectionImages")]
         public bool? EnableForgeryDetectionImages{ get; set; }
 
         /// <summary>
         /// Encrypted metadata generated by the SDK
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public string MetaData{ get; set; }
 
         /// <summary>
         /// <p>Controls visibility of the launch page</p><p>Enumeration values:</p><ul><li>true: Do not display the launch page</li><li>false: Display the launch page</li></ul><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("SkipLaunchPage")]
+        [Newtonsoft.Json.JsonProperty("SkipLaunchPage")]
         public bool? SkipLaunchPage{ get; set; }
 
         /// <summary>
         /// <p>Controls visibility of the information confirmation page </p><p>Enumeration values:</p><ul><li>true: Do not display the information confirmation page</li><li>false: Display the information confirmation page</li></ul><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("SkipOcrConfirmPage")]
+        [Newtonsoft.Json.JsonProperty("SkipOcrConfirmPage")]
         public bool? SkipOcrConfirmPage{ get; set; }
 
         /// <summary>
         /// <p>Controls whether to hide the top progress bar across all pages of the entire process </p><p>Enumeration values:</p><ul><li>true: Do not display the progress bar</li><li>false: Display the progress bar</li></ul><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("HideProgressBar")]
+        [Newtonsoft.Json.JsonProperty("HideProgressBar")]
         public bool? HideProgressBar{ get; set; }
 
         /// <summary>
         /// <p>Whether uploading photos from the album is permitted for verification during the ID validation phase (prohibited when single-angle multi-image forgery detection is enabled)
         ///  </p><p>Enumeration values:</p><ul><li>true: Album photo upload for verification enabled</li><li>false: Album photo upload for verification disabled</li></ul><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("AllowUploadPhoto")]
+        [Newtonsoft.Json.JsonProperty("AllowUploadPhoto")]
         public bool? AllowUploadPhoto{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable Bank of Thailand-specific background detection.<br>This parameter requires whitelist activation; please contact us to request access before it can take effect.</p><p>Default value: false
         /// </summary>
-        [JsonProperty("EnableBotBgDetection")]
+        [Newtonsoft.Json.JsonProperty("EnableBotBgDetection")]
         public bool? EnableBotBgDetection{ get; set; }
 
         /// <summary>
@@ -204,7 +202,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// Default Value: 20000
         /// Values less than 5000 will be clamped to 5000; values greater than 180000 will be clamped to 180000
         /// </summary>
-        [JsonProperty("OcrAutoDetectTimeout")]
+        [Newtonsoft.Json.JsonProperty("OcrAutoDetectTimeout")]
         public long? OcrAutoDetectTimeout{ get; set; }
 
         /// <summary>
@@ -216,7 +214,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// <li>OCR_DETECT_AUTO_MULTI: Multi-shot auto-only recognition mode. The system automatically captures multiple document images with flash enabled.
         /// Default Value: OCR_DETECT_AUTO_MANUAL
         /// </summary>
-        [JsonProperty("OcrModeType")]
+        [Newtonsoft.Json.JsonProperty("OcrModeType")]
         public string OcrModeType{ get; set; }
 
 

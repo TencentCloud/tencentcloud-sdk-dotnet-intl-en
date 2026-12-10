@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulCveIdInfoRequest : AbstractModel
+    public class DescribeVulCveIdInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability cve_id list
         /// </summary>
-        [JsonProperty("CveIds")]
+        [Newtonsoft.Json.JsonProperty("CveIds")]
         public string[] CveIds{ get; set; }
 
 

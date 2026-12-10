@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationProjectAdvancedConfigRequest : AbstractModel
+    public class DescribeApplicationProjectAdvancedConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

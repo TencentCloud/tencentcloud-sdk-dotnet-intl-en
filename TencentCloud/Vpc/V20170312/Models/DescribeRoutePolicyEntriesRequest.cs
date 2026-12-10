@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoutePolicyEntriesRequest : AbstractModel
+    public class DescribeRoutePolicyEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>description - String - specifies the filter condition description, such as TEST.</li>.
         /// <li>route-policy-item-id - String - (filter condition) specifies the entry unique id of the route reception policy, such as rrpi-dq782kw7.</li>.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of request objects.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Sorting field. currently only supports the priority field.
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// ASC: ascending order.
         /// DESC: descending order.
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// Specifies the routing strategy entry ID.
         /// </summary>
-        [JsonProperty("RoutePolicyEntryIds")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyEntryIds")]
         public string[] RoutePolicyEntryIds{ get; set; }
 
 

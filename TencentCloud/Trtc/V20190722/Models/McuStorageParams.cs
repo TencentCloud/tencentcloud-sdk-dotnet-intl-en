@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuStorageParams : AbstractModel
+    public class McuStorageParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account information for third-party cloud storage (special note: if you select storage to cloud object storage (COS), there will be a charge for shipping recorded files to COS. for details, see cloud recording pricing information. storing to VOD will incur no charge for this item.).
         /// </summary>
-        [JsonProperty("CloudStorage")]
+        [Newtonsoft.Json.JsonProperty("CloudStorage")]
         public CloudStorage CloudStorage{ get; set; }
 
         /// <summary>
         /// Account information of tencent cloud vod.
         /// </summary>
-        [JsonProperty("McuCloudVod")]
+        [Newtonsoft.Json.JsonProperty("McuCloudVod")]
         public McuCloudVod McuCloudVod{ get; set; }
 
 

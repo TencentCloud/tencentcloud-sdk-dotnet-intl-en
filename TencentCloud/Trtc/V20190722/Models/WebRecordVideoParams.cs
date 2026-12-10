@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebRecordVideoParams : AbstractModel
+    public class WebRecordVideoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recording image width defaults to 1280, with a value range of [0, 1920].
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Recording image height, defaults to 720, in the range of [0, 1080].
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// Specify output format. valid values: hls, mp4. this parameter is invalid when storing in VOD. to store in VOD, set MediaType in TencentVod (https://www.tencentcloud.comom/document/api/647/44055?from_cn_redirect=1#TencentVod).
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// Hls format recording. this parameter is not effective.
         /// Example value: 1440.
         /// </summary>
-        [JsonProperty("MaxMediaFileDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxMediaFileDuration")]
         public long? MaxMediaFileDuration{ get; set; }
 
 

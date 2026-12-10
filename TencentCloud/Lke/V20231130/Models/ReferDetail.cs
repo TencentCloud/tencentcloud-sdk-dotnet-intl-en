@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReferDetail : AbstractModel
+    public class ReferDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Reference ID.
         /// </summary>
-        [JsonProperty("ReferBizId")]
+        [Newtonsoft.Json.JsonProperty("ReferBizId")]
         public string ReferBizId{ get; set; }
 
         /// <summary>
         /// Document type (1: Q&A; 2: document paragraph).
         /// </summary>
-        [JsonProperty("DocType")]
+        [Newtonsoft.Json.JsonProperty("DocType")]
         public ulong? DocType{ get; set; }
 
         /// <summary>
         /// Document name.
         /// </summary>
-        [JsonProperty("DocName")]
+        [Newtonsoft.Json.JsonProperty("DocName")]
         public string DocName{ get; set; }
 
         /// <summary>
         /// Fragment content.
         /// </summary>
-        [JsonProperty("PageContent")]
+        [Newtonsoft.Json.JsonProperty("PageContent")]
         public string PageContent{ get; set; }
 
         /// <summary>
         /// Question.
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Answer.
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// Confidence.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Mark.
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public ulong? Mark{ get; set; }
 
         /// <summary>
         /// Fragment highlight content.
         /// </summary>
-        [JsonProperty("Highlights")]
+        [Newtonsoft.Json.JsonProperty("Highlights")]
         public Highlight[] Highlights{ get; set; }
 
         /// <summary>
         /// Original content.
         /// </summary>
-        [JsonProperty("OrgData")]
+        [Newtonsoft.Json.JsonProperty("OrgData")]
         public string OrgData{ get; set; }
 
         /// <summary>
         /// Page number information.
         /// </summary>
-        [JsonProperty("PageInfos")]
+        [Newtonsoft.Json.JsonProperty("PageInfos")]
         public ulong?[] PageInfos{ get; set; }
 
         /// <summary>
         /// Sheet information.
         /// </summary>
-        [JsonProperty("SheetInfos")]
+        [Newtonsoft.Json.JsonProperty("SheetInfos")]
         public string[] SheetInfos{ get; set; }
 
         /// <summary>
         /// Document ID.
         /// </summary>
-        [JsonProperty("DocBizId")]
+        [Newtonsoft.Json.JsonProperty("DocBizId")]
         public string DocBizId{ get; set; }
 
 

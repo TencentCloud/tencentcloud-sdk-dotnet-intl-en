@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbWatermarkSettingsReq : AbstractModel
+    public class AbWatermarkSettingsReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Optional values: A/B.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosAttackEventDetailData : AbstractModel
+    public class DDosAttackEventDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Attack status
         /// </summary>
-        [JsonProperty("AttackStatus")]
+        [Newtonsoft.Json.JsonProperty("AttackStatus")]
         public long? AttackStatus{ get; set; }
 
         /// <summary>
         /// Attack type
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Maximum bandwidth
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public long? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// Maximum packet rate
         /// </summary>
-        [JsonProperty("PacketMaxRate")]
+        [Newtonsoft.Json.JsonProperty("PacketMaxRate")]
         public long? PacketMaxRate{ get; set; }
 
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// DDoS policy group ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
 

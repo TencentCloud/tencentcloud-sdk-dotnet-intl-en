@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Objects : AbstractModel
+    public class Objects : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sync object type Partial (partial objects)</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>Sync object, not empty when Mode is Partial</p>
         /// </summary>
-        [JsonProperty("Databases")]
+        [Newtonsoft.Json.JsonProperty("Databases")]
         public Database[] Databases{ get; set; }
 
         /// <summary>
         /// <p>Advanced object types, such as function and procedure. Note: If you need to migrate and synchronize advanced objects, this configuration should contain the corresponding advanced object type. When synchronization of advanced objects is required, the initialization type must contain the structure initialization type, that is, the field value of task Options.InitType must be Structure or Full.</p>
         /// </summary>
-        [JsonProperty("AdvancedObjects")]
+        [Newtonsoft.Json.JsonProperty("AdvancedObjects")]
         public string[] AdvancedObjects{ get; set; }
 
         /// <summary>
         /// <p>This field is deprecated. For temporary table synchronization, use Objects.Databases[n].Tables[n].TmpTables to import.</p>
         /// </summary>
-        [JsonProperty("OnlineDDL")]
+        [Newtonsoft.Json.JsonProperty("OnlineDDL")]
         public OnlineDDL OnlineDDL{ get; set; }
 
         /// <summary>
         /// <p>Database/Table/View-level DML/DDL allowlist</p>
         /// </summary>
-        [JsonProperty("DatabasesOpFilter")]
+        [Newtonsoft.Json.JsonProperty("DatabasesOpFilter")]
         public DBOpFilter[] DatabasesOpFilter{ get; set; }
 
 

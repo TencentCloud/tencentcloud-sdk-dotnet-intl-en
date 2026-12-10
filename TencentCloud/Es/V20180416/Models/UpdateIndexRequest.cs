@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateIndexRequest : AbstractModel
+    public class UpdateIndexRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ES cluster ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Updated index type. auto: autonomous index; normal: general index</p>
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
         /// <summary>
         /// <p>Updated index name</p>
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>Updated JSON-formatted index metadata, such as mappings and settings</p>
         /// </summary>
-        [JsonProperty("UpdateMetaJson")]
+        [Newtonsoft.Json.JsonProperty("UpdateMetaJson")]
         public string UpdateMetaJson{ get; set; }
 
         /// <summary>
         /// <p>Cluster access username.</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>Cluster access password</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Whether to scroll the backup index</p>
         /// </summary>
-        [JsonProperty("RolloverBackingIndex")]
+        [Newtonsoft.Json.JsonProperty("RolloverBackingIndex")]
         public bool? RolloverBackingIndex{ get; set; }
 
         /// <summary>
         /// <p>Whether to retrieve the full uninstall index</p>
         /// </summary>
-        [JsonProperty("MountIndex")]
+        [Newtonsoft.Json.JsonProperty("MountIndex")]
         public bool? MountIndex{ get; set; }
 
         /// <summary>
         /// <p>Index Uuid</p>
         /// </summary>
-        [JsonProperty("IndexUuid")]
+        [Newtonsoft.Json.JsonProperty("IndexUuid")]
         public string IndexUuid{ get; set; }
 
         /// <summary>
         /// <p>Backing index name</p>
         /// </summary>
-        [JsonProperty("BackingIndexName")]
+        [Newtonsoft.Json.JsonProperty("BackingIndexName")]
         public string BackingIndexName{ get; set; }
 
 

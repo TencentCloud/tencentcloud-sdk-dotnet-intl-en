@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsSearchLogs : AbstractModel
+    public class ClsSearchLogs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cursor for more search results
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// Whether all search results have been returned
         /// </summary>
-        [JsonProperty("Listover")]
+        [Newtonsoft.Json.JsonProperty("Listover")]
         public bool? Listover{ get; set; }
 
         /// <summary>
         /// Log content information
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public ClsLogObject[] Results{ get; set; }
 
 

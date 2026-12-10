@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLivePullStreamTasksResponse : AbstractModel
+    public class DescribeLivePullStreamTasksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The information of stream pulling tasks.
         /// </summary>
-        [JsonProperty("TaskInfos")]
+        [Newtonsoft.Json.JsonProperty("TaskInfos")]
         public PullStreamTaskInfo[] TaskInfos{ get; set; }
 
         /// <summary>
         /// The page number.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// The number of records per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// The total number of records.
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// The total number of pages.
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public ulong? TotalPage{ get; set; }
 
         /// <summary>
         /// The maximum number of tasks allowed.
         /// </summary>
-        [JsonProperty("LimitTaskNum")]
+        [Newtonsoft.Json.JsonProperty("LimitTaskNum")]
         public ulong? LimitTaskNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

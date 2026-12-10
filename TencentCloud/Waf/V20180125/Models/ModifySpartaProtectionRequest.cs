@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySpartaProtectionRequest : AbstractModel
+    public class ModifySpartaProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Required. Unique domain name ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// Required. Instance ID of the domain name
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Certificate type. 0: no certificate, with only the HTTP listening port configured; 1: self-owned certificate; 2: managed certificate.
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// When CertType is 1, this parameter is required, indicating the self-owned certificate chain
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// When CertType=1, this parameter is required, indicating the private key of the self-owned certificate.
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// When CertType is 2, this parameter must be filled, indicating the certificate ID hosted on Tencent Cloud's SSL platform
         /// </summary>
-        [JsonProperty("SSLId")]
+        [Newtonsoft.Json.JsonProperty("SSLId")]
         public string SSLId{ get; set; }
 
         /// <summary>
         /// Whether a layer-7 proxy service is deployed before the WAF. 0: No proxy service is deployed; 1: The proxy service is deployed. The WAF will use XFF to obtain the client IP address; 2: The proxy service is deployed. The WAF will use remote_addr to obtain the client IP address; 3: The proxy service is deployed. The WAF will use a custom header in ip_headers to obtain the client IP address.
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public long? IsCdn{ get; set; }
 
         /// <summary>
@@ -77,127 +75,127 @@ namespace TencentCloud.Waf.V20180125.Models
         /// http: Use the HTTP protocol for origin-pull. It is used with HttpsUpstreamPort.
         /// https: Use the HTTPS protocol for origin-pull.
         /// </summary>
-        [JsonProperty("UpstreamScheme")]
+        [Newtonsoft.Json.JsonProperty("UpstreamScheme")]
         public string UpstreamScheme{ get; set; }
 
         /// <summary>
         /// HTTPS upstream port, required only when UpstreamScheme is http
         /// </summary>
-        [JsonProperty("HttpsUpstreamPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsUpstreamPort")]
         public string HttpsUpstreamPort{ get; set; }
 
         /// <summary>
         /// Whether to enable forced redirection from HTTP to HTTPS. 0: disable; 1: enable
         /// </summary>
-        [JsonProperty("HttpsRewrite")]
+        [Newtonsoft.Json.JsonProperty("HttpsRewrite")]
         public ulong? HttpsRewrite{ get; set; }
 
         /// <summary>
         /// upstream type. 0: proxy to upstream by IP; 1: proxy to upstream by domain name
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public long? UpstreamType{ get; set; }
 
         /// <summary>
         /// Upstream domain when proxy to upstream by domain. When UpstreamType=1, this field needs to be filled
         /// </summary>
-        [JsonProperty("UpstreamDomain")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDomain")]
         public string UpstreamDomain{ get; set; }
 
         /// <summary>
         /// Upstream IP list when proxy to upstream by IP. When UpstreamType=0, this field is required
         /// </summary>
-        [JsonProperty("SrcList")]
+        [Newtonsoft.Json.JsonProperty("SrcList")]
         public string[] SrcList{ get; set; }
 
         /// <summary>
         /// Whether to enable HTTP2. You should enable HTTPS as well. 0: disable; 1: enable
         /// </summary>
-        [JsonProperty("IsHttp2")]
+        [Newtonsoft.Json.JsonProperty("IsHttp2")]
         public long? IsHttp2{ get; set; }
 
         /// <summary>
         /// Whether to enable WebSocket. 0: disable; 1: enable
         /// </summary>
-        [JsonProperty("IsWebsocket")]
+        [Newtonsoft.Json.JsonProperty("IsWebsocket")]
         public long? IsWebsocket{ get; set; }
 
         /// <summary>
         /// Load balancing policy for upstream. 0: round-robin scheduling; 1: IP hash; 2: weighted round-robin scheduling
         /// </summary>
-        [JsonProperty("LoadBalance")]
+        [Newtonsoft.Json.JsonProperty("LoadBalance")]
         public long? LoadBalance{ get; set; }
 
         /// <summary>
         /// To be deprecated, can be left blank. Whether to enable grayscale: 0 indicates not to enable grayscale.
         /// </summary>
-        [JsonProperty("IsGray")]
+        [Newtonsoft.Json.JsonProperty("IsGray")]
         public long? IsGray{ get; set; }
 
         /// <summary>
         /// Instance type of the domain name
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// Port information, which can be obtained through the DescribeDomains API
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public SpartaProtectionPort[] Ports{ get; set; }
 
         /// <summary>
         /// Whether to enable persistent connection. 0: non-persistent connection; 1: persistent connection
         /// </summary>
-        [JsonProperty("IsKeepAlive")]
+        [Newtonsoft.Json.JsonProperty("IsKeepAlive")]
         public string IsKeepAlive{ get; set; }
 
         /// <summary>
         /// To be deprecated. Currently, set this parameter to 0. Anycast IP type switch. 0: common IP; 1: Anycast IP
         /// </summary>
-        [JsonProperty("Anycast")]
+        [Newtonsoft.Json.JsonProperty("Anycast")]
         public long? Anycast{ get; set; }
 
         /// <summary>
         /// Weight of each IP in the upstream IP List, corresponding to SrcList. Required only when UpstreamType is 0, and SrcList contains multiple IPs, and LoadBalance is 2; otherwise, fill in [ ].
         /// </summary>
-        [JsonProperty("Weights")]
+        [Newtonsoft.Json.JsonProperty("Weights")]
         public long?[] Weights{ get; set; }
 
         /// <summary>
         /// Whether to enable proactive health detection. 0: disable; 1: enable
         /// </summary>
-        [JsonProperty("ActiveCheck")]
+        [Newtonsoft.Json.JsonProperty("ActiveCheck")]
         public long? ActiveCheck{ get; set; }
 
         /// <summary>
         /// TLS version information
         /// </summary>
-        [JsonProperty("TLSVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSVersion")]
         public long? TLSVersion{ get; set; }
 
         /// <summary>
         /// Cipher suite information
         /// </summary>
-        [JsonProperty("Ciphers")]
+        [Newtonsoft.Json.JsonProperty("Ciphers")]
         public long?[] Ciphers{ get; set; }
 
         /// <summary>
         /// Cipher suite template. 0: default template (no selection); 1: general template; 2: secure template; 3: custom template
         /// </summary>
-        [JsonProperty("CipherTemplate")]
+        [Newtonsoft.Json.JsonProperty("CipherTemplate")]
         public long? CipherTemplate{ get; set; }
 
         /// <summary>
         /// Read timeout between WAF and upstream server, 300s by default.
         /// </summary>
-        [JsonProperty("ProxyReadTimeout")]
+        [Newtonsoft.Json.JsonProperty("ProxyReadTimeout")]
         public long? ProxyReadTimeout{ get; set; }
 
         /// <summary>
         /// WAF and origin server write timeout, 300s by default.
         /// </summary>
-        [JsonProperty("ProxySendTimeout")]
+        [Newtonsoft.Json.JsonProperty("ProxySendTimeout")]
         public long? ProxySendTimeout{ get; set; }
 
         /// <summary>
@@ -207,91 +205,91 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 2: Enable SNI. SNI is the origin server domain name when proxy to upstream by domain.
         /// 3: Enable SNI. SNI is the custom domain name.
         /// </summary>
-        [JsonProperty("SniType")]
+        [Newtonsoft.Json.JsonProperty("SniType")]
         public long? SniType{ get; set; }
 
         /// <summary>
         /// When SniType=3, this parameter is required, indicating a custom SNI;
         /// </summary>
-        [JsonProperty("SniHost")]
+        [Newtonsoft.Json.JsonProperty("SniHost")]
         public string SniHost{ get; set; }
 
         /// <summary>
         /// IsCdn=3 required for this parameter, indicates custom header
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
         /// Whether to enable XFF reset. 0: disable; 1: enable
         /// </summary>
-        [JsonProperty("XFFReset")]
+        [Newtonsoft.Json.JsonProperty("XFFReset")]
         public long? XFFReset{ get; set; }
 
         /// <summary>
         /// Domain name remarks
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// Custom upstream host. The default value is a null string, indicating that the protected domain name is used as the upstream host.
         /// </summary>
-        [JsonProperty("UpstreamHost")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHost")]
         public string UpstreamHost{ get; set; }
 
         /// <summary>
         /// Whether to enable caching. 0: disable; 1: enable.
         /// </summary>
-        [JsonProperty("ProxyBuffer")]
+        [Newtonsoft.Json.JsonProperty("ProxyBuffer")]
         public long? ProxyBuffer{ get; set; }
 
         /// <summary>
         /// Whether to enable the test. 0: disable; 1: enable. The test is enabled by default.
         /// </summary>
-        [JsonProperty("ProbeStatus")]
+        [Newtonsoft.Json.JsonProperty("ProbeStatus")]
         public long? ProbeStatus{ get; set; }
 
         /// <summary>
         /// SM option. 0: do not enable SM; 1: add support for SM based on the existing TLS option; 2: enable SM and support only SM client access.
         /// </summary>
-        [JsonProperty("GmType")]
+        [Newtonsoft.Json.JsonProperty("GmType")]
         public long? GmType{ get; set; }
 
         /// <summary>
         /// SM certificate type. 0: no SM certificate is available; 1: the certificate is a self-owned SM certificate; 2: the certificate is a managed SM certificate.
         /// </summary>
-        [JsonProperty("GmCertType")]
+        [Newtonsoft.Json.JsonProperty("GmCertType")]
         public long? GmCertType{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the certificate chain of the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmCert")]
+        [Newtonsoft.Json.JsonProperty("GmCert")]
         public string GmCert{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the private key of the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmPrivateKey")]
         public string GmPrivateKey{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the encryption certificate of the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmEncCert")]
+        [Newtonsoft.Json.JsonProperty("GmEncCert")]
         public string GmEncCert{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the private key of the encryption certificate for the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmEncPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmEncPrivateKey")]
         public string GmEncPrivateKey{ get; set; }
 
         /// <summary>
         /// When GmCertType is 2, this parameter needs to be set, indicating the ID of the certificate managed by the Tencent Cloud SSL platform.
         /// </summary>
-        [JsonProperty("GmSSLId")]
+        [Newtonsoft.Json.JsonProperty("GmSSLId")]
         public string GmSSLId{ get; set; }
 
 

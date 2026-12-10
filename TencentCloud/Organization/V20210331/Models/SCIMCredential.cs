@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SCIMCredential : AbstractModel
+    public class SCIMCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID, which starts with the z- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// SCIM key status. Enabled: enabled. Disabled: disabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// SCIM key ID, which starts with the scimcred- prefix, followed by 12 random digits/lowercase letters.
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// SCIM key type.
         /// </summary>
-        [JsonProperty("CredentialType")]
+        [Newtonsoft.Json.JsonProperty("CredentialType")]
         public string CredentialType{ get; set; }
 
         /// <summary>
         /// Creation time of a SCIM key.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Expiration time of a SCIM key.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
 

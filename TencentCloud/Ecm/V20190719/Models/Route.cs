@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Route : AbstractModel
+    public class Route : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Destination IPv4 IP range
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// Next hop type
         /// NORMAL_CVM: general CVM;
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// You simply need to specify the gateway ID of a different next hop type, and the system will automatically match the next hop address
         /// When `GatewayType` is `EIP`, the value of `GatewayId` will be fixed at `0`
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Unique routing policy ID
         /// </summary>
-        [JsonProperty("RouteItemId")]
+        [Newtonsoft.Json.JsonProperty("RouteItemId")]
         public string RouteItemId{ get; set; }
 
         /// <summary>
         /// Routing policy description
         /// </summary>
-        [JsonProperty("RouteDescription")]
+        [Newtonsoft.Json.JsonProperty("RouteDescription")]
         public string RouteDescription{ get; set; }
 
         /// <summary>
         /// Whether to enable
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -70,13 +68,13 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// CCN: CCN route, which will be delivered by the system by default and cannot be edited or deleted.
         /// You can only add and manipulate routes of `USER` type.
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// Routing policy ID. The IPv4 routing policy will have a meaningful value, while the IPv6 routing policy is always 0. We recommend you use the unique ID `RouteItemId` for the routing policy
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public ulong? RouteId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessSpec : AbstractModel
+    public class ServerlessSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Minimum cpu value</p>
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// <p>Maximum value of cpu</p>
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// <p>maximum storage space</p>
         /// </summary>
-        [JsonProperty("MaxStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageSize")]
         public long? MaxStorageSize{ get; set; }
 
         /// <summary>
         /// <p>Whether it is the default specification.</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>Whether there is inventory</p>
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
         /// <summary>
         /// <p>Inventory quantity</p>
         /// </summary>
-        [JsonProperty("StockCount")]
+        [Newtonsoft.Json.JsonProperty("StockCount")]
         public long? StockCount{ get; set; }
 
         /// <summary>
         /// <p>AZ inventory information</p>
         /// </summary>
-        [JsonProperty("ZoneStockInfos")]
+        [Newtonsoft.Json.JsonProperty("ZoneStockInfos")]
         public ServerlessZoneStockInfo[] ZoneStockInfos{ get; set; }
 
 

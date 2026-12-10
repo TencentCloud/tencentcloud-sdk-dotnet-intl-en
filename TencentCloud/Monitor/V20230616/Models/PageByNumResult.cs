@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PageByNumResult : AbstractModel
+    public class PageByNumResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of data</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of pages</p>
         /// </summary>
-        [JsonProperty("TotalPage")]
+        [Newtonsoft.Json.JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }
 
         /// <summary>
         /// <p>Current page number</p>
         /// </summary>
-        [JsonProperty("CurrentPageNo")]
+        [Newtonsoft.Json.JsonProperty("CurrentPageNo")]
         public long? CurrentPageNo{ get; set; }
 
 

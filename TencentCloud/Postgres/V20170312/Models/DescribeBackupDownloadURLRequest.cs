@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadURLRequest : AbstractModel
+    public class DescribeBackupDownloadURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID. obtain through the api [DescribeDBInstances](https://www.tencentcloud.com/document/product/409/16773?lang=en).
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Backup type. Valid values: `LogBackup`, `BaseBackup`.
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// Unique backup ID.
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// Validity time of the connection. value range: [0,36]. default value: 12 hours.
         /// </summary>
-        [JsonProperty("URLExpireTime")]
+        [Newtonsoft.Json.JsonProperty("URLExpireTime")]
         public ulong? URLExpireTime{ get; set; }
 
         /// <summary>
         /// Backup download restriction
         /// </summary>
-        [JsonProperty("BackupDownloadRestriction")]
+        [Newtonsoft.Json.JsonProperty("BackupDownloadRestriction")]
         public BackupDownloadRestriction BackupDownloadRestriction{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortACLRule : AbstractModel
+    public class PortACLRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Source port range.</p>
         /// </summary>
-        [JsonProperty("SourcePortRange")]
+        [Newtonsoft.Json.JsonProperty("SourcePortRange")]
         public PortRange SourcePortRange{ get; set; }
 
         /// <summary>
         /// <p>Destination port range.</p>
         /// </summary>
-        [JsonProperty("DestinationPortRange")]
+        [Newtonsoft.Json.JsonProperty("DestinationPortRange")]
         public PortRange DestinationPortRange{ get; set; }
 
         /// <summary>
         /// <p>Protocol type.</p><p>Valid values:</p><ul><li>all: All protocols.</li><li>tcp: TCP protocol.</li><li>udp: UDP protocol.</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>Action.</p><p>Valid values:</p><ul><li>drop: Drop.</li><li>allow: Allow.</li><li>forward: Continue protection, that is, continue to execute the next protection sub-policy module instead of other rules in port filtering.</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
 

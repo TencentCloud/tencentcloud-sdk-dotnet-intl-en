@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TradePrice : AbstractModel
+    public class TradePrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource total price under prepaid mode, excluding discounts. Unit: cent.
         /// </summary>
-        [JsonProperty("TotalPrice")]
+        [Newtonsoft.Json.JsonProperty("TotalPrice")]
         public long? TotalPrice{ get; set; }
 
         /// <summary>
         /// Total discount. 100 means 100% no discount.
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// Discounted total price under prepaid mode, unit: cent. For example, if a user enjoys a discount, it is TotalPrice × Discount.
         /// </summary>
-        [JsonProperty("TotalPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("TotalPriceDiscount")]
         public long? TotalPriceDiscount{ get; set; }
 
         /// <summary>
         /// Unit resource price in postpaid mode, excluding discounts. Unit: cent
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public long? UnitPrice{ get; set; }
 
         /// <summary>
         /// Unit resource price under postpaid mode after Discount, unit: cent. For example, if a user enjoys a Discount, it is UnitPrice × Discount.
         /// </summary>
-        [JsonProperty("UnitPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscount")]
         public long? UnitPriceDiscount{ get; set; }
 
         /// <summary>
         /// Billing price unit
         /// </summary>
-        [JsonProperty("ChargeUnit")]
+        [Newtonsoft.Json.JsonProperty("ChargeUnit")]
         public string ChargeUnit{ get; set; }
 
         /// <summary>
         /// High-precision price excluding discounts
         /// </summary>
-        [JsonProperty("UnitPriceHighPrecision")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceHighPrecision")]
         public string UnitPriceHighPrecision{ get; set; }
 
         /// <summary>
         /// Discounted price at high precision
         /// </summary>
-        [JsonProperty("UnitPriceDiscountHighPrecision")]
+        [Newtonsoft.Json.JsonProperty("UnitPriceDiscountHighPrecision")]
         public string UnitPriceDiscountHighPrecision{ get; set; }
 
         /// <summary>
         /// Currency unit.
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
 

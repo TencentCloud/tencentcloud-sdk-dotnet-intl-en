@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultParameterConf : AbstractModel
+    public class DefaultParameterConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// Default parameter value.
         /// </summary>
-        [JsonProperty("ParameterValue")]
+        [Newtonsoft.Json.JsonProperty("ParameterValue")]
         public string ParameterValue{ get; set; }
 
         /// <summary>
         /// Parameter description.
         /// </summary>
-        [JsonProperty("ParameterDescription")]
+        [Newtonsoft.Json.JsonProperty("ParameterDescription")]
         public string ParameterDescription{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraInfo : AbstractModel
+    public class ExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECharts information
         /// </summary>
-        [JsonProperty("EChartsInfo")]
+        [Newtonsoft.Json.JsonProperty("EChartsInfo")]
         public string[] EChartsInfo{ get; set; }
 
 

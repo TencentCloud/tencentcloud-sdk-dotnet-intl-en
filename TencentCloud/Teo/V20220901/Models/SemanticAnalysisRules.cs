@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SemanticAnalysisRules : AbstractModel
+    public class SemanticAnalysisRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RuleActions")]
+        [Newtonsoft.Json.JsonProperty("RuleActions")]
         public ManagedRuleAction[] RuleActions{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public ManagedRuleGroupMeta MetaData{ get; set; }
 
 

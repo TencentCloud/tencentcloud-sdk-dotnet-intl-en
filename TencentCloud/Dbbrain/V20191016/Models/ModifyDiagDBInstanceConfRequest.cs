@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDiagDBInstanceConfRequest : AbstractModel
+    public class ModifyDiagDBInstanceConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable inspection
         /// </summary>
-        [JsonProperty("InstanceConfs")]
+        [Newtonsoft.Json.JsonProperty("InstanceConfs")]
         public InstanceConfs InstanceConfs{ get; set; }
 
         /// <summary>
         /// Target regions of the request. If the value is `All`, it is applied to all regions.
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string Regions{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TencentDB for CynosDB (compatible with MySQL)).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// ID of the instance to modify.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCNAMERequest : AbstractModel
+    public class DescribeCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service node ID (obtain from the DescribeDomainRegion API for querying domain name bindable service nodes)
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Domain type. 0: pull streaming domain name. 1: streaming domain.
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
 

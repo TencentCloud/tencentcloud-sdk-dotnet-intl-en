@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountInfo : AbstractModel
+    public class AccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account remarks
         /// </summary>
-        [JsonProperty("Notes")]
+        [Newtonsoft.Json.JsonProperty("Notes")]
         public string Notes{ get; set; }
 
         /// <summary>
         /// Account domain name
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Account name
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Account information modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Password modification time
         /// </summary>
-        [JsonProperty("ModifyPasswordTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyPasswordTime")]
         public string ModifyPasswordTime{ get; set; }
 
         /// <summary>
         /// This parameter is deprecated.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         [System.Obsolete]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The maximum number of instance connections supported by an account
         /// </summary>
-        [JsonProperty("MaxUserConnections")]
+        [Newtonsoft.Json.JsonProperty("MaxUserConnections")]
         public long? MaxUserConnections{ get; set; }
 
         /// <summary>
         /// Is password rotation enabled for the user account?
         /// </summary>
-        [JsonProperty("OpenCam")]
+        [Newtonsoft.Json.JsonProperty("OpenCam")]
         public bool? OpenCam{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrFullTextConfigureInfoForUpdate : AbstractModel
+    public class AsrFullTextConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable intelligent voice full-text recognition task;</li>
         /// <li>OFF: Disable the intelligent voice full-text recognition task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Subtitle format list operation information.
         /// </summary>
-        [JsonProperty("SubtitleFormatsOperation")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormatsOperation")]
         public SubtitleFormatsOperation SubtitleFormatsOperation{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>srt: Generate SRT subtitle file.</li>
         /// <font color='red'>Note: This field is deprecated. Recommend using SubtitleFormatsOperation.</font>
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         [System.Obsolete]
         public string SubtitleFormat{ get; set; }
 
@@ -55,13 +53,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ja: Japanese;</li>
         /// <li>zh-ca: Cantonese.</li>
         /// </summary>
-        [JsonProperty("SrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("SrcLanguage")]
         public string SrcLanguage{ get; set; }
 
         /// <summary>
         /// Specify subtitle name. Length limit: 64 characters. This value will be used for player display.
         /// </summary>
-        [JsonProperty("SubtitleName")]
+        [Newtonsoft.Json.JsonProperty("SubtitleName")]
         public string SubtitleName{ get; set; }
 
 

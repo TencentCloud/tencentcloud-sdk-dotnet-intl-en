@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppCustomContent : AbstractModel
+    public class AppCustomContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Multiple scenarios can be set for an application.
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// Logo URL
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
         /// Homepage URL, which can be used for redirection
         /// </summary>
-        [JsonProperty("HomeUrl")]
+        [Newtonsoft.Json.JsonProperty("HomeUrl")]
         public string HomeUrl{ get; set; }
 
         /// <summary>
         /// Custom JS URL
         /// </summary>
-        [JsonProperty("JsUrl")]
+        [Newtonsoft.Json.JsonProperty("JsUrl")]
         public string JsUrl{ get; set; }
 
         /// <summary>
         /// Custom CSS URL
         /// </summary>
-        [JsonProperty("CssUrl")]
+        [Newtonsoft.Json.JsonProperty("CssUrl")]
         public string CssUrl{ get; set; }
 
 

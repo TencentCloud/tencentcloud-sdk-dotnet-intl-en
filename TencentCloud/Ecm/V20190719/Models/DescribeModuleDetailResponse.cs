@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModuleDetailResponse : AbstractModel
+    public class DescribeModuleDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module details. For more information, see `ModuleInfo` in the data structure.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public Module Module{ get; set; }
 
         /// <summary>
         /// Module statistics. For more information, see `ModuleCounterInfo` in the data structure.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModuleCounter")]
+        [Newtonsoft.Json.JsonProperty("ModuleCounter")]
         public ModuleCounter ModuleCounter{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

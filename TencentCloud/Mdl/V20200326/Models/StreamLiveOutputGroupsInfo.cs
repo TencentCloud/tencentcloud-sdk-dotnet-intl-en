@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamLiveOutputGroupsInfo : AbstractModel
+    public class StreamLiveOutputGroupsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output group name, which can contain 1-32 case-sensitive letters, digits, and underscores and must be unique at the channel level
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Output protocol type.
         /// Selectable HLS/DASH/HLS_ARCHIVE/DASH_ARCHIVE/HLS_STREAM_PACKAGE/DASH_STREAM_PACKAGE/FRAME_CAPTURE/RTP/RTMP/M2TS.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Output information.
         /// RTMP/RTP/FRAME_CAPTURE limit [1,1], HLS/DASH limit [1,10].
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public OutputInfo[] Outputs{ get; set; }
 
         /// <summary>
         /// Relay destinations. Quantity: [1, 2]
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public DestinationInfo[] Destinations{ get; set; }
 
         /// <summary>
         /// HLS protocol configuration info, valid only for HLS/HLS_ARCHIVE.
         /// </summary>
-        [JsonProperty("HlsRemuxSettings")]
+        [Newtonsoft.Json.JsonProperty("HlsRemuxSettings")]
         public HlsRemuxSettingsInfo HlsRemuxSettings{ get; set; }
 
         /// <summary>
         /// DRM configuration message.
         /// </summary>
-        [JsonProperty("DrmSettings")]
+        [Newtonsoft.Json.JsonProperty("DrmSettings")]
         public DrmSettingsInfo DrmSettings{ get; set; }
 
         /// <summary>
         /// DASH protocol configuration info, valid only for DASH/DSAH_ARCHIVE.
         /// </summary>
-        [JsonProperty("DashRemuxSettings")]
+        [Newtonsoft.Json.JsonProperty("DashRemuxSettings")]
         public DashRemuxSettingsInfo DashRemuxSettings{ get; set; }
 
         /// <summary>
         /// Configuration message for media encapsulation. Requires filling in when Type is related to StreamPackage.
         /// </summary>
-        [JsonProperty("StreamPackageSettings")]
+        [Newtonsoft.Json.JsonProperty("StreamPackageSettings")]
         public StreamPackageSettingsInfo StreamPackageSettings{ get; set; }
 
         /// <summary>
         /// Time shift configuration information.
         /// </summary>
-        [JsonProperty("TimeShiftSettings")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftSettings")]
         public TimeShiftSettingsInfo TimeShiftSettings{ get; set; }
 
 

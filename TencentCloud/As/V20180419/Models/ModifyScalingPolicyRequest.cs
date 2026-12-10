@@ -17,78 +17,76 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyScalingPolicyRequest : AbstractModel
+    public class ModifyScalingPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the alert policy ID. obtain the alert policy ID by logging in to the console (https://console.cloud.tencent.com/autoscaling/group) or calling the api DescribeScalingPolicies (https://intl.cloud.tencent.com/document/api/377/33178?from_cn_redirect=1), and retrieve the AutoScalingPolicyId from the returned information.
         /// </summary>
-        [JsonProperty("AutoScalingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingPolicyId")]
         public string AutoScalingPolicyId{ get; set; }
 
         /// <summary>
         /// The Alarm policy name must be unique in your account. the name length cannot exceed 60 characters. the name only supports chinese, english, digits, underscores, hyphens, and decimal separators.
         /// </summary>
-        [JsonProperty("ScalingPolicyName")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicyName")]
         public string ScalingPolicyName{ get; set; }
 
         /// <summary>
         /// The method to adjust the desired capacity after the alarm is triggered. It’s only available when `ScalingPolicyType` is `Simple`. Valid values: <br><li>`CHANGE_IN_CAPACITY`: Increase or decrease the desired capacity </li><li>`EXACT_CAPACITY`: Adjust to the specified desired capacity </li> <li>`PERCENT_CHANGE_IN_CAPACITY`: Adjust the desired capacity by percentage </li>
         /// </summary>
-        [JsonProperty("AdjustmentType")]
+        [Newtonsoft.Json.JsonProperty("AdjustmentType")]
         public string AdjustmentType{ get; set; }
 
         /// <summary>
         /// The adjustment value for the expected number of instances after an alarm is triggered. It applies only to simple policies. <li>When AdjustmentType is CHANGE_IN_CAPACITY, a positive AdjustmentValue indicates an increase in the number of instances after the alarm is triggered, and a negative AdjustmentValue indicates a decrease in the number of instances after the alarm is triggered.</li> <li>When AdjustmentType is EXACT_CAPACITY, the value of AdjustmentValue represents the expected number of instances after the alarm is triggered, which should be greater than or equal to 0.</li> <li>When AdjustmentType is PERCENT_CHANGE_IN_CAPACITY, a positive AdjustmentValue indicates an increase in the number of instances by percentage after the alarm is triggered, and a negative AdjustmentValue indicates a decrease in the number of instances by percentage after the alarm is triggered. The unit is: %.</li>
         /// </summary>
-        [JsonProperty("AdjustmentValue")]
+        [Newtonsoft.Json.JsonProperty("AdjustmentValue")]
         public long? AdjustmentValue{ get; set; }
 
         /// <summary>
         /// Cooldown period (in seconds). It’s only available when `ScalingPolicyType` is `Simple`.
         /// </summary>
-        [JsonProperty("Cooldown")]
+        [Newtonsoft.Json.JsonProperty("Cooldown")]
         public ulong? Cooldown{ get; set; }
 
         /// <summary>
         /// Alarm monitoring metric. It’s only available when `ScalingPolicyType` is `Simple`.
         /// </summary>
-        [JsonProperty("MetricAlarm")]
+        [Newtonsoft.Json.JsonProperty("MetricAlarm")]
         public MetricAlarm MetricAlarm{ get; set; }
 
         /// <summary>
         /// Preset monitoring item. It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Valid values: <br><li>ASG_AVG_CPU_UTILIZATION: Average CPU utilization</li><li>ASG_AVG_LAN_TRAFFIC_OUT: Average private bandwidth out</li><li>ASG_AVG_LAN_TRAFFIC_IN: Average private bandwidth in</li><li>ASG_AVG_WAN_TRAFFIC_OUT: Average public bandwidth out</li><li>ASG_AVG_WAN_TRAFFIC_IN: Average public bandwidth in</li>
         /// </summary>
-        [JsonProperty("PredefinedMetricType")]
+        [Newtonsoft.Json.JsonProperty("PredefinedMetricType")]
         public string PredefinedMetricType{ get; set; }
 
         /// <summary>
         /// Target value. It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Value ranges: <br><li>`ASG_AVG_CPU_UTILIZATION` (in %): [1, 100)</li><li>`ASG_AVG_LAN_TRAFFIC_OUT` (in Mbps): >0</li><li>`ASG_AVG_LAN_TRAFFIC_IN` (in Mbps): >0</li><li>`ASG_AVG_WAN_TRAFFIC_OUT` (in Mbps): >0</li><li>`ASG_AVG_WAN_TRAFFIC_IN` (in Mbps): >0</li>
         /// </summary>
-        [JsonProperty("TargetValue")]
+        [Newtonsoft.Json.JsonProperty("TargetValue")]
         public ulong? TargetValue{ get; set; }
 
         /// <summary>
         /// Instance warm-up period (in seconds). It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Value range: 0-3600.
         /// </summary>
-        [JsonProperty("EstimatedInstanceWarmup")]
+        [Newtonsoft.Json.JsonProperty("EstimatedInstanceWarmup")]
         public ulong? EstimatedInstanceWarmup{ get; set; }
 
         /// <summary>
         /// Whether to disable scale-in. It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Valid values: <br><li>`true`: Scaling in is not allowed.</li><li>`false`: Allows both scale-out and scale-in</li>
         /// </summary>
-        [JsonProperty("DisableScaleIn")]
+        [Newtonsoft.Json.JsonProperty("DisableScaleIn")]
         public bool? DisableScaleIn{ get; set; }
 
         /// <summary>
         /// This parameter is diused. Please use [CreateNotificationConfiguration](https://intl.cloud.tencent.com/document/api/377/33185?from_cn_redirect=1) instead.
         /// Notification group ID, which is the set of user group IDs.
         /// </summary>
-        [JsonProperty("NotificationUserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("NotificationUserGroupIds")]
         public string[] NotificationUserGroupIds{ get; set; }
 
 

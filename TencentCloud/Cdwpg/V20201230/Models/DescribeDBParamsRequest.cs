@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBParamsRequest : AbstractModel
+    public class DescribeDBParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cn/dn
         /// </summary>
-        [JsonProperty("NodeTypes")]
+        [Newtonsoft.Json.JsonProperty("NodeTypes")]
         public string[] NodeTypes{ get; set; }
 
         /// <summary>
         /// Limit.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// InstanceId.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

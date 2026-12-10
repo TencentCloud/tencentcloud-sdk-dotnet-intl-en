@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartWhiteboardPushRequest : AbstractModel
+    public class StartWhiteboardPushRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -36,26 +34,26 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 1. By default, the whiteboard push task uses the RoomId string as the GroupID of the IM group. For example, if the RoomId string is 1234, the GroupID of the IM group is also 1234. Message synchronization requires joining a group. Make sure that an IM group is created before the push starts. Otherwise, the push fails.
         /// 2. If neither TRTCRoomId nor TRTCRoomIdStr is specified, the value of RoomId is used as the Tencent Real-Time Communication (TRTC) room ID for the whiteboard push task.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// User ID used by the whiteboard push service for entering the whiteboard room. If `IMAuthParam`and `TRTCAuthParam` are not specified, this user ID is used for operations such as logging in to the IM application, joining an IM group, and entering the room for TRTC whiteboard push.
         /// The ID cannot exceed 60 bytes in length and must be an unused ID. The whiteboard push service uses the user ID to enter the room for whiteboard audio/video push. If this ID is already used in another scenario, the other scenario and whiteboard push service will conflict, affecting the pushing operation.
         /// </summary>
-        [JsonProperty("PushUserId")]
+        [Newtonsoft.Json.JsonProperty("PushUserId")]
         public string PushUserId{ get; set; }
 
         /// <summary>
         /// User's IM signature corresponding to the PushUserId.
         /// </summary>
-        [JsonProperty("PushUserSig")]
+        [Newtonsoft.Json.JsonProperty("PushUserSig")]
         public string PushUserSig{ get; set; }
 
         /// <summary>
         /// Whiteboard parameters, such as the width, height, and background color of the whiteboard.
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public Whiteboard Whiteboard{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If no operation is performed on the whiteboard for the specified period of time, the whiteboard push service automatically stops whiteboard push.
         /// </summary>
-        [JsonProperty("AutoStopTimeout")]
+        [Newtonsoft.Json.JsonProperty("AutoStopTimeout")]
         public long? AutoStopTimeout{ get; set; }
 
         /// <summary>
         /// Specifies whether to synchronize operations on the primary whiteboard push task to the backup task.
         /// </summary>
-        [JsonProperty("AutoManageBackup")]
+        [Newtonsoft.Json.JsonProperty("AutoManageBackup")]
         public bool? AutoManageBackup{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// After the backup parameters are specified, the whiteboard push service adds a relayed video stream. That is, there are two video streams on the whiteboard in the same room.
         /// </summary>
-        [JsonProperty("Backup")]
+        [Newtonsoft.Json.JsonProperty("Backup")]
         public WhiteboardPushBackupParam Backup{ get; set; }
 
         /// <summary>
         /// Advanced permission control parameter in TRTC. If the advanced permission control feature is enabled in TRTC, this parameter is required.
         /// </summary>
-        [JsonProperty("PrivateMapKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateMapKey")]
         public string PrivateMapKey{ get; set; }
 
         /// <summary>
         /// Frame rate of the whiteboard push video. Valid range: [0,30]. Default value: 20. Unit: fps.
         /// </summary>
-        [JsonProperty("VideoFPS")]
+        [Newtonsoft.Json.JsonProperty("VideoFPS")]
         public long? VideoFPS{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// The bitrate specified here is a reference value. During actual push, a dynamic bitrate is used. The actual bitrate does not remain the specified value but rather fluctuates around it.
         /// </summary>
-        [JsonProperty("VideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("VideoBitrate")]
         public long? VideoBitrate{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If the recording mode in TRTC is set to `Global Auto Recording`, ignore this parameter.
         /// </summary>
-        [JsonProperty("AutoRecord")]
+        [Newtonsoft.Json.JsonProperty("AutoRecord")]
         public bool? AutoRecord{ get; set; }
 
         /// <summary>
@@ -124,7 +122,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// SdkAppID = 12345678，RoomID = 12345，PushUserID = push_user_1
         /// Therefore: RecordId = 12345678_12345_push_user_1
         /// </summary>
-        [JsonProperty("UserDefinedRecordId")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedRecordId")]
         public string UserDefinedRecordId{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If the recording mode in TRTC is set to `Global Auto Relay`, ignore this parameter.
         /// </summary>
-        [JsonProperty("AutoPublish")]
+        [Newtonsoft.Json.JsonProperty("AutoPublish")]
         public bool? AutoPublish{ get; set; }
 
         /// <summary>
@@ -151,13 +149,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// SdkAppID = 12345678，RoomID = 12345，PushUserID = push_user_1
         /// Therefore, StreamID = 12345678_12345_push_user_1_main
         /// </summary>
-        [JsonProperty("UserDefinedStreamId")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedStreamId")]
         public string UserDefinedStreamId{ get; set; }
 
         /// <summary>
         /// Internal parameter. You can ignore this parameter.
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
@@ -167,7 +165,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If the TRTCRoomIdStr parameter is specified, this parameter is ignored.
         /// </summary>
-        [JsonProperty("TRTCRoomId")]
+        [Newtonsoft.Json.JsonProperty("TRTCRoomId")]
         public long? TRTCRoomId{ get; set; }
 
         /// <summary>
@@ -175,7 +173,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If TRTCRoomIdStr is specified, its value takes priority as the room ID for TRTC whiteboard push.
         /// </summary>
-        [JsonProperty("TRTCRoomIdStr")]
+        [Newtonsoft.Json.JsonProperty("TRTCRoomIdStr")]
         public string TRTCRoomIdStr{ get; set; }
 
         /// <summary>
@@ -184,7 +182,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If this parameter is specified, the whiteboard push service preferably uses the SdkAppId value in this parameter as the transmission channel for whiteboard messages. If this parameter is left empty, the SdkAppId value in the common parameters is used.
         /// </summary>
-        [JsonProperty("IMAuthParam")]
+        [Newtonsoft.Json.JsonProperty("IMAuthParam")]
         public AuthParam IMAuthParam{ get; set; }
 
         /// <summary>
@@ -193,7 +191,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If this parameter is specified, the whiteboard push service preferably uses the SdkAppId value in this parameter as the ID of the target TRTC application. If this parameter is left empty, the SdkAppId value in the common parameters is used.
         /// </summary>
-        [JsonProperty("TRTCAuthParam")]
+        [Newtonsoft.Json.JsonProperty("TRTCAuthParam")]
         public AuthParam TRTCAuthParam{ get; set; }
 
         /// <summary>
@@ -204,7 +202,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// `TRTCAppSceneVideoCall`: This scenario is most suitable when there are two or more people on a video call. The internal encoders and network protocols are optimized for video smoothness to reduce call latency and lagging.
         /// `TRTCAppSceneLIVE`: This scenario is most suitable when there is only one person speaking or performing for an online audience, and occasionally multiple people interact with one another through video. The internal encoders and network protocols are optimized for performance and compatibility to deliver better performance and video clarity.
         /// </summary>
-        [JsonProperty("TRTCEnterRoomMode")]
+        [Newtonsoft.Json.JsonProperty("TRTCEnterRoomMode")]
         public string TRTCEnterRoomMode{ get; set; }
 
 

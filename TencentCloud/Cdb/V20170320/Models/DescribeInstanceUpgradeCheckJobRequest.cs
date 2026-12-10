@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceUpgradeCheckJobRequest : AbstractModel
+    public class DescribeInstanceUpgradeCheckJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Target database version.
         /// Description: Available values 5.6, 5.7, 8.0. Cross-version upgrade is not supported. Downgrade is not supported after upgrade.
         /// </summary>
-        [JsonProperty("DstMysqlVersion")]
+        [Newtonsoft.Json.JsonProperty("DstMysqlVersion")]
         public string DstMysqlVersion{ get; set; }
 
 

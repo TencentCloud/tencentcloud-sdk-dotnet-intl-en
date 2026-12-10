@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordsStatusRequest : AbstractModel
+    public class ModifyRecordsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The private domain ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// The DNS record IDs.
         /// </summary>
-        [JsonProperty("RecordIds")]
+        [Newtonsoft.Json.JsonProperty("RecordIds")]
         public long?[] RecordIds{ get; set; }
 
         /// <summary>
         /// `enabled`: Enable; `disabled`: Disable.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

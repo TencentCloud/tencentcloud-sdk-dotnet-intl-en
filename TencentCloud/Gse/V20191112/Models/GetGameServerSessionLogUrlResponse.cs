@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGameServerSessionLogUrlResponse : AbstractModel
+    public class GetGameServerSessionLogUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log download URL. It should contain 1 to 1024 ASCII characters.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("PreSignedUrl")]
+        [Newtonsoft.Json.JsonProperty("PreSignedUrl")]
         public string PreSignedUrl{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

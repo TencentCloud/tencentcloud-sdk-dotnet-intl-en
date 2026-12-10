@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota limit for one batch submission request.
         /// </summary>
-        [JsonProperty("Batch")]
+        [Newtonsoft.Json.JsonProperty("Batch")]
         public long? Batch{ get; set; }
 
         /// <summary>
         /// Daily submission quota limit.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// Remaining daily submission quota.
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public long? Available{ get; set; }
 
 

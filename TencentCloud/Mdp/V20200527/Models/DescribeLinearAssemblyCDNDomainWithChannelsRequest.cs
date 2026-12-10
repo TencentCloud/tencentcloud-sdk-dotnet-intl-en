@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLinearAssemblyCDNDomainWithChannelsRequest : AbstractModel
+    public class DescribeLinearAssemblyCDNDomainWithChannelsRequest : TencentCloud.Common.AbstractModel
     {
         
 

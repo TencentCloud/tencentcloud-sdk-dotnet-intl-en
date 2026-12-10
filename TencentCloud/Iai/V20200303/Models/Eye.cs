@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Eye : AbstractModel
+    public class Eye : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether glasses are worn.
         /// The `Type` values of the `AttributeItem` include: 0: no glasses; 1: general glasses; 2: sunglasses.
         /// </summary>
-        [JsonProperty("Glass")]
+        [Newtonsoft.Json.JsonProperty("Glass")]
         public AttributeItem Glass{ get; set; }
 
         /// <summary>
         /// Whether the eyes are open.
         /// The `Type` values of the `AttributeItem` include: 0: open; 1: closed.
         /// </summary>
-        [JsonProperty("EyeOpen")]
+        [Newtonsoft.Json.JsonProperty("EyeOpen")]
         public AttributeItem EyeOpen{ get; set; }
 
         /// <summary>
         /// Whether the person has double eyelids.
         /// The `Type` values of the `AttributeItem` include: 0: no; 1: yes.
         /// </summary>
-        [JsonProperty("EyelidType")]
+        [Newtonsoft.Json.JsonProperty("EyelidType")]
         public AttributeItem EyelidType{ get; set; }
 
         /// <summary>
         /// Eye size.
         /// The `Type` values of the `AttributeItem` include: 0: small eyes; 1: general eyes; 2: big eyes.
         /// </summary>
-        [JsonProperty("EyeSize")]
+        [Newtonsoft.Json.JsonProperty("EyeSize")]
         public AttributeItem EyeSize{ get; set; }
 
 

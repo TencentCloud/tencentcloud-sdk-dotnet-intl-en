@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Action : AbstractModel
+    public class Action : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> Layer 7 origin pull timeout (HTTPUpstreamTimeout).</li>
         /// <li> HTTP response (HttpResponse).</li>
         /// </summary>
-        [JsonProperty("NormalAction")]
+        [Newtonsoft.Json.JsonProperty("NormalAction")]
         public NormalAction NormalAction{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>HTTP request header modification (RequestHeader).</li>
         /// <li> HTTP response header modification (ResponseHeader).</li>
         /// </summary>
-        [JsonProperty("RewriteAction")]
+        [Newtonsoft.Json.JsonProperty("RewriteAction")]
         public RewriteAction RewriteAction{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> Custom error page (ErrorPage);</li>
         /// <li> Status code cache TTL (StatusCodeCache).</li>
         /// </summary>
-        [JsonProperty("CodeAction")]
+        [Newtonsoft.Json.JsonProperty("CodeAction")]
         public CodeAction CodeAction{ get; set; }
 
 

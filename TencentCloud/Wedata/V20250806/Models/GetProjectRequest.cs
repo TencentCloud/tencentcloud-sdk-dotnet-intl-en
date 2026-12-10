@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetProjectRequest : AbstractModel
+    public class GetProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project id. use a project id to query. either project id or projectName is required.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

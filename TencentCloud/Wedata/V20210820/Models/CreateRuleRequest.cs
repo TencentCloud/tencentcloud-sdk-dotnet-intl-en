@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleRequest : AbstractModel
+    public class CreateRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Rule Group ID
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Data Table ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Rule Template List
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public ulong? RuleTemplateId{ get; set; }
 
         /// <summary>
         /// Rule type 1.System Template, 2.Custom Definition Template, 3.Custom Definition SQL
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Quality Dimension of Rule (1: Accuracy, 2: Uniqueness, 3: Integrity, 4: Consistency, 5: Timeliness, 6: Validity)
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// Source Field Detailed Type, int, string
         /// </summary>
-        [JsonProperty("SourceObjectDataTypeName")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataTypeName")]
         public string SourceObjectDataTypeName{ get; set; }
 
         /// <summary>
         /// Source Field Name
         /// </summary>
-        [JsonProperty("SourceObjectValue")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectValue")]
         public string SourceObjectValue{ get; set; }
 
         /// <summary>
         /// Detection Range 1.Whole Table 2.Conditional Scan
         /// </summary>
-        [JsonProperty("ConditionType")]
+        [Newtonsoft.Json.JsonProperty("ConditionType")]
         public ulong? ConditionType{ get; set; }
 
         /// <summary>
         /// Conditional Scan WHERE Condition Expression
         /// </summary>
-        [JsonProperty("ConditionExpression")]
+        [Newtonsoft.Json.JsonProperty("ConditionExpression")]
         public string ConditionExpression{ get; set; }
 
         /// <summary>
         /// Custom Definition SQL
         /// </summary>
-        [JsonProperty("CustomSql")]
+        [Newtonsoft.Json.JsonProperty("CustomSql")]
         public string CustomSql{ get; set; }
 
         /// <summary>
         /// Alert Trigger Condition
         /// </summary>
-        [JsonProperty("CompareRule")]
+        [Newtonsoft.Json.JsonProperty("CompareRule")]
         public CompareRule CompareRule{ get; set; }
 
         /// <summary>
         /// Alert Trigger Level 1.Low, 2.Medium, 3.High
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Rule Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Data Source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Database ID
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Target Database Id
         /// </summary>
-        [JsonProperty("TargetDatabaseId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseId")]
         public string TargetDatabaseId{ get; set; }
 
         /// <summary>
         /// Target Table Id
         /// </summary>
-        [JsonProperty("TargetTableId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableId")]
         public string TargetTableId{ get; set; }
 
         /// <summary>
         /// Target Filter Condition Expression
         /// </summary>
-        [JsonProperty("TargetConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("TargetConditionExpr")]
         public string TargetConditionExpr{ get; set; }
 
         /// <summary>
         /// Source Field and Target Field Association Condition ON Expression
         /// </summary>
-        [JsonProperty("RelConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("RelConditionExpr")]
         public string RelConditionExpr{ get; set; }
 
         /// <summary>
         /// Custom Definition Template SQL Expression Field Replacement Parameter
         /// </summary>
-        [JsonProperty("FieldConfig")]
+        [Newtonsoft.Json.JsonProperty("FieldConfig")]
         public RuleFieldConfig FieldConfig{ get; set; }
 
         /// <summary>
         /// Target Field Name CITY
         /// </summary>
-        [JsonProperty("TargetObjectValue")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectValue")]
         public string TargetObjectValue{ get; set; }
 
         /// <summary>
         /// Supported Execution Engine List for the Rule
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
 

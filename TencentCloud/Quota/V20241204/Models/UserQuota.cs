@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Quota.V20241204.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserQuota : AbstractModel
+    public class UserQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// uin
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Account nickname
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
         /// <summary>
         /// Quota Instance ID
         /// </summary>
-        [JsonProperty("QuotaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("QuotaInstanceId")]
         public string QuotaInstanceId{ get; set; }
 
         /// <summary>
         /// Quota ID
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public long? QuotaId{ get; set; }
 
         /// <summary>
         /// quota name
         /// </summary>
-        [JsonProperty("QuotaName")]
+        [Newtonsoft.Json.JsonProperty("QuotaName")]
         public string QuotaName{ get; set; }
 
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Quota unit
         /// </summary>
-        [JsonProperty("QuotaUnit")]
+        [Newtonsoft.Json.JsonProperty("QuotaUnit")]
         public string QuotaUnit{ get; set; }
 
         /// <summary>
         /// Quota application method, enumeration value: 1: Can apply, 2: Ticket application, 3: Cannot apply.
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public long? ApplyType{ get; set; }
 
         /// <summary>
         /// User Total Quota
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
         /// Total usage of user quota
         /// </summary>
-        [JsonProperty("TotalUsage")]
+        [Newtonsoft.Json.JsonProperty("TotalUsage")]
         public long? TotalUsage{ get; set; }
 
         /// <summary>
         /// Quota description
         /// </summary>
-        [JsonProperty("QuotaDescription")]
+        [Newtonsoft.Json.JsonProperty("QuotaDescription")]
         public string QuotaDescription{ get; set; }
 
         /// <summary>
         /// Quota Dimension Value
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QuotaDimensions")]
+        [Newtonsoft.Json.JsonProperty("QuotaDimensions")]
         public QuotaDimension[] QuotaDimensions{ get; set; }
 
         /// <summary>
         /// Status 5 Pending Approval
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

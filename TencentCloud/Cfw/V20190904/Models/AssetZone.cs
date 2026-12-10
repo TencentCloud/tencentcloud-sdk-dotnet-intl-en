@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetZone : AbstractModel
+    public class AssetZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("ZoneEng")]
+        [Newtonsoft.Json.JsonProperty("ZoneEng")]
         public string ZoneEng{ get; set; }
 
 

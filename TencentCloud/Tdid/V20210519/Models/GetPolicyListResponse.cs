@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPolicyListResponse : AbstractModel
+    public class GetPolicyListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// A list of disclosure policies.
         /// </summary>
-        [JsonProperty("PolicyDataList")]
+        [Newtonsoft.Json.JsonProperty("PolicyDataList")]
         public Policy[] PolicyDataList{ get; set; }
 
         /// <summary>
         /// The total number of records.
         /// </summary>
-        [JsonProperty("AllCount")]
+        [Newtonsoft.Json.JsonProperty("AllCount")]
         public long? AllCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

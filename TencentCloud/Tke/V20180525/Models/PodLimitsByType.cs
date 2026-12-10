@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodLimitsByType : AbstractModel
+    public class PodLimitsByType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of Pods supported by a TKE shared ENI in non-static IP address mode
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TKERouteENINonStaticIP")]
+        [Newtonsoft.Json.JsonProperty("TKERouteENINonStaticIP")]
         public long? TKERouteENINonStaticIP{ get; set; }
 
         /// <summary>
         /// The number of Pods supported by a TKE shared ENI in static IP address mode
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TKERouteENIStaticIP")]
+        [Newtonsoft.Json.JsonProperty("TKERouteENIStaticIP")]
         public long? TKERouteENIStaticIP{ get; set; }
 
         /// <summary>
         /// The number of Pods supported by TKE independent ENI mode
         /// Note: this field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TKEDirectENI")]
+        [Newtonsoft.Json.JsonProperty("TKEDirectENI")]
         public long? TKEDirectENI{ get; set; }
 
         /// <summary>
         /// Number of Pods supported by TKE relay network card mode
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TKESubENI")]
+        [Newtonsoft.Json.JsonProperty("TKESubENI")]
         public long? TKESubENI{ get; set; }
 
 

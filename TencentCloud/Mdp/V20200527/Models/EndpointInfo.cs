@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointInfo : AbstractModel
+    public class EndpointInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Endpoint URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Endpoint authentication information.
         /// </summary>
-        [JsonProperty("AuthInfo")]
+        [Newtonsoft.Json.JsonProperty("AuthInfo")]
         public EndpointAuthInfo AuthInfo{ get; set; }
 
         /// <summary>
         /// Endpoint protocol, supports `HLS`, `CMAF`, `CMAF-HLS`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Manifest name, default is main.
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// Whether to turn on the time shift function, true: on, false: off, the default is off.
         /// </summary>
-        [JsonProperty("TimeShiftEnable")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftEnable")]
         public bool? TimeShiftEnable{ get; set; }
 
         /// <summary>
         /// The number of days in the time shift window, up to 30 days. Valid when TimeShiftEnable is turned on.
         /// </summary>
-        [JsonProperty("TimeShiftDuration")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftDuration")]
         public ulong? TimeShiftDuration{ get; set; }
 
         /// <summary>
         /// Advertising insertion function switch.
         /// </summary>
-        [JsonProperty("SSAIEnable")]
+        [Newtonsoft.Json.JsonProperty("SSAIEnable")]
         public bool? SSAIEnable{ get; set; }
 
         /// <summary>
         /// Ad insertion function configuration information.
         /// </summary>
-        [JsonProperty("SSAIInfo")]
+        [Newtonsoft.Json.JsonProperty("SSAIInfo")]
         public SSAIConf SSAIInfo{ get; set; }
 
         /// <summary>
         /// The customer-defined url parameter is inserted into the subscript at the specified position of the Endpoint url. The optional range of the subscript is: [0,3].
         /// </summary>
-        [JsonProperty("CustomUrlParamIndex")]
+        [Newtonsoft.Json.JsonProperty("CustomUrlParamIndex")]
         public ulong? CustomUrlParamIndex{ get; set; }
 
         /// <summary>
         /// Customer-defined url parameters are inserted into the specified position of the Endpoint url based on the CustomUrlParamIndex.
         /// The parameters can only contain digits, letters, underscores (_), and hyphens (-), with a length of 1 to 64 chars.
         /// </summary>
-        [JsonProperty("CustomUrlParam")]
+        [Newtonsoft.Json.JsonProperty("CustomUrlParam")]
         public string CustomUrlParam{ get; set; }
 
         /// <summary>
         /// DRM switch. If it is turned on, only CMAF will take effect.
         /// </summary>
-        [JsonProperty("DRMEnabled")]
+        [Newtonsoft.Json.JsonProperty("DRMEnabled")]
         public bool? DRMEnabled{ get; set; }
 
         /// <summary>
         /// DRM configuration information.
         /// </summary>
-        [JsonProperty("DRMInfo")]
+        [Newtonsoft.Json.JsonProperty("DRMInfo")]
         public DRMInfo DRMInfo{ get; set; }
 
         /// <summary>
         /// The switch of absolute path.
         /// </summary>
-        [JsonProperty("AbsolutePathEnable")]
+        [Newtonsoft.Json.JsonProperty("AbsolutePathEnable")]
         public bool? AbsolutePathEnable{ get; set; }
 
 

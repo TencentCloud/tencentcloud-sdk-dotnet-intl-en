@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishSubscribe : AbstractModel
+    public class PublishSubscribe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pub/Sub ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Pub/Sub Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Published Instance ID
         /// </summary>
-        [JsonProperty("PublishInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceId")]
         public string PublishInstanceId{ get; set; }
 
         /// <summary>
         /// Published Instance Name
         /// </summary>
-        [JsonProperty("PublishInstanceName")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceName")]
         public string PublishInstanceName{ get; set; }
 
         /// <summary>
         /// Published Instance IP
         /// </summary>
-        [JsonProperty("PublishInstanceIp")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceIp")]
         public string PublishInstanceIp{ get; set; }
 
         /// <summary>
         /// Subscription Instance ID
         /// </summary>
-        [JsonProperty("SubscribeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceId")]
         public string SubscribeInstanceId{ get; set; }
 
         /// <summary>
         /// Subscription Instance Name
         /// </summary>
-        [JsonProperty("SubscribeInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceName")]
         public string SubscribeInstanceName{ get; set; }
 
         /// <summary>
         /// Subscription Instance IP
         /// </summary>
-        [JsonProperty("SubscribeInstanceIp")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceIp")]
         public string SubscribeInstanceIp{ get; set; }
 
         /// <summary>
         /// Publication-Subscription Relationship Collection of Database
         /// </summary>
-        [JsonProperty("DatabaseTupleSet")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTupleSet")]
         public DatabaseTupleStatus[] DatabaseTupleSet{ get; set; }
 
 

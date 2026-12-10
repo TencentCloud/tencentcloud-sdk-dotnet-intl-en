@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vm.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoModerationTaskResponse : AbstractModel
+    public class CreateVideoModerationTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is used to return the task creation result. For the specific output content, see the detailed description of the `TaskResult` data structure.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public TaskResult[] Results{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

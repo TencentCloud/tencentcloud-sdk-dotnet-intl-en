@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaMiniProgramReviewInfoItem : AbstractModel
+    public class MediaMiniProgramReviewInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID. The transcoding template ID corresponding to the video released in the mini program. 0 indicates the original video.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Video metadata.
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MediaMetaData MetaData{ get; set; }
 
         /// <summary>
         /// Video playback address for Mini Program Audio and Video review.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Pass: Succeeded.</li>
         /// <li>Rejected: failed.</li>
         /// </summary>
-        [JsonProperty("ReviewResult")]
+        [Newtonsoft.Json.JsonProperty("ReviewResult")]
         public string ReviewResult{ get; set; }
 
         /// <summary>
         /// Mini Program Audio and Video review element.
         /// </summary>
-        [JsonProperty("ReviewSummary")]
+        [Newtonsoft.Json.JsonProperty("ReviewSummary")]
         public MediaMiniProgramReviewElem[] ReviewSummary{ get; set; }
 
 

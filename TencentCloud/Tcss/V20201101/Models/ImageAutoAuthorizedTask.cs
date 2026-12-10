@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageAutoAuthorizedTask : AbstractModel
+    public class ImageAutoAuthorizedTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// Licensing method. Valid values: `AUTO` (automatic licensing); `MANUAL` (manual licensing).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Task date
         /// </summary>
-        [JsonProperty("AuthorizedDate")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedDate")]
         public string AuthorizedDate{ get; set; }
 
         /// <summary>
         /// Image source. Valid values: `LOCAL` (local image); `REGISTRY` (repository image).
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Last licensing time
         /// </summary>
-        [JsonProperty("LastAuthorizedTime")]
+        [Newtonsoft.Json.JsonProperty("LastAuthorizedTime")]
         public string LastAuthorizedTime{ get; set; }
 
         /// <summary>
         /// Number of images automatically licensed successfully
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Number of images failed to be automatically licensed
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// Error code for the last task. Valid values: `REACH_LIMIT` (reaching the upper limit on licenses); `LICENSE_INSUFFICIENT` (insufficient licenses).
         /// </summary>
-        [JsonProperty("LatestFailCode")]
+        [Newtonsoft.Json.JsonProperty("LatestFailCode")]
         public string LatestFailCode{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimingDataRecord : AbstractModel
+    public class TimingDataRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query dimension value
         /// </summary>
-        [JsonProperty("TypeKey")]
+        [Newtonsoft.Json.JsonProperty("TypeKey")]
         public string TypeKey{ get; set; }
 
         /// <summary>
         /// Detailed time series data
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TypeValue")]
+        [Newtonsoft.Json.JsonProperty("TypeValue")]
         public TimingTypeValue[] TypeValue{ get; set; }
 
 

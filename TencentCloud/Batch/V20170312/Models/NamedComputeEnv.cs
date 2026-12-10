@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamedComputeEnv : AbstractModel
+    public class NamedComputeEnv : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compute environment name
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// Number of desired compute nodes
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public long? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// Compute environment description
         /// </summary>
-        [JsonProperty("EnvDescription")]
+        [Newtonsoft.Json.JsonProperty("EnvDescription")]
         public string EnvDescription{ get; set; }
 
         /// <summary>
         /// Compute environment management type
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// Compute environment's specific parameters
         /// </summary>
-        [JsonProperty("EnvData")]
+        [Newtonsoft.Json.JsonProperty("EnvData")]
         public EnvData EnvData{ get; set; }
 
         /// <summary>
         /// Data disk mounting option
         /// </summary>
-        [JsonProperty("MountDataDisks")]
+        [Newtonsoft.Json.JsonProperty("MountDataDisks")]
         public MountDataDisk[] MountDataDisks{ get; set; }
 
         /// <summary>
         /// Authorization information
         /// </summary>
-        [JsonProperty("Authentications")]
+        [Newtonsoft.Json.JsonProperty("Authentications")]
         public Authentication[] Authentications{ get; set; }
 
         /// <summary>
         /// Input mapping information
         /// </summary>
-        [JsonProperty("InputMappings")]
+        [Newtonsoft.Json.JsonProperty("InputMappings")]
         public InputMapping[] InputMappings{ get; set; }
 
         /// <summary>
         /// Agent running mode; applicable for Windows
         /// </summary>
-        [JsonProperty("AgentRunningMode")]
+        [Newtonsoft.Json.JsonProperty("AgentRunningMode")]
         public AgentRunningMode AgentRunningMode{ get; set; }
 
         /// <summary>
         /// Notification information
         /// </summary>
-        [JsonProperty("Notifications")]
+        [Newtonsoft.Json.JsonProperty("Notifications")]
         public Notification[] Notifications{ get; set; }
 
         /// <summary>
         /// Policy for inactive nodes. Default: `RECREATE`, which means that instance resources will be re-created periodically for compute nodes where instance creation fails or is abnormally returned.
         /// </summary>
-        [JsonProperty("ActionIfComputeNodeInactive")]
+        [Newtonsoft.Json.JsonProperty("ActionIfComputeNodeInactive")]
         public string ActionIfComputeNodeInactive{ get; set; }
 
         /// <summary>
         /// When the instances are failed to be created or returned because of exceptions, the related compute node will retry to create instances periodically. This parameter specifies the maximum retry attempts. The max value is 100 and the default value is `7`.
         /// </summary>
-        [JsonProperty("ResourceMaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("ResourceMaxRetryCount")]
         public long? ResourceMaxRetryCount{ get; set; }
 
         /// <summary>
         /// List of tags to bind with a compute environment. Each compute environment can have up to 10 tags.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Batch.V20170312.Models
         /// Values: `TDMQ_CMQ`
         /// `TDMQ_CMQ`: Tencent Cloud TDMQ_CMQ.
         /// </summary>
-        [JsonProperty("NotificationTarget")]
+        [Newtonsoft.Json.JsonProperty("NotificationTarget")]
         public string NotificationTarget{ get; set; }
 
 

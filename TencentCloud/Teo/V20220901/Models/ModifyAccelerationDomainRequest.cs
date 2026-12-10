@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccelerationDomainRequest : AbstractModel
+    public class ModifyAccelerationDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID of the acceleration domain name.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Acceleration domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Origin server information.
         /// </summary>
-        [JsonProperty("OriginInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginInfo")]
         public OriginInfo OriginInfo{ get; set; }
 
         /// <summary>
@@ -49,19 +47,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>HTTPS: Origin-pull over HTTPS protocol.</li>
         /// <li>Leave blank to retain the original configuration.</li>
         /// </summary>
-        [JsonProperty("OriginProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginProtocol")]
         public string OriginProtocol{ get; set; }
 
         /// <summary>
         /// HTTP origin-pull port. Value range: 1–65535. This parameter is valid only when OriginProtocol is FOLLOW or HTTP. If not specified, the original configuration is retained.
         /// </summary>
-        [JsonProperty("HttpOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpOriginPort")]
         public ulong? HttpOriginPort{ get; set; }
 
         /// <summary>
         /// HTTPS origin-pull port. Value range: 1-65535. This parameter is valid only when OriginProtocol is FOLLOW or HTTPS. If not specified, the original configuration is retained.
         /// </summary>
-        [JsonProperty("HttpsOriginPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsOriginPort")]
         public ulong? HttpsOriginPort{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>off: Disabled.</li>
         /// <li>Leave blank to retain the original configuration.</li>
         /// </summary>
-        [JsonProperty("IPv6Status")]
+        [Newtonsoft.Json.JsonProperty("IPv6Status")]
         public string IPv6Status{ get; set; }
 
 

@@ -17,159 +17,157 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDCDBInstanceRequest : AbstractModel
+    public class CreateDCDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZs to deploy shard nodes. You can specify up to two AZs. When the shard specification is 1-source-2-replica, two of the nodes are deployed in the first AZ.
         /// The current purchasable AZ needs be pulled through `DescribeDCDBSaleInfo` API.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Validity period in months
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Shard memory size in GB, which can be obtained 
         ///  by querying the instance specification through `DescribeShardSpec` API.
         /// </summary>
-        [JsonProperty("ShardMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardMemory")]
         public long? ShardMemory{ get; set; }
 
         /// <summary>
         /// Shard storage size in GB, which can be obtained
         ///  by querying the instance specification through `DescribeShardSpec` API.
         /// </summary>
-        [JsonProperty("ShardStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardStorage")]
         public long? ShardStorage{ get; set; }
 
         /// <summary>
         /// Number of nodes in a single shard, which can be obtained
         ///  by querying the instance specification through `DescribeShardSpec` API.
         /// </summary>
-        [JsonProperty("ShardNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeCount")]
         public long? ShardNodeCount{ get; set; }
 
         /// <summary>
         /// The number of shards in the instance. Value range: 2-8. You can increase up to 64 shards by upgrading your instance.
         /// </summary>
-        [JsonProperty("ShardCount")]
+        [Newtonsoft.Json.JsonProperty("ShardCount")]
         public long? ShardCount{ get; set; }
 
         /// <summary>
         /// The number of instances to be purchased
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Project ID, which can be obtained through the `DescribeProjects` API. If this parameter is not passed in, the instance will be associated with the default project.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// VPC ID. If this parameter is left empty or not passed in, the instance will be created on the classic network.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID, which is required when `VpcId` is specified.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Database engine version. Valid values: `5.7`, `8.0`, `10.0`, `10.1`.
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// Whether to automatically use vouchers. This option is disabled by default.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// Voucher ID list. Currently, you can specify only one voucher.
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// Security group ID
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Custom name of the instance
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Whether IPv6 is supported. Valid values: `0` (unsupported), `1` (supported).
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// Array of tag key-value pairs
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// List of parameters. Valid values: `character_set_server` (character set; required); `lower_case_table_names` (table name case sensitivity; required; `0`: case-sensitive; `1`: case-insensitive); `innodb_page_size` (InnoDB data page size; default size: 16 KB); `sync_mode` (sync mode; `0`: async; `1`: strong sync; `2`: downgradable strong sync; default value: `2`).
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public DBParamValue[] InitParams{ get; set; }
 
         /// <summary>
         /// DCN source region
         /// </summary>
-        [JsonProperty("DcnRegion")]
+        [Newtonsoft.Json.JsonProperty("DcnRegion")]
         public string DcnRegion{ get; set; }
 
         /// <summary>
         /// DCN source instance ID
         /// </summary>
-        [JsonProperty("DcnInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DcnInstanceId")]
         public string DcnInstanceId{ get; set; }
 
         /// <summary>
         /// Renewal mode. Valid values: `0` (manual renewal, which is the default mode), `1` (auto-renewal), `2` (manual renewal, which is specified by users).  If no renewal is required, set it to `0`.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Security group IDs in array. This parameter is compatible with the old parameter `SecurityGroupId`.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DcnSyncMode")]
+        [Newtonsoft.Json.JsonProperty("DcnSyncMode")]
         public long? DcnSyncMode{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

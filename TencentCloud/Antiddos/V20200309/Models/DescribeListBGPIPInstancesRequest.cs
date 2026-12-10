@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListBGPIPInstancesRequest : AbstractModel
+    public class DescribeListBGPIPInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Starting offset of the page. Value: (number of pages – 1) * items per page.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of items per page. The default value is 20 when `Limit = 0`. The maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// IP filter
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID filter. For example, you can filter the Anti-DDoS Advanced instance ID by `bgpip-00000001`.
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
         /// <summary>
@@ -57,73 +55,73 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `99`: third-party line
         /// ]
         /// </summary>
-        [JsonProperty("FilterLine")]
+        [Newtonsoft.Json.JsonProperty("FilterLine")]
         public ulong? FilterLine{ get; set; }
 
         /// <summary>
         /// Region filter. For example, `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public string FilterRegion{ get; set; }
 
         /// <summary>
         /// Name filter
         /// </summary>
-        [JsonProperty("FilterName")]
+        [Newtonsoft.Json.JsonProperty("FilterName")]
         public string FilterName{ get; set; }
 
         /// <summary>
         /// Whether to obtain only Anti-DDoS EIP instances. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("FilterEipType")]
+        [Newtonsoft.Json.JsonProperty("FilterEipType")]
         public long? FilterEipType{ get; set; }
 
         /// <summary>
         /// Anti-DDoS Advanced instance binding status filter. Valid values: `BINDING`, `BIND`, `UNBINDING`, `UNBIND`. This filter is only valid when `FilterEipType = 1`.
         /// </summary>
-        [JsonProperty("FilterEipEipAddressStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterEipEipAddressStatus")]
         public string[] FilterEipEipAddressStatus{ get; set; }
 
         /// <summary>
         /// Whether to obtain only Anti-DDoS instances with Sec-MCA enabled. Valid values: `1` (only obtain Anti-DDoS instances with Sec-MCA enabled) and `0` (obtain other Anti-DDoS instances).
         /// </summary>
-        [JsonProperty("FilterDamDDoSStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterDamDDoSStatus")]
         public long? FilterDamDDoSStatus{ get; set; }
 
         /// <summary>
         /// Filters by the status of bound resources. Values: `idle` (normal), `attacking` (being attacked), `blocking` (being blocked), `trial` (in trial)
         /// </summary>
-        [JsonProperty("FilterStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterStatus")]
         public string FilterStatus{ get; set; }
 
         /// <summary>
         /// Filters by the instance CNAME
         /// </summary>
-        [JsonProperty("FilterCname")]
+        [Newtonsoft.Json.JsonProperty("FilterCname")]
         public string FilterCname{ get; set; }
 
         /// <summary>
         /// Filters by the instance ID
         /// </summary>
-        [JsonProperty("FilterInstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceIdList")]
         public string[] FilterInstanceIdList{ get; set; }
 
         /// <summary>
         /// Searches by tag
         /// </summary>
-        [JsonProperty("FilterTag")]
+        [Newtonsoft.Json.JsonProperty("FilterTag")]
         public TagFilter FilterTag{ get; set; }
 
         /// <summary>
         /// Filters by package type.
         /// </summary>
-        [JsonProperty("FilterPackType")]
+        [Newtonsoft.Json.JsonProperty("FilterPackType")]
         public string[] FilterPackType{ get; set; }
 
         /// <summary>
         /// Filters out Convoy instances
         /// </summary>
-        [JsonProperty("FilterConvoy")]
+        [Newtonsoft.Json.JsonProperty("FilterConvoy")]
         public ulong? FilterConvoy{ get; set; }
 
 

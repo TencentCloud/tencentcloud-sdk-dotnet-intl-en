@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceNodeDetailInfo : AbstractModel
+    public class ServiceNodeDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Process node IP address.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Process type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public long? NodeType{ get; set; }
 
         /// <summary>
         /// Process name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Service component status.
         /// </summary>
-        [JsonProperty("ServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceStatus")]
         public long? ServiceStatus{ get; set; }
 
         /// <summary>
         /// Process monitoring status.
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public long? MonitorStatus{ get; set; }
 
         /// <summary>
         /// Service component status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Process port information.
         /// </summary>
-        [JsonProperty("PortsInfo")]
+        [Newtonsoft.Json.JsonProperty("PortsInfo")]
         public string PortsInfo{ get; set; }
 
         /// <summary>
         /// Latest restart time.
         /// </summary>
-        [JsonProperty("LastRestartTime")]
+        [Newtonsoft.Json.JsonProperty("LastRestartTime")]
         public string LastRestartTime{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
         /// <summary>
         /// Configuration group ID.
         /// </summary>
-        [JsonProperty("ConfGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupId")]
         public long? ConfGroupId{ get; set; }
 
         /// <summary>
         /// Configuration group name.
         /// </summary>
-        [JsonProperty("ConfGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupName")]
         public string ConfGroupName{ get; set; }
 
         /// <summary>
         /// Whether the node needs to be restarted.
         /// </summary>
-        [JsonProperty("ConfStatus")]
+        [Newtonsoft.Json.JsonProperty("ConfStatus")]
         public long? ConfStatus{ get; set; }
 
         /// <summary>
         /// Process detection information.
         /// </summary>
-        [JsonProperty("ServiceDetectionInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceDetectionInfo")]
         public ServiceProcessFunctionInfo[] ServiceDetectionInfo{ get; set; }
 
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeFlagFilter")]
+        [Newtonsoft.Json.JsonProperty("NodeFlagFilter")]
         public string NodeFlagFilter{ get; set; }
 
         /// <summary>
         /// Process health status.
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public HealthStatus HealthStatus{ get; set; }
 
         /// <summary>
         /// Whether the role supports monitoring.
         /// </summary>
-        [JsonProperty("IsSupportRoleMonitor")]
+        [Newtonsoft.Json.JsonProperty("IsSupportRoleMonitor")]
         public bool? IsSupportRoleMonitor{ get; set; }
 
         /// <summary>
         /// Suspension policy.
         /// </summary>
-        [JsonProperty("StopPolicies")]
+        [Newtonsoft.Json.JsonProperty("StopPolicies")]
         public RestartPolicy[] StopPolicies{ get; set; }
 
         /// <summary>
         /// Strong validation of the API in a test environment. This strong validation does not exist on the current network, but it does exist in the data returned by the emrcc API. If it is not applied, an error will be reported.
         /// </summary>
-        [JsonProperty("HAState")]
+        [Newtonsoft.Json.JsonProperty("HAState")]
         public string HAState{ get; set; }
 
         /// <summary>
         /// NameService name.
         /// </summary>
-        [JsonProperty("NameService")]
+        [Newtonsoft.Json.JsonProperty("NameService")]
         public string NameService{ get; set; }
 
         /// <summary>
         /// Whether the federation is supported.
         /// </summary>
-        [JsonProperty("IsFederation")]
+        [Newtonsoft.Json.JsonProperty("IsFederation")]
         public bool? IsFederation{ get; set; }
 
         /// <summary>
         /// Whether the DataNode is in the maintenance status.
         /// </summary>
-        [JsonProperty("DataNodeMaintenanceState")]
+        [Newtonsoft.Json.JsonProperty("DataNodeMaintenanceState")]
         public long? DataNodeMaintenanceState{ get; set; }
 
 

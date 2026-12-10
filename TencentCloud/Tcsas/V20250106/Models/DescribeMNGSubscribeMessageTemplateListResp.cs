@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGSubscribeMessageTemplateListResp : AbstractModel
+    public class DescribeMNGSubscribeMessageTemplateListResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total count.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Subscription message template data.</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public DescribeMNGSubscribeMessageTemplateInfoResp[] DataList{ get; set; }
 
 

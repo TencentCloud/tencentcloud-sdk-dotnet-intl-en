@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirusWhiteListRuleInfo : AbstractModel
+    public class VirusWhiteListRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Allowlist ID.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>MD5 allowlist content.</p>
         /// </summary>
-        [JsonProperty("Md5List")]
+        [Newtonsoft.Json.JsonProperty("Md5List")]
         public string[] Md5List{ get; set; }
 
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>Scope.</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Number of images.</p>
         /// </summary>
-        [JsonProperty("ImageCount")]
+        [Newtonsoft.Json.JsonProperty("ImageCount")]
         public ulong? ImageCount{ get; set; }
 
         /// <summary>
         /// <p>MD5 count.</p>
         /// </summary>
-        [JsonProperty("Md5Count")]
+        [Newtonsoft.Json.JsonProperty("Md5Count")]
         public ulong? Md5Count{ get; set; }
 
         /// <summary>
         /// <p>Mark.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Insertion time.</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

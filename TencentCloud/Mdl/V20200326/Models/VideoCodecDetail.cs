@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoCodecDetail : AbstractModel
+    public class VideoCodecDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Three image quality levels for H264, options include: BASELINE, HIGH, MAIN. The default option is MAIN.
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
         /// Decoding performance of the profile. Options include 1, 1.1, 1.2, 1.3, 2, 2.1, 2.2, 2.3, 3, 3.1, 3.2, 4, 4.1, 4.2, 5, 5.1, AUTO. The default option is AUTO.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Encoding/decoding includes entropy encoding and lossless encoding. Options include CABAC and CAVLC. The default option is CABAC.
         /// </summary>
-        [JsonProperty("EntropyEncoding")]
+        [Newtonsoft.Json.JsonProperty("EntropyEncoding")]
         public string EntropyEncoding{ get; set; }
 
         /// <summary>
         /// Mode, options include: AUTO, HIGH, HIGHER, LOW, MAX, MEDIUM, OFF. Default option: AUTO.
         /// </summary>
-        [JsonProperty("AdaptiveQuantization")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveQuantization")]
         public string AdaptiveQuantization{ get; set; }
 
         /// <summary>
         /// Analyze subsequent coding frames in advance. Options include HIGH, LOW, and MEDIUM. Default option is MEDIUM.
         /// </summary>
-        [JsonProperty("LookAheadRateControl")]
+        [Newtonsoft.Json.JsonProperty("LookAheadRateControl")]
         public string LookAheadRateControl{ get; set; }
 
 

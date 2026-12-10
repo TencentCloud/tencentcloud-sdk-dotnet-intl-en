@@ -17,105 +17,103 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostAnalyzeFilter : AbstractModel
+    public class CostAnalyzeFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Contains product code</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BusinessIn")]
+        [Newtonsoft.Json.JsonProperty("BusinessIn")]
         public string[] BusinessIn{ get; set; }
 
         /// <summary>
         /// <p>Contains sub-product code</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProductIn")]
+        [Newtonsoft.Json.JsonProperty("ProductIn")]
         public string[] ProductIn{ get; set; }
 
         /// <summary>
         /// <p>Contains region id</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionIn")]
+        [Newtonsoft.Json.JsonProperty("RegionIn")]
         public string[] RegionIn{ get; set; }
 
         /// <summary>
         /// <p>Contains transaction type</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActionTypeIn")]
+        [Newtonsoft.Json.JsonProperty("ActionTypeIn")]
         public string[] ActionTypeIn{ get; set; }
 
         /// <summary>
         /// <p>Includes payment mode</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayModeIn")]
+        [Newtonsoft.Json.JsonProperty("PayModeIn")]
         public string[] PayModeIn{ get; set; }
 
         /// <summary>
         /// <p>Include project name</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectIn")]
+        [Newtonsoft.Json.JsonProperty("ProjectIn")]
         public string[] ProjectIn{ get; set; }
 
         /// <summary>
         /// <p>Contains payer uin</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayerUinIn")]
+        [Newtonsoft.Json.JsonProperty("PayerUinIn")]
         public string[] PayerUinIn{ get; set; }
 
         /// <summary>
         /// <p>Tag key.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// <p>Tag value list</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagIn")]
+        [Newtonsoft.Json.JsonProperty("TagIn")]
         public string[] TagIn{ get; set; }
 
         /// <summary>
         /// <p>Contains availability zones</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneIn")]
+        [Newtonsoft.Json.JsonProperty("ZoneIn")]
         public string[] ZoneIn{ get; set; }
 
         /// <summary>
         /// <p>Owner uin</p>
         /// </summary>
-        [JsonProperty("OwnerUinIn")]
+        [Newtonsoft.Json.JsonProperty("OwnerUinIn")]
         public string[] OwnerUinIn{ get; set; }
 
         /// <summary>
         /// <p>Component type info</p>
         /// </summary>
-        [JsonProperty("ComponentIn")]
+        [Newtonsoft.Json.JsonProperty("ComponentIn")]
         public string[] ComponentIn{ get; set; }
 
         /// <summary>
         /// <p>Component name</p>
         /// </summary>
-        [JsonProperty("ItemIn")]
+        [Newtonsoft.Json.JsonProperty("ItemIn")]
         public string[] ItemIn{ get; set; }
 
         /// <summary>
         /// <p>Resource id information</p>
         /// </summary>
-        [JsonProperty("ResourceIn")]
+        [Newtonsoft.Json.JsonProperty("ResourceIn")]
         public string[] ResourceIn{ get; set; }
 
 

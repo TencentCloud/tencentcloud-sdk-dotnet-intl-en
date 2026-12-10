@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApmPrometheusRuleRequest : AbstractModel
+    public class CreateApmPrometheusRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric match rule name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Applications where the rule takes effect. input an empty string for all applications.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Match type: 0 - precision match, 1 - prefix match, 2 - suffix match.
         /// </summary>
-        [JsonProperty("MetricMatchType")]
+        [Newtonsoft.Json.JsonProperty("MetricMatchType")]
         public long? MetricMatchType{ get; set; }
 
         /// <summary>
         /// Specifies the rule for customer-defined metric names with cache hit.
         /// </summary>
-        [JsonProperty("MetricNameRule")]
+        [Newtonsoft.Json.JsonProperty("MetricNameRule")]
         public string MetricNameRule{ get; set; }
 
         /// <summary>
         /// Business system ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

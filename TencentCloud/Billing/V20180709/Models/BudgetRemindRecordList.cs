@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetRemindRecordList : AbstractModel
+    public class BudgetRemindRecordList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Optimize COUNT SQL automatically if encounter unresolved jSqlParser case, set the parameter to false
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OptimizeCountSql")]
+        [Newtonsoft.Json.JsonProperty("OptimizeCountSql")]
         public bool? OptimizeCountSql{ get; set; }
 
         /// <summary>
         /// Pagination
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public ulong? Pages{ get; set; }
 
         /// <summary>
         /// Sorting field information. When allowing frontend input, be aware of SQL injection issue. Use SqlInjectionUtils.check(...) to check the text.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Orders")]
+        [Newtonsoft.Json.JsonProperty("Orders")]
         public OrderDto[] Orders{ get; set; }
 
         /// <summary>
         /// The statementId for a custom count query in xml can also be set without specifying it. Just add _mpCount after the pagination statementId. For example, for the pagination selectPageById, set the count query statementId to selectPageById_mpCount. The SQL execution can then be found by default.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CountId")]
+        [Newtonsoft.Json.JsonProperty("CountId")]
         public string CountId{ get; set; }
 
         /// <summary>
         /// Pagination size.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// total amount
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// Number of items per page limit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxLimit")]
+        [Newtonsoft.Json.JsonProperty("MaxLimit")]
         public string MaxLimit{ get; set; }
 
         /// <summary>
         /// Querying the data list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Records")]
+        [Newtonsoft.Json.JsonProperty("Records")]
         public BudgetRemindRecords[] Records{ get; set; }
 
         /// <summary>
         /// Current Page
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Current")]
+        [Newtonsoft.Json.JsonProperty("Current")]
         public ulong? Current{ get; set; }
 
         /// <summary>
         /// Whether to perform a count query. If you only want to query the list and do not query the total record count, set the parameter to false.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SearchCount")]
+        [Newtonsoft.Json.JsonProperty("SearchCount")]
         public bool? SearchCount{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteboxKeyInfo : AbstractModel
+    public class WhiteboxKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Globally unique white-box key ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Unique alias that makes a key more recognizable and understandable. This parameter cannot be empty, can contain 1 to 60 letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public ulong? CreatorUin{ get; set; }
 
         /// <summary>
         /// Key description information
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Key creation time in Unix timestamp
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// White-box key status. Valid values: Enabled, Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creator
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
         /// <summary>
         /// Key algorithm type
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// Base64-encoded white-box encryption key
         /// </summary>
-        [JsonProperty("EncryptKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptKey")]
         public string EncryptKey{ get; set; }
 
         /// <summary>
         /// Base64-encoded white-box decryption key
         /// </summary>
-        [JsonProperty("DecryptKey")]
+        [Newtonsoft.Json.JsonProperty("DecryptKey")]
         public string DecryptKey{ get; set; }
 
         /// <summary>
         /// Resource ID in the format of `creatorUin/$creatorUin/$keyId`
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Specifies whether there is a device fingerprint bound to the current key.
         /// </summary>
-        [JsonProperty("DeviceFingerprintBind")]
+        [Newtonsoft.Json.JsonProperty("DeviceFingerprintBind")]
         public bool? DeviceFingerprintBind{ get; set; }
 
 

@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceIds : AbstractModel
+    public class ResourceIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VPCId")]
+        [Newtonsoft.Json.JsonProperty("VPCId")]
         public string VPCId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Security group ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// TDSQL-C for MySQL database ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TDSQLCId")]
+        [Newtonsoft.Json.JsonProperty("TDSQLCId")]
         public string TDSQLCId{ get; set; }
 
         /// <summary>
         ///  CFS ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CFSId")]
+        [Newtonsoft.Json.JsonProperty("CFSId")]
         public string CFSId{ get; set; }
 
         /// <summary>
@@ -67,21 +65,21 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - TP: high-performance Turbo
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CFSStorageType")]
+        [Newtonsoft.Json.JsonProperty("CFSStorageType")]
         public string CFSStorageType{ get; set; }
 
         /// <summary>
         ///  Cloud Virtual Machine ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CVMId")]
+        [Newtonsoft.Json.JsonProperty("CVMId")]
         public string CVMId{ get; set; }
 
         /// <summary>
         /// Elastic container cluster ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EKSId")]
+        [Newtonsoft.Json.JsonProperty("EKSId")]
         public string EKSId{ get; set; }
 
 

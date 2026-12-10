@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealServer : AbstractModel
+    public class RealServer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server IP or domain name
         /// </summary>
-        [JsonProperty("RealServerIP")]
+        [Newtonsoft.Json.JsonProperty("RealServerIP")]
         public string RealServerIP{ get; set; }
 
         /// <summary>
         /// Origin server ID
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// Origin server name
         /// </summary>
-        [JsonProperty("RealServerName")]
+        [Newtonsoft.Json.JsonProperty("RealServerName")]
         public string RealServerName{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Indicates whether the origin server IP or domain name is in the blocklist. Valid values: `0` (no) and `1` (yes).
         /// </summary>
-        [JsonProperty("InBanBlacklist")]
+        [Newtonsoft.Json.JsonProperty("InBanBlacklist")]
         public long? InBanBlacklist{ get; set; }
 
 

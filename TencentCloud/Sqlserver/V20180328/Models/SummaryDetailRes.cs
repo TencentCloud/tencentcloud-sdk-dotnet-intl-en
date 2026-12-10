@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryDetailRes : AbstractModel
+    public class SummaryDetailRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region Identifier
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
@@ -43,79 +41,79 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// 9: Instance Scaling
         /// 10: Instance Migrating
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Backup Space
         /// </summary>
-        [JsonProperty("ActualUsedSpace")]
+        [Newtonsoft.Json.JsonProperty("ActualUsedSpace")]
         public ulong? ActualUsedSpace{ get; set; }
 
         /// <summary>
         /// Data Backup Space
         /// </summary>
-        [JsonProperty("DataBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSpace")]
         public ulong? DataBackupSpace{ get; set; }
 
         /// <summary>
         /// Data Backup Total File Count
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public ulong? DataBackupCount{ get; set; }
 
         /// <summary>
         /// Log Backup Space
         /// </summary>
-        [JsonProperty("LogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSpace")]
         public ulong? LogBackupSpace{ get; set; }
 
         /// <summary>
         /// Log Backup Total File Count
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// Automatic Backup Space
         /// </summary>
-        [JsonProperty("AutoBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSpace")]
         public ulong? AutoBackupSpace{ get; set; }
 
         /// <summary>
         /// Automatic Backup Total File Count
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public ulong? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// Manual Backup Space
         /// </summary>
-        [JsonProperty("ManualBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSpace")]
         public ulong? ManualBackupSpace{ get; set; }
 
         /// <summary>
         /// Manual Backup Total File Count
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public ulong? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// Instance Region Code
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

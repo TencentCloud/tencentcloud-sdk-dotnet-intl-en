@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostLoginList : AbstractModel
+    public class HostLoginList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Host IP address
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Source IP
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 1: normal log-in; 2: cross-region log-in; 5: allowlisted; 14: processed; 15: ignored
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Country/Region ID
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public ulong? Country{ get; set; }
 
         /// <summary>
         /// City ID
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public ulong? City{ get; set; }
 
         /// <summary>
         /// Province id
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public ulong? Province{ get; set; }
 
         /// <summary>
         /// Log-in time
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public string LoginTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Whether hit the exception of cross-region log-in: 1 means hit the exception, 0 means not hit
         /// </summary>
-        [JsonProperty("IsRiskArea")]
+        [Newtonsoft.Json.JsonProperty("IsRiskArea")]
         public ulong? IsRiskArea{ get; set; }
 
         /// <summary>
         /// Whether hit the exception of abnormal user: 1: yes; 0: no
         /// </summary>
-        [JsonProperty("IsRiskUser")]
+        [Newtonsoft.Json.JsonProperty("IsRiskUser")]
         public ulong? IsRiskUser{ get; set; }
 
         /// <summary>
         /// Whether hit the exception of abnormal time: 1: yes; 0: no
         /// </summary>
-        [JsonProperty("IsRiskTime")]
+        [Newtonsoft.Json.JsonProperty("IsRiskTime")]
         public ulong? IsRiskTime{ get; set; }
 
         /// <summary>
         /// Whether hit the exception of abnormal IP: 1: yes; 0: no
         /// </summary>
-        [JsonProperty("IsRiskSrcIp")]
+        [Newtonsoft.Json.JsonProperty("IsRiskSrcIp")]
         public ulong? IsRiskSrcIp{ get; set; }
 
         /// <summary>
@@ -125,19 +123,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 0: high risk
         /// 1: Suspicious
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
         /// Location name
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
@@ -145,25 +143,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// ABROAD - IP outside Chinese mainland
         /// XTI - Threat Intelligence
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Request destination port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// ip analysis
         /// </summary>
-        [JsonProperty("IPAnalyse")]
+        [Newtonsoft.Json.JsonProperty("IPAnalyse")]
         public IPAnalyse IPAnalyse{ get; set; }
 
 

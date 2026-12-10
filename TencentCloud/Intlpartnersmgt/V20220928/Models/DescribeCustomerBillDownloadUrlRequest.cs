@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerBillDownloadUrlRequest : AbstractModel
+    public class DescribeCustomerBillDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The month to which the bill belongs, formatted as yyyy-mm; the earliest month available for query is june, 2022. current month's billing data may be inaccurate; please download the current month's bill after it is generated at 1:00 on the 5th of the next month.
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Bill type. valid values: [billResource, billDetail, billResourcePack, billDetailPack]. `billResource`: resource bill; `billDetail`: detailed bill; `billResourcePack`: resource bill package; `billDetailPack`: detailed bill package.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// Customer type. valid values: [Customer, Reseller, ResellerCustomer]. `Customer`: direct customer; `Reseller`: secondary reseller; `ResellerCustomer`: reseller's customers
         /// </summary>
-        [JsonProperty("CustomerUinType")]
+        [Newtonsoft.Json.JsonProperty("CustomerUinType")]
         public string CustomerUinType{ get; set; }
 
         /// <summary>
         /// Language. valid values: [zh_cn, en]. default is `en` (english).
         /// </summary>
-        [JsonProperty("FileLanguage")]
+        [Newtonsoft.Json.JsonProperty("FileLanguage")]
         public string FileLanguage{ get; set; }
 
         /// <summary>
         /// Customer uin. when downloading the bill package (FileType is billResourcePack or billDetailPack), CustomerUin is not passed
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public long? CustomerUin{ get; set; }
 
 

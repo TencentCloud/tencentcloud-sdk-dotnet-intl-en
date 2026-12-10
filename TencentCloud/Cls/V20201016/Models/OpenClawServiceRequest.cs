@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenClawServiceRequest : AbstractModel
+    public class OpenClawServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag type</p><p>Enumeration value:</p><ul><li>OpenClaw: OpenClaw type</li><li>ClawPro: ClawPro type</li></ul>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>Whether to create a trace topic, default to false</p><p>Enumeration value:</p><ul><li>true: Creates a trace topic</li><li>false: Does not create a trace topic</li></ul>
         /// </summary>
-        [JsonProperty("EnableTrace")]
+        [Newtonsoft.Json.JsonProperty("EnableTrace")]
         public bool? EnableTrace{ get; set; }
 
 

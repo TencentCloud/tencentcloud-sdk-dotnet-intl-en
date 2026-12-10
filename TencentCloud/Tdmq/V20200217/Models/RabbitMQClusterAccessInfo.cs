@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterAccessInfo : AbstractModel
+    public class RabbitMQClusterAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Cluster public network access address</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Public network access URL of the cluster Web console</p>
         /// </summary>
-        [JsonProperty("WebConsoleEndpoint")]
+        [Newtonsoft.Json.JsonProperty("WebConsoleEndpoint")]
         public string WebConsoleEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Cluster Web console login username</p>
         /// </summary>
-        [JsonProperty("WebConsoleUsername")]
+        [Newtonsoft.Json.JsonProperty("WebConsoleUsername")]
         public string WebConsoleUsername{ get; set; }
 
         /// <summary>
         /// <p>Cluster Web console login password</p>
         /// </summary>
-        [JsonProperty("WebConsolePassword")]
+        [Newtonsoft.Json.JsonProperty("WebConsolePassword")]
         public string WebConsolePassword{ get; set; }
 
         /// <summary>
         /// <p>Abandoned</p>
         /// </summary>
-        [JsonProperty("PublicAccessEndpointStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEndpointStatus")]
         public bool? PublicAccessEndpointStatus{ get; set; }
 
         /// <summary>
         /// <p>Deprecated</p>
         /// </summary>
-        [JsonProperty("PublicControlConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicControlConsoleSwitchStatus")]
         public bool? PublicControlConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>Abandoned</p>
         /// </summary>
-        [JsonProperty("VpcControlConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcControlConsoleSwitchStatus")]
         public bool? VpcControlConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>VPC access URL of the Web console</p>
         /// </summary>
-        [JsonProperty("VpcWebConsoleEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcWebConsoleEndpoint")]
         public string VpcWebConsoleEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Status of the public network access switch in the Web console</p><p>Enumeration value:</p><ul><li>OFF: Closed</li><li>ON: ON</li><li>CREATING: CREATING</li><li>DELETING: DELETING</li><li>CREATE_FAILURE: Creation failed</li><li>DELETE_FAILURE: Deletion failed</li></ul>
         /// </summary>
-        [JsonProperty("PublicWebConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicWebConsoleSwitchStatus")]
         public string PublicWebConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>Web console VPC access switch status</p><p>Enumeration values:</p><ul><li>OFF: Closed</li><li>ON: Enabled</li><li>CREATING: Creating</li><li>DELETING: Deleting</li><li>CREATE_FAILURE: Creation failed</li><li>DELETE_FAILURE: Deletion failed</li></ul>
         /// </summary>
-        [JsonProperty("VpcWebConsoleSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("VpcWebConsoleSwitchStatus")]
         public string VpcWebConsoleSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>Public network access point switch state</p><p>Enumeration value:</p><ul><li>OFF: Closed</li><li>ON: Enabled</li><li>CREATING: Creating</li><li>DELETING: Deleting</li><li>CREATE_FAILURE: Creation failure</li><li>DELETE_FAILURE: Deletion failure</li></ul>
         /// </summary>
-        [JsonProperty("PublicDataStreamStatus")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamStatus")]
         public string PublicDataStreamStatus{ get; set; }
 
         /// <summary>
         /// <p>Prometheus info</p>
         /// </summary>
-        [JsonProperty("PrometheusEndpointInfo")]
+        [Newtonsoft.Json.JsonProperty("PrometheusEndpointInfo")]
         public PrometheusEndpointInfo PrometheusEndpointInfo{ get; set; }
 
         /// <summary>
         /// <p>public domain name access point</p>
         /// </summary>
-        [JsonProperty("WebConsoleDomainEndpoint")]
+        [Newtonsoft.Json.JsonProperty("WebConsoleDomainEndpoint")]
         public string WebConsoleDomainEndpoint{ get; set; }
 
         /// <summary>
         /// <p>VPC information used by the control plane</p>
         /// </summary>
-        [JsonProperty("ControlPlaneEndpointInfo")]
+        [Newtonsoft.Json.JsonProperty("ControlPlaneEndpointInfo")]
         public VpcEndpointInfo ControlPlaneEndpointInfo{ get; set; }
 
         /// <summary>
         /// <p>TLS encrypted data stream public network access point</p>
         /// </summary>
-        [JsonProperty("PublicTlsAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicTlsAccessEndpoint")]
         public string PublicTlsAccessEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Whether to reuse the public IP address</p>
         /// </summary>
-        [JsonProperty("PublicIpReused")]
+        [Newtonsoft.Json.JsonProperty("PublicIpReused")]
         public bool? PublicIpReused{ get; set; }
 
         /// <summary>
         /// <p>Error information of public network access operations for the Web console</p>
         /// </summary>
-        [JsonProperty("PublicWebConsoleErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("PublicWebConsoleErrorMessage")]
         public string PublicWebConsoleErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>Error information of VPC access operations in the Web console</p>
         /// </summary>
-        [JsonProperty("VpcWebConsoleErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("VpcWebConsoleErrorMessage")]
         public string VpcWebConsoleErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>Error information of public network access point operations</p>
         /// </summary>
-        [JsonProperty("PublicDataStreamErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("PublicDataStreamErrorMessage")]
         public string PublicDataStreamErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>Public network Stream access point</p>
         /// </summary>
-        [JsonProperty("PublicStreamAccessEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicStreamAccessEndpoint")]
         public string PublicStreamAccessEndpoint{ get; set; }
 
 

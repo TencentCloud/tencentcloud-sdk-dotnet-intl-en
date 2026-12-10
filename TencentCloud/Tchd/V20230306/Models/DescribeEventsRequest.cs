@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tchd.V20230306.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventsRequest : AbstractModel
+    public class DescribeEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// event occurrence date
         /// </summary>
-        [JsonProperty("EventDate")]
+        [Newtonsoft.Json.JsonProperty("EventDate")]
         public string EventDate{ get; set; }
 
         /// <summary>
         /// Query by Product ID(s). Product ID examples: cvm, lb, cdb, cdn, crs.
         /// </summary>
-        [JsonProperty("ProductIds")]
+        [Newtonsoft.Json.JsonProperty("ProductIds")]
         public string[] ProductIds{ get; set; }
 
         /// <summary>
         ///  1. Query by Region ID(s). Region ID examples: ap-guangzhou, ap-shanghai, ap-singapore.
         /// 2. The region ID for non-region-specific products should be set to non-regional.
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string[] RegionIds{ get; set; }
 
 

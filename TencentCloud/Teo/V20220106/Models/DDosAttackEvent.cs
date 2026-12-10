@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosAttackEvent : AbstractModel
+    public class DDosAttackEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS policy group ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Attack type (corresponding to interaction event name)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// Attack status
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackStatus")]
+        [Newtonsoft.Json.JsonProperty("AttackStatus")]
         public long? AttackStatus{ get; set; }
 
         /// <summary>
         /// Maximum attack bandwidth
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackMaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("AttackMaxBandWidth")]
         public long? AttackMaxBandWidth{ get; set; }
 
         /// <summary>
         /// Peak attack packet rate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackPacketMaxRate")]
+        [Newtonsoft.Json.JsonProperty("AttackPacketMaxRate")]
         public long? AttackPacketMaxRate{ get; set; }
 
         /// <summary>
         /// Attack start time in seconds
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackStartTime")]
+        [Newtonsoft.Json.JsonProperty("AttackStartTime")]
         public long? AttackStartTime{ get; set; }
 
         /// <summary>
         /// Attack end time in seconds
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttackEndTime")]
+        [Newtonsoft.Json.JsonProperty("AttackEndTime")]
         public long? AttackEndTime{ get; set; }
 
         /// <summary>
         /// Event ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Site ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
 

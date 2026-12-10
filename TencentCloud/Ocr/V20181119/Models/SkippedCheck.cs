@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkippedCheck : AbstractModel
+    public class SkippedCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Detection item name</p>
         /// </summary>
-        [JsonProperty("Check")]
+        [Newtonsoft.Json.JsonProperty("Check")]
         public string Check{ get; set; }
 
         /// <summary>
         /// <p>Skip reason: NotSupported (this card type does not support this detection item) / NotApplicable (prerequisite not met, for example, consistency check requires a back image)</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

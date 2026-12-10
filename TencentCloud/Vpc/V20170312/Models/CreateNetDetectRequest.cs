@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNetDetectRequest : AbstractModel
+    public class CreateNetDetectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of a VPC instance, such as `vpc-12345678`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The ID of a subnet instance, such as subnet-12345678.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// The name of a network detection instance. The maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("NetDetectName")]
+        [Newtonsoft.Json.JsonProperty("NetDetectName")]
         public string NetDetectName{ get; set; }
 
         /// <summary>
         /// The array of detection destination IPv4 addresses, which contains at most two IP addresses.
         /// </summary>
-        [JsonProperty("DetectDestinationIp")]
+        [Newtonsoft.Json.JsonProperty("DetectDestinationIp")]
         public string[] DetectDestinationIp{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// `CCN`: CCN instance;
         /// `NONEXTHOP`: No next hop.
         /// </summary>
-        [JsonProperty("NextHopType")]
+        [Newtonsoft.Json.JsonProperty("NextHopType")]
         public string NextHopType{ get; set; }
 
         /// <summary>
@@ -71,13 +69,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// `NextHopType` = `CCN`: CCN instance ID, such as `ccn-12345678`.
         /// `NextHopType` = `NONEXTHOP`: No next hop.
         /// </summary>
-        [JsonProperty("NextHopDestination")]
+        [Newtonsoft.Json.JsonProperty("NextHopDestination")]
         public string NextHopDestination{ get; set; }
 
         /// <summary>
         /// Network detection description.
         /// </summary>
-        [JsonProperty("NetDetectDescription")]
+        [Newtonsoft.Json.JsonProperty("NetDetectDescription")]
         public string NetDetectDescription{ get; set; }
 
 

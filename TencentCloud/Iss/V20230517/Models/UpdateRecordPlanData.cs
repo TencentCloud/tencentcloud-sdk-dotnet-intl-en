@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordPlanData : AbstractModel
+    public class UpdateRecordPlanData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud migration plan name, supporting only Chinese, English, digits, _, -, with a length not exceeding 32 characters. The plan name must be globally unique and cannot be empty or duplicated. This field is not required if the name is not modified.
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Cloud template ID. This field is not required if the template ID is not modified.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Usage plan description. It can contain only Chinese characters, English letters, digits, underscores (_), and hyphens (-), with a length not exceeding 128 characters. This field is not required if you do not modify the description.
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// Stream type. default: The stream type is not specified, and the default push type of the device is used. main: main stream. sub: substream. Other: custom based on the device capability set. The length cannot exceed 32 bytes.
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public string StreamType{ get; set; }
 
         /// <summary>
         /// Lifecycle, file lifecycle settings, the time when cold and hot storage of files is managed. This field is not required if lifecycle is not modified.
         /// </summary>
-        [JsonProperty("LifeCycle")]
+        [Newtonsoft.Json.JsonProperty("LifeCycle")]
         public LifeCycleData LifeCycle{ get; set; }
 
         /// <summary>
         /// Device channels to be added. Json array. This field is not required when no channels are added. The total number of channels added at once cannot exceed 5,000, including the number of channels under the organization directory.
         /// </summary>
-        [JsonProperty("Add")]
+        [Newtonsoft.Json.JsonProperty("Add")]
         public ChannelInfo[] Add{ get; set; }
 
         /// <summary>
         /// Device channels to delete. Json array. The content is the IDs of the device channels to delete. This field is not required if no device channel is deleted.
         /// </summary>
-        [JsonProperty("Del")]
+        [Newtonsoft.Json.JsonProperty("Del")]
         public string[] Del{ get; set; }
 
         /// <summary>
         /// Organizational directory ID. Add all device channels under the organizational directory. Json array. Can be empty. And the total number of channels is no more than 5,000 (including the number of channels added in the Add field).
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string[] OrganizationId{ get; set; }
 
         /// <summary>
         /// Video recording supplement mode (0: not enabled, 1: enabled)
         /// </summary>
-        [JsonProperty("RepairMode")]
+        [Newtonsoft.Json.JsonProperty("RepairMode")]
         public long? RepairMode{ get; set; }
 
 

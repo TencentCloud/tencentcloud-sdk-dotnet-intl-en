@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyAllocation : AbstractModel
+    public class ProxyAllocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Proxy node region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// AZ of proxy node region
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Proxy instance allocation
         /// </summary>
-        [JsonProperty("ProxyInstance")]
+        [Newtonsoft.Json.JsonProperty("ProxyInstance")]
         public ProxyInst[] ProxyInstance{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLifecycleDataTaskRequest : AbstractModel
+    public class CreateLifecycleDataTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique file system ID.</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle task type. archive: archiving; restore: preheating; release: data release; metaload: metadata loading.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Task name.</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Path or file to be archived. Only one path is supported and it cannot be empty.</p>
         /// </summary>
-        [JsonProperty("TaskPath")]
+        [Newtonsoft.Json.JsonProperty("TaskPath")]
         public string TaskPath{ get; set; }
 
         /// <summary>
         /// <p>Data flow ID. It can be queried through DescribeDataFlow.</p>
         /// </summary>
-        [JsonProperty("DataFlowId")]
+        [Newtonsoft.Json.JsonProperty("DataFlowId")]
         public string DataFlowId{ get; set; }
 
         /// <summary>
         /// <p>Whether to overwrite a file in CFSTurbo if it has the same name as a file in the external storage. true: overwrite; false: do not overwrite (and hot storage data will not be released). If this parameter is left empty, the default value is false.</p>
         /// </summary>
-        [JsonProperty("IsOverwrite")]
+        [Newtonsoft.Json.JsonProperty("IsOverwrite")]
         public bool? IsOverwrite{ get; set; }
 
         /// <summary>
         /// <p>Path of the data manifest file. Each line in the manifest file is the full path of a file to be processed. All paths (including the manifest file path and the paths of files to be processed in each line of the manifest file) must start with /cfs and point to existing files in the CFS file system. Specify either this parameter or TaskPath.<br>Example:</p><ul><li>If the CFS root directory / is mounted and the manifest file is located at lists/archive_list.txt under the mount path, set this parameter to /cfs/lists/archive_list.txt.</li><li>If the CFS subdirectory /subdir is mounted and the manifest file is located at lists/archive_list.txt under the mount path, set this parameter to /cfs/subdir/lists/archive_list.txt.</li></ul>
         /// </summary>
-        [JsonProperty("ListPath")]
+        [Newtonsoft.Json.JsonProperty("ListPath")]
         public string ListPath{ get; set; }
 
 

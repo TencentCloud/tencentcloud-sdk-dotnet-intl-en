@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteFunctionRequest : AbstractModel
+    public class ExecuteFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backend interface name invoked.
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// API parameter, coordinate with the backend for the specific parameter format when calling.
         /// </summary>
-        [JsonProperty("FunctionArg")]
+        [Newtonsoft.Json.JsonProperty("FunctionArg")]
         public string FunctionArg{ get; set; }
 
 

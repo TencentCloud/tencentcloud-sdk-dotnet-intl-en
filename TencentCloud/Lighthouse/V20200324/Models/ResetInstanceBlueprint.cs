@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstanceBlueprint : AbstractModel
+    public class ResetInstanceBlueprint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image details
         /// </summary>
-        [JsonProperty("BlueprintInfo")]
+        [Newtonsoft.Json.JsonProperty("BlueprintInfo")]
         public Blueprint BlueprintInfo{ get; set; }
 
         /// <summary>
         /// Whether the image can be reset as the target image
         /// </summary>
-        [JsonProperty("IsResettable")]
+        [Newtonsoft.Json.JsonProperty("IsResettable")]
         public bool? IsResettable{ get; set; }
 
         /// <summary>
         /// Non-Resettable flag. If the image is resettable, it will be ""
         /// </summary>
-        [JsonProperty("NonResettableMessage")]
+        [Newtonsoft.Json.JsonProperty("NonResettableMessage")]
         public string NonResettableMessage{ get; set; }
 
 

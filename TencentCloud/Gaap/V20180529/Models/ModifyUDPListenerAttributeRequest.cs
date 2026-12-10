@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUDPListenerAttributeRequest : AbstractModel
+    public class ModifyUDPListenerAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Connection group ID; Either `ProxyId` or `GroupId` must be set, but you cannot set both.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Connection ID; Either `ProxyId` or `GroupId` must be set, but you cannot set both.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// Listener name
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// The strategy used by the listener to access the origin server. Values: `rr` (round-robin), `wrr` (weighted round-robin), `lc` (the least-connections strategy), `lrtt` (the least-response-time strategy).
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// Time interval of origin server health check (unit: seconds). Value range: [5, 300].
         /// </summary>
-        [JsonProperty("DelayLoop")]
+        [Newtonsoft.Json.JsonProperty("DelayLoop")]
         public ulong? DelayLoop{ get; set; }
 
         /// <summary>
         /// Response timeout of origin server health check (unit: seconds). Value range: [2, 60]. The timeout value shall be less than the time interval for health check DelayLoop.
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// Healthy threshold. The number of consecutive successful health checks required before considering an origin server healthy. Value range: 1 - 10.
         /// </summary>
-        [JsonProperty("HealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthyThreshold")]
         public ulong? HealthyThreshold{ get; set; }
 
         /// <summary>
         /// Unhealthy threshold. The number of consecutive failed health checks required before considering an origin server unhealthy. Value range: 1 - 10.
         /// </summary>
-        [JsonProperty("UnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyThreshold")]
         public ulong? UnhealthyThreshold{ get; set; }
 
         /// <summary>
         /// Whether to enable the primary/secondary origin server mode for failover. Values: `1` (enabled); `0` (disabled). It’s not available if the origin type is `DOMAIN`.
         /// </summary>
-        [JsonProperty("FailoverSwitch")]
+        [Newtonsoft.Json.JsonProperty("FailoverSwitch")]
         public long? FailoverSwitch{ get; set; }
 
         /// <summary>
         /// Whether the health check is enabled for the origin server. Values: `1` (enabled); `0` (disabled).
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
         /// The health check type. Values: `PORT` (port); `PING` (ping).
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// The health probe port.
         /// </summary>
-        [JsonProperty("CheckPort")]
+        [Newtonsoft.Json.JsonProperty("CheckPort")]
         public long? CheckPort{ get; set; }
 
         /// <summary>
         /// The UDP message type. Values: `TEXT` (text). This parameter is used only when `CheckType = PORT`.
         /// </summary>
-        [JsonProperty("ContextType")]
+        [Newtonsoft.Json.JsonProperty("ContextType")]
         public string ContextType{ get; set; }
 
         /// <summary>
         /// The UDP message sent by the health probe port. This parameter is used only when `CheckType = PORT`.
         /// </summary>
-        [JsonProperty("SendContext")]
+        [Newtonsoft.Json.JsonProperty("SendContext")]
         public string SendContext{ get; set; }
 
         /// <summary>
         /// The UDP message received by the health probe port. This parameter is used only when `CheckType = PORT`.
         /// </summary>
-        [JsonProperty("RecvContext")]
+        [Newtonsoft.Json.JsonProperty("RecvContext")]
         public string RecvContext{ get; set; }
 
 

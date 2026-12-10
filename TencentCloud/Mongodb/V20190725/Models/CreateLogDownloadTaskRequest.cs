@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLogDownloadTaskRequest : AbstractModel
+    public class CreateLogDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeNames")]
+        [Newtonsoft.Json.JsonProperty("NodeNames")]
         public string[] NodeNames{ get; set; }
 
         /// <summary>
         /// Log category.
         /// </summary>
-        [JsonProperty("LogComponents")]
+        [Newtonsoft.Json.JsonProperty("LogComponents")]
         public string[] LogComponents{ get; set; }
 
         /// <summary>
         /// Log level.
         /// </summary>
-        [JsonProperty("LogLevels")]
+        [Newtonsoft.Json.JsonProperty("LogLevels")]
         public string[] LogLevels{ get; set; }
 
         /// <summary>
         /// Log ID.
         /// </summary>
-        [JsonProperty("LogIds")]
+        [Newtonsoft.Json.JsonProperty("LogIds")]
         public string[] LogIds{ get; set; }
 
         /// <summary>
         /// Log connection information.
         /// </summary>
-        [JsonProperty("LogConnections")]
+        [Newtonsoft.Json.JsonProperty("LogConnections")]
         public string[] LogConnections{ get; set; }
 
         /// <summary>
         /// Filtering fields for log details.
         /// </summary>
-        [JsonProperty("LogDetailParams")]
+        [Newtonsoft.Json.JsonProperty("LogDetailParams")]
         public string[] LogDetailParams{ get; set; }
 
 

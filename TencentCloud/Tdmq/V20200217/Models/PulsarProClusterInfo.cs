@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PulsarProClusterInfo : AbstractModel
+    public class PulsarProClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Cluster status. Valid values: `0` (Creating), `1` (Normal), `2` (Isolated).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Cluster version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Node distribution
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NodeDistribution")]
+        [Newtonsoft.Json.JsonProperty("NodeDistribution")]
         public InstanceNodeDistribution[] NodeDistribution{ get; set; }
 
         /// <summary>
         /// Max storage capacity in MB
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// Whether the route can be modified
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CanEditRoute")]
+        [Newtonsoft.Json.JsonProperty("CanEditRoute")]
         public bool? CanEditRoute{ get; set; }
 
         /// <summary>
         /// Specifies different billing specifications for pro edition and small-scale professional edition: PULSAR.P1 fixed storage and PULSAR.P2 elastic storage.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BillingLabelVersion")]
+        [Newtonsoft.Json.JsonProperty("BillingLabelVersion")]
         public string BillingLabelVersion{ get; set; }
 
         /// <summary>
         /// Instance expiration timestamp, accurate to the millisecond level.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
@@ -99,26 +97,26 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// true indicates enabled. false indicates disabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoCreateTopicStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateTopicStatus")]
         public bool? AutoCreateTopicStatus{ get; set; }
 
         /// <summary>
         /// Specifies the default number of partitions for automatic topic creation. valid values: 0 if not enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultPartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("DefaultPartitionNumber")]
         public long? DefaultPartitionNumber{ get; set; }
 
         /// <summary>
         /// User-Defined tenant alias. if there is no, reuse the professional cluster ID.
         /// </summary>
-        [JsonProperty("Tenant")]
+        [Newtonsoft.Json.JsonProperty("Tenant")]
         public string Tenant{ get; set; }
 
         /// <summary>
         /// Deletion protection switch flag.
         /// </summary>
-        [JsonProperty("DeleteProtection")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtection")]
         public long? DeleteProtection{ get; set; }
 
 

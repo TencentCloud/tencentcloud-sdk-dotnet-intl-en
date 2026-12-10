@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServiceTemplateGroupAttributeRequest : AbstractModel
+    public class ModifyServiceTemplateGroupAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The protocol port template group instance ID, such as `ppmg-ei8hfd9a`.
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupId")]
         public string ServiceTemplateGroupId{ get; set; }
 
         /// <summary>
         /// Protocol port template group name.
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupName")]
         public string ServiceTemplateGroupName{ get; set; }
 
         /// <summary>
         /// Instance ID of the protocol port template, such as `ppm-4dw6agho`.
         /// </summary>
-        [JsonProperty("ServiceTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateIds")]
         public string[] ServiceTemplateIds{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutTimerScalingPolicyRequest : AbstractModel
+    public class PutTimerScalingPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration of the scheduled scaling policy
         /// </summary>
-        [JsonProperty("TimerScalingPolicy")]
+        [Newtonsoft.Json.JsonProperty("TimerScalingPolicy")]
         public TimerScalingPolicy TimerScalingPolicy{ get; set; }
 
 

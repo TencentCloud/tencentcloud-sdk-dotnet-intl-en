@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageSummaryDistribution : AbstractModel
+    public class StorageSummaryDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data item.
         /// </summary>
-        [JsonProperty("MetricItem")]
+        [Newtonsoft.Json.JsonProperty("MetricItem")]
         public string MetricItem{ get; set; }
 
         /// <summary>
         /// Data item description.
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Sampling value.
         /// </summary>
-        [JsonProperty("Dps")]
+        [Newtonsoft.Json.JsonProperty("Dps")]
         public Dps[] Dps{ get; set; }
 
 

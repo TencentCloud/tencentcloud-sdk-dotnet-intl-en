@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySyncRateLimitRequest : AbstractModel
+    public class ModifySyncRateLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Migration task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Number of full export threads for sync task. Value range: 1-16.
         /// </summary>
-        [JsonProperty("DumpThread")]
+        [Newtonsoft.Json.JsonProperty("DumpThread")]
         public long? DumpThread{ get; set; }
 
         /// <summary>
         /// The full export Rps for sync task. The value needs to be greater than 0.
         /// </summary>
-        [JsonProperty("DumpRps")]
+        [Newtonsoft.Json.JsonProperty("DumpRps")]
         public long? DumpRps{ get; set; }
 
         /// <summary>
         /// Number of full import threads for sync task. Value range: 1-16.
         /// </summary>
-        [JsonProperty("LoadThread")]
+        [Newtonsoft.Json.JsonProperty("LoadThread")]
         public long? LoadThread{ get; set; }
 
         /// <summary>
         /// Number of incremental import threads for sync task. Value range: 1-128.
         /// </summary>
-        [JsonProperty("SinkerThread")]
+        [Newtonsoft.Json.JsonProperty("SinkerThread")]
         public long? SinkerThread{ get; set; }
 
         /// <summary>
         /// The full import Rps for sync task.
         /// </summary>
-        [JsonProperty("LoadRps")]
+        [Newtonsoft.Json.JsonProperty("LoadRps")]
         public long? LoadRps{ get; set; }
 
 

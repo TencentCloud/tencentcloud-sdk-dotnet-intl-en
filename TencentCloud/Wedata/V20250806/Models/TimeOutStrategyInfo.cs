@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeOutStrategyInfo : AbstractModel
+    public class TimeOutStrategyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Cycle-Incomplete Timeout - The task was expected to complete within its scheduled cycle but did not.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
@@ -45,39 +43,39 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 2: Average value (calculated automatically)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Timeout Specified Value (hours) - The timeout threshold in hours. Default is 1.
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public ulong? Hour{ get; set; }
 
         /// <summary>
         /// Timeout Specified Value (minutes) - The timeout threshold in minutes. Default is 1.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// The time zone configuration corresponding to the timeout, such as UTC+7, defaults to UTC+8.
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// Seconds (for Spark Streaming policy).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Second")]
+        [Newtonsoft.Json.JsonProperty("Second")]
         public long? Second{ get; set; }
 
         /// <summary>
         /// Count (for Spark Streaming retry count limit policy, ruleType=10).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Times")]
+        [Newtonsoft.Json.JsonProperty("Times")]
         public long? Times{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// After an Alarm is triggered, pause detection during this period to avoid an Alarm storm.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmTriggerFrequency")]
+        [Newtonsoft.Json.JsonProperty("AlarmTriggerFrequency")]
         public long? AlarmTriggerFrequency{ get; set; }
 
 

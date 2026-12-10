@@ -17,24 +17,22 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshSettings : AbstractModel
+    public class RefreshSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rolling update settings. This parameter group must be configured if the RefreshMode parameter starts with ROLLING_UPDATE(e.g., ROLLING_UPDATE_RESET).
         /// </summary>
-        [JsonProperty("RollingUpdateSettings")]
+        [Newtonsoft.Json.JsonProperty("RollingUpdateSettings")]
         public RollingUpdateSettings RollingUpdateSettings{ get; set; }
 
         /// <summary>
         /// Whether to enable the backend service health check for the instance. Default value: FALSE. 
         /// This parameter is valid only for the scaling group bound to CLB. After this feature is enabled, if the instance fails the check after refresh, the port weight of the CLB will be always 0, and it will be marked as a refresh failure. Valid values: <li>TRUE: enable;</li> <li>FALSE: disable.</li>
         /// </summary>
-        [JsonProperty("CheckInstanceTargetHealth")]
+        [Newtonsoft.Json.JsonProperty("CheckInstanceTargetHealth")]
         public bool? CheckInstanceTargetHealth{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.As.V20180419.Models
         /// Value range: [60,7200]. Default value: 1800 seconds. 
         /// This parameter takes effect only when the CheckInstanceTargetHealth parameter is enabled.  If an instance health check times out, the instance will be marked as a refresh failure.
         /// </summary>
-        [JsonProperty("CheckInstanceTargetHealthTimeout")]
+        [Newtonsoft.Json.JsonProperty("CheckInstanceTargetHealthTimeout")]
         public ulong? CheckInstanceTargetHealthTimeout{ get; set; }
 
 

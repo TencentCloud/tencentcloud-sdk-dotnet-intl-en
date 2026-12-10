@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeResourceAdvanceParams : AbstractModel
+    public class ComputeResourceAdvanceParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Node Label array.</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public TkeLabel[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Node taint.</p>
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// <p>Base64-encoded user script, which is executed before node initialization.</p>
         /// </summary>
-        [JsonProperty("PreStartUserScript")]
+        [Newtonsoft.Json.JsonProperty("PreStartUserScript")]
         public string PreStartUserScript{ get; set; }
 
         /// <summary>
         /// <p>Base64-encoded user script, which is executed after the Kubernetes component starts. You need to guarantee the script reentrancy and retry logic. The script and generated log files can be viewed in the /data/ccs_userscript/ directory on the node.</p>
         /// </summary>
-        [JsonProperty("UserScript")]
+        [Newtonsoft.Json.JsonProperty("UserScript")]
         public string UserScript{ get; set; }
 
         /// <summary>
         /// <p>Node group ID.</p>
         /// </summary>
-        [JsonProperty("TkeClusterNodePool")]
+        [Newtonsoft.Json.JsonProperty("TkeClusterNodePool")]
         public string TkeClusterNodePool{ get; set; }
 
         /// <summary>
         /// <p>Mode of joining a node pool.</p><p>Enumeration values:</p><ul><li>Inherit: inherits the configuration from the node pool.</li><li>OnlyJoin: joins the node pool only without inheriting the configuration.</li></ul><p>Default value: Inherit.</p>
         /// </summary>
-        [JsonProperty("NodePoolJoinMode")]
+        [Newtonsoft.Json.JsonProperty("NodePoolJoinMode")]
         public string NodePoolJoinMode{ get; set; }
 
 

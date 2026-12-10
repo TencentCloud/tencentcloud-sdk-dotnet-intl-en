@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerSet : AbstractModel
+    public class ListenerSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global acceleration instance ID.
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// Listener ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Listener name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Listener description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Port range.
         /// </summary>
-        [JsonProperty("PortRanges")]
+        [Newtonsoft.Json.JsonProperty("PortRanges")]
         public PortRanges PortRanges{ get; set; }
 
         /// <summary>
         /// Whether to enable layer-7 access to source IP mode.
         /// </summary>
-        [JsonProperty("XForwardedForRealIp")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForRealIp")]
         public bool? XForwardedForRealIp{ get; set; }
 
         /// <summary>
         /// Enable session persistence.
         /// </summary>
-        [JsonProperty("ClientAffinity")]
+        [Newtonsoft.Json.JsonProperty("ClientAffinity")]
         public string ClientAffinity{ get; set; }
 
         /// <summary>
         /// Session persistence time.
         /// </summary>
-        [JsonProperty("ClientAffinityTime")]
+        [Newtonsoft.Json.JsonProperty("ClientAffinityTime")]
         public ulong? ClientAffinityTime{ get; set; }
 
         /// <summary>
         /// SSL decryption method.
         /// </summary>
-        [JsonProperty("CertificationType")]
+        [Newtonsoft.Json.JsonProperty("CertificationType")]
         public string CertificationType{ get; set; }
 
         /// <summary>
         /// Server certificate.
         /// </summary>
-        [JsonProperty("ServerCertificates")]
+        [Newtonsoft.Json.JsonProperty("ServerCertificates")]
         public string[] ServerCertificates{ get; set; }
 
         /// <summary>
         /// Client certificate.
         /// </summary>
-        [JsonProperty("ClientCaCertificates")]
+        [Newtonsoft.Json.JsonProperty("ClientCaCertificates")]
         public string[] ClientCaCertificates{ get; set; }
 
         /// <summary>
         /// TLS password suite package.
         /// </summary>
-        [JsonProperty("CipherPolicyId")]
+        [Newtonsoft.Json.JsonProperty("CipherPolicyId")]
         public string CipherPolicyId{ get; set; }
 
         /// <summary>
         /// HTTP version.
         /// </summary>
-        [JsonProperty("HttpVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpVersion")]
         public string HttpVersion{ get; set; }
 
         /// <summary>
         /// Request timeout.
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Listener routing type.
         /// </summary>
-        [JsonProperty("ListenerType")]
+        [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
         /// Listener status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Number of terminal node groups belonging to the listener.
         /// </summary>
-        [JsonProperty("EndpointGroupCounts")]
+        [Newtonsoft.Json.JsonProperty("EndpointGroupCounts")]
         public ulong? EndpointGroupCounts{ get; set; }
 
         /// <summary>
         /// Method for obtaining the source IP at Layer 4.
         /// </summary>
-        [JsonProperty("GetRealIpType")]
+        [Newtonsoft.Json.JsonProperty("GetRealIpType")]
         public string GetRealIpType{ get; set; }
 
         /// <summary>
         /// Connection timeout.
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
 

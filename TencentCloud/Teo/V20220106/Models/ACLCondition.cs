@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ACLCondition : AbstractModel
+    public class ACLCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field to match
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string MatchFrom{ get; set; }
 
         /// <summary>
         /// String to match
         /// </summary>
-        [JsonProperty("MatchParam")]
+        [Newtonsoft.Json.JsonProperty("MatchParam")]
         public string MatchParam{ get; set; }
 
         /// <summary>
         /// Relation between the field and content
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Content to match
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
 

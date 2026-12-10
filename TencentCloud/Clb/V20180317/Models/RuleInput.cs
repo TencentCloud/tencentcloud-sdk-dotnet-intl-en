@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInput : AbstractModel
+    public class RuleInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding rule path. Length: 1-200.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// The domain name associated with the forwarding rule. It can contain 1-80 characters. Only one domain name can be entered. If you need to enter multiple domain names, use `Domains`.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Session persistence duration, in seconds. 0 indicates that session persistence is disabled, and a value ranging from 30 to 86400 indicates that session persistence is enabled.
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// Health check information. For more information, please see [Health Check](https://intl.cloud.tencent.com/document/product/214/6097?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public HealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// Certificate information. `Certificate` and `MultiCertInfo` cannot be specified at the same time. 
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public CertificateInput Certificate{ get; set; }
 
         /// <summary>
         /// Request forwarding method of the rule. Value range: WRR, LEAST_CONN, IP_HASH
         /// They represent weighted round robin, least connections, and IP hash, respectively. Default value: WRR.
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding protocol between cloud load balancer and backend service. currently supports HTTP/HTTPS/GRPC/GRPCS/TRPC. TRPC is not yet available. default HTTP.
         /// </summary>
-        [JsonProperty("ForwardType")]
+        [Newtonsoft.Json.JsonProperty("ForwardType")]
         public string ForwardType{ get; set; }
 
         /// <summary>
         /// Whether to set this domain name as the default domain name. Note: Only one default domain name can be set under one listener.
         /// </summary>
-        [JsonProperty("DefaultServer")]
+        [Newtonsoft.Json.JsonProperty("DefaultServer")]
         public bool? DefaultServer{ get; set; }
 
         /// <summary>
         /// Whether to enable HTTP/2. Note: HTTP/2 can be enabled only for HTTPS domain names.
         /// </summary>
-        [JsonProperty("Http2")]
+        [Newtonsoft.Json.JsonProperty("Http2")]
         public bool? Http2{ get; set; }
 
         /// <summary>
         /// Target real server type. NODE: binding a general node; TARGETGROUP: binding a target group.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// TRPC callee server route, which is required when `ForwardType` is "TRPC". This is now only for internal usage.
         /// </summary>
-        [JsonProperty("TrpcCallee")]
+        [Newtonsoft.Json.JsonProperty("TrpcCallee")]
         public string TrpcCallee{ get; set; }
 
         /// <summary>
         /// TRPC calling service API, which is required when `ForwardType` is "TRPC". This is now only for internal usage.
         /// </summary>
-        [JsonProperty("TrpcFunc")]
+        [Newtonsoft.Json.JsonProperty("TrpcFunc")]
         public string TrpcFunc{ get; set; }
 
         /// <summary>
         /// Whether to enable QUIC. Note: QUIC can be enabled only for HTTPS domain names
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public bool? Quic{ get; set; }
 
         /// <summary>
         /// The domain name associated with the forwarding rule. Each contain 1-80 characters. If you only need to enter one domain name, use `Domain` instead.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Certificate information. You can specify multiple server-side certificates with different algorithm types. `Certificate` and `MultiCertInfo` cannot be specified at the same time. 
         /// </summary>
-        [JsonProperty("MultiCertInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiCertInfo")]
         public MultiCertInfo MultiCertInfo{ get; set; }
 
         /// <summary>
         /// Specifies the custom cookie name.
         /// </summary>
-        [JsonProperty("CookieName")]
+        [Newtonsoft.Json.JsonProperty("CookieName")]
         public string CookieName{ get; set; }
 
 

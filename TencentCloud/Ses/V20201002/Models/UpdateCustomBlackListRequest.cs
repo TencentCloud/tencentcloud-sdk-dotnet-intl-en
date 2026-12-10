@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCustomBlackListRequest : AbstractModel
+    public class UpdateCustomBlackListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Blocklist id that needs to change.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// After modification email address.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Expiration time. if left empty, it indicates permanent validity.
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
 

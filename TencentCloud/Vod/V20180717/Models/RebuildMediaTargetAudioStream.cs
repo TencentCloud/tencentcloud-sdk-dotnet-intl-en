@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebuildMediaTargetAudioStream : AbstractModel
+    public class RebuildMediaTargetAudioStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -41,14 +39,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// When the outer parameter Container is hls, valid values are:
         /// <li>libfdk_aac.</li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Bitrate of the audio stream. Value range: 0 and [26, 256]. Unit: kbps.
         /// When the value is 0, VOD sets the bitrate automatically.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// Unit: Hz.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// When the media encapsulation format is audio (flac, ogg, mp3, and m4a), the number of channels cannot be set to stereo.
         /// Default value: 2.
         /// </summary>
-        [JsonProperty("AudioChannel")]
+        [Newtonsoft.Json.JsonProperty("AudioChannel")]
         public long? AudioChannel{ get; set; }
 
 

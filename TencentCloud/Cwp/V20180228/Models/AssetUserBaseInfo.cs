@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetUserBaseInfo : AbstractModel
+    public class AssetUserBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host private IP address
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Host public IP address
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Operating System Information
         /// </summary>
-        [JsonProperty("OsInfo")]
+        [Newtonsoft.Json.JsonProperty("OsInfo")]
         public string OsInfo{ get; set; }
 
         /// <summary>
         /// Host UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Account UID
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// Account GID
         /// </summary>
-        [JsonProperty("Gid")]
+        [Newtonsoft.Json.JsonProperty("Gid")]
         public string Gid{ get; set; }
 
         /// <summary>
         /// Account status. 0: disabled; 1: enabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Whether there is root permission. 0: no; 1: yes; 999: null (Linux only)
         /// </summary>
-        [JsonProperty("IsRoot")]
+        [Newtonsoft.Json.JsonProperty("IsRoot")]
         public ulong? IsRoot{ get; set; }
 
         /// <summary>
         /// Log-in method. 0: log-in not allowed; 1: only key-based log-in allowed; 2: only password-based log-in allowed; 3: both key-based log-in and password-based log-in allowed; 999: null (Linux only)
         /// </summary>
-        [JsonProperty("LoginType")]
+        [Newtonsoft.Json.JsonProperty("LoginType")]
         public ulong? LoginType{ get; set; }
 
         /// <summary>
         /// Last log-in time
         /// </summary>
-        [JsonProperty("LastLoginTime")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTime")]
         public string LastLoginTime{ get; set; }
 
         /// <summary>
         /// Account name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Host business group ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Account type. 0: guest user; 1: standard user; 2: administrator user; 999: null (for Windows only).
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public ulong? UserType{ get; set; }
 
         /// <summary>
         /// Whether it is a domain account: 0: no; 1: yes; 2: no; 999: null (for Windows only).
         /// </summary>
-        [JsonProperty("IsDomain")]
+        [Newtonsoft.Json.JsonProperty("IsDomain")]
         public ulong? IsDomain{ get; set; }
 
         /// <summary>
         /// Whether there is sudo permissions: 1: yes; 0: No; 999: null (Linux only)
         /// </summary>
-        [JsonProperty("IsSudo")]
+        [Newtonsoft.Json.JsonProperty("IsSudo")]
         public ulong? IsSudo{ get; set; }
 
         /// <summary>
         /// Whether ssh log-in allowed. 1: yes; 0: no; 999: null (Linux only)
         /// </summary>
-        [JsonProperty("IsSshLogin")]
+        [Newtonsoft.Json.JsonProperty("IsSshLogin")]
         public ulong? IsSshLogin{ get; set; }
 
         /// <summary>
         /// Home directory
         /// </summary>
-        [JsonProperty("HomePath")]
+        [Newtonsoft.Json.JsonProperty("HomePath")]
         public string HomePath{ get; set; }
 
         /// <summary>
         /// Shell path (Linux only)
         /// </summary>
-        [JsonProperty("Shell")]
+        [Newtonsoft.Json.JsonProperty("Shell")]
         public string Shell{ get; set; }
 
         /// <summary>
         /// Whether shell log-in allowed. 0: no; 1: yes (Linux only)
         /// </summary>
-        [JsonProperty("ShellLoginStatus")]
+        [Newtonsoft.Json.JsonProperty("ShellLoginStatus")]
         public ulong? ShellLoginStatus{ get; set; }
 
         /// <summary>
         /// Password modification time
         /// </summary>
-        [JsonProperty("PasswordChangeTime")]
+        [Newtonsoft.Json.JsonProperty("PasswordChangeTime")]
         public string PasswordChangeTime{ get; set; }
 
         /// <summary>
         /// Password expiration time (Linux only)
         /// </summary>
-        [JsonProperty("PasswordDueTime")]
+        [Newtonsoft.Json.JsonProperty("PasswordDueTime")]
         public string PasswordDueTime{ get; set; }
 
         /// <summary>
         /// Password locking time (unit: day): -1 - never locked; 999 - null (Linux only)
         /// </summary>
-        [JsonProperty("PasswordLockDays")]
+        [Newtonsoft.Json.JsonProperty("PasswordLockDays")]
         public long? PasswordLockDays{ get; set; }
 
         /// <summary>
         /// Password status: 1 - normal; 2 - expiring soon; 3 - expired; 4 - locked; 999 - null (Linux only)
         /// </summary>
-        [JsonProperty("PasswordStatus")]
+        [Newtonsoft.Json.JsonProperty("PasswordStatus")]
         public long? PasswordStatus{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// First collection time
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Whether new [0: no|1: yes]
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public long? IsNew{ get; set; }
 
         /// <summary>
         ///  Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListDevicesRequest : AbstractModel
+    public class ListDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization ID
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// Whether to obtain the device list of the current level and sub-levels. Default value: false.
         /// </summary>
-        [JsonProperty("IsContainSubLevel")]
+        [Newtonsoft.Json.JsonProperty("IsContainSubLevel")]
         public bool? IsContainSubLevel{ get; set; }
 
         /// <summary>
         /// Whether the devices already associated with the current user are included. Default value: false.
         /// </summary>
-        [JsonProperty("IsContainUser")]
+        [Newtonsoft.Json.JsonProperty("IsContainUser")]
         public bool? IsContainUser{ get; set; }
 
         /// <summary>
         /// Device access protocol. 1: RTMP, 2: GB, 3: GW, 4: IVCP (private protocol)
         /// </summary>
-        [JsonProperty("AccessProtocol")]
+        [Newtonsoft.Json.JsonProperty("AccessProtocol")]
         public ulong? AccessProtocol{ get; set; }
 
         /// <summary>
         /// Device type. 1: IPC, 2: NVR
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Device status. 0: unregistered; 1: online; 2: offline; 3: disabled.	
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Service node ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Keyword for fuzzy search of devices
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Uin of the current user
         /// </summary>
-        [JsonProperty("CurrentUin")]
+        [Newtonsoft.Json.JsonProperty("CurrentUin")]
         public ulong? CurrentUin{ get; set; }
 
         /// <summary>
         /// Page number. Default value: 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// Number of items per page. Default value: 20. Maximum: 10000 per page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

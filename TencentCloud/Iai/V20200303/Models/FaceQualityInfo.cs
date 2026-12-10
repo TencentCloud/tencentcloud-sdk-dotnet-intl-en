@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceQualityInfo : AbstractModel
+    public class FaceQualityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// We recommend selecting images with a score above 70 for adding faces.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// We recommend selecting images with a score above 80 for adding faces.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Sharpness")]
+        [Newtonsoft.Json.JsonProperty("Sharpness")]
         public long? Sharpness{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Iai.V20200303.Models
         /// We recommend selecting images in the [30,70] range for adding faces.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Brightness")]
+        [Newtonsoft.Json.JsonProperty("Brightness")]
         public long? Brightness{ get; set; }
 
         /// <summary>
         /// Completeness of facial features, which assesses the completeness of the eyebrows, eyes, nose, cheeks, mouth, and chin.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Completeness")]
+        [Newtonsoft.Json.JsonProperty("Completeness")]
         public FaceQualityCompleteness Completeness{ get; set; }
 
 

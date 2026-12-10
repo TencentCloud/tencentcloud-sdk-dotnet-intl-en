@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceApiOpsRequest : AbstractModel
+    public class InstanceApiOpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Single Query Condition
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public InstanceOpsDto Instance{ get; set; }
 
         /// <summary>
         /// Sort fields, currently includes: Retry Count, Instance Data Time, Runtime Duration
         /// </summary>
-        [JsonProperty("SortCol")]
+        [Newtonsoft.Json.JsonProperty("SortCol")]
         public string SortCol{ get; set; }
 
         /// <summary>
         /// Task ID list
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// Fuzzy search by taskName
         /// </summary>
-        [JsonProperty("TaskNameList")]
+        [Newtonsoft.Json.JsonProperty("TaskNameList")]
         public string[] TaskNameList{ get; set; }
 
         /// <summary>
         /// Folder List
         /// </summary>
-        [JsonProperty("FolderList")]
+        [Newtonsoft.Json.JsonProperty("FolderList")]
         public string[] FolderList{ get; set; }
 
         /// <summary>
         /// Ascending or Descending
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// Instance Status List
         /// </summary>
-        [JsonProperty("StateList")]
+        [Newtonsoft.Json.JsonProperty("StateList")]
         public long?[] StateList{ get; set; }
 
         /// <summary>
         /// Instance Type List
         /// </summary>
-        [JsonProperty("TaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeList")]
         public long?[] TaskTypeList{ get; set; }
 
         /// <summary>
         /// Cycle Type
         /// </summary>
-        [JsonProperty("CycleList")]
+        [Newtonsoft.Json.JsonProperty("CycleList")]
         public string[] CycleList{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// </summary>
-        [JsonProperty("OwnerList")]
+        [Newtonsoft.Json.JsonProperty("OwnerList")]
         public string[] OwnerList{ get; set; }
 
         /// <summary>
         /// Data Timestamp
         /// </summary>
-        [JsonProperty("DateFrom")]
+        [Newtonsoft.Json.JsonProperty("DateFrom")]
         public string DateFrom{ get; set; }
 
         /// <summary>
         /// Data Timestamp
         /// </summary>
-        [JsonProperty("DateTo")]
+        [Newtonsoft.Json.JsonProperty("DateTo")]
         public string DateTo{ get; set; }
 
         /// <summary>
         /// Instance Storage Time
         /// </summary>
-        [JsonProperty("CreateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeFrom")]
         public string CreateTimeFrom{ get; set; }
 
         /// <summary>
         /// Instance Storage Time
         /// </summary>
-        [JsonProperty("CreateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeTo")]
         public string CreateTimeTo{ get; set; }
 
         /// <summary>
         /// Start Execution Time
         /// </summary>
-        [JsonProperty("StartFrom")]
+        [Newtonsoft.Json.JsonProperty("StartFrom")]
         public string StartFrom{ get; set; }
 
         /// <summary>
         /// Start Execution Time
         /// </summary>
-        [JsonProperty("StartTo")]
+        [Newtonsoft.Json.JsonProperty("StartTo")]
         public string StartTo{ get; set; }
 
         /// <summary>
         /// Belongs to Workflow
         /// </summary>
-        [JsonProperty("WorkflowIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIdList")]
         public string[] WorkflowIdList{ get; set; }
 
         /// <summary>
         /// Fuzzy search by workflowName
         /// </summary>
-        [JsonProperty("WorkflowNameList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNameList")]
         public string[] WorkflowNameList{ get; set; }
 
         /// <summary>
         /// Keyword Fuzzy Search
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// searchColumns are the list of field names to search
         /// </summary>
-        [JsonProperty("SearchColumns")]
+        [Newtonsoft.Json.JsonProperty("SearchColumns")]
         public string[] SearchColumns{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Task Type Mapping Relationship, storing Task Type ID and Task Type Description Information
         /// </summary>
-        [JsonProperty("TaskTypeMap")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeMap")]
         public TaskTypeMap[] TaskTypeMap{ get; set; }
 
         /// <summary>
         /// 0 Supplementary Entry Type 1 Periodic Instance 2 Non-periodic Instance
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Whether it is DAG
         /// </summary>
-        [JsonProperty("DagDeal")]
+        [Newtonsoft.Json.JsonProperty("DagDeal")]
         public bool? DagDeal{ get; set; }
 
         /// <summary>
         /// 1 Parent instance 2 Child instance
         /// </summary>
-        [JsonProperty("DagType")]
+        [Newtonsoft.Json.JsonProperty("DagType")]
         public string DagType{ get; set; }
 
         /// <summary>
         /// 1 Self-Dependency 2 Task Dependency 3 All Dependencies
         /// </summary>
-        [JsonProperty("DagDependent")]
+        [Newtonsoft.Json.JsonProperty("DagDependent")]
         public string DagDependent{ get; set; }
 
         /// <summary>
         /// DAG Depth Default to 1, value range 1-6
         /// </summary>
-        [JsonProperty("DagDepth")]
+        [Newtonsoft.Json.JsonProperty("DagDepth")]
         public long? DagDepth{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// Inquiry based on Current Data Time or Next Data Time, default to Current Data Time
         /// </summary>
-        [JsonProperty("DataTimeCycle")]
+        [Newtonsoft.Json.JsonProperty("DataTimeCycle")]
         public string DataTimeCycle{ get; set; }
 
         /// <summary>
         /// Resource Group ID, multiple Resource Group IDs separated by English commas
         /// </summary>
-        [JsonProperty("ExecutorGroupIdList")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupIdList")]
         public string[] ExecutorGroupIdList{ get; set; }
 
 

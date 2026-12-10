@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIRecognitionTemplateRequest : AbstractModel
+    public class CreateAIRecognitionTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Audio/Video content recognition template name, with a length limit of 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of the audio/video content recognition template, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Video opening and closing recognition control parameter.
         /// </summary>
-        [JsonProperty("HeadTailConfigure")]
+        [Newtonsoft.Json.JsonProperty("HeadTailConfigure")]
         public HeadTailConfigureInfo HeadTailConfigure{ get; set; }
 
         /// <summary>
         /// Video split recognition control parameters.
         /// </summary>
-        [JsonProperty("SegmentConfigure")]
+        [Newtonsoft.Json.JsonProperty("SegmentConfigure")]
         public SegmentConfigureInfo SegmentConfigure{ get; set; }
 
         /// <summary>
         /// Face recognition control parameter.
         /// </summary>
-        [JsonProperty("FaceConfigure")]
+        [Newtonsoft.Json.JsonProperty("FaceConfigure")]
         public FaceConfigureInfo FaceConfigure{ get; set; }
 
         /// <summary>
         /// Text Full-text Recognition Control Parameters.
         /// </summary>
-        [JsonProperty("OcrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextConfigure")]
         public OcrFullTextConfigureInfo OcrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// Text keyword recognition control parameters.
         /// </summary>
-        [JsonProperty("OcrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsConfigure")]
         public OcrWordsConfigureInfo OcrWordsConfigure{ get; set; }
 
         /// <summary>
         /// Voice full-text recognition control parameters.
         /// <font color=red>Note: This parameter is no longer maintained. It is recommended to use the AsrTranslateConfigure parameter to initiate speech translation recognition (when DstLanguage is not specified or is an empty string, no translation is performed, and the billing item is the same as full text speech recognition).</font>
         /// </summary>
-        [JsonProperty("AsrFullTextConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextConfigure")]
         public AsrFullTextConfigureInfo AsrFullTextConfigure{ get; set; }
 
         /// <summary>
         /// Voice keyword recognition control parameters.
         /// </summary>
-        [JsonProperty("AsrWordsConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsConfigure")]
         public AsrWordsConfigureInfo AsrWordsConfigure{ get; set; }
 
         /// <summary>
         /// Voice translation recognition control parameters.
         /// </summary>
-        [JsonProperty("AsrTranslateConfigure")]
+        [Newtonsoft.Json.JsonProperty("AsrTranslateConfigure")]
         public AsrTranslateConfigureInfo AsrTranslateConfigure{ get; set; }
 
         /// <summary>
         /// Object recognition control parameter.
         /// </summary>
-        [JsonProperty("ObjectConfigure")]
+        [Newtonsoft.Json.JsonProperty("ObjectConfigure")]
         public ObjectConfigureInfo ObjectConfigure{ get; set; }
 
         /// <summary>
         /// Frame interval in seconds. If not specified, the default frame interval is 1 second, with a minimum value of 0.5 seconds.
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
 

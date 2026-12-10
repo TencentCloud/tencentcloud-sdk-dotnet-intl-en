@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGatewayLoadBalancerRequest : AbstractModel
+    public class CreateGatewayLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the VPC to which the backend target device of the GWLB belongs, such as vpc-12345678. It can be obtained through the DescribeVpcEx interface. If left blank, it defaults to DefaultVPC. This parameter is required when a private network CLB instance is created.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID of the VPC to which the backend target device of the GWLB belongs.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// GWLB instance name. It supports input of 1 to 60 characters. If not filled in, it will be generated automatically by default.
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// Number of GWLBs to create, with a default of 1. The maximum batch creation quantity is 10.
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ulong? Number{ get; set; }
 
         /// <summary>
         /// While the GWLB is purchased, it is tagged, with a maximum of 20 tag key-value pairs.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// GWLB instance billing type, which currently supports POSTPAID_BY_HOUR only. The default is POSTPAID_BY_HOUR.
         /// </summary>
-        [JsonProperty("LBChargeType")]
+        [Newtonsoft.Json.JsonProperty("LBChargeType")]
         public string LBChargeType{ get; set; }
 
 

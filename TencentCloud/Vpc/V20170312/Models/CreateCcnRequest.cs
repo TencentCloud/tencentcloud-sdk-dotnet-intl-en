@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCcnRequest : AbstractModel
+    public class CreateCcnRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the CCN. The maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("CcnName")]
+        [Newtonsoft.Json.JsonProperty("CcnName")]
         public string CcnName{ get; set; }
 
         /// <summary>
         /// The description of the CCN. The maximum length is 100 characters.
         /// </summary>
-        [JsonProperty("CcnDescription")]
+        [Newtonsoft.Json.JsonProperty("CcnDescription")]
         public string CcnDescription{ get; set; }
 
         /// <summary>
         /// CCN service quality, 'PT': Platinum, 'AU': Gold, 'AG': Silver. The default is 'AU'.
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
         /// <summary>
         /// The billing method. POSTPAID: postpaid by traffic. Default: POSTPAID.
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// The bandwidth limit type. Valid values: OUTER_REGION_LIMIT: region outbound bandwidth limit; INTER_REGION_LIMIT: inter-region bandwidth limit. Default value: OUTER_REGION_LIMIT. Monthly-subscribed CCN instances only support inter-region bandwidth limit, while pay-as-you-go CCN instances support the both bandwidth limit types.
         /// </summary>
-        [JsonProperty("BandwidthLimitType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimitType")]
         public string BandwidthLimitType{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

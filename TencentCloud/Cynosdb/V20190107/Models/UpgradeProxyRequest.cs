@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeProxyRequest : AbstractModel
+    public class UpgradeProxyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// memory
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// Number of database proxy group nodes
         /// </summary>
-        [JsonProperty("ProxyCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyCount")]
         public long? ProxyCount{ get; set; }
 
         /// <summary>
         /// Database Proxy Group ID (abandoned)
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// Load rebalance: auto (automatic), manual
         /// </summary>
-        [JsonProperty("ReloadBalance")]
+        [Newtonsoft.Json.JsonProperty("ReloadBalance")]
         public string ReloadBalance{ get; set; }
 
         /// <summary>
         /// Upgrade time: no (upon upgrade completion); yes (instance maintenance time)
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
         /// <summary>
         /// Database proxy node information
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
         /// <summary>
         /// Whether to perform a rolling upgrade
         /// </summary>
-        [JsonProperty("IsRollUpgrade")]
+        [Newtonsoft.Json.JsonProperty("IsRollUpgrade")]
         public string IsRollUpgrade{ get; set; }
 
         /// <summary>
         /// In-place rolling upgrade waiting time. Unit: seconds
         /// </summary>
-        [JsonProperty("RollUpgradeWaitingTime")]
+        [Newtonsoft.Json.JsonProperty("RollUpgradeWaitingTime")]
         public long? RollUpgradeWaitingTime{ get; set; }
 
 

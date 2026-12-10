@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SQLScript : AbstractModel
+    public class SQLScript : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Script id.
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// Script name.
         /// </summary>
-        [JsonProperty("ScriptName")]
+        [Newtonsoft.Json.JsonProperty("ScriptName")]
         public string ScriptName{ get; set; }
 
         /// <summary>
         /// Specifies the script owner uin.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// Parent folder path, /aaa/bbb/ccc.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Specifies the script configuration.
         /// </summary>
-        [JsonProperty("ScriptConfig")]
+        [Newtonsoft.Json.JsonProperty("ScriptConfig")]
         public SQLScriptConfig ScriptConfig{ get; set; }
 
         /// <summary>
         /// Specifies the script content.
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// Latest operator.
         /// </summary>
-        [JsonProperty("UpdateUserUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUserUin")]
         public string UpdateUserUin{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// 
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Update time. format: yyyy-MM-dd hh:MM:ss.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Creation time. format: yyyy-MM-dd hh:MM:ss.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Access permission: SHARED, PRIVATE.
         /// </summary>
-        [JsonProperty("AccessScope")]
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
         public string AccessScope{ get; set; }
 
         /// <summary>
         /// Full path of the node, /aaa/bbb/ccc.ipynb, consists of the name of each node.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
 

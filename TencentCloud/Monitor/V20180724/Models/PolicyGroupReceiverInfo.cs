@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyGroupReceiverInfo : AbstractModel
+    public class PolicyGroupReceiverInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// End time of a valid time period.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Whether it is required to send notifications.
         /// </summary>
-        [JsonProperty("NeedSendNotice")]
+        [Newtonsoft.Json.JsonProperty("NeedSendNotice")]
         public long? NeedSendNotice{ get; set; }
 
         /// <summary>
         /// Alarm receiving channel.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NotifyWay")]
+        [Newtonsoft.Json.JsonProperty("NotifyWay")]
         public string[] NotifyWay{ get; set; }
 
         /// <summary>
         /// Alarm call intervals for individuals in seconds.
         /// </summary>
-        [JsonProperty("PersonInterval")]
+        [Newtonsoft.Json.JsonProperty("PersonInterval")]
         public long? PersonInterval{ get; set; }
 
         /// <summary>
         /// Message recipient group list.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReceiverGroupList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverGroupList")]
         public long?[] ReceiverGroupList{ get; set; }
 
         /// <summary>
         /// Recipient type.
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
         /// Recipient list. The list of recipient IDs that is queried by a platform API.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReceiverUserList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverUserList")]
         public long?[] ReceiverUserList{ get; set; }
 
         /// <summary>
         /// Alarm resolution notification method.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RecoverNotify")]
+        [Newtonsoft.Json.JsonProperty("RecoverNotify")]
         public string[] RecoverNotify{ get; set; }
 
         /// <summary>
         /// Alarm call interval per round in seconds.
         /// </summary>
-        [JsonProperty("RoundInterval")]
+        [Newtonsoft.Json.JsonProperty("RoundInterval")]
         public long? RoundInterval{ get; set; }
 
         /// <summary>
         /// Number of alarm call rounds.
         /// </summary>
-        [JsonProperty("RoundNumber")]
+        [Newtonsoft.Json.JsonProperty("RoundNumber")]
         public long? RoundNumber{ get; set; }
 
         /// <summary>
         /// Alarm call notification time. Valid values: `OCCUR` (indicating that a notification is sent when the alarm is triggered) and `RECOVER` (indicating that a notification is sent when the alarm is resolved).
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SendFor")]
+        [Newtonsoft.Json.JsonProperty("SendFor")]
         public string[] SendFor{ get; set; }
 
         /// <summary>
         /// Start time of a valid time period.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// UID of the alarm call recipient.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UIDList")]
+        [Newtonsoft.Json.JsonProperty("UIDList")]
         public long?[] UIDList{ get; set; }
 
 

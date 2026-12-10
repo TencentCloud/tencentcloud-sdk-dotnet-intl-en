@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHaVipsRequest : AbstractModel
+    public class DescribeHaVipsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of unique HAVIP IDs, such as `havip-9o233uri`.
         /// </summary>
-        [JsonProperty("HaVipIds")]
+        [Newtonsoft.Json.JsonProperty("HaVipIds")]
         public string[] HaVipIds{ get; set; }
 
         /// <summary>
@@ -37,25 +35,25 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// vpc-id - String - VPC ID of the HAVIP.
         /// subnet-id - String - Subnet ID of the HAVIP.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// ECM region. If this parameter is left empty, it will indicate all regions.
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

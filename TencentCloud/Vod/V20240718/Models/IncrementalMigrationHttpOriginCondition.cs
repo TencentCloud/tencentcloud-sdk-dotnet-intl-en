@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpOriginCondition : AbstractModel
+    public class IncrementalMigrationHttpOriginCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
         /// </summary>
-        [JsonProperty("HttpStatusCode")]
+        [Newtonsoft.Json.JsonProperty("HttpStatusCode")]
         public ulong? HttpStatusCode{ get; set; }
 
         /// <summary>
         /// Object key prefix that triggers the origin-pull condition.
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
 

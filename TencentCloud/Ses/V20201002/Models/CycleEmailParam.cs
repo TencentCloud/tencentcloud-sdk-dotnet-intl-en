@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CycleEmailParam : AbstractModel
+    public class CycleEmailParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of the task
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// Task recurrence in hours
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public ulong? IntervalTime{ get; set; }
 
         /// <summary>
         /// Specifies whether to end the cycle. This parameter is used to update the task. Valid values: 0: No; 1: Yes.
         /// </summary>
-        [JsonProperty("TermCycle")]
+        [Newtonsoft.Json.JsonProperty("TermCycle")]
         public ulong? TermCycle{ get; set; }
 
 

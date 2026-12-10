@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerPortItem : AbstractModel
+    public class ContainerPortItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the listening process
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Listening port in container
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public long? ContainerPort{ get; set; }
 
         /// <summary>
         /// Process running user
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// Containerized process ID
         /// </summary>
-        [JsonProperty("ContainerPID")]
+        [Newtonsoft.Json.JsonProperty("ContainerPID")]
         public long? ContainerPID{ get; set; }
 
         /// <summary>
         /// Host private IP address
         /// </summary>
-        [JsonProperty("HostInnerIP")]
+        [Newtonsoft.Json.JsonProperty("HostInnerIP")]
         public string HostInnerIP{ get; set; }
 
         /// <summary>
         /// Public network IP address of the host machine.
         /// </summary>
-        [JsonProperty("HostPublicIP")]
+        [Newtonsoft.Json.JsonProperty("HostPublicIP")]
         public string HostPublicIP{ get; set; }
 
         /// <summary>
         /// Host machine mapping port
         /// </summary>
-        [JsonProperty("PublicPort")]
+        [Newtonsoft.Json.JsonProperty("PublicPort")]
         public long? PublicPort{ get; set; }
 
         /// <summary>
         /// Network protocol type.
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public string ProtocolType{ get; set; }
 
 

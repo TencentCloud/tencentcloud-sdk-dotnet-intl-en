@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePresetKeyRequest : AbstractModel
+    public class CreatePresetKeyRequest : TencentCloud.Common.AbstractModel
     {
         
 

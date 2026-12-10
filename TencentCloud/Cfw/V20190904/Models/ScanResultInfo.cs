@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanResultInfo : AbstractModel
+    public class ScanResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of vulnerability exploits
         /// </summary>
-        [JsonProperty("LeakNum")]
+        [Newtonsoft.Json.JsonProperty("LeakNum")]
         public ulong? LeakNum{ get; set; }
 
         /// <summary>
         /// Number of protected IPs
         /// </summary>
-        [JsonProperty("IPNum")]
+        [Newtonsoft.Json.JsonProperty("IPNum")]
         public ulong? IPNum{ get; set; }
 
         /// <summary>
         /// Number of exposed ports
         /// </summary>
-        [JsonProperty("PortNum")]
+        [Newtonsoft.Json.JsonProperty("PortNum")]
         public ulong? PortNum{ get; set; }
 
         /// <summary>
         /// Protection status
         /// </summary>
-        [JsonProperty("IPStatus")]
+        [Newtonsoft.Json.JsonProperty("IPStatus")]
         public bool? IPStatus{ get; set; }
 
         /// <summary>
         /// Attack blocking status
         /// </summary>
-        [JsonProperty("IdpStatus")]
+        [Newtonsoft.Json.JsonProperty("IdpStatus")]
         public bool? IdpStatus{ get; set; }
 
         /// <summary>
         /// Port blocking status
         /// </summary>
-        [JsonProperty("BanStatus")]
+        [Newtonsoft.Json.JsonProperty("BanStatus")]
         public bool? BanStatus{ get; set; }
 
 

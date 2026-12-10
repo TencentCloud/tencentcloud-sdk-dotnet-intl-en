@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageStats : AbstractModel
+    public class UsageStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total tokens accumulated within a time period.</p>
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         public long? TotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens family] Total input tokens within a time period.</p>
         /// </summary>
-        [JsonProperty("InputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("InputTotalToken")]
         public long? InputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[tokens family] Total output tokens within a time period.</p>
         /// </summary>
-        [JsonProperty("OutputTotalToken")]
+        [Newtonsoft.Json.JsonProperty("OutputTotalToken")]
         public long? OutputTotalToken{ get; set; }
 
         /// <summary>
         /// <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
         /// </summary>
-        [JsonProperty("CacheTotalToken")]
+        [Newtonsoft.Json.JsonProperty("CacheTotalToken")]
         public long? CacheTotalToken{ get; set; }
 
         /// <summary>
         /// <p>Total online search requests in the [search group]</p>
         /// </summary>
-        [JsonProperty("SearchRequestCount")]
+        [Newtonsoft.Json.JsonProperty("SearchRequestCount")]
         public long? SearchRequestCount{ get; set; }
 
         /// <summary>
         /// <p>[search family] Total search engine calls</p>
         /// </summary>
-        [JsonProperty("SearchCount")]
+        [Newtonsoft.Json.JsonProperty("SearchCount")]
         public long? SearchCount{ get; set; }
 
 

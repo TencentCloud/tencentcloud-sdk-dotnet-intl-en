@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSparkSessionBatchSQLRequest : AbstractModel
+    public class CreateSparkSessionBatchSQLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the engine for executing the Spark job.
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Run SQL. The base64 encoding is needed.
         /// </summary>
-        [JsonProperty("ExecuteSQL")]
+        [Newtonsoft.Json.JsonProperty("ExecuteSQL")]
         public string ExecuteSQL{ get; set; }
 
         /// <summary>
         /// The driver size. Valid values: `small` (default, 1 CU), `medium` (2 CUs), `large` (4 CUs), and `xlarge` (8 CUs).
         /// </summary>
-        [JsonProperty("DriverSize")]
+        [Newtonsoft.Json.JsonProperty("DriverSize")]
         public string DriverSize{ get; set; }
 
         /// <summary>
         /// The executor size. Valid values: `small` (default, 1 CU), `medium` (2 CUs), `large` (4 CUs), and `xlarge` (8 CUs).
         /// </summary>
-        [JsonProperty("ExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSize")]
         public string ExecutorSize{ get; set; }
 
         /// <summary>
         /// The executor count, which defaults to 1.
         /// </summary>
-        [JsonProperty("ExecutorNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNumbers")]
         public ulong? ExecutorNumbers{ get; set; }
 
         /// <summary>
         /// The maximum executor count, which defaults to 1. This parameter applies if the "Dynamic" mode is selected. If the "Dynamic" mode is not selected, the value of this parameter is the same as that of `ExecutorNumbers`.
         /// </summary>
-        [JsonProperty("ExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("ExecutorMaxNumbers")]
         public ulong? ExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// The session timeout period in seconds. Default value: 3600
         /// </summary>
-        [JsonProperty("TimeoutInSecond")]
+        [Newtonsoft.Json.JsonProperty("TimeoutInSecond")]
         public long? TimeoutInSecond{ get; set; }
 
         /// <summary>
         /// The unique ID of a session. If this parameter is specified, the task will be run using the specified session.
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// The name of the session to create.
         /// </summary>
-        [JsonProperty("SessionName")]
+        [Newtonsoft.Json.JsonProperty("SessionName")]
         public string SessionName{ get; set; }
 
         /// <summary>
@@ -83,19 +81,19 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// `2.dlc.role.arn` for user-defined roleArn configurations;
         /// and `3.dlc.sql.set.config` for user-defined cluster configurations.
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public KVPair[] Arguments{ get; set; }
 
         /// <summary>
         /// Whether to inherit the resource configuration of clusters; 0: not inherit (by default); 1: inherit clusters.
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public long? IsInherit{ get; set; }
 
         /// <summary>
         /// User-defined primary key, and it should be unique.
         /// </summary>
-        [JsonProperty("CustomKey")]
+        [Newtonsoft.Json.JsonProperty("CustomKey")]
         public string CustomKey{ get; set; }
 
 

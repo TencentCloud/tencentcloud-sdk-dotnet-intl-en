@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecSellStatusRequest : AbstractModel
+    public class DescribeSpecSellStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ ID. For example, ap-guangzhou-3.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Instance specification ID, which can be obtained by calling the DescribeProductConfig API.
         /// </summary>
-        [JsonProperty("SpecIdSet")]
+        [Newtonsoft.Json.JsonProperty("SpecIdSet")]
         public ulong?[] SpecIdSet{ get; set; }
 
         /// <summary>
         /// Database version, which can be obtained by calling the DescribeProductConfig API.
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// Product ID, which can be obtained by calling the DescribeProductConfig API.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// Payment mode. POST: pay-as-you-go; PRE: monthly subscription.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Currency. CNY; USD.
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
 

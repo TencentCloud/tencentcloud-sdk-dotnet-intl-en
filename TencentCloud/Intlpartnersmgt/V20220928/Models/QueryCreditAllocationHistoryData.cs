@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCreditAllocationHistoryData : AbstractModel
+    public class QueryCreditAllocationHistoryData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Allocation time
         /// </summary>
-        [JsonProperty("AllocatedTime")]
+        [Newtonsoft.Json.JsonProperty("AllocatedTime")]
         public string AllocatedTime{ get; set; }
 
         /// <summary>
         /// Operator
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Allocated credit value
         /// </summary>
-        [JsonProperty("Credit")]
+        [Newtonsoft.Json.JsonProperty("Credit")]
         public float? Credit{ get; set; }
 
         /// <summary>
         /// The allocated total credit
         /// </summary>
-        [JsonProperty("AllocatedCredit")]
+        [Newtonsoft.Json.JsonProperty("AllocatedCredit")]
         public float? AllocatedCredit{ get; set; }
 
         /// <summary>
         /// Available credits after allocation.
         /// </summary>
-        [JsonProperty("ClientCreditAfter")]
+        [Newtonsoft.Json.JsonProperty("ClientCreditAfter")]
         public float? ClientCreditAfter{ get; set; }
 
         /// <summary>
         /// Remark
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

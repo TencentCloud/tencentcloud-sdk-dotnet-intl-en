@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpStatusInfo : AbstractModel
+    public class HttpStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Playback HTTP status code.
         /// </summary>
-        [JsonProperty("HttpStatus")]
+        [Newtonsoft.Json.JsonProperty("HttpStatus")]
         public string HttpStatus{ get; set; }
 
         /// <summary>
         /// Quantity.
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUsagePlanRequest : AbstractModel
+    public class ModifyUsagePlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique usage plan ID.
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// Custom usage plan name after modification.
         /// </summary>
-        [JsonProperty("UsagePlanName")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanName")]
         public string UsagePlanName{ get; set; }
 
         /// <summary>
         /// Custom usage plan description after modification.
         /// </summary>
-        [JsonProperty("UsagePlanDesc")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanDesc")]
         public string UsagePlanDesc{ get; set; }
 
         /// <summary>
         /// Total number of requests allowed. Valid values: -1, [1,99999999]. The default value is `-1`, which indicates no limit.
         /// </summary>
-        [JsonProperty("MaxRequestNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNum")]
         public long? MaxRequestNum{ get; set; }
 
         /// <summary>
         /// Limit of requests per second. Valid values: -1, [1,2000]. The default value is `-1`, which indicates no limit.
         /// </summary>
-        [JsonProperty("MaxRequestNumPreSec")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNumPreSec")]
         public long? MaxRequestNumPreSec{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpScope : AbstractModel
+    public class OpScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation scope, with information of the service to be operated.
         /// </summary>
-        [JsonProperty("ServiceInfoList")]
+        [Newtonsoft.Json.JsonProperty("ServiceInfoList")]
         public ServiceBasicRestartInfo[] ServiceInfoList{ get; set; }
 
 

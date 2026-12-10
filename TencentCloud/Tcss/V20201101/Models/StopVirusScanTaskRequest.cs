@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopVirusScanTaskRequest : AbstractModel
+    public class StopVirusScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// ID of the container to be stopped. If it is left empty, the entire task will be stopped.
         /// </summary>
-        [JsonProperty("ContainerIds")]
+        [Newtonsoft.Json.JsonProperty("ContainerIds")]
         public string[] ContainerIds{ get; set; }
 
 

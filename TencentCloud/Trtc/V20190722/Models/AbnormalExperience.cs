@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalExperience : AbstractModel
+    public class AbnormalExperience : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The abnormal experience ID.
         /// </summary>
-        [JsonProperty("ExperienceId")]
+        [Newtonsoft.Json.JsonProperty("ExperienceId")]
         public ulong? ExperienceId{ get; set; }
 
         /// <summary>
         /// The room ID (string).
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// The possible error events.
         /// </summary>
-        [JsonProperty("AbnormalEventList")]
+        [Newtonsoft.Json.JsonProperty("AbnormalEventList")]
         public AbnormalEvent[] AbnormalEventList{ get; set; }
 
         /// <summary>
         /// The report time.
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public ulong? EventTime{ get; set; }
 
 

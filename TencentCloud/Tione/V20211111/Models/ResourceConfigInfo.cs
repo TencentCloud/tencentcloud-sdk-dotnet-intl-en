@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceConfigInfo : AbstractModel
+    public class ResourceConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role. For example, PS, WORKER, DRIVER, and EXECUTOR.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// Number of CPU cores, which is required to be configured when resource groups are used. Unit: 1/1000, where 1000 represents 1 core.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size, in MB. This parameter needs to be configured when resource groups are used.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// GPU card type, which is required to be configured when resource groups are used.
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
         /// <summary>
         /// Number of GPU cards, which is required to be configured when resource groups are used. Unit: 1/100, where 100 represents 1 card.
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public ulong? Gpu{ get; set; }
 
         /// <summary>
@@ -74,13 +72,13 @@ namespace TencentCloud.Tione.V20211111.Models
         /// TI.GN7.10XLARGE160.POST: 40C160G T4*2 
         /// TI.GN7.20XLARGE320.POST: 80C32
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Number of compute nodes.
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public ulong? InstanceNum{ get; set; }
 
         /// <summary>
@@ -103,14 +101,14 @@ namespace TencentCloud.Tione.V20211111.Models
         /// 40C160G T4*2 
         /// 80C32
         /// </summary>
-        [JsonProperty("InstanceTypeAlias")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeAlias")]
         public string InstanceTypeAlias{ get; set; }
 
         /// <summary>
         /// RDMA configuration.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RDMAConfig")]
+        [Newtonsoft.Json.JsonProperty("RDMAConfig")]
         public RDMAConfig RDMAConfig{ get; set; }
 
 

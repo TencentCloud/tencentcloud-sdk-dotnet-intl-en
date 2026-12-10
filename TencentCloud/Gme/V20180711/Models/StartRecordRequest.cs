@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartRecordRequest : AbstractModel
+    public class StartRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// Room ID.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// Recording mode. Valid values: `1`: single stream; `2`: mixed streams; `3`: single stream and mixed streams.
         /// </summary>
-        [JsonProperty("RecordMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMode")]
         public ulong? RecordMode{ get; set; }
 
         /// <summary>
         /// Allowlist or blocklist for stream subscription. If you do not specify this parameter, the audio streams of all the users in the room are subscribed to by default.
         /// </summary>
-        [JsonProperty("SubscribeRecordUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeRecordUserIds")]
         public SubscribeRecordUserIds SubscribeRecordUserIds{ get; set; }
 
 

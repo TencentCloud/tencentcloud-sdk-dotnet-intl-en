@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppReportOverviewTrendChartRequest : AbstractModel
+    public class DescribeAppReportOverviewTrendChartRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Report ID.</p><p>Valid value: mnp_data_analysis.</p>
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
         /// <p>IDs of the metrics to query.</p><p>Valid values:</p><ul><li>app_overview_mau: Number of monthly active users (MAU)</li><li>app_overview_mnp_num: Number of created mini programs and mini games</li><li>app_overview_online_mnp_num: Number of released mini programs and mini games</li></ul><p>You can specify only one value per request.</p>
         /// </summary>
-        [JsonProperty("IndexIds")]
+        [Newtonsoft.Json.JsonProperty("IndexIds")]
         public string[] IndexIds{ get; set; }
 
         /// <summary>
         /// <p>Data query parameters. You must Base64-encode this parameter before passing it.</p><p>Example before Base64 encoding: {&quot;MNPEngineType&quot;:100,&quot;DataType&quot;:1}</p>
         /// </summary>
-        [JsonProperty("QueryData")]
+        [Newtonsoft.Json.JsonProperty("QueryData")]
         public string QueryData{ get; set; }
 
         /// <summary>
         /// <p>Superapp ID.</p><p>You can specify only one superapp ID per request.</p>
         /// </summary>
-        [JsonProperty("ApplicationIds")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIds")]
         public string[] ApplicationIds{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

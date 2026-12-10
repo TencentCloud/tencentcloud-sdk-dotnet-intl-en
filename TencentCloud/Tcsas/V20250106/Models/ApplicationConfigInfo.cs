@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationConfigInfo : AbstractModel
+    public class ApplicationConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Superapp configuration type. Valid values: 1 Non-production; 2 Production.
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// Superapp package name.
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// Superapp URL.
         /// </summary>
-        [JsonProperty("AppURL")]
+        [Newtonsoft.Json.JsonProperty("AppURL")]
         public string AppURL{ get; set; }
 
         /// <summary>
         /// Superapp configuration ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

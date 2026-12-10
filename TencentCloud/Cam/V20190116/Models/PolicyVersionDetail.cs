@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolicyVersionDetail : AbstractModel
+    public class PolicyVersionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy version ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public ulong? VersionId{ get; set; }
 
         /// <summary>
         /// Policy version creation time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateDate")]
+        [Newtonsoft.Json.JsonProperty("CreateDate")]
         public string CreateDate{ get; set; }
 
         /// <summary>
         /// Whether it is the operative version. 0: no, 1: yes
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsDefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultVersion")]
         public ulong? IsDefaultVersion{ get; set; }
 
         /// <summary>
         /// Policy syntax text
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Document")]
+        [Newtonsoft.Json.JsonProperty("Document")]
         public string Document{ get; set; }
 
 

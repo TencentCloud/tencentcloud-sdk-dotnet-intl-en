@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyAlarm : AbstractModel
+    public class AccessKeyAlarm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Alarm level<br>0 - Invalid, 1 - Notification, 2 - Low risk, 3 - Medium risk, 4 - High risk, 5 - Critical</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// <p>Alarm record ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Alarm rule ID</p>
         /// </summary>
-        [JsonProperty("AlarmRuleID")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleID")]
         public long? AlarmRuleID{ get; set; }
 
         /// <summary>
         /// <p>Alarm type<br>0 Abnormal calls<br>1 Leak monitoring</p>
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public long? AlarmType{ get; set; }
 
         /// <summary>
         /// <p>Access key</p>
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// <p>Access Key ID</p>
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public ulong? AccessKeyID{ get; set; }
 
         /// <summary>
         /// <p>Access key remark</p>
         /// </summary>
-        [JsonProperty("AccessKeyRemark")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyRemark")]
         public string AccessKeyRemark{ get; set; }
 
         /// <summary>
         /// <p>Last alarm time</p>
         /// </summary>
-        [JsonProperty("LastAlarmTime")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmTime")]
         public string LastAlarmTime{ get; set; }
 
         /// <summary>
         /// <p>Alarm status<br>0 - Unprocessed, 1 - Processed, 2 - Ignored</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Aggregation date</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>Alarm tag</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// <p>Uin of the main account</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Nickname of the main account</p>
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// <p>Sub-account Uin</p>
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>Belonging sub-account nickname</p>
         /// </summary>
-        [JsonProperty("SubNickname")]
+        [Newtonsoft.Json.JsonProperty("SubNickname")]
         public string SubNickname{ get; set; }
 
         /// <summary>
         /// <p>Account type<br>0: root account AK; 1: sub-account AK; 2: temporary key</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>App ID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>Leakage evidence</p>
         /// </summary>
-        [JsonProperty("LeakEvidence")]
+        [Newtonsoft.Json.JsonProperty("LeakEvidence")]
         public string[] LeakEvidence{ get; set; }
 
         /// <summary>
         /// <p>Whether editing trusted accounts is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportEditWhiteAccount")]
+        [Newtonsoft.Json.JsonProperty("IsSupportEditWhiteAccount")]
         public bool? IsSupportEditWhiteAccount{ get; set; }
 
         /// <summary>
         /// <p>Alert evidence</p>
         /// </summary>
-        [JsonProperty("Evidence")]
+        [Newtonsoft.Json.JsonProperty("Evidence")]
         public string Evidence{ get; set; }
 
         /// <summary>
         /// <p>Alarm rule identifier</p>
         /// </summary>
-        [JsonProperty("RuleKey")]
+        [Newtonsoft.Json.JsonProperty("RuleKey")]
         public string RuleKey{ get; set; }
 
         /// <summary>
         /// <p>Cloud vendor type. 0: Tencent Cloud. 1: Amazon Web Services. 2: Microsoft Azure. 3: Google Cloud. 4: Alibaba Cloud. 5: Huawei Cloud</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>Alarm AI analysis status<br>-1: Analysis failed<br>0: Not analyzed<br>1: Under analysis<br>2: Analysis successful, real alarm<br>3: Analysis successful, suspicious alarm</p>
         /// </summary>
-        [JsonProperty("AIStatus")]
+        [Newtonsoft.Json.JsonProperty("AIStatus")]
         public long? AIStatus{ get; set; }
 
         /// <summary>
         /// <p>Initial alarm timestamp (in seconds)</p>
         /// </summary>
-        [JsonProperty("FirstAlarmTimestamp")]
+        [Newtonsoft.Json.JsonProperty("FirstAlarmTimestamp")]
         public long? FirstAlarmTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Last alarm timestamp (in seconds)</p>
         /// </summary>
-        [JsonProperty("LastAlarmTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmTimestamp")]
         public long? LastAlarmTimestamp{ get; set; }
 
         /// <summary>
         /// <p>AI analysis failure description, an empty string if no failure</p>
         /// </summary>
-        [JsonProperty("AIFailedReason")]
+        [Newtonsoft.Json.JsonProperty("AIFailedReason")]
         public string AIFailedReason{ get; set; }
 
 

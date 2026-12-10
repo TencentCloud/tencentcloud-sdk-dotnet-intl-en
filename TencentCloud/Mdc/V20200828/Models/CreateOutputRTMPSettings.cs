@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOutputRTMPSettings : AbstractModel
+    public class CreateOutputRTMPSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target address for repost. You can enter 1 to 2 addresses.
         /// </summary>
-        [JsonProperty("Destinations")]
+        [Newtonsoft.Json.JsonProperty("Destinations")]
         public CreateOutputRtmpSettingsDestinations[] Destinations{ get; set; }
 
         /// <summary>
         /// Chunk size of RTMP, ranging from 4096 to 40960.
         /// </summary>
-        [JsonProperty("ChunkSize")]
+        [Newtonsoft.Json.JsonProperty("ChunkSize")]
         public long? ChunkSize{ get; set; }
 
 

@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogConfigExtractRule : AbstractModel
+    public class LogConfigExtractRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// First line regex
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("BeginningRegex")]
+        [Newtonsoft.Json.JsonProperty("BeginningRegex")]
         public string BeginningRegex{ get; set; }
 
         /// <summary>
         /// Withdrawl result
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
         /// <summary>
         /// Filter keys
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("FilterKeys")]
+        [Newtonsoft.Json.JsonProperty("FilterKeys")]
         public string[] FilterKeys{ get; set; }
 
         /// <summary>
         /// Filter values
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("FilterRegex")]
+        [Newtonsoft.Json.JsonProperty("FilterRegex")]
         public string[] FilterRegex{ get; set; }
 
         /// <summary>
         /// Log regex
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("LogRegex")]
+        [Newtonsoft.Json.JsonProperty("LogRegex")]
         public string LogRegex{ get; set; }
 
         /// <summary>
         /// Time field
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
         /// Time Format
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
         /// <summary>
         /// - Enable the upload of the log that failed to parse
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UnMatchUpload")]
+        [Newtonsoft.Json.JsonProperty("UnMatchUpload")]
         public string UnMatchUpload{ get; set; }
 
         /// <summary>
         /// Key of log failed to be parsed
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UnMatchedKey")]
+        [Newtonsoft.Json.JsonProperty("UnMatchedKey")]
         public string UnMatchedKey{ get; set; }
 
         /// <summary>
         /// tracking
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Backtracking")]
+        [Newtonsoft.Json.JsonProperty("Backtracking")]
         public string Backtracking{ get; set; }
 
         /// <summary>
         /// Separator
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
 

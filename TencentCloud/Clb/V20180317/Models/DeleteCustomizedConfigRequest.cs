@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomizedConfigRequest : AbstractModel
+    public class DeleteCustomizedConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the configuration ID list for deletion.
         /// </summary>
-        [JsonProperty("UconfigIdList")]
+        [Newtonsoft.Json.JsonProperty("UconfigIdList")]
         public string[] UconfigIdList{ get; set; }
 
 

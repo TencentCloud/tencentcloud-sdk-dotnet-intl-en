@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquireCkafkaPriceResp : AbstractModel
+    public class InquireCkafkaPriceResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance price.
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public InquiryPrice InstancePrice{ get; set; }
 
         /// <summary>
         /// Public network bandwidth price
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicNetworkBandwidthPrice")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkBandwidthPrice")]
         public InquiryPrice PublicNetworkBandwidthPrice{ get; set; }
 
 

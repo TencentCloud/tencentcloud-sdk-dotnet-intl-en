@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentInstallCommandRequest : AbstractModel
+    public class DescribeAgentInstallCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether Tencent Cloud
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public bool? IsCloud{ get; set; }
 
         /// <summary>
         /// Network type: basic - basic network; private - VPC; public - public network; direct - direct connect
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Region identifier, required when NetType=direct
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// VpcId, required when NetType=direct
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Tag ID list, effective only when IsCloud=false
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public ulong?[] TagIds{ get; set; }
 
         /// <summary>
         /// Command validity period, required for non-Tencent Cloud instances (abandoned, takes effect permanently).
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
         /// <summary>
         /// VIP Accessed via Proxy Mode
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveEnterpriseSecurityGroupRuleRequest : AbstractModel
+    public class RemoveEnterpriseSecurityGroupRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UUID of the rule, which can be obtained by querying the rule list
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public long? RuleUuid{ get; set; }
 
         /// <summary>
         /// Type of deletion. 0: delete a single entry, and enter ID of the deleted rule for RuleUuid; 1: delete all, and enter 0 for RuleUuid
         /// </summary>
-        [JsonProperty("RemoveType")]
+        [Newtonsoft.Json.JsonProperty("RemoveType")]
         public long? RemoveType{ get; set; }
 
 

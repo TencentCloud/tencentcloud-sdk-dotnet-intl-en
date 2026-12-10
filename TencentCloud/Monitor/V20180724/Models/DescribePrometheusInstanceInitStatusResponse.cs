@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusInstanceInitStatusResponse : AbstractModel
+    public class DescribePrometheusInstanceInitStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,27 +29,27 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// `running`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Initialize task steps
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public TaskStepInfo[] Steps{ get; set; }
 
         /// <summary>
         /// EKS cluster ID of the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EksClusterId")]
+        [Newtonsoft.Json.JsonProperty("EksClusterId")]
         public string EksClusterId{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

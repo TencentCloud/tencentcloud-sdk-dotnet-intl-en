@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRequest : AbstractModel
+    public class CreateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image name.
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// ID of the instance for which to make an image.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Image description.
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// FALSE: no
         /// Default value: FALSE.
         /// </summary>
-        [JsonProperty("ForcePoweroff")]
+        [Newtonsoft.Json.JsonProperty("ForcePoweroff")]
         public string ForcePoweroff{ get; set; }
 
 

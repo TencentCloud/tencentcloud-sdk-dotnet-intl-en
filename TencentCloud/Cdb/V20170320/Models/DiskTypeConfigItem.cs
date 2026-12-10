@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskTypeConfigItem : AbstractModel
+    public class DiskTypeConfigItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type of instance corresponding to the disk. Only support single node (cloud disk) and cloud disk edition.
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// List of disk types to choose.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string[] DiskType{ get; set; }
 
 

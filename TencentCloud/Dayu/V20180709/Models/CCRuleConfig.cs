@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCRuleConfig : AbstractModel
+    public class CCRuleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Reference period in seconds. Valid values: [10, 30, 60]
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// Number of access requests. Value range: [1-10000]
         /// </summary>
-        [JsonProperty("ReqNumber")]
+        [Newtonsoft.Json.JsonProperty("ReqNumber")]
         public ulong? ReqNumber{ get; set; }
 
         /// <summary>
         /// Action take. Valid values: ["alg" (CAPTCHA), "drop" (blocking)]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Execution duration in seconds. Valid range: [1-900]
         /// </summary>
-        [JsonProperty("ExeDuration")]
+        [Newtonsoft.Json.JsonProperty("ExeDuration")]
         public ulong? ExeDuration{ get; set; }
 
 

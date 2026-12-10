@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionTimer : AbstractModel
+    public class ActionTimer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timer action currently only supports terminating one value: TerminateInstances.
         /// </summary>
-        [JsonProperty("TimerAction")]
+        [Newtonsoft.Json.JsonProperty("TimerAction")]
         public string TimerAction{ get; set; }
 
         /// <summary>
         /// Execution time, in standard ISO8601 representation and using UTC time. format: YYYY-MM-DDThh:MM:ssZ. for example, 2018-05-29T11:26:40Z. the execution time must be later than the current time by 5 minutes.
         /// </summary>
-        [JsonProperty("ActionTime")]
+        [Newtonsoft.Json.JsonProperty("ActionTime")]
         public string ActionTime{ get; set; }
 
         /// <summary>
         /// Extension data. only used as output usage.
         /// </summary>
-        [JsonProperty("Externals")]
+        [Newtonsoft.Json.JsonProperty("Externals")]
         public Externals Externals{ get; set; }
 
         /// <summary>
         /// Timer ID. only used as output usage.
         /// </summary>
-        [JsonProperty("ActionTimerId")]
+        [Newtonsoft.Json.JsonProperty("ActionTimerId")]
         public string ActionTimerId{ get; set; }
 
         /// <summary>
         /// Timer status, for output usage only. value ranges from: <li>UNDO: unexecuted</li> <li>DOING: executing</li> <li>DONE: execution completed.</li>.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Instance ID corresponding to a timer. used only for output.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

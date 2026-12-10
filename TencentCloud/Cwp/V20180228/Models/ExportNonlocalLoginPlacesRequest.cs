@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportNonlocalLoginPlacesRequest : AbstractModel
+    public class ExportNonlocalLoginPlacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <li>Status - int - required: no - filter by status: 1: normal log-in; 2: cross-region log-in</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

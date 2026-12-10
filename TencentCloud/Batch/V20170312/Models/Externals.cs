@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Externals : AbstractModel
+    public class Externals : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Release Address
         /// </summary>
-        [JsonProperty("ReleaseAddress")]
+        [Newtonsoft.Json.JsonProperty("ReleaseAddress")]
         public bool? ReleaseAddress{ get; set; }
 
         /// <summary>
         /// Unsupported network type. valid values: <br><li>BASIC: BASIC network</li><li>VPC1.0: private network VPC1.0</li>.
         /// </summary>
-        [JsonProperty("UnsupportNetworks")]
+        [Newtonsoft.Json.JsonProperty("UnsupportNetworks")]
         public string[] UnsupportNetworks{ get; set; }
 
         /// <summary>
         /// Specifies the HDD local storage attributes.
         /// </summary>
-        [JsonProperty("StorageBlockAttr")]
+        [Newtonsoft.Json.JsonProperty("StorageBlockAttr")]
         public StorageBlock StorageBlockAttr{ get; set; }
 
 

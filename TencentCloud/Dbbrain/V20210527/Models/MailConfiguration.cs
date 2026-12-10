@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MailConfiguration : AbstractModel
+    public class MailConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable email sending. Valid values: `0` (no), `1` (yes).
         /// </summary>
-        [JsonProperty("SendMail")]
+        [Newtonsoft.Json.JsonProperty("SendMail")]
         public long? SendMail{ get; set; }
 
         /// <summary>
         /// Region configuration, such as "ap-guangzhou" and "ap-shanghai". For the inspection email sending template, configure the region where you need to send the inspection email. For the subscription email sending template, configure the region where the current subscribed instance resides.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
         /// <summary>
         /// Sends a report with the specified health level, such as `HEALTH`, `SUB_HEALTH`, `RISK`, and `HIGH_RISK`.
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string[] HealthStatus{ get; set; }
 
         /// <summary>
         /// Recipient ID. Either `ContactPerson` or `ContactGroup` should be passed in.
         /// </summary>
-        [JsonProperty("ContactPerson")]
+        [Newtonsoft.Json.JsonProperty("ContactPerson")]
         public long?[] ContactPerson{ get; set; }
 
         /// <summary>
         /// Recipient group ID. Either `ContactPerson` or `ContactGroup` should be passed in.
         /// </summary>
-        [JsonProperty("ContactGroup")]
+        [Newtonsoft.Json.JsonProperty("ContactGroup")]
         public long?[] ContactGroup{ get; set; }
 
 

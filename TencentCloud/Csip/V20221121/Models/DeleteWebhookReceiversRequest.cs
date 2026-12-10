@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWebhookReceiversRequest : AbstractModel
+    public class DeleteWebhookReceiversRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of robot IDs
         /// Input parameter limit: up to 50 at a time
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public long?[] IDList{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsageSummaryRequest : AbstractModel
+    public class DescribeUsageSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of the query period.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time of the query period.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Subproducts whose usage you want to query.
         /// </summary>
-        [JsonProperty("SubProducts")]
+        [Newtonsoft.Json.JsonProperty("SubProducts")]
         public string[] SubProducts{ get; set; }
 
         /// <summary>
         /// true: Returns weighted data.
         /// false: Returns raw data.
         /// </summary>
-        [JsonProperty("IsWeighted")]
+        [Newtonsoft.Json.JsonProperty("IsWeighted")]
         public bool? IsWeighted{ get; set; }
 
 

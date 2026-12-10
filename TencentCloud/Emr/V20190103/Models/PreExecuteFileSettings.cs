@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreExecuteFileSettings : AbstractModel
+    public class PreExecuteFileSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Script path on COS, which has been deprecated.
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// Script execution parameter.
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// COS bucket name, which has been deprecated.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// COS region name, which has been deprecated.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// COS domain data, which has been deprecated.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Execution order.
         /// </summary>
-        [JsonProperty("RunOrder")]
+        [Newtonsoft.Json.JsonProperty("RunOrder")]
         public long? RunOrder{ get; set; }
 
         /// <summary>
         /// Whether resourceAfter or clusterAfter is used.
         /// </summary>
-        [JsonProperty("WhenRun")]
+        [Newtonsoft.Json.JsonProperty("WhenRun")]
         public string WhenRun{ get; set; }
 
         /// <summary>
         /// Script file name, which has been deprecated.
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
         /// <summary>
         /// COS address of the script.
         /// </summary>
-        [JsonProperty("CosFileURI")]
+        [Newtonsoft.Json.JsonProperty("CosFileURI")]
         public string CosFileURI{ get; set; }
 
         /// <summary>
         /// COS SecretId.
         /// </summary>
-        [JsonProperty("CosSecretId")]
+        [Newtonsoft.Json.JsonProperty("CosSecretId")]
         public string CosSecretId{ get; set; }
 
         /// <summary>
         /// COS SecretKey.
         /// </summary>
-        [JsonProperty("CosSecretKey")]
+        [Newtonsoft.Json.JsonProperty("CosSecretKey")]
         public string CosSecretKey{ get; set; }
 
         /// <summary>
         /// COS APPID, which has been deprecated.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

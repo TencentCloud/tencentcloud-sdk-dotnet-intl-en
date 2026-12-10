@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostKBRisk : AbstractModel
+    public class HostKBRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Risk record ID (kb_risk.id)</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public ulong? RiskID{ get; set; }
 
         /// <summary>
         /// <p>Windows KB patch detailed information</p>
         /// </summary>
-        [JsonProperty("KBDetail")]
+        [Newtonsoft.Json.JsonProperty("KBDetail")]
         public KBDetail KBDetail{ get; set; }
 
         /// <summary>
         /// <p>Number of affected hosts.</p>
         /// </summary>
-        [JsonProperty("EffectHostCount")]
+        [Newtonsoft.Json.JsonProperty("EffectHostCount")]
         public ulong? EffectHostCount{ get; set; }
 
         /// <summary>
         /// <p>Latest scan time<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>Associated account list</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public AccountBriefInfo[] Account{ get; set; }
 
         /// <summary>
         /// <p>Remediation status<br>Enumeration values:<br>PENDING: To be fixed<br>SCANNING: Scan in progress<br>FIXED: Fixed<br>IGNORED: Allowlisted<br>FIXING: In remediation<br>FIX_FAILED: Fix failure</p>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HotWordsTemplate : AbstractModel
+    public class HotWordsTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template ID. This parameter is not required when calling CreateHotWordsTemplate.<br>This parameter is required when calling ModifyHotWordsTemplate.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Template name. This parameter is required when calling CreateHotWordsTemplate.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Hot words and weights, separated by commas.</p>
         /// </summary>
-        [JsonProperty("WordList")]
+        [Newtonsoft.Json.JsonProperty("WordList")]
         public string WordList{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Lexicon type. hotword: hot words; term: terminology lexicon.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Terminology library id. This parameter is valid only when type is term.</p>
         /// </summary>
-        [JsonProperty("TermBase")]
+        [Newtonsoft.Json.JsonProperty("TermBase")]
         public string TermBase{ get; set; }
 
         /// <summary>
         /// <p>Valid for terminology. Source language.</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>Valid for terminology. Target language.</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// <p>Valid for terminology. Indicates whether it is bidirectional.</p>
         /// </summary>
-        [JsonProperty("Reversible")]
+        [Newtonsoft.Json.JsonProperty("Reversible")]
         public bool? Reversible{ get; set; }
 
         /// <summary>
         /// <p>Valid for terminology. Term pair.</p>
         /// </summary>
-        [JsonProperty("TermPhrase")]
+        [Newtonsoft.Json.JsonProperty("TermPhrase")]
         public TermPhrase[] TermPhrase{ get; set; }
 
 

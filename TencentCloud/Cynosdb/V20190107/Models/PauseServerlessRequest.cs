@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PauseServerlessRequest : AbstractModel
+    public class PauseServerlessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Whether to forcibly pause and ignore current user connections. 0: not mandatory. 1: mandatory. Default value: 1
         /// </summary>
-        [JsonProperty("ForcePause")]
+        [Newtonsoft.Json.JsonProperty("ForcePause")]
         public long? ForcePause{ get; set; }
 
 

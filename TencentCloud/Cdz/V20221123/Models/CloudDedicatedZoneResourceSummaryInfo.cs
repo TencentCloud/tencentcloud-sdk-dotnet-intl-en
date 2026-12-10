@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudDedicatedZoneResourceSummaryInfo : AbstractModel
+    public class CloudDedicatedZoneResourceSummaryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Subproduct name
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// Statistical detail of the resource.
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public CloudDedicatedZoneResourceStatisticsInfo[] Statistics{ get; set; }
 
 

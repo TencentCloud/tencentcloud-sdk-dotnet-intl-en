@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityIPGroupRequest : AbstractModel
+    public class ModifySecurityIPGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone Id.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// IP group configuration.
         /// </summary>
-        [JsonProperty("IPGroup")]
+        [Newtonsoft.Json.JsonProperty("IPGroup")]
         public IPGroup IPGroup{ get; set; }
 
         /// <summary>
         /// Operation type. Valid values: <li> append: Add a new IP address to the IPGroup or set a scheduled expiration time;</li><li> remove: Delete a specified IP address or its scheduled expiration time from the IPGroup;</li><li> update: Replace all content in Content or ExpireInfo of the IPGroup, and modifications to the name of the IPGroup are allowed.</li>Notes for the append operation: <li> When adding a scheduled expiration time for an IP or range, it must be later than the current time. If the IP or range does not exist in the group, you must add it in the Content parameter simultaneously. If the IP or range already has an expiration time, the new time will override the original time.</li>Notes for the remove operation: <li> When deleting an IP or range, related unexpired scheduled expiration times will also be deleted;</li> <li> When deleting a scheduled expiration time, you can only delete a time that is not expired.</li>Notes for the update operation: <li> When replacing the content of Content, unexpired times of IPs or ranges not in Content will be deleted;</li> <li> When replacing the content of IPExpireInfo, the IPs or ranges in IPExpireInfo must be in Content or exist in the IP group.</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUsersRequest : AbstractModel
+    public class DeleteUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the users to be deleted. You need to specify at least `DeleteIdList` or `DeleteNameList`. If both are specified, `DeleteNameList` will be used first.
         /// </summary>
-        [JsonProperty("DeleteIdList")]
+        [Newtonsoft.Json.JsonProperty("DeleteIdList")]
         public string[] DeleteIdList{ get; set; }
 
         /// <summary>
         /// List of usernames of the users to be deleted. You need to specify at least `DeleteIdList` or `DeleteNameList`. If both are specified, `DeleteNameList` will be used first.
         /// </summary>
-        [JsonProperty("DeleteNameList")]
+        [Newtonsoft.Json.JsonProperty("DeleteNameList")]
         public string[] DeleteNameList{ get; set; }
 
 

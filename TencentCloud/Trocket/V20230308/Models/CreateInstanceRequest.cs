@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceRequest : AbstractModel
+    public class CreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,61 +33,61 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// 
         /// -PLATINUM: platinum version.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Cluster name. values cannot be empty. 3-64 characters, only comprised of digits, letters, "-", and "_".
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Product specification. It can be obtained from the output parameters of [ProductSKU](https://www.tencentcloud.com/document/api/1493/96031?from_cn_redirect=1#ProductSKU) of the API [DescribeProductSKUs](https://www.tencentcloud.com/document/api/1493/107676?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// Specifies the VPC information bound to the cluster.
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public VpcInfo[] VpcList{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Tag list
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }
 
         /// <summary>
         /// Whether public network access is enabled. the default value of false means not enabled.
         /// </summary>
-        [JsonProperty("EnablePublic")]
+        [Newtonsoft.Json.JsonProperty("EnablePublic")]
         public bool? EnablePublic{ get; set; }
 
         /// <summary>
         /// Whether the public network is billed by traffic. the default value is false, which indicates that the public network is not billed by traffic.
         /// </summary>
-        [JsonProperty("BillingFlow")]
+        [Newtonsoft.Json.JsonProperty("BillingFlow")]
         public bool? BillingFlow{ get; set; }
 
         /// <summary>
         /// Public network bandwidth (unit: mbps). the default value is 0. if public network access is enabled, this field must be a positive integer above 0.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Public network access allowlist. if left blank, it means deny all IP access.
         /// </summary>
-        [JsonProperty("IpRules")]
+        [Newtonsoft.Json.JsonProperty("IpRules")]
         public IpRule[] IpRules{ get; set; }
 
         /// <summary>
@@ -99,25 +97,25 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -Minimum value: specifies the RetentionLowerLimit parameter.
         /// -Specifies the maximum value of the RetentionUpperLimit parameter.
         /// </summary>
-        [JsonProperty("MessageRetention")]
+        [Newtonsoft.Json.JsonProperty("MessageRetention")]
         public long? MessageRetention{ get; set; }
 
         /// <summary>
         /// Payment mode (0: postpaid; 1: prepaid). the default value is 0.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Whether the prepaid cluster is automatically renewed (0: no auto-renewal; 1: auto-renewal). default value: 0.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// Specifies the purchase duration (unit: month) for a prepaid cluster. value range: 1–60. default value: 1.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
@@ -126,13 +124,13 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// -Default value and minimum value: specifies the TopicNumLimit parameter.
         /// -Maximum value of TopicNumUpperLimit parameter.
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public long? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// Deployment AZ list. obtain from the [ZoneInfo](https://www.tencentcloud.com/document/api/1596/77932?from_cn_redirect=1#ZoneInfo) data structure returned by the api [DescribeZones](https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public long?[] ZoneIds{ get; set; }
 
 

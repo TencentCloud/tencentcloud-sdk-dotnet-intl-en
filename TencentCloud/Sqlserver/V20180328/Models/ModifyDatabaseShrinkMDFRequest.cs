@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseShrinkMDFRequest : AbstractModel
+    public class ModifyDatabaseShrinkMDFRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name array.
         /// </summary>
-        [JsonProperty("DBNames")]
+        [Newtonsoft.Json.JsonProperty("DBNames")]
         public string[] DBNames{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

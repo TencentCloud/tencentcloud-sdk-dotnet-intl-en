@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DMSSourceDatabaseInfo : AbstractModel
+    public class DMSSourceDatabaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source database name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("SourceDatabaseName")]
         public string SourceDatabaseName{ get; set; }
 
         /// <summary>
         /// Array of table names in the source database
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceTableNameList")]
+        [Newtonsoft.Json.JsonProperty("SourceTableNameList")]
         public string[] SourceTableNameList{ get; set; }
 
 

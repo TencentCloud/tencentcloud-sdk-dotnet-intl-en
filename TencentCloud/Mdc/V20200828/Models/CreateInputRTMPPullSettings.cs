@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInputRTMPPullSettings : AbstractModel
+    public class CreateInputRTMPPullSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RTMP origin server address. Only one is allowed.
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public RTMPPullSourceAddress[] SourceAddresses{ get; set; }
 
 

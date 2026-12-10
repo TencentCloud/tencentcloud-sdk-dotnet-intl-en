@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclUserRule : AbstractModel
+    public class AclUserRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>page: Specified page;</li>
         /// <li>alg: JavaScript challenge.</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -48,37 +46,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Take effect;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public string RuleStatus{ get; set; }
 
         /// <summary>
         /// Custom rule.
         /// </summary>
-        [JsonProperty("AclConditions")]
+        [Newtonsoft.Json.JsonProperty("AclConditions")]
         public AclCondition[] AclConditions{ get; set; }
 
         /// <summary>
         /// Rule priority. Value range: 0-100.
         /// </summary>
-        [JsonProperty("RulePriority")]
+        [Newtonsoft.Json.JsonProperty("RulePriority")]
         public long? RulePriority{ get; set; }
 
         /// <summary>
         /// Rule Id. Output only.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Update time. For output usage only.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Penalty duration for ip blocking. Required when Action is ban. It cannot be empty and the value ranges from 0 to 2 days.
         /// </summary>
-        [JsonProperty("PunishTime")]
+        [Newtonsoft.Json.JsonProperty("PunishTime")]
         public long? PunishTime{ get; set; }
 
         /// <summary>
@@ -87,37 +85,37 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>minutes: minute;</li>
         /// <li>hour: hour.</li>Default: second.
         /// </summary>
-        [JsonProperty("PunishTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("PunishTimeUnit")]
         public string PunishTimeUnit{ get; set; }
 
         /// <summary>
         /// Name of the custom return page. Required when Action is page, and cannot be empty.	
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Instance Id for the custom return page. Default value: 0, which means the system default blocking page is used. This parameter is deprecated.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public long? PageId{ get; set; }
 
         /// <summary>
         /// Custom response Id, which can be obtained through the API for querying the custom error page list. The default value is default, which uses the system default page. Required and cannot be empty when Action is page.	
         /// </summary>
-        [JsonProperty("CustomResponseId")]
+        [Newtonsoft.Json.JsonProperty("CustomResponseId")]
         public string CustomResponseId{ get; set; }
 
         /// <summary>
         /// code of the custom return page. Required when Action is page. The value cannot be empty. Value range: 100-600. 3xx response codes are unsupported. Default value: 567.
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public long? ResponseCode{ get; set; }
 
         /// <summary>
         /// Address for redirection. Required when Action is `redirect` and cannot be empty.	
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
 

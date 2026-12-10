@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackData : AbstractModel
+    public class RollbackData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Instance memory
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Cluster storage limit
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// Source cluster id
         /// </summary>
-        [JsonProperty("OriginalClusterId")]
+        [Newtonsoft.Json.JsonProperty("OriginalClusterId")]
         public string OriginalClusterId{ get; set; }
 
         /// <summary>
         /// Source cluster name
         /// </summary>
-        [JsonProperty("OriginalClusterName")]
+        [Newtonsoft.Json.JsonProperty("OriginalClusterName")]
         public string OriginalClusterName{ get; set; }
 
         /// <summary>
         /// Rollback mode
         /// </summary>
-        [JsonProperty("RollbackStrategy")]
+        [Newtonsoft.Json.JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
         /// Snapshot time
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// Minimum CPU for rollback to a Serverless cluster
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public long? MinCpu{ get; set; }
 
         /// <summary>
         /// Maximum CPU when rolling back to a Serverless cluster
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public long? MaxCpu{ get; set; }
 
         /// <summary>
         /// Snapshot ID
         /// </summary>
-        [JsonProperty("SnapShotId")]
+        [Newtonsoft.Json.JsonProperty("SnapShotId")]
         public ulong? SnapShotId{ get; set; }
 
         /// <summary>
         /// Rollback database
         /// </summary>
-        [JsonProperty("RollbackDatabases")]
+        [Newtonsoft.Json.JsonProperty("RollbackDatabases")]
         public RollbackDatabase[] RollbackDatabases{ get; set; }
 
         /// <summary>
         /// Rollback data table
         /// </summary>
-        [JsonProperty("RollbackTables")]
+        [Newtonsoft.Json.JsonProperty("RollbackTables")]
         public RollbackTable[] RollbackTables{ get; set; }
 
         /// <summary>
         /// Backup file name
         /// </summary>
-        [JsonProperty("BackupFileName")]
+        [Newtonsoft.Json.JsonProperty("BackupFileName")]
         public string BackupFileName{ get; set; }
 
         /// <summary>
         /// Rollback process
         /// </summary>
-        [JsonProperty("RollbackProcess")]
+        [Newtonsoft.Json.JsonProperty("RollbackProcess")]
         public RollbackProcessInfo RollbackProcess{ get; set; }
 
 

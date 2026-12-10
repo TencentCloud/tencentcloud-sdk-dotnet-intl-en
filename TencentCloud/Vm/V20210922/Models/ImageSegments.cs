@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageSegments : AbstractModel
+    public class ImageSegments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vm.V20210922.Models
         /// For VOD files, it indicates the video offset time given in seconds (e.g., 0, 5, 10).
         /// For live files, it indicates a timestamp (e.g., 1594650717).
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public string OffsetTime{ get; set; }
 
         /// <summary>
         /// Image capture result
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public ImageResult Result{ get; set; }
 
 

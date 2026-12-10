@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetTrafficMirrorSrcsRequest : AbstractModel
+    public class ResetTrafficMirrorSrcsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Traffic mirroring instance ID.
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// Traffic mirroring collection object.
         /// </summary>
-        [JsonProperty("CollectorSrcs")]
+        [Newtonsoft.Json.JsonProperty("CollectorSrcs")]
         public string[] CollectorSrcs{ get; set; }
 
 

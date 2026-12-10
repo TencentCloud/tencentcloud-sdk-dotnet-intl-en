@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecialStatusInfo : AbstractModel
+    public class SpecialStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status (0: not in a special status, 1: in a special status). Enumeration value: 1: in a special status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

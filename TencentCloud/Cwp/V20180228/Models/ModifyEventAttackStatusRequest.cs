@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEventAttackStatusRequest : AbstractModel
+    public class ModifyEventAttackStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// An array of event IDs that need to be modified, and batch operation is supported.
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// Whether to update all, i.e. whether to operate on all events; this parameter is invalid when IDs are not left blank.
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// 0: pending processing; 1: processed; 3: ignored; 4: deleted. 
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -52,13 +50,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>InstanceID - String host instance ID - required: no</li>
         /// <li>Quuids - String host CVM UUID - required: no</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Excluded IDs
         /// </summary>
-        [JsonProperty("ExcludeId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeId")]
         public ulong?[] ExcludeId{ get; set; }
 
 

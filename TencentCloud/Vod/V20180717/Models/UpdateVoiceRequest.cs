@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVoiceRequest : AbstractModel
+    public class UpdateVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Fields of the updated voice.</p>
         /// </summary>
-        [JsonProperty("VoiceFields")]
+        [Newtonsoft.Json.JsonProperty("VoiceFields")]
         public VoiceUpdateFields VoiceFields{ get; set; }
 
         /// <summary>
         /// <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID to access resources in on-demand applications, whether in the default application or a newly created application.</p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public string SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Extended parameters in the format of a JSON string.</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

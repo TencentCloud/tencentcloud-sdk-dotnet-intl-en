@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyTargetWeightRequest : AbstractModel
+    public class BatchModifyTargetWeightRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CLB instance ID.</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>List of weights to be modified in batch. The ModifyList array can contain no more than 100 elements, ModifyList[i].Targets can have no more than 50, and the total number of Targets must not exceed 500.</p>
         /// </summary>
-        [JsonProperty("ModifyList")]
+        [Newtonsoft.Json.JsonProperty("ModifyList")]
         public RsWeightRule[] ModifyList{ get; set; }
 
 

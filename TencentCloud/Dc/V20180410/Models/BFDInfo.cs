@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BFDInfo : AbstractModel
+    public class BFDInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of health checks
         /// </summary>
-        [JsonProperty("ProbeFailedTimes")]
+        [Newtonsoft.Json.JsonProperty("ProbeFailedTimes")]
         public long? ProbeFailedTimes{ get; set; }
 
         /// <summary>
         /// Health check interval
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
 

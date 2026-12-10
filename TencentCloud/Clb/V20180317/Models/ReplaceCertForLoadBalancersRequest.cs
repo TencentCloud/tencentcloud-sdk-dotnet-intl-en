@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceCertForLoadBalancersRequest : AbstractModel
+    public class ReplaceCertForLoadBalancersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the certificate to be replaced, which can be a server certificate or a client certificate.
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
         /// <summary>
         /// Information such as the content of the new certificate
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public CertificateInput Certificate{ get; set; }
 
 

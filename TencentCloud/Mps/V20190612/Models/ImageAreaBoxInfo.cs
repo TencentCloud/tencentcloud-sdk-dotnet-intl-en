@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageAreaBoxInfo : AbstractModel
+    public class ImageAreaBoxInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Text: text.</li>
         /// Default value: logo.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Coordinates (pixel-level) of the box selection area in the image, in the format of [x1, y1, x2, y2]. It indicates the coordinates of the top left corner and the bottom right corner. Note: The maximum value of this field is 4096.
         /// For example, [101, 85, 111, 95].
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - [0.1, 0.1, 0.3, 0.3]: indicates the ratio (values are less than 1).
         /// - [50, 50, 350, 280]: indicates the pixel (values are greater than or equal to 1).
         /// </summary>
-        [JsonProperty("BoundingBox")]
+        [Newtonsoft.Json.JsonProperty("BoundingBox")]
         public float?[] BoundingBox{ get; set; }
 
         /// <summary>
         /// BoundingBox field unit. When the value is set to 0, select the unit automatically according to the field rule. When it is set to 1, the unit is ratio. When it is set to 2, the unit is pixel.
         /// </summary>
-        [JsonProperty("BoundingBoxUnitType")]
+        [Newtonsoft.Json.JsonProperty("BoundingBoxUnitType")]
         public ulong? BoundingBoxUnitType{ get; set; }
 
 

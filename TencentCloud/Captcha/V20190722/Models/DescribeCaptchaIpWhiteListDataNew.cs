@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaIpWhiteListDataNew : AbstractModel
+    public class DescribeCaptchaIpWhiteListDataNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data list.</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public DescribeCaptchaWhiteListItem[] DataList{ get; set; }
 
         /// <summary>
         /// <p>Total number of records</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>Page number.</p>
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
 

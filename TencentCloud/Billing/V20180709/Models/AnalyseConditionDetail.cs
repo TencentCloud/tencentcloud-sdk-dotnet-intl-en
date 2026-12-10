@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseConditionDetail : AbstractModel
+    public class AnalyseConditionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// product
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public AnalyseBusinessDetail[] Business{ get; set; }
 
         /// <summary>
         /// Project
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public AnalyseProjectDetail[] Project{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public AnalyseRegionDetail[] Region{ get; set; }
 
         /// <summary>
         /// Billing mode.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public AnalysePayModeDetail[] PayMode{ get; set; }
 
         /// <summary>
         /// Transaction type
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public AnalyseActionTypeDetail[] ActionType{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public AnalyseZoneDetail[] Zone{ get; set; }
 
         /// <summary>
         /// Resource owner Uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public AnalyseOwnerUinDetail[] OwnerUin{ get; set; }
 
         /// <summary>
         /// Fee type
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public AnalyseAmountDetail[] Amount{ get; set; }
 
 

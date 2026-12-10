@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateInstancesRequest : AbstractModel
+    public class IsolateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of target instances. You can get the IDs from the `InstanceId` parameter returned by the `DescribeInstances` API. Up to 20 instances can be specified at the same time.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// `FALSE`: Do not return the mounted data disks at the same time 
         /// Default value: `TRUE`.
         /// </summary>
-        [JsonProperty("IsolateDataDisk")]
+        [Newtonsoft.Json.JsonProperty("IsolateDataDisk")]
         public bool? IsolateDataDisk{ get; set; }
 
 

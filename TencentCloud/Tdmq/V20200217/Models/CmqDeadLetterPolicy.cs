@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CmqDeadLetterPolicy : AbstractModel
+    public class CmqDeadLetterPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dead letter queue.
         /// </summary>
-        [JsonProperty("DeadLetterQueue")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterQueue")]
         public string DeadLetterQueue{ get; set; }
 
         /// <summary>
         /// Dead letter queue policy. 0: maximum number of receipt. 1: maximum unconsumed time.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public ulong? Policy{ get; set; }
 
         /// <summary>
         /// Maximum unconsumed expiration time. Required if policy is 1. Range: 300-43,200 seconds, must be less than the maximum message retention time MsgRetentionSeconds.
         /// </summary>
-        [JsonProperty("MaxTimeToLive")]
+        [Newtonsoft.Json.JsonProperty("MaxTimeToLive")]
         public ulong? MaxTimeToLive{ get; set; }
 
         /// <summary>
         /// Maximum number of receipt. required when Policy is 0. value range: 1 to 1000.
         /// </summary>
-        [JsonProperty("MaxReceiveCount")]
+        [Newtonsoft.Json.JsonProperty("MaxReceiveCount")]
         public ulong? MaxReceiveCount{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDocToVideoTaskStatusInput : AbstractModel
+    public class ModifyDocToVideoTaskStatusInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Modification action type.</p><p>Enumeration values:</p><ul><li>confirm: Confirm completion of the stage and advance to the next stage</li><li>regenerate: Regenerate the specified stage</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>Modify the target stage.</p><p>Enumeration values:</p><ul><li>STAGE_1:<br>When Action=confirm: confirm the outline, continue generating subsequent dubbing, animation effects, and subtitles;<br>When Action=regenerate: regenerate the outline.</li></ul><ul><li>STAGE_2:<br>When Action=confirm: confirm the generated dubbing, animation effects, and subtitles, and generate the final video;<br>When Action=regenerate: regenerate the dubbing, animation effects, and subtitles.</li></ul>
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// <p>ID of the target task that needs to be modified.</p>
         /// </summary>
-        [JsonProperty("SourceTaskId")]
+        [Newtonsoft.Json.JsonProperty("SourceTaskId")]
         public string SourceTaskId{ get; set; }
 
         /// <summary>
         /// <p>Regenerate the parameter.</p><p>Required only when Action=regenerate.</p>
         /// </summary>
-        [JsonProperty("Regenerate")]
+        [Newtonsoft.Json.JsonProperty("Regenerate")]
         public DocToVideoRegenerateInput Regenerate{ get; set; }
 
 

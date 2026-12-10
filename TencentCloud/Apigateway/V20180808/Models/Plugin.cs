@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Plugin : AbstractModel
+    public class Plugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plugin ID
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// Plugin name
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// Plugin type
         /// </summary>
-        [JsonProperty("PluginType")]
+        [Newtonsoft.Json.JsonProperty("PluginType")]
         public string PluginType{ get; set; }
 
         /// <summary>
         /// Plugin definition statement
         /// </summary>
-        [JsonProperty("PluginData")]
+        [Newtonsoft.Json.JsonProperty("PluginData")]
         public string PluginData{ get; set; }
 
         /// <summary>
         /// Plugin description
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Plugin creation time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Plugin modification time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// Total number of APIs bound with the plugin
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachedApiTotalCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedApiTotalCount")]
         public long? AttachedApiTotalCount{ get; set; }
 
         /// <summary>
         /// Information of the API bound with the plugin
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachedApis")]
+        [Newtonsoft.Json.JsonProperty("AttachedApis")]
         public AttachedApiInfo[] AttachedApis{ get; set; }
 
 

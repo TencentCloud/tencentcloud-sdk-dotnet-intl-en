@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDispatchInputInfo : AbstractModel
+    public class QueryDispatchInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The input ID.
         /// </summary>
-        [JsonProperty("InputID")]
+        [Newtonsoft.Json.JsonProperty("InputID")]
         public string InputID{ get; set; }
 
         /// <summary>
         /// The input name.
         /// </summary>
-        [JsonProperty("InputName")]
+        [Newtonsoft.Json.JsonProperty("InputName")]
         public string InputName{ get; set; }
 
         /// <summary>
         /// The input protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// The stream status of the input.
         /// </summary>
-        [JsonProperty("InputStreamInfoList")]
+        [Newtonsoft.Json.JsonProperty("InputStreamInfoList")]
         public InputStreamInfo[] InputStreamInfoList{ get; set; }
 
 

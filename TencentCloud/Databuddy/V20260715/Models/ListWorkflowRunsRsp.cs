@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkflowRunsRsp : AbstractModel
+    public class ListWorkflowRunsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current page
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// Page Size
+        /// Page size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Total number of records
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Total pages
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
 
         /// <summary>
-        /// Workflow run list
+        /// Workflow run list.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public WorkflowRun[] Items{ get; set; }
 
         /// <summary>
-        /// Statistics of workflow execution status.
-        /// Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+        /// Workflow run status statistics.
+        /// The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
         /// </summary>
-        [JsonProperty("BizStateEnumInfos")]
+        [Newtonsoft.Json.JsonProperty("BizStateEnumInfos")]
         public ScheduleBizEnumBrief[] BizStateEnumInfos{ get; set; }
 
         /// <summary>
-        /// Statistics of workflow execution error codes.
-        /// Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+        /// Workflow run error code statistics.
+        /// The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
         /// </summary>
-        [JsonProperty("BizErrorCodeEnumInfos")]
+        [Newtonsoft.Json.JsonProperty("BizErrorCodeEnumInfos")]
         public ScheduleBizEnumBrief[] BizErrorCodeEnumInfos{ get; set; }
 
 

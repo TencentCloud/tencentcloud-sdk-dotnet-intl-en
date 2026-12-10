@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntlTemplateRequest : AbstractModel
+    public class CreateIntlTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The registrant contact.
         /// </summary>
-        [JsonProperty("RegistrantContact")]
+        [Newtonsoft.Json.JsonProperty("RegistrantContact")]
         public RegistrantContact RegistrantContact{ get; set; }
 
         /// <summary>
         /// The admin contact.
         /// </summary>
-        [JsonProperty("AdminContact")]
+        [Newtonsoft.Json.JsonProperty("AdminContact")]
         public AdminContact AdminContact{ get; set; }
 
         /// <summary>
         /// The technical contact.
         /// </summary>
-        [JsonProperty("TechnicalContact")]
+        [Newtonsoft.Json.JsonProperty("TechnicalContact")]
         public TechnicalContact TechnicalContact{ get; set; }
 
         /// <summary>
         /// The contact person for bills.
         /// </summary>
-        [JsonProperty("BillingContact")]
+        [Newtonsoft.Json.JsonProperty("BillingContact")]
         public BillingContact BillingContact{ get; set; }
 
         /// <summary>
         /// The profile type. Valid values: `I` (individual, default), `E` (organization).
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public string TemplateType{ get; set; }
 
 

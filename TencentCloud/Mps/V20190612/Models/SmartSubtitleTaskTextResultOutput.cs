@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartSubtitleTaskTextResultOutput : AbstractModel
+    public class SmartSubtitleTaskTextResultOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of segments for smart subtitle recognition.</p>
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public SmartSubtitleTaskFullTextSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// <p>Subtitle recognition result</p>
         /// </summary>
-        [JsonProperty("RecognizeSubtitleResult")]
+        [Newtonsoft.Json.JsonProperty("RecognizeSubtitleResult")]
         public SubtitleResult[] RecognizeSubtitleResult{ get; set; }
 
         /// <summary>
         /// <p>Translated subtitles</p>
         /// </summary>
-        [JsonProperty("TransSubtitleResult")]
+        [Newtonsoft.Json.JsonProperty("TransSubtitleResult")]
         public SubtitleResult[] TransSubtitleResult{ get; set; }
 
         /// <summary>
         /// <p>Storage location of the subtitle file</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

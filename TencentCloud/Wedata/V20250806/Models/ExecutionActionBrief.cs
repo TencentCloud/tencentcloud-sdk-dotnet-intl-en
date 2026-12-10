@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionActionBrief : AbstractModel
+    public class ExecutionActionBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operate entity ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// Operate the entity name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// Operation ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutionActionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionActionId")]
         public string ExecutionActionId{ get; set; }
 
         /// <summary>
         /// Failure information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// Operation status. true: successful, false: unsuccessful.
         /// </summary>
-        [JsonProperty("OpStatus")]
+        [Newtonsoft.Json.JsonProperty("OpStatus")]
         public bool? OpStatus{ get; set; }
 
 

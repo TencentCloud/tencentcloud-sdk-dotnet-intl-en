@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkFlowSRTStatisticsRequest : AbstractModel
+    public class DescribeStreamLinkFlowSRTStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Transport stream ID.
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// Input or output type. Valid values: `input`, `output`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Input or output Id.
         /// </summary>
-        [JsonProperty("InputOutputId")]
+        [Newtonsoft.Json.JsonProperty("InputOutputId")]
         public string InputOutputId{ get; set; }
 
         /// <summary>
         /// Primary or backup channel. Valid values: 0 and 1.
         /// </summary>
-        [JsonProperty("Pipeline")]
+        [Newtonsoft.Json.JsonProperty("Pipeline")]
         public string Pipeline{ get; set; }
 
         /// <summary>
         /// Start time for statistics. Default value: last hour. You can query data from the last 7 days at most.
         /// UTC time, for example, '2020-01-01T12:00:00Z'.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time for statistics. Default value: one hour after `StartTime`. You can query data up to 24 hours.
         /// UTC time, for example, '2020-01-01T12:00:00Z'.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Query interval. Options: [5s|1min|5min|15min].
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// Peer IP address.
         /// </summary>
-        [JsonProperty("RemoteIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteIp")]
         public string RemoteIp{ get; set; }
 
 

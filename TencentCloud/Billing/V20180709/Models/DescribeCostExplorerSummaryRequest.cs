@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCostExplorerSummaryRequest : AbstractModel
+    public class DescribeCostExplorerSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The start time of the period in the format of yyyy-mm-dd hh:ii:ss.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// The end time of the period in the format of yyyy-mm-dd hh:ii:ss.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Bill type: 1-cost bill, 2-consumption bill
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// Statistical period: day-day, month-month;
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public string PeriodType{ get; set; }
 
         /// <summary>
@@ -54,43 +52,43 @@ namespace TencentCloud.Billing.V20180709.Models
         /// product = Sub-productregion=Region
         /// zone = Availability zoneactionType = Transaction typepayMode = Billing modetags = Tagproject = ProjectpayerUin = Payer accountownerUin = User account
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// Fee type: cost-discounted total cost, totalCost-original price cost
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// Quantity. The maximum value per page is 100.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Starting page, where PageNo=1 indicates the first page, PageNo=2 indicates the second page, and so on.
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public ulong? PageNo{ get; set; }
 
         /// <summary>
         /// Cost allocation tag key
         /// </summary>
-        [JsonProperty("TagKeyStr")]
+        [Newtonsoft.Json.JsonProperty("TagKeyStr")]
         public string TagKeyStr{ get; set; }
 
         /// <summary>
         /// Whether the filter box is needed: 1- indicates it is needed, 0- indicates it is not needed. If it is not specified, it is not required by default.
         /// </summary>
-        [JsonProperty("NeedConditionValue")]
+        [Newtonsoft.Json.JsonProperty("NeedConditionValue")]
         public string NeedConditionValue{ get; set; }
 
         /// <summary>
         /// Filter parameters
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public AnalyseConditions Conditions{ get; set; }
 
 

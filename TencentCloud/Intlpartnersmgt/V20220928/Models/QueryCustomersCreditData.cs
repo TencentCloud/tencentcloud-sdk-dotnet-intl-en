@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCustomersCreditData : AbstractModel
+    public class QueryCustomersCreditData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Mobile number
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// Email
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Overdue payment flag
         /// </summary>
-        [JsonProperty("Arrears")]
+        [Newtonsoft.Json.JsonProperty("Arrears")]
         public string Arrears{ get; set; }
 
         /// <summary>
         /// Binding time
         /// </summary>
-        [JsonProperty("AssociationTime")]
+        [Newtonsoft.Json.JsonProperty("AssociationTime")]
         public string AssociationTime{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("RecentExpiry")]
+        [Newtonsoft.Json.JsonProperty("RecentExpiry")]
         public string RecentExpiry{ get; set; }
 
         /// <summary>
         /// Customer UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public ulong? ClientUin{ get; set; }
 
         /// <summary>
         /// Credit allocated to a customer
         /// </summary>
-        [JsonProperty("Credit")]
+        [Newtonsoft.Json.JsonProperty("Credit")]
         public float? Credit{ get; set; }
 
         /// <summary>
         /// The remaining credit of a customer
         /// </summary>
-        [JsonProperty("RemainingCredit")]
+        [Newtonsoft.Json.JsonProperty("RemainingCredit")]
         public float? RemainingCredit{ get; set; }
 
         /// <summary>
         /// `0`: Identity not verified; `1`: Individual identity verified; `2`: Enterprise identity verified.
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public ulong? IdentifyType{ get; set; }
 
         /// <summary>
         /// Customer remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Forced status
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public long? Force{ get; set; }
 
 

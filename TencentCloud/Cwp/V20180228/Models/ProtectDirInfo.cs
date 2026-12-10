@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectDirInfo : AbstractModel
+    public class ProtectDirInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Website name
         /// </summary>
-        [JsonProperty("DirName")]
+        [Newtonsoft.Json.JsonProperty("DirName")]
         public string DirName{ get; set; }
 
         /// <summary>
         /// Website protection directory address
         /// </summary>
-        [JsonProperty("DirPath")]
+        [Newtonsoft.Json.JsonProperty("DirPath")]
         public string DirPath{ get; set; }
 
         /// <summary>
         /// Number of associated servers
         /// </summary>
-        [JsonProperty("RelatedServerNum")]
+        [Newtonsoft.Json.JsonProperty("RelatedServerNum")]
         public ulong? RelatedServerNum{ get; set; }
 
         /// <summary>
         /// Number of protected servers
         /// </summary>
-        [JsonProperty("ProtectServerNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectServerNum")]
         public ulong? ProtectServerNum{ get; set; }
 
         /// <summary>
         /// Number of unprotected servers
         /// </summary>
-        [JsonProperty("NoProtectServerNum")]
+        [Newtonsoft.Json.JsonProperty("NoProtectServerNum")]
         public ulong? NoProtectServerNum{ get; set; }
 
         /// <summary>
         /// Unique ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Protection status
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public ulong? ProtectStatus{ get; set; }
 
         /// <summary>
         /// Protection exception
         /// </summary>
-        [JsonProperty("ProtectException")]
+        [Newtonsoft.Json.JsonProperty("ProtectException")]
         public ulong? ProtectException{ get; set; }
 
         /// <summary>
         /// Auto recovery switch (returned when filtering Quuid by Filters). Default value: 0
         /// </summary>
-        [JsonProperty("AutoRestoreSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoRestoreSwitchStatus")]
         public ulong? AutoRestoreSwitchStatus{ get; set; }
 
         /// <summary>
         /// First activation time of protection
         /// </summary>
-        [JsonProperty("FirstProtectTime")]
+        [Newtonsoft.Json.JsonProperty("FirstProtectTime")]
         public string FirstProtectTime{ get; set; }
 
         /// <summary>
         /// Latest activation time of protection
         /// </summary>
-        [JsonProperty("LatestProtectTime")]
+        [Newtonsoft.Json.JsonProperty("LatestProtectTime")]
         public string LatestProtectTime{ get; set; }
 
         /// <summary>
         /// Protected file types
         /// </summary>
-        [JsonProperty("ProtectFileType")]
+        [Newtonsoft.Json.JsonProperty("ProtectFileType")]
         public string ProtectFileType{ get; set; }
 
         /// <summary>
         /// Total number of protected files
         /// </summary>
-        [JsonProperty("ProtectFilesCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectFilesCount")]
         public long? ProtectFilesCount{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplateInfo : AbstractModel
+    public class LaunchTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance launch template version number.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LatestVersionNumber")]
+        [Newtonsoft.Json.JsonProperty("LatestVersionNumber")]
         public ulong? LatestVersionNumber{ get; set; }
 
         /// <summary>
         /// Instance launch template ID.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// Instance launch template name.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaunchTemplateName")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateName")]
         public string LaunchTemplateName{ get; set; }
 
         /// <summary>
         /// Default instance launch template version number.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultVersionNumber")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersionNumber")]
         public ulong? DefaultVersionNumber{ get; set; }
 
         /// <summary>
         /// Total number of versions that the instance launch template contains.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersionCount")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersionCount")]
         public ulong? LaunchTemplateVersionCount{ get; set; }
 
         /// <summary>
         /// UIN of the user who created the template.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// Creation time of the template.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
 

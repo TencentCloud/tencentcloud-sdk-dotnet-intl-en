@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchRange : AbstractModel
+    public class SearchRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Search criteria and/or.
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// Custom variable and label relational data.
         /// </summary>
-        [JsonProperty("ApiVarAttrInfos")]
+        [Newtonsoft.Json.JsonProperty("ApiVarAttrInfos")]
         public ApiVarAttrInfo[] ApiVarAttrInfos{ get; set; }
 
 

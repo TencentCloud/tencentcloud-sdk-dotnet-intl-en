@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityPolicy : AbstractModel
+    public class SecurityPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Custom rule configuration.</p>
         /// </summary>
-        [JsonProperty("CustomRules")]
+        [Newtonsoft.Json.JsonProperty("CustomRules")]
         public CustomRules CustomRules{ get; set; }
 
         /// <summary>
         /// <p>Managed rule configuration.</p>
         /// </summary>
-        [JsonProperty("ManagedRules")]
+        [Newtonsoft.Json.JsonProperty("ManagedRules")]
         public ManagedRules ManagedRules{ get; set; }
 
         /// <summary>
         /// <p>HTTP DDoS protection configuration.</p>
         /// </summary>
-        [JsonProperty("HttpDDoSProtection")]
+        [Newtonsoft.Json.JsonProperty("HttpDDoSProtection")]
         public HttpDDoSProtection HttpDDoSProtection{ get; set; }
 
         /// <summary>
         /// <p>Rate limiting rule configuration.</p>
         /// </summary>
-        [JsonProperty("RateLimitingRules")]
+        [Newtonsoft.Json.JsonProperty("RateLimitingRules")]
         public RateLimitingRules RateLimitingRules{ get; set; }
 
         /// <summary>
         /// <p>Exception rule configuration.</p>
         /// </summary>
-        [JsonProperty("ExceptionRules")]
+        [Newtonsoft.Json.JsonProperty("ExceptionRules")]
         public ExceptionRules ExceptionRules{ get; set; }
 
         /// <summary>
         /// <p>Bot management configuration.</p>
         /// </summary>
-        [JsonProperty("BotManagement")]
+        [Newtonsoft.Json.JsonProperty("BotManagement")]
         public BotManagement BotManagement{ get; set; }
 
         /// <summary>
         /// <p>Basic Bot management configuration.</p>
         /// </summary>
-        [JsonProperty("BotManagementLite")]
+        [Newtonsoft.Json.JsonProperty("BotManagementLite")]
         public BotManagementLite BotManagementLite{ get; set; }
 
         /// <summary>
         /// <p>Default block action configuration.</p>
         /// </summary>
-        [JsonProperty("DefaultDenySecurityActionParameters")]
+        [Newtonsoft.Json.JsonProperty("DefaultDenySecurityActionParameters")]
         public DefaultDenySecurityActionParameters DefaultDenySecurityActionParameters{ get; set; }
 
         /// <summary>
         /// <p>Security headers to include in requests to the origin. After the configuration takes effect, request headers with the corresponding `keyname` will be sent to the origin.</p>
         /// </summary>
-        [JsonProperty("SecurityHeadersToOrigin")]
+        [Newtonsoft.Json.JsonProperty("SecurityHeadersToOrigin")]
         public SecurityHeadersToOrigin SecurityHeadersToOrigin{ get; set; }
 
 

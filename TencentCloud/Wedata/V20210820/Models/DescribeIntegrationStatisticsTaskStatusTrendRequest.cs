@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntegrationStatisticsTaskStatusTrendRequest : AbstractModel
+    public class DescribeIntegrationStatisticsTaskStatusTrendRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task Type (Real-time:201, Offline:202)
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Query Date
         /// </summary>
-        [JsonProperty("QueryDate")]
+        [Newtonsoft.Json.JsonProperty("QueryDate")]
         public string QueryDate{ get; set; }
 
         /// <summary>
         /// Resource Group ID
         /// </summary>
-        [JsonProperty("ExecutorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorGroupId")]
         public string ExecutorGroupId{ get; set; }
 
 

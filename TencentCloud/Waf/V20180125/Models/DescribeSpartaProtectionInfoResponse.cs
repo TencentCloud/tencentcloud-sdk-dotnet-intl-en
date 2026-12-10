@@ -17,174 +17,172 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpartaProtectionInfoResponse : AbstractModel
+    public class DescribeSpartaProtectionInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Domain ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// CNAME value
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Source IP address list
         /// </summary>
-        [JsonProperty("SrcList")]
+        [Newtonsoft.Json.JsonProperty("SrcList")]
         public string[] SrcList{ get; set; }
 
         /// <summary>
         /// Certificate type
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public string CertType{ get; set; }
 
         /// <summary>
         /// Certificate
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// Private key
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// SSL ID
         /// </summary>
-        [JsonProperty("Sslid")]
+        [Newtonsoft.Json.JsonProperty("Sslid")]
         public string Sslid{ get; set; }
 
         /// <summary>
         /// Whether it is a CDN
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public string IsCdn{ get; set; }
 
         /// <summary>
         /// Grayscale area list
         /// </summary>
-        [JsonProperty("GrayAreas")]
+        [Newtonsoft.Json.JsonProperty("GrayAreas")]
         public string[] GrayAreas{ get; set; }
 
         /// <summary>
         /// Engine
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// HTTPS rewriting
         /// </summary>
-        [JsonProperty("HttpsRewrite")]
+        [Newtonsoft.Json.JsonProperty("HttpsRewrite")]
         public string HttpsRewrite{ get; set; }
 
         /// <summary>
         /// upstreamType value
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// Value of upstreamDomain
         /// </summary>
-        [JsonProperty("UpstreamDomain")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDomain")]
         public string UpstreamDomain{ get; set; }
 
         /// <summary>
         /// Value of upstreamScheme
         /// </summary>
-        [JsonProperty("UpstreamScheme")]
+        [Newtonsoft.Json.JsonProperty("UpstreamScheme")]
         public string UpstreamScheme{ get; set; }
 
         /// <summary>
         /// Whether it is HTTP2.
         /// </summary>
-        [JsonProperty("IsHttp2")]
+        [Newtonsoft.Json.JsonProperty("IsHttp2")]
         public string IsHttp2{ get; set; }
 
         /// <summary>
         /// Whether it includes WebSocket
         /// </summary>
-        [JsonProperty("IsWebsocket")]
+        [Newtonsoft.Json.JsonProperty("IsWebsocket")]
         public string IsWebsocket{ get; set; }
 
         /// <summary>
         /// LoadBalance information
         /// </summary>
-        [JsonProperty("LoadBalance")]
+        [Newtonsoft.Json.JsonProperty("LoadBalance")]
         public string LoadBalance{ get; set; }
 
         /// <summary>
         /// Value of httpsUpstreamPort
         /// </summary>
-        [JsonProperty("HttpsUpstreamPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsUpstreamPort")]
         public string HttpsUpstreamPort{ get; set; }
 
         /// <summary>
         /// Port information
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public PortItem[] Ports{ get; set; }
 
         /// <summary>
         /// Whether it is grayscale
         /// </summary>
-        [JsonProperty("IsGray")]
+        [Newtonsoft.Json.JsonProperty("IsGray")]
         public string IsGray{ get; set; }
 
         /// <summary>
         /// Mode
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Defense level: 100, 200, 300
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Whether to maintain a long connection with the origin server
         /// </summary>
-        [JsonProperty("IsKeepAlive")]
+        [Newtonsoft.Json.JsonProperty("IsKeepAlive")]
         public string IsKeepAlive{ get; set; }
 
         /// <summary>
         /// 0: BGP; 1: Anycast.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Anycast")]
+        [Newtonsoft.Json.JsonProperty("Anycast")]
         public string Anycast{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

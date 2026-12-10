@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplitMediaTaskInput : AbstractModel
+    public class SplitMediaTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video ID.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
         /// <li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
         /// <li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
         /// </summary>
-        [JsonProperty("ProcedureName")]
+        [Newtonsoft.Json.JsonProperty("ProcedureName")]
         public string ProcedureName{ get; set; }
 
         /// <summary>
         /// Output information of video splitting.
         /// </summary>
-        [JsonProperty("OutputConfig")]
+        [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public SplitMediaOutputConfig OutputConfig{ get; set; }
 
 

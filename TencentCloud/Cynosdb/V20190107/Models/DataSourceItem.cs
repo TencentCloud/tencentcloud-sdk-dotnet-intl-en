@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceItem : AbstractModel
+    public class DataSourceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Source cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Source database type
         /// </summary>
-        [JsonProperty("DBType")]
+        [Newtonsoft.Json.JsonProperty("DBType")]
         public string DBType{ get; set; }
 
         /// <summary>
         /// Source database IP
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Source database port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Source instance region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Source instance AZ
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Source root account uin
         /// </summary>
-        [JsonProperty("SrcUin")]
+        [Newtonsoft.Json.JsonProperty("SrcUin")]
         public string SrcUin{ get; set; }
 
         /// <summary>
         /// Account type
         /// </summary>
-        [JsonProperty("AccountMode")]
+        [Newtonsoft.Json.JsonProperty("AccountMode")]
         public string AccountMode{ get; set; }
 
         /// <summary>
         /// Sync task status
         /// </summary>
-        [JsonProperty("ReplicationJobStatus")]
+        [Newtonsoft.Json.JsonProperty("ReplicationJobStatus")]
         public string ReplicationJobStatus{ get; set; }
 
 

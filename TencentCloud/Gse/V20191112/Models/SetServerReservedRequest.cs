@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetServerReservedRequest : AbstractModel
+    public class SetServerReservedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the fleet to be bound with the policy
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether the instance is retained. Valid values: 1 (retained), 0 (not retained). Default value: 0.
         /// </summary>
-        [JsonProperty("ReserveValue")]
+        [Newtonsoft.Json.JsonProperty("ReserveValue")]
         public long? ReserveValue{ get; set; }
 
 

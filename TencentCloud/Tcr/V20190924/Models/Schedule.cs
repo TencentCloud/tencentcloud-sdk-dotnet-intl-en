@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Schedule : AbstractModel
+    public class Schedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type. Valid values: Hourly, Daily, Weekly, Custom, Manual, Dryrun, None.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

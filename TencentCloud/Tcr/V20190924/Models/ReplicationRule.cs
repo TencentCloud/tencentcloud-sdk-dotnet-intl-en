@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicationRule : AbstractModel
+    public class ReplicationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of synchronization rule
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Destination namespace
         /// </summary>
-        [JsonProperty("DestNamespace")]
+        [Newtonsoft.Json.JsonProperty("DestNamespace")]
         public string DestNamespace{ get; set; }
 
         /// <summary>
         /// Whether to override
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
         /// <summary>
         /// Synchronization filters
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ReplicationFilter[] Filters{ get; set; }
 
 

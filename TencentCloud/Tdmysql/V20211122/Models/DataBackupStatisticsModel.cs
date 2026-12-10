@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataBackupStatisticsModel : AbstractModel
+    public class DataBackupStatisticsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto-backup count
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public long? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// Auto-backup size, in Byte
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoBackupSize")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSize")]
         public long? AutoBackupSize{ get; set; }
 
         /// <summary>
         /// Avg backup size per each, in Byte
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AverageSizePerBackup")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerBackup")]
         public long? AverageSizePerBackup{ get; set; }
 
         /// <summary>
         /// Avg daily backup size, Byte
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AverageSizePerDay")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerDay")]
         public long? AverageSizePerDay{ get; set; }
 
         /// <summary>
         /// Manual backup count
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public long? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// Manual backup size, in Byte
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ManualBackupSize")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSize")]
         public long? ManualBackupSize{ get; set; }
 
         /// <summary>
         /// Number of data backups
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Data backup size, in Byte
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
 

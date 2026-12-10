@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectConnectTunnel : AbstractModel
+    public class DirectConnectTunnel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dedicated tunnel ID.
         /// </summary>
-        [JsonProperty("DirectConnectTunnelId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelId")]
         public string DirectConnectTunnelId{ get; set; }
 
         /// <summary>
         /// Connection ID.
         /// </summary>
-        [JsonProperty("DirectConnectId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectId")]
         public string DirectConnectId{ get; set; }
 
         /// <summary>
@@ -48,180 +46,180 @@ namespace TencentCloud.Dc.V20180410.Models
         /// COMFIRMING: To be accepted.
         /// REJECTED: Rejected.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Connection owner, i.e., developer account ID.
         /// </summary>
-        [JsonProperty("DirectConnectOwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectOwnerAccount")]
         public string DirectConnectOwnerAccount{ get; set; }
 
         /// <summary>
         /// Dedicated tunnel owner, i.e., developer account ID.
         /// </summary>
-        [JsonProperty("OwnerAccount")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccount")]
         public string OwnerAccount{ get; set; }
 
         /// <summary>
         /// Network type. Valid values: VPC, BMVPC, CCN.
         ///  VPC: Virtual Private Cloud; BMVPC: BM VPC; CCN: Cloud Connect Network.
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// Network of the VPC region, such as `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("NetworkRegion")]
+        [Newtonsoft.Json.JsonProperty("NetworkRegion")]
         public string NetworkRegion{ get; set; }
 
         /// <summary>
         /// Unified VPC ID or BMVPC ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Direct connect gateway ID.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// BGP: BGP routing; STATIC: Static routing. Default value: BGP routing.
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// User-side BGP, including Asn and AuthKey.
         /// </summary>
-        [JsonProperty("BgpPeer")]
+        [Newtonsoft.Json.JsonProperty("BgpPeer")]
         public BgpPeer BgpPeer{ get; set; }
 
         /// <summary>
         /// User-side IP range.
         /// </summary>
-        [JsonProperty("RouteFilterPrefixes")]
+        [Newtonsoft.Json.JsonProperty("RouteFilterPrefixes")]
         public RouteFilterPrefix[] RouteFilterPrefixes{ get; set; }
 
         /// <summary>
         /// VLAN of a dedicated tunnel.
         /// </summary>
-        [JsonProperty("Vlan")]
+        [Newtonsoft.Json.JsonProperty("Vlan")]
         public long? Vlan{ get; set; }
 
         /// <summary>
         /// TencentAddress: Tencent-side IP address.
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// CustomerAddress: User-side IP address.
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// Dedicated tunnel name.
         /// </summary>
-        [JsonProperty("DirectConnectTunnelName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelName")]
         public string DirectConnectTunnelName{ get; set; }
 
         /// <summary>
         /// Creation time of a dedicated tunnel.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Bandwidth value of a dedicated tunnel.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// Tag value of a dedicated tunnel.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Associated custom network probe ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetDetectId")]
+        [Newtonsoft.Json.JsonProperty("NetDetectId")]
         public string NetDetectId{ get; set; }
 
         /// <summary>
         /// BGP community switch
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableBGPCommunity")]
+        [Newtonsoft.Json.JsonProperty("EnableBGPCommunity")]
         public bool? EnableBGPCommunity{ get; set; }
 
         /// <summary>
         /// Whether it is a NAT tunnel
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NatType")]
+        [Newtonsoft.Json.JsonProperty("NatType")]
         public long? NatType{ get; set; }
 
         /// <summary>
         /// VPC region abbreviation, such as `gz`, `cd`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcRegion")]
+        [Newtonsoft.Json.JsonProperty("VpcRegion")]
         public string VpcRegion{ get; set; }
 
         /// <summary>
         /// Whether to enable BFD
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BfdEnable")]
+        [Newtonsoft.Json.JsonProperty("BfdEnable")]
         public long? BfdEnable{ get; set; }
 
         /// <summary>
         /// Access point type of a dedicated tunnel.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessPointType")]
+        [Newtonsoft.Json.JsonProperty("AccessPointType")]
         public string AccessPointType{ get; set; }
 
         /// <summary>
         /// Direct connect gateway name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayName")]
         public string DirectConnectGatewayName{ get; set; }
 
         /// <summary>
         /// VPC name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Backup IP address on the Tencent side.
         /// </summary>
-        [JsonProperty("TencentBackupAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentBackupAddress")]
         public string TencentBackupAddress{ get; set; }
 
         /// <summary>
         /// Whether the connection associated with the dedicated tunnel has the service agreement signed.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("SignLaw")]
+        [Newtonsoft.Json.JsonProperty("SignLaw")]
         public bool? SignLaw{ get; set; }
 
         /// <summary>
         /// Cloud Attached Connection Service ID
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloudAttachId")]
+        [Newtonsoft.Json.JsonProperty("CloudAttachId")]
         public string CloudAttachId{ get; set; }
 
 

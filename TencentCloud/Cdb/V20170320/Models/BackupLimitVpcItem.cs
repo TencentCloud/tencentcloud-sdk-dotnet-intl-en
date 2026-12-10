@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLimitVpcItem : AbstractModel
+    public class BackupLimitVpcItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The region where the backup download restrictions take effect. It must be the same as the common request parameter `Region` of the API.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// The list of VPCs used to restrict backup download
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
 

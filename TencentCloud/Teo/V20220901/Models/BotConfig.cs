@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotConfig : AbstractModel
+    public class BotConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,43 +27,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Common detailed basic rules. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("BotManagedRule")]
+        [Newtonsoft.Json.JsonProperty("BotManagedRule")]
         public BotManagedRule BotManagedRule{ get; set; }
 
         /// <summary>
         /// User profiling rule. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("BotPortraitRule")]
+        [Newtonsoft.Json.JsonProperty("BotPortraitRule")]
         public BotPortraitRule BotPortraitRule{ get; set; }
 
         /// <summary>
         /// Bot intelligent analysis. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("IntelligenceRule")]
+        [Newtonsoft.Json.JsonProperty("IntelligenceRule")]
         public IntelligenceRule IntelligenceRule{ get; set; }
 
         /// <summary>
         /// Bot custom rule. If it is null, the last set configuration is used by default.
         /// </summary>
-        [JsonProperty("BotUserRules")]
+        [Newtonsoft.Json.JsonProperty("BotUserRules")]
         public BotUserRule[] BotUserRules{ get; set; }
 
         /// <summary>
         /// Bot active feature detection rule.
         /// </summary>
-        [JsonProperty("AlgDetectRule")]
+        [Newtonsoft.Json.JsonProperty("AlgDetectRule")]
         public AlgDetectRule[] AlgDetectRule{ get; set; }
 
         /// <summary>
         /// Bot managed custom policy. This input parameter is optional and is only used as an output parameter.
         /// </summary>
-        [JsonProperty("Customizes")]
+        [Newtonsoft.Json.JsonProperty("Customizes")]
         public BotUserRule[] Customizes{ get; set; }
 
 

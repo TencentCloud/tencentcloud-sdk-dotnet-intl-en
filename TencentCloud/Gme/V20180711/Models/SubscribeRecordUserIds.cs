@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeRecordUserIds : AbstractModel
+    public class SubscribeRecordUserIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Blocklist for audio subscription. For example, `["1", "2", "3"]` means to not subscribe to the audio streams of users 1, 2, and 3. If this parameter is left empty, the audio streams of all users (max 20) in the room will not be subscribed to.
         /// Note: You cannot specify `UnSubscribeAudioUserIds` and `SubscribeAudioUserIds` at the same time.
         /// </summary>
-        [JsonProperty("UnSubscribeUserIds")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeUserIds")]
         public string[] UnSubscribeUserIds{ get; set; }
 
         /// <summary>
         /// Allowlist for audio subscription. For example, `["1", "2", "3"]` means to subscribe to the audio streams of users 1, 2, and 3. If this parameter is left empty, the audio streams of all users (max 20) in the room will be subscribed to.
         /// Note: You cannot specify `UnSubscribeAudioUserIds` and `SubscribeAudioUserIds` at the same time.
         /// </summary>
-        [JsonProperty("SubscribeUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeUserIds")]
         public string[] SubscribeUserIds{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Speakers : AbstractModel
+    public class Speakers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique character ID.</p>
         /// </summary>
-        [JsonProperty("SpeakerId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerId")]
         public string SpeakerId{ get; set; }
 
         /// <summary>
         /// <p>Bound voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Gender: male/female. Default: male.</p>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>Age segment: child/teenager/youth/middle_aged/senior. Default: youth.</p>
         /// </summary>
-        [JsonProperty("AgeGroup")]
+        [Newtonsoft.Json.JsonProperty("AgeGroup")]
         public string AgeGroup{ get; set; }
 
         /// <summary>
         /// <p>Character description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Glossary of character names.</p>
         /// </summary>
-        [JsonProperty("NameTerms")]
+        [Newtonsoft.Json.JsonProperty("NameTerms")]
         public TermBase[] NameTerms{ get; set; }
 
 

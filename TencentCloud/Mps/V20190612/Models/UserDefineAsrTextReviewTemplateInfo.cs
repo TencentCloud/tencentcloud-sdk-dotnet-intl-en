@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserDefineAsrTextReviewTemplateInfo : AbstractModel
+    public class UserDefineAsrTextReviewTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,26 +27,26 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON: Enables a custom speech audit task;</li>
         /// <li>OFF: Disables a custom speech audit task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Custom speech filter tag. If an audit result contains the selected tag, it will be returned; if the filter tag is empty, all audit results will be returned. To use the tag filtering feature, you need to add the corresponding tag when adding materials for custom speech keywords.
         /// There can be up to 10 tags, each with a length limit of 16 characters.
         /// </summary>
-        [JsonProperty("LabelSet")]
+        [Newtonsoft.Json.JsonProperty("LabelSet")]
         public string[] LabelSet{ get; set; }
 
         /// <summary>
         /// Threshold score for violation. If this score is reached or exceeded during intelligent audit, it will be deemed that a suspected violation has occurred. If this parameter is left empty, 100 will be used by default. Value range: 0-100.
         /// </summary>
-        [JsonProperty("BlockConfidence")]
+        [Newtonsoft.Json.JsonProperty("BlockConfidence")]
         public long? BlockConfidence{ get; set; }
 
         /// <summary>
         /// Threshold score for human audit. If this score is reached or exceeded during intelligent audit, human audit will be considered necessary. If this parameter is left empty, 75 will be used by default. Value range: 0-100.
         /// </summary>
-        [JsonProperty("ReviewConfidence")]
+        [Newtonsoft.Json.JsonProperty("ReviewConfidence")]
         public long? ReviewConfidence{ get; set; }
 
 

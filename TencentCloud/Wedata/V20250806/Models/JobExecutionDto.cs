@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobExecutionDto : AbstractModel
+    public class JobExecutionDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job ID of the data exploration.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Query job ID.
         /// </summary>
-        [JsonProperty("JobExecutionId")]
+        [Newtonsoft.Json.JsonProperty("JobExecutionId")]
         public string JobExecutionId{ get; set; }
 
         /// <summary>
         /// Specifies the subquery name.
         /// </summary>
-        [JsonProperty("JobExecutionName")]
+        [Newtonsoft.Json.JsonProperty("JobExecutionName")]
         public string JobExecutionName{ get; set; }
 
         /// <summary>
         /// Specifies the subquery sql content.
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// Subquery status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Execution phase.
         /// </summary>
-        [JsonProperty("ExecuteStageInfo")]
+        [Newtonsoft.Json.JsonProperty("ExecuteStageInfo")]
         public string ExecuteStageInfo{ get; set; }
 
         /// <summary>
         /// Log path
         /// </summary>
-        [JsonProperty("LogFilePath")]
+        [Newtonsoft.Json.JsonProperty("LogFilePath")]
         public string LogFilePath{ get; set; }
 
         /// <summary>
         /// Result path for download.
         /// </summary>
-        [JsonProperty("ResultFilePath")]
+        [Newtonsoft.Json.JsonProperty("ResultFilePath")]
         public string ResultFilePath{ get; set; }
 
         /// <summary>
         /// Preview result path.
         /// </summary>
-        [JsonProperty("ResultPreviewFilePath")]
+        [Newtonsoft.Json.JsonProperty("ResultPreviewFilePath")]
         public string ResultPreviewFilePath{ get; set; }
 
         /// <summary>
         /// Total number of lines in the task execution result.
         /// </summary>
-        [JsonProperty("ResultTotalCount")]
+        [Newtonsoft.Json.JsonProperty("ResultTotalCount")]
         public long? ResultTotalCount{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// 
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Duration. specifies the time taken.
         /// </summary>
-        [JsonProperty("TimeCost")]
+        [Newtonsoft.Json.JsonProperty("TimeCost")]
         public long? TimeCost{ get; set; }
 
         /// <summary>
         /// SQL content in the context.
         /// </summary>
-        [JsonProperty("ContextScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ContextScriptContent")]
         public string[] ContextScriptContent{ get; set; }
 
         /// <summary>
         /// Specifies the preview row count for task execution results.
         /// </summary>
-        [JsonProperty("ResultPreviewCount")]
+        [Newtonsoft.Json.JsonProperty("ResultPreviewCount")]
         public long? ResultPreviewCount{ get; set; }
 
         /// <summary>
         /// Specifies the number of affected rows in task execution.
         /// </summary>
-        [JsonProperty("ResultEffectCount")]
+        [Newtonsoft.Json.JsonProperty("ResultEffectCount")]
         public long? ResultEffectCount{ get; set; }
 
         /// <summary>
         /// Whether the full result is being collected: default false. true indicates the full result is being collected, for the frontend to determine whether to continue to poll.
         /// </summary>
-        [JsonProperty("CollectingTotalResult")]
+        [Newtonsoft.Json.JsonProperty("CollectingTotalResult")]
         public bool? CollectingTotalResult{ get; set; }
 
         /// <summary>
         /// Specifies whether to truncate the script content.
         /// </summary>
-        [JsonProperty("ScriptContentTruncate")]
+        [Newtonsoft.Json.JsonProperty("ScriptContentTruncate")]
         public bool? ScriptContentTruncate{ get; set; }
 
 

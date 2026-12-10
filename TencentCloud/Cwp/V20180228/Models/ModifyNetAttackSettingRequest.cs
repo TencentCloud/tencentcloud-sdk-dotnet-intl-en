@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetAttackSettingRequest : AbstractModel
+    public class ModifyNetAttackSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0: Disable network attack detection; 1: Enable network attack detection</p>
         /// </summary>
-        [JsonProperty("NetAttackEnable")]
+        [Newtonsoft.Json.JsonProperty("NetAttackEnable")]
         public ulong? NetAttackEnable{ get; set; }
 
         /// <summary>
         /// <p>0: Newly added alert events are pending by default; 1: newly added alert events are processed by default; 3: newly added alert events are ignored by default</p>
         /// </summary>
-        [JsonProperty("NetAttackAlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("NetAttackAlarmStatus")]
         public ulong? NetAttackAlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>1: All Ultimate Edition hosts; 0: Hosts in the Quuids list</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// <p>Selected hosts</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Custom excluded hosts</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIds")]
         public string[] ExcludeInstanceIds{ get; set; }
 
         /// <summary>
         /// <p>Automatically include newly added assets. 0: No; 1: Yes</p>
         /// </summary>
-        [JsonProperty("AutoInclude")]
+        [Newtonsoft.Json.JsonProperty("AutoInclude")]
         public ulong? AutoInclude{ get; set; }
 
         /// <summary>
         /// <p>Product type. 0: CWP; 1: CSC</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public ulong? ProductType{ get; set; }
 
 

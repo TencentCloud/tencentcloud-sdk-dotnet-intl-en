@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployStrategyConf : AbstractModel
+    public class DeployStrategyConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total batches
         /// </summary>
-        [JsonProperty("TotalBatchCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBatchCount")]
         public long? TotalBatchCount{ get; set; }
 
         /// <summary>
         /// Number of instances for the beta batch
         /// </summary>
-        [JsonProperty("BetaBatchNum")]
+        [Newtonsoft.Json.JsonProperty("BetaBatchNum")]
         public long? BetaBatchNum{ get; set; }
 
         /// <summary>
         /// Batch deploy policy. `0`: automatically; `1`: manually. If you use beta batch, the policy for beta batch must be `0`. The policy specified here only applies to the rest batches.
         /// </summary>
-        [JsonProperty("DeployStrategyType")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyType")]
         public long? DeployStrategyType{ get; set; }
 
         /// <summary>
         /// Interval between batches
         /// </summary>
-        [JsonProperty("BatchInterval")]
+        [Newtonsoft.Json.JsonProperty("BatchInterval")]
         public long? BatchInterval{ get; set; }
 
 

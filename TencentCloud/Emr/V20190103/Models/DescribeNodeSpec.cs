@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodeSpec : AbstractModel
+    public class DescribeNodeSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node type.
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Node type name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Types array.
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public NodeSpecType[] Types{ get; set; }
 
         /// <summary>
         /// List of cloud-hosted node instance specifications.
         /// </summary>
-        [JsonProperty("CmnTypes")]
+        [Newtonsoft.Json.JsonProperty("CmnTypes")]
         public NodeSpecType[] CmnTypes{ get; set; }
 
 

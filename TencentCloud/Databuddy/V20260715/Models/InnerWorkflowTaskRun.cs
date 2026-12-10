@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InnerWorkflowTaskRun : AbstractModel
+    public class InnerWorkflowTaskRun : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current page
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Page Size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Total number of records
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Total pages
         /// </summary>
-        [JsonProperty("TotalPageNumber")]
+        [Newtonsoft.Json.JsonProperty("TotalPageNumber")]
         public long? TotalPageNumber{ get; set; }
 
         /// <summary>
         /// Iteration run list
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public InnerWorkflowTaskRunIteration[] Items{ get; set; }
 
         /// <summary>
         /// Number of iterations.
         /// </summary>
-        [JsonProperty("IterationCount")]
+        [Newtonsoft.Json.JsonProperty("IterationCount")]
         public long? IterationCount{ get; set; }
 
         /// <summary>
         /// Number of failures
         /// </summary>
-        [JsonProperty("FailureCount")]
+        [Newtonsoft.Json.JsonProperty("FailureCount")]
         public long? FailureCount{ get; set; }
 
         /// <summary>
         /// Number of successes
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Built-in workflow ID, which can be obtained through ListWorkflows
         /// </summary>
-        [JsonProperty("InnerWorkflowId")]
+        [Newtonsoft.Json.JsonProperty("InnerWorkflowId")]
         public string InnerWorkflowId{ get; set; }
 
         /// <summary>
         /// Built-in task ID, which can be obtained through ListWorkflowTasks.
         /// </summary>
-        [JsonProperty("InnerTaskId")]
+        [Newtonsoft.Json.JsonProperty("InnerTaskId")]
         public string InnerTaskId{ get; set; }
 
         /// <summary>
         /// Statistics on the number of built-in task running statuses (list of key-value pairs for instance business enums)
         /// </summary>
-        [JsonProperty("InnerTaskRunBizEnumInfos")]
+        [Newtonsoft.Json.JsonProperty("InnerTaskRunBizEnumInfos")]
         public ScheduleBizEnumBrief[] InnerTaskRunBizEnumInfos{ get; set; }
 
 

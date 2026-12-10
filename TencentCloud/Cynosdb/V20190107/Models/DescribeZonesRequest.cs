@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeZonesRequest : AbstractModel
+    public class DescribeZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the virtual zone is contained
         /// </summary>
-        [JsonProperty("IncludeVirtualZones")]
+        [Newtonsoft.Json.JsonProperty("IncludeVirtualZones")]
         public bool? IncludeVirtualZones{ get; set; }
 
         /// <summary>
         /// Whether to display all AZs in the region and show user permissions for each availability zone
         /// </summary>
-        [JsonProperty("ShowPermission")]
+        [Newtonsoft.Json.JsonProperty("ShowPermission")]
         public bool? ShowPermission{ get; set; }
 
 

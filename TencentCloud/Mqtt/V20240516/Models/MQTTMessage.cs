@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTMessage : AbstractModel
+    public class MQTTMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message ID
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Client Id of the message sender.
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Message service quality grade.
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public string Qos{ get; set; }
 
         /// <summary>
         /// Message storage time on the server. millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("StoreTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StoreTimestamp")]
         public long? StoreTimestamp{ get; set; }
 
         /// <summary>
         /// Specifies the source topic.
         /// </summary>
-        [JsonProperty("OriginTopic")]
+        [Newtonsoft.Json.JsonProperty("OriginTopic")]
         public string OriginTopic{ get; set; }
 
 

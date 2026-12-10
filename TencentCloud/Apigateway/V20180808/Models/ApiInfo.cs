@@ -17,368 +17,366 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiInfo : AbstractModel
+    public class ApiInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique service ID of API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Service name of API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Service description of API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// Unique API ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// API description.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiDesc")]
+        [Newtonsoft.Json.JsonProperty("ApiDesc")]
         public string ApiDesc{ get; set; }
 
         /// <summary>
         /// Creation time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Last modified time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// API name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// API type. Valid values: NORMAL (general API), TSF (microservice API).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// API frontend request type, such as HTTP, HTTPS, or HTTP and HTTPS.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// API authentication type. Valid values: SECRET (key pair authentication), NONE (no authentication), OAUTH.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// OAuth API type. Valid values: NORMAL (business API), OAUTH (authorization API).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiBusinessType")]
+        [Newtonsoft.Json.JsonProperty("ApiBusinessType")]
         public string ApiBusinessType{ get; set; }
 
         /// <summary>
         /// Unique ID of the authorization API associated with OAuth business API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthRelationApiId")]
+        [Newtonsoft.Json.JsonProperty("AuthRelationApiId")]
         public string AuthRelationApiId{ get; set; }
 
         /// <summary>
         /// OAuth configuration.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OauthConfig")]
+        [Newtonsoft.Json.JsonProperty("OauthConfig")]
         public OauthConfig OauthConfig{ get; set; }
 
         /// <summary>
         /// Whether to enable debugging after purchase (reserved field for the marketplace).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsDebugAfterCharge")]
+        [Newtonsoft.Json.JsonProperty("IsDebugAfterCharge")]
         public bool? IsDebugAfterCharge{ get; set; }
 
         /// <summary>
         /// Request frontend configuration.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestConfig")]
+        [Newtonsoft.Json.JsonProperty("RequestConfig")]
         public RequestConfig RequestConfig{ get; set; }
 
         /// <summary>
         /// Return type.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResponseType")]
+        [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
         /// Sample response for successful custom response configuration.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResponseSuccessExample")]
+        [Newtonsoft.Json.JsonProperty("ResponseSuccessExample")]
         public string ResponseSuccessExample{ get; set; }
 
         /// <summary>
         /// Sample response for failed custom response configuration.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResponseFailExample")]
+        [Newtonsoft.Json.JsonProperty("ResponseFailExample")]
         public string ResponseFailExample{ get; set; }
 
         /// <summary>
         /// Custom error code configuration.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResponseErrorCodes")]
+        [Newtonsoft.Json.JsonProperty("ResponseErrorCodes")]
         public ErrorCodes[] ResponseErrorCodes{ get; set; }
 
         /// <summary>
         /// Frontend request parameter.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestParameters")]
+        [Newtonsoft.Json.JsonProperty("RequestParameters")]
         public ReqParameter[] RequestParameters{ get; set; }
 
         /// <summary>
         /// API backend service timeout period in seconds.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceTimeout")]
+        [Newtonsoft.Json.JsonProperty("ServiceTimeout")]
         public long? ServiceTimeout{ get; set; }
 
         /// <summary>
         /// API backend service type. Valid values: HTTP, MOCK, TSF, CLB, SCF, WEBSOCKET, TARGET (in beta test).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// API backend service configuration.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfig")]
         public ServiceConfig ServiceConfig{ get; set; }
 
         /// <summary>
         /// API backend service parameter.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceParameters")]
+        [Newtonsoft.Json.JsonProperty("ServiceParameters")]
         public DescribeApiResultServiceParametersInfo[] ServiceParameters{ get; set; }
 
         /// <summary>
         /// Constant parameter.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConstantParameters")]
+        [Newtonsoft.Json.JsonProperty("ConstantParameters")]
         public ConstantParameter[] ConstantParameters{ get; set; }
 
         /// <summary>
         /// Returned message of API backend Mock, which is required if `ServiceType` is `Mock`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceMockReturnMessage")]
+        [Newtonsoft.Json.JsonProperty("ServiceMockReturnMessage")]
         public string ServiceMockReturnMessage{ get; set; }
 
         /// <summary>
         /// SCF function name, which takes effect if the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceScfFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionName")]
         public string ServiceScfFunctionName{ get; set; }
 
         /// <summary>
         /// SCF function namespace, which takes effect if the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceScfFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionNamespace")]
         public string ServiceScfFunctionNamespace{ get; set; }
 
         /// <summary>
         /// SCF function version, which takes effect if the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceScfFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfFunctionQualifier")]
         public string ServiceScfFunctionQualifier{ get; set; }
 
         /// <summary>
         /// Whether integrated response is enabled.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceScfIsIntegratedResponse")]
+        [Newtonsoft.Json.JsonProperty("ServiceScfIsIntegratedResponse")]
         public bool? ServiceScfIsIntegratedResponse{ get; set; }
 
         /// <summary>
         /// SCF WebSocket registration function namespace, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionName")]
         public string ServiceWebsocketRegisterFunctionName{ get; set; }
 
         /// <summary>
         /// SCF WebSocket registration function namespace, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionNamespace")]
         public string ServiceWebsocketRegisterFunctionNamespace{ get; set; }
 
         /// <summary>
         /// SCF WebSocket transfer function version, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketRegisterFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketRegisterFunctionQualifier")]
         public string ServiceWebsocketRegisterFunctionQualifier{ get; set; }
 
         /// <summary>
         /// SCF WebSocket cleanup function, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionName")]
         public string ServiceWebsocketCleanupFunctionName{ get; set; }
 
         /// <summary>
         /// SCF WebSocket cleanup function namespace, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionNamespace")]
         public string ServiceWebsocketCleanupFunctionNamespace{ get; set; }
 
         /// <summary>
         /// SCF WebSocket cleanup function version, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketCleanupFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketCleanupFunctionQualifier")]
         public string ServiceWebsocketCleanupFunctionQualifier{ get; set; }
 
         /// <summary>
         /// WebSocket callback address.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InternalDomain")]
+        [Newtonsoft.Json.JsonProperty("InternalDomain")]
         public string InternalDomain{ get; set; }
 
         /// <summary>
         /// SCF WebSocket transfer function, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionName")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionName")]
         public string ServiceWebsocketTransportFunctionName{ get; set; }
 
         /// <summary>
         /// SCF WebSocket transfer function namespace, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionNamespace")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionNamespace")]
         public string ServiceWebsocketTransportFunctionNamespace{ get; set; }
 
         /// <summary>
         /// SCF WebSocket transfer function version, which takes effect if the frontend type is `WEBSOCKET` and the backend type is `SCF`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceWebsocketTransportFunctionQualifier")]
+        [Newtonsoft.Json.JsonProperty("ServiceWebsocketTransportFunctionQualifier")]
         public string ServiceWebsocketTransportFunctionQualifier{ get; set; }
 
         /// <summary>
         /// List of microservices bound to API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MicroServices")]
+        [Newtonsoft.Json.JsonProperty("MicroServices")]
         public MicroService[] MicroServices{ get; set; }
 
         /// <summary>
         /// Microservice details.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MicroServicesInfo")]
+        [Newtonsoft.Json.JsonProperty("MicroServicesInfo")]
         public long?[] MicroServicesInfo{ get; set; }
 
         /// <summary>
         /// Load balancing configuration of microservice.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceTsfLoadBalanceConf")]
+        [Newtonsoft.Json.JsonProperty("ServiceTsfLoadBalanceConf")]
         public TsfLoadBalanceConfResp ServiceTsfLoadBalanceConf{ get; set; }
 
         /// <summary>
         /// Health check configuration of microservice.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceTsfHealthCheckConf")]
+        [Newtonsoft.Json.JsonProperty("ServiceTsfHealthCheckConf")]
         public HealthCheckConf ServiceTsfHealthCheckConf{ get; set; }
 
         /// <summary>
         /// Whether to enable CORS.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableCORS")]
+        [Newtonsoft.Json.JsonProperty("EnableCORS")]
         public bool? EnableCORS{ get; set; }
 
         /// <summary>
         /// Information of tags bound to API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Environment information published for API.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Environments")]
+        [Newtonsoft.Json.JsonProperty("Environments")]
         public string[] Environments{ get; set; }
 
         /// <summary>
         /// Whether to enable Base64 encoding. This parameter takes effect only when the backend is SCF.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsBase64Encoded")]
+        [Newtonsoft.Json.JsonProperty("IsBase64Encoded")]
         public bool? IsBase64Encoded{ get; set; }
 
         /// <summary>
         /// Whether to trigger Base64 encoding by header. This parameter takes effect only when the backend is SCF.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsBase64Trigger")]
+        [Newtonsoft.Json.JsonProperty("IsBase64Trigger")]
         public bool? IsBase64Trigger{ get; set; }
 
         /// <summary>
         /// Header trigger rules. The number of rules cannot exceed 10.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Base64EncodedTriggerRules")]
+        [Newtonsoft.Json.JsonProperty("Base64EncodedTriggerRules")]
         public Base64EncodedTriggerRule[] Base64EncodedTriggerRules{ get; set; }
 
 

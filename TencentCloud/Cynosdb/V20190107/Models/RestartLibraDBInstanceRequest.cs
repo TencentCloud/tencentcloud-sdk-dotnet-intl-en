@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartLibraDBInstanceRequest : AbstractModel
+    public class RestartLibraDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Read-only analysis engine instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

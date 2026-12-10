@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyUser : AbstractModel
+    public class AccessKeyUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Account ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Account name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 0 Root account 1 Sub-account
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -47,79 +45,79 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0 API
         /// 1 Console and API
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public long? AccessType{ get; set; }
 
         /// <summary>
         /// Security advice. Enumerated values: 0: Normal. 1: Process now. 2: Hardening recommended.
         /// </summary>
-        [JsonProperty("Advice")]
+        [Newtonsoft.Json.JsonProperty("Advice")]
         public long? Advice{ get; set; }
 
         /// <summary>
         /// Alarm information list.
         /// </summary>
-        [JsonProperty("AccessKeyAlarmList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyAlarmList")]
         public AccessKeyAlarmInfo[] AccessKeyAlarmList{ get; set; }
 
         /// <summary>
         /// Risk information list.
         /// </summary>
-        [JsonProperty("AccessKeyRiskList")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyRiskList")]
         public AccessKeyAlarmInfo[] AccessKeyRiskList{ get; set; }
 
         /// <summary>
         /// APPID of the account
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// Main account nickname
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Sub-account nickname
         /// </summary>
-        [JsonProperty("SubNickname")]
+        [Newtonsoft.Json.JsonProperty("SubNickname")]
         public string SubNickname{ get; set; }
 
         /// <summary>
         /// Uin of the main account to which the account belongs
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Account's own uin. For a root account, it is the same as the root account uin.
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// Login IP
         /// </summary>
-        [JsonProperty("LoginIP")]
+        [Newtonsoft.Json.JsonProperty("LoginIP")]
         public string LoginIP{ get; set; }
 
         /// <summary>
         /// Login address.
         /// </summary>
-        [JsonProperty("LoginLocation")]
+        [Newtonsoft.Json.JsonProperty("LoginLocation")]
         public string LoginLocation{ get; set; }
 
         /// <summary>
         /// Log-in time
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public string LoginTime{ get; set; }
 
         /// <summary>
         /// ISP name
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
@@ -127,7 +125,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: not enabled
         /// 1: On.
         /// </summary>
-        [JsonProperty("ActionFlag")]
+        [Newtonsoft.Json.JsonProperty("ActionFlag")]
         public long? ActionFlag{ get; set; }
 
         /// <summary>
@@ -135,19 +133,19 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: not enabled
         /// 1: On.
         /// </summary>
-        [JsonProperty("LoginFlag")]
+        [Newtonsoft.Json.JsonProperty("LoginFlag")]
         public long? LoginFlag{ get; set; }
 
         /// <summary>
         /// 0 indicates detected, and 1 indicates in-progress detection.
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public long? CheckStatus{ get; set; }
 
         /// <summary>
         /// Cloud vendor type. 0: Tencent Cloud. 1: Amazon Web Services. 2: Microsoft Azure. 3: Google Cloud. 4: Alibaba Cloud. 5: Huawei Cloud
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

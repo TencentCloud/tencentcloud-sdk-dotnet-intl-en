@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealtimeLogDeliveryTask : AbstractModel
+    public class RealtimeLogDeliveryTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the real-time log delivery task.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Name of the real-time log delivery task.</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
         /// </summary>
-        [JsonProperty("DeliveryStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliveryStatus")]
         public string DeliveryStatus{ get; set; }
 
         /// <summary>
         /// <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
         /// </summary>
-        [JsonProperty("EntityList")]
+        [Newtonsoft.Json.JsonProperty("EntityList")]
         public string[] EntityList{ get; set; }
 
         /// <summary>
         /// <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <p>List of preset fields to deliver.</p>
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public string[] Fields{ get; set; }
 
         /// <summary>
         /// <p>List of custom fields to deliver.</p>
         /// </summary>
-        [JsonProperty("CustomFields")]
+        [Newtonsoft.Json.JsonProperty("CustomFields")]
         public CustomField[] CustomFields{ get; set; }
 
         /// <summary>
         /// <p>List of custom expression fields to deliver.</p>
         /// </summary>
-        [JsonProperty("CustomExpressionFields")]
+        [Newtonsoft.Json.JsonProperty("CustomExpressionFields")]
         public CustomExpressionField[] CustomExpressionFields{ get; set; }
 
         /// <summary>
         /// <p>Filter conditions for log delivery.</p>
         /// </summary>
-        [JsonProperty("DeliveryConditions")]
+        [Newtonsoft.Json.JsonProperty("DeliveryConditions")]
         public DeliveryCondition[] DeliveryConditions{ get; set; }
 
         /// <summary>
         /// <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
         /// </summary>
-        [JsonProperty("Sample")]
+        [Newtonsoft.Json.JsonProperty("Sample")]
         public ulong? Sample{ get; set; }
 
         /// <summary>
         /// <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
         /// </summary>
-        [JsonProperty("LogFormat")]
+        [Newtonsoft.Json.JsonProperty("LogFormat")]
         public LogFormat LogFormat{ get; set; }
 
         /// <summary>
         /// <p>Configuration of CLS.</p>
         /// </summary>
-        [JsonProperty("CLS")]
+        [Newtonsoft.Json.JsonProperty("CLS")]
         public CLSTopic CLS{ get; set; }
 
         /// <summary>
         /// <p>Configuration of the custom HTTP service.</p>
         /// </summary>
-        [JsonProperty("CustomEndpoint")]
+        [Newtonsoft.Json.JsonProperty("CustomEndpoint")]
         public CustomEndpoint CustomEndpoint{ get; set; }
 
         /// <summary>
         /// <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
         /// </summary>
-        [JsonProperty("S3")]
+        [Newtonsoft.Json.JsonProperty("S3")]
         public S3 S3{ get; set; }
 
         /// <summary>
         /// <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
         /// </summary>
-        [JsonProperty("AWSS3")]
+        [Newtonsoft.Json.JsonProperty("AWSS3")]
         public AWSS3 AWSS3{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceAttributesConfig : AbstractModel
+    public class ModifyInstanceAttributesConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Automatic creation. true: enabled, false: not enabled
         /// </summary>
-        [JsonProperty("AutoCreateTopicEnable")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateTopicEnable")]
         public bool? AutoCreateTopicEnable{ get; set; }
 
         /// <summary>
         /// Default number of partitions for a newly created topic. if AutoCreateTopicEnable is set to true and no value is set, defaults to 3.
         /// </summary>
-        [JsonProperty("DefaultNumPartitions")]
+        [Newtonsoft.Json.JsonProperty("DefaultNumPartitions")]
         public long? DefaultNumPartitions{ get; set; }
 
         /// <summary>
         /// Default number of replicas for a newly created topic. if AutoCreateTopicEnable is set to true and not specified, defaults to 2.
         /// </summary>
-        [JsonProperty("DefaultReplicationFactor")]
+        [Newtonsoft.Json.JsonProperty("DefaultReplicationFactor")]
         public long? DefaultReplicationFactor{ get; set; }
 
 

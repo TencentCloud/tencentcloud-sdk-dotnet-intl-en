@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsPackagesStatistics : AbstractModel
+    public class SmsPackagesStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package creation time in standard time format, such as 2019-10-08 17:18:37.
         /// </summary>
-        [JsonProperty("PackageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PackageCreateTime")]
         public string PackageCreateTime{ get; set; }
 
         /// <summary>
         /// Package creation time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("PackageCreateUnixTime")]
+        [Newtonsoft.Json.JsonProperty("PackageCreateUnixTime")]
         public ulong? PackageCreateUnixTime{ get; set; }
 
         /// <summary>
         /// Package effective time in standard time format, such as 2019-10-08 17:18:37.
         /// </summary>
-        [JsonProperty("PackageEffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("PackageEffectiveTime")]
         public string PackageEffectiveTime{ get; set; }
 
         /// <summary>
         /// Package effective time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("PackageEffectiveUnixTime")]
+        [Newtonsoft.Json.JsonProperty("PackageEffectiveUnixTime")]
         public ulong? PackageEffectiveUnixTime{ get; set; }
 
         /// <summary>
         /// Package expiration time in standard time format, such as 2019-10-08 17:18:37.
         /// </summary>
-        [JsonProperty("PackageExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("PackageExpiredTime")]
         public string PackageExpiredTime{ get; set; }
 
         /// <summary>
         /// Package expiration time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("PackageExpiredUnixTime")]
+        [Newtonsoft.Json.JsonProperty("PackageExpiredUnixTime")]
         public ulong? PackageExpiredUnixTime{ get; set; }
 
         /// <summary>
         /// Number of SMS messages in package.
         /// </summary>
-        [JsonProperty("AmountOfPackage")]
+        [Newtonsoft.Json.JsonProperty("AmountOfPackage")]
         public ulong? AmountOfPackage{ get; set; }
 
         /// <summary>
         /// 0: gifted package. 1: purchased package.
         /// </summary>
-        [JsonProperty("TypeOfPackage")]
+        [Newtonsoft.Json.JsonProperty("TypeOfPackage")]
         public ulong? TypeOfPackage{ get; set; }
 
         /// <summary>
         /// Package ID.
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public ulong? PackageId{ get; set; }
 
         /// <summary>
         /// Current usage.
         /// </summary>
-        [JsonProperty("CurrentUsage")]
+        [Newtonsoft.Json.JsonProperty("CurrentUsage")]
         public ulong? CurrentUsage{ get; set; }
 
 

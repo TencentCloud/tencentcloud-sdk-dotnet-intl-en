@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskDetail : AbstractModel
+    public class TaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current task step name.
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public string CurrentStep{ get; set; }
 
         /// <summary>
         /// Describes the step description of the current task you own.
         /// </summary>
-        [JsonProperty("AllSteps")]
+        [Newtonsoft.Json.JsonProperty("AllSteps")]
         public string AllSteps{ get; set; }
 
         /// <summary>
         /// Input of the task.
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// Output parameter of the task.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// 2: switch at specified time.
         /// 3: switch during maintenance time window.
         /// </summary>
-        [JsonProperty("SwitchTag")]
+        [Newtonsoft.Json.JsonProperty("SwitchTag")]
         public ulong? SwitchTag{ get; set; }
 
         /// <summary>
         /// Specifies the switch time.
         /// </summary>
-        [JsonProperty("SwitchTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchTime")]
         public string SwitchTime{ get; set; }
 
         /// <summary>
         /// Note of the task.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

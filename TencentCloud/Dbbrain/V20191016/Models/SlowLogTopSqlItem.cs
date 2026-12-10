@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogTopSqlItem : AbstractModel
+    public class SlowLogTopSqlItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total SQL lock wait time
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
         /// Maximum lock wait time
         /// </summary>
-        [JsonProperty("LockTimeMax")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMax")]
         public float? LockTimeMax{ get; set; }
 
         /// <summary>
         /// Minimum lock wait time
         /// </summary>
-        [JsonProperty("LockTimeMin")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMin")]
         public float? LockTimeMin{ get; set; }
 
         /// <summary>
         /// Total number of scanned rows
         /// </summary>
-        [JsonProperty("RowsExamined")]
+        [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public long? RowsExamined{ get; set; }
 
         /// <summary>
         /// Maximum number of scanned rows
         /// </summary>
-        [JsonProperty("RowsExaminedMax")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedMax")]
         public long? RowsExaminedMax{ get; set; }
 
         /// <summary>
         /// Minimum number of scanned rows
         /// </summary>
-        [JsonProperty("RowsExaminedMin")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedMin")]
         public long? RowsExaminedMin{ get; set; }
 
         /// <summary>
         /// Total duration
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// Maximum execution time
         /// </summary>
-        [JsonProperty("QueryTimeMax")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMax")]
         public float? QueryTimeMax{ get; set; }
 
         /// <summary>
         /// Minimum execution time
         /// </summary>
-        [JsonProperty("QueryTimeMin")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMin")]
         public float? QueryTimeMin{ get; set; }
 
         /// <summary>
         /// Total number of returned rows
         /// </summary>
-        [JsonProperty("RowsSent")]
+        [Newtonsoft.Json.JsonProperty("RowsSent")]
         public long? RowsSent{ get; set; }
 
         /// <summary>
         /// Maximum number of returned rows
         /// </summary>
-        [JsonProperty("RowsSentMax")]
+        [Newtonsoft.Json.JsonProperty("RowsSentMax")]
         public long? RowsSentMax{ get; set; }
 
         /// <summary>
         /// Minimum number of returned rows
         /// </summary>
-        [JsonProperty("RowsSentMin")]
+        [Newtonsoft.Json.JsonProperty("RowsSentMin")]
         public long? RowsSentMin{ get; set; }
 
         /// <summary>
         /// Number of executions
         /// </summary>
-        [JsonProperty("ExecTimes")]
+        [Newtonsoft.Json.JsonProperty("ExecTimes")]
         public long? ExecTimes{ get; set; }
 
         /// <summary>
         /// SQL template
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// SQL with parameter (random)
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// Ratio of total duration
         /// </summary>
-        [JsonProperty("QueryTimeRatio")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeRatio")]
         public float? QueryTimeRatio{ get; set; }
 
         /// <summary>
         /// Ratio of total SQL lock wait time
         /// </summary>
-        [JsonProperty("LockTimeRatio")]
+        [Newtonsoft.Json.JsonProperty("LockTimeRatio")]
         public float? LockTimeRatio{ get; set; }
 
         /// <summary>
         /// Ratio of total number of scanned rows
         /// </summary>
-        [JsonProperty("RowsExaminedRatio")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedRatio")]
         public float? RowsExaminedRatio{ get; set; }
 
         /// <summary>
         /// Ratio of total number of returned rows
         /// </summary>
-        [JsonProperty("RowsSentRatio")]
+        [Newtonsoft.Json.JsonProperty("RowsSentRatio")]
         public float? RowsSentRatio{ get; set; }
 
         /// <summary>
         /// Average execution time
         /// </summary>
-        [JsonProperty("QueryTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAvg")]
         public float? QueryTimeAvg{ get; set; }
 
         /// <summary>
         /// Average number of rows returned
         /// </summary>
-        [JsonProperty("RowsSentAvg")]
+        [Newtonsoft.Json.JsonProperty("RowsSentAvg")]
         public float? RowsSentAvg{ get; set; }
 
         /// <summary>
         /// Average lock wait time
         /// </summary>
-        [JsonProperty("LockTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("LockTimeAvg")]
         public float? LockTimeAvg{ get; set; }
 
         /// <summary>
         /// Average number of rows scanned
         /// </summary>
-        [JsonProperty("RowsExaminedAvg")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedAvg")]
         public float? RowsExaminedAvg{ get; set; }
 
 

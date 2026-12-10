@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetExternalSAMLIdentityProviderRequest : AbstractModel
+    public class SetExternalSAMLIdentityProviderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// IdP metadata document (Base64 encoded). Provided by an IdP that supports the SAML 2.0 protocol.
         /// </summary>
-        [JsonProperty("EncodedMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("EncodedMetadataDocument")]
         public string EncodedMetadataDocument{ get; set; }
 
         /// <summary>
         /// SSO enabling status. Valid values: Enabled, Disabled (default).
         /// </summary>
-        [JsonProperty("SSOStatus")]
+        [Newtonsoft.Json.JsonProperty("SSOStatus")]
         public string SSOStatus{ get; set; }
 
         /// <summary>
         /// IdP identifier.
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// IdP login URL.
         /// </summary>
-        [JsonProperty("LoginUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginUrl")]
         public string LoginUrl{ get; set; }
 
         /// <summary>
         /// X509 certificate in PEM format. If this parameter is specified, all existing certificates will be replaced.
         /// </summary>
-        [JsonProperty("X509Certificate")]
+        [Newtonsoft.Json.JsonProperty("X509Certificate")]
         public string X509Certificate{ get; set; }
 
 

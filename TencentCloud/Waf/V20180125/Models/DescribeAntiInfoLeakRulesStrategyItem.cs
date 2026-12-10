@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAntiInfoLeakRulesStrategyItem : AbstractModel
+    public class DescribeAntiInfoLeakRulesStrategyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string Field{ get; set; }
 
         /// <summary>
         /// Condition
         /// </summary>
-        [JsonProperty("CompareFunc")]
+        [Newtonsoft.Json.JsonProperty("CompareFunc")]
         public string CompareFunc{ get; set; }
 
         /// <summary>
         /// Content
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

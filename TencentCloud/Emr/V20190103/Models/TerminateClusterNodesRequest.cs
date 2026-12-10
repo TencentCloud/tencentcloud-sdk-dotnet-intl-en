@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateClusterNodesRequest : AbstractModel
+    public class TerminateClusterNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// List of terminated resources.
         /// </summary>
-        [JsonProperty("CvmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Emr.V20190103.Models
         ///   <li>CORE</li>
         ///   <li>ROUTER</li>
         /// </summary>
-        [JsonProperty("NodeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodeFlag")]
         public string NodeFlag{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Emr.V20190103.Models
         ///   <li>true: enable</li>
         ///   <li>false: disable</li>
         /// </summary>
-        [JsonProperty("GraceDownFlag")]
+        [Newtonsoft.Json.JsonProperty("GraceDownFlag")]
         public bool? GraceDownFlag{ get; set; }
 
         /// <summary>
         /// Graceful scale-in waiting time. Value range: 60–1800, in seconds.
         /// </summary>
-        [JsonProperty("GraceDownTime")]
+        [Newtonsoft.Json.JsonProperty("GraceDownTime")]
         public long? GraceDownTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceRebootTime : AbstractModel
+    public class InstanceRebootTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, in the format such as cdb-c1nl9rpv. This matches the instance ID displayed on the TencentDB console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Expected restart time, unit: second.
         /// </summary>
-        [JsonProperty("TimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeInSeconds")]
         public long? TimeInSeconds{ get; set; }
 
 

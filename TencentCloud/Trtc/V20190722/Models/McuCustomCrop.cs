@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuCustomCrop : AbstractModel
+    public class McuCustomCrop : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The horizontal offset (pixels) of the starting point for cropping. This parameter must be greater than 0.
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// The vertical offset (pixels) of the starting point for cropping. This parameter must be greater than 0.
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// The video width (pixels) after cropping. The sum of this parameter and `LocationX` cannot be greater than 10000.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// The video height (pixels) after cropping. The sum of this parameter and `LocationY` cannot be greater than 10000.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebHookRuleSummary : AbstractModel
+    public class WebHookRuleSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Robot Address
         /// </summary>
-        [JsonProperty("HookAddr")]
+        [Newtonsoft.Json.JsonProperty("HookAddr")]
         public string HookAddr{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("RuleRemark")]
+        [Newtonsoft.Json.JsonProperty("RuleRemark")]
         public string RuleRemark{ get; set; }
 
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("RuleItems")]
+        [Newtonsoft.Json.JsonProperty("RuleItems")]
         public WebHookEventKv[] RuleItems{ get; set; }
 
         /// <summary>
         /// Host range
         /// </summary>
-        [JsonProperty("HostLabels")]
+        [Newtonsoft.Json.JsonProperty("HostLabels")]
         public WebHookHostLabel[] HostLabels{ get; set; }
 
         /// <summary>
         /// Enable/Disable [1-Disable, 0-Enable]
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public long? IsDisabled{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Number of hosts
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
 

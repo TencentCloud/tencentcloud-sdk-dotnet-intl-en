@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPolicyListRequest : AbstractModel
+    public class GetPolicyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The start.
         /// </summary>
-        [JsonProperty("DisplayStart")]
+        [Newtonsoft.Json.JsonProperty("DisplayStart")]
         public long? DisplayStart{ get; set; }
 
         /// <summary>
         /// The maximum number of records to return.
         /// </summary>
-        [JsonProperty("DisplayLength")]
+        [Newtonsoft.Json.JsonProperty("DisplayLength")]
         public long? DisplayLength{ get; set; }
 
 

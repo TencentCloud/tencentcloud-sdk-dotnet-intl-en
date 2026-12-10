@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAddressesResponse : AbstractModel
+    public class DescribeAddressesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of eligible EIPs.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// List of EIP details.
         /// </summary>
-        [JsonProperty("AddressSet")]
+        [Newtonsoft.Json.JsonProperty("AddressSet")]
         public Address[] AddressSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

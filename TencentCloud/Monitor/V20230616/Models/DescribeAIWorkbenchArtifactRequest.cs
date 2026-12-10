@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIWorkbenchArtifactRequest : AbstractModel
+    public class DescribeAIWorkbenchArtifactRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Product ID</p>
         /// </summary>
-        [JsonProperty("ArtifactId")]
+        [Newtonsoft.Json.JsonProperty("ArtifactId")]
         public string ArtifactId{ get; set; }
 
         /// <summary>
         /// <p>Whether to download the URL</p><p><code>1</code> = required, <code>0</code> or not passed = not required</p>
         /// </summary>
-        [JsonProperty("NeedDownloadURL")]
+        [Newtonsoft.Json.JsonProperty("NeedDownloadURL")]
         public long? NeedDownloadURL{ get; set; }
 
 

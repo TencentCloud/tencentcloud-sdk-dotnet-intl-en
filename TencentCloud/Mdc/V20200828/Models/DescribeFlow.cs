@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlow : AbstractModel
+    public class DescribeFlow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream Id.
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// Stream status. Valid values: IDLE, RUNNING.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Maximum bandwidth.
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// Input group.
         /// </summary>
-        [JsonProperty("InputGroup")]
+        [Newtonsoft.Json.JsonProperty("InputGroup")]
         public DescribeInput[] InputGroup{ get; set; }
 
         /// <summary>
         /// Output group.
         /// </summary>
-        [JsonProperty("OutputGroup")]
+        [Newtonsoft.Json.JsonProperty("OutputGroup")]
         public DescribeOutput[] OutputGroup{ get; set; }
 
         /// <summary>
         /// EventId of the media transmission event associated with this Flow.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Creation time of the Flow in UTC format.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Input protocols that can be created for this Flow.
         /// </summary>
-        [JsonProperty("AllowedInputProtocols")]
+        [Newtonsoft.Json.JsonProperty("AllowedInputProtocols")]
         public string[] AllowedInputProtocols{ get; set; }
 
         /// <summary>
         /// Output protocols allowed to be created by this Flow
         /// </summary>
-        [JsonProperty("AllowedOutputProtocols")]
+        [Newtonsoft.Json.JsonProperty("AllowedOutputProtocols")]
         public string[] AllowedOutputProtocols{ get; set; }
 
 

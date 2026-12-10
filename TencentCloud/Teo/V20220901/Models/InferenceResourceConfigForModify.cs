@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceResourceConfigForModify : AbstractModel
+    public class InferenceResourceConfigForModify : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
         /// </summary>
-        [JsonProperty("ScalingMode")]
+        [Newtonsoft.Json.JsonProperty("ScalingMode")]
         public string ScalingMode{ get; set; }
 
         /// <summary>
         /// <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
         /// </summary>
-        [JsonProperty("AutoScalingConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingConfig")]
         public InferenceAutoScalingConfig AutoScalingConfig{ get; set; }
 
         /// <summary>
         /// <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
         /// </summary>
-        [JsonProperty("ManualInstanceConfig")]
+        [Newtonsoft.Json.JsonProperty("ManualInstanceConfig")]
         public InferenceManualInstanceConfig ManualInstanceConfig{ get; set; }
 
         /// <summary>
         /// <p>Number of concurrent requests per instance. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long? Concurrency{ get; set; }
 
         /// <summary>
         /// <p>Hardware resource configuration for the inference service.</p>
         /// </summary>
-        [JsonProperty("HardwareConfig")]
+        [Newtonsoft.Json.JsonProperty("HardwareConfig")]
         public InferenceHardwareConfigForModify HardwareConfig{ get; set; }
 
 

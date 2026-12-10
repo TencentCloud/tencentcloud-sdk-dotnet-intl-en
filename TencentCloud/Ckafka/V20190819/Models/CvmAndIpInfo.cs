@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CvmAndIpInfo : AbstractModel
+    public class CvmAndIpInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ckafka cluster instance Id.
         /// </summary>
-        [JsonProperty("CkafkaInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CkafkaInstanceId")]
         public string CkafkaInstanceId{ get; set; }
 
         /// <summary>
         /// CVM instance ID (ins-test) or POD IP (10.0.0.30).
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// IP address.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
 

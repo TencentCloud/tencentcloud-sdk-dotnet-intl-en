@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityTrendsResponse : AbstractModel
+    public class DescribeSecurityTrendsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trojan event statistics array.
         /// </summary>
-        [JsonProperty("Malwares")]
+        [Newtonsoft.Json.JsonProperty("Malwares")]
         public SecurityTrend[] Malwares{ get; set; }
 
         /// <summary>
         /// Unusual login location event statistics array.
         /// </summary>
-        [JsonProperty("NonLocalLoginPlaces")]
+        [Newtonsoft.Json.JsonProperty("NonLocalLoginPlaces")]
         public SecurityTrend[] NonLocalLoginPlaces{ get; set; }
 
         /// <summary>
         /// Brute force attack event statistics array.
         /// </summary>
-        [JsonProperty("BruteAttacks")]
+        [Newtonsoft.Json.JsonProperty("BruteAttacks")]
         public SecurityTrend[] BruteAttacks{ get; set; }
 
         /// <summary>
         /// Vulnerability statistics array.
         /// </summary>
-        [JsonProperty("Vuls")]
+        [Newtonsoft.Json.JsonProperty("Vuls")]
         public SecurityTrend[] Vuls{ get; set; }
 
         /// <summary>
         /// Baseline statistics array.
         /// </summary>
-        [JsonProperty("BaseLines")]
+        [Newtonsoft.Json.JsonProperty("BaseLines")]
         public SecurityTrend[] BaseLines{ get; set; }
 
         /// <summary>
         /// Statistics array of malicious requests.
         /// </summary>
-        [JsonProperty("MaliciousRequests")]
+        [Newtonsoft.Json.JsonProperty("MaliciousRequests")]
         public SecurityTrend[] MaliciousRequests{ get; set; }
 
         /// <summary>
         /// Statistics array of high-risk commands.
         /// </summary>
-        [JsonProperty("HighRiskBashs")]
+        [Newtonsoft.Json.JsonProperty("HighRiskBashs")]
         public SecurityTrend[] HighRiskBashs{ get; set; }
 
         /// <summary>
         /// Statistics array of reverse shells.
         /// </summary>
-        [JsonProperty("ReverseShells")]
+        [Newtonsoft.Json.JsonProperty("ReverseShells")]
         public SecurityTrend[] ReverseShells{ get; set; }
 
         /// <summary>
         /// Statistics array of local privilege escalations.
         /// </summary>
-        [JsonProperty("PrivilegeEscalations")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeEscalations")]
         public SecurityTrend[] PrivilegeEscalations{ get; set; }
 
         /// <summary>
         /// Statistics array of network attacks.
         /// </summary>
-        [JsonProperty("CyberAttacks")]
+        [Newtonsoft.Json.JsonProperty("CyberAttacks")]
         public SecurityTrend[] CyberAttacks{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

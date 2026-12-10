@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dms.V20200819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendEmailResponse : AbstractModel
+    public class SendEmailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The result of creating an email task
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public bool? Result{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

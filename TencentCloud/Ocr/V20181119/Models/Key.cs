@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Key : AbstractModel
+    public class Key : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the recognized field.
         /// </summary>
-        [JsonProperty("AutoName")]
+        [Newtonsoft.Json.JsonProperty("AutoName")]
         public string AutoName{ get; set; }
 
         /// <summary>
         /// The name of a defined field (the key passed in).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
 

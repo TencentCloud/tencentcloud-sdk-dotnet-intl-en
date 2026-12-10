@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RaspRule : AbstractModel
+    public class RaspRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Regular expression for a custom request URL range. If this parameter is left blank, saving fails.
         /// </summary>
-        [JsonProperty("URLRegexp")]
+        [Newtonsoft.Json.JsonProperty("URLRegexp")]
         public string URLRegexp{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulVulsID")]
+        [Newtonsoft.Json.JsonProperty("VulVulsID")]
         public ulong? VulVulsID{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulVulsName")]
+        [Newtonsoft.Json.JsonProperty("VulVulsName")]
         public string VulVulsName{ get; set; }
 
         /// <summary>
         /// cve_id
         /// </summary>
-        [JsonProperty("CveID")]
+        [Newtonsoft.Json.JsonProperty("CveID")]
         public string CveID{ get; set; }
 
         /// <summary>
         /// Vulnerability defense type, which comes from the vulnerability table. 1: component vulnerability defense supported, with component vulnerabilities not allowlisted through a regular expression; 2: regular expression defense supported.
         /// </summary>
-        [JsonProperty("SupportDefense")]
+        [Newtonsoft.Json.JsonProperty("SupportDefense")]
         public ulong? SupportDefense{ get; set; }
 
         /// <summary>
         /// Allowlisting scope. 0: Allowlist all requests; 1: Allowlist requests within a custom request scope.
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
         /// <summary>
         /// Status. 0: valid.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

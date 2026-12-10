@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class View : AbstractModel
+    public class View : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// View name.
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// Reserved field. Currently, view renaming is not supported.
         /// </summary>
-        [JsonProperty("NewViewName")]
+        [Newtonsoft.Json.JsonProperty("NewViewName")]
         public string NewViewName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRenewInstancesRequest : AbstractModel
+    public class DescribeRenewInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum number of instances per page. Value range: 1-100.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// Token for querying the next page of returned results. NextToken is not needed when calling the API for the first time.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// false = Ascending (default)
         /// true=Descending
         /// </summary>
-        [JsonProperty("Reverse")]
+        [Newtonsoft.Json.JsonProperty("Reverse")]
         public bool? Reverse{ get; set; }
 
         /// <summary>
@@ -50,25 +48,25 @@ namespace TencentCloud.Billing.V20180709.Models
         /// NOTIFY_AND_AUTO_RENEW: automatic renewal.
         /// DISABLE_NOTIFY_AND_MANUAL_RENEW: non-renewal upon expiration.
         /// </summary>
-        [JsonProperty("RenewFlagList")]
+        [Newtonsoft.Json.JsonProperty("RenewFlagList")]
         public string[] RenewFlagList{ get; set; }
 
         /// <summary>
         /// Instance ID. Multiple IDs separated by commas, with a maximum of 100.
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// Expiry time start, format yyyy-MM-dd HH:mm:ss.
         /// </summary>
-        [JsonProperty("ExpireTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimeStart")]
         public string ExpireTimeStart{ get; set; }
 
         /// <summary>
         /// Expiry time in the format of yyyy-MM-dd HH:mm:ss.
         /// </summary>
-        [JsonProperty("ExpireTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimeEnd")]
         public string ExpireTimeEnd{ get; set; }
 
 

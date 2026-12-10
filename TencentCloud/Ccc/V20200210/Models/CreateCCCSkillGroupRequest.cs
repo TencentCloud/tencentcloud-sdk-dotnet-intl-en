@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCCCSkillGroupRequest : AbstractModel
+    public class CreateCCCSkillGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Skill group name.
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// Skill group type 0-cell phone, 1-online, 3-audio, 4-video.
         /// </summary>
-        [JsonProperty("SkillGroupType")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupType")]
         public long? SkillGroupType{ get; set; }
 
         /// <summary>
         /// The maximum number of people received by the skill group (the maximum number of people that one agent in this skill group can receive) is set to 1 by default. if the skill group type is online, the maximum can be set to one or more.
         /// 2. if the skill group type is phone, audio, or video, then the reception limit must be 1.
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public ulong? MaxConcurrency{ get; set; }
 
 

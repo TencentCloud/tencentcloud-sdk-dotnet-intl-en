@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoCalloutTaskInfo : AbstractModel
+    public class AutoCalloutTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Number of called parties.
         /// </summary>
-        [JsonProperty("CalleeCount")]
+        [Newtonsoft.Json.JsonProperty("CalleeCount")]
         public ulong? CalleeCount{ get; set; }
 
         /// <summary>
         /// List of calling numbers.
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// Start timestamp.
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public long? NotBefore{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// .
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public long? NotAfter{ get; set; }
 
         /// <summary>
         /// IvrId used by the task.
         /// </summary>
-        [JsonProperty("IvrId")]
+        [Newtonsoft.Json.JsonProperty("IvrId")]
         public ulong? IvrId{ get; set; }
 
         /// <summary>
@@ -71,19 +69,19 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 4 stopped: the task expired and ended.
         /// 5 paused: recoverable to continue execution.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// <Task id>.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkCycleConfigForUpdate : AbstractModel
+    public class WatermarkCycleConfigForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Playback time point at which a watermark first appears in the video, in seconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public float? StartTime{ get; set; }
 
         /// <summary>
         /// Duration of watermark display in a watermark cycle, in seconds.
         /// </summary>
-        [JsonProperty("DisplayDuration")]
+        [Newtonsoft.Json.JsonProperty("DisplayDuration")]
         public float? DisplayDuration{ get; set; }
 
         /// <summary>
         /// Duration of a watermark cycle, in seconds.
         /// Set to 0, a watermark will last only one watermark cycle (displayed for DisplayDuration seconds in the entire video).
         /// </summary>
-        [JsonProperty("CycleDuration")]
+        [Newtonsoft.Json.JsonProperty("CycleDuration")]
         public float? CycleDuration{ get; set; }
 
 

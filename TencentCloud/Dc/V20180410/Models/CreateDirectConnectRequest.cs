@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDirectConnectRequest : AbstractModel
+    public class CreateDirectConnectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection name.
         /// </summary>
-        [JsonProperty("DirectConnectName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectName")]
         public string DirectConnectName{ get; set; }
 
         /// <summary>
         /// Access point of connection.
         /// You can call `DescribeAccessPoints` to get the region ID. The selected access point must exist and be available.
         /// </summary>
-        [JsonProperty("AccessPointId")]
+        [Newtonsoft.Json.JsonProperty("AccessPointId")]
         public string AccessPointId{ get; set; }
 
         /// <summary>
         /// ISP that provides connections. Valid values: ChinaTelecom (China Telecom), ChinaMobile (China Mobile), ChinaUnicom (China Unicom), In-houseWiring (in-house wiring), ChinaOther (other Chinese ISPs), InternationalOperator (international ISPs).
         /// </summary>
-        [JsonProperty("LineOperator")]
+        [Newtonsoft.Json.JsonProperty("LineOperator")]
         public string LineOperator{ get; set; }
 
         /// <summary>
         /// Port type of connection. Valid values: 100Base-T (100-Megabit electrical Ethernet interface), 1000Base-T (1-Gigabit electrical Ethernet interface), 1000Base-LX (1-Gigabit single-module optical Ethernet interface; 10 KM), 10GBase-T (10-Gigabit electrical Ethernet interface), 10GBase-LR (10-Gigabit single-module optical Ethernet interface; 10 KM). Default value: 1000Base-LX.
         /// </summary>
-        [JsonProperty("PortType")]
+        [Newtonsoft.Json.JsonProperty("PortType")]
         public string PortType{ get; set; }
 
         /// <summary>
         /// Circuit code of a connection, which is provided by the ISP or connection provider.
         /// </summary>
-        [JsonProperty("CircuitCode")]
+        [Newtonsoft.Json.JsonProperty("CircuitCode")]
         public string CircuitCode{ get; set; }
 
         /// <summary>
         /// Local IDC location.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Connection port bandwidth in Mbps. Value range: [2,10240]. Default value: 1000.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// ID of redundant connection.
         /// </summary>
-        [JsonProperty("RedundantDirectConnectId")]
+        [Newtonsoft.Json.JsonProperty("RedundantDirectConnectId")]
         public string RedundantDirectConnectId{ get; set; }
 
         /// <summary>
         /// VLAN for connection debugging, which is enabled and automatically assigned by default.
         /// </summary>
-        [JsonProperty("Vlan")]
+        [Newtonsoft.Json.JsonProperty("Vlan")]
         public long? Vlan{ get; set; }
 
         /// <summary>
         /// Tencent-side IP address for connection debugging, which is automatically assigned by default.
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// User-side IP address for connection debugging, which is automatically assigned by default.
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// Name of connection applicant, which is obtained from the account system by default.
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// Email address of connection applicant, which is obtained from the account system by default.
         /// </summary>
-        [JsonProperty("CustomerContactMail")]
+        [Newtonsoft.Json.JsonProperty("CustomerContactMail")]
         public string CustomerContactMail{ get; set; }
 
         /// <summary>
         /// Contact number of connection applicant, which is obtained from the account system by default.
         /// </summary>
-        [JsonProperty("CustomerContactNumber")]
+        [Newtonsoft.Json.JsonProperty("CustomerContactNumber")]
         public string CustomerContactNumber{ get; set; }
 
         /// <summary>
         /// Fault reporting contact person.
         /// </summary>
-        [JsonProperty("FaultReportContactPerson")]
+        [Newtonsoft.Json.JsonProperty("FaultReportContactPerson")]
         public string FaultReportContactPerson{ get; set; }
 
         /// <summary>
         /// Fault reporting contact number.
         /// </summary>
-        [JsonProperty("FaultReportContactNumber")]
+        [Newtonsoft.Json.JsonProperty("FaultReportContactNumber")]
         public string FaultReportContactNumber{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("FaultReportContactEmail")]
+        [Newtonsoft.Json.JsonProperty("FaultReportContactEmail")]
         public string FaultReportContactEmail{ get; set; }
 
         /// <summary>
         /// Whether the connection applicant has signed the service agreement. Default value: true.
         /// </summary>
-        [JsonProperty("SignLaw")]
+        [Newtonsoft.Json.JsonProperty("SignLaw")]
         public bool? SignLaw{ get; set; }
 
         /// <summary>
         /// Tag key-value pair
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Is MACsec required
         /// </summary>
-        [JsonProperty("IsMacSec")]
+        [Newtonsoft.Json.JsonProperty("IsMacSec")]
         public bool? IsMacSec{ get; set; }
 
 

@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreInfoV2 : AbstractModel
+    public class ScoreInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// Total project score.
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// API performance score.
         /// </summary>
-        [JsonProperty("ApiPerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("ApiPerformanceScore")]
         public float? ApiPerformanceScore{ get; set; }
 
         /// <summary>
         /// API availability score.
         /// </summary>
-        [JsonProperty("ApiAvailableScore")]
+        [Newtonsoft.Json.JsonProperty("ApiAvailableScore")]
         public float? ApiAvailableScore{ get; set; }
 
         /// <summary>
         /// Total API calls.
         /// </summary>
-        [JsonProperty("ApiNum")]
+        [Newtonsoft.Json.JsonProperty("ApiNum")]
         public long? ApiNum{ get; set; }
 
         /// <summary>
         /// API failures.
         /// </summary>
-        [JsonProperty("ApiFail")]
+        [Newtonsoft.Json.JsonProperty("ApiFail")]
         public long? ApiFail{ get; set; }
 
         /// <summary>
         /// Average API duration.
         /// </summary>
-        [JsonProperty("ApiDuration")]
+        [Newtonsoft.Json.JsonProperty("ApiDuration")]
         public float? ApiDuration{ get; set; }
 
         /// <summary>
         /// Page performance score.
         /// </summary>
-        [JsonProperty("PagePerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("PagePerformanceScore")]
         public float? PagePerformanceScore{ get; set; }
 
         /// <summary>
         /// Page views.
         /// </summary>
-        [JsonProperty("PagePv")]
+        [Newtonsoft.Json.JsonProperty("PagePv")]
         public long? PagePv{ get; set; }
 
         /// <summary>
         /// Unique visitors.
         /// </summary>
-        [JsonProperty("PageUv")]
+        [Newtonsoft.Json.JsonProperty("PageUv")]
         public long? PageUv{ get; set; }
 
         /// <summary>
         /// Page errors.
         /// </summary>
-        [JsonProperty("PageError")]
+        [Newtonsoft.Json.JsonProperty("PageError")]
         public long? PageError{ get; set; }
 
         /// <summary>
         /// First meaningful paint.
         /// </summary>
-        [JsonProperty("PageDuration")]
+        [Newtonsoft.Json.JsonProperty("PageDuration")]
         public float? PageDuration{ get; set; }
 
         /// <summary>
         /// Average largest contentful paint (LCP).
         /// </summary>
-        [JsonProperty("PageLCP")]
+        [Newtonsoft.Json.JsonProperty("PageLCP")]
         public float? PageLCP{ get; set; }
 
         /// <summary>
         /// Average first input delay (FID).
         /// </summary>
-        [JsonProperty("PageFID")]
+        [Newtonsoft.Json.JsonProperty("PageFID")]
         public float? PageFID{ get; set; }
 
         /// <summary>
         /// Average cumulative layout shift (CLS).
         /// </summary>
-        [JsonProperty("PageCLS")]
+        [Newtonsoft.Json.JsonProperty("PageCLS")]
         public float? PageCLS{ get; set; }
 
         /// <summary>
         /// Average first contentful paint (FCP).
         /// </summary>
-        [JsonProperty("PageFCP")]
+        [Newtonsoft.Json.JsonProperty("PageFCP")]
         public float? PageFCP{ get; set; }
 
         /// <summary>
         /// Average interaction to next paint (INP).
         /// </summary>
-        [JsonProperty("PageINP")]
+        [Newtonsoft.Json.JsonProperty("PageINP")]
         public float? PageINP{ get; set; }
 
         /// <summary>
         /// JavaScript error score.
         /// </summary>
-        [JsonProperty("JsErrorScore")]
+        [Newtonsoft.Json.JsonProperty("JsErrorScore")]
         public float? JsErrorScore{ get; set; }
 
         /// <summary>
         /// Static resource availability score.
         /// </summary>
-        [JsonProperty("StaticAvailableScore")]
+        [Newtonsoft.Json.JsonProperty("StaticAvailableScore")]
         public float? StaticAvailableScore{ get; set; }
 
         /// <summary>
         /// Static resource performance score.
         /// </summary>
-        [JsonProperty("StaticPerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("StaticPerformanceScore")]
         public float? StaticPerformanceScore{ get; set; }
 
         /// <summary>
         /// Total static resource requests.
         /// </summary>
-        [JsonProperty("StaticNum")]
+        [Newtonsoft.Json.JsonProperty("StaticNum")]
         public long? StaticNum{ get; set; }
 
         /// <summary>
         /// Static resource loading failures.
         /// </summary>
-        [JsonProperty("StaticFail")]
+        [Newtonsoft.Json.JsonProperty("StaticFail")]
         public long? StaticFail{ get; set; }
 
         /// <summary>
         /// Static resource loading time.
         /// </summary>
-        [JsonProperty("StaticDuration")]
+        [Newtonsoft.Json.JsonProperty("StaticDuration")]
         public float? StaticDuration{ get; set; }
 
 

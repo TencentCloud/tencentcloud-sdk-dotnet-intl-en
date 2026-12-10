@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Catalog : AbstractModel
+    public class Catalog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique id of the data catalog.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Data catalog name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Data catalog type</p>
+        /// <p>Data catalog type.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// <p>Data catalog description</p>
+        /// <p>Data catalog description.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
-        /// <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+        /// <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>Data catalog properties</p>
+        /// <p>Data catalog attributes.</p>
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
-        /// <p>Operator</p>
+        /// <p>Operator.</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
-        /// <p>Responsible person information.</p>
+        /// <p>Owner information.</p>
         /// </summary>
-        [JsonProperty("MetaOwner")]
+        [Newtonsoft.Json.JsonProperty("MetaOwner")]
         public MetaOwner MetaOwner{ get; set; }
 
         /// <summary>
-        /// <p>Audit information</p>
+        /// <p>Audit information.</p>
         /// </summary>
-        [JsonProperty("Audit")]
+        [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
-        /// <p>Globally unique ID of the asset</p>
+        /// <p>Globally unique asset ID.</p>
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
         /// <summary>
-        /// <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+        /// <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
         /// </summary>
-        [JsonProperty("CurrentWorkspacePermissionLevel")]
+        [Newtonsoft.Json.JsonProperty("CurrentWorkspacePermissionLevel")]
         public long? CurrentWorkspacePermissionLevel{ get; set; }
 
         /// <summary>
-        /// <p>tccatalog.identifier in tccatalog properties</p>
+        /// <p>tccatalog.identifier in tccatalog attributes.</p>
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
-        /// <p>Permission information of the current user for this entity.</p>
+        /// <p>Permission information of the current user on this entity.</p>
         /// </summary>
-        [JsonProperty("PermissionDetail")]
+        [Newtonsoft.Json.JsonProperty("PermissionDetail")]
         public PermissionDetail PermissionDetail{ get; set; }
 
         /// <summary>
-        /// <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+        /// <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
         /// </summary>
-        [JsonProperty("IsExternal")]
+        [Newtonsoft.Json.JsonProperty("IsExternal")]
         public bool? IsExternal{ get; set; }
 
         /// <summary>
-        /// <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+        /// <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public CommonTagInfo[] Tags{ get; set; }
 
         /// <summary>
-        /// <p>Data catalog source</p>
+        /// <p>Data catalog source.</p>
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
         /// <summary>
-        /// <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+        /// <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
         /// </summary>
-        [JsonProperty("ConnectionCatalogName")]
+        [Newtonsoft.Json.JsonProperty("ConnectionCatalogName")]
         public string ConnectionCatalogName{ get; set; }
 
 

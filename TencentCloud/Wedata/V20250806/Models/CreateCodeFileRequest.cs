@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodeFileRequest : AbstractModel
+    public class CreateCodeFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Filename of the code file.
         /// </summary>
-        [JsonProperty("CodeFileName")]
+        [Newtonsoft.Json.JsonProperty("CodeFileName")]
         public string CodeFileName{ get; set; }
 
         /// <summary>
         /// Parent folder path, such as /aaa/bbb/ccc. the path must start with a slash. use / for the root directory.
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// Specifies the code file configuration.
         /// </summary>
-        [JsonProperty("CodeFileConfig")]
+        [Newtonsoft.Json.JsonProperty("CodeFileConfig")]
         public CodeFileConfig CodeFileConfig{ get; set; }
 
         /// <summary>
         /// Specifies the code file content.
         /// </summary>
-        [JsonProperty("CodeFileContent")]
+        [Newtonsoft.Json.JsonProperty("CodeFileContent")]
         public string CodeFileContent{ get; set; }
 
 

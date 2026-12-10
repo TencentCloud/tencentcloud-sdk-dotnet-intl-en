@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSnapshotByTimeOffsetItem : AbstractModel
+    public class MediaSnapshotByTimeOffsetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SnapshotByTimeOffset specification. See SnapshotByTimeOffset parameter template.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Screenshot information set of the same specification, where each element represents a screenshot.
         /// </summary>
-        [JsonProperty("PicInfoSet")]
+        [Newtonsoft.Json.JsonProperty("PicInfoSet")]
         public MediaSnapshotByTimePicInfoItem[] PicInfoSet{ get; set; }
 
         /// <summary>
         /// Storage location of the time point screenshot file.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public TaskOutputStorage Storage{ get; set; }
 
 

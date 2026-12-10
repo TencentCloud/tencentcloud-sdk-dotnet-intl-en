@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeakPointsItem : AbstractModel
+    public class PeakPointsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Second-level Timestamp
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public ulong? Time{ get; set; }
 
         /// <summary>
         /// QPS
         /// </summary>
-        [JsonProperty("Access")]
+        [Newtonsoft.Json.JsonProperty("Access")]
         public ulong? Access{ get; set; }
 
         /// <summary>
         /// Upstream bandwidth peak, unit: B
         /// </summary>
-        [JsonProperty("Up")]
+        [Newtonsoft.Json.JsonProperty("Up")]
         public ulong? Up{ get; set; }
 
         /// <summary>
         /// Downstream bandwidth peak, unit: B
         /// </summary>
-        [JsonProperty("Down")]
+        [Newtonsoft.Json.JsonProperty("Down")]
         public ulong? Down{ get; set; }
 
         /// <summary>
         /// Web attack count
         /// </summary>
-        [JsonProperty("Attack")]
+        [Newtonsoft.Json.JsonProperty("Attack")]
         public ulong? Attack{ get; set; }
 
         /// <summary>
         /// CC attack count
         /// </summary>
-        [JsonProperty("Cc")]
+        [Newtonsoft.Json.JsonProperty("Cc")]
         public ulong? Cc{ get; set; }
 
         /// <summary>
         /// Bot qps
         /// </summary>
-        [JsonProperty("BotAccess")]
+        [Newtonsoft.Json.JsonProperty("BotAccess")]
         public ulong? BotAccess{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusServerError")]
+        [Newtonsoft.Json.JsonProperty("StatusServerError")]
         public ulong? StatusServerError{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusClientError")]
+        [Newtonsoft.Json.JsonProperty("StatusClientError")]
         public ulong? StatusClientError{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusRedirect")]
+        [Newtonsoft.Json.JsonProperty("StatusRedirect")]
         public ulong? StatusRedirect{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatusOk")]
+        [Newtonsoft.Json.JsonProperty("StatusOk")]
         public ulong? StatusOk{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpstreamServerError")]
+        [Newtonsoft.Json.JsonProperty("UpstreamServerError")]
         public ulong? UpstreamServerError{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpstreamClientError")]
+        [Newtonsoft.Json.JsonProperty("UpstreamClientError")]
         public ulong? UpstreamClientError{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpstreamRedirect")]
+        [Newtonsoft.Json.JsonProperty("UpstreamRedirect")]
         public ulong? UpstreamRedirect{ get; set; }
 
         /// <summary>
@@ -127,7 +125,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BlackIP")]
+        [Newtonsoft.Json.JsonProperty("BlackIP")]
         public ulong? BlackIP{ get; set; }
 
         /// <summary>
@@ -135,7 +133,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tamper")]
+        [Newtonsoft.Json.JsonProperty("Tamper")]
         public ulong? Tamper{ get; set; }
 
         /// <summary>
@@ -143,14 +141,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Leak")]
+        [Newtonsoft.Json.JsonProperty("Leak")]
         public ulong? Leak{ get; set; }
 
         /// <summary>
         /// Access control
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ACL")]
+        [Newtonsoft.Json.JsonProperty("ACL")]
         public ulong? ACL{ get; set; }
 
         /// <summary>
@@ -158,28 +156,28 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WxAccess")]
+        [Newtonsoft.Json.JsonProperty("WxAccess")]
         public ulong? WxAccess{ get; set; }
 
         /// <summary>
         /// Number of mini program requests
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WxCount")]
+        [Newtonsoft.Json.JsonProperty("WxCount")]
         public ulong? WxCount{ get; set; }
 
         /// <summary>
         /// Peak upstream bandwidth of the mini program. Unit: B
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WxUp")]
+        [Newtonsoft.Json.JsonProperty("WxUp")]
         public ulong? WxUp{ get; set; }
 
         /// <summary>
         /// Peak downstream bandwidth of the mini program. Unit: B
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WxDown")]
+        [Newtonsoft.Json.JsonProperty("WxDown")]
         public ulong? WxDown{ get; set; }
 
 

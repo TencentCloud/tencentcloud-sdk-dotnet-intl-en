@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceLayout : AbstractModel
+    public class SourceLayout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Left margin offset percentage, picture in picture range 0-99, left offset+right offset<100; Return range 0-50, left offset+right offset<100
         /// </summary>
-        [JsonProperty("LeftOffset")]
+        [Newtonsoft.Json.JsonProperty("LeftOffset")]
         public ulong? LeftOffset{ get; set; }
 
         /// <summary>
         /// The offset percentage of the right margin, picture in picture range 0-99, left offset+right offset<100; Return range 0-50, left offset+right offset<100
         /// </summary>
-        [JsonProperty("RightOffset")]
+        [Newtonsoft.Json.JsonProperty("RightOffset")]
         public ulong? RightOffset{ get; set; }
 
         /// <summary>
         /// Offset percentage of bottom margin, range 0-50
         /// </summary>
-        [JsonProperty("BottomOffset")]
+        [Newtonsoft.Json.JsonProperty("BottomOffset")]
         public ulong? BottomOffset{ get; set; }
 
 

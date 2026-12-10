@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleCacheRule : AbstractModel
+    public class SimpleCacheRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `path`: Apply to specified absolute paths.
         /// index: home page
         /// </summary>
-        [JsonProperty("CacheType")]
+        [Newtonsoft.Json.JsonProperty("CacheType")]
         public string CacheType{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `path`, enter an absolute path, e.g., `/xxx/test.html`.
         /// For `index`, enter a forward slash `/`.
         /// </summary>
-        [JsonProperty("CacheContents")]
+        [Newtonsoft.Json.JsonProperty("CacheContents")]
         public string[] CacheContents{ get; set; }
 
         /// <summary>
         /// Cache expiration time settings
         /// Unit: second. The maximum value is 365 days.
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public long? CacheTime{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallExtractResultElement : AbstractModel
+    public class AICallExtractResultElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// Boolean value.
         /// Number.
         /// </summary>
-        [JsonProperty("InfoType")]
+        [Newtonsoft.Json.JsonProperty("InfoType")]
         public string InfoType{ get; set; }
 
         /// <summary>
         /// Name of the extracted information.
         /// </summary>
-        [JsonProperty("InfoName")]
+        [Newtonsoft.Json.JsonProperty("InfoName")]
         public string InfoName{ get; set; }
 
         /// <summary>
         /// Specific description of the extracted information.
         /// </summary>
-        [JsonProperty("InfoContent")]
+        [Newtonsoft.Json.JsonProperty("InfoContent")]
         public string InfoContent{ get; set; }
 
         /// <summary>
         /// Specific result of the extracted information.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public AICallExtractResultInfo Result{ get; set; }
 
 

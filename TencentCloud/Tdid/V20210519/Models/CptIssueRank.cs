@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CptIssueRank : AbstractModel
+    public class CptIssueRank : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The (claim protocol type) CPT name.
         /// </summary>
-        [JsonProperty("CptName")]
+        [Newtonsoft.Json.JsonProperty("CptName")]
         public string CptName{ get; set; }
 
         /// <summary>
         /// The ranking.
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
         /// <summary>
         /// The number of credentials issued.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// The application name.
         /// </summary>
-        [JsonProperty("ApplyName")]
+        [Newtonsoft.Json.JsonProperty("ApplyName")]
         public string ApplyName{ get; set; }
 
         /// <summary>
         /// The application ID.
         /// </summary>
-        [JsonProperty("ApplyId")]
+        [Newtonsoft.Json.JsonProperty("ApplyId")]
         public ulong? ApplyId{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamItemDetail : AbstractModel
+    public class ParamItemDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Current value</p>
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// <p>Default value</p>
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// <p>Optional enumerated values of the parameter. If it is a non-enumerated value, this parameter is empty</p>
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// <p>1: global parameter, 0: non-global parameter</p>
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public long? IsGlobal{ get; set; }
 
         /// <summary>
         /// <p>Maximum value</p>
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public string Max{ get; set; }
 
         /// <summary>
         /// <p>Minimum value</p>
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public string Min{ get; set; }
 
         /// <summary>
         /// <p>Whether database restart is required after modifying parameters to take effect. 0: no restart required; 1: restart required.</p>
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public long? NeedReboot{ get; set; }
 
         /// <summary>
         /// <p>Parameter name</p>
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// <p>Parameter type: integer, enum, float, string, func</p>
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// <p>Whether the parameter is modifiable</p>
         /// </summary>
-        [JsonProperty("ModifiableInfo")]
+        [Newtonsoft.Json.JsonProperty("ModifiableInfo")]
         public ModifiableInfo ModifiableInfo{ get; set; }
 
         /// <summary>
         /// <p>Parameter description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Whether the type is a formula</p>
         /// </summary>
-        [JsonProperty("IsFunc")]
+        [Newtonsoft.Json.JsonProperty("IsFunc")]
         public bool? IsFunc{ get; set; }
 
         /// <summary>
         /// <p>Parameter configuration formula</p>
         /// </summary>
-        [JsonProperty("Func")]
+        [Newtonsoft.Json.JsonProperty("Func")]
         public string Func{ get; set; }
 
         /// <summary>
         /// <p>Default formula style for parameters that support formulas</p>
         /// </summary>
-        [JsonProperty("FuncPattern")]
+        [Newtonsoft.Json.JsonProperty("FuncPattern")]
         public string FuncPattern{ get; set; }
 
 

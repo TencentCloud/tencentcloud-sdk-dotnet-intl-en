@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMatchCodesRequest : AbstractModel
+    public class DescribeMatchCodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset, number of pages.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The number of MatchCodes per page
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Query by the MatchCode value (a string).
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
 

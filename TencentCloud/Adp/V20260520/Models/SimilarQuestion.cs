@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimilarQuestion : AbstractModel
+    public class SimilarQuestion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Similar question content</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>Whether AI-generated</p>
         /// </summary>
-        [JsonProperty("IsAiGenerated")]
+        [Newtonsoft.Json.JsonProperty("IsAiGenerated")]
         public bool? IsAiGenerated{ get; set; }
 
         /// <summary>
         /// <p>Similar question ID</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionId")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionId")]
         public string SimilarQuestionId{ get; set; }
 
 

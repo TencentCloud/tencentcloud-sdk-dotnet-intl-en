@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseErrorCodeReq : AbstractModel
+    public class ResponseErrorCodeReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom response configuration error code.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// Custom response configuration error message.
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// Custom response configuration error code remarks.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Custom error code conversion.
         /// </summary>
-        [JsonProperty("ConvertedCode")]
+        [Newtonsoft.Json.JsonProperty("ConvertedCode")]
         public long? ConvertedCode{ get; set; }
 
         /// <summary>
         /// Whether to enable error code conversion.
         /// </summary>
-        [JsonProperty("NeedConvert")]
+        [Newtonsoft.Json.JsonProperty("NeedConvert")]
         public bool? NeedConvert{ get; set; }
 
 

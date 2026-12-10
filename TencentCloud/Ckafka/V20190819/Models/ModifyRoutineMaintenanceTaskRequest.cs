@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoutineMaintenanceTaskRequest : AbstractModel
+    public class ModifyRoutineMaintenanceTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the ckafka cluster instance id. can be obtained through the [DescribeInstances](https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1) api.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Automated operation and maintenance category. valid values: QUOTA, ANALYSIS, RE_BALANCE, ELASTIC_BANDWIDTH.
         /// </summary>
-        [JsonProperty("MaintenanceType")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceType")]
         public string MaintenanceType{ get; set; }
 
         /// <summary>
         /// INSTANCE_STORAGE_CAPACITY (automatic disk scale-out)/MESSAGE_RETENTION_PERIOD (dynamic MESSAGE RETENTION policy).
         /// </summary>
-        [JsonProperty("MaintenanceSubtype")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceSubtype")]
         public string MaintenanceSubtype{ get; set; }
 
         /// <summary>
         /// Topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Task trigger threshold.
         /// </summary>
-        [JsonProperty("ConfigureThreshold")]
+        [Newtonsoft.Json.JsonProperty("ConfigureThreshold")]
         public long? ConfigureThreshold{ get; set; }
 
         /// <summary>
         /// Specifies the step length for task adjustment.
         /// </summary>
-        [JsonProperty("ConfigureStepSize")]
+        [Newtonsoft.Json.JsonProperty("ConfigureStepSize")]
         public long? ConfigureStepSize{ get; set; }
 
         /// <summary>
         /// Task adjustment upper limit.
         /// </summary>
-        [JsonProperty("ConfigureLimit")]
+        [Newtonsoft.Json.JsonProperty("ConfigureLimit")]
         public long? ConfigureLimit{ get; set; }
 
         /// <summary>
         /// Specifies the expected trigger time of the task, storing the offset in seconds from 0 AM of the current day.
         /// </summary>
-        [JsonProperty("PlannedTime")]
+        [Newtonsoft.Json.JsonProperty("PlannedTime")]
         public long? PlannedTime{ get; set; }
 
         /// <summary>
         /// Additional task information.
         /// </summary>
-        [JsonProperty("ExtraConfig")]
+        [Newtonsoft.Json.JsonProperty("ExtraConfig")]
         public string ExtraConfig{ get; set; }
 
         /// <summary>
         /// Task status. 0: enabled, 1: disabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Specifies the day of the week.
         /// </summary>
-        [JsonProperty("Week")]
+        [Newtonsoft.Json.JsonProperty("Week")]
         public string Week{ get; set; }
 
 

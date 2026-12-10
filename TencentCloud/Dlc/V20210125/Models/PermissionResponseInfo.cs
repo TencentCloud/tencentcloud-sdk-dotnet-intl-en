@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionResponseInfo : AbstractModel
+    public class PermissionResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission type
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// Resource information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("ResourceBaseInfo")]
         public ResourceBaseInfo ResourceBaseInfo{ get; set; }
 
         /// <summary>
         /// Authentication result
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Allowed")]
+        [Newtonsoft.Json.JsonProperty("Allowed")]
         public bool? Allowed{ get; set; }
 
 

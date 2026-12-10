@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongUpstreamInfo : AbstractModel
+    public class KongUpstreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP or domain
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Service source ID
         /// </summary>
-        [JsonProperty("SourceID")]
+        [Newtonsoft.Json.JsonProperty("SourceID")]
         public string SourceID{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Service (registration center or service in Kubernetes) name
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// The backend type is IPList when provided by the service
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public KongTarget[] Targets{ get; set; }
 
         /// <summary>
         /// Service source type
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// SCF Function Type
         /// </summary>
-        [JsonProperty("ScfType")]
+        [Newtonsoft.Json.JsonProperty("ScfType")]
         public string ScfType{ get; set; }
 
         /// <summary>
         /// SCF function namespace
         /// </summary>
-        [JsonProperty("ScfNamespace")]
+        [Newtonsoft.Json.JsonProperty("ScfNamespace")]
         public string ScfNamespace{ get; set; }
 
         /// <summary>
         /// SCF Function Name
         /// </summary>
-        [JsonProperty("ScfLambdaName")]
+        [Newtonsoft.Json.JsonProperty("ScfLambdaName")]
         public string ScfLambdaName{ get; set; }
 
         /// <summary>
         /// SCF Function Version
         /// </summary>
-        [JsonProperty("ScfLambdaQualifier")]
+        [Newtonsoft.Json.JsonProperty("ScfLambdaQualifier")]
         public string ScfLambdaQualifier{ get; set; }
 
         /// <summary>
         /// Cold start time, in seconds
         /// </summary>
-        [JsonProperty("SlowStart")]
+        [Newtonsoft.Json.JsonProperty("SlowStart")]
         public long? SlowStart{ get; set; }
 
         /// <summary>
         /// Load balancing algorithm, defaults to round-robin, also supports least-connections, consisten_hashing
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// Auto scaling group ID of CVM
         /// </summary>
-        [JsonProperty("AutoScalingGroupID")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupID")]
         public string AutoScalingGroupID{ get; set; }
 
         /// <summary>
         /// CVM auto scaling group port
         /// </summary>
-        [JsonProperty("AutoScalingCvmPort")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingCvmPort")]
         public ulong? AutoScalingCvmPort{ get; set; }
 
         /// <summary>
         /// TAT command status of the CVM used in the auto scaling group
         /// </summary>
-        [JsonProperty("AutoScalingTatCmdStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingTatCmdStatus")]
         public string AutoScalingTatCmdStatus{ get; set; }
 
         /// <summary>
         /// CVM auto scaling group lifecycle hook status
         /// </summary>
-        [JsonProperty("AutoScalingHookStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingHookStatus")]
         public string AutoScalingHookStatus{ get; set; }
 
         /// <summary>
         /// Service source name.
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// Precise service source type. Type passed in when creating a service source.
         /// </summary>
-        [JsonProperty("RealSourceType")]
+        [Newtonsoft.Json.JsonProperty("RealSourceType")]
         public string RealSourceType{ get; set; }
 
         /// <summary>
         /// upstream health status HEALTHY (healthy), UNHEALTHY (abnormal), HEALTHCHECKS_OFF (not enabled), and NONE (health checks not supported)
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public string HealthStatus{ get; set; }
 
         /// <summary>
         /// Whether CAM authentication is enabled for SCF. Enabled by default (true) when left blank.
         /// </summary>
-        [JsonProperty("ScfCamAuthEnable")]
+        [Newtonsoft.Json.JsonProperty("ScfCamAuthEnable")]
         public bool? ScfCamAuthEnable{ get; set; }
 
         /// <summary>
         /// Whether Base64 encoding is enabled for SCF, default false
         /// </summary>
-        [JsonProperty("ScfIsBase64Encoded")]
+        [Newtonsoft.Json.JsonProperty("ScfIsBase64Encoded")]
         public bool? ScfIsBase64Encoded{ get; set; }
 
         /// <summary>
         /// Whether response integration is enabled for the cloud function, default false
         /// </summary>
-        [JsonProperty("ScfIsIntegratedResponse")]
+        [Newtonsoft.Json.JsonProperty("ScfIsIntegratedResponse")]
         public bool? ScfIsIntegratedResponse{ get; set; }
 
 

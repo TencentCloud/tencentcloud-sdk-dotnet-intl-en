@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardingConfig : AbstractModel
+    public class ForwardingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 1 unconditional call forwarding 2 conditional call forwarding.
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public long? Condition{ get; set; }
 
         /// <summary>
         /// Call forwarding destination.
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public ForwardingTarget Target{ get; set; }
 
 

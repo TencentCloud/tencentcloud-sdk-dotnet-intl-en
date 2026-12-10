@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotManagement : AbstractModel
+    public class BotManagement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether Bot management is enabled. Valid values: <li>on: enabled;</li><li>off: disabled.</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// Custom rule for Bot management combines various types of crawlers and request behavior characteristics to precisely define bots and configure customized handling methods.
         /// </summary>
-        [JsonProperty("CustomRules")]
+        [Newtonsoft.Json.JsonProperty("CustomRules")]
         public BotManagementCustomRules CustomRules{ get; set; }
 
         /// <summary>
         /// Basic configuration of Bot management, which takes effect on all domains associated with the policy. It can be customized through CustomRules.
         /// </summary>
-        [JsonProperty("BasicBotSettings")]
+        [Newtonsoft.Json.JsonProperty("BasicBotSettings")]
         public BasicBotSettings BasicBotSettings{ get; set; }
 
         /// <summary>
         /// Definition list of client authentication rules. This feature is in beta test. If needed, submit a ticket.
         /// </summary>
-        [JsonProperty("ClientAttestationRules")]
+        [Newtonsoft.Json.JsonProperty("ClientAttestationRules")]
         public ClientAttestationRules ClientAttestationRules{ get; set; }
 
         /// <summary>
         /// Configure browser spoofing identification rules (formerly active feature detection rules). Set the response page range for JavaScript injection, browser check options, and handling method for non-browser clients.
         /// </summary>
-        [JsonProperty("BrowserImpersonationDetection")]
+        [Newtonsoft.Json.JsonProperty("BrowserImpersonationDetection")]
         public BrowserImpersonationDetection BrowserImpersonationDetection{ get; set; }
 
 

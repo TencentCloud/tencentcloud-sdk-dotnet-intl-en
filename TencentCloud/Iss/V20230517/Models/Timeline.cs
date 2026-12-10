@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Timeline : AbstractModel
+    public class Timeline : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fragment start time
         /// </summary>
-        [JsonProperty("Begin")]
+        [Newtonsoft.Json.JsonProperty("Begin")]
         public long? Begin{ get; set; }
 
         /// <summary>
         /// Shard end time
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public long? End{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoadBalancerAttributesRequest : AbstractModel
+    public class ModifyLoadBalancerAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique ID of the Cloud Load Balancer (CLB). You can call the <a href="https://www.tencentcloud.com/document/product/214/30685?from_cn_redirect=1">DescribeLoadBalancers</a> API to obtain the ID.</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>CLB instance name. Rules: 1-80 internationally compatible characters including letters, Chinese characters, digits, "-", "_", and other common characters (Unicode supplementary characters such as emojis and rare Chinese characters are forbidden).</p>
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// <p>Set the backend service information for cross-region binding 1.0 of Cloud Load Balancer.</p>
         /// </summary>
-        [JsonProperty("TargetRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetRegionInfo")]
         public TargetRegionInfo TargetRegionInfo{ get; set; }
 
         /// <summary>
         /// <p>Network billing related parameters</p>
         /// </summary>
-        [JsonProperty("InternetChargeInfo")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeInfo")]
         public InternetAccessible InternetChargeInfo{ get; set; }
 
         /// <summary>
         /// <p>Allow CLB traffic to the Target.<br>Enable (true): verify security groups on CLB;<br>deny CLB traffic to the Target (false): verify security groups on both CLB and backend instances.<br>Leave blank for no modification.</p>
         /// </summary>
-        [JsonProperty("LoadBalancerPassToTarget")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPassToTarget")]
         public bool? LoadBalancerPassToTarget{ get; set; }
 
         /// <summary>
         /// <p>Switchover between different billing modes: 0 means no switchover, 1 means switch between prepaid and postpaid, 2 means switch between postpaid modes. Default value: 0</p>
         /// </summary>
-        [JsonProperty("SwitchFlag")]
+        [Newtonsoft.Json.JsonProperty("SwitchFlag")]
         public ulong? SwitchFlag{ get; set; }
 
         /// <summary>
         /// <p>Whether cross-region binding 2.0 is enabled. Leave it blank for no modification.</p>
         /// </summary>
-        [JsonProperty("SnatPro")]
+        [Newtonsoft.Json.JsonProperty("SnatPro")]
         public bool? SnatPro{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable deletion protection. Leave it empty to skip modification.</p>
         /// </summary>
-        [JsonProperty("DeleteProtect")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtect")]
         public bool? DeleteProtect{ get; set; }
 
         /// <summary>
         /// <p>Change the second-level domain name of Cloud Load Balancer (CLB) from mycloud.com to tencentclb.com. The subdomain will also be transformed. After modification, the mycloud.com domain name will become invalid. Leave it blank if no modification is needed.</p>
         /// </summary>
-        [JsonProperty("ModifyClassicDomain")]
+        [Newtonsoft.Json.JsonProperty("ModifyClassicDomain")]
         public bool? ModifyClassicDomain{ get; set; }
 
         /// <summary>
         /// <p>Id of the associated endpoint, which can be queried via the <a href="https://www.tencentcloud.com/document/product/215/54679?from_cn_redirect=1">DescribeVpcEndPoint</a> api. Input an empty string to unbind.</p>
         /// </summary>
-        [JsonProperty("AssociateEndpoint")]
+        [Newtonsoft.Json.JsonProperty("AssociateEndpoint")]
         public string AssociateEndpoint{ get; set; }
 
 

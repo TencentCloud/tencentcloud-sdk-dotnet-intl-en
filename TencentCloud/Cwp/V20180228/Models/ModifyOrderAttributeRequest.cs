@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOrderAttributeRequest : AbstractModel
+    public class ModifyOrderAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authorization type. 0: Pro Edition - pay-as-you-go; 1: Pro Edition - monthly subscription; 2: Ultimate Edition - monthly subscription.
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// Resource alias
         /// projectId Project ID
         /// </summary>
-        [JsonProperty("AttrName")]
+        [Newtonsoft.Json.JsonProperty("AttrName")]
         public string AttrName{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// When AttrName is alias, any string with a maximum length of 15 characters.
         /// When AttrName is projectId, the project ID must actually exist.
         /// </summary>
-        [JsonProperty("AttrValue")]
+        [Newtonsoft.Json.JsonProperty("AttrValue")]
         public string AttrValue{ get; set; }
 
 

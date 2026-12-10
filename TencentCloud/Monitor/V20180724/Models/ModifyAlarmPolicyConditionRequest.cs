@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmPolicyConditionRequest : AbstractModel
+    public class ModifyAlarmPolicyConditionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module name, which is fixed at "monitor"
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// Alarm policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// ID of trigger condition template. This parameter can be left empty.
         /// </summary>
-        [JsonProperty("ConditionTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTemplateId")]
         public long? ConditionTemplateId{ get; set; }
 
         /// <summary>
         /// Metric trigger condition
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public AlarmPolicyCondition Condition{ get; set; }
 
         /// <summary>
         /// Event trigger condition
         /// </summary>
-        [JsonProperty("EventCondition")]
+        [Newtonsoft.Json.JsonProperty("EventCondition")]
         public AlarmPolicyEventCondition EventCondition{ get; set; }
 
         /// <summary>
         /// Global filter.
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AlarmPolicyFilter Filter{ get; set; }
 
         /// <summary>
         /// Aggregation dimension list, which is used to specify which dimension keys data is grouped by.
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// Log alarm creation request parameters
         /// </summary>
-        [JsonProperty("LogAlarmReqInfo")]
+        [Newtonsoft.Json.JsonProperty("LogAlarmReqInfo")]
         public LogAlarmReq LogAlarmReqInfo{ get; set; }
 
         /// <summary>
         /// Template ID, which is dedicated to TencentCloud Managed Service for Prometheus.
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// Status (`0`: Disabled; `1`: Enabled)
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Name of the policy dedicated to TMP
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// The alert configured for an event
         /// </summary>
-        [JsonProperty("EbSubject")]
+        [Newtonsoft.Json.JsonProperty("EbSubject")]
         public string EbSubject{ get; set; }
 
 

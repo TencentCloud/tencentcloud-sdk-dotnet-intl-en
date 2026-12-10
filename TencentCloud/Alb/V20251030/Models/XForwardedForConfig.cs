@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class XForwardedForConfig : AbstractModel
+    public class XForwardedForConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: Yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XForwardedForAlbIdEnabled")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForAlbIdEnabled")]
         public bool? XForwardedForAlbIdEnabled{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: Yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XForwardedForClientSrcPortEnabled")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForClientSrcPortEnabled")]
         public bool? XForwardedForClientSrcPortEnabled{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XForwardedForHostEnabled")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForHostEnabled")]
         public bool? XForwardedForHostEnabled{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// -**remove**: Deletion mode. Remove the X-Forwarded-For header field and do not pass this header to the real server.
         /// - **passthrough**: Passthrough mode. The X-Forwarded-For header remains unchanged and is directly passed through to the real server without any modification.
         /// </summary>
-        [JsonProperty("XForwardedForMode")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForMode")]
         public string XForwardedForMode{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XForwardedForPortEnabled")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForPortEnabled")]
         public bool? XForwardedForPortEnabled{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XForwardedForProtoEnabled")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForProtoEnabled")]
         public bool? XForwardedForProtoEnabled{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XTencentClientIDNEnabled")]
+        [Newtonsoft.Json.JsonProperty("XTencentClientIDNEnabled")]
         public bool? XTencentClientIDNEnabled{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XTencentClientSDNEnabled")]
+        [Newtonsoft.Json.JsonProperty("XTencentClientSDNEnabled")]
         public bool? XTencentClientSDNEnabled{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XTencentClientSerialEnabled")]
+        [Newtonsoft.Json.JsonProperty("XTencentClientSerialEnabled")]
         public bool? XTencentClientSerialEnabled{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **true**: yes.
         /// - **false**: No.
         /// </summary>
-        [JsonProperty("XTencentClientVerifyEnabled")]
+        [Newtonsoft.Json.JsonProperty("XTencentClientVerifyEnabled")]
         public bool? XTencentClientVerifyEnabled{ get; set; }
 
 

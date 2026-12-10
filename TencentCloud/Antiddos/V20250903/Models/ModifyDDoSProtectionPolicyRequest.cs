@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSProtectionPolicyRequest : AbstractModel
+    public class ModifyDDoSProtectionPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Protected instance ID.</p>
         /// </summary>
-        [JsonProperty("ProtectionId")]
+        [Newtonsoft.Json.JsonProperty("ProtectionId")]
         public string ProtectionId{ get; set; }
 
         /// <summary>
         /// <p>Protection policy.</p><p>Partial modification is supported: For each sub-policy under <code>ProtectionPolicy</code>, sub-policies not passed in the input parameters remain unchanged.</p>
         /// </summary>
-        [JsonProperty("ProtectionPolicy")]
+        [Newtonsoft.Json.JsonProperty("ProtectionPolicy")]
         public ProtectionPolicy ProtectionPolicy{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreRuleItem : AbstractModel
+    public class ScoreRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule type<br>Enumeration value:<br>dimension: dimensional rule<br>category: category-level rule<br>severity: severity-level rule</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// <p>Dimension ID</p>
         /// </summary>
-        [JsonProperty("DimensionId")]
+        [Newtonsoft.Json.JsonProperty("DimensionId")]
         public string DimensionId{ get; set; }
 
         /// <summary>
         /// <p>Dimension name</p>
         /// </summary>
-        [JsonProperty("DimensionName")]
+        [Newtonsoft.Json.JsonProperty("DimensionName")]
         public string DimensionName{ get; set; }
 
         /// <summary>
         /// <p>Sub-item ID.</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>Sub-item point deduction rule description</p>
         /// </summary>
-        [JsonProperty("CategoryDesc")]
+        [Newtonsoft.Json.JsonProperty("CategoryDesc")]
         public string CategoryDesc{ get; set; }
 
         /// <summary>
         /// <p>Sub-item name.</p>
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// <p>Severity<br>Enumeration values:<br>critical: Critical<br>high: High risk<br>medium: Medium risk<br>low: Low risk</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>Deduction limit</p>
         /// </summary>
-        [JsonProperty("MaxDeductScore")]
+        [Newtonsoft.Json.JsonProperty("MaxDeductScore")]
         public long? MaxDeductScore{ get; set; }
 
         /// <summary>
         /// <p>Points deducted per time.</p>
         /// </summary>
-        [JsonProperty("DeductPerItem")]
+        [Newtonsoft.Json.JsonProperty("DeductPerItem")]
         public long? DeductPerItem{ get; set; }
 
         /// <summary>
         /// <p>Whether individual deduction is non-editable (true for sub-items under Protection Configuration Dimension)</p>
         /// </summary>
-        [JsonProperty("DeductPerItemDisabled")]
+        [Newtonsoft.Json.JsonProperty("DeductPerItemDisabled")]
         public bool? DeductPerItemDisabled{ get; set; }
 
         /// <summary>
         /// <p>Sorting serial number</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public long? SortOrder{ get; set; }
 
 

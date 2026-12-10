@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimilarQuestionStat : AbstractModel
+    public class SimilarQuestionStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of similar questions</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionCount")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionCount")]
         public ulong? SimilarQuestionCount{ get; set; }
 
         /// <summary>
         /// <p>Similar question prompt (show a similar question example)</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionTips")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionTips")]
         public string SimilarQuestionTips{ get; set; }
 
 

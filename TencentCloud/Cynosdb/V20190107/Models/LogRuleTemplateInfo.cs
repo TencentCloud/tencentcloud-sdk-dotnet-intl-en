@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogRuleTemplateInfo : AbstractModel
+    public class LogRuleTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public string RuleTemplateId{ get; set; }
 
         /// <summary>
         /// Rule template name.
         /// </summary>
-        [JsonProperty("RuleTemplateName")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateName")]
         public string RuleTemplateName{ get; set; }
 
         /// <summary>
         /// Alarm level. Valid values: 1 - Low risk, 2 - Medium risk, 3 - High risk.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public string AlarmLevel{ get; set; }
 
         /// <summary>
         /// Rule template change status. Valid values: 0 - unchanged, 1 - changed, 2 - deleted.
         /// </summary>
-        [JsonProperty("RuleTemplateStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateStatus")]
         public long? RuleTemplateStatus{ get; set; }
 
 

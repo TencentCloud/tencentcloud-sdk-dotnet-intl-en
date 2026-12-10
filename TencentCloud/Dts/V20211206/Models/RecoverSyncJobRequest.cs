@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecoverSyncJobRequest : AbstractModel
+    public class RecoverSyncJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sync task instance ID in the format of `sync-werwfs23`, which is used to identify a sync task.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
 

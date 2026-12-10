@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Config : AbstractModel
+    public class Config : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message retention period in milliseconds.
         /// </summary>
-        [JsonProperty("Retention")]
+        [Newtonsoft.Json.JsonProperty("Retention")]
         public long? Retention{ get; set; }
 
         /// <summary>
         /// Minimum number of sync replications
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MinInsyncReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinInsyncReplicas")]
         public long? MinInsyncReplicas{ get; set; }
 
         /// <summary>
@@ -42,49 +40,49 @@ namespace TencentCloud.Ckafka.V20190819.Models
         /// delete: logs will be deleted by save time; compact: logs will be compressed by key; compact, delete: logs will be compressed by key and deleted by save time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CleanUpPolicy")]
+        [Newtonsoft.Json.JsonProperty("CleanUpPolicy")]
         public string CleanUpPolicy{ get; set; }
 
         /// <summary>
         /// Duration of Segment shard scrolling in milliseconds.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SegmentMs")]
+        [Newtonsoft.Json.JsonProperty("SegmentMs")]
         public long? SegmentMs{ get; set; }
 
         /// <summary>
         /// 0: false, 1: true.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UncleanLeaderElectionEnable")]
+        [Newtonsoft.Json.JsonProperty("UncleanLeaderElectionEnable")]
         public long? UncleanLeaderElectionEnable{ get; set; }
 
         /// <summary>
         /// Segment specifies the number of bytes for sharding scroll. unit: bytes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SegmentBytes")]
+        [Newtonsoft.Json.JsonProperty("SegmentBytes")]
         public long? SegmentBytes{ get; set; }
 
         /// <summary>
         /// Maximum message byte size. unit: bytes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxMessageBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageBytes")]
         public long? MaxMessageBytes{ get; set; }
 
         /// <summary>
         /// Specifies the message retention file size in Bytes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetentionBytes")]
+        [Newtonsoft.Json.JsonProperty("RetentionBytes")]
         public long? RetentionBytes{ get; set; }
 
         /// <summary>
         /// The time type for message saving. CreateTime means the time when the producer created this message. LogAppendTime means the time when the broker received the message.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogMsgTimestampType")]
+        [Newtonsoft.Json.JsonProperty("LogMsgTimestampType")]
         public string LogMsgTimestampType{ get; set; }
 
 

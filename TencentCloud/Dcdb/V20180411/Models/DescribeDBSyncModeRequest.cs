@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBSyncModeRequest : AbstractModel
+    public class DescribeDBSyncModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of an instance for which to modify the sync mode. The ID is in the format of dcdbt-ow728lmc.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

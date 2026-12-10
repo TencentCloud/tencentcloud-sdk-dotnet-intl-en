@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLayersRequest : AbstractModel
+    public class ListLayersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compatible runtimes
         /// </summary>
-        [JsonProperty("CompatibleRuntime")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntime")]
         public string CompatibleRuntime{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Query key, which fuzzily matches the name
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
 

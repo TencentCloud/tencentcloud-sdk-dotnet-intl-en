@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Authentication : AbstractModel
+    public class Authentication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection mode A configuration.
         /// </summary>
-        [JsonProperty("TypeA")]
+        [Newtonsoft.Json.JsonProperty("TypeA")]
         public AuthenticationTypeA TypeA{ get; set; }
 
         /// <summary>
         /// Configuration of timestamp hotlink protection mode B.
         /// </summary>
-        [JsonProperty("TypeB")]
+        [Newtonsoft.Json.JsonProperty("TypeB")]
         public AuthenticationTypeB TypeB{ get; set; }
 
         /// <summary>
         /// Configuration of timestamp hotlink protection mode C.
         /// </summary>
-        [JsonProperty("TypeC")]
+        [Newtonsoft.Json.JsonProperty("TypeC")]
         public AuthenticationTypeC TypeC{ get; set; }
 
         /// <summary>
         /// Configuration of timestamp hotlink protection mode D.
         /// </summary>
-        [JsonProperty("TypeD")]
+        [Newtonsoft.Json.JsonProperty("TypeD")]
         public AuthenticationTypeD TypeD{ get; set; }
 
 

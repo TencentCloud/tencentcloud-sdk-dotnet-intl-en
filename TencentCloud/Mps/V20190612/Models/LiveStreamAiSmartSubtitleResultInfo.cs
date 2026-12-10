@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiSmartSubtitleResultInfo : AbstractModel
+    public class LiveStreamAiSmartSubtitleResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of live stream smart subtitle task results.
         /// </summary>
-        [JsonProperty("SmartSubtitleResult")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitleResult")]
         public LiveSmartSubtitleResult[] SmartSubtitleResult{ get; set; }
 
 

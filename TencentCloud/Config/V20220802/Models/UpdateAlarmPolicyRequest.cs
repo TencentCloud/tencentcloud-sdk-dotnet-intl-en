@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAlarmPolicyRequest : AbstractModel
+    public class UpdateAlarmPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm Policy ID
         /// </summary>
-        [JsonProperty("AlarmPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyId")]
         public ulong? AlarmPolicyId{ get; set; }
 
         /// <summary>
         /// Alarm policy name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Event scope. Valid values: 1 (current account) and 2 (multiple accounts).
         /// </summary>
-        [JsonProperty("EventScope")]
+        [Newtonsoft.Json.JsonProperty("EventScope")]
         public long?[] EventScope{ get; set; }
 
         /// <summary>
         /// Risk level. Valid values: 1 (high risk), 2 (medium risk), and 3 (low risk).
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long?[] RiskLevel{ get; set; }
 
         /// <summary>
         /// Notification period
         /// </summary>
-        [JsonProperty("NoticeTime")]
+        [Newtonsoft.Json.JsonProperty("NoticeTime")]
         public string NoticeTime{ get; set; }
 
         /// <summary>
         /// Notification mechanism
         /// </summary>
-        [JsonProperty("NotificationMechanism")]
+        [Newtonsoft.Json.JsonProperty("NotificationMechanism")]
         public string NotificationMechanism{ get; set; }
 
         /// <summary>
         /// Status. Valid values: 1 (enabled) and 2 (disabled).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Notification cycle. Value range: 1 to 7, representing Monday to Sunday respectively.
         /// </summary>
-        [JsonProperty("NoticePeriod")]
+        [Newtonsoft.Json.JsonProperty("NoticePeriod")]
         public long?[] NoticePeriod{ get; set; }
 
         /// <summary>
         /// Policy description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

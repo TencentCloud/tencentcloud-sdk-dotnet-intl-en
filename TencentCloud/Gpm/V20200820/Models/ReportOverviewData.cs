@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportOverviewData : AbstractModel
+    public class ReportOverviewData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total count
         /// </summary>
-        [JsonProperty("TotalTimes")]
+        [Newtonsoft.Json.JsonProperty("TotalTimes")]
         public string TotalTimes{ get; set; }
 
         /// <summary>
         /// Success rate
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public float? SuccessPercent{ get; set; }
 
         /// <summary>
         /// Timeout rate
         /// </summary>
-        [JsonProperty("TimeoutPercent")]
+        [Newtonsoft.Json.JsonProperty("TimeoutPercent")]
         public float? TimeoutPercent{ get; set; }
 
         /// <summary>
         /// Failure rate
         /// </summary>
-        [JsonProperty("FailPercent")]
+        [Newtonsoft.Json.JsonProperty("FailPercent")]
         public float? FailPercent{ get; set; }
 
         /// <summary>
         /// Average matching time
         /// </summary>
-        [JsonProperty("AverageSec")]
+        [Newtonsoft.Json.JsonProperty("AverageSec")]
         public float? AverageSec{ get; set; }
 
 

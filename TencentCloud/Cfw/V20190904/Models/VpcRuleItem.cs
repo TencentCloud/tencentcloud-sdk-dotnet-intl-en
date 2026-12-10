@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcRuleItem : AbstractModel
+    public class VpcRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// net: IP/CIDR (192.168.0.2)
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
         /// Access source type, which can be: net
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// domain: domain name rules, for example *.qq.com
         /// </summary>
-        [JsonProperty("DestContent")]
+        [Newtonsoft.Json.JsonProperty("DestContent")]
         public string DestContent{ get; set; }
 
         /// <summary>
         /// Access destination type, which can be: net, domain, dnsparse
         /// </summary>
-        [JsonProperty("DestType")]
+        [Newtonsoft.Json.JsonProperty("DestType")]
         public string DestType{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// TLS/SSL
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// log: observe
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
@@ -105,115 +103,115 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 
         /// 80: port 80
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Rule order, where -1 indicates the lowest and 1 indicates the highest.
         /// </summary>
-        [JsonProperty("OrderIndex")]
+        [Newtonsoft.Json.JsonProperty("OrderIndex")]
         public long? OrderIndex{ get; set; }
 
         /// <summary>
         /// Rule status, where true indicates enabled and false indicates disabled.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
         /// <summary>
         /// The scope of effect for the rule, specifying whether it applies between a specific pair of VPCs or across all VPCs.
         /// </summary>
-        [JsonProperty("EdgeId")]
+        [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
 
         /// <summary>
         /// The unique id corresponding to the rule. This field is ignored when adding a rule; when modifying the rule, the Uuid needs to be filled in. This parameter will be returned in query results.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public long? Uuid{ get; set; }
 
         /// <summary>
         /// The hit count of the rule. This parameter does not need to be passed during CRUD operations and is mainly used for returning query result data.
         /// </summary>
-        [JsonProperty("DetectedTimes")]
+        [Newtonsoft.Json.JsonProperty("DetectedTimes")]
         public long? DetectedTimes{ get; set; }
 
         /// <summary>
         /// Description of the firewall between the pair of VPCs corresponding to EdgeId
         /// </summary>
-        [JsonProperty("EdgeName")]
+        [Newtonsoft.Json.JsonProperty("EdgeName")]
         public string EdgeName{ get; set; }
 
         /// <summary>
         /// Internal-use uuid, generally not used
         /// </summary>
-        [JsonProperty("InternalUuid")]
+        [Newtonsoft.Json.JsonProperty("InternalUuid")]
         public long? InternalUuid{ get; set; }
 
         /// <summary>
         /// Rule deletion status: 1 indicates deleted; 0 indicates not deleted
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public long? Deleted{ get; set; }
 
         /// <summary>
         /// The firewall instance ID where the rule takes effect
         /// </summary>
-        [JsonProperty("FwGroupId")]
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
         public string FwGroupId{ get; set; }
 
         /// <summary>
         /// Firewall name
         /// </summary>
-        [JsonProperty("FwGroupName")]
+        [Newtonsoft.Json.JsonProperty("FwGroupName")]
         public string FwGroupName{ get; set; }
 
         /// <summary>
         /// beta task details
         /// </summary>
-        [JsonProperty("BetaList")]
+        [Newtonsoft.Json.JsonProperty("BetaList")]
         public BetaInfoByACL[] BetaList{ get; set; }
 
         /// <summary>
         /// Port Protocol Group ID
         /// </summary>
-        [JsonProperty("ParamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public string ParamTemplateId{ get; set; }
 
         /// <summary>
         /// Port Protocol Group Name
         /// </summary>
-        [JsonProperty("ParamTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateName")]
         public string ParamTemplateName{ get; set; }
 
         /// <summary>
         /// Access destination name
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// Access source name
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// Ip version, 0: IPv4, 1: IPv6, default is IPv4
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public long? IpVersion{ get; set; }
 
         /// <summary>
         /// Whether the rule is invalid, where 0 indicates a valid rule and 1 indicates an invalid rule, used in output parameters.
         /// </summary>
-        [JsonProperty("Invalid")]
+        [Newtonsoft.Json.JsonProperty("Invalid")]
         public long? Invalid{ get; set; }
 
 

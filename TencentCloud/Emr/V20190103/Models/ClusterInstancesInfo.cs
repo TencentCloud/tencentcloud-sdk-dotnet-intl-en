@@ -17,307 +17,305 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterInstancesInfo : AbstractModel
+    public class ClusterInstancesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Title.</p>
         /// </summary>
-        [JsonProperty("Ftitle")]
+        [Newtonsoft.Json.JsonProperty("Ftitle")]
         [System.Obsolete]
         public string Ftitle{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Region ID.</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>Region ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>User APPID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>User UIN.</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Project ID.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Cluster VPC ID.</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Status code of the instance. Valid values:</p><li>2: The cluster is running.</li><li>3: The cluster is being created.</li><li>4: The cluster is being scaled out.</li><li>5: Router nodes are being added to the cluster.</li><li>6: Components are being installed in the cluster.</li><li>7: The cluster is executing a command.</li><li>8: The service is being restarted.</li><li>9: The cluster is entering maintenance.</li><li>10: The service is being paused.</li><li>11: The cluster is exiting maintenance.</li><li>12: The cluster is exiting the pause status.</li><li>13: The configuration is being delivered.</li><li>14: The cluster is being terminated.</li><li>15: Core nodes are being terminated.</li><li>16: Task nodes are being terminated.</li><li>17: Router nodes are being terminated.</li><li>18: The webproxy password is being changed.</li><li>19: The cluster is being isolated.</li><li>20: The cluster is being reconciled.</li><li>21: The cluster is being reclaimed.</li><li>22: The configuration change is waiting.</li><li>23: The cluster has been isolated.</li><li>24: Nodes are being scaled in.</li><li>33: The cluster is waiting for a refund.</li><li>34: The cluster has been refunded.</li><li>301: Creation failed.</li><li>302: Scale-out failed.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Addition time.</p>
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// <p>Execution duration.</p>
         /// </summary>
-        [JsonProperty("RunTime")]
+        [Newtonsoft.Json.JsonProperty("RunTime")]
         public string RunTime{ get; set; }
 
         /// <summary>
         /// <p>Cluster product configuration information.</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         [System.Obsolete]
         public EmrProductConfigOutter Config{ get; set; }
 
         /// <summary>
         /// <p>Public IP address of the Master node.</p>
         /// </summary>
-        [JsonProperty("MasterIp")]
+        [Newtonsoft.Json.JsonProperty("MasterIp")]
         public string MasterIp{ get; set; }
 
         /// <summary>
         /// <p>EMR version.</p>
         /// </summary>
-        [JsonProperty("EmrVersion")]
+        [Newtonsoft.Json.JsonProperty("EmrVersion")]
         public string EmrVersion{ get; set; }
 
         /// <summary>
         /// <p>Billing mode.</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public long? ChargeType{ get; set; }
 
         /// <summary>
         /// <p>Transaction version.</p>
         /// </summary>
-        [JsonProperty("TradeVersion")]
+        [Newtonsoft.Json.JsonProperty("TradeVersion")]
         public long? TradeVersion{ get; set; }
 
         /// <summary>
         /// <p>Resource order ID.</p>
         /// </summary>
-        [JsonProperty("ResourceOrderId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOrderId")]
         public long? ResourceOrderId{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a billable cluster.</p>
         /// </summary>
-        [JsonProperty("IsTradeCluster")]
+        [Newtonsoft.Json.JsonProperty("IsTradeCluster")]
         public long? IsTradeCluster{ get; set; }
 
         /// <summary>
         /// <p>Cluster error status alarm information.</p>
         /// </summary>
-        [JsonProperty("AlarmInfo")]
+        [Newtonsoft.Json.JsonProperty("AlarmInfo")]
         public string AlarmInfo{ get; set; }
 
         /// <summary>
         /// <p>Whether a new architecture is used.</p>
         /// </summary>
-        [JsonProperty("IsWoodpeckerCluster")]
+        [Newtonsoft.Json.JsonProperty("IsWoodpeckerCluster")]
         public long? IsWoodpeckerCluster{ get; set; }
 
         /// <summary>
         /// <p>Meta database information.</p>
         /// </summary>
-        [JsonProperty("MetaDb")]
+        [Newtonsoft.Json.JsonProperty("MetaDb")]
         public string MetaDb{ get; set; }
 
         /// <summary>
         /// <p>Tag information.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Hive metadata information.</p>
         /// </summary>
-        [JsonProperty("HiveMetaDb")]
+        [Newtonsoft.Json.JsonProperty("HiveMetaDb")]
         public string HiveMetaDb{ get; set; }
 
         /// <summary>
         /// <p>Cluster type. Valid values: EMR, CLICKHOUSE, and DRUID.</p>
         /// </summary>
-        [JsonProperty("ServiceClass")]
+        [Newtonsoft.Json.JsonProperty("ServiceClass")]
         public string ServiceClass{ get; set; }
 
         /// <summary>
         /// <p>Serialization of the aliases of all nodes in the cluster.</p>
         /// </summary>
-        [JsonProperty("AliasInfo")]
+        [Newtonsoft.Json.JsonProperty("AliasInfo")]
         public string AliasInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster version ID.</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public long? ProductId{ get; set; }
 
         /// <summary>
         /// <p>Region ID.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Scenario name.</p>
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// <p>Scenario-based cluster type.</p>
         /// </summary>
-        [JsonProperty("SceneServiceClass")]
+        [Newtonsoft.Json.JsonProperty("SceneServiceClass")]
         public string SceneServiceClass{ get; set; }
 
         /// <summary>
         /// <p>Scenario-based EMR version.</p>
         /// </summary>
-        [JsonProperty("SceneEmrVersion")]
+        [Newtonsoft.Json.JsonProperty("SceneEmrVersion")]
         public string SceneEmrVersion{ get; set; }
 
         /// <summary>
         /// <p>Scenario-based cluster type.</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>vpc name</p>
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// <p>subnet name</p>
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// <p>Cluster dependency.</p>
         /// </summary>
-        [JsonProperty("ClusterExternalServiceInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterExternalServiceInfo")]
         public ClusterExternalServiceInfo[] ClusterExternalServiceInfo{ get; set; }
 
         /// <summary>
         /// <p>Cluster VPC ID, string type.</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID, string type.</p>
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>Node information.</p>
         /// </summary>
-        [JsonProperty("TopologyInfoList")]
+        [Newtonsoft.Json.JsonProperty("TopologyInfoList")]
         public TopologyInfo[] TopologyInfoList{ get; set; }
 
         /// <summary>
         /// <p>Whether it is a cross-AZ cluster.</p>
         /// </summary>
-        [JsonProperty("IsMultiZoneCluster")]
+        [Newtonsoft.Json.JsonProperty("IsMultiZoneCluster")]
         public bool? IsMultiZoneCluster{ get; set; }
 
         /// <summary>
         /// <p>Whether automatic compensation for abnormal nodes is enabled.</p>
         /// </summary>
-        [JsonProperty("IsCvmReplace")]
+        [Newtonsoft.Json.JsonProperty("IsCvmReplace")]
         public bool? IsCvmReplace{ get; set; }
 
         /// <summary>
         /// <p>Title.</p>
         /// </summary>
-        [JsonProperty("ClusterTitle")]
+        [Newtonsoft.Json.JsonProperty("ClusterTitle")]
         public string ClusterTitle{ get; set; }
 
         /// <summary>
         /// <p>Cluster product configuration information.</p>
         /// </summary>
-        [JsonProperty("ConfigDetail")]
+        [Newtonsoft.Json.JsonProperty("ConfigDetail")]
         public EmrProductConfigDetail ConfigDetail{ get; set; }
 
         /// <summary>
         /// <p>Number of file systems bound to the cluster.</p>
         /// </summary>
-        [JsonProperty("BindFileSystemNum")]
+        [Newtonsoft.Json.JsonProperty("BindFileSystemNum")]
         public long? BindFileSystemNum{ get; set; }
 
         /// <summary>
         /// <p>Binding list of the RSS cluster.</p>
         /// </summary>
-        [JsonProperty("ClusterRelationInfoList")]
+        [Newtonsoft.Json.JsonProperty("ClusterRelationInfoList")]
         public ClusterRelationMeta[] ClusterRelationInfoList{ get; set; }
 
         /// <summary>
         /// <p>Redis information.</p>
         /// </summary>
-        [JsonProperty("RedisId")]
+        [Newtonsoft.Json.JsonProperty("RedisId")]
         public string RedisId{ get; set; }
 
         /// <summary>
         /// <p>Whether IO fault self-healing is enabled.</p>
         /// </summary>
-        [JsonProperty("IsIOHungSelfRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsIOHungSelfRecovery")]
         public bool? IsIOHungSelfRecovery{ get; set; }
 
         /// <summary>
         /// <p>Metadata information.</p>
         /// </summary>
-        [JsonProperty("MetaDBGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
 

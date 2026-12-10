@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditCorpTagRequest : AbstractModel
+    public class EditCorpTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tag ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Tag name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Import tag mode (manual/auto)
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
         /// <summary>
         /// id of the tag table for automatic import
         /// </summary>
-        [JsonProperty("AutoImportTagTableId")]
+        [Newtonsoft.Json.JsonProperty("AutoImportTagTableId")]
         public long? AutoImportTagTableId{ get; set; }
 
         /// <summary>
         /// Automatic import of associated tag fields
         /// </summary>
-        [JsonProperty("AutoImportField")]
+        [Newtonsoft.Json.JsonProperty("AutoImportField")]
         public string AutoImportField{ get; set; }
 
         /// <summary>
         /// Whether it is an async request.
         /// </summary>
-        [JsonProperty("AsyncRequest")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequest")]
         public bool? AsyncRequest{ get; set; }
 
         /// <summary>
         /// Name of the tag table for automatic import
         /// </summary>
-        [JsonProperty("AutoImportTagTableName")]
+        [Newtonsoft.Json.JsonProperty("AutoImportTagTableName")]
         public string AutoImportTagTableName{ get; set; }
 
         /// <summary>
         /// Transaction ID.
         /// </summary>
-        [JsonProperty("TranId")]
+        [Newtonsoft.Json.JsonProperty("TranId")]
         public string TranId{ get; set; }
 
 

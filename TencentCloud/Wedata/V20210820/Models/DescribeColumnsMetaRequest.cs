@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeColumnsMetaRequest : AbstractModel
+    public class DescribeColumnsMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Page Number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Page Size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Filter
         /// </summary>
-        [JsonProperty("FilterSet")]
+        [Newtonsoft.Json.JsonProperty("FilterSet")]
         public Filter[] FilterSet{ get; set; }
 
         /// <summary>
         /// Sort Fields
         /// </summary>
-        [JsonProperty("OrderFieldSet")]
+        [Newtonsoft.Json.JsonProperty("OrderFieldSet")]
         public OrderField[] OrderFieldSet{ get; set; }
 
         /// <summary>
         /// Whether to Query Partition Field, Default false
         /// </summary>
-        [JsonProperty("IsPartitionQuery")]
+        [Newtonsoft.Json.JsonProperty("IsPartitionQuery")]
         public bool? IsPartitionQuery{ get; set; }
 
         /// <summary>
         /// Compliance Group ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
 

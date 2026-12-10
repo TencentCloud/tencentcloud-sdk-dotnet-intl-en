@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupInstance : AbstractModel
+    public class TargetGroupInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private IP of target group instance
         /// </summary>
-        [JsonProperty("BindIP")]
+        [Newtonsoft.Json.JsonProperty("BindIP")]
         public string BindIP{ get; set; }
 
         /// <summary>
         /// Port of target group instance. this field is not supported for full listen target groups.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Clb.V20180317.Models
         /// Specifies that the Weight must be configured for a v2 target group. when calling the CreateTargetGroup API for target group creation, this parameter is used in combination with the Weight parameter in the create api, and one of them is required.
         /// Valid values: 0-100.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// The new port of the target group instance. this field is not supported for full listen target groups.
         /// </summary>
-        [JsonProperty("NewPort")]
+        [Newtonsoft.Json.JsonProperty("NewPort")]
         public ulong? NewPort{ get; set; }
 
 

@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterOrder : AbstractModel
+    public class DedicatedClusterOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC id
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// CDC type id (moved to the next level, obsolete and will be deleted later)
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeId")]
         [System.Obsolete]
         public string DedicatedClusterTypeId{ get; set; }
 
         /// <summary>
         /// List of supported storage types (moved to the next level, obsolete and will be deleted later)
         /// </summary>
-        [JsonProperty("SupportedStorageType")]
+        [Newtonsoft.Json.JsonProperty("SupportedStorageType")]
         [System.Obsolete]
         public string[] SupportedStorageType{ get; set; }
 
         /// <summary>
         /// Supported uplink switch transmission rate (GiB) (moved to the next level, obsolete and will be deleted later)
         /// </summary>
-        [JsonProperty("SupportedUplinkSpeed")]
+        [Newtonsoft.Json.JsonProperty("SupportedUplinkSpeed")]
         [System.Obsolete]
         public long?[] SupportedUplinkSpeed{ get; set; }
 
         /// <summary>
         /// List of supported instance families (moved to the next level, obsolete and will be deleted later)
         /// </summary>
-        [JsonProperty("SupportedInstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("SupportedInstanceFamily")]
         [System.Obsolete]
         public string[] SupportedInstanceFamily{ get; set; }
 
         /// <summary>
         /// Floor weight capacity (KG)
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Power requirements (KW)
         /// </summary>
-        [JsonProperty("PowerDraw")]
+        [Newtonsoft.Json.JsonProperty("PowerDraw")]
         public float? PowerDraw{ get; set; }
 
         /// <summary>
         /// Order status
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public string OrderStatus{ get; set; }
 
         /// <summary>
         /// Order creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Large order ID
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderId")]
         public string DedicatedClusterOrderId{ get; set; }
 
         /// <summary>
         /// Order type, CREATE or EXTEND
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// List of sub-order details 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderItems")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderItems")]
         public DedicatedClusterOrderItem[] DedicatedClusterOrderItems{ get; set; }
 
         /// <summary>
         /// CPU value 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// MEM value 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public long? Mem{ get; set; }
 
         /// <summary>
         /// GPU value 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public long? Gpu{ get; set; }
 
         /// <summary>
         /// 0 for unpaid, 1 for paid 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("PayStatus")]
+        [Newtonsoft.Json.JsonProperty("PayStatus")]
         public long? PayStatus{ get; set; }
 
         /// <summary>
         /// Payment method: lump-sum, monthly, and annually 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
         /// <summary>
         /// Unit of purchased period 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Purchased period 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// Order type 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DeliverExpectTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverExpectTime")]
         public string DeliverExpectTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DeliverFinishTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverFinishTime")]
         public string DeliverFinishTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CheckExpectTime")]
+        [Newtonsoft.Json.JsonProperty("CheckExpectTime")]
         public string CheckExpectTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CheckFinishTime")]
+        [Newtonsoft.Json.JsonProperty("CheckFinishTime")]
         public string CheckFinishTime{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("OrderSLA")]
+        [Newtonsoft.Json.JsonProperty("OrderSLA")]
         public string OrderSLA{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("OrderPayPlan")]
+        [Newtonsoft.Json.JsonProperty("OrderPayPlan")]
         public string OrderPayPlan{ get; set; }
 
 

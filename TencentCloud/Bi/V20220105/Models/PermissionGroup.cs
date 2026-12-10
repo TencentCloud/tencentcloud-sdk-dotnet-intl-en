@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionGroup : AbstractModel
+    public class PermissionGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModuleGroup")]
+        [Newtonsoft.Json.JsonProperty("ModuleGroup")]
         public string ModuleGroup{ get; set; }
 
         /// <summary>
         /// Permission list.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public PermissionComponent[] Components{ get; set; }
 
 

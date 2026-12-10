@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddStreamAuthRequest : AbstractModel
+    public class AddStreamAuthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authentication configuration ID (uuid).
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Whether to enable playback authentication (1: enable, 0: disable)
         /// </summary>
-        [JsonProperty("PullState")]
+        [Newtonsoft.Json.JsonProperty("PullState")]
         public long? PullState{ get; set; }
 
         /// <summary>
         /// Playback key (only alphanumeric characters are supported, with a length of 0-10 characters)
         /// </summary>
-        [JsonProperty("PullSecret")]
+        [Newtonsoft.Json.JsonProperty("PullSecret")]
         public string PullSecret{ get; set; }
 
         /// <summary>
         /// Playback expiration time (unit: minute)
         /// </summary>
-        [JsonProperty("PullExpired")]
+        [Newtonsoft.Json.JsonProperty("PullExpired")]
         public long? PullExpired{ get; set; }
 
         /// <summary>
         /// Whether to enable stream authentication (1: enable, 0: disable)
         /// </summary>
-        [JsonProperty("PushState")]
+        [Newtonsoft.Json.JsonProperty("PushState")]
         public long? PushState{ get; set; }
 
         /// <summary>
         /// Stream key (alphanumeric only, length 0-10 characters)
         /// </summary>
-        [JsonProperty("PushSecret")]
+        [Newtonsoft.Json.JsonProperty("PushSecret")]
         public string PushSecret{ get; set; }
 
         /// <summary>
         /// Push expiration time (unit: minute)
         /// </summary>
-        [JsonProperty("PushExpired")]
+        [Newtonsoft.Json.JsonProperty("PushExpired")]
         public long? PushExpired{ get; set; }
 
 

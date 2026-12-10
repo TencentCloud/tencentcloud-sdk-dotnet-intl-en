@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadMetricsConditions : AbstractModel
+    public class LoadMetricsConditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule trigger condition.
         /// </summary>
-        [JsonProperty("LoadMetrics")]
+        [Newtonsoft.Json.JsonProperty("LoadMetrics")]
         public LoadMetricsCondition[] LoadMetrics{ get; set; }
 
         /// <summary>
         /// 0: All conditions are met.
         /// 1: Any one of the conditions is met.
         /// </summary>
-        [JsonProperty("Match")]
+        [Newtonsoft.Json.JsonProperty("Match")]
         public long? Match{ get; set; }
 
 

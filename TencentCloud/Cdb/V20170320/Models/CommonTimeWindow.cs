@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonTimeWindow : AbstractModel
+    public class CommonTimeWindow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time window on Monday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Monday")]
+        [Newtonsoft.Json.JsonProperty("Monday")]
         public string Monday{ get; set; }
 
         /// <summary>
         /// Time window on Tuesday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Tuesday")]
+        [Newtonsoft.Json.JsonProperty("Tuesday")]
         public string Tuesday{ get; set; }
 
         /// <summary>
         /// Time window on Wednesday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Wednesday")]
+        [Newtonsoft.Json.JsonProperty("Wednesday")]
         public string Wednesday{ get; set; }
 
         /// <summary>
         /// Time window on Thursday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Thursday")]
+        [Newtonsoft.Json.JsonProperty("Thursday")]
         public string Thursday{ get; set; }
 
         /// <summary>
         /// Time window on Friday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Friday")]
+        [Newtonsoft.Json.JsonProperty("Friday")]
         public string Friday{ get; set; }
 
         /// <summary>
         /// Time window on Saturday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Saturday")]
+        [Newtonsoft.Json.JsonProperty("Saturday")]
         public string Saturday{ get; set; }
 
         /// <summary>
         /// Time window on Sunday in the format of 02:00-06:00
         /// </summary>
-        [JsonProperty("Sunday")]
+        [Newtonsoft.Json.JsonProperty("Sunday")]
         public string Sunday{ get; set; }
 
         /// <summary>
         /// Non-archive backup retention policy. Valid values: `weekly` (back up by week), monthly (back up by month), default value: `weekly`.
         /// </summary>
-        [JsonProperty("BackupPeriodStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodStrategy")]
         public string BackupPeriodStrategy{ get; set; }
 
         /// <summary>
         /// If `BackupPeriodStrategy` is `monthly`, you need to pass in the specific backup dates. The time interval between any two adjacent dates cannot exceed 2 days, for example, [1,4,7,9,11,14,17,19,22,25,28,30,31].
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public long?[] Days{ get; set; }
 
         /// <summary>
         /// Backup time by month in the format of 02:00–06:00, which is required when `BackupPeriodStrategy` is `monthly`.
         /// </summary>
-        [JsonProperty("BackupPeriodTime")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodTime")]
         public string BackupPeriodTime{ get; set; }
 
 

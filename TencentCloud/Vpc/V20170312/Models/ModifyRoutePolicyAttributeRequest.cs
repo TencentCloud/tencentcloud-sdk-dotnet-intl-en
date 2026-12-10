@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoutePolicyAttributeRequest : AbstractModel
+    public class ModifyRoutePolicyAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID of the route reception policy, such as rrp-dz0219jq.
         /// </summary>
-        [JsonProperty("RoutePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyId")]
         public string RoutePolicyId{ get; set; }
 
         /// <summary>
         /// Specifies the route reception policy name.
         /// </summary>
-        [JsonProperty("RoutePolicyName")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyName")]
         public string RoutePolicyName{ get; set; }
 
         /// <summary>
         /// Describes the route reception policy.
         /// </summary>
-        [JsonProperty("RoutePolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyDescription")]
         public string RoutePolicyDescription{ get; set; }
 
 

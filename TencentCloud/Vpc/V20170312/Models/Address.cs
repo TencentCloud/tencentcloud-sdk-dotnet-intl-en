@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Address : AbstractModel
+    public class Address : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `EIP` `ID`, the unique ID of the `EIP`.
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
         /// The `EIP` name.
         /// </summary>
-        [JsonProperty("AddressName")]
+        [Newtonsoft.Json.JsonProperty("AddressName")]
         public string AddressName{ get; set; }
 
         /// <summary>
         /// Possible `EIP` states are 'CREATING', 'BINDING', 'BIND', 'UNBINDING', 'UNBIND', 'OFFLINING', and 'BIND_ENI'.
         /// </summary>
-        [JsonProperty("AddressStatus")]
+        [Newtonsoft.Json.JsonProperty("AddressStatus")]
         public string AddressStatus{ get; set; }
 
         /// <summary>
         /// The public IP address
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
         /// <summary>
         /// The ID of the bound resource instance. This can be a `CVM` or `NAT`.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The creation time, which follows the `ISO8601` standard and uses `UTC` time in the format of `YYYY-MM-DDThh:mm:ssZ`.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Specifies the bound elastic network interface ID. null means no elastic network interface is bound.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// Bound resource internal ip. null means no bound resource internal ip.
         /// </summary>
-        [JsonProperty("PrivateAddressIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateAddressIp")]
         public string PrivateAddressIp{ get; set; }
 
         /// <summary>
         /// The isolation status of the resource. `True` indicates the EIP is isolated. `False` indicates that the resource is not isolated.
         /// </summary>
-        [JsonProperty("IsArrears")]
+        [Newtonsoft.Json.JsonProperty("IsArrears")]
         public bool? IsArrears{ get; set; }
 
         /// <summary>
         /// The block status of the resource. `True` indicates the EIP is blocked. `False` indicates that the EIP is not blocked.
         /// </summary>
-        [JsonProperty("IsBlocked")]
+        [Newtonsoft.Json.JsonProperty("IsBlocked")]
         public bool? IsBlocked{ get; set; }
 
         /// <summary>
         /// Whether the EIP supports direct connection mode. `True` indicates the EIP supports direct connection. `False` indicates that the resource does not support direct connection.
         /// </summary>
-        [JsonProperty("IsEipDirectConnection")]
+        [Newtonsoft.Json.JsonProperty("IsEipDirectConnection")]
         public bool? IsEipDirectConnection{ get; set; }
 
         /// <summary>
         /// EIP resource type. Valid values: `CalcIP` (device IP), `WanIP` (public IP), `EIP` (elastic IP), `AnycastEIP` (accelerated EIP), and `AntiDDoSEIP` (anti-DDoS EIP).
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// Whether the EIP is automatically released after being unbound. `True` indicates the EIP will be automatically released after being unbound. `False` indicates the EIP will not be automatically released after being unbound.
         /// </summary>
-        [JsonProperty("CascadeRelease")]
+        [Newtonsoft.Json.JsonProperty("CascadeRelease")]
         public bool? CascadeRelease{ get; set; }
 
         /// <summary>
         /// Type of the protocol used in EIP ALG
         /// </summary>
-        [JsonProperty("EipAlgType")]
+        [Newtonsoft.Json.JsonProperty("EipAlgType")]
         public AlgType EipAlgType{ get; set; }
 
         /// <summary>
         /// EIP ISP information. currently may return values including "CMCC" (mobile), "CTCC" (telecom), "CUCC" (china unicom), "BGP" (standard BGP).
         /// </summary>
-        [JsonProperty("InternetServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("InternetServiceProvider")]
         public string InternetServiceProvider{ get; set; }
 
         /// <summary>
@@ -119,14 +117,14 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>true: EIP with local bandwidth.</li>.
         /// <li>false: not a local bandwidth EIP.</li>.
         /// </summary>
-        [JsonProperty("LocalBgp")]
+        [Newtonsoft.Json.JsonProperty("LocalBgp")]
         public bool? LocalBgp{ get; set; }
 
         /// <summary>
         /// Bandwidth value of EIP. The EIP for the bill-by-CVM account will return `null`.
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
@@ -143,13 +141,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <p style="padding-left: 30px;">Bandwidth package.</p>
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// Specifies the Tag list associated with the elastic IP.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
@@ -157,7 +155,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// Specifies the time format in YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("DeadlineDate")]
+        [Newtonsoft.Json.JsonProperty("DeadlineDate")]
         public string DeadlineDate{ get; set; }
 
         /// <summary>
@@ -172,46 +170,46 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Static single-line IP network egress
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
         /// <summary>
         /// ID of the Anti-DDoS service package. It is returned if the EIP is an Anti-DDoS EIP. 
         /// </summary>
-        [JsonProperty("AntiDDoSPackageId")]
+        [Newtonsoft.Json.JsonProperty("AntiDDoSPackageId")]
         public string AntiDDoSPackageId{ get; set; }
 
         /// <summary>
         /// Indicates whether the current EIP is auto-renewed. This field is displayed only for EIPs with monthly prepaid bandwidth. Valid values are as follows:
         /// <li>NOTIFY_AND_MANUAL_RENEW: Normal renewal</li><li>NOTIFY_AND_AUTO_RENEW: Automatic renewal</li><li>DISABLE_NOTIFY_AND_MANUAL_RENEW: No renewal upon expiration</li>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// Indicates the ID of the Bandwidth Package associated with the current public IP. If the public IP is not billed by Bandwidth Package, this field is empty.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// Specifies the unique ID of the vpc to which the traditional elastic IPv6 belongs.
         /// </summary>
-        [JsonProperty("UnVpcId")]
+        [Newtonsoft.Json.JsonProperty("UnVpcId")]
         public string UnVpcId{ get; set; }
 
         /// <summary>
         /// Specifies the unique ID of the CDC.
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
 

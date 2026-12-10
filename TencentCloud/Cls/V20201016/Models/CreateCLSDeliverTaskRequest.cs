@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCLSDeliverTaskRequest : AbstractModel
+    public class CreateCLSDeliverTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task name</p><p>Parameter format: <code>^[a-zA-Z0-9_-]{1,64}$</code></p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Source topic information</p>
         /// </summary>
-        [JsonProperty("SourceTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTopicConfig")]
         public SourceTopicConfig SourceTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>Target topic information</p>
         /// </summary>
-        [JsonProperty("TargetTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetTopicConfig")]
         public TargetTopicConfig TargetTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>Shipping Rule</p>
         /// </summary>
-        [JsonProperty("DeliverRule")]
+        [Newtonsoft.Json.JsonProperty("DeliverRule")]
         public DeliverRule DeliverRule{ get; set; }
 
         /// <summary>
         /// <p>Compliance commitment.</p><p>Enumeration values:</p><ul><li>1: Agree to the cross-border data transmission clause</li></ul>
         /// </summary>
-        [JsonProperty("Compliance")]
+        [Newtonsoft.Json.JsonProperty("Compliance")]
         public ulong? Compliance{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable delivery service log.</p><p>Enumeration values:</p><ul><li>1: Disabled</li><li>2: Enabled</li></ul><p>Default value: 2</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

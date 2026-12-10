@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSEraseTimeArea : AbstractModel
+    public class MPSEraseTimeArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start time, unit: ms</p>
         /// </summary>
-        [JsonProperty("BeginMs")]
+        [Newtonsoft.Json.JsonProperty("BeginMs")]
         public ulong? BeginMs{ get; set; }
 
         /// <summary>
         /// <p>End time, unit: ms</p>
         /// </summary>
-        [JsonProperty("EndMs")]
+        [Newtonsoft.Json.JsonProperty("EndMs")]
         public ulong? EndMs{ get; set; }
 
         /// <summary>
         /// <p>List of regions removed during the period</p>
         /// </summary>
-        [JsonProperty("Areas")]
+        [Newtonsoft.Json.JsonProperty("Areas")]
         public MPSEraseArea[] Areas{ get; set; }
 
 

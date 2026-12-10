@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnAggregationLineage : AbstractModel
+    public class ColumnAggregationLineage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Parent Node ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// Metadata Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MetastoreType")]
+        [Newtonsoft.Json.JsonProperty("MetastoreType")]
         public string MetastoreType{ get; set; }
 
         /// <summary>
         /// String Type Parent Node Collection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentSet")]
+        [Newtonsoft.Json.JsonProperty("ParentSet")]
         public string ParentSet{ get; set; }
 
         /// <summary>
         /// String Type Child Node Collection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ChildSet")]
+        [Newtonsoft.Json.JsonProperty("ChildSet")]
         public string ChildSet{ get; set; }
 
         /// <summary>
         /// Column Information Collection
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ColumnInfoSet")]
         public SimpleColumnInfo[] ColumnInfoSet{ get; set; }
 
 

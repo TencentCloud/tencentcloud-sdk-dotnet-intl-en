@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamTpl : AbstractModel
+    public class ParamTpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter template name.
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// Parameter template ID.
         /// </summary>
-        [JsonProperty("TplId")]
+        [Newtonsoft.Json.JsonProperty("TplId")]
         public string TplId{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT: version of the MongoDB 7.0 WiredTiger storage engine.
         /// - MONGO_80_WT: version of the MongoDB 8.0 WiredTiger storage engine.
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - SHARD: shard instance.
         /// - STANDALONE: Single-node instance.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Parameter template description.
         /// </summary>
-        [JsonProperty("TplDesc")]
+        [Newtonsoft.Json.JsonProperty("TplDesc")]
         public string TplDesc{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - DEFAULT: System default template.
         /// - CUSTOMIZE: custom template.
         /// </summary>
-        [JsonProperty("TplType")]
+        [Newtonsoft.Json.JsonProperty("TplType")]
         public string TplType{ get; set; }
 
 

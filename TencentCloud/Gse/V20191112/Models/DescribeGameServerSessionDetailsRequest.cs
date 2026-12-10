@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGameServerSessionDetailsRequest : AbstractModel
+    public class DescribeGameServerSessionDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alias ID
         /// </summary>
-        [JsonProperty("AliasId")]
+        [Newtonsoft.Json.JsonProperty("AliasId")]
         public string AliasId{ get; set; }
 
         /// <summary>
         /// Fleet ID
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Game server session ID. It should contain 1 to 48 ASCII characters.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
         /// <summary>
         /// Maximum number of entries in a single query
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset, which is used for querying the next page. It should contain 1 to 1024 ASCII characters.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// Game server session status. Valid values: ACTIVE, ACTIVATING, TERMINATED, TERMINATING, ERROR
         /// </summary>
-        [JsonProperty("StatusFilter")]
+        [Newtonsoft.Json.JsonProperty("StatusFilter")]
         public string StatusFilter{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPACLRules : AbstractModel
+    public class IPACLRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of IP allowlist and blocklist rules.</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public IPACLRule[] Rules{ get; set; }
 
 

@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbZoneSellConf : AbstractModel
+    public class CdbZoneSellConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ status, which is used to indicate whether instances are purchasable. Valid values: `1` (purchasable), `3` (not purchasable), `4` (AZ not displayed)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// AZ name
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Whether it is a custom instance type
         /// </summary>
-        [JsonProperty("IsCustom")]
+        [Newtonsoft.Json.JsonProperty("IsCustom")]
         public bool? IsCustom{ get; set; }
 
         /// <summary>
         /// Whether disaster recovery is supported
         /// </summary>
-        [JsonProperty("IsSupportDr")]
+        [Newtonsoft.Json.JsonProperty("IsSupportDr")]
         public bool? IsSupportDr{ get; set; }
 
         /// <summary>
         /// Whether VPC is supported
         /// </summary>
-        [JsonProperty("IsSupportVpc")]
+        [Newtonsoft.Json.JsonProperty("IsSupportVpc")]
         public bool? IsSupportVpc{ get; set; }
 
         /// <summary>
         /// Maximum purchasable quantity of hourly billed instances
         /// </summary>
-        [JsonProperty("HourInstanceSaleMaxNum")]
+        [Newtonsoft.Json.JsonProperty("HourInstanceSaleMaxNum")]
         public long? HourInstanceSaleMaxNum{ get; set; }
 
         /// <summary>
         /// Whether it is a default AZ
         /// </summary>
-        [JsonProperty("IsDefaultZone")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultZone")]
         public bool? IsDefaultZone{ get; set; }
 
         /// <summary>
         /// Whether it is a BM zone
         /// </summary>
-        [JsonProperty("IsBm")]
+        [Newtonsoft.Json.JsonProperty("IsBm")]
         public bool? IsBm{ get; set; }
 
         /// <summary>
         /// Supported billing method. Valid values: `0` (yearly/monthly subscribed), `1` (hourly billed), `2` (pay-as-you-go)
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string[] PayType{ get; set; }
 
         /// <summary>
         /// Data replication type. Valid values: `0` (async), `1` (semi-sync), `2` (strong sync)
         /// </summary>
-        [JsonProperty("ProtectMode")]
+        [Newtonsoft.Json.JsonProperty("ProtectMode")]
         public string[] ProtectMode{ get; set; }
 
         /// <summary>
         /// AZ name
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Multi-AZ information
         /// </summary>
-        [JsonProperty("ZoneConf")]
+        [Newtonsoft.Json.JsonProperty("ZoneConf")]
         public ZoneConf ZoneConf{ get; set; }
 
         /// <summary>
         /// Information of supported disaster recovery AZs
         /// </summary>
-        [JsonProperty("DrZone")]
+        [Newtonsoft.Json.JsonProperty("DrZone")]
         public string[] DrZone{ get; set; }
 
         /// <summary>
         /// Whether cross-AZ read-only access is supported
         /// </summary>
-        [JsonProperty("IsSupportRemoteRo")]
+        [Newtonsoft.Json.JsonProperty("IsSupportRemoteRo")]
         public bool? IsSupportRemoteRo{ get; set; }
 
         /// <summary>
         /// Information of supported cross-AZ read-only zone
         /// </summary>
-        [JsonProperty("RemoteRoZone")]
+        [Newtonsoft.Json.JsonProperty("RemoteRoZone")]
         public string[] RemoteRoZone{ get; set; }
 
         /// <summary>
         /// AZ status, which is used to indicate whether dedicated instances are purchasable. Valid values: `1 (purchasable), `3` (not purchasable), `4` (AZ not displayed)
         /// </summary>
-        [JsonProperty("ExClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ExClusterStatus")]
         public long? ExClusterStatus{ get; set; }
 
         /// <summary>
         /// Information of cross-AZ read-only zones supported by a dedicated instance
         /// </summary>
-        [JsonProperty("ExClusterRemoteRoZone")]
+        [Newtonsoft.Json.JsonProperty("ExClusterRemoteRoZone")]
         public string[] ExClusterRemoteRoZone{ get; set; }
 
         /// <summary>
         /// AZ information of a multi-AZ deployed dedicated instance.
         /// </summary>
-        [JsonProperty("ExClusterZoneConf")]
+        [Newtonsoft.Json.JsonProperty("ExClusterZoneConf")]
         public ZoneConf ExClusterZoneConf{ get; set; }
 
         /// <summary>
         /// Array of purchasable instance types. The value of `configIds` and `configs` have a one-to-one correspondence.
         /// </summary>
-        [JsonProperty("SellType")]
+        [Newtonsoft.Json.JsonProperty("SellType")]
         public CdbSellType[] SellType{ get; set; }
 
         /// <summary>
         /// AZ ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// Whether IPv6 is supported
         /// </summary>
-        [JsonProperty("IsSupportIpv6")]
+        [Newtonsoft.Json.JsonProperty("IsSupportIpv6")]
         public bool? IsSupportIpv6{ get; set; }
 
         /// <summary>
         /// Supported engine types for purchasable database
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string[] EngineType{ get; set; }
 
         /// <summary>
         /// Sales status of the cloud disk edition instance in the current availability zone. Possible returned values: 1-launched; 3-not available for sale; 4-not displayed.
         /// </summary>
-        [JsonProperty("CloudNativeClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("CloudNativeClusterStatus")]
         public long? CloudNativeClusterStatus{ get; set; }
 
         /// <summary>
         /// Cloud disk edition or single-node basic edition supported disk type.
         /// </summary>
-        [JsonProperty("DiskTypeConf")]
+        [Newtonsoft.Json.JsonProperty("DiskTypeConf")]
         public DiskTypeConfigItem[] DiskTypeConf{ get; set; }
 
 

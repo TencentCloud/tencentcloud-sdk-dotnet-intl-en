@@ -17,35 +17,33 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAccessible : AbstractModel
+    public class InternetAccessible : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network billing type. Valid values: <li>BANDWIDTH_PREPAID: prepaid by bandwidth;</li> <li>TRAFFIC_POSTPAID_BY_HOUR: postpaid by traffic per hour;</li> <li>BANDWIDTH_POSTPAID_BY_HOUR: postpaid by bandwidth per hour;</li> <li>BANDWIDTH_PACKAGE: bandwidth package users.</li> Default value: TRAFFIC_POSTPAID_BY_HOUR.
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// Public network outbound bandwidth cap. Unit: Mbps. Default value: 0 Mbps. Bandwidth cap range varies by model. For specific limitations, see [Purchase Network Bandwidth](https://www.tencentcloud.com/document/product/213/509?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// Whether to assign a public IP address. Valid values: <li>TRUE: Allocate a public IP address.</li><li>FALSE: Do not allocate a public IP address.</li>When the public network bandwidth is greater than 0 Mbps, you can choose whether to enable this feature. By default, a public IP address is assigned. When the public network bandwidth is 0, assigning a public IP address is not allowed.
         /// </summary>
-        [JsonProperty("PublicIpAssigned")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAssigned")]
         public bool? PublicIpAssigned{ get; set; }
 
         /// <summary>
         /// Bandwidth package ID, which can be obtained from the `BandwidthPackageId` in the return value from the [DescribeBandwidthPackages](https://www.tencentcloud.com/document/api/215/19209?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <Li>CUCC: china unicom</li>.
         /// Note: The static single-line IP is only supported in some regions.
         /// </summary>
-        [JsonProperty("InternetServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("InternetServiceProvider")]
         public string InternetServiceProvider{ get; set; }
 
         /// <summary>
@@ -72,13 +70,13 @@ namespace TencentCloud.As.V20180419.Models
         /// 
         /// High quality IP the anti-ddos feature is only in beta test in some regions. if needed, [submit a ticket for consultation](https://console.cloud.tencent.com/workorder/category).
         /// </summary>
-        [JsonProperty("IPv4AddressType")]
+        [Newtonsoft.Json.JsonProperty("IPv4AddressType")]
         public string IPv4AddressType{ get; set; }
 
         /// <summary>
         /// Anti-DDoS service package ID. This is required when you want to request an Anti-DDoS IP.
         /// </summary>
-        [JsonProperty("AntiDDoSPackageId")]
+        [Newtonsoft.Json.JsonProperty("AntiDDoSPackageId")]
         public string AntiDDoSPackageId{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.As.V20180419.Models
         /// WanIP is unaffected by this field and will always be deleted with the instance. 
         /// Changing this field configuration will take effect immediately for resources already bound to a scaling group.
         /// </summary>
-        [JsonProperty("IsKeepEIP")]
+        [Newtonsoft.Json.JsonProperty("IsKeepEIP")]
         public bool? IsKeepEIP{ get; set; }
 
 

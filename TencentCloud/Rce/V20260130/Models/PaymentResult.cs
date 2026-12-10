@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PaymentResult : AbstractModel
+    public class PaymentResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The status of the payment</p><p>Enumeration values: </p><ul><li>success: Success, </li><li>failure: Failure.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>The reason why the payment has been declined. e.g.card_declined</p>
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// <p>Whether the 3DS has been used in the payment,  enumeration value:</p><ul><li>Yes: true</li><li>No: false</li></ul>
         /// </summary>
-        [JsonProperty("ThreeDomainSecure")]
+        [Newtonsoft.Json.JsonProperty("ThreeDomainSecure")]
         public bool? ThreeDomainSecure{ get; set; }
 
         /// <summary>
         /// <p>The ECI code returned when 3DS used</p>
         /// </summary>
-        [JsonProperty("ECICode")]
+        [Newtonsoft.Json.JsonProperty("ECICode")]
         public string ECICode{ get; set; }
 
         /// <summary>
         /// <p>Response code from the AVS used for address verification</p>
         /// </summary>
-        [JsonProperty("AVSCode")]
+        [Newtonsoft.Json.JsonProperty("AVSCode")]
         public string AVSCode{ get; set; }
 
         /// <summary>
         /// <p>Response code from the CVC used for payment authenticity</p>
         /// </summary>
-        [JsonProperty("CVCCode")]
+        [Newtonsoft.Json.JsonProperty("CVCCode")]
         public string CVCCode{ get; set; }
 
 

@@ -17,110 +17,108 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Function : AbstractModel
+    public class Function : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Runtime 
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Function ID
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Function status. For valid values and status change process, please see [here](https://intl.cloud.tencent.com/document/product/583/47175?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Function status details
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// Function description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Function tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Function type. The value is `HTTP` or `Event`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Cause of function failure
         /// </summary>
-        [JsonProperty("StatusReasons")]
+        [Newtonsoft.Json.JsonProperty("StatusReasons")]
         public StatusReason[] StatusReasons{ get; set; }
 
         /// <summary>
         /// Sum of provisioned concurrence memory for all function versions
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalProvisionedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalProvisionedConcurrencyMem")]
         public ulong? TotalProvisionedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Reserved memory for function concurrence
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReservedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("ReservedConcurrencyMem")]
         public ulong? ReservedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Asynchronization attribute of the function. Values: `TRUE` and `FALSE`.
         /// </summary>
-        [JsonProperty("AsyncRunEnable")]
+        [Newtonsoft.Json.JsonProperty("AsyncRunEnable")]
         public string AsyncRunEnable{ get; set; }
 
         /// <summary>
         /// Whether to enable call tracing for ansynchronized functions. Values: `TRUE` and `FALSE`.
         /// </summary>
-        [JsonProperty("TraceEnable")]
+        [Newtonsoft.Json.JsonProperty("TraceEnable")]
         public string TraceEnable{ get; set; }
 
 

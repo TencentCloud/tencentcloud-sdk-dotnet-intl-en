@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalEvent : AbstractModel
+    public class AbnormalEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Exception event ID. view the specific value in the appendix: abnormal experience ID [mapping table](https://trtc.io/document/37906)
         /// </summary>
-        [JsonProperty("AbnormalEventId")]
+        [Newtonsoft.Json.JsonProperty("AbnormalEventId")]
         public ulong? AbnormalEventId{ get; set; }
 
         /// <summary>
         /// Remote user ID,"": indicates the exception event is not user-generated.
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTemplateView : AbstractModel
+    public class TaskTemplateView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task template ID
         /// </summary>
-        [JsonProperty("TaskTemplateId")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateId")]
         public string TaskTemplateId{ get; set; }
 
         /// <summary>
         /// Task template name
         /// </summary>
-        [JsonProperty("TaskTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateName")]
         public string TaskTemplateName{ get; set; }
 
         /// <summary>
         /// Task template description
         /// </summary>
-        [JsonProperty("TaskTemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateDescription")]
         public string TaskTemplateDescription{ get; set; }
 
         /// <summary>
         /// Task template information
         /// </summary>
-        [JsonProperty("TaskTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateInfo")]
         public Task TaskTemplateInfo{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Tag list bound to the task template.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

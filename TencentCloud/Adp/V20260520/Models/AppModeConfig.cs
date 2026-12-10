@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppModeConfig : AbstractModel
+    public class AppModeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Multi-agent configuration (Agent mode)
         /// </summary>
-        [JsonProperty("MultiAgentConfig")]
+        [Newtonsoft.Json.JsonProperty("MultiAgentConfig")]
         public MultiAgentConfig MultiAgentConfig{ get; set; }
 
         /// <summary>
         /// Single workflow configuration (single workflow mode)
         /// </summary>
-        [JsonProperty("SingleWorkflowConfig")]
+        [Newtonsoft.Json.JsonProperty("SingleWorkflowConfig")]
         public SingleWorkflowConfig SingleWorkflowConfig{ get; set; }
 
         /// <summary>
         /// ClawAgent Configuration (ClawAgent mode)
         /// </summary>
-        [JsonProperty("ClawAgentConfig")]
+        [Newtonsoft.Json.JsonProperty("ClawAgentConfig")]
         public ClawAgentConfig ClawAgentConfig{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncTriggerConfig : AbstractModel
+    public class AsyncTriggerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Async retry configuration of function upon user error
         /// </summary>
-        [JsonProperty("RetryConfig")]
+        [Newtonsoft.Json.JsonProperty("RetryConfig")]
         public RetryConfig[] RetryConfig{ get; set; }
 
         /// <summary>
         /// Message retention period
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public long? MsgTTL{ get; set; }
 
 

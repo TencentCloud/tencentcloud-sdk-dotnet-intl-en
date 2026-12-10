@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Addresses : AbstractModel
+    public class Addresses : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv4 IP range list.
         /// </summary>
-        [JsonProperty("IPv4")]
+        [Newtonsoft.Json.JsonProperty("IPv4")]
         public string[] IPv4{ get; set; }
 
         /// <summary>
         /// IPv6 IP range list.
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public string[] IPv6{ get; set; }
 
 

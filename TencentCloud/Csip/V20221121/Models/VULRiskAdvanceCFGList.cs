@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VULRiskAdvanceCFGList : AbstractModel
+    public class VULRiskAdvanceCFGList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risk ID
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public string RiskId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VULName")]
+        [Newtonsoft.Json.JsonProperty("VULName")]
         public string VULName{ get; set; }
 
         /// <summary>
         /// Risk level. low: low risk. high: high risk. middle: medium risk. info: notification. extreme: critical.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Recognition source
         /// </summary>
-        [JsonProperty("CheckFrom")]
+        [Newtonsoft.Json.JsonProperty("CheckFrom")]
         public string CheckFrom{ get; set; }
 
         /// <summary>
         /// Enable/Disable. 1-Enable; 0-Disable.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Risk type
         /// </summary>
-        [JsonProperty("VULType")]
+        [Newtonsoft.Json.JsonProperty("VULType")]
         public string VULType{ get; set; }
 
         /// <summary>
         /// Affected version
         /// </summary>
-        [JsonProperty("ImpactVersion")]
+        [Newtonsoft.Json.JsonProperty("ImpactVersion")]
         public string ImpactVersion{ get; set; }
 
         /// <summary>
         /// CVE
         /// </summary>
-        [JsonProperty("CVE")]
+        [Newtonsoft.Json.JsonProperty("CVE")]
         public string CVE{ get; set; }
 
         /// <summary>
         /// Vulnerability tag
         /// </summary>
-        [JsonProperty("VULTag")]
+        [Newtonsoft.Json.JsonProperty("VULTag")]
         public string[] VULTag{ get; set; }
 
         /// <summary>
         /// Repair method
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public string[] FixMethod{ get; set; }
 
         /// <summary>
         /// Disclosure time
         /// </summary>
-        [JsonProperty("ReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("ReleaseTime")]
         public string ReleaseTime{ get; set; }
 
         /// <summary>
         /// Emergency Vulnerability Type. 1-Emergency Vulnerability; 0-Non-emergency Vulnerability.
         /// </summary>
-        [JsonProperty("EMGCVulType")]
+        [Newtonsoft.Json.JsonProperty("EMGCVulType")]
         public long? EMGCVulType{ get; set; }
 
         /// <summary>
         /// Vulnerability description
         /// </summary>
-        [JsonProperty("VULDescribe")]
+        [Newtonsoft.Json.JsonProperty("VULDescribe")]
         public string VULDescribe{ get; set; }
 
         /// <summary>
         /// Affected component
         /// </summary>
-        [JsonProperty("ImpactComponent")]
+        [Newtonsoft.Json.JsonProperty("ImpactComponent")]
         public string ImpactComponent{ get; set; }
 
         /// <summary>
         /// Vulnerability Payload
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// Technical reference
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string References{ get; set; }
 
         /// <summary>
         /// CVSS Score
         /// </summary>
-        [JsonProperty("CVSS")]
+        [Newtonsoft.Json.JsonProperty("CVSS")]
         public string CVSS{ get; set; }
 
         /// <summary>
         /// Attack level
         /// </summary>
-        [JsonProperty("AttackHeat")]
+        [Newtonsoft.Json.JsonProperty("AttackHeat")]
         public string AttackHeat{ get; set; }
 
         /// <summary>
         /// Security product support status
         /// </summary>
-        [JsonProperty("ServiceSupport")]
+        [Newtonsoft.Json.JsonProperty("ServiceSupport")]
         public ServiceSupport[] ServiceSupport{ get; set; }
 
         /// <summary>
         /// Latest detection time
         /// </summary>
-        [JsonProperty("RecentScanTime")]
+        [Newtonsoft.Json.JsonProperty("RecentScanTime")]
         public string RecentScanTime{ get; set; }
 
 

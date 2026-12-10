@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHourDBInstanceRequest : AbstractModel
+    public class CreateHourDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZs to deploy instance nodes. You can specify up to two AZs.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Number of nodes.
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// Memory size in GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Storage size in GB.
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Number of instances to purchase.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Project ID. If this parameter is not passed in, the default project will be used.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Unique ID of the network. If this parameter is not passed in, the classic network will be used.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unique ID of the subnet. If `VpcId` is specified, this parameter is required.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Database engine version. Valid values: `5.7`, `8.0`, `10.0`, `10.1`.
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// Custom name of the instance.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Security group ID. If this parameter is not passed in, no security groups will be associated when the instance is created.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Whether IPv6 is supported. Valid values: `0` (unsupported), `1` (supported).
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// Array of tag key-value pairs.
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// If you create a disaster recovery instance, you need to use this parameter to specify the region of the associated primary instance so that the disaster recovery instance can sync data with the primary instance over the Data Communication Network (DCN).
         /// </summary>
-        [JsonProperty("DcnRegion")]
+        [Newtonsoft.Json.JsonProperty("DcnRegion")]
         public string DcnRegion{ get; set; }
 
         /// <summary>
         /// If you create a disaster recovery instance, you need to use this parameter to specify the ID of the associated primary instance so that the disaster recovery instance can sync data with the primary instance over the Data Communication Network (DCN).
         /// </summary>
-        [JsonProperty("DcnInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DcnInstanceId")]
         public string DcnInstanceId{ get; set; }
 
         /// <summary>
@@ -119,19 +117,19 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// `character_set_server` (character set; required); `lower_case_table_names` (table name case sensitivity; required; 0: case-sensitive; 1: case-insensitive);
         /// `innodb_page_size` (innoDB data page size; default size: 16 KB); `sync_mode` (sync mode; 0: async; 1: strong sync; 2: downgradable strong sync; default value: 2).
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public DBParamValue[] InitParams{ get; set; }
 
         /// <summary>
         /// ID of the instance to be rolled back, such as “2021-11-22 00:00:00”.
         /// </summary>
-        [JsonProperty("RollbackInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RollbackInstanceId")]
         public string RollbackInstanceId{ get; set; }
 
         /// <summary>
         /// Rollback time.
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
 

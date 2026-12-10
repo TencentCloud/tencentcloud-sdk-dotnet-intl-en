@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddL3ConnRequest : AbstractModel
+    public class AddL3ConnRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Set the interconnect CIDR1. Supported ranges: 10.0.0.0 - 10.255.255.255, 172.16.0.0 - 172.31.255.255, 192.168.0.0 - 192.168.255.255.
         /// </summary>
-        [JsonProperty("Cidr1")]
+        [Newtonsoft.Json.JsonProperty("Cidr1")]
         public string Cidr1{ get; set; }
 
         /// <summary>
         /// Set the interconnection CIDR2. Supported ranges: 10.0.0.0 - 10.255.255.255, 172.16.0.0 - 172.31.255.255, 192.168.0.0 - 192.168.255.255.
         /// </summary>
-        [JsonProperty("Cidr2")]
+        [Newtonsoft.Json.JsonProperty("Cidr2")]
         public string Cidr2{ get; set; }
 
         /// <summary>
         /// Device ID corresponding to CIDR1
         /// </summary>
-        [JsonProperty("DeviceId1")]
+        [Newtonsoft.Json.JsonProperty("DeviceId1")]
         public string DeviceId1{ get; set; }
 
         /// <summary>
         /// Device ID corresponding to CIDR2
         /// </summary>
-        [JsonProperty("DeviceId2")]
+        [Newtonsoft.Json.JsonProperty("DeviceId2")]
         public string DeviceId2{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulingPolicy : AbstractModel
+    public class SchedulingPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable cross-resource-group scheduling.
         /// </summary>
-        [JsonProperty("CrossResourceGroupScheduling")]
+        [Newtonsoft.Json.JsonProperty("CrossResourceGroupScheduling")]
         public bool? CrossResourceGroupScheduling{ get; set; }
 
 

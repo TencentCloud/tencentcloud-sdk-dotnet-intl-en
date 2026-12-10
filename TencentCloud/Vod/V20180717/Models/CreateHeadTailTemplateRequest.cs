@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHeadTailTemplateRequest : AbstractModel
+    public class CreateHeadTailTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name, length limited to 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Template description information. The length cannot exceed 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Opening candidate list. Fill in the FileId of the video. During transcoding, the opening with the aspect ratio closest to the main content is automatically selected (if the aspect ratios are identical, candidates positioned towards the front take precedence). Supports up to 5 title candidates.
         /// </summary>
-        [JsonProperty("HeadCandidateSet")]
+        [Newtonsoft.Json.JsonProperty("HeadCandidateSet")]
         public string[] HeadCandidateSet{ get; set; }
 
         /// <summary>
         /// Ending candidate list. Fill in the FileId of the video. During transcoding, the ending with the aspect ratio closest to that of the main content is automatically selected (if the aspect ratios are identical, candidates positioned towards the front take precedence). Supports up to 5 candidate endings.
         /// </summary>
-        [JsonProperty("TailCandidateSet")]
+        [Newtonsoft.Json.JsonProperty("TailCandidateSet")]
         public string[] TailCandidateSet{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> black: black edges. The video aspect ratio remains unchanged, and the remaining edges are filled with black.</li>
         /// Default value: stretch.
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
 

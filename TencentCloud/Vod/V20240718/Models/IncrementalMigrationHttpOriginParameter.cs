@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpOriginParameter : AbstractModel
+    public class IncrementalMigrationHttpOriginParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP header transparent transmission info.
         /// </summary>
-        [JsonProperty("HttpHeaderInfo")]
+        [Newtonsoft.Json.JsonProperty("HttpHeaderInfo")]
         public IncrementalMigrationHttpHeaderInfo HttpHeaderInfo{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>HTTPS: Force HTTPS;</li>
         /// <li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>FOLLOW: All passthrough;</li>
         /// <li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
         /// </summary>
-        [JsonProperty("QueryStringFollowMode")]
+        [Newtonsoft.Json.JsonProperty("QueryStringFollowMode")]
         public string QueryStringFollowMode{ get; set; }
 
         /// <summary>
         /// HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
         /// </summary>
-        [JsonProperty("HttpRedirectCode")]
+        [Newtonsoft.Json.JsonProperty("HttpRedirectCode")]
         public ulong? HttpRedirectCode{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>FOLLOW: Follow origin redirection;</li>
         /// <li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
         /// </summary>
-        [JsonProperty("OriginRedirectionFollowMode")]
+        [Newtonsoft.Json.JsonProperty("OriginRedirectionFollowMode")]
         public string OriginRedirectionFollowMode{ get; set; }
 
 

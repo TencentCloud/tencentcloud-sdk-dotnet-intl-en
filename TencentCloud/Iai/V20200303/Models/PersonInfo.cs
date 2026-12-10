@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonInfo : AbstractModel
+    public class PersonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Person name
         /// </summary>
-        [JsonProperty("PersonName")]
+        [Newtonsoft.Json.JsonProperty("PersonName")]
         public string PersonName{ get; set; }
 
         /// <summary>
         /// Person ID
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// Person gender
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// Content of person description field
         /// </summary>
-        [JsonProperty("PersonExDescriptions")]
+        [Newtonsoft.Json.JsonProperty("PersonExDescriptions")]
         public string[] PersonExDescriptions{ get; set; }
 
         /// <summary>
         /// List of contained face images
         /// </summary>
-        [JsonProperty("FaceIds")]
+        [Newtonsoft.Json.JsonProperty("FaceIds")]
         public string[] FaceIds{ get; set; }
 
         /// <summary>
         /// Person creation time, measured in the number of milliseconds elapsed since the Unix epoch 
         /// The Unix epoch is 00:00:00, Thursday, January 1, 1970, Coordinated Universal Time (UTC). For more information, please see the Unix time document.
         /// </summary>
-        [JsonProperty("CreationTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreationTimestamp")]
         public ulong? CreationTimestamp{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDataSourceRequest : AbstractModel
+    public class UpdateDataSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -152,37 +150,37 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// ```
         /// </summary>
-        [JsonProperty("ProdConProperties")]
+        [Newtonsoft.Json.JsonProperty("ProdConProperties")]
         public string ProdConProperties{ get; set; }
 
         /// <summary>
         /// This field is required if the project is in standard mode.
         /// </summary>
-        [JsonProperty("DevConProperties")]
+        [Newtonsoft.Json.JsonProperty("DevConProperties")]
         public string DevConProperties{ get; set; }
 
         /// <summary>
         /// Upload data source file in live production environment.
         /// </summary>
-        [JsonProperty("ProdFileUpload")]
+        [Newtonsoft.Json.JsonProperty("ProdFileUpload")]
         public DataSourceFileUpload ProdFileUpload{ get; set; }
 
         /// <summary>
         /// Upload data source file in development environment.
         /// </summary>
-        [JsonProperty("DevFileUpload")]
+        [Newtonsoft.Json.JsonProperty("DevFileUpload")]
         public DataSourceFileUpload DevFileUpload{ get; set; }
 
         /// <summary>
         /// Data source display name for visual inspection.
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Data source description information
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

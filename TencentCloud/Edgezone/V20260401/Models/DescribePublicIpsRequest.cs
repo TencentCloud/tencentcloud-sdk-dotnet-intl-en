@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublicIpsRequest : AbstractModel
+    public class DescribePublicIpsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter by public network instance ID (substring match, union of multiple values)
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string[] NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// Filter by availability zone/IDC
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Filter by IP (substring match, union of multiple values)
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string[] Ip{ get; set; }
 
         /// <summary>
         /// Filter by status, available values: `InUse`, `Unbound` (multiple values are combined with OR)
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string[] State{ get; set; }
 
         /// <summary>
         /// Filter by IP version. Available values: `Ipv4`, `Ipv6` (multiple values are combined).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// Sort by creation time, available values: `asc`, `desc` (default `desc`)
         /// </summary>
-        [JsonProperty("OrderByCreateTime")]
+        [Newtonsoft.Json.JsonProperty("OrderByCreateTime")]
         public string OrderByCreateTime{ get; set; }
 
         /// <summary>
         /// Sort by update time, available values: `asc`, `desc` (priority is higher than sort by creation time)
         /// </summary>
-        [JsonProperty("OrderByUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("OrderByUpdateTime")]
         public string OrderByUpdateTime{ get; set; }
 
         /// <summary>
         /// Pagination offset, default 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of items per page. Default 20. Maximum 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

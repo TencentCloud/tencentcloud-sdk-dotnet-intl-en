@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocModifyFields : AbstractModel
+    public class DocModifyFields : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Ownership category ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>Application scope<table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_UNKNOWN</td><td>0</td><td></td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_NONE</td><td>1</td><td>Disabled</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_DEV</td><td>2</td><td>Development domain only</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_RELEASE</td><td>3</td><td>Release domain only</td></tr><tr><td>KNOWLEDGE_EFFECTIVE_DOMAIN_ALL</td><td>4</td><td>Global</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("EffectiveDomain")]
+        [Newtonsoft.Json.JsonProperty("EffectiveDomain")]
         public long? EffectiveDomain{ get; set; }
 
         /// <summary>
         /// <p>Expiration policy (validity time and behavior after the validity period expires)</p>
         /// </summary>
-        [JsonProperty("ExpirationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ExpirationPolicy")]
         public ExpirationPolicy ExpirationPolicy{ get; set; }
 
         /// <summary>
         /// <p>External link</p>
         /// </summary>
-        [JsonProperty("ExternalLink")]
+        [Newtonsoft.Json.JsonProperty("ExternalLink")]
         public DocExternalLink ExternalLink{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("LabelRefList")]
+        [Newtonsoft.Json.JsonProperty("LabelRefList")]
         public LabelRefIdentity[] LabelRefList{ get; set; }
 
         /// <summary>
         /// <p>Document name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Parsing configuration (split rules, content filtering, etc.)</p>
         /// </summary>
-        [JsonProperty("ParseConfig")]
+        [Newtonsoft.Json.JsonProperty("ParseConfig")]
         public DocParseConfig ParseConfig{ get; set; }
 
         /// <summary>
         /// <p>Switch configuration</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public DocSwitch Switch{ get; set; }
 
         /// <summary>
         /// <p>Update cycle</p>
         /// </summary>
-        [JsonProperty("UpdatePeriod")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriod")]
         public DocUpdatePeriod UpdatePeriod{ get; set; }
 
         /// <summary>
         /// <p>User access configuration</p>
         /// </summary>
-        [JsonProperty("UserAccessConfig")]
+        [Newtonsoft.Json.JsonProperty("UserAccessConfig")]
         public UserAccessConfig UserAccessConfig{ get; set; }
 
 

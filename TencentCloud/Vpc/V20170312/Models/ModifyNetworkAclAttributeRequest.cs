@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkAclAttributeRequest : AbstractModel
+    public class ModifyNetworkAclAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network ACL instance ID, such as `acl-12345678`.
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// Network ACL name, which can contain up to 60 bytes.
         /// </summary>
-        [JsonProperty("NetworkAclName")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclName")]
         public string NetworkAclName{ get; set; }
 
 

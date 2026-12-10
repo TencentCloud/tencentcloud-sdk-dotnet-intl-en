@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskBucketInfo : AbstractModel
+    public class CosRiskBucketInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Bucket name
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Bucket region.
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// Bucket remark information
         /// </summary>
-        [JsonProperty("BucketMarker")]
+        [Newtonsoft.Json.JsonProperty("BucketMarker")]
         public string BucketMarker{ get; set; }
 
         /// <summary>
         /// Bucket uin
         /// </summary>
-        [JsonProperty("BucketUin")]
+        [Newtonsoft.Json.JsonProperty("BucketUin")]
         public string BucketUin{ get; set; }
 
         /// <summary>
         /// uin nickname
         /// </summary>
-        [JsonProperty("BucketNickName")]
+        [Newtonsoft.Json.JsonProperty("BucketNickName")]
         public string BucketNickName{ get; set; }
 
         /// <summary>
         /// uin root account nickname
         /// </summary>
-        [JsonProperty("BucketMainNickName")]
+        [Newtonsoft.Json.JsonProperty("BucketMainNickName")]
         public string BucketMainNickName{ get; set; }
 
         /// <summary>
         /// uin identity
         /// </summary>
-        [JsonProperty("BucketIdentify")]
+        [Newtonsoft.Json.JsonProperty("BucketIdentify")]
         public long? BucketIdentify{ get; set; }
 
         /// <summary>
         /// Risk detection time in Unix timestamp in milliseconds
         /// </summary>
-        [JsonProperty("LastScanTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastScanTimestamp")]
         public long? LastScanTimestamp{ get; set; }
 
         /// <summary>
         /// Status Information
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
 
         /// <summary>
         /// Risk name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Risk type
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy level
         /// </summary>
-        [JsonProperty("PolicyLevel")]
+        [Newtonsoft.Json.JsonProperty("PolicyLevel")]
         public long? PolicyLevel{ get; set; }
 
         /// <summary>
         /// Policy description
         /// </summary>
-        [JsonProperty("PolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("PolicyDescription")]
         public string PolicyDescription{ get; set; }
 
         /// <summary>
         /// Access method
         /// </summary>
-        [JsonProperty("BucketAccessWay")]
+        [Newtonsoft.Json.JsonProperty("BucketAccessWay")]
         public string BucketAccessWay{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("BucketTagInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketTagInfo")]
         public string BucketTagInfo{ get; set; }
 
         /// <summary>
         /// Risk id
         /// </summary>
-        [JsonProperty("RiskId")]
+        [Newtonsoft.Json.JsonProperty("RiskId")]
         public long? RiskId{ get; set; }
 
         /// <summary>
         /// cos region code value
         /// </summary>
-        [JsonProperty("BucketRegionCode")]
+        [Newtonsoft.Json.JsonProperty("BucketRegionCode")]
         public string BucketRegionCode{ get; set; }
 
         /// <summary>
         /// Whether automatic monitoring is enabled. 0: disabled. 1: enabled.
         /// </summary>
-        [JsonProperty("BucketMonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("BucketMonitorStatus")]
         public ulong? BucketMonitorStatus{ get; set; }
 
 

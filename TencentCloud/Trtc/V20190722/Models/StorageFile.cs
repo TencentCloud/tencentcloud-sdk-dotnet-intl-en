@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageFile : AbstractModel
+    public class StorageFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The user whose stream is recorded into the file. In the mixed-stream recording mode, this parameter will be empty.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The filename.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// audio_video
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TrackType")]
+        [Newtonsoft.Json.JsonProperty("TrackType")]
         public string TrackType{ get; set; }
 
         /// <summary>
         /// The start time (Unix timestamp) of the recording file.
         /// </summary>
-        [JsonProperty("BeginTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("BeginTimeStamp")]
         public ulong? BeginTimeStamp{ get; set; }
 
 

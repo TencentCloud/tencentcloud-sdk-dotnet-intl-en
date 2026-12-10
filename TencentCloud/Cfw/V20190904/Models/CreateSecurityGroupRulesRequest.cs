@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityGroupRulesRequest : AbstractModel
+    public class CreateSecurityGroupRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Added enterprise security group rule data
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SecurityGroupListData[] Data{ get; set; }
 
         /// <summary>
         /// Direction. 0: outbound; 1: inbound. 1 by default
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// 0: at the end; 1: at the top; 2: in the middle. 0 by default
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable rules after addition. 0: disable; 1: enable. 1 by default
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
 

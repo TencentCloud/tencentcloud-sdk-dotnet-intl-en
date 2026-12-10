@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputRiskAssessment : AbstractModel
+    public class OutputRiskAssessment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Return code.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
@@ -36,21 +34,21 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Business details.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public OutputRiskAssessmentInfo Value{ get; set; }
 
         /// <summary>
         /// Request ID.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("UUid")]
+        [Newtonsoft.Json.JsonProperty("UUid")]
         public string UUid{ get; set; }
 
 

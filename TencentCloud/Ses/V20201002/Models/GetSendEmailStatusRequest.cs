@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSendEmailStatusRequest : AbstractModel
+    public class GetSendEmailStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date sent. This parameter is required. You can only query the sending status for a single date at a time.
         /// </summary>
-        [JsonProperty("RequestDate")]
+        [Newtonsoft.Json.JsonProperty("RequestDate")]
         public string RequestDate{ get; set; }
 
         /// <summary>
         /// Offset. Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of pulled entries. Maximum value: `100`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// The `MessageId` field returned by the `SendMail` API.
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// Recipient email address.
         /// </summary>
-        [JsonProperty("ToEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("ToEmailAddress")]
         public string ToEmailAddress{ get; set; }
 
 

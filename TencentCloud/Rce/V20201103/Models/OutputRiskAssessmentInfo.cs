@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputRiskAssessmentInfo : AbstractModel
+    public class OutputRiskAssessmentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risk value.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Risk type.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public long?[] RiskType{ get; set; }
 
         /// <summary>
@@ -43,21 +41,21 @@ namespace TencentCloud.Rce.V20201103.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// Extended attributes.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public OutputRiskAssessmentExtraInfoPair[] ExtraInfo{ get; set; }
 
         /// <summary>
         /// Token generation timestamp.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("TokenTime")]
+        [Newtonsoft.Json.JsonProperty("TokenTime")]
         public string TokenTime{ get; set; }
 
 

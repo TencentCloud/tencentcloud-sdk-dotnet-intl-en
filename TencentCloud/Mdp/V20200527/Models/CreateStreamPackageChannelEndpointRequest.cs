@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamPackageChannelEndpointRequest : AbstractModel
+    public class CreateStreamPackageChannelEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Endpoint name, which must contain 1 to 32 characters and supports digits, letters, and underscores
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Authentication information
         /// </summary>
-        [JsonProperty("AuthInfo")]
+        [Newtonsoft.Json.JsonProperty("AuthInfo")]
         public EndpointAuthInfo AuthInfo{ get; set; }
 
         /// <summary>
         /// Endpoint protocol type, supports HLS, DASH, CMAF (only HLS type input can create CMAF Endpoint).
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Mainifest name, default is main.
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// Whether to turn on the TimeShift function, true: on, false: off, the default is off.
         /// </summary>
-        [JsonProperty("TimeShiftEnable")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftEnable")]
         public bool? TimeShiftEnable{ get; set; }
 
         /// <summary>
         /// The number of days to look back in TimeShift, up to 30 days is supported.
         /// </summary>
-        [JsonProperty("TimeShiftDuration")]
+        [Newtonsoft.Json.JsonProperty("TimeShiftDuration")]
         public ulong? TimeShiftDuration{ get; set; }
 
         /// <summary>
         /// Enable DRM. This is only effective for CMAF protocol.
         /// </summary>
-        [JsonProperty("DRMEnabled")]
+        [Newtonsoft.Json.JsonProperty("DRMEnabled")]
         public bool? DRMEnabled{ get; set; }
 
         /// <summary>
         /// DRM configuration information.
         /// </summary>
-        [JsonProperty("DRMInfo")]
+        [Newtonsoft.Json.JsonProperty("DRMInfo")]
         public DRMInfo DRMInfo{ get; set; }
 
 

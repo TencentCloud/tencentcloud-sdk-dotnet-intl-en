@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePublishCdnStreamRequest : AbstractModel
+    public class UpdatePublishCdnStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The [SDKAppID](https://intl.cloud.tencent.com/document/product/647/37714) of the TRTC room whose streams are relayed.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// The sequence of a request. This parameter ensures the requests to change the parameters of the same relaying task are in the correct order. It increases each time a new request is made.
         /// </summary>
-        [JsonProperty("SequenceNumber")]
+        [Newtonsoft.Json.JsonProperty("SequenceNumber")]
         public ulong? SequenceNumber{ get; set; }
 
         /// <summary>
         /// Whether to transcode the streams. 0: No; 1: Yes.
         /// </summary>
-        [JsonProperty("WithTranscoding")]
+        [Newtonsoft.Json.JsonProperty("WithTranscoding")]
         public ulong? WithTranscoding{ get; set; }
 
         /// <summary>
         /// Pass this parameter to change the users whose audios are mixed. If you do not pass this parameter, no changes will be made.
         /// </summary>
-        [JsonProperty("AudioParams")]
+        [Newtonsoft.Json.JsonProperty("AudioParams")]
         public McuAudioParams AudioParams{ get; set; }
 
         /// <summary>
         /// Pass this parameter to change video parameters other than the codec, including the video layout, background image, background color, and watermark information. This parameter is valid only if streams are transcoded. If you do not pass it, no changes will be made.
         /// </summary>
-        [JsonProperty("VideoParams")]
+        [Newtonsoft.Json.JsonProperty("VideoParams")]
         public McuVideoParams VideoParams{ get; set; }
 
         /// <summary>
         /// Pass this parameter to change the single stream that is relayed. This parameter is valid only if streams are not transcoded. If you do not pass this parameter, no changes will be made.
         /// </summary>
-        [JsonProperty("SingleSubscribeParams")]
+        [Newtonsoft.Json.JsonProperty("SingleSubscribeParams")]
         public SingleSubscribeParams SingleSubscribeParams{ get; set; }
 
         /// <summary>
         /// Pass this parameter to change the CDNs to relay to. If you do not pass this parameter, no changes will be made.
         /// </summary>
-        [JsonProperty("PublishCdnParams")]
+        [Newtonsoft.Json.JsonProperty("PublishCdnParams")]
         public McuPublishCdnParam[] PublishCdnParams{ get; set; }
 
         /// <summary>
         /// The stream mixing SEI parameters.
         /// </summary>
-        [JsonProperty("SeiParams")]
+        [Newtonsoft.Json.JsonProperty("SeiParams")]
         public McuSeiParams SeiParams{ get; set; }
 
         /// <summary>
         /// The information of the room to which streams are relayed.
         /// </summary>
-        [JsonProperty("FeedBackRoomParams")]
+        [Newtonsoft.Json.JsonProperty("FeedBackRoomParams")]
         public McuFeedBackRoomParams[] FeedBackRoomParams{ get; set; }
 
 

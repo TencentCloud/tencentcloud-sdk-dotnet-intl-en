@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHostMetricConfigRequest : AbstractModel
+    public class CreateHostMetricConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - Get the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1). Note: BizType 0: log topic (default value), 1: metric topic.
         /// - Obtain the log topic Id through [Create Log Topic](https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1). Note that BizType 0: log topic (default value), 1: metric topic.
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -Length not exceeding 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Machine group id list. Supports up to 100 machine groups.
         /// </summary>
-        [JsonProperty("MachineGroupIds")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupIds")]
         public string[] MachineGroupIds{ get; set; }
 
         /// <summary>
         /// Collection frequency. Unit: ms. Minimum support 5000 ms.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -disk
         /// -system
         /// </summary>
-        [JsonProperty("HostMetricItems")]
+        [Newtonsoft.Json.JsonProperty("HostMetricItems")]
         public HostMetricItem[] HostMetricItems{ get; set; }
 
 

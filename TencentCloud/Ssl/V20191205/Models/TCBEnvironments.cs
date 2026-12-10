@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCBEnvironments : AbstractModel
+    public class TCBEnvironments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The TCB environment.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public TCBEnvironment Environment{ get; set; }
 
         /// <summary>
         /// The access service.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessService")]
+        [Newtonsoft.Json.JsonProperty("AccessService")]
         public TCBAccessService AccessService{ get; set; }
 
         /// <summary>
         /// Whether static hosting is used.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HostService")]
+        [Newtonsoft.Json.JsonProperty("HostService")]
         public TCBHostService HostService{ get; set; }
 
 

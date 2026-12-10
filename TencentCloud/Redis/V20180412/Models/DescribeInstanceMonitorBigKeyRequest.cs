@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceMonitorBigKeyRequest : AbstractModel
+    public class DescribeInstanceMonitorBigKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Request type. 1: string type; 2: all types
         /// </summary>
-        [JsonProperty("ReqType")]
+        [Newtonsoft.Json.JsonProperty("ReqType")]
         public long? ReqType{ get; set; }
 
         /// <summary>
         /// Time, such as "20190219"
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

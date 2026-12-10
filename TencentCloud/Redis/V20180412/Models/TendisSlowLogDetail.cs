@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TendisSlowLogDetail : AbstractModel
+    public class TendisSlowLogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution time
         /// </summary>
-        [JsonProperty("ExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("ExecuteTime")]
         public string ExecuteTime{ get; set; }
 
         /// <summary>
         /// Duration of the slow query (ms)
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Command
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Command line details
         /// </summary>
-        [JsonProperty("CommandLine")]
+        [Newtonsoft.Json.JsonProperty("CommandLine")]
         public string CommandLine{ get; set; }
 
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
 

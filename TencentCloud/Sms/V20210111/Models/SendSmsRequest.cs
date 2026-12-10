@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendSmsRequest : AbstractModel
+    public class SendSmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target mobile number in the E.164 standard in the format of +[country/region code][mobile number]. Up to 200 mobile numbers are supported in one request (which should be all Chinese mainland mobile numbers or all global mobile numbers). For example, +60198890000, which has a + sign followed by 60 (country/region code) and then by 198890000 (mobile number).
         /// </summary>
-        [JsonProperty("PhoneNumberSet")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumberSet")]
         public string[] PhoneNumberSet{ get; set; }
 
         /// <summary>
         /// The SMS `SdkAppId` generated after an application is added in the [SMS console](https://console.cloud.tencent.com/smsv2/app-manage), such as 2400006666.
         /// </summary>
-        [JsonProperty("SmsSdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppId")]
         public string SmsSdkAppId{ get; set; }
 
         /// <summary>
         /// Template ID, which can be viewed on the **Body Templates** page in [Global SMS](https://console.cloud.tencent.com/smsv2/isms-template). You must enter the ID of an approved template.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// SMS signature information which is encoded in UTF-8. You must enter an approved signature (such as Tencent Cloud). The signing information can be viewed on the **Signatures** page in [Global SMS](https://console.cloud.tencent.com/smsv2/isms-sign).
         /// </summary>
-        [JsonProperty("SignName")]
+        [Newtonsoft.Json.JsonProperty("SignName")]
         public string SignName{ get; set; }
 
         /// <summary>
         /// Template parameter. If there is no template parameter, leave this field empty.
         /// <dx-alert infotype="notice" title="Note">The number of template parameters should be consistent with that of the template variables of `TemplateId`.</dx-alert>
         /// </summary>
-        [JsonProperty("TemplateParamSet")]
+        [Newtonsoft.Json.JsonProperty("TemplateParamSet")]
         public string[] TemplateParamSet{ get; set; }
 
         /// <summary>
         /// SMS code number extension, which is not activated by default. If you need to activate it, you can contact [SMS Helper](https://intl.cloud.tencent.com/document/product/382/3773?from_cn_redirect=1#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81).
         /// </summary>
-        [JsonProperty("ExtendCode")]
+        [Newtonsoft.Json.JsonProperty("ExtendCode")]
         public string ExtendCode{ get; set; }
 
         /// <summary>
         /// User session content, which can carry context information such as user-side ID and will be returned as-is by the server. Note that the length must be less than 512 bytes.
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Sms.V20210111.Models
         /// Note: This parameter applies solely to Global SMS. If you do not require a dedicated Sender ID, the public Sender ID will be used by default, and this parameter may be left blank.
         /// Example: Qsms
         /// </summary>
-        [JsonProperty("SenderId")]
+        [Newtonsoft.Json.JsonProperty("SenderId")]
         public string SenderId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceTopicConfig : AbstractModel
+    public class SourceTopicConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log topic filtering method.</p><p>Enumeration values:</p><ul><li>1: Static selection</li></ul>
         /// </summary>
-        [JsonProperty("TopicFilterType")]
+        [Newtonsoft.Json.JsonProperty("TopicFilterType")]
         public ulong? TopicFilterType{ get; set; }
 
         /// <summary>
         /// <p>Source logset id</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>Source log topic list</p><p>Required when TopicFilterType=1</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public SourceTopicInfo[] Topics{ get; set; }
 
 

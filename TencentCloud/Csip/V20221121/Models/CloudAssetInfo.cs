@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAssetInfo : AbstractModel
+    public class CloudAssetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,14 +31,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// huawei: Huawei Cloud
         /// azure:Azure
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public string CloudType{ get; set; }
 
         /// <summary>
         /// Number of assets of the cloud service provider
         /// Valid values: [0, +∞)
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

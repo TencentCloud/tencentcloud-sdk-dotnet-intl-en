@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressTemplateItem : AbstractModel
+    public class AddressTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ipm-xxxxxxxx
         /// </summary>
-        [JsonProperty("AddressTemplateId")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateId")]
         public string AddressTemplateId{ get; set; }
 
         /// <summary>
         /// IP template name
         /// </summary>
-        [JsonProperty("AddressTemplateName")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateName")]
         public string AddressTemplateName{ get; set; }
 
         /// <summary>
         /// Disused
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public string From{ get; set; }
 
         /// <summary>
         /// Disused
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public string To{ get; set; }
 
 

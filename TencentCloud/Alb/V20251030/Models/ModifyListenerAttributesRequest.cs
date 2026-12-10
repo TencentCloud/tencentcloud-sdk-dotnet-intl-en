@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyListenerAttributesRequest : AbstractModel
+    public class ModifyListenerAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID, format: lst- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Cloud Load Balancer instance ID, in the format of "alb-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// CA certificate ID list for the listener configuration. Currently only support adding 1 CA certificate.
         /// </summary>
-        [JsonProperty("CaCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CaCertificateIds")]
         public string[] CaCertificateIds{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// true: enabled.
         /// false (default value): not enabled.
         /// </summary>
-        [JsonProperty("CaEnabled")]
+        [Newtonsoft.Json.JsonProperty("CaEnabled")]
         public bool? CaEnabled{ get; set; }
 
         /// <summary>
         /// List of server certificate IDs.
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
@@ -62,25 +60,25 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// Generate a parameter value from your client to underwrite the uniqueness of the value for different requests. ClientToken supports only ASCII characters.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// List of default forward rule actions. Currently, a listener supports adding only 1 default forward rule action.
         /// </summary>
-        [JsonProperty("DefaultActions")]
+        [Newtonsoft.Json.JsonProperty("DefaultActions")]
         public DefaultAction[] DefaultActions{ get; set; }
 
         /// <summary>
         /// Whether to enable Gzip compression.
         /// </summary>
-        [JsonProperty("GzipEnabled")]
+        [Newtonsoft.Json.JsonProperty("GzipEnabled")]
         public bool? GzipEnabled{ get; set; }
 
         /// <summary>
         /// Whether to enable HTTP/2. Only HTTPS protocol supports this parameter.
         /// </summary>
-        [JsonProperty("Http2Enabled")]
+        [Newtonsoft.Json.JsonProperty("Http2Enabled")]
         public bool? Http2Enabled{ get; set; }
 
         /// <summary>
@@ -89,13 +87,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Default value: 15.
         /// If no access request is received within the set time, load balancing will temporarily disconnect the current connection and reestablish a new connection when the next request arrives.
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
         /// <summary>
         /// Custom listener name, 1–255 characters in length. It must contain Chinese and harmless string characters, and can contain Chinese, letters, digits, dashes (-), forward slashes (/), half-width periods (.), and underscores (_).
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
@@ -104,19 +102,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Default value: 60.
         /// If the real server does not respond within the timeout period, load balancing will abandon waiting and return an HTTP 504 error code to the client.
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// Security policy ID in the format of tls- followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("SecurityPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyId")]
         public string SecurityPolicyId{ get; set; }
 
         /// <summary>
         /// XForwardedFor configuration.
         /// </summary>
-        [JsonProperty("XForwardedForConfig")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForConfig")]
         public XForwardedForConfig XForwardedForConfig{ get; set; }
 
 

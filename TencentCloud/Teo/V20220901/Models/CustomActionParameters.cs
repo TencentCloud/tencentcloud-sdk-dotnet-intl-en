@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomActionParameters : AbstractModel
+    public class CustomActionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of custom configurations that need to be configured.</p>
         /// </summary>
-        [JsonProperty("CustomActions")]
+        [Newtonsoft.Json.JsonProperty("CustomActions")]
         public CustomAction[] CustomActions{ get; set; }
 
 

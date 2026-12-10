@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchDeleteOpsTasksRequest : AbstractModel
+    public class BatchDeleteOpsTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Batch Deleted Task TaskId
         /// </summary>
-        [JsonProperty("TaskIdList")]
+        [Newtonsoft.Json.JsonProperty("TaskIdList")]
         public string[] TaskIdList{ get; set; }
 
         /// <summary>
         /// true: After deletion, downstream tasks can run normally
         /// false: After deletion, downstream tasks cannot run
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public bool? DeleteMode{ get; set; }
 
         /// <summary>
         /// true: Notify Downstream Task Responsible Persons
         /// false: Do Not Notify Downstream Task Responsible Persons
         /// </summary>
-        [JsonProperty("EnableNotify")]
+        [Newtonsoft.Json.JsonProperty("EnableNotify")]
         public bool? EnableNotify{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
 

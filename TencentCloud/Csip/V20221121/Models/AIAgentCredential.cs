@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIAgentCredential : AbstractModel
+    public class AIAgentCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Credential ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Credential name</p>
         /// </summary>
-        [JsonProperty("CredName")]
+        [Newtonsoft.Json.JsonProperty("CredName")]
         public string CredName{ get; set; }
 
         /// <summary>
         /// <p>Credential type</p><p>Enumeration values:</p><ul><li>OAUTH: OAUTH credential</li><li>API_TOKEN: TOKEN credential</li><li>CLOUD_AK: AK/SK credential</li></ul>
         /// </summary>
-        [JsonProperty("CredType")]
+        [Newtonsoft.Json.JsonProperty("CredType")]
         public string CredType{ get; set; }
 
         /// <summary>
         /// <p>Credential location identification</p>
         /// </summary>
-        [JsonProperty("Locations")]
+        [Newtonsoft.Json.JsonProperty("Locations")]
         public AIAgentCredentialLocation[] Locations{ get; set; }
 
         /// <summary>
         /// <p>Latest scan discovery time</p>
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
         /// <summary>
         /// <p>Total count of leakage locations of this credential</p>
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public long? HitCount{ get; set; }
 
 

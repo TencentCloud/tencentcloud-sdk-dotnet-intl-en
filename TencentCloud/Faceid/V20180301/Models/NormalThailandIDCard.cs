@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormalThailandIDCard : AbstractModel
+    public class NormalThailandIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity number
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Thai name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// English birth date
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("FormattedAddress")]
+        [Newtonsoft.Json.JsonProperty("FormattedAddress")]
         public string FormattedAddress{ get; set; }
 
         /// <summary>
         /// Expiration date
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// English birth date
         /// </summary>
-        [JsonProperty("IssuedDate")]
+        [Newtonsoft.Json.JsonProperty("IssuedDate")]
         public string IssuedDate{ get; set; }
 
         /// <summary>
         /// Serial number
         /// </summary>
-        [JsonProperty("RegistrationNumber")]
+        [Newtonsoft.Json.JsonProperty("RegistrationNumber")]
         public string RegistrationNumber{ get; set; }
 
         /// <summary>
         /// Religious belief
         /// </summary>
-        [JsonProperty("Religion")]
+        [Newtonsoft.Json.JsonProperty("Religion")]
         public string Religion{ get; set; }
 
         /// <summary>
         /// Date of birth in Thai
         /// </summary>
-        [JsonProperty("ThaiBirthday")]
+        [Newtonsoft.Json.JsonProperty("ThaiBirthday")]
         public string ThaiBirthday{ get; set; }
 
         /// <summary>
         /// Expiration date in Thai
         /// </summary>
-        [JsonProperty("ThaiExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ThaiExpirationDate")]
         public string ThaiExpirationDate{ get; set; }
 
         /// <summary>
         /// Date of issue in Thai
         /// </summary>
-        [JsonProperty("ThaiIssueDate")]
+        [Newtonsoft.Json.JsonProperty("ThaiIssueDate")]
         public string ThaiIssueDate{ get; set; }
 
 

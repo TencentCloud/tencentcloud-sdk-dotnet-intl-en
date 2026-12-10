@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsistencyOption : AbstractModel
+    public class ConsistencyOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data consistency check type. Valid values: `full`, `noCheck`, `notConfigured`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

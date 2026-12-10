@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupListByVaultRequest : AbstractModel
+    public class DescribeBackupListByVaultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Safe ID. Its length must be greater than 0.
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// List of the backup file IDs for filtering specific backups.
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public long?[] BackupIds{ get; set; }
 
         /// <summary>
         /// Cluster ID, for filtering backups of a specific cluster
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// List of backup names for exact matching filter criteria
         /// </summary>
-        [JsonProperty("BackupNames")]
+        [Newtonsoft.Json.JsonProperty("BackupNames")]
         public string[] BackupNames{ get; set; }
 
         /// <summary>
         /// Filename list for exact matching filter criteria
         /// </summary>
-        [JsonProperty("FileNames")]
+        [Newtonsoft.Json.JsonProperty("FileNames")]
         public string[] FileNames{ get; set; }
 
         /// <summary>
         /// Pagination quantity. Value range: (0, 100]. Default value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset. Value range: [0, INF). Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Sorting field. Available values: VaultId, VaultName, BackupSaveSeconds, LockedTime, CreateTime, UpdateTime. Default value: createTime
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting method. Available values: desc, asc, DESC, ASC. Default value: desc.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

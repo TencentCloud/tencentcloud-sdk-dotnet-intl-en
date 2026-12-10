@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enables cloud security service. If this parameter is not specified, the cloud security service will be enabled by default.
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// Enables cloud monitor service. If this parameter is not specified, the cloud monitor service will be enabled by default.
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunMonitorServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// Whether to enable the TAT service. If this parameter is not specified, the TAT service is enabled for public images and disabled for other images by default.
         /// </summary>
-        [JsonProperty("AutomationService")]
+        [Newtonsoft.Json.JsonProperty("AutomationService")]
         public RunAutomationServiceEnabled AutomationService{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosDetailSets : AbstractModel
+    public class CosDetailSets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bucket name
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// The start time of the usage
         /// </summary>
-        [JsonProperty("DosageBeginTime")]
+        [Newtonsoft.Json.JsonProperty("DosageBeginTime")]
         public string DosageBeginTime{ get; set; }
 
         /// <summary>
         /// The end time of the usage
         /// </summary>
-        [JsonProperty("DosageEndTime")]
+        [Newtonsoft.Json.JsonProperty("DosageEndTime")]
         public string DosageEndTime{ get; set; }
 
         /// <summary>
         /// Subproduct name
         /// </summary>
-        [JsonProperty("SubProductCodeName")]
+        [Newtonsoft.Json.JsonProperty("SubProductCodeName")]
         public string SubProductCodeName{ get; set; }
 
         /// <summary>
         /// Billable item name
         /// </summary>
-        [JsonProperty("BillingItemCodeName")]
+        [Newtonsoft.Json.JsonProperty("BillingItemCodeName")]
         public string BillingItemCodeName{ get; set; }
 
         /// <summary>
         /// Usage
         /// </summary>
-        [JsonProperty("DosageValue")]
+        [Newtonsoft.Json.JsonProperty("DosageValue")]
         public string DosageValue{ get; set; }
 
         /// <summary>
         /// Unit of the billable item
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

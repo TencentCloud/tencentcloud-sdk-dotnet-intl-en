@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAccess : AbstractModel
+    public class InstanceAccess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Credentials required for instance access
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public Credentials Credentials{ get; set; }
 
         /// <summary>
         /// Service deployment ID
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Public IP of instance
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
         /// OS
         /// </summary>
-        [JsonProperty("OperatingSystem")]
+        [Newtonsoft.Json.JsonProperty("OperatingSystem")]
         public string OperatingSystem{ get; set; }
 
 

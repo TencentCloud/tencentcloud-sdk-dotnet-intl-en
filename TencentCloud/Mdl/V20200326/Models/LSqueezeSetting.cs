@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LSqueezeSetting : AbstractModel
+    public class LSqueezeSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Advertising benchmark position, 0 top left, 1 top right, 2 bottom right, 3 bottom left, default value 0, corresponding TOP_LEFT,TOP_RIGHT,BOTTOM_RIGHT,BOTTOM_LEFT
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public ulong? Location{ get; set; }
 
         /// <summary>
         /// The default value for the percentage in the X-axis direction is 20, with a range of 0-50
         /// </summary>
-        [JsonProperty("OffsetX")]
+        [Newtonsoft.Json.JsonProperty("OffsetX")]
         public ulong? OffsetX{ get; set; }
 
         /// <summary>
         /// The default value for the percentage in the Y-axis direction is 20, with a range of 0-50
         /// </summary>
-        [JsonProperty("OffsetY")]
+        [Newtonsoft.Json.JsonProperty("OffsetY")]
         public ulong? OffsetY{ get; set; }
 
         /// <summary>
         /// Background image URL, starting with http/https and ending in jpg/jpeg/png
         /// </summary>
-        [JsonProperty("BackgroundImgUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImgUrl")]
         public string BackgroundImgUrl{ get; set; }
 
         /// <summary>
         /// Compress time. Unit ms, default value 2000, range: 500-10000, SqueezeInPeriod+SqueezeOutPeriod cannot be greater than duration, included in duration
         /// </summary>
-        [JsonProperty("SqueezeInPeriod")]
+        [Newtonsoft.Json.JsonProperty("SqueezeInPeriod")]
         public ulong? SqueezeInPeriod{ get; set; }
 
         /// <summary>
         /// Restore to full screen time. Unit ms, default value 2000, range 500-10000, SqueezeInPeriod+SqueezeOutPeriod cannot be greater than duration, included in duration
         /// </summary>
-        [JsonProperty("SqueezeOutPeriod")]
+        [Newtonsoft.Json.JsonProperty("SqueezeOutPeriod")]
         public ulong? SqueezeOutPeriod{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineOutputStatistics : AbstractModel
+    public class PipelineOutputStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timestamp.
         /// In seconds, indicating data time.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// Output bandwidth in bps.
         /// </summary>
-        [JsonProperty("NetworkOut")]
+        [Newtonsoft.Json.JsonProperty("NetworkOut")]
         public ulong? NetworkOut{ get; set; }
 
         /// <summary>
         /// Is the Network parameter valid? 0 indicates invalid, 1 indicates valid
         /// </summary>
-        [JsonProperty("NetworkValid")]
+        [Newtonsoft.Json.JsonProperty("NetworkValid")]
         public long? NetworkValid{ get; set; }
 
 

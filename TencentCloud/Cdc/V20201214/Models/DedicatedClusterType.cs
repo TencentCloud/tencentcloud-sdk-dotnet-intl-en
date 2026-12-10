@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedClusterType : AbstractModel
+    public class DedicatedClusterType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration id
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeId")]
         public string DedicatedClusterTypeId{ get; set; }
 
         /// <summary>
         /// Configuration description, corresponding to description 
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Configuration name, corresponding to computing resource type
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Configuration creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// List of supported storage types
         /// </summary>
-        [JsonProperty("SupportedStorageType")]
+        [Newtonsoft.Json.JsonProperty("SupportedStorageType")]
         public string[] SupportedStorageType{ get; set; }
 
         /// <summary>
         /// Supported uplink switch transmission rate
         /// </summary>
-        [JsonProperty("SupportedUplinkGiB")]
+        [Newtonsoft.Json.JsonProperty("SupportedUplinkGiB")]
         public long?[] SupportedUplinkGiB{ get; set; }
 
         /// <summary>
         /// List of supported instance families
         /// </summary>
-        [JsonProperty("SupportedInstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("SupportedInstanceFamily")]
         public string[] SupportedInstanceFamily{ get; set; }
 
         /// <summary>
         /// Floor weight capacity (KG)
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
         /// Power requirements (KW)
         /// </summary>
-        [JsonProperty("PowerDrawKva")]
+        [Newtonsoft.Json.JsonProperty("PowerDrawKva")]
         public float? PowerDrawKva{ get; set; }
 
         /// <summary>
         /// Displays the details of computing resource types, and does not display resources such as storage; corresponding to type
         /// </summary>
-        [JsonProperty("ComputeFormatDesc")]
+        [Newtonsoft.Json.JsonProperty("ComputeFormatDesc")]
         public string ComputeFormatDesc{ get; set; }
 
 

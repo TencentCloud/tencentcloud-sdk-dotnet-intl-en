@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcCustomVoiceOutput : AbstractModel
+    public class CreateAigcCustomVoiceOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Custom timbre list.</p>
         /// </summary>
-        [JsonProperty("InfoList")]
+        [Newtonsoft.Json.JsonProperty("InfoList")]
         public CustomVoiceInfo[] InfoList{ get; set; }
 
 

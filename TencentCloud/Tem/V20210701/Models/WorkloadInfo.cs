@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadInfo : AbstractModel
+    public class WorkloadInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The resource ID.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Application name
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Version name
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// Number of ready replicas
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("ReadyReplicas")]
         public long? ReadyReplicas{ get; set; }
 
         /// <summary>
         /// Number of replicas
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// Number of updated replicas
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpdatedReplicas")]
+        [Newtonsoft.Json.JsonProperty("UpdatedReplicas")]
         public long? UpdatedReplicas{ get; set; }
 
         /// <summary>
         /// Number of replicas ready for update
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpdatedReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("UpdatedReadyReplicas")]
         public long? UpdatedReadyReplicas{ get; set; }
 
         /// <summary>
         /// ## Version Updates
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("UpdateRevision")]
+        [Newtonsoft.Json.JsonProperty("UpdateRevision")]
         public string UpdateRevision{ get; set; }
 
         /// <summary>
         /// Current Version
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CurrentRevision")]
+        [Newtonsoft.Json.JsonProperty("CurrentRevision")]
         public string CurrentRevision{ get; set; }
 
 

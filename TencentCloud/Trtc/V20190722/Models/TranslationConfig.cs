@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslationConfig : AbstractModel
+    public class TranslationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target language for translation, target language list (ISO 639-1).
         /// </summary>
-        [JsonProperty("TargetLanguages")]
+        [Newtonsoft.Json.JsonProperty("TargetLanguages")]
         public string[] TargetLanguages{ get; set; }
 
         /// <summary>
         /// 1: text translation only 2: speech simultaneous interpretation.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// Speech simultaneous interpretation configuration. when enabling simultaneous interpretation, transmission is required.
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public TTSConfig TTSConfig{ get; set; }
 
         /// <summary>
         /// Translation terminology collection.
         /// </summary>
-        [JsonProperty("Terminology")]
+        [Newtonsoft.Json.JsonProperty("Terminology")]
         public Terminology[] Terminology{ get; set; }
 
 

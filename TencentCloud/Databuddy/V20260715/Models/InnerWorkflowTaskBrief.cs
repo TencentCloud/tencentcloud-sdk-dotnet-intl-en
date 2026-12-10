@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InnerWorkflowTaskBrief : AbstractModel
+    public class InnerWorkflowTaskBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Task Type Name. For details, see the description of the TaskTypeName field in the TaskType data structure.
         /// </summary>
-        [JsonProperty("TaskTypeName")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeName")]
         public string TaskTypeName{ get; set; }
 
 

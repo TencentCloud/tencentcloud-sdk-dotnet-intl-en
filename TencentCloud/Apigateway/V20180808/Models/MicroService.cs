@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MicroService : AbstractModel
+    public class MicroService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Microservice cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Microservice namespace ID.
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Microservice name.
         /// </summary>
-        [JsonProperty("MicroServiceName")]
+        [Newtonsoft.Json.JsonProperty("MicroServiceName")]
         public string MicroServiceName{ get; set; }
 
 

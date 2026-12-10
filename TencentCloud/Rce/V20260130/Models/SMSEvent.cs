@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SMSEvent : AbstractModel
+    public class SMSEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The detail information of the user</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>The unique ID of the sms</p>
         /// </summary>
-        [JsonProperty("SMSId")]
+        [Newtonsoft.Json.JsonProperty("SMSId")]
         public string SMSId{ get; set; }
 
         /// <summary>
         /// <p>The time that the user received the sms</p><p>Parameter format: Millisecond-level time with UTC time zone compliant with ISO 8601 standard</p>
         /// </summary>
-        [JsonProperty("ReceivedTime")]
+        [Newtonsoft.Json.JsonProperty("ReceivedTime")]
         public string ReceivedTime{ get; set; }
 
         /// <summary>
         /// <p>The action of the user after receiving the sms</p><ul><li>no_action: No action from the user</li><li>safe: User confirmation of the correct person's action</li><li>compromised: Feedback from real users indicates third-party action</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>The result of the sms</p>
         /// </summary>
-        [JsonProperty("SMSResult")]
+        [Newtonsoft.Json.JsonProperty("SMSResult")]
         public Result SMSResult{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

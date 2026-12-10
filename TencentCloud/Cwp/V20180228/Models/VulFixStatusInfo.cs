@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixStatusInfo : AbstractModel
+    public class VulFixStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Vulnerability fixing progress: 1-100;
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// Vulnerability fixing status for corresponding hosts
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public VulFixStatusHostInfo[] HostList{ get; set; }
 
         /// <summary>
         /// Number of hosts with failed vulnerability fixing
         /// </summary>
-        [JsonProperty("FailCnt")]
+        [Newtonsoft.Json.JsonProperty("FailCnt")]
         public ulong? FailCnt{ get; set; }
 
         /// <summary>
         /// Number of successful repairs
         /// </summary>
-        [JsonProperty("FixSuccessCnt")]
+        [Newtonsoft.Json.JsonProperty("FixSuccessCnt")]
         public ulong? FixSuccessCnt{ get; set; }
 
         /// <summary>
         /// Repair method. 0: Update components or install patches. 1: Disable service.
         /// </summary>
-        [JsonProperty("FixMethod")]
+        [Newtonsoft.Json.JsonProperty("FixMethod")]
         public ulong? FixMethod{ get; set; }
 
         /// <summary>
         /// kb ID
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
         /// kb number
         /// </summary>
-        [JsonProperty("KbNumber")]
+        [Newtonsoft.Json.JsonProperty("KbNumber")]
         public string KbNumber{ get; set; }
 
         /// <summary>
         /// kb name
         /// </summary>
-        [JsonProperty("KbName")]
+        [Newtonsoft.Json.JsonProperty("KbName")]
         public string KbName{ get; set; }
 
         /// <summary>
         /// Pre kb list
         /// </summary>
-        [JsonProperty("PreKbList")]
+        [Newtonsoft.Json.JsonProperty("PreKbList")]
         public string[] PreKbList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateIPv6AddressRequest : AbstractModel
+    public class DisassociateIPv6AddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Indicates the unique ID of the EIPv6, such as eipv6-11112222.
         /// </summary>
-        [JsonProperty("IPv6AddressId")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressId")]
         public string IPv6AddressId{ get; set; }
 
         /// <summary>
         /// Indicates whether to keep the ENI bound when unbinding.
         /// </summary>
-        [JsonProperty("KeepBindWithEni")]
+        [Newtonsoft.Json.JsonProperty("KeepBindWithEni")]
         public bool? KeepBindWithEni{ get; set; }
 
 

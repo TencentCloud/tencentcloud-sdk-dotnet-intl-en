@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7RuleEntry : AbstractModel
+    public class L7RuleEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session persistence duration, in seconds.
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
         /// <summary>
         /// Forwarding domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Forwarding protocol. Valid values: `http` and `https`.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Forwarding method. Valid values: `1` (by domain name); `2` (by IP).
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// Load balancing method. Valid value: `1` (weighed polling).
         /// </summary>
-        [JsonProperty("LbType")]
+        [Newtonsoft.Json.JsonProperty("LbType")]
         public ulong? LbType{ get; set; }
 
         /// <summary>
         /// List of origins
         /// </summary>
-        [JsonProperty("SourceList")]
+        [Newtonsoft.Json.JsonProperty("SourceList")]
         public L4RuleSource[] SourceList{ get; set; }
 
         /// <summary>
         /// Whether session persistence is enabled. Valid values: `0` (disabled) and `1` (enabled).
         /// </summary>
-        [JsonProperty("KeepEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepEnable")]
         public ulong? KeepEnable{ get; set; }
 
         /// <summary>
         /// Rule status. Valid values: `0` (the rule was successfully configured), `1` (configuring the rule), `2` (rule configuration failed), `3` (deleting the rule), `5` (failed to delete rule), `6` (rule awaiting configuration), `7` (rule awaiting deletion), and `8` (rule awaiting certificate configuration).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Rule ID. This field is not required for adding a rule, but is required for modifying or deleting a rule.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// CC protection threshold based on HTTPS.
         /// </summary>
-        [JsonProperty("CCThreshold")]
+        [Newtonsoft.Json.JsonProperty("CCThreshold")]
         public ulong? CCThreshold{ get; set; }
 
         /// <summary>
         /// [Disused] When the certificate is an external certificate, the certificate key should be provided here. 
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// CC protection status based on HTTPS. Valid values: `0` (disabled) and `1` (enabled).
         /// </summary>
-        [JsonProperty("CCEnable")]
+        [Newtonsoft.Json.JsonProperty("CCEnable")]
         public ulong? CCEnable{ get; set; }
 
         /// <summary>
         /// Whether to enable **Forward HTTPS requests via HTTP**. Valid values: `0` (disable) and `1` (enable). It defaults to `0`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpsToHttpEnable")]
+        [Newtonsoft.Json.JsonProperty("HttpsToHttpEnable")]
         public ulong? HttpsToHttpEnable{ get; set; }
 
         /// <summary>
         /// Certificate source. When the forwarding protocol is HTTPS, this field must be set to `2` (Tencent Cloud managed certificate), and for HTTP protocol, it can be set to `0`.
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public ulong? CertType{ get; set; }
 
         /// <summary>
         /// [Disused] When the certificate is an external certificate, the certificate content should be provided here. 
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// CC protection level based on HTTPS.
         /// </summary>
-        [JsonProperty("CCLevel")]
+        [Newtonsoft.Json.JsonProperty("CCLevel")]
         public string CCLevel{ get; set; }
 
         /// <summary>
         /// Rule description.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// CC protection status. Valid values: `0` (disabled) and `1` (enabled).
         /// </summary>
-        [JsonProperty("CCStatus")]
+        [Newtonsoft.Json.JsonProperty("CCStatus")]
         public ulong? CCStatus{ get; set; }
 
         /// <summary>
         /// Access port number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VirtualPort")]
+        [Newtonsoft.Json.JsonProperty("VirtualPort")]
         public ulong? VirtualPort{ get; set; }
 
         /// <summary>
         /// When the certificate is managed by Tencent Cloud, this field must be set to the ID of the managed certificate.
         /// </summary>
-        [JsonProperty("SSLId")]
+        [Newtonsoft.Json.JsonProperty("SSLId")]
         public string SSLId{ get; set; }
 
         /// <summary>
         /// ID of the rule
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Intelligent CC protection status. Valid values: `0` (disabled) and `1` (enabled).
         /// </summary>
-        [JsonProperty("CCAIEnable")]
+        [Newtonsoft.Json.JsonProperty("CCAIEnable")]
         public ulong? CCAIEnable{ get; set; }
 
 

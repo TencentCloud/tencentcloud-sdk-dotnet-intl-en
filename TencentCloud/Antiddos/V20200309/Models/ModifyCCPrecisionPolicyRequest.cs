@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCCPrecisionPolicyRequest : AbstractModel
+    public class ModifyCCPrecisionPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Specifies the action. `alg`: Verify the access request via CAPTCHA; `drop`: Drop the access request.
         /// </summary>
-        [JsonProperty("PolicyAction")]
+        [Newtonsoft.Json.JsonProperty("PolicyAction")]
         public string PolicyAction{ get; set; }
 
         /// <summary>
         /// Policy records
         /// </summary>
-        [JsonProperty("PolicyList")]
+        [Newtonsoft.Json.JsonProperty("PolicyList")]
         public CCPrecisionPlyRecord[] PolicyList{ get; set; }
 
 

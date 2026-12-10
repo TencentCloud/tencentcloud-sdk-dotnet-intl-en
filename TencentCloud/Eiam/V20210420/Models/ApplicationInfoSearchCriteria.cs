@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationInfoSearchCriteria : AbstractModel
+    public class ApplicationInfoSearchCriteria : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application search keyword, which can be application name or ID.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Application type. Valid values: OAUTH2, JWT, CAS, SAML2, FORM, OIDC, APIGW
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
 

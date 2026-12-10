@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gwlb.V20240906.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGatewayLoadBalancerRequest : AbstractModel
+    public class DeleteGatewayLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of GWLB instance IDs to be deleted, with the array size up to 20.
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
 

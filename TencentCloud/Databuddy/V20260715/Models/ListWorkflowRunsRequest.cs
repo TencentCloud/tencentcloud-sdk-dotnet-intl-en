@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkflowRunsRequest : AbstractModel
+    public class ListWorkflowRunsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+        /// <p>Page number, starting from 1. Optional. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+        /// <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// <p>Workflow ID, exact match. Optional, single value</p>
+        /// <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
-        /// <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+        /// <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
         /// </summary>
-        [JsonProperty("WorkflowNameKeyword")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNameKeyword")]
         public string WorkflowNameKeyword{ get; set; }
 
         /// <summary>
-        /// <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+        /// <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
         /// </summary>
-        [JsonProperty("CreateStartTime")]
+        [Newtonsoft.Json.JsonProperty("CreateStartTime")]
         public string CreateStartTime{ get; set; }
 
         /// <summary>
-        /// <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+        /// <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
         /// </summary>
-        [JsonProperty("CreateEndTime")]
+        [Newtonsoft.Json.JsonProperty("CreateEndTime")]
         public string CreateEndTime{ get; set; }
 
         /// <summary>
-        /// <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+        /// <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
         /// </summary>
-        [JsonProperty("RunStates")]
+        [Newtonsoft.Json.JsonProperty("RunStates")]
         public string[] RunStates{ get; set; }
 
         /// <summary>
-        /// <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+        /// <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
         /// </summary>
-        [JsonProperty("ErrorCodeStrings")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeStrings")]
         public string[] ErrorCodeStrings{ get; set; }
 
         /// <summary>
-        /// <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+        /// <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
         /// </summary>
-        [JsonProperty("RunUserUins")]
+        [Newtonsoft.Json.JsonProperty("RunUserUins")]
         public string[] RunUserUins{ get; set; }
 
         /// <summary>
-        /// <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+        /// <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
         /// </summary>
-        [JsonProperty("LabelKeyIds")]
+        [Newtonsoft.Json.JsonProperty("LabelKeyIds")]
         public string[] LabelKeyIds{ get; set; }
 
         /// <summary>
-        /// <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+        /// <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
         /// </summary>
-        [JsonProperty("LabelValueIds")]
+        [Newtonsoft.Json.JsonProperty("LabelValueIds")]
         public string[] LabelValueIds{ get; set; }
 
         /// <summary>
-        /// <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+        /// <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportOrderRequest : AbstractModel
+    public class ReportOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order number unique identifier
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Usage type
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Report month, current month by default
         /// </summary>
-        [JsonProperty("ReportMonth")]
+        [Newtonsoft.Json.JsonProperty("ReportMonth")]
         public string ReportMonth{ get; set; }
 
 

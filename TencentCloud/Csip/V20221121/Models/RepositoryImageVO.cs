@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepositoryImageVO : AbstractModel
+    public class RepositoryImageVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User appid.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// User UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Image id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Image Name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Image creation time.
         /// </summary>
-        [JsonProperty("InstanceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("InstanceCreateTime")]
         public string InstanceCreateTime{ get; set; }
 
         /// <summary>
         /// Image Size with Unit
         /// </summary>
-        [JsonProperty("InstanceSize")]
+        [Newtonsoft.Json.JsonProperty("InstanceSize")]
         public string InstanceSize{ get; set; }
 
         /// <summary>
         /// Build Times
         /// </summary>
-        [JsonProperty("BuildCount")]
+        [Newtonsoft.Json.JsonProperty("BuildCount")]
         public long? BuildCount{ get; set; }
 
         /// <summary>
         /// Image type.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Authorization status
         /// </summary>
-        [JsonProperty("AuthStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthStatus")]
         public long? AuthStatus{ get; set; }
 
         /// <summary>
         /// Mirror version
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Repository address
         /// </summary>
-        [JsonProperty("RepositoryUrl")]
+        [Newtonsoft.Json.JsonProperty("RepositoryUrl")]
         public string RepositoryUrl{ get; set; }
 
         /// <summary>
         /// Repository name
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// Core or Not
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public ulong? IsCore{ get; set; }
 
         /// <summary>
         /// Vulnerability risk
         /// </summary>
-        [JsonProperty("VulRisk")]
+        [Newtonsoft.Json.JsonProperty("VulRisk")]
         public long? VulRisk{ get; set; }
 
         /// <summary>
         /// Check task
         /// </summary>
-        [JsonProperty("CheckCount")]
+        [Newtonsoft.Json.JsonProperty("CheckCount")]
         public long? CheckCount{ get; set; }
 
         /// <summary>
         /// Health Checkup Time
         /// </summary>
-        [JsonProperty("CheckTime")]
+        [Newtonsoft.Json.JsonProperty("CheckTime")]
         public string CheckTime{ get; set; }
 
         /// <summary>
         /// New Asset or Not. 1: New
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
 

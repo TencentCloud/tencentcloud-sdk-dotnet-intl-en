@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMHourBillTrendItem : AbstractModel
+    public class LLMHourBillTrendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hour. Valid values: 00 to 23.
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public string Hour{ get; set; }
 
         /// <summary>
         /// Total bill amount for the hour (in CNY, net cost)
         /// </summary>
-        [JsonProperty("Fee")]
+        [Newtonsoft.Json.JsonProperty("Fee")]
         public string Fee{ get; set; }
 
 

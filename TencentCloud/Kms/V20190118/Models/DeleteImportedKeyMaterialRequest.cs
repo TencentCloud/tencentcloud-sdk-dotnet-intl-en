@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteImportedKeyMaterialRequest : AbstractModel
+    public class DeleteImportedKeyMaterialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the EXTERNAL CMK for which to delete the key material.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
 

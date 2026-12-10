@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountedSettingConf : AbstractModel
+    public class MountedSettingConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration Name
         /// </summary>
-        [JsonProperty("ConfigDataName")]
+        [Newtonsoft.Json.JsonProperty("ConfigDataName")]
         public string ConfigDataName{ get; set; }
 
         /// <summary>
         /// Mount point path
         /// </summary>
-        [JsonProperty("MountedPath")]
+        [Newtonsoft.Json.JsonProperty("MountedPath")]
         public string MountedPath{ get; set; }
 
         /// <summary>
         /// Configuration Content
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public Pair[] Data{ get; set; }
 
 

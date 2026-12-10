@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatMiniProgramPublishTaskInput : AbstractModel
+    public class WechatMiniProgramPublishTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Transcoding template ID of the published video. 0 represents the original video.
         /// </summary>
-        [JsonProperty("SourceDefinition")]
+        [Newtonsoft.Json.JsonProperty("SourceDefinition")]
         public ulong? SourceDefinition{ get; set; }
 
 

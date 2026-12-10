@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLSInfo : AbstractModel
+    public class CLSInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// reuse: Use an existing log topic and specify it by TopicId.
         /// It is not allowed to use a combination of an existing log topic and a new log set.
         /// </summary>
-        [JsonProperty("TopicOperation")]
+        [Newtonsoft.Json.JsonProperty("TopicOperation")]
         public string TopicOperation{ get; set; }
 
         /// <summary>
@@ -39,37 +37,37 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// reuse: utilize an existing logset and specify the logset by GroupId.
         /// It is not allowed to use a combination of an existing log topic and a new log set.
         /// </summary>
-        [JsonProperty("GroupOperation")]
+        [Newtonsoft.Json.JsonProperty("GroupOperation")]
         public string GroupOperation{ get; set; }
 
         /// <summary>
         /// Log delivery region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Log topic id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Log topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Logset id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Log set name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataEnginesScaleDetailRequest : AbstractModel
+    public class DescribeDataEnginesScaleDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine name list
         /// </summary>
-        [JsonProperty("DataEngineNames")]
+        [Newtonsoft.Json.JsonProperty("DataEngineNames")]
         public string[] DataEngineNames{ get; set; }
 
         /// <summary>
         /// Start time, and the format is yyyy-MM-dd HH:mm:ss. It can query the records within one month at most.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time, and the format is yyyy-MM-dd HH:mm:ss. It can query the records within one month at most.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

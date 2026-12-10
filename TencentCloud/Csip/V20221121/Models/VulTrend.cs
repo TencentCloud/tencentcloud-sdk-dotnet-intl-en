@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulTrend : AbstractModel
+    public class VulTrend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of affected assets
         /// </summary>
-        [JsonProperty("AffectAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AffectAssetCount")]
         public long? AffectAssetCount{ get; set; }
 
         /// <summary>
         /// Number of impacted users
         /// </summary>
-        [JsonProperty("AffectUserCount")]
+        [Newtonsoft.Json.JsonProperty("AffectUserCount")]
         public long? AffectUserCount{ get; set; }
 
         /// <summary>
         /// Number of attacks
         /// </summary>
-        [JsonProperty("AttackCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCount")]
         public long? AttackCount{ get; set; }
 
         /// <summary>
         /// Time
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

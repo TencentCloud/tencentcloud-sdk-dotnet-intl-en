@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlDomainPriceNewListResponse : AbstractModel
+    public class DescribeIntlDomainPriceNewListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The price list of domains.
         /// </summary>
-        [JsonProperty("PriceList")]
+        [Newtonsoft.Json.JsonProperty("PriceList")]
         public PriceInfoNew[] PriceList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

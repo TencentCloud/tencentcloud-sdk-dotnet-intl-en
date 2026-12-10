@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeInfo : AbstractModel
+    public class NodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of nodes.</p>
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public ulong? NodeNum{ get; set; }
 
         /// <summary>
         /// <p>Node specification<li>ES.S1.SMALL2: 1-core 2G</li><li>ES.S1.MEDIUM4: 2-core 4G</li><li>ES.S1.MEDIUM8: 2-core 8G</li><li>ES.S1.LARGE16: 4-core 16G</li><li>ES.S1.2XLARGE32: 8-core 32G</li><li>ES.S1.4XLARGE32: 16-core 32G</li><li>ES.S1.4XLARGE64: 16-core 64G</li></p>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>Node type</p><p>Enumeration values:</p><ul><li>hotData: hot data node</li><li>warmData: cold data node</li><li>dedicatedMaster: dedicated master node</li><li>dedicatedCoordinating: dedicated coordinator node</li><li>dedicatedMl: dedicated Machine Learning node</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Node disk type<li>CLOUD_SSD: ssd cloud disk</li><li>CLOUD_PREMIUM: high-performance cloud disk</li>Default value: CLOUD_SSD</p>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>Node disk capacity (GB)</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>Node local disk information.</p>
         /// </summary>
-        [JsonProperty("LocalDiskInfo")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskInfo")]
         public LocalDiskInfo LocalDiskInfo{ get; set; }
 
         /// <summary>
         /// <p>Number of node disk blocks</p>
         /// </summary>
-        [JsonProperty("DiskCount")]
+        [Newtonsoft.Json.JsonProperty("DiskCount")]
         public ulong? DiskCount{ get; set; }
 
         /// <summary>
         /// <p>Whether the node disk is encrypted. 0: no encryption; 1: encryption; not encrypted by default</p>
         /// </summary>
-        [JsonProperty("DiskEncrypt")]
+        [Newtonsoft.Json.JsonProperty("DiskEncrypt")]
         public ulong? DiskEncrypt{ get; set; }
 
         /// <summary>
         /// <p>Custom encryption key id</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>Custom encryption key name</p>
         /// </summary>
-        [JsonProperty("KmsKeyName")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyName")]
         public string KmsKeyName{ get; set; }
 
         /// <summary>
         /// <p>Number of CPUs</p>
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public ulong? CpuNum{ get; set; }
 
         /// <summary>
         /// <p>Memory size, in GB.</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>Additional hard disk performance</p>
         /// </summary>
-        [JsonProperty("DiskEnhance")]
+        [Newtonsoft.Json.JsonProperty("DiskEnhance")]
         public long? DiskEnhance{ get; set; }
 
         /// <summary>
         /// <p>Gpu information of the node</p>
         /// </summary>
-        [JsonProperty("GpuInfo")]
+        [Newtonsoft.Json.JsonProperty("GpuInfo")]
         public GpuInfo GpuInfo{ get; set; }
 
 

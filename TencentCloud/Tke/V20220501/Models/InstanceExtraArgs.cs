@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceExtraArgs : AbstractModel
+    public class InstanceExtraArgs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kubelet custom parameters, whose format is ["k1=v1", "k1=v2"], for example ["root-dir=/var/lib/kubelet","feature-gates=PodShareProcessNamespace=true,DynamicKubeletConfig=true"]
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Kubelet")]
+        [Newtonsoft.Json.JsonProperty("Kubelet")]
         public string[] Kubelet{ get; set; }
 
 

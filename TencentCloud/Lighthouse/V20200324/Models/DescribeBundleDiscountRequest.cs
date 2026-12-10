@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBundleDiscountRequest : AbstractModel
+    public class DescribeBundleDiscountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package ID.
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
 

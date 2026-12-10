@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeNode : AbstractModel
+    public class ComputeNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compute node ID
         /// </summary>
-        [JsonProperty("ComputeNodeId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeId")]
         public string ComputeNodeId{ get; set; }
 
         /// <summary>
         /// Compute node instance ID. In a CVM scenario, this parameter is the CVM InstanceId
         /// </summary>
-        [JsonProperty("ComputeNodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeInstanceId")]
         public string ComputeNodeInstanceId{ get; set; }
 
         /// <summary>
         /// Compute node state
         /// </summary>
-        [JsonProperty("ComputeNodeState")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeState")]
         public string ComputeNodeState{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size in GiB
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public ulong? Mem{ get; set; }
 
         /// <summary>
         /// Resource creation time
         /// </summary>
-        [JsonProperty("ResourceCreatedTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreatedTime")]
         public string ResourceCreatedTime{ get; set; }
 
         /// <summary>
         /// Available capacity of the compute node when running TaskInstance. 0 means that the compute node is busy.
         /// </summary>
-        [JsonProperty("TaskInstanceNumAvailable")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceNumAvailable")]
         public ulong? TaskInstanceNumAvailable{ get; set; }
 
         /// <summary>
         /// BatchCompute Agent version
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// Private IP of the instance
         /// </summary>
-        [JsonProperty("PrivateIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
         /// <summary>
         /// Public IP of the instance
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// Compute environment resource type. Values: `CVM`, `CPM` (Bare Metal)
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Source of compute environment resources. <br>`BATCH_CREATED`: Instances created by BatchCompute.<br>
         /// `USER_ATTACHED`: Instances added to the compute environment by the user.
         /// </summary>
-        [JsonProperty("ResourceOrigin")]
+        [Newtonsoft.Json.JsonProperty("ResourceOrigin")]
         public string ResourceOrigin{ get; set; }
 
 

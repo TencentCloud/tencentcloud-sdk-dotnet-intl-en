@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerLifecyclePolicy : AbstractModel
+    public class SmartOptimizerLifecyclePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enable the lifecycle
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LifecycleEnable")]
+        [Newtonsoft.Json.JsonProperty("LifecycleEnable")]
         public string LifecycleEnable{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public long? Expiration{ get; set; }
 
         /// <summary>
         /// Whether to delete the table
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DropTable")]
+        [Newtonsoft.Json.JsonProperty("DropTable")]
         [System.Obsolete]
         public bool? DropTable{ get; set; }
 
@@ -50,14 +48,14 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// Expired fields
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredField")]
+        [Newtonsoft.Json.JsonProperty("ExpiredField")]
         public string ExpiredField{ get; set; }
 
         /// <summary>
         /// Expired field format
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredFieldFormat")]
+        [Newtonsoft.Json.JsonProperty("ExpiredFieldFormat")]
         public string ExpiredFieldFormat{ get; set; }
 
 

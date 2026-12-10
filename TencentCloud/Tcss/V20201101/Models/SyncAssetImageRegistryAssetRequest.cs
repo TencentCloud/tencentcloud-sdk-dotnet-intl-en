@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncAssetImageRegistryAssetRequest : AbstractModel
+    public class SyncAssetImageRegistryAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RegistryIds")]
+        [Newtonsoft.Json.JsonProperty("RegistryIds")]
         public ulong?[] RegistryIds{ get; set; }
 
 

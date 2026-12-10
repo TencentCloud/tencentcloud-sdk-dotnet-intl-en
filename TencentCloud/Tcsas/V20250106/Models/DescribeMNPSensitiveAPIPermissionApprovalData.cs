@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPSensitiveAPIPermissionApprovalData : AbstractModel
+    public class DescribeMNPSensitiveAPIPermissionApprovalData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID.
         /// </summary>
-        [JsonProperty("APIId")]
+        [Newtonsoft.Json.JsonProperty("APIId")]
         public string APIId{ get; set; }
 
         /// <summary>
         /// API method.
         /// </summary>
-        [JsonProperty("APIMethod")]
+        [Newtonsoft.Json.JsonProperty("APIMethod")]
         public string APIMethod{ get; set; }
 
         /// <summary>
         /// Reason for request.
         /// </summary>
-        [JsonProperty("ApplyReason")]
+        [Newtonsoft.Json.JsonProperty("ApplyReason")]
         public string ApplyReason{ get; set; }
 
         /// <summary>
         /// Reason for rejection.
         /// </summary>
-        [JsonProperty("RejectReason")]
+        [Newtonsoft.Json.JsonProperty("RejectReason")]
         public string RejectReason{ get; set; }
 
         /// <summary>
         /// Approval status. Valid values: 20: Rejected; 30: Approved.
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// API feature description.
         /// </summary>
-        [JsonProperty("APIDesc")]
+        [Newtonsoft.Json.JsonProperty("APIDesc")]
         public string APIDesc{ get; set; }
 
         /// <summary>
         /// API type. Valid values: 1: System; 2: Custom.
         /// </summary>
-        [JsonProperty("APIType")]
+        [Newtonsoft.Json.JsonProperty("APIType")]
         public long? APIType{ get; set; }
 
 

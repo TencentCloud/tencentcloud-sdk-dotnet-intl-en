@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReEncryptRequest : AbstractModel
+    public class ReEncryptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ciphertext to be re-encrypted
         /// </summary>
-        [JsonProperty("CiphertextBlob")]
+        [Newtonsoft.Json.JsonProperty("CiphertextBlob")]
         public string CiphertextBlob{ get; set; }
 
         /// <summary>
         /// CMK used for re-encryption. If this parameter is empty, the ciphertext will be re-encrypted by using the original CMK (as long as the key is not rotated, the ciphertext will not be refreshed)
         /// </summary>
-        [JsonProperty("DestinationKeyId")]
+        [Newtonsoft.Json.JsonProperty("DestinationKeyId")]
         public string DestinationKeyId{ get; set; }
 
         /// <summary>
         /// JSON string of the key-value pair used during ciphertext encryption by `CiphertextBlob`. If not used during encryption, this parameter will be empty
         /// </summary>
-        [JsonProperty("SourceEncryptionContext")]
+        [Newtonsoft.Json.JsonProperty("SourceEncryptionContext")]
         public string SourceEncryptionContext{ get; set; }
 
         /// <summary>
         /// JSON string of the key-value pair used during re-encryption. If this field is used, the same string should be entered when the returned new ciphertext is decrypted
         /// </summary>
-        [JsonProperty("DestinationEncryptionContext")]
+        [Newtonsoft.Json.JsonProperty("DestinationEncryptionContext")]
         public string DestinationEncryptionContext{ get; set; }
 
 

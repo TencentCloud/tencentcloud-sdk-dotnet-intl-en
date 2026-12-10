@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocExternalLink : AbstractModel
+    public class DocExternalLink : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>External URL</p>
         /// </summary>
-        [JsonProperty("ExternalUrl")]
+        [Newtonsoft.Json.JsonProperty("ExternalUrl")]
         public string ExternalUrl{ get; set; }
 
         /// <summary>
         /// <p>Whether to replace the original display</p>
         /// </summary>
-        [JsonProperty("ReplaceOriginEnabled")]
+        [Newtonsoft.Json.JsonProperty("ReplaceOriginEnabled")]
         public bool? ReplaceOriginEnabled{ get; set; }
 
 

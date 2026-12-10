@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTaskTemplateRequest : AbstractModel
+    public class CreateTaskTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task template name
         /// </summary>
-        [JsonProperty("TaskTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateName")]
         public string TaskTemplateName{ get; set; }
 
         /// <summary>
         /// Task template content with the same parameter requirements as the task
         /// </summary>
-        [JsonProperty("TaskTemplateInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateInfo")]
         public Task TaskTemplateInfo{ get; set; }
 
         /// <summary>
         /// Task template description
         /// </summary>
-        [JsonProperty("TaskTemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateDescription")]
         public string TaskTemplateDescription{ get; set; }
 
         /// <summary>
         /// Specifies the tags you want to bind to a task template. Each task template supports up to 10 tags.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

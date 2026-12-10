@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceEnvironmentSet : AbstractModel
+    public class ServiceEnvironmentSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of environments bound to service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// List of environments bound to service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentList")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentList")]
         public Environment[] EnvironmentList{ get; set; }
 
 

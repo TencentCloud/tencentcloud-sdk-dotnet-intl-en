@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralContent : AbstractModel
+    public class CloneViralContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Custom prompt describing requirements for video generation</p>
         /// </summary>
-        [JsonProperty("UserPrompt")]
+        [Newtonsoft.Json.JsonProperty("UserPrompt")]
         public string UserPrompt{ get; set; }
 
         /// <summary>
         /// <p>Target language for video generation. Default: not specified. Supported values: zh / en / ja / ko / es / pt / instrumental (pure music without voiceover)</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>Target market. Default: not specified. Supported values: north_america / europe / china / japan / korea / sea / brazil</p>
         /// </summary>
-        [JsonProperty("Market")]
+        [Newtonsoft.Json.JsonProperty("Market")]
         public string Market{ get; set; }
 
         /// <summary>
         /// <p>Fission level. Values: exact/low/medium/high. Default: exact (1:1 clone)</p>
         /// </summary>
-        [JsonProperty("FissionLevel")]
+        [Newtonsoft.Json.JsonProperty("FissionLevel")]
         public string FissionLevel{ get; set; }
 
 

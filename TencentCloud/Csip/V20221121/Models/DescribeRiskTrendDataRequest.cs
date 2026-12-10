@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRiskTrendDataRequest : AbstractModel
+    public class DescribeRiskTrendDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Specified date.
         /// </summary>
-        [JsonProperty("LastDays")]
+        [Newtonsoft.Json.JsonProperty("LastDays")]
         public long? LastDays{ get; set; }
 
 

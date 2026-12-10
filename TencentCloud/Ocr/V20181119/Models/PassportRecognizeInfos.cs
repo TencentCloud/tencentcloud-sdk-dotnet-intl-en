@@ -17,140 +17,138 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PassportRecognizeInfos : AbstractModel
+    public class PassportRecognizeInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Document type, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Issuing country, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("IssuingCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuingCountry")]
         public string IssuingCountry{ get; set; }
 
         /// <summary>
         /// Unique serial number / identification number of the passport, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("PassportID")]
+        [Newtonsoft.Json.JsonProperty("PassportID")]
         public string PassportID{ get; set; }
 
         /// <summary>
         /// Last name, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Surname")]
+        [Newtonsoft.Json.JsonProperty("Surname")]
         public string Surname{ get; set; }
 
         /// <summary>
         /// First name, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("GivenName")]
+        [Newtonsoft.Json.JsonProperty("GivenName")]
         public string GivenName{ get; set; }
 
         /// <summary>
         /// Full name, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Nationality, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Date of birth, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("DateOfBirth")]
+        [Newtonsoft.Json.JsonProperty("DateOfBirth")]
         public string DateOfBirth{ get; set; }
 
         /// <summary>
         /// Gender, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Date of issue, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("DateOfIssuance")]
+        [Newtonsoft.Json.JsonProperty("DateOfIssuance")]
         public string DateOfIssuance{ get; set; }
 
         /// <summary>
         /// Passport expiry date, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("DateOfExpiration")]
+        [Newtonsoft.Json.JsonProperty("DateOfExpiration")]
         public string DateOfExpiration{ get; set; }
 
         /// <summary>
         /// Holder's signature, obtained from passport visual zone
         /// (Note: Only returned for PRC passport)
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// Place of issue, obtained from passport visual zone
         /// (Note: Only returned for PRC passport)
         /// </summary>
-        [JsonProperty("IssuePlace")]
+        [Newtonsoft.Json.JsonProperty("IssuePlace")]
         public string IssuePlace{ get; set; }
 
         /// <summary>
         /// Issuing Authority, obtained from passport visual zone
         /// (Note: Only returned for PRC passport)
         /// </summary>
-        [JsonProperty("IssuingAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
         /// Place of birth, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// Passport flag, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("PassportFlag")]
+        [Newtonsoft.Json.JsonProperty("PassportFlag")]
         public string PassportFlag{ get; set; }
 
         /// <summary>
         /// Middle name, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("MiddleName")]
+        [Newtonsoft.Json.JsonProperty("MiddleName")]
         public string MiddleName{ get; set; }
 
         /// <summary>
         /// Father's name, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("FatherName")]
+        [Newtonsoft.Json.JsonProperty("FatherName")]
         public string FatherName{ get; set; }
 
         /// <summary>
         /// Mother's name, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("MotherName")]
+        [Newtonsoft.Json.JsonProperty("MotherName")]
         public string MotherName{ get; set; }
 
         /// <summary>
         /// Title, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Name suffix, obtained from passport visual zone
         /// </summary>
-        [JsonProperty("Postname")]
+        [Newtonsoft.Json.JsonProperty("Postname")]
         public string Postname{ get; set; }
 
 

@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAuditPayInfo : AbstractModel
+    public class CosAuditPayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Order status. 0: Not purchased; 1: Normal; 2: Isolated; 3: Terminated; 6: In trial; 7: Expired</p>
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public ulong? OrderStatus{ get; set; }
 
         /// <summary>
         /// <p>The number of purchased object storage entries</p>
         /// </summary>
-        [JsonProperty("BucketNum")]
+        [Newtonsoft.Json.JsonProperty("BucketNum")]
         public ulong? BucketNum{ get; set; }
 
         /// <summary>
         /// <p>Payment mode. 0: postpaid. 1: prepaid.</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to purchase separately. 1: purchase separately; 2: shared by other accounts</p>
         /// </summary>
-        [JsonProperty("IsSelfBuy")]
+        [Newtonsoft.Json.JsonProperty("IsSelfBuy")]
         public ulong? IsSelfBuy{ get; set; }
 
         /// <summary>
         /// <p>Order start time.</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>Order expiration time</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>0: not set by the user, 1: set to auto-renew by the user, 2: set not to auto-renew by the user</p>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public ulong? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>Order duration</p>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>Duration unit</p>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>Resource id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>Open beta end time</p>
         /// </summary>
-        [JsonProperty("BetaEndTime")]
+        [Newtonsoft.Json.JsonProperty("BetaEndTime")]
         public string BetaEndTime{ get; set; }
 
         /// <summary>
         /// <p>Current system time.</p>
         /// </summary>
-        [JsonProperty("TimeNow")]
+        [Newtonsoft.Json.JsonProperty("TimeNow")]
         public string TimeNow{ get; set; }
 
         /// <summary>
         /// <p>Whether to share with other accounts. 1: yes; 2: no</p>
         /// </summary>
-        [JsonProperty("IsShareToOther")]
+        [Newtonsoft.Json.JsonProperty("IsShareToOther")]
         public ulong? IsShareToOther{ get; set; }
 
         /// <summary>
         /// <p>uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Nickname</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>Shared bucketIdSet</p>
         /// </summary>
-        [JsonProperty("BindBucket")]
+        [Newtonsoft.Json.JsonProperty("BindBucket")]
         public CosBucketId[] BindBucket{ get; set; }
 
         /// <summary>
         /// <p>Shared appid</p>
         /// </summary>
-        [JsonProperty("SharedAppIdSet")]
+        [Newtonsoft.Json.JsonProperty("SharedAppIdSet")]
         public ulong?[] SharedAppIdSet{ get; set; }
 
         /// <summary>
         /// <p>Whether pay-as-you-go is enabled</p>
         /// </summary>
-        [JsonProperty("PostPayStatus")]
+        [Newtonsoft.Json.JsonProperty("PostPayStatus")]
         public ulong? PostPayStatus{ get; set; }
 
         /// <summary>
         /// <p>0: No trial use yet   1: Trial use completed</p>
         /// </summary>
-        [JsonProperty("IsTestUser")]
+        [Newtonsoft.Json.JsonProperty("IsTestUser")]
         public ulong? IsTestUser{ get; set; }
 
         /// <summary>
         /// <p>Remaining available quantity</p>
         /// </summary>
-        [JsonProperty("AvailableBucketNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableBucketNum")]
         public ulong? AvailableBucketNum{ get; set; }
 
         /// <summary>
         /// <p>Number of buckets with monitoring on</p>
         /// </summary>
-        [JsonProperty("MonitorBucketNum")]
+        [Newtonsoft.Json.JsonProperty("MonitorBucketNum")]
         public ulong? MonitorBucketNum{ get; set; }
 
         /// <summary>
         /// <p>Total number of buckets</p>
         /// </summary>
-        [JsonProperty("TotalBucketNum")]
+        [Newtonsoft.Json.JsonProperty("TotalBucketNum")]
         public ulong? TotalBucketNum{ get; set; }
 
         /// <summary>
         /// <p>Postpaid product switch state</p>
         /// </summary>
-        [JsonProperty("PostProductStatusList")]
+        [Newtonsoft.Json.JsonProperty("PostProductStatusList")]
         public ulong?[] PostProductStatusList{ get; set; }
 
         /// <summary>
         /// <p>Purchase status of postpaid products.</p>
         /// </summary>
-        [JsonProperty("PostProductBuyStatusList")]
+        [Newtonsoft.Json.JsonProperty("PostProductBuyStatusList")]
         public ulong?[] PostProductBuyStatusList{ get; set; }
 
         /// <summary>
         /// <p>New postpaid resource ID</p>
         /// </summary>
-        [JsonProperty("NewPostPayResourceId")]
+        [Newtonsoft.Json.JsonProperty("NewPostPayResourceId")]
         public string NewPostPayResourceId{ get; set; }
 
 

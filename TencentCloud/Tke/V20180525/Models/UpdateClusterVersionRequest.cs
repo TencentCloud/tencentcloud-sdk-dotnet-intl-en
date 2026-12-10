@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateClusterVersionRequest : AbstractModel
+    public class UpdateClusterVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The version that needs to upgrade to
         /// </summary>
-        [JsonProperty("DstVersion")]
+        [Newtonsoft.Json.JsonProperty("DstVersion")]
         public string DstVersion{ get; set; }
 
         /// <summary>
         /// Cluster custom parameter
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public ClusterExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// The maximum tolerable number of unavailable pods
         /// </summary>
-        [JsonProperty("MaxNotReadyPercent")]
+        [Newtonsoft.Json.JsonProperty("MaxNotReadyPercent")]
         public float? MaxNotReadyPercent{ get; set; }
 
         /// <summary>
         /// Whether to skip the precheck
         /// </summary>
-        [JsonProperty("SkipPreCheck")]
+        [Newtonsoft.Json.JsonProperty("SkipPreCheck")]
         public bool? SkipPreCheck{ get; set; }
 
 

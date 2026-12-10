@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JsonInfo : AbstractModel
+    public class JsonInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enablement flag
         /// </summary>
-        [JsonProperty("EnableTag")]
+        [Newtonsoft.Json.JsonProperty("EnableTag")]
         public bool? EnableTag{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -__HOSTNAME__: Log source machine name. Need to use Loglistener 2.7.4 and above versions to capture this field, for example: localhost.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetaFields")]
+        [Newtonsoft.Json.JsonProperty("MetaFields")]
         public string[] MetaFields{ get; set; }
 
         /// <summary>
         /// JSON format for shipping. 0: shipped as a string; 1: shipped in a structured way.
         /// </summary>
-        [JsonProperty("JsonType")]
+        [Newtonsoft.Json.JsonProperty("JsonType")]
         public long? JsonType{ get; set; }
 
 

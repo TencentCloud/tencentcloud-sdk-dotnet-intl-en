@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateConsoleGroupRequest : AbstractModel
+    public class UpdateConsoleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+        /// <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+        /// <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
         /// </summary>
-        [JsonProperty("OperType")]
+        [Newtonsoft.Json.JsonProperty("OperType")]
         public long? OperType{ get; set; }
 
         /// <summary>
-        /// <p>User group name</p>
+        /// <p>User group name.</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>User group alias.</p>
         /// </summary>
-        [JsonProperty("GroupNickname")]
+        [Newtonsoft.Json.JsonProperty("GroupNickname")]
         public string GroupNickname{ get; set; }
 
         /// <summary>
         /// <p>User group description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+        /// <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
 

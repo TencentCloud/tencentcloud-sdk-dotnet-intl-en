@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressInfo : AbstractModel
+    public class AddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public IP information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicIPAddressInfo")]
+        [Newtonsoft.Json.JsonProperty("PublicIPAddressInfo")]
         public PublicIPAddressInfo PublicIPAddressInfo{ get; set; }
 
         /// <summary>
         /// Private IP information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivateIPAddressInfo")]
+        [Newtonsoft.Json.JsonProperty("PrivateIPAddressInfo")]
         public PrivateIPAddressInfo PrivateIPAddressInfo{ get; set; }
 
         /// <summary>
         /// Public IPv6 information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicIPv6AddressInfo")]
+        [Newtonsoft.Json.JsonProperty("PublicIPv6AddressInfo")]
         public PublicIPAddressInfo PublicIPv6AddressInfo{ get; set; }
 
 

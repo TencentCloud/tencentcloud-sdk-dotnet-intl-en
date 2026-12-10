@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterPrintConfig : AbstractModel
+    public class WaterPrintConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark offset. Value range: [0, 100).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `1`: instant start
         /// ]
         /// </summary>
-        [JsonProperty("OpenStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenStatus")]
         public long? OpenStatus{ get; set; }
 
         /// <summary>
         /// List of forwarding listeners configured
         /// </summary>
-        [JsonProperty("Listeners")]
+        [Newtonsoft.Json.JsonProperty("Listeners")]
         public ForwardListener[] Listeners{ get; set; }
 
         /// <summary>
         /// A list of watermark keys is generated after a watermark is added successfully. Each watermark can have up to 2 keys. When there is only one valid key, it cannot be deleted.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public WaterPrintKey[] Keys{ get; set; }
 
         /// <summary>
@@ -57,14 +55,14 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `shortfpcheckall`: compact mode
         /// ]
         /// </summary>
-        [JsonProperty("Verify")]
+        [Newtonsoft.Json.JsonProperty("Verify")]
         public string Verify{ get; set; }
 
         /// <summary>
         /// Whether to enable proxy. Values: `1` (Enable proxy and ignore IP+port verification), `0` (Do not enable proxy and IP+port verification is required)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloudSdkProxy")]
+        [Newtonsoft.Json.JsonProperty("CloudSdkProxy")]
         public long? CloudSdkProxy{ get; set; }
 
 

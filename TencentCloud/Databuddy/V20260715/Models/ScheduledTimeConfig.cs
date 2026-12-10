@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduledTimeConfig : AbstractModel
+    public class ScheduledTimeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Scheduling time zone, IANA time zone ID</p>
         /// </summary>
-        [JsonProperty("ScheduledTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTimeZone")]
         public string ScheduledTimeZone{ get; set; }
 
         /// <summary>
         /// <p>Start of effective scheduling time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Scheduling expiration time</p><p>Parameter format: millisecond timestamp (UTC)</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAY_CYCLE: Day</li><li>HOUR_CYCLE: Hour</li><li>MINUTE_CYCLE: Minute</li><li>WEEK_CYCLE: Week</li></ul>
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// <p>Period step</p>
         /// </summary>
-        [JsonProperty("CycleNum")]
+        [Newtonsoft.Json.JsonProperty("CycleNum")]
         public long? CycleNum{ get; set; }
 
 

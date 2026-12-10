@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainErrorPageInfoResponse : AbstractModel
+    public class DescribeDomainErrorPageInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration set of a custom error response
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorPageSet")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageSet")]
         public DomainErrorPageInfo[] ErrorPageSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

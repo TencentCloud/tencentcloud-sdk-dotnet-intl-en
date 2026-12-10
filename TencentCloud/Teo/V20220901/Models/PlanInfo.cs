@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanInfo : AbstractModel
+    public class PlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CNY: settlement in RMB; </li>
         /// <li> USD: Dollar settlement.</li>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// Total traffic included in the package. This value is the sum of security acceleration traffic, content acceleration traffic, and smart acceleration traffic (unit: byte).
         /// </summary>
-        [JsonProperty("Flux")]
+        [Newtonsoft.Json.JsonProperty("Flux")]
         public ulong? Flux{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> M: settle by minute;</li>
         /// <li> s: settle by second. </li>
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
@@ -64,25 +62,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> ent_global: global content delivery network (including Chinese mainland) enterprise package; </li>
         /// <li> ent_global_with_bot: Global content delivery network (including Chinese mainland) enterprise package with bundled bot management.</li>
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// Package pricing (unit: cent).
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// Request count included in the package. This is the security acceleration request count. (Unit: count).
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public ulong? Request{ get; set; }
 
         /// <summary>
         /// Number of sites that can be bound to the package.
         /// </summary>
-        [JsonProperty("SiteNumber")]
+        [Newtonsoft.Json.JsonProperty("SiteNumber")]
         public ulong? SiteNumber{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas: global (excluding the Chinese mainland);</li>
         /// <li> global: worldwide (including Chinese mainland). </li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CycleScanConf : AbstractModel
+    public class CycleScanConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Period scanning switch. 0: off, 1: on.</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>Interval type for period scanning. Values:</p><ul><li>DAY: Every several days. For IntervalValueList, take the number of interval days (for example, ["1"] means every day)</li><li>WEEK: Specified weekdays. For IntervalValueList, take 1–7 (Monday–Sunday)</li><li>MONTH: Specified date per month. For IntervalValueList, take 1–31</li></ul>
         /// </summary>
-        [JsonProperty("IntervalType")]
+        [Newtonsoft.Json.JsonProperty("IntervalType")]
         public string IntervalType{ get; set; }
 
         /// <summary>
         /// <p>Period value list. The meaning varies with IntervalType:</p><ul><li>IntervalType=DAY: every how many days. For example, ["1"] means every day</li><li>IntervalType=WEEK: day of the week, with values from 1 to 7 (Monday to Sunday)</li><li>IntervalType=MONTH: day of the month, with values from 1 to 31</li></ul>
         /// </summary>
-        [JsonProperty("IntervalValueList")]
+        [Newtonsoft.Json.JsonProperty("IntervalValueList")]
         public string[] IntervalValueList{ get; set; }
 
         /// <summary>
         /// <p>Scan period start time. Format: HH:mm. Example: 02:00.</p>
         /// </summary>
-        [JsonProperty("ScanStart")]
+        [Newtonsoft.Json.JsonProperty("ScanStart")]
         public string ScanStart{ get; set; }
 
         /// <summary>
         /// <p>Scan period end time. Format: HH:mm. For example, 06:00.</p>
         /// </summary>
-        [JsonProperty("ScanEnd")]
+        [Newtonsoft.Json.JsonProperty("ScanEnd")]
         public string ScanEnd{ get; set; }
 
 

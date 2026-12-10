@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddUsersForUserManagerRequest : AbstractModel
+    public class AddUsersForUserManagerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster string ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// User information list.
         /// </summary>
-        [JsonProperty("UserManagerUserList")]
+        [Newtonsoft.Json.JsonProperty("UserManagerUserList")]
         public UserInfoForUserManager[] UserManagerUserList{ get; set; }
 
 

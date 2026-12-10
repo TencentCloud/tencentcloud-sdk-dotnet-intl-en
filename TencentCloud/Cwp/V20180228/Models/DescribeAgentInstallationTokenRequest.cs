@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentInstallationTokenRequest : AbstractModel
+    public class DescribeAgentInstallationTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Token expiration time
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
 

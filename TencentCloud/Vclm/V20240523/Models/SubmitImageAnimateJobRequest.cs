@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitImageAnimateJobRequest : AbstractModel
+    public class SubmitImageAnimateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,37 +28,37 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// Image size: The size should not exceed 10 MB.
         /// Image aspect ratio: The ratio of width to height should be in the range of 1:2 to 1:1.2.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// Image information after Base64 encoding. Image format: PNG, JPG, and JPEG formats are supported. Image resolution: The long side resolution should not exceed 2056. Image size: The size should not exceed 10 MB. Image aspect ratio: The ratio of width to height should be in the range of 1:2 to 1:1.2.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// Action template ID. ke3: kemusan; tuziwu: rabbit dance; huajiangwu: paddling dance.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Whether the generated video retains the audio in the template. The default value is true.
         /// </summary>
-        [JsonProperty("EnableAudio")]
+        [Newtonsoft.Json.JsonProperty("EnableAudio")]
         public bool? EnableAudio{ get; set; }
 
         /// <summary>
         /// Whether to detect 12 body parts in the input image (head, neck, right shoulder, right elbow, right wrist, left shoulder, left elbow, left wrist, right hip, left hip, left knee, and right knee). They are not detected by default.
         /// </summary>
-        [JsonProperty("EnableBodyJoins")]
+        [Newtonsoft.Json.JsonProperty("EnableBodyJoins")]
         public bool? EnableBodyJoins{ get; set; }
 
         /// <summary>
         /// Whether the final video retains the background of the original image. (This parameter does not take effect when TemplateId is set to tuziwu or huajiangwu.)
         /// </summary>
-        [JsonProperty("EnableSegment")]
+        [Newtonsoft.Json.JsonProperty("EnableSegment")]
         public bool? EnableSegment{ get; set; }
 
         /// <summary>
@@ -70,14 +68,14 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// Other values: A mark is added by default.
         /// It is recommended to use an obvious mark to indicate that the video is synthesized by AI.
         /// </summary>
-        [JsonProperty("LogoAdd")]
+        [Newtonsoft.Json.JsonProperty("LogoAdd")]
         public long? LogoAdd{ get; set; }
 
         /// <summary>
         /// Mark text settings.
         /// By default, the text "Synthesized by AI" is added to the bottom right corner of the generated video. You can also use other text images.
         /// </summary>
-        [JsonProperty("LogoParam")]
+        [Newtonsoft.Json.JsonProperty("LogoParam")]
         public LogoParam LogoParam{ get; set; }
 
 

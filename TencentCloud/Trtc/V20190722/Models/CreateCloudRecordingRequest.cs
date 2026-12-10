@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudRecordingRequest : AbstractModel
+    public class CreateCloudRecordingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The [SDKAppID](https://intl.cloud.tencent.com/document/product/647/37714) of the TRTC room whose streams are recorded.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// [RoomId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#RoomId) of TRTC, which is the RoomId corresponding to the TRTC room in the recording.
         /// Note: the room id type defaults to integer. if the room id type is a string, specify it via RoomIdType.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// The [user ID](https://www.tencentcloud.com/document/product/647/37714#userid) of the recording robot in the TRTC room, which cannot be identical to the user IDs of anchors in the room or other recording robots. To distinguish this user ID from others, we recommend you include the room ID in the user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The signature (similar to a login password) required for the recording robot to enter the room. Each user ID corresponds to a signature. For information on how to calculate the signature, see [What is UserSig?](https://intl.cloud.tencent.com/document/product/647/38104).
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// The on-cloud recording parameters.
         /// </summary>
-        [JsonProperty("RecordParams")]
+        [Newtonsoft.Json.JsonProperty("RecordParams")]
         public RecordParams RecordParams{ get; set; }
 
         /// <summary>
         /// The storage information of the recording file. Currently, you can save recording files to Tencent Cloud VOD or COS.
         /// </summary>
-        [JsonProperty("StorageParams")]
+        [Newtonsoft.Json.JsonProperty("StorageParams")]
         public StorageParams StorageParams{ get; set; }
 
         /// <summary>
@@ -66,31 +64,31 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 0: String
         /// 1: 32-bit integer (default)
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// The stream mixing parameters, which are valid if the mixed-stream recording mode is used.
         /// </summary>
-        [JsonProperty("MixTranscodeParams")]
+        [Newtonsoft.Json.JsonProperty("MixTranscodeParams")]
         public MixTranscodeParams MixTranscodeParams{ get; set; }
 
         /// <summary>
         /// The layout parameters, which are valid if the mixed-stream recording mode is used.
         /// </summary>
-        [JsonProperty("MixLayoutParams")]
+        [Newtonsoft.Json.JsonProperty("MixLayoutParams")]
         public MixLayoutParams MixLayoutParams{ get; set; }
 
         /// <summary>
         /// The amount of time (in hours) during which API requests can be made after recording starts. Calculation starts when a recording task is started (when the recording task ID is returned). Once the period elapses, the query, modification, and stop recording APIs can no longer be called, but the recording task will continue. The default value is `72` (three days), and the maximum and minimum values allowed are `720` (30 days) and `6` respectively. If you do not set this parameter, the query, modification, and stop recording APIs can be called within 72 hours after recording starts.
         /// </summary>
-        [JsonProperty("ResourceExpiredHour")]
+        [Newtonsoft.Json.JsonProperty("ResourceExpiredHour")]
         public ulong? ResourceExpiredHour{ get; set; }
 
         /// <summary>
         /// The permission ticket for a TRTC room. This parameter is required if advanced permission control is enabled in the console, in which case the TRTC backend will verify users' [PrivateMapKey](https://intl.cloud.tencent.com/document/product/647/32240?from_cn_redirect=1), which include an encrypted room ID and permission bit list. A user providing only `UserSig` and not `PrivateMapKey` will be unable to enter the room.
         /// </summary>
-        [JsonProperty("PrivateMapKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateMapKey")]
         public string PrivateMapKey{ get; set; }
 
 

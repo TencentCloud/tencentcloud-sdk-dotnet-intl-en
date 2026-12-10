@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoomListItem : AbstractModel
+    public class RoomListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Room ID.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// The first time when the room ID appeared during the queried period, which is a Unix timestamp in milliseconds.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// The last time when the room ID appeared during the queried period, which is a Unix timestamp in milliseconds.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Number of users in the room.
         /// </summary>
-        [JsonProperty("UserNumber")]
+        [Newtonsoft.Json.JsonProperty("UserNumber")]
         public long? UserNumber{ get; set; }
 
 

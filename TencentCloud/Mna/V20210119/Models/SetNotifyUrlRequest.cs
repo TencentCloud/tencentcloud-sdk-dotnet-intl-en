@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetNotifyUrlRequest : AbstractModel
+    public class SetNotifyUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm notification callback url
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// Alarm notification callback key
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// Alarm threshold of the data transfer plan
         /// </summary>
-        [JsonProperty("AlarmValue")]
+        [Newtonsoft.Json.JsonProperty("AlarmValue")]
         public long? AlarmValue{ get; set; }
 
 

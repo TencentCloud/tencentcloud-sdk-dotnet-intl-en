@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendCmqMsgRequest : AbstractModel
+    public class SendCmqMsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queue name
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// Message content
         /// </summary>
-        [JsonProperty("MsgContent")]
+        [Newtonsoft.Json.JsonProperty("MsgContent")]
         public string MsgContent{ get; set; }
 
         /// <summary>
         /// Delay time. expressed in seconds, default value is 0, cannot exceed the max message unacknowledgement time in queue configuration.
         /// </summary>
-        [JsonProperty("DelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("DelaySeconds")]
         public long? DelaySeconds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRansomDefenseStrategyStatusRequest : AbstractModel
+    public class ModifyRansomDefenseStrategyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Apply to all policies: 0 No, 1 Yes.
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public ulong? IsAll{ get; set; }
 
         /// <summary>
         /// 0 for Off, 1 for On, 9 for Delete
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Policy ID List
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public ulong?[] IdList{ get; set; }
 
 

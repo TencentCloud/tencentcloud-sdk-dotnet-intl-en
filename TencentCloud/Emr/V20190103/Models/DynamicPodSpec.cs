@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicPodSpec : AbstractModel
+    public class DynamicPodSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum number of required CPU cores.
         /// </summary>
-        [JsonProperty("RequestCpu")]
+        [Newtonsoft.Json.JsonProperty("RequestCpu")]
         public float? RequestCpu{ get; set; }
 
         /// <summary>
         /// Maximum number of required CPU cores.
         /// </summary>
-        [JsonProperty("LimitCpu")]
+        [Newtonsoft.Json.JsonProperty("LimitCpu")]
         public float? LimitCpu{ get; set; }
 
         /// <summary>
         /// Minimum required memory capacity (MB).
         /// </summary>
-        [JsonProperty("RequestMemory")]
+        [Newtonsoft.Json.JsonProperty("RequestMemory")]
         public float? RequestMemory{ get; set; }
 
         /// <summary>
         /// Maximum required memory capacity (MB).
         /// </summary>
-        [JsonProperty("LimitMemory")]
+        [Newtonsoft.Json.JsonProperty("LimitMemory")]
         public float? LimitMemory{ get; set; }
 
 

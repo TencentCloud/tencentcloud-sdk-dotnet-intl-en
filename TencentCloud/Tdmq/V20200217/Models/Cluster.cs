@@ -17,205 +17,203 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cluster : AbstractModel
+    public class Cluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Number of access points
         /// </summary>
-        [JsonProperty("EndPointNum")]
+        [Newtonsoft.Json.JsonProperty("EndPointNum")]
         public long? EndPointNum{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Whether the cluster is healthy. 1: healthy; 0: exceptional
         /// </summary>
-        [JsonProperty("Healthy")]
+        [Newtonsoft.Json.JsonProperty("Healthy")]
         public long? Healthy{ get; set; }
 
         /// <summary>
         /// Cluster health information
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HealthyInfo")]
+        [Newtonsoft.Json.JsonProperty("HealthyInfo")]
         public string HealthyInfo{ get; set; }
 
         /// <summary>
         /// Cluster status. 0: creating; 1: normal; 2: terminating; 3: deleted; 4. isolated; 5. creation failed; 6: deletion failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Maximum number of namespaces
         /// </summary>
-        [JsonProperty("MaxNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaceNum")]
         public long? MaxNamespaceNum{ get; set; }
 
         /// <summary>
         /// Maximum number of topics
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public long? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// Maximum QPS
         /// </summary>
-        [JsonProperty("MaxQps")]
+        [Newtonsoft.Json.JsonProperty("MaxQps")]
         public long? MaxQps{ get; set; }
 
         /// <summary>
         /// Maximum message retention period in seconds
         /// </summary>
-        [JsonProperty("MessageRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("MessageRetentionTime")]
         public long? MessageRetentionTime{ get; set; }
 
         /// <summary>
         /// Maximum storage capacity
         /// </summary>
-        [JsonProperty("MaxStorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageCapacity")]
         public long? MaxStorageCapacity{ get; set; }
 
         /// <summary>
         /// Cluster version
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Public network access point
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicEndPoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndPoint")]
         public string PublicEndPoint{ get; set; }
 
         /// <summary>
         /// Old public network access point
         /// </summary>
-        [JsonProperty("OldPublicEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldPublicEndPoint")]
         public string OldPublicEndPoint{ get; set; }
 
         /// <summary>
         /// VPC access point
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcEndPoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndPoint")]
         public string VpcEndPoint{ get; set; }
 
         /// <summary>
         /// Old VPC access point
         /// </summary>
-        [JsonProperty("OldVpcEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldVpcEndPoint")]
         public string OldVpcEndPoint{ get; set; }
 
         /// <summary>
         /// Number of namespaces
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("NamespaceNum")]
         public long? NamespaceNum{ get; set; }
 
         /// <summary>
         /// Limit of used storage in MB
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsedStorageBudget")]
+        [Newtonsoft.Json.JsonProperty("UsedStorageBudget")]
         public long? UsedStorageBudget{ get; set; }
 
         /// <summary>
         /// Maximum message production rate in messages
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxPublishRateInMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxPublishRateInMessages")]
         public long? MaxPublishRateInMessages{ get; set; }
 
         /// <summary>
         /// Maximum message push rate in messages
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxDispatchRateInMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxDispatchRateInMessages")]
         public long? MaxDispatchRateInMessages{ get; set; }
 
         /// <summary>
         /// Maximum message production rate in bytes
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxPublishRateInBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxPublishRateInBytes")]
         public long? MaxPublishRateInBytes{ get; set; }
 
         /// <summary>
         /// Maximum message push rate in bytes
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxDispatchRateInBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxDispatchRateInBytes")]
         public long? MaxDispatchRateInBytes{ get; set; }
 
         /// <summary>
         /// Number of created topics
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// Maximum message delay in seconds
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxMessageDelayInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageDelayInSeconds")]
         public long? MaxMessageDelayInSeconds{ get; set; }
 
         /// <summary>
         /// Whether to enable public network access. If this parameter is left empty, the feature will be enabled by default
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicAccessEnabled")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEnabled")]
         public bool? PublicAccessEnabled{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Old support network Pulsar access point
         /// </summary>
-        [JsonProperty("OldInternalPulsarEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldInternalPulsarEndPoint")]
         public string OldInternalPulsarEndPoint{ get; set; }
 
         /// <summary>
         /// Old support network HTTP access point
         /// </summary>
-        [JsonProperty("OldInternalHttpEndPoint")]
+        [Newtonsoft.Json.JsonProperty("OldInternalHttpEndPoint")]
         public string OldInternalHttpEndPoint{ get; set; }
 
         /// <summary>
@@ -224,27 +222,27 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// `1`: Yearly/Monthly subscription
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Project name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Specifies whether the pro edition instance can be upgraded.
         /// </summary>
-        [JsonProperty("UpgradeProInstance")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProInstance")]
         public bool? UpgradeProInstance{ get; set; }
 
 

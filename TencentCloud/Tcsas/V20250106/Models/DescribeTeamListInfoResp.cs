@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTeamListInfoResp : AbstractModel
+    public class DescribeTeamListInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Team ID.</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// <p>Team name.</p>
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// <p>Admin user ID.</p>
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// <p>Admin account.</p>
         /// </summary>
-        [JsonProperty("AdminUserAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminUserAccount")]
         public string AdminUserAccount{ get; set; }
 
         /// <summary>
         /// <p>Admin username.</p>
         /// </summary>
-        [JsonProperty("AdminUserName")]
+        [Newtonsoft.Json.JsonProperty("AdminUserName")]
         public string AdminUserName{ get; set; }
 
         /// <summary>
         /// <p>Number of team members.</p>
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// <p>Team registration link.</p>
         /// </summary>
-        [JsonProperty("RegisterLink")]
+        [Newtonsoft.Json.JsonProperty("RegisterLink")]
         public string RegisterLink{ get; set; }
 
         /// <summary>
         /// <p>Team role types.</p>
         /// </summary>
-        [JsonProperty("TeamRoleTypeList")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleTypeList")]
         public long?[] TeamRoleTypeList{ get; set; }
 
         /// <summary>
         /// <p>Associated team ID.</p>
         /// </summary>
-        [JsonProperty("RelatedTeamId")]
+        [Newtonsoft.Json.JsonProperty("RelatedTeamId")]
         public long? RelatedTeamId{ get; set; }
 
         /// <summary>
         /// <p>Team expiration time. 0 indicates no expiration.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Team status. Valid values: 1: Active; 2: Disabled; 3: Expired.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Information of multiple team admin users.</p>
         /// </summary>
-        [JsonProperty("AdminUsers")]
+        [Newtonsoft.Json.JsonProperty("AdminUsers")]
         public TeamAdminUserInfo[] AdminUsers{ get; set; }
 
 

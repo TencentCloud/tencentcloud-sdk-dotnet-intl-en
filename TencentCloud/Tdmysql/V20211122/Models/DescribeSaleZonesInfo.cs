@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSaleZonesInfo : AbstractModel
+    public class DescribeSaleZonesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>English string of Zone</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Zone Chinese character string</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>Whether to sell, 1: sell; 0: do not sell</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>Whether the default primary AZ is used. 0 means no, 1 means yes.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsDefaultMaster")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMaster")]
         public long? IsDefaultMaster{ get; set; }
 
         /// <summary>
         /// <p>Selectable disk types in availability zones</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableDiskTypes")]
+        [Newtonsoft.Json.JsonProperty("AvailableDiskTypes")]
         public string[] AvailableDiskTypes{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an exclusive availability zone</p>
         /// </summary>
-        [JsonProperty("SupportTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportTypes")]
         public string[] SupportTypes{ get; set; }
 
         /// <summary>
         /// <p>Whether serverless is supported</p>
         /// </summary>
-        [JsonProperty("IsSupportServerless")]
+        [Newtonsoft.Json.JsonProperty("IsSupportServerless")]
         public bool? IsSupportServerless{ get; set; }
 
 

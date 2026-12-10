@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNetworkInfo : AbstractModel
+    public class InstanceNetworkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private and public IP information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddressInfoSet")]
+        [Newtonsoft.Json.JsonProperty("AddressInfoSet")]
         public AddressInfo[] AddressInfoSet{ get; set; }
 
         /// <summary>
         /// ENI ID.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// ENI name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkInterfaceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceName")]
         public string NetworkInterfaceName{ get; set; }
 
         /// <summary>
         /// Primary ENI attribute. Valid values: true: primary ENI; false: secondary ENI.
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
 

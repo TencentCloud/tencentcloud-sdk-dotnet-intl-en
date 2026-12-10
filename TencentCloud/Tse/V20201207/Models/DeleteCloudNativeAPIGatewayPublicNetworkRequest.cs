@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayPublicNetworkRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayPublicNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud native API gateway instance ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// group id, required for kong event type
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Tse.V20201207.Models
         /// -IPV4 (default value)
         /// - IPV6
         /// </summary>
-        [JsonProperty("InternetAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("InternetAddressVersion")]
         public string InternetAddressVersion{ get; set; }
 
         /// <summary>
         /// Public IP address. Required when public IP addresses exist across multiple public networks.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiSnapshotMode : AbstractModel
+    public class MultiSnapshotMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable multiple image mode</p><p>When set to false, single image mode is used, and the Interval and Total parameters are ignored</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>Frame interception interval</p><p>Value range: [10, 600]</p><p>Unit: second</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// <p>Number of captured frames</p><p>Value range: [1, 10]</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

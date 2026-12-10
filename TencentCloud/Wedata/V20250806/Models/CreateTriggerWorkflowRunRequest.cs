@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTriggerWorkflowRunRequest : AbstractModel
+    public class CreateTriggerWorkflowRunRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Custom running parameters. if empty or null, use the latest configuration of the workflow.
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public SchedulingParameter[] AdvancedParams{ get; set; }
 
         /// <summary>
         /// This time, run the specified task ID set. if it is null or empty, run all.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Specified scheduling resource group id. uses the original resource group by default if left empty.
         /// </summary>
-        [JsonProperty("SchedulingResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("SchedulingResourceGroupId")]
         public string SchedulingResourceGroupId{ get; set; }
 
         /// <summary>
         /// Specified integration resource group id. uses the original resource group if left empty.
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupId")]
         public string IntegrationResourceGroupId{ get; set; }
 
 

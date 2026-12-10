@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimingDataRecord : AbstractModel
+    public class TimingDataRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query the dimension value.
         /// </summary>
-        [JsonProperty("TypeKey")]
+        [Newtonsoft.Json.JsonProperty("TypeKey")]
         public string TypeKey{ get; set; }
 
         /// <summary>
         /// Detailed time series data of the <code>Integer</code> type. If the value type of the query metric is <code>Integer</code>, the corresponding time series data will be returned in this field.<br> **Note**: If the value type of the query metric is unclear, data will be returned in this field by default.
         /// </summary>
-        [JsonProperty("TypeValue")]
+        [Newtonsoft.Json.JsonProperty("TypeValue")]
         public TimingTypeValue[] TypeValue{ get; set; }
 
         /// <summary>
         /// Detailed time series data of <code>Float</code> type. For metrics whose query metric value type is <code>Float</code>, the corresponding time series data is returned in this field.
         /// </summary>
-        [JsonProperty("FloatTypeValue")]
+        [Newtonsoft.Json.JsonProperty("FloatTypeValue")]
         public FloatTimingTypeValue[] FloatTypeValue{ get; set; }
 
 

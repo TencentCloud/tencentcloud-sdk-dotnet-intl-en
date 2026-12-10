@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginRecord : AbstractModel
+    public class OriginRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server record value, excluding port information. It can be an IPv4 address, IPv6 address, or domain name format.
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public string Record{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>COS: COS origin.</li>
         /// <li>AWS_S3: AWS S3 COS origin server.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Origin record ID.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// 【Origin server weight】: A parameter used to control traffic assignment priority. Value range: 0-100 (integer): <li>Empty value: No weight is set, and the system schedules traffic based on the default policy;</li><li>0: The weight is explicitly set to 0, and traffic will not be assigned to this origin server. Note: Make sure at least one origin server has a weight above 0;</li><li>Normal value: The larger the value, the more traffic is assigned;</li>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true: Enable private authentication;</li>
         /// <li>false: Do not use private authentication.</li>Not specified. Default value: false.
         /// </summary>
-        [JsonProperty("Private")]
+        [Newtonsoft.Json.JsonProperty("Private")]
         public bool? Private{ get; set; }
 
         /// <summary>
         /// Private authentication parameter. Valid when the origin server type is Private=true.
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public PrivateParameter[] PrivateParameters{ get; set; }
 
 

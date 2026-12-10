@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangePaymentBoundMerchantRequest : AbstractModel
+    public class ChangePaymentBoundMerchantRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// <p>Merchant ID.</p>
         /// </summary>
-        [JsonProperty("MerchantID")]
+        [Newtonsoft.Json.JsonProperty("MerchantID")]
         public string MerchantID{ get; set; }
 
         /// <summary>
         /// <p>Merchant name.</p>
         /// </summary>
-        [JsonProperty("MerchantName")]
+        [Newtonsoft.Json.JsonProperty("MerchantName")]
         public string MerchantName{ get; set; }
 
 

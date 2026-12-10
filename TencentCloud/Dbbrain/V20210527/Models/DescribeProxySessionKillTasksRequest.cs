@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxySessionKillTasksRequest : AbstractModel
+    public class DescribeProxySessionKillTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The async session killing task ID, which is obtained after the API `CreateProxySessionKillTask` is successfully called.
         /// </summary>
-        [JsonProperty("AsyncRequestIds")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestIds")]
         public long?[] AsyncRequestIds{ get; set; }
 
         /// <summary>
         /// Service type. Valid value: `redis` (TencentDB for Redis).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneStatistics : AbstractModel
+    public class ZoneStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User quota.
         /// </summary>
-        [JsonProperty("UserQuota")]
+        [Newtonsoft.Json.JsonProperty("UserQuota")]
         public long? UserQuota{ get; set; }
 
         /// <summary>
         /// User group quota.
         /// </summary>
-        [JsonProperty("GroupQuota")]
+        [Newtonsoft.Json.JsonProperty("GroupQuota")]
         public long? GroupQuota{ get; set; }
 
         /// <summary>
         /// Permission configuration quota.
         /// </summary>
-        [JsonProperty("RoleConfigurationQuota")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationQuota")]
         public long? RoleConfigurationQuota{ get; set; }
 
         /// <summary>
         /// System policy quota bound to the permission configuration.
         /// </summary>
-        [JsonProperty("SystemPolicyPerRoleConfigurationQuota")]
+        [Newtonsoft.Json.JsonProperty("SystemPolicyPerRoleConfigurationQuota")]
         public long? SystemPolicyPerRoleConfigurationQuota{ get; set; }
 
         /// <summary>
         /// Number of users.
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public long? UserCount{ get; set; }
 
         /// <summary>
         /// Number of user groups.
         /// </summary>
-        [JsonProperty("GroupCount")]
+        [Newtonsoft.Json.JsonProperty("GroupCount")]
         public long? GroupCount{ get; set; }
 
         /// <summary>
         /// Number of permission configurations.
         /// </summary>
-        [JsonProperty("RoleConfigurationCount")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationCount")]
         public long? RoleConfigurationCount{ get; set; }
 
         /// <summary>
         /// Number of synchronized users.
         /// </summary>
-        [JsonProperty("UserProvisioningCount")]
+        [Newtonsoft.Json.JsonProperty("UserProvisioningCount")]
         public long? UserProvisioningCount{ get; set; }
 
         /// <summary>
         /// Number of synchronized roles.
         /// </summary>
-        [JsonProperty("RoleConfigurationSyncCount")]
+        [Newtonsoft.Json.JsonProperty("RoleConfigurationSyncCount")]
         public long? RoleConfigurationSyncCount{ get; set; }
 
 

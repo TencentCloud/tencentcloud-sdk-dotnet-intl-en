@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogResult : AbstractModel
+    public class LogResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Database ID</p>
         /// </summary>
-        [JsonProperty("DBId")]
+        [Newtonsoft.Json.JsonProperty("DBId")]
         public long? DBId{ get; set; }
 
         /// <summary>
         /// <p>Command delay (ms)</p>
         /// </summary>
-        [JsonProperty("CommandLatency")]
+        [Newtonsoft.Json.JsonProperty("CommandLatency")]
         public long? CommandLatency{ get; set; }
 
         /// <summary>
         /// <p>Creation time (Format: 2006-01-02 15:04:05.000)</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>client address</p>
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// <p>Username.</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Command type</p>
         /// </summary>
-        [JsonProperty("CommandType")]
+        [Newtonsoft.Json.JsonProperty("CommandType")]
         public string CommandType{ get; set; }
 
         /// <summary>
         /// <p>Cache code, backend redis node</p>
         /// </summary>
-        [JsonProperty("CacheCode")]
+        [Newtonsoft.Json.JsonProperty("CacheCode")]
         public string CacheCode{ get; set; }
 
         /// <summary>
         /// <p>Command details</p>
         /// </summary>
-        [JsonProperty("CommandDetail")]
+        [Newtonsoft.Json.JsonProperty("CommandDetail")]
         public string CommandDetail{ get; set; }
 
         /// <summary>
         /// <p>Error information</p>
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// <p>Node ID of the proxy</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
 

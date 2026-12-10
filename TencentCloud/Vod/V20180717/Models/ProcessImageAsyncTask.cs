@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessImageAsyncTask : AbstractModel
+    public class ProcessImageAsyncTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image transcoding output configuration.</p>
         /// </summary>
-        [JsonProperty("EncodeConfig")]
+        [Newtonsoft.Json.JsonProperty("EncodeConfig")]
         public ImageEncodeConfig EncodeConfig{ get; set; }
 
         /// <summary>
         /// <p>Image enhancement configuration.</p>
         /// </summary>
-        [JsonProperty("EnhanceConfig")]
+        [Newtonsoft.Json.JsonProperty("EnhanceConfig")]
         public ImageEnhanceConfig EnhanceConfig{ get; set; }
 
         /// <summary>
         /// <p>Image beauty effect configuration.</p>
         /// </summary>
-        [JsonProperty("BeautyConfig")]
+        [Newtonsoft.Json.JsonProperty("BeautyConfig")]
         public ImageBeautyConfig BeautyConfig{ get; set; }
 
         /// <summary>
         /// <p>Ai cutout configuration</p>
         /// </summary>
-        [JsonProperty("AiCutOutConfig")]
+        [Newtonsoft.Json.JsonProperty("AiCutOutConfig")]
         public AiCutOutConfig AiCutOutConfig{ get; set; }
 
 

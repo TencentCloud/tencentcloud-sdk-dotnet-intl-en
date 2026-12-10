@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricCollectConfig : AbstractModel
+    public class MetricCollectConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Collection configuration ID.
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// Log topic ID.
         /// </summary>
-        [JsonProperty("TopicIds")]
+        [Newtonsoft.Json.JsonProperty("TopicIds")]
         public string[] TopicIds{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -0: Self-build k8s
         /// - 1:TKE
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// Machine group ID.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -0: Basic monitoring
         /// -Custom monitoring
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
@@ -64,42 +62,42 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -0: Ordinary setting method. The Type field is only for: `1`
         /// -YAML import method, Type can be `0` or `1`.
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public ulong? Flag{ get; set; }
 
         /// <summary>
         /// Name: Length not exceeding 253 characters, check format `[a-z0-9]([-a-z0-9]*[a-z0-9])?(\.[a-z0-9]([-a-z0-9]*[a-z0-9])?)*`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Collection object. This parameter is valid only when Flag is 0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public MetricSpec Spec{ get; set; }
 
         /// <summary>
         /// Label processing. This parameter is valid only when Flag is 0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricRelabels")]
+        [Newtonsoft.Json.JsonProperty("MetricRelabels")]
         public Relabeling[] MetricRelabels{ get; set; }
 
         /// <summary>
         /// Custom metadata. This parameter is valid only when Flag is 0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricLabel")]
+        [Newtonsoft.Json.JsonProperty("MetricLabel")]
         public MetricConfigLabel MetricLabel{ get; set; }
 
         /// <summary>
         /// Communication protocol. Valid values: HTTP and HTTPS. This parameter is valid only when Flag is 0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Check format: `^(((\d+)y)?((\d+)w)?((\d+)d)?((\d+)h)?((\d+)m)?((\d+)s)?((\d+)ms)?|0)$`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScrapeInterval")]
+        [Newtonsoft.Json.JsonProperty("ScrapeInterval")]
         public string ScrapeInterval{ get; set; }
 
         /// <summary>
@@ -116,7 +114,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScrapeTimeout")]
+        [Newtonsoft.Json.JsonProperty("ScrapeTimeout")]
         public string ScrapeTimeout{ get; set; }
 
         /// <summary>
@@ -126,32 +124,32 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -`true`: Ignore server-side tag conflicts
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HonorLabels")]
+        [Newtonsoft.Json.JsonProperty("HonorLabels")]
         public bool? HonorLabels{ get; set; }
 
         /// <summary>
         /// Collection configuration, which is a string in YAML format. It is required when Flag is 1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("YamlSpec")]
+        [Newtonsoft.Json.JsonProperty("YamlSpec")]
         public MetricYamlSpec YamlSpec{ get; set; }
 
         /// <summary>
         /// Operation status. Valid values: 0: applied; 1: paused.
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public ulong? Operate{ get; set; }
 
         /// <summary>
         /// Creation time (a second-level timestamp).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Update timestamp (second-level).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusDetailResponse : AbstractModel
+    public class DescribeVirusDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Trojan File Size
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// Trojan file path
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// Latest creation time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Virus name
         /// </summary>
-        [JsonProperty("VirusName")]
+        [Newtonsoft.Json.JsonProperty("VirusName")]
         public string VirusName{ get; set; }
 
         /// <summary>
         /// Risk Level: RISK_CRITICAL, RISK_HIGH, RISK_MEDIUM, RISK_LOW, and RISK_NOTICE
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Container name
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// Container id
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// Host name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Host ID
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Process md5
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// Process id
         /// </summary>
-        [JsonProperty("ProcessId")]
+        [Newtonsoft.Json.JsonProperty("ProcessId")]
         public ulong? ProcessId{ get; set; }
 
         /// <summary>
         /// Process parameter
         /// </summary>
-        [JsonProperty("ProcessArgv")]
+        [Newtonsoft.Json.JsonProperty("ProcessArgv")]
         public string ProcessArgv{ get; set; }
 
         /// <summary>
         /// Process chain
         /// </summary>
-        [JsonProperty("ProcessChan")]
+        [Newtonsoft.Json.JsonProperty("ProcessChan")]
         public string ProcessChan{ get; set; }
 
         /// <summary>
         /// Process Group
         /// </summary>
-        [JsonProperty("ProcessAccountGroup")]
+        [Newtonsoft.Json.JsonProperty("ProcessAccountGroup")]
         public string ProcessAccountGroup{ get; set; }
 
         /// <summary>
         /// process initiator
         /// </summary>
-        [JsonProperty("ProcessStartAccount")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartAccount")]
         public string ProcessStartAccount{ get; set; }
 
         /// <summary>
         /// Process file permission
         /// </summary>
-        [JsonProperty("ProcessFileAuthority")]
+        [Newtonsoft.Json.JsonProperty("ProcessFileAuthority")]
         public string ProcessFileAuthority{ get; set; }
 
         /// <summary>
         /// Source. 0: One-Click Scan; 1: Scheduled Scan; 2: Real-Time Monitoring
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// Event description
         /// </summary>
-        [JsonProperty("HarmDescribe")]
+        [Newtonsoft.Json.JsonProperty("HarmDescribe")]
         public string HarmDescribe{ get; set; }
 
         /// <summary>
         /// Recommended solution
         /// </summary>
-        [JsonProperty("SuggestScheme")]
+        [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// Risk File Name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File MD5
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// Event type
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
@@ -215,7 +213,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// DEAL_RECOVERING: Recovering
         /// DEAL_RECOVER_FAILED: Recovery failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -227,91 +225,91 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// CONTAINER_NOT_FOUND_DEAL_ISOLATE: Container not found in isolation
         /// CONTAINER_NOT_FOUND_DEAL_RECOVER: Container not found when recovering
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public string SubStatus{ get; set; }
 
         /// <summary>
         /// Private IP address
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// Parent Process Startup User
         /// </summary>
-        [JsonProperty("PProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("PProcessStartUser")]
         public string PProcessStartUser{ get; set; }
 
         /// <summary>
         /// Parent process user group
         /// </summary>
-        [JsonProperty("PProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("PProcessUserGroup")]
         public string PProcessUserGroup{ get; set; }
 
         /// <summary>
         /// Parent process path
         /// </summary>
-        [JsonProperty("PProcessPath")]
+        [Newtonsoft.Json.JsonProperty("PProcessPath")]
         public string PProcessPath{ get; set; }
 
         /// <summary>
         /// Parent Process Command Line Parameters
         /// </summary>
-        [JsonProperty("PProcessParam")]
+        [Newtonsoft.Json.JsonProperty("PProcessParam")]
         public string PProcessParam{ get; set; }
 
         /// <summary>
         /// Ancestor Process Startup User
         /// </summary>
-        [JsonProperty("AncestorProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessStartUser")]
         public string AncestorProcessStartUser{ get; set; }
 
         /// <summary>
         /// Ancestor Process User Group
         /// </summary>
-        [JsonProperty("AncestorProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessUserGroup")]
         public string AncestorProcessUserGroup{ get; set; }
 
         /// <summary>
         /// Ancestor process path
         /// </summary>
-        [JsonProperty("AncestorProcessPath")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessPath")]
         public string AncestorProcessPath{ get; set; }
 
         /// <summary>
         /// Ancestor Process Command Line Parameters
         /// </summary>
-        [JsonProperty("AncestorProcessParam")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessParam")]
         public string AncestorProcessParam{ get; set; }
 
         /// <summary>
         /// Last Time for Event Handling
         /// </summary>
-        [JsonProperty("OperationTime")]
+        [Newtonsoft.Json.JsonProperty("OperationTime")]
         public string OperationTime{ get; set; }
 
         /// <summary>
         /// Container isolation status
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
         /// Container Isolation Sub-status
         /// </summary>
-        [JsonProperty("ContainerNetSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetSubStatus")]
         public string ContainerNetSubStatus{ get; set; }
 
         /// <summary>
         /// Container Isolation Operation Source
         /// </summary>
-        [JsonProperty("ContainerIsolateOperationSrc")]
+        [Newtonsoft.Json.JsonProperty("ContainerIsolateOperationSrc")]
         public string ContainerIsolateOperationSrc{ get; set; }
 
         /// <summary>
@@ -322,103 +320,103 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 4: Abnormal behavior
         /// 5: TI
         /// </summary>
-        [JsonProperty("CheckPlatform")]
+        [Newtonsoft.Json.JsonProperty("CheckPlatform")]
         public string[] CheckPlatform{ get; set; }
 
         /// <summary>
         /// File Access Time
         /// </summary>
-        [JsonProperty("FileAccessTime")]
+        [Newtonsoft.Json.JsonProperty("FileAccessTime")]
         public string FileAccessTime{ get; set; }
 
         /// <summary>
         /// File Modification Time
         /// </summary>
-        [JsonProperty("FileModifyTime")]
+        [Newtonsoft.Json.JsonProperty("FileModifyTime")]
         public string FileModifyTime{ get; set; }
 
         /// <summary>
         /// Node subnet ID
         /// </summary>
-        [JsonProperty("NodeSubNetID")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetID")]
         public string NodeSubNetID{ get; set; }
 
         /// <summary>
         /// Node subnet name
         /// </summary>
-        [JsonProperty("NodeSubNetName")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetName")]
         public string NodeSubNetName{ get; set; }
 
         /// <summary>
         /// Subnet IP range
         /// </summary>
-        [JsonProperty("NodeSubNetCIDR")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetCIDR")]
         public string NodeSubNetCIDR{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Pod IP
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// Pod status
         /// </summary>
-        [JsonProperty("PodStatus")]
+        [Newtonsoft.Json.JsonProperty("PodStatus")]
         public string PodStatus{ get; set; }
 
         /// <summary>
         /// UID of the node
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// Node type. Values: `NORMAL` (general node), `SUPER` (super node).
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Workload type
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
         /// <summary>
         /// Container status.
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

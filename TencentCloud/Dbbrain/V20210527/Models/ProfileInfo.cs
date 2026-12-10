@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProfileInfo : AbstractModel
+    public class ProfileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Email language, such as `en`.
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// Email template content.
         /// </summary>
-        [JsonProperty("MailConfiguration")]
+        [Newtonsoft.Json.JsonProperty("MailConfiguration")]
         public MailConfiguration MailConfiguration{ get; set; }
 
 

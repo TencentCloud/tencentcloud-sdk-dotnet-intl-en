@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetOutput : AbstractModel
+    public class TargetOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network-interface ID.
         /// </summary>
-        [JsonProperty("EniId")]
+        [Newtonsoft.Json.JsonProperty("EniId")]
         public string EniId{ get; set; }
 
         /// <summary>
         /// Port used by the real server. Value range: **1-65535**.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Backend service instance ID. For a CVM instance, the format is "ins-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public string TargetId{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - When the server group is of the **Instance** type, this parameter is the primary or secondary private IP of **Eni**.
         /// </summary>
-        [JsonProperty("TargetIp")]
+        [Newtonsoft.Json.JsonProperty("TargetIp")]
         public string TargetIp{ get; set; }
 
         /// <summary>
         /// Backend service name. Currently, only CVM backend services return a valid name.
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
@@ -63,19 +61,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Configuring**: configuration in progress.
         /// - **Removing**: removing.
         /// </summary>
-        [JsonProperty("TargetStatus")]
+        [Newtonsoft.Json.JsonProperty("TargetStatus")]
         public string TargetStatus{ get; set; }
 
         /// <summary>
         /// Backend service type.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// Weight of the backend service. Value range: **0-100**. Default value: **100**. If the weight is set to **0**, no request will be forwarded to this backend service.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

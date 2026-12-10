@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InspectionTaskSettings : AbstractModel
+    public class InspectionTaskSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier for the inspection task.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Inspection task group name.
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// Inspection task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Inspection task parameter settings.
         /// </summary>
-        [JsonProperty("TaskSettings")]
+        [Newtonsoft.Json.JsonProperty("TaskSettings")]
         public TaskSettings[] TaskSettings{ get; set; }
 
         /// <summary>
         /// Whether it is selected. Valid values: "true" and "false".
         /// </summary>
-        [JsonProperty("Selected")]
+        [Newtonsoft.Json.JsonProperty("Selected")]
         public string Selected{ get; set; }
 
         /// <summary>
         /// Whether monitoring is enabled.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public string Enable{ get; set; }
 
         /// <summary>
         /// Event JSON template.
         /// </summary>
-        [JsonProperty("SettingsJson")]
+        [Newtonsoft.Json.JsonProperty("SettingsJson")]
         public string SettingsJson{ get; set; }
 
 

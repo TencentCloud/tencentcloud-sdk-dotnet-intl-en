@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressRule : AbstractModel
+    public class IngressRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ingress rule value
         /// </summary>
-        [JsonProperty("Http")]
+        [Newtonsoft.Json.JsonProperty("Http")]
         public IngressRuleValue Http{ get; set; }
 
         /// <summary>
         /// Host address
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Protocol. Options include HTTP and HTTPS. The default option is HTTP.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
 

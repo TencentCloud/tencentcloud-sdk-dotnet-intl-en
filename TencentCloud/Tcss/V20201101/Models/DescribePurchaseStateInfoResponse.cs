@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurchaseStateInfoResponse : AbstractModel
+    public class DescribePurchaseStateInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>0: available for trial application and purchase; 1: purchase only (including failed trial review and expired trial); 2: trial active; 3: Pro Edition active; 4: Pro Edition expired</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>Total resource cores = total protected cores + unprotected cores</p>
         /// </summary>
-        [JsonProperty("AllCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("AllCoresCnt")]
         public ulong? AllCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Total protected cores = purchased cores + trial granted cores + elastic billing cores</p>
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Unprotected cores (number of resource cores with protection not enabled)</p>
         /// </summary>
-        [JsonProperty("UndefendCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("UndefendCoresCnt")]
         public ulong? UndefendCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of purchased cores</p>
         /// </summary>
-        [JsonProperty("AuthorizedCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedCoresCnt")]
         public ulong? AuthorizedCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Trial giveaway of Pro Edition cores</p>
         /// </summary>
-        [JsonProperty("GivenAuthorizedCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("GivenAuthorizedCoresCnt")]
         public long? GivenAuthorizedCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Current number of elastic billing cores</p>
         /// </summary>
-        [JsonProperty("CurrentFlexibleCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CurrentFlexibleCoresCnt")]
         public ulong? CurrentFlexibleCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of images.</p>
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of licensed images</p>
         /// </summary>
-        [JsonProperty("AuthorizedImageCnt")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedImageCnt")]
         public ulong? AuthorizedImageCnt{ get; set; }
 
         /// <summary>
         /// <p>Expiration time.</p>
         /// </summary>
-        [JsonProperty("ExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("ExpirationTime")]
         public string ExpirationTime{ get; set; }
 
         /// <summary>
         /// <p>Number of purchased image licenses</p>
         /// </summary>
-        [JsonProperty("PurchasedAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("PurchasedAuthorizedCnt")]
         public ulong? PurchasedAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// <p>0 indicates the default state (not set by the user, i.e., the initial state), 1 indicates auto-renewal, and 2 indicates explicitly no auto-renewal (set by the user).</p>
         /// </summary>
-        [JsonProperty("AutomaticRenewal")]
+        [Newtonsoft.Json.JsonProperty("AutomaticRenewal")]
         public long? AutomaticRenewal{ get; set; }
 
         /// <summary>
         /// <p>Complimentary image licenses during the trial period may expire.</p>
         /// </summary>
-        [JsonProperty("GivenAuthorizedCnt")]
+        [Newtonsoft.Json.JsonProperty("GivenAuthorizedCnt")]
         public ulong? GivenAuthorizedCnt{ get; set; }
 
         /// <summary>
         /// <p>Start time</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>Sub-status (specific meaning depending on the State field)<br>When State is 4, valid values: ISOLATE (isolated) DESTROED (terminated)</p>
         /// </summary>
-        [JsonProperty("SubState")]
+        [Newtonsoft.Json.JsonProperty("SubState")]
         public string SubState{ get; set; }
 
         /// <summary>
         /// <p>Billing key</p>
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// <p>Protection policy</p>
         /// </summary>
-        [JsonProperty("DefendPolicy")]
+        [Newtonsoft.Json.JsonProperty("DefendPolicy")]
         public string DefendPolicy{ get; set; }
 
         /// <summary>
         /// <p>Upper limit of elastic billing cores</p>
         /// </summary>
-        [JsonProperty("FlexibleCoresLimit")]
+        [Newtonsoft.Json.JsonProperty("FlexibleCoresLimit")]
         public ulong? FlexibleCoresLimit{ get; set; }
 
         /// <summary>
         /// <p>Number of cores in the protected cluster</p>
         /// </summary>
-        [JsonProperty("DefendClusterCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("DefendClusterCoresCnt")]
         public ulong? DefendClusterCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Protected host cores</p>
         /// </summary>
-        [JsonProperty("DefendHostCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCoresCnt")]
         public ulong? DefendHostCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of cores of the Pro Edition for trial use</p>
         /// </summary>
-        [JsonProperty("TrialCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("TrialCoresCnt")]
         public ulong? TrialCoresCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of machines with zero protection containers.</p>
         /// </summary>
-        [JsonProperty("NoContainerCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("NoContainerCoresCnt")]
         public ulong? NoContainerCoresCnt{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

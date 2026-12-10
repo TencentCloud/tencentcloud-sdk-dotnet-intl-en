@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusCommon : AbstractModel
+    public class FlowRealtimeStatusCommon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current connection status. Connected | Waiting | Idle.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Connection mode. Listener|Caller.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Connection duration, unit: ms.
         /// </summary>
-        [JsonProperty("ConnectedTime")]
+        [Newtonsoft.Json.JsonProperty("ConnectedTime")]
         public long? ConnectedTime{ get; set; }
 
         /// <summary>
         /// Real-time bitrate, unit in bps.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// Number of retries.
         /// </summary>
-        [JsonProperty("Reconnections")]
+        [Newtonsoft.Json.JsonProperty("Reconnections")]
         public long? Reconnections{ get; set; }
 
 

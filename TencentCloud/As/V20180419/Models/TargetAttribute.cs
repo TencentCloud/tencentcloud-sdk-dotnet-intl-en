@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetAttribute : AbstractModel
+    public class TargetAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Port. value range: [1,65535]. as an input parameter, this parameter is required.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Weight. value range: [0,100]. this parameter is required as an input parameter.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportConversionStatus : AbstractModel
+    public class ReportConversionStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error code. `ok` is returned if the conversion rate is successfully reported.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// Error code description.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

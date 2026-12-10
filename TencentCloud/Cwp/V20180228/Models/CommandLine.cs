@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandLine : AbstractModel
+    public class CommandLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Path, which needs to be encrypted using Base64.
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// Command line, which needs to be encrypted using Base64.
         /// </summary>
-        [JsonProperty("Cmdline")]
+        [Newtonsoft.Json.JsonProperty("Cmdline")]
         public string Cmdline{ get; set; }
 
 

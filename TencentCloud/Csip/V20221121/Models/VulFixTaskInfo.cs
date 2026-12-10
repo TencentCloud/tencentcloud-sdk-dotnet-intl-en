@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixTaskInfo : AbstractModel
+    public class VulFixTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Repair task primary key ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
@@ -46,37 +44,37 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: All fix failures
         /// 5: Stop repair
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// Total number of repaired assets
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// Number of successful fixes
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Number of failed fixes
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
         /// Number of hosts in remediation
         /// </summary>
-        [JsonProperty("FixingCount")]
+        [Newtonsoft.Json.JsonProperty("FixingCount")]
         public long? FixingCount{ get; set; }
 
         /// <summary>
         /// Number in queue (waiting for distribution or snapshot creation)
         /// </summary>
-        [JsonProperty("QueueCount")]
+        [Newtonsoft.Json.JsonProperty("QueueCount")]
         public long? QueueCount{ get; set; }
 
         /// <summary>
@@ -84,45 +82,45 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Value range: [0, 100].
         /// Supplemental description: Calculation method: (SuccessCount+FailCount)/AssetCount×100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities with successful fixes
         /// </summary>
-        [JsonProperty("SuccessVulCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessVulCount")]
         public long? SuccessVulCount{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities that failed to fix
         /// </summary>
-        [JsonProperty("FailVulCount")]
+        [Newtonsoft.Json.JsonProperty("FailVulCount")]
         public long? FailVulCount{ get; set; }
 
         /// <summary>
         /// List of fixed vulnerability names
         /// </summary>
-        [JsonProperty("VulNames")]
+        [Newtonsoft.Json.JsonProperty("VulNames")]
         public string[] VulNames{ get; set; }
 
         /// <summary>
         /// Startup time for repair
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Repair end time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// List of vulnerability dimensional remediation statuses, with status details for each vulnerability
         /// </summary>
-        [JsonProperty("VulFixStatusList")]
+        [Newtonsoft.Json.JsonProperty("VulFixStatusList")]
         public VulFixStatusItem[] VulFixStatusList{ get; set; }
 
 

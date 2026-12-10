@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudVod : AbstractModel
+    public class CloudVod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Tencent Cloud VOD parameters.
         /// </summary>
-        [JsonProperty("TencentVod")]
+        [Newtonsoft.Json.JsonProperty("TencentVod")]
         public TencentVod TencentVod{ get; set; }
 
 

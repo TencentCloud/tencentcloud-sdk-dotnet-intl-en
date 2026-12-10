@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetPersonListNumResponse : AbstractModel
+    public class GetPersonListNumResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of persons
         /// </summary>
-        [JsonProperty("PersonNum")]
+        [Newtonsoft.Json.JsonProperty("PersonNum")]
         public ulong? PersonNum{ get; set; }
 
         /// <summary>
         /// Number of faces
         /// </summary>
-        [JsonProperty("FaceNum")]
+        [Newtonsoft.Json.JsonProperty("FaceNum")]
         public ulong? FaceNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

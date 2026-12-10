@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitConfig : AbstractModel
+    public class RateLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Switch
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Rate limit rule
         /// </summary>
-        [JsonProperty("UserRules")]
+        [Newtonsoft.Json.JsonProperty("UserRules")]
         public RateLimitUserRule[] UserRules{ get; set; }
 
         /// <summary>
         /// Default template
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public RateLimitTemplate Template{ get; set; }
 
         /// <summary>
         /// Client filtering
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Intelligence")]
+        [Newtonsoft.Json.JsonProperty("Intelligence")]
         public RateLimitIntelligence Intelligence{ get; set; }
 
 

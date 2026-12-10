@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReleaseRequest : AbstractModel
+    public class DescribeReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Release details.
         /// </summary>
-        [JsonProperty("ReleaseBizId")]
+        [Newtonsoft.Json.JsonProperty("ReleaseBizId")]
         public string ReleaseBizId{ get; set; }
 
 

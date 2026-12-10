@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSSHKeyPairSecretRequest : AbstractModel
+    public class CreateSSHKeyPairSecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>ID of the project to which the SSH key pair belongs after creation.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
         /// </summary>
-        [JsonProperty("SSHKeyName")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyName")]
         public string SSHKeyName{ get; set; }
 
         /// <summary>
         /// <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
         /// </summary>
-        [JsonProperty("KmsHsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("KmsHsmClusterId")]
         public string KmsHsmClusterId{ get; set; }
 
         /// <summary>
         /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public ulong? EncryptType{ get; set; }
 
 

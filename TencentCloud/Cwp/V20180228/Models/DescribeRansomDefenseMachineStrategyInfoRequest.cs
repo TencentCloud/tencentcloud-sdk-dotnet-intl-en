@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRansomDefenseMachineStrategyInfoRequest : AbstractModel
+    public class DescribeRansomDefenseMachineStrategyInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host Quuid List
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceLimit : AbstractModel
+    public class ServiceLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable throttling and speed limit at the instance level. Valid values: true and false. If the value is true, InstanceRpsLimit is required. If the value is false, InstanceRpsLimit does not take effect.
         /// </summary>
-        [JsonProperty("EnableInstanceRpsLimit")]
+        [Newtonsoft.Json.JsonProperty("EnableInstanceRpsLimit")]
         public bool? EnableInstanceRpsLimit{ get; set; }
 
         /// <summary>
         /// Speed limit for the requests per second (RPS) of each service instance. 0 indicates no throttling.
         /// </summary>
-        [JsonProperty("InstanceRpsLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceRpsLimit")]
         public long? InstanceRpsLimit{ get; set; }
 
         /// <summary>
         /// Whether to enable the maximum concurrency quantity limit for a single instance. Valid values: true and false. If the value is true, InstanceReqLimit is required. If the value is false, InstanceReqLimit does not take effect.
         /// </summary>
-        [JsonProperty("EnableInstanceReqLimit")]
+        [Newtonsoft.Json.JsonProperty("EnableInstanceReqLimit")]
         public bool? EnableInstanceReqLimit{ get; set; }
 
         /// <summary>
         /// Maximum concurrency for each service instance.
         /// </summary>
-        [JsonProperty("InstanceReqLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceReqLimit")]
         public long? InstanceReqLimit{ get; set; }
 
 

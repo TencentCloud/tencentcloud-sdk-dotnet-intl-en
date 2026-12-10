@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotManagedRule : AbstractModel
+    public class BotManagedRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,43 +29,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>alg: Javascript challenge;</li>
         /// <li>monitor: observation.</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Rule ID. Output only.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Rule ID to allow. By default, no rule is allowed.
         /// </summary>
-        [JsonProperty("TransManagedIds")]
+        [Newtonsoft.Json.JsonProperty("TransManagedIds")]
         public long?[] TransManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID of the JS challenge. By default, no JS challenge is configured for all rules.
         /// </summary>
-        [JsonProperty("AlgManagedIds")]
+        [Newtonsoft.Json.JsonProperty("AlgManagedIds")]
         public long?[] AlgManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID of the digit verification code. By default, no digit verification code is configured for all rules.
         /// </summary>
-        [JsonProperty("CapManagedIds")]
+        [Newtonsoft.Json.JsonProperty("CapManagedIds")]
         public long?[] CapManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID to observe. By default, no rule is configured for observation.
         /// </summary>
-        [JsonProperty("MonManagedIds")]
+        [Newtonsoft.Json.JsonProperty("MonManagedIds")]
         public long?[] MonManagedIds{ get; set; }
 
         /// <summary>
         /// Rule ID to intercept. By default, no rule is intercepted.
         /// </summary>
-        [JsonProperty("DropManagedIds")]
+        [Newtonsoft.Json.JsonProperty("DropManagedIds")]
         public long?[] DropManagedIds{ get; set; }
 
 

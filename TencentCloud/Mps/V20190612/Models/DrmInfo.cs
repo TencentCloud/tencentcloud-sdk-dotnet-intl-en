@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrmInfo : AbstractModel
+    public class DrmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -54,19 +52,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// For HLS format, you can use the slicing mode or singlefile mode.
         /// For MPEG-DASH, only can be used in singlefile mode.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// SimpleAes encryption information.
         /// </summary>
-        [JsonProperty("SimpleAesDrm")]
+        [Newtonsoft.Json.JsonProperty("SimpleAesDrm")]
         public SimpleAesDrm SimpleAesDrm{ get; set; }
 
         /// <summary>
         /// Information about FairPlay, WideVine, and PlayReady encryption.
         /// </summary>
-        [JsonProperty("SpekeDrm")]
+        [Newtonsoft.Json.JsonProperty("SpekeDrm")]
         public SpekeDrm SpekeDrm{ get; set; }
 
 

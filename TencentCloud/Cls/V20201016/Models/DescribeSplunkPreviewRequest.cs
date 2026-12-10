@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSplunkPreviewRequest : AbstractModel
+    public class DescribeSplunkPreviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log topic id. Obtain the log topic id through <a href="https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1">Get Log Topic List</a>.</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>splunk delivery task meta-information</p>
         /// </summary>
-        [JsonProperty("MetadataInfo")]
+        [Newtonsoft.Json.JsonProperty("MetadataInfo")]
         public MetadataInfo MetadataInfo{ get; set; }
 
         /// <summary>
         /// <p>splunk delivery task - deliver splunk filtered raw log statements</p>
         /// </summary>
-        [JsonProperty("DSLFilter")]
+        [Newtonsoft.Json.JsonProperty("DSLFilter")]
         public string DSLFilter{ get; set; }
 
 

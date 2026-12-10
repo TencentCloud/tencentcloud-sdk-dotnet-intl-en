@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionRegionSelection : AbstractModel
+    public class FunctionRegionSelection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function ID.
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// List of countries/regions. Example value: CN: China, CN.GD: Guangdong, China. For values, see [Countries/Regions and Corresponding Codes](https://www.tencentcloud.com/document/product/1552/112542?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string[] Regions{ get; set; }
 
 

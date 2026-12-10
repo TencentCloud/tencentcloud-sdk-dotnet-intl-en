@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FailedUsers : AbstractModel
+    public class FailedUsers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the failed user
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedUserIdentification")]
+        [Newtonsoft.Json.JsonProperty("FailedUserIdentification")]
         public string FailedUserIdentification{ get; set; }
 
         /// <summary>
         /// Failure cause for user import
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
 

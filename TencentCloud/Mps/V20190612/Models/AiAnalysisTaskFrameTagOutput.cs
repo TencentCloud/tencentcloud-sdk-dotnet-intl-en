@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskFrameTagOutput : AbstractModel
+    public class AiAnalysisTaskFrameTagOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Frame-specific tag list of the video.
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public MediaAiAnalysisFrameTagSegmentItem[] SegmentSet{ get; set; }
 
 

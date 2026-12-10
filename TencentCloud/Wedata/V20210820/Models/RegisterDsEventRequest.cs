@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterDsEventRequest : AbstractModel
+    public class RegisterDsEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Event Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -42,51 +40,51 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 2. HOUR: HOUR 
         /// 3. DAY: DAY
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// Event ttl. specifies a value that is an integer above 0
         /// </summary>
-        [JsonProperty("TimeToLive")]
+        [Newtonsoft.Json.JsonProperty("TimeToLive")]
         public string TimeToLive{ get; set; }
 
         /// <summary>
         /// Lifetime unit of the event: 1. day: DAYS 2. minute: MINUTES
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Event Owner Account Nickname
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// Event Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Event type GENERAL, TIME_SERIES
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         [System.Obsolete]
         public string EventType{ get; set; }
 
         /// <summary>
         /// Event BROADCAST type: SINGLE, BROADCAST
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         [System.Obsolete]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// Time Format
         /// </summary>
-        [JsonProperty("DimensionFormat")]
+        [Newtonsoft.Json.JsonProperty("DimensionFormat")]
         [System.Obsolete]
         public string DimensionFormat{ get; set; }
 

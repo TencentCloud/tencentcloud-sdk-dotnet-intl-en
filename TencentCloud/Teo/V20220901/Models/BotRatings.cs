@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotRatings : AbstractModel
+    public class BotRatings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Execution action for malicious Bot requests. Supported values for the Name parameter of SecurityAction: <li>Deny: Block;</li><li>Monitor: Observe;</li><li>Allow: Allow;</li><li>Challenge: Challenge. Among them, ChallengeOption in ChallengeActionParameters supports JSChallenge and ManagedChallenge.</li>
         /// </summary>
-        [JsonProperty("HighRiskBotRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("HighRiskBotRequestsAction")]
         public SecurityAction HighRiskBotRequestsAction{ get; set; }
 
         /// <summary>
         /// Execution action for suspected Bot requests. Supported values for the Name parameter of SecurityAction: <li>Deny: Block;</li><li>Monitor: Observe;</li><li>Allow: Allow;</li><li>Challenge: Challenge. The ChallengeOption in ChallengeActionParameters supports JSChallenge and ManagedChallenge.</li>
         /// </summary>
-        [JsonProperty("LikelyBotRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("LikelyBotRequestsAction")]
         public SecurityAction LikelyBotRequestsAction{ get; set; }
 
         /// <summary>
         /// Execution action of friendly Bot requests. The Name parameter of SecurityAction supports the following values: <li>Deny: block;</li><li>Monitor: observe;</li><li>Allow: Allow;</li><li>Challenge: Challenge. The ChallengeOption in ChallengeActionParameters supports JSChallenge and ManagedChallenge.</li>
         /// </summary>
-        [JsonProperty("VerifiedBotRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("VerifiedBotRequestsAction")]
         public SecurityAction VerifiedBotRequestsAction{ get; set; }
 
         /// <summary>
         /// Execution action for normal Bot requests. Valid values of SecurityAction Name: <li>Allow: Allow.</li>
         /// </summary>
-        [JsonProperty("HumanRequestsAction")]
+        [Newtonsoft.Json.JsonProperty("HumanRequestsAction")]
         public SecurityAction HumanRequestsAction{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DBSwitchInfo : AbstractModel
+    public class DBSwitchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Switch time in the format of yyyy-MM-dd HH:mm:ss, such as 2017-09-03 01:34:31
         /// </summary>
-        [JsonProperty("SwitchTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchTime")]
         public string SwitchTime{ get; set; }
 
         /// <summary>
         /// Switch type. Value range: TRANSFER (data migration), MASTER2SLAVE (primary/secondary switch), RECOVERY (primary/secondary recovery)
         /// </summary>
-        [JsonProperty("SwitchType")]
+        [Newtonsoft.Json.JsonProperty("SwitchType")]
         public string SwitchType{ get; set; }
 
 

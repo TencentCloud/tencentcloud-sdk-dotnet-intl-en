@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KafkaProtocolInfo : AbstractModel
+    public class KafkaProtocolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -ssl: Pure ssl/TLS encryption protocol
         /// -sasl_plaintext: SASL authentication + unencrypted tunnel
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -46,21 +44,21 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -SCRAM-SHA-256: Based on challenge-response mechanism, uses PBKDF2-HMAC-SHA256 algorithm.
         /// -SCRAM-SHA-512: Enhanced SCRAM that uses the PBKDF2-HMAC-SHA512 algorithm.
         /// </summary>
-        [JsonProperty("Mechanism")]
+        [Newtonsoft.Json.JsonProperty("Mechanism")]
         public string Mechanism{ get; set; }
 
         /// <summary>
         /// Username.
         /// Required when Protocol is sasl_plaintext or sasl_ssl
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// User password.
         /// Required when Protocol is sasl_plaintext or sasl_ssl
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyAutoScalerConfigMetric : AbstractModel
+    public class CloudNativeAPIGatewayStrategyAutoScalerConfigMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric Type
         /// - Resource
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - cpu
         /// - memory
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Metric target type, currently only support percentage Utilization
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// Target value of the metric
         /// </summary>
-        [JsonProperty("TargetValue")]
+        [Newtonsoft.Json.JsonProperty("TargetValue")]
         public long? TargetValue{ get; set; }
 
 

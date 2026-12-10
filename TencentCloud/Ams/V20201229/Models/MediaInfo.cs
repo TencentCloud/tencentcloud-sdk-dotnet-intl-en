@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaInfo : AbstractModel
+    public class MediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is used to return the codec of the media file passed in, such as WAV, MP3, AAC, FLAC, AMR, 3GP, M4A, WMA, OGG, and APE.
         /// </summary>
-        [JsonProperty("Codecs")]
+        [Newtonsoft.Json.JsonProperty("Codecs")]
         public string Codecs{ get; set; }
 
         /// <summary>
         /// This field is used to return the segment length of the input streaming media file in milliseconds.** It is 15 seconds** by default and is customizable.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// *This field is in beta test. Stay tuned*
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// *This field is in beta test. Stay tuned*
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// *This field is in beta test. Stay tuned*
         /// </summary>
-        [JsonProperty("Thumbnail")]
+        [Newtonsoft.Json.JsonProperty("Thumbnail")]
         public string Thumbnail{ get; set; }
 
 

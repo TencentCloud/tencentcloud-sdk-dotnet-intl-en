@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoucherInfos : AbstractModel
+    public class VoucherInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The owner of the voucher.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// The status of the voucher: `unUsed`, `used`, `delivered`, `cancel`, `overdue`
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The value of the voucher. The value of this parameter is the voucher value (USD, rounded to 8 decimal places) multiplied by 100,000,000.
         /// </summary>
-        [JsonProperty("NominalValue")]
+        [Newtonsoft.Json.JsonProperty("NominalValue")]
         public long? NominalValue{ get; set; }
 
         /// <summary>
         /// The balance left. The value of this parameter is the balance left (USD, rounded to 8 decimal places) multiplied by 100,000,000.
         /// </summary>
-        [JsonProperty("Balance")]
+        [Newtonsoft.Json.JsonProperty("Balance")]
         public long? Balance{ get; set; }
 
         /// <summary>
         /// The voucher ID.
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// `postPay`: pay-as-you-go; `prePay`: prepaid; `riPay`: reserved instance; empty or `*`: all.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// If `PayMode` is `postPay`, this parameter may be `spotpay` (spot instance) or `settle account` (regular pay-as-you-go). If `PayMode` is `prePay`, this parameter may be `purchase`, `renew`, or `modify` (downgrade/upgrade). If `PayMode` is `riPay`, this parameter may be `oneOffFee` (prepayment of reserved instance) or `hourlyFee` (hourly billing of reserved instance). `*` means to query vouchers that support all billing scenarios.
         /// </summary>
-        [JsonProperty("PayScene")]
+        [Newtonsoft.Json.JsonProperty("PayScene")]
         public string PayScene{ get; set; }
 
         /// <summary>
         /// The start time of the validity period.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// The end time of the validity period.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Product information applies to
         /// </summary>
-        [JsonProperty("ApplicableProducts")]
+        [Newtonsoft.Json.JsonProperty("ApplicableProducts")]
         public ApplicableProducts ApplicableProducts{ get; set; }
 
         /// <summary>
         /// Product information not applicable
         /// </summary>
-        [JsonProperty("ExcludedProducts")]
+        [Newtonsoft.Json.JsonProperty("ExcludedProducts")]
         public ExcludedProducts[] ExcludedProducts{ get; set; }
 
         /// <summary>
         /// Instructions/Batch Remarks
         /// </summary>
-        [JsonProperty("PolicyRemark")]
+        [Newtonsoft.Json.JsonProperty("PolicyRemark")]
         public string PolicyRemark{ get; set; }
 
         /// <summary>
         /// Coupon issuance time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

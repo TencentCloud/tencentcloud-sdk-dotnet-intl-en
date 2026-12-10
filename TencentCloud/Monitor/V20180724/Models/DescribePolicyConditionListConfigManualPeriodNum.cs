@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListConfigManualPeriodNum : AbstractModel
+    public class DescribePolicyConditionListConfigManualPeriodNum : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of default periods.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public long? Default{ get; set; }
 
         /// <summary>
         /// Number of custom periods.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long?[] Keys{ get; set; }
 
         /// <summary>
         /// Required or not.
         /// </summary>
-        [JsonProperty("Need")]
+        [Newtonsoft.Json.JsonProperty("Need")]
         public bool? Need{ get; set; }
 
 

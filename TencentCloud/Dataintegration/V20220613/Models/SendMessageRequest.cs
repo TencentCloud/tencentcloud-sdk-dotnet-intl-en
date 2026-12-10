@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dataintegration.V20220613.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMessageRequest : AbstractModel
+    public class SendMessageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the integrated resource
         /// </summary>
-        [JsonProperty("DataHubId")]
+        [Newtonsoft.Json.JsonProperty("DataHubId")]
         public string DataHubId{ get; set; }
 
         /// <summary>
         /// A batch of messages
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public BatchContent[] Message{ get; set; }
 
 

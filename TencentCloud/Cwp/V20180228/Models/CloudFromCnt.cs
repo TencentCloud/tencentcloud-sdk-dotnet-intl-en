@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudFromCnt : AbstractModel
+    public class CloudFromCnt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud server type
         /// </summary>
-        [JsonProperty("CloudFrom")]
+        [Newtonsoft.Json.JsonProperty("CloudFrom")]
         public ulong? CloudFrom{ get; set; }
 
         /// <summary>
         /// Number of Machines
         /// </summary>
-        [JsonProperty("MachineCnt")]
+        [Newtonsoft.Json.JsonProperty("MachineCnt")]
         public long? MachineCnt{ get; set; }
 
 

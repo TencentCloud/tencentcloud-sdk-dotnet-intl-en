@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSdkVerificationResultRequest : AbstractModel
+    public class GetSdkVerificationResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The token used to identify an SDK-based verification process. 
         /// </summary>
-        [JsonProperty("SdkToken")]
+        [Newtonsoft.Json.JsonProperty("SdkToken")]
         public string SdkToken{ get; set; }
 
 

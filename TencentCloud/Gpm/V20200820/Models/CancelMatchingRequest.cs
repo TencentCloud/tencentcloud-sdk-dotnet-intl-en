@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CancelMatchingRequest : AbstractModel
+    public class CancelMatchingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchCode
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
         /// <summary>
         /// The MatchTicket ID of the matchmaking to cancel
         /// </summary>
-        [JsonProperty("MatchTicketId")]
+        [Newtonsoft.Json.JsonProperty("MatchTicketId")]
         public string MatchTicketId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProcessImageAsyncTemplateRequest : AbstractModel
+    public class CreateProcessImageAsyncTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image asynchronous processing task configuration.
         /// </summary>
-        [JsonProperty("ProcessImageConfigure")]
+        [Newtonsoft.Json.JsonProperty("ProcessImageConfigure")]
         public ProcessImageAsyncTask ProcessImageConfigure{ get; set; }
 
         /// <summary>
         /// <b>ID of the VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Name of the image async processing template. The length cannot exceed 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description information of the image asynchronous processing template. The length cannot exceed 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDeployInfoResponse : AbstractModel
+    public class GetDeployInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CNS address of the contract.
         /// </summary>
-        [JsonProperty("Hash")]
+        [Newtonsoft.Json.JsonProperty("Hash")]
         public string Hash{ get; set; }
 
         /// <summary>
         /// The main group ID of the contract.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// The DID of the organization that deployed the contract.
         /// </summary>
-        [JsonProperty("DeployDid")]
+        [Newtonsoft.Json.JsonProperty("DeployDid")]
         public string DeployDid{ get; set; }
 
         /// <summary>
         /// The TDID SDK version.
         /// </summary>
-        [JsonProperty("SdkVersion")]
+        [Newtonsoft.Json.JsonProperty("SdkVersion")]
         public string SdkVersion{ get; set; }
 
         /// <summary>
         /// The TDID contract version.
         /// </summary>
-        [JsonProperty("ContractVersion")]
+        [Newtonsoft.Json.JsonProperty("ContractVersion")]
         public string ContractVersion{ get; set; }
 
         /// <summary>
         /// The blockchain node version.
         /// </summary>
-        [JsonProperty("BlockVersion")]
+        [Newtonsoft.Json.JsonProperty("BlockVersion")]
         public string BlockVersion{ get; set; }
 
         /// <summary>
         /// The IP address of the blockchain node.
         /// </summary>
-        [JsonProperty("BlockIp")]
+        [Newtonsoft.Json.JsonProperty("BlockIp")]
         public string BlockIp{ get; set; }
 
         /// <summary>
         /// The address of the DID contract.
         /// </summary>
-        [JsonProperty("DidAddress")]
+        [Newtonsoft.Json.JsonProperty("DidAddress")]
         public string DidAddress{ get; set; }
 
         /// <summary>
         /// The address of the claim protocol type (CPT) contract.
         /// </summary>
-        [JsonProperty("CptAddress")]
+        [Newtonsoft.Json.JsonProperty("CptAddress")]
         public string CptAddress{ get; set; }
 
         /// <summary>
         /// The address of the authority.
         /// </summary>
-        [JsonProperty("AuthorityAddress")]
+        [Newtonsoft.Json.JsonProperty("AuthorityAddress")]
         public string AuthorityAddress{ get; set; }
 
         /// <summary>
         /// The evidence contract address.
         /// </summary>
-        [JsonProperty("EvidenceAddress")]
+        [Newtonsoft.Json.JsonProperty("EvidenceAddress")]
         public string EvidenceAddress{ get; set; }
 
         /// <summary>
         /// The contract address of the specific issuer.
         /// </summary>
-        [JsonProperty("SpecificAddress")]
+        [Newtonsoft.Json.JsonProperty("SpecificAddress")]
         public string SpecificAddress{ get; set; }
 
         /// <summary>
         /// The chain ID.
         /// </summary>
-        [JsonProperty("ChainId")]
+        [Newtonsoft.Json.JsonProperty("ChainId")]
         public string ChainId{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

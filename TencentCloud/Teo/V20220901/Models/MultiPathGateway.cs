@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGateway : AbstractModel
+    public class MultiPathGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Gateway name.
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> cloud: Cloud Gateway, a gateway created and managed by Tencent Cloud.</li>
         /// <li> private: private gateway, a Private Gateway deployed by the user.</li>
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// Gateway port. Range: 1–65535 (excluding 8888).
         /// </summary>
-        [JsonProperty("GatewayPort")]
+        [Newtonsoft.Json.JsonProperty("GatewayPort")]
         public long? GatewayPort{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> offline : Offline;</li>
         /// <li> disable : disabled.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Gateway IP in IPv4 format.
         /// </summary>
-        [JsonProperty("GatewayIP")]
+        [Newtonsoft.Json.JsonProperty("GatewayIP")]
         public string GatewayIP{ get; set; }
 
         /// <summary>
         /// Gateway region ID. You can obtain the RegionId list through the DescribeMultiPathGatewayRegions API.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// Line information. It will be returned when querying gateway information details via DescribeMultiPathGateway, but not when querying the gateway list via DescribeMultiPathGateways.
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public MultiPathGatewayLine[] Lines{ get; set; }
 
         /// <summary>
         /// Whether the origin-pull IP list of the gateway has changed and needs confirmation. Valid values: <li>true: The origin-pull IP list has changed and needs confirmation;</li><li>false: The origin-pull IP list has not changed and does not need confirmation.</li>
         /// </summary>
-        [JsonProperty("NeedConfirm")]
+        [Newtonsoft.Json.JsonProperty("NeedConfirm")]
         public string NeedConfirm{ get; set; }
 
 

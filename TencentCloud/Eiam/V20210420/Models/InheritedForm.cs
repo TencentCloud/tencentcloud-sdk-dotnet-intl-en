@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InheritedForm : AbstractModel
+    public class InheritedForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IDs of the user's user groups.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// List of IDs of the user's organization nodes.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeIds")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeIds")]
         public string[] OrgNodeIds{ get; set; }
 
 

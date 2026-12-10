@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmInfo : AbstractModel
+    public class AlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Associated Task ID
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string TaskIds{ get; set; }
 
         /// <summary>
         /// Alert Categories; 'failure' indicates failure alert; 'overtime' indicates timeout alert
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// Alert Method; 'SMS' indicates SMS; 'Email' indicates email; 'HTTP' indicates an interface method; 'Wechat' indicates WeChat method
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public string AlarmWay{ get; set; }
 
         /// <summary>
         /// Alert Recipient, multiple recipients separated by ;
         /// </summary>
-        [JsonProperty("AlarmRecipient")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipient")]
         public string AlarmRecipient{ get; set; }
 
         /// <summary>
         /// Alert Recipient ID, multiple recipient IDs separated by ;
         /// </summary>
-        [JsonProperty("AlarmRecipientId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientId")]
         public string AlarmRecipientId{ get; set; }
 
         /// <summary>
         /// Estimated Running Hours, value range 0-23
         /// </summary>
-        [JsonProperty("Hours")]
+        [Newtonsoft.Json.JsonProperty("Hours")]
         public ulong? Hours{ get; set; }
 
         /// <summary>
         /// Estimated Running Minutes, value range 0-59
         /// </summary>
-        [JsonProperty("Minutes")]
+        [Newtonsoft.Json.JsonProperty("Minutes")]
         public ulong? Minutes{ get; set; }
 
         /// <summary>
         /// Alert Trigger Moment; '1' means first run failure; '2' means failure after all retries;
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// Alert Information ID
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// Alert Status Setting; '1' indicates available; '0' indicates unavailable, default is available
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

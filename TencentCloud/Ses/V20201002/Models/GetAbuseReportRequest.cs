@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAbuseReportRequest : AbstractModel
+    public class GetAbuseReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Limit quantity (default: 1000).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Sender domain name.
         /// </summary>
-        [JsonProperty("FromDomain")]
+        [Newtonsoft.Json.JsonProperty("FromDomain")]
         public string FromDomain{ get; set; }
 
         /// <summary>
         /// Sender address.
         /// </summary>
-        [JsonProperty("FromAddress")]
+        [Newtonsoft.Json.JsonProperty("FromAddress")]
         public string FromAddress{ get; set; }
 
         /// <summary>
         /// Recipient domain name.
         /// </summary>
-        [JsonProperty("Mta")]
+        [Newtonsoft.Json.JsonProperty("Mta")]
         public string Mta{ get; set; }
 
         /// <summary>
         /// Receive email.
         /// </summary>
-        [JsonProperty("ToAddress")]
+        [Newtonsoft.Json.JsonProperty("ToAddress")]
         public string ToAddress{ get; set; }
 
         /// <summary>
         /// Template ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

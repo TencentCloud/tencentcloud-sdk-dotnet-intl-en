@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagerStatusInfo : AbstractModel
+    public class ManagerStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Review type, enumeration value: ov, ev
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Review status, enumeration value: pending, completed, invalid, submitted, expiring, expired.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Domain name list for manager prereview
         /// </summary>
-        [JsonProperty("ManagerPreAuditDomains")]
+        [Newtonsoft.Json.JsonProperty("ManagerPreAuditDomains")]
         public ManagerPreAuditDomain[] ManagerPreAuditDomains{ get; set; }
 
 

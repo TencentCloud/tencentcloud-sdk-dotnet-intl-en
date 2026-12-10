@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewindCmqQueueRequest : AbstractModel
+    public class RewindCmqQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queue name, unique under the same account in a single region. queue name is a string of no more than 64 characters, beginning with a letter, the rest may contain letters, digits, and hyphens (-).
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// After this time is configured, the `(Batch)receiveMessage` API will consume the messages received after this timestamp in the order in which they are produced.
         /// </summary>
-        [JsonProperty("StartConsumeTime")]
+        [Newtonsoft.Json.JsonProperty("StartConsumeTime")]
         public ulong? StartConsumeTime{ get; set; }
 
 

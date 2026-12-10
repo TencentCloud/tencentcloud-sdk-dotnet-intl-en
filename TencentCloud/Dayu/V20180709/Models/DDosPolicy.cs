@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDosPolicy : AbstractModel
+    public class DDosPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource bound to policy
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceIp[] Resources{ get; set; }
 
         /// <summary>
         /// Disabled protocol
         /// </summary>
-        [JsonProperty("DropOptions")]
+        [Newtonsoft.Json.JsonProperty("DropOptions")]
         public DDoSPolicyDropOption DropOptions{ get; set; }
 
         /// <summary>
         /// Disabled port
         /// </summary>
-        [JsonProperty("PortLimits")]
+        [Newtonsoft.Json.JsonProperty("PortLimits")]
         public DDoSPolicyPortLimit[] PortLimits{ get; set; }
 
         /// <summary>
         /// Packet filter
         /// </summary>
-        [JsonProperty("PacketFilters")]
+        [Newtonsoft.Json.JsonProperty("PacketFilters")]
         public DDoSPolicyPacketFilter[] PacketFilters{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist
         /// </summary>
-        [JsonProperty("IpBlackWhiteLists")]
+        [Newtonsoft.Json.JsonProperty("IpBlackWhiteLists")]
         public IpBlackWhite[] IpBlackWhiteLists{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Policy creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Watermarking policy parameter. There can be only one policy. If there are no policies, the array is empty
         /// </summary>
-        [JsonProperty("WaterPrint")]
+        [Newtonsoft.Json.JsonProperty("WaterPrint")]
         public WaterPrintPolicy[] WaterPrint{ get; set; }
 
         /// <summary>
         /// Watermark key. There can be up to two keys. If there are no policies, the array is empty
         /// </summary>
-        [JsonProperty("WaterKey")]
+        [Newtonsoft.Json.JsonProperty("WaterKey")]
         public WaterPrintKey[] WaterKey{ get; set; }
 
         /// <summary>
         /// Resource instance bound to policy
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BoundResources")]
+        [Newtonsoft.Json.JsonProperty("BoundResources")]
         public string[] BoundResources{ get; set; }
 
         /// <summary>
         /// Policy scenario
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
 

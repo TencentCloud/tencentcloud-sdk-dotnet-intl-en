@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSLConfig : AbstractModel
+    public class SSLConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,19 +31,19 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// renew_doing - Updating
         /// wait_doing - Waiting to be executed during maintenance window
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// SSL Certificates Validity Period, Time Format YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("SSLValidityPeriod")]
+        [Newtonsoft.Json.JsonProperty("SSLValidityPeriod")]
         public string SSLValidityPeriod{ get; set; }
 
         /// <summary>
         /// SSL Certificates Validity: 0 - Invalid, 1 - Valid
         /// </summary>
-        [JsonProperty("SSLValidity")]
+        [Newtonsoft.Json.JsonProperty("SSLValidity")]
         public ulong? SSLValidity{ get; set; }
 
 

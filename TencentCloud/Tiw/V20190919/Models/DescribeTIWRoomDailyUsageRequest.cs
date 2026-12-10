@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTIWRoomDailyUsageRequest : AbstractModel
+    public class DescribeTIWRoomDailyUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -35,37 +33,37 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - sp_tiw_board: The duration of use of whiteboards, in minutes.
         /// - sp_tiw_ric: The duration of real-time recording, in minutes.
         /// </summary>
-        [JsonProperty("SubProduct")]
+        [Newtonsoft.Json.JsonProperty("SubProduct")]
         public string SubProduct{ get; set; }
 
         /// <summary>
         /// Start date in the format of YYYY-MM-DD. The start date is included in the query period.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End date in the format of YYYY-MM-DD. The end date is included in the query period. The period queried per request cannot be longer than 31 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Room IDs to be queried. If you leave this parameter empty, all room IDs are queried.
         /// </summary>
-        [JsonProperty("RoomIDs")]
+        [Newtonsoft.Json.JsonProperty("RoomIDs")]
         public ulong?[] RoomIDs{ get; set; }
 
         /// <summary>
         /// Offset for query. Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of entries returned per query. Default value: `20`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

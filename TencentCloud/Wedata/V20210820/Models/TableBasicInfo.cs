@@ -17,206 +17,204 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableBasicInfo : AbstractModel
+    public class TableBasicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global Unique ID of the Table
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Data Source Global Unique ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Data Source Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Database ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Engine/Storage Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// Table Types, such as View, External Table, etc.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Project IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project Name in English
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Project English and Chinese Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectDisplayName")]
+        [Newtonsoft.Json.JsonProperty("ProjectDisplayName")]
         public string ProjectDisplayName{ get; set; }
 
         /// <summary>
         /// Responsible Person ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerId")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerId")]
         public string TableOwnerId{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// Storage locationNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageLocation")]
+        [Newtonsoft.Json.JsonProperty("StorageLocation")]
         public long? StorageLocation{ get; set; }
 
         /// <summary>
         /// Table Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether it is a partitioned table, 0-Full Table 1-Partition Table
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IsPartitionTable")]
+        [Newtonsoft.Json.JsonProperty("IsPartitionTable")]
         public long? IsPartitionTable{ get; set; }
 
         /// <summary>
         /// Partition field list
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PartitionColumns")]
+        [Newtonsoft.Json.JsonProperty("PartitionColumns")]
         public string[] PartitionColumns{ get; set; }
 
         /// <summary>
         /// Storage Format
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageFormat")]
+        [Newtonsoft.Json.JsonProperty("StorageFormat")]
         public string StorageFormat{ get; set; }
 
         /// <summary>
         /// Storage Volume, Byte Count
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public ulong? StorageSize{ get; set; }
 
         /// <summary>
         /// Storage Volume, Unit
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageSizeWithUnit")]
+        [Newtonsoft.Json.JsonProperty("StorageSizeWithUnit")]
         public string StorageSizeWithUnit{ get; set; }
 
         /// <summary>
         /// Cumulative storage [MB]
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalSizeMb")]
+        [Newtonsoft.Json.JsonProperty("TotalSizeMb")]
         public ulong? TotalSizeMb{ get; set; }
 
         /// <summary>
         /// Replica quantityNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ReplicaCount")]
+        [Newtonsoft.Json.JsonProperty("ReplicaCount")]
         public long? ReplicaCount{ get; set; }
 
         /// <summary>
         /// Number of Files
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FileCount")]
+        [Newtonsoft.Json.JsonProperty("FileCount")]
         public long? FileCount{ get; set; }
 
         /// <summary>
         /// Total Partitions (including hive, iceberg)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PartitionCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionCount")]
         public long? PartitionCount{ get; set; }
 
         /// <summary>
         /// Number of partition fields (including hive, iceberg)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PartitionFieldCount")]
+        [Newtonsoft.Json.JsonProperty("PartitionFieldCount")]
         public long? PartitionFieldCount{ get; set; }
 
         /// <summary>
         /// Lifecycle - Partition Retention Days [Effective during Partition Retention Policy]
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PartitionExpireDays")]
+        [Newtonsoft.Json.JsonProperty("PartitionExpireDays")]
         public long? PartitionExpireDays{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update timeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Storage locationNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
 

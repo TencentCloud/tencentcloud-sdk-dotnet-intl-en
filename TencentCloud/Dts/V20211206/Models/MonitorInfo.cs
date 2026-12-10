@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorInfo : AbstractModel
+    public class MonitorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of the current partition, starting from 0.
         /// </summary>
-        [JsonProperty("PartitionNo")]
+        [Newtonsoft.Json.JsonProperty("PartitionNo")]
         public long? PartitionNo{ get; set; }
 
         /// <summary>
         /// The offset of the current partition.
         /// </summary>
-        [JsonProperty("ConsumerGroupOffset")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupOffset")]
         public long? ConsumerGroupOffset{ get; set; }
 
         /// <summary>
         /// The amount of unconsumed data in the current partition.
         /// </summary>
-        [JsonProperty("ConsumerGroupLag")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupLag")]
         public long? ConsumerGroupLag{ get; set; }
 
         /// <summary>
         /// The consumption delay of the current partition (in seconds).
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
 

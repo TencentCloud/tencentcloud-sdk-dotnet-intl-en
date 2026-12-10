@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetInfo : AbstractModel
+    public class NetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Network address.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Port.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// Authentication token
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// Network type; 1: Private network; 2: Public network
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public ulong? NetType{ get; set; }
 
         /// <summary>
         /// Associated network; If the network type is private network, this field is required.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -CCN
         /// -1025: Cloud clb
         /// </summary>
-        [JsonProperty("VirtualGatewayType")]
+        [Newtonsoft.Json.JsonProperty("VirtualGatewayType")]
         public ulong? VirtualGatewayType{ get; set; }
 
         /// <summary>
         /// Authentication mechanism, whether to use SSL, default non-use
         /// </summary>
-        [JsonProperty("IsSSL")]
+        [Newtonsoft.Json.JsonProperty("IsSSL")]
         public bool? IsSSL{ get; set; }
 
 

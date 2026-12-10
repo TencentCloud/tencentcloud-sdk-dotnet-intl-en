@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserSignatureRuleRequest : AbstractModel
+    public class ModifyUserSignatureRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Main class ID
         /// </summary>
-        [JsonProperty("MainClassID")]
+        [Newtonsoft.Json.JsonProperty("MainClassID")]
         public string MainClassID{ get; set; }
 
         /// <summary>
         /// Main class switch 0=off, 1=on, 2=alarm only
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// List of rules issued for modification
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ReqUserRule[] RuleID{ get; set; }
 
 

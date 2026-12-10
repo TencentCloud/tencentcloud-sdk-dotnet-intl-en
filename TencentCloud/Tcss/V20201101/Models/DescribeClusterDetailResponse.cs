@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterDetailResponse : AbstractModel
+    public class DescribeClusterDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Progress of the current cluster scan task. `100` indicates that the scan is completed.
         /// </summary>
-        [JsonProperty("ScanTaskProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanTaskProgress")]
         public long? ScanTaskProgress{ get; set; }
 
         /// <summary>
         /// Cluster version
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// Runtime component
         /// </summary>
-        [JsonProperty("ContainerRuntime")]
+        [Newtonsoft.Json.JsonProperty("ContainerRuntime")]
         public string ContainerRuntime{ get; set; }
 
         /// <summary>
         /// Number of nodes in the cluster
         /// </summary>
-        [JsonProperty("ClusterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterNodeNum")]
         public ulong? ClusterNodeNum{ get; set; }
 
         /// <summary>
         /// Cluster status. Valid values: `Running`, `Creating`, `Abnormal`.
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// Cluster operation sub-status.
         /// </summary>
-        [JsonProperty("ClusterSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterSubStatus")]
         public string ClusterSubStatus{ get; set; }
 
         /// <summary>
         /// Cluster type. Valid values: `MANAGED_CLUSTER` (managed cluster); `INDEPENDENT_CLUSTER` (self-deployed cluster).
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Cluster region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Number of critical check items
         /// </summary>
-        [JsonProperty("SeriousRiskCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousRiskCount")]
         public ulong? SeriousRiskCount{ get; set; }
 
         /// <summary>
         /// Number of high-risk check items
         /// </summary>
-        [JsonProperty("HighRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighRiskCount")]
         public ulong? HighRiskCount{ get; set; }
 
         /// <summary>
         /// Number of medium-risk check items
         /// </summary>
-        [JsonProperty("MiddleRiskCount")]
+        [Newtonsoft.Json.JsonProperty("MiddleRiskCount")]
         public ulong? MiddleRiskCount{ get; set; }
 
         /// <summary>
         /// Number of prompt-risk check items
         /// </summary>
-        [JsonProperty("HintRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HintRiskCount")]
         public ulong? HintRiskCount{ get; set; }
 
         /// <summary>
         /// Status of the check task
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// Status of the defender
         /// </summary>
-        [JsonProperty("DefenderStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenderStatus")]
         public string DefenderStatus{ get; set; }
 
         /// <summary>
         /// Creation time of the scan task
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
         /// Network type. Valid values: `PublicNetwork` (public network); `VPCNetwork` (VPC).
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// API server address
         /// </summary>
-        [JsonProperty("ApiServerAddress")]
+        [Newtonsoft.Json.JsonProperty("ApiServerAddress")]
         public string ApiServerAddress{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// Number of namespaces
         /// </summary>
-        [JsonProperty("NamespaceCount")]
+        [Newtonsoft.Json.JsonProperty("NamespaceCount")]
         public ulong? NamespaceCount{ get; set; }
 
         /// <summary>
         /// Number of workloads
         /// </summary>
-        [JsonProperty("WorkloadCount")]
+        [Newtonsoft.Json.JsonProperty("WorkloadCount")]
         public ulong? WorkloadCount{ get; set; }
 
         /// <summary>
         /// Number of Pods
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public ulong? PodCount{ get; set; }
 
         /// <summary>
         /// Number of Services
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public ulong? ServiceCount{ get; set; }
 
         /// <summary>
         /// Number of Ingresses
         /// </summary>
-        [JsonProperty("IngressCount")]
+        [Newtonsoft.Json.JsonProperty("IngressCount")]
         public ulong? IngressCount{ get; set; }
 
         /// <summary>
         /// IPs of the primary nodes
         /// </summary>
-        [JsonProperty("MasterIps")]
+        [Newtonsoft.Json.JsonProperty("MasterIps")]
         public string MasterIps{ get; set; }
 
         /// <summary>
         /// Owner name.
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// Check failure reasons.
         /// </summary>
-        [JsonProperty("CheckFailReason")]
+        [Newtonsoft.Json.JsonProperty("CheckFailReason")]
         public string CheckFailReason{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

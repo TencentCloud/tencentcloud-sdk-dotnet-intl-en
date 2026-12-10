@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdBreakSetting : AbstractModel
+    public class AdBreakSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Advertising type, currently supports L-SQUEEZE
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Duration, in milliseconds, requires 1000&lt;duration&lt;=600000 The current accuracy is seconds, which is a multiple of 1000
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// AdSource type, supports UPLOAD_CREATIVES
         /// </summary>
-        [JsonProperty("AdSource")]
+        [Newtonsoft.Json.JsonProperty("AdSource")]
         public string AdSource{ get; set; }
 
         /// <summary>
         /// L-type compression recovery configuration
         /// </summary>
-        [JsonProperty("LSqueezeSetting")]
+        [Newtonsoft.Json.JsonProperty("LSqueezeSetting")]
         public LSqueezeSetting LSqueezeSetting{ get; set; }
 
         /// <summary>
         /// Picture in picture configuration
         /// </summary>
-        [JsonProperty("PipSetting")]
+        [Newtonsoft.Json.JsonProperty("PipSetting")]
         public PipSetting PipSetting{ get; set; }
 
         /// <summary>
         /// Circular setting
         /// </summary>
-        [JsonProperty("BorderFrameSetting")]
+        [Newtonsoft.Json.JsonProperty("BorderFrameSetting")]
         public BorderFrameSetting BorderFrameSetting{ get; set; }
 
 

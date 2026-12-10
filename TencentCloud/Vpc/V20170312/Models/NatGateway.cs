@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatGateway : AbstractModel
+    public class NatGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT gateway ID.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// NAT gateway name.
         /// </summary>
-        [JsonProperty("NatGatewayName")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayName")]
         public string NatGatewayName{ get; set; }
 
         /// <summary>
         /// NAT gateway creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
@@ -47,117 +45,117 @@ namespace TencentCloud.Vpc.V20170312.Models
         ///  `PENDING`: Being created, `DELETING`: Being deleted, `AVAILABLE`: Running, `UPDATING`: Being upgraded,
         /// `FAILED`: Failed.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// The maximum outbound bandwidth of the gateway. Unit: Mbps.
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// The concurrent connections cap of the gateway.
         /// </summary>
-        [JsonProperty("MaxConcurrentConnection")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrentConnection")]
         public ulong? MaxConcurrentConnection{ get; set; }
 
         /// <summary>
         /// The public IP object array of the bound NAT gateway.
         /// </summary>
-        [JsonProperty("PublicIpAddressSet")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddressSet")]
         public NatGatewayAddress[] PublicIpAddressSet{ get; set; }
 
         /// <summary>
         /// The NAT gateway status. `AVAILABLE`: Operating, `UNAVAILABLE`: Unavailable, `INSUFFICIENT`: Service suspended due to account overdue.
         /// </summary>
-        [JsonProperty("NetworkState")]
+        [Newtonsoft.Json.JsonProperty("NetworkState")]
         public string NetworkState{ get; set; }
 
         /// <summary>
         /// The port forwarding rules of the NAT gateway.
         /// </summary>
-        [JsonProperty("DestinationIpPortTranslationNatRuleSet")]
+        [Newtonsoft.Json.JsonProperty("DestinationIpPortTranslationNatRuleSet")]
         public DestinationIpPortTranslationNatRule[] DestinationIpPortTranslationNatRuleSet{ get; set; }
 
         /// <summary>
         /// VPC instance ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The availability zone in which the NAT gateway is located.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// ID of the direct connect gateway bound.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayIds")]
         public string[] DirectConnectGatewayIds{ get; set; }
 
         /// <summary>
         /// Subnet ID.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Tag key-value pairs.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// The list of the security groups bound to the NAT Gateway
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SecurityGroupSet")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupSet")]
         public string[] SecurityGroupSet{ get; set; }
 
         /// <summary>
         /// SNAT forwarding rule of the NAT gateway.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceIpTranslationNatRuleSet")]
+        [Newtonsoft.Json.JsonProperty("SourceIpTranslationNatRuleSet")]
         public SourceIpTranslationNatRule[] SourceIpTranslationNatRuleSet{ get; set; }
 
         /// <summary>
         /// Whether the NAT gateway is dedicated.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsExclusive")]
+        [Newtonsoft.Json.JsonProperty("IsExclusive")]
         public bool? IsExclusive{ get; set; }
 
         /// <summary>
         /// Bandwidth of the gateway cluster where the dedicated NAT Gateway resides. Unit: Mbps. This field does not exist when the `IsExclusive` field is set to `false`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExclusiveGatewayBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveGatewayBandwidth")]
         public ulong? ExclusiveGatewayBandwidth{ get; set; }
 
         /// <summary>
         /// Whether the NAT gateway is blocked. Values: `NORMAL`, `RESTRICTED`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RestrictState")]
+        [Newtonsoft.Json.JsonProperty("RestrictState")]
         public string RestrictState{ get; set; }
 
         /// <summary>
         /// NAT gateway major version. `1`: Classic, `2`: Standard
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NatProductVersion")]
+        [Newtonsoft.Json.JsonProperty("NatProductVersion")]
         public ulong? NatProductVersion{ get; set; }
 
         /// <summary>
         /// Whether to enable the feature of selecting EIPs for SNAT based on the destination network segment.
         /// </summary>
-        [JsonProperty("SmartScheduleMode")]
+        [Newtonsoft.Json.JsonProperty("SmartScheduleMode")]
         public bool? SmartScheduleMode{ get; set; }
 
 

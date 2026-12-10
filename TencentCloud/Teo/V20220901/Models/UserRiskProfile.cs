@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserRiskProfile : AbstractModel
+    public class UserRiskProfile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Minimum risk score for high-risk requests. A request is considered high-risk when its score is equal to or greater than this value.</p><p>Value range: [2, 99]</p><p>Default value: 50</p>
         /// </summary>
-        [JsonProperty("HighRiskMinScore")]
+        [Newtonsoft.Json.JsonProperty("HighRiskMinScore")]
         public ulong? HighRiskMinScore{ get; set; }
 
         /// <summary>
         /// <p>Handling method for high-risk requests. Supported values for SecurityAction Name: <li>Deny: block;</li><li>Monitor: observe;</li><li>Redirect: redirect;</li><li>Challenge: challenge.</li>Default value: Monitor</p>
         /// </summary>
-        [JsonProperty("HighRiskRequestAction")]
+        [Newtonsoft.Json.JsonProperty("HighRiskRequestAction")]
         public SecurityAction HighRiskRequestAction{ get; set; }
 
         /// <summary>
         /// <p>Minimum risk score for a medium-risk request. A score equal to or greater than this value and less than HighRiskMinScore is considered medium-risk; a score lower than this value is considered low risk.</p><p>Value range: [1, 98]</p><p>Default value: 15</p>
         /// </summary>
-        [JsonProperty("MediumRiskMinScore")]
+        [Newtonsoft.Json.JsonProperty("MediumRiskMinScore")]
         public ulong? MediumRiskMinScore{ get; set; }
 
         /// <summary>
         /// <p>Handling method for medium-risk requests. Supported values for the Name parameter of SecurityAction: <li>Deny: block;</li><li>Monitor: observe;</li><li>Redirect: redirect;</li><li>Challenge: challenge.</li>Default value: Monitor</p>
         /// </summary>
-        [JsonProperty("MediumRiskRequestAction")]
+        [Newtonsoft.Json.JsonProperty("MediumRiskRequestAction")]
         public SecurityAction MediumRiskRequestAction{ get; set; }
 
 

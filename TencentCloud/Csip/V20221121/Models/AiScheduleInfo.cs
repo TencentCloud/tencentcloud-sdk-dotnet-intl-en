@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiScheduleInfo : AbstractModel
+    public class AiScheduleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI scheduled task ID.</p>
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
         /// <summary>
         /// <p>Task name. Maximum 128 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Execute the prompt content. Maximum 2048 characters.</p>
         /// </summary>
-        [JsonProperty("Prompts")]
+        [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
         /// <summary>
         /// <p>Status. Value: 1 (enabled), 2 (disabled).</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Trigger</p>
         /// </summary>
-        [JsonProperty("Triggers")]
+        [Newtonsoft.Json.JsonProperty("Triggers")]
         public AiScheduleTriggerInfo[] Triggers{ get; set; }
 
         /// <summary>
         /// <p>Maximum trigger count. 0 indicates unlimited.</p>
         /// </summary>
-        [JsonProperty("MaxFireCount")]
+        [Newtonsoft.Json.JsonProperty("MaxFireCount")]
         public long? MaxFireCount{ get; set; }
 
         /// <summary>
         /// <p>Trigger count.</p>
         /// </summary>
-        [JsonProperty("CurrentFireCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentFireCount")]
         public long? CurrentFireCount{ get; set; }
 
         /// <summary>
         /// <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Creation time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time, Unix millisecond timestamp.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Identity information</p>
         /// </summary>
-        [JsonProperty("Identity")]
+        [Newtonsoft.Json.JsonProperty("Identity")]
         public AIScheduleUserIdentity Identity{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputLossBehaviorInfo : AbstractModel
+    public class InputLossBehaviorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time to fill in the last video frame, unit ms, range 0-1000000, 1000000 means always inserting, default 0 means filling in black screen frame.
         /// </summary>
-        [JsonProperty("RepeatLastFrameMs")]
+        [Newtonsoft.Json.JsonProperty("RepeatLastFrameMs")]
         public ulong? RepeatLastFrameMs{ get; set; }
 
         /// <summary>
         /// Fill frame type, COLOR means solid color filling, IMAGE means picture filling, the default is COLOR.
         /// </summary>
-        [JsonProperty("InputLossImageType")]
+        [Newtonsoft.Json.JsonProperty("InputLossImageType")]
         public string InputLossImageType{ get; set; }
 
         /// <summary>
         /// When the type is COLOR, the corresponding rgb value
         /// </summary>
-        [JsonProperty("ColorRGB")]
+        [Newtonsoft.Json.JsonProperty("ColorRGB")]
         public string ColorRGB{ get; set; }
 
         /// <summary>
         /// When the type is IMAGE, the corresponding image url value
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
 

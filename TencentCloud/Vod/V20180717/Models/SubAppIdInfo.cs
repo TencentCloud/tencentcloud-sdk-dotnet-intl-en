@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubAppIdInfo : AbstractModel
+    public class SubAppIdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subapplication ID.
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Subapplication name.
         /// </summary>
-        [JsonProperty("SubAppIdName")]
+        [Newtonsoft.Json.JsonProperty("SubAppIdName")]
         public string SubAppIdName{ get; set; }
 
         /// <summary>
         /// Sub-application description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Subapplication creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Destroying: Being destroyed.</li>
         /// <li>Destroyed: completion of destruction.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Subapplication name (this field is not recommended; use the new subapplication name field SubAppIdName instead).
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// - - fileid+path: FileID & Path mode
         /// Leave empty to select FileID-only mode by default.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Storage region where the sub-application is enabled.
         /// </summary>
-        [JsonProperty("StorageRegions")]
+        [Newtonsoft.Json.JsonProperty("StorageRegions")]
         public string[] StorageRegions{ get; set; }
 
         /// <summary>
         /// tag bound to the sub-application.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ResourceTag[] Tags{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QASummary : AbstractModel
+    public class QASummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Category path (including category ID, category ID path from the root node, and category name path)</p>
         /// </summary>
-        [JsonProperty("CategoryPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryPath")]
         public CategoryPath CategoryPath{ get; set; }
 
         /// <summary>
         /// <p>Knowledge effective scope</p>
         /// </summary>
-        [JsonProperty("KnowledgeScope")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeScope")]
         public KnowledgeScope KnowledgeScope{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle information.</p>
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public QALifecycle Lifecycle{ get; set; }
 
         /// <summary>
         /// <p>Meta information (question/answer/size statistics)</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public QAMetadata Metadata{ get; set; }
 
         /// <summary>
         /// <p>Operator information.</p>
         /// </summary>
-        [JsonProperty("OperatorInfo")]
+        [Newtonsoft.Json.JsonProperty("OperatorInfo")]
         public QAOperator OperatorInfo{ get; set; }
 
         /// <summary>
         /// <p>QA ID</p>
         /// </summary>
-        [JsonProperty("QaId")]
+        [Newtonsoft.Json.JsonProperty("QaId")]
         public string QaId{ get; set; }
 
         /// <summary>
         /// <p>Similar question statistics</p>
         /// </summary>
-        [JsonProperty("SimilarQuestion")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestion")]
         public SimilarQuestionStat SimilarQuestion{ get; set; }
 
         /// <summary>
         /// <p>Source information.</p>
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public QASourceInfo SourceInfo{ get; set; }
 
 

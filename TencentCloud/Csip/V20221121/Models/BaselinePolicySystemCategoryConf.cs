@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselinePolicySystemCategoryConf : AbstractModel
+    public class BaselinePolicySystemCategoryConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>System parent category ID.</p>
         /// </summary>
-        [JsonProperty("CategoryID")]
+        [Newtonsoft.Json.JsonProperty("CategoryID")]
         public ulong? CategoryID{ get; set; }
 
         /// <summary>
         /// <p>Whether to select all subcategories under this parent category. true: select all; false: take effect based on SubCategoryConfList details.</p>
         /// </summary>
-        [JsonProperty("AllSelect")]
+        [Newtonsoft.Json.JsonProperty("AllSelect")]
         public bool? AllSelect{ get; set; }
 
         /// <summary>
         /// <p>Sub-category configuration list. When AllSelect=false, this detail takes effect.</p>
         /// </summary>
-        [JsonProperty("SubCategoryConfList")]
+        [Newtonsoft.Json.JsonProperty("SubCategoryConfList")]
         public BaselinePolicySubCategoryConf[] SubCategoryConfList{ get; set; }
 
 

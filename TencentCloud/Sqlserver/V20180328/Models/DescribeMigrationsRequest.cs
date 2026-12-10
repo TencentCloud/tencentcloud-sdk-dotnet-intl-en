@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrationsRequest : AbstractModel
+    public class DescribeMigrationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status set. As long as a migration task is in a status therein, it will be listed
         /// </summary>
-        [JsonProperty("StatusSet")]
+        [Newtonsoft.Json.JsonProperty("StatusSet")]
         public long?[] StatusSet{ get; set; }
 
         /// <summary>
         /// Migration task name (fuzzy match)
         /// </summary>
-        [JsonProperty("MigrateName")]
+        [Newtonsoft.Json.JsonProperty("MigrateName")]
         public string MigrateName{ get; set; }
 
         /// <summary>
         /// Number of results per page. Value range: 1-100. Default value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Page number. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The query results are sorted by keyword. Valid values: name, createTime, startTime, endTime, status
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting order. Valid values: desc, asc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

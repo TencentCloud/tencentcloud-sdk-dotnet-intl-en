@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhoneNumberInfo : AbstractModel
+    public class PhoneNumberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error code for mobile number information query. `Ok` will be returned if the query is successful.
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// Description of the error code for mobile number information query.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Country (or region) code.
         /// </summary>
-        [JsonProperty("NationCode")]
+        [Newtonsoft.Json.JsonProperty("NationCode")]
         public string NationCode{ get; set; }
 
         /// <summary>
         /// Subscriber number in normal format such as 13711112222, without any prefix (country or region code).
         /// </summary>
-        [JsonProperty("SubscriberNumber")]
+        [Newtonsoft.Json.JsonProperty("SubscriberNumber")]
         public string SubscriberNumber{ get; set; }
 
         /// <summary>
         /// The standardized mobile number in E.164 format after parsing, which is consistent with the parsed number for SMS message delivery. If the parsing fails, the original number will be returned.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
-        /// Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+        /// Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
         /// </summary>
-        [JsonProperty("IsoCode")]
+        [Newtonsoft.Json.JsonProperty("IsoCode")]
         public string IsoCode{ get; set; }
 
         /// <summary>
-        /// Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+        /// Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
         /// </summary>
-        [JsonProperty("IsoName")]
+        [Newtonsoft.Json.JsonProperty("IsoName")]
         public string IsoName{ get; set; }
 
 

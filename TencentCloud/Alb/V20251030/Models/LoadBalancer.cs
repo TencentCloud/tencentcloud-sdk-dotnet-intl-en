@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancer : AbstractModel
+    public class LoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access log configuration architecture.
         /// </summary>
-        [JsonProperty("AccessLogConfig")]
+        [Newtonsoft.Json.JsonProperty("AccessLogConfig")]
         public AccessLogConfig AccessLogConfig{ get; set; }
 
         /// <summary>
         /// IP address version. Value: IPv4 or IPv6.
         /// </summary>
-        [JsonProperty("AddressIpVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIpVersion")]
         public string AddressIpVersion{ get; set; }
 
         /// <summary>
@@ -43,49 +41,49 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - **Intranet**: The load balancer only has a private IP address, and the DNS domain name resolves to the private IP, so it can only be accessed from the private network environment of the VPC where the load balancer is located.
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// Resource creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Deletion protection setting information.
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public DeletionProtectionConfig DeletionProtection{ get; set; }
 
         /// <summary>
         /// DNS domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Billing configuration of a load balancing instance.
         /// </summary>
-        [JsonProperty("LoadBalancerBillingConfig")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerBillingConfig")]
         public LoadBalancerBillingConfig LoadBalancerBillingConfig{ get; set; }
 
         /// <summary>
         /// CLB instance ID, in the format of "alb-" followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Load balancing instance name.
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// Load balancer operation lock configuration.
         /// </summary>
-        [JsonProperty("LoadBalancerOperationLocks")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerOperationLocks")]
         public LoadBalancerOperationLocksItem[] LoadBalancerOperationLocks{ get; set; }
 
         /// <summary>
@@ -100,25 +98,25 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **DeletionFailed**: deletion failed.
         /// - **Abnormal**: abnormal status. For the specific exception reason, see the LoadBalancerOperationLocks field.
         /// </summary>
-        [JsonProperty("LoadBalancerStatus")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerStatus")]
         public string LoadBalancerStatus{ get; set; }
 
         /// <summary>
         /// Modification protection setting information.
         /// </summary>
-        [JsonProperty("ModificationProtection")]
+        [Newtonsoft.Json.JsonProperty("ModificationProtection")]
         public ModificationProtectionInfo ModificationProtection{ get; set; }
 
         /// <summary>
         /// Tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Virtual Private Cloud (VPC) ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

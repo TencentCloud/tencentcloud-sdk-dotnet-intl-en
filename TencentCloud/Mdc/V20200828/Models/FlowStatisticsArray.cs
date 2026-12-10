@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowStatisticsArray : AbstractModel
+    public class FlowStatisticsArray : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Statistics for each session.
         /// </summary>
-        [JsonProperty("FlowStatistics")]
+        [Newtonsoft.Json.JsonProperty("FlowStatistics")]
         public FlowStatistics[] FlowStatistics{ get; set; }
 
 

@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAuditSessionInfo : AbstractModel
+    public class DspmAuditSessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Audit log count.</p>
         /// </summary>
-        [JsonProperty("SqlCount")]
+        [Newtonsoft.Json.JsonProperty("SqlCount")]
         public long? SqlCount{ get; set; }
 
         /// <summary>
         /// <p>Logout time.</p>
         /// </summary>
-        [JsonProperty("LogoutTime")]
+        [Newtonsoft.Json.JsonProperty("LogoutTime")]
         public long? LogoutTime{ get; set; }
 
         /// <summary>
         /// <p>Client IP</p>
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// <p>Client port</p>
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public long? ClientPort{ get; set; }
 
         /// <summary>
         /// <p>Database IP</p>
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// <p>Database name</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>Database port</p>
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public long? DbPort{ get; set; }
 
         /// <summary>
         /// <p>Database users.</p>
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// <p>Audit unit ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Operation time.</p>
         /// </summary>
-        [JsonProperty("OpTime")]
+        [Newtonsoft.Json.JsonProperty("OpTime")]
         public long? OpTime{ get; set; }
 
         /// <summary>
         /// <p>Status code</p>
         /// </summary>
-        [JsonProperty("RetNo")]
+        [Newtonsoft.Json.JsonProperty("RetNo")]
         public long? RetNo{ get; set; }
 
         /// <summary>
         /// <p>Session Id</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Login time.</p>
         /// </summary>
-        [JsonProperty("LoginTime")]
+        [Newtonsoft.Json.JsonProperty("LoginTime")]
         public long? LoginTime{ get; set; }
 
         /// <summary>
         /// <p>Data asset name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Data asset name.</p>
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// <p>Traffic source.</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// <p>Traffic source in English</p>
         /// </summary>
-        [JsonProperty("SourceTypeEn")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeEn")]
         public string SourceTypeEn{ get; set; }
 
         /// <summary>
         /// <p>app id of the account associated with the asset</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>Traffic source.</p>
         /// </summary>
-        [JsonProperty("SourceTypeEnDisplayName")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeEnDisplayName")]
         public string SourceTypeEnDisplayName{ get; set; }
 
         /// <summary>
         /// <p>Nickname</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>uid</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>Database type</p><p>Enumeration values:</p><ul><li>MongoDB: mongodb</li></ul>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p><p>Enumeration values:</p><ul><li>cdb: mysql</li><li>mongodb: mongodb</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

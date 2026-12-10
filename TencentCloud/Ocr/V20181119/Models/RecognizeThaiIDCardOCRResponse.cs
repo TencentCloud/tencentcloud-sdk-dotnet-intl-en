@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizeThaiIDCardOCRResponse : AbstractModel
+    public class RecognizeThaiIDCardOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID card number
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Name in Thai
         /// </summary>
-        [JsonProperty("ThaiName")]
+        [Newtonsoft.Json.JsonProperty("ThaiName")]
         public string ThaiName{ get; set; }
 
         /// <summary>
         /// First name in English
         /// </summary>
-        [JsonProperty("EnFirstName")]
+        [Newtonsoft.Json.JsonProperty("EnFirstName")]
         public string EnFirstName{ get; set; }
 
         /// <summary>
         /// Last name in English
         /// </summary>
-        [JsonProperty("EnLastName")]
+        [Newtonsoft.Json.JsonProperty("EnLastName")]
         public string EnLastName{ get; set; }
 
         /// <summary>
         /// Date of issue in Thai
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// Expiration date in Thai
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// Date of issue in English
         /// </summary>
-        [JsonProperty("EnIssueDate")]
+        [Newtonsoft.Json.JsonProperty("EnIssueDate")]
         public string EnIssueDate{ get; set; }
 
         /// <summary>
         /// Expiration date in English
         /// </summary>
-        [JsonProperty("EnExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("EnExpirationDate")]
         public string EnExpirationDate{ get; set; }
 
         /// <summary>
         /// Date of birth in Thai
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Date of birth in English
         /// </summary>
-        [JsonProperty("EnBirthday")]
+        [Newtonsoft.Json.JsonProperty("EnBirthday")]
         public string EnBirthday{ get; set; }
 
         /// <summary>
         /// Religion
         /// </summary>
-        [JsonProperty("Religion")]
+        [Newtonsoft.Json.JsonProperty("Religion")]
         public string Religion{ get; set; }
 
         /// <summary>
         /// Serial number
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
         /// Address
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Laser ID on the back of the card
         /// </summary>
-        [JsonProperty("LaserID")]
+        [Newtonsoft.Json.JsonProperty("LaserID")]
         public string LaserID{ get; set; }
 
         /// <summary>
         /// Identity photo
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
         /// <summary>
@@ -125,45 +123,45 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// -9108 Alarm for blurry certificate
         /// -9109 This capability is not enabled. Please contact customer support to activate the alert service
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// <p>This field is deprecated and will always return "1". It is not recommended for use.</p>
         /// </summary>
-        [JsonProperty("AdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("AdvancedInfo")]
         [System.Obsolete]
         public string AdvancedInfo{ get; set; }
 
         /// <summary>
         /// The number of cards detected in the input image provided via ImageBase64 parameter.(Currently supported only in ap-bangkok region)
         /// </summary>
-        [JsonProperty("CardCount")]
+        [Newtonsoft.Json.JsonProperty("CardCount")]
         public long? CardCount{ get; set; }
 
         /// <summary>
         /// The card information field complete or not
         /// true: complete; false: incomplete
         /// </summary>
-        [JsonProperty("IsComplete")]
+        [Newtonsoft.Json.JsonProperty("IsComplete")]
         public bool? IsComplete{ get; set; }
 
         /// <summary>
         /// First name in Thai
         /// </summary>
-        [JsonProperty("ThaiFirstName")]
+        [Newtonsoft.Json.JsonProperty("ThaiFirstName")]
         public string ThaiFirstName{ get; set; }
 
         /// <summary>
         /// Last name in Thai
         /// </summary>
-        [JsonProperty("ThaiLastName")]
+        [Newtonsoft.Json.JsonProperty("ThaiLastName")]
         public string ThaiLastName{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

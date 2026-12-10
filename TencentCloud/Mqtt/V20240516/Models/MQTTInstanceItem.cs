@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTInstanceItem : AbstractModel
+    public class MQTTInstanceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Instance version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// PRO, Professional Edition
         /// PLATINUM, platinum version
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
@@ -63,55 +61,55 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// MODIFY_FAILURE, configuration change failed
         /// DELETING: Deleting
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// Maximum number of instance topics
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Number of topics
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public long? TopicNum{ get; set; }
 
         /// <summary>
         /// Product specification
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// Elastic TPS throttle value
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// Creation time, with a millisecond-level timestamp.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Maximum number of subscriptions for a single client
         /// </summary>
-        [JsonProperty("MaxSubscriptionPerClient")]
+        [Newtonsoft.Json.JsonProperty("MaxSubscriptionPerClient")]
         public long? MaxSubscriptionPerClient{ get; set; }
 
         /// <summary>
         /// Maximum number of client connections.
         /// </summary>
-        [JsonProperty("ClientNumLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientNumLimit")]
         public long? ClientNumLimit{ get; set; }
 
         /// <summary>
@@ -119,67 +117,67 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 1: Automatic renewal
         /// Non-automatic renewal
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// Billing mode, POSTPAID, pay-as-you-go PREPAID, annual/monthly subscription
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Expiry time, millisecond-level timestamp
         /// </summary>
-        [JsonProperty("ExpiryTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiryTime")]
         public long? ExpiryTime{ get; set; }
 
         /// <summary>
         /// Predestruction time, millisecond-level timestamp
         /// </summary>
-        [JsonProperty("DestroyTime")]
+        [Newtonsoft.Json.JsonProperty("DestroyTime")]
         public long? DestroyTime{ get; set; }
 
         /// <summary>
         /// Number of authorization rule entries limit
         /// </summary>
-        [JsonProperty("AuthorizationPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationPolicyLimit")]
         public long? AuthorizationPolicyLimit{ get; set; }
 
         /// <summary>
         /// Maximum ca quota
         /// </summary>
-        [JsonProperty("MaxCaNum")]
+        [Newtonsoft.Json.JsonProperty("MaxCaNum")]
         public long? MaxCaNum{ get; set; }
 
         /// <summary>
         /// Maximum number of subscriptions
         /// </summary>
-        [JsonProperty("MaxSubscription")]
+        [Newtonsoft.Json.JsonProperty("MaxSubscription")]
         public long? MaxSubscription{ get; set; }
 
         /// <summary>
         /// Maximum limit of shared subscription groups
         /// </summary>
-        [JsonProperty("SharedSubscriptionGroupLimit")]
+        [Newtonsoft.Json.JsonProperty("SharedSubscriptionGroupLimit")]
         public long? SharedSubscriptionGroupLimit{ get; set; }
 
         /// <summary>
         /// Number limit of TopicFilter in one shared subscription group
         /// </summary>
-        [JsonProperty("MaxTopicFilterPerSharedSubscriptionGroup")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicFilterPerSharedSubscriptionGroup")]
         public long? MaxTopicFilterPerSharedSubscriptionGroup{ get; set; }
 
         /// <summary>
         /// Limit on number of auto subscription rules
         /// </summary>
-        [JsonProperty("AutoSubscriptionPolicyLimit")]
+        [Newtonsoft.Json.JsonProperty("AutoSubscriptionPolicyLimit")]
         public long? AutoSubscriptionPolicyLimit{ get; set; }
 
         /// <summary>
         /// Number limit of TopicFilter in a single auto subscription rule
         /// </summary>
-        [JsonProperty("MaxTopicFilterPerAutoSubscriptionPolicy")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicFilterPerAutoSubscriptionPolicy")]
         public long? MaxTopicFilterPerAutoSubscriptionPolicy{ get; set; }
 
 

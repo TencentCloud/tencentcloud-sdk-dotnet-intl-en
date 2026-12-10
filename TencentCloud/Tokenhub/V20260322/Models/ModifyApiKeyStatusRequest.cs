@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiKeyStatusRequest : AbstractModel
+    public class ModifyApiKeyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateCreateMangedTableSqlRequest : AbstractModel
+    public class GenerateCreateMangedTableSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The basic table information.
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// The table fields.
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public TColumn[] Columns{ get; set; }
 
         /// <summary>
         /// The table partitions.
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public TPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// The table properties.
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// The Upsert key for a v2 table (in Upsert mode).
         /// </summary>
-        [JsonProperty("UpsertKeys")]
+        [Newtonsoft.Json.JsonProperty("UpsertKeys")]
         public string[] UpsertKeys{ get; set; }
 
 

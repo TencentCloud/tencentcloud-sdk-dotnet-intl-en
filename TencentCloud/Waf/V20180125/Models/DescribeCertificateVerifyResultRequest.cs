@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificateVerifyResultRequest : AbstractModel
+    public class DescribeCertificateVerifyResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Certificate type. 0: Do not check international standard certificates; 1: The certificate is a self-owned certificate; 2: The certificate is a managed certificate.
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// When CertType is 1, this parameter is required, indicating the self-owned certificate chain
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public string Certificate{ get; set; }
 
         /// <summary>
         /// When CertType is 2, this parameter must be filled, indicating the certificate ID hosted on Tencent Cloud's SSL platform
         /// </summary>
-        [JsonProperty("CertID")]
+        [Newtonsoft.Json.JsonProperty("CertID")]
         public string CertID{ get; set; }
 
         /// <summary>
         /// When CertType=1, this parameter is required, indicating the private key of the self-owned certificate.
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// SM certificate type. 0: Do not check SM certificates; 1: The certificate is a self-owned SM certificate; 2: The certificate is a managed SM certificate.
         /// </summary>
-        [JsonProperty("GmCertType")]
+        [Newtonsoft.Json.JsonProperty("GmCertType")]
         public long? GmCertType{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the certificate chain of the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmCert")]
+        [Newtonsoft.Json.JsonProperty("GmCert")]
         public string GmCert{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the private key of the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmPrivateKey")]
         public string GmPrivateKey{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the encryption certificate of the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmEncCert")]
+        [Newtonsoft.Json.JsonProperty("GmEncCert")]
         public string GmEncCert{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the private key of the encryption certificate for the self-owned SM certificate.
         /// </summary>
-        [JsonProperty("GmEncPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmEncPrivateKey")]
         public string GmEncPrivateKey{ get; set; }
 
         /// <summary>
         /// When GmCertType is 2, this parameter needs to be set, indicating the ID of the certificate managed by the Tencent Cloud SSL platform.
         /// </summary>
-        [JsonProperty("GmSSLId")]
+        [Newtonsoft.Json.JsonProperty("GmSSLId")]
         public string GmSSLId{ get; set; }
 
 

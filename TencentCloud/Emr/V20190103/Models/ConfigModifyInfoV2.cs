@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigModifyInfoV2 : AbstractModel
+    public class ConfigModifyInfoV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,25 +32,25 @@ namespace TencentCloud.Emr.V20190103.Models
         /// 4: Clone a queue. This is the same as creating a subqueue. Specifically, for `fair`, a subqueue can be copied to a new queue.
         /// 6: Edit - incrementally update a queue.
         /// </summary>
-        [JsonProperty("OpType")]
+        [Newtonsoft.Json.JsonProperty("OpType")]
         public ulong? OpType{ get; set; }
 
         /// <summary>
         /// Queue name. It cannot be modified.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Create the root queue: pass "myId of root". Create a subqueue: pass "myId of the selected queue". Clone a queue: pass "parentId of the selected queue".
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// Edit or delete operations: pass "myId of the selected queue". Passing is required for cloning only when the scheduler is `fair` in order to copy a subqueue to a new queue.
         /// </summary>
-        [JsonProperty("MyId")]
+        [Newtonsoft.Json.JsonProperty("MyId")]
         public string MyId{ get; set; }
 
         /// <summary>
@@ -91,19 +89,19 @@ namespace TencentCloud.Emr.V20190103.Models
         /// }
         /// ```
         /// </summary>
-        [JsonProperty("BasicParams")]
+        [Newtonsoft.Json.JsonProperty("BasicParams")]
         public ItemSeq BasicParams{ get; set; }
 
         /// <summary>
         /// Configuration set information. For the value, see the parameter description of this complex type. A configuration set is the representation of the plan mode in a queue, indicating different configuration values in different time periods. All queues have the same configuration set name. For a single queue, the labels and parameters in each configuration set are the same, but the parameter values differ.
         /// </summary>
-        [JsonProperty("ConfigSetParams")]
+        [Newtonsoft.Json.JsonProperty("ConfigSetParams")]
         public ConfigSetInfo[] ConfigSetParams{ get; set; }
 
         /// <summary>
         /// Specific to the capacity scheduler. It takes effect only when `OpType` is `6` and indicates which labels in this queue are to be deleted. Its priority is higher than that of LabelParams in ConfigSetParams.
         /// </summary>
-        [JsonProperty("DeleteLables")]
+        [Newtonsoft.Json.JsonProperty("DeleteLables")]
         public string[] DeleteLables{ get; set; }
 
 

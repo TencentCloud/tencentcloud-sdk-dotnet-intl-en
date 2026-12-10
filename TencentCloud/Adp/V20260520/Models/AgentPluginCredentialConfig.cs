@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginCredentialConfig : AbstractModel
+    public class AgentPluginCredentialConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plugin authentication value source</p><p>Enumeration values:</p><ul><li>0: Unspecified</li><li>1: Use the default authentication value of the plug-in. Only APIKey/AccessKey is supported.</li><li>2: Refer to a credential</li><li>3: Refer to a variable</li></ul>
         /// </summary>
-        [JsonProperty("AuthValueSource")]
+        [Newtonsoft.Json.JsonProperty("AuthValueSource")]
         public long? AuthValueSource{ get; set; }
 
         /// <summary>
         /// <p>Credential ID</p><p>Input parameter limit: required when AuthValueSource=2</p>
         /// </summary>
-        [JsonProperty("CredentialId")]
+        [Newtonsoft.Json.JsonProperty("CredentialId")]
         public string CredentialId{ get; set; }
 
         /// <summary>
         /// <p>Parameter configuration</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public AgentPluginCredentialParam[] ParamList{ get; set; }
 
 

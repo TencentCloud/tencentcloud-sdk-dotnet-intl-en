@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetails : AbstractModel
+    public class UsageDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// product details
         /// </summary>
-        [JsonProperty("SubProductName")]
+        [Newtonsoft.Json.JsonProperty("SubProductName")]
         public string SubProductName{ get; set; }
 
         /// <summary>
         /// Product code	
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Sub-product code	
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// Billing item code.	
         /// </summary>
-        [JsonProperty("BillingItemCode")]
+        [Newtonsoft.Json.JsonProperty("BillingItemCode")]
         public string BillingItemCode{ get; set; }
 
         /// <summary>
         /// Billing sub-item code.	
         /// </summary>
-        [JsonProperty("SubBillingItemCode")]
+        [Newtonsoft.Json.JsonProperty("SubBillingItemCode")]
         public string SubBillingItemCode{ get; set; }
 
         /// <summary>
         /// Product English Name	
         /// </summary>
-        [JsonProperty("ProductEnName")]
+        [Newtonsoft.Json.JsonProperty("ProductEnName")]
         public string ProductEnName{ get; set; }
 
         /// <summary>
         /// English name of the sub-product.	
         /// </summary>
-        [JsonProperty("SubProductEnName")]
+        [Newtonsoft.Json.JsonProperty("SubProductEnName")]
         public string SubProductEnName{ get; set; }
 
         /// <summary>
         /// billing cycle	
         /// </summary>
-        [JsonProperty("CalcUnit")]
+        [Newtonsoft.Json.JsonProperty("CalcUnit")]
         public string CalcUnit{ get; set; }
 
         /// <summary>
         /// payMode is prepay and payScene is common in the current situation
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
 

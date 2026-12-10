@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalRedis : AbstractModel
+    public class ExternalRedis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// redis ip
         /// </summary>
-        [JsonProperty("RedisHost")]
+        [Newtonsoft.Json.JsonProperty("RedisHost")]
         public string RedisHost{ get; set; }
 
         /// <summary>
         /// redis password
         /// </summary>
-        [JsonProperty("RedisPassword")]
+        [Newtonsoft.Json.JsonProperty("RedisPassword")]
         public string RedisPassword{ get; set; }
 
         /// <summary>
         /// redis port
         /// </summary>
-        [JsonProperty("RedisPort")]
+        [Newtonsoft.Json.JsonProperty("RedisPort")]
         public long? RedisPort{ get; set; }
 
         /// <summary>
         /// Timeout interval. Unit: ms
         /// </summary>
-        [JsonProperty("RedisTimeout")]
+        [Newtonsoft.Json.JsonProperty("RedisTimeout")]
         public long? RedisTimeout{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationInvokeTTS : AbstractModel
+    public class VoiceConversationInvokeTTS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Content to inject.</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - 2: Low. Discard the injected content.
         /// `InvokeLLM` and `InvokeTTS` share one queue. The queue can hold only one Invoke event.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
 

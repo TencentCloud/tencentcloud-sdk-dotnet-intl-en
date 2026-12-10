@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryConfig : AbstractModel
+    public class RetryConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of retry attempts
         /// </summary>
-        [JsonProperty("RetryNum")]
+        [Newtonsoft.Json.JsonProperty("RetryNum")]
         public long? RetryNum{ get; set; }
 
 

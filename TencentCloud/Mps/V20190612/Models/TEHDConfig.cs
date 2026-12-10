@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TEHDConfig : AbstractModel
+    public class TEHDConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>TEHD-200: Top Speed Codec-200 (audio top speed codec).</li>
         /// If not specified, Top Speed Codec is not enabled.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Maximum video bitrate. Valid when Type is set to Top Speed Codec.
         /// If this parameter is not specified or is set to 0, no upper limit is set for the video bitrate.
         /// </summary>
-        [JsonProperty("MaxVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public long? MaxVideoBitrate{ get; set; }
 
 

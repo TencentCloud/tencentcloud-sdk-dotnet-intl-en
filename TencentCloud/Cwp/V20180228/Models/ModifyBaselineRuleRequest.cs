@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineRuleRequest : AbstractModel
+    public class ModifyBaselineRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// None
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public BaselineRule Data{ get; set; }
 
         /// <summary>
         /// Whether to select all based on the filtering criteria
         /// </summary>
-        [JsonProperty("SelectAll")]
+        [Newtonsoft.Json.JsonProperty("SelectAll")]
         public long? SelectAll{ get; set; }
 
         /// <summary>
         /// <li>ItemName - string - Required: No - Item name</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 0: detection item, 1: detection item category.
         /// </summary>
-        [JsonProperty("IdType")]
+        [Newtonsoft.Json.JsonProperty("IdType")]
         public ulong? IdType{ get; set; }
 
         /// <summary>
         /// ID of the detection item to be excluded.
         /// </summary>
-        [JsonProperty("ExcludeIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludeIds")]
         public ulong?[] ExcludeIds{ get; set; }
 
         /// <summary>
         /// Selected detection item category.
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public ulong?[] CategoryIds{ get; set; }
 
 

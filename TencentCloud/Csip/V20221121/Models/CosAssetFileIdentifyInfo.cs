@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAssetFileIdentifyInfo : AbstractModel
+    public class CosAssetFileIdentifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>File name.</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>File path</p>
         /// </summary>
-        [JsonProperty("DirName")]
+        [Newtonsoft.Json.JsonProperty("DirName")]
         public string DirName{ get; set; }
 
         /// <summary>
         /// <p>Details of categorical data items</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public CosIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>Bucket information</p>
         /// </summary>
-        [JsonProperty("BucketInfo")]
+        [Newtonsoft.Json.JsonProperty("BucketInfo")]
         public CosBucketInfo BucketInfo{ get; set; }
 
         /// <summary>
         /// <p>Last scan time</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public ulong? LastScanTime{ get; set; }
 
         /// <summary>
         /// <p>Handling status</p>
         /// </summary>
-        [JsonProperty("HandleStatus")]
+        [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public ulong? HandleStatus{ get; set; }
 
         /// <summary>
         /// <p>Result unique ID</p>
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public string ResultId{ get; set; }
 
         /// <summary>
         /// <p>Rule details</p>
         /// </summary>
-        [JsonProperty("RuleDetails")]
+        [Newtonsoft.Json.JsonProperty("RuleDetails")]
         public CosIdentifyRuleDetail[] RuleDetails{ get; set; }
 
         /// <summary>
         /// <p>Level details</p>
         /// </summary>
-        [JsonProperty("LevelDetails")]
+        [Newtonsoft.Json.JsonProperty("LevelDetails")]
         public CosIdentifyLevelDetail[] LevelDetails{ get; set; }
 
         /// <summary>
         /// <p>Template ID.</p>
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
 

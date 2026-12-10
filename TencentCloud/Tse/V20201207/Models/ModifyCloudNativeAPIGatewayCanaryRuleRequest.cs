@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayCanaryRuleRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayCanaryRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Priority. The grayscale rule priority of a service is unique.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Grayscale rule configuration
         /// </summary>
-        [JsonProperty("CanaryRule")]
+        [Newtonsoft.Json.JsonProperty("CanaryRule")]
         public CloudNativeAPIGatewayCanaryRule CanaryRule{ get; set; }
 
         /// <summary>
         /// Grayscale rule configuration list. If configured, this parameter takes precedence and the Priority and CanaryRule parameters are ignored.
         /// </summary>
-        [JsonProperty("CanaryRuleList")]
+        [Newtonsoft.Json.JsonProperty("CanaryRuleList")]
         public CanaryPriorityRule[] CanaryRuleList{ get; set; }
 
 

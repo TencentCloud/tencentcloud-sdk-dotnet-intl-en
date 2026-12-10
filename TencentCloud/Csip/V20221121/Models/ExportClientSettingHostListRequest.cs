@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportClientSettingHostListRequest : AbstractModel
+    public class ExportClientSettingHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Export business type PreventUninstall Uninstall prevention host list export LoginType QR code login host list export ProcessDaemon Process daemon host list export</p>
         /// </summary>
-        [JsonProperty("BusiType")]
+        [Newtonsoft.Json.JsonProperty("BusiType")]
         public string BusiType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Filter parameter</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public EDRFilters[] Filters{ get; set; }
 
 

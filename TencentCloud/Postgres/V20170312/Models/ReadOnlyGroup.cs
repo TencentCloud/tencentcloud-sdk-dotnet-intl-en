@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadOnlyGroup : AbstractModel
+    public class ReadOnlyGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RO group identifier.
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
         /// <summary>
         /// Specifies the read-only group name.
         /// </summary>
-        [JsonProperty("ReadOnlyGroupName")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupName")]
         public string ReadOnlyGroupName{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Primary instance id.
         /// </summary>
-        [JsonProperty("MasterDBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("MasterDBInstanceId")]
         public string MasterDBInstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the minimum number of instances to retain.
         /// </summary>
-        [JsonProperty("MinDelayEliminateReserve")]
+        [Newtonsoft.Json.JsonProperty("MinDelayEliminateReserve")]
         public long? MinDelayEliminateReserve{ get; set; }
 
         /// <summary>
         /// Specifies the delay threshold for space size in MB.
         /// </summary>
-        [JsonProperty("MaxReplayLatency")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLatency")]
         public long? MaxReplayLatency{ get; set; }
 
         /// <summary>
         /// Specifies the delay size switch. valid values: 0 - turn off; 1 - turn on.
         /// </summary>
-        [JsonProperty("ReplayLatencyEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLatencyEliminate")]
         public long? ReplayLatencyEliminate{ get; set; }
 
         /// <summary>
         /// Delay time size threshold, in seconds.
         /// </summary>
-        [JsonProperty("MaxReplayLag")]
+        [Newtonsoft.Json.JsonProperty("MaxReplayLag")]
         public float? MaxReplayLag{ get; set; }
 
         /// <summary>
         /// Delay time switch. 0 - turn off. 1 - turn on.
         /// </summary>
-        [JsonProperty("ReplayLagEliminate")]
+        [Newtonsoft.Json.JsonProperty("ReplayLagEliminate")]
         public long? ReplayLagEliminate{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Availability zone ID
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Status. valid values: creating, ok, modifying, deleting, deleted.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Instance details
         /// </summary>
-        [JsonProperty("ReadOnlyDBInstanceList")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyDBInstanceList")]
         public DBInstance[] ReadOnlyDBInstanceList{ get; set; }
 
         /// <summary>
         /// Whether to enable automatic load balancing
         /// </summary>
-        [JsonProperty("Rebalance")]
+        [Newtonsoft.Json.JsonProperty("Rebalance")]
         public long? Rebalance{ get; set; }
 
         /// <summary>
         /// Network information
         /// </summary>
-        [JsonProperty("DBInstanceNetInfo")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceNetInfo")]
         public DBInstanceNetInfo[] DBInstanceNetInfo{ get; set; }
 
         /// <summary>
         /// Network access list of the RO group (this field has been deprecated)
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkAccessList")]
+        [Newtonsoft.Json.JsonProperty("NetworkAccessList")]
         public NetworkAccess[] NetworkAccessList{ get; set; }
 
 

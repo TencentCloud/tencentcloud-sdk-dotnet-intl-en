@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class STTConfig : AbstractModel
+    public class STTConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -66,31 +64,31 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// **Note**:.
         /// If the language you need is not available, contact our technical staff.
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// **Fuzzy recognition is an advanced edition capacity, charged by default as the advanced edition.**.
         /// </summary>
-        [JsonProperty("AlternativeLanguage")]
+        [Newtonsoft.Json.JsonProperty("AlternativeLanguage")]
         public string[] AlternativeLanguage{ get; set; }
 
         /// <summary>
         /// Custom parameter. contact for background usage.
         /// </summary>
-        [JsonProperty("CustomParam")]
+        [Newtonsoft.Json.JsonProperty("CustomParam")]
         public string CustomParam{ get; set; }
 
         /// <summary>
         /// Specifies the time when automatic speech recognition (asr) vad is active. value range: 240-2000. default: 1000. unit: ms. a smaller value enables faster speech recognition sentence segmentation.
         /// </summary>
-        [JsonProperty("VadSilenceTime")]
+        [Newtonsoft.Json.JsonProperty("VadSilenceTime")]
         public ulong? VadSilenceTime{ get; set; }
 
         /// <summary>
         /// The vad far-field voice suppression capacity (without impacting asr recognition performance) ranges from 0 to 5, with a default value of 0, indicating disabled far-field voice suppression. the recommended setting is 2 for better far-field voice suppression. in a noisy office environment, it can be set to 3, and in more noisy environments, 4 and 5 are available for use. note that a higher VadLevel may suppress single words as noise.
         /// </summary>
-        [JsonProperty("VadLevel")]
+        [Newtonsoft.Json.JsonProperty("VadLevel")]
         public ulong? VadLevel{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcTableInfo : AbstractModel
+    public class DlcTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data catalog
         /// </summary>
-        [JsonProperty("DataDirectory")]
+        [Newtonsoft.Json.JsonProperty("DataDirectory")]
         public string DataDirectory{ get; set; }
 
         /// <summary>
         /// Database.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// data table
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
 

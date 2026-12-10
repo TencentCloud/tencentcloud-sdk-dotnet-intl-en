@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQNamespace : AbstractModel
+    public class RocketMQNamespace : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace name, which can contain 3 - 64 letters, digits, hyphens, and underscores.
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Retention period for unconsumed messages in milliseconds. Valid range: 60 seconds - 15 days. This parameter is disused.
         /// </summary>
-        [JsonProperty("Ttl")]
+        [Newtonsoft.Json.JsonProperty("Ttl")]
         public ulong? Ttl{ get; set; }
 
         /// <summary>
         /// Retention period for persistently stored messages in milliseconds.
         /// </summary>
-        [JsonProperty("RetentionTime")]
+        [Newtonsoft.Json.JsonProperty("RetentionTime")]
         public ulong? RetentionTime{ get; set; }
 
         /// <summary>
         /// Description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Public network access point address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicEndpoint")]
+        [Newtonsoft.Json.JsonProperty("PublicEndpoint")]
         public string PublicEndpoint{ get; set; }
 
         /// <summary>
         /// VPC access point address.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcEndpoint")]
+        [Newtonsoft.Json.JsonProperty("VpcEndpoint")]
         public string VpcEndpoint{ get; set; }
 
         /// <summary>
         /// Internal access point address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InternalEndpoint")]
+        [Newtonsoft.Json.JsonProperty("InternalEndpoint")]
         public string InternalEndpoint{ get; set; }
 
 

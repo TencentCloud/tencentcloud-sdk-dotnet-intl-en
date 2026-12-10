@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputFileInfo : AbstractModel
+    public class InputFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input file Type. The input types include COS and URL.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// cos input informations. 
         /// </summary>
-        [JsonProperty("CosInputInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInputInfo")]
         public CosInputInfo CosInputInfo{ get; set; }
 
         /// <summary>
         /// input file url.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

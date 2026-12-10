@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmCkafkaSaveRequest : AbstractModel
+    public class ModifyDspmCkafkaSaveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Access type. Currently supported values: 1 and 7</p><p>Enumeration values:</p><ul><li>1: External TGW</li><li>2: Basic network</li><li>3: VPC network</li><li>4: idc environment - supporting network</li><li>5: SSL public network access method</li><li>6: Blackstone Environment VPC</li><li>7: cvm environment - supporting network</li></ul>
         /// </summary>
-        [JsonProperty("VipType")]
+        [Newtonsoft.Json.JsonProperty("VipType")]
         public long? VipType{ get; set; }
 
         /// <summary>
         /// <p>Region of the instance</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// <p>Instance id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Instance access information</p>
         /// </summary>
-        [JsonProperty("RouteInfo")]
+        [Newtonsoft.Json.JsonProperty("RouteInfo")]
         public RouteInfo RouteInfo{ get; set; }
 
         /// <summary>
         /// <p>When integration is for a domain name, it is valid</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>It is valid when the integration is for the domain.</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Topic configuration for log shipping</p>
         /// </summary>
-        [JsonProperty("LogDeliveryInfo")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryInfo")]
         public LogDeliveryInfo[] LogDeliveryInfo{ get; set; }
 
         /// <summary>
         /// <p>Whether to overwrite existing configurations. false by default (not overwrite, be compatible)</p>
         /// </summary>
-        [JsonProperty("IsOverwrite")]
+        [Newtonsoft.Json.JsonProperty("IsOverwrite")]
         public bool? IsOverwrite{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

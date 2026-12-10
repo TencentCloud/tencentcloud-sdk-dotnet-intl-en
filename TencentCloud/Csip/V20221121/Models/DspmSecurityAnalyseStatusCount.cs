@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmSecurityAnalyseStatusCount : AbstractModel
+    public class DspmSecurityAnalyseStatusCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of activations enabled for asset security analysis
         /// </summary>
-        [JsonProperty("OpenCount")]
+        [Newtonsoft.Json.JsonProperty("OpenCount")]
         public long? OpenCount{ get; set; }
 
         /// <summary>
         /// Number of activations being enabled for asset security analysis
         /// </summary>
-        [JsonProperty("OpeningCount")]
+        [Newtonsoft.Json.JsonProperty("OpeningCount")]
         public long? OpeningCount{ get; set; }
 
         /// <summary>
         /// Number of assets whose security analysis is being disabled
         /// </summary>
-        [JsonProperty("ClosingCount")]
+        [Newtonsoft.Json.JsonProperty("ClosingCount")]
         public long? ClosingCount{ get; set; }
 
         /// <summary>
         /// Number of activations not enabled for asset security analysis
         /// </summary>
-        [JsonProperty("CloseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseCount")]
         public long? CloseCount{ get; set; }
 
         /// <summary>
         /// Asset security analysis status statistics grouped by asset type
         /// </summary>
-        [JsonProperty("AssetTypeCountSet")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeCountSet")]
         public DspmAssetTypeCount[] AssetTypeCountSet{ get; set; }
 
 

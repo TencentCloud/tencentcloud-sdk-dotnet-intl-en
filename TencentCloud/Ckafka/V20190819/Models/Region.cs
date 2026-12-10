@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Region : AbstractModel
+    public class Region : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// Region name
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// Area name
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// Region code.
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// Region code (V3 version).
         /// </summary>
-        [JsonProperty("RegionCodeV3")]
+        [Newtonsoft.Json.JsonProperty("RegionCodeV3")]
         public string RegionCodeV3{ get; set; }
 
         /// <summary>
         /// Specifies the default value does not support any special type instance type.
         /// </summary>
-        [JsonProperty("Support")]
+        [Newtonsoft.Json.JsonProperty("Support")]
         public string Support{ get; set; }
 
         /// <summary>
         /// Whether ipv6 is supported. 0: indicates no support. 1: indicates support.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public long? Ipv6{ get; set; }
 
         /// <summary>
         /// Whether cross-az is supported. valid values: 0 (unsupported), 1 (supported).
         /// </summary>
-        [JsonProperty("MultiZone")]
+        [Newtonsoft.Json.JsonProperty("MultiZone")]
         public long? MultiZone{ get; set; }
 
 

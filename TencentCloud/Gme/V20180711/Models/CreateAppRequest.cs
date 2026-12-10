@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAppRequest : AbstractModel
+    public class CreateAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Tencent Cloud project ID. Default value: 0, which means that the default project is used.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// List of engines to be supported.
         /// Valid values: `android`, `ios`, `unity`, `cocos`, `unreal`, `windows`. All values are selected by default.
         /// </summary>
-        [JsonProperty("EngineList")]
+        [Newtonsoft.Json.JsonProperty("EngineList")]
         public string[] EngineList{ get; set; }
 
         /// <summary>
         /// List of regions.
         /// Valid values: `mainland` (Chinese mainland), `hmt` (Hong Kong, Macao and Taiwan (China)), `sea` (Southeast Asia), `na` (North America), `eu` (Europe), `jpkr` (Japan, Korea and Asia Pacific), `sa` (South America), `oc` (Oceania), `me` (Middle East). All values are selected by default.
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public string[] RegionList{ get; set; }
 
         /// <summary>
         /// Configuration information of Voice Chat
         /// </summary>
-        [JsonProperty("RealtimeSpeechConf")]
+        [Newtonsoft.Json.JsonProperty("RealtimeSpeechConf")]
         public RealtimeSpeechConf RealtimeSpeechConf{ get; set; }
 
         /// <summary>
         /// Configuration information of Voice Messaging
         /// </summary>
-        [JsonProperty("VoiceMessageConf")]
+        [Newtonsoft.Json.JsonProperty("VoiceMessageConf")]
         public VoiceMessageConf VoiceMessageConf{ get; set; }
 
         /// <summary>
         /// Configuration information of Voice Analysis Service
         /// </summary>
-        [JsonProperty("VoiceFilterConf")]
+        [Newtonsoft.Json.JsonProperty("VoiceFilterConf")]
         public VoiceFilterConf VoiceFilterConf{ get; set; }
 
         /// <summary>
         /// Configuration information of Speech-to-Text
         /// </summary>
-        [JsonProperty("AsrConf")]
+        [Newtonsoft.Json.JsonProperty("AsrConf")]
         public AsrConf AsrConf{ get; set; }
 
         /// <summary>
         /// List of tags to be added
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

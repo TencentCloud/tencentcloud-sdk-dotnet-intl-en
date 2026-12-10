@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyPersonRequest : AbstractModel
+    public class CopyPersonRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Person ID, which is the `PersonId` in the `CreatePerson` API.
         /// </summary>
-        [JsonProperty("PersonId")]
+        [Newtonsoft.Json.JsonProperty("PersonId")]
         public string PersonId{ get; set; }
 
         /// <summary>
         /// List of groups to join. The array element value is the `GroupId` in the `CreateGroup` API.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

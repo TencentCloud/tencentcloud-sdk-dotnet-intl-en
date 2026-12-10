@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaseBackupsRequest : AbstractModel
+    public class DescribeBaseBackupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum end time of a backup in the format of `2018-01-01 00:00:00`. It is 7 days ago by default.
         /// </summary>
-        [JsonProperty("MinFinishTime")]
+        [Newtonsoft.Json.JsonProperty("MinFinishTime")]
         public string MinFinishTime{ get; set; }
 
         /// <summary>
         /// Maximum end time of a backup in the format of `2018-01-01 00:00:00`. It is the current time by default.
         /// </summary>
-        [JsonProperty("MaxFinishTime")]
+        [Newtonsoft.Json.JsonProperty("MaxFinishTime")]
         public string MaxFinishTime{ get; set; }
 
         /// <summary>
@@ -44,31 +42,31 @@ namespace TencentCloud.Postgres.V20170312.Models
         /// base-backup-id: filter by backup set id (in string format).
         /// db-instance-status: filter by instance status (in string format). valid values refer to the DBInstanceStatus field in the DBInstance structure (https://www.tencentcloud.com/document/product/409/16778#dbinstance).
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// The maximum number of results returned per page. Value range: 1-100. Default: `10`
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Data offset, which starts from 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Specifies the sorting field, supports StartTime, FinishTime, and Size. default value: StartTime.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting method, including ascending: `asc` and descending: `desc`. the default value is `desc`.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

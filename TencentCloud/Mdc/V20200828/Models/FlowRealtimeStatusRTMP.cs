@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusRTMP : AbstractModel
+    public class FlowRealtimeStatusRTMP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video frame rate.
         /// </summary>
-        [JsonProperty("VideoFPS")]
+        [Newtonsoft.Json.JsonProperty("VideoFPS")]
         public long? VideoFPS{ get; set; }
 
         /// <summary>
         /// Audio frame rate.
         /// </summary>
-        [JsonProperty("AudioFPS")]
+        [Newtonsoft.Json.JsonProperty("AudioFPS")]
         public long? AudioFPS{ get; set; }
 
 

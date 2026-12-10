@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WidgetAction : AbstractModel
+    public class WidgetAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Widget configuration ID
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// Widget instance ID
         /// </summary>
-        [JsonProperty("WidgetRunId")]
+        [Newtonsoft.Json.JsonProperty("WidgetRunId")]
         public string WidgetRunId{ get; set; }
 
         /// <summary>
         /// Widget action
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Data submitted by the Widget action
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
 

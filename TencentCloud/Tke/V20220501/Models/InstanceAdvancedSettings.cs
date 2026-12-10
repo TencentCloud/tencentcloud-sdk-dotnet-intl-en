@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAdvancedSettings : AbstractModel
+    public class InstanceAdvancedSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// When the node is in the podCIDR size customization mode, you can specify the upper limit of the number of pods running on the node.
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DesiredPodNumber")]
+        [Newtonsoft.Json.JsonProperty("DesiredPodNumber")]
         public long? DesiredPodNumber{ get; set; }
 
         /// <summary>
         /// base64 encoded user script, executed before initializing the node and currently effective only for adding existing nodes
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PreStartUserScript")]
+        [Newtonsoft.Json.JsonProperty("PreStartUserScript")]
         public string PreStartUserScript{ get; set; }
 
         /// <summary>
         /// Runtime description
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("RuntimeConfig")]
         public RuntimeConfig RuntimeConfig{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserScript")]
+        [Newtonsoft.Json.JsonProperty("UserScript")]
         public string UserScript{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Tke.V20220501.Models
         /// 
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public InstanceExtraArgs ExtraArgs{ get; set; }
 
 

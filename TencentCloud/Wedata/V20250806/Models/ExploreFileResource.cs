@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExploreFileResource : AbstractModel
+    public class ExploreFileResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type, can only be two types: folder, script.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource ID: directory ID or script ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Full path id for recursive authentication.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceIdForPath")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdForPath")]
         public string ResourceIdForPath{ get; set; }
 
         /// <summary>
         /// cfs path.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceCFSPath")]
+        [Newtonsoft.Json.JsonProperty("ResourceCFSPath")]
         public string ResourceCFSPath{ get; set; }
 
 

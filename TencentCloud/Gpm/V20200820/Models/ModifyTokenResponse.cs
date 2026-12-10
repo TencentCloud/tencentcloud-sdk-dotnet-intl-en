@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTokenResponse : AbstractModel
+    public class ModifyTokenResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Token that has been set successfully.
         /// </summary>
-        [JsonProperty("MatchToken")]
+        [Newtonsoft.Json.JsonProperty("MatchToken")]
         public string MatchToken{ get; set; }
 
         /// <summary>
         /// The time period during which GPM will continuously push the original token in seconds to the user when the token is replaced.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CompatibleSpan")]
+        [Newtonsoft.Json.JsonProperty("CompatibleSpan")]
         public ulong? CompatibleSpan{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

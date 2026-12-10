@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationMemberRequest : AbstractModel
+    public class UpdateOrganizationMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member UIN.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public ulong? MemberUin{ get; set; }
 
         /// <summary>
         /// Member name, which contains up to 25 characters, including English letters, digits, and symbols `+@&._[]-:,`.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Remarks, which contain up to 40 characters.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Relationship policy type. When PolicyType is not empty, PermissionIds cannot be empty. Value: Financial.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// List of member financial permission ids. when PermissionIds is not empty, PolicyType cannot be empty.
         /// Valid values: 1: view bills. 2: view balance. 3: allocate funds (contact your business manager to enable fund transfer permission internally). 4: consolidate bills. 5: issue invoices. 6: inherit discounts. 7: pay on behalf. 8: analyze costs. 9: budget management. 10: credit limit setting (contact your business manager to enable credit limit setting privilege internally). 1 and 2 are required by default.
         /// </summary>
-        [JsonProperty("PermissionIds")]
+        [Newtonsoft.Json.JsonProperty("PermissionIds")]
         public ulong?[] PermissionIds{ get; set; }
 
         /// <summary>
         /// Whether to allow members to exit an organization. Valid values: Allow: permitted, Denied: not permitted.
         /// </summary>
-        [JsonProperty("IsAllowQuit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowQuit")]
         public string IsAllowQuit{ get; set; }
 
         /// <summary>
         /// Payer UIN, which is required when pay-on-behalf mode is used in member financial permission. The value is the principal administrator UIN of the corresponding member.
         /// </summary>
-        [JsonProperty("PayUin")]
+        [Newtonsoft.Json.JsonProperty("PayUin")]
         public string PayUin{ get; set; }
 
         /// <summary>
         /// Whether to synchronize organization member names to account nicknames. valid values: 1-synchronize 0-not synchronized.
         /// </summary>
-        [JsonProperty("IsModifyNickName")]
+        [Newtonsoft.Json.JsonProperty("IsModifyNickName")]
         public ulong? IsModifyNickName{ get; set; }
 
 

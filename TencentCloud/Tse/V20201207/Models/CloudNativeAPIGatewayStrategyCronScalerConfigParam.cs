@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyCronScalerConfigParam : AbstractModel
+    public class CloudNativeAPIGatewayStrategyCronScalerConfigParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduled scaling period
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// Start time of scheduled scaling
         /// </summary>
-        [JsonProperty("StartAt")]
+        [Newtonsoft.Json.JsonProperty("StartAt")]
         public string StartAt{ get; set; }
 
         /// <summary>
         /// Scheduled scaling target node count, no more than the maximum node count defined in metric scaling
         /// </summary>
-        [JsonProperty("TargetReplicas")]
+        [Newtonsoft.Json.JsonProperty("TargetReplicas")]
         public long? TargetReplicas{ get; set; }
 
         /// <summary>
         /// Scheduled scaling cron expression, no need to input
         /// </summary>
-        [JsonProperty("Crontab")]
+        [Newtonsoft.Json.JsonProperty("Crontab")]
         public string Crontab{ get; set; }
 
 

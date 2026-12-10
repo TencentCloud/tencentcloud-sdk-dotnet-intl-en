@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Origin : AbstractModel
+    public class Origin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Primary origin server list.
         /// When modifying the primary origin server, fill in the corresponding OriginType at the same time.
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ip: IP list as the origin server;</li>
         /// <li>third_party: third-party object storage origin.</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// Host header when accessing the primary origin server. If not filled, the acceleration domain name is used by default.
         /// When the origin server type is COS, the ServerName field is required.
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
@@ -53,14 +51,14 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>follow: follow protocol for origin-pull;</li>
         /// <li>`https`: Switch HTTP requests to HTTPS. This only supports port 443 on the origin server.</li>
         /// </summary>
-        [JsonProperty("OriginPullProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginPullProtocol")]
         public string OriginPullProtocol{ get; set; }
 
         /// <summary>
         /// Backup origin list.
         /// When modifying the backup origin server, fill in the corresponding OriginType at the same time.
         /// </summary>
-        [JsonProperty("BackupOrigins")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigins")]
         public string[] BackupOrigins{ get; set; }
 
         /// <summary>
@@ -69,13 +67,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ip: IP list as the origin server;</li>
         /// <li>third_party: third-party object storage origin.</li>
         /// </summary>
-        [JsonProperty("BackupOriginType")]
+        [Newtonsoft.Json.JsonProperty("BackupOriginType")]
         public string BackupOriginType{ get; set; }
 
         /// <summary>
         /// Host header when accessing the backup origin server. If not filled, the ServerName of the primary origin server is used by default.
         /// </summary>
-        [JsonProperty("BackupServerName")]
+        [Newtonsoft.Json.JsonProperty("BackupServerName")]
         public string BackupServerName{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>hw_obs: Huawei OBS;</li>
         /// <li>others: other vendor's object storage. Only object storage compatible with the AWS signature algorithm is supported, such as Tencent Cloud COS.</li>
         /// </summary>
-        [JsonProperty("OriginCompany")]
+        [Newtonsoft.Json.JsonProperty("OriginCompany")]
         public string OriginCompany{ get; set; }
 
 

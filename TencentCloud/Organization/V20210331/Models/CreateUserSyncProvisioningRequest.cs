@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserSyncProvisioningRequest : AbstractModel
+    public class CreateUserSyncProvisioningRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Space ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// CAM user synchronization information.
         /// </summary>
-        [JsonProperty("UserSyncProvisionings")]
+        [Newtonsoft.Json.JsonProperty("UserSyncProvisionings")]
         public UserSyncProvisioning[] UserSyncProvisionings{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamTaskNotifyConfig : AbstractModel
+    public class LiveStreamTaskNotifyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,43 +29,43 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// <Font color="red"> Note: if it is unspecified or left blank, no callback will be sent. To send a callback, fill in the corresponding type value. </font>
         /// </summary>
-        [JsonProperty("NotifyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyType")]
         public string NotifyType{ get; set; }
 
         /// <summary>
         /// HTTP callback URL. This is required if NotifyType is URL.
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// Queue and Topic models are provided.
         /// </summary>
-        [JsonProperty("CmqModel")]
+        [Newtonsoft.Json.JsonProperty("CmqModel")]
         public string CmqModel{ get; set; }
 
         /// <summary>
         /// Region when NotifyType is set to TDMQ-CMQ. For example, sh or bj.
         /// </summary>
-        [JsonProperty("CmqRegion")]
+        [Newtonsoft.Json.JsonProperty("CmqRegion")]
         public string CmqRegion{ get; set; }
 
         /// <summary>
         /// This field is valid when the model is Queue. It indicates the name of the TDMQ for CMQ queue for receiving event notifications.
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// This field is valid when the model is Topic. It indicates the name of the TDMQ for CMQ topic for receiving event notifications.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Key used to generate a callback signature.
         /// </summary>
-        [JsonProperty("NotifyKey")]
+        [Newtonsoft.Json.JsonProperty("NotifyKey")]
         public string NotifyKey{ get; set; }
 
 

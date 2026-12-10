@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSharedSubscriptionGroupsRequest : AbstractModel
+    public class DescribeSharedSubscriptionGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tencent Cloud MQTT instance ID can be obtained from the DescribeInstanceList api or the console.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

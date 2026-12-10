@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskNotifyConfig : AbstractModel
+    public class TaskNotifyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Notification type. Valid values:</p><li>CMQ: Removed. We recommend that you switch to TDMQ-CMQ.</li><li>TDMQ-CMQ: TDMQ.</li><li>URL: If URL is specified, HTTP callbacks are pushed to the URL specified in NotifyUrl. The callback protocol is HTTP and JSON. The packet body is the same as the output parameter of the event parsing notification API.</li><li>SCF: This is not recommended. Additional configuration for SCF is required in the console.</li><li>AWS-SQS: AWS queue. This is only suitable for AWS tasks in the same region.</li><font color="red"> Note: The default value is TDMQ-CMQ if this is not specified or empty. To use another type, you need to specify the corresponding value. If TDMQ-CMQ is used, oversized task response may cause failure to write to the queue. </font>
         /// </summary>
-        [JsonProperty("NotifyType")]
+        [Newtonsoft.Json.JsonProperty("NotifyType")]
         public string NotifyType{ get; set; }
 
         /// <summary>
         /// <p>Workflow notification mode. Valid values are Finish and Change. If this is not specified, the default value is Finish.</p>
         /// </summary>
-        [JsonProperty("NotifyMode")]
+        [Newtonsoft.Json.JsonProperty("NotifyMode")]
         public string NotifyMode{ get; set; }
 
         /// <summary>
         /// <p>HTTP callback URL. This is required if NotifyType is URL.</p>
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// <p>CMQ or TDMQ for CMQ model. Valid values are Queue and Topic.</p>
         /// </summary>
-        [JsonProperty("CmqModel")]
+        [Newtonsoft.Json.JsonProperty("CmqModel")]
         public string CmqModel{ get; set; }
 
         /// <summary>
         /// <p>CMQ or TDMQ for CMQ region, such as sh or bj.</p>
         /// </summary>
-        [JsonProperty("CmqRegion")]
+        [Newtonsoft.Json.JsonProperty("CmqRegion")]
         public string CmqRegion{ get; set; }
 
         /// <summary>
         /// <p>This field takes effect if the model is Topic. It indicates the topic name of the CMQ or TDMQ for CMQ for receiving event notifications.</p>
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// <p>This field takes effect if the model is Queue. It indicates the queue name of the CMQ or TDMQ for CMQ for receiving event notifications.</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>AWS SQS callback. This is required if NotifyType is AWS-SQS.</p>
         /// </summary>
-        [JsonProperty("AwsSQS")]
+        [Newtonsoft.Json.JsonProperty("AwsSQS")]
         public AwsSQS AwsSQS{ get; set; }
 
         /// <summary>
         /// <p>Key used to generate the callback signature.</p>
         /// </summary>
-        [JsonProperty("NotifyKey")]
+        [Newtonsoft.Json.JsonProperty("NotifyKey")]
         public string NotifyKey{ get; set; }
 
 

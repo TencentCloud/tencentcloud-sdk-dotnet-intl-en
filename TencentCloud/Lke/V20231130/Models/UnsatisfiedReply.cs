@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnsatisfiedReply : AbstractModel
+    public class UnsatisfiedReply : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unsatisfied response ID.
         /// </summary>
-        [JsonProperty("ReplyBizId")]
+        [Newtonsoft.Json.JsonProperty("ReplyBizId")]
         public string ReplyBizId{ get; set; }
 
         /// <summary>
         /// Message record ID.
         /// </summary>
-        [JsonProperty("RecordBizId")]
+        [Newtonsoft.Json.JsonProperty("RecordBizId")]
         public string RecordBizId{ get; set; }
 
         /// <summary>
         /// User question.
         /// </summary>
-        [JsonProperty("Question")]
+        [Newtonsoft.Json.JsonProperty("Question")]
         public string Question{ get; set; }
 
         /// <summary>
         /// Application response.
         /// </summary>
-        [JsonProperty("Answer")]
+        [Newtonsoft.Json.JsonProperty("Answer")]
         public string Answer{ get; set; }
 
         /// <summary>
         /// Error type.
         /// </summary>
-        [JsonProperty("Reasons")]
+        [Newtonsoft.Json.JsonProperty("Reasons")]
         public string[] Reasons{ get; set; }
 
 

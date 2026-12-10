@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditInstanceInfo : AbstractModel
+    public class AuditInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Enabled</p><p>Enumeration value:</p><ul><li>OFF: Off</li><li>ON: On</li></ul>
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// <p>Log storage validity period</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public ulong? LogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>Hot storage period</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("HotLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HotLogExpireDay")]
         public ulong? HotLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>Cold storage period</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("ColdLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ColdLogExpireDay")]
         public ulong? ColdLogExpireDay{ get; set; }
 
         /// <summary>
         /// <p>Hot storage size</p><p>Unit: MB</p>
         /// </summary>
-        [JsonProperty("HotLogSize")]
+        [Newtonsoft.Json.JsonProperty("HotLogSize")]
         public float? HotLogSize{ get; set; }
 
         /// <summary>
         /// <p>Cold storage size</p><p>Unit: MB</p>
         /// </summary>
-        [JsonProperty("ColdLogSize")]
+        [Newtonsoft.Json.JsonProperty("ColdLogSize")]
         public float? ColdLogSize{ get; set; }
 
         /// <summary>
         /// <p>Start time</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Delivery status</p>
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public string Deliver{ get; set; }
 
         /// <summary>
         /// <p>Shipping information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeliverSummary")]
+        [Newtonsoft.Json.JsonProperty("DeliverSummary")]
         public DeliverSummary[] DeliverSummary{ get; set; }
 
         /// <summary>
         /// <p>Instance information</p>
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public LogInstanceInfo InstanceInfo{ get; set; }
 
 

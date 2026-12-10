@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FollowOrigin : AbstractModel
+    public class FollowOrigin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: cache;</li>
         /// <li>off: Do not cache.</li>
         /// </summary>
-        [JsonProperty("DefaultCache")]
+        [Newtonsoft.Json.JsonProperty("DefaultCache")]
         public string DefaultCache{ get; set; }
 
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Use the default caching policy;</li>
         /// <li>off: Do not use the default caching policy.</li>
         /// </summary>
-        [JsonProperty("DefaultCacheStrategy")]
+        [Newtonsoft.Json.JsonProperty("DefaultCacheStrategy")]
         public string DefaultCacheStrategy{ get; set; }
 
         /// <summary>
         /// The default cache time in seconds when an origin server does not return the Cache-Control header. Value range: 0-315360000. This field is required when DefaultCache is set to on; otherwise, it is ineffective. When DefaultCacheStrategy is on, this field must be 0.
         /// </summary>
-        [JsonProperty("DefaultCacheTime")]
+        [Newtonsoft.Json.JsonProperty("DefaultCacheTime")]
         public long? DefaultCacheTime{ get; set; }
 
 

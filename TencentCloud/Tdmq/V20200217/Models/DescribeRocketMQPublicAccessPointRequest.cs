@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQPublicAccessPointRequest : AbstractModel
+    public class DescribeRocketMQPublicAccessPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID. Currently, the system only supports dedicated clusters.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

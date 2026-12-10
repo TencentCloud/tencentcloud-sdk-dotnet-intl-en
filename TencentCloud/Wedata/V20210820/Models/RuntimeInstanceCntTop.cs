@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuntimeInstanceCntTop : AbstractModel
+    public class RuntimeInstanceCntTop : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 1
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Person in ChargeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// Task Cycle Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CycleUnit")]
+        [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
         /// Instance StatusNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Time Consumption
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RunTime")]
+        [Newtonsoft.Json.JsonProperty("RunTime")]
         public ulong? RunTime{ get; set; }
 
         /// <summary>
         /// Instance Running TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CurRunTime")]
+        [Newtonsoft.Json.JsonProperty("CurRunTime")]
         public string CurRunTime{ get; set; }
 
         /// <summary>
         /// Waiting for Scheduling Duration
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WaitScheduleTime")]
+        [Newtonsoft.Json.JsonProperty("WaitScheduleTime")]
         public ulong? WaitScheduleTime{ get; set; }
 
 

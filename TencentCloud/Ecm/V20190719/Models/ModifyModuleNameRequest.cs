@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleNameRequest : AbstractModel
+    public class ModifyModuleNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module ID.
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// Module name.
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomImage : AbstractModel
+    public class CustomImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image source. Valid values: tcr (public image), ccrPersonal (custom image), and ccrAllPersonal (shared image).
         /// </summary>
-        [JsonProperty("ImageSourceType")]
+        [Newtonsoft.Json.JsonProperty("ImageSourceType")]
         public string ImageSourceType{ get; set; }
 
         /// <summary>
         /// Image information.
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// Key used for obtaining an image.
         /// </summary>
-        [JsonProperty("ImagePullSecret")]
+        [Newtonsoft.Json.JsonProperty("ImagePullSecret")]
         public ImagePullSecret ImagePullSecret{ get; set; }
 
 

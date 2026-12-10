@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddSmsTemplateRequest : AbstractModel
+    public class AddSmsTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Template content.
         /// </summary>
-        [JsonProperty("TemplateContent")]
+        [Newtonsoft.Json.JsonProperty("TemplateContent")]
         public string TemplateContent{ get; set; }
 
         /// <summary>
         /// SMS type. 1: Marketing SMS, 2: Notification SMS, 3: OTP SMS.
         /// Note: To further improve the quality of SMS service and increase the approval rate of SMS templates, Tencent Cloud SMS template types will be optimized to "OTP", "Notification", and "Marketing" from May 16, 2024. You can Refer to [Optimization of Tencent Cloud SMS Template Types](https://www.tencentcloud.com/document/product/382/60410). Customers who newly register for SMS service must strictly refer to the new SMS type to apply for SMS template.
         /// </summary>
-        [JsonProperty("SmsType")]
+        [Newtonsoft.Json.JsonProperty("SmsType")]
         public ulong? SmsType{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Sms.V20210111.Models
         /// 0: Mainland China SMS.
         /// 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// Template remarks, such as reason for application and use case.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

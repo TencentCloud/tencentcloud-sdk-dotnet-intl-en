@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDedicatedClusterOrderRequest : AbstractModel
+    public class CreateDedicatedClusterOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC id
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// Array of order-related CDC types
         /// </summary>
-        [JsonProperty("DedicatedClusterTypes")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypes")]
         public DedicatedClusterTypeInfo[] DedicatedClusterTypes{ get; set; }
 
         /// <summary>
         /// Order-related COS storage information
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public CosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// Order-related CBS storage information
         /// </summary>
-        [JsonProperty("CbsInfo")]
+        [Newtonsoft.Json.JsonProperty("CbsInfo")]
         public CbsInfo CbsInfo{ get; set; }
 
         /// <summary>
         /// Purchase source, cloudApi by default
         /// </summary>
-        [JsonProperty("PurchaseSource")]
+        [Newtonsoft.Json.JsonProperty("PurchaseSource")]
         public string PurchaseSource{ get; set; }
 
         /// <summary>
         /// DedicatedClusterOrderId needs to be submitted when API is invoked to submit an order.
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderId")]
         public string DedicatedClusterOrderId{ get; set; }
 
 

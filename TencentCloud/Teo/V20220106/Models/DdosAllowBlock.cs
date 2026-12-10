@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DdosAllowBlock : AbstractModel
+    public class DdosAllowBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to remove all settings when empty strings are passed in. Default value: `off` (remove)
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Array of objects in blocklist/allowlist configuration
         /// </summary>
-        [JsonProperty("UserAllowBlockIp")]
+        [Newtonsoft.Json.JsonProperty("UserAllowBlockIp")]
         public DDoSUserAllowBlockIP[] UserAllowBlockIp{ get; set; }
 
 

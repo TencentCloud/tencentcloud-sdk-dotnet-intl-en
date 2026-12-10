@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Backup : AbstractModel
+    public class Backup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File name. The name of an unarchived backup file is returned by the `DescribeBackupFiles` API instead of this parameter.
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File size in KB. The size of an unarchived backup file is returned by the `DescribeBackupFiles` API instead of this parameter.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Backup start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Backup end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Private network download address. The download address of an unarchived backup file is returned by the `DescribeBackupFiles` API instead of this parameter.
         /// </summary>
-        [JsonProperty("InternalAddr")]
+        [Newtonsoft.Json.JsonProperty("InternalAddr")]
         public string InternalAddr{ get; set; }
 
         /// <summary>
         /// Public network download address. The download address of an unarchived backup file is returned by the `DescribeBackupFiles` API instead of this parameter.
         /// </summary>
-        [JsonProperty("ExternalAddr")]
+        [Newtonsoft.Json.JsonProperty("ExternalAddr")]
         public string ExternalAddr{ get; set; }
 
         /// <summary>
         /// Unique ID of a backup file, which is used by the `RestoreInstance` API. The unique ID of an unarchived backup file is returned by the `DescribeBackupFiles` API instead of this parameter.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Backup file status (0: creating, 1: succeeded, 2: failed)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// List of databases for multi-database backup
         /// </summary>
-        [JsonProperty("DBs")]
+        [Newtonsoft.Json.JsonProperty("DBs")]
         public string[] DBs{ get; set; }
 
         /// <summary>
         /// Backup policy (0: instance backup, 1: multi-database backup)
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// Backup Mode. Valid values: `0` (scheduled backup); `1` (manual backup); `2` (archive backup).
         /// </summary>
-        [JsonProperty("BackupWay")]
+        [Newtonsoft.Json.JsonProperty("BackupWay")]
         public long? BackupWay{ get; set; }
 
         /// <summary>
         /// Backup task name (customizable)
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// Group ID of unarchived backup files, which can be used as a request parameter in the `DescribeBackupFiles` API to get details of unarchived backup files in the specified group. This parameter is invalid for archived backup files.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Backup file format. Valid values:`pkg` (archive file), `single` (unarchived files).
         /// </summary>
-        [JsonProperty("BackupFormat")]
+        [Newtonsoft.Json.JsonProperty("BackupFormat")]
         public string BackupFormat{ get; set; }
 
         /// <summary>
         /// The code of current region where the instance resides
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// The download address of cross-region backup in target region
         /// </summary>
-        [JsonProperty("CrossBackupAddr")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupAddr")]
         public CrossBackupAddr[] CrossBackupAddr{ get; set; }
 
         /// <summary>
         /// The target region and status of cross-region backup
         /// </summary>
-        [JsonProperty("CrossBackupStatus")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupStatus")]
         public CrossRegionStatus[] CrossBackupStatus{ get; set; }
 
 

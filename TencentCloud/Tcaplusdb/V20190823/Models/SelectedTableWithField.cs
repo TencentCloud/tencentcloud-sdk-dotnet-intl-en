@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SelectedTableWithField : AbstractModel
+    public class SelectedTableWithField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the table group where the table resides
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public string TableGroupId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Table ID
         /// </summary>
-        [JsonProperty("TableInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TableInstanceId")]
         public string TableInstanceId{ get; set; }
 
         /// <summary>
         /// Table description language. Valid values: `PROTO`, `TDR`
         /// </summary>
-        [JsonProperty("TableIdlType")]
+        [Newtonsoft.Json.JsonProperty("TableIdlType")]
         public string TableIdlType{ get; set; }
 
         /// <summary>
         /// Table data structure. Valid values: `GENERIC`, `LIST`
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// The list of fields on which indexes will be created, table caching enabled, or data subscription enabled
         /// </summary>
-        [JsonProperty("SelectedFields")]
+        [Newtonsoft.Json.JsonProperty("SelectedFields")]
         public FieldInfo[] SelectedFields{ get; set; }
 
         /// <summary>
         /// The number of index shards
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public ulong? ShardNum{ get; set; }
 
         /// <summary>
         /// CKafka instance information
         /// </summary>
-        [JsonProperty("KafkaInfo")]
+        [Newtonsoft.Json.JsonProperty("KafkaInfo")]
         public KafkaInfo KafkaInfo{ get; set; }
 
 

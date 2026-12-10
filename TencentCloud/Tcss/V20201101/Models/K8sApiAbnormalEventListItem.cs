@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalEventListItem : AbstractModel
+    public class K8sApiAbnormalEventListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// Hit rule type
         /// </summary>
-        [JsonProperty("MatchRuleType")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleType")]
         public string MatchRuleType{ get; set; }
 
         /// <summary>
         /// Threat level
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Cluster name
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Cluster running status
         /// </summary>
-        [JsonProperty("ClusterRunningStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterRunningStatus")]
         public string ClusterRunningStatus{ get; set; }
 
         /// <summary>
         /// First creation time
         /// </summary>
-        [JsonProperty("FirstCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCreateTime")]
         public string FirstCreateTime{ get; set; }
 
         /// <summary>
         /// Last creation time
         /// </summary>
-        [JsonProperty("LastCreateTime")]
+        [Newtonsoft.Json.JsonProperty("LastCreateTime")]
         public string LastCreateTime{ get; set; }
 
         /// <summary>
         /// Number of alarms
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public ulong? AlarmCount{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Rule type
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Description
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Solution
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Hit rule
         /// </summary>
-        [JsonProperty("MatchRule")]
+        [Newtonsoft.Json.JsonProperty("MatchRule")]
         public K8sApiAbnormalRuleScopeInfo MatchRule{ get; set; }
 
 

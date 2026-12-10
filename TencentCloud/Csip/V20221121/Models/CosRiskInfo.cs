@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskInfo : AbstractModel
+    public class CosRiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy type code
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public long? PolicyType{ get; set; }
 
         /// <summary>
         /// Policy classification name
         /// </summary>
-        [JsonProperty("PolicyTypeName")]
+        [Newtonsoft.Json.JsonProperty("PolicyTypeName")]
         public string PolicyTypeName{ get; set; }
 
         /// <summary>
         /// Total hit policies
         /// </summary>
-        [JsonProperty("PolicyCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyCount")]
         public long? PolicyCount{ get; set; }
 
 

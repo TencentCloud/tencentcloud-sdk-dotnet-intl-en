@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DLCClusterInfo : AbstractModel
+    public class DLCClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dlc resource name (the role Uin needs to be added to dlc, otherwise the resource may be unavailable).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ComputeResources")]
+        [Newtonsoft.Json.JsonProperty("ComputeResources")]
         public string[] ComputeResources{ get; set; }
 
         /// <summary>
         /// dlc region.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Specify the default database for the DLC cluster.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultDatabase")]
+        [Newtonsoft.Json.JsonProperty("DefaultDatabase")]
         public string DefaultDatabase{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -Prod (live production environment).
         /// -Dev (development environment).
         /// </summary>
-        [JsonProperty("StandardModeEnvTag")]
+        [Newtonsoft.Json.JsonProperty("StandardModeEnvTag")]
         public string StandardModeEnvTag{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -OWNER (master account mode).
         /// -SUB (sub-account mode).
         /// </summary>
-        [JsonProperty("AccessAccount")]
+        [Newtonsoft.Json.JsonProperty("AccessAccount")]
         public string AccessAccount{ get; set; }
 
         /// <summary>
         /// Sub-Account id (only applicable to projects in standard mode). when AccessAccount is in sub-account mode, the designated sub-account id information is required. other modes do not require specifying.
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
 

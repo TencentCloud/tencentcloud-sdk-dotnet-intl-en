@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveConfig : AbstractModel
+    public class SlaveConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Replication mode of the secondary database. Value range: async, semi-sync
         /// </summary>
-        [JsonProperty("ReplicationMode")]
+        [Newtonsoft.Json.JsonProperty("ReplicationMode")]
         public string ReplicationMode{ get; set; }
 
         /// <summary>
         /// Canonical name of the read-only availability zone, for example ap-shanghai-2
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

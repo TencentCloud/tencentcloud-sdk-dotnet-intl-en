@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwGroupIpFlowStat : AbstractModel
+    public class FwGroupIpFlowStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// VPCID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Peak traffic
         /// </summary>
-        [JsonProperty("FlowMax")]
+        [Newtonsoft.Json.JsonProperty("FlowMax")]
         public long? FlowMax{ get; set; }
 
         /// <summary>
         /// Average bandwidth
         /// </summary>
-        [JsonProperty("FlowAvg")]
+        [Newtonsoft.Json.JsonProperty("FlowAvg")]
         public float? FlowAvg{ get; set; }
 
         /// <summary>
         /// Rate limiting status
         /// </summary>
-        [JsonProperty("TcRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("TcRuleStatus")]
         public long? TcRuleStatus{ get; set; }
 
         /// <summary>
         /// Firewall ID.
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// 0 IPV4 , 1 IPV6
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public long? IpVersion{ get; set; }
 
 

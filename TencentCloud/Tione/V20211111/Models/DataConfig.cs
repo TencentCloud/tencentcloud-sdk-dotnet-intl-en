@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataConfig : AbstractModel
+    public class DataConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mapping path.
         /// </summary>
-        [JsonProperty("MappingPath")]
+        [Newtonsoft.Json.JsonProperty("MappingPath")]
         public string MappingPath{ get; set; }
 
         /// <summary>
@@ -35,82 +33,82 @@ namespace TencentCloud.Tione.V20211111.Models
         /// Valid values: BUILTIN_CODE, BUILTIN_DATA, BUILTIN_MODEL, USER_DATA, USER_CODE, USER_MODEL, OUTPUT, and OTHER.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSourceUsage")]
+        [Newtonsoft.Json.JsonProperty("DataSourceUsage")]
         public string DataSourceUsage{ get; set; }
 
         /// <summary>
         /// DATASET, COS, CFS, CFSTurbo, GooseFSx, HDFS, and WEDATA_HDFS
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// Data from the data set.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataSetSource")]
+        [Newtonsoft.Json.JsonProperty("DataSetSource")]
         public DataSetConfig DataSetSource{ get; set; }
 
         /// <summary>
         /// Data from COS.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("COSSource")]
+        [Newtonsoft.Json.JsonProperty("COSSource")]
         public CosPathInfo COSSource{ get; set; }
 
         /// <summary>
         /// Data from CFS.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CFSSource")]
+        [Newtonsoft.Json.JsonProperty("CFSSource")]
         public CFSConfig CFSSource{ get; set; }
 
         /// <summary>
         /// Data from HDFS.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HDFSSource")]
+        [Newtonsoft.Json.JsonProperty("HDFSSource")]
         public HDFSConfig HDFSSource{ get; set; }
 
         /// <summary>
         /// GooseFS data.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GooseFSSource")]
+        [Newtonsoft.Json.JsonProperty("GooseFSSource")]
         public GooseFS GooseFSSource{ get; set; }
 
         /// <summary>
         /// TurboFS data.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CFSTurboSource")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboSource")]
         public CFSTurbo CFSTurboSource{ get; set; }
 
         /// <summary>
         /// Information from local disks.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LocalDiskSource")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskSource")]
         public LocalDisk LocalDiskSource{ get; set; }
 
         /// <summary>
         /// CBS configuration information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CBSSource")]
+        [Newtonsoft.Json.JsonProperty("CBSSource")]
         public CBSConfig CBSSource{ get; set; }
 
         /// <summary>
         /// Host path information.
         /// </summary>
-        [JsonProperty("HostPathSource")]
+        [Newtonsoft.Json.JsonProperty("HostPathSource")]
         public HostPath HostPathSource{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("PublicDataSource")]
+        [Newtonsoft.Json.JsonProperty("PublicDataSource")]
         public PublicDataSourceFS PublicDataSource{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTextSettings : AbstractModel
+    public class CreateTextSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Origin. Valid values: TOP_LEFT, BOTTOM_LEFT, TOP_RIGHT, BOTTOM_RIGHT.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// The watermark's horizontal distance from the origin as a percentage of the video width. Value range: 0-100. Default: 10.
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public long? XPos{ get; set; }
 
         /// <summary>
         /// The watermark's vertical distance from the origin as a percentage of the video height. Value range: 0-100. Default: 10.
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public long? YPos{ get; set; }
 
         /// <summary>
         /// Font size. Value range: 25-50.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public long? FontSize{ get; set; }
 
         /// <summary>
         /// Font color, which is an RGB color value. Default value: 0x000000.
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
 

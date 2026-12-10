@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskAdvanceCFG : AbstractModel
+    public class TaskAdvanceCFG : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Port Risk Advanced Configuration
         /// </summary>
-        [JsonProperty("PortRisk")]
+        [Newtonsoft.Json.JsonProperty("PortRisk")]
         public PortRiskAdvanceCFGParamItem[] PortRisk{ get; set; }
 
         /// <summary>
         /// Vulnerability Risk Advanced Configuration
         /// </summary>
-        [JsonProperty("VulRisk")]
+        [Newtonsoft.Json.JsonProperty("VulRisk")]
         public TaskCenterVulRiskInputParam[] VulRisk{ get; set; }
 
         /// <summary>
         /// Weak Password Risk Advanced Configuration
         /// </summary>
-        [JsonProperty("WeakPwdRisk")]
+        [Newtonsoft.Json.JsonProperty("WeakPwdRisk")]
         public TaskCenterWeakPwdRiskInputParam[] WeakPwdRisk{ get; set; }
 
         /// <summary>
         /// Advanced Configuration of Configuration Risk
         /// </summary>
-        [JsonProperty("CFGRisk")]
+        [Newtonsoft.Json.JsonProperty("CFGRisk")]
         public TaskCenterCFGRiskInputParam[] CFGRisk{ get; set; }
 
 

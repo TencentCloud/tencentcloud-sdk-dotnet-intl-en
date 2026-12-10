@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyComplianceRuleRelation : AbstractModel
+    public class DspmIdentifyComplianceRuleRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data item ID</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// <p>Data item name.</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>Level ID</p>
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public ulong? LevelId{ get; set; }
 
         /// <summary>
         /// <p>Level name</p>
         /// </summary>
-        [JsonProperty("LevelName")]
+        [Newtonsoft.Json.JsonProperty("LevelName")]
         public string LevelName{ get; set; }
 
         /// <summary>
         /// <p>Level</p><p>Unit: score</p>
         /// </summary>
-        [JsonProperty("LevelScore")]
+        [Newtonsoft.Json.JsonProperty("LevelScore")]
         public ulong? LevelScore{ get; set; }
 
         /// <summary>
         /// <p>Structured rule status</p><p>Enumeration values:</p><ul><li>0: Unconfigured</li><li>1: Configured</li></ul>
         /// </summary>
-        [JsonProperty("StructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("StructuredStatus")]
         public ulong? StructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>Unstructured rule status</p><p>Enumeration values:</p><ul><li>0: no configuration</li><li>1: configured</li></ul>
         /// </summary>
-        [JsonProperty("UnStructuredStatus")]
+        [Newtonsoft.Json.JsonProperty("UnStructuredStatus")]
         public ulong? UnStructuredStatus{ get; set; }
 
         /// <summary>
         /// <p>Data item status</p><p>Enumeration values:</p><ul><li>0: Not enabled</li><li>1: Enabled</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

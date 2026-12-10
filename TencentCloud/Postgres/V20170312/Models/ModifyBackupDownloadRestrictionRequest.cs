@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupDownloadRestrictionRequest : AbstractModel
+    public class ModifyBackupDownloadRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup file download restriction type. valid values: NONE (unlimited, allows download from both private and public networks), INTRANET (only allows private network download), CUSTOMIZE (custom limits for download by vpc or ip). when the parameter value is CUSTOMIZE, at least one item must be filled in for vpc restriction and ip restriction.
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// Whether VPC is allowed. Valid values: `ALLOW` (allow), `DENY` (deny).
         /// </summary>
-        [JsonProperty("VpcRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("VpcRestrictionEffect")]
         public string VpcRestrictionEffect{ get; set; }
 
         /// <summary>
         /// Specifies the vpc id list to allow or deny downloading backup files.
         /// **Note:** This input parameter performs a full replacement on all existing collections but not an incremental update. To modify it, import the expected full collections.
         /// </summary>
-        [JsonProperty("VpcIdSet")]
+        [Newtonsoft.Json.JsonProperty("VpcIdSet")]
         public string[] VpcIdSet{ get; set; }
 
         /// <summary>
         /// Whether IP is allowed. Valid values: `ALLOW` (allow), `DENY` (deny).
         /// </summary>
-        [JsonProperty("IpRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("IpRestrictionEffect")]
         public string IpRestrictionEffect{ get; set; }
 
         /// <summary>
         /// Specifies the ip list to allow or deny downloading backup files.
         /// **Note:** This input parameter performs a full replacement on all existing collections but not an incremental update. To modify it, import the expected full collections.
         /// </summary>
-        [JsonProperty("IpSet")]
+        [Newtonsoft.Json.JsonProperty("IpSet")]
         public string[] IpSet{ get; set; }
 
 

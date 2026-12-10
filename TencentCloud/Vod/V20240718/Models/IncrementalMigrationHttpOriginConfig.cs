@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpOriginConfig : AbstractModel
+    public class IncrementalMigrationHttpOriginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server information.
         /// </summary>
-        [JsonProperty("OriginInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginInfo")]
         public IncrementalMigrationHttpOriginInfo OriginInfo{ get; set; }
 
         /// <summary>
         /// Origin parameters.
         /// </summary>
-        [JsonProperty("OriginParameter")]
+        [Newtonsoft.Json.JsonProperty("OriginParameter")]
         public IncrementalMigrationHttpOriginParameter OriginParameter{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>SYNC: Sync origin-pull;</li>
         /// <li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Origin-pull condition.
         /// </summary>
-        [JsonProperty("OriginCondition")]
+        [Newtonsoft.Json.JsonProperty("OriginCondition")]
         public IncrementalMigrationHttpOriginCondition OriginCondition{ get; set; }
 
 

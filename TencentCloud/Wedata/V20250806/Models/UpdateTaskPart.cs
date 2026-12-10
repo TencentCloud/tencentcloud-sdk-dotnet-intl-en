@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTaskPart : AbstractModel
+    public class UpdateTaskPart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task basic attributes.
         /// </summary>
-        [JsonProperty("TaskBaseAttribute")]
+        [Newtonsoft.Json.JsonProperty("TaskBaseAttribute")]
         public UpdateTaskBaseAttributePart TaskBaseAttribute{ get; set; }
 
         /// <summary>
         /// Task configurations.
         /// </summary>
-        [JsonProperty("TaskConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskConfiguration")]
         public TaskConfiguration TaskConfiguration{ get; set; }
 
         /// <summary>
         /// Task scheduling configuration.
         /// </summary>
-        [JsonProperty("TaskSchedulerConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskSchedulerConfiguration")]
         public TaskSchedulerConfiguration TaskSchedulerConfiguration{ get; set; }
 
 

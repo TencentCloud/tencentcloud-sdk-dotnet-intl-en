@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAssetDataScanDetail : AbstractModel
+    public class CosAssetDataScanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Recognition task status. 0: unrecognized; 1: in process; 2: terminated; 3: successful; 4: failed.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Recognition progress</p>
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// <p>Last scan time.</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public ulong? LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>Recognition failed information.</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>Recognition result category details</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public CosIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
         /// <summary>
         /// <p>None.</p>
         /// </summary>
-        [JsonProperty("RuleDetails")]
+        [Newtonsoft.Json.JsonProperty("RuleDetails")]
         public CosIdentifyRuleDetail[] RuleDetails{ get; set; }
 
         /// <summary>
         /// <p>None.</p>
         /// </summary>
-        [JsonProperty("LevelDetails")]
+        [Newtonsoft.Json.JsonProperty("LevelDetails")]
         public CosIdentifyLevelDetail[] LevelDetails{ get; set; }
 
         /// <summary>
         /// <p>Whether a full scan has been initiated</p>
         /// </summary>
-        [JsonProperty("IsFullScanned")]
+        [Newtonsoft.Json.JsonProperty("IsFullScanned")]
         public bool? IsFullScanned{ get; set; }
 
 

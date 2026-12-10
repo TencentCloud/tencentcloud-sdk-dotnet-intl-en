@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersistentVolumeContext : AbstractModel
+    public class PersistentVolumeContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Disk size (GB).
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// Disk type. Valid values: CLOUD_PREMIUM and CLOUD_SSD.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Number of disks.
         /// </summary>
-        [JsonProperty("DiskNum")]
+        [Newtonsoft.Json.JsonProperty("DiskNum")]
         public long? DiskNum{ get; set; }
 
         /// <summary>
         /// Cloud disk additional performance.
         /// </summary>
-        [JsonProperty("ExtraPerformance")]
+        [Newtonsoft.Json.JsonProperty("ExtraPerformance")]
         public long? ExtraPerformance{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskDelLogoOutput : AbstractModel
+    public class AiAnalysisTaskDelLogoOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Path of a file after removal.</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>Storage location of a file after removal.</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>Path of subtitle file extracted from video.</p>
         /// </summary>
-        [JsonProperty("OriginSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("OriginSubtitlePath")]
         public string OriginSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>Path of a subtitle translation file extracted from a video.</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitlePath")]
         public string TranslateSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>Subtitle position after removal. <strong>Note</strong>: only applicable to subtitle extraction when return of subtitle position is enabled.</p>
         /// </summary>
-        [JsonProperty("SubtitlePos")]
+        [Newtonsoft.Json.JsonProperty("SubtitlePos")]
         public SubtitlePosition SubtitlePos{ get; set; }
 
         /// <summary>
         /// <p>File URL of the video after voice type cloning</p>
         /// </summary>
-        [JsonProperty("VoiceClonedVideo")]
+        [Newtonsoft.Json.JsonProperty("VoiceClonedVideo")]
         public string VoiceClonedVideo{ get; set; }
 
         /// <summary>
         /// <p>File address of the voice type clone annotation</p>
         /// </summary>
-        [JsonProperty("VoiceClonedMarkFile")]
+        [Newtonsoft.Json.JsonProperty("VoiceClonedMarkFile")]
         public string VoiceClonedMarkFile{ get; set; }
 
         /// <summary>
         /// <p>Result path of a video for removal only</p>
         /// </summary>
-        [JsonProperty("ErasedVideoPath")]
+        [Newtonsoft.Json.JsonProperty("ErasedVideoPath")]
         public string ErasedVideoPath{ get; set; }
 
         /// <summary>
         /// <p>Voice cloning editing information</p><p>Editing information for secondary modifications of voice cloning</p>
         /// </summary>
-        [JsonProperty("DubbingEditInfoUrl")]
+        [Newtonsoft.Json.JsonProperty("DubbingEditInfoUrl")]
         public string DubbingEditInfoUrl{ get; set; }
 
         /// <summary>
         /// <p>FileId of a file after removal.</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>FileId of the subtitle file extracted from video.</p>
         /// </summary>
-        [JsonProperty("OriginSubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("OriginSubtitleFileId")]
         public string OriginSubtitleFileId{ get; set; }
 
         /// <summary>
         /// <p>FileId of a subtitle translation file extracted from a video.</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitleFileId")]
         public string TranslateSubtitleFileId{ get; set; }
 
 

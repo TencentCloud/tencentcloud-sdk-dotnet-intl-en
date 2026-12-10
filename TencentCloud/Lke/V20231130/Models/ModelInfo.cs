@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelInfo : AbstractModel
+    public class ModelInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Model description.
         /// </summary>
-        [JsonProperty("ModelDesc")]
+        [Newtonsoft.Json.JsonProperty("ModelDesc")]
         public string ModelDesc{ get; set; }
 
         /// <summary>
         /// Model name.
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// Resource status, 1: available; 2: exhausted.
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
         /// <summary>
         /// Character limit of prompt content.
         /// </summary>
-        [JsonProperty("PromptWordsLimit")]
+        [Newtonsoft.Json.JsonProperty("PromptWordsLimit")]
         public string PromptWordsLimit{ get; set; }
 
         /// <summary>
         /// By controlling the diversity of content generation through core sampling, a higher Top P value will lead to more diverse content generation.
         /// </summary>
-        [JsonProperty("TopP")]
+        [Newtonsoft.Json.JsonProperty("TopP")]
         public ModelParameter TopP{ get; set; }
 
         /// <summary>
         /// Temperature control randomness.
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public ModelParameter Temperature{ get; set; }
 
         /// <summary>
         /// Maximum quantity of tokens that can be generated.
         /// </summary>
-        [JsonProperty("MaxTokens")]
+        [Newtonsoft.Json.JsonProperty("MaxTokens")]
         public ModelParameter MaxTokens{ get; set; }
 
         /// <summary>
         /// Model source, Hunyuan: Tencent Hunyuan; Industry: Tencent Cloud industry large model; Experience: new model experience.
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Model icon.
         /// </summary>
-        [JsonProperty("Icon")]
+        [Newtonsoft.Json.JsonProperty("Icon")]
         public string Icon{ get; set; }
 
         /// <summary>
         /// Whether it is free.
         /// </summary>
-        [JsonProperty("IsFree")]
+        [Newtonsoft.Json.JsonProperty("IsFree")]
         public bool? IsFree{ get; set; }
 
         /// <summary>
         /// Maximum characters input in the model dialog box.
         /// </summary>
-        [JsonProperty("InputLenLimit")]
+        [Newtonsoft.Json.JsonProperty("InputLenLimit")]
         public ulong? InputLenLimit{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 1 - Supported by the model;
         /// 2 - Poorly supported by the model.
         /// </summary>
-        [JsonProperty("SupportWorkflowStatus")]
+        [Newtonsoft.Json.JsonProperty("SupportWorkflowStatus")]
         public ulong? SupportWorkflowStatus{ get; set; }
 
         /// <summary>
@@ -110,31 +108,31 @@ namespace TencentCloud.Lke.V20231130.Models
         /// Generate: Generative model
         /// Thought: Thinking model
         /// </summary>
-        [JsonProperty("ModelCategory")]
+        [Newtonsoft.Json.JsonProperty("ModelCategory")]
         public string ModelCategory{ get; set; }
 
         /// <summary>
         /// Whether it is the default model.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// Maximum characters of role prompt words.
         /// </summary>
-        [JsonProperty("RoleLenLimit")]
+        [Newtonsoft.Json.JsonProperty("RoleLenLimit")]
         public ulong? RoleLenLimit{ get; set; }
 
         /// <summary>
         /// Whether it is an exclusive concurrency model.
         /// </summary>
-        [JsonProperty("IsExclusive")]
+        [Newtonsoft.Json.JsonProperty("IsExclusive")]
         public bool? IsExclusive{ get; set; }
 
         /// <summary>
         /// The model supports intelligent call effects.
         /// </summary>
-        [JsonProperty("SupportAiCallStatus")]
+        [Newtonsoft.Json.JsonProperty("SupportAiCallStatus")]
         public ulong? SupportAiCallStatus{ get; set; }
 
 

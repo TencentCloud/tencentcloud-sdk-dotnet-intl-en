@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileReviewInfo : AbstractModel
+    public class FileReviewInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// \* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("MediaReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("MediaReviewInfo")]
         public ReviewInfo MediaReviewInfo{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// \* Only show the review result info initiated by [Audio/Video Moderation (ReviewAudioVideo)](https://www.tencentcloud.com/document/api/266/80283?from_cn_redirect=1) or [Image Moderation (ReviewImage)](https://www.tencentcloud.com/document/api/266/73217?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("CoverReviewInfo")]
+        [Newtonsoft.Json.JsonProperty("CoverReviewInfo")]
         public ReviewInfo CoverReviewInfo{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopTableStat : AbstractModel
+    public class TopTableStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm Table List
         /// </summary>
-        [JsonProperty("AlarmTables")]
+        [Newtonsoft.Json.JsonProperty("AlarmTables")]
         public TopTableStatItem[] AlarmTables{ get; set; }
 
         /// <summary>
         /// Block Table List
         /// </summary>
-        [JsonProperty("PipelineTables")]
+        [Newtonsoft.Json.JsonProperty("PipelineTables")]
         public TopTableStatItem[] PipelineTables{ get; set; }
 
 

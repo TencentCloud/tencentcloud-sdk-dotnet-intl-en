@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomActionParameter : AbstractModel
+    public class CustomActionParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Field names of Parameters under custom configuration.</p><p>You can get them through the API return value CustomActionSet[].Parameters[].Name of DescribeAvailableCustomActionsForRuleEngine, for example, "Seconds", "Ports", "StatusCode".</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Data type of each parameter field in the custom configuration.</p><p>Enumeration values:</p><ul><li>String: string type.</li><li>Integer: integer type.</li><li>Float: floating-point type.</li><li>Boolean: boolean type.</li><li>ArrayOfString: array of strings type.</li><li>ArrayOfInteger: array of integers type.</li><li>ArrayOfFloat: array of floating-point numbers type.</li></ul><p>You can obtain it through the API return value CustomActionSet[].Parameters[].Type of DescribeAvailableCustomActionsForRuleEngine.</p>
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// <p>String type parameter value. This parameter is required when ValueType is String.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters API return value of DescribeAvailableCustomActionsForRuleEngine.</p>
         /// </summary>
-        [JsonProperty("StringValue")]
+        [Newtonsoft.Json.JsonProperty("StringValue")]
         public string StringValue{ get; set; }
 
         /// <summary>
         /// <p>Integer type parameter value. This parameter is required when ValueType is Integer.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters return value of the DescribeAvailableCustomActionsForRuleEngine API.</p>
         /// </summary>
-        [JsonProperty("IntegerValue")]
+        [Newtonsoft.Json.JsonProperty("IntegerValue")]
         public long? IntegerValue{ get; set; }
 
         /// <summary>
         /// <p>Floating-point parameter value. This parameter is required when ValueType is Float.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters API return value of DescribeAvailableCustomActionsForRuleEngine.</p>
         /// </summary>
-        [JsonProperty("FloatValue")]
+        [Newtonsoft.Json.JsonProperty("FloatValue")]
         public float? FloatValue{ get; set; }
 
         /// <summary>
         /// <p>Boolean parameter value. This parameter is required when ValueType is Boolean.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters API return value of DescribeAvailableCustomActionsForRuleEngine.</p>
         /// </summary>
-        [JsonProperty("BooleanValue")]
+        [Newtonsoft.Json.JsonProperty("BooleanValue")]
         public bool? BooleanValue{ get; set; }
 
         /// <summary>
         /// <p>Array of strings type parameter value. This parameter is required when ValueType is ArrayOfString.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters API return value of DescribeAvailableCustomActionsForRuleEngine.</p>
         /// </summary>
-        [JsonProperty("StringArrayValue")]
+        [Newtonsoft.Json.JsonProperty("StringArrayValue")]
         public string[] StringArrayValue{ get; set; }
 
         /// <summary>
         /// <p>Integer array type parameter value. This parameter is required when ValueType is ArrayOfInteger.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters API return value of DescribeAvailableCustomActionsForRuleEngine.</p>
         /// </summary>
-        [JsonProperty("IntegerArrayValue")]
+        [Newtonsoft.Json.JsonProperty("IntegerArrayValue")]
         public long?[] IntegerArrayValue{ get; set; }
 
         /// <summary>
         /// <p>Floating-point array type parameter value. This parameter is required when ValueType is ArrayOfFloat.</p><p>You can get the default value, unit, limit, and other descriptions of the parameter value through the CustomActionSet[].Parameters return value of the DescribeAvailableCustomActionsForRuleEngine API.</p>
         /// </summary>
-        [JsonProperty("FloatArrayValue")]
+        [Newtonsoft.Json.JsonProperty("FloatArrayValue")]
         public float?[] FloatArrayValue{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllNodeResourceSpec : AbstractModel
+    public class AllNodeResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Description of Master node resources.
         /// </summary>
-        [JsonProperty("MasterResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("MasterResourceSpec")]
         public NodeResourceSpec MasterResourceSpec{ get; set; }
 
         /// <summary>
         /// Description of Core node resources.
         /// </summary>
-        [JsonProperty("CoreResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CoreResourceSpec")]
         public NodeResourceSpec CoreResourceSpec{ get; set; }
 
         /// <summary>
         /// Description of Task node resources.
         /// </summary>
-        [JsonProperty("TaskResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("TaskResourceSpec")]
         public NodeResourceSpec TaskResourceSpec{ get; set; }
 
         /// <summary>
         /// Description of Common node resources.
         /// </summary>
-        [JsonProperty("CommonResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CommonResourceSpec")]
         public NodeResourceSpec CommonResourceSpec{ get; set; }
 
         /// <summary>
         /// Number of Master nodes.
         /// </summary>
-        [JsonProperty("MasterCount")]
+        [Newtonsoft.Json.JsonProperty("MasterCount")]
         public long? MasterCount{ get; set; }
 
         /// <summary>
         /// Number of Core nodes.
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public long? CoreCount{ get; set; }
 
         /// <summary>
         /// Number of Task nodes.
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// Number of Common nodes.
         /// </summary>
-        [JsonProperty("CommonCount")]
+        [Newtonsoft.Json.JsonProperty("CommonCount")]
         public long? CommonCount{ get; set; }
 
 

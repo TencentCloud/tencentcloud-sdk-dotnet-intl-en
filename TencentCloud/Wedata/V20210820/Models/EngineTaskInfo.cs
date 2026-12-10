@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineTaskInfo : AbstractModel
+    public class EngineTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Engine submission time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineSubmitTime")]
+        [Newtonsoft.Json.JsonProperty("EngineSubmitTime")]
         public string EngineSubmitTime{ get; set; }
 
         /// <summary>
         /// Engine execution time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineExeTime")]
+        [Newtonsoft.Json.JsonProperty("EngineExeTime")]
         public string EngineExeTime{ get; set; }
 
         /// <summary>
         /// Total execution time of the engine.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineExeTimes")]
+        [Newtonsoft.Json.JsonProperty("EngineExeTimes")]
         public ulong? EngineExeTimes{ get; set; }
 
         /// <summary>
         /// cu consumption.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CuConsume")]
+        [Newtonsoft.Json.JsonProperty("CuConsume")]
         public ulong? CuConsume{ get; set; }
 
         /// <summary>
         /// Resource consumption.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceUsage")]
+        [Newtonsoft.Json.JsonProperty("ResourceUsage")]
         public long? ResourceUsage{ get; set; }
 
         /// <summary>
         /// Engine name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineName")]
+        [Newtonsoft.Json.JsonProperty("EngineName")]
         public string EngineName{ get; set; }
 
         /// <summary>
         /// Engine execution status.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineExeStatus")]
+        [Newtonsoft.Json.JsonProperty("EngineExeStatus")]
         public string EngineExeStatus{ get; set; }
 
         /// <summary>
         /// Task type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskKind")]
+        [Newtonsoft.Json.JsonProperty("TaskKind")]
         public string TaskKind{ get; set; }
 
         /// <summary>
@@ -85,14 +83,14 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Task SQL statement.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskContent")]
+        [Newtonsoft.Json.JsonProperty("TaskContent")]
         public string TaskContent{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InputBytesSum")]
+        [Newtonsoft.Json.JsonProperty("InputBytesSum")]
         public ulong? InputBytesSum{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShuffleReadBytesSum")]
+        [Newtonsoft.Json.JsonProperty("ShuffleReadBytesSum")]
         public ulong? ShuffleReadBytesSum{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShuffleReadRecordsSum")]
+        [Newtonsoft.Json.JsonProperty("ShuffleReadRecordsSum")]
         public ulong? ShuffleReadRecordsSum{ get; set; }
 
         /// <summary>
@@ -128,7 +126,7 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputRecordsSum")]
+        [Newtonsoft.Json.JsonProperty("OutputRecordsSum")]
         public ulong? OutputRecordsSum{ get; set; }
 
         /// <summary>
@@ -137,42 +135,42 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputBytesSum")]
+        [Newtonsoft.Json.JsonProperty("OutputBytesSum")]
         public ulong? OutputBytesSum{ get; set; }
 
         /// <summary>
         /// Number of output files.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputFilesNum")]
+        [Newtonsoft.Json.JsonProperty("OutputFilesNum")]
         public ulong? OutputFilesNum{ get; set; }
 
         /// <summary>
         /// Number of small files output.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OutputSmallFilesNum")]
+        [Newtonsoft.Json.JsonProperty("OutputSmallFilesNum")]
         public ulong? OutputSmallFilesNum{ get; set; }
 
         /// <summary>
         /// Execution wait time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WaitTime")]
+        [Newtonsoft.Json.JsonProperty("WaitTime")]
         public ulong? WaitTime{ get; set; }
 
         /// <summary>
         /// Query result time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueryResultTime")]
+        [Newtonsoft.Json.JsonProperty("QueryResultTime")]
         public ulong? QueryResultTime{ get; set; }
 
         /// <summary>
         /// Input parameters.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CmdArgs")]
+        [Newtonsoft.Json.JsonProperty("CmdArgs")]
         public string CmdArgs{ get; set; }
 
 

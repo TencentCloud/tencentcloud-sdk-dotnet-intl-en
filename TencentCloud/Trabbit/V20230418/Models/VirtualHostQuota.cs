@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirtualHostQuota : AbstractModel
+    public class VirtualHostQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum number of virtual hosts.
         /// </summary>
-        [JsonProperty("MaxVirtualHost")]
+        [Newtonsoft.Json.JsonProperty("MaxVirtualHost")]
         public ulong? MaxVirtualHost{ get; set; }
 
         /// <summary>
         /// Number of already used virtual hosts.
         /// </summary>
-        [JsonProperty("UsedVirtualHost")]
+        [Newtonsoft.Json.JsonProperty("UsedVirtualHost")]
         public ulong? UsedVirtualHost{ get; set; }
 
 

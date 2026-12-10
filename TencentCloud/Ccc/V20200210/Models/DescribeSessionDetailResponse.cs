@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionDetailResponse : AbstractModel
+    public class DescribeSessionDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <P>Calling number</p>.
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// <P>Called number</p>.
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// <P>Call type 1 outgoing call 2 incoming call 3 audio dial-in 5 predictive outbound call 6 extension call</p>.
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// <p>Start timestamp, Unix second-level timestamp</p>.
         /// </summary>
-        [JsonProperty("StartTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimeStamp")]
         public long? StartTimeStamp{ get; set; }
 
         /// <summary>
         /// <p>Ring timestamp, UNIX second-level timestamp</p>.
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Answer timestamp, UNIX second-level timestamp</p>.
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public long? AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// <p>End timestamp, UNIX second-level timestamp</p>.
         /// </summary>
-        [JsonProperty("EndedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndedTimestamp")]
         public long? EndedTimestamp{ get; set; }
 
         /// <summary>
         /// <p>Queue entry time, Unix second-level timestamp</p>.
         /// </summary>
-        [JsonProperty("QueuedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("QueuedTimestamp")]
         public long? QueuedTimestamp{ get; set; }
 
         /// <summary>
         /// <P>Agent account</p>.
         /// </summary>
-        [JsonProperty("StaffUserId")]
+        [Newtonsoft.Json.JsonProperty("StaffUserId")]
         public string StaffUserId{ get; set; }
 
         /// <summary>
         /// <p>Refer to the EndStatus field in the DescribeTelCdr api.</p>.
         /// </summary>
-        [JsonProperty("EndStatus")]
+        [Newtonsoft.Json.JsonProperty("EndStatus")]
         public long? EndStatus{ get; set; }
 
         /// <summary>
         /// <p>Queue skill group ID</p>.
         /// </summary>
-        [JsonProperty("QueuedSkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("QueuedSkillGroupId")]
         public long? QueuedSkillGroupId{ get; set; }
 
         /// <summary>
         /// <P>Queue skill group name</p>.
         /// </summary>
-        [JsonProperty("QueuedSkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("QueuedSkillGroupName")]
         public string QueuedSkillGroupName{ get; set; }
 
         /// <summary>
         /// <P>The recording link comes with authentication and a valid period. after obtaining it, please retrieve the content within 24 hours. do not persist this link. if the link has expired, call this api again to get a new link.</p>.
         /// </summary>
-        [JsonProperty("RecordURL")]
+        [Newtonsoft.Json.JsonProperty("RecordURL")]
         public string RecordURL{ get; set; }
 
         /// <summary>
         /// <p>Recording transfer to external COS link</p>.
         /// </summary>
-        [JsonProperty("CustomRecordURL")]
+        [Newtonsoft.Json.JsonProperty("CustomRecordURL")]
         public string CustomRecordURL{ get; set; }
 
         /// <summary>
         /// <P>Text information link of the voice recording, with authentication and valid period. please retrieve it within 24 hr after obtaining. do not persist this link. if the link has expired, call this api again to get a new link.</p>.
         /// </summary>
-        [JsonProperty("AsrURL")]
+        [Newtonsoft.Json.JsonProperty("AsrURL")]
         public string AsrURL{ get; set; }
 
         /// <summary>
         /// <P>Voicemail recording link</p>.
         /// </summary>
-        [JsonProperty("VoicemailRecordURL")]
+        [Newtonsoft.Json.JsonProperty("VoicemailRecordURL")]
         public string[] VoicemailRecordURL{ get; set; }
 
         /// <summary>
         /// <P>Voicemail voice recording text information link. you need to purchase an offline speech recognition package through the console and enable the offline speech recognition switch.</p>.
         /// </summary>
-        [JsonProperty("VoicemailAsrURL")]
+        [Newtonsoft.Json.JsonProperty("VoicemailAsrURL")]
         public string[] VoicemailAsrURL{ get; set; }
 
         /// <summary>
         /// <P>IVR key information</p>.
         /// </summary>
-        [JsonProperty("IVRKeyPressed")]
+        [Newtonsoft.Json.JsonProperty("IVRKeyPressed")]
         public IVRKeyPressedElement[] IVRKeyPressed{ get; set; }
 
         /// <summary>
         /// <P>Key information of satisfaction rate</p>.
         /// </summary>
-        [JsonProperty("PostIVRKeyPressed")]
+        [Newtonsoft.Json.JsonProperty("PostIVRKeyPressed")]
         public IVRKeyPressedElement[] PostIVRKeyPressed{ get; set; }
 
         /// <summary>
         /// <P>Hang-Up side seat agent user system</p>.
         /// </summary>
-        [JsonProperty("HungUpSide")]
+        [Newtonsoft.Json.JsonProperty("HungUpSide")]
         public string HungUpSide{ get; set; }
 
         /// <summary>
         /// <p>Customer custom data (User-to-User Interface)</p>.
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// <P>Event list for calls in progress</p>.
         /// </summary>
-        [JsonProperty("Events")]
+        [Newtonsoft.Json.JsonProperty("Events")]
         public SessionEvent[] Events{ get; set; }
 
         /// <summary>
         /// <P>Service participant list</p>.
         /// </summary>
-        [JsonProperty("ServeParticipants")]
+        [Newtonsoft.Json.JsonProperty("ServeParticipants")]
         public ServeParticipant[] ServeParticipants{ get; set; }
 
         /// <summary>
         /// <P>Status code for reason of system hang-up after connect.</p><p><a href="https://www.tencentcloud.com/document/product/679/123938?from_cn_redirect=1">details</a></p>.
         /// </summary>
-        [JsonProperty("SysHangupReason")]
+        [Newtonsoft.Json.JsonProperty("SysHangupReason")]
         public long? SysHangupReason{ get; set; }
 
         /// <summary>
         /// <P>Reason for system hang up after connect.</p><p><a href="https://www.tencentcloud.com/document/product/679/123938?from_cn_redirect=1">details</a></p>.
         /// </summary>
-        [JsonProperty("SysHangupReasonString")]
+        [Newtonsoft.Json.JsonProperty("SysHangupReasonString")]
         public string SysHangupReasonString{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

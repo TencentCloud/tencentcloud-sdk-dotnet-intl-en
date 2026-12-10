@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLRuleInfo : AbstractModel
+    public class TrafficSandboxACLRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Rule name
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH: high risk
         /// CRITICAL: Critical
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ON: enabled.
         /// OFF: disabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -63,45 +61,45 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST: host
         /// CONTAINER: Container
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// Snapshot of the referenced system rule content
         /// </summary>
-        [JsonProperty("SystemRuleContent")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleContent")]
         public TrafficSandboxACLRuleContentItem[] SystemRuleContent{ get; set; }
 
         /// <summary>
         /// Content of the user-defined rule
         /// </summary>
-        [JsonProperty("UserRuleContent")]
+        [Newtonsoft.Json.JsonProperty("UserRuleContent")]
         public TrafficSandboxACLRuleContentItem[] UserRuleContent{ get; set; }
 
         /// <summary>
         /// Rule effective scope
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
         /// List of ineffective assets: AI Agent assets in the policy association targets' effective assets where the traffic sandbox plug-in is not installed (TrafficPluginState.InstallStatus is not INSTALLED). Return the InstanceId / ContainerId and TrafficPluginState of the machines. If there are no ineffective assets, return an empty array.
         /// </summary>
-        [JsonProperty("InactiveAssets")]
+        [Newtonsoft.Json.JsonProperty("InactiveAssets")]
         public TrafficSandboxInactiveAsset[] InactiveAssets{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// BLOCK: Block and alarm
         /// MONITOR: Alarm records
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
 

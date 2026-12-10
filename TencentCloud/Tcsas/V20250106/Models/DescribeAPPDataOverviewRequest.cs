@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAPPDataOverviewRequest : AbstractModel
+    public class DescribeAPPDataOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Start time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public long? DataTime{ get; set; }
 
         /// <summary>
         /// Superapp ID.
         /// </summary>
-        [JsonProperty("ApplicationIds")]
+        [Newtonsoft.Json.JsonProperty("ApplicationIds")]
         public string[] ApplicationIds{ get; set; }
 
 

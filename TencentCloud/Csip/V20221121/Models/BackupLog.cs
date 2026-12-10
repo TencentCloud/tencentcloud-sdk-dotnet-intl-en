@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLog : AbstractModel
+    public class BackupLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Index.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Index start time.
         /// </summary>
-        [JsonProperty("IndexStartTime")]
+        [Newtonsoft.Json.JsonProperty("IndexStartTime")]
         public long? IndexStartTime{ get; set; }
 
         /// <summary>
         /// Index end time.
         /// </summary>
-        [JsonProperty("IndexEndTime")]
+        [Newtonsoft.Json.JsonProperty("IndexEndTime")]
         public long? IndexEndTime{ get; set; }
 
         /// <summary>
         /// Compressed size after backup, in MB.
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
         /// Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Remaining restore time in minutes. Minutes must be converted by the frontend.
         /// </summary>
-        [JsonProperty("RestoreProcessRemindTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreProcessRemindTime")]
         public long? RestoreProcessRemindTime{ get; set; }
 
         /// <summary>
         /// Time until which restored logs are retained.
         /// </summary>
-        [JsonProperty("RestoreRemindTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreRemindTime")]
         public long? RestoreRemindTime{ get; set; }
 
         /// <summary>
         /// Restoration index size.
         /// </summary>
-        [JsonProperty("RestoreIndexSize")]
+        [Newtonsoft.Json.JsonProperty("RestoreIndexSize")]
         public long? RestoreIndexSize{ get; set; }
 
         /// <summary>
         /// End time of the recovery log execution.
         /// </summary>
-        [JsonProperty("RestoreEndTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreEndTime")]
         public long? RestoreEndTime{ get; set; }
 
         /// <summary>
         /// appId to which the backup belongs
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Asset ID to which the backup belongs
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public ulong? AssetId{ get; set; }
 
         /// <summary>
         /// Account nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// uin of the account to which the asset belongs
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

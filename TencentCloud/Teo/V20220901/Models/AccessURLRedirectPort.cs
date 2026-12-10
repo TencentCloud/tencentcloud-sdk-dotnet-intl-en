@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessURLRedirectPort : AbstractModel
+    public class AccessURLRedirectPort : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Target port configuration</p><p>Enumeration values:</p><ul><li>FollowProtocol: Use the default port of the target protocol. The port is not explicitly specified in the redirect address. The target protocol uses its default port: 80 for HTTP and 443 for HTTPS.</li><li>FollowRequest: Follow the target port of the client request. If the request address explicitly carries a port, continue to use that port. If not, the redirect address does not carry a port.</li><li>Custom: Use the designated custom port.</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>Custom destination port.</p><p>Value range: [1, 65535]</p><p>Required when Action is Custom. It is ineffective when Action is FollowProtocol or FollowRequest.</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
 

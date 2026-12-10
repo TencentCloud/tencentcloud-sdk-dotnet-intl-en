@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSAMLProviderRequest : AbstractModel
+    public class CreateSAMLProviderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SAML identity provider name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// SAML identity provider description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// SAML identity provider metadata document (Base64)
         /// </summary>
-        [JsonProperty("SAMLMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("SAMLMetadataDocument")]
         public string SAMLMetadataDocument{ get; set; }
 
 

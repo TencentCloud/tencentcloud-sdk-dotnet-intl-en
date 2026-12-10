@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Smh.V20210712.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLibraryRequest : AbstractModel
+    public class ModifyLibraryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media library ID.
         /// </summary>
-        [JsonProperty("LibraryId")]
+        [Newtonsoft.Json.JsonProperty("LibraryId")]
         public string LibraryId{ get; set; }
 
         /// <summary>
         /// Media library name. up to 50 characters. leave empty to keep the current value.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Specifies the remark, up to 250 characters. leave it empty to keep the original value.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Media library configuration item. some parameters cannot be changed after creation and only modify passed parameters. if this parameter is not passed, no configuration item will be modified.
         /// </summary>
-        [JsonProperty("LibraryExtension")]
+        [Newtonsoft.Json.JsonProperty("LibraryExtension")]
         public LibraryExtension LibraryExtension{ get; set; }
 
 

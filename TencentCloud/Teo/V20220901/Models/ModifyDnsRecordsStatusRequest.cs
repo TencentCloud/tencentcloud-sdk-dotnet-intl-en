@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDnsRecordsStatusRequest : AbstractModel
+    public class ModifyDnsRecordsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// List of DNS record IDs to be enabled. Capacity limit: 200.<br>Note: The same DNS record ID cannot exist in RecordsToEnable and RecordsToDisable at the same time.
         /// </summary>
-        [JsonProperty("RecordsToEnable")]
+        [Newtonsoft.Json.JsonProperty("RecordsToEnable")]
         public string[] RecordsToEnable{ get; set; }
 
         /// <summary>
         /// List of DNS record IDs to be disabled. Capacity limit: 200.<br>Note: The same DNS record ID cannot exist in both RecordsToEnable and RecordsToDisable at the same time.
         /// </summary>
-        [JsonProperty("RecordsToDisable")]
+        [Newtonsoft.Json.JsonProperty("RecordsToDisable")]
         public string[] RecordsToDisable{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCompliancePeriodTaskRequest : AbstractModel
+    public class ModifyCompliancePeriodTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the scheduled task to be modified, which is returned by the `DescribeCompliancePeriodTaskList` API.
         /// </summary>
-        [JsonProperty("PeriodTaskId")]
+        [Newtonsoft.Json.JsonProperty("PeriodTaskId")]
         public ulong? PeriodTaskId{ get; set; }
 
         /// <summary>
         /// Cycle rule of the scheduled task, which indicates no modification if the field is not specified.
         /// </summary>
-        [JsonProperty("PeriodRule")]
+        [Newtonsoft.Json.JsonProperty("PeriodRule")]
         public CompliancePeriodTaskRule PeriodRule{ get; set; }
 
         /// <summary>
         /// Compliance standard, which indicates no modification if the field is not specified.
         /// </summary>
-        [JsonProperty("StandardSettings")]
+        [Newtonsoft.Json.JsonProperty("StandardSettings")]
         public ComplianceBenchmarkStandardEnable[] StandardSettings{ get; set; }
 
 

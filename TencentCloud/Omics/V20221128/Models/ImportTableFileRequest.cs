@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportTableFileRequest : AbstractModel
+    public class ImportTableFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID associated with the table
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Table name: Up to 200 characters in length is supported.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Table file COS object path
         /// </summary>
-        [JsonProperty("CosUri")]
+        [Newtonsoft.Json.JsonProperty("CosUri")]
         public string CosUri{ get; set; }
 
         /// <summary>
         /// Data type of each column in the table file. Supported types include Int, Float, String, File, Boolean, Array[Int], Array[Float], Array[String], Array[File], and Array[Boolean].
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public string[] DataType{ get; set; }
 
         /// <summary>
         /// Table description: Up to 500 characters in length is supported.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

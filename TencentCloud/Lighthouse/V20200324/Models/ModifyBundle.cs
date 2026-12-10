@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBundle : AbstractModel
+    public class ModifyBundle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Price difference that you need to pay for the new instance package after change.
         /// </summary>
-        [JsonProperty("ModifyPrice")]
+        [Newtonsoft.Json.JsonProperty("ModifyPrice")]
         public Price ModifyPrice{ get; set; }
 
         /// <summary>
@@ -36,20 +34,20 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>AVAILABLE: packages can be changed</li>
         /// <li>UNAVAILABLE: packages cannot be changed currently</li>
         /// </summary>
-        [JsonProperty("ModifyBundleState")]
+        [Newtonsoft.Json.JsonProperty("ModifyBundleState")]
         public string ModifyBundleState{ get; set; }
 
         /// <summary>
         /// Package information.
         /// </summary>
-        [JsonProperty("Bundle")]
+        [Newtonsoft.Json.JsonProperty("Bundle")]
         public Bundle Bundle{ get; set; }
 
         /// <summary>
         /// The reason of package changing failure. It’s empty if the package change status is `AVAILABLE`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NotSupportModifyMessage")]
+        [Newtonsoft.Json.JsonProperty("NotSupportModifyMessage")]
         public string NotSupportModifyMessage{ get; set; }
 
 

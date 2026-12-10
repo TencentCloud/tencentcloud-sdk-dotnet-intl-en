@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllByFolderNewRequest : AbstractModel
+    public class DescribeAllByFolderNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Folder Attributes
         /// </summary>
-        [JsonProperty("Folder")]
+        [Newtonsoft.Json.JsonProperty("Folder")]
         public FolderOpsDto Folder{ get; set; }
 
         /// <summary>
         /// Workflow List
         /// </summary>
-        [JsonProperty("Workflows")]
+        [Newtonsoft.Json.JsonProperty("Workflows")]
         public WorkflowCanvasOpsDto[] Workflows{ get; set; }
 
         /// <summary>
         /// Target File ID
         /// </summary>
-        [JsonProperty("TargetFolderId")]
+        [Newtonsoft.Json.JsonProperty("TargetFolderId")]
         public string TargetFolderId{ get; set; }
 
         /// <summary>
         /// Keyword
         /// </summary>
-        [JsonProperty("KeyWords")]
+        [Newtonsoft.Json.JsonProperty("KeyWords")]
         public string KeyWords{ get; set; }
 
         /// <summary>
         /// Parent File ID
         /// </summary>
-        [JsonProperty("ParentsFolderId")]
+        [Newtonsoft.Json.JsonProperty("ParentsFolderId")]
         public string ParentsFolderId{ get; set; }
 
         /// <summary>
         /// Pull Folder List
         /// </summary>
-        [JsonProperty("IsAddWorkflow")]
+        [Newtonsoft.Json.JsonProperty("IsAddWorkflow")]
         public string IsAddWorkflow{ get; set; }
 
         /// <summary>
         /// Task Status
         /// </summary>
-        [JsonProperty("TaskStates")]
+        [Newtonsoft.Json.JsonProperty("TaskStates")]
         public string[] TaskStates{ get; set; }
 
         /// <summary>
         /// Search type
         /// </summary>
-        [JsonProperty("FindType")]
+        [Newtonsoft.Json.JsonProperty("FindType")]
         public string FindType{ get; set; }
 
         /// <summary>
         /// Access type
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public string OptType{ get; set; }
 
         /// <summary>
         /// Operator Name
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// Operator ID
         /// </summary>
-        [JsonProperty("OperatorId")]
+        [Newtonsoft.Json.JsonProperty("OperatorId")]
         public string OperatorId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project Identifier
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// Project name
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Index Page Number
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// Page size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Total Data
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Basic Request Information
         /// </summary>
-        [JsonProperty("RequestBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("RequestBaseInfo")]
         public ProjectBaseInfoOpsRequest RequestBaseInfo{ get; set; }
 
         /// <summary>
         /// Whether to Calculate Total
         /// </summary>
-        [JsonProperty("IsCount")]
+        [Newtonsoft.Json.JsonProperty("IsCount")]
         public bool? IsCount{ get; set; }
 
 

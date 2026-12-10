@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexBillingItem : AbstractModel
+    public class ComplexBillingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Composite billing dimensions</p>
         /// </summary>
-        [JsonProperty("BillingAttributeList")]
+        [Newtonsoft.Json.JsonProperty("BillingAttributeList")]
         public BillingAttribute[] BillingAttributeList{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>Enumeration item</td><td>Enumeration value</td><td>Description</td></tr><tr><td>UNKNOW</td><td>0</td><td></td></tr><tr><td>TOKEN</td><td>1</td><td>TOKEN-based</td></tr><tr><td>PAGE_COUNT</td><td>2</td><td>By PAGE NUMBER</td></tr><tr><td>TIMES</td><td>3</td><td>TIMES-based</td></tr><tr><td>TIMES_THOUSAND</td><td>4</td><td>By THOUSAND TIMES</td></tr><tr><td>SECOND</td><td>5</td><td>Duration-based</td></tr><tr><td>CHARACTER</td><td>6</td><td>By NUMBER of characters</td></tr><tr><td>CHARACTER_THOUSAND</td><td>7</td><td>By THOUSAND characters</td></tr><tr><td>SHEET</td><td>8</td><td>By SHEET</td></tr><tr><td>NUMBER</td><td>9</td><td>By COUNT</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("BillingUnit")]
+        [Newtonsoft.Json.JsonProperty("BillingUnit")]
         public long? BillingUnit{ get; set; }
 
         /// <summary>
         /// <p>Cash price</p><p>Unit: CNY</p>
         /// </summary>
-        [JsonProperty("CashPrice")]
+        [Newtonsoft.Json.JsonProperty("CashPrice")]
         public float? CashPrice{ get; set; }
 
         /// <summary>
         /// <p>pu price</p><p>Unit: pu</p>
         /// </summary>
-        [JsonProperty("PuPrice")]
+        [Newtonsoft.Json.JsonProperty("PuPrice")]
         public float? PuPrice{ get; set; }
 
 

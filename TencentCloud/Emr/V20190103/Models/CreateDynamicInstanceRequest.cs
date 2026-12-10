@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDynamicInstanceRequest : AbstractModel
+    public class CreateDynamicInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR cluster ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Name of the service that supports DynamicInstance.</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>DynamicInstance type.</p><p>Enumeration values:</p><ul><li>RayCluster: RayCluster type</li></ul>
         /// </summary>
-        [JsonProperty("DynamicInstanceType")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceType")]
         public string DynamicInstanceType{ get; set; }
 
         /// <summary>
         /// <p>Form creation information.</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceForm")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceForm")]
         public DynamicInstanceForm DynamicInstanceForm{ get; set; }
 
         /// <summary>
         /// <p>YAML creation information.</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceYaml")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceYaml")]
         public string DynamicInstanceYaml{ get; set; }
 
 

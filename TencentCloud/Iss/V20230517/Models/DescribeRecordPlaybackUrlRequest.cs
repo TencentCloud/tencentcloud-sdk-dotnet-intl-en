@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordPlaybackUrlRequest : AbstractModel
+    public class DescribeRecordPlaybackUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device channel ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Replay start time in UTC seconds, for example: 1662114146. The longest period between the start and end times is one day and cannot span multiple days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// Replay end time in UTC seconds, for example: 1662114246. The longest period between the start and end times is one day, and cannot span multiple days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Whether to obtain the intranet address
         /// </summary>
-        [JsonProperty("IsInternal")]
+        [Newtonsoft.Json.JsonProperty("IsInternal")]
         public bool? IsInternal{ get; set; }
 
         /// <summary>
         /// Whether to enable timestamp correction during cloud video playback. This primarily addresses issues such as timestamp reversal or rollback that cause playback failure.
         /// </summary>
-        [JsonProperty("CorrectTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CorrectTimestamp")]
         public bool? CorrectTimestamp{ get; set; }
 
 

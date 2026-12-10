@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActivityResItem : AbstractModel
+    public class ActivityResItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Transcoding task output</p>
         /// </summary>
-        [JsonProperty("TranscodeTask")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTask")]
         public MediaProcessTaskTranscodeResult TranscodeTask{ get; set; }
 
         /// <summary>
         /// <p>Output of rotating image tasks</p>
         /// </summary>
-        [JsonProperty("AnimatedGraphicTask")]
+        [Newtonsoft.Json.JsonProperty("AnimatedGraphicTask")]
         public MediaProcessTaskAnimatedGraphicResult AnimatedGraphicTask{ get; set; }
 
         /// <summary>
         /// <p>Time point screenshot task output</p>
         /// </summary>
-        [JsonProperty("SnapshotByTimeOffsetTask")]
+        [Newtonsoft.Json.JsonProperty("SnapshotByTimeOffsetTask")]
         public MediaProcessTaskSnapshotByTimeOffsetResult SnapshotByTimeOffsetTask{ get; set; }
 
         /// <summary>
         /// <p>Output of sampling screenshot task</p>
         /// </summary>
-        [JsonProperty("SampleSnapshotTask")]
+        [Newtonsoft.Json.JsonProperty("SampleSnapshotTask")]
         public MediaProcessTaskSampleSnapshotResult SampleSnapshotTask{ get; set; }
 
         /// <summary>
         /// <p>Image sprite output</p>
         /// </summary>
-        [JsonProperty("ImageSpriteTask")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteTask")]
         public MediaProcessTaskImageSpriteResult ImageSpriteTask{ get; set; }
 
         /// <summary>
         /// <p>Adaptive bitrate streaming task output</p>
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingTask")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingTask")]
         public MediaProcessTaskAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask{ get; set; }
 
         /// <summary>
         /// <p>Identification task output</p>
         /// </summary>
-        [JsonProperty("RecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("RecognitionTask")]
         public ScheduleRecognitionTaskResult RecognitionTask{ get; set; }
 
         /// <summary>
         /// <p>Review task output</p>
         /// </summary>
-        [JsonProperty("ReviewTask")]
+        [Newtonsoft.Json.JsonProperty("ReviewTask")]
         public ScheduleReviewTaskResult ReviewTask{ get; set; }
 
         /// <summary>
         /// <p>Analysis task output</p>
         /// </summary>
-        [JsonProperty("AnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AnalysisTask")]
         public ScheduleAnalysisTaskResult AnalysisTask{ get; set; }
 
         /// <summary>
         /// <p>Media quality inspection task output</p>
         /// </summary>
-        [JsonProperty("QualityControlTask")]
+        [Newtonsoft.Json.JsonProperty("QualityControlTask")]
         public ScheduleQualityControlTaskResult QualityControlTask{ get; set; }
 
         /// <summary>
         /// <p>Conditional judgment task output</p>
         /// </summary>
-        [JsonProperty("ExecRuleTask")]
+        [Newtonsoft.Json.JsonProperty("ExecRuleTask")]
         public ScheduleExecRuleTaskResult ExecRuleTask{ get; set; }
 
         /// <summary>
         /// <p>Smart subtitle task output</p>
         /// </summary>
-        [JsonProperty("SmartSubtitlesTask")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitlesTask")]
         public ScheduleSmartSubtitleTaskResult SmartSubtitlesTask{ get; set; }
 
         /// <summary>
         /// <p>Output of the intelligent erasure task</p>
         /// </summary>
-        [JsonProperty("SmartEraseTask")]
+        [Newtonsoft.Json.JsonProperty("SmartEraseTask")]
         public SmartEraseTaskResult SmartEraseTask{ get; set; }
 
         /// <summary>
         /// <p>AI dubbing task output.</p>
         /// </summary>
-        [JsonProperty("AIDubbingTask")]
+        [Newtonsoft.Json.JsonProperty("AIDubbingTask")]
         public AIDubbingTaskResult AIDubbingTask{ get; set; }
 
 

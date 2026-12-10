@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DCNReplicaConfig : AbstractModel
+    public class DCNReplicaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DCN running status. Valid values: `START` (running), `STOP` (pause)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoReplicationMode")]
+        [Newtonsoft.Json.JsonProperty("RoReplicationMode")]
         public string RoReplicationMode{ get; set; }
 
         /// <summary>
         /// Delayed replication type. Valid values: `DEFAULT` (no delay), `DUE_TIME` (specified replication time)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DelayReplicationType")]
+        [Newtonsoft.Json.JsonProperty("DelayReplicationType")]
         public string DelayReplicationType{ get; set; }
 
         /// <summary>
         /// Specified time for delayed replication
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DueTime")]
+        [Newtonsoft.Json.JsonProperty("DueTime")]
         public string DueTime{ get; set; }
 
         /// <summary>
         /// The number of seconds to delay the replication
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReplicationDelay")]
+        [Newtonsoft.Json.JsonProperty("ReplicationDelay")]
         public long? ReplicationDelay{ get; set; }
 
 

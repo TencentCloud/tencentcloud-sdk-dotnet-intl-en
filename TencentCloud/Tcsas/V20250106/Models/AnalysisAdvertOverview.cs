@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisAdvertOverview : AbstractModel
+    public class AnalysisAdvertOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ad overview. 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OverviewData")]
+        [Newtonsoft.Json.JsonProperty("OverviewData")]
         public AdvertDataOverview OverviewData{ get; set; }
 
 

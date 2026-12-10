@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamFollowRedirectParameters : AbstractModel
+    public class UpstreamFollowRedirectParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Maximum number of redirects. Value range: 1-5.
         /// Note: This field is required when Switch is on. When Switch is off, no need to specify this field. If specified, it does not take effect.
         /// </summary>
-        [JsonProperty("MaxTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxTimes")]
         public long? MaxTimes{ get; set; }
 
 

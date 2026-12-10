@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransactionEvent : AbstractModel
+    public class TransactionEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The unique ID of the transaction</p>
         /// </summary>
-        [JsonProperty("TransactionId")]
+        [Newtonsoft.Json.JsonProperty("TransactionId")]
         public string TransactionId{ get; set; }
 
         /// <summary>
         /// <p>The ID(s) of the order associated with the transaction</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string[] OrderId{ get; set; }
 
         /// <summary>
         /// <p>The amount of the transaction</p>
         /// </summary>
-        [JsonProperty("PaymentAmount")]
+        [Newtonsoft.Json.JsonProperty("PaymentAmount")]
         public Amount PaymentAmount{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the payment method associated with the transaction</p>
         /// </summary>
-        [JsonProperty("PaymentMethod")]
+        [Newtonsoft.Json.JsonProperty("PaymentMethod")]
         public PaymentMethod PaymentMethod{ get; set; }
 
         /// <summary>
         /// <p>Transaction type</p><p>Enumeration value:</p><ul><li>sale: One-time authorization and deduction (most common)</li><li>authorize: Authorization only (frozen amount)</li><li>capture: Execute deduction (after authorization)</li><li>void: Cancel pending authorization or deduction</li><li>refund: Refund (part or all)</li><li>deposit: Deposit to account</li><li>withdrawal: Withdrawal from account</li><li>transfer: Fund transfer between accounts</li><li>buy: Purchase asset (for example, crypto currency)</li><li>sell: Sell asset</li><li>send: Send fund/asset (for example, cross-wallet transfer)</li><li>receive: Receive fund/asset</li></ul><p>Default value: sale</p>
         /// </summary>
-        [JsonProperty("TransactionType")]
+        [Newtonsoft.Json.JsonProperty("TransactionType")]
         public string TransactionType{ get; set; }
 
         /// <summary>
         /// <p>Bill information</p>
         /// </summary>
-        [JsonProperty("Billing")]
+        [Newtonsoft.Json.JsonProperty("Billing")]
         public Billing Billing{ get; set; }
 
         /// <summary>
         /// <p>Delivery information</p>
         /// </summary>
-        [JsonProperty("Delivery")]
+        [Newtonsoft.Json.JsonProperty("Delivery")]
         public Delivery Delivery{ get; set; }
 
         /// <summary>
         /// <p>Merchant information</p>
         /// </summary>
-        [JsonProperty("Merchant")]
+        [Newtonsoft.Json.JsonProperty("Merchant")]
         public Merchant Merchant{ get; set; }
 
         /// <summary>
         /// <p>Payment result</p>
         /// </summary>
-        [JsonProperty("PaymentResult")]
+        [Newtonsoft.Json.JsonProperty("PaymentResult")]
         public PaymentResult PaymentResult{ get; set; }
 
         /// <summary>
         /// <p>The ID of the recipent in transfer transaction</p>
         /// </summary>
-        [JsonProperty("TransferRecipientUserId")]
+        [Newtonsoft.Json.JsonProperty("TransferRecipientUserId")]
         public string TransferRecipientUserId{ get; set; }
 
         /// <summary>
         /// <p>The address of the sender in transfer transaction</p>
         /// </summary>
-        [JsonProperty("TransferSentAddress")]
+        [Newtonsoft.Json.JsonProperty("TransferSentAddress")]
         public Address TransferSentAddress{ get; set; }
 
         /// <summary>
         /// <p>Physical address of the recipient, applicable to the transfer transaction type.</p>
         /// </summary>
-        [JsonProperty("TransferReceivedAddress")]
+        [Newtonsoft.Json.JsonProperty("TransferReceivedAddress")]
         public Address TransferReceivedAddress{ get; set; }
 
         /// <summary>
         /// <p>The digital order(s) associated with the transaction</p>
         /// </summary>
-        [JsonProperty("DigitalOrders")]
+        [Newtonsoft.Json.JsonProperty("DigitalOrders")]
         public DigitalOrder[] DigitalOrders{ get; set; }
 
         /// <summary>
         /// <p>Wallet to receive crypto currency</p>
         /// </summary>
-        [JsonProperty("ReceiverWallet")]
+        [Newtonsoft.Json.JsonProperty("ReceiverWallet")]
         public Wallet ReceiverWallet{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

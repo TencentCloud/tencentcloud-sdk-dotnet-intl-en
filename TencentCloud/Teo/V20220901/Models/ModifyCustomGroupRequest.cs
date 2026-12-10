@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCustomGroupRequest : AbstractModel
+    public class ModifyCustomGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Unique ID of the custom group.</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>Custom group name. If this field is not specified, the original value is retained.</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>Specifies how to update GroupItems.</p><p>Valid values:</p><ul><li>Replace: Replaces the entire original entry list with GroupItems.</li><li>Append: Appends GroupItems to the group entry list.</li><li>Remove: Removes entries whose Content and ItemType are the same as those in GroupItems from the original entry list. If a specified entry does not exist, it is ignored.</li></ul><p>Default value: Replace</p>
         /// </summary>
-        [JsonProperty("GroupItemOperation")]
+        [Newtonsoft.Json.JsonProperty("GroupItemOperation")]
         public string GroupItemOperation{ get; set; }
 
         /// <summary>
         /// <p>List of custom group entries. If this field is not specified, the original value is retained.</p>
         /// </summary>
-        [JsonProperty("GroupItems")]
+        [Newtonsoft.Json.JsonProperty("GroupItems")]
         public CustomGroupItem[] GroupItems{ get; set; }
 
 

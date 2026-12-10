@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeClusterAdvancedSettings : AbstractModel
+    public class EdgeClusterAdvancedSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom parameters of the cluster
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtraArgs")]
+        [Newtonsoft.Json.JsonProperty("ExtraArgs")]
         public EdgeClusterExtraArgs ExtraArgs{ get; set; }
 
         /// <summary>
         /// Runtime type. Valid values: "docker" (default), "containerd".
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// Forwarding mode of kube-proxy. Valid values: "iptables" (default), "ipvs".
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyMode")]
+        [Newtonsoft.Json.JsonProperty("ProxyMode")]
         public string ProxyMode{ get; set; }
 
 

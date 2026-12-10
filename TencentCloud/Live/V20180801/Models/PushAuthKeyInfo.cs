@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushAuthKeyInfo : AbstractModel
+    public class PushAuthKeyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Whether to enable. 0: disabled; 1: enabled.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Master authentication key.
         /// </summary>
-        [JsonProperty("MasterAuthKey")]
+        [Newtonsoft.Json.JsonProperty("MasterAuthKey")]
         public string MasterAuthKey{ get; set; }
 
         /// <summary>
         /// Standby authentication key.
         /// </summary>
-        [JsonProperty("BackupAuthKey")]
+        [Newtonsoft.Json.JsonProperty("BackupAuthKey")]
         public string BackupAuthKey{ get; set; }
 
         /// <summary>
         /// Validity period in seconds.
         /// </summary>
-        [JsonProperty("AuthDelta")]
+        [Newtonsoft.Json.JsonProperty("AuthDelta")]
         public ulong? AuthDelta{ get; set; }
 
 

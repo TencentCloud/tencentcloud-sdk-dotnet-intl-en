@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserApplicationStatus : AbstractModel
+    public class UserApplicationStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Application running status (ApplicationDeleting: application deletion in progress; ApplicationCreateFail: application creation failed; ApplicationCreating: application creation in progress; ApplicationRunning: normal running; ApplicationNoConfigured: main execution program path not configured; ApplicationNoPackage: no available package).
         /// </summary>
-        [JsonProperty("ApplicationRunStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRunStatus")]
         public string ApplicationRunStatus{ get; set; }
 
         /// <summary>
         /// Application update status (ApplicationUpdateCreating: version creation in progress; ApplicationUpdateCreateFail: version creation failed; ApplicationUpdateNoReleased: version to be released; ApplicationUpdateReleased: version release completed; ApplicationUpdateNormal: none).
         /// </summary>
-        [JsonProperty("ApplicationUpdateStatus")]
+        [Newtonsoft.Json.JsonProperty("ApplicationUpdateStatus")]
         public string ApplicationUpdateStatus{ get; set; }
 
         /// <summary>
         /// Application update progress.
         /// </summary>
-        [JsonProperty("ApplicationUpdateProgress")]
+        [Newtonsoft.Json.JsonProperty("ApplicationUpdateProgress")]
         public long? ApplicationUpdateProgress{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoutePolicyEntry : AbstractModel
+    public class RoutePolicyEntry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the unique ID of the IPv4 routing strategy entry.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RoutePolicyEntryId")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyEntryId")]
         public string RoutePolicyEntryId{ get; set; }
 
         /// <summary>
         /// Destination ip range.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Describes the routing strategy rule.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// CCN: CCN route.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
@@ -69,21 +67,21 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// PVGW: pvgw gateway.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// Gateway unique ID.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Priority. a smaller value indicates a higher priority.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// ACCEPT: receive and enable.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -101,14 +99,14 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Specifies the region.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

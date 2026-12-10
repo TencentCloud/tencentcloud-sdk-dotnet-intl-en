@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginInfo : AbstractModel
+    public class OriginInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>SPACE: origin server uninstallation. Currently only available to the allowlist;</li>
         /// <li>LB: load balancing. Currently only available to the allowlist. </li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>When OriginType = LB, this parameter is the Cloud Load Balancer instance ID. This feature is currently only available to the allowlist. If a load balancer from another site is referenced, the format is {load balancer ID}@{ZoneID}. For example: lb-2rxpamcyqfzg@zone-38moq1z10wwwy;</li>
         /// <li>When OriginType = SPACE, this parameter is the origin server uninstallation space ID. This feature is currently only available to the allowlist.</li>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// Secondary origin group ID. This parameter is valid only when OriginType = ORIGIN_GROUP. This field indicates the old version capability. After calling, you cannot modify the configuration in the console. If needed, submit a ticket for consultation.
         /// </summary>
-        [JsonProperty("BackupOrigin")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigin")]
         public string BackupOrigin{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Enable private authentication;</li>
         /// <li>off: Disable private authentication. </li>If left empty, the default value is off.
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// Private authentication parameter. This parameter is valid only when the origin server type is PrivateAccess = on.
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public PrivateParameter[] PrivateParameters{ get; set; }
 
         /// <summary>
@@ -76,13 +74,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// When OriginType = ORIGIN_GROUP, the origin-pull HOST header follows the configuration in the origin group. If there is no configuration, it defaults to the acceleration domain name.
         /// When OriginType is VOD or SPACE, no configuration is required for this header. It takes effect based on the corresponding origin server domain name.
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
         /// <summary>
         /// VODEO sub-application ID. This parameter is required when OriginType is VODEO.
         /// </summary>
-        [JsonProperty("VodeoSubAppId")]
+        [Newtonsoft.Json.JsonProperty("VodeoSubAppId")]
         [System.Obsolete]
         public long? VodeoSubAppId{ get; set; }
 
@@ -91,27 +89,27 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>All: all buckets under the current application;</li> 
         /// <li>Bucket: a specified bucket.</li>
         /// </summary>
-        [JsonProperty("VodeoDistributionRange")]
+        [Newtonsoft.Json.JsonProperty("VodeoDistributionRange")]
         [System.Obsolete]
         public string VodeoDistributionRange{ get; set; }
 
         /// <summary>
         /// VODEO storage bucket ID. This parameter is required when OriginType is VODEO and VodeoDistributionRange is Bucket.
         /// </summary>
-        [JsonProperty("VodeoBucketId")]
+        [Newtonsoft.Json.JsonProperty("VodeoBucketId")]
         [System.Obsolete]
         public string VodeoBucketId{ get; set; }
 
         /// <summary>
         /// VOD origin-pull scope. This parameter is valid only when OriginType = VOD. Valid values: <li>all: all files in the VOD application corresponding to the current origin server;</li><li>bucket: files in a specified bucket under the VOD application corresponding to the current origin server. Specify the bucket with the VodBucketId parameter.</li>If left empty, the default value is all.
         /// </summary>
-        [JsonProperty("VodOriginScope")]
+        [Newtonsoft.Json.JsonProperty("VodOriginScope")]
         public string VodOriginScope{ get; set; }
 
         /// <summary>
         /// VOD bucket ID. This parameter is required when OriginType = VOD and VodOriginScope = bucket. Data source: storage ID of a bucket under a VOD professional application.
         /// </summary>
-        [JsonProperty("VodBucketId")]
+        [Newtonsoft.Json.JsonProperty("VodBucketId")]
         public string VodBucketId{ get; set; }
 
 

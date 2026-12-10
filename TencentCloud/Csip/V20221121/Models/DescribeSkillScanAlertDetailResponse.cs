@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanAlertDetailResponse : AbstractModel
+    public class DescribeSkillScanAlertDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm record ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Tenant AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>Host UUID</p>
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// <p>Host IP address</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>Instance ID<br>Parameter format: such as ins-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Asset type affiliation<br>Enumeration values:<br>HOST: Host<br>CONTAINER: Container</p>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>Skill name</p>
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// <p>Skill file path</p>
         /// </summary>
-        [JsonProperty("SkillPath")]
+        [Newtonsoft.Json.JsonProperty("SkillPath")]
         public string SkillPath{ get; set; }
 
         /// <summary>
         /// <p>Skill application scope</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// <p>Skill version number</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>SHA256 hash of file content<br>Parameter format: sha256:&lt;64-digit hex&gt;</p>
         /// </summary>
-        [JsonProperty("ContentHash")]
+        [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }
 
         /// <summary>
         /// <p>Risk level<br>Enumeration values:<br>malicious: Malicious<br>suspicious: Suspicious</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Security score<br>Value range: [0, 100]</p>
         /// </summary>
-        [JsonProperty("SecurityScore")]
+        [Newtonsoft.Json.JsonProperty("SecurityScore")]
         public long? SecurityScore{ get; set; }
 
         /// <summary>
         /// <p>Main matched rule ID</p>
         /// </summary>
-        [JsonProperty("PrimaryRuleID")]
+        [Newtonsoft.Json.JsonProperty("PrimaryRuleID")]
         public string PrimaryRuleID{ get; set; }
 
         /// <summary>
         /// <p>Detection engine version number</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public long? EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>Processing status<br>Enumeration values:<br>0: unprocessed<br>1: processed<br>2: ignored<br>3: trusted</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Alarm level<br>Enumeration values:<br>high: High risk<br>medium: Medium risk</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>First detection time<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Skill feature description (engine real-time query return)</p>
         /// </summary>
-        [JsonProperty("SkillDescription")]
+        [Newtonsoft.Json.JsonProperty("SkillDescription")]
         public string SkillDescription{ get; set; }
 
         /// <summary>
         /// <p>Comprehensive risk abstract summarizing the primary risks/attack chains identified in this detection (query in real time via engine). Returns copywriting in English when Language=en-US is passed.</p>
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
         /// <p>Handling suggestions (real-time query by engine)</p>
         /// </summary>
-        [JsonProperty("Mitigation")]
+        [Newtonsoft.Json.JsonProperty("Mitigation")]
         public string Mitigation{ get; set; }
 
         /// <summary>
         /// <p>Skill capacity tag list (returned by engine real-time query)</p>
         /// </summary>
-        [JsonProperty("CapabilityTags")]
+        [Newtonsoft.Json.JsonProperty("CapabilityTags")]
         public SkillCapabilityTag[] CapabilityTags{ get; set; }
 
         /// <summary>
         /// <p>Fusion rule directory list (returned by engine query in real time)</p>
         /// </summary>
-        [JsonProperty("RuleCatalog")]
+        [Newtonsoft.Json.JsonProperty("RuleCatalog")]
         public SkillRuleCatalogItem[] RuleCatalog{ get; set; }
 
         /// <summary>
         /// <p>Scan result details list (returned by engine query in real time)</p>
         /// </summary>
-        [JsonProperty("ScanItems")]
+        [Newtonsoft.Json.JsonProperty("ScanItems")]
         public SkillScanEngineResult[] ScanItems{ get; set; }
 
         /// <summary>
         /// <p>Detection report link (returned by real-time query from the engine)</p>
         /// </summary>
-        [JsonProperty("ReportURL")]
+        [Newtonsoft.Json.JsonProperty("ReportURL")]
         public string ReportURL{ get; set; }
 
         /// <summary>
         /// <p>Scan complete time (returned by the engine in real-time query)<br>Parameter format: ISO8601 format</p>
         /// </summary>
-        [JsonProperty("ScannedAt")]
+        [Newtonsoft.Json.JsonProperty("ScannedAt")]
         public string ScannedAt{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

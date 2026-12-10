@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OIDCConfigAuthenticationOptions : AbstractModel
+    public class OIDCConfigAuthenticationOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Creating an identity provider
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoCreateOIDCConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateOIDCConfig")]
         public bool? AutoCreateOIDCConfig{ get; set; }
 
         /// <summary>
         /// Creating ClientId of the identity provider
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoCreateClientId")]
+        [Newtonsoft.Json.JsonProperty("AutoCreateClientId")]
         public string[] AutoCreateClientId{ get; set; }
 
         /// <summary>
         /// Creating the PodIdentityWebhook component
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoInstallPodIdentityWebhookAddon")]
+        [Newtonsoft.Json.JsonProperty("AutoInstallPodIdentityWebhookAddon")]
         public bool? AutoInstallPodIdentityWebhookAddon{ get; set; }
 
 

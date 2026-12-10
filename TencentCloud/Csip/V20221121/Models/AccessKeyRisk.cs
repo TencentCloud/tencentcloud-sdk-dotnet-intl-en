@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyRisk : AbstractModel
+    public class AccessKeyRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Risk name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Risk level
         /// 0 - Invalid, 1 - Notification, 2 - Low risk, 3 - Medium risk, 4 - High risk, 5 - Critical
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// Risk record ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Risk rule ID
         /// </summary>
-        [JsonProperty("RiskRuleID")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleID")]
         public long? RiskRuleID{ get; set; }
 
         /// <summary>
         /// Risk type
         /// 0 - Configuration risk
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public long? RiskType{ get; set; }
 
         /// <summary>
         /// Access key
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// Access Key ID
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public ulong? AccessKeyID{ get; set; }
 
         /// <summary>
         /// Access key remark
         /// </summary>
-        [JsonProperty("AccessKeyRemark")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyRemark")]
         public string AccessKeyRemark{ get; set; }
 
         /// <summary>
         /// Risk detection time
         /// </summary>
-        [JsonProperty("RiskTime")]
+        [Newtonsoft.Json.JsonProperty("RiskTime")]
         public string RiskTime{ get; set; }
 
         /// <summary>
         /// Risk status
         /// 0: unprocessed; 2: ignored; 3: converged
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Risk tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// Risk evidence
         /// </summary>
-        [JsonProperty("Evidence")]
+        [Newtonsoft.Json.JsonProperty("Evidence")]
         public string Evidence{ get; set; }
 
         /// <summary>
         /// Risk description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Uin of the main account
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Nickname of the main account
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Uin of the associated sub-account
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// Sub-account nickname
         /// </summary>
-        [JsonProperty("SubNickname")]
+        [Newtonsoft.Json.JsonProperty("SubNickname")]
         public string SubNickname{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0-Root Account AK, 1-Sub-account AK
         /// 2 Temporary key
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -142,31 +140,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0 means detected
         /// 1: Indicates detection in progress
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public long? CheckStatus{ get; set; }
 
         /// <summary>
         /// App ID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// Query parameter corresponding to the risk
         /// </summary>
-        [JsonProperty("QueryParam")]
+        [Newtonsoft.Json.JsonProperty("QueryParam")]
         public string QueryParam{ get; set; }
 
         /// <summary>
         /// Cloud type. 0: Tencent Cloud; 4: Alibaba Cloud
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// List of related AKs, including AK names and remarks
         /// </summary>
-        [JsonProperty("RelatedAK")]
+        [Newtonsoft.Json.JsonProperty("RelatedAK")]
         public AKInfo[] RelatedAK{ get; set; }
 
 

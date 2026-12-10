@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineAggregatedItem : AbstractModel
+    public class BaselineAggregatedItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Basic detection item information (including ID, name, risk level, category, etc.).</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public BaselineItem Item{ get; set; }
 
         /// <summary>
         /// <p>Number of assets with a PASS result in the last scan for this detection item.</p>
         /// </summary>
-        [JsonProperty("PassAssetCount")]
+        [Newtonsoft.Json.JsonProperty("PassAssetCount")]
         public ulong? PassAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of assets with result NOT_PASS in the last scan of this detection item.</p>
         /// </summary>
-        [JsonProperty("NotPassAssetCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassAssetCount")]
         public ulong? NotPassAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of assets with the last scan result of PASS, NOT_PASS, and CHECKING for this detection item.</p>
         /// </summary>
-        [JsonProperty("TotalAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetCount")]
         public ulong? TotalAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Pass rate of assets in the last scan of this detection item, unit: percentage (0–100).</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public float? PassRate{ get; set; }
 
         /// <summary>
         /// <p>The last time the scan for this detection item was completed.</p>
         /// </summary>
-        [JsonProperty("LatestCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LatestCheckTime")]
         public string LatestCheckTime{ get; set; }
 
         /// <summary>
         /// <p>Status of the last scan result. Parameter Value:</p><ul><li>CHECKING: in-progress detection</li><li>PASS: passed</li><li>NOT_PASS: failed</li><li>CHECK_FAILED: detection failed</li><li>NOT_INVOLVED: not involved</li></ul>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public string ResultStatus{ get; set; }
 
         /// <summary>
         /// <p>Tenant Appid list involved in the aggregation result.</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong?[] Appid{ get; set; }
 
         /// <summary>
         /// <p>List of scan JobIDs involved in this aggregation result.</p>
         /// </summary>
-        [JsonProperty("JobID")]
+        [Newtonsoft.Json.JsonProperty("JobID")]
         public string[] JobID{ get; set; }
 
 

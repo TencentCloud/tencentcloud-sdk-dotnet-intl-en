@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodSpecInfo : AbstractModel
+    public class PodSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod specifications and source information, which are specified when Pod resources are used for the scale-out.
         /// </summary>
-        [JsonProperty("PodSpec")]
+        [Newtonsoft.Json.JsonProperty("PodSpec")]
         public PodNewSpec PodSpec{ get; set; }
 
         /// <summary>
         /// Pod custom permission and parameter.
         /// </summary>
-        [JsonProperty("PodParameter")]
+        [Newtonsoft.Json.JsonProperty("PodParameter")]
         public PodNewParameter PodParameter{ get; set; }
 
 

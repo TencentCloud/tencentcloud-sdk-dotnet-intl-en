@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScriptBootstrapActionConfig : AbstractModel
+    public class ScriptBootstrapActionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS address of the script. Format: https://beijing-111111.cos.ap-beijing.myqcloud.com/data/test.sh. To query the COS bucket list, refer to [Bucket List](https://console.cloud.tencent.com/cos/bucket).
         /// </summary>
-        [JsonProperty("CosFileURI")]
+        [Newtonsoft.Json.JsonProperty("CosFileURI")]
         public string CosFileURI{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <li>clusterAfter: after cluster startup</li>
         /// <li>clusterBefore: before cluster startup</li>
         /// </summary>
-        [JsonProperty("ExecutionMoment")]
+        [Newtonsoft.Json.JsonProperty("ExecutionMoment")]
         public string ExecutionMoment{ get; set; }
 
         /// <summary>
         /// Execution script parameters. For the parameter format, follow standard Shell specifications.
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// Script file name.
         /// </summary>
-        [JsonProperty("CosFileName")]
+        [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

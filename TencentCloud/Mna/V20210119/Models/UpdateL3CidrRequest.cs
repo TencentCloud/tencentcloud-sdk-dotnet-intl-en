@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateL3CidrRequest : AbstractModel
+    public class UpdateL3CidrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Interconnection rule ID
         /// </summary>
-        [JsonProperty("L3ConnId")]
+        [Newtonsoft.Json.JsonProperty("L3ConnId")]
         public string L3ConnId{ get; set; }
 
         /// <summary>
         /// Interconnection rule CIDR
         /// </summary>
-        [JsonProperty("Cidr1")]
+        [Newtonsoft.Json.JsonProperty("Cidr1")]
         public string Cidr1{ get; set; }
 
         /// <summary>
         /// interworking device ID
         /// </summary>
-        [JsonProperty("DeviceId1")]
+        [Newtonsoft.Json.JsonProperty("DeviceId1")]
         public string DeviceId1{ get; set; }
 
         /// <summary>
         /// interworking device ID
         /// </summary>
-        [JsonProperty("DeviceId2")]
+        [Newtonsoft.Json.JsonProperty("DeviceId2")]
         public string DeviceId2{ get; set; }
 
         /// <summary>
         /// Interconnection rule CIDR
         /// </summary>
-        [JsonProperty("Cidr2")]
+        [Newtonsoft.Json.JsonProperty("Cidr2")]
         public string Cidr2{ get; set; }
 
 

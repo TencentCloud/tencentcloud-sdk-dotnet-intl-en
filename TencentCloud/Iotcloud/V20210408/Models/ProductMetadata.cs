@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductMetadata : AbstractModel
+    public class ProductMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product creation time
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public ulong? CreationDate{ get; set; }
 
 

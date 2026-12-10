@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IKEOptionsSpecification : AbstractModel
+    public class IKEOptionsSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Encryption algorithm. Valid values: `3DES-CBC`, `AES-CBC-128`, `AES-CBS-192`, `AES-CBC-256`, `DES-CBC`, and `SM4`; default value: `3DES-CBC`.
         /// </summary>
-        [JsonProperty("PropoEncryAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("PropoEncryAlgorithm")]
         public string PropoEncryAlgorithm{ get; set; }
 
         /// <summary>
         /// Authentication algorithm. Valid values: `MD5`, `SHA1` and `SHA-256`; default value: `MD5`.
         /// </summary>
-        [JsonProperty("PropoAuthenAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("PropoAuthenAlgorithm")]
         public string PropoAuthenAlgorithm{ get; set; }
 
         /// <summary>
         /// Negotiation mode. Available values: 'AGGRESSIVE' and 'MAIN'. Default is MAIN.
         /// </summary>
-        [JsonProperty("ExchangeMode")]
+        [Newtonsoft.Json.JsonProperty("ExchangeMode")]
         public string ExchangeMode{ get; set; }
 
         /// <summary>
         /// Type of local identity. Available values: 'ADDRESS' and 'FQDN'. Default is ADDRESS.
         /// </summary>
-        [JsonProperty("LocalIdentity")]
+        [Newtonsoft.Json.JsonProperty("LocalIdentity")]
         public string LocalIdentity{ get; set; }
 
         /// <summary>
         /// Type of remote identity. Available values: 'ADDRESS' and 'FQDN'. Default is ADDRESS.
         /// </summary>
-        [JsonProperty("RemoteIdentity")]
+        [Newtonsoft.Json.JsonProperty("RemoteIdentity")]
         public string RemoteIdentity{ get; set; }
 
         /// <summary>
         /// Local identity. When ADDRESS is selected for LocalIdentity, LocalAddress is required. The default LocalAddress is the public IP of the VPN gateway.
         /// </summary>
-        [JsonProperty("LocalAddress")]
+        [Newtonsoft.Json.JsonProperty("LocalAddress")]
         public string LocalAddress{ get; set; }
 
         /// <summary>
         /// Remote identity. When ADDRESS is selected for RemoteIdentity, RemoteAddress is required.
         /// </summary>
-        [JsonProperty("RemoteAddress")]
+        [Newtonsoft.Json.JsonProperty("RemoteAddress")]
         public string RemoteAddress{ get; set; }
 
         /// <summary>
         /// Local identity. When FQDN is selected for LocalIdentity, LocalFqdnName is required.
         /// </summary>
-        [JsonProperty("LocalFqdnName")]
+        [Newtonsoft.Json.JsonProperty("LocalFqdnName")]
         public string LocalFqdnName{ get; set; }
 
         /// <summary>
         /// Remote identity. When FQDN is selected for RemoteIdentity, RemoteFqdnName is required.
         /// </summary>
-        [JsonProperty("RemoteFqdnName")]
+        [Newtonsoft.Json.JsonProperty("RemoteFqdnName")]
         public string RemoteFqdnName{ get; set; }
 
         /// <summary>
         /// DH group. Specify the DH group used for exchanging the key via IKE. Available values: 'GROUP1', 'GROUP2', 'GROUP5', 'GROUP14', and 'GROUP24'.
         /// </summary>
-        [JsonProperty("DhGroupName")]
+        [Newtonsoft.Json.JsonProperty("DhGroupName")]
         public string DhGroupName{ get; set; }
 
         /// <summary>
         /// IKE SA lifetime (in sec). Value range: 60-604800
         /// </summary>
-        [JsonProperty("IKESaLifetimeSeconds")]
+        [Newtonsoft.Json.JsonProperty("IKESaLifetimeSeconds")]
         public ulong? IKESaLifetimeSeconds{ get; set; }
 
         /// <summary>
         /// IKE version
         /// </summary>
-        [JsonProperty("IKEVersion")]
+        [Newtonsoft.Json.JsonProperty("IKEVersion")]
         public string IKEVersion{ get; set; }
 
 

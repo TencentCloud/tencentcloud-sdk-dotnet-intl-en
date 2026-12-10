@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterConfigsHistory : AbstractModel
+    public class ClusterConfigsHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration file's name
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// Modified configuration file content; base64 code
         /// </summary>
-        [JsonProperty("NewConfValue")]
+        [Newtonsoft.Json.JsonProperty("NewConfValue")]
         public string NewConfValue{ get; set; }
 
         /// <summary>
         /// Configuration file content before modification; base64 code
         /// </summary>
-        [JsonProperty("OldConfValue")]
+        [Newtonsoft.Json.JsonProperty("OldConfValue")]
         public string OldConfValue{ get; set; }
 
         /// <summary>
         /// Reason for modification
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Modify sub-account ID
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
 

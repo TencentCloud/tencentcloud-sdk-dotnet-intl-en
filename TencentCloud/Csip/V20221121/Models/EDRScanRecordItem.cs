@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EDRScanRecordItem : AbstractModel
+    public class EDRScanRecordItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task primary key ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task name, for example, Malware_20260702_030000</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Scan type</p><p>Enumeration values:</p><ul><li>MANNAL: Manual scan</li><li>CYCLE: Scheduled scan</li></ul>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Scheduled scheduling description (has a value when ScanType=1), for example, "Every day at 03:00:00"</p>
         /// </summary>
-        [JsonProperty("ScheduleDesc")]
+        [Newtonsoft.Json.JsonProperty("ScheduleDesc")]
         public string ScheduleDesc{ get; set; }
 
         /// <summary>
         /// <p>Task asset type: 0=host scan, 1=container scan</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>AppId list of accounts involved in scanning target</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
         /// <summary>
         /// <p>Task creator account name</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>Cloud type: 0=Tencent Cloud, 1=AWS, 2=Azure, 4=Alibaba Cloud</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>Asset selection method: all=all assets, tag=select by tag, direct=direct selection</p>
         /// </summary>
-        [JsonProperty("AssetSelectionType")]
+        [Newtonsoft.Json.JsonProperty("AssetSelectionType")]
         public string AssetSelectionType{ get; set; }
 
         /// <summary>
         /// <p>Total number of assets scanned</p>
         /// </summary>
-        [JsonProperty("TotalAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetCount")]
         public long? TotalAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Creator account AppId (the frontend judges operation permission based on this)</p>
         /// </summary>
-        [JsonProperty("CreateAppID")]
+        [Newtonsoft.Json.JsonProperty("CreateAppID")]
         public ulong? CreateAppID{ get; set; }
 
         /// <summary>
         /// <p>Creator account uin</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>Creator account name</p>
         /// </summary>
-        [JsonProperty("CreatorName")]
+        [Newtonsoft.Json.JsonProperty("CreatorName")]
         public string CreatorName{ get; set; }
 
         /// <summary>
         /// <p>Creator cloud type: 0=Tencent Cloud, 1=AWS, 2=Azure, 4=Alibaba Cloud</p>
         /// </summary>
-        [JsonProperty("CreatorCloudType")]
+        [Newtonsoft.Json.JsonProperty("CreatorCloudType")]
         public long? CreatorCloudType{ get; set; }
 
         /// <summary>
         /// <p>Task start time. Format: 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Task end time. If not ended, it is an empty string</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>WAIT: pending scan, SCANNING: scan in progress, FINISHED: completed, FAILED: failure, CANCELED: stopped</p><p>Enumeration values:</p><ul><li>WAIT: pending scan</li><li>SCANNING: scan in progress</li><li>FINISHED: completed</li><li>FAILED: failure</li><li>CANCELED: stopped</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

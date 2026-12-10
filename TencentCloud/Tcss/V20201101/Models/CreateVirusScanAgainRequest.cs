@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVirusScanAgainRequest : AbstractModel
+    public class CreateVirusScanAgainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Set of IDs of containers to be scanned
         /// </summary>
-        [JsonProperty("ContainerIds")]
+        [Newtonsoft.Json.JsonProperty("ContainerIds")]
         public string[] ContainerIds{ get; set; }
 
         /// <summary>
         /// Whether to scan all timed-out containers
         /// </summary>
-        [JsonProperty("TimeoutAll")]
+        [Newtonsoft.Json.JsonProperty("TimeoutAll")]
         public bool? TimeoutAll{ get; set; }
 
         /// <summary>
         /// New timeout period
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
 

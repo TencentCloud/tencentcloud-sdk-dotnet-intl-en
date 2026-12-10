@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInput : AbstractModel
+    public class DescribeInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input Id.
         /// </summary>
-        [JsonProperty("InputId")]
+        [Newtonsoft.Json.JsonProperty("InputId")]
         public string InputId{ get; set; }
 
         /// <summary>
         /// Input name.
         /// </summary>
-        [JsonProperty("InputName")]
+        [Newtonsoft.Json.JsonProperty("InputName")]
         public string InputName{ get; set; }
 
         /// <summary>
         /// Input description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Input protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Input the address list.
         /// </summary>
-        [JsonProperty("InputAddressList")]
+        [Newtonsoft.Json.JsonProperty("InputAddressList")]
         public InputAddress[] InputAddressList{ get; set; }
 
         /// <summary>
         /// Input the IP whitelist list.
         /// </summary>
-        [JsonProperty("AllowIpList")]
+        [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
         /// SRT configuration information of the input.
         /// </summary>
-        [JsonProperty("SRTSettings")]
+        [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public DescribeInputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
         /// Input RTP configuration message.
         /// </summary>
-        [JsonProperty("RTPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public DescribeInputRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
         /// Input region.
         /// </summary>
-        [JsonProperty("InputRegion")]
+        [Newtonsoft.Json.JsonProperty("InputRegion")]
         public string InputRegion{ get; set; }
 
         /// <summary>
         /// Input RTMP configuration message.
         /// </summary>
-        [JsonProperty("RTMPSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPSettings")]
         public DescribeInputRTMPSettings RTMPSettings{ get; set; }
 
         /// <summary>
         /// Primary/replica switch input.
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// Availability zone configuration. In the current situation with disaster recovery enabled, there can be up to two, corresponding to pipeline 0 and 1 in sequence. Otherwise, there is only one availability zone.
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Input RTMP_PULL configuration message.
         /// </summary>
-        [JsonProperty("RTMPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTMPPullSettings")]
         public DescribeInputRTMPPullSettings RTMPPullSettings{ get; set; }
 
         /// <summary>
         /// Input RTSP_PULL configuration message.
         /// </summary>
-        [JsonProperty("RTSPPullSettings")]
+        [Newtonsoft.Json.JsonProperty("RTSPPullSettings")]
         public DescribeInputRTSPPullSettings RTSPPullSettings{ get; set; }
 
         /// <summary>
         /// Input HLS_PULL configuration message.
         /// </summary>
-        [JsonProperty("HLSPullSettings")]
+        [Newtonsoft.Json.JsonProperty("HLSPullSettings")]
         public DescribeInputHLSPullSettings HLSPullSettings{ get; set; }
 
         /// <summary>
         /// Configuration message for smooth streaming during delayed broadcasting.
         /// </summary>
-        [JsonProperty("ResilientStream")]
+        [Newtonsoft.Json.JsonProperty("ResilientStream")]
         public ResilientStreamConf ResilientStream{ get; set; }
 
         /// <summary>
         /// Bound input security group ID.	
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Input RIST configuration message.
         /// </summary>
-        [JsonProperty("RISTSettings")]
+        [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public DescribeInputRISTSettings RISTSettings{ get; set; }
 
         /// <summary>
         /// Input URL information related to module settings, including the provided streaming address or the configured third-party source stream URL.
         /// </summary>
-        [JsonProperty("StreamUrls")]
+        [Newtonsoft.Json.JsonProperty("StreamUrls")]
         public StreamUrlDetail[] StreamUrls{ get; set; }
 
         /// <summary>
         /// Disaster recovery configuration item
         /// </summary>
-        [JsonProperty("FailOverOption")]
+        [Newtonsoft.Json.JsonProperty("FailOverOption")]
         public FailOverOption FailOverOption{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWebSecurityTemplatesRequest : AbstractModel
+    public class DescribeWebSecurityTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID list. A single query can import up to 100 sites.
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
 

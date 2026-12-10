@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeMessageTemplateLibraryKeywordI18nInfoResp : AbstractModel
+    public class SubscribeMessageTemplateLibraryKeywordI18nInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Multilanguage list.</p>
         /// </summary>
-        [JsonProperty("I18nList")]
+        [Newtonsoft.Json.JsonProperty("I18nList")]
         public I18nItem[] I18nList{ get; set; }
 
 

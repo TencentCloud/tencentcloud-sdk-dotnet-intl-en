@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAudioStreamItem : AbstractModel
+    public class MediaAudioStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Audio stream bitrate, in bps.</p>
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// <p>Sampling rate of the audio stream, unit: hz.</p>
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public long? SamplingRate{ get; set; }
 
         /// <summary>
         /// <p>Audio stream encoding format, for example, aac.</p>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
 

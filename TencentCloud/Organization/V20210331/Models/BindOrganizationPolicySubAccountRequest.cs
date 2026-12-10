@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindOrganizationPolicySubAccountRequest : AbstractModel
+    public class BindOrganizationPolicySubAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public long? PolicyId{ get; set; }
 
         /// <summary>
         /// List of sub-account UINs of the organization administrator. A maximum of 5 UINs is supported.
         /// </summary>
-        [JsonProperty("OrgSubAccountUins")]
+        [Newtonsoft.Json.JsonProperty("OrgSubAccountUins")]
         public long?[] OrgSubAccountUins{ get; set; }
 
 

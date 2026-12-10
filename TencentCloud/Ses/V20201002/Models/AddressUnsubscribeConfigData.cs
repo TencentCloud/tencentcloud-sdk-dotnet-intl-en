@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddressUnsubscribeConfigData : AbstractModel
+    public class AddressUnsubscribeConfigData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sender address.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Unsubscription link option 0: do not include unsubscription link 1: simplified chinese 2: english 3: traditional chinese 4: spanish 5: french 6: german 7: japanese 8: korean 9: arabic 10: thai.
         /// </summary>
-        [JsonProperty("UnsubscribeConfig")]
+        [Newtonsoft.Json.JsonProperty("UnsubscribeConfig")]
         public string UnsubscribeConfig{ get; set; }
 
         /// <summary>
         /// 0: disabled; 1: enabled.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

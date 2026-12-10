@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatFwVpcDnsLstResponse : AbstractModel
+    public class DescribeNatFwVpcDnsLstResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC DNS info array of NAT firewall
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VpcDnsSwitchLst")]
+        [Newtonsoft.Json.JsonProperty("VpcDnsSwitchLst")]
         public VpcDnsInfo[] VpcDnsSwitchLst{ get; set; }
 
         /// <summary>
         /// Response parameter
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ReturnMsg")]
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// Total number of toggles
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

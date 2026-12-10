@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchLogTopics : AbstractModel
+    public class SearchLogTopics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Error information corresponding to multi-log topic retrieval
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Errors")]
+        [Newtonsoft.Json.JsonProperty("Errors")]
         public SearchLogErrors[] Errors{ get; set; }
 
         /// <summary>
         /// Information for each log topic during multi-log topic retrieval
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Infos")]
+        [Newtonsoft.Json.JsonProperty("Infos")]
         public SearchLogInfos[] Infos{ get; set; }
 
 

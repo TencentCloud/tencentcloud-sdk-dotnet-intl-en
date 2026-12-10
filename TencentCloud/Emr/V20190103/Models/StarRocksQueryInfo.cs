@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StarRocksQueryInfo : AbstractModel
+    public class StarRocksQueryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Submission IP address.
         /// </summary>
-        [JsonProperty("ClientIP")]
+        [Newtonsoft.Json.JsonProperty("ClientIP")]
         public string ClientIP{ get; set; }
 
         /// <summary>
         /// Total CPU time (ns).
         /// </summary>
-        [JsonProperty("CPUCost")]
+        [Newtonsoft.Json.JsonProperty("CPUCost")]
         public long? CPUCost{ get; set; }
 
         /// <summary>
         /// Default database.
         /// </summary>
-        [JsonProperty("DefaultDB")]
+        [Newtonsoft.Json.JsonProperty("DefaultDB")]
         public string DefaultDB{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Execution IP address.
         /// </summary>
-        [JsonProperty("ExecutionIP")]
+        [Newtonsoft.Json.JsonProperty("ExecutionIP")]
         public string ExecutionIP{ get; set; }
 
         /// <summary>
         /// Query ID.
         /// </summary>
-        [JsonProperty("QueryID")]
+        [Newtonsoft.Json.JsonProperty("QueryID")]
         public string QueryID{ get; set; }
 
         /// <summary>
         /// Query type.
         /// </summary>
-        [JsonProperty("QueryType")]
+        [Newtonsoft.Json.JsonProperty("QueryType")]
         public string QueryType{ get; set; }
 
         /// <summary>
         /// Total memory consumed (bytes).
         /// </summary>
-        [JsonProperty("MemCost")]
+        [Newtonsoft.Json.JsonProperty("MemCost")]
         public long? MemCost{ get; set; }
 
         /// <summary>
         /// CPU consumption in the plan phase (ns).
         /// </summary>
-        [JsonProperty("PlanCpuCosts")]
+        [Newtonsoft.Json.JsonProperty("PlanCpuCosts")]
         public long? PlanCpuCosts{ get; set; }
 
         /// <summary>
         /// Memory consumption in the plan phase (bytes).
         /// </summary>
-        [JsonProperty("PlanMemCosts")]
+        [Newtonsoft.Json.JsonProperty("PlanMemCosts")]
         public long? PlanMemCosts{ get; set; }
 
         /// <summary>
         /// Execution duration.
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public long? QueryTime{ get; set; }
 
         /// <summary>
         /// Resource group.
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// Number of rows obtained.
         /// </summary>
-        [JsonProperty("ReturnRows")]
+        [Newtonsoft.Json.JsonProperty("ReturnRows")]
         public long? ReturnRows{ get; set; }
 
         /// <summary>
         /// Scanned data volume (bytes).
         /// </summary>
-        [JsonProperty("ScanBytes")]
+        [Newtonsoft.Json.JsonProperty("ScanBytes")]
         public long? ScanBytes{ get; set; }
 
         /// <summary>
         /// Number of scanned rows.
         /// </summary>
-        [JsonProperty("ScanRows")]
+        [Newtonsoft.Json.JsonProperty("ScanRows")]
         public long? ScanRows{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// Execution status.
         /// </summary>
-        [JsonProperty("ExecutionState")]
+        [Newtonsoft.Json.JsonProperty("ExecutionState")]
         public string ExecutionState{ get; set; }
 
         /// <summary>
         /// Execution statement.
         /// </summary>
-        [JsonProperty("ExecutionStatement")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStatement")]
         public string ExecutionStatement{ get; set; }
 
         /// <summary>
         /// User.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Error code.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
 

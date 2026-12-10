@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReconciliationStrategyInfo : AbstractModel
+    public class ReconciliationStrategyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// reconciliationMismatch: Alarm when the number of mismatched records in reconciliation exceeds the threshold
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Reconciliation Mismatch Threshold - Required when RuleType = reconciliationMismatch. Specifies the threshold for the number of mismatched records in reconciliation. No default value.
         /// </summary>
-        [JsonProperty("MismatchCount")]
+        [Newtonsoft.Json.JsonProperty("MismatchCount")]
         public ulong? MismatchCount{ get; set; }
 
         /// <summary>
         /// Task run timeout threshold for reconciliation: hr, defaults to 0.
         /// </summary>
-        [JsonProperty("Hour")]
+        [Newtonsoft.Json.JsonProperty("Hour")]
         public long? Hour{ get; set; }
 
         /// <summary>
         /// Reconciliation task timeout threshold: minutes, defaults to 1.
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
 

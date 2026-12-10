@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReceiverRequest : AbstractModel
+    public class DeleteReceiverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recipient group ID, which is returned when a recipient group is created.
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
 

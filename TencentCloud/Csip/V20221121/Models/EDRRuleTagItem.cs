@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EDRRuleTagItem : AbstractModel
+    public class EDRRuleTagItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Security center tag ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Tag Key in Chinese</p>
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// <p>Tag English key</p>
         /// </summary>
-        [JsonProperty("TagKeyEn")]
+        [Newtonsoft.Json.JsonProperty("TagKeyEn")]
         public string TagKeyEn{ get; set; }
 
         /// <summary>
         /// <p>Tag Chinese value</p>
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// <p>Tag value in English</p>
         /// </summary>
-        [JsonProperty("TagValueEn")]
+        [Newtonsoft.Json.JsonProperty("TagValueEn")]
         public string TagValueEn{ get; set; }
 
         /// <summary>
         /// <p>Tag description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Tag color.</p>
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public string Color{ get; set; }
 
 

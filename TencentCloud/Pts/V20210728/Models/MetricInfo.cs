@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricInfo : AbstractModel
+    public class MetricInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name in backend.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Metric name displayed in frontend.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
@@ -41,31 +39,31 @@ namespace TencentCloud.Pts.V20210728.Models
         /// 
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Metric type.
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public string MetricType{ get; set; }
 
         /// <summary>
         /// Default metric unit.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Aggregation functions supported by the metric.
         /// </summary>
-        [JsonProperty("Aggregations")]
+        [Newtonsoft.Json.JsonProperty("Aggregations")]
         public AggregationLegend[] Aggregations{ get; set; }
 
         /// <summary>
         /// Whether it is an internal metric, internal metrics cannot be freely selected by users on the frontend.
         /// </summary>
-        [JsonProperty("InnerMetric")]
+        [Newtonsoft.Json.JsonProperty("InnerMetric")]
         public bool? InnerMetric{ get; set; }
 
 

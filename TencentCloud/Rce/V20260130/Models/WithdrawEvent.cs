@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WithdrawEvent : AbstractModel
+    public class WithdrawEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The amount of the withdraw</p>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public Amount Amount{ get; set; }
 
         /// <summary>
         /// <p>The method of the withdraw</p><p>Enumeration value:</p><ul><li>card: bank card</li><li>wallet: digital wallet</li></ul>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the card withdrawn to.Required while the withdraw method is card</p>
         /// </summary>
-        [JsonProperty("Card")]
+        [Newtonsoft.Json.JsonProperty("Card")]
         public Card Card{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the wallet withdrawn to.Required while the withdraw method is wallet</p>
         /// </summary>
-        [JsonProperty("Wallet")]
+        [Newtonsoft.Json.JsonProperty("Wallet")]
         public Wallet Wallet{ get; set; }
 
         /// <summary>
         /// <p>Withdraw result</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public Result Result{ get; set; }
 
         /// <summary>
         /// <p>The custom parameters agreed with RCE. An array of objects in K:V format. e.g.[{"Key": "ApproverName", "Value": "bob"},{"Key":"ApproverPhone","Value": "+86131****5678"}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

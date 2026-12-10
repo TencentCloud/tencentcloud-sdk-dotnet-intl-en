@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthInfo : AbstractModel
+    public class AuthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authorize the target project id.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthProjectIds")]
+        [Newtonsoft.Json.JsonProperty("AuthProjectIds")]
         public string[] AuthProjectIds{ get; set; }
 
         /// <summary>
         /// List of users under the authorized project.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthUsers")]
+        [Newtonsoft.Json.JsonProperty("AuthUsers")]
         public string[] AuthUsers{ get; set; }
 
 

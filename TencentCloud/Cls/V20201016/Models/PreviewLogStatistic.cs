@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewLogStatistic : AbstractModel
+    public class PreviewLogStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log content
         /// </summary>
-        [JsonProperty("LogContent")]
+        [Newtonsoft.Json.JsonProperty("LogContent")]
         public string LogContent{ get; set; }
 
         /// <summary>
         /// Line number. Starts from 0.
         /// </summary>
-        [JsonProperty("LineNum")]
+        [Newtonsoft.Json.JsonProperty("LineNum")]
         public long? LineNum{ get; set; }
 
         /// <summary>
         /// target log topic ID
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// Error message for failure. A null string "" indicates normal.
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
@@ -55,14 +53,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Invalid input parameter
         /// -Valid at that time, the time format in logs
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Target topic name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstTopicName")]
+        [Newtonsoft.Json.JsonProperty("DstTopicName")]
         [System.Obsolete]
         public string DstTopicName{ get; set; }
 

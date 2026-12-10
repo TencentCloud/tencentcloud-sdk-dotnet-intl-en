@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmSampleConfig : AbstractModel
+    public class ApmSampleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
         /// Service name.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Sampling name
         /// </summary>
-        [JsonProperty("SampleName")]
+        [Newtonsoft.Json.JsonProperty("SampleName")]
         public string SampleName{ get; set; }
 
         /// <summary>
         /// API name.
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// Number of spans sampled
         /// </summary>
-        [JsonProperty("SpanNum")]
+        [Newtonsoft.Json.JsonProperty("SpanNum")]
         public long? SpanNum{ get; set; }
 
         /// <summary>
         /// Sampling configuration switch. 0: Off; 1: On
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Tag array
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public APMKVItem[] Tags{ get; set; }
 
         /// <summary>
         /// Sampling rate.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public long? SampleRate{ get; set; }
 
         /// <summary>
         /// Specifies the matching method. 0: exact match (default); 1: prefix match; 2: suffix match.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public long? OperationType{ get; set; }
 
         /// <summary>
         /// Configuration ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

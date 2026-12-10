@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FieldConfig : AbstractModel
+    public class FieldConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Field display</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>Field value</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>Field style configuration</p>
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public FieldStyle Style{ get; set; }
 
         /// <summary>
         /// <p>Field content quantity.</p>
         /// </summary>
-        [JsonProperty("ValueCount")]
+        [Newtonsoft.Json.JsonProperty("ValueCount")]
         public ulong? ValueCount{ get; set; }
 
 

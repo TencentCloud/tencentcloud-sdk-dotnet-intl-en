@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImportMachineInfoRequest : AbstractModel
+    public class DescribeImportMachineInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of the server's private IP (default) / server name / server ID (maximum: 1000 entries)
         /// </summary>
-        [JsonProperty("MachineList")]
+        [Newtonsoft.Json.JsonProperty("MachineList")]
         public string[] MachineList{ get; set; }
 
         /// <summary>
         /// Data type of batch import. Select one from Ip, Name, and Id.
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
         /// <summary>
         /// This parameter is discarded.
         /// </summary>
-        [JsonProperty("IsQueryProMachine")]
+        [Newtonsoft.Json.JsonProperty("IsQueryProMachine")]
         public bool? IsQueryProMachine{ get; set; }
 
         /// <summary>
         /// Filter criteria. <li>Version - String - Required: no - Current protection edition. Valid values: PRO_VERSION (professional edition), BASIC_VERSION (basic edition), Flagship (flagship edition), ProtectedMachines (professional edition + flagship edition), BASIC_PROPOST_GENERAL_DISCOUNT (lightweight edition + professional edition in pay-as-you-go mode + basic edition), and UnFlagship (professional edition in prepaid mode + professional edition in postpaid mode + basic edition + lightweight edition).</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

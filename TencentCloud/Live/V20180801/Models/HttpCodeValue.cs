@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HttpCodeValue : AbstractModel
+    public class HttpCodeValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time in the format of `yyyy-mm-dd HH:MM:SS`.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Occurrences.
         /// </summary>
-        [JsonProperty("Numbers")]
+        [Newtonsoft.Json.JsonProperty("Numbers")]
         public ulong? Numbers{ get; set; }
 
         /// <summary>
         /// Proportion.
         /// </summary>
-        [JsonProperty("Percentage")]
+        [Newtonsoft.Json.JsonProperty("Percentage")]
         public float? Percentage{ get; set; }
 
 

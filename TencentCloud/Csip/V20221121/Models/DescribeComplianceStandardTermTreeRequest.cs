@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComplianceStandardTermTreeRequest : AbstractModel
+    public class DescribeComplianceStandardTermTreeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Compliance standard ID</p>
         /// </summary>
-        [JsonProperty("StandardID")]
+        [Newtonsoft.Json.JsonProperty("StandardID")]
         public ulong? StandardID{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Content filtering scenario</p>
         /// </summary>
-        [JsonProperty("ContentFilter")]
+        [Newtonsoft.Json.JsonProperty("ContentFilter")]
         public string ContentFilter{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateCodeFileRequest : AbstractModel
+    public class UpdateCodeFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Code file ID. the parameter value comes from the CreateCodeFile API response.
         /// </summary>
-        [JsonProperty("CodeFileId")]
+        [Newtonsoft.Json.JsonProperty("CodeFileId")]
         public string CodeFileId{ get; set; }
 
         /// <summary>
         /// Specifies the code file configuration.
         /// </summary>
-        [JsonProperty("CodeFileConfig")]
+        [Newtonsoft.Json.JsonProperty("CodeFileConfig")]
         public CodeFileConfig CodeFileConfig{ get; set; }
 
         /// <summary>
         /// Specifies the content of the code file.
         /// </summary>
-        [JsonProperty("CodeFileContent")]
+        [Newtonsoft.Json.JsonProperty("CodeFileContent")]
         public string CodeFileContent{ get; set; }
 
 

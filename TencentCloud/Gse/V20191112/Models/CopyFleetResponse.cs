@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyFleetResponse : AbstractModel
+    public class CopyFleetResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server fleet attributes
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("FleetAttributes")]
+        [Newtonsoft.Json.JsonProperty("FleetAttributes")]
         public FleetAttributes[] FleetAttributes{ get; set; }
 
         /// <summary>
         /// The number of server fleets
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

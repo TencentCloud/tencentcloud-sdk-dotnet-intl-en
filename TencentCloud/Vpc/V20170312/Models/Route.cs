@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Route : AbstractModel
+    public class Route : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Destination IP range, such as 112.20.51.0/24. Values cannot be in the VPC IP range.
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
@@ -42,33 +40,33 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// `EIP`: public IP address of the CVM;
         /// `LOCAL_GATEWAY`: local gateway.
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// Next hop address. You simply need to specify the gateway ID of a different next hop type, and the system will automatically match the next hop address. 
         /// Note: If `GatewayType` is set to `NORMAL_CVM`, `GatewayId` should be the private IP of the instance.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Routing policy ID. The IPv4 routing policy will have a meaningful value, while the IPv6 routing policy is always 0. We recommend using the unique ID `RouteItemId` for the routing policy.
         /// This field is required when you want to delete a routing policy.
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public ulong? RouteId{ get; set; }
 
         /// <summary>
         /// The description of the routing policy.
         /// </summary>
-        [JsonProperty("RouteDescription")]
+        [Newtonsoft.Json.JsonProperty("RouteDescription")]
         public string RouteDescription{ get; set; }
 
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -78,38 +76,38 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// CCN: CCN route. The system delivers by default. It cannot be edited or deleted.
         /// Users can only add and operate USER-type routes.
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// Route table instance ID, such as rtb-azd4dt1c.
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// Destination IPv6 IP range, which cannot be included in VPC IP range, such as 2402:4e00:1000:810b::/64.
         /// </summary>
-        [JsonProperty("DestinationIpv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationIpv6CidrBlock")]
         public string DestinationIpv6CidrBlock{ get; set; }
 
         /// <summary>
         /// Unique routing policy ID.
         /// </summary>
-        [JsonProperty("RouteItemId")]
+        [Newtonsoft.Json.JsonProperty("RouteItemId")]
         public string RouteItemId{ get; set; }
 
         /// <summary>
         /// Whether the routing policy is published to CCN.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublishedToVbc")]
+        [Newtonsoft.Json.JsonProperty("PublishedToVbc")]
         public bool? PublishedToVbc{ get; set; }
 
         /// <summary>
         /// Creation time of the routing policy
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

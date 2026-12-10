@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftBillData : AbstractModel
+    public class TimeShiftBillData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The push domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The time-shift video length (minutes).
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// The time-shift days.
         /// </summary>
-        [JsonProperty("StoragePeriod")]
+        [Newtonsoft.Json.JsonProperty("StoragePeriod")]
         public float? StoragePeriod{ get; set; }
 
         /// <summary>
         /// The time for the data returned. Format: YYYY-MM-DDThh:mm:ssZ.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// The total time-shift duration (minutes).
         /// </summary>
-        [JsonProperty("TotalDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalDuration")]
         public float? TotalDuration{ get; set; }
 
 

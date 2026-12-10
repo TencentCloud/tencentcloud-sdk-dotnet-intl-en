@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileAscriptionInfo : AbstractModel
+    public class FileAscriptionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File verification directory.
         /// </summary>
-        [JsonProperty("IdentifyPath")]
+        [Newtonsoft.Json.JsonProperty("IdentifyPath")]
         public string IdentifyPath{ get; set; }
 
         /// <summary>
         /// File content verification.
         /// </summary>
-        [JsonProperty("IdentifyContent")]
+        [Newtonsoft.Json.JsonProperty("IdentifyContent")]
         public string IdentifyContent{ get; set; }
 
 

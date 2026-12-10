@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Sts.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssumeRoleWithSAMLRequest : AbstractModel
+    public class AssumeRoleWithSAMLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64-encoded SAML assertion
         /// </summary>
-        [JsonProperty("SAMLAssertion")]
+        [Newtonsoft.Json.JsonProperty("SAMLAssertion")]
         public string SAMLAssertion{ get; set; }
 
         /// <summary>
         /// Principal access description name
         /// </summary>
-        [JsonProperty("PrincipalArn")]
+        [Newtonsoft.Json.JsonProperty("PrincipalArn")]
         public string PrincipalArn{ get; set; }
 
         /// <summary>
         /// Role access description name
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// Session name
         /// </summary>
-        [JsonProperty("RoleSessionName")]
+        [Newtonsoft.Json.JsonProperty("RoleSessionName")]
         public string RoleSessionName{ get; set; }
 
         /// <summary>
         /// Specifies the validity period of the temporary access credentials in seconds. Default value: 7,200s. Maximum value: 43,200s.
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public ulong? DurationSeconds{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBUpdatableMachineListRequest : AbstractModel
+    public class DescribeKBUpdatableMachineListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>KB patch ID list, supports up to 100</p>
         /// </summary>
-        [JsonProperty("KBIds")]
+        [Newtonsoft.Json.JsonProperty("KBIds")]
         public long?[] KBIds{ get; set; }
 
         /// <summary>
         /// <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria<br>Supported Filter.Name:<br>InstanceId - exact match, filter by host instance ID<br>MachineName - fuzzy match, search by host name<br>MachineIp - fuzzy match, search by host IP<br>SupportAutoFix - exact match, filter by whether automatic fixing is supported: 0-unsupported 1-supported</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

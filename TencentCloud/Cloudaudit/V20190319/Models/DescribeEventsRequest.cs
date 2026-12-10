@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventsRequest : AbstractModel
+    public class DescribeEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start timestamp in seconds (cannot be 90 days after the current time).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp in seconds (the time range for query is less than 30 days).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// Credential for viewing more logs.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public ulong? NextToken{ get; set; }
 
         /// <summary>
         /// Max number of returned logs (up to 50).
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// Search condition. Valid values: `RequestId`, `EventName`, `ActionType` (write/read), `PrincipalId` (sub-account), `ResourceType`, `ResourceName`, `AccessKeyId`, `SensitiveAction`, `ApiErrorCode`, `CamErrorCode`, and `Tags` (Format of AttributeValue: [{"key":"*","value":"*"}])
         /// </summary>
-        [JsonProperty("LookupAttributes")]
+        [Newtonsoft.Json.JsonProperty("LookupAttributes")]
         public LookupAttribute[] LookupAttributes{ get; set; }
 
         /// <summary>
         /// Whether to return the IP location. `1`: yes, `0`: no.
         /// </summary>
-        [JsonProperty("IsReturnLocation")]
+        [Newtonsoft.Json.JsonProperty("IsReturnLocation")]
         public ulong? IsReturnLocation{ get; set; }
 
 

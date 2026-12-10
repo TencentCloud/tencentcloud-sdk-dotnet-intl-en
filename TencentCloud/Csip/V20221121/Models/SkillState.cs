@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillState : AbstractModel
+    public class SkillState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,20 +32,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: Uninstalling
         /// 5: Uninstallation failed
         /// </summary>
-        [JsonProperty("SkillInstallStatus")]
+        [Newtonsoft.Json.JsonProperty("SkillInstallStatus")]
         public long? SkillInstallStatus{ get; set; }
 
         /// <summary>
         /// SKILL installation/uninstallation operation time
         /// Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format)
         /// </summary>
-        [JsonProperty("SkillInstallTime")]
+        [Newtonsoft.Json.JsonProperty("SkillInstallTime")]
         public string SkillInstallTime{ get; set; }
 
         /// <summary>
         /// SKILL installation/uninstallation result description information
         /// </summary>
-        [JsonProperty("SkillInstallResult")]
+        [Newtonsoft.Json.JsonProperty("SkillInstallResult")]
         public string SkillInstallResult{ get; set; }
 
 

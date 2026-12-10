@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillGroupInfoItem : AbstractModel
+    public class SkillGroupInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Skill group id.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
         /// Skill group name.
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// (Deprecated) type: im, tel, all (full media).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Session allocation policy.
         /// </summary>
-        [JsonProperty("RoutePolicy")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicy")]
         public string RoutePolicy{ get; set; }
 
         /// <summary>
         /// Whether the session is allocated to the last serviced agent first.
         /// </summary>
-        [JsonProperty("UsingLastSeat")]
+        [Newtonsoft.Json.JsonProperty("UsingLastSeat")]
         public long? UsingLastSeat{ get; set; }
 
         /// <summary>
         /// Maximum concurrency number of single client service (default 1 for telephone type).
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// Last modification time.
         /// </summary>
-        [JsonProperty("LastModifyTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastModifyTimestamp")]
         public long? LastModifyTimestamp{ get; set; }
 
         /// <summary>
         /// Skill group type 0-cell phone, 1-online, 3-audio, 4-video.	.	
         /// </summary>
-        [JsonProperty("SkillGroupType")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupType")]
         public long? SkillGroupType{ get; set; }
 
         /// <summary>
         /// Intra-Skill group line number.
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable simultaneous ring.
         /// </summary>
-        [JsonProperty("RingAll")]
+        [Newtonsoft.Json.JsonProperty("RingAll")]
         public bool? RingAll{ get; set; }
 
 

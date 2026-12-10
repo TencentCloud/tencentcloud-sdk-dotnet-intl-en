@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageSourceLocationAlertsRequest : AbstractModel
+    public class DescribeStreamPackageSourceLocationAlertsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Location ID.
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
 

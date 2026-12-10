@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseFile : AbstractModel
+    public class ReleaseFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File version
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Unique file key
         /// </summary>
-        [JsonProperty("FileKey")]
+        [Newtonsoft.Json.JsonProperty("FileKey")]
         public string FileKey{ get; set; }
 
         /// <summary>
         /// Filename
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// File hash
         /// </summary>
-        [JsonProperty("FileHash")]
+        [Newtonsoft.Json.JsonProperty("FileHash")]
         public string FileHash{ get; set; }
 
         /// <summary>
         /// File ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

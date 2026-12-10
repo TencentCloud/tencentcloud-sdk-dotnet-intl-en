@@ -17,105 +17,103 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckIntlDomainNewResponse : AbstractModel
+    public class CheckIntlDomainNewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the domain checked.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Whether the domain is available for registration.
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// The reason why the domain cannot be registered.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Whether the domain is a premium one.
         /// </summary>
-        [JsonProperty("Premium")]
+        [Newtonsoft.Json.JsonProperty("Premium")]
         public bool? Premium{ get; set; }
 
         /// <summary>
         /// The domain price.
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// Whether the domain name involves restricted words.
         /// </summary>
-        [JsonProperty("BlackWord")]
+        [Newtonsoft.Json.JsonProperty("BlackWord")]
         public bool? BlackWord{ get; set; }
 
         /// <summary>
         /// The premium domain description.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Describe")]
+        [Newtonsoft.Json.JsonProperty("Describe")]
         public string Describe{ get; set; }
 
         /// <summary>
         /// The price for renewing the premium domain.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FeeRenew")]
+        [Newtonsoft.Json.JsonProperty("FeeRenew")]
         public float? FeeRenew{ get; set; }
 
         /// <summary>
         /// The real price of the domain. For a premium domain, its price varies depending on the period. For a non-premium domain, the price is the 1-year price.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RealPrice")]
+        [Newtonsoft.Json.JsonProperty("RealPrice")]
         public float? RealPrice{ get; set; }
 
         /// <summary>
         /// The price for transferring a premium domain in.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FeeTransfer")]
+        [Newtonsoft.Json.JsonProperty("FeeTransfer")]
         public float? FeeTransfer{ get; set; }
 
         /// <summary>
         /// The price for redeeming a premium domain.
         /// </summary>
-        [JsonProperty("FeeRestore")]
+        [Newtonsoft.Json.JsonProperty("FeeRestore")]
         public float? FeeRestore{ get; set; }
 
         /// <summary>
         /// The period (in years) of the domain.
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// The reason why the domain cannot be registered, expressed in Chinese.
         /// </summary>
-        [JsonProperty("ReasonZh")]
+        [Newtonsoft.Json.JsonProperty("ReasonZh")]
         public string ReasonZh{ get; set; }
 
         /// <summary>
         /// The internal error code.
         /// </summary>
-        [JsonProperty("ResCode")]
+        [Newtonsoft.Json.JsonProperty("ResCode")]
         public string ResCode{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

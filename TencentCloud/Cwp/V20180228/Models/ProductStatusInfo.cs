@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductStatusInfo : AbstractModel
+    public class ProductStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protection status. 1: unprotected; 2: protecting; 3: in trial; 4 expired
         /// </summary>
-        [JsonProperty("FWUserStatus")]
+        [Newtonsoft.Json.JsonProperty("FWUserStatus")]
         public ulong? FWUserStatus{ get; set; }
 
         /// <summary>
         /// Whether application for trial is available. True indicates yes.
         /// </summary>
-        [JsonProperty("CanApplyTrial")]
+        [Newtonsoft.Json.JsonProperty("CanApplyTrial")]
         public bool? CanApplyTrial{ get; set; }
 
         /// <summary>
         /// Reason for unavailable trial (Leave it blank if the trial is available.)
         /// </summary>
-        [JsonProperty("CanNotApplyReason")]
+        [Newtonsoft.Json.JsonProperty("CanNotApplyReason")]
         public string CanNotApplyReason{ get; set; }
 
         /// <summary>
         /// Last trial end time (Leave it blank if no trial record exists.)
         /// </summary>
-        [JsonProperty("LastTrialTime")]
+        [Newtonsoft.Json.JsonProperty("LastTrialTime")]
         public string LastTrialTime{ get; set; }
 
 

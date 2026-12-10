@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSpec : AbstractModel
+    public class InstanceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance CPU. Measurement unit: core
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Instance memory. Unit: GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Maximum available storage of an instance, unit: GB
         /// </summary>
-        [JsonProperty("MaxStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MaxStorageSize")]
         public ulong? MaxStorageSize{ get; set; }
 
         /// <summary>
         /// Minimum available storage of an instance, unit: GB
         /// </summary>
-        [JsonProperty("MinStorageSize")]
+        [Newtonsoft.Json.JsonProperty("MinStorageSize")]
         public ulong? MinStorageSize{ get; set; }
 
         /// <summary>
         /// Whether there is inventory
         /// </summary>
-        [JsonProperty("HasStock")]
+        [Newtonsoft.Json.JsonProperty("HasStock")]
         public bool? HasStock{ get; set; }
 
         /// <summary>
         /// Machine type
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Maximum IOPS
         /// </summary>
-        [JsonProperty("MaxIops")]
+        [Newtonsoft.Json.JsonProperty("MaxIops")]
         public long? MaxIops{ get; set; }
 
         /// <summary>
         /// Maximum IO bandwidth
         /// </summary>
-        [JsonProperty("MaxIoBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxIoBandWidth")]
         public long? MaxIoBandWidth{ get; set; }
 
         /// <summary>
         /// Regional inventory information
         /// </summary>
-        [JsonProperty("ZoneStockInfos")]
+        [Newtonsoft.Json.JsonProperty("ZoneStockInfos")]
         public ZoneStockInfo[] ZoneStockInfos{ get; set; }
 
         /// <summary>
         /// Inventory quantity
         /// </summary>
-        [JsonProperty("StockCount")]
+        [Newtonsoft.Json.JsonProperty("StockCount")]
         public long? StockCount{ get; set; }
 
         /// <summary>
         /// Maximum cpu
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// Minimum cpu
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSearchTemplateRequest : AbstractModel
+    public class CreateSearchTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Search template
         /// </summary>
-        [JsonProperty("SearchTemplate")]
+        [Newtonsoft.Json.JsonProperty("SearchTemplate")]
         public SearchTemplate SearchTemplate{ get; set; }
 
 

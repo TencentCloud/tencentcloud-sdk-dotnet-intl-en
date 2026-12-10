@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateOption : AbstractModel
+    public class MigrateOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task operation mode. Value range: 1 (immediate execution), 2 (scheduled execution)
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public long? RunMode{ get; set; }
 
         /// <summary>
         /// Expected execution time in the format of yyyy-mm-dd hh:mm:ss. If runMode=2, this field is required
         /// </summary>
-        [JsonProperty("ExpectTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectTime")]
         public string ExpectTime{ get; set; }
 
         /// <summary>
         /// Data migration type. Value range: 1 (structural migration), 2 (full migration), 3 (full + incremental migration)
         /// </summary>
-        [JsonProperty("MigrateType")]
+        [Newtonsoft.Json.JsonProperty("MigrateType")]
         public long? MigrateType{ get; set; }
 
         /// <summary>
         /// Migration subject. 1: entire instance; 2: specified table
         /// </summary>
-        [JsonProperty("MigrateObject")]
+        [Newtonsoft.Json.JsonProperty("MigrateObject")]
         public long? MigrateObject{ get; set; }
 
         /// <summary>
         /// Parameter of spot data consistency check. 1: not configured; 2: full check; 3: spot check; 4: check inconsistent tables only; 5: no check
         /// </summary>
-        [JsonProperty("ConsistencyType")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyType")]
         public long? ConsistencyType{ get; set; }
 
         /// <summary>
         /// Whether to overwrite the target database with the root account of the source database. Value range: 0 (no), 1 (yes). This value should be 0 for table or structural migration
         /// </summary>
-        [JsonProperty("IsOverrideRoot")]
+        [Newtonsoft.Json.JsonProperty("IsOverrideRoot")]
         public long? IsOverrideRoot{ get; set; }
 
         /// <summary>
@@ -78,13 +76,13 @@ namespace TencentCloud.Dts.V20180330.Models
         /// }
         /// MySQL currently does not support configuring additional parameters.
         /// </summary>
-        [JsonProperty("ExternParams")]
+        [Newtonsoft.Json.JsonProperty("ExternParams")]
         public string ExternParams{ get; set; }
 
         /// <summary>
         /// Only used for "spot data consistency check". It is required if ConsistencyType is spot check
         /// </summary>
-        [JsonProperty("ConsistencyParams")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyParams")]
         public ConsistencyParams ConsistencyParams{ get; set; }
 
 

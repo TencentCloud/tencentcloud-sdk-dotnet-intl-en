@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherCHDFSBinding : AbstractModel
+    public class OtherCHDFSBinding : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// User name (a discarded field)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SuperUser")]
+        [Newtonsoft.Json.JsonProperty("SuperUser")]
         public string[] SuperUser{ get; set; }
 
         /// <summary>
         /// VPC configuration information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public CHDFSProductVpcInfo[] VpcInfo{ get; set; }
 
         /// <summary>
         /// Whether to bind the bucket (a discarded field)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsBind")]
+        [Newtonsoft.Json.JsonProperty("IsBind")]
         public bool? IsBind{ get; set; }
 
 

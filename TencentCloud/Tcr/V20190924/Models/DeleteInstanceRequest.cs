@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInstanceRequest : AbstractModel
+    public class DeleteInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Whether to delete the bucket. Default value: false.
         /// </summary>
-        [JsonProperty("DeleteBucket")]
+        [Newtonsoft.Json.JsonProperty("DeleteBucket")]
         public bool? DeleteBucket{ get; set; }
 
         /// <summary>
         /// Whether to enable the `dryRun` mode. Default value: false.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

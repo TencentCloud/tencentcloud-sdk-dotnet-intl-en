@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGVersionAuditInfoResp : AbstractModel
+    public class DescribeMNGVersionAuditInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Approval number.</p>
         /// </summary>
-        [JsonProperty("AuditNo")]
+        [Newtonsoft.Json.JsonProperty("AuditNo")]
         public string AuditNo{ get; set; }
 
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Mini program name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini program icon.</p>
         /// </summary>
-        [JsonProperty("MNPIcon")]
+        [Newtonsoft.Json.JsonProperty("MNPIcon")]
         public string MNPIcon{ get; set; }
 
         /// <summary>
         /// <p>Mini program category.</p>
         /// </summary>
-        [JsonProperty("MNPType")]
+        [Newtonsoft.Json.JsonProperty("MNPType")]
         public string MNPType{ get; set; }
 
         /// <summary>
         /// <p>Introduction.</p>
         /// </summary>
-        [JsonProperty("MNPIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPIntro")]
         public string MNPIntro{ get; set; }
 
         /// <summary>
         /// <p>Mini program version.</p>
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// <p>Version description.</p>
         /// </summary>
-        [JsonProperty("MNPVersionIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionIntro")]
         public string MNPVersionIntro{ get; set; }
 
         /// <summary>
         /// <p>Applicant.</p>
         /// </summary>
-        [JsonProperty("ApplyUser")]
+        [Newtonsoft.Json.JsonProperty("ApplyUser")]
         public string ApplyUser{ get; set; }
 
         /// <summary>
         /// <p>Application time.</p>
         /// </summary>
-        [JsonProperty("ApplyTime")]
+        [Newtonsoft.Json.JsonProperty("ApplyTime")]
         public string ApplyTime{ get; set; }
 
         /// <summary>
         /// <p>Approver.</p>
         /// </summary>
-        [JsonProperty("AuditUser")]
+        [Newtonsoft.Json.JsonProperty("AuditUser")]
         public string AuditUser{ get; set; }
 
         /// <summary>
         /// <p>Approval time.</p>
         /// </summary>
-        [JsonProperty("AuditTime")]
+        [Newtonsoft.Json.JsonProperty("AuditTime")]
         public string AuditTime{ get; set; }
 
         /// <summary>
         /// <p>Approval status. Valid values: 0: Pending; 1: Processing; 2: Rejected; 3: Approved; 4: Cancelled.</p>
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public long? AuditStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of associated superapps.</p>
         /// </summary>
-        [JsonProperty("MNPRelAppCount")]
+        [Newtonsoft.Json.JsonProperty("MNPRelAppCount")]
         public long? MNPRelAppCount{ get; set; }
 
         /// <summary>
         /// <p>Age rating information.</p>
         /// </summary>
-        [JsonProperty("AgeRatings")]
+        [Newtonsoft.Json.JsonProperty("AgeRatings")]
         public AgeRatingItem[] AgeRatings{ get; set; }
 
         /// <summary>
         /// <p>Superapp approval information.</p>
         /// </summary>
-        [JsonProperty("AuditAppList")]
+        [Newtonsoft.Json.JsonProperty("AuditAppList")]
         public DescribeMNGAuditListAppInfoResp[] AuditAppList{ get; set; }
 
         /// <summary>
         /// <p>Mini program version ID.</p>
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an auto approval. Valid values: 0 (No), 1 (Yes).</p>
         /// </summary>
-        [JsonProperty("IsAutoAudit")]
+        [Newtonsoft.Json.JsonProperty("IsAutoAudit")]
         public long? IsAutoAudit{ get; set; }
 
 

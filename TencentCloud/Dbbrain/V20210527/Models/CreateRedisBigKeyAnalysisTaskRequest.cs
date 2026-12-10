@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRedisBigKeyAnalysisTaskRequest : AbstractModel
+    public class CreateRedisBigKeyAnalysisTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Service type. Valid value: `redis` (TencentDB for Redis).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// The list of the serial numbers of shard nodes. When the list is empty, all shard nodes will be selected.
         /// </summary>
-        [JsonProperty("ShardIds")]
+        [Newtonsoft.Json.JsonProperty("ShardIds")]
         public long?[] ShardIds{ get; set; }
 
         /// <summary>
         /// The list of separators of top key prefixes.
         /// Currently, the following separators are supported: ",", ";", ":", "_", "-", "+", "@", "=", "|", "#", ".". When the list is empty, all separators will be selected by default.
         /// </summary>
-        [JsonProperty("KeyDelimiterList")]
+        [Newtonsoft.Json.JsonProperty("KeyDelimiterList")]
         public string[] KeyDelimiterList{ get; set; }
 
 

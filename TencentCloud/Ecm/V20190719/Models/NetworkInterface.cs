@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkInterface : AbstractModel
+    public class NetworkInterface : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ENI instance ID, such as `eni-f1xjkw1b`.
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// ENI name.
         /// </summary>
-        [JsonProperty("NetworkInterfaceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceName")]
         public string NetworkInterfaceName{ get; set; }
 
         /// <summary>
         /// ENI description.
         /// </summary>
-        [JsonProperty("NetworkInterfaceDescription")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceDescription")]
         public string NetworkInterfaceDescription{ get; set; }
 
         /// <summary>
         /// Subnet instance ID.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// VPC instance ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Bound security groups.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public string[] GroupSet{ get; set; }
 
         /// <summary>
         /// Whether it is the primary ENI.
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// MAC address.
         /// </summary>
-        [JsonProperty("MacAddress")]
+        [Newtonsoft.Json.JsonProperty("MacAddress")]
         public string MacAddress{ get; set; }
 
         /// <summary>
@@ -81,14 +79,14 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// DETACHING: unbinding
         /// DELETING: deleting
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Private IP information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivateIpAddressSet")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddressSet")]
         public PrivateIpAddressSpecification[] PrivateIpAddressSet{ get; set; }
 
         /// <summary>
@@ -96,52 +94,52 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Attachment")]
+        [Newtonsoft.Json.JsonProperty("Attachment")]
         public NetworkInterfaceAttachment Attachment{ get; set; }
 
         /// <summary>
         /// AZ.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// List of IPv6 addresses.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6AddressSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressSet")]
         public Ipv6Address[] Ipv6AddressSet{ get; set; }
 
         /// <summary>
         /// Tag key-value pairs.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// ENI type. Valid values: 0: ENI; 1: EVM ENI.
         /// </summary>
-        [JsonProperty("EniType")]
+        [Newtonsoft.Json.JsonProperty("EniType")]
         public ulong? EniType{ get; set; }
 
         /// <summary>
         /// ECM region (EcmRegion)
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// Type of the resource bound with an ENI. Valid values: `cvm` and `eks`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
 

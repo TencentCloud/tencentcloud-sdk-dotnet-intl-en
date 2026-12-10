@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPayConfigRequest : AbstractModel
+    public class ModifyPayConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto-scaling configuration for the CWP module
         /// Supplemental description: if not passed, host configuration will not be modified. At least this module is required for the current period. Named module fields like ContainerConfig / AIAgentConfig can be added for subsequent scalability.
         /// </summary>
-        [JsonProperty("HostConfig")]
+        [Newtonsoft.Json.JsonProperty("HostConfig")]
         public HostAutoScaleConfig HostConfig{ get; set; }
 
         /// <summary>
         /// <p>Auto-scaling configuration for the container security module; if not passed, it remains unchanged</p>
         /// </summary>
-        [JsonProperty("ContainerConfig")]
+        [Newtonsoft.Json.JsonProperty("ContainerConfig")]
         public ContainerAutoScaleConfig ContainerConfig{ get; set; }
 
 

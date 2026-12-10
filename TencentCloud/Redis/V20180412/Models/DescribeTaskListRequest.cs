@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskListRequest : AbstractModel
+    public class DescribeTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a specified instance,  such as  "crs-xjhsdj****" Log in to the [Redis console](https://console.cloud.tencent.com/redis) and copy the instance ID in the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name. Log in to the [Redis console](https://console.cloud.tencent.com/redis/instance/list), and copy it from the instance list.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Number of taskss returned per page.  Default value: `20`. Maximum value: `100`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset, which is an integer multiple of Limit. Offset = Limit x (Page number – 1). The default value is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Project ID. This field has been deprecated. Please ignore it.
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         [System.Obsolete]
         public long?[] ProjectIds{ get; set; }
 
@@ -117,44 +115,44 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - FLOW_MODIFY_PROXY_NUM: "069", indicating proxy node addition (removal).
         /// - FLOW_MODIFYBACKUPMOD: "070", indicating instance backup mode modification.
         /// </summary>
-        [JsonProperty("TaskTypes")]
+        [Newtonsoft.Json.JsonProperty("TaskTypes")]
         public string[] TaskTypes{ get; set; }
 
         /// <summary>
         /// Start time of the task, for example, in the format of 2021-12-30 00:00:00. Data in the last 30 days can be queried.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time of the task, for example, in the format of 2021-12-30 20:59:35. Data in the last 30 days can be queried.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// This parameter is only for internal use and can be ignored.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long?[] TaskStatus{ get; set; }
 
         /// <summary>
         /// Task execution status. Valid values: - `0` (initilized) - `1` (executing) - `2` (completed) - `4` (failed)
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long?[] Result{ get; set; }
 
         /// <summary>
         /// The field `OperatorUin` has been disused and replaced by `OperateUin`.
         /// </summary>
-        [JsonProperty("OperatorUin")]
+        [Newtonsoft.Json.JsonProperty("OperatorUin")]
         [System.Obsolete]
         public long?[] OperatorUin{ get; set; }
 
         /// <summary>
         /// Operator account ID or UIN
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string[] OperateUin{ get; set; }
 
 

@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLiveInputRequest : AbstractModel
+    public class CreateStreamLiveInputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input name, which can contain 1-32 case-sensitive letters, digits, and underscores and must be unique at the region level
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Input type
         /// Valid values: `RTMP_PUSH`, `RTP_PUSH`, `UDP_PUSH`, `RTMP_PULL`, `HLS_PULL`, `MP4_PULL`,`RTP-FEC_PUSH`,`RTSP_PULL`,`SRT_PUSH `,`SRT_PULL `
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// ID of the input security group to attach
         /// You can attach only one security group to an input.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// For the type:
         /// `SRT_PUSH`, 0 or 2 inputs of the corresponding type can be configured.
         /// </summary>
-        [JsonProperty("InputSettings")]
+        [Newtonsoft.Json.JsonProperty("InputSettings")]
         public InputSettingInfo[] InputSettings{ get; set; }
 
 

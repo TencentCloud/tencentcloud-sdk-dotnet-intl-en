@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageSpriteTask2017 : AbstractModel
+    public class CreateImageSpriteTask2017 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Screenshot image sprite task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// <p>Error message.</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>Capture the file ID of CSS sprites.</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>Total number of small images in the sprite sheet.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>Capture the domain names or IP addresses output by CSS sprites.</p>
         /// </summary>
-        [JsonProperty("ImageSpriteUrlSet")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteUrlSet")]
         public string[] ImageSpriteUrlSet{ get; set; }
 
         /// <summary>
         /// <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
         /// </summary>
-        [JsonProperty("WebVttUrl")]
+        [Newtonsoft.Json.JsonProperty("WebVttUrl")]
         public string WebVttUrl{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBinlogsRequest : AbstractModel
+    public class DescribeBinlogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID in the format of cdb-c1nl9rpv. It is the same as the instance ID displayed on the TencentDB Console page.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Offset. Minimum value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Page size. Default value: 20. Minimum value: 1. Maximum value: 1000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// The earliest start time of binlog  in the format of 2016-03-17 02:10:37.
         /// </summary>
-        [JsonProperty("MinStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinStartTime")]
         public string MinStartTime{ get; set; }
 
         /// <summary>
         /// The latest start time of binlog  in the format of 2016-03-17 02:10:37.
         /// </summary>
-        [JsonProperty("MaxStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxStartTime")]
         public string MaxStartTime{ get; set; }
 
         /// <summary>
         /// Whether the binlog list contains the starting node MinStartTime, no by default
         /// </summary>
-        [JsonProperty("ContainsMinStartTime")]
+        [Newtonsoft.Json.JsonProperty("ContainsMinStartTime")]
         public bool? ContainsMinStartTime{ get; set; }
 
 

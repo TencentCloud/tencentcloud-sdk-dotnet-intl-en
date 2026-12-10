@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBanStatusRequest : AbstractModel
+    public class ModifyBanStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Blocking switch status: 0 -- off; 1 -- advanced blocking; 2 -- basic blocking (Only blocklisted IPs in the intelligence database will be blocked.)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Whether to enable intelligent over-allowing mode
         /// </summary>
-        [JsonProperty("OpenSmartMode")]
+        [Newtonsoft.Json.JsonProperty("OpenSmartMode")]
         public bool? OpenSmartMode{ get; set; }
 
 

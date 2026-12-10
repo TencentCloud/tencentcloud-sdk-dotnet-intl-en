@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectHostConfig : AbstractModel
+    public class ProtectHostConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique host ID.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Protection switch: 0 - off; 1 - on
         /// </summary>
-        [JsonProperty("ProtectSwitch")]
+        [Newtonsoft.Json.JsonProperty("ProtectSwitch")]
         public ulong? ProtectSwitch{ get; set; }
 
         /// <summary>
         /// Auto recovery switch. 0: disabled. 1: enabled.
         /// </summary>
-        [JsonProperty("AutoRecovery")]
+        [Newtonsoft.Json.JsonProperty("AutoRecovery")]
         public ulong? AutoRecovery{ get; set; }
 
 

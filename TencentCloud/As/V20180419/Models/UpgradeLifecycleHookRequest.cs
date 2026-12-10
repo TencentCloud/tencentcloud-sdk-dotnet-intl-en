@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeLifecycleHookRequest : AbstractModel
+    public class UpgradeLifecycleHookRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Lifecycle hook ID. you can call the api [DescribeLifecycleHooks](https://intl.cloud.tencent.com/document/api/377/34452?from_cn_redirect=1) and retrieve the LifecycleHookId from the returned information to obtain the lifecycle hook ID.
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
         /// Lifecycle hook name, which can contain chinese characters, letters, numbers, underscores (_), hyphens (-), and periods (.) with a maximum length of 128 characters.
         /// </summary>
-        [JsonProperty("LifecycleHookName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookName")]
         public string LifecycleHookName{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.As.V20180419.Models
         /// `INSTANCE_LAUNCHING`: the lifecycle hook is being scaled out.
         /// `INSTANCE_TERMINATING`: the lifecycle hook is being scaled in.
         /// </summary>
-        [JsonProperty("LifecycleTransition")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransition")]
         public string LifecycleTransition{ get; set; }
 
         /// <summary>
@@ -49,37 +47,37 @@ namespace TencentCloud.As.V20180419.Models
         /// Default value, means CONTINUE to execute capacity expansion or reduction.
         /// * ABANDON: for scale-out hooks, cvms that time out or fail to execute LifecycleCommand will be released directly or removed. for scale-in hooks, scale-in activities will continue.
         /// </summary>
-        [JsonProperty("DefaultResult")]
+        [Newtonsoft.Json.JsonProperty("DefaultResult")]
         public string DefaultResult{ get; set; }
 
         /// <summary>
         /// The maximum length of time (in seconds) that can elapse before the lifecycle hook times out. Value range: 30-7200. Default value: 300
         /// </summary>
-        [JsonProperty("HeartbeatTimeout")]
+        [Newtonsoft.Json.JsonProperty("HeartbeatTimeout")]
         public long? HeartbeatTimeout{ get; set; }
 
         /// <summary>
         /// Additional information sent by auto scaling to notification targets, used when configuring a notification (default value: ""). NotificationMetadata and LifecycleCommand are mutually exclusive parameters and cannot be specified simultaneously.
         /// </summary>
-        [JsonProperty("NotificationMetadata")]
+        [Newtonsoft.Json.JsonProperty("NotificationMetadata")]
         public string NotificationMetadata{ get; set; }
 
         /// <summary>
         /// Notification result. `NotificationTarget` and `LifecycleCommand` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("NotificationTarget")]
+        [Newtonsoft.Json.JsonProperty("NotificationTarget")]
         public NotificationTarget NotificationTarget{ get; set; }
 
         /// <summary>
         /// The scenario where the lifecycle hook is applied. `EXTENSION`: the lifecycle hook will be triggered when AttachInstances, DetachInstances or RemoveInstaces is called. `NORMAL`: the lifecycle hook is not triggered by the above APIs. 
         /// </summary>
-        [JsonProperty("LifecycleTransitionType")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransitionType")]
         public string LifecycleTransitionType{ get; set; }
 
         /// <summary>
         /// Remote command execution object. `NotificationMetadata`, `NotificationTarget`, and `LifecycleCommand` are mutually exclusive and cannot be specified simultaneously.
         /// </summary>
-        [JsonProperty("LifecycleCommand")]
+        [Newtonsoft.Json.JsonProperty("LifecycleCommand")]
         public LifecycleCommand LifecycleCommand{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceLinkedRoleRequest : AbstractModel
+    public class CreateServiceLinkedRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authorized service, i.e., Tencent Cloud service entity with this role attached.
         /// </summary>
-        [JsonProperty("QCSServiceName")]
+        [Newtonsoft.Json.JsonProperty("QCSServiceName")]
         public string[] QCSServiceName{ get; set; }
 
         /// <summary>
         /// Custom suffix. A string you provide, which is combined with the service-provided prefix to form the complete role name.
         /// </summary>
-        [JsonProperty("CustomSuffix")]
+        [Newtonsoft.Json.JsonProperty("CustomSuffix")]
         public string CustomSuffix{ get; set; }
 
         /// <summary>
         /// Role description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Tags bound to the role.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RoleTags[] Tags{ get; set; }
 
 

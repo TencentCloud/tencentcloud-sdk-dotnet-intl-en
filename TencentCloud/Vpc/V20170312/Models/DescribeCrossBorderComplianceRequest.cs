@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCrossBorderComplianceRequest : AbstractModel
+    public class DescribeCrossBorderComplianceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// (Exact match) Service provider. Valid values: `UNICOM`.
         /// </summary>
-        [JsonProperty("ServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("ServiceProvider")]
         public string ServiceProvider{ get; set; }
 
         /// <summary>
         /// (Exact match) ID of compliance review request.
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Company name.
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Unified Social Credit Code.
         /// </summary>
-        [JsonProperty("UniformSocialCreditCode")]
+        [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Legal person.
         /// </summary>
-        [JsonProperty("LegalPerson")]
+        [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
         /// (Exact match) Legal person ID number.
         /// </summary>
-        [JsonProperty("LegalPersonId")]
+        [Newtonsoft.Json.JsonProperty("LegalPersonId")]
         public string LegalPersonId{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Issuing authority.
         /// </summary>
-        [JsonProperty("IssuingAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Business address.
         /// </summary>
-        [JsonProperty("BusinessAddress")]
+        [Newtonsoft.Json.JsonProperty("BusinessAddress")]
         public string BusinessAddress{ get; set; }
 
         /// <summary>
         /// (Exact match) Zip code.
         /// </summary>
-        [JsonProperty("PostCode")]
+        [Newtonsoft.Json.JsonProperty("PostCode")]
         public ulong? PostCode{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Operator.
         /// </summary>
-        [JsonProperty("Manager")]
+        [Newtonsoft.Json.JsonProperty("Manager")]
         public string Manager{ get; set; }
 
         /// <summary>
         /// (Exact match) Operator ID card number.
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
         /// (Fuzzy match) Operator address.
         /// </summary>
-        [JsonProperty("ManagerAddress")]
+        [Newtonsoft.Json.JsonProperty("ManagerAddress")]
         public string ManagerAddress{ get; set; }
 
         /// <summary>
         /// (Exact match) Operator phone number.
         /// </summary>
-        [JsonProperty("ManagerTelephone")]
+        [Newtonsoft.Json.JsonProperty("ManagerTelephone")]
         public string ManagerTelephone{ get; set; }
 
         /// <summary>
         /// (Exact match) Email.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// (Exact match) Service start date, such as `2020-07-28`.
         /// </summary>
-        [JsonProperty("ServiceStartDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceStartDate")]
         public string ServiceStartDate{ get; set; }
 
         /// <summary>
         /// (Exact match) Service end date, such as `2020-07-28`.
         /// </summary>
-        [JsonProperty("ServiceEndDate")]
+        [Newtonsoft.Json.JsonProperty("ServiceEndDate")]
         public string ServiceEndDate{ get; set; }
 
         /// <summary>
         /// (Exact match) Status. Valid values: `PENDING`, `APPROVED`, and `DENY`.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// The offset value
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Quantity of returned items
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

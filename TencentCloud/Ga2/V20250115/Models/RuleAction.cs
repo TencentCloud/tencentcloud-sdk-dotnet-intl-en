@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleAction : AbstractModel
+    public class RuleAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Behavior type of the Layer 7 forwarding rule</p><p>Enumeration values:</p><ul><li>ForwardGroup: The forwarding policy forwards to a terminal node group.</li><li>Drop: The forwarding policy drops the request.</li></ul>
         /// </summary>
-        [JsonProperty("RuleActionType")]
+        [Newtonsoft.Json.JsonProperty("RuleActionType")]
         public string RuleActionType{ get; set; }
 
         /// <summary>
         /// <p>Layer 7 forwarding rule action value</p><p>This field is not required to input when RuleActionType is Drop. This field is required when RuleActionType is ForwardGroup, which requires filling in the custom terminal node group ID. The default terminal node group cannot be configured.</p>
         /// </summary>
-        [JsonProperty("RuleActionValue")]
+        [Newtonsoft.Json.JsonProperty("RuleActionValue")]
         public string RuleActionValue{ get; set; }
 
 

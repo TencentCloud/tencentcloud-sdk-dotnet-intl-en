@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateClusterRequest : AbstractModel
+    public class IsolateClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Reason type for instance return
         /// </summary>
-        [JsonProperty("IsolateReasonTypes")]
+        [Newtonsoft.Json.JsonProperty("IsolateReasonTypes")]
         public long?[] IsolateReasonTypes{ get; set; }
 
         /// <summary>
         /// Supplementary reason for instance return
         /// </summary>
-        [JsonProperty("IsolateReason")]
+        [Newtonsoft.Json.JsonProperty("IsolateReason")]
         public string IsolateReason{ get; set; }
 
         /// <summary>
         /// Retain backup. true: retain (fees will be incurred)
         /// </summary>
-        [JsonProperty("SaveBackup")]
+        [Newtonsoft.Json.JsonProperty("SaveBackup")]
         public bool? SaveBackup{ get; set; }
 
 

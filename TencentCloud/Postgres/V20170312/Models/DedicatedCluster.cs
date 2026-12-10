@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedCluster : AbstractModel
+    public class DedicatedCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC ID.
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// Dedicated cluster name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Specifies the AZ of the exclusive cluster.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Disaster recovery cluster.
         /// </summary>
-        [JsonProperty("StandbyDedicatedClusterSet")]
+        [Newtonsoft.Json.JsonProperty("StandbyDedicatedClusterSet")]
         public string[] StandbyDedicatedClusterSet{ get; set; }
 
         /// <summary>
         /// Specifies the instance count.
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// Total number of cpus.
         /// </summary>
-        [JsonProperty("CpuTotal")]
+        [Newtonsoft.Json.JsonProperty("CpuTotal")]
         public long? CpuTotal{ get; set; }
 
         /// <summary>
         /// Specifies the available amount of Cpu.
         /// </summary>
-        [JsonProperty("CpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("CpuAvailable")]
         public long? CpuAvailable{ get; set; }
 
         /// <summary>
         /// Total memory capacity in GB.
         /// </summary>
-        [JsonProperty("MemTotal")]
+        [Newtonsoft.Json.JsonProperty("MemTotal")]
         public long? MemTotal{ get; set; }
 
         /// <summary>
         /// Available memory in GB.
         /// </summary>
-        [JsonProperty("MemAvailable")]
+        [Newtonsoft.Json.JsonProperty("MemAvailable")]
         public long? MemAvailable{ get; set; }
 
         /// <summary>
         /// Total disk capacity (unit: GB).
         /// </summary>
-        [JsonProperty("DiskTotal")]
+        [Newtonsoft.Json.JsonProperty("DiskTotal")]
         public long? DiskTotal{ get; set; }
 
         /// <summary>
         /// Disk availability (unit: GB).
         /// </summary>
-        [JsonProperty("DiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("DiskAvailable")]
         public long? DiskAvailable{ get; set; }
 
 

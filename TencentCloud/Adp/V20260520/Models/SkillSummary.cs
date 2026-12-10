@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillSummary : AbstractModel
+    public class SkillSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Classification information
         /// </summary>
-        [JsonProperty("ClassificationInfo")]
+        [Newtonsoft.Json.JsonProperty("ClassificationInfo")]
         public SkillClassification ClassificationInfo{ get; set; }
 
         /// <summary>
         /// Current version information
         /// </summary>
-        [JsonProperty("CurrentVersionInfo")]
+        [Newtonsoft.Json.JsonProperty("CurrentVersionInfo")]
         public SkillVersion CurrentVersionInfo{ get; set; }
 
         /// <summary>
         /// Whether the current user collects it
         /// </summary>
-        [JsonProperty("IsFavorite")]
+        [Newtonsoft.Json.JsonProperty("IsFavorite")]
         public bool? IsFavorite{ get; set; }
 
         /// <summary>
         /// Basic information
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public SkillProfile Profile{ get; set; }
 
         /// <summary>
         /// Skill ID
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// Skill exception notification list
         /// </summary>
-        [JsonProperty("NoticeList")]
+        [Newtonsoft.Json.JsonProperty("NoticeList")]
         public SkillNotice[] NoticeList{ get; set; }
 
         /// <summary>
         /// List of resource operation permission bits of the current user for this Skill. This parameter is fixed as an empty array for built-in or shared skills.
         /// </summary>
-        [JsonProperty("PermissionIdList")]
+        [Newtonsoft.Json.JsonProperty("PermissionIdList")]
         public string[] PermissionIdList{ get; set; }
 
         /// <summary>
         /// Share information; there may be two entries, one is shared and the other is under review.
         /// </summary>
-        [JsonProperty("ShareList")]
+        [Newtonsoft.Json.JsonProperty("ShareList")]
         public SkillShare[] ShareList{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 2 | To be released (no published versions, and the latest version is in PENDING_RELEASE) |
         /// | 3 | Released (any RELEASED version exists, absorbent state) |
         /// </summary>
-        [JsonProperty("SkillStatus")]
+        [Newtonsoft.Json.JsonProperty("SkillStatus")]
         public long? SkillStatus{ get; set; }
 
 

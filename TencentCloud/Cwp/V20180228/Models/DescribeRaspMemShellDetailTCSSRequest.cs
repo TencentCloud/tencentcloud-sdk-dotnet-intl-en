@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRaspMemShellDetailTCSSRequest : AbstractModel
+    public class DescribeRaspMemShellDetailTCSSRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Java Webshell event id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

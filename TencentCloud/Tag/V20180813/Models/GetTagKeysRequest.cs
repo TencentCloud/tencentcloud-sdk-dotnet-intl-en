@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tag.V20180813.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTagKeysRequest : AbstractModel
+    public class GetTagKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The token value of the next page obtained from the response of the previous page.
         /// Leave it empty for the first request.
         /// </summary>
-        [JsonProperty("PaginationToken")]
+        [Newtonsoft.Json.JsonProperty("PaginationToken")]
         public string PaginationToken{ get; set; }
 
         /// <summary>
         /// Number of data entries to return per page (up to 1,000).
         /// Default value: 50.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// Tag type. Valid values: Custom: custom tag; System: system tag; All: all tags. Default value: All.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
 

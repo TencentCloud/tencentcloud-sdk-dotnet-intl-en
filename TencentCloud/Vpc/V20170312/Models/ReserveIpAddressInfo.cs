@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReserveIpAddressInfo : AbstractModel
+    public class ReserveIpAddressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the reserved private IP address.
         /// </summary>
-        [JsonProperty("ReserveIpId")]
+        [Newtonsoft.Json.JsonProperty("ReserveIpId")]
         public string ReserveIpId{ get; set; }
 
         /// <summary>
         /// Unique ID of the VPC.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unique ID of the subnet.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Reserved private IP address.
         /// </summary>
-        [JsonProperty("ReserveIpAddress")]
+        [Newtonsoft.Json.JsonProperty("ReserveIpAddress")]
         public string ReserveIpAddress{ get; set; }
 
         /// <summary>
         /// Resource instance ID bound to the reserved private IP address.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// IpType applied for the product.
         /// </summary>
-        [JsonProperty("IpType")]
+        [Newtonsoft.Json.JsonProperty("IpType")]
         public ulong? IpType{ get; set; }
 
         /// <summary>
         /// Binding status. UnBind: unbound; Bind: bound.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Name of the reserved private IP address.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description of the reserved private IP address.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Tag key-value pair.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

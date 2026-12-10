@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BinlogConfigInfo : AbstractModel
+    public class BinlogConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>binlog retention time</p>
         /// </summary>
-        [JsonProperty("BinlogSaveDays")]
+        [Newtonsoft.Json.JsonProperty("BinlogSaveDays")]
         public long? BinlogSaveDays{ get; set; }
 
         /// <summary>
         /// <p>Whether binlog cross-region backup is enabled</p>
         /// </summary>
-        [JsonProperty("BinlogCrossRegionsEnable")]
+        [Newtonsoft.Json.JsonProperty("BinlogCrossRegionsEnable")]
         public string BinlogCrossRegionsEnable{ get; set; }
 
         /// <summary>
         /// <p>Cross-region binlog</p>
         /// </summary>
-        [JsonProperty("BinlogCrossRegions")]
+        [Newtonsoft.Json.JsonProperty("BinlogCrossRegions")]
         public string[] BinlogCrossRegions{ get; set; }
 
         /// <summary>
         /// <p>Cross-region backup retention period</p><p>Unit: day</p>
         /// </summary>
-        [JsonProperty("BinlogCrossRegionSaveDays")]
+        [Newtonsoft.Json.JsonProperty("BinlogCrossRegionSaveDays")]
         public long? BinlogCrossRegionSaveDays{ get; set; }
 
         /// <summary>
         /// <p>Safe information</p>
         /// </summary>
-        [JsonProperty("AutoCopyVaults")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyVaults")]
         public CreateBackupVaultItem[] AutoCopyVaults{ get; set; }
 
 

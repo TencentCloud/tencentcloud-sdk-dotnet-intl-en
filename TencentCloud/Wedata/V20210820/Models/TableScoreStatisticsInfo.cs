@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableScoreStatisticsInfo : AbstractModel
+    public class TableScoreStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Levels 1,2,3,4,5
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// PercentageNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// Table quantityNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableNumber")]
+        [Newtonsoft.Json.JsonProperty("TableNumber")]
         public long? TableNumber{ get; set; }
 
 

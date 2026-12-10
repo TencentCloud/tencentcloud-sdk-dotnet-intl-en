@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportImageRequest : AbstractModel
+    public class ImportImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OS architecture of the image to be imported, `x86_64` or `i386`.
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// OS type of the image to be imported. You can call `DescribeImportImageOs` to obtain the list of supported operating systems.
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
         /// <summary>
         /// OS version of the image to be imported. You can call `DescribeImportImageOs` to obtain the list of supported operating systems.
         /// </summary>
-        [JsonProperty("OsVersion")]
+        [Newtonsoft.Json.JsonProperty("OsVersion")]
         public string OsVersion{ get; set; }
 
         /// <summary>
         /// Address on COS where the image to be imported is stored.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// Image name
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Image description
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// Dry run to check the parameters without performing the operation
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Whether to force import the image. For more information, see [Forcibly Import Image](https://intl.cloud.tencent.com/document/product/213/12849).
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
         /// <summary>
         /// Tag description list. This parameter is used to bind a tag to a custom image.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
@@ -84,19 +82,19 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// `TencentCloud`: Tencent Cloud official license
         /// `BYOL`: Bring Your Own License
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
         /// Boot mode
         /// </summary>
-        [JsonProperty("BootMode")]
+        [Newtonsoft.Json.JsonProperty("BootMode")]
         public string BootMode{ get; set; }
 
         /// <summary>
         /// Image family
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
 

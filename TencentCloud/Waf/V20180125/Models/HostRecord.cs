@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostRecord : AbstractModel
+    public class HostRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Unique domain name ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// Primary Domain, empty upon input
         /// </summary>
-        [JsonProperty("MainDomain")]
+        [Newtonsoft.Json.JsonProperty("MainDomain")]
         public string MainDomain{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: observation mode
         /// 1: interception mode
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: unbound
         /// 1: bound
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 8: CLB instance binding failed
         /// 10: internal error
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
@@ -80,31 +78,31 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 21: interception for the rule engine and observation for the AI engine
         /// 22: interception for both the rule engine and AI engine
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public ulong? Engine{ get; set; }
 
         /// <summary>
         /// Whether a layer-7 proxy service is deployed before WAF. 0: No proxy service deployed; 1: Proxy service deployed, and WAF will use XFF to obtain the client IP address; 2: Proxy service deployed, and WAF will use remote_addr to obtain the client IP address; 3: Proxy service deployed, and WAF will use the custom header in ip_headers to obtain the client IP address.
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public ulong? IsCdn{ get; set; }
 
         /// <summary>
         /// List of the information on the bound CLB instance
         /// </summary>
-        [JsonProperty("LoadBalancerSet")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerSet")]
         public LoadBalancer[] LoadBalancerSet{ get; set; }
 
         /// <summary>
         /// Region of the CLB instance bound to the domain name. Separate multiple regions by commas.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Instance type of the domain name. For CLB WAF, the value is "clb-waf".
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: cleaning mode
         /// 0: mirror mode
         /// </summary>
-        [JsonProperty("FlowMode")]
+        [Newtonsoft.Json.JsonProperty("FlowMode")]
         public ulong? FlowMode{ get; set; }
 
         /// <summary>
@@ -120,7 +118,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: enable
         /// 0: disable
         /// </summary>
-        [JsonProperty("ClsStatus")]
+        [Newtonsoft.Json.JsonProperty("ClsStatus")]
         public ulong? ClsStatus{ get; set; }
 
         /// <summary>
@@ -128,14 +126,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// List of CDC clusters to which the domain name needs to be delivered. Specify this parameter for CDC scenes only.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CdcClusters")]
+        [Newtonsoft.Json.JsonProperty("CdcClusters")]
         public string[] CdcClusters{ get; set; }
 
         /// <summary>
@@ -146,7 +144,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// apisix: Other Tencent Cloud Gateway. eg: APISIX gateway
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlbType")]
+        [Newtonsoft.Json.JsonProperty("AlbType")]
         public string AlbType{ get; set; }
 
         /// <summary>
@@ -154,7 +152,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
@@ -163,7 +161,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 2: tiga
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public long? EngineType{ get; set; }
 
         /// <summary>
@@ -173,14 +171,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// hybrid: hybrid cloud
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public string CloudType{ get; set; }
 
         /// <summary>
         /// Domain name remarks
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationDetail : AbstractModel
+    public class MigrationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of steps
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public long? StepAll{ get; set; }
 
         /// <summary>
         /// Current step
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public long? StepNow{ get; set; }
 
         /// <summary>
         /// Overall progress. For example, “30” means 30%.
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// Step information. ‘null’ means the migration has not started
         /// Note: this field may return ‘null’, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public MigrationStep[] StepInfo{ get; set; }
 
 

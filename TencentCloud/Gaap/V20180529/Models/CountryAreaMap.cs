@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CountryAreaMap : AbstractModel
+    public class CountryAreaMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country name.
         /// </summary>
-        [JsonProperty("NationCountryName")]
+        [Newtonsoft.Json.JsonProperty("NationCountryName")]
         public string NationCountryName{ get; set; }
 
         /// <summary>
         /// Country code.
         /// </summary>
-        [JsonProperty("NationCountryInnerCode")]
+        [Newtonsoft.Json.JsonProperty("NationCountryInnerCode")]
         public string NationCountryInnerCode{ get; set; }
 
         /// <summary>
         /// Region name.
         /// </summary>
-        [JsonProperty("GeographicalZoneName")]
+        [Newtonsoft.Json.JsonProperty("GeographicalZoneName")]
         public string GeographicalZoneName{ get; set; }
 
         /// <summary>
         /// Region code.
         /// </summary>
-        [JsonProperty("GeographicalZoneInnerCode")]
+        [Newtonsoft.Json.JsonProperty("GeographicalZoneInnerCode")]
         public string GeographicalZoneInnerCode{ get; set; }
 
         /// <summary>
         /// Continent name.
         /// </summary>
-        [JsonProperty("ContinentName")]
+        [Newtonsoft.Json.JsonProperty("ContinentName")]
         public string ContinentName{ get; set; }
 
         /// <summary>
         /// Continent code.
         /// </summary>
-        [JsonProperty("ContinentInnerCode")]
+        [Newtonsoft.Json.JsonProperty("ContinentInnerCode")]
         public string ContinentInnerCode{ get; set; }
 
         /// <summary>
         /// Remark information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PGroupInfo : AbstractModel
+    public class PGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission group ID
         /// </summary>
-        [JsonProperty("PGroupId")]
+        [Newtonsoft.Json.JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
         /// Permission group name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Description information
         /// </summary>
-        [JsonProperty("DescInfo")]
+        [Newtonsoft.Json.JsonProperty("DescInfo")]
         public string DescInfo{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CDate")]
+        [Newtonsoft.Json.JsonProperty("CDate")]
         public string CDate{ get; set; }
 
         /// <summary>
         /// Number of Associated File Systems
         /// </summary>
-        [JsonProperty("BindCfsNum")]
+        [Newtonsoft.Json.JsonProperty("BindCfsNum")]
         public long? BindCfsNum{ get; set; }
 
 

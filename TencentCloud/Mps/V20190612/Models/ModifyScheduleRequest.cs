@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyScheduleRequest : AbstractModel
+    public class ModifyScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The scheme ID.
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }
 
         /// <summary>
         /// The scheme name.
         /// </summary>
-        [JsonProperty("ScheduleName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleName")]
         public string ScheduleName{ get; set; }
 
         /// <summary>
         /// The trigger of the scheme.
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTrigger Trigger{ get; set; }
 
         /// <summary>
         /// The subtasks of the scheme.
         /// Note: You need to pass in the full list of subtasks even if you want to change only some of the subtasks.
         /// </summary>
-        [JsonProperty("Activities")]
+        [Newtonsoft.Json.JsonProperty("Activities")]
         public Activity[] Activities{ get; set; }
 
         /// <summary>
         /// The bucket to save the output file.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// The directory to save the media processing output file, which must start and end with `/`.
         /// Note: If this parameter is left empty, the current `OutputDir` value will be invalidated.
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
         /// The notification configuration.
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
         /// Resource ID. Ensure the corresponding resource is in the enabled state.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCountryAreaMappingResponse : AbstractModel
+    public class DescribeCountryAreaMappingResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country/region code mapping table
         /// </summary>
-        [JsonProperty("CountryAreaMappingList")]
+        [Newtonsoft.Json.JsonProperty("CountryAreaMappingList")]
         public CountryAreaMap[] CountryAreaMappingList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

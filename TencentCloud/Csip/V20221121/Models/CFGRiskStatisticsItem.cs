@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFGRiskStatisticsItem : AbstractModel
+    public class CFGRiskStatisticsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of risks</p>
         /// </summary>
-        [JsonProperty("TotalRiskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalRiskCount")]
         public ulong? TotalRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Number of newly-added risks in the past 7 days</p>
         /// </summary>
-        [JsonProperty("RiskAddCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAddCount")]
         public ulong? RiskAddCount{ get; set; }
 
         /// <summary>
         /// <p>All cloud resource configuration risk items to be fixed</p>
         /// </summary>
-        [JsonProperty("CheckViewCount")]
+        [Newtonsoft.Json.JsonProperty("CheckViewCount")]
         public ulong? CheckViewCount{ get; set; }
 
         /// <summary>
         /// <p>High priority risk to be fixed</p>
         /// </summary>
-        [JsonProperty("HighPriorityRiskCount")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityRiskCount")]
         public ulong? HighPriorityRiskCount{ get; set; }
 
         /// <summary>
         /// <p>Newly-added pending repair items in the last 7 days</p>
         /// </summary>
-        [JsonProperty("CheckViewAddCount")]
+        [Newtonsoft.Json.JsonProperty("CheckViewAddCount")]
         public ulong? CheckViewAddCount{ get; set; }
 
         /// <summary>
         /// <p>All cloud resource configuration risk items to be fixed, with high priority first</p>
         /// </summary>
-        [JsonProperty("HighPriorityCheckViewCount")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityCheckViewCount")]
         public ulong? HighPriorityCheckViewCount{ get; set; }
 
         /// <summary>
         /// <p>Display quantity from the asset perspective</p>
         /// </summary>
-        [JsonProperty("AssetViewCount")]
+        [Newtonsoft.Json.JsonProperty("AssetViewCount")]
         public ulong? AssetViewCount{ get; set; }
 
         /// <summary>
         /// <p>Number of newly-added assets to be fixed in the last 7 days</p>
         /// </summary>
-        [JsonProperty("AssetViewAddCount")]
+        [Newtonsoft.Json.JsonProperty("AssetViewAddCount")]
         public ulong? AssetViewAddCount{ get; set; }
 
         /// <summary>
         /// <p>Display quantity from asset perspective, number of high-priority fixes</p>
         /// </summary>
-        [JsonProperty("HighPriorityAssetViewCount")]
+        [Newtonsoft.Json.JsonProperty("HighPriorityAssetViewCount")]
         public ulong? HighPriorityAssetViewCount{ get; set; }
 
 

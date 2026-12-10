@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVaultsItem : AbstractModel
+    public class DescribeVaultsItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Safe ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// Safe name
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// Safe description.
         /// </summary>
-        [JsonProperty("VaultDescribe")]
+        [Newtonsoft.Json.JsonProperty("VaultDescribe")]
         public string VaultDescribe{ get; set; }
 
         /// <summary>
         /// Encryption key ID.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Region of the key
         /// </summary>
-        [JsonProperty("KeyRegion")]
+        [Newtonsoft.Json.JsonProperty("KeyRegion")]
         public string KeyRegion{ get; set; }
 
         /// <summary>
         /// Key type
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// Number of backup files
         /// </summary>
-        [JsonProperty("BackupFileCount")]
+        [Newtonsoft.Json.JsonProperty("BackupFileCount")]
         public long? BackupFileCount{ get; set; }
 
         /// <summary>
         /// Total size of backup files (byte)
         /// </summary>
-        [JsonProperty("BackupFileSize")]
+        [Newtonsoft.Json.JsonProperty("BackupFileSize")]
         public long? BackupFileSize{ get; set; }
 
         /// <summary>
         /// Binlog file count
         /// </summary>
-        [JsonProperty("BinlogFileCount")]
+        [Newtonsoft.Json.JsonProperty("BinlogFileCount")]
         public long? BinlogFileCount{ get; set; }
 
         /// <summary>
         /// Total size of Binlog files (byte)
         /// </summary>
-        [JsonProperty("BinlogFileSize")]
+        [Newtonsoft.Json.JsonProperty("BinlogFileSize")]
         public long? BinlogFileSize{ get; set; }
 
         /// <summary>
         /// Number of RedoLog files
         /// </summary>
-        [JsonProperty("RedoLogFileCount")]
+        [Newtonsoft.Json.JsonProperty("RedoLogFileCount")]
         public long? RedoLogFileCount{ get; set; }
 
         /// <summary>
         /// Total size of RedoLog files (byte)
         /// </summary>
-        [JsonProperty("RedoLogFileSize")]
+        [Newtonsoft.Json.JsonProperty("RedoLogFileSize")]
         public long? RedoLogFileSize{ get; set; }
 
         /// <summary>
         /// Safe status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Backup retention period in seconds.
         /// </summary>
-        [JsonProperty("BackupSaveSeconds")]
+        [Newtonsoft.Json.JsonProperty("BackupSaveSeconds")]
         public long? BackupSaveSeconds{ get; set; }
 
         /// <summary>
         /// Locking time
         /// </summary>
-        [JsonProperty("LockedTime")]
+        [Newtonsoft.Json.JsonProperty("LockedTime")]
         public string LockedTime{ get; set; }
 
         /// <summary>
         /// Associated task list.
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public ObjectTask[] Tasks{ get; set; }
 
         /// <summary>
         /// Region of the safe
         /// </summary>
-        [JsonProperty("VaultRegion")]
+        [Newtonsoft.Json.JsonProperty("VaultRegion")]
         public string VaultRegion{ get; set; }
 
         /// <summary>
         /// Automatically deliver relationships
         /// </summary>
-        [JsonProperty("AutoCopyConfigs")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyConfigs")]
         public AutoCopyConfig[] AutoCopyConfigs{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHBaseTableRequestMetricRequest : AbstractModel
+    public class DescribeHBaseTableRequestMetricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// HBase table name.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// HBase RegionServer service.
         /// </summary>
-        [JsonProperty("RegionServer")]
+        [Newtonsoft.Json.JsonProperty("RegionServer")]
         public string RegionServer{ get; set; }
 
         /// <summary>
         /// Specifies the data monitoring granularity to be obtained.
         /// </summary>
-        [JsonProperty("Downsample")]
+        [Newtonsoft.Json.JsonProperty("Downsample")]
         public string Downsample{ get; set; }
 
         /// <summary>
         /// Specifies the start timestamp of the monitoring data to be queried.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Specifies the end timestamp of the monitoring data to be queried.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

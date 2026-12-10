@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RerunTaskInstancesAsyncRequest : AbstractModel
+    public class RerunTaskInstancesAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Instance id list. obtain from ListInstances.
         /// </summary>
-        [JsonProperty("InstanceKeyList")]
+        [Newtonsoft.Json.JsonProperty("InstanceKeyList")]
         public string[] InstanceKeyList{ get; set; }
 
         /// <summary>
         /// Rerun type. valid values: 1 (self), 3 (child), 2 (self and child). default: 1.
         /// </summary>
-        [JsonProperty("RerunType")]
+        [Newtonsoft.Json.JsonProperty("RerunType")]
         public string RerunType{ get; set; }
 
         /// <summary>
         /// Whether to check upstream tasks: ALL (ALL), MAKE_SCOPE (select), NONE (do not check). default is NONE.
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
         /// <summary>
@@ -57,31 +55,31 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// * ALL: Across all projects with cross-workflow dependencies
         /// </summary>
-        [JsonProperty("SonRangeType")]
+        [Newtonsoft.Json.JsonProperty("SonRangeType")]
         public string SonRangeType{ get; set; }
 
         /// <summary>
         /// Specifies whether to ignore event monitoring when rerunning.
         /// </summary>
-        [JsonProperty("SkipEventListening")]
+        [Newtonsoft.Json.JsonProperty("SkipEventListening")]
         public bool? SkipEventListening{ get; set; }
 
         /// <summary>
         /// Specifies the degree of concurrency for a custom instance run. if not configured, use the existing self-dependent task.
         /// </summary>
-        [JsonProperty("RedefineParallelNum")]
+        [Newtonsoft.Json.JsonProperty("RedefineParallelNum")]
         public long? RedefineParallelNum{ get; set; }
 
         /// <summary>
         /// Custom workflow self-dependency. valid values: yes (enable), no (disable). if not configured, use the existing workflow self-dependency.
         /// </summary>
-        [JsonProperty("RedefineSelfWorkflowDependency")]
+        [Newtonsoft.Json.JsonProperty("RedefineSelfWorkflowDependency")]
         public string RedefineSelfWorkflowDependency{ get; set; }
 
         /// <summary>
         /// Rerun instance custom parameter.
         /// </summary>
-        [JsonProperty("RedefineParamList")]
+        [Newtonsoft.Json.JsonProperty("RedefineParamList")]
         public KVMap RedefineParamList{ get; set; }
 
 

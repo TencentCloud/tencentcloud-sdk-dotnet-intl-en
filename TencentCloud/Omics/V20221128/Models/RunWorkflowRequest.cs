@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunWorkflowRequest : AbstractModel
+    public class RunWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Run group name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Delivery environment ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Workflow Git repository information
         /// </summary>
-        [JsonProperty("GitSource")]
+        [Newtonsoft.Json.JsonProperty("GitSource")]
         public GitInfo GitSource{ get; set; }
 
         /// <summary>
@@ -48,58 +46,58 @@ namespace TencentCloud.Omics.V20221128.Models
         /// Supported type:
         /// - NEXTFLOW
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Nextflow option
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
         /// <summary>
         /// Project ID
         /// (If you leave it blank, the default item in the specified region will be used.)
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Run group description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Run input JSON. Base64 encoding is required.
         /// (Either InputBase64 or InputCosUri must be selected.)
         /// </summary>
-        [JsonProperty("InputBase64")]
+        [Newtonsoft.Json.JsonProperty("InputBase64")]
         public string InputBase64{ get; set; }
 
         /// <summary>
         /// Run input COS path
         /// (Either InputBase64 or InputCosUri must be selected.)
         /// </summary>
-        [JsonProperty("InputCosUri")]
+        [Newtonsoft.Json.JsonProperty("InputCosUri")]
         public string InputCosUri{ get; set; }
 
         /// <summary>
         /// Run cache cleanup time (hours). Leaving it blank or entering 0 indicates no cleanup.
         /// </summary>
-        [JsonProperty("CacheClearDelay")]
+        [Newtonsoft.Json.JsonProperty("CacheClearDelay")]
         public ulong? CacheClearDelay{ get; set; }
 
         /// <summary>
         /// Working directory. You can fill in the absolute path in the specified volume. If you leave it blank, the default path in the default volume will be used. Currently, only Nextflow is supported.
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
         /// <summary>
         /// Volume ID. If you leave it blank, the default volume will be used. Currently, only Nextflow is supported.
         /// </summary>
-        [JsonProperty("VolumeIds")]
+        [Newtonsoft.Json.JsonProperty("VolumeIds")]
         public string[] VolumeIds{ get; set; }
 
 

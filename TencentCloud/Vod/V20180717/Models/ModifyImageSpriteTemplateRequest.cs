@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageSpriteTemplateRequest : AbstractModel
+    public class ModifyImageSpriteTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sprite template unique identifier.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Sprite image template name. Length limit: 64 characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Width of small images in sprite image. Value range: [32, 4096]. Unit: px.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Height of small images in sprite image. Value range: [32, 4096]. Unit: px.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>close: closed. At this point, Width represents the video width, and Height indicates the video height.</li>
         /// Default value: open.
         /// </summary>
-        [JsonProperty("ResolutionAdaptive")]
+        [Newtonsoft.Json.JsonProperty("ResolutionAdaptive")]
         public string ResolutionAdaptive{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Percent: by percent.</li>
         /// <li>Time: by time interval. </li>
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public string SampleType{ get; set; }
 
         /// <summary>
@@ -76,31 +74,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>When SampleType is Percent, specify the percentage of the sampling interval.</li>
         /// <li>When SampleType is Time, specify the sampling interval in seconds.</li>
         /// </summary>
-        [JsonProperty("SampleInterval")]
+        [Newtonsoft.Json.JsonProperty("SampleInterval")]
         public ulong? SampleInterval{ get; set; }
 
         /// <summary>
         /// Number of rows of small images in the sprite image.
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public ulong? RowCount{ get; set; }
 
         /// <summary>
         /// Number of columns of small images in the sprite image.
         /// </summary>
-        [JsonProperty("ColumnCount")]
+        [Newtonsoft.Json.JsonProperty("ColumnCount")]
         public ulong? ColumnCount{ get; set; }
 
         /// <summary>
         /// Filling mode. When the video stream configuration width and height parameters are inconsistent with the aspect ratio of the original video, the processing method for transcoding is "filling". Optional filling modes: <li>stretch: stretch each frame to fill the entire screen, possibly causing the transcoded video to be "squashed" or "stretched";</li><li>black: keep black edges, maintain video aspect ratio, and fill the remaining edge part with black.</li><li>white: keep white edges, maintain video aspect ratio, and fill the remaining edge part with white.</li><li>gauss: Gaussian blur, maintain video aspect ratio, and apply Gaussian blur to the remaining edge part.</li>Default value: black.
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
         /// Template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -109,7 +107,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> png: PNG format;</li>
         /// <li> webp: webp format.</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
 

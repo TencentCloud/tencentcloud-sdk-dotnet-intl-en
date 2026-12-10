@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseAddressesRequest : AbstractModel
+    public class ReleaseAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID list of the EIP. The unique ID of an EIP is as follows: `eip-11112222`.
         /// </summary>
-        [JsonProperty("AddressIds")]
+        [Newtonsoft.Json.JsonProperty("AddressIds")]
         public string[] AddressIds{ get; set; }
 
 

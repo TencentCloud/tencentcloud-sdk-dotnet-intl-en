@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixInputParam : AbstractModel
+    public class CommonMixInputParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// The value should be the name of an input stream for stream mix when `LayoutParams.InputType` is set to `0` (audio and video), `4` (pure audio), or `5` (pure video).
         /// The value can be a random name for identification, such as `Canvas1` or `Picture1`, when `LayoutParams.InputType` is set to `2` (image) or `3` (canvas).
         /// </summary>
-        [JsonProperty("InputStreamName")]
+        [Newtonsoft.Json.JsonProperty("InputStreamName")]
         public string InputStreamName{ get; set; }
 
         /// <summary>
         /// Input stream layout parameter.
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public CommonMixLayoutParams LayoutParams{ get; set; }
 
         /// <summary>
         /// Input stream crop parameter.
         /// </summary>
-        [JsonProperty("CropParams")]
+        [Newtonsoft.Json.JsonProperty("CropParams")]
         public CommonMixCropParams CropParams{ get; set; }
 
 

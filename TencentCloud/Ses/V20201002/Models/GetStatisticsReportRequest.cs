@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetStatisticsReportRequest : AbstractModel
+    public class GetStatisticsReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start date.
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// End date.
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// Sender domain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Recipient address type, for example, gmail.com.
         /// </summary>
-        [JsonProperty("ReceivingMailboxType")]
+        [Newtonsoft.Json.JsonProperty("ReceivingMailboxType")]
         public string ReceivingMailboxType{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractDocMultiRequest : AbstractModel
+    public class ExtractDocMultiRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Url address of the image. supported image formats: PNG, JPG, JPEG, WORD, EXCEL. GIF format is not currently supported. supported image size: no more than 10M after Base64 encoding. image download time should not exceed 3 seconds. supported image pixels: between 20-10000px. images stored in tencent cloud's Url ensure higher download speed and stability. it is recommended to store images in tencent cloud. the speed and stability of non-tencent cloud storage urls may be impacted.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// The Base64 value of the image. supported image formats: PNG, JPG, JPEG, WORD, EXCEL. GIF format is not currently supported. supported image size: no more than 10M after encoding the downloaded image with Base64. image download time: no more than 3 seconds. supported image pixels: between 20-10000px. either ImageUrl or ImageBase64 must be provided. if both are provided, only use ImageUrl.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// Specifies the page number of the PDF to be recognized. only single page recognition is supported. valid when uploading a PDF file with the IsPdf parameter set to true. default value is the first 3 pages.
         /// </summary>
-        [JsonProperty("PdfPageNumber")]
+        [Newtonsoft.Json.JsonProperty("PdfPageNumber")]
         public ulong? PdfPageNumber{ get; set; }
 
         /// <summary>
         /// Specifies the field names to be returned by the customized structuring feature. for example, if the customer wants to add the recognition result of two fields, name and gender, manually input ItemNames=["name","gender"].
         /// </summary>
-        [JsonProperty("ItemNames")]
+        [Newtonsoft.Json.JsonProperty("ItemNames")]
         public string[] ItemNames{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// False: default value field + custom field.
         /// Default true.
         /// </summary>
-        [JsonProperty("ItemNamesShowMode")]
+        [Newtonsoft.Json.JsonProperty("ItemNamesShowMode")]
         public bool? ItemNamesShowMode{ get; set; }
 
         /// <summary>
         /// Whether the full-text field recognition is enabled.
         /// </summary>
-        [JsonProperty("ReturnFullText")]
+        [Newtonsoft.Json.JsonProperty("ReturnFullText")]
         public bool? ReturnFullText{ get; set; }
 
         /// <summary>
@@ -86,44 +84,44 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// -- GridPhoto
         /// -- SignaturePage
         /// </summary>
-        [JsonProperty("ConfigId")]
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }
 
         /// <summary>
         /// Whether the full-text field coordinate value recognition is enabled.
         /// </summary>
-        [JsonProperty("EnableCoord")]
+        [Newtonsoft.Json.JsonProperty("EnableCoord")]
         public bool? EnableCoord{ get; set; }
 
         /// <summary>
         /// Whether parent-child key recognition is enabled. the option is selected by default.
         /// </summary>
-        [JsonProperty("OutputParentKey")]
+        [Newtonsoft.Json.JsonProperty("OutputParentKey")]
         public bool? OutputParentKey{ get; set; }
 
         /// <summary>
         /// Single attribute configuration of a template.
         /// </summary>
-        [JsonProperty("ConfigAdvanced")]
+        [Newtonsoft.Json.JsonProperty("ConfigAdvanced")]
         public ConfigAdvanced ConfigAdvanced{ get; set; }
 
         /// <summary>
         /// When cn, the added key is chinese.  
         /// When set to en, the added key is english.
         /// </summary>
-        [JsonProperty("OutputLanguage")]
+        [Newtonsoft.Json.JsonProperty("OutputLanguage")]
         public string OutputLanguage{ get; set; }
 
         /// <summary>
         /// Custom extraction field configuration, specify the custom extracted field name, field type and field prompt.
         /// </summary>
-        [JsonProperty("NewItemNames")]
+        [Newtonsoft.Json.JsonProperty("NewItemNames")]
         public ItemNames[] NewItemNames{ get; set; }
 
         /// <summary>
         /// The algorithm model version used by the multimodal document extraction recognition service. Valid values are '1.0' and '2.0'. Starting from July 20, 2026, the default is '2.0'. Accounts using this interface before that date default to '1.0' when the parameter is omitted. Accounts activated after July 20, 2026 only support '2.0'. Different versions adopt different extraction algorithms; the new version delivers better overall recognition result, and '2.0' is recommended.
         /// </summary>
-        [JsonProperty("MultiModelVersion")]
+        [Newtonsoft.Json.JsonProperty("MultiModelVersion")]
         public string MultiModelVersion{ get; set; }
 
 

@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivilegeEscalationProcess : AbstractModel
+    public class PrivilegeEscalationProcess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// CWP ID.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// Host ID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Host private IP address
         /// </summary>
-        [JsonProperty("Hostip")]
+        [Newtonsoft.Json.JsonProperty("Hostip")]
         public string Hostip{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("FullPath")]
+        [Newtonsoft.Json.JsonProperty("FullPath")]
         public string FullPath{ get; set; }
 
         /// <summary>
         /// Execute commands
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// Username.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// User group
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// Process file permission
         /// </summary>
-        [JsonProperty("ProcFilePrivilege")]
+        [Newtonsoft.Json.JsonProperty("ProcFilePrivilege")]
         public string ProcFilePrivilege{ get; set; }
 
         /// <summary>
         /// Parent process name
         /// </summary>
-        [JsonProperty("ParentProcName")]
+        [Newtonsoft.Json.JsonProperty("ParentProcName")]
         public string ParentProcName{ get; set; }
 
         /// <summary>
         /// Parent process username
         /// </summary>
-        [JsonProperty("ParentProcUser")]
+        [Newtonsoft.Json.JsonProperty("ParentProcUser")]
         public string ParentProcUser{ get; set; }
 
         /// <summary>
         /// Parent process user group
         /// </summary>
-        [JsonProperty("ParentProcGroup")]
+        [Newtonsoft.Json.JsonProperty("ParentProcGroup")]
         public string ParentProcGroup{ get; set; }
 
         /// <summary>
         /// Parent process path
         /// </summary>
-        [JsonProperty("ParentProcPath")]
+        [Newtonsoft.Json.JsonProperty("ParentProcPath")]
         public string ParentProcPath{ get; set; }
 
         /// <summary>
         /// Process tree
         /// </summary>
-        [JsonProperty("ProcTree")]
+        [Newtonsoft.Json.JsonProperty("ProcTree")]
         public string ProcTree{ get; set; }
 
         /// <summary>
         /// Processing status: 0: pending; 2: allowlisted; 3: processed; 4: ignored
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Occurrence time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Machine name
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// Process id
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// Alarm count
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

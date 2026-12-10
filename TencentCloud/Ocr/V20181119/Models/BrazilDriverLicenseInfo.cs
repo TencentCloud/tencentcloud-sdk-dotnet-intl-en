@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BrazilDriverLicenseInfo : AbstractModel
+    public class BrazilDriverLicenseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name.
         /// </summary>
-        [JsonProperty("NOME")]
+        [Newtonsoft.Json.JsonProperty("NOME")]
         public string NOME{ get; set; }
 
         /// <summary>
         /// Specifies the driver's license type.
         /// </summary>
-        [JsonProperty("CatHab")]
+        [Newtonsoft.Json.JsonProperty("CatHab")]
         public string CatHab{ get; set; }
 
         /// <summary>
         /// Driver’s license id.
         /// </summary>
-        [JsonProperty("CNHNumber")]
+        [Newtonsoft.Json.JsonProperty("CNHNumber")]
         public string CNHNumber{ get; set; }
 
         /// <summary>
         /// Expiration date.
         /// </summary>
-        [JsonProperty("VALIDADE")]
+        [Newtonsoft.Json.JsonProperty("VALIDADE")]
         public string VALIDADE{ get; set; }
 
         /// <summary>
         /// Indicates the qualification.
         /// </summary>
-        [JsonProperty("QUALIFICATION")]
+        [Newtonsoft.Json.JsonProperty("QUALIFICATION")]
         public string QUALIFICATION{ get; set; }
 
         /// <summary>
         /// Identity card number.
         /// </summary>
-        [JsonProperty("IDENTIDADE")]
+        [Newtonsoft.Json.JsonProperty("IDENTIDADE")]
         public string IDENTIDADE{ get; set; }
 
         /// <summary>
         /// Tax number of the person.
         /// </summary>
-        [JsonProperty("CPF")]
+        [Newtonsoft.Json.JsonProperty("CPF")]
         public string CPF{ get; set; }
 
         /// <summary>
         /// Date of birth.
         /// </summary>
-        [JsonProperty("NASCIMENTO")]
+        [Newtonsoft.Json.JsonProperty("NASCIMENTO")]
         public string NASCIMENTO{ get; set; }
 
         /// <summary>
         /// Membership status.
         /// </summary>
-        [JsonProperty("MEMBERSHIP")]
+        [Newtonsoft.Json.JsonProperty("MEMBERSHIP")]
         public string MEMBERSHIP{ get; set; }
 
         /// <summary>
         /// Registration number.
         /// </summary>
-        [JsonProperty("REGISTRO")]
+        [Newtonsoft.Json.JsonProperty("REGISTRO")]
         public string REGISTRO{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("OBSERVATIONS")]
+        [Newtonsoft.Json.JsonProperty("OBSERVATIONS")]
         public string OBSERVATIONS{ get; set; }
 
         /// <summary>
         /// Issue date.
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// Issuing location.
         /// </summary>
-        [JsonProperty("LOCAL")]
+        [Newtonsoft.Json.JsonProperty("LOCAL")]
         public string LOCAL{ get; set; }
 
         /// <summary>
         /// Record number.
         /// </summary>
-        [JsonProperty("BackNumber")]
+        [Newtonsoft.Json.JsonProperty("BackNumber")]
         public string BackNumber{ get; set; }
 
         /// <summary>
         /// Specifies the avatar in base64 format.
         /// </summary>
-        [JsonProperty("PortraitImage")]
+        [Newtonsoft.Json.JsonProperty("PortraitImage")]
         public string PortraitImage{ get; set; }
 
 

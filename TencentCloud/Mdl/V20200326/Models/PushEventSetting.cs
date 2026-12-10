@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushEventSetting : AbstractModel
+    public class PushEventSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The callback URL (required).
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// The callback key (optional).
         /// </summary>
-        [JsonProperty("NotifyKey")]
+        [Newtonsoft.Json.JsonProperty("NotifyKey")]
         public string NotifyKey{ get; set; }
 
 

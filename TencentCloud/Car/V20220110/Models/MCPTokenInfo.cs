@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPTokenInfo : AbstractModel
+    public class MCPTokenInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TokenId</p><p>Used to manage Token data. It can be used to extend the validity period of the corresponding Token.</p>
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// <p>Token name (comment)</p>
         /// </summary>
-        [JsonProperty("TokenName")]
+        [Newtonsoft.Json.JsonProperty("TokenName")]
         public string TokenName{ get; set; }
 
         /// <summary>
         /// <p>User Id</p><p>This UserId is always used to operate cloud rendering concurrent resources. (If this parameter is empty, no restriction is applied.)</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>Permission scope</p><p>Default value: [&quot;*&quot;]</p><p>Used to specify operation permissions. By default, all permissions are granted.</p>
         /// </summary>
-        [JsonProperty("Scopes")]
+        [Newtonsoft.Json.JsonProperty("Scopes")]
         public string[] Scopes{ get; set; }
 
         /// <summary>
         /// <p>Token status</p><p>Valid values:</p><ul><li>ACTIVE: Normal status. The token has not been revoked, but it may not be within its validity period.</li><li>REVOKED: The token has been revoked and is permanently invalid.</li></ul><p>Default value: ACTIVE</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Token creation time</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>Token expiration time</p>
         /// </summary>
-        [JsonProperty("ExpiresTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiresTime")]
         public string ExpiresTime{ get; set; }
 
 

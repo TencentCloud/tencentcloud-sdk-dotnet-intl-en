@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CostComponentSet : AbstractModel
+    public class CostComponentSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Component type name
         /// </summary>
-        [JsonProperty("ComponentCodeName")]
+        [Newtonsoft.Json.JsonProperty("ComponentCodeName")]
         public string ComponentCodeName{ get; set; }
 
         /// <summary>
         /// Component name
         /// </summary>
-        [JsonProperty("ItemCodeName")]
+        [Newtonsoft.Json.JsonProperty("ItemCodeName")]
         public string ItemCodeName{ get; set; }
 
         /// <summary>
         /// List price
         /// </summary>
-        [JsonProperty("SinglePrice")]
+        [Newtonsoft.Json.JsonProperty("SinglePrice")]
         public string SinglePrice{ get; set; }
 
         /// <summary>
         /// List price unit
         /// </summary>
-        [JsonProperty("PriceUnit")]
+        [Newtonsoft.Json.JsonProperty("PriceUnit")]
         public string PriceUnit{ get; set; }
 
         /// <summary>
         /// Usage
         /// </summary>
-        [JsonProperty("UsedAmount")]
+        [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public string UsedAmount{ get; set; }
 
         /// <summary>
         /// Usage unit
         /// </summary>
-        [JsonProperty("UsedAmountUnit")]
+        [Newtonsoft.Json.JsonProperty("UsedAmountUnit")]
         public string UsedAmountUnit{ get; set; }
 
         /// <summary>
         /// Original price
         /// </summary>
-        [JsonProperty("Cost")]
+        [Newtonsoft.Json.JsonProperty("Cost")]
         public string Cost{ get; set; }
 
         /// <summary>
         /// Discount
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public string Discount{ get; set; }
 
         /// <summary>
         /// Discounted price
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// Voucher payment amount
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Cash payment amount
         /// </summary>
-        [JsonProperty("CashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
         /// Bonus payment amount
         /// </summary>
-        [JsonProperty("IncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Tax
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// tax rate
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
 

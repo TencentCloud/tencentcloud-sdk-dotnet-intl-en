@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSPolicyPacketFilter : AbstractModel
+    public class DDoSPolicyPacketFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protocol. Valid values: [tcp, udp, icmp, all]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Start source port. Value range: [0,65535]
         /// </summary>
-        [JsonProperty("SportStart")]
+        [Newtonsoft.Json.JsonProperty("SportStart")]
         public ulong? SportStart{ get; set; }
 
         /// <summary>
         /// End source port. Value range: [0,65535]
         /// </summary>
-        [JsonProperty("SportEnd")]
+        [Newtonsoft.Json.JsonProperty("SportEnd")]
         public ulong? SportEnd{ get; set; }
 
         /// <summary>
         /// Start destination port. Value range: [0,65535]
         /// </summary>
-        [JsonProperty("DportStart")]
+        [Newtonsoft.Json.JsonProperty("DportStart")]
         public ulong? DportStart{ get; set; }
 
         /// <summary>
         /// End destination port. Value range: [0,65535]
         /// </summary>
-        [JsonProperty("DportEnd")]
+        [Newtonsoft.Json.JsonProperty("DportEnd")]
         public ulong? DportEnd{ get; set; }
 
         /// <summary>
         /// Minimum packet length. Value range: [0,1500]
         /// </summary>
-        [JsonProperty("PktlenMin")]
+        [Newtonsoft.Json.JsonProperty("PktlenMin")]
         public ulong? PktlenMin{ get; set; }
 
         /// <summary>
         /// Maximum packet length. Value range: [0,1500]
         /// </summary>
-        [JsonProperty("PktlenMax")]
+        [Newtonsoft.Json.JsonProperty("PktlenMax")]
         public ulong? PktlenMax{ get; set; }
 
         /// <summary>
@@ -74,43 +72,43 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// no_match (no check)
         /// ]
         /// </summary>
-        [JsonProperty("MatchBegin")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin")]
         public string MatchBegin{ get; set; }
 
         /// <summary>
         /// Whether it is a regular expression. Valid values: [sunday (keyword), pcre (regular expression)]
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// Keyword or regular expression
         /// </summary>
-        [JsonProperty("Str")]
+        [Newtonsoft.Json.JsonProperty("Str")]
         public string Str{ get; set; }
 
         /// <summary>
         /// Detection depth. Value range: [0,1500]
         /// </summary>
-        [JsonProperty("Depth")]
+        [Newtonsoft.Json.JsonProperty("Depth")]
         public ulong? Depth{ get; set; }
 
         /// <summary>
         /// Detection offset. Value range: [0,1500]
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Whether to include. Valid values: [0 (no), 1 (yes)]
         /// </summary>
-        [JsonProperty("IsNot")]
+        [Newtonsoft.Json.JsonProperty("IsNot")]
         public ulong? IsNot{ get; set; }
 
         /// <summary>
         /// Policy action. Valid values: [drop, drop_black, drop_rst, drop_black_rst, transmit]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
 

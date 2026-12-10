@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceAttributesRequest : AbstractModel
+    public class ModifyInstanceAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ckafka cluster instance Id, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1">DescribeInstances</a> API</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Maximum retention time of instance log, in minutes, with a maximum of 90 days and a minimum of 1 min</p>
         /// </summary>
-        [JsonProperty("MsgRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("MsgRetentionTime")]
         public long? MsgRetentionTime{ get; set; }
 
         /// <summary>
         /// <p>ckafka cluster instance Name</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Instance configuration</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public ModifyInstanceAttributesConfig Config{ get; set; }
 
         /// <summary>
         /// <p>Dynamic message retention policy configuration</p>
         /// </summary>
-        [JsonProperty("DynamicRetentionConfig")]
+        [Newtonsoft.Json.JsonProperty("DynamicRetentionConfig")]
         public DynamicRetentionTime DynamicRetentionConfig{ get; set; }
 
         /// <summary>
         /// <p>Used to modify the scheduled task execution time for edition upgrade or upgrade version, Unix timestamp, accurate to the second</p>
         /// </summary>
-        [JsonProperty("RebalanceTime")]
+        [Newtonsoft.Json.JsonProperty("RebalanceTime")]
         public long? RebalanceTime{ get; set; }
 
         /// <summary>
         /// <p>Public network bandwidth: minimum 3Mbps, maximum 999Mbps. Only the Pro Edition supports filling in.</p>
         /// </summary>
-        [JsonProperty("PublicNetwork")]
+        [Newtonsoft.Json.JsonProperty("PublicNetwork")]
         public long? PublicNetwork{ get; set; }
 
         /// <summary>
         /// <p>Configure dynamic disk expansion policy</p>
         /// </summary>
-        [JsonProperty("DynamicDiskConfig")]
+        [Newtonsoft.Json.JsonProperty("DynamicDiskConfig")]
         [System.Obsolete]
         public DynamicDiskConfig DynamicDiskConfig{ get; set; }
 
         /// <summary>
         /// <p>Single message size at the instance level (unit: byte) Maximum 12582912 (excluding) Minimum 1024 (excluding)</p>
         /// </summary>
-        [JsonProperty("MaxMessageByte")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageByte")]
         public ulong? MaxMessageByte{ get; set; }
 
         /// <summary>
         /// <p>Whether to allow unsynchronized replicas to be elected as leader: 1 Enable 0 Disable</p>
         /// </summary>
-        [JsonProperty("UncleanLeaderElectionEnable")]
+        [Newtonsoft.Json.JsonProperty("UncleanLeaderElectionEnable")]
         public long? UncleanLeaderElectionEnable{ get; set; }
 
         /// <summary>
         /// <p>Instance deletion protection switch: 1: enabled 0: disabled</p>
         /// </summary>
-        [JsonProperty("DeleteProtectionEnable")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtectionEnable")]
         public long? DeleteProtectionEnable{ get; set; }
 
         /// <summary>
         /// <p>Message retention size at the instance level</p>Measurement unit: byte<br>Default value: -1<br><p>Message retention size at the instance level</p>
         /// </summary>
-        [JsonProperty("RetentionBytes")]
+        [Newtonsoft.Json.JsonProperty("RetentionBytes")]
         public long? RetentionBytes{ get; set; }
 
         /// <summary>
         /// <p>Ban Status for high-risk admin interface; true to ban high-risk adminApi; no support for turning on after closing, only supported in Pro Edition; default false, no action taken for high-risk admin interface</p>
         /// </summary>
-        [JsonProperty("AdminSecurity")]
+        [Newtonsoft.Json.JsonProperty("AdminSecurity")]
         public bool? AdminSecurity{ get; set; }
 
         /// <summary>
         /// <p>The maximum idle time of a transaction ID. Uncommitted transactions that time out will be marked with expiration.</p>Value ranges from 3600000 to 604800000.<br>Unit: ms
         /// </summary>
-        [JsonProperty("TransactionalIdExpirationMs")]
+        [Newtonsoft.Json.JsonProperty("TransactionalIdExpirationMs")]
         public long? TransactionalIdExpirationMs{ get; set; }
 
 

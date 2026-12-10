@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAccountsRequest : AbstractModel
+    public class ListAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of returned results. If the returned results are truncated after reaching the MaxItems limit, the response parameter IsTruncated will be equal to true.</p><p>Value range: [1, 100]</p>
         /// </summary>
-        [JsonProperty("MaxItems")]
+        [Newtonsoft.Json.JsonProperty("MaxItems")]
         public long? MaxItems{ get; set; }
 
         /// <summary>
         /// <p>When the return result of the request is truncated, you can use Marker to get the content after the current truncation position.</p>
         /// </summary>
-        [JsonProperty("Marker")]
+        [Newtonsoft.Json.JsonProperty("Marker")]
         public string Marker{ get; set; }
 
         /// <summary>
         /// <p>Type of user</p><p>Enumeration values:</p><ul><li>Owner: root account</li><li>SubUser: ordinary sub-user</li><li>CICUser: CIC sub-user</li><li>WechatCorpUser: WeCom sub-user</li><li>AgentIdentity: AgentIdentity sub-user</li><li>Collaborator: collaborator</li><li>MessageReceiver: message recipient</li></ul>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
 

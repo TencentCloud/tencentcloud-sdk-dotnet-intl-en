@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReverseShellRulesRequest : AbstractModel
+    public class DeleteReverseShellRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID array (The maximum quantity is 100.)
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
 

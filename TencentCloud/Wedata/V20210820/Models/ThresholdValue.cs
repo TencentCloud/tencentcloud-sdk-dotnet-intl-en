@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThresholdValue : AbstractModel
+    public class ThresholdValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Threshold type 1. Low threshold 2. High threshold 3. Normal threshold 4. Enumerated values
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public ulong? ValueType{ get; set; }
 
         /// <summary>
         /// ThresholdNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

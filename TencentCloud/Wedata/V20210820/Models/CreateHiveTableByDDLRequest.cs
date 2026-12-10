@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHiveTableByDDLRequest : AbstractModel
+    public class CreateHiveTableByDDLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data Source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Database
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// Create Hive Table DDL
         /// </summary>
-        [JsonProperty("DDLSql")]
+        [Newtonsoft.Json.JsonProperty("DDLSql")]
         public string DDLSql{ get; set; }
 
         /// <summary>
         /// Table permissions, default is 0: Project share; 1: Individual and administrator only
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public long? Privilege{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Target Table Type (HIVE or GBASE)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// </summary>
-        [JsonProperty("Incharge")]
+        [Newtonsoft.Json.JsonProperty("Incharge")]
         public string Incharge{ get; set; }
 
         /// <summary>
         /// Schema Name
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSTaskOutput : AbstractModel
+    public class MPSTaskOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File type result in the task return result. For example, in intelligent removal, the erased video file will be stored in the media asset, and FileId will be provided in this field. The Url of the subtitle file extracted from the video will be provided in this field.
         /// </summary>
-        [JsonProperty("OutputFiles")]
+        [Newtonsoft.Json.JsonProperty("OutputFiles")]
         public MPSOutputFile[] OutputFiles{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// [Smart subtitle text extraction subtitle result](https://www.tencentcloud.com/document/product/862/37615?from_cn_redirect=1#SmartSubtitleTaskTextResultOutput)
         /// 
         /// </summary>
-        [JsonProperty("OutputText")]
+        [Newtonsoft.Json.JsonProperty("OutputText")]
         public string OutputText{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportPatchEffectHostListRequest : AbstractModel
+    public class ExportPatchEffectHostListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Patch ID
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public ulong? KbId{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>IpAddress: string type optional The ip address of the host</li>
         /// <li>Uuid : string type, optional, host uuid</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

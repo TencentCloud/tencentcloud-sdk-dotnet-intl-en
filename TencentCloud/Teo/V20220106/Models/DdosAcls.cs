@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DdosAcls : AbstractModel
+    public class DdosAcls : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to remove all settings when empty strings are passed in. Default value: `off` (remove)
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// DDoS port filtering parameters
         /// </summary>
-        [JsonProperty("Acl")]
+        [Newtonsoft.Json.JsonProperty("Acl")]
         public DDoSAcl[] Acl{ get; set; }
 
 

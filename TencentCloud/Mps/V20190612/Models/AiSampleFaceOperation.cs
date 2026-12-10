@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiSampleFaceOperation : AbstractModel
+    public class AiSampleFaceOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation type. Valid values: add, delete, reset. The `reset` operation will clear the existing face data of a figure and add `FaceContents` as the specified face data.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Face ID set. This field is required when `Type` is `delete`.
         /// </summary>
-        [JsonProperty("FaceIds")]
+        [Newtonsoft.Json.JsonProperty("FaceIds")]
         public string[] FaceIds{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Array length limit: 5 images.</li>
         /// Note: The image must be a relatively clear full-face photo of a figure in at least 200 * 200 px.
         /// </summary>
-        [JsonProperty("FaceContents")]
+        [Newtonsoft.Json.JsonProperty("FaceContents")]
         public string[] FaceContents{ get; set; }
 
 

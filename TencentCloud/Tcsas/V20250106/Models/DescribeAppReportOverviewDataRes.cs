@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppReportOverviewDataRes : AbstractModel
+    public class DescribeAppReportOverviewDataRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of monthly active users (MAU).</p>
         /// </summary>
-        [JsonProperty("MAU")]
+        [Newtonsoft.Json.JsonProperty("MAU")]
         public long? MAU{ get; set; }
 
         /// <summary>
         /// <p>Number of created mini programs and mini games.</p>
         /// </summary>
-        [JsonProperty("MNPNum")]
+        [Newtonsoft.Json.JsonProperty("MNPNum")]
         public long? MNPNum{ get; set; }
 
         /// <summary>
         /// <p>Number of released mini programs and mini games.</p>
         /// </summary>
-        [JsonProperty("OnlineMNPNum")]
+        [Newtonsoft.Json.JsonProperty("OnlineMNPNum")]
         public long? OnlineMNPNum{ get; set; }
 
 

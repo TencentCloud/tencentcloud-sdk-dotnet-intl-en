@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMetrics : AbstractModel
+    public class CommonMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTaskTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTaskTime")]
         public float? CreateTaskTime{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessTime")]
         public float? ProcessTime{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QueueTime")]
+        [Newtonsoft.Json.JsonProperty("QueueTime")]
         public float? QueueTime{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutionTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTime")]
         public float? ExecutionTime{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsResultCacheHit")]
+        [Newtonsoft.Json.JsonProperty("IsResultCacheHit")]
         public bool? IsResultCacheHit{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchedMVBytes")]
+        [Newtonsoft.Json.JsonProperty("MatchedMVBytes")]
         public long? MatchedMVBytes{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MatchedMVs")]
+        [Newtonsoft.Json.JsonProperty("MatchedMVs")]
         public string MatchedMVs{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AffectedBytes")]
+        [Newtonsoft.Json.JsonProperty("AffectedBytes")]
         public string AffectedBytes{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AffectedRows")]
+        [Newtonsoft.Json.JsonProperty("AffectedRows")]
         public long? AffectedRows{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessedBytes")]
+        [Newtonsoft.Json.JsonProperty("ProcessedBytes")]
         public long? ProcessedBytes{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessedRows")]
+        [Newtonsoft.Json.JsonProperty("ProcessedRows")]
         public long? ProcessedRows{ get; set; }
 
 

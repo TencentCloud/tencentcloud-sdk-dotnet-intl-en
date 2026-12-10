@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainsPartInfo : AbstractModel
+    public class DomainsPartInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Unique domain name ID
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// Unique instance ID of the domain name
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance type of the domain name
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// Instance name of the domain name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Certificate
         /// </summary>
-        [JsonProperty("Cert")]
+        [Newtonsoft.Json.JsonProperty("Cert")]
         public string Cert{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 21: interception for the rule engine and observation for the AI engine
         /// 22: interception for both the rule engine and AI engine
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public ulong? Engine{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: do not force redirection
         /// 1: enable forced redirection
         /// </summary>
-        [JsonProperty("HttpsRewrite")]
+        [Newtonsoft.Json.JsonProperty("HttpsRewrite")]
         public ulong? HttpsRewrite{ get; set; }
 
         /// <summary>
         /// HTTPS origin-pull port
         /// </summary>
-        [JsonProperty("HttpsUpstreamPort")]
+        [Newtonsoft.Json.JsonProperty("HttpsUpstreamPort")]
         public string HttpsUpstreamPort{ get; set; }
 
         /// <summary>
@@ -100,13 +98,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 2: Proxy service deployed and WAF will use remote_addr to obtain the client IP address
         /// 3: Proxy service deployed and WAF will use the custom header in ip_headers to obtain the client IP address
         /// </summary>
-        [JsonProperty("IsCdn")]
+        [Newtonsoft.Json.JsonProperty("IsCdn")]
         public ulong? IsCdn{ get; set; }
 
         /// <summary>
         /// This parameter has been deprecated.
         /// </summary>
-        [JsonProperty("IsGray")]
+        [Newtonsoft.Json.JsonProperty("IsGray")]
         public ulong? IsGray{ get; set; }
 
         /// <summary>
@@ -114,7 +112,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: disable
         /// 1: enable
         /// </summary>
-        [JsonProperty("IsHttp2")]
+        [Newtonsoft.Json.JsonProperty("IsHttp2")]
         public ulong? IsHttp2{ get; set; }
 
         /// <summary>
@@ -122,7 +120,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: disable
         /// 1: enable
         /// </summary>
-        [JsonProperty("IsWebsocket")]
+        [Newtonsoft.Json.JsonProperty("IsWebsocket")]
         public ulong? IsWebsocket{ get; set; }
 
         /// <summary>
@@ -131,7 +129,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: IP hash
         /// 2: weighted round-robin
         /// </summary>
-        [JsonProperty("LoadBalance")]
+        [Newtonsoft.Json.JsonProperty("LoadBalance")]
         public ulong? LoadBalance{ get; set; }
 
         /// <summary>
@@ -139,25 +137,25 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: observation mode
         /// 1: interception mode
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// Private key of the self-owned certificate
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// When CertType is 2, this parameter must be filled, indicating the certificate ID hosted on Tencent Cloud's SSL platform
         /// </summary>
-        [JsonProperty("SSLId")]
+        [Newtonsoft.Json.JsonProperty("SSLId")]
         public string SSLId{ get; set; }
 
         /// <summary>
         /// Origin domain when domain is back to source. When UpstreamType=1, this field needs to be filled
         /// </summary>
-        [JsonProperty("UpstreamDomain")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDomain")]
         public string UpstreamDomain{ get; set; }
 
         /// <summary>
@@ -165,19 +163,19 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: origin-pull via IP address
         /// 1: origin-pull via domain name
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public ulong? UpstreamType{ get; set; }
 
         /// <summary>
         /// Origin IP list when IP is back to source. When UpstreamType=0, this field is required
         /// </summary>
-        [JsonProperty("SrcList")]
+        [Newtonsoft.Json.JsonProperty("SrcList")]
         public string[] SrcList{ get; set; }
 
         /// <summary>
         ///  Domain name port configuration
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public PortInfo[] Ports{ get; set; }
 
         /// <summary>
@@ -186,7 +184,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: self-owned certificate
         /// 2: managed certificate
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public ulong? CertType{ get; set; }
 
         /// <summary>
@@ -194,7 +192,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// http: Use the HTTP protocol for origin-pull. It is used together with HttpsUpstreamPort.
         /// https: Use the HTTPS protocol for origin-pull.
         /// </summary>
-        [JsonProperty("UpstreamScheme")]
+        [Newtonsoft.Json.JsonProperty("UpstreamScheme")]
         public string UpstreamScheme{ get; set; }
 
         /// <summary>
@@ -202,13 +200,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: disable
         /// 1: enable
         /// </summary>
-        [JsonProperty("Cls")]
+        [Newtonsoft.Json.JsonProperty("Cls")]
         public ulong? Cls{ get; set; }
 
         /// <summary>
         /// CNAME record for accessing a domain name protected by SaaS WAF
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
@@ -216,7 +214,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 0: non-persistent connection
         /// 1: persistent connection
         /// </summary>
-        [JsonProperty("IsKeepAlive")]
+        [Newtonsoft.Json.JsonProperty("IsKeepAlive")]
         public ulong? IsKeepAlive{ get; set; }
 
         /// <summary>
@@ -225,7 +223,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: enable
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ActiveCheck")]
+        [Newtonsoft.Json.JsonProperty("ActiveCheck")]
         public ulong? ActiveCheck{ get; set; }
 
         /// <summary>
@@ -233,7 +231,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TLSVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSVersion")]
         public long? TLSVersion{ get; set; }
 
         /// <summary>
@@ -241,7 +239,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ciphers")]
+        [Newtonsoft.Json.JsonProperty("Ciphers")]
         public long?[] Ciphers{ get; set; }
 
         /// <summary>
@@ -252,7 +250,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 3: custom template
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CipherTemplate")]
+        [Newtonsoft.Json.JsonProperty("CipherTemplate")]
         public long? CipherTemplate{ get; set; }
 
         /// <summary>
@@ -260,7 +258,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyReadTimeout")]
+        [Newtonsoft.Json.JsonProperty("ProxyReadTimeout")]
         public long? ProxyReadTimeout{ get; set; }
 
         /// <summary>
@@ -268,7 +266,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxySendTimeout")]
+        [Newtonsoft.Json.JsonProperty("ProxySendTimeout")]
         public long? ProxySendTimeout{ get; set; }
 
         /// <summary>
@@ -279,7 +277,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 3: Enable SNI. SNI is a custom domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SniType")]
+        [Newtonsoft.Json.JsonProperty("SniType")]
         public long? SniType{ get; set; }
 
         /// <summary>
@@ -287,14 +285,14 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SniHost")]
+        [Newtonsoft.Json.JsonProperty("SniHost")]
         public string SniHost{ get; set; }
 
         /// <summary>
         /// Weight of the IP address for origin-pull
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weights")]
+        [Newtonsoft.Json.JsonProperty("Weights")]
         public string[] Weights{ get; set; }
 
         /// <summary>
@@ -302,7 +300,7 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpHeaders")]
+        [Newtonsoft.Json.JsonProperty("IpHeaders")]
         public string[] IpHeaders{ get; set; }
 
         /// <summary>
@@ -311,91 +309,91 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 1: enable
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("XFFReset")]
+        [Newtonsoft.Json.JsonProperty("XFFReset")]
         public long? XFFReset{ get; set; }
 
         /// <summary>
         /// Domain name remarks
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Note")]
+        [Newtonsoft.Json.JsonProperty("Note")]
         public string Note{ get; set; }
 
         /// <summary>
         /// Custom origin-pull host. The default value is a null string, indicating that a protected domain name is used as the origin-pull host.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpstreamHost")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHost")]
         public string UpstreamHost{ get; set; }
 
         /// <summary>
         /// Protection rule
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Whether to enable caching. 0: disable; 1: enable.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyBuffer")]
+        [Newtonsoft.Json.JsonProperty("ProxyBuffer")]
         public long? ProxyBuffer{ get; set; }
 
         /// <summary>
         /// Whether to enable SM. 0: do not enable SM; 1: add support for SM based on the existing TLS option; 2: enable SM and support only SM client access.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmType")]
+        [Newtonsoft.Json.JsonProperty("GmType")]
         public long? GmType{ get; set; }
 
         /// <summary>
         /// SM certificate type. 0: no SM certificate is available; 1: the certificate is a self-owned SM certificate; 2: the certificate is a managed SM certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmCertType")]
+        [Newtonsoft.Json.JsonProperty("GmCertType")]
         public long? GmCertType{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the certificate chain of the self-owned SM certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmCert")]
+        [Newtonsoft.Json.JsonProperty("GmCert")]
         public string GmCert{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the private key of the self-owned SM certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmPrivateKey")]
         public string GmPrivateKey{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the encryption certificate of the self-owned SM certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmEncCert")]
+        [Newtonsoft.Json.JsonProperty("GmEncCert")]
         public string GmEncCert{ get; set; }
 
         /// <summary>
         /// When GmCertType is 1, this parameter needs to be set, indicating the private key of the encryption certificate for the self-owned SM certificate.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmEncPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmEncPrivateKey")]
         public string GmEncPrivateKey{ get; set; }
 
         /// <summary>
         /// When GmCertType is 2, this parameter needs to be set, indicating the ID of the certificate managed by the Tencent Cloud SSL platform.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("GmSSLId")]
+        [Newtonsoft.Json.JsonProperty("GmSSLId")]
         public string GmSSLId{ get; set; }
 
         /// <summary>
         /// Domain name tag.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public string[] Labels{ get; set; }
 
 

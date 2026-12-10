@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpVisitRequest : AbstractModel
+    public class DescribeIpVisitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query start time, such as 2018-09-04 10:40:10; the returned result is later than or equal to the specified time.
         /// According to the specified time granularity, forward rounding is applied; for example, if the query start time is 2018-09-04 10:40:10 and the query time granularity is 5 minutes, the time for the first returned entry will be 2018-09-04 10:40:00.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Query end time, such as 2018-09-04 10:40:10; the returned result is earlier than or equal to the specified time.
         /// According to the specified time granularity, forward rounding is applied; for example, if the query start time is 2018-09-04 10:40:10 and the query time granularity is 5 minutes, the time for the last returned entry will be 2018-09-04 10:40:00.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Specifies the list of domain names to be queried; up to 30 domain names can be queried at a time.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Specifies the project ID to be queried, which can be viewed [here](https://console.cloud.tencent.com/project)
         /// Please note that if domain names are specified, this parameter will be ignored.
         /// </summary>
-        [JsonProperty("Project")]
+        [Newtonsoft.Json.JsonProperty("Project")]
         public long? Project{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 5min: 5 minutes. If the query period is within 24 hours, `5min` will be used by default.
         /// day: 1 day. If the query period is longer than 24 hours, `day` will be used by default.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
 

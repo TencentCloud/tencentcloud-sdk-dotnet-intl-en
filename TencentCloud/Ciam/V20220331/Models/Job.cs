@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **COMPLETED** </li>  Completed
         /// <li> **FAILED** </li>  Failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **IMPORT_USER** </li>  User import
         /// <li> **EXPORT_USER** </li>  User export
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public long? CreatedDate{ get; set; }
 
         /// <summary>
@@ -63,28 +61,28 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **CSV** </li>  Comma-Separated Values
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Task result download address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Failure details
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ErrorDetails")]
+        [Newtonsoft.Json.JsonProperty("ErrorDetails")]
         public ErrorDetails[] ErrorDetails{ get; set; }
 
         /// <summary>
         /// Failed user
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FailedUsers")]
+        [Newtonsoft.Json.JsonProperty("FailedUsers")]
         public FailedUsers[] FailedUsers{ get; set; }
 
 

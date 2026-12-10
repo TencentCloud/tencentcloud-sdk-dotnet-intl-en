@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IaCFile : AbstractModel
+    public class IaCFile : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>File ID</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// <p>File name.</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>CI/CD name</p>
         /// </summary>
-        [JsonProperty("CICDName")]
+        [Newtonsoft.Json.JsonProperty("CICDName")]
         public string CICDName{ get; set; }
 
         /// <summary>
         /// <p>File path</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// <p>File type (1: Dockerfile, 2: Terraform, 3: KubernetesYaml)</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
         /// <summary>
         /// <p>Total number of risks</p>
         /// </summary>
-        [JsonProperty("RiskTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskTotalCnt")]
         public ulong? RiskTotalCnt{ get; set; }
 
         /// <summary>
         /// <p>Number of risk levels (0: low risk, 1: medium risk, 2: high risk, 3: critical)</p>
         /// </summary>
-        [JsonProperty("RiskLevelCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelCnt")]
         public KeyValueInt[] RiskLevelCnt{ get; set; }
 
         /// <summary>
         /// <p>Scan time.</p>
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public string ScanTime{ get; set; }
 
         /// <summary>
         /// <p>Detection status (0: Pending scan, 1: Detecting, 2: Completed, 3: Detection exception)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Scan failure type (0: no failure, 1: detection timeout, 2: file format parsing failed, 3: detection failed)</p>
         /// </summary>
-        [JsonProperty("FailType")]
+        [Newtonsoft.Json.JsonProperty("FailType")]
         public long? FailType{ get; set; }
 
 

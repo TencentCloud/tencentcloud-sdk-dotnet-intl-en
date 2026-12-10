@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopSecurityGroupRuleDispatchRequest : AbstractModel
+    public class StopSecurityGroupRuleDispatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stops all if set to 1
         /// </summary>
-        [JsonProperty("StopType")]
+        [Newtonsoft.Json.JsonProperty("StopType")]
         public long? StopType{ get; set; }
 
 

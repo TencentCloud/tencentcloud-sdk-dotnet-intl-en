@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckFunctionRequest : AbstractModel
+    public class CheckFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,20 +30,20 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -[Create processing task](https://www.tencentcloud.com/document/product/614/63940?from_cn_redirect=1) 
         /// -[Function overview](https://www.tencentcloud.com/document/product/614/70395?from_cn_redirect=1)
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// Target topic_id and alias of the processing task. This parameter is required when FuncType is 1.
         /// Obtain the target log topic ID through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// Type of the target topic for data processing. Valid values: 1 (fixed Topic) and 2 (dynamic creation)
         /// </summary>
-        [JsonProperty("FuncType")]
+        [Newtonsoft.Json.JsonProperty("FuncType")]
         public long? FuncType{ get; set; }
 
 

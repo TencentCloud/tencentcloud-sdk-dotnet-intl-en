@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSEmbedSubtitleTemplate : AbstractModel
+    public class MPSEmbedSubtitleTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subtitle suppression template name<br>Length limit: 64 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Subtitle suppression template description information<br>Length limit: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Subtitle suppression configuration</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedConfig")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedConfig")]
         public MPSSubtitleEmbedConfig SubtitleEmbedConfig{ get; set; }
 
 

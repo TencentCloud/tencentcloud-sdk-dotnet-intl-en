@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandPluginState : AbstractModel
+    public class CommandPluginState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plug-in installation status (upper-layer aggregation)<br>Enumeration values:<br>NONE: not installed<br>INSTALLING: installing<br>INSTALLED: installed<br>INSTALL_FAIL: installation failure</p>
         /// </summary>
-        [JsonProperty("InstallStatus")]
+        [Newtonsoft.Json.JsonProperty("InstallStatus")]
         public string InstallStatus{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationExperience : AbstractModel
+    public class ConversationExperience : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI Call Configuration</p>
         /// </summary>
-        [JsonProperty("AiCall")]
+        [Newtonsoft.Json.JsonProperty("AiCall")]
         public AICallConfig AiCall{ get; set; }
 
         /// <summary>
         /// <p>Background image configuration</p>
         /// </summary>
-        [JsonProperty("BackgroundImage")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImage")]
         public BackgroundImage BackgroundImage{ get; set; }
 
         /// <summary>
         /// <p>Fallback response switch</p>
         /// </summary>
-        [JsonProperty("EnableFallbackReply")]
+        [Newtonsoft.Json.JsonProperty("EnableFallbackReply")]
         public bool? EnableFallbackReply{ get; set; }
 
         /// <summary>
         /// <p>Whether to use recommended questions.</p>
         /// </summary>
-        [JsonProperty("EnableRecommended")]
+        [Newtonsoft.Json.JsonProperty("EnableRecommended")]
         public bool? EnableRecommended{ get; set; }
 
         /// <summary>
         /// <p>Whether to use online search.</p>
         /// </summary>
-        [JsonProperty("EnableWebSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableWebSearch")]
         public bool? EnableWebSearch{ get; set; }
 
         /// <summary>
         /// <p>Fallback response</p>
         /// </summary>
-        [JsonProperty("FallbackReply")]
+        [Newtonsoft.Json.JsonProperty("FallbackReply")]
         public string FallbackReply{ get; set; }
 
         /// <summary>
         /// <p>Input box configuration</p>
         /// </summary>
-        [JsonProperty("InputBoxConfig")]
+        [Newtonsoft.Json.JsonProperty("InputBoxConfig")]
         public InputBoxConfig InputBoxConfig{ get; set; }
 
         /// <summary>
         /// <p>Output method. Enumeration values: 1: streaming, 2: non-streaming</p>
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public long? Method{ get; set; }
 
         /// <summary>
         /// <p>Recommended question generation prompt mode. Enumeration value: 1: Prompt that outputs recommended questions combined with the knowledge base only</p>
         /// </summary>
-        [JsonProperty("RecommendPromptMode")]
+        [Newtonsoft.Json.JsonProperty("RecommendPromptMode")]
         public long? RecommendPromptMode{ get; set; }
 
         /// <summary>
         /// <p>A new message interrupts the ongoing message</p>
         /// </summary>
-        [JsonProperty("EnableNewMessageInterrupt")]
+        [Newtonsoft.Json.JsonProperty("EnableNewMessageInterrupt")]
         public bool? EnableNewMessageInterrupt{ get; set; }
 
 

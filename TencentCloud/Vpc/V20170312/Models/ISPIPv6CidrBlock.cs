@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ISPIPv6CidrBlock : AbstractModel
+    public class ISPIPv6CidrBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPv6 CIdr Block
         /// </summary>
-        [JsonProperty("IPv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("IPv6CidrBlock")]
         public string IPv6CidrBlock{ get; set; }
 
         /// <summary>
         /// Network operator type. valid values: 'BGP' (default), 'CMCC' (china mobile), 'CTCC' (china telecom), 'CUCC' (china unicom).
         /// </summary>
-        [JsonProperty("ISPType")]
+        [Newtonsoft.Json.JsonProperty("ISPType")]
         public string ISPType{ get; set; }
 
         /// <summary>
         /// Specifies the type of IPv6 Cidr: `GUA` (global unicast address), `ULA` (unique local address).
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
 

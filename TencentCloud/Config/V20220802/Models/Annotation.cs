@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Annotation : AbstractModel
+    public class Annotation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current actual resource configuration. A length of 0 to 256 characters indicates non-compliant resource configuration.
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public string Configuration{ get; set; }
 
         /// <summary>
         /// Expected resource configuration. A length of 0 to 256 characters indicates compliant resource configuration.
         /// </summary>
-        [JsonProperty("DesiredValue")]
+        [Newtonsoft.Json.JsonProperty("DesiredValue")]
         public string DesiredValue{ get; set; }
 
         /// <summary>
         /// Comparison operator between current and desired configuration of the resource. Length is 0-16 characters. This field may be empty when custom rule reporting evaluation result.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// JSON path of current configuration in resource attribute structure. Length is 0-256 characters. This field may be empty when custom rule reporting evaluation result.
         /// </summary>
-        [JsonProperty("Property")]
+        [Newtonsoft.Json.JsonProperty("Property")]
         public string Property{ get; set; }
 
 

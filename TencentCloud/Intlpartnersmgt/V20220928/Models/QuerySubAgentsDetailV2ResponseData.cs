@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuerySubAgentsDetailV2ResponseData : AbstractModel
+    public class QuerySubAgentsDetailV2ResponseData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Second-level reseller UIN.
         /// </summary>
-        [JsonProperty("SubAgentUin")]
+        [Newtonsoft.Json.JsonProperty("SubAgentUin")]
         public long? SubAgentUin{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Mobile number.
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// Specifies the mailbox.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Number of secondary dealer sub-customers.
         /// </summary>
-        [JsonProperty("CountOfCustomers")]
+        [Newtonsoft.Json.JsonProperty("CountOfCustomers")]
         public long? CountOfCustomers{ get; set; }
 
         /// <summary>
         /// Binding time.
         /// </summary>
-        [JsonProperty("BindTime")]
+        [Newtonsoft.Json.JsonProperty("BindTime")]
         public string BindTime{ get; set; }
 
         /// <summary>
         /// Credit limit pool of second-level reseller.
         /// </summary>
-        [JsonProperty("Credit")]
+        [Newtonsoft.Json.JsonProperty("Credit")]
         public float? Credit{ get; set; }
 
         /// <summary>
         /// Value pool of unconsumed credit limit for second-level reseller.
         /// </summary>
-        [JsonProperty("RemainingCredit")]
+        [Newtonsoft.Json.JsonProperty("RemainingCredit")]
         public float? RemainingCredit{ get; set; }
 
         /// <summary>
         /// Cash coupon quota pool for second-level reseller.
         /// </summary>
-        [JsonProperty("Voucher")]
+        [Newtonsoft.Json.JsonProperty("Voucher")]
         public float? Voucher{ get; set; }
 
         /// <summary>
         /// Balance of cash coupon quota pool for second-level reseller.
         /// </summary>
-        [JsonProperty("RemainingVoucher")]
+        [Newtonsoft.Json.JsonProperty("RemainingVoucher")]
         public float? RemainingVoucher{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPlan : AbstractModel
+    public class BackupPlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Backup cycle
         /// </summary>
-        [JsonProperty("BackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriod")]
         public string BackupPeriod{ get; set; }
 
         /// <summary>
         /// Specifies the data backup retention duration in days.
         /// </summary>
-        [JsonProperty("BaseBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BaseBackupRetentionPeriod")]
         public ulong? BaseBackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// The earliest time to start a backup
         /// </summary>
-        [JsonProperty("MinBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinBackupStartTime")]
         public string MinBackupStartTime{ get; set; }
 
         /// <summary>
         /// The latest time to start a backup
         /// </summary>
-        [JsonProperty("MaxBackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxBackupStartTime")]
         public string MaxBackupStartTime{ get; set; }
 
         /// <summary>
         /// Backup plan ID.
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// Specifies the custom name of the backup plan.
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// Specifies the log backup retention period in days.
         /// </summary>
-        [JsonProperty("LogBackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("LogBackupRetentionPeriod")]
         public ulong? LogBackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Last modification time.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// Backup plan type. valid values: default (created by system), custom.
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// Backup cycle type. valid values: week, month.
         /// </summary>
-        [JsonProperty("BackupPeriodType")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodType")]
         public string BackupPeriodType{ get; set; }
 
 

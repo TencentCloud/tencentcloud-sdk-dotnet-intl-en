@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefererRule : AbstractModel
+    public class RefererRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `directory`: Apply to specified paths.
         /// `path`: Apply to specified absolute paths.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `directory`, enter a path, e.g., `/xxx/test/`.
         /// For `path`, enter an absolute path, e.g., `/xxx/test.html`.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `whitelist`: Allowlist
         /// `blacklist`: Blocklist
         /// </summary>
-        [JsonProperty("RefererType")]
+        [Newtonsoft.Json.JsonProperty("RefererType")]
         public string RefererType{ get; set; }
 
         /// <summary>
         /// Referer content list
         /// </summary>
-        [JsonProperty("Referers")]
+        [Newtonsoft.Json.JsonProperty("Referers")]
         public string[] Referers{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `true`: Allow empty referer when `RefererType = whitelist`.
         /// `false`: Reject empty refer when `RefererType = blacklist`.
         /// </summary>
-        [JsonProperty("AllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("AllowEmpty")]
         public bool? AllowEmpty{ get; set; }
 
 

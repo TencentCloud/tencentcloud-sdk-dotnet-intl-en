@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplexAdaptiveDynamicStreamingTaskStreamPara : AbstractModel
+    public class ComplexAdaptiveDynamicStreamingTaskStreamPara : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Adaptive bitrate template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

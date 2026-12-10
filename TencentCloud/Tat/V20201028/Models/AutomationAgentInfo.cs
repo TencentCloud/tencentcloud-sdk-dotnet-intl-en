@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutomationAgentInfo : AbstractModel
+    public class AutomationAgentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Agent version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Last heartbeat time
         /// </summary>
-        [JsonProperty("LastHeartbeatTime")]
+        [Newtonsoft.Json.JsonProperty("LastHeartbeatTime")]
         public string LastHeartbeatTime{ get; set; }
 
         /// <summary>
         /// Agent status. valid values:.
         /// Online: Online, Offline: Offline.
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// Agent execution environment. valid values: Linux: Linux instance. Windows: Windows instance.
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// Features supported by the TAT agent.
         /// </summary>
-        [JsonProperty("SupportFeatures")]
+        [Newtonsoft.Json.JsonProperty("SupportFeatures")]
         public string[] SupportFeatures{ get; set; }
 
 

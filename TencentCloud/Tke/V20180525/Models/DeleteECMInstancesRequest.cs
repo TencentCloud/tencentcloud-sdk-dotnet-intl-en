@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteECMInstancesRequest : AbstractModel
+    public class DeleteECMInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// IDs of ECMs to be deleted
         /// </summary>
-        [JsonProperty("EcmIdSet")]
+        [Newtonsoft.Json.JsonProperty("EcmIdSet")]
         public string[] EcmIdSet{ get; set; }
 
 

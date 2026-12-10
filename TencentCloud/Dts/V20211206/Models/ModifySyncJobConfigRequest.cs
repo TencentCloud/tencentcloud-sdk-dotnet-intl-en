@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySyncJobConfigRequest : AbstractModel
+    public class ModifySyncJobConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sync task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// The modified sync objects
         /// </summary>
-        [JsonProperty("DynamicObjects")]
+        [Newtonsoft.Json.JsonProperty("DynamicObjects")]
         public Objects DynamicObjects{ get; set; }
 
         /// <summary>
         /// The modified sync task options
         /// </summary>
-        [JsonProperty("DynamicOptions")]
+        [Newtonsoft.Json.JsonProperty("DynamicOptions")]
         public DynamicOptions DynamicOptions{ get; set; }
 
 

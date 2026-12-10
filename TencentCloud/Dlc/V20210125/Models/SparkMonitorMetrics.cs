@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkMonitorMetrics : AbstractModel
+    public class SparkMonitorMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShuffleWriteBytesCos")]
+        [Newtonsoft.Json.JsonProperty("ShuffleWriteBytesCos")]
         public long? ShuffleWriteBytesCos{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShuffleWriteBytesTotal")]
+        [Newtonsoft.Json.JsonProperty("ShuffleWriteBytesTotal")]
         public long? ShuffleWriteBytesTotal{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScheduledActionsRequest : AbstractModel
+    public class DescribeScheduledActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query by one or more scheduled task ids. you can obtain the scheduled task ID by logging in to the [console](https://console.cloud.tencent.com/autoscaling/group). the maximum number of instances per request is 100. parameters ScheduledActionIds and Filters must not be specified simultaneously.
         /// </summary>
-        [JsonProperty("ScheduledActionIds")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActionIds")]
         public string[] ScheduledActionIds{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.As.V20180419.Models
         /// <li> scheduled-action-name - String - required: no - (filter criteria) filters by scheduled task name.</li>
         /// <li> auto-scaling-group-id - String - required: no - (filter) filter by auto scaling group id.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0. For more information on `Offset`, see the relevant section in the API [overview](https://intl.cloud.tencent.com/document/api/213/15688?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100. For more information on `Limit`, see the relevant section in the API [overview](https://intl.cloud.tencent.com/document/api/213/15688?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

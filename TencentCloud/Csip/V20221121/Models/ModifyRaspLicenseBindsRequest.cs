@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRaspLicenseBindsRequest : AbstractModel
+    public class ModifyRaspLicenseBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// - TCSS_HOST container host node
         /// - TCSS_EKS container super node
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// -sv_yunjing_vas_large package
         /// -sv_yunjing_vas_expansion expansion package
         /// </summary>
-        [JsonProperty("InquireKey")]
+        [Newtonsoft.Json.JsonProperty("InquireKey")]
         public string InquireKey{ get; set; }
 
         /// <summary>
         /// Instance ID array.
         /// </summary>
-        [JsonProperty("QUUID")]
+        [Newtonsoft.Json.JsonProperty("QUUID")]
         public string[] QUUID{ get; set; }
 
         /// <summary>
         /// Whether to include all host instances.
         /// </summary>
-        [JsonProperty("IsALL")]
+        [Newtonsoft.Json.JsonProperty("IsALL")]
         public bool? IsALL{ get; set; }
 
         /// <summary>
         /// Filter parameter. This parameter takes effect when IsALL is set to true, indicating that the filtered results apply to QUUIDs.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

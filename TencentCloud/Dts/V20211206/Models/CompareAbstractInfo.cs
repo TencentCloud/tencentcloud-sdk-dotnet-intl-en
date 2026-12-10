@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareAbstractInfo : AbstractModel
+    public class CompareAbstractInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration parameters of the check task
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public CompareOptions Options{ get; set; }
 
         /// <summary>
         /// Consistency check objects
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public CompareObject Objects{ get; set; }
 
         /// <summary>
         /// Comparison conclusion. Valid values: `same`, `different`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Conclusion")]
+        [Newtonsoft.Json.JsonProperty("Conclusion")]
         public string Conclusion{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: `success`, `failed`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Total number of tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalTables")]
+        [Newtonsoft.Json.JsonProperty("TotalTables")]
         public ulong? TotalTables{ get; set; }
 
         /// <summary>
         /// Number of checked tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CheckedTables")]
+        [Newtonsoft.Json.JsonProperty("CheckedTables")]
         public ulong? CheckedTables{ get; set; }
 
         /// <summary>
         /// Number of inconsistent tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DifferentTables")]
+        [Newtonsoft.Json.JsonProperty("DifferentTables")]
         public ulong? DifferentTables{ get; set; }
 
         /// <summary>
         /// Number of skipped tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SkippedTables")]
+        [Newtonsoft.Json.JsonProperty("SkippedTables")]
         public ulong? SkippedTables{ get; set; }
 
         /// <summary>
         /// The estimated number of tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NearlyTableCount")]
+        [Newtonsoft.Json.JsonProperty("NearlyTableCount")]
         public ulong? NearlyTableCount{ get; set; }
 
         /// <summary>
         /// Number of inconsistent data rows
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DifferentRows")]
+        [Newtonsoft.Json.JsonProperty("DifferentRows")]
         public ulong? DifferentRows{ get; set; }
 
         /// <summary>
         /// Source database row count, which takes effect only when the comparison type is **Row count comparison**.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SrcSampleRows")]
+        [Newtonsoft.Json.JsonProperty("SrcSampleRows")]
         public ulong? SrcSampleRows{ get; set; }
 
         /// <summary>
         /// Target database row count, which takes effect only when the comparison type is **Row count comparison**.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DstSampleRows")]
+        [Newtonsoft.Json.JsonProperty("DstSampleRows")]
         public ulong? DstSampleRows{ get; set; }
 
         /// <summary>
         /// Start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// End time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FinishedAt")]
+        [Newtonsoft.Json.JsonProperty("FinishedAt")]
         public string FinishedAt{ get; set; }
 
 

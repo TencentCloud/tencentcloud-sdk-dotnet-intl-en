@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableAIScheduleRequest : AbstractModel
+    public class EnableAIScheduleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the AI scheduled task. Obtain through the DescribeAIScheduleList API.</p>
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public string ScheduleId{ get; set; }
 
 

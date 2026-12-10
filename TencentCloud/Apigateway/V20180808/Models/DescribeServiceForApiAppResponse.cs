@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServiceForApiAppResponse : AbstractModel
+    public class DescribeServiceForApiAppResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique service ID.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Service environment list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AvailableEnvironments")]
+        [Newtonsoft.Json.JsonProperty("AvailableEnvironments")]
         public string[] AvailableEnvironments{ get; set; }
 
         /// <summary>
         /// Service name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Service description.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceDesc")]
+        [Newtonsoft.Json.JsonProperty("ServiceDesc")]
         public string ServiceDesc{ get; set; }
 
         /// <summary>
         /// Protocol supported by service. Valid values: http, https, http&https.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Service creation time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Service modification time.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// Network type list. INNER: private network access; OUTER: public network access.
         /// </summary>
-        [JsonProperty("NetTypes")]
+        [Newtonsoft.Json.JsonProperty("NetTypes")]
         public string[] NetTypes{ get; set; }
 
         /// <summary>
         /// Subdomain name for private network access.
         /// </summary>
-        [JsonProperty("InternalSubDomain")]
+        [Newtonsoft.Json.JsonProperty("InternalSubDomain")]
         public string InternalSubDomain{ get; set; }
 
         /// <summary>
         /// Subdomain name for public network access.
         /// </summary>
-        [JsonProperty("OuterSubDomain")]
+        [Newtonsoft.Json.JsonProperty("OuterSubDomain")]
         public string OuterSubDomain{ get; set; }
 
         /// <summary>
         /// Service port number for HTTP access over private network.
         /// </summary>
-        [JsonProperty("InnerHttpPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpPort")]
         public long? InnerHttpPort{ get; set; }
 
         /// <summary>
         /// Port number for HTTPS access over private network.
         /// </summary>
-        [JsonProperty("InnerHttpsPort")]
+        [Newtonsoft.Json.JsonProperty("InnerHttpsPort")]
         public long? InnerHttpsPort{ get; set; }
 
         /// <summary>
         /// Total number of APIs.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiTotalCount")]
+        [Newtonsoft.Json.JsonProperty("ApiTotalCount")]
         public long? ApiTotalCount{ get; set; }
 
         /// <summary>
         /// API list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApiIdStatusSet")]
+        [Newtonsoft.Json.JsonProperty("ApiIdStatusSet")]
         public ApiIdStatus[] ApiIdStatusSet{ get; set; }
 
         /// <summary>
         /// Total number of usage plans.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanTotalCount")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanTotalCount")]
         public long? UsagePlanTotalCount{ get; set; }
 
         /// <summary>
         /// Usage plan array.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanList")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanList")]
         public UsagePlan[] UsagePlanList{ get; set; }
 
         /// <summary>
         /// IP version.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// Service user type.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// Reserved field.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SetId")]
+        [Newtonsoft.Json.JsonProperty("SetId")]
         public long? SetId{ get; set; }
 
         /// <summary>
         /// Tag bound to the service.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

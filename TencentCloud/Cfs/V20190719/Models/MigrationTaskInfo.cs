@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationTaskInfo : AbstractModel
+    public class MigrationTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Migration task name.</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Migration task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
         /// </summary>
-        [JsonProperty("MigrationType")]
+        [Newtonsoft.Json.JsonProperty("MigrationType")]
         public ulong? MigrationType{ get; set; }
 
         /// <summary>
         /// <p>Migration mode. Default value: 0. 0: Full migration.</p>
         /// </summary>
-        [JsonProperty("MigrationMode")]
+        [Newtonsoft.Json.JsonProperty("MigrationMode")]
         public ulong? MigrationMode{ get; set; }
 
         /// <summary>
         /// <p>Data source bucket name.</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>Region of the data source bucket.</p>
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// <p>Data source bucket address.</p>
         /// </summary>
-        [JsonProperty("BucketAddress")]
+        [Newtonsoft.Json.JsonProperty("BucketAddress")]
         public string BucketAddress{ get; set; }
 
         /// <summary>
         /// <p>Inventory address.</p>
         /// </summary>
-        [JsonProperty("ListAddress")]
+        [Newtonsoft.Json.JsonProperty("ListAddress")]
         public string ListAddress{ get; set; }
 
         /// <summary>
         /// <p>File system instance name</p>
         /// </summary>
-        [JsonProperty("FsName")]
+        [Newtonsoft.Json.JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
         /// <p>File system instance Id</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
         /// </summary>
-        [JsonProperty("FsPath")]
+        [Newtonsoft.Json.JsonProperty("FsPath")]
         public string FsPath{ get; set; }
 
         /// <summary>
         /// <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
         /// </summary>
-        [JsonProperty("CoverType")]
+        [Newtonsoft.Json.JsonProperty("CoverType")]
         public ulong? CoverType{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Completion/termination time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Number of files</p>
         /// </summary>
-        [JsonProperty("FileTotalCount")]
+        [Newtonsoft.Json.JsonProperty("FileTotalCount")]
         public ulong? FileTotalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of migrated files</p>
         /// </summary>
-        [JsonProperty("FileMigratedCount")]
+        [Newtonsoft.Json.JsonProperty("FileMigratedCount")]
         public ulong? FileMigratedCount{ get; set; }
 
         /// <summary>
         /// <p>Number of files that failed to migrate</p>
         /// </summary>
-        [JsonProperty("FileFailedCount")]
+        [Newtonsoft.Json.JsonProperty("FileFailedCount")]
         public ulong? FileFailedCount{ get; set; }
 
         /// <summary>
         /// <p>File size, in bytes</p>
         /// </summary>
-        [JsonProperty("FileTotalSize")]
+        [Newtonsoft.Json.JsonProperty("FileTotalSize")]
         public long? FileTotalSize{ get; set; }
 
         /// <summary>
         /// <p>Capacity of migrated files, in bytes</p>
         /// </summary>
-        [JsonProperty("FileMigratedSize")]
+        [Newtonsoft.Json.JsonProperty("FileMigratedSize")]
         public long? FileMigratedSize{ get; set; }
 
         /// <summary>
         /// <p>Capacity of files that failed to migrate, in bytes</p>
         /// </summary>
-        [JsonProperty("FileFailedSize")]
+        [Newtonsoft.Json.JsonProperty("FileFailedSize")]
         public long? FileFailedSize{ get; set; }
 
         /// <summary>
         /// <p>Full inventory.</p>
         /// </summary>
-        [JsonProperty("FileTotalList")]
+        [Newtonsoft.Json.JsonProperty("FileTotalList")]
         public string FileTotalList{ get; set; }
 
         /// <summary>
         /// <p>List of completed files.</p>
         /// </summary>
-        [JsonProperty("FileCompletedList")]
+        [Newtonsoft.Json.JsonProperty("FileCompletedList")]
         public string FileCompletedList{ get; set; }
 
         /// <summary>
         /// <p>List of failed files.</p>
         /// </summary>
-        [JsonProperty("FileFailedList")]
+        [Newtonsoft.Json.JsonProperty("FileFailedList")]
         public string FileFailedList{ get; set; }
 
         /// <summary>
         /// <p>Source bucket path</p>
         /// </summary>
-        [JsonProperty("BucketPath")]
+        [Newtonsoft.Json.JsonProperty("BucketPath")]
         public string BucketPath{ get; set; }
 
         /// <summary>
         /// <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
         /// </summary>
-        [JsonProperty("SrcService")]
+        [Newtonsoft.Json.JsonProperty("SrcService")]
         public string SrcService{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudDedicatedZoneResourceStatisticsInfo : AbstractModel
+    public class CloudDedicatedZoneResourceStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the item name of resource statistics.
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string Item{ get; set; }
 
         /// <summary>
         /// Resource statistics item measurement unit.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Total resource amount.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// Used resources.
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// Specifies the percentage of used resources.
         /// </summary>
-        [JsonProperty("UsageRate")]
+        [Newtonsoft.Json.JsonProperty("UsageRate")]
         public string UsageRate{ get; set; }
 
         /// <summary>
         /// Remaining resource.
         /// </summary>
-        [JsonProperty("Remain")]
+        [Newtonsoft.Json.JsonProperty("Remain")]
         public string Remain{ get; set; }
 
         /// <summary>
         /// Remaining resource percentage.
         /// </summary>
-        [JsonProperty("RemainRate")]
+        [Newtonsoft.Json.JsonProperty("RemainRate")]
         public string RemainRate{ get; set; }
 
         /// <summary>
         /// Resource utilization rate at midnight this monday.
         /// </summary>
-        [JsonProperty("ThisMondayUsageRate")]
+        [Newtonsoft.Json.JsonProperty("ThisMondayUsageRate")]
         public string ThisMondayUsageRate{ get; set; }
 
         /// <summary>
         /// Resource growth rate this week.
         /// </summary>
-        [JsonProperty("ThisMondayUsageGrowthRate")]
+        [Newtonsoft.Json.JsonProperty("ThisMondayUsageGrowthRate")]
         public string ThisMondayUsageGrowthRate{ get; set; }
 
         /// <summary>
         /// Resource growth rate last week.
         /// </summary>
-        [JsonProperty("LastMondayUsageGrowthRate")]
+        [Newtonsoft.Json.JsonProperty("LastMondayUsageGrowthRate")]
         public string LastMondayUsageGrowthRate{ get; set; }
 
 

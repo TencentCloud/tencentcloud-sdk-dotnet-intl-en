@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProxiesResponse : AbstractModel
+    public class DescribeProxiesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of connections.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Connection instance information list; It’s an old parameter, please switch to ProxySet.
         /// </summary>
-        [JsonProperty("InstanceSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceSet")]
         public ProxyInfo[] InstanceSet{ get; set; }
 
         /// <summary>
         /// Connection instance information list; It’s a new parameter.
         /// </summary>
-        [JsonProperty("ProxySet")]
+        [Newtonsoft.Json.JsonProperty("ProxySet")]
         public ProxyInfo[] ProxySet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

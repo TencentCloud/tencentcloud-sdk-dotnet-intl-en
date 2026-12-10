@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageTrackItem : AbstractModel
+    public class MessageTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the consumer group name.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Consumption status. CONSUMED: Consumed CONSUMED_BUT_FILTERED: Filtered NOT_CONSUME: Not consumed ENTER_RETRY: Enter retry queue. ENTER_DLQ: Enter dead letter queue. UNKNOWN: Consumption status unknown
         /// </summary>
-        [JsonProperty("ConsumeStatus")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStatus")]
         public string ConsumeStatus{ get; set; }
 
         /// <summary>
         /// Track type
         /// </summary>
-        [JsonProperty("TrackType")]
+        [Newtonsoft.Json.JsonProperty("TrackType")]
         public string TrackType{ get; set; }
 
         /// <summary>
         /// Exception information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExceptionDesc")]
+        [Newtonsoft.Json.JsonProperty("ExceptionDesc")]
         public string ExceptionDesc{ get; set; }
 
 

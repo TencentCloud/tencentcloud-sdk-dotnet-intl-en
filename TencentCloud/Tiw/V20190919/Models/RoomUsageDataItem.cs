@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoomUsageDataItem : AbstractModel
+    public class RoomUsageDataItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start date in the format of YYYY-MM-DD.
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -41,20 +39,20 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// - sp_tiw_board: The duration of use of whiteboards.
         /// - sp_tiw_ric: The duration of real-time recording.
         /// </summary>
-        [JsonProperty("SubProduct")]
+        [Newtonsoft.Json.JsonProperty("SubProduct")]
         public string SubProduct{ get; set; }
 
         /// <summary>
         /// Usage values.
         /// - The unit of sp_tiw_board and sp_tiw_ric is minutes.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// Interactive whiteboard room ID
         /// </summary>
-        [JsonProperty("RoomID")]
+        [Newtonsoft.Json.JsonProperty("RoomID")]
         public ulong? RoomID{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthScoreInfo : AbstractModel
+    public class HealthScoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Exception details.
         /// </summary>
-        [JsonProperty("IssueTypes")]
+        [Newtonsoft.Json.JsonProperty("IssueTypes")]
         public IssueTypeInfo[] IssueTypes{ get; set; }
 
         /// <summary>
         /// Total number of exceptions.
         /// </summary>
-        [JsonProperty("EventsTotalCount")]
+        [Newtonsoft.Json.JsonProperty("EventsTotalCount")]
         public long? EventsTotalCount{ get; set; }
 
         /// <summary>
         /// Health score.
         /// </summary>
-        [JsonProperty("HealthScore")]
+        [Newtonsoft.Json.JsonProperty("HealthScore")]
         public long? HealthScore{ get; set; }
 
         /// <summary>
         /// Health level, such as `HEALTH`, `SUB_HEALTH`, `RISK`, and `HIGH_RISK`.
         /// </summary>
-        [JsonProperty("HealthLevel")]
+        [Newtonsoft.Json.JsonProperty("HealthLevel")]
         public string HealthLevel{ get; set; }
 
 

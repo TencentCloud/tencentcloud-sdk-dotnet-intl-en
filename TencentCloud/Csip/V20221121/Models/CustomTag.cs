@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomTag : AbstractModel
+    public class CustomTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag ID</p>
         /// </summary>
-        [JsonProperty("TagID")]
+        [Newtonsoft.Json.JsonProperty("TagID")]
         public ulong? TagID{ get; set; }
 
         /// <summary>
         /// <p>Tag key</p>
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// <p>Tag value.</p>
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// <p>Tag color</p>
         /// </summary>
-        [JsonProperty("TagColor")]
+        [Newtonsoft.Json.JsonProperty("TagColor")]
         public string TagColor{ get; set; }
 
 

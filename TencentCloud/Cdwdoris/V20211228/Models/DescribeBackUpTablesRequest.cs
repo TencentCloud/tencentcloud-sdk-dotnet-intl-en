@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackUpTablesRequest : AbstractModel
+    public class DescribeBackUpTablesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// It is 0 by default. It is 1 when a one-time backup of the remote doris is performed. It is 2 when one-time COS recovery is performed.
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public long? BackupType{ get; set; }
 
         /// <summary>
         /// Connection information of the remote doris cluster
         /// </summary>
-        [JsonProperty("DorisSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DorisSourceInfo")]
         public DorisSourceInfo DorisSourceInfo{ get; set; }
 
         /// <summary>
         /// COS information
         /// </summary>
-        [JsonProperty("CosSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("CosSourceInfo")]
         public CosSourceInfo CosSourceInfo{ get; set; }
 
 

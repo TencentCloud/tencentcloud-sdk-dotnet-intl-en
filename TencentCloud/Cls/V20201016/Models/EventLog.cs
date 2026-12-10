@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventLog : AbstractModel
+    public class EventLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -System log
         /// -ALL logs
         /// </summary>
-        [JsonProperty("EventChannel")]
+        [Newtonsoft.Json.JsonProperty("EventChannel")]
         public string EventChannel{ get; set; }
 
         /// <summary>
@@ -40,14 +38,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -1 (User-customized time)
         /// -2 (current time)
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public ulong? TimeType{ get; set; }
 
         /// <summary>
         /// Time, when users choose custom time type, specify the time in seconds
         /// Format: timestamp, 1754897446
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Support forward filtering for a single value (for example: 20) or a range (for example: 0-20), also support reverse filtering for a single value (for example: -20).
         /// Multiple filter items can be separated by commas, for example: 1-200,-100 means collect event logs within the range of 1-200 except 100.
         /// </summary>
-        [JsonProperty("EventIDs")]
+        [Newtonsoft.Json.JsonProperty("EventIDs")]
         public string[] EventIDs{ get; set; }
 
 

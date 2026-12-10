@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyBaselinePolicyRequest : AbstractModel
+    public class BatchModifyBaselinePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of baseline policy IDs that need modification. It cannot be empty and elements cannot be 0.</p>
         /// </summary>
-        [JsonProperty("PolicyIDList")]
+        [Newtonsoft.Json.JsonProperty("PolicyIDList")]
         public ulong?[] PolicyIDList{ get; set; }
 
         /// <summary>
         /// <p>Period scan configuration; can be omitted if not modified. When Enable=1, IntervalType and IntervalValueList must be simultaneously passed in.</p>
         /// </summary>
-        [JsonProperty("CycleScanConf")]
+        [Newtonsoft.Json.JsonProperty("CycleScanConf")]
         public CycleScanConf CycleScanConf{ get; set; }
 
         /// <summary>
         /// <p>Automatic synchronization switch for newly-added built-in detection items. true: automatically join; false: do not join.</p>
         /// </summary>
-        [JsonProperty("AutoSyncItem")]
+        [Newtonsoft.Json.JsonProperty("AutoSyncItem")]
         public bool? AutoSyncItem{ get; set; }
 
         /// <summary>
         /// <p>Categorization / subcategory / detection item hit configuration; can be omitted if not modified.</p>
         /// </summary>
-        [JsonProperty("CategoryConf")]
+        [Newtonsoft.Json.JsonProperty("CategoryConf")]
         public BaselinePolicySystemCategoryConf[] CategoryConf{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Configuration list of custom detection item values; can be omitted if not modified. In each element, RuleID and CustomItemID cannot both be 0.</p>
         /// </summary>
-        [JsonProperty("CustomItemConf")]
+        [Newtonsoft.Json.JsonProperty("CustomItemConf")]
         public BaselineCustomItemConf[] CustomItemConf{ get; set; }
 
 

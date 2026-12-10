@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NewModeItems : AbstractModel
+    public class NewModeItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC list for the Create New mode
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
         /// <summary>
         /// The list of egress public EIPs bound for the Create New mode. Either Eips or AddCount is required.
         /// </summary>
-        [JsonProperty("Eips")]
+        [Newtonsoft.Json.JsonProperty("Eips")]
         public string[] Eips{ get; set; }
 
         /// <summary>
         /// The number of egress public EIPs newly bound for the Create New mode. Either Eips or AddCount is required.
         /// </summary>
-        [JsonProperty("AddCount")]
+        [Newtonsoft.Json.JsonProperty("AddCount")]
         public long? AddCount{ get; set; }
 
 

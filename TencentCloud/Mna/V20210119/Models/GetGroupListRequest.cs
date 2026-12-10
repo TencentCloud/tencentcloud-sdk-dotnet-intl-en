@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetGroupListRequest : AbstractModel
+    public class GetGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of records displayed per page. When both PageSize and PageNumber are -1, match all devices with no limit on a single page.
         /// Example value: 10.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Currently viewed page number. When both PageSize and PageNumber are -1, match all devices as one page with no limit on entries.
         /// Example value: 1.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Search for groups by keyword. Match all groups when empty.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

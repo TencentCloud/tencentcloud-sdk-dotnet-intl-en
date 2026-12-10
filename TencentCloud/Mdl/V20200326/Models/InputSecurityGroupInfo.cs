@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputSecurityGroupInfo : AbstractModel
+    public class InputSecurityGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input security group ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Input security group name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// List of allowlist entries.
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
         /// <summary>
         /// List of bound input streams.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OccupiedInputs")]
+        [Newtonsoft.Json.JsonProperty("OccupiedInputs")]
         public string[] OccupiedInputs{ get; set; }
 
         /// <summary>
         /// Input security group address.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

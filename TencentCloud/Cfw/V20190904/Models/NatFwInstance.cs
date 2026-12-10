@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatFwInstance : AbstractModel
+    public class NatFwInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT instance ID
         /// </summary>
-        [JsonProperty("NatinsId")]
+        [Newtonsoft.Json.JsonProperty("NatinsId")]
         public string NatinsId{ get; set; }
 
         /// <summary>
         /// NAT instance name
         /// </summary>
-        [JsonProperty("NatinsName")]
+        [Newtonsoft.Json.JsonProperty("NatinsName")]
         public string NatinsName{ get; set; }
 
         /// <summary>
         /// Instance region
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 0: create new; 1: use existing
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// 0: normal; 1: creating
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// NAT public IP
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("NatIp")]
+        [Newtonsoft.Json.JsonProperty("NatIp")]
         public string NatIp{ get; set; }
 
 

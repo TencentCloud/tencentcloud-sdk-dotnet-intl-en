@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeOptions : AbstractModel
+    public class InstanceTypeOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public ulong? CPU{ get; set; }
 
         /// <summary>
         /// Memory size in GB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Instance model category. Values: `ALL` (default), `GENERAL`, `GENERAL_2`, `GENERAL_3`, `COMPUTE`, `COMPUTE_2`, and `COMPUTE_3`. 
         /// </summary>
-        [JsonProperty("InstanceCategories")]
+        [Newtonsoft.Json.JsonProperty("InstanceCategories")]
         public string[] InstanceCategories{ get; set; }
 
 

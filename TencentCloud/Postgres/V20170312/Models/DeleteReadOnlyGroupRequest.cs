@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReadOnlyGroupRequest : AbstractModel
+    public class DeleteReadOnlyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the RO group to be deleted
         /// </summary>
-        [JsonProperty("ReadOnlyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyGroupId")]
         public string ReadOnlyGroupId{ get; set; }
 
 

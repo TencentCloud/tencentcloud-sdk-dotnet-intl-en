@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusZonesRequest : AbstractModel
+    public class DescribePrometheusZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID. You only need to specify the value of either `RegionId` or `RegionName`.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// Region name. You only need to specify the value of either `RegionId` or `RegionName`.
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterSuperNodeInfoResponse : AbstractModel
+    public class DescribeClusterSuperNodeInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Region code (unchanged, for example, ap-chengdu).</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Region Chinese Name (for example, Southwest China (Chengdu); obtained by translating the region code using the dictionary).</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>Region English name (for example, Southwest China (Chengdu); obtained by translating the region code using a dictionary).</p>
         /// </summary>
-        [JsonProperty("RegionNameEn")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEn")]
         public string RegionNameEn{ get; set; }
 
         /// <summary>
         /// <p>Availability zone (Chinese name, obtained by translating the AZ code via dictionary).</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Last update time of the asset.<br>Parameter format: YYYY-MM-DDTHH:mm:ssZ (ISO8601 format, UTC time zone)</p>
         /// </summary>
-        [JsonProperty("AssetSyncTime")]
+        [Newtonsoft.Json.JsonProperty("AssetSyncTime")]
         public string AssetSyncTime{ get; set; }
 
         /// <summary>
         /// <p>Node origin (cluster type).<br>Enumeration values:<br>TKE_MANAGED_CLUSTER: Tencent Cloud Standard Cluster<br>TKE_INDEPENDENT_CLUSTER: Tencent Cloud Standard Cluster (Master Self-maintenance)<br>TKE_SERVERLESS_CLUSTER: Tencent Cloud Serverless cluster<br>TKE_EDGE_CLUSTER: Tencent Cloud edge cluster<br>SELF_BUILT: Self-built cluster within Tencent Cloud<br>SELF_BUILT_OTHER: Self-built cluster outside Tencent Cloud (hybrid cloud)</p>
         /// </summary>
-        [JsonProperty("NodeSource")]
+        [Newtonsoft.Json.JsonProperty("NodeSource")]
         public string NodeSource{ get; set; }
 
         /// <summary>
         /// <p>Subnet name.</p>
         /// </summary>
-        [JsonProperty("SubNetName")]
+        [Newtonsoft.Json.JsonProperty("SubNetName")]
         public string SubNetName{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID.</p>
         /// </summary>
-        [JsonProperty("SubNetId")]
+        [Newtonsoft.Json.JsonProperty("SubNetId")]
         public string SubNetId{ get; set; }
 
         /// <summary>
         /// <p>Subnet segment (CIDR).</p>
         /// </summary>
-        [JsonProperty("SubNetCIDR")]
+        [Newtonsoft.Json.JsonProperty("SubNetCIDR")]
         public string SubNetCIDR{ get; set; }
 
         /// <summary>
         /// <p>Number of cores (obtained by dividing cpu_request by 1000).<br>Unit: core</p>
         /// </summary>
-        [JsonProperty("CoresCount")]
+        [Newtonsoft.Json.JsonProperty("CoresCount")]
         public long? CoresCount{ get; set; }
 
         /// <summary>
         /// <p>Cluster Name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster operation status.<br>Enumeration values:<br>Running: running<br>Exception: exception<br>Unknown: unknown<br>Creating: creating<br>Destroyed: terminated</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Kubernetes version.</p>
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// <p>Kubelet version.</p>
         /// </summary>
-        [JsonProperty("KubeletVersion")]
+        [Newtonsoft.Json.JsonProperty("KubeletVersion")]
         public string KubeletVersion{ get; set; }
 
         /// <summary>
         /// <p>APPID of the account associated with the super node</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Super node instance ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Super node name.</p>
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// <p>VPCID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

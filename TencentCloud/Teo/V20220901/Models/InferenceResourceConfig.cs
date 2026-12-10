@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceResourceConfig : AbstractModel
+    public class InferenceResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Scaling method. Valid values: <li>Auto: automatically adjust instance count according to request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
         /// </summary>
-        [JsonProperty("ScalingMode")]
+        [Newtonsoft.Json.JsonProperty("ScalingMode")]
         public string ScalingMode{ get; set; }
 
         /// <summary>
         /// <p>Hardware specification flag. Abandoned. For reference, use <code>HardwareSpecId</code>.</p>
         /// </summary>
-        [JsonProperty("HardwareSpec")]
+        [Newtonsoft.Json.JsonProperty("HardwareSpec")]
         [System.Obsolete]
         public string HardwareSpec{ get; set; }
 
         /// <summary>
         /// <p>Unique identification ID of the hardware specification. You can obtain the supported hardware specifications of the current site through the <code>DescribeInferenceHardwareSpecifications</code> API.</p><p>By default, the system configures the required resources for the inference service according to the hardware specification corresponding to the selected <code>HardwareSpecId</code>. If adjustments are needed, you can customize the hardware resource configuration through <code>HardwareConfig</code>.</p>
         /// </summary>
-        [JsonProperty("HardwareSpecId")]
+        [Newtonsoft.Json.JsonProperty("HardwareSpecId")]
         public string HardwareSpecId{ get; set; }
 
         /// <summary>
         /// <p>Hardware configuration for the inference service.</p><p>As an input parameter, if unpadded, hardware resources are configured according to the default value of the selected <code>HardwareSpecId</code> specification; if padded, priority is given to the fill value for configuration.</p>
         /// </summary>
-        [JsonProperty("HardwareConfig")]
+        [Newtonsoft.Json.JsonProperty("HardwareConfig")]
         public InferenceHardwareConfig HardwareConfig{ get; set; }
 
         /// <summary>
         /// <p>Automatic scaling configuration of the inference service. Required when ScalingMode is Auto.</p>
         /// </summary>
-        [JsonProperty("AutoScalingConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingConfig")]
         public InferenceAutoScalingConfig AutoScalingConfig{ get; set; }
 
         /// <summary>
         /// <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
         /// </summary>
-        [JsonProperty("ManualInstanceConfig")]
+        [Newtonsoft.Json.JsonProperty("ManualInstanceConfig")]
         public InferenceManualInstanceConfig ManualInstanceConfig{ get; set; }
 
         /// <summary>
         /// <p>Concurrency of a single instance. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long? Concurrency{ get; set; }
 
 

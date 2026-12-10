@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailDomain : AbstractModel
+    public class DetailDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Tencent Cloud account ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Accelerated domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// CNAME address of domain name
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `online`: Enabled
         /// `offline`: Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Project ID, which can be viewed on the Tencent Cloud project management page
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
@@ -74,158 +72,158 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `hybrid`: Dynamic and static content acceleration
         /// `dynamic`: Dynamic content acceleration
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Domain name creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Domain name update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Origin server configuration.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// IP blocklist/allowlist configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public IpFilter IpFilter{ get; set; }
 
         /// <summary>
         /// IP access limit configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IpFreqLimit")]
+        [Newtonsoft.Json.JsonProperty("IpFreqLimit")]
         public IpFreqLimit IpFreqLimit{ get; set; }
 
         /// <summary>
         /// Status code cache configuration.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StatusCodeCache")]
+        [Newtonsoft.Json.JsonProperty("StatusCodeCache")]
         public StatusCodeCache StatusCodeCache{ get; set; }
 
         /// <summary>
         /// Smart compression configuration.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Bandwidth cap configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BandwidthAlert")]
+        [Newtonsoft.Json.JsonProperty("BandwidthAlert")]
         public BandwidthAlert BandwidthAlert{ get; set; }
 
         /// <summary>
         /// Range GETs configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RangeOriginPull")]
+        [Newtonsoft.Json.JsonProperty("RangeOriginPull")]
         public RangeOriginPull RangeOriginPull{ get; set; }
 
         /// <summary>
         /// 301/302 origin-pull follow-redirect configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FollowRedirect")]
+        [Newtonsoft.Json.JsonProperty("FollowRedirect")]
         public FollowRedirect FollowRedirect{ get; set; }
 
         /// <summary>
         /// Custom error page configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ErrorPage")]
+        [Newtonsoft.Json.JsonProperty("ErrorPage")]
         public ErrorPage ErrorPage{ get; set; }
 
         /// <summary>
         /// Custom request header configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public RequestHeader RequestHeader{ get; set; }
 
         /// <summary>
         /// Custom response header configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResponseHeader")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeader")]
         public ResponseHeader ResponseHeader{ get; set; }
 
         /// <summary>
         /// Single-link downstream speed limit configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DownstreamCapping")]
+        [Newtonsoft.Json.JsonProperty("DownstreamCapping")]
         public DownstreamCapping DownstreamCapping{ get; set; }
 
         /// <summary>
         /// Configuration of cache with/without parameter
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// Origin server header cache configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResponseHeaderCache")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaderCache")]
         public ResponseHeaderCache ResponseHeaderCache{ get; set; }
 
         /// <summary>
         /// Video dragging configuration.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("VideoSeek")]
+        [Newtonsoft.Json.JsonProperty("VideoSeek")]
         public VideoSeek VideoSeek{ get; set; }
 
         /// <summary>
         /// Node cache expiration rule configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public Cache Cache{ get; set; }
 
         /// <summary>
         /// Cross-border linkage optimization configuration (in beta)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginPullOptimization")]
+        [Newtonsoft.Json.JsonProperty("OriginPullOptimization")]
         public OriginPullOptimization OriginPullOptimization{ get; set; }
 
         /// <summary>
         /// HTTPS Acceleration Configuration Guide
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection configuration.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public Authentication Authentication{ get; set; }
 
         /// <summary>
         /// SEO configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Seo")]
+        [Newtonsoft.Json.JsonProperty("Seo")]
         public Seo Seo{ get; set; }
 
         /// <summary>
@@ -240,49 +238,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `readonly`: The domain name has a special configuration and has been locked.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Disable")]
+        [Newtonsoft.Json.JsonProperty("Disable")]
         public string Disable{ get; set; }
 
         /// <summary>
         /// Access protocol forced redirect configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Referer configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public Referer Referer{ get; set; }
 
         /// <summary>
         /// Browser cache expiration rule configuration (in beta)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// IPv6 origin-pull configuration (in beta)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Backwards compatibility configuration (compatibility field for internal use)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Compatibility")]
+        [Newtonsoft.Json.JsonProperty("Compatibility")]
         public Compatibility Compatibility{ get; set; }
 
         /// <summary>
         /// Region-specific configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SpecificConfig")]
+        [Newtonsoft.Json.JsonProperty("SpecificConfig")]
         public SpecificConfig SpecificConfig{ get; set; }
 
         /// <summary>
@@ -292,7 +290,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `global`: Acceleration over the globe
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -303,49 +301,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// global: Locked globally
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Readonly")]
+        [Newtonsoft.Json.JsonProperty("Readonly")]
         public string Readonly{ get; set; }
 
         /// <summary>
         /// Origin-pull timeout configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginPullTimeout")]
+        [Newtonsoft.Json.JsonProperty("OriginPullTimeout")]
         public OriginPullTimeout OriginPullTimeout{ get; set; }
 
         /// <summary>
         /// S3 bucket origin access authentication configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AwsPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("AwsPrivateAccess")]
         public AwsPrivateAccess AwsPrivateAccess{ get; set; }
 
         /// <summary>
         /// SCDN configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SecurityConfig")]
+        [Newtonsoft.Json.JsonProperty("SecurityConfig")]
         public SecurityConfig SecurityConfig{ get; set; }
 
         /// <summary>
         /// Image optimization configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ImageOptimization")]
+        [Newtonsoft.Json.JsonProperty("ImageOptimization")]
         public ImageOptimization ImageOptimization{ get; set; }
 
         /// <summary>
         /// UA blocklist/allowlist configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UserAgentFilter")]
+        [Newtonsoft.Json.JsonProperty("UserAgentFilter")]
         public UserAgentFilter UserAgentFilter{ get; set; }
 
         /// <summary>
         /// Access control
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public AccessControl AccessControl{ get; set; }
 
         /// <summary>
@@ -354,167 +352,167 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Not supported
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Advance")]
+        [Newtonsoft.Json.JsonProperty("Advance")]
         public string Advance{ get; set; }
 
         /// <summary>
         /// URL redirect configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UrlRedirect")]
+        [Newtonsoft.Json.JsonProperty("UrlRedirect")]
         public UrlRedirect UrlRedirect{ get; set; }
 
         /// <summary>
         /// Access port configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AccessPort")]
+        [Newtonsoft.Json.JsonProperty("AccessPort")]
         public long?[] AccessPort{ get; set; }
 
         /// <summary>
         /// Tag configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection advanced configuration (allowlist feature)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AdvancedAuthentication")]
+        [Newtonsoft.Json.JsonProperty("AdvancedAuthentication")]
         public AdvancedAuthentication AdvancedAuthentication{ get; set; }
 
         /// <summary>
         /// Origin-pull authentication advanced configuration (allowlist feature)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginAuthentication")]
+        [Newtonsoft.Json.JsonProperty("OriginAuthentication")]
         public OriginAuthentication OriginAuthentication{ get; set; }
 
         /// <summary>
         /// IPv6 access configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Ipv6Access")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Access")]
         public Ipv6Access Ipv6Access{ get; set; }
 
         /// <summary>
         /// Advanced configuration settings
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AdvanceSet")]
+        [Newtonsoft.Json.JsonProperty("AdvanceSet")]
         public AdvanceConfig[] AdvanceSet{ get; set; }
 
         /// <summary>
         /// Offline cache (only available to beta users)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCache OfflineCache{ get; set; }
 
         /// <summary>
         /// Merging origin-pull requests (only available to beta users)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginCombine")]
+        [Newtonsoft.Json.JsonProperty("OriginCombine")]
         public OriginCombine OriginCombine{ get; set; }
 
         /// <summary>
         /// POST request configuration item
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostSize PostMaxSize{ get; set; }
 
         /// <summary>
         /// QUIC configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// Access authentication for OSS origin
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OssPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OssPrivateAccess")]
         public OssPrivateAccess OssPrivateAccess{ get; set; }
 
         /// <summary>
         /// WebSocket configuration.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
         /// <summary>
         /// Remote authentication configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RemoteAuthentication")]
+        [Newtonsoft.Json.JsonProperty("RemoteAuthentication")]
         public RemoteAuthentication RemoteAuthentication{ get; set; }
 
         /// <summary>
         /// Shared CNAME configuration (only available to beta users)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ShareCname")]
+        [Newtonsoft.Json.JsonProperty("ShareCname")]
         public ShareCname ShareCname{ get; set; }
 
         /// <summary>
         /// Rule engine
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleEngine")]
+        [Newtonsoft.Json.JsonProperty("RuleEngine")]
         public RuleEngine RuleEngine{ get; set; }
 
         /// <summary>
         /// Primary domain name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentHost")]
+        [Newtonsoft.Json.JsonProperty("ParentHost")]
         public string ParentHost{ get; set; }
 
         /// <summary>
         /// Access authentication for Huawei Cloud OBS origin
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HwPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("HwPrivateAccess")]
         public HwPrivateAccess HwPrivateAccess{ get; set; }
 
         /// <summary>
         /// Access authentication for QiNiu Cloud Kodo origin
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("QnPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("QnPrivateAccess")]
         public QnPrivateAccess QnPrivateAccess{ get; set; }
 
         /// <summary>
         /// HTTPS (enabled by default)
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HttpsBilling")]
+        [Newtonsoft.Json.JsonProperty("HttpsBilling")]
         public HttpsBilling HttpsBilling{ get; set; }
 
         /// <summary>
         /// Origin-pull authentication for other origins
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OthersPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OthersPrivateAccess")]
         public OthersPrivateAccess OthersPrivateAccess{ get; set; }
 
         /// <summary>
         /// Specifies the blocklist parameter.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamFilter")]
+        [Newtonsoft.Json.JsonProperty("ParamFilter")]
         public ParamFilter ParamFilter{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AutoGuard")]
+        [Newtonsoft.Json.JsonProperty("AutoGuard")]
         public AutoGuard AutoGuard{ get; set; }
 
 

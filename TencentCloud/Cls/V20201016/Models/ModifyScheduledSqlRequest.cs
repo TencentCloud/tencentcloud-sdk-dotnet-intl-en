@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyScheduledSqlRequest : AbstractModel
+    public class ModifyScheduledSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID, obtained by <a href="https://www.tencentcloud.com/document/product/614/95519?from_cn_redirect=1">searching the scheduled SQL analysis task list</a>.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Source log topic, obtained via <a href="https://www.tencentcloud.com/document/product/614/95519?from_cn_redirect=1">search scheduled SQL analysis task list</a></p>
         /// </summary>
-        [JsonProperty("SrcTopicId")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicId")]
         public string SrcTopicId{ get; set; }
 
         /// <summary>
         /// <p>Task start status. 1: Enabled, 2: Disabled</p>
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// <p>Target log topic for scheduled SQL analysis</p>
         /// </summary>
-        [JsonProperty("DstResource")]
+        [Newtonsoft.Json.JsonProperty("DstResource")]
         public ScheduledSqlResouceInfo DstResource{ get; set; }
 
         /// <summary>
         /// <p>Query statement</p>
         /// </summary>
-        [JsonProperty("ScheduledSqlContent")]
+        [Newtonsoft.Json.JsonProperty("ScheduledSqlContent")]
         public string ScheduledSqlContent{ get; set; }
 
         /// <summary>
         /// <p>Scheduling Interval (Minutes), 1-1440 minutes</p>
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// <p>Time window for a single query. Example: last 15 minutes</p>
         /// </summary>
-        [JsonProperty("ProcessTimeWindow")]
+        [Newtonsoft.Json.JsonProperty("ProcessTimeWindow")]
         public string ProcessTimeWindow{ get; set; }
 
         /// <summary>
         /// <p>Execution delay (seconds), 0-120 seconds, default 60 seconds</p>
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// <p>Regional information of the source topicId. For supported regions, see the <a href="https://www.tencentcloud.com/document/api/614/56474?from_cn_redirect=1#.E5.9C.B0.E5.9F.9F.E5.88.97.E8.A1.A8">region list</a> document.</p>
         /// </summary>
-        [JsonProperty("SrcTopicRegion")]
+        [Newtonsoft.Json.JsonProperty("SrcTopicRegion")]
         public string SrcTopicRegion{ get; set; }
 
         /// <summary>
         /// <p>Task name, 0-255 characters</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Syntax rules. Default value: 0. 0: Lucene syntax, 1: CQL syntax</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public ulong? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable delivery service log. 1: Disabled, 2: Enabled.</p>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// <p>Full-text search query tag. 1: Off, 2: On.</p>
         /// </summary>
-        [JsonProperty("FullQuery")]
+        [Newtonsoft.Json.JsonProperty("FullQuery")]
         public ulong? FullQuery{ get; set; }
 
         /// <summary>
         /// <p>Scheduling period unit</p><p>Value ranges from 1 to 2</p><p>Default value: 1</p><p>Default value 1 (minute), other value 2 (second)</p>
         /// </summary>
-        [JsonProperty("ProcessPeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriodUnit")]
         public long? ProcessPeriodUnit{ get; set; }
 
 

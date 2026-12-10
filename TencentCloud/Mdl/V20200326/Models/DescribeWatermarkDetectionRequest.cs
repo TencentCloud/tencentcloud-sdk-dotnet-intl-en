@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWatermarkDetectionRequest : AbstractModel
+    public class DescribeWatermarkDetectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task Id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

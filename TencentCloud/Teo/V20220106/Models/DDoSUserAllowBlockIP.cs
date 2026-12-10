@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSUserAllowBlockIP : AbstractModel
+    public class DDoSUserAllowBlockIP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start IP address in a specific range
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Start mask in a specific range
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Mask")]
+        [Newtonsoft.Json.JsonProperty("Mask")]
         public long? Mask{ get; set; }
 
         /// <summary>
         /// IP type. `block`: IP blocklist; `allow`: IP allowlist.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Timestamp
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// End IP address in a specific range
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Ip2")]
+        [Newtonsoft.Json.JsonProperty("Ip2")]
         public string Ip2{ get; set; }
 
         /// <summary>
         /// End mask in a specific range
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Mask2")]
+        [Newtonsoft.Json.JsonProperty("Mask2")]
         public long? Mask2{ get; set; }
 
 

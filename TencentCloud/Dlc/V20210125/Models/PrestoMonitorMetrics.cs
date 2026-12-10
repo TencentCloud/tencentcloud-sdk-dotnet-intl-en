@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrestoMonitorMetrics : AbstractModel
+    public class PrestoMonitorMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LocalCacheHitRate")]
+        [Newtonsoft.Json.JsonProperty("LocalCacheHitRate")]
         public float? LocalCacheHitRate{ get; set; }
 
         /// <summary>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FragmentCacheHitRate")]
+        [Newtonsoft.Json.JsonProperty("FragmentCacheHitRate")]
         public float? FragmentCacheHitRate{ get; set; }
 
 

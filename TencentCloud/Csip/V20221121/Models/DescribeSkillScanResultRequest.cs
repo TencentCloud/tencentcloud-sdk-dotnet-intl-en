@@ -17,34 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanResultRequest : AbstractModel
+    public class DescribeSkillScanResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// SHA256 Hash of the ZIP file
-        /// Parameter format: sha256:<64-bit hex>
+        /// <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
         /// </summary>
-        [JsonProperty("ContentHash")]
+        [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }
 
         /// <summary>
-        /// Specify the engine version number.
-        /// Parameter value for reference: returned by the CreateSkillScan API.
+        /// <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public long? EngineVersion{ get; set; }
 
         /// <summary>
-        /// Address validity period of the report signature
-        /// Unit: hr
-        /// Default value: 8760 (1 year)
-        /// Supplementary description: It takes effect on the returned ReportURL.
+        /// <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
         /// </summary>
-        [JsonProperty("ReportURLExpireHours")]
+        [Newtonsoft.Json.JsonProperty("ReportURLExpireHours")]
         public long? ReportURLExpireHours{ get; set; }
 
 

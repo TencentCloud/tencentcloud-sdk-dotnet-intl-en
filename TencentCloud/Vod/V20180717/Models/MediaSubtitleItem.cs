@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSubtitleItem : AbstractModel
+    public class MediaSubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of the subtitle.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Subtitle name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -53,20 +51,20 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>fr: French.</li>
         /// For other values, see [RFC5646](https://tools.ietf.org/html/rfc5646).
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// Subtitle format. Valid values:
         /// <li>vtt</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Subtitle URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>UserUploaded: user upload;</li>
         /// <li>AIRecognition: AI recognition through speech recognition or speech translation generation.</li>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

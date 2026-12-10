@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableWhiteBoxKeyRequest : AbstractModel
+    public class EnableWhiteBoxKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Globally unique white-box key ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReverseShellRuleAggregation : AbstractModel
+    public class ReverseShellRuleAggregation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Client ID
         /// </summary>
-        [JsonProperty("UuidHostips")]
+        [Newtonsoft.Json.JsonProperty("UuidHostips")]
         public UuidHostip[] UuidHostips{ get; set; }
 
         /// <summary>
         /// Process name
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Target IP address
         /// </summary>
-        [JsonProperty("DestIp")]
+        [Newtonsoft.Json.JsonProperty("DestIp")]
         public string DestIp{ get; set; }
 
         /// <summary>
         /// Target port
         /// </summary>
-        [JsonProperty("DestPort")]
+        [Newtonsoft.Json.JsonProperty("DestPort")]
         public string DestPort{ get; set; }
 
         /// <summary>
         /// Operator
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Whether a global rule
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// Status (0: valid; 1: invalid)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Allowlisting method. 0: regular allowlisting, 1: regular expression allowlisting.
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
         /// <summary>
         /// Regular expression
         /// </summary>
-        [JsonProperty("RuleRegexp")]
+        [Newtonsoft.Json.JsonProperty("RuleRegexp")]
         public string RuleRegexp{ get; set; }
 
         /// <summary>
         /// Whether to process historical events. 0: no, 1: yes.
         /// </summary>
-        [JsonProperty("HandleHistory")]
+        [Newtonsoft.Json.JsonProperty("HandleHistory")]
         public ulong? HandleHistory{ get; set; }
 
         /// <summary>
         /// Batch ID.
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
         /// <summary>
         /// Number of servers covered by a rule. When IsGlobal is set to 1, all servers are displayed.
         /// </summary>
-        [JsonProperty("MachinesNums")]
+        [Newtonsoft.Json.JsonProperty("MachinesNums")]
         public string MachinesNums{ get; set; }
 
 

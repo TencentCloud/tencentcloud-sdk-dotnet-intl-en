@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchFilterConfig : AbstractModel
+    public class SearchFilterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to retrieve only selected tags. true: retrieve only knowledge with selected tags; false: simultaneous retrieval of knowledge with selected tags and knowledge without any tags</p>
         /// </summary>
-        [JsonProperty("OnlyRetrievalSelectedLabel")]
+        [Newtonsoft.Json.JsonProperty("OnlyRetrievalSelectedLabel")]
         public bool? OnlyRetrievalSelectedLabel{ get; set; }
 
         /// <summary>
         /// <p>Search filter</p>
         /// </summary>
-        [JsonProperty("SearchFilter")]
+        [Newtonsoft.Json.JsonProperty("SearchFilter")]
         public SearchFilter SearchFilter{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuLayoutVolume : AbstractModel
+    public class McuLayoutVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The application data, which will be embedded in the `app_data` field of the custom SEI. It must be shorter than 4,096 characters.
         /// </summary>
-        [JsonProperty("AppData")]
+        [Newtonsoft.Json.JsonProperty("AppData")]
         public string AppData{ get; set; }
 
         /// <summary>
         /// The payload type of the SEI message. The default is 100. Value range: 100-254 (244 is used internally by Tencent Cloud for timestamps).
         /// </summary>
-        [JsonProperty("PayloadType")]
+        [Newtonsoft.Json.JsonProperty("PayloadType")]
         public ulong? PayloadType{ get; set; }
 
         /// <summary>
         /// The SEI sending interval (milliseconds). The default value is 1000.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// Valid values: `1`: SEI is guaranteed when keyframes are sent; `0` (default): SEI is not guaranteed when keyframes are sent.
         /// </summary>
-        [JsonProperty("FollowIdr")]
+        [Newtonsoft.Json.JsonProperty("FollowIdr")]
         public ulong? FollowIdr{ get; set; }
 
 

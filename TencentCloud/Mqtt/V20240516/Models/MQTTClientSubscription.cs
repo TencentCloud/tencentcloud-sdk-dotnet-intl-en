@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTClientSubscription : AbstractModel
+    public class MQTTClientSubscription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subscribed topic.
         /// </summary>
-        [JsonProperty("TopicFilter")]
+        [Newtonsoft.Json.JsonProperty("TopicFilter")]
         public string TopicFilter{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// At least once.
         /// Exactly once.
         /// </summary>
-        [JsonProperty("Qos")]
+        [Newtonsoft.Json.JsonProperty("Qos")]
         public long? Qos{ get; set; }
 
         /// <summary>
         /// Indicates the heaped messages.
         /// </summary>
-        [JsonProperty("Lag")]
+        [Newtonsoft.Json.JsonProperty("Lag")]
         public long? Lag{ get; set; }
 
         /// <summary>
         /// Unconfirmed delivery count.
         /// </summary>
-        [JsonProperty("Inflight")]
+        [Newtonsoft.Json.JsonProperty("Inflight")]
         public long? Inflight{ get; set; }
 
         /// <summary>
         /// Describes the user attribute.
         /// </summary>
-        [JsonProperty("UserProperties")]
+        [Newtonsoft.Json.JsonProperty("UserProperties")]
         public SubscriptionUserProperty[] UserProperties{ get; set; }
 
 

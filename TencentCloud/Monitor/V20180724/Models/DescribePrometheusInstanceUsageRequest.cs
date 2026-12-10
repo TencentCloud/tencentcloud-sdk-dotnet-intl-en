@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusInstanceUsageRequest : AbstractModel
+    public class DescribePrometheusInstanceUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query by one or more instance IDs. Instance ID is in the format of `prom-xxxxxxxx`. Up to 100 instances can be queried in one request.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartCalcDate")]
+        [Newtonsoft.Json.JsonProperty("StartCalcDate")]
         public string StartCalcDate{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndCalcDate")]
+        [Newtonsoft.Json.JsonProperty("EndCalcDate")]
         public string EndCalcDate{ get; set; }
 
 

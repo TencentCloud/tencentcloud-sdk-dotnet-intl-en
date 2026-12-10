@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineInfoResponse : AbstractModel
+    public class DescribeMachineInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Server IP.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Days under protection by CWP
         /// </summary>
-        [JsonProperty("ProtectDays")]
+        [Newtonsoft.Json.JsonProperty("ProtectDays")]
         public ulong? ProtectDays{ get; set; }
 
         /// <summary>
         /// OS.
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// Server name.
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
@@ -53,31 +51,31 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>ONLINE: online</li>
         /// <li>OFFLINE: offline</li>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// Unique ID of CVM or BM instance.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Public IP of server.
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// CVM or BM instance `Uuid`.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// CWP agent `Uuid`.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
@@ -85,13 +83,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>true: yes</li>
         /// <li>false: no</li>
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
         /// <summary>
         /// CWP Pro activation time.
         /// </summary>
-        [JsonProperty("ProVersionOpenDate")]
+        [Newtonsoft.Json.JsonProperty("ProVersionOpenDate")]
         public string ProVersionOpenDate{ get; set; }
 
         /// <summary>
@@ -99,38 +97,38 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>CVM: CVM</li>
         /// <li>BM: BM</li>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Server region, such as ap-guangzhou or ap-shanghai
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// Server status.
         /// <li>POSTPAY: post-paid, i.e., pay-as-you-go </li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Number of trojans left for free scan.
         /// </summary>
-        [JsonProperty("FreeMalwaresLeft")]
+        [Newtonsoft.Json.JsonProperty("FreeMalwaresLeft")]
         public ulong? FreeMalwaresLeft{ get; set; }
 
         /// <summary>
         /// Number of vulnerability left for free scan.
         /// </summary>
-        [JsonProperty("FreeVulsLeft")]
+        [Newtonsoft.Json.JsonProperty("FreeVulsLeft")]
         public ulong? FreeVulsLeft{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

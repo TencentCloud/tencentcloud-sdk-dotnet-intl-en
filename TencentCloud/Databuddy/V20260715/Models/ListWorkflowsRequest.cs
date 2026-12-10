@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListWorkflowsRequest : AbstractModel
+    public class ListWorkflowsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces. Required</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+        /// <p>Page number, starting from 1. Optional. Default value: 1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+        /// <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+        /// <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
         /// </summary>
-        [JsonProperty("WorkflowNameKeyword")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNameKeyword")]
         public string WorkflowNameKeyword{ get; set; }
 
         /// <summary>
-        /// <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+        /// <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
         /// </summary>
-        [JsonProperty("WorkflowNames")]
+        [Newtonsoft.Json.JsonProperty("WorkflowNames")]
         public string[] WorkflowNames{ get; set; }
 
         /// <summary>
-        /// <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+        /// <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
         /// </summary>
-        [JsonProperty("WorkflowIds")]
+        [Newtonsoft.Json.JsonProperty("WorkflowIds")]
         public string[] WorkflowIds{ get; set; }
 
         /// <summary>
-        /// <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+        /// <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
         /// </summary>
-        [JsonProperty("RunUserUins")]
+        [Newtonsoft.Json.JsonProperty("RunUserUins")]
         public string[] RunUserUins{ get; set; }
 
         /// <summary>
-        /// <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+        /// <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
         /// </summary>
-        [JsonProperty("LabelKeyIds")]
+        [Newtonsoft.Json.JsonProperty("LabelKeyIds")]
         public string[] LabelKeyIds{ get; set; }
 
         /// <summary>
-        /// <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+        /// <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
         /// </summary>
-        [JsonProperty("LabelValueIds")]
+        [Newtonsoft.Json.JsonProperty("LabelValueIds")]
         public string[] LabelValueIds{ get; set; }
 
         /// <summary>
-        /// <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+        /// <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
         /// </summary>
-        [JsonProperty("QuickSelectionType")]
+        [Newtonsoft.Json.JsonProperty("QuickSelectionType")]
         public string QuickSelectionType{ get; set; }
 
         /// <summary>
-        /// <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+        /// <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

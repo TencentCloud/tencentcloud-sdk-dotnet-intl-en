@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeatUserInfo : AbstractModel
+    public class SeatUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// Worker number.
         /// </summary>
-        [JsonProperty("StaffNumber")]
+        [Newtonsoft.Json.JsonProperty("StaffNumber")]
         public string StaffNumber{ get; set; }
 
         /// <summary>
         /// Agent'S telephone number (with 0086 prefix).
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Agent nickname.
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// User id.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// List of skill groups associated with the agent.
         /// </summary>
-        [JsonProperty("SkillGroupNameList")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupNameList")]
         public string[] SkillGroupNameList{ get; set; }
 
         /// <summary>
@@ -72,13 +70,13 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 3: ordinary agent.
         /// Else: custom role id.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public long? Role{ get; set; }
 
         /// <summary>
         /// Agent extension number (starting with 1 to 8, 4 - 6 digits).
         /// </summary>
-        [JsonProperty("ExtensionNumber")]
+        [Newtonsoft.Json.JsonProperty("ExtensionNumber")]
         public string ExtensionNumber{ get; set; }
 
 

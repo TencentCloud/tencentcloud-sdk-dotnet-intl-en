@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MAUIndicatorCard : AbstractModel
+    public class MAUIndicatorCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Growth rate, calculated as (targetData - sourceData) / sourceData. Returns 0 when SourceMAUNum is 0.
         /// </summary>
-        [JsonProperty("ComparisonRatio")]
+        [Newtonsoft.Json.JsonProperty("ComparisonRatio")]
         public string ComparisonRatio{ get; set; }
 
         /// <summary>
         /// Comparison result. Valid values: 1: Increase; 2: Decrease. Returns 0 when SourceMAUNum is 0.
         /// </summary>
-        [JsonProperty("ComparisonResult")]
+        [Newtonsoft.Json.JsonProperty("ComparisonResult")]
         public long? ComparisonResult{ get; set; }
 
         /// <summary>
         /// Previous month MAU. 
         /// </summary>
-        [JsonProperty("SourceMAUNum")]
+        [Newtonsoft.Json.JsonProperty("SourceMAUNum")]
         public long? SourceMAUNum{ get; set; }
 
         /// <summary>
         /// Current month MAU.
         /// </summary>
-        [JsonProperty("TargetMAUNum")]
+        [Newtonsoft.Json.JsonProperty("TargetMAUNum")]
         public long? TargetMAUNum{ get; set; }
 
         /// <summary>
         /// Data timestamp.
         /// </summary>
-        [JsonProperty("FlushTime")]
+        [Newtonsoft.Json.JsonProperty("FlushTime")]
         public long? FlushTime{ get; set; }
 
 

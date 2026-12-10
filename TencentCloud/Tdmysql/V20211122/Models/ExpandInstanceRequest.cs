@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpandInstanceRequest : AbstractModel
+    public class ExpandInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Expand storage nodes to how many nodes. If no change, pass the current number of nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Availability zone list</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>az mode. 1: Single az 2: Multi-az non-primary az mode 3: Multi-az primary az mode</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>AZMode 3 means the primary AZ</p>
         /// </summary>
-        [JsonProperty("PrimaryAZ")]
+        [Newtonsoft.Json.JsonProperty("PrimaryAZ")]
         public string PrimaryAZ{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas, value ranges from 1 to 3</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
 

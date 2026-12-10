@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicationRegistry : AbstractModel
+    public class ReplicationRegistry : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Master instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Replication instance ID
         /// </summary>
-        [JsonProperty("ReplicationRegistryId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegistryId")]
         public string ReplicationRegistryId{ get; set; }
 
         /// <summary>
         /// Region ID of the replication instance
         /// </summary>
-        [JsonProperty("ReplicationRegionId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionId")]
         public ulong? ReplicationRegionId{ get; set; }
 
         /// <summary>
         /// Region name of the replication instance
         /// </summary>
-        [JsonProperty("ReplicationRegionName")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionName")]
         public string ReplicationRegionName{ get; set; }
 
         /// <summary>
         /// Status of the replication instance
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
 

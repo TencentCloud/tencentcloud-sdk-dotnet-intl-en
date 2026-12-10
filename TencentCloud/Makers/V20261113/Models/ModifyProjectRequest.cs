@@ -17,72 +17,76 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectRequest : AbstractModel
+    public class ModifyProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Makers site ID</p>
+        /// <p>Makers site ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>Project ID</p>
+        /// <p>Project ID.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Project name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>Project root directory</p>
+        /// <p>Project root directory.</p>
         /// </summary>
-        [JsonProperty("RootDir")]
+        [Newtonsoft.Json.JsonProperty("RootDir")]
         public string RootDir{ get; set; }
 
         /// <summary>
-        /// <p>Build artifact directory</p>
+        /// <p>Build artifact directory.</p>
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
-        /// <p>Build command</p>
+        /// <p>Build command.</p>
         /// </summary>
-        [JsonProperty("BuildCmd")]
+        [Newtonsoft.Json.JsonProperty("BuildCmd")]
         public string BuildCmd{ get; set; }
 
         /// <summary>
-        /// <p>Installation command</p>
+        /// <p>Install command.</p>
         /// </summary>
-        [JsonProperty("InstallCmd")]
+        [Newtonsoft.Json.JsonProperty("InstallCmd")]
         public string InstallCmd{ get; set; }
 
         /// <summary>
-        /// <p>Framework</p>
+        /// <p>Framework.</p>
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
-        /// <p>Address of a cover</p>
+        /// <p>Cover URL.</p>
         /// </summary>
-        [JsonProperty("CoverUrl")]
+        [Newtonsoft.Json.JsonProperty("CoverUrl")]
         public string CoverUrl{ get; set; }
 
         /// <summary>
-        /// <p>Node.js version</p>
+        /// <p>Node.js version.</p>
         /// </summary>
-        [JsonProperty("NodeJsVersion")]
+        [Newtonsoft.Json.JsonProperty("NodeJsVersion")]
         public string NodeJsVersion{ get; set; }
+
+        /// <summary>
+        /// <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BuildMachine")]
+        public string BuildMachine{ get; set; }
 
 
         /// <summary>
@@ -100,6 +104,7 @@ namespace TencentCloud.Makers.V20261113.Models
             this.SetParamSimple(map, prefix + "Framework", this.Framework);
             this.SetParamSimple(map, prefix + "CoverUrl", this.CoverUrl);
             this.SetParamSimple(map, prefix + "NodeJsVersion", this.NodeJsVersion);
+            this.SetParamSimple(map, prefix + "BuildMachine", this.BuildMachine);
         }
     }
 }

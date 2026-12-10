@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportIpAccessControlRequest : AbstractModel
+    public class ImportIpAccessControlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of imported IP allowlists/blocklists.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public IpAccessControlParam[] Data{ get; set; }
 
         /// <summary>
         /// Specific domain name, for example, test.qcloudwaf.com.
         /// Global domain name, that is, global.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Batch protection IP blocklists/allowlists or not. If yes, the value is batch; otherwise, it is empty.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

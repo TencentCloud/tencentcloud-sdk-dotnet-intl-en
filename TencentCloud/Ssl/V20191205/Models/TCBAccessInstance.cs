@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCBAccessInstance : AbstractModel
+    public class TCBAccessInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Unified domain status
         /// </summary>
-        [JsonProperty("UnionStatus")]
+        [Newtonsoft.Json.JsonProperty("UnionStatus")]
         public long? UnionStatus{ get; set; }
 
         /// <summary>
         /// Whether it is preempted. Preemption means the domain name is bound to another environment and must be unbound or rebound.
         /// </summary>
-        [JsonProperty("IsPreempted")]
+        [Newtonsoft.Json.JsonProperty("IsPreempted")]
         public bool? IsPreempted{ get; set; }
 
         /// <summary>
         /// icp blocklist ban status. 0 - Not blocked. 1 - Blocked.
         /// </summary>
-        [JsonProperty("ICPStatus")]
+        [Newtonsoft.Json.JsonProperty("ICPStatus")]
         public long? ICPStatus{ get; set; }
 
         /// <summary>
         /// Bound Certificate ID
         /// </summary>
-        [JsonProperty("OldCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OldCertificateId")]
         public string OldCertificateId{ get; set; }
 
 

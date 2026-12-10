@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableSchemaItem : AbstractModel
+    public class TableSchemaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Column identifier.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether it is sortable by this column.
         /// </summary>
-        [JsonProperty("Sortable")]
+        [Newtonsoft.Json.JsonProperty("Sortable")]
         public bool? Sortable{ get; set; }
 
         /// <summary>
         /// Whether it is filterable.
         /// </summary>
-        [JsonProperty("WithFilter")]
+        [Newtonsoft.Json.JsonProperty("WithFilter")]
         public bool? WithFilter{ get; set; }
 
         /// <summary>
         /// Filtered candidate set.
         /// </summary>
-        [JsonProperty("Candidates")]
+        [Newtonsoft.Json.JsonProperty("Candidates")]
         public string[] Candidates{ get; set; }
 
         /// <summary>
         /// Whether it is clickable.
         /// </summary>
-        [JsonProperty("Clickable")]
+        [Newtonsoft.Json.JsonProperty("Clickable")]
         public bool? Clickable{ get; set; }
 
         /// <summary>
         /// Display name.
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

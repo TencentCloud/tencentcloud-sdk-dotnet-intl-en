@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBandwidthPackageBillUsageRequest : AbstractModel
+    public class DescribeBandwidthPackageBillUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the pay-as-you-go bandwidth package.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
 

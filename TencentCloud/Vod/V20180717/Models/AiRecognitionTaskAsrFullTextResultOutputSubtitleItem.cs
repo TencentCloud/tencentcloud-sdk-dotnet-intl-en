@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem : AbstractModel
+    public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
         /// <font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Media asset subtitle name for player display. Valid only when Format is vtt.
         /// <font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Subtitle language.
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>vtt: WebVTT subtitle file;</li>
         /// <li>srt: SRT Subtitle File.</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Subtitle file Url.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

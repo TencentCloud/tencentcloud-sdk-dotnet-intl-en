@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FailOverSettings : AbstractModel
+    public class FailOverSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input Id of the backup stream.
         /// </summary>
-        [JsonProperty("SecondaryInputId")]
+        [Newtonsoft.Json.JsonProperty("SecondaryInputId")]
         public string SecondaryInputId{ get; set; }
 
         /// <summary>
         /// The wait time (ms) for triggering failover after the primary input becomes unavailable. Value range: [1000, 86400000]. Default value: `3000`
         /// </summary>
-        [JsonProperty("LossThreshold")]
+        [Newtonsoft.Json.JsonProperty("LossThreshold")]
         public long? LossThreshold{ get; set; }
 
         /// <summary>
         /// Failover policy. Valid values: `CURRENT_PREFERRED` (default), `PRIMARY_PREFERRED`
         /// </summary>
-        [JsonProperty("RecoverBehavior")]
+        [Newtonsoft.Json.JsonProperty("RecoverBehavior")]
         public string RecoverBehavior{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatData : AbstractModel
+    public class TaskStatData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AnimatedGraphics: Animated image</li>
         /// <li>ImageProcess: image processing.</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AnimatedGraphics: The unit of usage is seconds.</li>
         /// <li>ImageProcess: The unit of usage is images.</li>.
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public TaskStatDataItem[] Summary{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>VoiceTranslation: speech translation.</li>
         /// 7. There are no segmentation specifications for content moderation and conversion to GIF.
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public SpecificationDataItem[] Details{ get; set; }
 
 

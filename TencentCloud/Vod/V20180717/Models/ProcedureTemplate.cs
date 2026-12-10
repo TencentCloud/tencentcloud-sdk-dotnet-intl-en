@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcedureTemplate : AbstractModel
+    public class ProcedureTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task flow name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Task flow template type. Valid values:</p><li>Preset: system preset task flow template.</li><li>Custom: user-defined task flow template.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Transcoding template description. Length limit: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Video processing type task parameters.</p>
         /// </summary>
-        [JsonProperty("MediaProcessTask")]
+        [Newtonsoft.Json.JsonProperty("MediaProcessTask")]
         public MediaProcessTaskInput MediaProcessTask{ get; set; }
 
         /// <summary>
         /// <p>AI intelligent review type task parameter *.<br><font color="red">*: This parameter is used to initiate legacy review and is not recommended. It is recommended to use the ReviewAudioVideoTask parameter to initiate review.</font></p>
         /// </summary>
-        [JsonProperty("AiContentReviewTask")]
+        [Newtonsoft.Json.JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the AI intelligent content analysis task.</p>
         /// </summary>
-        [JsonProperty("AiAnalysisTask")]
+        [Newtonsoft.Json.JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the AI content recognition task.</p>
         /// </summary>
-        [JsonProperty("AiRecognitionTaskSet")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTaskSet")]
         public AiRecognitionTaskInput[] AiRecognitionTaskSet{ get; set; }
 
         /// <summary>
         /// <p>This parameter is not recommended. Use AiRecognitionTaskSet instead.</p>
         /// </summary>
-        [JsonProperty("AiRecognitionTask")]
+        [Newtonsoft.Json.JsonProperty("AiRecognitionTask")]
         [System.Obsolete]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
         /// <p>WeChat Mini Program publishing task parameter.</p>
         /// </summary>
-        [JsonProperty("MiniProgramPublishTask")]
+        [Newtonsoft.Json.JsonProperty("MiniProgramPublishTask")]
         public WechatMiniProgramPublishTaskInput MiniProgramPublishTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the audio and video moderation task.</p>
         /// </summary>
-        [JsonProperty("ReviewAudioVideoTask")]
+        [Newtonsoft.Json.JsonProperty("ReviewAudioVideoTask")]
         public ProcedureReviewAudioVideoTaskInput ReviewAudioVideoTask{ get; set; }
 
         /// <summary>
         /// <p>Parameters for importing the Intelligent Media Assets knowledge base task.</p>
         /// </summary>
-        [JsonProperty("ImportMediaKnowledgeTaskSet")]
+        [Newtonsoft.Json.JsonProperty("ImportMediaKnowledgeTaskSet")]
         public ImportMediaKnowledgeTaskInput[] ImportMediaKnowledgeTaskSet{ get; set; }
 
         /// <summary>
         /// <p>Template creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Template last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

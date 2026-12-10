@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadCustomerGatewayConfigurationRequest : AbstractModel
+    public class DownloadCustomerGatewayConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the VPN gateway instance.
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// The ID of the VPN tunnel instance, such as `vpnx-f49l6u0z`.
         /// </summary>
-        [JsonProperty("VpnConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionId")]
         public string VpnConnectionId{ get; set; }
 
         /// <summary>
         /// Customer gateway vendor information object, which can be obtained through DescribeCustomerGatewayVendors.
         /// </summary>
-        [JsonProperty("CustomerGatewayVendor")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayVendor")]
         public CustomerGatewayVendor CustomerGatewayVendor{ get; set; }
 
         /// <summary>
         /// Name of the physical API for tunnel access device.
         /// </summary>
-        [JsonProperty("InterfaceName")]
+        [Newtonsoft.Json.JsonProperty("InterfaceName")]
         public string InterfaceName{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentInput : AbstractModel
+    public class AgentInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input source type: 0 user input, 3 custom variable (API parameter)</p>
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public long? InputType{ get; set; }
 
         /// <summary>
         /// <p>User handwriting input</p>
         /// </summary>
-        [JsonProperty("UserInputValue")]
+        [Newtonsoft.Json.JsonProperty("UserInputValue")]
         public AgentUserInputValue UserInputValue{ get; set; }
 
         /// <summary>
         /// <p>System parameter</p>
         /// </summary>
-        [JsonProperty("SystemVariable")]
+        [Newtonsoft.Json.JsonProperty("SystemVariable")]
         public AgentSystemVariable SystemVariable{ get; set; }
 
         /// <summary>
         /// <p>Custom Variable (API parameter)</p>
         /// </summary>
-        [JsonProperty("CustomVariableId")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableId")]
         public string CustomVariableId{ get; set; }
 
         /// <summary>
         /// <p>Environment variable parameter</p>
         /// </summary>
-        [JsonProperty("EnvVariableId")]
+        [Newtonsoft.Json.JsonProperty("EnvVariableId")]
         public string EnvVariableId{ get; set; }
 
         /// <summary>
         /// <p>Application variable parameters</p>
         /// </summary>
-        [JsonProperty("AppVariableId")]
+        [Newtonsoft.Json.JsonProperty("AppVariableId")]
         public string AppVariableId{ get; set; }
 
 

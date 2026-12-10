@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmApplyOrder : AbstractModel
+    public class DspmApplyOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// Identity id.
         /// </summary>
-        [JsonProperty("IdentifyId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyId")]
         public string IdentifyId{ get; set; }
 
         /// <summary>
         /// Applicant account uin
         /// </summary>
-        [JsonProperty("ApplicantUin")]
+        [Newtonsoft.Json.JsonProperty("ApplicantUin")]
         public DspmUinUser ApplicantUin{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Region of the asset
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Application type. 0: associate an identity. 1: edit an identity. 2: create a temporary identity.
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public long? ApplyType{ get; set; }
 
         /// <summary>
         /// Permission request.
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public DspmDbAccountPrivilege Privilege{ get; set; }
 
         /// <summary>
         /// Access privilege expiration time calculated from when approval is complete. Temporary account validity. Milliseconds.
         /// </summary>
-        [JsonProperty("ValidatePeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidatePeriod")]
         public long? ValidatePeriod{ get; set; }
 
         /// <summary>
         /// Application reason.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Approval procedure
         /// </summary>
-        [JsonProperty("ApproverSteps")]
+        [Newtonsoft.Json.JsonProperty("ApproverSteps")]
         public DspmApproverStep[] ApproverSteps{ get; set; }
 
         /// <summary>
         /// Management type. 0: ordinary member; 1: administrator.
         /// </summary>
-        [JsonProperty("ManagerType")]
+        [Newtonsoft.Json.JsonProperty("ManagerType")]
         public long? ManagerType{ get; set; }
 
         /// <summary>
         /// Personal user information
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public DspmPersonUser Person{ get; set; }
 
         /// <summary>
         /// Cloud account user information
         /// </summary>
-        [JsonProperty("SubjectUser")]
+        [Newtonsoft.Json.JsonProperty("SubjectUser")]
         public DspmUinUser SubjectUser{ get; set; }
 
         /// <summary>
         /// Approval status. 0: Pending approval; 1: Approved; 2: Rejected
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Application creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

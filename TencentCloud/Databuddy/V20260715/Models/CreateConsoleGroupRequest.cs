@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsoleGroupRequest : AbstractModel
+    public class CreateConsoleGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>User group name</p>
+        /// <p>User group name.</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// <p>User group alias</p>
+        /// <p>User group alias.</p>
         /// </summary>
-        [JsonProperty("GroupNickname")]
+        [Newtonsoft.Json.JsonProperty("GroupNickname")]
         public string GroupNickname{ get; set; }
 
         /// <summary>
         /// <p>User group description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

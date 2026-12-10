@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinRelation : AbstractModel
+    public class JoinRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Association relationship id, used by the frontend
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JoinId")]
+        [Newtonsoft.Json.JsonProperty("JoinId")]
         public string JoinId{ get; set; }
 
         /// <summary>
         /// Original table node id
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceTableNodeId")]
+        [Newtonsoft.Json.JsonProperty("SourceTableNodeId")]
         public string SourceTableNodeId{ get; set; }
 
         /// <summary>
         /// Target table node id
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetTableNodeId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableNodeId")]
         public string TargetTableNodeId{ get; set; }
 
         /// <summary>
         /// Association type of multi-table join
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JoinType")]
+        [Newtonsoft.Json.JsonProperty("JoinType")]
         public string JoinType{ get; set; }
 
         /// <summary>
         /// Field list for joined tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public JoinRelationField[] Fields{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationRecordSummary : AbstractModel
+    public class ConversationRecordSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Reply record ID, corresponding to the record_id of the reply message in messages</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>ID of the user's question record, corresponding to the record_id of the user message in messages</p>
         /// </summary>
-        [JsonProperty("RelatedRecordId")]
+        [Newtonsoft.Json.JsonProperty("RelatedRecordId")]
         public string RelatedRecordId{ get; set; }
 
         /// <summary>
         /// <p>Duration info of a single dialogue</p>
         /// </summary>
-        [JsonProperty("TimeUsage")]
+        [Newtonsoft.Json.JsonProperty("TimeUsage")]
         public ConversationRecordTimeUsage TimeUsage{ get; set; }
 
         /// <summary>
         /// <p>token consumption information of a single dialogue</p>
         /// </summary>
-        [JsonProperty("TokenUsage")]
+        [Newtonsoft.Json.JsonProperty("TokenUsage")]
         public ConversationRecordTokenUsage TokenUsage{ get; set; }
 
         /// <summary>
         /// <p>Description of a single dialogue failure; empty if successful</p>
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public ConversationRecordErrorInfo ErrorInfo{ get; set; }
 
         /// <summary>
         /// <p>Status of a single employee assistant dialogue.</p><p>Enumeration values: </p><ul><li>pending: Pending, </li><li>processing: Processing, </li><li>success: Success, </li><li>failed: Failure, </li><li>stop: Stopped.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

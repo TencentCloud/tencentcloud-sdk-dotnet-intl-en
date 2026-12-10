@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeHTTPSListenersResponse : AbstractModel
+    public class DescribeHTTPSListenersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity of listeners
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// HTTPS listener list
         /// </summary>
-        [JsonProperty("ListenerSet")]
+        [Newtonsoft.Json.JsonProperty("ListenerSet")]
         public HTTPSListener[] ListenerSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

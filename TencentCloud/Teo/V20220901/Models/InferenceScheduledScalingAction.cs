@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceScheduledScalingAction : AbstractModel
+    public class InferenceScheduledScalingAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cron expression for description of the trigger time of a scheduled scaling action. It uses the standard 5-field cron format: minute hour date month week. The second and year fields are not supported.
         /// </summary>
-        [JsonProperty("CronExpression")]
+        [Newtonsoft.Json.JsonProperty("CronExpression")]
         public string CronExpression{ get; set; }
 
         /// <summary>
         /// Minimum number of instances required for the inference service after this scheduled scaling action is hit. If multiple scheduled scaling actions are hit at the same time within the same estimation window, use the maximum MinInstanceCount.
         /// </summary>
-        [JsonProperty("MinInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("MinInstanceCount")]
         public long? MinInstanceCount{ get; set; }
 
 

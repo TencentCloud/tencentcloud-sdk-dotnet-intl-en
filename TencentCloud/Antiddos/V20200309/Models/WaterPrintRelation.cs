@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterPrintRelation : AbstractModel
+    public class WaterPrintRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Watermark configuration
         /// </summary>
-        [JsonProperty("WaterPrintConfig")]
+        [Newtonsoft.Json.JsonProperty("WaterPrintConfig")]
         public WaterPrintConfig WaterPrintConfig{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance configured
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
 

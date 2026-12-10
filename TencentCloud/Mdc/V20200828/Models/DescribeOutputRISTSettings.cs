@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOutputRISTSettings : AbstractModel
+    public class DescribeOutputRISTSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RIST mode. Valid values: `LISTENER`, `CALLER`. Default value: `LISTENER`.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// RIST configuration solution. Options: [MAIN|SIMPLE]. Default: MAIN.
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
         /// RIST buffer size in milliseconds. Minimum value: 50 ms. Maximum value: 5000 ms. Default value: 120.
         /// </summary>
-        [JsonProperty("Buffer")]
+        [Newtonsoft.Json.JsonProperty("Buffer")]
         public long? Buffer{ get; set; }
 
         /// <summary>
         /// Server listening address, used when the RIST mode is LISTENER.
         /// </summary>
-        [JsonProperty("SourceAddresses")]
+        [Newtonsoft.Json.JsonProperty("SourceAddresses")]
         public OutputRISTSourceAddressResp[] SourceAddresses{ get; set; }
 
 

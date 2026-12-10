@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogDetail : AbstractModel
+    public class SlowLogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total consumption time.
         /// </summary>
-        [JsonProperty("TotalTime")]
+        [Newtonsoft.Json.JsonProperty("TotalTime")]
         public float? TotalTime{ get; set; }
 
         /// <summary>
         /// Total number of calls.
         /// </summary>
-        [JsonProperty("TotalCallTimes")]
+        [Newtonsoft.Json.JsonProperty("TotalCallTimes")]
         public long? TotalCallTimes{ get; set; }
 
         /// <summary>
         /// Slow SQL.
         /// </summary>
-        [JsonProperty("NormalQuerys")]
+        [Newtonsoft.Json.JsonProperty("NormalQuerys")]
         public NormQueryItem[] NormalQuerys{ get; set; }
 
 

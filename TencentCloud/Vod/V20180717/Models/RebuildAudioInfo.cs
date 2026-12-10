@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RebuildAudioInfo : AbstractModel
+    public class RebuildAudioInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio noise reduction control parameters.
         /// </summary>
-        [JsonProperty("AudioDenoiseInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioDenoiseInfo")]
         public AudioDenoiseInfo AudioDenoiseInfo{ get; set; }
 
 

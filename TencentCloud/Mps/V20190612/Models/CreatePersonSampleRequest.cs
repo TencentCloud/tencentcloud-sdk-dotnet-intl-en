@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePersonSampleRequest : AbstractModel
+    public class CreatePersonSampleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of an image. Length limit: 20 characters
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,20 +34,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 2. Review: used for inappropriate information recognition; equivalent to `Review.Face`
         /// 3. All: equivalent to 1+2
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// Image description. Length limit: 1,024 characters
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// [Base64](https://tools.ietf.org/html/rfc4648) string converted from an image. Only JPEG and PNG images are supported. Array length limit: 5 images
         /// Note: the image must be a relatively clear facial feature photo of one person with a size of at least 200 x 200 pixels.
         /// </summary>
-        [JsonProperty("FaceContents")]
+        [Newtonsoft.Json.JsonProperty("FaceContents")]
         public string[] FaceContents{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Array length limit: 20 tags</li>
         /// <li>Tag length limit: 128 characters</li>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

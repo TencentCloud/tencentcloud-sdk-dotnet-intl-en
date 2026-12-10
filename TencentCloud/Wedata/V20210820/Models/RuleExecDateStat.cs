@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecDateStat : AbstractModel
+    public class RuleExecDateStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statistics Date
         /// </summary>
-        [JsonProperty("StatDate")]
+        [Newtonsoft.Json.JsonProperty("StatDate")]
         public string StatDate{ get; set; }
 
         /// <summary>
         /// Number of Alerts
         /// </summary>
-        [JsonProperty("AlarmCnt")]
+        [Newtonsoft.Json.JsonProperty("AlarmCnt")]
         public ulong? AlarmCnt{ get; set; }
 
         /// <summary>
         /// Number of blocked processes
         /// </summary>
-        [JsonProperty("PipelineCnt")]
+        [Newtonsoft.Json.JsonProperty("PipelineCnt")]
         public ulong? PipelineCnt{ get; set; }
 
 

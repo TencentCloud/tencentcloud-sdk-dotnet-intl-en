@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecLogDeliveryClsOptionsRequest : AbstractModel
+    public class DescribeSecLogDeliveryClsOptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("ClsRegion")]
+        [Newtonsoft.Json.JsonProperty("ClsRegion")]
         public string ClsRegion{ get; set; }
 
 

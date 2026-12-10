@@ -17,191 +17,189 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDedicatedClusterDCDBInstanceRequest : AbstractModel
+    public class CreateDedicatedClusterDCDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of created instances
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// Shard count
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public long? ShardNum{ get; set; }
 
         /// <summary>
         /// Shard memory size in GB
         /// </summary>
-        [JsonProperty("ShardMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardMemory")]
         public long? ShardMemory{ get; set; }
 
         /// <summary>
         /// Shard disk size in GB
         /// </summary>
-        [JsonProperty("ShardStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardStorage")]
         public long? ShardStorage{ get; set; }
 
         /// <summary>
         /// UUID of the dedicated cluster
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// (Disused) AZ
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// (Disused) Number of CPU cores
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// (Disused) Shard model
         /// </summary>
-        [JsonProperty("ShardMachine")]
+        [Newtonsoft.Json.JsonProperty("ShardMachine")]
         public string ShardMachine{ get; set; }
 
         /// <summary>
         /// Number of shard nodes
         /// </summary>
-        [JsonProperty("ShardNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeNum")]
         public long? ShardNodeNum{ get; set; }
 
         /// <summary>
         /// (Disused) Number of node CPU cores. Value range: 1-100.
         /// </summary>
-        [JsonProperty("ShardNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeCpu")]
         public long? ShardNodeCpu{ get; set; }
 
         /// <summary>
         /// (Disused) Node memory size in GB
         /// </summary>
-        [JsonProperty("ShardNodeMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeMemory")]
         public long? ShardNodeMemory{ get; set; }
 
         /// <summary>
         /// (Disused) Node disk size in GB
         /// </summary>
-        [JsonProperty("ShardNodeStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeStorage")]
         public long? ShardNodeStorage{ get; set; }
 
         /// <summary>
         /// Database version
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// Security group ID
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// List of security group IDs
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// DCN source instance ID
         /// </summary>
-        [JsonProperty("DcnInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DcnInstanceId")]
         public string DcnInstanceId{ get; set; }
 
         /// <summary>
         /// Region of DCN source instance
         /// </summary>
-        [JsonProperty("DcnRegion")]
+        [Newtonsoft.Json.JsonProperty("DcnRegion")]
         public string DcnRegion{ get; set; }
 
         /// <summary>
         /// Custom instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Tag
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// Whether IPv6 flag is supported. Valid values: `1` (yes), `0` (no).
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// (Disused) Pid, which can be queried by the `DescribeSpecInfo` API.
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// List of parameters. Valid values: `character_set_server` (character set; required), `lower_case_table_names` (table name case sensitivity; required; `0`: case-sensitive; `1`: case-insensitive), `innodb_page_size` (InnoDB data page; default size: 16 KB), `sync_mode` (sync mode; `0`: async; `1`: strong sync; `2`: downgradable strong sync. Default value: `2`).
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public DBParamValue[] InitParams{ get; set; }
 
         /// <summary>
         /// Specified UUID for the source node. If left empty, it will be assigned by the system randomly.
         /// </summary>
-        [JsonProperty("MasterHostId")]
+        [Newtonsoft.Json.JsonProperty("MasterHostId")]
         public string MasterHostId{ get; set; }
 
         /// <summary>
         /// Specified UUID for the replica node. If left empty, it will be assigned by the system randomly.
         /// </summary>
-        [JsonProperty("SlaveHostIds")]
+        [Newtonsoft.Json.JsonProperty("SlaveHostIds")]
         public string[] SlaveHostIds{ get; set; }
 
         /// <summary>
         /// ID of the source instance to be rolled back
         /// </summary>
-        [JsonProperty("RollbackInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RollbackInstanceId")]
         public string RollbackInstanceId{ get; set; }
 
         /// <summary>
         /// Rollback time
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
         /// <summary>
         /// DCN synchronization mode: 0: asynchronous, 1: strong synchronization
         /// </summary>
-        [JsonProperty("DcnSyncMode")]
+        [Newtonsoft.Json.JsonProperty("DcnSyncMode")]
         public long? DcnSyncMode{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SDMCSettingsInfo : AbstractModel
+    public class SDMCSettingsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID in the SDMC DRM system
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
@@ -40,31 +38,31 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// 
         /// Default value: `31` (audio + SD + HD + UHD1 + UHD2)
         /// </summary>
-        [JsonProperty("Tracks")]
+        [Newtonsoft.Json.JsonProperty("Tracks")]
         public long? Tracks{ get; set; }
 
         /// <summary>
         /// Key ID in the SDMC DRM system; required
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// Key in the SDMC DRM system; required
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// Key request URL of the SDMC DRM system, which is `https://uat.multidrm.tv/cpix/2.2/getcontentkey` by default
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Token name in an SDMC key request URL, which is `token` by default
         /// </summary>
-        [JsonProperty("TokenName")]
+        [Newtonsoft.Json.JsonProperty("TokenName")]
         public string TokenName{ get; set; }
 
 

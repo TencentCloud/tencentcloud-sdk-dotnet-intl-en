@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TEHDConfigForUpdate : AbstractModel
+    public class TEHDConfigForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Top speed Codec type. Available values: <li>TEHD-100 means top speed Codec-100;</li> <li>OFF means disabling top speed Codec.</li> If not specified, no modification is made.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Maximum video bitrate. If this parameter is not specified, no modification is made.
         /// </summary>
-        [JsonProperty("MaxVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public ulong? MaxVideoBitrate{ get; set; }
 
 

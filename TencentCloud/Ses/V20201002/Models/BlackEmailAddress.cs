@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlackEmailAddress : AbstractModel
+    public class BlackEmailAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time when the email address is blocklisted.
         /// </summary>
-        [JsonProperty("BounceTime")]
+        [Newtonsoft.Json.JsonProperty("BounceTime")]
         public string BounceTime{ get; set; }
 
         /// <summary>
         /// Blocklisted email address.
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
         /// <summary>
         /// Reason for being blacklisted.
         /// </summary>
-        [JsonProperty("IspDesc")]
+        [Newtonsoft.Json.JsonProperty("IspDesc")]
         public string IspDesc{ get; set; }
 
 

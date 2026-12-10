@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayServiceRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// gateway ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Service name, service ID
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether to synchronize the deletion of routes bound to the service
         /// </summary>
-        [JsonProperty("DeleteRoutes")]
+        [Newtonsoft.Json.JsonProperty("DeleteRoutes")]
         public bool? DeleteRoutes{ get; set; }
 
 

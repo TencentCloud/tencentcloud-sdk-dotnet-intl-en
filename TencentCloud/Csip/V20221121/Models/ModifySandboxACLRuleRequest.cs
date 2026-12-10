@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySandboxACLRuleRequest : AbstractModel
+    public class ModifySandboxACLRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// Input parameter limits: 1-128 in length
         /// Default value: No modification if not specified.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -48,28 +46,28 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CRITICAL: Critical
         /// Default value: No modification if not specified.
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// List of referenced system rule IDs.
         /// Input parameter limits: pass an empty array to clear; omit it to skip modification.
         /// </summary>
-        [JsonProperty("SystemRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleIDList")]
         public long?[] SystemRuleIDList{ get; set; }
 
         /// <summary>
         /// Content of user-defined rules
         /// Input parameter limits: pass an empty array to clear; omit it to skip modification.
         /// </summary>
-        [JsonProperty("UserRuleContent")]
+        [Newtonsoft.Json.JsonProperty("UserRuleContent")]
         public TrafficSandboxACLRuleContentItem[] UserRuleContent{ get; set; }
 
         /// <summary>
         /// Effective scope
         /// Default value: No modification if not specified.
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
@@ -80,7 +78,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// MONITOR: alarm
         /// Default value: No modification if not specified.
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// OFF: disabled.
         /// Default value: No modification if not specified.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

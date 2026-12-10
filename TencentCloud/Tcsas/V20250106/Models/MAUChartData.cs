@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MAUChartData : AbstractModel
+    public class MAUChartData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date in YYYYMM format.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public long? DataTime{ get; set; }
 
         /// <summary>
         /// MAU count.
         /// </summary>
-        [JsonProperty("MAUCount")]
+        [Newtonsoft.Json.JsonProperty("MAUCount")]
         public long? MAUCount{ get; set; }
 
         /// <summary>
         /// Data update time. Only has a value when MAUCount is greater than 0.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

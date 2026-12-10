@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogSearchRequest : AbstractModel
+    public class DescribeLogSearchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Log end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Reserved field
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Number of logs to be returned at a time. Maximum value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Subsequent content can be obtained based on the `ConText` returned last time. Up to 10,000 data entries can be obtained
         /// </summary>
-        [JsonProperty("ConText")]
+        [Newtonsoft.Json.JsonProperty("ConText")]
         public string ConText{ get; set; }
 
         /// <summary>
         /// Sorting by time. Valid values: asc (ascending), desc (descending). Default value: desc
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// Reserved field
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
@@ -85,7 +83,7 @@ namespace TencentCloud.Apigateway.V20180808.Models
         /// Note:
         /// ":" indicates included, and "!=" indicates not equal to. For the meanings of fields, please see the `LogSet` description of the output parameter
         /// </summary>
-        [JsonProperty("LogQuerys")]
+        [Newtonsoft.Json.JsonProperty("LogQuerys")]
         [System.Obsolete]
         public LogQuery[] LogQuerys{ get; set; }
 

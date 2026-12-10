@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagInstance : AbstractModel
+    public class TagInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag key
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Tag value
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// Number of instances
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceSum")]
+        [Newtonsoft.Json.JsonProperty("InstanceSum")]
         public long? InstanceSum{ get; set; }
 
         /// <summary>
         /// Service type, for example, CVM
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// Region ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// Binding status. 2: bound; 1: binding
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindingStatus")]
+        [Newtonsoft.Json.JsonProperty("BindingStatus")]
         public long? BindingStatus{ get; set; }
 
         /// <summary>
         /// Tag status. 2: existent; 1: nonexistent
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagStatus")]
+        [Newtonsoft.Json.JsonProperty("TagStatus")]
         public long? TagStatus{ get; set; }
 
 

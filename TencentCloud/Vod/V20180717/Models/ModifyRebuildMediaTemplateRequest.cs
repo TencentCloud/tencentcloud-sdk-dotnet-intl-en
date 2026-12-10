@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRebuildMediaTemplateRequest : AbstractModel
+    public class ModifyRebuildMediaTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video rebirth template number.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <b>ID of the VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1). For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public string SubAppId{ get; set; }
 
         /// <summary>
         /// Video rebirth template name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Video rebirth template description.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// Video Rebirth Video Control Information.
         /// </summary>
-        [JsonProperty("RebuildVideoInfo")]
+        [Newtonsoft.Json.JsonProperty("RebuildVideoInfo")]
         public RebuildVideoInfo RebuildVideoInfo{ get; set; }
 
         /// <summary>
         /// Video Rebirth Audio Control Information.
         /// </summary>
-        [JsonProperty("RebuildAudioInfo")]
+        [Newtonsoft.Json.JsonProperty("RebuildAudioInfo")]
         public RebuildAudioInfo RebuildAudioInfo{ get; set; }
 
         /// <summary>
         /// Output target video control information.
         /// </summary>
-        [JsonProperty("TargetVideoInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetVideoInfo")]
         public RebuildMediaTargetVideoStream TargetVideoInfo{ get; set; }
 
         /// <summary>
         /// Output target audio control information.
         /// </summary>
-        [JsonProperty("TargetAudioInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetAudioInfo")]
         public RebuildMediaTargetAudioStream TargetAudioInfo{ get; set; }
 
         /// <summary>
         /// Output file container format. Available values: mp4, flv, hls.
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`0`: reserved</li>
         /// <li>1: Remove</li>
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -91,7 +89,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`0`: reserved</li>
         /// <li>1: Remove</li>
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
 

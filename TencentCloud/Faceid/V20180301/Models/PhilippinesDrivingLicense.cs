@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhilippinesDrivingLicense : AbstractModel
+    public class PhilippinesDrivingLicense : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// First name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// Middle name
         /// </summary>
-        [JsonProperty("MiddleName")]
+        [Newtonsoft.Json.JsonProperty("MiddleName")]
         public string MiddleName{ get; set; }
 
         /// <summary>
         /// Nationality
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Address.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// ID number
         /// </summary>
-        [JsonProperty("LicenseNo")]
+        [Newtonsoft.Json.JsonProperty("LicenseNo")]
         public string LicenseNo{ get; set; }
 
         /// <summary>
         /// Validity period.
         /// </summary>
-        [JsonProperty("ExpiresDate")]
+        [Newtonsoft.Json.JsonProperty("ExpiresDate")]
         public string ExpiresDate{ get; set; }
 
         /// <summary>
         /// Organization code
         /// </summary>
-        [JsonProperty("AgencyCode")]
+        [Newtonsoft.Json.JsonProperty("AgencyCode")]
         public string AgencyCode{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
 

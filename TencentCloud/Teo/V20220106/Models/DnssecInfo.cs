@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DnssecInfo : AbstractModel
+    public class DnssecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Flag
         /// </summary>
-        [JsonProperty("Flags")]
+        [Newtonsoft.Json.JsonProperty("Flags")]
         public long? Flags{ get; set; }
 
         /// <summary>
         /// Encryption algorithm
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// Encryption type
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// Digest type
         /// </summary>
-        [JsonProperty("DigestType")]
+        [Newtonsoft.Json.JsonProperty("DigestType")]
         public string DigestType{ get; set; }
 
         /// <summary>
         /// Digest algorithm
         /// </summary>
-        [JsonProperty("DigestAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("DigestAlgorithm")]
         public string DigestAlgorithm{ get; set; }
 
         /// <summary>
         /// Digest message
         /// </summary>
-        [JsonProperty("Digest")]
+        [Newtonsoft.Json.JsonProperty("Digest")]
         public string Digest{ get; set; }
 
         /// <summary>
         /// DS record value
         /// </summary>
-        [JsonProperty("DS")]
+        [Newtonsoft.Json.JsonProperty("DS")]
         public string DS{ get; set; }
 
         /// <summary>
         /// Key tag
         /// </summary>
-        [JsonProperty("KeyTag")]
+        [Newtonsoft.Json.JsonProperty("KeyTag")]
         public long? KeyTag{ get; set; }
 
         /// <summary>
         /// Public key
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
 

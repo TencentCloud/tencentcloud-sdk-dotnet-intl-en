@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupMemberInfo : AbstractModel
+    public class GroupMemberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-user UID
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public ulong? Uid{ get; set; }
 
         /// <summary>
         /// Sub-user UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Sub-user name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Mobile number
         /// </summary>
-        [JsonProperty("PhoneNum")]
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
         /// Mobile number country/area code
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
         /// Whether the mobile phone has been verified. `0`: No; `1`: Yes.
         /// </summary>
-        [JsonProperty("PhoneFlag")]
+        [Newtonsoft.Json.JsonProperty("PhoneFlag")]
         public ulong? PhoneFlag{ get; set; }
 
         /// <summary>
         /// Email address
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Whether the email has been verified. `0`: No; `1`: Yes.
         /// </summary>
-        [JsonProperty("EmailFlag")]
+        [Newtonsoft.Json.JsonProperty("EmailFlag")]
         public ulong? EmailFlag{ get; set; }
 
         /// <summary>
         /// User type. `1`: Global collaborator; `2`: Project collaborator; `3`: Message recipient.
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public ulong? UserType{ get; set; }
 
         /// <summary>
         /// Time policy created
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Whether the user is the primary message recipient. `0`: No; `1`: Yes.
         /// </summary>
-        [JsonProperty("IsReceiverOwner")]
+        [Newtonsoft.Json.JsonProperty("IsReceiverOwner")]
         public ulong? IsReceiverOwner{ get; set; }
 
 

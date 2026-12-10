@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcImageTaskRequest : AbstractModel
+    public class DescribeAigcImageTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the created AIGC image generation task.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

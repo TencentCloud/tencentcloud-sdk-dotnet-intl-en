@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppReportDetailRes : AbstractModel
+    public class DescribeAppReportDetailRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of daily report data.</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public DescribeAppReportDetailedData[] DataList{ get; set; }
 
         /// <summary>
         /// <p>Total number of entries.</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

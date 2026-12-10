@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageVulLayerInfo : AbstractModel
+    public class ImageVulLayerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer ID
         /// </summary>
-        [JsonProperty("LayerId")]
+        [Newtonsoft.Json.JsonProperty("LayerId")]
         public string LayerId{ get; set; }
 
         /// <summary>
         /// Layer CMD
         /// </summary>
-        [JsonProperty("LayerCmd")]
+        [Newtonsoft.Json.JsonProperty("LayerCmd")]
         public string LayerCmd{ get; set; }
 
 

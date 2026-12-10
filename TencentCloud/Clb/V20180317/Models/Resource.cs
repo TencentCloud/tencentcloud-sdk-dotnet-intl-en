@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specific ISP resource information, Vaules: `CMCC`, `CUCC`, `CTCC`, `BGP`, and `INTERNAL`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
         /// ISP information, such as `CMCC`, `CUCC`, `CTCC`, `BGP`, and `INTERNAL`.
         /// </summary>
-        [JsonProperty("Isp")]
+        [Newtonsoft.Json.JsonProperty("Isp")]
         public string Isp{ get; set; }
 
         /// <summary>
         /// Available resources.
         /// </summary>
-        [JsonProperty("AvailabilitySet")]
+        [Newtonsoft.Json.JsonProperty("AvailabilitySet")]
         public ResourceAvailability[] AvailabilitySet{ get; set; }
 
         /// <summary>
         /// Operator type info.
         /// </summary>
-        [JsonProperty("TypeSet")]
+        [Newtonsoft.Json.JsonProperty("TypeSet")]
         public TypeInfo[] TypeSet{ get; set; }
 
 

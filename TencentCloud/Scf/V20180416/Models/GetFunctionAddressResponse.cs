@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFunctionAddressResponse : AbstractModel
+    public class GetFunctionAddressResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cos address of the function
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// SHA256 code of the function
         /// </summary>
-        [JsonProperty("CodeSha256")]
+        [Newtonsoft.Json.JsonProperty("CodeSha256")]
         public string CodeSha256{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

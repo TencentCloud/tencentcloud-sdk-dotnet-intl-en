@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaConsoleDataInternational : AbstractModel
+    public class DescribeCaptchaConsoleDataInternational : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Paginated data array.</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public DescribeCaptchaConsoleSubDataInternational[] DataList{ get; set; }
 
         /// <summary>
         /// <p>Total pages</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// <p>Current page</p>
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
 

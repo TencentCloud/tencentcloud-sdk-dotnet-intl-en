@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientConnection : AbstractModel
+    public class ClientConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP address of the connected client.
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Number of connections corresponding to the client IP address.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Whether it is an internal IP address.
         /// </summary>
-        [JsonProperty("InternalService")]
+        [Newtonsoft.Json.JsonProperty("InternalService")]
         public bool? InternalService{ get; set; }
 
 

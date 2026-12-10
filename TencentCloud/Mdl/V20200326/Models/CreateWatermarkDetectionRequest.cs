@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWatermarkDetectionRequest : AbstractModel
+    public class CreateWatermarkDetectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task type, currently supports ExtractVideoABWatermarkId
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Input information
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public AbWatermarkInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// Input file information
         /// </summary>
-        [JsonProperty("InputFileInfo")]
+        [Newtonsoft.Json.JsonProperty("InputFileInfo")]
         public InputFileInfo InputFileInfo{ get; set; }
 
         /// <summary>
         /// Input notification configuration
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
 

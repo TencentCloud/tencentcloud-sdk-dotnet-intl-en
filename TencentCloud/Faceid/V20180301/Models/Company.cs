@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Company : AbstractModel
+    public class Company : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Enterprise name (required)</p>
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// <p>Enterprise registration number / unified social credit code (Option)</p>
         /// </summary>
-        [JsonProperty("CompanyCertNumber")]
+        [Newtonsoft.Json.JsonProperty("CompanyCertNumber")]
         public string CompanyCertNumber{ get; set; }
 
         /// <summary>
         /// <p>Enterprise registration country, ISO 3166-1 alpha-2 country code (Option)</p>
         /// </summary>
-        [JsonProperty("CompanyCountry")]
+        [Newtonsoft.Json.JsonProperty("CompanyCountry")]
         public string CompanyCountry{ get; set; }
 
         /// <summary>
         /// <p>Company address (optional)</p>
         /// </summary>
-        [JsonProperty("CompanyAddress")]
+        [Newtonsoft.Json.JsonProperty("CompanyAddress")]
         public string CompanyAddress{ get; set; }
 
 

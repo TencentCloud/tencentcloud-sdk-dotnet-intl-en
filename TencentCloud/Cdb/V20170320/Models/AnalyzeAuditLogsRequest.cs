@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyzeAuditLogsRequest : AbstractModel
+    public class AnalyzeAuditLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID, which can be obtained through the [DescribeDBInstances](https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start time of the log to be analyzed in the format of `2023-02-16 00:00:20`.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of the log to be analyzed in the format of `2023-02-16 00:00:20`.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Sorting conditions for aggregation dimension
         /// </summary>
-        [JsonProperty("AggregationConditions")]
+        [Newtonsoft.Json.JsonProperty("AggregationConditions")]
         public AggregationCondition[] AggregationConditions{ get; set; }
 
         /// <summary>
         /// Deprecated.
         /// </summary>
-        [JsonProperty("AuditLogFilter")]
+        [Newtonsoft.Json.JsonProperty("AuditLogFilter")]
         [System.Obsolete]
         public AuditLogFilter AuditLogFilter{ get; set; }
 
         /// <summary>
         /// The result set of the audit log filtered by this condition is set as the analysis Log.
         /// </summary>
-        [JsonProperty("LogFilter")]
+        [Newtonsoft.Json.JsonProperty("LogFilter")]
         public InstanceAuditLogFilters[] LogFilter{ get; set; }
 
 

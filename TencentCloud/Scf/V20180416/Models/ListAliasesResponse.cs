@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAliasesResponse : AbstractModel
+    public class ListAliasesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alias list
         /// </summary>
-        [JsonProperty("Aliases")]
+        [Newtonsoft.Json.JsonProperty("Aliases")]
         public Alias[] Aliases{ get; set; }
 
         /// <summary>
         /// Total number of aliases
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

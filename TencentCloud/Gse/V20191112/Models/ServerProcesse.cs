@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerProcesse : AbstractModel
+    public class ServerProcesse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of concurrent processes. Value range of total concurrent processes: 1-50.
         /// </summary>
-        [JsonProperty("ConcurrentExecutions")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentExecutions")]
         public ulong? ConcurrentExecutions{ get; set; }
 
         /// <summary>
         /// Launch Path. Linux: /local/game/ or Windows: C:\game\. The path length is 1-1024.
         /// </summary>
-        [JsonProperty("LaunchPath")]
+        [Newtonsoft.Json.JsonProperty("LaunchPath")]
         public string LaunchPath{ get; set; }
 
         /// <summary>
         /// Launch parameter. The length is 0-1024.
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
 

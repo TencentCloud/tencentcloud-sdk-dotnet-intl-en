@@ -17,69 +17,67 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConditionListCondition : AbstractModel
+    public class DescribePolicyConditionListCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy view name.
         /// </summary>
-        [JsonProperty("PolicyViewName")]
+        [Newtonsoft.Json.JsonProperty("PolicyViewName")]
         public string PolicyViewName{ get; set; }
 
         /// <summary>
         /// Event alarm conditions.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EventMetrics")]
+        [Newtonsoft.Json.JsonProperty("EventMetrics")]
         public DescribePolicyConditionListEventMetric[] EventMetrics{ get; set; }
 
         /// <summary>
         /// Whether to support multiple regions.
         /// </summary>
-        [JsonProperty("IsSupportMultiRegion")]
+        [Newtonsoft.Json.JsonProperty("IsSupportMultiRegion")]
         public bool? IsSupportMultiRegion{ get; set; }
 
         /// <summary>
         /// Metric alarm conditions.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public DescribePolicyConditionListMetric[] Metrics{ get; set; }
 
         /// <summary>
         /// Policy type name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Sorting ID.
         /// </summary>
-        [JsonProperty("SortId")]
+        [Newtonsoft.Json.JsonProperty("SortId")]
         public long? SortId{ get; set; }
 
         /// <summary>
         /// Whether to support default policies.
         /// </summary>
-        [JsonProperty("SupportDefault")]
+        [Newtonsoft.Json.JsonProperty("SupportDefault")]
         public bool? SupportDefault{ get; set; }
 
         /// <summary>
         /// List of regions that support this policy type.
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("SupportRegions")]
+        [Newtonsoft.Json.JsonProperty("SupportRegions")]
         public string[] SupportRegions{ get; set; }
 
         /// <summary>
         /// Deprecated information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeprecatingInfo")]
+        [Newtonsoft.Json.JsonProperty("DeprecatingInfo")]
         public DescribePolicyConditionListResponseDeprecatingInfo DeprecatingInfo{ get; set; }
 
 

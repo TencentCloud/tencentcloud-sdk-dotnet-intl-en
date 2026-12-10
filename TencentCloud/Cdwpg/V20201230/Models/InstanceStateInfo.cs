@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceStateInfo : AbstractModel
+    public class InstanceStateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance status. Example: serving.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Creation time of instance operation.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FlowCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FlowCreateTime")]
         public string FlowCreateTime{ get; set; }
 
         /// <summary>
         /// Instance operation name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// Instance operation progress.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FlowProgress")]
+        [Newtonsoft.Json.JsonProperty("FlowProgress")]
         public long? FlowProgress{ get; set; }
 
         /// <summary>
         /// Instance status description. Example: running.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceStateDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateDesc")]
         public string InstanceStateDesc{ get; set; }
 
         /// <summary>
         /// Instance process error messages. Example: "Creation failed, insufficient resources."
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FlowMsg")]
+        [Newtonsoft.Json.JsonProperty("FlowMsg")]
         public string FlowMsg{ get; set; }
 
         /// <summary>
         /// The name of the current step. Example: "Purchasing resources."
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// Indicates whether there is a backup task in the instance. 1 indicates yes and 0 indicates no.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public long? BackupStatus{ get; set; }
 
         /// <summary>
         /// Request ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// Indicates whether there is a backup task in the cluster. 1 indicates yes and 0 indicates no.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupOpenStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupOpenStatus")]
         public long? BackupOpenStatus{ get; set; }
 
 

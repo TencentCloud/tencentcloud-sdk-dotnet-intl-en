@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcRewriteDataInfo : AbstractModel
+    public class DlcRewriteDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable data layout governance item: enable (start), disable (do not enable, default)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RewriteDataEnable")]
+        [Newtonsoft.Json.JsonProperty("RewriteDataEnable")]
         public string RewriteDataEnable{ get; set; }
 
         /// <summary>
         /// Engine name used to run data layout governance item
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Number of files executed by the rearrangement task
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MinInputFiles")]
+        [Newtonsoft.Json.JsonProperty("MinInputFiles")]
         public ulong? MinInputFiles{ get; set; }
 
         /// <summary>
         /// Data file size after data rearrangement, in bytes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TargetFileSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("TargetFileSizeBytes")]
         public ulong? TargetFileSizeBytes{ get; set; }
 
         /// <summary>
         /// Data layout governance runtime cycle, in minutes
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

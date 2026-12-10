@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceDiskInfo : AbstractModel
+    public class DeviceDiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time percentage of IO operations per second
         /// </summary>
-        [JsonProperty("IoRatioPerSec")]
+        [Newtonsoft.Json.JsonProperty("IoRatioPerSec")]
         public long?[] IoRatioPerSec{ get; set; }
 
         /// <summary>
         /// Average wait time of device I/O operations * 100 in milliseconds. For example, if the value is 201, the average wait time of I/O operations is 201/100 = 2.1 milliseconds.
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public long?[] IoWaitTime{ get; set; }
 
         /// <summary>
         /// Average number of read operations completed by the disk per second * 100. For example, if the value is 2,002, the average number of read operations completed by the disk per second is 2,002/100=20.2.
         /// </summary>
-        [JsonProperty("Read")]
+        [Newtonsoft.Json.JsonProperty("Read")]
         public long?[] Read{ get; set; }
 
         /// <summary>
         /// Average number of write operations completed by the disk per second * 100. For example, if the value is 30,001, the average number of write operations completed by the disk per second is 30,001/100=300.01.
         /// </summary>
-        [JsonProperty("Write")]
+        [Newtonsoft.Json.JsonProperty("Write")]
         public long?[] Write{ get; set; }
 
         /// <summary>
         /// Disk capacity. Each value is comprised of two data, with the first data representing the used capacity and the second one representing the total disk capacity.
         /// </summary>
-        [JsonProperty("CapacityRatio")]
+        [Newtonsoft.Json.JsonProperty("CapacityRatio")]
         public long?[] CapacityRatio{ get; set; }
 
 

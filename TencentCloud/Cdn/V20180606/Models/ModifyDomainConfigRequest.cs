@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainConfigRequest : AbstractModel
+    public class ModifyDomainConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain name.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Name of the configuration parameter.
         /// </summary>
-        [JsonProperty("Route")]
+        [Newtonsoft.Json.JsonProperty("Route")]
         public string Route{ get; set; }
 
         /// <summary>
         /// Value of the configuration parameter. This field is serialized to a JSON string {key:value}, where **key** is fixed to `update`.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

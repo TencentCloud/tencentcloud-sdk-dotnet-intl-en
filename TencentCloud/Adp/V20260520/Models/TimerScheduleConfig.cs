@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimerScheduleConfig : AbstractModel
+    public class TimerScheduleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cron configuration.
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public CronSchedule Cron{ get; set; }
 
         /// <summary>
         /// Daily trigger
         /// </summary>
-        [JsonProperty("Daily")]
+        [Newtonsoft.Json.JsonProperty("Daily")]
         public DailySchedule Daily{ get; set; }
 
         /// <summary>
         /// Fixed interval
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public IntervalSchedule Interval{ get; set; }
 
         /// <summary>
         /// Manual only
         /// </summary>
-        [JsonProperty("ManualOnly")]
+        [Newtonsoft.Json.JsonProperty("ManualOnly")]
         public ManualOnlySchedule ManualOnly{ get; set; }
 
         /// <summary>
         /// Single time
         /// </summary>
-        [JsonProperty("Once")]
+        [Newtonsoft.Json.JsonProperty("Once")]
         public OnceSchedule Once{ get; set; }
 
         /// <summary>
@@ -66,19 +64,19 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 5 | One-time |
         /// | 6 | Cron |
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public long? ScheduleType{ get; set; }
 
         /// <summary>
         /// Time zone
         /// </summary>
-        [JsonProperty("Timezone")]
+        [Newtonsoft.Json.JsonProperty("Timezone")]
         public string Timezone{ get; set; }
 
         /// <summary>
         /// Triggers at a fixed time weekly.
         /// </summary>
-        [JsonProperty("Weekly")]
+        [Newtonsoft.Json.JsonProperty("Weekly")]
         public WeeklySchedule Weekly{ get; set; }
 
 

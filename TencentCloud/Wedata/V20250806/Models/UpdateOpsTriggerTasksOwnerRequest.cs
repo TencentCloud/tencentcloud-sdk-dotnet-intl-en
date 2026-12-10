@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOpsTriggerTasksOwnerRequest : AbstractModel
+    public class UpdateOpsTriggerTasksOwnerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Owner UIN.
         /// </summary>
-        [JsonProperty("OwnerIds")]
+        [Newtonsoft.Json.JsonProperty("OwnerIds")]
         public string[] OwnerIds{ get; set; }
 
         /// <summary>
         /// Task ID set to modify.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
 

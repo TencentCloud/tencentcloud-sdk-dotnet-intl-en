@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskScanCronConfigRequest : AbstractModel
+    public class ModifyRiskScanCronConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Plan enabled status</p>
         /// </summary>
-        [JsonProperty("CronStatus")]
+        [Newtonsoft.Json.JsonProperty("CronStatus")]
         public ulong? CronStatus{ get; set; }
 
         /// <summary>
         /// <p>Plan expression</p>
         /// </summary>
-        [JsonProperty("CronPlanContent")]
+        [Newtonsoft.Json.JsonProperty("CronPlanContent")]
         public string CronPlanContent{ get; set; }
 
         /// <summary>
         /// <p>Whether to automatically execute new rules</p>
         /// </summary>
-        [JsonProperty("RuleAutoEnable")]
+        [Newtonsoft.Json.JsonProperty("RuleAutoEnable")]
         public bool? RuleAutoEnable{ get; set; }
 
         /// <summary>
         /// <p>Time zone</p>
         /// </summary>
-        [JsonProperty("ScanPlanTimezone")]
+        [Newtonsoft.Json.JsonProperty("ScanPlanTimezone")]
         public string ScanPlanTimezone{ get; set; }
 
         /// <summary>
         /// <p>Enable risk scan for incremental assets</p>
         /// </summary>
-        [JsonProperty("IncrementAssetScanRisk")]
+        [Newtonsoft.Json.JsonProperty("IncrementAssetScanRisk")]
         public bool? IncrementAssetScanRisk{ get; set; }
 
 

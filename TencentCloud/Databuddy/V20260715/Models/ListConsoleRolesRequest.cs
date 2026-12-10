@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListConsoleRolesRequest : AbstractModel
+    public class ListConsoleRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Page number. Value range: starts from 1. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Fuzzy matching by role name or description</p>
         /// </summary>
-        [JsonProperty("RoleKeyword")]
+        [Newtonsoft.Json.JsonProperty("RoleKeyword")]
         public string RoleKeyword{ get; set; }
 
 

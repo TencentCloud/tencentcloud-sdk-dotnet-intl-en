@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShieldParameters : AbstractModel
+    public class ShieldParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin server uninstallation space ID.
         /// </summary>
-        [JsonProperty("ShieldSpaceId")]
+        [Newtonsoft.Json.JsonProperty("ShieldSpaceId")]
         public string ShieldSpaceId{ get; set; }
 
 

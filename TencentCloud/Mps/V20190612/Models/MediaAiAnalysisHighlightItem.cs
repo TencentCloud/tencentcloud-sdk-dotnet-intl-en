@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAiAnalysisHighlightItem : AbstractModel
+    public class MediaAiAnalysisHighlightItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Intelligent highlight address.
         /// </summary>
-        [JsonProperty("HighlightPath")]
+        [Newtonsoft.Json.JsonProperty("HighlightPath")]
         public string HighlightPath{ get; set; }
 
         /// <summary>
         /// Intelligent highlight cover address.
         /// </summary>
-        [JsonProperty("CovImgPath")]
+        [Newtonsoft.Json.JsonProperty("CovImgPath")]
         public string CovImgPath{ get; set; }
 
         /// <summary>
         /// Confidence of the intelligent highlights, with a value range from 0 to 100.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Intelligent highlight duration.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Intelligent highlight sub-clip list.
         /// </summary>
-        [JsonProperty("SegmentSet")]
+        [Newtonsoft.Json.JsonProperty("SegmentSet")]
         public HighlightSegmentItem[] SegmentSet{ get; set; }
 
         /// <summary>
         /// Intelligent highlight address.
         /// </summary>
-        [JsonProperty("HighlightUrl")]
+        [Newtonsoft.Json.JsonProperty("HighlightUrl")]
         public string HighlightUrl{ get; set; }
 
         /// <summary>
         /// Intelligent highlight cover address.
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
 

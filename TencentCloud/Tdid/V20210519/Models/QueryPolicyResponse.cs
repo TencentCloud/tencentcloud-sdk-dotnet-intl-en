@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryPolicyResponse : AbstractModel
+    public class QueryPolicyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The policy index.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// The policy ID.
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// The claim protocol type (CPT) ID.
         /// </summary>
-        [JsonProperty("CptId")]
+        [Newtonsoft.Json.JsonProperty("CptId")]
         public ulong? CptId{ get; set; }
 
         /// <summary>
         /// The content of the policy.
         /// </summary>
-        [JsonProperty("PolicyData")]
+        [Newtonsoft.Json.JsonProperty("PolicyData")]
         public string PolicyData{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

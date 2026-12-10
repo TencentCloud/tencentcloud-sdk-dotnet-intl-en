@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrdersRequest : AbstractModel
+    public class DescribeOrdersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of long order IDs to be queried, which are returned by the APIs for creating, renewing, or scaling instances.
         /// </summary>
-        [JsonProperty("DealNames")]
+        [Newtonsoft.Json.JsonProperty("DealNames")]
         public string[] DealNames{ get; set; }
 
 

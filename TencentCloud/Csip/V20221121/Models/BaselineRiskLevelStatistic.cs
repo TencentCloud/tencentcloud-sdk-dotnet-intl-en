@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineRiskLevelStatistic : AbstractModel
+    public class BaselineRiskLevelStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Risk level. Parameter value: LOW, MEDIUM, HIGH, CRITICAL.</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>Number of detection items with a NOT_PASS result at this risk level.</p>
         /// </summary>
-        [JsonProperty("NotPassCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassCount")]
         public ulong? NotPassCount{ get; set; }
 
 

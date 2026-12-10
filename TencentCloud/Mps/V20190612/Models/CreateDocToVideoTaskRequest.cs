@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDocToVideoTaskRequest : AbstractModel
+    public class CreateDocToVideoTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input information for AIGC document‑to‑video generation</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public DocToVideoInput Input{ get; set; }
 
         /// <summary>
         /// <p>User cos information, used to store the generation result</p>
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public DocToVideoCosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// <p>Resource ID. The resource needs to be enabled. The default value is the account's primary resource ID.</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

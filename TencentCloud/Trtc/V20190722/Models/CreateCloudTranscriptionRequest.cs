@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudTranscriptionRequest : AbstractModel
+    public class CreateCloudTranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The <a href="https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#sdkappid">SdkAppId</a> of TRTC is the same as the SdkAppId corresponding to the transcribe room.</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>The <a href="https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#roomid">RoomId</a> of TRTC, which is the RoomId corresponding to the transcribed TRTC room. Note: The room ID type defaults to integer. If the room ID type is string, specify it through RoomIdType.</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// <p>The room information RoomType must be identical to the data type of the RoomId corresponding to the transcribed room. 0 indicates an integer room number, and 1 indicates a string Room Number.</p>
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// <p>Parameters for the transcribe service to join TRTC room.</p>
         /// </summary>
-        [JsonProperty("TranscriptionParam")]
+        [Newtonsoft.Json.JsonProperty("TranscriptionParam")]
         public TranscriptionParam TranscriptionParam{ get; set; }
 
         /// <summary>
         /// <p>Parameters used by the ASR transcribe service.</p>
         /// </summary>
-        [JsonProperty("AsrParam")]
+        [Newtonsoft.Json.JsonProperty("AsrParam")]
         public AsrParam AsrParam{ get; set; }
 
         /// <summary>
         /// <p>Parameters used to transcribe the translation service.</p>
         /// </summary>
-        [JsonProperty("TranslationParam")]
+        [Newtonsoft.Json.JsonProperty("TranslationParam")]
         public TranslationParam TranslationParam{ get; set; }
 
         /// <summary>
         /// <p>Parameters used by the TTS transcribe service.</p>
         /// </summary>
-        [JsonProperty("TTSParam")]
+        [Newtonsoft.Json.JsonProperty("TTSParam")]
         public TTSParam[] TTSParam{ get; set; }
 
 

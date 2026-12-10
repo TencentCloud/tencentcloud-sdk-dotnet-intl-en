@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterLevelChangeRecord : AbstractModel
+    public class ClusterLevelChangeRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Record ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// Status (valid values: `trading`, `upgrading`, `success`, `failed`)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Status description
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Original model
         /// </summary>
-        [JsonProperty("OldLevel")]
+        [Newtonsoft.Json.JsonProperty("OldLevel")]
         public string OldLevel{ get; set; }
 
         /// <summary>
         /// New model
         /// </summary>
-        [JsonProperty("NewLevel")]
+        [Newtonsoft.Json.JsonProperty("NewLevel")]
         public string NewLevel{ get; set; }
 
         /// <summary>
         /// Trigger type (valid values: `manual`, `auto`)
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndedAt")]
+        [Newtonsoft.Json.JsonProperty("EndedAt")]
         public string EndedAt{ get; set; }
 
 

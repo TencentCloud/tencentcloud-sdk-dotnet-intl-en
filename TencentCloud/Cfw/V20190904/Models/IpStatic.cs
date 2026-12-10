@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpStatic : AbstractModel
+    public class IpStatic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// Time shown on the x-axis of the line graph
         /// </summary>
-        [JsonProperty("StatTime")]
+        [Newtonsoft.Json.JsonProperty("StatTime")]
         public string StatTime{ get; set; }
 
 

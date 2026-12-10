@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationProxiesRequest : AbstractModel
+    public class DescribeApplicationProxiesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID. This parameter is required.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Filter criteria. The maximum number of Filters.Values is 20. The detailed filter criteria are as follows:<li>proxy-id<br>   Filter by <strong>proxy ID</strong>. A proxy ID is in the format of proxy-ev2sawbwfd.<br>   Type: String<br>   Required: No</li><li>zone-id<br>   Filter by <strong>site ID</strong>. A site ID is in the format of zone-vawer2vadg.<br>   Type: String<br>   Required: No</li><li>rule-tag<br>   Filter rules under an application proxy by <strong>rule tag</strong>. A rule tag is in the format of rule-service-1.<br>   Type: String<br>   Required: No</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Paginated query offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The limit of paginated query. Default value: 20. Maximum value: 1,000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

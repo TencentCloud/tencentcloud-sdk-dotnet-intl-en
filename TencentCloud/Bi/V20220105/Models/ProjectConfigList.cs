@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectConfigList : AbstractModel
+    public class ProjectConfigList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module group.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModuleGroup")]
+        [Newtonsoft.Json.JsonProperty("ModuleGroup")]
         public string ModuleGroup{ get; set; }
 
         /// <summary>
         /// Content.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public ProjectConfigResult[] Components{ get; set; }
 
 

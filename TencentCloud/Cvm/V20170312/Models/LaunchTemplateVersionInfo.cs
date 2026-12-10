@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplateVersionInfo : AbstractModel
+    public class LaunchTemplateVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance launch template version number.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersion")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersion")]
         public ulong? LaunchTemplateVersion{ get; set; }
 
         /// <summary>
         /// Details of instance launch template versions.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersionData")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersionData")]
         public LaunchTemplateVersionData LaunchTemplateVersionData{ get; set; }
 
         /// <summary>
         /// Creation time of the instance launch template version.
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// Instance launch template ID.
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// Specifies whether it’s the default launch template version.
         /// </summary>
-        [JsonProperty("IsDefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultVersion")]
         public bool? IsDefaultVersion{ get; set; }
 
         /// <summary>
         /// Information of instance launch template version description.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersionDescription")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersionDescription")]
         public string LaunchTemplateVersionDescription{ get; set; }
 
         /// <summary>
         /// Creator account
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
 

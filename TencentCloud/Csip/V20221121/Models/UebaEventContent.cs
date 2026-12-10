@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaEventContent : AbstractModel
+    public class UebaEventContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1: Statement retrieval
         /// 2: Filter retrieval
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// Content for statement retrieval
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Retrieval criteria
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public WhereFilter[] Filters{ get; set; }
 
         /// <summary>
         /// Statistical condition
         /// </summary>
-        [JsonProperty("StatisticalFilter")]
+        [Newtonsoft.Json.JsonProperty("StatisticalFilter")]
         public StatisticalFilter StatisticalFilter{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyWordResult : AbstractModel
+    public class KeyWordResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Keyword library ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyWordLibID")]
+        [Newtonsoft.Json.JsonProperty("KeyWordLibID")]
         public string KeyWordLibID{ get; set; }
 
         /// <summary>
         /// Keyword library name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyWordLibName")]
+        [Newtonsoft.Json.JsonProperty("KeyWordLibName")]
         public string KeyWordLibName{ get; set; }
 
         /// <summary>
         /// Matching keywords.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyWords")]
+        [Newtonsoft.Json.JsonProperty("KeyWords")]
         public string[] KeyWords{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDirectConnectGatewayRequest : AbstractModel
+    public class CreateDirectConnectGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the direct connect gateway.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayName")]
         public string DirectConnectGatewayName{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>VPC</li>
         /// <li>CCN</li>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <li>When the NetworkType is VPC, this value is the VPC instance ID</li>
         /// <li>When the NetworkType is CCN, this value is the CCN instance ID</li>
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
@@ -50,25 +48,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>NORMAL - (Default) Standard type. Note: CCN only supports the standard type</li>
         /// <li>NAT - NAT type</li>NAT gateway supports network address translation. The specified type cannot be modified. A VPC can create one NAT direct connect gateway and one non-NAT direct connect gateway
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// CCN route publishing method. Valid values: `standard` and `exquisite`. This parameter is only valid for the CCN direct connect gateway.
         /// </summary>
-        [JsonProperty("ModeType")]
+        [Newtonsoft.Json.JsonProperty("ModeType")]
         public string ModeType{ get; set; }
 
         /// <summary>
         /// Availability zone where the direct connect gateway resides.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// ID of DC highly available placement group
         /// </summary>
-        [JsonProperty("HaZoneGroupId")]
+        [Newtonsoft.Json.JsonProperty("HaZoneGroupId")]
         public string HaZoneGroupId{ get; set; }
 
 

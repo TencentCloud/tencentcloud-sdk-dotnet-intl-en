@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPlatformAuditStatusRequest : AbstractModel
+    public class ModifyPlatformAuditStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Approval ticket ID
         /// </summary>
-        [JsonProperty("AuditNo")]
+        [Newtonsoft.Json.JsonProperty("AuditNo")]
         public string AuditNo{ get; set; }
 
         /// <summary>
         /// Approval result
         /// </summary>
-        [JsonProperty("AuditResult")]
+        [Newtonsoft.Json.JsonProperty("AuditResult")]
         public long? AuditResult{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Approval description
         /// </summary>
-        [JsonProperty("AuditNote")]
+        [Newtonsoft.Json.JsonProperty("AuditNote")]
         public string AuditNote{ get; set; }
 
         /// <summary>
         /// Approval details
         /// </summary>
-        [JsonProperty("AuditItems")]
+        [Newtonsoft.Json.JsonProperty("AuditItems")]
         public AuditInfoReq[] AuditItems{ get; set; }
 
 

@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDsFolderTreeRequest : AbstractModel
+    public class DescribeDsFolderTreeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Whether to Pull at First Level true Yes 
         /// false No
         /// </summary>
-        [JsonProperty("FirstLevelPull")]
+        [Newtonsoft.Json.JsonProperty("FirstLevelPull")]
         public bool? FirstLevelPull{ get; set; }
 
         /// <summary>
         /// Folder ID
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Keyword Search
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// Whether to Include Workflow true Yes 
         /// false No
         /// </summary>
-        [JsonProperty("IncludeWorkflow")]
+        [Newtonsoft.Json.JsonProperty("IncludeWorkflow")]
         public bool? IncludeWorkflow{ get; set; }
 
         /// <summary>
         /// Whether to Include Tasks true Yes 
         /// false No
         /// </summary>
-        [JsonProperty("IncludeTask")]
+        [Newtonsoft.Json.JsonProperty("IncludeTask")]
         public bool? IncludeTask{ get; set; }
 
         /// <summary>
         /// Does it include virtual tasks? This parameter is effective only when IncludeTask is true, default is true
         /// </summary>
-        [JsonProperty("IncludeVirtualTask")]
+        [Newtonsoft.Json.JsonProperty("IncludeVirtualTask")]
         public bool? IncludeVirtualTask{ get; set; }
 
         /// <summary>
         /// Task directory ID
         /// </summary>
-        [JsonProperty("TaskFolderId")]
+        [Newtonsoft.Json.JsonProperty("TaskFolderId")]
         public string TaskFolderId{ get; set; }
 
         /// <summary>
         /// classification. Categorized Display  catalog. Directory Display
         /// </summary>
-        [JsonProperty("DisplayType")]
+        [Newtonsoft.Json.JsonProperty("DisplayType")]
         public string DisplayType{ get; set; }
 
         /// <summary>
         /// Does it include task directories? true means yes
         /// false No
         /// </summary>
-        [JsonProperty("IncludeTaskFolder")]
+        [Newtonsoft.Json.JsonProperty("IncludeTaskFolder")]
         public bool? IncludeTaskFolder{ get; set; }
 
 

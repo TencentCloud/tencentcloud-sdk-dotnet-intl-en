@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedInstanceTypeItem : AbstractModel
+    public class ReservedInstanceTypeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance type.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Number of CPU cores.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory size.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Number of GPUs.
         /// </summary>
-        [JsonProperty("Gpu")]
+        [Newtonsoft.Json.JsonProperty("Gpu")]
         public ulong? Gpu{ get; set; }
 
         /// <summary>
         /// Number of FPGAs.
         /// </summary>
-        [JsonProperty("Fpga")]
+        [Newtonsoft.Json.JsonProperty("Fpga")]
         public ulong? Fpga{ get; set; }
 
         /// <summary>
         /// Number of local storage blocks.
         /// </summary>
-        [JsonProperty("StorageBlock")]
+        [Newtonsoft.Json.JsonProperty("StorageBlock")]
         public ulong? StorageBlock{ get; set; }
 
         /// <summary>
         /// Number of NICs.
         /// </summary>
-        [JsonProperty("NetworkCard")]
+        [Newtonsoft.Json.JsonProperty("NetworkCard")]
         public ulong? NetworkCard{ get; set; }
 
         /// <summary>
         /// Maximum bandwidth.
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public float? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// CPU frequency.
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public string Frequency{ get; set; }
 
         /// <summary>
         /// CPU type.
         /// </summary>
-        [JsonProperty("CpuModelName")]
+        [Newtonsoft.Json.JsonProperty("CpuModelName")]
         public string CpuModelName{ get; set; }
 
         /// <summary>
         /// Packet forwarding rate.
         /// </summary>
-        [JsonProperty("Pps")]
+        [Newtonsoft.Json.JsonProperty("Pps")]
         public ulong? Pps{ get; set; }
 
         /// <summary>
         /// Other information.
         /// </summary>
-        [JsonProperty("Externals")]
+        [Newtonsoft.Json.JsonProperty("Externals")]
         public Externals Externals{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Price information about the reserved instance.
         /// </summary>
-        [JsonProperty("Prices")]
+        [Newtonsoft.Json.JsonProperty("Prices")]
         public ReservedInstancePriceItem[] Prices{ get; set; }
 
 

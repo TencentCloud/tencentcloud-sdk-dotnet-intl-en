@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitConfig : AbstractModel
+    public class RateLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,31 +27,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Rate limit - user rule list. If null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("RateLimitUserRules")]
+        [Newtonsoft.Json.JsonProperty("RateLimitUserRules")]
         public RateLimitUserRule[] RateLimitUserRules{ get; set; }
 
         /// <summary>
         /// Rate limit template feature. If null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("RateLimitTemplate")]
+        [Newtonsoft.Json.JsonProperty("RateLimitTemplate")]
         public RateLimitTemplate RateLimitTemplate{ get; set; }
 
         /// <summary>
         /// Intelligent client filtering. If it is null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("RateLimitIntelligence")]
+        [Newtonsoft.Json.JsonProperty("RateLimitIntelligence")]
         public RateLimitIntelligence RateLimitIntelligence{ get; set; }
 
         /// <summary>
         /// Rate limit - Managed Custom Rules. If null, use the last set configuration by default.
         /// </summary>
-        [JsonProperty("RateLimitCustomizes")]
+        [Newtonsoft.Json.JsonProperty("RateLimitCustomizes")]
         public RateLimitUserRule[] RateLimitCustomizes{ get; set; }
 
 

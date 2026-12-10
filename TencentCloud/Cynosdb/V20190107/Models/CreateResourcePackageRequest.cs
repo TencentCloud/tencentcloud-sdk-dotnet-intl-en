@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourcePackageRequest : AbstractModel
+    public class CreateResourcePackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance type. Currently fixed to cynosdb-serverless.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Region of resource package use. chineseMainland: common in the Chinese mainland; overseas: common in Hong Kong (China), Macao (China), Taiwan (China), and overseas regions.
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
         /// Resource package type. CCU: compute resource package. DISK: storage resource package.
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// Resource pack version
         /// base: basic version, common: general version, enterprise: Enterprise Edition
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// Package size. Compute resource unit: count. Storage resource: GB.
         /// </summary>
-        [JsonProperty("PackageSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageSpec")]
         public float? PackageSpec{ get; set; }
 
         /// <summary>
         /// Resource pack validity period. Unit: day.
         /// </summary>
-        [JsonProperty("ExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ExpireDay")]
         public long? ExpireDay{ get; set; }
 
         /// <summary>
         /// Number of resource packages to purchase
         /// </summary>
-        [JsonProperty("PackageCount")]
+        [Newtonsoft.Json.JsonProperty("PackageCount")]
         public long? PackageCount{ get; set; }
 
         /// <summary>
         /// Resource package name.
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddOnAudio : AbstractModel
+    public class AddOnAudio : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Audio file input information. Note: (1) Supported audio stream encoding formats: AAC, AC3, EAC3, FLAC, Opus, and MP3. (2) If the segment type set in the adaptive bitrate streaming template is TS, the audio stream encoding format cannot be FLAC.</p>
         /// </summary>
-        [JsonProperty("InputInfo")]
+        [Newtonsoft.Json.JsonProperty("InputInfo")]
         public MediaInputInfo InputInfo{ get; set; }
 
         /// <summary>
         /// <p>Audio track name, such as Chinese or English. Note: Only Chinese characters, letters, digits, spaces, underscores (_), hyphens (-), periods (.), and brackets are supported. The length cannot exceed 64 characters.</p>
         /// </summary>
-        [JsonProperty("AudioName")]
+        [Newtonsoft.Json.JsonProperty("AudioName")]
         public string AudioName{ get; set; }
 
         /// <summary>
         /// <p>Audio track language, such as chi or eng. This follows the ISO 639-2 standard.</p>
         /// </summary>
-        [JsonProperty("AudioLanguage")]
+        [Newtonsoft.Json.JsonProperty("AudioLanguage")]
         public string AudioLanguage{ get; set; }
 
         /// <summary>
         /// <p>Default audio track. When set to true, the current audio is designated as the default audio track. A maximum of 1 default audio track can be specified.</p><p>Default value: false.</p>
         /// </summary>
-        [JsonProperty("DefaultTrack")]
+        [Newtonsoft.Json.JsonProperty("DefaultTrack")]
         public bool? DefaultTrack{ get; set; }
 
 

@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDetail : AbstractModel
+    public class EventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Login</p>
         /// </summary>
-        [JsonProperty("Login")]
+        [Newtonsoft.Json.JsonProperty("Login")]
         public LoginEvent Login{ get; set; }
 
         /// <summary>
         /// <p>Registration</p>
         /// </summary>
-        [JsonProperty("Register")]
+        [Newtonsoft.Json.JsonProperty("Register")]
         public RegisterEvent Register{ get; set; }
 
         /// <summary>
         /// <p>Create an order</p>
         /// </summary>
-        [JsonProperty("CreateOrder")]
+        [Newtonsoft.Json.JsonProperty("CreateOrder")]
         public CreateOrderEvent CreateOrder{ get; set; }
 
         /// <summary>
         /// <p>Transaction</p>
         /// </summary>
-        [JsonProperty("Transaction")]
+        [Newtonsoft.Json.JsonProperty("Transaction")]
         public TransactionEvent Transaction{ get; set; }
 
         /// <summary>
         /// <p>SMS</p>
         /// </summary>
-        [JsonProperty("Sms")]
+        [Newtonsoft.Json.JsonProperty("Sms")]
         public SMSEvent Sms{ get; set; }
 
         /// <summary>
         /// <p>Chargeback</p>
         /// </summary>
-        [JsonProperty("ChargeBack")]
+        [Newtonsoft.Json.JsonProperty("ChargeBack")]
         public ChargeBackEvent ChargeBack{ get; set; }
 
         /// <summary>
         /// <p>Logout</p>
         /// </summary>
-        [JsonProperty("Logout")]
+        [Newtonsoft.Json.JsonProperty("Logout")]
         public LogoutEvent Logout{ get; set; }
 
         /// <summary>
         /// <p>Modify account</p>
         /// </summary>
-        [JsonProperty("ModifyAccount")]
+        [Newtonsoft.Json.JsonProperty("ModifyAccount")]
         public ModifyAccountEvent ModifyAccount{ get; set; }
 
         /// <summary>
         /// <p>Modify password</p>
         /// </summary>
-        [JsonProperty("ModifyPassword")]
+        [Newtonsoft.Json.JsonProperty("ModifyPassword")]
         public ModifyPasswordEvent ModifyPassword{ get; set; }
 
         /// <summary>
         /// <p>Security verification</p>
         /// </summary>
-        [JsonProperty("SecurityVerification")]
+        [Newtonsoft.Json.JsonProperty("SecurityVerification")]
         public SecurityVerificationEvent SecurityVerification{ get; set; }
 
         /// <summary>
         /// <p>Participate in promotion activities</p>
         /// </summary>
-        [JsonProperty("AddPromotion")]
+        [Newtonsoft.Json.JsonProperty("AddPromotion")]
         public AddPromotionEvent AddPromotion{ get; set; }
 
         /// <summary>
         /// <p>Redeem a prize</p>
         /// </summary>
-        [JsonProperty("Redeem")]
+        [Newtonsoft.Json.JsonProperty("Redeem")]
         public RedeemEvent Redeem{ get; set; }
 
         /// <summary>
         /// <p>Withdrawal</p>
         /// </summary>
-        [JsonProperty("Withdraw")]
+        [Newtonsoft.Json.JsonProperty("Withdraw")]
         public WithdrawEvent Withdraw{ get; set; }
 
         /// <summary>
         /// <p>Custom event</p>
         /// </summary>
-        [JsonProperty("CustEvent")]
+        [Newtonsoft.Json.JsonProperty("CustEvent")]
         public CustEvent CustEvent{ get; set; }
 
         /// <summary>
         /// <p>Scan the QR code</p>
         /// </summary>
-        [JsonProperty("ScanCode")]
+        [Newtonsoft.Json.JsonProperty("ScanCode")]
         public ScanCodeEvent ScanCode{ get; set; }
 
         /// <summary>
         /// <p>Lucky draw</p>
         /// </summary>
-        [JsonProperty("LuckyDraw")]
+        [Newtonsoft.Json.JsonProperty("LuckyDraw")]
         public LuckyDrawEvent LuckyDraw{ get; set; }
 
         /// <summary>
         /// <p>Perform a task</p>
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public TaskEvent Task{ get; set; }
 
         /// <summary>
         /// <p>Invitation</p>
         /// </summary>
-        [JsonProperty("Invitation")]
+        [Newtonsoft.Json.JsonProperty("Invitation")]
         public InvitationEvent Invitation{ get; set; }
 
         /// <summary>
         /// <p>Receive a red packet</p>
         /// </summary>
-        [JsonProperty("ClaimRedPacket")]
+        [Newtonsoft.Json.JsonProperty("ClaimRedPacket")]
         public ClaimRedPacketEvent ClaimRedPacket{ get; set; }
 
         /// <summary>
         /// <p>Browse</p>
         /// </summary>
-        [JsonProperty("Browse")]
+        [Newtonsoft.Json.JsonProperty("Browse")]
         public BrowseEvent Browse{ get; set; }
 
 

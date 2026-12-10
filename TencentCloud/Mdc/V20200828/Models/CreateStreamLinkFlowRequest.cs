@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLinkFlowRequest : AbstractModel
+    public class CreateStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// Maximum bandwidth in bps. Options: [10000000, 20000000].
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// Input group of a stream.
         /// </summary>
-        [JsonProperty("InputGroup")]
+        [Newtonsoft.Json.JsonProperty("InputGroup")]
         public CreateInput[] InputGroup{ get; set; }
 
         /// <summary>
         /// Media transmission Event ID associated with the Flow. Each Flow can only be associated with one Event.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Output group of the stream.
         /// </summary>
-        [JsonProperty("OutputGroup")]
+        [Newtonsoft.Json.JsonProperty("OutputGroup")]
         public CreateOutputInfo[] OutputGroup{ get; set; }
 
 

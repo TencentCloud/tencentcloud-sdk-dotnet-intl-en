@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceBasicRestartInfo : AbstractModel
+    public class ServiceBasicRestartInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service name, required. Example: HDFS.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// If not provided, it indicates all processes.
         /// </summary>
-        [JsonProperty("ComponentInfoList")]
+        [Newtonsoft.Json.JsonProperty("ComponentInfoList")]
         public ComponentBasicRestartInfo[] ComponentInfoList{ get; set; }
 
 

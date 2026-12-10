@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChcHost : AbstractModel
+    public class ChcHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CHC host ID
         /// </summary>
-        [JsonProperty("ChcId")]
+        [Newtonsoft.Json.JsonProperty("ChcId")]
         public string ChcId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Server serial number
         /// </summary>
-        [JsonProperty("SerialNumber")]
+        [Newtonsoft.Json.JsonProperty("SerialNumber")]
         public string SerialNumber{ get; set; }
 
         /// <summary>
@@ -51,117 +49,117 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// <li>ONLINE: It’s already associated with a CVM.</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// Device type
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// Availability zone
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// Out-of-band network
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BmcVirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("BmcVirtualPrivateCloud")]
         public VirtualPrivateCloud BmcVirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// Out-of-band network IP
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BmcIp")]
+        [Newtonsoft.Json.JsonProperty("BmcIp")]
         public string BmcIp{ get; set; }
 
         /// <summary>
         /// Out-of-band network security group ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BmcSecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("BmcSecurityGroupIds")]
         public string[] BmcSecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Deployment network
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeployVirtualPrivateCloud")]
+        [Newtonsoft.Json.JsonProperty("DeployVirtualPrivateCloud")]
         public VirtualPrivateCloud DeployVirtualPrivateCloud{ get; set; }
 
         /// <summary>
         /// Deployment network IP
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeployIp")]
+        [Newtonsoft.Json.JsonProperty("DeployIp")]
         public string DeployIp{ get; set; }
 
         /// <summary>
         /// Deployment network security group ID
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeploySecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DeploySecurityGroupIds")]
         public string[] DeploySecurityGroupIds{ get; set; }
 
         /// <summary>
         /// ID of the associated CVM
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CvmInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }
 
         /// <summary>
         /// Server creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Instance hardware description, including CPU cores, memory capacity and disk capacity.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HardwareDescription")]
+        [Newtonsoft.Json.JsonProperty("HardwareDescription")]
         public string HardwareDescription{ get; set; }
 
         /// <summary>
         /// CPU cores of the CHC host
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public long? CPU{ get; set; }
 
         /// <summary>
         /// Memory capacity of the CHC host (unit: GB)
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// Disk capacity of the CHC host
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public string Disk{ get; set; }
 
         /// <summary>
         /// MAC address assigned under the out-of-band network
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BmcMAC")]
+        [Newtonsoft.Json.JsonProperty("BmcMAC")]
         public string BmcMAC{ get; set; }
 
         /// <summary>
         /// MAC address assigned under the deployment network
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeployMAC")]
+        [Newtonsoft.Json.JsonProperty("DeployMAC")]
         public string DeployMAC{ get; set; }
 
         /// <summary>
@@ -170,14 +168,14 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// TENANT: Leasing
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TenantType")]
+        [Newtonsoft.Json.JsonProperty("TenantType")]
         public string TenantType{ get; set; }
 
         /// <summary>
         /// CHC DHCP option, which is used for MiniOS debugging.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeployExtraConfig")]
+        [Newtonsoft.Json.JsonProperty("DeployExtraConfig")]
         public ChcDeployExtraConfig DeployExtraConfig{ get; set; }
 
 

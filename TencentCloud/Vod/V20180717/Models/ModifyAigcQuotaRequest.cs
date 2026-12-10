@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAigcQuotaRequest : AbstractModel
+    public class ModifyAigcQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><strong>VOD application ID. For customers who activate on-demand services after December 25, 2023, this field must be filled in with the app ID when accessing resources in on-demand applications, whether in the default application or a newly created application.</strong></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// <p>Number of quotas for the task.</p><p>Unit: images/second/tokens.</p><ul><li>When QuotaType is Image, the unit is images;</li><li>When QuotaType is Video, the unit is seconds;</li><li>When QuotaType is Text, the unit is tokens.</li></ul>
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public ulong? QuotaLimit{ get; set; }
 
         /// <summary>
         /// <p>Valid only when QuotaType=Text, used to select the ApiToken that requires quota limit</p>
         /// </summary>
-        [JsonProperty("ApiToken")]
+        [Newtonsoft.Json.JsonProperty("ApiToken")]
         public string ApiToken{ get; set; }
 
         /// <summary>
         /// <p>Quota reset cycle.</p><p>Enumeration values:</p><ul><li>Day: Reset daily.</li><li>Month: Reset on a specified date per month.</li><li>Total: Never reset. The QuotaLimit parameter is the total quota.</li></ul>
         /// </summary>
-        [JsonProperty("QuotaPeriod")]
+        [Newtonsoft.Json.JsonProperty("QuotaPeriod")]
         public string QuotaPeriod{ get; set; }
 
         /// <summary>
         /// <p>Reset date of the monthly quota. Valid only when QuotaPeriod=Month.</p><p>If the selected date does not exist in the current month, the reset will be postponed to 00:00 on the 1st of the next month.</p>
         /// </summary>
-        [JsonProperty("ResetDay")]
+        [Newtonsoft.Json.JsonProperty("ResetDay")]
         public ulong? ResetDay{ get; set; }
 
         /// <summary>
         /// <p>Whether to set specified quotas for each model</p><p>Enumeration values: </p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul>
         /// </summary>
-        [JsonProperty("ModelQuotaSwitch")]
+        [Newtonsoft.Json.JsonProperty("ModelQuotaSwitch")]
         public string ModelQuotaSwitch{ get; set; }
 
         /// <summary>
         /// <p>Quota set for each model, valid only when ModelQuotaSwitch=ON.</p>
         /// </summary>
-        [JsonProperty("ModelQuotas")]
+        [Newtonsoft.Json.JsonProperty("ModelQuotas")]
         public AigcModelQuota[] ModelQuotas{ get; set; }
 
 

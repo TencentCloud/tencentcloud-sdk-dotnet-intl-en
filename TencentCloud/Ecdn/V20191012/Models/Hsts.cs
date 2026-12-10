@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hsts : AbstractModel
+    public class Hsts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable. Valid values: on, off.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// `MaxAge` value.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
         /// Whether to include subdomain names. Valid values: on, off.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IncludeSubDomains")]
+        [Newtonsoft.Json.JsonProperty("IncludeSubDomains")]
         public string IncludeSubDomains{ get; set; }
 
 

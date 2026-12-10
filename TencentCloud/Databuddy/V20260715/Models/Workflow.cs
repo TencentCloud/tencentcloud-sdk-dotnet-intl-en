@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Workflow : AbstractModel
+    public class Workflow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>Workflow basic info</p>
+        /// <p>Basic workflow information</p>
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public WorkflowBaseInfo BaseInfo{ get; set; }
 
         /// <summary>
-        /// <p>Workflow scheduling configuration.</p>
+        /// <p>Workflow scheduling configuration</p>
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public WorkflowTriggerConfiguration[] Trigger{ get; set; }
 
         /// <summary>
-        /// <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+        /// <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public ParamInfo[] ParamList{ get; set; }
 
         /// <summary>
-        /// <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+        /// <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
         /// </summary>
-        [JsonProperty("LabelList")]
+        [Newtonsoft.Json.JsonProperty("LabelList")]
         public LabelBrief[] LabelList{ get; set; }
 
         /// <summary>
-        /// <p>Workflow alert configuration.</p>
+        /// <p>Workflow alarm configuration</p>
         /// </summary>
-        [JsonProperty("Alarm")]
+        [Newtonsoft.Json.JsonProperty("Alarm")]
         public AlarmBrief Alarm{ get; set; }
 
         /// <summary>
-        /// <p>Monitoring metrics configuration</p>
+        /// <p>Monitoring metric configuration</p>
         /// </summary>
-        [JsonProperty("MonitorMetric")]
+        [Newtonsoft.Json.JsonProperty("MonitorMetric")]
         public MonitorMetricBrief MonitorMetric{ get; set; }
 
         /// <summary>
-        /// <p>Workflow advanced setting.</p>
+        /// <p>Advanced workflow settings</p>
         /// </summary>
-        [JsonProperty("AdvanceConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvanceConfig")]
         public WorkflowAdvanceConfig AdvanceConfig{ get; set; }
 
         /// <summary>
         /// <p>Workflow task list</p>
         /// </summary>
-        [JsonProperty("TaskList")]
+        [Newtonsoft.Json.JsonProperty("TaskList")]
         public WorkflowTask[] TaskList{ get; set; }
 
         /// <summary>
-        /// <p>BundleId, obtainable through the Bundle API</p>
+        /// <p>BundleId, which can be obtained through Bundle-related APIs.</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>Bundle information</p>
         /// </summary>
-        [JsonProperty("BundleInfo")]
+        [Newtonsoft.Json.JsonProperty("BundleInfo")]
         public string BundleInfo{ get; set; }
 
         /// <summary>
-        /// <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+        /// <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
         /// </summary>
-        [JsonProperty("GitConfigId")]
+        [Newtonsoft.Json.JsonProperty("GitConfigId")]
         public string GitConfigId{ get; set; }
 
         /// <summary>
-        /// <p>Git branch information.</p>
+        /// <p>Git branch information</p>
         /// </summary>
-        [JsonProperty("GitBranch")]
+        [Newtonsoft.Json.JsonProperty("GitBranch")]
         public string GitBranch{ get; set; }
 
 

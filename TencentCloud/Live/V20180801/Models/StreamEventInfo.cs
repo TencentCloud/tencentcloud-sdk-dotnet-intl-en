@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamEventInfo : AbstractModel
+    public class StreamEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// Push domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Stream name.
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// Push start time.
         /// In UTC format, such as 2019-01-07T12:00:00Z.
         /// </summary>
-        [JsonProperty("StreamStartTime")]
+        [Newtonsoft.Json.JsonProperty("StreamStartTime")]
         public string StreamStartTime{ get; set; }
 
         /// <summary>
         /// Push end time.
         /// In UTC format, such as 2019-01-07T15:00:00Z.
         /// </summary>
-        [JsonProperty("StreamEndTime")]
+        [Newtonsoft.Json.JsonProperty("StreamEndTime")]
         public string StreamEndTime{ get; set; }
 
         /// <summary>
         /// Stop reason.
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// Push duration in seconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// The IP address of the host.
         /// If the stream is published from a private network, this parameter will be `-`.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

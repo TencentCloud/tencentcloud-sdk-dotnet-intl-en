@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDescriptionRequest : AbstractModel
+    public class UpdateDescriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the name of the credential whose description is to be updated.
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// New description, with a maximum length of 2048 bytes.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

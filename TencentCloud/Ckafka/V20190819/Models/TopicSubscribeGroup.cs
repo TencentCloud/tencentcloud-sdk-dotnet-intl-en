@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicSubscribeGroup : AbstractModel
+    public class TopicSubscribeGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Number of consumer group status
         /// </summary>
-        [JsonProperty("StatusCountInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusCountInfo")]
         public string StatusCountInfo{ get; set; }
 
         /// <summary>
         /// Consumer group information.
         /// </summary>
-        [JsonProperty("GroupsInfo")]
+        [Newtonsoft.Json.JsonProperty("GroupsInfo")]
         public GroupInfoResponse[] GroupsInfo{ get; set; }
 
         /// <summary>
         /// Indicates whether the request is asynchronous. instances with fewer groups will return results directly with Status as 1. when there are more groups, the cache will be updated asynchronously. no group information will be returned when Status is 0 until the update is complete and results are returned with Status as 1.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

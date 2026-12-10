@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterSpecInfo : AbstractModel
+    public class RabbitMQClusterSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the cluster specification name.
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// Max tps.
         /// </summary>
-        [JsonProperty("MaxTps")]
+        [Newtonsoft.Json.JsonProperty("MaxTps")]
         public ulong? MaxTps{ get; set; }
 
         /// <summary>
         /// Maximum number of queues.
         /// </summary>
-        [JsonProperty("MaxQueueNum")]
+        [Newtonsoft.Json.JsonProperty("MaxQueueNum")]
         public ulong? MaxQueueNum{ get; set; }
 
         /// <summary>
         /// Maximum number of exchanges.
         /// </summary>
-        [JsonProperty("MaxExchangeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxExchangeNum")]
         public ulong? MaxExchangeNum{ get; set; }
 
         /// <summary>
         /// Maximum number of vhosts.
         /// </summary>
-        [JsonProperty("MaxVhostNum")]
+        [Newtonsoft.Json.JsonProperty("MaxVhostNum")]
         public ulong? MaxVhostNum{ get; set; }
 
         /// <summary>
         /// Maximum number of connections.
         /// </summary>
-        [JsonProperty("MaxConnNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConnNum")]
         public ulong? MaxConnNum{ get; set; }
 
         /// <summary>
         /// Maximum number of users.
         /// </summary>
-        [JsonProperty("MaxUserNum")]
+        [Newtonsoft.Json.JsonProperty("MaxUserNum")]
         public ulong? MaxUserNum{ get; set; }
 
         /// <summary>
         /// Peak bandwidth. abandoned.
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public ulong? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// Public network bandwidth. abandoned.
         /// </summary>
-        [JsonProperty("PublicNetworkTps")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkTps")]
         public ulong? PublicNetworkTps{ get; set; }
 
         /// <summary>
         /// Feature list corresponding to the instance, yes means supported, no means unsupported
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string Features{ get; set; }
 
 

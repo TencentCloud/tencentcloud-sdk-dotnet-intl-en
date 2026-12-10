@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineUserOtherConfRequest : AbstractModel
+    public class ModifyBaselineUserOtherConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Other configuration of the user to be updated; AgentScanTimeout must be within the range of [60, 86400] seconds.</p>
         /// </summary>
-        [JsonProperty("UserConf")]
+        [Newtonsoft.Json.JsonProperty("UserConf")]
         public BaselineUserOtherConf UserConf{ get; set; }
 
         /// <summary>
         /// List of member account Appids in the group account scenario. Leave this empty for non-group accounts or when querying only the current account.
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

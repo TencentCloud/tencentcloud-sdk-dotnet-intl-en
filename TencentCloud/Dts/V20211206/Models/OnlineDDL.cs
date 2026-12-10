@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OnlineDDL : AbstractModel
+    public class OnlineDDL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status. Valid values: ON (enable) and OFF (disable).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

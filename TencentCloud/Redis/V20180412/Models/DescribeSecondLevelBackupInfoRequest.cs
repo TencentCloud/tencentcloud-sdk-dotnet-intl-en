@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecondLevelBackupInfoRequest : AbstractModel
+    public class DescribeSecondLevelBackupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the instance ID. Log in to the [Redis console](https://console.cloud.tencent.com/redis/instance/list), and copy it from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - Setting range: support any second-level time point within 7 days.
         /// - Timestamp format: UNIX timestamp.
         /// </summary>
-        [JsonProperty("BackupTimestamp")]
+        [Newtonsoft.Json.JsonProperty("BackupTimestamp")]
         public long? BackupTimestamp{ get; set; }
 
 

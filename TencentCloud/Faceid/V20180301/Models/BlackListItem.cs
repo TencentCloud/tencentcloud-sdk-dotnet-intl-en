@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlackListItem : AbstractModel
+    public class BlackListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Blocklist entry ID, customized by the customer when creating the entry, used to trace which entry is matched.</p>
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>Entry type. Currently only face is supported.</p>
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// <p>Face similarity, expressed as a string with 4 decimal places, ranging from 0.0000 to 1.0000.</p>
         /// </summary>
-        [JsonProperty("FaceScore")]
+        [Newtonsoft.Json.JsonProperty("FaceScore")]
         public string FaceScore{ get; set; }
 
         /// <summary>
         /// <p>Background similarity</p>
         /// </summary>
-        [JsonProperty("BackgroundScore")]
+        [Newtonsoft.Json.JsonProperty("BackgroundScore")]
         public string BackgroundScore{ get; set; }
 
 

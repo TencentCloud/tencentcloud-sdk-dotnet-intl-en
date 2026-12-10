@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaltLocation : AbstractModel
+    public class SaltLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Password salt type. Valid values: `HEAD`, `TAIL`, `OTHER`.
         /// </summary>
-        [JsonProperty("SaltLocationTypeEnum")]
+        [Newtonsoft.Json.JsonProperty("SaltLocationTypeEnum")]
         public string SaltLocationTypeEnum{ get; set; }
 
         /// <summary>
         /// Salting rule
         /// </summary>
-        [JsonProperty("SaltLocationRule")]
+        [Newtonsoft.Json.JsonProperty("SaltLocationRule")]
         public SaltLocationRule SaltLocationRule{ get; set; }
 
 

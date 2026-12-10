@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowLogInfo : AbstractModel
+    public class FlowLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timestamp in seconds.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Input/output type. Valid values: `input`, `output`.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Input or output Id.
         /// </summary>
-        [JsonProperty("InputOutputId")]
+        [Newtonsoft.Json.JsonProperty("InputOutputId")]
         public string InputOutputId{ get; set; }
 
         /// <summary>
         /// Protocol.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Event code.
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// Event information.
         /// </summary>
-        [JsonProperty("EventMessage")]
+        [Newtonsoft.Json.JsonProperty("EventMessage")]
         public string EventMessage{ get; set; }
 
         /// <summary>
         /// Peer IP.
         /// </summary>
-        [JsonProperty("RemoteIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteIp")]
         public string RemoteIp{ get; set; }
 
         /// <summary>
         /// Peer port.
         /// </summary>
-        [JsonProperty("RemotePort")]
+        [Newtonsoft.Json.JsonProperty("RemotePort")]
         public string RemotePort{ get; set; }
 
         /// <summary>
         /// Primary/secondary tunnel. 0: primary, 1: backup.
         /// </summary>
-        [JsonProperty("Pipeline")]
+        [Newtonsoft.Json.JsonProperty("Pipeline")]
         public string Pipeline{ get; set; }
 
         /// <summary>
         /// Input or output name.
         /// </summary>
-        [JsonProperty("InputOutputName")]
+        [Newtonsoft.Json.JsonProperty("InputOutputName")]
         public string InputOutputName{ get; set; }
 
 

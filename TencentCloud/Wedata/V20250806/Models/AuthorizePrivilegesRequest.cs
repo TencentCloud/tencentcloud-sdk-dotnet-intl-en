@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizePrivilegesRequest : AbstractModel
+    public class AuthorizePrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -Schema. valid values: catalogName.SchemaName.
         /// -Table, in the format of catalogName.SchemaName.TableName.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public PrivilegeResource[] Resources{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -AllAccountUsers all users.
         /// -Another ID, taken from RoleId in DescribeTenantRole.
         /// </summary>
-        [JsonProperty("Subjects")]
+        [Newtonsoft.Json.JsonProperty("Subjects")]
         public Subject[] Subjects{ get; set; }
 
         /// <summary>
         /// Permission point, comes from the NAME in various Privileges returned by the GetGrantPrivilegesSTD API in the TCCATALOG module.
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public PrivilegeInfo[] Privileges{ get; set; }
 
 

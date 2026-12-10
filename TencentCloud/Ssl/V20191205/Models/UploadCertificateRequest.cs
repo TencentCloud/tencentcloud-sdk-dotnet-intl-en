@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadCertificateRequest : AbstractModel
+    public class UploadCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Public key of the certificate
         /// </summary>
-        [JsonProperty("CertificatePublicKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePublicKey")]
         public string CertificatePublicKey{ get; set; }
 
         /// <summary>
         /// Private key content. This parameter is required when the certificate type is SVR, and not required when the certificate type is CA.
         /// </summary>
-        [JsonProperty("CertificatePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("CertificatePrivateKey")]
         public string CertificatePrivateKey{ get; set; }
 
         /// <summary>
         /// Certificate type. Valid values: `CA` (CA certificate) and `SVR` (server certificate). Default value: `SVR`
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// Alias
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Certificate Usage/Source, such as CLB, CDN, WAF, LIVE, DDOS.
         /// </summary>
-        [JsonProperty("CertificateUse")]
+        [Newtonsoft.Json.JsonProperty("CertificateUse")]
         public string CertificateUse{ get; set; }
 
         /// <summary>
         /// The list of tags.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Whether to allow duplicate upload of the same certificate, true: allow uploading certificates with the same fingerprint; false: do not allow uploading certificates with the same fingerprint. default value: true.
         /// </summary>
-        [JsonProperty("Repeatable")]
+        [Newtonsoft.Json.JsonProperty("Repeatable")]
         public bool? Repeatable{ get; set; }
 
 

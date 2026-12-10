@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineRequest : AbstractModel
+    public class DescribeMachineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// If this parameter is not `0`, machines supporting IPv6 will be queried.
         /// </summary>
-        [JsonProperty("Ipv6Enable")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Enable")]
         public long? Ipv6Enable{ get; set; }
 
 

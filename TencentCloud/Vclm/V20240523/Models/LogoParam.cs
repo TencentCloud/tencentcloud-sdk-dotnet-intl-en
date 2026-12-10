@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoParam : AbstractModel
+    public class LogoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogoImage")]
+        [Newtonsoft.Json.JsonProperty("LogoImage")]
         public string LogoImage{ get; set; }
 
         /// <summary>
         /// The coordinates of the watermark image in the generated image. The mark image will be expanded according to the coordinates.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogoRect")]
+        [Newtonsoft.Json.JsonProperty("LogoRect")]
         public LogoRect LogoRect{ get; set; }
 
 

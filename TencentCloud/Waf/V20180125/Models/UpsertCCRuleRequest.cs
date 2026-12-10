@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpsertCCRuleRequest : AbstractModel
+    public class UpsertCCRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Advanced mode (whether to use session detection). 0: disabled; 1: enabled
         /// </summary>
-        [JsonProperty("Advance")]
+        [Newtonsoft.Json.JsonProperty("Advance")]
         public string Advance{ get; set; }
 
         /// <summary>
         /// CC detection threshold
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }
 
         /// <summary>
         /// CC detection cycle
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
         /// Detection URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Matching method. 0: equal to; 1: prefix matching; 2: included
         /// </summary>
-        [JsonProperty("MatchFunc")]
+        [Newtonsoft.Json.JsonProperty("MatchFunc")]
         public long? MatchFunc{ get; set; }
 
         /// <summary>
         /// Action. 20: observation; 21: CAPTCHA; 22: interception; 23: precise interception
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Priority
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Valid time for action
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public long? ValidTime{ get; set; }
 
         /// <summary>
         /// Additional Parameters
         /// </summary>
-        [JsonProperty("OptionsArr")]
+        [Newtonsoft.Json.JsonProperty("OptionsArr")]
         public string OptionsArr{ get; set; }
 
         /// <summary>
         /// WAF version. The value can be sparta-waf or clb-waf.
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// Operation type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Source event ID for adding rules
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// Session ID that needs to be enabled for the rule
         /// </summary>
-        [JsonProperty("SessionApplied")]
+        [Newtonsoft.Json.JsonProperty("SessionApplied")]
         public long?[] SessionApplied{ get; set; }
 
         /// <summary>
         /// Rule ID: fill in 0 when adding
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// URL length
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public ulong? Length{ get; set; }
 
 

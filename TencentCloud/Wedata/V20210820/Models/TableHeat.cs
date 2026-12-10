@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableHeat : AbstractModel
+    public class TableHeat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Statistics DateNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DayTime")]
+        [Newtonsoft.Json.JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
         /// Popularity
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Heat")]
+        [Newtonsoft.Json.JsonProperty("Heat")]
         public float? Heat{ get; set; }
 
         /// <summary>
         /// Maximum Popularity
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxHeat")]
+        [Newtonsoft.Json.JsonProperty("MaxHeat")]
         public float? MaxHeat{ get; set; }
 
 

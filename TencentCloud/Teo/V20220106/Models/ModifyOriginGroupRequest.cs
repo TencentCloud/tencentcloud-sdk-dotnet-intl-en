@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOriginGroupRequest : AbstractModel
+    public class ModifyOriginGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the origin group
         /// </summary>
-        [JsonProperty("OriginId")]
+        [Newtonsoft.Json.JsonProperty("OriginId")]
         public string OriginId{ get; set; }
 
         /// <summary>
         /// Name of the origin group
         /// </summary>
-        [JsonProperty("OriginName")]
+        [Newtonsoft.Json.JsonProperty("OriginName")]
         public string OriginName{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `weight`: Origin-pull by weight
         /// When `OriginType=third_party/cos`, it can be left empty.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Origin record
         /// </summary>
-        [JsonProperty("Record")]
+        [Newtonsoft.Json.JsonProperty("Record")]
         public OriginRecord[] Record{ get; set; }
 
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `third_party`: Third-party origin
         /// `cos`: Tencent Cloud COS origin
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
 

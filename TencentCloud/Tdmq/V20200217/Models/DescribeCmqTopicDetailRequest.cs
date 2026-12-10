@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCmqTopicDetailRequest : AbstractModel
+    public class DescribeCmqTopicDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Exact match by `TopicName`.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

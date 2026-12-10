@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystemInfo : AbstractModel
+    public class FileSystemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// <p>User-defined name.</p>
         /// </summary>
-        [JsonProperty("CreationToken")]
+        [Newtonsoft.Json.JsonProperty("CreationToken")]
         public string CreationToken{ get; set; }
 
         /// <summary>
         /// <p>File system ID.</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>File system status. Valid values:</p><ul><li>creating: Creating</li><li>mounting: Mounting</li><li>create_failed: Failed to create</li><li>available: Available</li><li>unserviced: Service suspended</li><li>upgrading: Upgrading</li></ul>
         /// </summary>
-        [JsonProperty("LifeCycleState")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleState")]
         public string LifeCycleState{ get; set; }
 
         /// <summary>
         /// <p>Used capacity of the file system. Unit: Byte.</p>
         /// </summary>
-        [JsonProperty("SizeByte")]
+        [Newtonsoft.Json.JsonProperty("SizeByte")]
         public ulong? SizeByte{ get; set; }
 
         /// <summary>
         /// <p>File system space limit. Unit: GiB.</p>
         /// </summary>
-        [JsonProperty("SizeLimit")]
+        [Newtonsoft.Json.JsonProperty("SizeLimit")]
         public ulong? SizeLimit{ get; set; }
 
         /// <summary>
         /// <p>Region ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Region name.</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>File system protocol type. Valid values: NFS, CIFS, and TURBO.</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>Storage type. Valid values: HP: General performance; SD: General standard; TP: turbo performance; TB: turbo standard; THP: Throughput.</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Prepaid storage pack bound to the file system.</p>
         /// </summary>
-        [JsonProperty("StorageResourcePkg")]
+        [Newtonsoft.Json.JsonProperty("StorageResourcePkg")]
         public string StorageResourcePkg{ get; set; }
 
         /// <summary>
         /// <p>Prepaid bandwidth pack bound to the file system (not supported yet).</p>
         /// </summary>
-        [JsonProperty("BandwidthResourcePkg")]
+        [Newtonsoft.Json.JsonProperty("BandwidthResourcePkg")]
         public string BandwidthResourcePkg{ get; set; }
 
         /// <summary>
         /// <p>Information of the permission group bound to the file system.</p>
         /// </summary>
-        [JsonProperty("PGroup")]
+        [Newtonsoft.Json.JsonProperty("PGroup")]
         public PGroup PGroup{ get; set; }
 
         /// <summary>
         /// <p>User-defined name.</p>
         /// </summary>
-        [JsonProperty("FsName")]
+        [Newtonsoft.Json.JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
         /// <p>Whether the file system is encrypted. true: encrypted; false: not encrypted.</p>
         /// </summary>
-        [JsonProperty("Encrypted")]
+        [Newtonsoft.Json.JsonProperty("Encrypted")]
         public bool? Encrypted{ get; set; }
 
         /// <summary>
         /// <p>Key used for encryption, which can be the key ID or ARN.</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>Maximum file system throughput, which is determined by the current used storage capacity of the file system, the bound storage pack, and the throughput pack. Unit: MiB/s.</p>
         /// </summary>
-        [JsonProperty("BandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimit")]
         public float? BandwidthLimit{ get; set; }
 
         /// <summary>
         /// <p>Snapshot policy associated with the file system.</p>
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// <p>Snapshot processing status of the file system. snapping: snapshot in progress; normal: normal status.</p>
         /// </summary>
-        [JsonProperty("SnapStatus")]
+        [Newtonsoft.Json.JsonProperty("SnapStatus")]
         public string SnapStatus{ get; set; }
 
         /// <summary>
         /// <p>Maximum capacity specification of the file system.<br>Unit: GiB.</p>
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public ulong? Capacity{ get; set; }
 
         /// <summary>
         /// <p>List of file system tags.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Lifecycle management status of the file system.<br>NotAvailable: Unavailable.<br>Available: Available.</p>
         /// </summary>
-        [JsonProperty("TieringState")]
+        [Newtonsoft.Json.JsonProperty("TieringState")]
         public string TieringState{ get; set; }
 
         /// <summary>
         /// <p>Tiered storage details.</p>
         /// </summary>
-        [JsonProperty("TieringDetail")]
+        [Newtonsoft.Json.JsonProperty("TieringDetail")]
         public TieringDetailInfo TieringDetail{ get; set; }
 
         /// <summary>
         /// <p>Automatic scaling policy of the file system.</p>
         /// </summary>
-        [JsonProperty("AutoScaleUpRule")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleUpRule")]
         public AutoScaleUpRule AutoScaleUpRule{ get; set; }
 
         /// <summary>
         /// <p>File system version.</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Additional performance information.</p>
         /// </summary>
-        [JsonProperty("ExstraPerformanceInfo")]
+        [Newtonsoft.Json.JsonProperty("ExstraPerformanceInfo")]
         public ExstraPerformanceInfo[] ExstraPerformanceInfo{ get; set; }
 
         /// <summary>
         /// <p>basic: standard metadata type.<br>enhanced: enhanced metadata type.</p>
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// <p>Business scenario.</p><p>Valid values:</p><ul><li>AgentSandbox: Create AgentCFS.</li></ul>
         /// </summary>
-        [JsonProperty("Scenario")]
+        [Newtonsoft.Json.JsonProperty("Scenario")]
         public string Scenario{ get; set; }
 
         /// <summary>
         /// <p>Overfull deletion capacity ratio. 0.0 indicates disabled.</p><p>Value range: [0.0, 1.0].</p>
         /// </summary>
-        [JsonProperty("FullDeleteCapacityUsage")]
+        [Newtonsoft.Json.JsonProperty("FullDeleteCapacityUsage")]
         public float? FullDeleteCapacityUsage{ get; set; }
 
         /// <summary>
         /// <p>Minimum survival time before overfull deletion, in seconds.</p><p>Unit: seconds.</p>
         /// </summary>
-        [JsonProperty("FullDeleteMinTtl")]
+        [Newtonsoft.Json.JsonProperty("FullDeleteMinTtl")]
         public ulong? FullDeleteMinTtl{ get; set; }
 
         /// <summary>
         /// <p>Expiration deletion TTL, in seconds. 0 indicates disabled.</p><p>Unit: seconds.</p>
         /// </summary>
-        [JsonProperty("ExpireDeleteTtl")]
+        [Newtonsoft.Json.JsonProperty("ExpireDeleteTtl")]
         public ulong? ExpireDeleteTtl{ get; set; }
 
 

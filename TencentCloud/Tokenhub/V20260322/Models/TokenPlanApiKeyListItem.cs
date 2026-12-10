@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenPlanApiKeyListItem : AbstractModel
+    public class TokenPlanApiKeyListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API Key ID.
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// API Key secret key value (masking).
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// API Key name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Bundle ID
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Account APP ID.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// Main account UIN. Maximum 128 characters.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// API Key available model list (JSON array string).
         /// </summary>
-        [JsonProperty("AllowedModels")]
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
         public string AllowedModels{ get; set; }
 
         /// <summary>
         /// Whether the API Key is available. Values: enable (enable), disable (disable).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Reason for disabling the API Key. Value: NORMAL (normal, default value), QUOTA_EXHAUSTED (API Key quota package exhausted), ABNORMAL (abnormal, requires human intervention)
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// User-side switch. Valid values: enable, disable.
         /// </summary>
-        [JsonProperty("UseStatus")]
+        [Newtonsoft.Json.JsonProperty("UseStatus")]
         public string UseStatus{ get; set; }
 
         /// <summary>
         /// Key version.
         /// </summary>
-        [JsonProperty("KeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KeyVersion")]
         public long? KeyVersion{ get; set; }
 
         /// <summary>
         /// Last reset time (ISO 8601).
         /// </summary>
-        [JsonProperty("LastRotatedAt")]
+        [Newtonsoft.Json.JsonProperty("LastRotatedAt")]
         public string LastRotatedAt{ get; set; }
 
         /// <summary>
         /// Creator. If it is created by a sub-account, this value is the sub-account UIN.
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// API Key limit usage information
         /// </summary>
-        [JsonProperty("Balance")]
+        [Newtonsoft.Json.JsonProperty("Balance")]
         public SubPackageBalance Balance{ get; set; }
 
         /// <summary>
         /// Package type. Values: enterprise (Enterprise Professional package), enterprise-auto (Enterprise Light package).
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
 

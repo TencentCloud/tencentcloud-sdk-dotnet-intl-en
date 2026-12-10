@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystemClient : AbstractModel
+    public class FileSystemClient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File System IP Address
         /// </summary>
-        [JsonProperty("CfsVip")]
+        [Newtonsoft.Json.JsonProperty("CfsVip")]
         public string CfsVip{ get; set; }
 
         /// <summary>
         /// Client IP Address
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// VPCID That File System Belongs to
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// AZ Chinese name.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Path Information About File System Mounted to the Client
         /// </summary>
-        [JsonProperty("MountDirectory")]
+        [Newtonsoft.Json.JsonProperty("MountDirectory")]
         public string MountDirectory{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficRuleState : AbstractModel
+    public class TrafficRuleState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sandbox plug-in module name</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>Sandbox rule status</p><p>Enumeration values:</p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

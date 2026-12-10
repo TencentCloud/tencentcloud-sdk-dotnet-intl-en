@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableScheduleOperationDuration : AbstractModel
+    public class EnableScheduleOperationDuration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date when enabling an asynchronous task is supported
         /// </summary>
-        [JsonProperty("Periods")]
+        [Newtonsoft.Json.JsonProperty("Periods")]
         public string[] Periods{ get; set; }
 
         /// <summary>
         /// Enable async start time
         /// </summary>
-        [JsonProperty("TimeStart")]
+        [Newtonsoft.Json.JsonProperty("TimeStart")]
         public string TimeStart{ get; set; }
 
         /// <summary>
         /// Supports enabling asynchronous termination time
         /// </summary>
-        [JsonProperty("TimeEnd")]
+        [Newtonsoft.Json.JsonProperty("TimeEnd")]
         public string TimeEnd{ get; set; }
 
         /// <summary>
         /// Enable async time zone
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

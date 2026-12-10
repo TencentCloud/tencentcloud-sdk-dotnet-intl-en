@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNameOrDescByDpIdRequest : AbstractModel
+    public class ModifyNameOrDescByDpIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Placement group ID
         /// </summary>
-        [JsonProperty("DeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupId")]
         public string DeployGroupId{ get; set; }
 
         /// <summary>
         /// Name of a placement group, which can contain up to 60 characters. The placement group name and description can’t be empty.
         /// </summary>
-        [JsonProperty("DeployGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupName")]
         public string DeployGroupName{ get; set; }
 
         /// <summary>
         /// Description of a placement group, which can contain up to 200 characters. The placement group name and description can’t be empty.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

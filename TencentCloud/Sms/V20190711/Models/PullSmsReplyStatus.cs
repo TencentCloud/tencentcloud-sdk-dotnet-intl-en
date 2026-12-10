@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsReplyStatus : AbstractModel
+    public class PullSmsReplyStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SMS code number extension, which is not activated by default. If you need to activate it, please contact [SMS Helper](https://intl.cloud.tencent.com/document/product/382/3773?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ExtendCode")]
+        [Newtonsoft.Json.JsonProperty("ExtendCode")]
         public string ExtendCode{ get; set; }
 
         /// <summary>
         /// Country (or region) code.
         /// </summary>
-        [JsonProperty("NationCode")]
+        [Newtonsoft.Json.JsonProperty("NationCode")]
         public string NationCode{ get; set; }
 
         /// <summary>
         /// Mobile number in the e.164 standard (+[country/region code][mobile number]), such as +8613711112222, which has a + sign followed by 86 (country/region code) and then by 13711112222 (mobile number).
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// SMS signature.
         /// </summary>
-        [JsonProperty("Sign")]
+        [Newtonsoft.Json.JsonProperty("Sign")]
         public string Sign{ get; set; }
 
         /// <summary>
         /// User reply.
         /// </summary>
-        [JsonProperty("ReplyContent")]
+        [Newtonsoft.Json.JsonProperty("ReplyContent")]
         public string ReplyContent{ get; set; }
 
         /// <summary>
         /// Reply time (e.g., 2019-10-08 17:18:37).
         /// </summary>
-        [JsonProperty("ReplyTime")]
+        [Newtonsoft.Json.JsonProperty("ReplyTime")]
         public string ReplyTime{ get; set; }
 
         /// <summary>
         /// Reply time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("ReplyUnixTime")]
+        [Newtonsoft.Json.JsonProperty("ReplyUnixTime")]
         public ulong? ReplyUnixTime{ get; set; }
 
 

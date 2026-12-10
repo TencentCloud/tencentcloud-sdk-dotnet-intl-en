@@ -17,151 +17,149 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreStatus : AbstractModel
+    public class RestoreStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recover the task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// Recover the task tag
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Recover the task timestamp
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// Recover the database where the task is located
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Recover the task status
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Whether to allow import during recovery
         /// </summary>
-        [JsonProperty("AllowLoad")]
+        [Newtonsoft.Json.JsonProperty("AllowLoad")]
         public bool? AllowLoad{ get; set; }
 
         /// <summary>
         /// Number of replicas
         /// </summary>
-        [JsonProperty("ReplicationNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationNum")]
         public string ReplicationNum{ get; set; }
 
         /// <summary>
         /// Number of replicas
         /// </summary>
-        [JsonProperty("ReplicaAllocation")]
+        [Newtonsoft.Json.JsonProperty("ReplicaAllocation")]
         public string ReplicaAllocation{ get; set; }
 
         /// <summary>
         /// Recover object
         /// </summary>
-        [JsonProperty("RestoreObjects")]
+        [Newtonsoft.Json.JsonProperty("RestoreObjects")]
         public string RestoreObjects{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Metadata preparation time
         /// </summary>
-        [JsonProperty("MetaPreparedTime")]
+        [Newtonsoft.Json.JsonProperty("MetaPreparedTime")]
         public string MetaPreparedTime{ get; set; }
 
         /// <summary>
         /// Snapshot end time
         /// </summary>
-        [JsonProperty("SnapshotFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotFinishedTime")]
         public string SnapshotFinishedTime{ get; set; }
 
         /// <summary>
         /// Download end time
         /// </summary>
-        [JsonProperty("DownloadFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("DownloadFinishedTime")]
         public string DownloadFinishedTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("FinishedTime")]
+        [Newtonsoft.Json.JsonProperty("FinishedTime")]
         public string FinishedTime{ get; set; }
 
         /// <summary>
         /// Unfinished tasks
         /// </summary>
-        [JsonProperty("UnfinishedTasks")]
+        [Newtonsoft.Json.JsonProperty("UnfinishedTasks")]
         public string UnfinishedTasks{ get; set; }
 
         /// <summary>
         /// Progress
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
         /// Error message
         /// </summary>
-        [JsonProperty("TaskErrMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskErrMsg")]
         public string TaskErrMsg{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Operation timeout period
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Whether to maintain the number of replicas in the source table
         /// </summary>
-        [JsonProperty("ReserveReplica")]
+        [Newtonsoft.Json.JsonProperty("ReserveReplica")]
         public bool? ReserveReplica{ get; set; }
 
         /// <summary>
         /// Whether to maintain dynamic partitions in the source table
         /// </summary>
-        [JsonProperty("ReserveDynamicPartitionEnable")]
+        [Newtonsoft.Json.JsonProperty("ReserveDynamicPartitionEnable")]
         public bool? ReserveDynamicPartitionEnable{ get; set; }
 
         /// <summary>
         /// Backup instance ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupJobId")]
+        [Newtonsoft.Json.JsonProperty("BackupJobId")]
         public long? BackupJobId{ get; set; }
 
         /// <summary>
         /// ID of the snapshot corresponding to the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbWatermarkInputInfo : AbstractModel
+    public class AbWatermarkInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input type, optional URL/COS, currently only supports URL
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// URL input information
         /// </summary>
-        [JsonProperty("UrlInputInfo")]
+        [Newtonsoft.Json.JsonProperty("UrlInputInfo")]
         public UrlInputInfo UrlInputInfo{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicOptions : AbstractModel
+    public class DynamicOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DML and DDL options to be synced. Valid values: `Insert` (INSERT), `Update` (UPDATE), `Delete` (DELETE), `DDL` (structure sync), `PartialDDL` (custom option, which is used together with `DdlOptions`). This parameter is required, and its value will overwrite the previous value. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OpTypes")]
+        [Newtonsoft.Json.JsonProperty("OpTypes")]
         public string[] OpTypes{ get; set; }
 
         /// <summary>
         /// DDL options to be synced. This parameter is required when `OpTypes` is `PartialDDL`, and its value will overwrite the previous value. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DdlOptions")]
+        [Newtonsoft.Json.JsonProperty("DdlOptions")]
         public DdlOption[] DdlOptions{ get; set; }
 
         /// <summary>
         /// Conflict resolution method. Valid values: `ReportError` (Report error), `Ignore` (Ignore), `Cover` (Overwrite), `ConditionCover` (Conditionally overwrite). Currently, this parameter cannot be modified if the target of the link is Kafka. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConflictHandleType")]
+        [Newtonsoft.Json.JsonProperty("ConflictHandleType")]
         public string ConflictHandleType{ get; set; }
 
         /// <summary>
         /// Detailed options of the conflict resolution method, such as the conditionally overwritten rows and condition operations for the “conditionally overwrite” method. The internal field of this parameter cannot be modified separately. If this parameter needs to be updated, update it fully. Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConflictHandleOption")]
+        [Newtonsoft.Json.JsonProperty("ConflictHandleOption")]
         public ConflictHandleOption ConflictHandleOption{ get; set; }
 
 

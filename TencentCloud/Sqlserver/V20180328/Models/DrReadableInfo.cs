@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrReadableInfo : AbstractModel
+    public class DrReadableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Replica server status. Valid values: enable - running; disable - unavailable
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SlaveStatus")]
+        [Newtonsoft.Json.JsonProperty("SlaveStatus")]
         public string SlaveStatus{ get; set; }
 
         /// <summary>
         /// Replica server readable status. Valid values: enable - enabled; disable - disabled
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReadableStatus")]
+        [Newtonsoft.Json.JsonProperty("ReadableStatus")]
         public string ReadableStatus{ get; set; }
 
         /// <summary>
         /// Replica server read-only VIP
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Replica server read-only port
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
         /// <summary>
         /// Replica server VPC ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Replica server VPC subnet ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
 

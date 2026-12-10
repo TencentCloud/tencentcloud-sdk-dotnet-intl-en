@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubDomainRequest : AbstractModel
+    public class ModifySubDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique service ID.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Custom domain name whose path mapping is to be modified.
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// Whether to change to the default path mapping. true: use the default path mapping; false: use the custom path mapping.
         /// </summary>
-        [JsonProperty("IsDefaultMapping")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultMapping")]
         public bool? IsDefaultMapping{ get; set; }
 
         /// <summary>
         /// Certificate ID, which is required if the HTTPS protocol is included.
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Custom domain name protocol type after modification. Valid values: http, https, http&https.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Path mapping list after modification.
         /// </summary>
-        [JsonProperty("PathMappingSet")]
+        [Newtonsoft.Json.JsonProperty("PathMappingSet")]
         public PathMapping[] PathMappingSet{ get; set; }
 
         /// <summary>
         /// Network type. Valid values: INNER, OUTER.
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Whether to force HTTP requests to redirect to HTTPS. Default value: `false`. When this parameter is `true`, API Gateway will redirect all requests using the custom domain name over the HTTP protocol to the HTTPS protocol for forwarding.
         /// </summary>
-        [JsonProperty("IsForcedHttps")]
+        [Newtonsoft.Json.JsonProperty("IsForcedHttps")]
         public bool? IsForcedHttps{ get; set; }
 
 

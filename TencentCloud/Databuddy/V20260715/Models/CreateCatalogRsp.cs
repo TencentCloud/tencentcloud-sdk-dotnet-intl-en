@@ -17,18 +17,22 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCatalogRsp : AbstractModel
+    public class CreateCatalogRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// id of the data directory created
+        /// id of the newly created data directory.
         /// </summary>
-        [JsonProperty("CatalogId")]
+        [Newtonsoft.Json.JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
+
+        /// <summary>
+        /// Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MetaCollectTaskConfigured")]
+        public bool? MetaCollectTaskConfigured{ get; set; }
 
 
         /// <summary>
@@ -37,6 +41,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "CatalogId", this.CatalogId);
+            this.SetParamSimple(map, prefix + "MetaCollectTaskConfigured", this.MetaCollectTaskConfigured);
         }
     }
 }

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListVideoDownloadTaskRequest : AbstractModel
+    public class ListVideoDownloadTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device name. Fuzzy search supported.
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// Channel name, used for fuzzy search
         /// </summary>
-        [JsonProperty("ChannelName")]
+        [Newtonsoft.Json.JsonProperty("ChannelName")]
         public string ChannelName{ get; set; }
 
         /// <summary>
         /// Task status (0: preparing, 1: executing, 2: completed, 3: failure)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Sorting rule (only StartTime is supported. A hyphen (-) indicates descending order, e.g., -StartTime)
         /// </summary>
-        [JsonProperty("SortRule")]
+        [Newtonsoft.Json.JsonProperty("SortRule")]
         public string SortRule{ get; set; }
 
         /// <summary>
         /// Whether the response carries the preview address (0: without; 1: carry)
         /// </summary>
-        [JsonProperty("WithPreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("WithPreviewUrl")]
         public long? WithPreviewUrl{ get; set; }
 
         /// <summary>
         /// Page number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Pagination size.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Download task ID
         /// </summary>
-        [JsonProperty("DownloadTaskId")]
+        [Newtonsoft.Json.JsonProperty("DownloadTaskId")]
         public string DownloadTaskId{ get; set; }
 
         /// <summary>
         /// URL expiration time (in seconds), with a maximum value of 86400 seconds (1 day).
         /// </summary>
-        [JsonProperty("UrlExpires")]
+        [Newtonsoft.Json.JsonProperty("UrlExpires")]
         public long? UrlExpires{ get; set; }
 
         /// <summary>
         /// Task date. Defaults to the current day.
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

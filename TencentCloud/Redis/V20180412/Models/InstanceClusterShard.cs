@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceClusterShard : AbstractModel
+    public class InstanceClusterShard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of a shard node
         /// </summary>
-        [JsonProperty("ShardName")]
+        [Newtonsoft.Json.JsonProperty("ShardName")]
         public string ShardName{ get; set; }
 
         /// <summary>
         /// The serial number of a shard node
         /// </summary>
-        [JsonProperty("ShardId")]
+        [Newtonsoft.Json.JsonProperty("ShardId")]
         public string ShardId{ get; set; }
 
         /// <summary>
@@ -41,44 +39,44 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `0`: Master node.
         /// - `1`: Replica node.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public long? Role{ get; set; }
 
         /// <summary>
         /// Number of keys
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public long? Keys{ get; set; }
 
         /// <summary>
         /// Slot information
         /// </summary>
-        [JsonProperty("Slots")]
+        [Newtonsoft.Json.JsonProperty("Slots")]
         public string Slots{ get; set; }
 
         /// <summary>
         /// Used Capacity
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// Capacity slope
         /// </summary>
-        [JsonProperty("StorageSlope")]
+        [Newtonsoft.Json.JsonProperty("StorageSlope")]
         public float? StorageSlope{ get; set; }
 
         /// <summary>
         /// This field is recommended to use the RunId instead due to spelling inconsistency.
         ///  Meaning: The node ID during instance runtime.
         /// </summary>
-        [JsonProperty("Runid")]
+        [Newtonsoft.Json.JsonProperty("Runid")]
         public string Runid{ get; set; }
 
         /// <summary>
         /// The node ID during instance runtime.
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
@@ -86,19 +84,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - `0`: Down.
         /// - `1`: On.
         /// </summary>
-        [JsonProperty("Connected")]
+        [Newtonsoft.Json.JsonProperty("Connected")]
         public long? Connected{ get; set; }
 
         /// <summary>
         /// AZ information.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Node group ID.
         /// </summary>
-        [JsonProperty("ReplicasNodeId")]
+        [Newtonsoft.Json.JsonProperty("ReplicasNodeId")]
         public long? ReplicasNodeId{ get; set; }
 
 

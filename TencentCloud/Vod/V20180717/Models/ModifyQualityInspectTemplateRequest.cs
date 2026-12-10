@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyQualityInspectTemplateRequest : AbstractModel
+    public class ModifyQualityInspectTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template ID.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services after December 25, 2023, this field must be set to the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</b></p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Template name. Length limit: 64 characters.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Transcoding template description. Length limit: 256 characters.</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>Configuration parameters for audio and video quality detection.</p>
         /// </summary>
-        [JsonProperty("Configs")]
+        [Newtonsoft.Json.JsonProperty("Configs")]
         public QualityInspectConfig[] Configs{ get; set; }
 
         /// <summary>
         /// <p>Spot check policy for audio and video quality inspection.</p>
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public QualityInspectStrategy Strategy{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Frame interception interval in seconds. Minimum value: 1.</p>
         /// </summary>
-        [JsonProperty("ScreenshotInterval")]
+        [Newtonsoft.Json.JsonProperty("ScreenshotInterval")]
         public float? ScreenshotInterval{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame jitter and ghosting detection.</p>
         /// </summary>
-        [JsonProperty("JitterConfigure")]
+        [Newtonsoft.Json.JsonProperty("JitterConfigure")]
         public JitterConfigureInfoForUpdate JitterConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs as an alternative.) Control parameters for video frame blur detection.</p>
         /// </summary>
-        [JsonProperty("BlurConfigure")]
+        [Newtonsoft.Json.JsonProperty("BlurConfigure")]
         public BlurConfigureInfoForUpdate BlurConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for low-light and overexposure detection in video frames.</p>
         /// </summary>
-        [JsonProperty("AbnormalLightingConfigure")]
+        [Newtonsoft.Json.JsonProperty("AbnormalLightingConfigure")]
         public AbnormalLightingConfigureInfoForUpdate AbnormalLightingConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video image distortion detection.</p>
         /// </summary>
-        [JsonProperty("CrashScreenConfigure")]
+        [Newtonsoft.Json.JsonProperty("CrashScreenConfigure")]
         public CrashScreenConfigureInfoForUpdate CrashScreenConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs as an alternative) Control parameters for detecting black edges, white edges, black screen, and white screen in video pictures.</p>
         /// </summary>
-        [JsonProperty("BlackWhiteEdgeConfigure")]
+        [Newtonsoft.Json.JsonProperty("BlackWhiteEdgeConfigure")]
         public BlackWhiteEdgeConfigureInfoForUpdate BlackWhiteEdgeConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame noise detection.</p>
         /// </summary>
-        [JsonProperty("NoiseConfigure")]
+        [Newtonsoft.Json.JsonProperty("NoiseConfigure")]
         public NoiseConfigureInfoForUpdate NoiseConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame mosaic detection.</p>
         /// </summary>
-        [JsonProperty("MosaicConfigure")]
+        [Newtonsoft.Json.JsonProperty("MosaicConfigure")]
         public MosaicConfigureInfoForUpdate MosaicConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame QR code detection.</p>
         /// </summary>
-        [JsonProperty("QRCodeConfigure")]
+        [Newtonsoft.Json.JsonProperty("QRCodeConfigure")]
         public QRCodeConfigureInfoForUpdate QRCodeConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs as an alternative) Control parameters for audio (mute, bass, pop) detection.</p>
         /// </summary>
-        [JsonProperty("VoiceConfigure")]
+        [Newtonsoft.Json.JsonProperty("VoiceConfigure")]
         public VoiceConfigureInfoForUpdate VoiceConfigure{ get; set; }
 
         /// <summary>
         /// <p>(Not recommended. Use Configs instead.) Control parameters for video frame quality evaluation.</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationConfigure")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationConfigure")]
         public QualityEvaluationConfigureInfoForUpdate QualityEvaluationConfigure{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BruteAttackRuleList : AbstractModel
+    public class BruteAttackRuleList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Time range of the brute force cracking event (unit: second)</p>
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// <p>Number of failed blasting incidents</p>
         /// </summary>
-        [JsonProperty("LoginFailTimes")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimes")]
         public ulong? LoginFailTimes{ get; set; }
 
         /// <summary>
         /// <p>Whether the rule is empty. If yes, fill in the default rule.</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// <p>Occurrence time range of brute force cracking events, in seconds (default rule)</p>
         /// </summary>
-        [JsonProperty("TimeRangeDefault")]
+        [Newtonsoft.Json.JsonProperty("TimeRangeDefault")]
         public ulong? TimeRangeDefault{ get; set; }
 
         /// <summary>
         /// <p>Number of failed blasting incidents (default rule)</p>
         /// </summary>
-        [JsonProperty("LoginFailTimesDefault")]
+        [Newtonsoft.Json.JsonProperty("LoginFailTimesDefault")]
         public ulong? LoginFailTimesDefault{ get; set; }
 
 

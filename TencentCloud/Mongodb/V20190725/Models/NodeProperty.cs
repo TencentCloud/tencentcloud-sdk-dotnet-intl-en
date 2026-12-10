@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeProperty : AbstractModel
+    public class NodeProperty : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node AZ.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Node access address.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Public network access address (IP address or domain name) of the node. The example value is an IP address.
         /// </summary>
-        [JsonProperty("WanServiceAddress")]
+        [Newtonsoft.Json.JsonProperty("WanServiceAddress")]
         public string WanServiceAddress{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - READONLY: read-only node.
         /// - ARBITER: arbitration node.
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - true: a hidden node.
         /// - false: not a hidden node.
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public bool? Hidden{ get; set; }
 
         /// <summary>
@@ -77,19 +75,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - ROLLBACK: rolling back.
         /// - REMOVED: removed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Delay time of primary-secondary synchronization, in seconds.
         /// </summary>
-        [JsonProperty("SlaveDelay")]
+        [Newtonsoft.Json.JsonProperty("SlaveDelay")]
         public long? SlaveDelay{ get; set; }
 
         /// <summary>
         /// Node priority. Value range: [0, 100]. A larger value indicates a higher priority.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
@@ -97,20 +95,20 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1: The node has the right to vote.
         /// - 0: The node does not have the right to vote.
         /// </summary>
-        [JsonProperty("Votes")]
+        [Newtonsoft.Json.JsonProperty("Votes")]
         public long? Votes{ get; set; }
 
         /// <summary>
         /// Node tag.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public NodeTag[] Tags{ get; set; }
 
         /// <summary>
         /// Replica set ID.
         /// </summary>
-        [JsonProperty("ReplicateSetId")]
+        [Newtonsoft.Json.JsonProperty("ReplicateSetId")]
         public string ReplicateSetId{ get; set; }
 
 

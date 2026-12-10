@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoSnapshotPolicy : AbstractModel
+    public class AutoSnapshotPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// 
         /// In the scenario of DescribeDiskAssociatedAutoSnapshotPolicy, this field returns empty.
         /// </summary>
-        [JsonProperty("DiskIdSet")]
+        [Newtonsoft.Json.JsonProperty("DiskIdSet")]
         public string[] DiskIdSet{ get; set; }
 
         /// <summary>
         /// Whether scheduled snapshot policy is activated.
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public bool? IsActivated{ get; set; }
 
         /// <summary>
@@ -45,100 +43,100 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <Li>ISOLATED: specifies the instance is isolated.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyState")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyState")]
         public string AutoSnapshotPolicyState{ get; set; }
 
         /// <summary>
         /// Whether it is a cross-account snapshot replication. valid values: 1 (yes), 0 (no).
         /// </summary>
-        [JsonProperty("IsCopyToRemote")]
+        [Newtonsoft.Json.JsonProperty("IsCopyToRemote")]
         public ulong? IsCopyToRemote{ get; set; }
 
         /// <summary>
         /// Whether the snapshot created by this scheduled snapshot policy is retained permanently.
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// The time the scheduled snapshot will be triggered again.
         /// </summary>
-        [JsonProperty("NextTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("NextTriggerTime")]
         public string NextTriggerTime{ get; set; }
 
         /// <summary>
         /// Scheduled snapshot policy name.
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyName")]
         public string AutoSnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// Scheduled snapshot policy ID.
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// The policy for executing the scheduled snapshot.
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy[] Policy{ get; set; }
 
         /// <summary>
         /// The time the scheduled snapshot policy was created.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Number of days the snapshot created by this scheduled snapshot policy is retained.
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
         /// ID of the replication target account
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CopyToAccountUin")]
+        [Newtonsoft.Json.JsonProperty("CopyToAccountUin")]
         public string CopyToAccountUin{ get; set; }
 
         /// <summary>
         /// Lists instance ids that are bound to the current periodic snapshot policy.
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// Specifies the number of months snapshot can be retained.
         /// </summary>
-        [JsonProperty("RetentionMonths")]
+        [Newtonsoft.Json.JsonProperty("RetentionMonths")]
         public ulong? RetentionMonths{ get; set; }
 
         /// <summary>
         /// Specifies the maximum retention number of snapshots created by scheduled snapshot.
         /// </summary>
-        [JsonProperty("RetentionAmount")]
+        [Newtonsoft.Json.JsonProperty("RetentionAmount")]
         public ulong? RetentionAmount{ get; set; }
 
         /// <summary>
         /// Retention policy for scheduled snapshots.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdvancedRetentionPolicy")]
+        [Newtonsoft.Json.JsonProperty("AdvancedRetentionPolicy")]
         public AdvancedRetentionPolicy AdvancedRetentionPolicy{ get; set; }
 
         /// <summary>
         /// Source account ID of the copied snapshot policy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CopyFromAccountUin")]
+        [Newtonsoft.Json.JsonProperty("CopyFromAccountUin")]
         public string CopyFromAccountUin{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

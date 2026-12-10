@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserQuota : AbstractModel
+    public class UserQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum number of users.
         /// </summary>
-        [JsonProperty("MaxUser")]
+        [Newtonsoft.Json.JsonProperty("MaxUser")]
         public long? MaxUser{ get; set; }
 
         /// <summary>
         /// Used number of users.
         /// </summary>
-        [JsonProperty("UsedUser")]
+        [Newtonsoft.Json.JsonProperty("UsedUser")]
         public long? UsedUser{ get; set; }
 
 

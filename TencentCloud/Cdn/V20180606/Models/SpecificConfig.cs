@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecificConfig : AbstractModel
+    public class SpecificConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specific configuration for domain name inside mainland China.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Mainland")]
+        [Newtonsoft.Json.JsonProperty("Mainland")]
         public MainlandConfig Mainland{ get; set; }
 
         /// <summary>
         /// Specific configuration for domain name outside mainland China.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Overseas")]
+        [Newtonsoft.Json.JsonProperty("Overseas")]
         public OverseaConfig Overseas{ get; set; }
 
 

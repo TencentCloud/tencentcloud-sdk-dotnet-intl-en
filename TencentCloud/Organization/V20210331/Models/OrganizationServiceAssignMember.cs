@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationServiceAssignMember : AbstractModel
+    public class OrganizationServiceAssignMember : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization service ID.
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public ulong? ServiceId{ get; set; }
 
         /// <summary>
         /// Organization service product name.
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// Uin of the delegated admin.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Delegated administrator name.
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
         /// <summary>
         /// Activation status. Valid values: 0: not applicable to the service; 1: activated; 2: not activated.
         /// </summary>
-        [JsonProperty("UsageStatus")]
+        [Newtonsoft.Json.JsonProperty("UsageStatus")]
         public ulong? UsageStatus{ get; set; }
 
         /// <summary>
         /// Delegation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Management scope of the delegated administrator. Valid values: 1: all members; 2 some members.
         /// </summary>
-        [JsonProperty("ManagementScope")]
+        [Newtonsoft.Json.JsonProperty("ManagementScope")]
         public ulong? ManagementScope{ get; set; }
 
         /// <summary>
         /// UIN list of the managed members. This parameter is valid when the value of ManagementScope is 2.
         /// </summary>
-        [JsonProperty("ManagementScopeMembers")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeMembers")]
         public MemberMainInfo[] ManagementScopeMembers{ get; set; }
 
         /// <summary>
         /// ID list of the departments under management. This parameter is valid when the value of ManagementScope is 2.
         /// </summary>
-        [JsonProperty("ManagementScopeNodes")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeNodes")]
         public NodeMainInfo[] ManagementScopeNodes{ get; set; }
 
 

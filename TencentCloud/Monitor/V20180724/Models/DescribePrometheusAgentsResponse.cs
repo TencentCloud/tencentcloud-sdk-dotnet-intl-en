@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusAgentsResponse : AbstractModel
+    public class DescribePrometheusAgentsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of agents
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AgentSet")]
+        [Newtonsoft.Json.JsonProperty("AgentSet")]
         public PrometheusAgent[] AgentSet{ get; set; }
 
         /// <summary>
         /// Total number of agents
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

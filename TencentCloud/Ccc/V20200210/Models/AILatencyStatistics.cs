@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AILatencyStatistics : AbstractModel
+    public class AILatencyStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the asr latency statistics.
         /// </summary>
-        [JsonProperty("ASRLatency")]
+        [Newtonsoft.Json.JsonProperty("ASRLatency")]
         public AILatencyStatisticsInfo ASRLatency{ get; set; }
 
         /// <summary>
         /// Specifies the statistics of tts delay.
         /// </summary>
-        [JsonProperty("TTSLatency")]
+        [Newtonsoft.Json.JsonProperty("TTSLatency")]
         public AILatencyStatisticsInfo TTSLatency{ get; set; }
 
         /// <summary>
         /// llm latency statistics.
         /// </summary>
-        [JsonProperty("LLMLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMLatency")]
         public AILatencyStatisticsInfo LLMLatency{ get; set; }
 
         /// <summary>
         /// Specifies the end-to-end latency statistics.
         /// </summary>
-        [JsonProperty("ETELatency")]
+        [Newtonsoft.Json.JsonProperty("ETELatency")]
         public AILatencyStatisticsInfo ETELatency{ get; set; }
 
 

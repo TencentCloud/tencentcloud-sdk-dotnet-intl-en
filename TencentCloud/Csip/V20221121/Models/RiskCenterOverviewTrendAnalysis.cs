@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskCenterOverviewTrendAnalysis : AbstractModel
+    public class RiskCenterOverviewTrendAnalysis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// Number of ports
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities
         /// </summary>
-        [JsonProperty("VUL")]
+        [Newtonsoft.Json.JsonProperty("VUL")]
         public long? VUL{ get; set; }
 
         /// <summary>
         /// Weak Password Count
         /// </summary>
-        [JsonProperty("WeakPassword")]
+        [Newtonsoft.Json.JsonProperty("WeakPassword")]
         public long? WeakPassword{ get; set; }
 
         /// <summary>
         /// Number of Websites
         /// </summary>
-        [JsonProperty("Website")]
+        [Newtonsoft.Json.JsonProperty("Website")]
         public long? Website{ get; set; }
 
         /// <summary>
         /// Number of Configurations
         /// </summary>
-        [JsonProperty("CFG")]
+        [Newtonsoft.Json.JsonProperty("CFG")]
         public long? CFG{ get; set; }
 
         /// <summary>
         /// Mapping Risk Count
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public long? Server{ get; set; }
 
         /// <summary>
         /// Number of host risk configurations
         /// </summary>
-        [JsonProperty("HostCFG")]
+        [Newtonsoft.Json.JsonProperty("HostCFG")]
         public long? HostCFG{ get; set; }
 
         /// <summary>
         /// Number of risk configurations in the container baseline
         /// </summary>
-        [JsonProperty("PodCFG")]
+        [Newtonsoft.Json.JsonProperty("PodCFG")]
         public long? PodCFG{ get; set; }
 
 

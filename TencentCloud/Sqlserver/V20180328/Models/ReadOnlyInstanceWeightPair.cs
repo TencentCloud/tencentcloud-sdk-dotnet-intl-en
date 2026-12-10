@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReadOnlyInstanceWeightPair : AbstractModel
+    public class ReadOnlyInstanceWeightPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Read-Only Instance ID, in the format of: mssqlro-3l3fgqn7
         /// </summary>
-        [JsonProperty("ReadOnlyInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyInstanceId")]
         public string ReadOnlyInstanceId{ get; set; }
 
         /// <summary>
         /// Read-Only Instance Weight, in the range of 0-100
         /// </summary>
-        [JsonProperty("ReadOnlyWeight")]
+        [Newtonsoft.Json.JsonProperty("ReadOnlyWeight")]
         public long? ReadOnlyWeight{ get; set; }
 
 

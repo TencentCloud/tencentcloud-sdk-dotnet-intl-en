@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointConfigurations : AbstractModel
+    public class EndpointConfigurations : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Domain type. Available values: 'Domain', 'PublicIp'.</p>
         /// </summary>
-        [JsonProperty("EndpointType")]
+        [Newtonsoft.Json.JsonProperty("EndpointType")]
         public string EndpointType{ get; set; }
 
         /// <summary>
         /// <p>Domain name.</p>
         /// </summary>
-        [JsonProperty("EndpointService")]
+        [Newtonsoft.Json.JsonProperty("EndpointService")]
         public string EndpointService{ get; set; }
 
         /// <summary>
         /// <p>Weight.</p>
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// <p>Health check status; HEALTH: healthy; UNHEALTH: unhealthy.</p>
         /// </summary>
-        [JsonProperty("HealthCheckStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckStatus")]
         public string HealthCheckStatus{ get; set; }
 
 

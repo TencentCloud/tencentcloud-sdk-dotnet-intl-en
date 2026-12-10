@@ -17,110 +17,108 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrategyInfo : AbstractModel
+    public class StrategyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Time policy created
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Policy type. 1: Custom policy; 2: Preset policy
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Policy description
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// How the policy was created: 1: Via console; 2: Via syntax
         /// </summary>
-        [JsonProperty("CreateMode")]
+        [Newtonsoft.Json.JsonProperty("CreateMode")]
         public ulong? CreateMode{ get; set; }
 
         /// <summary>
         /// Number of associated users
         /// </summary>
-        [JsonProperty("Attachments")]
+        [Newtonsoft.Json.JsonProperty("Attachments")]
         public ulong? Attachments{ get; set; }
 
         /// <summary>
         /// Product associated with the policy
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// This value should not be null when querying whether a marked entity has been associated with a policy. 0 indicates that no policy has been associated, while 1 indicates that a policy has been associated
         /// </summary>
-        [JsonProperty("IsAttached")]
+        [Newtonsoft.Json.JsonProperty("IsAttached")]
         public ulong? IsAttached{ get; set; }
 
         /// <summary>
         /// Queries if the policy has been deactivated
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Deactived")]
+        [Newtonsoft.Json.JsonProperty("Deactived")]
         public ulong? Deactived{ get; set; }
 
         /// <summary>
         /// List of deprecated products
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeactivedDetail")]
+        [Newtonsoft.Json.JsonProperty("DeactivedDetail")]
         public string[] DeactivedDetail{ get; set; }
 
         /// <summary>
         /// The deletion task identifier used to check the deletion status of the service-linked role
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsServiceLinkedPolicy")]
+        [Newtonsoft.Json.JsonProperty("IsServiceLinkedPolicy")]
         public ulong? IsServiceLinkedPolicy{ get; set; }
 
         /// <summary>
         /// The number of entities associated with the policy.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachEntityCount")]
+        [Newtonsoft.Json.JsonProperty("AttachEntityCount")]
         public long? AttachEntityCount{ get; set; }
 
         /// <summary>
         /// The number of entities associated with the permission boundary.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachEntityBoundaryCount")]
+        [Newtonsoft.Json.JsonProperty("AttachEntityBoundaryCount")]
         public long? AttachEntityBoundaryCount{ get; set; }
 
         /// <summary>
         /// The last edited time.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

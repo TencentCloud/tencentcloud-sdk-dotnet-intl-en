@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WechatPublishTask : AbstractModel
+    public class WechatPublishTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// PROCESSING: Processing;
         /// FINISH: completed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -44,31 +42,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0: success;</li>
         /// <li>Other value: failure.</li>
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Video file ID to publish.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Template ID for publishing on WeChat.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// Transcoding template ID of the published video. 0 represents the original video.
         /// </summary>
-        [JsonProperty("SourceDefinition")]
+        [Newtonsoft.Json.JsonProperty("SourceDefinition")]
         public ulong? SourceDefinition{ get; set; }
 
         /// <summary>
@@ -78,19 +76,19 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>AUDITNOTPASS: failed to pass moderation;</li>
         /// <li>NOTTRIGGERED: Publishing on WeChat has not been initiated.</li>
         /// </summary>
-        [JsonProperty("WechatStatus")]
+        [Newtonsoft.Json.JsonProperty("WechatStatus")]
         public string WechatStatus{ get; set; }
 
         /// <summary>
         /// WeChat Vid.
         /// </summary>
-        [JsonProperty("WechatVid")]
+        [Newtonsoft.Json.JsonProperty("WechatVid")]
         public string WechatVid{ get; set; }
 
         /// <summary>
         /// WeChat address.
         /// </summary>
-        [JsonProperty("WechatUrl")]
+        [Newtonsoft.Json.JsonProperty("WechatUrl")]
         public string WechatUrl{ get; set; }
 
 

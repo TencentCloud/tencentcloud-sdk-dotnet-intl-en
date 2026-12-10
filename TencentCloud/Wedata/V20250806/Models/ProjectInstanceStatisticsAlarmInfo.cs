@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProjectInstanceStatisticsAlarmInfo : AbstractModel
+    public class ProjectInstanceStatisticsAlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,45 +29,45 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// projectSuccessInstanceDownwardFluctuationAlarm: specifies the downward fluctuation alert for successful instances.
         /// </summary>
-        [JsonProperty("AlarmType")]
+        [Newtonsoft.Json.JsonProperty("AlarmType")]
         public string AlarmType{ get; set; }
 
         /// <summary>
         /// Alarm threshold for the downward fluctuation ratio of the number of successful instances.
         /// Alarm threshold for the upward fluctuation ratio of the number of failed instances.
         /// </summary>
-        [JsonProperty("InstanceThresholdCountPercent")]
+        [Newtonsoft.Json.JsonProperty("InstanceThresholdCountPercent")]
         public ulong? InstanceThresholdCountPercent{ get; set; }
 
         /// <summary>
         /// Cumulative instance number fluctuation threshold.
         /// </summary>
-        [JsonProperty("InstanceThresholdCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceThresholdCount")]
         public ulong? InstanceThresholdCount{ get; set; }
 
         /// <summary>
         /// Stability threshold count (debounce configuration statistical cycle count).
         /// </summary>
-        [JsonProperty("StabilizeThreshold")]
+        [Newtonsoft.Json.JsonProperty("StabilizeThreshold")]
         public ulong? StabilizeThreshold{ get; set; }
 
         /// <summary>
         /// Stability statistical cycle (anti-shake configuration statistical cycle count).
         /// </summary>
-        [JsonProperty("StabilizeStatisticsCycle")]
+        [Newtonsoft.Json.JsonProperty("StabilizeStatisticsCycle")]
         public ulong? StabilizeStatisticsCycle{ get; set; }
 
         /// <summary>
         /// Specifies whether to use cumulative calculation. valid values: false (consecutive), true (cumulative).
         /// </summary>
-        [JsonProperty("IsCumulant")]
+        [Newtonsoft.Json.JsonProperty("IsCumulant")]
         public bool? IsCumulant{ get; set; }
 
         /// <summary>
         /// Cumulative number of instances for the current day.
         /// Specifies the downward fluctuation of failed instance count on the day.
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
 

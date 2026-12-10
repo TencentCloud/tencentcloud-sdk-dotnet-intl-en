@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataKeysRequest : AbstractModel
+    public class DescribeDataKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
         /// </summary>
-        [JsonProperty("DataKeyIds")]
+        [Newtonsoft.Json.JsonProperty("DataKeyIds")]
         public string[] DataKeyIds{ get; set; }
 
         /// <summary>
         /// Trusted service member account information. valid at that time when the current account is admin or delegated admin.
         /// </summary>
-        [JsonProperty("MemberAccount")]
+        [Newtonsoft.Json.JsonProperty("MemberAccount")]
         public MemberAccount MemberAccount{ get; set; }
 
 

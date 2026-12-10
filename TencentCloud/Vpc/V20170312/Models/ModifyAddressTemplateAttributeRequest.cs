@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAddressTemplateAttributeRequest : AbstractModel
+    public class ModifyAddressTemplateAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP address template instance ID, such as `ipm-mdunqeb6`.
         /// </summary>
-        [JsonProperty("AddressTemplateId")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateId")]
         public string AddressTemplateId{ get; set; }
 
         /// <summary>
         /// IP address template name.
         /// </summary>
-        [JsonProperty("AddressTemplateName")]
+        [Newtonsoft.Json.JsonProperty("AddressTemplateName")]
         public string AddressTemplateName{ get; set; }
 
         /// <summary>
         /// Address information, including IP, CIDR and IP address range.
         /// </summary>
-        [JsonProperty("Addresses")]
+        [Newtonsoft.Json.JsonProperty("Addresses")]
         public string[] Addresses{ get; set; }
 
         /// <summary>
         /// Address information with remarks, including the IP, CIDR block or IP address range.
         /// </summary>
-        [JsonProperty("AddressesExtra")]
+        [Newtonsoft.Json.JsonProperty("AddressesExtra")]
         public AddressInfo[] AddressesExtra{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntlBatchDetailStatusRequest : AbstractModel
+    public class DescribeIntlBatchDetailStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The IDs of the logs to be queried.
         /// </summary>
-        [JsonProperty("LogIds")]
+        [Newtonsoft.Json.JsonProperty("LogIds")]
         public long?[] LogIds{ get; set; }
 
 

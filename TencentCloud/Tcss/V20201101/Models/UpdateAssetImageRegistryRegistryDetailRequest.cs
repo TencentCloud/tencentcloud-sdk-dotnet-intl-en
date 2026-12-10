@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAssetImageRegistryRegistryDetailRequest : AbstractModel
+    public class UpdateAssetImageRegistryRegistryDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Repository name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// Password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Repository URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Repository type, which can be `harbor`.
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Network type, which can be `public` (public network).
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// Repository version
         /// </summary>
-        [JsonProperty("RegistryVersion")]
+        [Newtonsoft.Json.JsonProperty("RegistryVersion")]
         public string RegistryVersion{ get; set; }
 
         /// <summary>
         /// Region. Default value: `default`.
         /// </summary>
-        [JsonProperty("RegistryRegion")]
+        [Newtonsoft.Json.JsonProperty("RegistryRegion")]
         public string RegistryRegion{ get; set; }
 
         /// <summary>
         /// Speed limit
         /// </summary>
-        [JsonProperty("SpeedLimit")]
+        [Newtonsoft.Json.JsonProperty("SpeedLimit")]
         public long? SpeedLimit{ get; set; }
 
         /// <summary>
         /// Valid values: `0` (secure mode with certificate verification, which is the default value); `1` (unsecure mode that skips certificate verification).
         /// </summary>
-        [JsonProperty("Insecure")]
+        [Newtonsoft.Json.JsonProperty("Insecure")]
         public ulong? Insecure{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ConnDetectConfig")]
+        [Newtonsoft.Json.JsonProperty("ConnDetectConfig")]
         public ConnDetectConfig[] ConnDetectConfig{ get; set; }
 
         /// <summary>
         /// Repository unique id
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public long? RegistryId{ get; set; }
 
         /// <summary>
         /// Synchronization method. 0: full synchronization; 1: incremental synchronization.
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public ulong? SyncMode{ get; set; }
 
         /// <summary>
         /// Whether to perform authorization and scanning automatically. This parameter is valid for incremental synchronization, which involves all new images.
         /// </summary>
-        [JsonProperty("NeedScan")]
+        [Newtonsoft.Json.JsonProperty("NeedScan")]
         public bool? NeedScan{ get; set; }
 
         /// <summary>
         /// TCR instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

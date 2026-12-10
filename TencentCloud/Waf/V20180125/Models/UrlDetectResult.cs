@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UrlDetectResult : AbstractModel
+    public class UrlDetectResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of hit malicious URLs</p>
         /// </summary>
-        [JsonProperty("HitUrls")]
+        [Newtonsoft.Json.JsonProperty("HitUrls")]
         public UrlHitInfo[] HitUrls{ get; set; }
 
 

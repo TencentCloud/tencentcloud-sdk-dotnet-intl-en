@@ -17,245 +17,243 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkflowTaskRunRsp : AbstractModel
+    public class GetWorkflowTaskRunRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task name.</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Task running ID.</p>
         /// </summary>
-        [JsonProperty("WorkflowTaskRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowTaskRunId")]
         public string WorkflowTaskRunId{ get; set; }
 
         /// <summary>
         /// <p>Running state. For parameter values, see the workflow task running status enumeration, such as Pending / Running / Succeeded / Failed / Killed</p>
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
         /// <p>Workspace ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Workflow ID</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// <p>Workflow run ID</p>
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task Type Name. For details, see the TaskTypeName field description in the TaskType data structure.</p>
         /// </summary>
-        [JsonProperty("TaskTypeName")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeName")]
         public string TaskTypeName{ get; set; }
 
         /// <summary>
         /// <p>Task version ID.</p>
         /// </summary>
-        [JsonProperty("TaskVersionId")]
+        [Newtonsoft.Json.JsonProperty("TaskVersionId")]
         public string TaskVersionId{ get; set; }
 
         /// <summary>
         /// <p>Trigger type</p><p>Enumeration values:</p><ul><li>Scheduler: Scheduling trigger</li><li>Manual: Manual triggering</li></ul>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Associated resource group ID</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>Error code</p>
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
         /// <summary>
         /// <p>Running user UIN.</p>
         /// </summary>
-        [JsonProperty("RunUserUin")]
+        [Newtonsoft.Json.JsonProperty("RunUserUin")]
         public string RunUserUin{ get; set; }
 
         /// <summary>
         /// <p>Running user name.</p>
         /// </summary>
-        [JsonProperty("RunUserName")]
+        [Newtonsoft.Json.JsonProperty("RunUserName")]
         public string RunUserName{ get; set; }
 
         /// <summary>
         /// <p>Creator UIN</p>
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// <p>Execution platform execution ID.</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>Creation time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Dependency task completion time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("DependenceFinishedTime")]
+        [Newtonsoft.Json.JsonProperty("DependenceFinishedTime")]
         public string DependenceFinishedTime{ get; set; }
 
         /// <summary>
         /// <p>Start time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
         /// <p>Running end time, unit: millisecond timestamp</p>
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
         /// <summary>
         /// <p>Running time, unit: seconds</p>
         /// </summary>
-        [JsonProperty("RunCostTime")]
+        [Newtonsoft.Json.JsonProperty("RunCostTime")]
         public string RunCostTime{ get; set; }
 
         /// <summary>
         /// <p>Waiting duration (waiting duration from dependency readiness to start), unit: seconds</p>
         /// </summary>
-        [JsonProperty("WaitTime")]
+        [Newtonsoft.Json.JsonProperty("WaitTime")]
         public string WaitTime{ get; set; }
 
         /// <summary>
         /// <p>Execution platform time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("IssueTime")]
+        [Newtonsoft.Json.JsonProperty("IssueTime")]
         public string IssueTime{ get; set; }
 
         /// <summary>
         /// <p>Time zone</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>Depend on upstream Task ID list. Reserved field, temporarily returns []</p><p>Reserved field, temporarily returns []</p>
         /// </summary>
-        [JsonProperty("DependOnList")]
+        [Newtonsoft.Json.JsonProperty("DependOnList")]
         public string[] DependOnList{ get; set; }
 
         /// <summary>
         /// <p>Running parameter</p>
         /// </summary>
-        [JsonProperty("RunParams")]
+        [Newtonsoft.Json.JsonProperty("RunParams")]
         public string RunParams{ get; set; }
 
         /// <summary>
         /// <p>Task extension information, including script path</p>
         /// </summary>
-        [JsonProperty("TaskTypeExtensions")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeExtensions")]
         public string TaskTypeExtensions{ get; set; }
 
         /// <summary>
         /// <p>X coordinate of the task</p>
         /// </summary>
-        [JsonProperty("LeftCoordinate")]
+        [Newtonsoft.Json.JsonProperty("LeftCoordinate")]
         public float? LeftCoordinate{ get; set; }
 
         /// <summary>
         /// <p>Task Y-axis coordinate</p>
         /// </summary>
-        [JsonProperty("TopCoordinate")]
+        [Newtonsoft.Json.JsonProperty("TopCoordinate")]
         public float? TopCoordinate{ get; set; }
 
         /// <summary>
         /// <p>Number of retries.</p>
         /// </summary>
-        [JsonProperty("RetryTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryTimes")]
         public long? RetryTimes{ get; set; }
 
         /// <summary>
         /// <p>Workflow name</p>
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// <p>Rerun count</p>
         /// </summary>
-        [JsonProperty("RerunTimes")]
+        [Newtonsoft.Json.JsonProperty("RerunTimes")]
         public long? RerunTimes{ get; set; }
 
         /// <summary>
         /// <p>Whether it is the most recent run</p>
         /// </summary>
-        [JsonProperty("IsLatestRun")]
+        [Newtonsoft.Json.JsonProperty("IsLatestRun")]
         public bool? IsLatestRun{ get; set; }
 
         /// <summary>
         /// <p>Resource group information list.</p>
         /// </summary>
-        [JsonProperty("ResourceGroupInfoList")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupInfoList")]
         public ResourceGroupInfo[] ResourceGroupInfoList{ get; set; }
 
         /// <summary>
         /// <p>Error message.</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>Execution result</p>
         /// </summary>
-        [JsonProperty("RunResult")]
+        [Newtonsoft.Json.JsonProperty("RunResult")]
         public string RunResult{ get; set; }
 
         /// <summary>
         /// <p>Built-in workflow task execution details (only for FOR_EACH tasks; this field is not returned for other task types)</p>
         /// </summary>
-        [JsonProperty("InnerWorkflowTaskRun")]
+        [Newtonsoft.Json.JsonProperty("InnerWorkflowTaskRun")]
         public InnerWorkflowTaskRun InnerWorkflowTaskRun{ get; set; }
 
         /// <summary>
         /// <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
         /// </summary>
-        [JsonProperty("ScheduledTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTime")]
         public string ScheduledTime{ get; set; }
 
 

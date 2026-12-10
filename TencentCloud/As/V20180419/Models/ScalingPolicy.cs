@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScalingPolicy : AbstractModel
+    public class ScalingPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Auto scaling group ID.
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Alarm trigger policy ID.
         /// </summary>
-        [JsonProperty("AutoScalingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingPolicyId")]
         public string AutoScalingPolicyId{ get; set; }
 
         /// <summary>
@@ -41,78 +39,78 @@ namespace TencentCloud.As.V20180419.Models
         /// - `SIMPLE`: A simple policy.
         /// - `TARGET_TRACKING`: A target tracking policy.
         /// </summary>
-        [JsonProperty("ScalingPolicyType")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicyType")]
         public string ScalingPolicyType{ get; set; }
 
         /// <summary>
         /// Alarm trigger policy name.
         /// </summary>
-        [JsonProperty("ScalingPolicyName")]
+        [Newtonsoft.Json.JsonProperty("ScalingPolicyName")]
         public string ScalingPolicyName{ get; set; }
 
         /// <summary>
         /// The method to adjust the desired capacity after the alarm is triggered. It’s only available when `ScalingPolicyType` is `Simple`. Valid values: <br><li>`CHANGE_IN_CAPACITY`: Increase or decrease the desired capacity </li><li>`EXACT_CAPACITY`: Adjust to the specified desired capacity </li> <li>`PERCENT_CHANGE_IN_CAPACITY`: Adjust the desired capacity by percentage </li>
         /// </summary>
-        [JsonProperty("AdjustmentType")]
+        [Newtonsoft.Json.JsonProperty("AdjustmentType")]
         public string AdjustmentType{ get; set; }
 
         /// <summary>
         /// The adjusted value of desired capacity after the alarm is triggered. This parameter is only applicable to a simple policy.
         /// </summary>
-        [JsonProperty("AdjustmentValue")]
+        [Newtonsoft.Json.JsonProperty("AdjustmentValue")]
         public long? AdjustmentValue{ get; set; }
 
         /// <summary>
         /// Cooldown duration in seconds, applies only to simple policies. value range [0,3600]. default cooldown: 300 seconds.
         /// </summary>
-        [JsonProperty("Cooldown")]
+        [Newtonsoft.Json.JsonProperty("Cooldown")]
         public ulong? Cooldown{ get; set; }
 
         /// <summary>
         /// Alarm monitoring metrics of a simple policy.
         /// </summary>
-        [JsonProperty("MetricAlarm")]
+        [Newtonsoft.Json.JsonProperty("MetricAlarm")]
         public MetricAlarm MetricAlarm{ get; set; }
 
         /// <summary>
         /// Preset monitoring item. It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Valid values: <br><li>ASG_AVG_CPU_UTILIZATION: Average CPU utilization</li><li>ASG_AVG_LAN_TRAFFIC_OUT: Average private bandwidth out</li><li>ASG_AVG_LAN_TRAFFIC_IN: Average private bandwidth in</li><li>ASG_AVG_WAN_TRAFFIC_OUT: Average public bandwidth out</li><li>ASG_AVG_WAN_TRAFFIC_IN: Average public bandwidth in</li>
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PredefinedMetricType")]
+        [Newtonsoft.Json.JsonProperty("PredefinedMetricType")]
         public string PredefinedMetricType{ get; set; }
 
         /// <summary>
         /// Target value. It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Value ranges: <br><li>`ASG_AVG_CPU_UTILIZATION` (in %): [1, 100)</li><li>`ASG_AVG_LAN_TRAFFIC_OUT` (in Mbps): >0</li><li>`ASG_AVG_LAN_TRAFFIC_IN` (in Mbps): >0</li><li>`ASG_AVG_WAN_TRAFFIC_OUT` (in Mbps): >0</li><li>`ASG_AVG_WAN_TRAFFIC_IN` (in Mbps): >0</li>
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetValue")]
+        [Newtonsoft.Json.JsonProperty("TargetValue")]
         public ulong? TargetValue{ get; set; }
 
         /// <summary>
         /// Instance warm-up period (in seconds). It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Value range: 0-3600.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EstimatedInstanceWarmup")]
+        [Newtonsoft.Json.JsonProperty("EstimatedInstanceWarmup")]
         public ulong? EstimatedInstanceWarmup{ get; set; }
 
         /// <summary>
         /// Whether to disable scale-in. It’s only available when `ScalingPolicyType` is `TARGET_TRACKING`. Valid values: <br><li>`true`: Scaling in is not allowed.</li><li>`false`: Allows both scale-out and scale-in</li>
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DisableScaleIn")]
+        [Newtonsoft.Json.JsonProperty("DisableScaleIn")]
         public bool? DisableScaleIn{ get; set; }
 
         /// <summary>
         /// List of alarm monitoring metrics. This parameter is only applicable to a target tracking policy.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricAlarms")]
+        [Newtonsoft.Json.JsonProperty("MetricAlarms")]
         public MetricAlarm[] MetricAlarms{ get; set; }
 
         /// <summary>
         /// Notification group ID, which is the set of user group IDs.
         /// </summary>
-        [JsonProperty("NotificationUserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("NotificationUserGroupIds")]
         public string[] NotificationUserGroupIds{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimedRecordSettings : AbstractModel
+    public class TimedRecordSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to automatically clear ended recording tasks. Options: [CLOSE|OPEN]. Default is CLOSE.
         /// If enabled, the task will be cleared 7 days after completion.
         /// </summary>
-        [JsonProperty("AutoClear")]
+        [Newtonsoft.Json.JsonProperty("AutoClear")]
         public string AutoClear{ get; set; }
 
 

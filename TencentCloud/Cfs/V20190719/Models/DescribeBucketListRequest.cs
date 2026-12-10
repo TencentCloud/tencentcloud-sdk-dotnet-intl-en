@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBucketListRequest : AbstractModel
+    public class DescribeBucketListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
         /// </summary>
-        [JsonProperty("SrcService")]
+        [Newtonsoft.Json.JsonProperty("SrcService")]
         public string SrcService{ get; set; }
 
         /// <summary>
         /// SecretId of the data source account.
         /// </summary>
-        [JsonProperty("SrcSecretId")]
+        [Newtonsoft.Json.JsonProperty("SrcSecretId")]
         public string SrcSecretId{ get; set; }
 
         /// <summary>
         /// SecretKey of the data source account.
         /// </summary>
-        [JsonProperty("SrcSecretKey")]
+        [Newtonsoft.Json.JsonProperty("SrcSecretKey")]
         public string SrcSecretKey{ get; set; }
 
 

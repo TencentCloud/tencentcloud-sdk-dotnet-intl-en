@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DdlOption : AbstractModel
+    public class DdlOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDL type. For example: database, table, view, and index.
         /// </summary>
-        [JsonProperty("DdlObject")]
+        [Newtonsoft.Json.JsonProperty("DdlObject")]
         public string DdlObject{ get; set; }
 
         /// <summary>
         /// Specific values of DDL. For Database, it can be [Create, Drop, Alter];<br>for Table, it can be [Create, Drop, Alter, Truncate, Rename];<br>for View, it can be [Create, Drop];<br>for Index, it can be [Create, Drop].
         /// </summary>
-        [JsonProperty("DdlValue")]
+        [Newtonsoft.Json.JsonProperty("DdlValue")]
         public string[] DdlValue{ get; set; }
 
 

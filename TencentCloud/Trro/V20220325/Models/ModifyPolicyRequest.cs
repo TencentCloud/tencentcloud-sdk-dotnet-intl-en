@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPolicyRequest : AbstractModel
+    public class ModifyPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project id for modifying permission configuration.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Remote device id for modifying permission configuration.
         /// </summary>
-        [JsonProperty("RemoteDeviceId")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceId")]
         public string RemoteDeviceId{ get; set; }
 
         /// <summary>
         /// Array of on-site device ids involved in permission modification.
         /// </summary>
-        [JsonProperty("FieldDeviceIds")]
+        [Newtonsoft.Json.JsonProperty("FieldDeviceIds")]
         public string[] FieldDeviceIds{ get; set; }
 
         /// <summary>
         /// The target permission mode to modify, black for blocklist, white for allowlist.
         /// </summary>
-        [JsonProperty("PolicyMode")]
+        [Newtonsoft.Json.JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
         /// <summary>
         /// Modification mode, add for adding (associating on-site devices), remove for deletion (dissociating on-site devices), set for setting (updating on-site device association).
         /// </summary>
-        [JsonProperty("ModifyMode")]
+        [Newtonsoft.Json.JsonProperty("ModifyMode")]
         public string ModifyMode{ get; set; }
 
 

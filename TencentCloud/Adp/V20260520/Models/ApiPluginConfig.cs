@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiPluginConfig : AbstractModel
+    public class ApiPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authorization configuration message
         /// </summary>
-        [JsonProperty("AuthConfig")]
+        [Newtonsoft.Json.JsonProperty("AuthConfig")]
         public AuthConfig AuthConfig{ get; set; }
 
 

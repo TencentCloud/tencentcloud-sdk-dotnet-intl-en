@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduledAction : AbstractModel
+    public class ScheduledAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to stop the service on schedule. Valid values: true and false. If the value is true, ScheduleStopTime is required. If the value is false, ScheduleStopTime does not take effect.
         /// </summary>
-        [JsonProperty("ScheduleStop")]
+        [Newtonsoft.Json.JsonProperty("ScheduleStop")]
         public bool? ScheduleStop{ get; set; }
 
         /// <summary>
         /// Time to execute the scheduled stop. Format: "2022-01-26T19:46:22+08:00".
         /// </summary>
-        [JsonProperty("ScheduleStopTime")]
+        [Newtonsoft.Json.JsonProperty("ScheduleStopTime")]
         public string ScheduleStopTime{ get; set; }
 
 

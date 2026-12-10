@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuan3DTaskRequest : AbstractModel
+    public class SubmitHunyuan3DTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Prompt for text-to-3D</p><p>Input limit: up to 1024 utf-8 characters</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>Image URL (http/https) for image-to-3D</p>
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// <p>Generate 3D from multi-perspective images. At least 2 images are required, and a front view must be included.</p>
         /// </summary>
-        [JsonProperty("MultiViewImages")]
+        [Newtonsoft.Json.JsonProperty("MultiViewImages")]
         public ViewImage[] MultiViewImages{ get; set; }
 
         /// <summary>
         /// <p>Generation Type</p><p>Enumeration values:</p><ul><li>Normal: Generate a complete 3D asset (geometry + texture)</li><li>Geometry: Generate only the geometry (no texture, faster output speed)</li><li>Texture: Generate only the texture (MeshUrl is required)</li></ul><p>Default value: Normal</p>
         /// </summary>
-        [JsonProperty("GenerateType")]
+        [Newtonsoft.Json.JsonProperty("GenerateType")]
         public string GenerateType{ get; set; }
 
         /// <summary>
         /// <p>URL of the existing 3D model (only .glb / .obj supported). If MeshUrl is passed, GenerateType=Texture is mandatory (texture scenario)</p>
         /// </summary>
-        [JsonProperty("MeshUrl")]
+        [Newtonsoft.Json.JsonProperty("MeshUrl")]
         public string MeshUrl{ get; set; }
 
         /// <summary>
         /// <p>Whether to output the PBR material</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("EnablePBR")]
+        [Newtonsoft.Json.JsonProperty("EnablePBR")]
         public bool? EnablePBR{ get; set; }
 
         /// <summary>
         /// <p>Patch count in the range of [3000, 1500000]. This parameter takes effect only for the Normal/Geometry branch.</p><p>Parameter value range: [3000, 1500000]</p><p>Default value: 500000</p>
         /// </summary>
-        [JsonProperty("FaceCount")]
+        [Newtonsoft.Json.JsonProperty("FaceCount")]
         public ulong? FaceCount{ get; set; }
 
         /// <summary>
         /// <p>Reserve UV unfolding or not</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("KeepUV")]
+        [Newtonsoft.Json.JsonProperty("KeepUV")]
         public bool? KeepUV{ get; set; }
 
         /// <summary>
         /// <p>A format attached to the output in addition to the default obj + glb. Currently only support FBX</p>
         /// </summary>
-        [JsonProperty("ResultFormat")]
+        [Newtonsoft.Json.JsonProperty("ResultFormat")]
         public string ResultFormat{ get; set; }
 
         /// <summary>
         /// <p>Random Seed. The result can be reproduced with identical Seed input.</p>
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public ulong? Seed{ get; set; }
 
         /// <summary>
         /// <p>Style control words</p>
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public string Style{ get; set; }
 
         /// <summary>
         /// <p>COS bucket that the customer applies to create</p>
         /// </summary>
-        [JsonProperty("StoreCosParam")]
+        [Newtonsoft.Json.JsonProperty("StoreCosParam")]
         public AigcStoreCosParam StoreCosParam{ get; set; }
 
 

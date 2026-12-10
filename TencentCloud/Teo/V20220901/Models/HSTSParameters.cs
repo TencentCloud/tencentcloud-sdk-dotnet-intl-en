@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HSTSParameters : AbstractModel
+    public class HSTSParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Enable;</li>
         /// <li>off: Disable.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Cache HSTS header time in seconds. Value range: 1-31536000.<br>Note: This field is required when Switch is on. When Switch is off, no need to specify this field, and it does not take effect if specified.
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Allow other subdomains to inherit the same HSTS header;</li>
         /// <li>off: Other subdomains cannot inherit the same HSTS header.</li>Note: This field is required when Switch is on. When Switch is off, no need to specify this field, and it does not take effect if specified.
         /// </summary>
-        [JsonProperty("IncludeSubDomains")]
+        [Newtonsoft.Json.JsonProperty("IncludeSubDomains")]
         public string IncludeSubDomains{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on: Allow the browser to preload the HSTS header;</li>
         /// <li>off: The browser is not allowed to preload the HSTS header.</li>Note: This field is required when Switch is on. When Switch is off, no need to specify this field, and it does not take effect if specified.
         /// </summary>
-        [JsonProperty("Preload")]
+        [Newtonsoft.Json.JsonProperty("Preload")]
         public string Preload{ get; set; }
 
 

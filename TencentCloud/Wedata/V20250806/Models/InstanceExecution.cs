@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceExecution : AbstractModel
+    public class InstanceExecution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance unique identifier.
         /// </summary>
-        [JsonProperty("InstanceKey")]
+        [Newtonsoft.Json.JsonProperty("InstanceKey")]
         public string InstanceKey{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// For example, the first run of a periodic instance is numbered 0. if the user reruns the instance subsequently, the second execution is numbered 1.
         /// </summary>
-        [JsonProperty("LifeRoundNum")]
+        [Newtonsoft.Json.JsonProperty("LifeRoundNum")]
         public ulong? LifeRoundNum{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - EXPIRED: failed.
         /// -COMPLETED: success.
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
@@ -66,25 +64,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -MANUAL_TRIGGER indicates manual triggering.
         /// -RERUN_MANUAL_TRIGGER indicates manual triggering - rerun.
         /// </summary>
-        [JsonProperty("RunType")]
+        [Newtonsoft.Json.JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
         /// Specifies the number of retry attempts on failure.
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// **Specifies the lifecycle list for instance execution.**.
         /// </summary>
-        [JsonProperty("ExecutionPhaseList")]
+        [Newtonsoft.Json.JsonProperty("ExecutionPhaseList")]
         public InstanceExecutionPhase[] ExecutionPhaseList{ get; set; }
 
         /// <summary>
         /// Time spent, in milliseconds.
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
 

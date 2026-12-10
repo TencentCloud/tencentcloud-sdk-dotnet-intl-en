@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveAiAnalysisDescriptionItem : AbstractModel
+    public class LiveAiAnalysisDescriptionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Segmentation result.
         /// </summary>
-        [JsonProperty("Paragraphs")]
+        [Newtonsoft.Json.JsonProperty("Paragraphs")]
         public LiveAiParagraphInfo[] Paragraphs{ get; set; }
 
 

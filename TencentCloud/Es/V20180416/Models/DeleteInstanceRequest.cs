@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInstanceRequest : AbstractModel
+    public class DeleteInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Recycle bin lock settings. If true, it cannot be manually terminated and will be automatically destroyed after the preset time.</p><p>Default value: false</p>
         /// </summary>
-        [JsonProperty("LockEnabled")]
+        [Newtonsoft.Json.JsonProperty("LockEnabled")]
         public bool? LockEnabled{ get; set; }
 
         /// <summary>
         /// <p>Lock time after being put into the recycle bin</p><p>Value range: [1, 7]</p><p>Unit: day</p><p>Default value: 1</p>
         /// </summary>
-        [JsonProperty("LockDuration")]
+        [Newtonsoft.Json.JsonProperty("LockDuration")]
         public long? LockDuration{ get; set; }
 
 

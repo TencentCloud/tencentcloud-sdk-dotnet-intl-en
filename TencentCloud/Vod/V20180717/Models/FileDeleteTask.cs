@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileDeleteTask : AbstractModel
+    public class FileDeleteTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of file IDs to delete.</p>
         /// </summary>
-        [JsonProperty("FileIdSet")]
+        [Newtonsoft.Json.JsonProperty("FileIdSet")]
         public string[] FileIdSet{ get; set; }
 
         /// <summary>
         /// <p>List of result information for deleting files.</p>
         /// </summary>
-        [JsonProperty("FileDeleteResultInfo")]
+        [Newtonsoft.Json.JsonProperty("FileDeleteResultInfo")]
         public FileDeleteResultItem[] FileDeleteResultInfo{ get; set; }
 
 

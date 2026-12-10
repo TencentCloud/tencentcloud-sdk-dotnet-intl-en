@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForwardIp : AbstractModel
+    public class ForwardIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,46 +27,46 @@ namespace TencentCloud.Privatedns.V20201028.Models
         /// CLB: The forwarding IP is the internal CLB VIP.
         /// CCN: Forwarding IP through CCN routing.
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// Forwarding target IP address.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding IP port number.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// Specifies the number of outbound endpoints.
         /// Minimum 1, maximum 6.
         /// </summary>
-        [JsonProperty("IpNum")]
+        [Newtonsoft.Json.JsonProperty("IpNum")]
         public long? IpNum{ get; set; }
 
         /// <summary>
         /// Unique VPC ID.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Unique subnet ID.
         /// Required when the access type is CCN.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// ccn id
         /// Required when the access type is CCN.
         /// </summary>
-        [JsonProperty("AccessGatewayId")]
+        [Newtonsoft.Json.JsonProperty("AccessGatewayId")]
         public string AccessGatewayId{ get; set; }
 
 

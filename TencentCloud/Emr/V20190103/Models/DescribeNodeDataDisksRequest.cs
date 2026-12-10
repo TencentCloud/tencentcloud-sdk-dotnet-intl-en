@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodeDataDisksRequest : AbstractModel
+    public class DescribeNodeDataDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the EMR cluster.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID list of node CVM instances.
         /// </summary>
-        [JsonProperty("CvmInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
         /// Filter criteria for querying cloud disks.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Fuzzy search.
         /// </summary>
-        [JsonProperty("InnerSearch")]
+        [Newtonsoft.Json.JsonProperty("InnerSearch")]
         public string InnerSearch{ get; set; }
 
         /// <summary>
         /// Number of items returned per page. Default value: 100. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Data offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Scenario value. Valid values:
         /// ModifyDiskExtraPerformance: adjusts the additional performance of the data disk.
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
 

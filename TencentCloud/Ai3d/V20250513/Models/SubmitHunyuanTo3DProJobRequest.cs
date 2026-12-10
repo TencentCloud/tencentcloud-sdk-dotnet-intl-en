@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DProJobRequest : AbstractModel
+    public class SubmitHunyuanTo3DProJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// Supports up to 1024 utf-8 characters.
         /// Text-To-3D. specifies image, image_url, or prompt is required. prompt and image/image_url cannot coexist.
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// Valid values: jpg, png, jpeg, webp.
         /// ImageBase64, ImageUrl, or Prompt is required. Prompt and ImageBase64/ImageUrl cannot coexist.
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// Valid values: jpg, png, jpeg, webp.
         /// Specifies either ImageBase64/ImageUrl or Prompt is required. Prompt and ImageBase64/ImageUrl cannot coexist.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -61,20 +59,20 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// Image resolution limitation: specifies the unilateral resolution should be less than 5000 and greater than 128.
         /// ●Supported image format: JPG or PNG
         /// </summary>
-        [JsonProperty("MultiViewImages")]
+        [Newtonsoft.Json.JsonProperty("MultiViewImages")]
         public ViewImage[] MultiViewImages{ get; set; }
 
         /// <summary>
         /// Specifies whether PBR material generation is enabled, false by default.
         /// </summary>
-        [JsonProperty("EnablePBR")]
+        [Newtonsoft.Json.JsonProperty("EnablePBR")]
         public bool? EnablePBR{ get; set; }
 
         /// <summary>
         /// Specifies the face count of the generated 3D model. default value is 500000.
         /// Specifies the supported face count range. value range: 40000-1500000.
         /// </summary>
-        [JsonProperty("FaceCount")]
+        [Newtonsoft.Json.JsonProperty("FaceCount")]
         public long? FaceCount{ get; set; }
 
         /// <summary>
@@ -84,7 +82,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// Geometry: specifies whether to generate a Geometry model without texture (white model). when this task is selected, the EnablePBR parameter does not take effect.
         /// Sketch: enter a Sketch or line art to generate a model. in this mode, prompt and ImageUrl/ImageBase64 can be input together.
         /// </summary>
-        [JsonProperty("GenerateType")]
+        [Newtonsoft.Json.JsonProperty("GenerateType")]
         public string GenerateType{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// Specifies the triangle face.
         /// quadrilateral: generates a mix of quadrangle and triangle faces.
         /// </summary>
-        [JsonProperty("PolygonType")]
+        [Newtonsoft.Json.JsonProperty("PolygonType")]
         public string PolygonType{ get; set; }
 
 

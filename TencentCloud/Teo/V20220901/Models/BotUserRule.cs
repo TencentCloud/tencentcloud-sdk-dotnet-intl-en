@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotUserRule : AbstractModel
+    public class BotUserRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule name can only contain English characters, digits, and underscores, and cannot begin with an underscore.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>shortdelay: short-term response;</li>
         /// <li>longdelay: long-time response.</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -52,31 +50,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`on`: Take effect;</li>
         /// <li>off: Not effective.</li>Default on takes effect.
         /// </summary>
-        [JsonProperty("RuleStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleStatus")]
         public string RuleStatus{ get; set; }
 
         /// <summary>
         /// Rule details.
         /// </summary>
-        [JsonProperty("AclConditions")]
+        [Newtonsoft.Json.JsonProperty("AclConditions")]
         public AclCondition[] AclConditions{ get; set; }
 
         /// <summary>
         /// Rule weight. Value range: 0-100.
         /// </summary>
-        [JsonProperty("RulePriority")]
+        [Newtonsoft.Json.JsonProperty("RulePriority")]
         public long? RulePriority{ get; set; }
 
         /// <summary>
         /// Rule Id. Output only.
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// Disposal method and proportion of random disposal. Optional for non-random disposal. Not currently supported.
         /// </summary>
-        [JsonProperty("ExtendActions")]
+        [Newtonsoft.Json.JsonProperty("ExtendActions")]
         public BotExtendAction[] ExtendActions{ get; set; }
 
         /// <summary>
@@ -84,13 +82,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>sip: Client IP.</li>
         /// Defaults to an empty string.
         /// </summary>
-        [JsonProperty("FreqFields")]
+        [Newtonsoft.Json.JsonProperty("FreqFields")]
         public string[] FreqFields{ get; set; }
 
         /// <summary>
         /// Update time. For output usage only.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -99,31 +97,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>client_to_eo: (request) Client to EdgeOne.</li>
         /// Default value: source_to_eo.
         /// </summary>
-        [JsonProperty("FreqScope")]
+        [Newtonsoft.Json.JsonProperty("FreqScope")]
         public string[] FreqScope{ get; set; }
 
         /// <summary>
         /// Name of the custom return page. Required when Action is page, and cannot be empty.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Custom response Id, which can be obtained through the customized error page list interface. The default value is `default`, which uses the system default page. Required and cannot be empty when Action is `page`.	
         /// </summary>
-        [JsonProperty("CustomResponseId")]
+        [Newtonsoft.Json.JsonProperty("CustomResponseId")]
         public string CustomResponseId{ get; set; }
 
         /// <summary>
         /// Custom response code for the return to page. Required when Action is page, and cannot be empty. Value range: 100–600. 3xx response codes are not supported. Default value: 567.
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public long? ResponseCode{ get; set; }
 
         /// <summary>
         /// Address for redirection. Required when Action is `redirect` and cannot be empty.
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
 

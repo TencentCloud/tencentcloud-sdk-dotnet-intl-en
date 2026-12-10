@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Internet : AbstractModel
+    public class Internet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private network information list of the instance, with the primary ENI followed by secondary ENIs in the order of binding.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrivateIPAddressSet")]
+        [Newtonsoft.Json.JsonProperty("PrivateIPAddressSet")]
         public PrivateIPAddressInfo[] PrivateIPAddressSet{ get; set; }
 
         /// <summary>
         /// Public network information list of the instance, with the primary ENI followed by secondary ENIs in the order of binding.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PublicIPAddressSet")]
+        [Newtonsoft.Json.JsonProperty("PublicIPAddressSet")]
         public PublicIPAddressInfo[] PublicIPAddressSet{ get; set; }
 
         /// <summary>
         /// Network information of the instance.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceNetworkInfoSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceNetworkInfoSet")]
         public InstanceNetworkInfo[] InstanceNetworkInfoSet{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Result : AbstractModel
+    public class Result : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// It indicates the log output during the function execution. Null is returned for asynchronous invocations.
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// It indicates the response from the executed function. Null is returned for asynchronous invocations.
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// It indicates the error message of the executed function. Null is returned for asynchronous invocations.
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// It indicates the memory size (in bytes) when the function is running. Null is returned for asynchronous invocations.
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public long? MemUsage{ get; set; }
 
         /// <summary>
         /// It indicates the duration (in milliseconds) required for running the function. Null is returned for asynchronous invocations.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// It indicates the billing duration (in milliseconds) for the function. Null is returned for asynchronous invocations.
         /// </summary>
-        [JsonProperty("BillDuration")]
+        [Newtonsoft.Json.JsonProperty("BillDuration")]
         public long? BillDuration{ get; set; }
 
         /// <summary>
         /// ID of the executed function
         /// </summary>
-        [JsonProperty("FunctionRequestId")]
+        [Newtonsoft.Json.JsonProperty("FunctionRequestId")]
         public string FunctionRequestId{ get; set; }
 
         /// <summary>
         /// The [status code](https://intl.cloud.tencent.com/document/product/583/42611?from_cn_redirect=1) of the request. It’s not available for `Invoke` API. 
         /// </summary>
-        [JsonProperty("InvokeResult")]
+        [Newtonsoft.Json.JsonProperty("InvokeResult")]
         public long? InvokeResult{ get; set; }
 
 

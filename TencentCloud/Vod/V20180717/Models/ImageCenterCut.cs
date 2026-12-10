@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageCenterCut : AbstractModel
+    public class ImageCenterCut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Circle: Inscribed circle cropping, with the output image radius as Radius.</li>
         /// <li>Rectangle: Rectangular crop. The output image width is Width and height is Height.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Width of the output image in pixels. Valid when Type is Rectangle.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Height of the output image. Unit: pixel. Valid when Type is Rectangle.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Radius of the output image. Unit: pixel. Valid when Type is Circle.
         /// </summary>
-        [JsonProperty("Radius")]
+        [Newtonsoft.Json.JsonProperty("Radius")]
         public long? Radius{ get; set; }
 
 

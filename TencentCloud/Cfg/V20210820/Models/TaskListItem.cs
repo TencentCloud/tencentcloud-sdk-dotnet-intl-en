@@ -17,103 +17,101 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskListItem : AbstractModel
+    public class TaskListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// Task description
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// Task tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskTag")]
+        [Newtonsoft.Json.JsonProperty("TaskTag")]
         public string TaskTag{ get; set; }
 
         /// <summary>
         /// Task status (1001: not started; 1002: in progress; 1003: paused; 1004: ended)
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
         /// Task update time
         /// </summary>
-        [JsonProperty("TaskUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskUpdateTime")]
         public string TaskUpdateTime{ get; set; }
 
         /// <summary>
         /// 0: not started; 1: in progress; 2: completed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskPreCheckStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskPreCheckStatus")]
         public long? TaskPreCheckStatus{ get; set; }
 
         /// <summary>
         /// Whether the environmental check is passed
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskPreCheckSuccess")]
+        [Newtonsoft.Json.JsonProperty("TaskPreCheckSuccess")]
         public bool? TaskPreCheckSuccess{ get; set; }
 
         /// <summary>
         /// Whether the experiment result meets expectations. 1: expectations met; 2: expectations not met.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskExpect")]
+        [Newtonsoft.Json.JsonProperty("TaskExpect")]
         public long? TaskExpect{ get; set; }
 
         /// <summary>
         /// ID of the associated application
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Name of the associated application
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Verification item ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyId")]
+        [Newtonsoft.Json.JsonProperty("VerifyId")]
         public ulong? VerifyId{ get; set; }
 
         /// <summary>
         /// Status. 0: no status; 1: successful; 2: failed; 3: terminated.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskStatusType")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusType")]
         public ulong? TaskStatusType{ get; set; }
 
 

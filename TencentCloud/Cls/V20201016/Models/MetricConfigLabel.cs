@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricConfigLabel : AbstractModel
+    public class MetricConfigLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,21 +37,21 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - `node_ip`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string[] Metadata{ get; set; }
 
         /// <summary>
         /// Metadata Pod label information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public AppointLabel Label{ get; set; }
 
         /// <summary>
         /// Custom label information.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CustomLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomLabels")]
         public CustomLabel[] CustomLabels{ get; set; }
 
 

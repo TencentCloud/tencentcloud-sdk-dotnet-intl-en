@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSuperPlayerConfigRequest : AbstractModel
+    public class CreateSuperPlayerConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player configuration name, length limited to 64 characters. Only [0-9a-zA-Z] and _- are allowed (for example, test_ABC-123). The name is unique for the same user.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Original: original audio/video.</li>
         /// AdaptiveDynamicStream by default.
         /// </summary>
-        [JsonProperty("AudioVideoType")]
+        [Newtonsoft.Json.JsonProperty("AudioVideoType")]
         public string AudioVideoType{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// Default value: OFF.
         /// This parameter is valid when `AudioVideoType` is `AdaptiveDynamicStream`.
         /// </summary>
-        [JsonProperty("DrmSwitch")]
+        [Newtonsoft.Json.JsonProperty("DrmSwitch")]
         public string DrmSwitch{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// Required when `AudioVideoType` is `AdaptiveDynamicStream` and `DrmSwitch` is `OFF`.
         /// </summary>
-        [JsonProperty("AdaptiveDynamicStreamingDefinition")]
+        [Newtonsoft.Json.JsonProperty("AdaptiveDynamicStreamingDefinition")]
         public ulong? AdaptiveDynamicStreamingDefinition{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// Required when `AudioVideoType` is `AdaptiveDynamicStream` and `DrmSwitch` is `ON`.
         /// </summary>
-        [JsonProperty("DrmStreamingsInfo")]
+        [Newtonsoft.Json.JsonProperty("DrmStreamingsInfo")]
         public DrmStreamingsInfo DrmStreamingsInfo{ get; set; }
 
         /// <summary>
@@ -77,13 +75,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// 
         /// Required if `AudioVideoType` is `Transcode`.
         /// </summary>
-        [JsonProperty("TranscodeDefinition")]
+        [Newtonsoft.Json.JsonProperty("TranscodeDefinition")]
         public ulong? TranscodeDefinition{ get; set; }
 
         /// <summary>
         /// Allowed output sprite template ID.
         /// </summary>
-        [JsonProperty("ImageSpriteDefinition")]
+        [Newtonsoft.Json.JsonProperty("ImageSpriteDefinition")]
         public ulong? ImageSpriteDefinition{ get; set; }
 
         /// <summary>
@@ -96,13 +94,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>MinEdgeLength:2160,Name:4K;</li>
         /// <li>MinEdgeLength:4320,Name:8K.</li>
         /// </summary>
-        [JsonProperty("ResolutionNames")]
+        [Newtonsoft.Json.JsonProperty("ResolutionNames")]
         public ResolutionNameInfo[] ResolutionNames{ get; set; }
 
         /// <summary>
         /// Domain name used during playback. If left empty or set to Default, it indicates usage of the domain name in the [default distribution configuration](https://www.tencentcloud.com/document/product/266/33373?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -110,13 +108,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>HTTP;</li>
         /// <li>HTTPS.</li>
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// Template description, with a length limit of 256 characters.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

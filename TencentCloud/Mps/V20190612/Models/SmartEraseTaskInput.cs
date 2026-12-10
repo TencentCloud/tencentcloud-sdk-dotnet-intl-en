@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartEraseTaskInput : AbstractModel
+    public class SmartEraseTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Smart erasing template id.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Custom parameter for smart erasing. Valid when Definition is set to 0. This parameter is used for highly customized scenarios. We recommend you prioritize using Definition to specify smart erasing parameters.
         /// </summary>
-        [JsonProperty("RawParameter")]
+        [Newtonsoft.Json.JsonProperty("RawParameter")]
         public RawSmartEraseParameter RawParameter{ get; set; }
 
         /// <summary>
         /// Custom parameters for smart erasing. When the value of Definition is not 0, this parameter is valid. When certain erasing parameters in this structure are specified, the specified parameters will be used to overwrite those in the smart erasing template. This parameter is used in highly customized scenarios. It is recommended to use only Definition to specify smart erasing parameters.
         /// </summary>
-        [JsonProperty("OverrideParameter")]
+        [Newtonsoft.Json.JsonProperty("OverrideParameter")]
         public OverrideEraseParameter OverrideParameter{ get; set; }
 
         /// <summary>
         /// Target storage for files. If left blank, it inherits the upper-level OutputStorage value.
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// **Note**: The `BatchProcessMedia` API is currently not supported.
         /// </summary>
-        [JsonProperty("OutputObjectPath")]
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }
 
 

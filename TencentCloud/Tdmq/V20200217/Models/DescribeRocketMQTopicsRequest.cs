@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQTopicsRequest : AbstractModel
+    public class DescribeRocketMQTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset for query.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Query limit.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Namespace of the topic. For 4.x common clusters, the Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Filter by topic type. Valid values: `Normal`, `GlobalOrder`, `PartitionedOrder`, `Transaction`.
         /// </summary>
-        [JsonProperty("FilterType")]
+        [Newtonsoft.Json.JsonProperty("FilterType")]
         public string[] FilterType{ get; set; }
 
         /// <summary>
         /// Search by topic name. Fuzzy query is supported.
         /// </summary>
-        [JsonProperty("FilterName")]
+        [Newtonsoft.Json.JsonProperty("FilterName")]
         public string FilterName{ get; set; }
 
         /// <summary>
         /// Filters by subscription consumer group name.
         /// </summary>
-        [JsonProperty("FilterGroup")]
+        [Newtonsoft.Json.JsonProperty("FilterGroup")]
         public string FilterGroup{ get; set; }
 
         /// <summary>
         /// Tag filter
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
 

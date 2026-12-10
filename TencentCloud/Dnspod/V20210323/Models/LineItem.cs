@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineItem : AbstractModel
+    public class LineItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parses the line name.
         /// </summary>
-        [JsonProperty("LineName")]
+        [Newtonsoft.Json.JsonProperty("LineName")]
         public string LineName{ get; set; }
 
         /// <summary>
         /// Resolution route ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LineId")]
+        [Newtonsoft.Json.JsonProperty("LineId")]
         public string LineId{ get; set; }
 
         /// <summary>
         /// Indicates whether the current line is available under the current domain.
         /// </summary>
-        [JsonProperty("Useful")]
+        [Newtonsoft.Json.JsonProperty("Useful")]
         public bool? Useful{ get; set; }
 
         /// <summary>
         /// Current line min plan level requirement.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// Describes the sub-line list under the current line category.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubGroup")]
+        [Newtonsoft.Json.JsonProperty("SubGroup")]
         public LineItem[] SubGroup{ get; set; }
 
         /// <summary>
         /// Specifies the lines included in the custom line grouping.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Lines")]
+        [Newtonsoft.Json.JsonProperty("Lines")]
         public string[] Lines{ get; set; }
 
 

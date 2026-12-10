@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceFolder : AbstractModel
+    public class ResourceFolder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource folder ID.
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Creator ID.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Creator's name.
         /// </summary>
-        [JsonProperty("CreateUserName")]
+        [Newtonsoft.Json.JsonProperty("CreateUserName")]
         public string CreateUserName{ get; set; }
 
         /// <summary>
         /// Specifies the folder path.
         /// </summary>
-        [JsonProperty("FolderPath")]
+        [Newtonsoft.Json.JsonProperty("FolderPath")]
         public string FolderPath{ get; set; }
 
         /// <summary>
         /// Folder name.
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Environment : AbstractModel
+    public class Environment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Environment identifier. It cannot be changed after creation.</p>
         /// </summary>
-        [JsonProperty("Slug")]
+        [Newtonsoft.Json.JsonProperty("Slug")]
         public string Slug{ get; set; }
 
         /// <summary>
         /// <p>Environment name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Production,Preview,Custom</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Associate a branch. Wildcards are supported.</p>
         /// </summary>
-        [JsonProperty("Branches")]
+        [Newtonsoft.Json.JsonProperty("Branches")]
         public string[] Branches{ get; set; }
 
         /// <summary>
         /// <p>Whether to deploy automatically. Production is always true</p>
         /// </summary>
-        [JsonProperty("AutoDeploy")]
+        [Newtonsoft.Json.JsonProperty("AutoDeploy")]
         public bool? AutoDeploy{ get; set; }
 
         /// <summary>
         /// <p>Bound custom domain name</p>
         /// </summary>
-        [JsonProperty("CustomDomains")]
+        [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public string[] CustomDomains{ get; set; }
 
         /// <summary>
         /// <p>Environment variable.</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public EnvironmentEnvVar[] EnvVars{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
 

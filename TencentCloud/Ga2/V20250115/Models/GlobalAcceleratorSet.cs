@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalAcceleratorSet : AbstractModel
+    public class GlobalAcceleratorSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Global acceleration instance ID.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Global acceleration instance name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Global acceleration instance description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Instance creation time of the global acceleration instance.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Global acceleration instance status.</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>Billing type of a global acceleration instance.</p>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>DDoS ID of the global acceleration instance.</p>
         /// </summary>
-        [JsonProperty("DdosId")]
+        [Newtonsoft.Json.JsonProperty("DdosId")]
         public string DdosId{ get; set; }
 
         /// <summary>
         /// <p>Number of listeners of the associated acceleration instance.</p>
         /// </summary>
-        [JsonProperty("ListenerCounts")]
+        [Newtonsoft.Json.JsonProperty("ListenerCounts")]
         public ulong? ListenerCounts{ get; set; }
 
         /// <summary>
         /// <p>Count of acceleration regions belonging to the acceleration instance.</p>
         /// </summary>
-        [JsonProperty("AcceleratorAreaCounts")]
+        [Newtonsoft.Json.JsonProperty("AcceleratorAreaCounts")]
         public ulong? AcceleratorAreaCounts{ get; set; }
 
         /// <summary>
         /// <p>Global acceleration instance status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Domain name.</p>
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// <p>Cross-border type; HighQuality (high-quality cross-border), Unicom (China Unicom cross-border), NotAvailable (not enabled).</p>
         /// </summary>
-        [JsonProperty("CrossBorderType")]
+        [Newtonsoft.Json.JsonProperty("CrossBorderType")]
         public string CrossBorderType{ get; set; }
 
         /// <summary>
         /// <p>Tag information.</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

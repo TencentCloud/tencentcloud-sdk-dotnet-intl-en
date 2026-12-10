@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigrateDBInstancesRequest : AbstractModel
+    public class DescribeMigrateDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database type, such as `mysql`.
         /// </summary>
-        [JsonProperty("DatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DatabaseType")]
         public string DatabaseType{ get; set; }
 
         /// <summary>
         /// Specifies whether the instance is the migration source or target. Valid values: `src` (source); `dts` (target).
         /// </summary>
-        [JsonProperty("MigrateRole")]
+        [Newtonsoft.Json.JsonProperty("MigrateRole")]
         public string MigrateRole{ get; set; }
 
         /// <summary>
         /// Database instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Database instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Number of results to be returned
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// The account to which the resource belongs. Valid values: empty or `self` (the current account); `other` (another account).
         /// </summary>
-        [JsonProperty("AccountMode")]
+        [Newtonsoft.Json.JsonProperty("AccountMode")]
         public string AccountMode{ get; set; }
 
         /// <summary>
         /// ID of the temporary key, which is required if the operation is performed across accounts.
         /// </summary>
-        [JsonProperty("TmpSecretId")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretId")]
         public string TmpSecretId{ get; set; }
 
         /// <summary>
         /// Key of the temporary key, which is required if the operation is performed across accounts.
         /// </summary>
-        [JsonProperty("TmpSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TmpSecretKey")]
         public string TmpSecretKey{ get; set; }
 
         /// <summary>
         /// Temporary token, which is required if the operation is performed across accounts.
         /// </summary>
-        [JsonProperty("TmpToken")]
+        [Newtonsoft.Json.JsonProperty("TmpToken")]
         public string TmpToken{ get; set; }
 
 

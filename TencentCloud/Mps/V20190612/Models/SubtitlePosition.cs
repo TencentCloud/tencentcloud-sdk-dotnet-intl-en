@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitlePosition : AbstractModel
+    public class SubtitlePosition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Y-coordinate value when the subtitle is centered.
         /// </summary>
-        [JsonProperty("CenterY")]
+        [Newtonsoft.Json.JsonProperty("CenterY")]
         public long? CenterY{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputStorage : AbstractModel
+    public class OutputStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VOD remux task output storage type. Only support COS type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// cos output storage information.
         /// </summary>
-        [JsonProperty("CosOutputStorage")]
+        [Newtonsoft.Json.JsonProperty("CosOutputStorage")]
         public CosOutputStorage CosOutputStorage{ get; set; }
 
 

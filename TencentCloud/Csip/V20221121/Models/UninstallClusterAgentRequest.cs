@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UninstallClusterAgentRequest : AbstractModel
+    public class UninstallClusterAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cluster CA certificate MD5 list (single/batch unified)<br>Purpose: specify the cluster where the container security Agent needs to be uninstalled<br>Parameter value reference: obtained from the ClusterCaMD5 field in the API response of DescribeClusterListV2<br>Description: the capi layer does not verify the existence or type of this field. It is passed through to the access side ClusterUninstall RPC as cluster_CA_MD5</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5List")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5List")]
         public string[] ClusterCaMD5List{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

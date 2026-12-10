@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BandwidthAlert : AbstractModel
+    public class BandwidthAlert : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,14 +27,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `on`: Enable
         /// `off`: Disable
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// The upper limit of bandwidth usage (in bps) or traffic usage (in bytes).
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BpsThreshold")]
+        [Newtonsoft.Json.JsonProperty("BpsThreshold")]
         public long? BpsThreshold{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `RETURN_404`: A 404 error will be returned for all requests.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CounterMeasure")]
+        [Newtonsoft.Json.JsonProperty("CounterMeasure")]
         public string CounterMeasure{ get; set; }
 
         /// <summary>
         /// The last time when the usage upper limit in the Chinese mainland was reached
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerTime")]
         public string LastTriggerTime{ get; set; }
 
         /// <summary>
@@ -60,21 +58,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `off`: Disable
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertSwitch")]
+        [Newtonsoft.Json.JsonProperty("AlertSwitch")]
         public string AlertSwitch{ get; set; }
 
         /// <summary>
         /// Triggers alarms when the ratio of bandwidth or traffic usage to the usage upper limit reaches the specified value
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlertPercentage")]
+        [Newtonsoft.Json.JsonProperty("AlertPercentage")]
         public long? AlertPercentage{ get; set; }
 
         /// <summary>
         /// The last time when the usage outside the Chinese mainland reached the upper limit
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastTriggerTimeOverseas")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerTimeOverseas")]
         public string LastTriggerTimeOverseas{ get; set; }
 
         /// <summary>
@@ -83,14 +81,14 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `flux`: Traffic
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Usage limit configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StatisticItems")]
+        [Newtonsoft.Json.JsonProperty("StatisticItems")]
         public StatisticItem[] StatisticItems{ get; set; }
 
 

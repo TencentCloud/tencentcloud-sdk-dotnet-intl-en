@@ -17,279 +17,277 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Disk : AbstractModel
+    public class Disk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies whether the cloud disk is destroyed along with the mounted instance.<br><li>true: destroy the cloud disk along with the instance. only hourly postpaid cloud disk is supported.</li><li>false: destroying instance without destroying cloud disk.</li>.
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// AUTO renewal flag. supported values:<br><li>NOTIFY_AND_AUTO_RENEW: NOTIFY expiry AND RENEW automatically</li><li>NOTIFY_AND_MANUAL_RENEW: NOTIFY expiry but not RENEW automatically</li><li>DISABLE_NOTIFY_AND_MANUAL_RENEW: neither NOTIFY expiry nor RENEW automatically.</li>.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// Hard disk media type. valid values:<br><li>CLOUD_BASIC: BASIC CLOUD disk</li><li>CLOUD_PREMIUM: high-performance CLOUD block storage</li><li>CLOUD_BSSD: universal type SSD CLOUD disk</li><li>CLOUD_SSD: SSD CLOUD disk</li><li>CLOUD_HSSD: enhanced SSD CLOUD disk</li><li>CLOUD_TSSD: ultra-fast SSD cbs.</li>.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Cloud disk state. valid values:<br><li>UNATTACHED: unmounted</li><li>ATTACHING: mounting</li><li>ATTACHED: mounted</li><li>DETACHING: unmounting</li><li>EXPANDING: EXPANDING</li><li>ROLLBACKING: rolling back</li><li>TORECYCLE: to be recycled</li><li>DUMPING: copying hard drive.</li>.
         /// </summary>
-        [JsonProperty("DiskState")]
+        [Newtonsoft.Json.JsonProperty("DiskState")]
         public string DiskState{ get; set; }
 
         /// <summary>
         /// The total number of snapshots of the cloud disk.
         /// </summary>
-        [JsonProperty("SnapshotCount")]
+        [Newtonsoft.Json.JsonProperty("SnapshotCount")]
         public long? SnapshotCount{ get; set; }
 
         /// <summary>
         /// Cloud disk mounted to child machine, and both child machine and cloud disk are on a monthly subscription basis.<br><li>true: auto renewal flag is set for child machine, but cloud disk not set</li><li>false: cloud disk auto-renewal flag normal</li>.
         /// </summary>
-        [JsonProperty("AutoRenewFlagError")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlagError")]
         public bool? AutoRenewFlagError{ get; set; }
 
         /// <summary>
         /// Indicates if the cloud disk is in snapshot rollback status. valid values: <br><li>false: means not in snapshot rollback status</li><li>true: means in snapshot rollback status.</li>.
         /// </summary>
-        [JsonProperty("Rollbacking")]
+        [Newtonsoft.Json.JsonProperty("Rollbacking")]
         public bool? Rollbacking{ get; set; }
 
         /// <summary>
         /// For non-shareable cloud disks, this parameter is null. For shareable cloud disks, this parameters indicates this cloud disk's Instance IDs currently mounted to the CVM.
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// Indicates whether the cloud disk is encrypted. valid values:<br><li>false: non-encrypted disk</li><li>true: encrypted disk</li>.
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public bool? Encrypt{ get; set; }
 
         /// <summary>
         /// Cloud disk name.
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
         /// <summary>
         /// Specifies whether to create a snapshot when the cloud disk is terminated due to overdue payment or expiration. `true`: create snapshot; `false`: do not create snapshot.
         /// </summary>
-        [JsonProperty("BackupDisk")]
+        [Newtonsoft.Json.JsonProperty("BackupDisk")]
         public bool? BackupDisk{ get; set; }
 
         /// <summary>
         /// It indicates the tag bound to the cloud disk. If the cloud disk is not bound to any tag, the value is empty.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// ID of the CVM to which the cloud disk is mounted.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The mount type of the cloud disk. valid values: <br><li>PF: PF mount</li><li>VF: VF mount</li>.
         /// </summary>
-        [JsonProperty("AttachMode")]
+        [Newtonsoft.Json.JsonProperty("AttachMode")]
         public string AttachMode{ get; set; }
 
         /// <summary>
         /// Regular snapshot ID associated with the cloud disk. return this parameter only when calling the [DescribeDisks](https://www.tencentcloud.com/document/product/362/16315?from_cn_redirect=1) API with ReturnBindAutoSnapshotPolicy set to TRUE.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyIds")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyIds")]
         public string[] AutoSnapshotPolicyIds{ get; set; }
 
         /// <summary>
         /// Specifies the additional performance value of the CBS in MiB/s.
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public ulong? ThroughputPerformance{ get; set; }
 
         /// <summary>
         /// Indicates if the cloud disk is in type change. valid values: <br><li>false: means the cloud disk is not in type change</li><li>true: means the cloud disk has initiated type change and is migrating.</li>.
         /// </summary>
-        [JsonProperty("Migrating")]
+        [Newtonsoft.Json.JsonProperty("Migrating")]
         public bool? Migrating{ get; set; }
 
         /// <summary>
         /// Cloud disk ID.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Total snapshot capacity of the cloud disk. unit: MiB.
         /// </summary>
-        [JsonProperty("SnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSize")]
         public ulong? SnapshotSize{ get; set; }
 
         /// <summary>
         /// Location of the cloud disk.
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// Determines if a prepaid cloud disk supports proactive return.<br><li>true: supports proactive return</li><li>false: does not support proactive return.</li>.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsReturnable")]
+        [Newtonsoft.Json.JsonProperty("IsReturnable")]
         public bool? IsReturnable{ get; set; }
 
         /// <summary>
         /// Expiration time of the cloud disk.
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// Indicates whether the cloud disk is mounted to the cvm. valid values: <br><li>false: means not mounted</li><li>true: means mounted.</li>.
         /// </summary>
-        [JsonProperty("Attached")]
+        [Newtonsoft.Json.JsonProperty("Attached")]
         public bool? Attached{ get; set; }
 
         /// <summary>
         /// Specifies the disk capacity in GiB.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// It indicates the migration progress of cloud disk type change. The value range is 0 to 100.
         /// </summary>
-        [JsonProperty("MigratePercent")]
+        [Newtonsoft.Json.JsonProperty("MigratePercent")]
         public ulong? MigratePercent{ get; set; }
 
         /// <summary>
         /// Cloud DISK type. valid values:<br><li>SYSTEM_DISK: SYSTEM DISK</li><li>DATA_DISK: DATA DISK.</li>.
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Payment mode. valid values: <br><li>PREPAID: PREPAID, i.e. monthly subscription</li><li>POSTPAID_BY_HOUR: POSTPAID, i.e. pay-as-you-go.</li>.
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// Whether it is an elastic cloud disk. false: Non-elastic cloud disk; true: Elastic cloud disk.
         /// </summary>
-        [JsonProperty("Portable")]
+        [Newtonsoft.Json.JsonProperty("Portable")]
         public bool? Portable{ get; set; }
 
         /// <summary>
         /// Specifies whether the cloud disk has the capability to create snapshots. valid values:<br><li>false: cannot create snapshots</li><li>true: can create snapshots.</li>.
         /// </summary>
-        [JsonProperty("SnapshotAbility")]
+        [Newtonsoft.Json.JsonProperty("SnapshotAbility")]
         public bool? SnapshotAbility{ get; set; }
 
         /// <summary>
         /// Indicates whether the cloud disk expiration time is earlier than that of the instance. this field is valid only when the cloud disk is mounted to the instance and both the instance and the cloud disk are on a monthly subscription basis.<br><li>true: the expiration time of the cloud disk is earlier than that of the instance.</li><li>false: cloud disk expiration time later than instance.</li>.
         /// </summary>
-        [JsonProperty("DeadlineError")]
+        [Newtonsoft.Json.JsonProperty("DeadlineError")]
         public bool? DeadlineError{ get; set; }
 
         /// <summary>
         /// Rollback progress of a cloud disk snapshot.
         /// </summary>
-        [JsonProperty("RollbackPercent")]
+        [Newtonsoft.Json.JsonProperty("RollbackPercent")]
         public ulong? RollbackPercent{ get; set; }
 
         /// <summary>
         /// The number of days from the current time to disk expiration (only applicable to prepaid cbs).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DifferDaysOfDeadline")]
+        [Newtonsoft.Json.JsonProperty("DifferDaysOfDeadline")]
         public long? DifferDaysOfDeadline{ get; set; }
 
         /// <summary>
         /// For prepaid cloud disks that do not support proactive return, this parameter indicates the specific reason for not supporting refund. value range: <br><li>1: the cloud disk has already been returned.</li><li>2: the cloud disk has expired.</li><li>3: the cloud disk does not support return.</li><li>8: the maximum returnable quantity is exceeded.</li><li>10: non-elastic cloud disks, system disks, and pay-as-you-go cloud disks do not support return.</li>.
         /// </summary>
-        [JsonProperty("ReturnFailCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailCode")]
         public long? ReturnFailCode{ get; set; }
 
         /// <summary>
         /// Whether or not cloud disk is shareable cloud disk.
         /// </summary>
-        [JsonProperty("Shareable")]
+        [Newtonsoft.Json.JsonProperty("Shareable")]
         public bool? Shareable{ get; set; }
 
         /// <summary>
         /// Creation time of the cloud disk.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Specifies whether to delete associated non-permanently retained snapshots when destroying the cloud disk. 0 indicates non-permanent snapshots are not deleted with cloud disk destruction, 1 indicates non-permanent snapshots are deleted with cloud disk destruction. default value: 0. whether a snapshot is permanently retained can be determined through the IsPermanent field in the snapshot description returned by the DescribeSnapshots API (https://www.tencentcloud.com/document/product/362/15647?from_cn_redirect=1). true indicates permanent snapshot, false indicates non-permanent snapshot.
         /// </summary>
-        [JsonProperty("DeleteSnapshot")]
+        [Newtonsoft.Json.JsonProperty("DeleteSnapshot")]
         public long? DeleteSnapshot{ get; set; }
 
         /// <summary>
         /// Quota of cloud disk backup points, i.e., the maximum number of backup points that a cloud disk can have.
         /// </summary>
-        [JsonProperty("DiskBackupQuota")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupQuota")]
         public ulong? DiskBackupQuota{ get; set; }
 
         /// <summary>
         /// Number of used cloud disk backups.
         /// </summary>
-        [JsonProperty("DiskBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupCount")]
         public ulong? DiskBackupCount{ get; set; }
 
         /// <summary>
         /// The type of the CBS mounting instance. valid values: <br><li>CVM</li><li>EKS</li>.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// ID of the last instance to which the cloud disk is attached
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastAttachInsId")]
+        [Newtonsoft.Json.JsonProperty("LastAttachInsId")]
         public string LastAttachInsId{ get; set; }
 
         /// <summary>
         /// Error prompt for the last operation on cbs.
         /// </summary>
-        [JsonProperty("ErrorPrompt")]
+        [Newtonsoft.Json.JsonProperty("ErrorPrompt")]
         public string ErrorPrompt{ get; set; }
 
         /// <summary>
         /// Whether performance burst is enabled for the cloud disk.
         /// </summary>
-        [JsonProperty("BurstPerformance")]
+        [Newtonsoft.Json.JsonProperty("BurstPerformance")]
         public bool? BurstPerformance{ get; set; }
 
         /// <summary>
         /// Encryption type of cbs. valid values: ENCRYPT_V1 and ENCRYPT_V2, which indicate first generation and second generation encryption technology respectively. the two kinds are incompatible.
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public string EncryptType{ get; set; }
 
         /// <summary>
         /// Key ID of the encrypted disk.
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
 

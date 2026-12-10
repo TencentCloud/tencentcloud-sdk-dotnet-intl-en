@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceAuditStatus : AbstractModel
+    public class InstanceAuditStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Audit status. ON - Audit is enabled, OFF - Audit is disabled.
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// Log retention period.
         /// </summary>
-        [JsonProperty("LogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LogExpireDay")]
         public ulong? LogExpireDay{ get; set; }
 
         /// <summary>
         /// High-frequency storage duration.
         /// </summary>
-        [JsonProperty("HighLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("HighLogExpireDay")]
         public ulong? HighLogExpireDay{ get; set; }
 
         /// <summary>
         /// Low-frequency storage duration.
         /// </summary>
-        [JsonProperty("LowLogExpireDay")]
+        [Newtonsoft.Json.JsonProperty("LowLogExpireDay")]
         public ulong? LowLogExpireDay{ get; set; }
 
         /// <summary>
         /// Log storage volume.
         /// </summary>
-        [JsonProperty("BillingAmount")]
+        [Newtonsoft.Json.JsonProperty("BillingAmount")]
         public float? BillingAmount{ get; set; }
 
         /// <summary>
         /// High-frequency storage volume.
         /// </summary>
-        [JsonProperty("HighRealStorage")]
+        [Newtonsoft.Json.JsonProperty("HighRealStorage")]
         public float? HighRealStorage{ get; set; }
 
         /// <summary>
         /// Infrequent access storage size.
         /// </summary>
-        [JsonProperty("LowRealStorage")]
+        [Newtonsoft.Json.JsonProperty("LowRealStorage")]
         public float? LowRealStorage{ get; set; }
 
         /// <summary>
         /// Whether full audit is enabled. true - Full audit.
         /// </summary>
-        [JsonProperty("AuditAll")]
+        [Newtonsoft.Json.JsonProperty("AuditAll")]
         public bool? AuditAll{ get; set; }
 
         /// <summary>
         /// Time when the audit service was activated.
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// Instance-related information.
         /// </summary>
-        [JsonProperty("InstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("InstanceInfo")]
         public AuditInstanceInfo InstanceInfo{ get; set; }
 
         /// <summary>
         /// Total storage.
         /// </summary>
-        [JsonProperty("RealStorage")]
+        [Newtonsoft.Json.JsonProperty("RealStorage")]
         public float? RealStorage{ get; set; }
 
         /// <summary>
         /// Rule template applied to the instance.
         /// </summary>
-        [JsonProperty("RuleTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateIds")]
         public string[] RuleTemplateIds{ get; set; }
 
         /// <summary>
         /// Whether to enable log delivery: ON, OFF
         /// </summary>
-        [JsonProperty("Deliver")]
+        [Newtonsoft.Json.JsonProperty("Deliver")]
         public string Deliver{ get; set; }
 
         /// <summary>
         /// Log shipping type.
         /// </summary>
-        [JsonProperty("DeliverSummary")]
+        [Newtonsoft.Json.JsonProperty("DeliverSummary")]
         public DeliverSummary[] DeliverSummary{ get; set; }
 
 

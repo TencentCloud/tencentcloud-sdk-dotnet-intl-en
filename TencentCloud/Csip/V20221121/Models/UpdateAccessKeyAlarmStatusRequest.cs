@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAccessKeyAlarmStatusRequest : AbstractModel
+    public class UpdateAccessKeyAlarmStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status. 0: unprocessed; 1: processed; 2: ignored
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// List of alarm IDs
         /// </summary>
-        [JsonProperty("AlarmIDList")]
+        [Newtonsoft.Json.JsonProperty("AlarmIDList")]
         public long?[] AlarmIDList{ get; set; }
 
         /// <summary>
         /// Risk ID list
         /// </summary>
-        [JsonProperty("RiskIDList")]
+        [Newtonsoft.Json.JsonProperty("RiskIDList")]
         public long?[] RiskIDList{ get; set; }
 
 

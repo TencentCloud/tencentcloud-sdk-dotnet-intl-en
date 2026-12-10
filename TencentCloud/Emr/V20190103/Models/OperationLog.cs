@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperationLog : AbstractModel
+    public class OperationLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Operation name.</p>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// <p>Operation type.</p>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public long? OperationType{ get; set; }
 
         /// <summary>
         /// <p>User type.</p>
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public long? UserType{ get; set; }
 
         /// <summary>
         /// <p>Operator.</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>Operation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Operation object.</p>
         /// </summary>
-        [JsonProperty("Operand")]
+        [Newtonsoft.Json.JsonProperty("Operand")]
         public string Operand{ get; set; }
 
         /// <summary>
         /// <p>Operation details.</p>
         /// </summary>
-        [JsonProperty("OperationDesc")]
+        [Newtonsoft.Json.JsonProperty("OperationDesc")]
         public string OperationDesc{ get; set; }
 
         /// <summary>
         /// <p>Security level.</p>
         /// </summary>
-        [JsonProperty("SecurityLevel")]
+        [Newtonsoft.Json.JsonProperty("SecurityLevel")]
         public string SecurityLevel{ get; set; }
 
         /// <summary>
         /// <p>Operator name.</p>
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
 

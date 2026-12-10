@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiCertInfo : AbstractModel
+    public class MultiCertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authentication type. Values: `UNIDIRECTIONAL` (one-way authentication), `MUTUAL` (two-way authentication)
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// List of listener or rule certificates. One-way and two-way authentication are supported. Only one certificate can be specified for one algorithm. If `SSLMode` is `MUTUAL` (two-way authentication), at least one CA certificate is required. 
         /// </summary>
-        [JsonProperty("CertList")]
+        [Newtonsoft.Json.JsonProperty("CertList")]
         public CertInfo[] CertList{ get; set; }
 
         /// <summary>
         /// Whether to enable client authentication for mutual authentication. ON: enable it; OPTIONAL: client certificate not required. Default value: ON.
         /// </summary>
-        [JsonProperty("SSLVerifyClient")]
+        [Newtonsoft.Json.JsonProperty("SSLVerifyClient")]
         public string SSLVerifyClient{ get; set; }
 
 

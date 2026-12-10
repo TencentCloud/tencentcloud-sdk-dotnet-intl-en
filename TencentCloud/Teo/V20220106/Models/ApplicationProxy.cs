@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationProxy : AbstractModel
+    public class ApplicationProxy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the proxy
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// Domain name or subdomain name when `ProxyType=hostname`
         /// Instance name when `ProxyType=instance`
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -44,37 +42,37 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `ip`: Anycast IP
         /// `domain`: CNAME
         /// </summary>
-        [JsonProperty("PlatType")]
+        [Newtonsoft.Json.JsonProperty("PlatType")]
         public string PlatType{ get; set; }
 
         /// <summary>
         /// `0`: Disable security protection; `1`: Enable security protection.
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public long? SecurityType{ get; set; }
 
         /// <summary>
         /// `0`: Disable acceleration; `1`: Enable acceleration.
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public long? AccelerateType{ get; set; }
 
         /// <summary>
         /// This field is moved to `Rule.ForwardClientIp`.
         /// </summary>
-        [JsonProperty("ForwardClientIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardClientIp")]
         public string ForwardClientIp{ get; set; }
 
         /// <summary>
         /// This field is moved to `Rule.SessionPersist`.
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public bool? SessionPersist{ get; set; }
 
         /// <summary>
         /// Rule list
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public ApplicationProxyRule[] Rule{ get; set; }
 
         /// <summary>
@@ -86,42 +84,42 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `fail`: Deployment/Disabling failed
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Scheduling information
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ScheduleValue")]
+        [Newtonsoft.Json.JsonProperty("ScheduleValue")]
         public string[] ScheduleValue{ get; set; }
 
         /// <summary>
         /// Update time
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Site ID
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Site name
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Session persistence duration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -130,7 +128,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `instance`: Create by instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
         /// <summary>
@@ -139,7 +137,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// `HostId` indicates a unique ID of the domain name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
 

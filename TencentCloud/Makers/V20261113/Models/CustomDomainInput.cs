@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomDomainInput : AbstractModel
+    public class CustomDomainInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Domain name.</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>Certificate ID</p>
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// <p>Verification status. Verify, Pass, Fail</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Whether not to apply for a certificate.</p>
         /// </summary>
-        [JsonProperty("NoCertificate")]
+        [Newtonsoft.Json.JsonProperty("NoCertificate")]
         public bool? NoCertificate{ get; set; }
 
 

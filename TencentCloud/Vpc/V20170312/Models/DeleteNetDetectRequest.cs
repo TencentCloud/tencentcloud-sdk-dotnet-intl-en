@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNetDetectRequest : AbstractModel
+    public class DeleteNetDetectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a network probe, such as `netd-12345678`.
         /// </summary>
-        [JsonProperty("NetDetectId")]
+        [Newtonsoft.Json.JsonProperty("NetDetectId")]
         public string NetDetectId{ get; set; }
 
 

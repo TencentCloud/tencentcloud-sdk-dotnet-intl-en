@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectConfigureInfoForUpdate : AbstractModel
+    public class ObjectConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON: enable the intelligent object recognition task;</li>
         /// <li>OFF: Disable the intelligent object recognition task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>UserDefine: Use the user-defined object library.</li>
         /// <li>All: use both the default object library and the user-defined object library.</li>
         /// </summary>
-        [JsonProperty("ObjectLibrary")]
+        [Newtonsoft.Json.JsonProperty("ObjectLibrary")]
         public string ObjectLibrary{ get; set; }
 
 

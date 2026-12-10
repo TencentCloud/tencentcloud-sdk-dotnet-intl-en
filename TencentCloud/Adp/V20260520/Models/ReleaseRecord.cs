@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseRecord : AbstractModel
+    public class ReleaseRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it can be exported
         /// </summary>
-        [JsonProperty("CanExport")]
+        [Newtonsoft.Json.JsonProperty("CanExport")]
         public bool? CanExport{ get; set; }
 
         /// <summary>
         /// Whether it can be rolled back
         /// </summary>
-        [JsonProperty("CanRollback")]
+        [Newtonsoft.Json.JsonProperty("CanRollback")]
         public bool? CanRollback{ get; set; }
 
         /// <summary>
         /// Release description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Number of release failures
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public ulong? FailCount{ get; set; }
 
         /// <summary>
         /// Failure cause.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// Release ID
         /// </summary>
-        [JsonProperty("ReleaseId")]
+        [Newtonsoft.Json.JsonProperty("ReleaseId")]
         public string ReleaseId{ get; set; }
 
         /// <summary>
         /// Release version
         /// </summary>
-        [JsonProperty("ReleaseVersion")]
+        [Newtonsoft.Json.JsonProperty("ReleaseVersion")]
         public string ReleaseVersion{ get; set; }
 
         /// <summary>
         /// Publishing status. Enumeration values: 1: To be released, 2: Releasing, 3: Released successfully, 4: Release failure, 5: Under review, 6: Review successful, 7: Review failed, 8: Release success callback processing, 9: Release suspended, 10: Appeal under review, 11: Appeal review passed, 12: Appeal review not approved
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Status description.
         /// </summary>
-        [JsonProperty("StatusDescription")]
+        [Newtonsoft.Json.JsonProperty("StatusDescription")]
         public string StatusDescription{ get; set; }
 
         /// <summary>
         /// Number of successful releases
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public ulong? SuccessCount{ get; set; }
 
         /// <summary>
         /// Update time (Unix timestamp in seconds).
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Releaser
         /// </summary>
-        [JsonProperty("Updater")]
+        [Newtonsoft.Json.JsonProperty("Updater")]
         public string Updater{ get; set; }
 
 

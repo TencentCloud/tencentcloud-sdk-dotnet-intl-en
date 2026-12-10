@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateModuleRequest : AbstractModel
+    public class CreateModuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module name, such as video live streaming module name. It cannot start with a space or exceed 60 characters.
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
         /// <summary>
         /// Default bandwidth in Mbps. It cannot exceed the bandwidth range. For more information, see `DescribeConfig`.
         /// </summary>
-        [JsonProperty("DefaultBandWidth")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandWidth")]
         public long? DefaultBandWidth{ get; set; }
 
         /// <summary>
         /// Default image ID, such as `img-qsdf3ff2`.
         /// </summary>
-        [JsonProperty("DefaultImageId")]
+        [Newtonsoft.Json.JsonProperty("DefaultImageId")]
         public string DefaultImageId{ get; set; }
 
         /// <summary>
         /// Model ID.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Default system disk size in GB. It is 50 GB by default and cannot exceed the system disk size range. For more information, see `DescribeConfig`.
         /// </summary>
-        [JsonProperty("DefaultSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultSystemDiskSize")]
         public long? DefaultSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Default data disk size in GB. It cannot exceed the system disk size range. For more information, see `DescribeConfig`.
         /// </summary>
-        [JsonProperty("DefaultDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataDiskSize")]
         public long? DefaultDataDiskSize{ get; set; }
 
         /// <summary>
@@ -65,43 +63,43 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// true: yes
         /// false: no
         /// </summary>
-        [JsonProperty("CloseIpDirect")]
+        [Newtonsoft.Json.JsonProperty("CloseIpDirect")]
         public bool? CloseIpDirect{ get; set; }
 
         /// <summary>
         /// List of tags.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// List of default module security groups
         /// </summary>
-        [JsonProperty("SecurityGroups")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroups")]
         public string[] SecurityGroups{ get; set; }
 
         /// <summary>
         /// Default inbound bandwidth in Mbps. It cannot exceed the bandwidth range. For more information, see `DescribeConfig`.
         /// </summary>
-        [JsonProperty("DefaultBandWidthIn")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandWidthIn")]
         public long? DefaultBandWidthIn{ get; set; }
 
         /// <summary>
         /// Whether to prohibit public IP assignment
         /// </summary>
-        [JsonProperty("DisableWanIp")]
+        [Newtonsoft.Json.JsonProperty("DisableWanIp")]
         public bool? DisableWanIp{ get; set; }
 
         /// <summary>
         /// System disk information.
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// Data disk information.
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
 

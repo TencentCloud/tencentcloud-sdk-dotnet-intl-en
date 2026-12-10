@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeerReplicationOption : AbstractModel
+    public class PeerReplicationOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UIN of the destination instance
         /// </summary>
-        [JsonProperty("PeerRegistryUin")]
+        [Newtonsoft.Json.JsonProperty("PeerRegistryUin")]
         public string PeerRegistryUin{ get; set; }
 
         /// <summary>
         /// Permanent access Token for the destination instance
         /// </summary>
-        [JsonProperty("PeerRegistryToken")]
+        [Newtonsoft.Json.JsonProperty("PeerRegistryToken")]
         public string PeerRegistryToken{ get; set; }
 
         /// <summary>
         /// Whether to enable cross-account synchronization
         /// </summary>
-        [JsonProperty("EnablePeerReplication")]
+        [Newtonsoft.Json.JsonProperty("EnablePeerReplication")]
         public bool? EnablePeerReplication{ get; set; }
 
 

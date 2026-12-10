@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMatchesResponse : AbstractModel
+    public class DescribeMatchesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Matchmaking information list
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchInfoList")]
+        [Newtonsoft.Json.JsonProperty("MatchInfoList")]
         public MatchInfo[] MatchInfoList{ get; set; }
 
         /// <summary>
         /// Total number of results
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The current page number. The first page will be returned by default if this parameter is left empty.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// The number of matches per page. If this parameter is left empty, 30 matches are displayed per page by default. Maximum value: 30
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Query type (optional). Valid values: matchName (query by match name), matchCode (query by matchCode), ruleName (query by rule name), and tag (query by tag key/value)
         /// </summary>
-        [JsonProperty("SearchType")]
+        [Newtonsoft.Json.JsonProperty("SearchType")]
         public string SearchType{ get; set; }
 
         /// <summary>
         /// Keyword for querying (optional)
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

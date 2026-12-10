@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaTaskInput : AbstractModel
+    public class EditMediaTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input video file information.
         /// </summary>
-        [JsonProperty("FileInfoSet")]
+        [Newtonsoft.Json.JsonProperty("FileInfoSet")]
         public EditMediaFileInfo[] FileInfoSet{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteServiceTemplateGroupRequest : AbstractModel
+    public class DeleteServiceTemplateGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The protocol port template group instance ID, such as `ppmg-n17uxvve`.
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupId")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupId")]
         public string ServiceTemplateGroupId{ get; set; }
 
 

@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateExtra : AbstractModel
+    public class CertificateExtra : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity of configurable domain names for the certificate.
         /// </summary>
-        [JsonProperty("DomainNumber")]
+        [Newtonsoft.Json.JsonProperty("DomainNumber")]
         public string DomainNumber{ get; set; }
 
         /// <summary>
         /// Renew the original certificate id.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OriginCertificateId")]
+        [Newtonsoft.Json.JsonProperty("OriginCertificateId")]
         public string OriginCertificateId{ get; set; }
 
         /// <summary>
         /// Original ID of the new certificate
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReplacedBy")]
+        [Newtonsoft.Json.JsonProperty("ReplacedBy")]
         public string ReplacedBy{ get; set; }
 
         /// <summary>
         /// Reissue certificate id.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ReplacedFor")]
+        [Newtonsoft.Json.JsonProperty("ReplacedFor")]
         public string ReplacedFor{ get; set; }
 
         /// <summary>
         /// Renewal certificate id.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RenewOrder")]
+        [Newtonsoft.Json.JsonProperty("RenewOrder")]
         public string RenewOrder{ get; set; }
 
         /// <summary>
         /// Whether it is a China SM certificate.
         /// </summary>
-        [JsonProperty("SMCert")]
+        [Newtonsoft.Json.JsonProperty("SMCert")]
         public long? SMCert{ get; set; }
 
         /// <summary>
         /// Company type, valid values: 1 (individual); 2 (company).
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public long? CompanyType{ get; set; }
 
 

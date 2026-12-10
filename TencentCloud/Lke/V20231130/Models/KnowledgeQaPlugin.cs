@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaPlugin : AbstractModel
+    public class KnowledgeQaPlugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Plugin ID.
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// Plugin name.
         /// </summary>
-        [JsonProperty("PluginName")]
+        [Newtonsoft.Json.JsonProperty("PluginName")]
         public string PluginName{ get; set; }
 
         /// <summary>
         /// Plugin icon.
         /// </summary>
-        [JsonProperty("PluginIcon")]
+        [Newtonsoft.Json.JsonProperty("PluginIcon")]
         public string PluginIcon{ get; set; }
 
         /// <summary>
         /// Tool ID.
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// Tool name.
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// Tool description.
         /// </summary>
-        [JsonProperty("ToolDesc")]
+        [Newtonsoft.Json.JsonProperty("ToolDesc")]
         public string ToolDesc{ get; set; }
 
         /// <summary>
         /// Tool input parameter.
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public PluginToolReqParam[] Inputs{ get; set; }
 
         /// <summary>
         /// Whether the plugin is bound to the knowledge library.
         /// </summary>
-        [JsonProperty("IsBindingKnowledge")]
+        [Newtonsoft.Json.JsonProperty("IsBindingKnowledge")]
         public bool? IsBindingKnowledge{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubscribeMessageTemplateLibraryKeywordInfoResp : AbstractModel
+    public class DescribeSubscribeMessageTemplateLibraryKeywordInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template keyword ID.</p>
         /// </summary>
-        [JsonProperty("KeywordId")]
+        [Newtonsoft.Json.JsonProperty("KeywordId")]
         public string KeywordId{ get; set; }
 
         /// <summary>
         /// <p>Template keyword.</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>Template keyword type.</p>
         /// </summary>
-        [JsonProperty("KeywordType")]
+        [Newtonsoft.Json.JsonProperty("KeywordType")]
         public string KeywordType{ get; set; }
 
         /// <summary>
         /// <p>Template keyword default value.</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>Template keyword in multiple languages.</p>
         /// </summary>
-        [JsonProperty("KeywordList")]
+        [Newtonsoft.Json.JsonProperty("KeywordList")]
         public I18nItem[] KeywordList{ get; set; }
 
         /// <summary>
         /// <p>Template keyword default values in multiple languages.</p>
         /// </summary>
-        [JsonProperty("DefaultValueList")]
+        [Newtonsoft.Json.JsonProperty("DefaultValueList")]
         public I18nItem[] DefaultValueList{ get; set; }
 
 

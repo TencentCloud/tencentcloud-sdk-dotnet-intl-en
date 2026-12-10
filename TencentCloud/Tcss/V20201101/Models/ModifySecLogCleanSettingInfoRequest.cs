@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecLogCleanSettingInfoRequest : AbstractModel
+    public class ModifySecLogCleanSettingInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Minimum storage (50-99) for triggering clearing
         /// </summary>
-        [JsonProperty("ReservesLimit")]
+        [Newtonsoft.Json.JsonProperty("ReservesLimit")]
         public ulong? ReservesLimit{ get; set; }
 
         /// <summary>
         /// Storage limit (greater than 0 and smaller than `ReservesLimit`) for stopping clearing
         /// </summary>
-        [JsonProperty("ReservesDeadline")]
+        [Newtonsoft.Json.JsonProperty("ReservesDeadline")]
         public ulong? ReservesDeadline{ get; set; }
 
         /// <summary>
         /// Storage period (no less than one day) for triggering clearing
         /// </summary>
-        [JsonProperty("DayLimit")]
+        [Newtonsoft.Json.JsonProperty("DayLimit")]
         public ulong? DayLimit{ get; set; }
 
 

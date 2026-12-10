@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSBlockData : AbstractModel
+    public class DDoSBlockData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in unix timestamp.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// Termination time in unix timestamp. 0 means the ban is still in effect.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Block the affected area.
         /// </summary>
-        [JsonProperty("BlockArea")]
+        [Newtonsoft.Json.JsonProperty("BlockArea")]
         public string BlockArea{ get; set; }
 
 

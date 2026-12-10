@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HorizontalAutoscaler : AbstractModel
+    public class HorizontalAutoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// (Optional) Minimum number of instances
         /// </summary>
-        [JsonProperty("MinReplicas")]
+        [Newtonsoft.Json.JsonProperty("MinReplicas")]
         public long? MinReplicas{ get; set; }
 
         /// <summary>
         /// (Optional) Maximum number of instances
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
@@ -53,26 +51,26 @@ namespace TencentCloud.Tem.V20210701.Models
         /// `FS_SIZE_WRITE`: Disk write size (MiB/s)
         /// `FS_SIZE_READ`: Disk read size (MiB/s)
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string Metrics{ get; set; }
 
         /// <summary>
         /// The value of threshold (integer)
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public long? Threshold{ get; set; }
 
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// The value of threshold (demical)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DoubleThreshold")]
+        [Newtonsoft.Json.JsonProperty("DoubleThreshold")]
         public float? DoubleThreshold{ get; set; }
 
 

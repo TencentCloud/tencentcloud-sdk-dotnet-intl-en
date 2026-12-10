@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuAudioParams : AbstractModel
+    public class McuAudioParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The audio encoding parameters.
         /// </summary>
-        [JsonProperty("AudioEncode")]
+        [Newtonsoft.Json.JsonProperty("AudioEncode")]
         public AudioEncode AudioEncode{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// When using blocklist and allowlist, both must be filled in simultaneously. if left empty, it means the list does not update. if the same user is in both lists, the blocklist takes precedence.
         /// Note: if it is cross-room pk, the cross-room mix requires specifying the audio allowlist, otherwise the pk host's audio uplink will be pulled twice, causing accent.
         /// </summary>
-        [JsonProperty("SubscribeAudioList")]
+        [Newtonsoft.Json.JsonProperty("SubscribeAudioList")]
         public McuUserInfoParams[] SubscribeAudioList{ get; set; }
 
         /// <summary>
         /// The audio mix blocklist. If you do not pass this parameter or leave it empty, there won’t be a blocklist. For the `UpdatePublishCdnStream` API, if you do not pass this parameter, no changes will be made to the current blocklist; if you pass in an empty string, the blocklist will be reset.
         /// In cases where `SubscribeAudioList` and `UnSubscribeAudioList` are used at the same time, you need to specify both parameters. If you pass neither `SubscribeAudioList` nor `UnSubscribeAudioList`, no changes will be made. If a user is included in both parameters, the user’s audio will not be mixed.
         /// </summary>
-        [JsonProperty("UnSubscribeAudioList")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeAudioList")]
         public McuUserInfoParams[] UnSubscribeAudioList{ get; set; }
 
 

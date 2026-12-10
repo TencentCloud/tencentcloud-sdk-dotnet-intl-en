@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordControl : AbstractModel
+    public class RecordControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// It specifies whether to enable RecordControl. Valid values: true (yes); false (no).
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// The setting in this parameter is applied to all streams. However, if `StreamControls` is passed in, the parameters in `StreamControls` will take precedence.
         /// </summary>
-        [JsonProperty("DisableRecord")]
+        [Newtonsoft.Json.JsonProperty("DisableRecord")]
         public bool? DisableRecord{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// The setting in this parameter is applied to all streams. However, if `StreamControls` is passed in, the parameters in `StreamControls` will take precedence.
         /// </summary>
-        [JsonProperty("DisableAudio")]
+        [Newtonsoft.Json.JsonProperty("DisableAudio")]
         public bool? DisableAudio{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// The setting in this parameter is applied to all streams. However, if `StreamControls` is passed in, the parameters in `StreamControls` will take precedence.
         /// </summary>
-        [JsonProperty("PullSmallVideo")]
+        [Newtonsoft.Json.JsonProperty("PullSmallVideo")]
         public bool? PullSmallVideo{ get; set; }
 
         /// <summary>
         /// Parameters over specific streams, which take priority over global configurations. If it’s empty, all streams are recorded according to the global configurations. 
         /// </summary>
-        [JsonProperty("StreamControls")]
+        [Newtonsoft.Json.JsonProperty("StreamControls")]
         public StreamControl[] StreamControls{ get; set; }
 
 

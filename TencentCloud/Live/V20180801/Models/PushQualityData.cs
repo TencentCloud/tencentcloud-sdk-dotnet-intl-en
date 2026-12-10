@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushQualityData : AbstractModel
+    public class PushQualityData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time of the data in the format of “%Y-%m-%d %H:%M:%S.%ms” (accurate to the millisecond).
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// The push domain.
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// The push path.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The IP address of the push client.
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// The push start time in the format of “%Y-%m-%d %H:%M:%S.%ms” (accurate to the millisecond).
         /// </summary>
-        [JsonProperty("BeginPushTime")]
+        [Newtonsoft.Json.JsonProperty("BeginPushTime")]
         public string BeginPushTime{ get; set; }
 
         /// <summary>
         /// The resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// The video codec.
         /// </summary>
-        [JsonProperty("VCodec")]
+        [Newtonsoft.Json.JsonProperty("VCodec")]
         public string VCodec{ get; set; }
 
         /// <summary>
         /// The audio codec.
         /// </summary>
-        [JsonProperty("ACodec")]
+        [Newtonsoft.Json.JsonProperty("ACodec")]
         public string ACodec{ get; set; }
 
         /// <summary>
         /// The push sequence number, which uniquely identifies a push.
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public string Sequence{ get; set; }
 
         /// <summary>
         /// The video frame rate.
         /// </summary>
-        [JsonProperty("VideoFps")]
+        [Newtonsoft.Json.JsonProperty("VideoFps")]
         public ulong? VideoFps{ get; set; }
 
         /// <summary>
         /// The video bitrate (bps).
         /// </summary>
-        [JsonProperty("VideoRate")]
+        [Newtonsoft.Json.JsonProperty("VideoRate")]
         public ulong? VideoRate{ get; set; }
 
         /// <summary>
         /// The audio frame rate.
         /// </summary>
-        [JsonProperty("AudioFps")]
+        [Newtonsoft.Json.JsonProperty("AudioFps")]
         public ulong? AudioFps{ get; set; }
 
         /// <summary>
         /// The audio bitrate (bps).
         /// </summary>
-        [JsonProperty("AudioRate")]
+        [Newtonsoft.Json.JsonProperty("AudioRate")]
         public ulong? AudioRate{ get; set; }
 
         /// <summary>
         /// The local elapsed time (milliseconds). The greater the difference between the local elapsed time and audio/video elapsed time, the poorer the push quality and the more severe the upstream lag.
         /// </summary>
-        [JsonProperty("LocalTs")]
+        [Newtonsoft.Json.JsonProperty("LocalTs")]
         public ulong? LocalTs{ get; set; }
 
         /// <summary>
         /// The video elapsed time (milliseconds).
         /// </summary>
-        [JsonProperty("VideoTs")]
+        [Newtonsoft.Json.JsonProperty("VideoTs")]
         public ulong? VideoTs{ get; set; }
 
         /// <summary>
         /// The audio elapsed time (milliseconds).
         /// </summary>
-        [JsonProperty("AudioTs")]
+        [Newtonsoft.Json.JsonProperty("AudioTs")]
         public ulong? AudioTs{ get; set; }
 
         /// <summary>
         /// The video bitrate (Kbps) in the metadata.
         /// </summary>
-        [JsonProperty("MetaVideoRate")]
+        [Newtonsoft.Json.JsonProperty("MetaVideoRate")]
         public ulong? MetaVideoRate{ get; set; }
 
         /// <summary>
         /// The audio bitrate (Kbps) in the metadata.
         /// </summary>
-        [JsonProperty("MetaAudioRate")]
+        [Newtonsoft.Json.JsonProperty("MetaAudioRate")]
         public ulong? MetaAudioRate{ get; set; }
 
         /// <summary>
         /// The frame rate in the metadata.
         /// </summary>
-        [JsonProperty("MateFps")]
+        [Newtonsoft.Json.JsonProperty("MateFps")]
         public ulong? MateFps{ get; set; }
 
         /// <summary>
         /// The push parameter.
         /// </summary>
-        [JsonProperty("StreamParam")]
+        [Newtonsoft.Json.JsonProperty("StreamParam")]
         public string StreamParam{ get; set; }
 
         /// <summary>
         /// The bandwidth (Mbps).
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public float? Bandwidth{ get; set; }
 
         /// <summary>
         /// The traffic (MB).
         /// </summary>
-        [JsonProperty("Flux")]
+        [Newtonsoft.Json.JsonProperty("Flux")]
         public float? Flux{ get; set; }
 
         /// <summary>
         /// The IP address of the push client.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServerIp")]
+        [Newtonsoft.Json.JsonProperty("ServerIp")]
         public string ServerIp{ get; set; }
 
 

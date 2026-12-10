@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SortOrder : AbstractModel
+    public class SortOrder : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Column")]
+        [Newtonsoft.Json.JsonProperty("Column")]
         public string Column{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SortDirection")]
+        [Newtonsoft.Json.JsonProperty("SortDirection")]
         public string SortDirection{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("NullOrder")]
+        [Newtonsoft.Json.JsonProperty("NullOrder")]
         public string NullOrder{ get; set; }
 
 

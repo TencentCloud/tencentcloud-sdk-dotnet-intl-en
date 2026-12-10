@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProductSecretRequest : AbstractModel
+    public class CreateProductSecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
         /// </summary>
-        [JsonProperty("UserNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("UserNamePrefix")]
         public string UserNamePrefix{ get; set; }
 
         /// <summary>
         /// <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>Cloud service instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>Domain name of the account, in IP format. % is supported.</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
         /// </summary>
-        [JsonProperty("PrivilegesList")]
+        [Newtonsoft.Json.JsonProperty("PrivilegesList")]
         public ProductPrivilegeUnit[] PrivilegesList{ get; set; }
 
         /// <summary>
         /// <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
         /// </summary>
-        [JsonProperty("RotationBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }
 
         /// <summary>
         /// <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
         /// </summary>
-        [JsonProperty("EnableRotation")]
+        [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
         /// <p>Rotation period in days. Default value: 1.</p>
         /// </summary>
-        [JsonProperty("RotationFrequency")]
+        [Newtonsoft.Json.JsonProperty("RotationFrequency")]
         public long? RotationFrequency{ get; set; }
 
         /// <summary>
         /// <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
         /// </summary>
-        [JsonProperty("KmsHsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("KmsHsmClusterId")]
         public string KmsHsmClusterId{ get; set; }
 
         /// <summary>
         /// <p>Account remarks</p>
         /// </summary>
-        [JsonProperty("AccountRemark")]
+        [Newtonsoft.Json.JsonProperty("AccountRemark")]
         public string AccountRemark{ get; set; }
 
         /// <summary>
         /// <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public ulong? EncryptType{ get; set; }
 
 

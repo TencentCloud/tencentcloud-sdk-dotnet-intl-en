@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdnInstanceDetail : AbstractModel
+    public class CdnInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The ID of the deployed certificate.
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// Domain name status: rejected - the domain name failed the review or its registration has expired/been canceled; processing - deploying; online - started; offline - closed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Domain billing status, where on indicates enable and off indicates disable.
         /// </summary>
-        [JsonProperty("HttpsBillingSwitch")]
+        [Newtonsoft.Json.JsonProperty("HttpsBillingSwitch")]
         public string HttpsBillingSwitch{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclCondition : AbstractModel
+    public class AclCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -45,13 +43,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>header_seq: Request header sequence, only available for bot custom rules;</li>
         /// <li>hdr: Request body, available only for custom rules in Web protection.</li>
         /// </summary>
-        [JsonProperty("MatchFrom")]
+        [Newtonsoft.Json.JsonProperty("MatchFrom")]
         public string MatchFrom{ get; set; }
 
         /// <summary>
         /// Matching string. When MatchFrom is header, the key of the header can be set to this parameter.
         /// </summary>
-        [JsonProperty("MatchParam")]
+        [Newtonsoft.Json.JsonProperty("MatchParam")]
         public string MatchParam{ get; set; }
 
         /// <summary>
@@ -73,13 +71,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>match_suffix: suffix matching;</li>
         /// <li>wildcard: wildcard.</li>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Matching content.
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
 

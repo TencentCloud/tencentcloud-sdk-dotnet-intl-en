@@ -17,195 +17,193 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationalFunction : AbstractModel
+    public class OrganizationalFunction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Display Name
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// Hierarchical Path
         /// </summary>
-        [JsonProperty("LayerPath")]
+        [Newtonsoft.Json.JsonProperty("LayerPath")]
         public string LayerPath{ get; set; }
 
         /// <summary>
         /// Parent Hierarchical Path
         /// </summary>
-        [JsonProperty("ParentLayerPath")]
+        [Newtonsoft.Json.JsonProperty("ParentLayerPath")]
         public string ParentLayerPath{ get; set; }
 
         /// <summary>
         /// Function Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Function Classification: Window functions, Aggregation functions, Date functions...
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Function Category: System functions, Custom Definition functions
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Function Status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Function DescriptionNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Function Usage
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// Function Parameter Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParamDesc")]
+        [Newtonsoft.Json.JsonProperty("ParamDesc")]
         public string ParamDesc{ get; set; }
 
         /// <summary>
         /// Function Return Value Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ReturnDesc")]
+        [Newtonsoft.Json.JsonProperty("ReturnDesc")]
         public string ReturnDesc{ get; set; }
 
         /// <summary>
         /// Function Example
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Example")]
+        [Newtonsoft.Json.JsonProperty("Example")]
         public string Example{ get; set; }
 
         /// <summary>
         /// Cluster Instance Engine IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterIdentifier")]
+        [Newtonsoft.Json.JsonProperty("ClusterIdentifier")]
         public string ClusterIdentifier{ get; set; }
 
         /// <summary>
         /// Function IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FuncId")]
+        [Newtonsoft.Json.JsonProperty("FuncId")]
         public string FuncId{ get; set; }
 
         /// <summary>
         /// Function Class Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// Function Resource List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public FunctionVersion[] ResourceList{ get; set; }
 
         /// <summary>
         /// Operator ID List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OperatorUserIds")]
+        [Newtonsoft.Json.JsonProperty("OperatorUserIds")]
         public long?[] OperatorUserIds{ get; set; }
 
         /// <summary>
         /// Public cloud Owner ID list
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUserIds")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserIds")]
         public long?[] OwnerUserIds{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Submission failed error message
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SubmitErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("SubmitErrorMsg")]
         public string SubmitErrorMsg{ get; set; }
 
         /// <summary>
         /// Pattern nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// Function Command FormatNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CommandFormat")]
+        [Newtonsoft.Json.JsonProperty("CommandFormat")]
         public string CommandFormat{ get; set; }
 
         /// <summary>
         /// NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// TimestampNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SubmitTimestamp")]
+        [Newtonsoft.Json.JsonProperty("SubmitTimestamp")]
         public string SubmitTimestamp{ get; set; }
 
         /// <summary>
         /// Function tag
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// Operator ID List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OperatorUserIdsStr")]
+        [Newtonsoft.Json.JsonProperty("OperatorUserIdsStr")]
         public string[] OperatorUserIdsStr{ get; set; }
 
         /// <summary>
         /// Public Cloud Owner ID List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerUserIdsStr")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserIdsStr")]
         public string[] OwnerUserIdsStr{ get; set; }
 
 

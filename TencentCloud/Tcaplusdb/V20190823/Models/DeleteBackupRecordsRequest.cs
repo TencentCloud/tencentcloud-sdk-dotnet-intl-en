@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBackupRecordsRequest : AbstractModel
+    public class DeleteBackupRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID of the backup records to be deleted
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Details of the backup records to be deleted
         /// </summary>
-        [JsonProperty("BackupRecords")]
+        [Newtonsoft.Json.JsonProperty("BackupRecords")]
         public BackupRecords[] BackupRecords{ get; set; }
 
 

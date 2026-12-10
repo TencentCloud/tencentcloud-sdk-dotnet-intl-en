@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the cluster ID for the search
         /// </summary>
-        [JsonProperty("SearchInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceId")]
         public string SearchInstanceId{ get; set; }
 
         /// <summary>
         /// The cluster name for the search
         /// </summary>
-        [JsonProperty("SearchInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceName")]
         public string SearchInstanceName{ get; set; }
 
         /// <summary>
         /// Pagination parameters. The first page is 0, and the second page is 10.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination parameters. The pagination step length is 10 by default.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Search tag list
         /// </summary>
-        [JsonProperty("SearchTags")]
+        [Newtonsoft.Json.JsonProperty("SearchTags")]
         public SearchTags[] SearchTags{ get; set; }
 
 

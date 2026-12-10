@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineCustomItemConf : AbstractModel
+    public class BaselineCustomItemConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Built-in detection item rule ID. Either this or CustomItemID needs to be imported.</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public ulong? RuleID{ get; set; }
 
         /// <summary>
         /// <p>User-defined judgment value list, which must comply with the value constraints defined by the detection item WebEditParam.</p>
         /// </summary>
-        [JsonProperty("CustomValueList")]
+        [Newtonsoft.Json.JsonProperty("CustomValueList")]
         public string[] CustomValueList{ get; set; }
 
         /// <summary>
         /// <p>Existing custom configuration ID. It can be omitted when projects are added and is filled in when editing.</p>
         /// </summary>
-        [JsonProperty("CustomItemID")]
+        [Newtonsoft.Json.JsonProperty("CustomItemID")]
         public ulong? CustomItemID{ get; set; }
 
 

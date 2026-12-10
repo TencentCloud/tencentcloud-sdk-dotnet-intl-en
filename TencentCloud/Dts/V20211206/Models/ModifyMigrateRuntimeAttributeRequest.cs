@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMigrateRuntimeAttributeRequest : AbstractModel
+    public class ModifyMigrateRuntimeAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Migration task id, for example: dts-2rgv0f09
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Attributes that need to be modified. This structure is designed as a generic structure to separate customized attributes for multiple businesses. <br>For instance, for Redis:<br>{<br>	 "Key": "DstWriteMode",	// Target database write mode<br> 	"Value": "normal"	          // clearData (clear target instance data), overwrite (perform task in overwrite manner), normal (follow normal procedure, no additional actions, this is the default value) <br>},<br>{<br/>	 "Key": "IsDstReadOnly",	// Whether to set target database as read-only during migration<br/> 	"Value": "true"	          // true (set as read-only), false (do not set as read-only) <br/>}
         /// </summary>
-        [JsonProperty("OtherOptions")]
+        [Newtonsoft.Json.JsonProperty("OtherOptions")]
         public KeyValuePairOption[] OtherOptions{ get; set; }
 
 

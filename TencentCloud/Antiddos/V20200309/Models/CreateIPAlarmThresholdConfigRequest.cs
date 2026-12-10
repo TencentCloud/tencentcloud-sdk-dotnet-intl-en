@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIPAlarmThresholdConfigRequest : AbstractModel
+    public class CreateIPAlarmThresholdConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IP alarm threshold configurations
         /// </summary>
-        [JsonProperty("IpAlarmThresholdConfigList")]
+        [Newtonsoft.Json.JsonProperty("IpAlarmThresholdConfigList")]
         public IPAlarmThresholdRelation[] IpAlarmThresholdConfigList{ get; set; }
 
 

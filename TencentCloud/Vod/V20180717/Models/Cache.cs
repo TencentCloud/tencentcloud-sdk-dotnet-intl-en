@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cache : AbstractModel
+    public class Cache : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Path cache configuration.
         /// </summary>
-        [JsonProperty("RuleCache")]
+        [Newtonsoft.Json.JsonProperty("RuleCache")]
         public RuleCache[] RuleCache{ get; set; }
 
 

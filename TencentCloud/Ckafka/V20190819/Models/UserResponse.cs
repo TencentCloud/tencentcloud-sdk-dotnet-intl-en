@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserResponse : AbstractModel
+    public class UserResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the eligible users list.
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public User[] Users{ get; set; }
 
         /// <summary>
         /// Total number of eligible users
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

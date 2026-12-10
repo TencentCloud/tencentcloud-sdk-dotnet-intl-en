@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCommonMixStreamRequest : AbstractModel
+    public class CreateCommonMixStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a stream mix session (from applying for the stream mix to cancelling it). This parameter can contain up to 80 bytes of letters, digits, and underscores.
         /// </summary>
-        [JsonProperty("MixStreamSessionId")]
+        [Newtonsoft.Json.JsonProperty("MixStreamSessionId")]
         public string MixStreamSessionId{ get; set; }
 
         /// <summary>
         /// Input stream list for stream mix.
         /// </summary>
-        [JsonProperty("InputStreamList")]
+        [Newtonsoft.Json.JsonProperty("InputStreamList")]
         public CommonMixInputParam[] InputStreamList{ get; set; }
 
         /// <summary>
         /// Output stream parameter for stream mix.
         /// </summary>
-        [JsonProperty("OutputParams")]
+        [Newtonsoft.Json.JsonProperty("OutputParams")]
         public CommonMixOutputParams OutputParams{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// For five input sources, 510 and 590 are supported.
         /// For six input sources, 610 is supported.
         /// </summary>
-        [JsonProperty("MixStreamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("MixStreamTemplateId")]
         public long? MixStreamTemplateId{ get; set; }
 
         /// <summary>
         /// Special control parameter for stream mix. If there are no special needs, leave it empty.
         /// </summary>
-        [JsonProperty("ControlParams")]
+        [Newtonsoft.Json.JsonProperty("ControlParams")]
         public CommonMixControlParams ControlParams{ get; set; }
 
 

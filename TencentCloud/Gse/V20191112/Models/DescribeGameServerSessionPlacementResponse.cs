@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGameServerSessionPlacementResponse : AbstractModel
+    public class DescribeGameServerSessionPlacementResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game server session placement
         /// </summary>
-        [JsonProperty("GameServerSessionPlacement")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionPlacement")]
         public GameServerSessionPlacement GameServerSessionPlacement{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

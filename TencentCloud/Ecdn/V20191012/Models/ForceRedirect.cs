@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceRedirect : AbstractModel
+    public class ForceRedirect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forced access protocol redirection configuration switch. Valid values: on, off.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Access protocol type for forced redirection. Valid values: http (forced redirection to HTTP protocol), https (forced redirection to HTTPS protocol).
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RedirectType")]
+        [Newtonsoft.Json.JsonProperty("RedirectType")]
         public string RedirectType{ get; set; }
 
         /// <summary>
         /// HTTP status code returned when forced redirection is enabled. Valid values: 301, 302.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RedirectStatusCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectStatusCode")]
         public long? RedirectStatusCode{ get; set; }
 
 

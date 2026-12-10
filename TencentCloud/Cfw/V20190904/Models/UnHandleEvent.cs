@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnHandleEvent : AbstractModel
+    public class UnHandleEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unhandled event type
         /// </summary>
-        [JsonProperty("EventTableListStruct")]
+        [Newtonsoft.Json.JsonProperty("EventTableListStruct")]
         public UnHandleEventDetail[] EventTableListStruct{ get; set; }
 
         /// <summary>
         /// 1: yes; 0: no
         /// </summary>
-        [JsonProperty("BaseLineUser")]
+        [Newtonsoft.Json.JsonProperty("BaseLineUser")]
         public ulong? BaseLineUser{ get; set; }
 
         /// <summary>
         /// 1: on; 0: off
         /// </summary>
-        [JsonProperty("BaseLineInSwitch")]
+        [Newtonsoft.Json.JsonProperty("BaseLineInSwitch")]
         public ulong? BaseLineInSwitch{ get; set; }
 
         /// <summary>
         /// 1: on; 0: off
         /// </summary>
-        [JsonProperty("BaseLineOutSwitch")]
+        [Newtonsoft.Json.JsonProperty("BaseLineOutSwitch")]
         public ulong? BaseLineOutSwitch{ get; set; }
 
         /// <summary>
         /// Number of inter-VPC firewall instances
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VpcFwCount")]
+        [Newtonsoft.Json.JsonProperty("VpcFwCount")]
         public ulong? VpcFwCount{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusScrapeJobsResponse : AbstractModel
+    public class DescribePrometheusScrapeJobsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of tasks
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScrapeJobSet")]
+        [Newtonsoft.Json.JsonProperty("ScrapeJobSet")]
         public PrometheusScrapeJob[] ScrapeJobSet{ get; set; }
 
         /// <summary>
         /// Total number of tasks
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

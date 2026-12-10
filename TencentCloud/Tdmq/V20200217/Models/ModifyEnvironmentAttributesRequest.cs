@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEnvironmentAttributesRequest : AbstractModel
+    public class ModifyEnvironmentAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Retention period for unconsumed messages in seconds. Value range: 60s to 1,296,000s (or 15 days).
         /// </summary>
-        [JsonProperty("MsgTTL")]
+        [Newtonsoft.Json.JsonProperty("MsgTTL")]
         public ulong? MsgTTL{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters).
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Message retention policy
         /// </summary>
-        [JsonProperty("RetentionPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetentionPolicy")]
         public RetentionPolicy RetentionPolicy{ get; set; }
 
         /// <summary>
         /// Whether to enable "Auto-Create Subscription"
         /// </summary>
-        [JsonProperty("AutoSubscriptionCreation")]
+        [Newtonsoft.Json.JsonProperty("AutoSubscriptionCreation")]
         public bool? AutoSubscriptionCreation{ get; set; }
 
         /// <summary>
         /// Offline subscription automatic expiration cleanup time
         /// </summary>
-        [JsonProperty("SubscriptionExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionExpirationTime")]
         public ulong? SubscriptionExpirationTime{ get; set; }
 
         /// <summary>
         /// Offline subscription automatic expiration cleanup time switch
         /// </summary>
-        [JsonProperty("SubscriptionExpirationTimeEnable")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionExpirationTimeEnable")]
         public bool? SubscriptionExpirationTimeEnable{ get; set; }
 
 

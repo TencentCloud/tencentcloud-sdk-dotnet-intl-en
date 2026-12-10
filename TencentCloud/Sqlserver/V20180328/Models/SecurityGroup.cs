@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroup : AbstractModel
+    public class SecurityGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Creation Time, Time format: yyyy-mm-dd hh:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Inbound Rules
         /// </summary>
-        [JsonProperty("InboundSet")]
+        [Newtonsoft.Json.JsonProperty("InboundSet")]
         public SecurityGroupPolicy[] InboundSet{ get; set; }
 
         /// <summary>
         /// Outbound Rules
         /// </summary>
-        [JsonProperty("OutboundSet")]
+        [Newtonsoft.Json.JsonProperty("OutboundSet")]
         public SecurityGroupPolicy[] OutboundSet{ get; set; }
 
         /// <summary>
         /// Security Group ID
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Security Group Name
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// Security Group Remarks
         /// </summary>
-        [JsonProperty("SecurityGroupRemark")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupRemark")]
         public string SecurityGroupRemark{ get; set; }
 
 

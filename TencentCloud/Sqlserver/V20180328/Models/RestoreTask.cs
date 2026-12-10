@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreTask : AbstractModel
+    public class RestoreTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Target Instance ID
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
         /// <summary>
         /// Target Instance Name
         /// </summary>
-        [JsonProperty("TargetInstanceName")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceName")]
         public string TargetInstanceName{ get; set; }
 
         /// <summary>
@@ -51,61 +49,61 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         /// 11: Read-Only
         /// 12: Restarting
         /// </summary>
-        [JsonProperty("TargetInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceStatus")]
         public long? TargetInstanceStatus{ get; set; }
 
         /// <summary>
         /// Target Instance Region
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
         /// Rollback Record ID
         /// </summary>
-        [JsonProperty("RestoreId")]
+        [Newtonsoft.Json.JsonProperty("RestoreId")]
         public long? RestoreId{ get; set; }
 
         /// <summary>
         /// Restoration target instance type: 0 - current instance, 1 - existing instance, 2 - new instance
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public long? TargetType{ get; set; }
 
         /// <summary>
         /// Rollback method: 0 - by point-in-time, 1 - by backup set
         /// </summary>
-        [JsonProperty("RestoreType")]
+        [Newtonsoft.Json.JsonProperty("RestoreType")]
         public long? RestoreType{ get; set; }
 
         /// <summary>
         /// Rollback Target Time
         /// </summary>
-        [JsonProperty("RestoreTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreTime")]
         public string RestoreTime{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End Time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Rollback status: 0 - Initialization, 1 - Running, 2 - Success, 3 - Failure
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Rollback Asynchronous Task ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public long? FlowId{ get; set; }
 
 

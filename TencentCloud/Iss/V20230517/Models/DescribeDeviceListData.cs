@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceListData : AbstractModel
+    public class DescribeDeviceListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Device detail list
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public DescribeDeviceData[] List{ get; set; }
 
 

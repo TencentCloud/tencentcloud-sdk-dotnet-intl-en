@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenMachine : AbstractModel
+    public class ScreenMachine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host name.
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// Host System.
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// CWP UUID. If the CWP client is offline for a long time, an empty character is returned.
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
@@ -48,43 +46,43 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 7: device installed - risky (network attack events > 0) and of either Pro Edition or Ultimate Edition; 8: device installed - critical (intrusion detection events > 0);
         /// 9: device installed - critical (intrusion detection events > 0) and of either Pro Edition or Ultimate Edition
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public ulong? MachineStatus{ get; set; }
 
         /// <summary>
         /// CVM or BM Machine Unique UUID.
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Number of vulnerabilities
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public long? VulNum{ get; set; }
 
         /// <summary>
         /// Host IP.
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// Public IP address of the host
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// Number of baseline risks
         /// </summary>
-        [JsonProperty("BaselineNum")]
+        [Newtonsoft.Json.JsonProperty("BaselineNum")]
         public long? BaselineNum{ get; set; }
 
         /// <summary>
         /// Number of network risks
         /// </summary>
-        [JsonProperty("CyberAttackNum")]
+        [Newtonsoft.Json.JsonProperty("CyberAttackNum")]
         public long? CyberAttackNum{ get; set; }
 
         /// <summary>
@@ -93,67 +91,67 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>RISK: Risk</li>
         /// <li>UNKNOWN: Unknown</li>
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public string SecurityStatus{ get; set; }
 
         /// <summary>
         /// Number of intrusion events
         /// </summary>
-        [JsonProperty("InvasionNum")]
+        [Newtonsoft.Json.JsonProperty("InvasionNum")]
         public long? InvasionNum{ get; set; }
 
         /// <summary>
         /// Machine Zone Type. CVM - Cloud Virtual Machine; BM: Bare Metal; ECM: Edge Computing Machine; LH: Lightweight Application Server; Other: Hybrid Cloud Zone
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// CPU load status
         /// </summary>
-        [JsonProperty("CpuLoad")]
+        [Newtonsoft.Json.JsonProperty("CpuLoad")]
         public string CpuLoad{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public float? CpuSize{ get; set; }
 
         /// <summary>
         /// Hard disk utilization (%)
         /// </summary>
-        [JsonProperty("DiskLoad")]
+        [Newtonsoft.Json.JsonProperty("DiskLoad")]
         public string DiskLoad{ get; set; }
 
         /// <summary>
         /// Hard disk capacity (GB)
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public float? DiskSize{ get; set; }
 
         /// <summary>
         /// Memory utilization (%)
         /// </summary>
-        [JsonProperty("MemLoad")]
+        [Newtonsoft.Json.JsonProperty("MemLoad")]
         public string MemLoad{ get; set; }
 
         /// <summary>
         /// Memory capacity (GB)
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public float? MemSize{ get; set; }
 
         /// <summary>
         /// Kernel version
         /// </summary>
-        [JsonProperty("CoreVersion")]
+        [Newtonsoft.Json.JsonProperty("CoreVersion")]
         public string CoreVersion{ get; set; }
 
         /// <summary>
         /// Additional information
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateResourceGroupRequest : AbstractModel
+    public class UpdateResourceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource group ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -52,25 +50,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -ds_m (general specifications).
         /// -ds_l (professional specification).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Renewal period, unit month (cannot include both modification, renewal, and resource package quantity changes).
         /// </summary>
-        [JsonProperty("PurchasePeriod")]
+        [Newtonsoft.Json.JsonProperty("PurchasePeriod")]
         public long? PurchasePeriod{ get; set; }
 
         /// <summary>
         /// Add or reduce the number of resource packages (modification, renewal, and changing the number of resource packages cannot include both).
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public ResourceNumber Number{ get; set; }
 
         /// <summary>
         /// Auto-Renewal or not. the renewal parameters take effect when PurchasePeriod is not empty.
         /// </summary>
-        [JsonProperty("AutoRenewEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewEnabled")]
         public bool? AutoRenewEnabled{ get; set; }
 
 

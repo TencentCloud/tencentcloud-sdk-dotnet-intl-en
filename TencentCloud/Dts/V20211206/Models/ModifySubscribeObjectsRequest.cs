@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscribeObjectsRequest : AbstractModel
+    public class ModifySubscribeObjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data subscription instance ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// Data subscription type. Valid values for non-mongo task: 0 (full instance update); 1 (data update); 2 (structure update); 3 (data + structure update). Valid values for mongo task: 0 (full instance update); 4 (subscribe to a table); 5 (subscribe to a collection).
         /// </summary>
-        [JsonProperty("SubscribeObjectType")]
+        [Newtonsoft.Json.JsonProperty("SubscribeObjectType")]
         public long? SubscribeObjectType{ get; set; }
 
         /// <summary>
         /// Modified subscription database table information. It will replace the original subscription object, this field is required unless SubscribeObjectType = 0 or 2.
         /// </summary>
-        [JsonProperty("Objects")]
+        [Newtonsoft.Json.JsonProperty("Objects")]
         public ModifiedSubscribeObject[] Objects{ get; set; }
 
         /// <summary>
         /// Kafka partitioning policy. If left blank, it will remain unchanged by default. If filled, it will replace the original policy.
         /// </summary>
-        [JsonProperty("DistributeRules")]
+        [Newtonsoft.Json.JsonProperty("DistributeRules")]
         public DistributeRule[] DistributeRules{ get; set; }
 
         /// <summary>
         /// Default partitioning policy. Data that does not meet the regex in DistributeRules will be partitioned according to the default partitioning policy.Default strategies supported by non-mongo products: table - partitioned by table name, pk - partitioned by table name + primary key. Mongo's default strategy only supports: collection-partitioned by collection name.This field is used in conjunction with DistributeRules. If DistributeRules is configured, this field is also required. If this field is configured, it is considered as configuring a DistributeRules, and the original partitioning policy will also be overwritten.
         /// </summary>
-        [JsonProperty("DefaultRuleType")]
+        [Newtonsoft.Json.JsonProperty("DefaultRuleType")]
         public string DefaultRuleType{ get; set; }
 
         /// <summary>
         /// Mongo output aggregation settings, optional for Mongo tasks. If left blank, no modification will be made by default.
         /// </summary>
-        [JsonProperty("PipelineInfo")]
+        [Newtonsoft.Json.JsonProperty("PipelineInfo")]
         public PipelineInfo[] PipelineInfo{ get; set; }
 
 

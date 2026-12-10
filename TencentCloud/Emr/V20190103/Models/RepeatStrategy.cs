@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepeatStrategy : AbstractModel
+    public class RepeatStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The valid values DAY, DOW, DOM, and NONE respectively indicate repetition by day, repetition by week, repetition by month, and one-time execution. This parameter is required.
         /// </summary>
-        [JsonProperty("RepeatType")]
+        [Newtonsoft.Json.JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }
 
         /// <summary>
         /// Daily repetition rule, effective when RepeatType is set to DAY.
         /// </summary>
-        [JsonProperty("DayRepeat")]
+        [Newtonsoft.Json.JsonProperty("DayRepeat")]
         public DayRepeatStrategy DayRepeat{ get; set; }
 
         /// <summary>
         /// Weekly repetition rule, effective when RepeatType is set to DOW.
         /// </summary>
-        [JsonProperty("WeekRepeat")]
+        [Newtonsoft.Json.JsonProperty("WeekRepeat")]
         public WeekRepeatStrategy WeekRepeat{ get; set; }
 
         /// <summary>
         /// Monthly repetition rule, effective when RepeatType is set to DOM.
         /// </summary>
-        [JsonProperty("MonthRepeat")]
+        [Newtonsoft.Json.JsonProperty("MonthRepeat")]
         public MonthRepeatStrategy MonthRepeat{ get; set; }
 
         /// <summary>
         /// One-time execution rule, effective when RepeatType is set to NONE.
         /// </summary>
-        [JsonProperty("NotRepeat")]
+        [Newtonsoft.Json.JsonProperty("NotRepeat")]
         public NotRepeatStrategy NotRepeat{ get; set; }
 
         /// <summary>
         /// Rule expiration time. After this time is due, the rule will be automatically set to the suspended status. The format is 2020-07-23 00:00:00. It is required.
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public string Expire{ get; set; }
 
         /// <summary>
         /// Periodic rule start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportQAListRequest : AbstractModel
+    public class ExportQAListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID.
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// Q&A business ID.
         /// </summary>
-        [JsonProperty("QaBizIds")]
+        [Newtonsoft.Json.JsonProperty("QaBizIds")]
         public string[] QaBizIds{ get; set; }
 
         /// <summary>
         /// Query parameter.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QAQuery Filters{ get; set; }
 
 

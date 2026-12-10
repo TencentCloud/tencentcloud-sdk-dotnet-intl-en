@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralResourceQuota : AbstractModel
+    public class GeneralResourceQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource name.
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Number of available resources.
         /// </summary>
-        [JsonProperty("ResourceQuotaAvailable")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuotaAvailable")]
         public long? ResourceQuotaAvailable{ get; set; }
 
         /// <summary>
         /// Total number of resources.
         /// </summary>
-        [JsonProperty("ResourceQuotaTotal")]
+        [Newtonsoft.Json.JsonProperty("ResourceQuotaTotal")]
         public long? ResourceQuotaTotal{ get; set; }
 
 

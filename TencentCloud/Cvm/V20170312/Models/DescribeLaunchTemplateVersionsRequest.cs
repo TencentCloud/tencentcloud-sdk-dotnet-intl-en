@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLaunchTemplateVersionsRequest : AbstractModel
+    public class DescribeLaunchTemplateVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The launch template ID
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// List of instance launch templates.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersions")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersions")]
         public ulong?[] LaunchTemplateVersions{ get; set; }
 
         /// <summary>
         /// The minimum version number specified, which defaults to 0.
         /// </summary>
-        [JsonProperty("MinVersion")]
+        [Newtonsoft.Json.JsonProperty("MinVersion")]
         public ulong? MinVersion{ get; set; }
 
         /// <summary>
         /// The maximum version number specified, which defaults to 30.
         /// </summary>
-        [JsonProperty("MaxVersion")]
+        [Newtonsoft.Json.JsonProperty("MaxVersion")]
         public ulong? MaxVersion{ get; set; }
 
         /// <summary>
         /// The offset. Default value: 0. For more information on `Offset`, see the relevant sections in API [Introduction](https://intl.cloud.tencent.com/document/api/213/15688?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The number of returned results. Default value: 20. Maximum value: 100. For more information on `Limit`, see the relevant sections in API [Introduction](https://intl.cloud.tencent.com/document/api/213/15688?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Specify whether to query the default version. This parameter and `LaunchTemplateVersions` cannot be specified at the same time.
         /// </summary>
-        [JsonProperty("DefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersion")]
         public bool? DefaultVersion{ get; set; }
 
 

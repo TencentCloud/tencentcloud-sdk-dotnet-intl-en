@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryInvitationInfoData : AbstractModel
+    public class QueryInvitationInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Invitation link token.
         /// </summary>
-        [JsonProperty("InvitationToken")]
+        [Newtonsoft.Json.JsonProperty("InvitationToken")]
         public string InvitationToken{ get; set; }
 
         /// <summary>
         /// Creation time of the invitation link.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -41,25 +39,25 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// 1: Unused.
         /// 2: Used.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Indicates the usage time of the invitation link.
         /// </summary>
-        [JsonProperty("UseTime")]
+        [Newtonsoft.Json.JsonProperty("UseTime")]
         public string UseTime{ get; set; }
 
         /// <summary>
         /// Customer uin.
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public long? ClientUin{ get; set; }
 
         /// <summary>
         /// Customer mailbox.
         /// </summary>
-        [JsonProperty("ClientMail")]
+        [Newtonsoft.Json.JsonProperty("ClientMail")]
         public string ClientMail{ get; set; }
 
         /// <summary>
@@ -67,13 +65,13 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// 1: Second-Level reseller.
         /// 2: Sub-Customer.
         /// </summary>
-        [JsonProperty("ClientType")]
+        [Newtonsoft.Json.JsonProperty("ClientType")]
         public long? ClientType{ get; set; }
 
         /// <summary>
         /// The binding time of the customer.
         /// </summary>
-        [JsonProperty("BindTime")]
+        [Newtonsoft.Json.JsonProperty("BindTime")]
         public string BindTime{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerInfo : AbstractModel
+    public class ConsumerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shipping rule ID
         /// </summary>
-        [JsonProperty("ConsumerId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerId")]
         public string ConsumerId{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Whether the shipping task is effective.
         /// </summary>
-        [JsonProperty("Effective")]
+        [Newtonsoft.Json.JsonProperty("Effective")]
         public bool? Effective{ get; set; }
 
         /// <summary>
         /// Description of CKafka
         /// </summary>
-        [JsonProperty("Ckafka")]
+        [Newtonsoft.Json.JsonProperty("Ckafka")]
         public Ckafka Ckafka{ get; set; }
 
         /// <summary>
         /// Whether to ship the log's metadata information
         /// </summary>
-        [JsonProperty("NeedContent")]
+        [Newtonsoft.Json.JsonProperty("NeedContent")]
         public bool? NeedContent{ get; set; }
 
         /// <summary>
         /// Description of the metadata information to be shipped
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ConsumerContent Content{ get; set; }
 
         /// <summary>
         /// Compression mode [0:NONE；2:SNAPPY；3:LZ4]
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public long? Compression{ get; set; }
 
         /// <summary>
         /// Creation time of a shipping task (a millisecond-level timestamp).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// ARN (Access Role Name) [Create role](https://www.tencentcloud.com/document/product/598/19381?from_cn_redirect=1)	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RoleArn")]
+        [Newtonsoft.Json.JsonProperty("RoleArn")]
         public string RoleArn{ get; set; }
 
         /// <summary>
         /// External ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExternalId")]
+        [Newtonsoft.Json.JsonProperty("ExternalId")]
         public string ExternalId{ get; set; }
 
         /// <summary>
         /// Task running status. Valid values: 0: stopped; 1: running; 2: abnormal.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// Advanced configuration
         /// </summary>
-        [JsonProperty("AdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("AdvancedConfig")]
         public AdvancedConsumerConfiguration AdvancedConfig{ get; set; }
 
 

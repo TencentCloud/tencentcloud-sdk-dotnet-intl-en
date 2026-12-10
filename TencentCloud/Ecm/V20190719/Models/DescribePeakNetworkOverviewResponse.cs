@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePeakNetworkOverviewResponse : AbstractModel
+    public class DescribePeakNetworkOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of network peaks.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PeakNetworkRegionSet")]
+        [Newtonsoft.Json.JsonProperty("PeakNetworkRegionSet")]
         public PeakNetworkRegionInfo[] PeakNetworkRegionSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

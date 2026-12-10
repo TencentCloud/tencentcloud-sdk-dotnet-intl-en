@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataMaskStrategyPolicy : AbstractModel
+    public class DataMaskStrategyPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Masking permission object.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("PolicyInfo")]
         public Policy PolicyInfo{ get; set; }
 
         /// <summary>
         /// Masking policy ID. specifies the ID of the data masking policy.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataMaskStrategyId")]
+        [Newtonsoft.Json.JsonProperty("DataMaskStrategyId")]
         public string DataMaskStrategyId{ get; set; }
 
         /// <summary>
         /// Bound field type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ColumnType")]
+        [Newtonsoft.Json.JsonProperty("ColumnType")]
         public string ColumnType{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsReplyStatusByPhoneNumberRequest : AbstractModel
+    public class PullSmsReplyStatusByPhoneNumberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pull start time in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("SendDateTime")]
+        [Newtonsoft.Json.JsonProperty("SendDateTime")]
         public ulong? SendDateTime{ get; set; }
 
         /// <summary>
         /// Offset.
         /// Note: this parameter is currently fixed at 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of pulled entries. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Target mobile number in the e.164 standard (+[country/region code][mobile number]), such as +8613711112222, which has a + sign followed by 86 (country/region code) and then by 13711112222 (mobile number).
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// SMS `SdkAppid` actually generated after an application is added in the [SMS Console](https://console.cloud.tencent.com/sms/smslist), such as 1400006666.
         /// </summary>
-        [JsonProperty("SmsSdkAppid")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppid")]
         public string SmsSdkAppid{ get; set; }
 
         /// <summary>
         /// Pull end time in UNIX timestamp accurate to seconds.
         /// </summary>
-        [JsonProperty("EndDateTime")]
+        [Newtonsoft.Json.JsonProperty("EndDateTime")]
         public ulong? EndDateTime{ get; set; }
 
 

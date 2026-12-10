@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDefenceSetting : AbstractModel
+    public class VulDefenceSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// Create a custom policy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public ulong? StrategyType{ get; set; }
 
         /// <summary>
         /// Threat level
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ThreatLevel")]
+        [Newtonsoft.Json.JsonProperty("ThreatLevel")]
         public ulong? ThreatLevel{ get; set; }
 
         /// <summary>
@@ -51,35 +49,35 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// Specified hosts
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public ulong? Scope{ get; set; }
 
         /// <summary>
         /// Number of supported vulnerabilities.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SupportVulNum")]
+        [Newtonsoft.Json.JsonProperty("SupportVulNum")]
         public ulong? SupportVulNum{ get; set; }
 
         /// <summary>
         /// 0: disabled, 1: enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// User appid.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// User's member ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
@@ -88,21 +86,21 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 1. Defense
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StrategyAction")]
+        [Newtonsoft.Json.JsonProperty("StrategyAction")]
         public ulong? StrategyAction{ get; set; }
 
         /// <summary>
         /// User UIN
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
@@ -111,21 +109,21 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// Attack detection
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefenceType")]
+        [Newtonsoft.Json.JsonProperty("DefenceType")]
         public ulong? DefenceType{ get; set; }
 
         /// <summary>
         /// Number of custom hosts.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public ulong? InstanceNum{ get; set; }
 
         /// <summary>
         /// Policy ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
 

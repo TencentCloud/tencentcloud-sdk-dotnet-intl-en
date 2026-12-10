@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicDiskConfig : AbstractModel
+    public class DynamicDiskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable dynamic disk expansion configuration. `0`: disable, `1`: enable.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Percentage of dynamic disk expansion each time.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepForwardPercentage")]
+        [Newtonsoft.Json.JsonProperty("StepForwardPercentage")]
         public long? StepForwardPercentage{ get; set; }
 
         /// <summary>
         /// Disk quota threshold (in percentage) for triggering the automatic disk expansion event.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskQuotaPercentage")]
+        [Newtonsoft.Json.JsonProperty("DiskQuotaPercentage")]
         public long? DiskQuotaPercentage{ get; set; }
 
         /// <summary>
         /// Max disk space in GB.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxDiskSpace")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSpace")]
         public long? MaxDiskSpace{ get; set; }
 
 

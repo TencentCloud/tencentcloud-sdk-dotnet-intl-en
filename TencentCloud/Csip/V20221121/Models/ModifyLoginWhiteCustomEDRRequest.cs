@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLoginWhiteCustomEDRRequest : AbstractModel
+    public class ModifyLoginWhiteCustomEDRRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule ID; for self-learning, it is the rule group ID (minimum line ID in the group)</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Login source IP. Use commas (,) to separate multiple items. Supports individual IPs, intervals (a-b), and CIDR. Supports IPv4 and IPv6. Up to 2048 characters.</p>
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// <p>Login username separated by commas; up to 1024 characters</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Login time start HH:MM; it must be filled in or left empty simultaneously with EndTime</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Login period end HH:MM; must be filled in or empty at the same time as StartTime</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>List of common login locations, up to 200. Set ProvinceId/CityId to 99999 to indicate all provinces/all cities.</p>
         /// </summary>
-        [JsonProperty("Places")]
+        [Newtonsoft.Json.JsonProperty("Places")]
         public LoginWhitePlaceInput[] Places{ get; set; }
 
         /// <summary>
         /// <p>Remark, up to 255 characters</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>Effective asset scope: 0-specified hosts (host or tag hit) 1-all hosts</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <p>List of specified hosts (in instance ID form), up to 10,000 items. The server translates them to QUUIDs via idmap, then merges and deduplicates them with QUUIDSWithAppId.</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>List of hosts (instance ID form) to remove, up to 10,000 items</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Security center tag ID list, up to 100. When Scope=0, it is in an OR relationship with the host. Self-learning allowlist does not support taking effect by tag (a non-empty value will be rejected).</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>Target appid</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
         /// <summary>
         /// <p>Whether to add historical alarm data to whitelist</p>
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public long? DealOldEvents{ get; set; }
 
 

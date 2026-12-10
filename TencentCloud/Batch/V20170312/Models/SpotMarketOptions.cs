@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpotMarketOptions : AbstractModel
+    public class SpotMarketOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bid price.
         /// </summary>
-        [JsonProperty("MaxPrice")]
+        [Newtonsoft.Json.JsonProperty("MaxPrice")]
         public string MaxPrice{ get; set; }
 
         /// <summary>
         /// Bid request type. valid values: one-time. currently, only the one-time type is supported.
         /// </summary>
-        [JsonProperty("SpotInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SpotInstanceType")]
         public string SpotInstanceType{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Tem.V20201221.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployServiceV2Request : AbstractModel
+    public class DeployServiceV2Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service ID
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// Container port
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public ulong? ContainerPort{ get; set; }
 
         /// <summary>
         /// Number of initialized pods
         /// </summary>
-        [JsonProperty("InitPodNum")]
+        [Newtonsoft.Json.JsonProperty("InitPodNum")]
         public ulong? InitPodNum{ get; set; }
 
         /// <summary>
         /// CPU specification
         /// </summary>
-        [JsonProperty("CpuSpec")]
+        [Newtonsoft.Json.JsonProperty("CpuSpec")]
         public float? CpuSpec{ get; set; }
 
         /// <summary>
         /// Memory specification
         /// </summary>
-        [JsonProperty("MemorySpec")]
+        [Newtonsoft.Json.JsonProperty("MemorySpec")]
         public float? MemorySpec{ get; set; }
 
         /// <summary>
         /// Environment ID
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// Image repository
         /// </summary>
-        [JsonProperty("ImgRepo")]
+        [Newtonsoft.Json.JsonProperty("ImgRepo")]
         public string ImgRepo{ get; set; }
 
         /// <summary>
         /// Version description
         /// </summary>
-        [JsonProperty("VersionDesc")]
+        [Newtonsoft.Json.JsonProperty("VersionDesc")]
         public string VersionDesc{ get; set; }
 
         /// <summary>
         /// Launch parameters
         /// </summary>
-        [JsonProperty("JvmOpts")]
+        [Newtonsoft.Json.JsonProperty("JvmOpts")]
         public string JvmOpts{ get; set; }
 
         /// <summary>
         /// Auto scaling configuration. If this parameter is left empty, auto scaling will not be enabled
         /// </summary>
-        [JsonProperty("EsInfo")]
+        [Newtonsoft.Json.JsonProperty("EsInfo")]
         public EsInfo EsInfo{ get; set; }
 
         /// <summary>
         /// Environment variable configuration
         /// </summary>
-        [JsonProperty("EnvConf")]
+        [Newtonsoft.Json.JsonProperty("EnvConf")]
         public Pair[] EnvConf{ get; set; }
 
         /// <summary>
         /// Log configuration
         /// </summary>
-        [JsonProperty("LogConfs")]
+        [Newtonsoft.Json.JsonProperty("LogConfs")]
         public string[] LogConfs{ get; set; }
 
         /// <summary>
         /// Data volume configuration
         /// </summary>
-        [JsonProperty("StorageConfs")]
+        [Newtonsoft.Json.JsonProperty("StorageConfs")]
         public StorageConf[] StorageConfs{ get; set; }
 
         /// <summary>
         /// Data volume mount configuration
         /// </summary>
-        [JsonProperty("StorageMountConfs")]
+        [Newtonsoft.Json.JsonProperty("StorageMountConfs")]
         public StorageMountConf[] StorageMountConfs{ get; set; }
 
         /// <summary>
@@ -114,20 +112,20 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - WAR: deployment through WAR package
         /// - IMAGE: deployment through image
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// When the deployment type is `IMAGE`, this parameter indicates the image tag.
         /// When the deployment type is `JAR` or `WAR`, this parameter indicates the package version number.
         /// </summary>
-        [JsonProperty("DeployVersion")]
+        [Newtonsoft.Json.JsonProperty("DeployVersion")]
         public string DeployVersion{ get; set; }
 
         /// <summary>
         /// Package name, which is required when using JAR or WAR packages for deployment.
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
@@ -135,103 +133,103 @@ namespace TencentCloud.Tem.V20201221.Models
         /// - KONA: use KONA JDK.
         /// - OPEN: use open JDK.
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// Security group IDs
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Log output configuration
         /// </summary>
-        [JsonProperty("LogOutputConf")]
+        [Newtonsoft.Json.JsonProperty("LogOutputConf")]
         public LogOutputConf LogOutputConf{ get; set; }
 
         /// <summary>
         /// Source channel
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// Version description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Image command
         /// </summary>
-        [JsonProperty("ImageCommand")]
+        [Newtonsoft.Json.JsonProperty("ImageCommand")]
         public string ImageCommand{ get; set; }
 
         /// <summary>
         /// Image command parameters
         /// </summary>
-        [JsonProperty("ImageArgs")]
+        [Newtonsoft.Json.JsonProperty("ImageArgs")]
         public string[] ImageArgs{ get; set; }
 
         /// <summary>
         /// Service port mapping.
         /// </summary>
-        [JsonProperty("PortMappings")]
+        [Newtonsoft.Json.JsonProperty("PortMappings")]
         public PortMapping[] PortMappings{ get; set; }
 
         /// <summary>
         /// Whether to add the registry’s default configurations.
         /// </summary>
-        [JsonProperty("UseRegistryDefaultConfig")]
+        [Newtonsoft.Json.JsonProperty("UseRegistryDefaultConfig")]
         public bool? UseRegistryDefaultConfig{ get; set; }
 
         /// <summary>
         /// Mounting configurations
         /// </summary>
-        [JsonProperty("SettingConfs")]
+        [Newtonsoft.Json.JsonProperty("SettingConfs")]
         public MountedSettingConf[] SettingConfs{ get; set; }
 
         /// <summary>
         /// EKS access configuration
         /// </summary>
-        [JsonProperty("EksService")]
+        [Newtonsoft.Json.JsonProperty("EksService")]
         public EksService EksService{ get; set; }
 
         /// <summary>
         /// ID of the version that you want to roll back to
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// The script to run after startup
         /// </summary>
-        [JsonProperty("PostStart")]
+        [Newtonsoft.Json.JsonProperty("PostStart")]
         public string PostStart{ get; set; }
 
         /// <summary>
         /// The script to run before stop
         /// </summary>
-        [JsonProperty("PreStop")]
+        [Newtonsoft.Json.JsonProperty("PreStop")]
         public string PreStop{ get; set; }
 
         /// <summary>
         /// Configuration of 
         /// </summary>
-        [JsonProperty("DeployStrategyConf")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyConf")]
         public DeployStrategyConf DeployStrategyConf{ get; set; }
 
         /// <summary>
         /// Configuration of aliveness probe
         /// </summary>
-        [JsonProperty("Liveness")]
+        [Newtonsoft.Json.JsonProperty("Liveness")]
         public HealthCheckConfig Liveness{ get; set; }
 
         /// <summary>
         /// Configuration of readiness probe
         /// </summary>
-        [JsonProperty("Readiness")]
+        [Newtonsoft.Json.JsonProperty("Readiness")]
         public HealthCheckConfig Readiness{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrgNodeRequest : AbstractModel
+    public class DescribeOrgNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization node ID, which is globally unique and can contain up to 64 characters. If this parameter is left empty, the information of the root organization node will be read by default.
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// Whether to read the information of its sub-nodes. When this parameter is left empty or specified as `false`, only the information of the current organization node will be read by default. When it is specified as `true`, the information of the current organization node and its level-1 sub-nodes will be read.
         /// </summary>
-        [JsonProperty("IncludeOrgNodeChildInfo")]
+        [Newtonsoft.Json.JsonProperty("IncludeOrgNodeChildInfo")]
         public bool? IncludeOrgNodeChildInfo{ get; set; }
 
 

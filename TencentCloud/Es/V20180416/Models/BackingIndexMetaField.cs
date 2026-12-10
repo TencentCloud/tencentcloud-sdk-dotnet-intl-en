@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackingIndexMetaField : AbstractModel
+    public class BackingIndexMetaField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Backing index name</p>
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// <p>Backup index status</p>
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// <p>Backup index storage size</p>
         /// </summary>
-        [JsonProperty("IndexStorage")]
+        [Newtonsoft.Json.JsonProperty("IndexStorage")]
         public long? IndexStorage{ get; set; }
 
         /// <summary>
         /// <p>Backup index current lifecycle</p>
         /// </summary>
-        [JsonProperty("IndexPhrase")]
+        [Newtonsoft.Json.JsonProperty("IndexPhrase")]
         public string IndexPhrase{ get; set; }
 
         /// <summary>
         /// <p>Backup index creation time</p>
         /// </summary>
-        [JsonProperty("IndexCreateTime")]
+        [Newtonsoft.Json.JsonProperty("IndexCreateTime")]
         public string IndexCreateTime{ get; set; }
 
         /// <summary>
         /// <p>Index Uuid</p>
         /// </summary>
-        [JsonProperty("IndexUuid")]
+        [Newtonsoft.Json.JsonProperty("IndexUuid")]
         public string IndexUuid{ get; set; }
 
 

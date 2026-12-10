@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLaunchTemplateVersionsRequest : AbstractModel
+    public class DeleteLaunchTemplateVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The launch template ID
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// List of instance launch template versions.
         /// </summary>
-        [JsonProperty("LaunchTemplateVersions")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersions")]
         public long?[] LaunchTemplateVersions{ get; set; }
 
 

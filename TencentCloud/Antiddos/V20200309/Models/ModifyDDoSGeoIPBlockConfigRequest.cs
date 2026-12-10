@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSGeoIPBlockConfigRequest : AbstractModel
+    public class ModifyDDoSGeoIPBlockConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Region blocking configuration. The configuration ID cannot be empty when you set this parameter.
         /// </summary>
-        [JsonProperty("DDoSGeoIPBlockConfig")]
+        [Newtonsoft.Json.JsonProperty("DDoSGeoIPBlockConfig")]
         public DDoSGeoIPBlockConfig DDoSGeoIPBlockConfig{ get; set; }
 
 

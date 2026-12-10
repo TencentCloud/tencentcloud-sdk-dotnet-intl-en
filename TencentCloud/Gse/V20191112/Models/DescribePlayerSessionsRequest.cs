@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePlayerSessionsRequest : AbstractModel
+    public class DescribePlayerSessionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game server session ID. It should contain 1 to 48 ASCII characters.
         /// </summary>
-        [JsonProperty("GameServerSessionId")]
+        [Newtonsoft.Json.JsonProperty("GameServerSessionId")]
         public string GameServerSessionId{ get; set; }
 
         /// <summary>
         /// Maximum number of entries in a single query
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Pagination offset, which is used for querying the next page. It should contain 1 to 1024 ASCII characters.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// Player ID. It should contain 1 to 1024 ASCII characters.
         /// </summary>
-        [JsonProperty("PlayerId")]
+        [Newtonsoft.Json.JsonProperty("PlayerId")]
         public string PlayerId{ get; set; }
 
         /// <summary>
         /// Player session ID. It should contain 1 to 1024 ASCII characters.
         /// </summary>
-        [JsonProperty("PlayerSessionId")]
+        [Newtonsoft.Json.JsonProperty("PlayerSessionId")]
         public string PlayerSessionId{ get; set; }
 
         /// <summary>
         /// Player session status. Valid values: RESERVED, ACTIVE, COMPLETED, TIMEDOUT
         /// </summary>
-        [JsonProperty("PlayerSessionStatusFilter")]
+        [Newtonsoft.Json.JsonProperty("PlayerSessionStatusFilter")]
         public string PlayerSessionStatusFilter{ get; set; }
 
 

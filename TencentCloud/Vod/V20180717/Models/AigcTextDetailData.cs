@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcTextDetailData : AbstractModel
+    public class AigcTextDetailData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Request start time (RFC3339)</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
         /// <p>Gateway layer request ID.</p>
         /// </summary>
-        [JsonProperty("ReqId")]
+        [Newtonsoft.Json.JsonProperty("ReqId")]
         public string ReqId{ get; set; }
 
         /// <summary>
         /// <p>Dialogue ID returned by the backend model</p>
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// <p>HTTP status code returned to the client</p>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public ulong? StatusCode{ get; set; }
 
         /// <summary>
         /// <p>Model name</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>Application ID.</p>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// <p>Masked api_key: first 8 characters + **** (returned without modification if length ≤ 8)</p>
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// <p>Whether to return in streaming mode</p>
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public bool? Stream{ get; set; }
 
         /// <summary>
         /// <p>Input token count</p>
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public long? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>Output token count</p>
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public long? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>Number of tokens for cache hits in prompt cache</p>
         /// </summary>
-        [JsonProperty("CacheInputTokens")]
+        [Newtonsoft.Json.JsonProperty("CacheInputTokens")]
         public long? CacheInputTokens{ get; set; }
 
         /// <summary>
         /// <p>Total token count</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
         /// <summary>
         /// <p>tokens per second in the generation stage</p>
         /// </summary>
-        [JsonProperty("TPS")]
+        [Newtonsoft.Json.JsonProperty("TPS")]
         public float? TPS{ get; set; }
 
         /// <summary>
         /// <p>Time To First Token</p><p>Unit: second</p>
         /// </summary>
-        [JsonProperty("TTFT")]
+        [Newtonsoft.Json.JsonProperty("TTFT")]
         public float? TTFT{ get; set; }
 
         /// <summary>
         /// <p>End-to-end total time</p><p>Unit: seconds</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public float? Total{ get; set; }
 
         /// <summary>
         /// <p>Entry protocol: completions / responses / anthropic</p>
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
 

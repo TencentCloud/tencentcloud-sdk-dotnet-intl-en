@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GpuImageDriverSpec : AbstractModel
+    public class GpuImageDriverSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image ID.</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>Driver name.</p>
         /// </summary>
-        [JsonProperty("DriverName")]
+        [Newtonsoft.Json.JsonProperty("DriverName")]
         public string DriverName{ get; set; }
 
         /// <summary>
         /// <p>Driver version.</p>
         /// </summary>
-        [JsonProperty("DriverVersion")]
+        [Newtonsoft.Json.JsonProperty("DriverVersion")]
         public string DriverVersion{ get; set; }
 
         /// <summary>
         /// <p>CUDA name.</p>
         /// </summary>
-        [JsonProperty("CUDAName")]
+        [Newtonsoft.Json.JsonProperty("CUDAName")]
         public string CUDAName{ get; set; }
 
         /// <summary>
         /// <p>CUDA version.</p>
         /// </summary>
-        [JsonProperty("CUDAVersion")]
+        [Newtonsoft.Json.JsonProperty("CUDAVersion")]
         public string CUDAVersion{ get; set; }
 
         /// <summary>
         /// <p>CUDNN name.</p>
         /// </summary>
-        [JsonProperty("CUDNNName")]
+        [Newtonsoft.Json.JsonProperty("CUDNNName")]
         public string CUDNNName{ get; set; }
 
         /// <summary>
         /// <p>CUDNN version.</p>
         /// </summary>
-        [JsonProperty("CUDNNVersion")]
+        [Newtonsoft.Json.JsonProperty("CUDNNVersion")]
         public string CUDNNVersion{ get; set; }
 
 

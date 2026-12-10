@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetCluster : AbstractModel
+    public class AssetCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tenant ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// Tenant uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Tenant Nickname
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Cluster name.
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Cluster type.
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Cluster Creation Time
         /// </summary>
-        [JsonProperty("InstanceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("InstanceCreateTime")]
         public string InstanceCreateTime{ get; set; }
 
         /// <summary>
         /// Status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -90,109 +88,109 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 6: Uninstalling 
         /// 7: Uninstallation exception
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public long? ProtectStatus{ get; set; }
 
         /// <summary>
         /// Access information. Being not empty indicates an access exception message.
         /// </summary>
-        [JsonProperty("ProtectInfo")]
+        [Newtonsoft.Json.JsonProperty("ProtectInfo")]
         public string ProtectInfo{ get; set; }
 
         /// <summary>
         /// VPC id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// kubernetes version
         /// </summary>
-        [JsonProperty("KubernetesVersion")]
+        [Newtonsoft.Json.JsonProperty("KubernetesVersion")]
         public string KubernetesVersion{ get; set; }
 
         /// <summary>
         /// Runtime component
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// Runtime component version
         /// </summary>
-        [JsonProperty("ComponentVersion")]
+        [Newtonsoft.Json.JsonProperty("ComponentVersion")]
         public string ComponentVersion{ get; set; }
 
         /// <summary>
         /// Component status
         /// </summary>
-        [JsonProperty("ComponentStatus")]
+        [Newtonsoft.Json.JsonProperty("ComponentStatus")]
         public string ComponentStatus{ get; set; }
 
         /// <summary>
         /// Health Checkup Time
         /// </summary>
-        [JsonProperty("CheckTime")]
+        [Newtonsoft.Json.JsonProperty("CheckTime")]
         public string CheckTime{ get; set; }
 
         /// <summary>
         /// Number of associated hosts
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public long? MachineCount{ get; set; }
 
         /// <summary>
         /// Associated Pod Count
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public long? PodCount{ get; set; }
 
         /// <summary>
         /// Associated Service Count
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// Vulnerability risk
         /// </summary>
-        [JsonProperty("VulRisk")]
+        [Newtonsoft.Json.JsonProperty("VulRisk")]
         public long? VulRisk{ get; set; }
 
         /// <summary>
         /// Configuration risk
         /// </summary>
-        [JsonProperty("CFGRisk")]
+        [Newtonsoft.Json.JsonProperty("CFGRisk")]
         public long? CFGRisk{ get; set; }
 
         /// <summary>
         /// Health Checkup Count
         /// </summary>
-        [JsonProperty("CheckCount")]
+        [Newtonsoft.Json.JsonProperty("CheckCount")]
         public long? CheckCount{ get; set; }
 
         /// <summary>
         /// Whether it is core. 1: Core; 2: Non-core.
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public long? IsCore{ get; set; }
 
         /// <summary>
         /// New Asset or Not. 1: New
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// Cloud asset type: 0: Tencent Cloud, 1: aws, 2: azure
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectFaceAttributesRequest : AbstractModel
+    public class DetectFaceAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Default value: 1 (i.e., detecting only the face with the largest size in the image). Maximum value: 120. 
         /// This parameter is used to control the number of faces in the image to be detected. The smaller the value, the faster the processing.
         /// </summary>
-        [JsonProperty("MaxFaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxFaceNum")]
         public ulong? MaxFaceNum{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The long side cannot exceed 4,000 px for images in JPG format or 2,000 px for images in other formats. 
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The download speed and stability of non-Tencent Cloud URLs may be low. 
         /// PNG, JPG, JPEG, and BMP images are supported, while GIF images are not.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -61,19 +59,19 @@ namespace TencentCloud.Iai.V20200303.Models
         /// For more information on the attributes, see the output parameters as described below. 
         /// The face attribute information of up to 5 largest faces in the image will be returned, and `AttributesInfo` of the 6th and rest faces is meaningless.
         /// </summary>
-        [JsonProperty("FaceAttributesType")]
+        [Newtonsoft.Json.JsonProperty("FaceAttributesType")]
         public string FaceAttributesType{ get; set; }
 
         /// <summary>
         /// Whether to enable the support for rotated image recognition. 0: no; 1: yes. Default value: 0. When the face in the image is rotated and the image has no EXIF information, if this parameter is not enabled, the face in the image cannot be correctly detected and recognized. If you are sure that the input image contains EXIF information or the face in the image is not rotated, do not enable this parameter, as the overall time consumption may increase by hundreds of milliseconds after it is enabled.
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
         /// <summary>
         /// Algorithm model version used by the Face Recognition service. You can enter only `3.0` for this API.
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
 

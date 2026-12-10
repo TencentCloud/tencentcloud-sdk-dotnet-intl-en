@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputAnalysisInfo : AbstractModel
+    public class InputAnalysisInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Highlights configuration.
         /// </summary>
-        [JsonProperty("HighlightSetting")]
+        [Newtonsoft.Json.JsonProperty("HighlightSetting")]
         public HighlightInfo HighlightSetting{ get; set; }
 
 

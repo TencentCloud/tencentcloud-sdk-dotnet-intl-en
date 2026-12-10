@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordInfo : AbstractModel
+    public class RecordInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host IP
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// Host Instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// Client Offline Time
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// Client Uninstallation Time
         /// </summary>
-        [JsonProperty("UninstallTime")]
+        [Newtonsoft.Json.JsonProperty("UninstallTime")]
         public string UninstallTime{ get; set; }
 
         /// <summary>
         /// Client Uninstallation Call Chain
         /// </summary>
-        [JsonProperty("UninstallCmd")]
+        [Newtonsoft.Json.JsonProperty("UninstallCmd")]
         public string UninstallCmd{ get; set; }
 
         /// <summary>
         /// Client UUID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

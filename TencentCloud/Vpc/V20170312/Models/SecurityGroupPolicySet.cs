@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupPolicySet : AbstractModel
+    public class SecurityGroupPolicySet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The version number of the security group policy, which will automatically increase by one each time you update the security group policy, so as to prevent expiration of the updated routing policies. If it is left empty, any conflicts will be ignored. 
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Outbound rule. 
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public SecurityGroupPolicy[] Egress{ get; set; }
 
         /// <summary>
         /// Inbound rule. 
         /// Note: This parameter may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Ingress")]
+        [Newtonsoft.Json.JsonProperty("Ingress")]
         public SecurityGroupPolicy[] Ingress{ get; set; }
 
 

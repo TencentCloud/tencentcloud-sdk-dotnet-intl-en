@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncidentVertexInfo : AbstractModel
+    public class IncidentVertexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event ID
         /// </summary>
-        [JsonProperty("IncidentId")]
+        [Newtonsoft.Json.JsonProperty("IncidentId")]
         public string IncidentId{ get; set; }
 
         /// <summary>
         /// The name of the table where the event occurred
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Node information list, in an array including detailed node information.
         /// </summary>
-        [JsonProperty("Vertex")]
+        [Newtonsoft.Json.JsonProperty("Vertex")]
         public VertexInfo[] Vertex{ get; set; }
 
         /// <summary>
         /// Total number of nodes.
         /// </summary>
-        [JsonProperty("VertexCount")]
+        [Newtonsoft.Json.JsonProperty("VertexCount")]
         public long? VertexCount{ get; set; }
 
 

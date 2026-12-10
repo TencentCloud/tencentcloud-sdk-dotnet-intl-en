@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateBucketAccelerateOptRequest : AbstractModel
+    public class UpdateBucketAccelerateOptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `true`: enable global acceleration; `false`: disable global acceleration
         /// </summary>
-        [JsonProperty("Allowed")]
+        [Newtonsoft.Json.JsonProperty("Allowed")]
         public bool? Allowed{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWsTokenRequest : AbstractModel
+    public class GetWsTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access type, 5 - API visitor .
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 1. After the application is released, obtain it at [Release Management] - [Call Information] - [API Management] on the application page.</br>
         /// 2. See the second item in https://cloud.tencent.com/document/product/1759/109469.
         /// </summary>
-        [JsonProperty("BotAppKey")]
+        [Newtonsoft.Json.JsonProperty("BotAppKey")]
         public string BotAppKey{ get; set; }
 
         /// <summary>
         /// Visitor ID (external input, recommended to be unique, identifies the user currently accessing the session). Length Limit: string(64).
         /// </summary>
-        [JsonProperty("VisitorBizId")]
+        [Newtonsoft.Json.JsonProperty("VisitorBizId")]
         public string VisitorBizId{ get; set; }
 
         /// <summary>
         /// Knowledge label, used for search filter in the knowledge base. This field is about to be deactivated. Please use the custom_variables field in the dialogue endpoint API to replace this field.
         /// </summary>
-        [JsonProperty("VisitorLabels")]
+        [Newtonsoft.Json.JsonProperty("VisitorLabels")]
         [System.Obsolete]
         public GetWsTokenReq_Label[] VisitorLabels{ get; set; }
 

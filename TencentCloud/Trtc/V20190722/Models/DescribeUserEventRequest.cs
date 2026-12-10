@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserEventRequest : AbstractModel
+    public class DescribeUserEventRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of a call, whose format is `SdkAppId_CreateTime`, such as `1400xxxxxx_218695_1590065777`. `createTime` is the UNIX timestamp (seconds) when the room was created. Its value can be obtained using the [DescribeRoomInfo](https://intl.cloud.tencent.com/document/product/647/44050?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("CommId")]
+        [Newtonsoft.Json.JsonProperty("CommId")]
         public string CommId{ get; set; }
 
         /// <summary>
         /// The start time, which is a Unix timestamp (seconds) in local time, such as `1590065777`.
         /// Note: Only data in the last 14 days can be queried.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// The end time, which is a Unix timestamp (seconds) in local time, such as `1590065877`.
         /// Note: If you pass in an end time later than the room end time, the room end time will be used.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         /// The user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// The room ID, such as `223`.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// The application ID, such as `1400xxxxxx`.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

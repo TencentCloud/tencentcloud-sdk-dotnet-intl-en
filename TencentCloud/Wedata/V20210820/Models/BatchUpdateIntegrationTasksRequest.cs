@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchUpdateIntegrationTasksRequest : AbstractModel
+    public class BatchUpdateIntegrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Person in Charge (separate multiple persons in charge with a lowercase semicolon; offline tasks use the account name, real-time tasks use the account ID)
         /// </summary>
-        [JsonProperty("Incharge")]
+        [Newtonsoft.Json.JsonProperty("Incharge")]
         public string Incharge{ get; set; }
 
         /// <summary>
         /// Task Type
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Responsible Person ID (separate multiple persons in charge with a lowercase semicolon)
         /// </summary>
-        [JsonProperty("InchargeIds")]
+        [Newtonsoft.Json.JsonProperty("InchargeIds")]
         public string InchargeIds{ get; set; }
 
         /// <summary>
         /// This batch operation involves tasks for auditing
         /// </summary>
-        [JsonProperty("TaskNames")]
+        [Newtonsoft.Json.JsonProperty("TaskNames")]
         public string[] TaskNames{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillAnalysisInfo : AbstractModel
+    public class SkillAnalysisInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 3 | Unavailable |
         /// | 4 | Detection failed |
         /// </summary>
-        [JsonProperty("AnalysisStatus")]
+        [Newtonsoft.Json.JsonProperty("AnalysisStatus")]
         public long? AnalysisStatus{ get; set; }
 
         /// <summary>
         /// Risk description
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Adp.V20260520.Models
         /// | 2 | Medium-risk |
         /// | 3 | High-risk |
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// Security report redirection url
         /// </summary>
-        [JsonProperty("SecurityReportUrl")]
+        [Newtonsoft.Json.JsonProperty("SecurityReportUrl")]
         public string SecurityReportUrl{ get; set; }
 
 

@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetSecurityAnalyseStatus : AbstractModel
+    public class DspmAssetSecurityAnalyseStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// app id of the asset owner account
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Asset instance ID.
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Whether sensitive data identification is supported. 0: no support; 1: support
         /// </summary>
-        [JsonProperty("IdentifyScanSupported")]
+        [Newtonsoft.Json.JsonProperty("IdentifyScanSupported")]
         public long? IdentifyScanSupported{ get; set; }
 
         /// <summary>
         /// Whether log shipping is supported. 0: unsupported; 1: supported
         /// </summary>
-        [JsonProperty("LogDeliverySupported")]
+        [Newtonsoft.Json.JsonProperty("LogDeliverySupported")]
         public long? LogDeliverySupported{ get; set; }
 
         /// <summary>
         /// Security analysis status (0: Off, 1: On, 2: Activating, 3: Disabling)
         /// </summary>
-        [JsonProperty("SecurityAnalyseStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityAnalyseStatus")]
         public long? SecurityAnalyseStatus{ get; set; }
 
         /// <summary>
         /// Log delivery status.
         /// 0: shipping disabled; 1: shipping enabled; 2: shipping activating; 3: shipping disabling
         /// </summary>
-        [JsonProperty("LogDeliveryStatus")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryStatus")]
         public long? LogDeliveryStatus{ get; set; }
 
         /// <summary>
         /// The causes for the log audit being forbidden to enable. Available values: VersionNotSupportLogSubscription, InstanceIsUpgrading, CdbRuleAuditEnabled
         /// </summary>
-        [JsonProperty("LogDeliveryDisableReason")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryDisableReason")]
         public string LogDeliveryDisableReason{ get; set; }
 
         /// <summary>
         /// Total number of logs for the current instance.
         /// </summary>
-        [JsonProperty("TotalAuditLogs")]
+        [Newtonsoft.Json.JsonProperty("TotalAuditLogs")]
         public ulong? TotalAuditLogs{ get; set; }
 
         /// <summary>
         /// Number of recognized sensitive data items
         /// </summary>
-        [JsonProperty("DataScanDetailRuleCount")]
+        [Newtonsoft.Json.JsonProperty("DataScanDetailRuleCount")]
         public ulong? DataScanDetailRuleCount{ get; set; }
 
         /// <summary>
         /// Operation error information
         /// </summary>
-        [JsonProperty("OperationErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("OperationErrorMsg")]
         public string OperationErrorMsg{ get; set; }
 
 

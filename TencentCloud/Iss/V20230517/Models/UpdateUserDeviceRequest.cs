@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateUserDeviceRequest : AbstractModel
+    public class UpdateUserDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Device ID (obtain from the device list API ListDevices)</p><p>For parameter values, see <a href="https://www.tencentcloud.com/document/api/1344/95871?from_cn_redirect=1">ListDevices</a></p>
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// <p>Device name (only supports Chinese, English, numbers, spaces, Chinese and English parentheses, _, -, length not exceeding 128 characters)</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Device streaming protocol. Only valid for national standard devices. Fill in 0 to make no change (1: UDP, 2: TCP)</p>
         /// </summary>
-        [JsonProperty("TransportProtocol")]
+        [Newtonsoft.Json.JsonProperty("TransportProtocol")]
         public long? TransportProtocol{ get; set; }
 
         /// <summary>
         /// <p>Device password (only supported for national standard devices, length not exceeding 64 characters)</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>Device description (length not exceeding 128 characters)</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Device access IP (deprecated, reserved for compatibility, can be ignored)</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>Device Port (deprecated, reserved for compatibility, can be ignored)</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>Device username (deprecated, reserved for compatibility, can be ignored)</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>Gateway device access protocol (deprecated, reserved for compatibility, can be ignored)</p>
         /// </summary>
-        [JsonProperty("ProtocolType")]
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
         public long? ProtocolType{ get; set; }
 
         /// <summary>
         /// <p>Audio on/off (0: off; 1: on), enabled by default. Audio is dropped when turned off.</p>
         /// </summary>
-        [JsonProperty("AudioSwitch")]
+        [Newtonsoft.Json.JsonProperty("AudioSwitch")]
         public long? AudioSwitch{ get; set; }
 
         /// <summary>
         /// <p>Subscription switch (0: off; 1: on). Default On. When enabled, it subscribes to device channel transitions. Valid only for national standard NVR devices.</p>
         /// </summary>
-        [JsonProperty("SubscribeSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubscribeSwitch")]
         public long? SubscribeSwitch{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable silent frame (0: disabled; 1: enabled)</p>
         /// </summary>
-        [JsonProperty("SilentFrameSwitch")]
+        [Newtonsoft.Json.JsonProperty("SilentFrameSwitch")]
         public long? SilentFrameSwitch{ get; set; }
 
         /// <summary>
         /// <p>Clock sync switch (only effective for national standard devices)</p><p>Enumeration values:</p><ul><li>0: Off</li><li>1: On</li></ul><p>Default value: 1</p>
         /// </summary>
-        [JsonProperty("TimeSyncSwitch")]
+        [Newtonsoft.Json.JsonProperty("TimeSyncSwitch")]
         public long? TimeSyncSwitch{ get; set; }
 
 

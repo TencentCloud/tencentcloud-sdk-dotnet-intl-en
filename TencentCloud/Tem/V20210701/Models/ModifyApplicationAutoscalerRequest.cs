@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationAutoscalerRequest : AbstractModel
+    public class ModifyApplicationAutoscalerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Environment ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Source channel. Please keep the default value.
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
         /// <summary>
         /// Scaling rule ID
         /// </summary>
-        [JsonProperty("AutoscalerId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalerId")]
         public string AutoscalerId{ get; set; }
 
         /// <summary>
         /// Auto scaling policy
         /// </summary>
-        [JsonProperty("Autoscaler")]
+        [Newtonsoft.Json.JsonProperty("Autoscaler")]
         public Autoscaler Autoscaler{ get; set; }
 
 

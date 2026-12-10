@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionConfig : AbstractModel
+    public class SessionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// session source. Valid values: 'HEADER', 'COOKIE', 'QUERY_STRING'
         /// </summary>
-        [JsonProperty("SessionSource")]
+        [Newtonsoft.Json.JsonProperty("SessionSource")]
         public string SessionSource{ get; set; }
 
         /// <summary>
         /// session name. It must start with a letter. Other characters can consist of digits, letters, underscores, and hyphens. Length: 5-40 characters.
         /// </summary>
-        [JsonProperty("SessionName")]
+        [Newtonsoft.Json.JsonProperty("SessionName")]
         public string SessionName{ get; set; }
 
         /// <summary>
         /// Maximum concurrent sessions
         /// </summary>
-        [JsonProperty("MaximumConcurrencySessionPerInstance")]
+        [Newtonsoft.Json.JsonProperty("MaximumConcurrencySessionPerInstance")]
         public ulong? MaximumConcurrencySessionPerInstance{ get; set; }
 
         /// <summary>
         /// Lifecycle
         /// </summary>
-        [JsonProperty("MaximumTTLInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaximumTTLInSeconds")]
         public ulong? MaximumTTLInSeconds{ get; set; }
 
         /// <summary>
         /// Idle duration
         /// </summary>
-        [JsonProperty("MaximumIdleTimeInSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaximumIdleTimeInSeconds")]
         public ulong? MaximumIdleTimeInSeconds{ get; set; }
 
         /// <summary>
         /// Path information corresponding to the session
         /// </summary>
-        [JsonProperty("SessionPath")]
+        [Newtonsoft.Json.JsonProperty("SessionPath")]
         public string SessionPath{ get; set; }
 
         /// <summary>
         /// Automatically destroy FATAL and auto-pause PAUSE. This only occurs when security isolation is started.
         /// </summary>
-        [JsonProperty("IdleTimeoutStrategy")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeoutStrategy")]
         public string IdleTimeoutStrategy{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclRule : AbstractModel
+    public class AclRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL rule name.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// The ckafka cluster instance Id.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ACL rule-based matching type. currently only supports prefix match. valid values: PREFIXED.
         /// </summary>
-        [JsonProperty("PatternType")]
+        [Newtonsoft.Json.JsonProperty("PatternType")]
         public string PatternType{ get; set; }
 
         /// <summary>
         /// Indicates the prefix value for prefix match.
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// Acl resource type, currently only support Topic. valid values: Topic.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Specifies the ACL information contained in the rule.
         /// </summary>
-        [JsonProperty("AclList")]
+        [Newtonsoft.Json.JsonProperty("AclList")]
         public string AclList{ get; set; }
 
         /// <summary>
         /// Specifies the time when the rule was created.
         /// </summary>
-        [JsonProperty("CreateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStamp")]
         public string CreateTimeStamp{ get; set; }
 
         /// <summary>
         /// Specifies whether to apply the preset ACL rule to newly-added topics.
         /// </summary>
-        [JsonProperty("IsApplied")]
+        [Newtonsoft.Json.JsonProperty("IsApplied")]
         public long? IsApplied{ get; set; }
 
         /// <summary>
         /// Rule update time.
         /// </summary>
-        [JsonProperty("UpdateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeStamp")]
         public string UpdateTimeStamp{ get; set; }
 
         /// <summary>
         /// Specifies the remark of the rule.
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// One of the displayed corresponding TopicName.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Number of topics to which the ACL rule is applied.
         /// </summary>
-        [JsonProperty("TopicCount")]
+        [Newtonsoft.Json.JsonProperty("TopicCount")]
         public long? TopicCount{ get; set; }
 
         /// <summary>
         /// Specifies the pattern type.
         /// </summary>
-        [JsonProperty("PatternTypeTitle")]
+        [Newtonsoft.Json.JsonProperty("PatternTypeTitle")]
         public string PatternTypeTitle{ get; set; }
 
 

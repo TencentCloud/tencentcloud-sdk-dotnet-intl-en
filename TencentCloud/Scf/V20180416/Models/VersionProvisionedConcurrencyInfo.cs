@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VersionProvisionedConcurrencyInfo : AbstractModel
+    public class VersionProvisionedConcurrencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Set provisioned concurrency amount.
         /// </summary>
-        [JsonProperty("AllocatedProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("AllocatedProvisionedConcurrencyNum")]
         public ulong? AllocatedProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// Currently available provisioned concurrency amount.
         /// </summary>
-        [JsonProperty("AvailableProvisionedConcurrencyNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableProvisionedConcurrencyNum")]
         public ulong? AvailableProvisionedConcurrencyNum{ get; set; }
 
         /// <summary>
         /// Provisioned concurrency setting task status. `Done`: completed; `InProgress`: in progress; `Failed`: partially or completely failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Status description of provisioned concurrency setting task.
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public string StatusReason{ get; set; }
 
         /// <summary>
         /// Function version number
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// List of scheduled provisioned concurrency scaling actions
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerActions")]
+        [Newtonsoft.Json.JsonProperty("TriggerActions")]
         public TriggerAction[] TriggerActions{ get; set; }
 
 

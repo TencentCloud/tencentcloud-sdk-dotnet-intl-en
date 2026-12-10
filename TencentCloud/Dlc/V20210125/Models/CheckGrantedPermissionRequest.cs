@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckGrantedPermissionRequest : AbstractModel
+    public class CheckGrantedPermissionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission check
         /// </summary>
-        [JsonProperty("CheckPermission")]
+        [Newtonsoft.Json.JsonProperty("CheckPermission")]
         public CheckPermission[] CheckPermission{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Image : AbstractModel
+    public class Image : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVM Image ID, which is the unique identifier of the image.
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// Image name.
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// Image description.
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// Image size, in GB.
         /// </summary>
-        [JsonProperty("ImageSize")]
+        [Newtonsoft.Json.JsonProperty("ImageSize")]
         public long? ImageSize{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>CREATE_IMAGE: custom image.</li>
         /// <li>EXTERNAL_IMPORT: externally imported image.</li>
         /// </summary>
-        [JsonProperty("ImageSource")]
+        [Newtonsoft.Json.JsonProperty("ImageSource")]
         public string ImageSource{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>SystemImage: system disk image.</li>
         /// <li>InstanceImage: full-instance image.</li>
         /// </summary>
-        [JsonProperty("ImageClass")]
+        [Newtonsoft.Json.JsonProperty("ImageClass")]
         public string ImageClass{ get; set; }
 
         /// <summary>
@@ -74,49 +72,49 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// IMPORTING: importing.
         /// IMPORTFAILED: import failed.
         /// </summary>
-        [JsonProperty("ImageState")]
+        [Newtonsoft.Json.JsonProperty("ImageState")]
         public string ImageState{ get; set; }
 
         /// <summary>
         /// Whether the image supports Cloudinit.
         /// </summary>
-        [JsonProperty("IsSupportCloudinit")]
+        [Newtonsoft.Json.JsonProperty("IsSupportCloudinit")]
         public bool? IsSupportCloudinit{ get; set; }
 
         /// <summary>
         /// Image architecture.
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// Image operating system.
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// Image source platform.
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// Image creation time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Whether the image can be shared to Lighthouse.
         /// </summary>
-        [JsonProperty("IsShareable")]
+        [Newtonsoft.Json.JsonProperty("IsShareable")]
         public bool? IsShareable{ get; set; }
 
         /// <summary>
         /// Reason for not being shared.
         /// </summary>
-        [JsonProperty("UnshareableReason")]
+        [Newtonsoft.Json.JsonProperty("UnshareableReason")]
         public string UnshareableReason{ get; set; }
 
 

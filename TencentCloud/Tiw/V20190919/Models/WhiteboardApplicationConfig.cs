@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteboardApplicationConfig : AbstractModel
+    public class WhiteboardApplicationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,61 +28,61 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// recording: Real-time recording.
         /// transcode: Document transcoding.
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Bucket name.
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Region of the bucket.
         /// </summary>
-        [JsonProperty("BucketLocation")]
+        [Newtonsoft.Json.JsonProperty("BucketLocation")]
         public string BucketLocation{ get; set; }
 
         /// <summary>
         /// Resource prefix of the bucket.
         /// </summary>
-        [JsonProperty("BucketPrefix")]
+        [Newtonsoft.Json.JsonProperty("BucketPrefix")]
         public string BucketPrefix{ get; set; }
 
         /// <summary>
         /// Destination CDN domain name.
         /// </summary>
-        [JsonProperty("ResultDomain")]
+        [Newtonsoft.Json.JsonProperty("ResultDomain")]
         public string ResultDomain{ get; set; }
 
         /// <summary>
         /// Callback URL.
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public string Callback{ get; set; }
 
         /// <summary>
         /// Callback authentication key.
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// IM admin user ID.
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// IM admin user signature.
         /// </summary>
-        [JsonProperty("AdminUserSig")]
+        [Newtonsoft.Json.JsonProperty("AdminUserSig")]
         public string AdminUserSig{ get; set; }
 
 

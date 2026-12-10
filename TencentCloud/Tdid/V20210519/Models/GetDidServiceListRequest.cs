@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDidServiceListRequest : AbstractModel
+    public class GetDidServiceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `1`: Return results at the network level; `0`: Return results at the service level.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

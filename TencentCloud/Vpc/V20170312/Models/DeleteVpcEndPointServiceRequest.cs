@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpcEndPointServiceRequest : AbstractModel
+    public class DeleteVpcEndPointServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint ID
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
 

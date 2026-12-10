@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoleListRequest : AbstractModel
+    public class DescribeRoleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Return all Roles
         /// </summary>
-        [JsonProperty("ShowAllRoles")]
+        [Newtonsoft.Json.JsonProperty("ShowAllRoles")]
         public bool? ShowAllRoles{ get; set; }
 
         /// <summary>
         /// Role type (system, tenant, project) that needs to be returned
         /// </summary>
-        [JsonProperty("IncludeRoleTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludeRoleTypes")]
         public string[] IncludeRoleTypes{ get; set; }
 
         /// <summary>
         /// Specifies the statistics of role binding personnel. Only supported in the private edition.
         /// </summary>
-        [JsonProperty("DescribeMemberCount")]
+        [Newtonsoft.Json.JsonProperty("DescribeMemberCount")]
         public bool? DescribeMemberCount{ get; set; }
 
         /// <summary>
         /// Specifies the operator information. describes the privatized multi-tenancy version.
         /// </summary>
-        [JsonProperty("DescribeOperator")]
+        [Newtonsoft.Json.JsonProperty("DescribeOperator")]
         public bool? DescribeOperator{ get; set; }
 
         /// <summary>
         /// System Role
         /// </summary>
-        [JsonProperty("DescribeSystemRoleOnly")]
+        [Newtonsoft.Json.JsonProperty("DescribeSystemRoleOnly")]
         public bool? DescribeSystemRoleOnly{ get; set; }
 
         /// <summary>
         /// Custom Role
         /// </summary>
-        [JsonProperty("DescribeCustomRoleOnly")]
+        [Newtonsoft.Json.JsonProperty("DescribeCustomRoleOnly")]
         public bool? DescribeCustomRoleOnly{ get; set; }
 
         /// <summary>
         /// Permission to view
         /// </summary>
-        [JsonProperty("DescribePrivileges")]
+        [Newtonsoft.Json.JsonProperty("DescribePrivileges")]
         public bool? DescribePrivileges{ get; set; }
 
         /// <summary>
         /// Filter criteria for Role ID
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Page number
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Paging information
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Query Field
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting Field
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderFields[] OrderFields{ get; set; }
 
 

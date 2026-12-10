@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowParam : AbstractModel
+    public class FlowParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// TraceId: Query by TraceId.
         /// FlowId: Query by FlowId.
         /// </summary>
-        [JsonProperty("FKey")]
+        [Newtonsoft.Json.JsonProperty("FKey")]
         public string FKey{ get; set; }
 
         /// <summary>
         /// Parameter value.
         /// </summary>
-        [JsonProperty("FValue")]
+        [Newtonsoft.Json.JsonProperty("FValue")]
         public string FValue{ get; set; }
 
 

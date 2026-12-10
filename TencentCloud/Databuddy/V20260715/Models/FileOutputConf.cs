@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileOutputConf : AbstractModel
+    public class FileOutputConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Cell ID
+        /// Cell ID.
         /// </summary>
-        [JsonProperty("CellId")]
+        [Newtonsoft.Json.JsonProperty("CellId")]
         public string CellId{ get; set; }
 
         /// <summary>
-        /// Dashboard chart configuration, JSON string
+        /// Dashboard chart configuration, a JSON string.
         /// </summary>
-        [JsonProperty("DashboardConf")]
+        [Newtonsoft.Json.JsonProperty("DashboardConf")]
         public string DashboardConf{ get; set; }
 
         /// <summary>
-        /// Pre-signed download URL of the execution result file
+        /// Presigned download link of the execution result file.
         /// </summary>
-        [JsonProperty("OutputPath")]
+        [Newtonsoft.Json.JsonProperty("OutputPath")]
         public string OutputPath{ get; set; }
 
 

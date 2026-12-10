@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimingL7AnalysisDataRequest : AbstractModel
+    public class DescribeTimingL7AnalysisDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start time.</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>End time. The query time range (<code>EndTime</code> - <code>StartTime</code>) must be less than or equal to 31 days.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Metric list. Valid values:</p><li>l7Flow_outFlux: L7 EdgeOne response traffic, unit: Byte;</li><li>l7Flow_inFlux: L7 client request traffic, unit: Byte;</li><li>l7Flow_flux: L7 total access traffic (EdgeOne response + client request), unit: Byte;</li><li>l7Flow_outBandwidth: L7 EdgeOne response bandwidth, unit: bps;</li><li>l7Flow_inBandwidth: L7 client request bandwidth, unit: bps;</li><li>l7Flow_bandwidth: L7 total access bandwidth (EdgeOne response + client request), unit: bps;</li><li>l7Flow_request: L7 access request count, unit: count;</li><li> l7Flow_avgResponseTime: L7 average response time, unit: ms;</li><li> l7Flow_avgFirstByteResponseTime: L7 average first byte response time, unit: ms;</li><li>l7Flow_requestRate: L7 access request rate, unit: qps.</li>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
         /// <summary>
         /// <p>Site ID set. This parameter will change from optional to required after May 30, 2024. For details, see the announcement: <a href="https://www.tencentcloud.com/document/product/1552/104902?from_cn_redirect=1">[Tencent Cloud EdgeOne] Cloud API Change Notification</a>. You can import up to 100 site IDs. To query data of all sites under the Tencent Cloud root account, use <code>*</code> instead. To query account-level data, you must have permission for all site resources of this interface.</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>Query time granularity.</p><p>Enumeration values:</p><ul><li>min: 1 minute</li><li>5min: 5 minutes</li><li>hour: 1 hour</li><li>day: 1 day</li></ul><p>If this parameter is not input, the granularity will be automatically calculated based on the interval between the start time and end time. Specifically, data will be queried with a granularity of min, 5min, hour, and day respectively when the period is no more than 2 hours, no more than 2 days, no more than 7 days, and over 7 days.</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public string Interval{ get; set; }
 
         /// <summary>
         /// <p>Filter criteria used when filtering data. For values, see the available filter items for L7 access traffic, bandwidth, and request count in <a href="https://www.tencentcloud.com/document/product/1552/98219?from_cn_redirect=1#1aaf1150-55a4-4b4d-b103-3a8317ac7945">Metric Analysis Filter Criteria</a>.<br>To limit by site or content identifier, input the corresponding values in the <code>ZoneIds.N</code> parameter.</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public QueryCondition[] Filters{ get; set; }
 
         /// <summary>
         /// <p>Data ownership region. This parameter is deprecated. Please filter data by client region in <code>Filters.country</code>.</p>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

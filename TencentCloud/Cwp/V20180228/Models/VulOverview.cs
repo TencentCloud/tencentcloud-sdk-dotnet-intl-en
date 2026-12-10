@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulOverview : AbstractModel
+    public class VulOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Number of new key-value pairs today
         /// </summary>
-        [JsonProperty("TodayCount")]
+        [Newtonsoft.Json.JsonProperty("TodayCount")]
         public long? TodayCount{ get; set; }
 
 

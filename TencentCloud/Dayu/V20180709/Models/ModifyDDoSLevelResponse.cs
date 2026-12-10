@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSLevelResponse : AbstractModel
+    public class ModifyDDoSLevelResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Protection level. Valid values: [low,middle,high]
         /// </summary>
-        [JsonProperty("DDoSLevel")]
+        [Newtonsoft.Json.JsonProperty("DDoSLevel")]
         public string DDoSLevel{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

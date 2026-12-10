@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTrigger : AbstractModel
+    public class WorkflowTrigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`AwsS3FileUpload`: AWS S3 trigger. Currently, this type is only supported for transcoding tasks and schemes (not supported for workflows).</li>
         /// 
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Required and valid when Type is CosFileUpload. This is a COS trigger rule.
         /// </summary>
-        [JsonProperty("CosFileUploadTrigger")]
+        [Newtonsoft.Json.JsonProperty("CosFileUploadTrigger")]
         public CosFileUploadTrigger CosFileUploadTrigger{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: Currently, the keys for AWS S3, the corresponding trigger queue SQS, and the callback queue SQS should be the same.
         /// </summary>
-        [JsonProperty("AwsS3FileUploadTrigger")]
+        [Newtonsoft.Json.JsonProperty("AwsS3FileUploadTrigger")]
         public AwsS3FileUploadTrigger AwsS3FileUploadTrigger{ get; set; }
 
 

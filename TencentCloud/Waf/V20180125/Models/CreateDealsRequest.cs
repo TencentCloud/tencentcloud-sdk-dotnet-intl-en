@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDealsRequest : AbstractModel
+    public class CreateDealsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing and ordering input parameters
         /// </summary>
-        [JsonProperty("Goods")]
+        [Newtonsoft.Json.JsonProperty("Goods")]
         public CreateDealsGoods[] Goods{ get; set; }
 
 

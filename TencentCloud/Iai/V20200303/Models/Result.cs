@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Result : AbstractModel
+    public class Result : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The most similar candidate identified.
         /// </summary>
-        [JsonProperty("Candidates")]
+        [Newtonsoft.Json.JsonProperty("Candidates")]
         public Candidate[] Candidates{ get; set; }
 
         /// <summary>
         /// Face bounding box position detected.
         /// </summary>
-        [JsonProperty("FaceRect")]
+        [Newtonsoft.Json.JsonProperty("FaceRect")]
         public FaceRect FaceRect{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 0 indicates normal. 
         /// -1601 indicates the image quality control requirement is not met. At this point, the Candidate content is empty.
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
 

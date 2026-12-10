@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateDDoSEipAddressRequest : AbstractModel
+    public class AssociateDDoSEipAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS instance ID (only Anti-DDoS Advanced). For example, `bgpip-0000011x`.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// EIP of the Anti-DDoS instance ID.
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// Instance ID to bind. For example, `ins-11112222`. It can be queried in the console or obtained from `InstanceId` returned by `DescribeInstances`.
         /// </summary>
-        [JsonProperty("CvmInstanceID")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceID")]
         public string CvmInstanceID{ get; set; }
 
         /// <summary>
         /// Region of the CVM instance. For example, `ap-hongkong`.
         /// </summary>
-        [JsonProperty("CvmRegion")]
+        [Newtonsoft.Json.JsonProperty("CvmRegion")]
         public string CvmRegion{ get; set; }
 
 

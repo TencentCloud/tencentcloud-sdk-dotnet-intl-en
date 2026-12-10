@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadLetterConfig : AbstractModel
+    public class DeadLetterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Three modes are supported: DLQ, drop, and ignore error, which correspond to `DLQ`, `DROP`, and `IGNORE_ERROR` respectively
         /// </summary>
-        [JsonProperty("DisposeMethod")]
+        [Newtonsoft.Json.JsonProperty("DisposeMethod")]
         public string DisposeMethod{ get; set; }
 
         /// <summary>
         /// If the DLQ mode is set, this option is required. Error messages will be delivered to the corresponding Kafka topic
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CkafkaDeliveryParams")]
+        [Newtonsoft.Json.JsonProperty("CkafkaDeliveryParams")]
         public CkafkaDeliveryParams CkafkaDeliveryParams{ get; set; }
 
 

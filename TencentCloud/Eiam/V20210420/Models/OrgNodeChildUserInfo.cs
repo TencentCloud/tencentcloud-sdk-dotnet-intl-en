@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgNodeChildUserInfo : AbstractModel
+    public class OrgNodeChildUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization node ID, which is globally unique and can contain up to 64 characters.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeId")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeId")]
         public string OrgNodeId{ get; set; }
 
         /// <summary>
         /// User information list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public UserInfo[] UserInfo{ get; set; }
 
         /// <summary>
         /// Total number of users under the current organization node.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalUserNum")]
+        [Newtonsoft.Json.JsonProperty("TotalUserNum")]
         public long? TotalUserNum{ get; set; }
 
         /// <summary>
         /// Organization ID path.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeIdPath")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeIdPath")]
         public string OrgNodeIdPath{ get; set; }
 
         /// <summary>
         /// Organization name path.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OrgNodeNamePath")]
+        [Newtonsoft.Json.JsonProperty("OrgNodeNamePath")]
         public string OrgNodeNamePath{ get; set; }
 
 

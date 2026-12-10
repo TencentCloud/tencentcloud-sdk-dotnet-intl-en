@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePayTypeRequest : AbstractModel
+    public class UpdatePayTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Billing region, which can be `mainland` or `overseas`.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Billing mode, which can be `flux` or `bandwidth`.
         /// </summary>
-        [JsonProperty("PayType")]
+        [Newtonsoft.Json.JsonProperty("PayType")]
         public string PayType{ get; set; }
 
 

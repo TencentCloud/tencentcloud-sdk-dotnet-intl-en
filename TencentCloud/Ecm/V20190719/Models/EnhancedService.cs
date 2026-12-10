@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable CWP.
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// Whether to enable CM.
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunMonitorServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// Whether to enable IP direct access. If this parameter is not specified, IP direct access will be enabled by default for Linux images and is currently not supported for Windows images.
         /// </summary>
-        [JsonProperty("EIPDirectService")]
+        [Newtonsoft.Json.JsonProperty("EIPDirectService")]
         public RunEIPDirectServiceEnabled EIPDirectService{ get; set; }
 
 

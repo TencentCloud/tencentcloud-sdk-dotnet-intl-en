@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PurgeUrlsCacheRequest : AbstractModel
+    public class PurgeUrlsCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of URLs to be purged. The protocol header must be included.
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
 

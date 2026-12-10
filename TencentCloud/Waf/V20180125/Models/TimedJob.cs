@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimedJob : AbstractModel
+    public class TimedJob : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start timestamp, in seconds.
         /// </summary>
-        [JsonProperty("StartDateTime")]
+        [Newtonsoft.Json.JsonProperty("StartDateTime")]
         public ulong? StartDateTime{ get; set; }
 
         /// <summary>
         /// End timestamp, in seconds.
         /// </summary>
-        [JsonProperty("EndDateTime")]
+        [Newtonsoft.Json.JsonProperty("EndDateTime")]
         public ulong? EndDateTime{ get; set; }
 
 

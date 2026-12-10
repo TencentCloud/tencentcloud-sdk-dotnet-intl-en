@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBashRuleParamsRequest : AbstractModel
+    public class CheckBashRuleParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Verify content Name or Rule. (Use a comma to separate them if both need to be verified.)
         /// </summary>
-        [JsonProperty("CheckField")]
+        [Newtonsoft.Json.JsonProperty("CheckField")]
         public string CheckField{ get; set; }
 
         /// <summary>
         /// Event ID needs to be submitted when allowlisting an event in the event list.
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// Name of rule to be entered
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// The regular expression to be entered by the user: It must match command content corresponding to the submitted EventId.
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// Rule ID passed during editing
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

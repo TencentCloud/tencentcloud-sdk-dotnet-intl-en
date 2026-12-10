@@ -17,106 +17,104 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCN : AbstractModel
+    public class CCN : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the CCN
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// The name of the CCN
         /// </summary>
-        [JsonProperty("CcnName")]
+        [Newtonsoft.Json.JsonProperty("CcnName")]
         public string CcnName{ get; set; }
 
         /// <summary>
         /// The detailed information of the CCN
         /// </summary>
-        [JsonProperty("CcnDescription")]
+        [Newtonsoft.Json.JsonProperty("CcnDescription")]
         public string CcnDescription{ get; set; }
 
         /// <summary>
         /// The number of associated instances
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// The creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The instance status. 'ISOLATED': Being isolated (instance is in arrears and service is suspended). 'AVAILABLE': Operating.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// The instance service quality. ’PT’: Platinum , 'AU': Gold, 'AG': Silver.
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
         /// <summary>
         /// The billing method. POSTPAID indicates postpaid.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// The limit type. INTER_REGION_LIMIT is the limit between regions. OUTER_REGION_LIMIT is a region egress limit.
         /// Note: This field may return null, indicating no valid value.
         /// </summary>
-        [JsonProperty("BandwidthLimitType")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimitType")]
         public string BandwidthLimitType{ get; set; }
 
         /// <summary>
         /// Tag key-value pairs.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Whether the CCN route priority feature is supported. Valid values: False: do not support; True: support.
         /// </summary>
-        [JsonProperty("RoutePriorityFlag")]
+        [Newtonsoft.Json.JsonProperty("RoutePriorityFlag")]
         public bool? RoutePriorityFlag{ get; set; }
 
         /// <summary>
         /// Number of route tables associated with the instance.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RouteTableCount")]
+        [Newtonsoft.Json.JsonProperty("RouteTableCount")]
         public ulong? RouteTableCount{ get; set; }
 
         /// <summary>
         /// Whether the multiple route tables feature is enabled for the CCN instance. Valid values: `False`: no; `True`: yes. Default value: `False`.
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RouteTableFlag")]
+        [Newtonsoft.Json.JsonProperty("RouteTableFlag")]
         public bool? RouteTableFlag{ get; set; }
 
         /// <summary>
         /// `true`: instance is blocked, traffic is blocked, `false`: unblocked.
         /// </summary>
-        [JsonProperty("IsSecurityLock")]
+        [Newtonsoft.Json.JsonProperty("IsSecurityLock")]
         public bool? IsSecurityLock{ get; set; }
 
         /// <summary>
         /// Status of CCN route broadcasting policy. Values: `False` (Disabled), `True` (Enabled)
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RouteBroadcastPolicyFlag")]
+        [Newtonsoft.Json.JsonProperty("RouteBroadcastPolicyFlag")]
         public bool? RouteBroadcastPolicyFlag{ get; set; }
 
 

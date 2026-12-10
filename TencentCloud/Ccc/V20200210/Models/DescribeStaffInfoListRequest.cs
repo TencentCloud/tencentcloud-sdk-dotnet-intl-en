@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStaffInfoListRequest : AbstractModel
+    public class DescribeStaffInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>App ID (required). can check https://console.cloud.tencent.com/ccc</p>.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <P>Pagination size. upper limit: 9999.</p>.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <P>Page number, starting from 0.</p>.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <P>Agent account, used when query single agent.</p>.
         /// </summary>
-        [JsonProperty("StaffMail")]
+        [Newtonsoft.Json.JsonProperty("StaffMail")]
         public string StaffMail{ get; set; }
 
         /// <summary>
         /// <p>Use when querying for agents with modified time equal to or greater than ModifiedTime</p>.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public long? ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>Skill group ID</p>.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
 

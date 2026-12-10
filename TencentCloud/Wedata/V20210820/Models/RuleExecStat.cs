@@ -17,115 +17,113 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecStat : AbstractModel
+    public class RuleExecStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total Rule Executions
         /// </summary>
-        [JsonProperty("TotalCnt")]
+        [Newtonsoft.Json.JsonProperty("TotalCnt")]
         public ulong? TotalCnt{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter total rule executions
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastTotalCnt")]
+        [Newtonsoft.Json.JsonProperty("LastTotalCnt")]
         public ulong? LastTotalCnt{ get; set; }
 
         /// <summary>
         /// Percentage of total rule executions
         /// </summary>
-        [JsonProperty("TotalCntRatio")]
+        [Newtonsoft.Json.JsonProperty("TotalCntRatio")]
         public float? TotalCntRatio{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter change in total rule executions
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastTotalCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastTotalCntRatio")]
         public float? LastTotalCntRatio{ get; set; }
 
         /// <summary>
         /// Number of rule triggers
         /// </summary>
-        [JsonProperty("TriggerCnt")]
+        [Newtonsoft.Json.JsonProperty("TriggerCnt")]
         public ulong? TriggerCnt{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter number of rule triggers
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastTriggerCnt")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerCnt")]
         public ulong? LastTriggerCnt{ get; set; }
 
         /// <summary>
         /// Percentage of triggers in total
         /// </summary>
-        [JsonProperty("TriggerCntRatio")]
+        [Newtonsoft.Json.JsonProperty("TriggerCntRatio")]
         public float? TriggerCntRatio{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter change in rule triggers
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastTriggerCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerCntRatio")]
         public float? LastTriggerCntRatio{ get; set; }
 
         /// <summary>
         /// Number of rule alerts
         /// </summary>
-        [JsonProperty("AlarmCnt")]
+        [Newtonsoft.Json.JsonProperty("AlarmCnt")]
         public ulong? AlarmCnt{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter number of rule alerts
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastAlarmCnt")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmCnt")]
         public ulong? LastAlarmCnt{ get; set; }
 
         /// <summary>
         /// Percentage of alerts in total
         /// </summary>
-        [JsonProperty("AlarmCntRatio")]
+        [Newtonsoft.Json.JsonProperty("AlarmCntRatio")]
         public float? AlarmCntRatio{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter change in alert numbers
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastAlarmCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastAlarmCntRatio")]
         public float? LastAlarmCntRatio{ get; set; }
 
         /// <summary>
         /// Number of block occurrences
         /// </summary>
-        [JsonProperty("PipelineCnt")]
+        [Newtonsoft.Json.JsonProperty("PipelineCnt")]
         public ulong? PipelineCnt{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter number of block occurrences
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastPipelineCnt")]
+        [Newtonsoft.Json.JsonProperty("LastPipelineCnt")]
         public ulong? LastPipelineCnt{ get; set; }
 
         /// <summary>
         /// Percentage of blocks in total
         /// </summary>
-        [JsonProperty("PipelineCntRatio")]
+        [Newtonsoft.Json.JsonProperty("PipelineCntRatio")]
         public float? PipelineCntRatio{ get; set; }
 
         /// <summary>
         /// Quarter-over-quarter change in block occurrences
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastPipelineCntRatio")]
+        [Newtonsoft.Json.JsonProperty("LastPipelineCntRatio")]
         public float? LastPipelineCntRatio{ get; set; }
 
 

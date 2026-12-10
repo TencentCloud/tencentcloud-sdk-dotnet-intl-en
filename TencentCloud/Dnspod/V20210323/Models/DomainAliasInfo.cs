@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainAliasInfo : AbstractModel
+    public class DomainAliasInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain alias ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Domain alias
         /// </summary>
-        [JsonProperty("DomainAlias")]
+        [Newtonsoft.Json.JsonProperty("DomainAlias")]
         public string DomainAlias{ get; set; }
 
 

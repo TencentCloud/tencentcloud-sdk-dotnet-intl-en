@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryMetricItem : AbstractModel
+    public class QueryMetricItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metric name.
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Year-Over-Year comparison is now supported for comparebyyesterday (compared to yesterday) and comparebylastweek (compared to last week). 
         /// </summary>
-        [JsonProperty("Compares")]
+        [Newtonsoft.Json.JsonProperty("Compares")]
         public string[] Compares{ get; set; }
 
         /// <summary>
         /// Year-On-Year, deprecated, not recommended for use.
         /// </summary>
-        [JsonProperty("Compare")]
+        [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
 

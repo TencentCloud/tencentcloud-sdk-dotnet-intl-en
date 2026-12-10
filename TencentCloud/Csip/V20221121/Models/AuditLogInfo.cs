@@ -17,257 +17,255 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogInfo : AbstractModel
+    public class AuditLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AI score.
         /// </summary>
-        [JsonProperty("AiScore")]
+        [Newtonsoft.Json.JsonProperty("AiScore")]
         public float? AiScore{ get; set; }
 
         /// <summary>
         /// Application user.
         /// </summary>
-        [JsonProperty("AppUser")]
+        [Newtonsoft.Json.JsonProperty("AppUser")]
         public string AppUser{ get; set; }
 
         /// <summary>
         /// Backup data package.
         /// </summary>
-        [JsonProperty("BackPacket")]
+        [Newtonsoft.Json.JsonProperty("BackPacket")]
         public string BackPacket{ get; set; }
 
         /// <summary>
         /// Client IP
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// Client Mac.
         /// </summary>
-        [JsonProperty("ClientMac")]
+        [Newtonsoft.Json.JsonProperty("ClientMac")]
         public string ClientMac{ get; set; }
 
         /// <summary>
         /// Terminal name. When the value is Proxy, it indicates CASB proxy traffic. Otherwise, it indicates agent traffic.
         /// </summary>
-        [JsonProperty("ClientName")]
+        [Newtonsoft.Json.JsonProperty("ClientName")]
         public string ClientName{ get; set; }
 
         /// <summary>
         /// Client user.
         /// </summary>
-        [JsonProperty("ClientUser")]
+        [Newtonsoft.Json.JsonProperty("ClientUser")]
         public string ClientUser{ get; set; }
 
         /// <summary>
         /// Client port
         /// </summary>
-        [JsonProperty("ClientPort")]
+        [Newtonsoft.Json.JsonProperty("ClientPort")]
         public ulong? ClientPort{ get; set; }
 
         /// <summary>
         /// Risk level
         /// </summary>
-        [JsonProperty("DangerLevel")]
+        [Newtonsoft.Json.JsonProperty("DangerLevel")]
         public ulong? DangerLevel{ get; set; }
 
         /// <summary>
         /// Database IP.
         /// </summary>
-        [JsonProperty("DbIp")]
+        [Newtonsoft.Json.JsonProperty("DbIp")]
         public string DbIp{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Database port.
         /// </summary>
-        [JsonProperty("DbPort")]
+        [Newtonsoft.Json.JsonProperty("DbPort")]
         public ulong? DbPort{ get; set; }
 
         /// <summary>
         /// Database user
         /// </summary>
-        [JsonProperty("DbUser")]
+        [Newtonsoft.Json.JsonProperty("DbUser")]
         public string DbUser{ get; set; }
 
         /// <summary>
         /// Number of affected rows
         /// </summary>
-        [JsonProperty("EffectRow")]
+        [Newtonsoft.Json.JsonProperty("EffectRow")]
         public ulong? EffectRow{ get; set; }
 
         /// <summary>
         /// Execution time, unit: ms
         /// </summary>
-        [JsonProperty("ExecTime")]
+        [Newtonsoft.Json.JsonProperty("ExecTime")]
         public ulong? ExecTime{ get; set; }
 
         /// <summary>
         /// Matched rule
         /// </summary>
-        [JsonProperty("HitRule")]
+        [Newtonsoft.Json.JsonProperty("HitRule")]
         public string HitRule{ get; set; }
 
         /// <summary>
         /// Log ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Data asset name
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public ulong? InstanceId{ get; set; }
 
         /// <summary>
         /// Audit unit name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Operational statement (SQL statement).
         /// </summary>
-        [JsonProperty("OpSql")]
+        [Newtonsoft.Json.JsonProperty("OpSql")]
         public string OpSql{ get; set; }
 
         /// <summary>
         /// Operation time (time).
         /// </summary>
-        [JsonProperty("OpTime")]
+        [Newtonsoft.Json.JsonProperty("OpTime")]
         public ulong? OpTime{ get; set; }
 
         /// <summary>
         /// message
         /// </summary>
-        [JsonProperty("RetMsg")]
+        [Newtonsoft.Json.JsonProperty("RetMsg")]
         public string RetMsg{ get; set; }
 
         /// <summary>
         /// code
         /// </summary>
-        [JsonProperty("RetNo")]
+        [Newtonsoft.Json.JsonProperty("RetNo")]
         public ulong? RetNo{ get; set; }
 
         /// <summary>
         /// Session ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Operation type.
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Data asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Rule set.
         /// </summary>
-        [JsonProperty("HitRules")]
+        [Newtonsoft.Json.JsonProperty("HitRules")]
         public HitRules[] HitRules{ get; set; }
 
         /// <summary>
         /// Traffic source
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// Single audit log ID.
         /// </summary>
-        [JsonProperty("ReqId")]
+        [Newtonsoft.Json.JsonProperty("ReqId")]
         public string ReqId{ get; set; }
 
         /// <summary>
         /// Main SQL types: DML, DDL, DCL, and TCL.
         /// </summary>
-        [JsonProperty("SqlMainType")]
+        [Newtonsoft.Json.JsonProperty("SqlMainType")]
         public string SqlMainType{ get; set; }
 
         /// <summary>
         /// Table name collection.
         /// </summary>
-        [JsonProperty("TableNames")]
+        [Newtonsoft.Json.JsonProperty("TableNames")]
         public string[] TableNames{ get; set; }
 
         /// <summary>
         /// Field name collection
         /// </summary>
-        [JsonProperty("FieldNames")]
+        [Newtonsoft.Json.JsonProperty("FieldNames")]
         public string[] FieldNames{ get; set; }
 
         /// <summary>
         /// Field name
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// Database type
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Client tool.
         /// </summary>
-        [JsonProperty("ClientDriverName")]
+        [Newtonsoft.Json.JsonProperty("ClientDriverName")]
         public string ClientDriverName{ get; set; }
 
         /// <summary>
         /// Location information
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public Location Location{ get; set; }
 
         /// <summary>
         /// Field information (contains sensitive information).
         /// </summary>
-        [JsonProperty("FieldDetails")]
+        [Newtonsoft.Json.JsonProperty("FieldDetails")]
         public TableField[] FieldDetails{ get; set; }
 
         /// <summary>
         /// app id of the account that owns the asset
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// Account nickname
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Account uin of the asset owner
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
 

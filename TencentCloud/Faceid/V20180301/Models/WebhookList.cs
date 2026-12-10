@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookList : AbstractModel
+    public class WebhookList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Callback unique ID</p>
         /// </summary>
-        [JsonProperty("WebhookId")]
+        [Newtonsoft.Json.JsonProperty("WebhookId")]
         public long? WebhookId{ get; set; }
 
         /// <summary>
         /// <p>Callback address name</p>
         /// </summary>
-        [JsonProperty("WebhookName")]
+        [Newtonsoft.Json.JsonProperty("WebhookName")]
         public string WebhookName{ get; set; }
 
         /// <summary>
         /// <p>Callback enumeration scenario.</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// <p>Callback URL, must use HTTPS</p>
         /// </summary>
-        [JsonProperty("WebhookURL")]
+        [Newtonsoft.Json.JsonProperty("WebhookURL")]
         public string WebhookURL{ get; set; }
 
         /// <summary>
         /// <p>Addition Time</p><p>Parameter format: Format example: 2026-09-09 14:33:41</p>
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// <p>Update time</p><p>Parameter format: Format example: 2026-09-09 14:33:41</p>
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// <p>Callback signature key, up to 128 characters.</p>
         /// </summary>
-        [JsonProperty("SignatureKey")]
+        [Newtonsoft.Json.JsonProperty("SignatureKey")]
         public string SignatureKey{ get; set; }
 
         /// <summary>
         /// <p>Existence of callback signature key</p>
         /// </summary>
-        [JsonProperty("HasSignatureKey")]
+        [Newtonsoft.Json.JsonProperty("HasSignatureKey")]
         public bool? HasSignatureKey{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Decision : AbstractModel
+    public class Decision : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Decision result</p><ul><li>pass: Pass</li><li>review: Review</li><li>reject: Reject</li></ul>
         /// </summary>
-        [JsonProperty("DecisionResult")]
+        [Newtonsoft.Json.JsonProperty("DecisionResult")]
         public string DecisionResult{ get; set; }
 
         /// <summary>
         /// <p>Decision action when a strategy is matched. Configurable in the console.</p>
         /// </summary>
-        [JsonProperty("Disposition")]
+        [Newtonsoft.Json.JsonProperty("Disposition")]
         public string Disposition{ get; set; }
 
 

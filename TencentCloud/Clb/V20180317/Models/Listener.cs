@@ -17,177 +17,175 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Listener : AbstractModel
+    public class Listener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CLB listener ID</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Listener protocol. Available values: TCP, UDP, HTTP, HTTPS, TCP_SSL, QUIC</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>Listener port, port range: 1–65535</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>Listener bound certificate information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public CertificateOutput Certificate{ get; set; }
 
         /// <summary>
         /// <p>Health check information of the listener</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public HealthCheck HealthCheck{ get; set; }
 
         /// <summary>
         /// <p>Requested scheduling method. WRR, LEAST_CONN, and IP_HASH indicate weighted round-robin, least connection, and IP Hash respectively.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// <p>Session persistence time, unit: second. Available values: 30-3600, default 0, disabled by default. This parameter is applicable only to TCP/UDP listener.</p><p>Unit: second</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SessionExpireTime")]
+        [Newtonsoft.Json.JsonProperty("SessionExpireTime")]
         public long? SessionExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable SNI feature. 1: enable, 0: disabled (this parameter is applicable only to HTTPS listeners)</p>
         /// </summary>
-        [JsonProperty("SniSwitch")]
+        [Newtonsoft.Json.JsonProperty("SniSwitch")]
         public long? SniSwitch{ get; set; }
 
         /// <summary>
         /// <p>All forwarding rules under a listener (this parameter is only meaningful for HTTP/HTTPS listeners)</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RuleOutput[] Rules{ get; set; }
 
         /// <summary>
         /// <p>Listener name</p>
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// <p>Listener creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>End port of the port range: 2–65535</p>
         /// </summary>
-        [JsonProperty("EndPort")]
+        [Newtonsoft.Json.JsonProperty("EndPort")]
         public long? EndPort{ get; set; }
 
         /// <summary>
         /// <p>Backend server type. Available values: NODE, POLARIS, TARGETGROUP, TARGETGROUP-V2.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// <p>Bound target group basic information; return this field when listener binding target group.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetGroup")]
+        [Newtonsoft.Json.JsonProperty("TargetGroup")]
         public BasicTargetGroupInfo TargetGroup{ get; set; }
 
         /// <summary>
         /// <p>Session persistence type. NORMAL means the default session persistence type. QUIC_CID refers to maintaining the session based on Quic Connection ID.</p>
         /// </summary>
-        [JsonProperty("SessionType")]
+        [Newtonsoft.Json.JsonProperty("SessionType")]
         public string SessionType{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable long connections. 1: enable, 0: disable (this parameter is applicable only to HTTP/HTTPS listeners)</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeepaliveEnable")]
+        [Newtonsoft.Json.JsonProperty("KeepaliveEnable")]
         public long? KeepaliveEnable{ get; set; }
 
         /// <summary>
         /// <p>Only supports Nat64 CLB TCP listener</p>
         /// </summary>
-        [JsonProperty("Toa")]
+        [Newtonsoft.Json.JsonProperty("Toa")]
         public bool? Toa{ get; set; }
 
         /// <summary>
         /// <p>Rescheduling feature, which provides a switch for scaling out the backend service. If the switch is toggled on, rescheduling is triggered when the backend service is unbound. This parameter is applicable only to TCP/UDP listeners.</p>
         /// </summary>
-        [JsonProperty("DeregisterTargetRst")]
+        [Newtonsoft.Json.JsonProperty("DeregisterTargetRst")]
         public bool? DeregisterTargetRst{ get; set; }
 
         /// <summary>
         /// <p>Listener attribute.</p>
         /// </summary>
-        [JsonProperty("AttrFlags")]
+        [Newtonsoft.Json.JsonProperty("AttrFlags")]
         public string[] AttrFlags{ get; set; }
 
         /// <summary>
         /// <p>List of bound target groups</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetGroupList")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupList")]
         public BasicTargetGroupInfo[] TargetGroupList{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of connections to a listener. -1 means no speed limit at the listener dimension.</p>
         /// </summary>
-        [JsonProperty("MaxConn")]
+        [Newtonsoft.Json.JsonProperty("MaxConn")]
         public long? MaxConn{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of new connections to a listener. -1 means no speed limit at the listener dimension.</p>
         /// </summary>
-        [JsonProperty("MaxCps")]
+        [Newtonsoft.Json.JsonProperty("MaxCps")]
         public long? MaxCps{ get; set; }
 
         /// <summary>
         /// <p>Idle connection timeout is only supported for TCP listeners. Default value: 900. Value range: 300–900 for shared instances and dedicated instances and 300–1980 for LCU-supported instances.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdleConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleConnectTimeout")]
         public long? IdleConnectTimeout{ get; set; }
 
         /// <summary>
         /// <p>Rescheduling trigger duration. Value range: 0–3600. Unit: s. This parameter is applicable only to TCP/UDP listeners. After rescheduling is triggered, persistent connections will be disconnected and reassigned within the scheduled time window. </p><p>Unit: s.</p>
         /// </summary>
-        [JsonProperty("RescheduleInterval")]
+        [Newtonsoft.Json.JsonProperty("RescheduleInterval")]
         public ulong? RescheduleInterval{ get; set; }
 
         /// <summary>
         /// <p>Data compression mode</p>
         /// </summary>
-        [JsonProperty("DataCompressMode")]
+        [Newtonsoft.Json.JsonProperty("DataCompressMode")]
         public string DataCompressMode{ get; set; }
 
         /// <summary>
         /// <p>Rescheduling startup time: After the rescheduling startup time is configured, rescheduling is triggered when the startup time is arrived.</p>
         /// </summary>
-        [JsonProperty("RescheduleStartTime")]
+        [Newtonsoft.Json.JsonProperty("RescheduleStartTime")]
         public long? RescheduleStartTime{ get; set; }
 
 

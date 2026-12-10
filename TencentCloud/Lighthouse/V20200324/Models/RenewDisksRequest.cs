@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewDisksRequest : AbstractModel
+    public class RenewDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IDs of cloud disks. The value can be obtained from the `DiskId` parameter returned by the [DescribeDisks](https://intl.cloud.tencent.com/document/product/1207/66093?from_cn_redirect=1) API. Up to 50 disks can be requested at a time.
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// Parameter settings for renewing the yearly/monthly subscribed cloud disk.
         /// </summary>
-        [JsonProperty("RenewDiskChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RenewDiskChargePrepaid")]
         public RenewDiskChargePrepaid RenewDiskChargePrepaid{ get; set; }
 
         /// <summary>
         /// Whether to use the vouchers automatically. It defaults to No.
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
 

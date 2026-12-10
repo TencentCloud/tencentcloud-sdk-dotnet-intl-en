@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientSettingHost : AbstractModel
+    public class ClientSettingHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Database record ID corresponding to the host.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Host name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Public IP address</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>Private IP address.</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>Host Quuid</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>Host status<br>OFFLINE: offline<br>ONLINE: online<br>SHUTDOWN: is shut down<br>UNINSTALLED: no protection</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>ins-sad143</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Region information.</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>Additional information.</p>
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// <p>0: Disabled<br>1: Enabled<br>2: Enabling<br>3: Disabling<br>9: Not set</p>
         /// </summary>
-        [JsonProperty("FunctionStatus")]
+        [Newtonsoft.Json.JsonProperty("FunctionStatus")]
         public ulong? FunctionStatus{ get; set; }
 
         /// <summary>
         /// <p>The following fixed values require special handling on the frontend, while other failure reasons can be shown directly:</p><ol><li>UNINSTALLED   -- not installed</li><li>NEED_UPGRADE -- Upgrade required</li><li>NOT_RUNNING -- is shut down</li><li>NO_PASSWORD -- Password login is not enabled, so QR code login cannot be enabled</li></ol>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>Failure reason</p>
         /// </summary>
-        [JsonProperty("MessageDesc")]
+        [Newtonsoft.Json.JsonProperty("MessageDesc")]
         public string MessageDesc{ get; set; }
 
         /// <summary>
         /// <p>Instance status<br>RUNNING: Running<br>STOPED: Shut down<br>EXPIRED: To be recycled</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
 

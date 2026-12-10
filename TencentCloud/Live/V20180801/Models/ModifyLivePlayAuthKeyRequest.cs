@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLivePlayAuthKeyRequest : AbstractModel
+    public class ModifyLivePlayAuthKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Playback domain name.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Whether to enable. 0: disabled; 1: enabled.
         /// If this parameter is left empty, the current value will not be modified.
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// Authentication key.
         /// If this parameter is left empty, the current value will not be modified.
         /// </summary>
-        [JsonProperty("AuthKey")]
+        [Newtonsoft.Json.JsonProperty("AuthKey")]
         public string AuthKey{ get; set; }
 
         /// <summary>
         /// Validity period in seconds.
         /// If this parameter is left empty, the current value will not be modified.
         /// </summary>
-        [JsonProperty("AuthDelta")]
+        [Newtonsoft.Json.JsonProperty("AuthDelta")]
         public ulong? AuthDelta{ get; set; }
 
         /// <summary>
         /// Backup authentication key.
         /// If this parameter is left empty, the current value will not be modified.
         /// </summary>
-        [JsonProperty("AuthBackKey")]
+        [Newtonsoft.Json.JsonProperty("AuthBackKey")]
         public string AuthBackKey{ get; set; }
 
 

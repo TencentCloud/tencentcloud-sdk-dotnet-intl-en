@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTagTableRequest : AbstractModel
+    public class ModifyTagTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tag table name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Project id associated with the tag table
         /// </summary>
-        [JsonProperty("AutoImportProjectId")]
+        [Newtonsoft.Json.JsonProperty("AutoImportProjectId")]
         public long? AutoImportProjectId{ get; set; }
 
         /// <summary>
         /// id of the data table associated with the tag table
         /// </summary>
-        [JsonProperty("AutoImportTableId")]
+        [Newtonsoft.Json.JsonProperty("AutoImportTableId")]
         public long? AutoImportTableId{ get; set; }
 
         /// <summary>
         /// Corresponding field of uin
         /// </summary>
-        [JsonProperty("AutoImportUinField")]
+        [Newtonsoft.Json.JsonProperty("AutoImportUinField")]
         public string AutoImportUinField{ get; set; }
 
         /// <summary>
         /// Tag table id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

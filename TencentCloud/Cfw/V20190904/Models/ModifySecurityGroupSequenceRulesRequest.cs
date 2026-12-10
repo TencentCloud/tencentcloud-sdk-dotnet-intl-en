@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySecurityGroupSequenceRulesRequest : AbstractModel
+    public class ModifySecurityGroupSequenceRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Direction. 0: outbound; 1: inbound. 1 by default
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
         /// <summary>
         /// Sorting data of enterprise security group rules
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public SecurityGroupOrderIndexData[] Data{ get; set; }
 
 

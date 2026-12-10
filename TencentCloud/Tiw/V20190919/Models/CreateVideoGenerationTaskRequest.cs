@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoGenerationTaskRequest : AbstractModel
+    public class CreateVideoGenerationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the recording task.
         /// </summary>
-        [JsonProperty("OnlineRecordTaskId")]
+        [Newtonsoft.Json.JsonProperty("OnlineRecordTaskId")]
         public string OnlineRecordTaskId{ get; set; }
 
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// This parameter conflicts with the Whiteboard parameter in the API for starting a recording task. If the two Whiteboard parameters are both specified, the Whiteboard parameter in this API takes priority for recording video generation. If the Whiteboard parameter in this API is not specified, the Whiteboard parameter specified in the API for starting a recording task is used for recording video generation.
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public Whiteboard Whiteboard{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// This parameter conflicts with the Concat parameter in the API for starting a recording task. If the two Concat parameters are both specified, the Concat parameter in this API takes priority for video splicing. If the Concat parameter in this API is not specified, the Concat parameter specified in the API for starting a recording task is used for video splicing.
         /// </summary>
-        [JsonProperty("Concat")]
+        [Newtonsoft.Json.JsonProperty("Concat")]
         public Concat Concat{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// This parameter conflicts with the MixStream parameter in the API for starting a recording task. If the two MixStream parameters are both specified, the MixStream parameter in this API takes priority for video stream mixing. If the MixStream parameter in this API is not specified, the MixStream parameter specified in the API for starting a recording task is used for video stream mixing.
         /// </summary>
-        [JsonProperty("MixStream")]
+        [Newtonsoft.Json.JsonProperty("MixStream")]
         public MixStream MixStream{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// This parameter conflicts with the RecordControl parameter in the API for starting a recording task. If the two RecordControl parameters are both specified, the RecordControl parameter in this API takes priority for video generation control. If the RecordControl parameter in this API is not specified, the RecordControl parameter specified in the API for starting a recording task is used for video generation control.
         /// </summary>
-        [JsonProperty("RecordControl")]
+        [Newtonsoft.Json.JsonProperty("RecordControl")]
         public RecordControl RecordControl{ get; set; }
 
         /// <summary>
         /// Internal parameter.
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
 

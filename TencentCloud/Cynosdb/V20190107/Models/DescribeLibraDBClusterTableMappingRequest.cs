@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibraDBClusterTableMappingRequest : AbstractModel
+    public class DescribeLibraDBClusterTableMappingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Analysis cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Analysis engine instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Page record limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Source schema list
         /// </summary>
-        [JsonProperty("SrcSchemas")]
+        [Newtonsoft.Json.JsonProperty("SrcSchemas")]
         public string[] SrcSchemas{ get; set; }
 
         /// <summary>
         /// Source table list
         /// </summary>
-        [JsonProperty("SrcTableName")]
+        [Newtonsoft.Json.JsonProperty("SrcTableName")]
         public string[] SrcTableName{ get; set; }
 
         /// <summary>
         /// Status list
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
         /// <summary>
         /// Map database names
         /// </summary>
-        [JsonProperty("MapSchemas")]
+        [Newtonsoft.Json.JsonProperty("MapSchemas")]
         public string[] MapSchemas{ get; set; }
 
         /// <summary>
         /// Mapping table name
         /// </summary>
-        [JsonProperty("MapTableName")]
+        [Newtonsoft.Json.JsonProperty("MapTableName")]
         public string[] MapTableName{ get; set; }
 
         /// <summary>
         /// Whether to query records where the mapping database name is not empty
         /// </summary>
-        [JsonProperty("MapSchemaNotEmpty")]
+        [Newtonsoft.Json.JsonProperty("MapSchemaNotEmpty")]
         public bool? MapSchemaNotEmpty{ get; set; }
 
         /// <summary>
         /// Whether to query records where the mapping table name is not empty
         /// </summary>
-        [JsonProperty("MapTableNameNotEmpty")]
+        [Newtonsoft.Json.JsonProperty("MapTableNameNotEmpty")]
         public bool? MapTableNameNotEmpty{ get; set; }
 
 

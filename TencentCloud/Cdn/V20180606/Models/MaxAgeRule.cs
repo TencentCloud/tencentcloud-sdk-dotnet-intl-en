@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MaxAgeRule : AbstractModel
+    public class MaxAgeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `path`: effective for specified absolute paths.
         /// `index`: effective for specified homepages.
         /// </summary>
-        [JsonProperty("MaxAgeType")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeType")]
         public string MaxAgeType{ get; set; }
 
         /// <summary>
@@ -44,21 +42,21 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `index`, enter a forward slash `/`.
         /// Note: The rule `all` cannot be deleted. It follows origin by default and can be modified.
         /// </summary>
-        [JsonProperty("MaxAgeContents")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeContents")]
         public string[] MaxAgeContents{ get; set; }
 
         /// <summary>
         /// MaxAge time (in seconds)
         /// Note: The value `0` means not to cache.
         /// </summary>
-        [JsonProperty("MaxAgeTime")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeTime")]
         public long? MaxAgeTime{ get; set; }
 
         /// <summary>
         /// Whether to follow the origin server. Valid values: `on` and `off`. If it's on, `MaxAgeTime` is ignored.
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public string FollowOrigin{ get; set; }
 
 

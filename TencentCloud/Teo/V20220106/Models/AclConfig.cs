@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclConfig : AbstractModel
+    public class AclConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Switch
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// ACL user rule
         /// </summary>
-        [JsonProperty("UserRules")]
+        [Newtonsoft.Json.JsonProperty("UserRules")]
         public ACLUserRule[] UserRules{ get; set; }
 
 

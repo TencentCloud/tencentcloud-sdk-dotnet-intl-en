@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcGeoIPBlockConfig : AbstractModel
+    public class CcGeoIPBlockConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `customized`: User-specified region.
         /// ]
         /// </summary>
-        [JsonProperty("RegionType")]
+        [Newtonsoft.Json.JsonProperty("RegionType")]
         public string RegionType{ get; set; }
 
         /// <summary>
@@ -40,19 +38,19 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// `alg`: Verify the request via CAPTCHA.
         /// ]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// Configuration ID, which is generated after a configuration is added. This field is only required to modify or delete a configuration.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// This field is required when RegionType is `customized`; it can be left empty when RegionType is `china` or `oversea`.
         /// </summary>
-        [JsonProperty("AreaList")]
+        [Newtonsoft.Json.JsonProperty("AreaList")]
         public long?[] AreaList{ get; set; }
 
 

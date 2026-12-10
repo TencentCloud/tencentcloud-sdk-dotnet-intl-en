@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertFilter : AbstractModel
+    public class CertFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,20 +29,20 @@ namespace TencentCloud.Teo.V20220106.Models
         ///  - `certAlias`: Certificate alias
         ///  - `certType: default`: Default certificate; `upload`: External certificate; `managed`: Tencent Cloud certificate.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Filters by the field value
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable fuzzy query, which only supports the `host` field.
         /// If it is enabled, the length of `Value` must be 1.
         /// </summary>
-        [JsonProperty("Fuzzy")]
+        [Newtonsoft.Json.JsonProperty("Fuzzy")]
         public bool? Fuzzy{ get; set; }
 
 

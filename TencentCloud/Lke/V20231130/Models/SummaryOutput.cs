@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryOutput : AbstractModel
+    public class SummaryOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output method: 1. streaming; 2. non-streaming.
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public ulong? Method{ get; set; }
 
         /// <summary>
         /// Output requirement 1: text summary. 2: customized requirement.
         /// </summary>
-        [JsonProperty("Requirement")]
+        [Newtonsoft.Json.JsonProperty("Requirement")]
         public ulong? Requirement{ get; set; }
 
         /// <summary>
         /// Custom requirement command.
         /// </summary>
-        [JsonProperty("RequireCommand")]
+        [Newtonsoft.Json.JsonProperty("RequireCommand")]
         public string RequireCommand{ get; set; }
 
 

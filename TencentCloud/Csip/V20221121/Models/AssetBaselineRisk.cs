@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetBaselineRisk : AbstractModel
+    public class AssetBaselineRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Unique identifier of a risk record.</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public string RiskID{ get; set; }
 
         /// <summary>
         /// <p>Detection item details.</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public BaselineItem Item{ get; set; }
 
         /// <summary>
         /// <p>Most recent detection time (ISO 8601 format).</p>
         /// </summary>
-        [JsonProperty("LatestCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LatestCheckTime")]
         public string LatestCheckTime{ get; set; }
 
         /// <summary>
         /// <p>Detection result status. Parameter values:</p><ul><li>NOT_PASS: failed</li><li>PASS: passed</li><li>CHECKING: in-progress detection</li></ul><p></p>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public string ResultStatus{ get; set; }
 
         /// <summary>
         /// <p>Brief information of the associated baseline policy.</p>
         /// </summary>
-        [JsonProperty("PolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("PolicyInfo")]
         public BaselinePolicyBrief PolicyInfo{ get; set; }
 
 

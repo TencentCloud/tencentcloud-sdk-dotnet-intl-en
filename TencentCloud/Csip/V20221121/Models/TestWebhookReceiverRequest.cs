@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TestWebhookReceiverRequest : AbstractModel
+    public class TestWebhookReceiverRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Robot configuration ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Custom test content (plaintext). If not passed, the system default test sample is used<br>Input limit: length 0-2048</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTriggerConfig : AbstractModel
+    public class WorkflowTriggerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,42 +33,42 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -In FILE_ARRIVAL mode, FileArrivalPath, TriggerMinimumIntervalSecond, and TriggerWaitTimeSecond are required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
         /// <summary>
         /// Convert WorkflowTriggerConfig into Json format for reconciliation usage.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public string ExtraInfo{ get; set; }
 
         /// <summary>
         /// Scheduling time zone.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// Schedule effective time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Schedule end time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Setting method, general: COMMON, CRON EXPRESSION: CRON_EXPRESSION.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ConfigMode")]
+        [Newtonsoft.Json.JsonProperty("ConfigMode")]
         public string ConfigMode{ get; set; }
 
         /// <summary>
@@ -85,49 +83,49 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// CRONTAB_CYCLE: crontab expression type.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Cron expression
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// triggerId, uuid
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerId")]
+        [Newtonsoft.Json.JsonProperty("TriggerId")]
         public string TriggerId{ get; set; }
 
         /// <summary>
         /// Listening path in the storage system under file arrival mode.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FileArrivalPath")]
+        [Newtonsoft.Json.JsonProperty("FileArrivalPath")]
         public string FileArrivalPath{ get; set; }
 
         /// <summary>
         /// File arrival mode triggers the shortest interval (unit: s).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerMinimumIntervalSecond")]
+        [Newtonsoft.Json.JsonProperty("TriggerMinimumIntervalSecond")]
         public ulong? TriggerMinimumIntervalSecond{ get; set; }
 
         /// <summary>
         /// File arrival in mode. trigger waiting time (unit: seconds).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TriggerWaitTimeSecond")]
+        [Newtonsoft.Json.JsonProperty("TriggerWaitTimeSecond")]
         public ulong? TriggerWaitTimeSecond{ get; set; }
 
         /// <summary>
         /// Trigger status. valid values: ACTIVE (start), PAUSED (suspend).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SchedulerStatus")]
+        [Newtonsoft.Json.JsonProperty("SchedulerStatus")]
         public string SchedulerStatus{ get; set; }
 
 

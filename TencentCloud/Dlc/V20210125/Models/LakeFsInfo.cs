@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LakeFsInfo : AbstractModel
+    public class LakeFsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Managed storage name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Managed storage type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Capacity
         /// </summary>
-        [JsonProperty("SpaceUsedSize")]
+        [Newtonsoft.Json.JsonProperty("SpaceUsedSize")]
         public float? SpaceUsedSize{ get; set; }
 
         /// <summary>
         /// Timestamp of the creation time
         /// </summary>
-        [JsonProperty("CreateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStamp")]
         public long? CreateTimeStamp{ get; set; }
 
         /// <summary>
         /// Whether it is the user's default bucket: 0: default bucket, 1: non-default bucket
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultBucket")]
+        [Newtonsoft.Json.JsonProperty("DefaultBucket")]
         public long? DefaultBucket{ get; set; }
 
         /// <summary>
         /// Managed storage short name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShortName")]
+        [Newtonsoft.Json.JsonProperty("ShortName")]
         public string ShortName{ get; set; }
 
         /// <summary>
         /// Description information of the bucket
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// The status of the managed bucket. Current values: creating, bind, readOnly, and isolate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

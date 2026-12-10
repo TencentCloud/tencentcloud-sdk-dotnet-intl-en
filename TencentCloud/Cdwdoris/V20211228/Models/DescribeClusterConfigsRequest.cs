@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterConfigsRequest : AbstractModel
+    public class DescribeClusterConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 0 indicates public cloud query, and 1 Qinge query. Qinge query shows all that needs to be displayed.
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public long? ConfigType{ get; set; }
 
         /// <summary>
         /// Search for files with fuzzy keywords
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 0 indicates cluster dimension and 1 node dimension
         /// </summary>
-        [JsonProperty("ClusterConfigType")]
+        [Newtonsoft.Json.JsonProperty("ClusterConfigType")]
         public long? ClusterConfigType{ get; set; }
 
         /// <summary>
         /// eth0's IP address
         /// </summary>
-        [JsonProperty("IPAddress")]
+        [Newtonsoft.Json.JsonProperty("IPAddress")]
         public string IPAddress{ get; set; }
 
 

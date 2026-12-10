@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BeautyEffectItem : AbstractModel
+    public class BeautyEffectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable beauty effects.</p><p>Enumeration values:</p><ul><li>ON: On</li><li>OFF: Off</li></ul>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>Beauty item.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>Intensity of beauty effects.</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public long? Value{ get; set; }
 
         /// <summary>
         /// <p>Attach a resource path.</p>
         /// </summary>
-        [JsonProperty("ResourcePath")]
+        [Newtonsoft.Json.JsonProperty("ResourcePath")]
         public string ResourcePath{ get; set; }
 
         /// <summary>
         /// <p>Additional information.</p>
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VPCOption : AbstractModel
+    public class VPCOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID (Either VPCId or VPCCIDRBlock must be selected. If VPCId is selected, the existing VPCs will be used; if VPCCIDRBlock is selected, a new VPC will be created.)
         /// </summary>
-        [JsonProperty("VPCId")]
+        [Newtonsoft.Json.JsonProperty("VPCId")]
         public string VPCId{ get; set; }
 
         /// <summary>
         /// Subnet ID (Either SubnetId or SubnetZone&SubnetCIDRBlock must be selected. If SubnetId is selected, the existing subnet will be used; if SubnetZone&SubnetCIDRBlock is selected, a new subnet will be created.)
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Subnet availability zone
         /// </summary>
-        [JsonProperty("SubnetZone")]
+        [Newtonsoft.Json.JsonProperty("SubnetZone")]
         public string SubnetZone{ get; set; }
 
         /// <summary>
         ///  VPC CIDR.
         /// </summary>
-        [JsonProperty("VPCCIDRBlock")]
+        [Newtonsoft.Json.JsonProperty("VPCCIDRBlock")]
         public string VPCCIDRBlock{ get; set; }
 
         /// <summary>
         /// Subnet CIDR
         /// </summary>
-        [JsonProperty("SubnetCIDRBlock")]
+        [Newtonsoft.Json.JsonProperty("SubnetCIDRBlock")]
         public string SubnetCIDRBlock{ get; set; }
 
 

@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVpnConnectionRequest : AbstractModel
+    public class CreateVpnConnectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the VPN gateway instance.
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// The ID of the customer gateway, such as `cgw-2wqq41m9`. You can query the customer gateway by using the [DescribeCustomerGateways](https://intl.cloud.tencent.com/document/product/215/17516?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
         /// <summary>
         /// Gateway can be named freely, but the maximum length is 60 characters.
         /// </summary>
-        [JsonProperty("VpnConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionName")]
         public string VpnConnectionName{ get; set; }
 
         /// <summary>
         /// The pre-shared key.
         /// </summary>
-        [JsonProperty("PreShareKey")]
+        [Newtonsoft.Json.JsonProperty("PreShareKey")]
         public string PreShareKey{ get; set; }
 
         /// <summary>
         /// VPC instance ID, which can be obtained from the `VpcId` field in the response of the [`DescribeVpcs`](https://intl.cloud.tencent.com/document/product/215/15778?from_cn_redirect=1) API.
         /// This parameter is optional for a CCN-based VPN tunnel.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The SPD policy group, for example: {"10.0.0.5/24":["172.123.10.5/16"]}. 10.0.0.5/24 is the VPC internal IP range, and 172.123.10.5/16 is the IDC IP range. The user specifies the IP range in the VPC that can communicate with the IP range in the IDC.
         /// </summary>
-        [JsonProperty("SecurityPolicyDatabases")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyDatabases")]
         public SecurityPolicyDatabase[] SecurityPolicyDatabases{ get; set; }
 
         /// <summary>
         /// Internet Key Exchange (IKE) configuration. IKE has a self-protection mechanism. The network security protocol is configured by the user.
         /// </summary>
-        [JsonProperty("IKEOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IKEOptionsSpecification")]
         public IKEOptionsSpecification IKEOptionsSpecification{ get; set; }
 
         /// <summary>
         /// IPSec configuration. The IPSec secure session configuration is provided by Tencent Cloud.
         /// </summary>
-        [JsonProperty("IPSECOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IPSECOptionsSpecification")]
         public IPSECOptionsSpecification IPSECOptionsSpecification{ get; set; }
 
         /// <summary>
         /// Bound tags, such as [{"Key": "city", "Value": "shanghai"}].
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Whether the tunnel health check is supported. The default value is `False`.
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// Local IP of health check. It defaults to a random IP within 169.254.128.0/17.
         /// </summary>
-        [JsonProperty("HealthCheckLocalIp")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckLocalIp")]
         public string HealthCheckLocalIp{ get; set; }
 
         /// <summary>
         /// Peer IP of health check. It defaults to a random IP within 169.254.128.0/17.
         /// </summary>
-        [JsonProperty("HealthCheckRemoteIp")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckRemoteIp")]
         public string HealthCheckRemoteIp{ get; set; }
 
         /// <summary>
         /// Tunnel type. Valid values: `STATIC`, `StaticRoute`, and `Policy`.
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// Negotiation type. Valid values: `active` (default value), `passive` and `flowTrigger`.
         /// </summary>
-        [JsonProperty("NegotiationType")]
+        [Newtonsoft.Json.JsonProperty("NegotiationType")]
         public string NegotiationType{ get; set; }
 
         /// <summary>
         /// Specifies whether to enable DPD. Valid values: `0` (disable) and `1` (enable)
         /// </summary>
-        [JsonProperty("DpdEnable")]
+        [Newtonsoft.Json.JsonProperty("DpdEnable")]
         public long? DpdEnable{ get; set; }
 
         /// <summary>
         /// DPD timeout period. Default: 30; unit: second. If the request is not responded within this period, the peer end is considered not exists. This parameter is valid when the value of `DpdEnable` is 1. 
         /// </summary>
-        [JsonProperty("DpdTimeout")]
+        [Newtonsoft.Json.JsonProperty("DpdTimeout")]
         public string DpdTimeout{ get; set; }
 
         /// <summary>
         /// The action after DPD timeout. Valid values: `clear` (disconnect) and `restart` (try again). It’s valid when `DpdEnable` is `1`. 
         /// </summary>
-        [JsonProperty("DpdAction")]
+        [Newtonsoft.Json.JsonProperty("DpdAction")]
         public string DpdAction{ get; set; }
 
 

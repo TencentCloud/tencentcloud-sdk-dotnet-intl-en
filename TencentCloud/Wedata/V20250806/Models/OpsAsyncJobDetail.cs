@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpsAsyncJobDetail : AbstractModel
+    public class OpsAsyncJobDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Operation ID
         /// </summary>
-        [JsonProperty("AsyncId")]
+        [Newtonsoft.Json.JsonProperty("AsyncId")]
         public string AsyncId{ get; set; }
 
         /// <summary>
         /// Asynchronous operation type.
         /// </summary>
-        [JsonProperty("AsyncType")]
+        [Newtonsoft.Json.JsonProperty("AsyncType")]
         public string AsyncType{ get; set; }
 
         /// <summary>
         /// Asynchronous operation status: initial status: INIT; Running: RUNNING; Success: SUCCESS; failure: FAIL; partially successful: PART_SUCCESS.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Error message.
         /// 
         /// </summary>
-        [JsonProperty("ErrorDesc")]
+        [Newtonsoft.Json.JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
         /// Total sub-processes.
         /// </summary>
-        [JsonProperty("TotalSubProcessCount")]
+        [Newtonsoft.Json.JsonProperty("TotalSubProcessCount")]
         public ulong? TotalSubProcessCount{ get; set; }
 
         /// <summary>
         /// Number of completed sub-processes.
         /// </summary>
-        [JsonProperty("FinishedSubProcessCount")]
+        [Newtonsoft.Json.JsonProperty("FinishedSubProcessCount")]
         public ulong? FinishedSubProcessCount{ get; set; }
 
         /// <summary>
         /// Count of successful sub-processes.
         /// </summary>
-        [JsonProperty("SuccessSubProcessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessSubProcessCount")]
         public ulong? SuccessSubProcessCount{ get; set; }
 
         /// <summary>
         /// Operator id.
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

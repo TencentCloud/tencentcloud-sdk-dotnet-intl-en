@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsagePlanInfo : AbstractModel
+    public class UsagePlanInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique usage plan ID.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanId")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanId")]
         public string UsagePlanId{ get; set; }
 
         /// <summary>
         /// Usage plan name.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanName")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanName")]
         public string UsagePlanName{ get; set; }
 
         /// <summary>
         /// Usage plan description.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UsagePlanDesc")]
+        [Newtonsoft.Json.JsonProperty("UsagePlanDesc")]
         public string UsagePlanDesc{ get; set; }
 
         /// <summary>
         /// Number of initialization calls.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InitQuota")]
+        [Newtonsoft.Json.JsonProperty("InitQuota")]
         public long? InitQuota{ get; set; }
 
         /// <summary>
         /// Limit of requests per second.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRequestNumPreSec")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNumPreSec")]
         public long? MaxRequestNumPreSec{ get; set; }
 
         /// <summary>
         /// Maximum number of calls.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRequestNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRequestNum")]
         public long? MaxRequestNum{ get; set; }
 
         /// <summary>
         /// Whether to hide.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsHide")]
+        [Newtonsoft.Json.JsonProperty("IsHide")]
         public long? IsHide{ get; set; }
 
         /// <summary>
         /// Creation time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Last modified time in the format of YYYY-MM-DDThh:mm:ssZ according to ISO 8601 standard. UTC time is used.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// Number of bound keys.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindSecretIdTotalCount")]
+        [Newtonsoft.Json.JsonProperty("BindSecretIdTotalCount")]
         public long? BindSecretIdTotalCount{ get; set; }
 
         /// <summary>
         /// Details of bound keys.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindSecretIds")]
+        [Newtonsoft.Json.JsonProperty("BindSecretIds")]
         public string[] BindSecretIds{ get; set; }
 
         /// <summary>
         /// Number of bound environments.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindEnvironmentTotalCount")]
+        [Newtonsoft.Json.JsonProperty("BindEnvironmentTotalCount")]
         public long? BindEnvironmentTotalCount{ get; set; }
 
         /// <summary>
         /// Details of bound environments.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindEnvironments")]
+        [Newtonsoft.Json.JsonProperty("BindEnvironments")]
         public UsagePlanBindEnvironment[] BindEnvironments{ get; set; }
 
 

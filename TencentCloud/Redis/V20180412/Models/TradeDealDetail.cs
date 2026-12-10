@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TradeDealDetail : AbstractModel
+    public class TradeDealDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Order ID, which is used when a TencentCloud API is called.
         /// </summary>
-        [JsonProperty("DealId")]
+        [Newtonsoft.Json.JsonProperty("DealId")]
         [System.Obsolete]
         public string DealId{ get; set; }
 
         /// <summary>
         /// Long order ID, which is used when an order issue is submitted for assistance.
         /// </summary>
-        [JsonProperty("DealName")]
+        [Newtonsoft.Json.JsonProperty("DealName")]
         public string DealName{ get; set; }
 
         /// <summary>
         /// AZ ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// Number of instances associated with the order
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// Creator UIN
         /// </summary>
-        [JsonProperty("Creater")]
+        [Newtonsoft.Json.JsonProperty("Creater")]
         public string Creater{ get; set; }
 
         /// <summary>
         /// Order creation time
         /// </summary>
-        [JsonProperty("CreatTime")]
+        [Newtonsoft.Json.JsonProperty("CreatTime")]
         public string CreatTime{ get; set; }
 
         /// <summary>
         /// Order timeout period
         /// </summary>
-        [JsonProperty("OverdueTime")]
+        [Newtonsoft.Json.JsonProperty("OverdueTime")]
         public string OverdueTime{ get; set; }
 
         /// <summary>
         /// Order completion time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Order status. 1: unpaid; 2: paid but not delivered; 3: In delivery; 4: successfully delivered; 5: delivery failed; 6: refunded; 7: order closed; 8: order expired; 9: order invalidated; 10: product invalidated; 11: requested payment rejected; 12: paying
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Order status description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Order actual total price (in cents)
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public long? Price{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

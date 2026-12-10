@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hardware : AbstractModel
+    public class Hardware : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hardware Serial Number
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 2: Manufacturer monthly payment
         /// 3: Manufacturer permanent license
         /// </summary>
-        [JsonProperty("LicenseChargingMode")]
+        [Newtonsoft.Json.JsonProperty("LicenseChargingMode")]
         public long? LicenseChargingMode{ get; set; }
 
         /// <summary>
         /// Device description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Hardware ID. No need to pass as an input parameter.
         /// </summary>
-        [JsonProperty("HardwareId")]
+        [Newtonsoft.Json.JsonProperty("HardwareId")]
         public string HardwareId{ get; set; }
 
 

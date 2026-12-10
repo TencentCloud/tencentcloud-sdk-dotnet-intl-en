@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQTopicMsgsRequest : AbstractModel
+    public class DescribeRocketMQTopicMsgsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// namespace. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic name, which is groupId when the system queries dead letters.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Message ID.
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// Message key
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// Query Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Query Quotas
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Mark a pagination transaction.
         /// </summary>
-        [JsonProperty("TaskRequestId")]
+        [Newtonsoft.Json.JsonProperty("TaskRequestId")]
         public string TaskRequestId{ get; set; }
 
         /// <summary>
         /// This value is true when the system queries dead letters, and is only valid for RocketMQ.
         /// </summary>
-        [JsonProperty("QueryDlqMsg")]
+        [Newtonsoft.Json.JsonProperty("QueryDlqMsg")]
         [System.Obsolete]
         public bool? QueryDlqMsg{ get; set; }
 
         /// <summary>
         /// Query the last N messages. The value of N cannot exceed 1024. By default, -1 indicates other query conditions.
         /// </summary>
-        [JsonProperty("NumOfLatestMsg")]
+        [Newtonsoft.Json.JsonProperty("NumOfLatestMsg")]
         public long? NumOfLatestMsg{ get; set; }
 
         /// <summary>
         /// Tag expression.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// This value is true when the system queries dead letters, and is only valid for RocketMQ.
         /// </summary>
-        [JsonProperty("QueryDeadLetterMessage")]
+        [Newtonsoft.Json.JsonProperty("QueryDeadLetterMessage")]
         public bool? QueryDeadLetterMessage{ get; set; }
 
 

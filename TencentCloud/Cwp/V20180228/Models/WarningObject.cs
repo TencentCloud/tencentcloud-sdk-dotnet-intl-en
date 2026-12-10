@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarningObject : AbstractModel
+    public class WarningObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event alarm type: 1: offline, 2: Trojan, 3: abnormal login, 4: crack, 5: vulnerability (split into four types 9-12), 6: high-risk command, 7: rebound shell, 8: local privilege escalation, 9: system component vulnerability, 10: web application vulnerability, 11: emergency vulnerability, 12: security baseline, 14: malicious request, 15: network attack, 16: Windows system vulnerability, 17: Linux software vulnerability.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 1: disable alarm; 0: enable alarm.
         /// </summary>
-        [JsonProperty("DisablePhoneWarning")]
+        [Newtonsoft.Json.JsonProperty("DisablePhoneWarning")]
         public ulong? DisablePhoneWarning{ get; set; }
 
         /// <summary>
         /// Start time. Format: HH:mm.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time. Format: HH:mm.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 1. Vulnerability level control bits in binary. Each bit corresponds to the vulnerability level enabling status on the corresponding page. Level: low, medium, high (0: disabled; 1: enabled). Example: 101, indicating both the low and high levels are enabled. 2. Brute force cracking control bits in binary. 01: notify upon successful brute force cracking; 10: notify upon brute force cracking failure.
         /// </summary>
-        [JsonProperty("ControlBits")]
+        [Newtonsoft.Json.JsonProperty("ControlBits")]
         public string ControlBits{ get; set; }
 
         /// <summary>
         /// Alarm Host Range Type. 0: All Hosts; 1: By Project; 2: By Tencent Cloud Tag; 3: By Host Security Tag; 4: Custom Hosts
         /// </summary>
-        [JsonProperty("HostRange")]
+        [Newtonsoft.Json.JsonProperty("HostRange")]
         public long? HostRange{ get; set; }
 
         /// <summary>
         /// Unit.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

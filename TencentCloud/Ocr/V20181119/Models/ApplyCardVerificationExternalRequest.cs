@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyCardVerificationExternalRequest : AbstractModel
+    public class ApplyCardVerificationExternalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Country/Region of the document. For the full list of supported countries/regions, refer to the API description.
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Document type. Supported values: ID_CARD, PASSPORT, DRIVING_LICENSE, RESIDENCE_PERMIT (only supported in certain countries/regions, including Australia, Canada, Germany, New Zealand, Nigeria, Singapore).
         /// </summary>
-        [JsonProperty("CardType")]
+        [Newtonsoft.Json.JsonProperty("CardType")]
         public string CardType{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image resolution: Between 256*256 and 4096*4096 pixels.
         /// Note: You must provide either ImageUrlFront or ImageBase64Front. If both are provided, only ImageUrlFront is used.
         /// </summary>
-        [JsonProperty("ImageBase64Front")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64Front")]
         public string ImageBase64Front{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image size: the downloaded image after Base64 encoding must be no more than 2M. Image download time must be no more than 5 seconds. 
         /// Supported image resolution: between 256 \* 256 and 4096 \* 4096. For some documents, either ImageUrlBack or ImageBase64Back must be provided. If both are provided, only ImageUrlBack is used.
         /// </summary>
-        [JsonProperty("ImageBase64Back")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64Back")]
         public string ImageBase64Back{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image resolution: Between 256*256 and 4096*4096 pixels.
         /// Note: You must provide either ImageUrlFront or ImageBase64Front. If both are provided, only ImageUrlFront is used.
         /// </summary>
-        [JsonProperty("ImageUrlFront")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlFront")]
         public string ImageUrlFront{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Supported image resolution: Between 256*256 and 4096*4096 pixels.
         /// Note: For some documents, you must provide either ImageUrlBack or ImageBase64Back. If both are provided, only ImageUrlBack is used.
         /// </summary>
-        [JsonProperty("ImageUrlBack")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlBack")]
         public string ImageUrlBack{ get; set; }
 
         /// <summary>
@@ -82,13 +80,13 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// - Minimum pixel width/height: 64.
         /// - Supported formats: PNG, JPG, JPEG, BMP (GIF not supported).
         /// </summary>
-        [JsonProperty("ReturnHeadImage")]
+        [Newtonsoft.Json.JsonProperty("ReturnHeadImage")]
         public bool? ReturnHeadImage{ get; set; }
 
         /// <summary>
         /// Verification status callback URL. When set, this endpoint will be actively notified with the final verification result upon process completion. Leave blank to disable callbacks. Since callbacks are not fully reliable, a polling mechanism is advised to guarantee retrieval of the final status.
         /// </summary>
-        [JsonProperty("WebhookUrl")]
+        [Newtonsoft.Json.JsonProperty("WebhookUrl")]
         public string WebhookUrl{ get; set; }
 
 

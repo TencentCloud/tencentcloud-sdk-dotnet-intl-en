@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceNetworkAddressRequest : AbstractModel
+    public class ModifyDBInstanceNetworkAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the ID of the instance for modifying the network. For example, cmgo-p8vn****. Log in to the [TencentDB for MongoDB console](https://console.cloud.tencent.com/MongoDB) and copy the instance ID from the instance list.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         ///  - Unit: minutes. 0 means that the IP address is immediately repossessed.
         ///  - The original IP address will be released after a scheduled period. Both the original and new IP addresses are accessible before release.
         /// </summary>
-        [JsonProperty("OldIpExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("OldIpExpiredTime")]
         public ulong? OldIpExpiredTime{ get; set; }
 
         /// <summary>
         /// VPC ID after the switch. If the instance is using a basic network, this field is not required. The [DescribeDBInstances](https://www.tencentcloud.com/document/product/240/38568?from_cn_redirect=1) API can be called to obtain the VPC ID.
         /// </summary>
-        [JsonProperty("NewUniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("NewUniqVpcId")]
         public string NewUniqVpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID after the switch. If the instance is using a basic network, this field is not required. The [DescribeDBInstances](https://www.tencentcloud.com/document/product/240/38568?from_cn_redirect=1) API can be called to obtain the subnet ID of the VPC.
         /// </summary>
-        [JsonProperty("NewUniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("NewUniqSubnetId")]
         public string NewUniqSubnetId{ get; set; }
 
         /// <summary>
         /// IP address information, including the new IP address and the original IP address.
         /// </summary>
-        [JsonProperty("NetworkAddresses")]
+        [Newtonsoft.Json.JsonProperty("NetworkAddresses")]
         public ModifyNetworkAddress[] NetworkAddresses{ get; set; }
 
 

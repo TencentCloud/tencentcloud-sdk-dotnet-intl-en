@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicationObject : AbstractModel
+    public class ReplicationObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source instance type
         /// </summary>
-        [JsonProperty("SrcInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceType")]
         public string SrcInstanceType{ get; set; }
 
         /// <summary>
         /// Source cluster Id
         /// </summary>
-        [JsonProperty("SrcClusterId")]
+        [Newtonsoft.Json.JsonProperty("SrcClusterId")]
         public string SrcClusterId{ get; set; }
 
         /// <summary>
         /// Source instance ID
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// Copy task ID
         /// </summary>
-        [JsonProperty("ReplicationJobId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationJobId")]
         public string ReplicationJobId{ get; set; }
 
         /// <summary>
         /// Synchronization object details
         /// </summary>
-        [JsonProperty("MigrateObjects")]
+        [Newtonsoft.Json.JsonProperty("MigrateObjects")]
         public MigrateOpt MigrateObjects{ get; set; }
 
 

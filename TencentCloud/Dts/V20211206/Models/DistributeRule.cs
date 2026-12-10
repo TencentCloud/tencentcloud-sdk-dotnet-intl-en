@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DistributeRule : AbstractModel
+    public class DistributeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule type. Valid values for non-mongo products: table (partitioned by table name); pk (partitioned by table name + primary key); cols (partitioned by column name). Valid values for mongo: collection (partitioned by collection name); collectionAndObjectId (partitioned by collection + primary key). Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
         /// Database name matching rule, please fill in the regular expression.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DbPattern")]
+        [Newtonsoft.Json.JsonProperty("DbPattern")]
         public string DbPattern{ get; set; }
 
         /// <summary>
         /// Table name matching rule. If DatabaseType is mongodb, it matches the collection name.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TablePattern")]
+        [Newtonsoft.Json.JsonProperty("TablePattern")]
         public string TablePattern{ get; set; }
 
         /// <summary>
         /// Column name. This field is required if RuleType is cols. The subscription task will use the value of this column to calculate the partition. Mongo does not partition by column, so there is no need to pass this field.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public string[] Columns{ get; set; }
 
 

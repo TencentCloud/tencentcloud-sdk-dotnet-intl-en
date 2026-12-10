@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrackSelector : AbstractModel
+    public class TrackSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video track serial number. It starts from 1. Maximum value: 32.
         /// </summary>
-        [JsonProperty("VideoIndex")]
+        [Newtonsoft.Json.JsonProperty("VideoIndex")]
         public long?[] VideoIndex{ get; set; }
 
         /// <summary>
         /// Video track serial number. Starts from 1. Maximum value: 32.
         /// </summary>
-        [JsonProperty("AudioIndex")]
+        [Newtonsoft.Json.JsonProperty("AudioIndex")]
         public long?[] AudioIndex{ get; set; }
 
 

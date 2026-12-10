@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecentPullInfo : AbstractModel
+    public class RecentPullInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The URL of the file currently pulled.
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// The offset of the file currently pulled.
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public ulong? OffsetTime{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// Example: 2020-07-23T03:20:39Z
         /// Note: Beijing time is 8 hours ahead of UTC.
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
         /// The number of times looped.
         /// </summary>
-        [JsonProperty("LoopedTimes")]
+        [Newtonsoft.Json.JsonProperty("LoopedTimes")]
         public long? LoopedTimes{ get; set; }
 
 

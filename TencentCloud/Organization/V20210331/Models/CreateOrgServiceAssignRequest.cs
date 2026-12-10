@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrgServiceAssignRequest : AbstractModel
+    public class CreateOrgServiceAssignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Uin list of the delegated admins, including up to 20 items.
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// Group service ID. either this or group service product identifier is required. can be obtained through ListOrganizationService (https://www.tencentcloud.com/document/product/850/109561?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public ulong? ServiceId{ get; set; }
 
         /// <summary>
         /// Group service product identifier. either this or group service ID is required. can be obtained through ListOrganizationService (https://www.tencentcloud.com/document/product/850/109561?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Management scope of the delegated admin. Valid values: 1 (all members), 2 (partial members). Default value: 1.
         /// </summary>
-        [JsonProperty("ManagementScope")]
+        [Newtonsoft.Json.JsonProperty("ManagementScope")]
         public ulong? ManagementScope{ get; set; }
 
         /// <summary>
         /// Uin list of the managed members. This parameter is valid when ManagementScope is 2.
         /// </summary>
-        [JsonProperty("ManagementScopeUins")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeUins")]
         public long?[] ManagementScopeUins{ get; set; }
 
         /// <summary>
         /// ID list of the managed departments. This parameter is valid when ManagementScope is 2.
         /// </summary>
-        [JsonProperty("ManagementScopeNodeIds")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeNodeIds")]
         public long?[] ManagementScopeNodeIds{ get; set; }
 
 

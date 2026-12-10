@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocTaskStatus : AbstractModel
+    public class DocTaskStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>List of completed historical task types</p>
         /// </summary>
-        [JsonProperty("CompletedTaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("CompletedTaskTypeList")]
         public long?[] CompletedTaskTypeList{ get; set; }
 
         /// <summary>
         /// <p>List of supported task types in progress</p>
         /// </summary>
-        [JsonProperty("OngoingTaskTypeList")]
+        [Newtonsoft.Json.JsonProperty("OngoingTaskTypeList")]
         public long?[] OngoingTaskTypeList{ get; set; }
 
 

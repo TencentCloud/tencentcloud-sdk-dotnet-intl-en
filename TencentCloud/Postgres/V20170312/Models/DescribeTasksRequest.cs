@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTasksRequest : AbstractModel
+    public class DescribeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query by task ID. the FlowId and TaskId returned in other cloud apis are equivalent.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Query by database instance ID.
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Earliest start time of the task, such as 2024-08-23 00:00:00. default shows data within the last 180 days.
         /// </summary>
-        [JsonProperty("MinStartTime")]
+        [Newtonsoft.Json.JsonProperty("MinStartTime")]
         public string MinStartTime{ get; set; }
 
         /// <summary>
         /// Latest start time of the task, such as 2024-08-23 00:00:00, defaults to the current time.
         /// </summary>
-        [JsonProperty("MaxStartTime")]
+        [Newtonsoft.Json.JsonProperty("MaxStartTime")]
         public string MaxStartTime{ get; set; }
 
         /// <summary>
         /// Number of results displayed per page. value range 1-100. default 20.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Data offset, starting from 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Sorting field, supports StartTime and EndTime. defaults to StartTime.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Specifies the sorting method, including ascending: `asc` and descending: `desc`. defaults to `desc`.
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
 

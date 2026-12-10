@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleConf : AbstractModel
+    public class SubtitleConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Name of the subtitle selector. Required when CaptionSource is set to INPUT.
         /// </summary>
-        [JsonProperty("CaptionSelectorName")]
+        [Newtonsoft.Json.JsonProperty("CaptionSelectorName")]
         public string CaptionSelectorName{ get; set; }
 
         /// <summary>
         /// Available values: INPUT (source subtitle information), ANALYSIS (intelligent voice recognition to subtitle).
         /// </summary>
-        [JsonProperty("CaptionSource")]
+        [Newtonsoft.Json.JsonProperty("CaptionSource")]
         public string CaptionSource{ get; set; }
 
         /// <summary>
         /// Available values: 1 Source, 2 Source+Target, 3 Target (source language only, source language + target language, target language). When the output is WebVTT, it can only output one language.
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public ulong? ContentType{ get; set; }
 
         /// <summary>
         /// Output mode: 1 Burn in, 2 Embedded, 3 WebVTT. When CaptionSource is INPUT, it supports only 2. When CaptionSource is ANALYSIS, it supports 1, 3.
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public ulong? TargetType{ get; set; }
 
         /// <summary>
         /// Original speech languages: Chinese, English, Japanese, Korean.
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
         /// <summary>
         /// Target languages: Chinese, English, Japanese, Korean.
         /// </summary>
-        [JsonProperty("TargetLanguage")]
+        [Newtonsoft.Json.JsonProperty("TargetLanguage")]
         public string TargetLanguage{ get; set; }
 
         /// <summary>
         /// Font style configuration. Required for BurnIn.
         /// </summary>
-        [JsonProperty("FontStyle")]
+        [Newtonsoft.Json.JsonProperty("FontStyle")]
         public SubtitleFontConf FontStyle{ get; set; }
 
         /// <summary>
         /// STEADY and DYNAMIC modes correspond to steady state and non-steady state respectively. Default is STEADY. Only select STEADY when the output is WebVTT.
         /// </summary>
-        [JsonProperty("StateEffectMode")]
+        [Newtonsoft.Json.JsonProperty("StateEffectMode")]
         public string StateEffectMode{ get; set; }
 
         /// <summary>
         /// Steady-state delay time in seconds. Value range: 10, 20. Default: 10.
         /// </summary>
-        [JsonProperty("SteadyStateDelayedTime")]
+        [Newtonsoft.Json.JsonProperty("SteadyStateDelayedTime")]
         public ulong? SteadyStateDelayedTime{ get; set; }
 
         /// <summary>
         /// Audio selector name, required for speech recognition to generate WebVTT subtitles, can be empty
         /// </summary>
-        [JsonProperty("AudioSelectorName")]
+        [Newtonsoft.Json.JsonProperty("AudioSelectorName")]
         public string AudioSelectorName{ get; set; }
 
         /// <summary>
         /// Format configuration for WebVTT output in speech recognition.
         /// </summary>
-        [JsonProperty("WebVTTFontStyle")]
+        [Newtonsoft.Json.JsonProperty("WebVTTFontStyle")]
         public WebVTTFontStyle WebVTTFontStyle{ get; set; }
 
         /// <summary>
         /// Language code, length 2-20.
         /// </summary>
-        [JsonProperty("LanguageCode")]
+        [Newtonsoft.Json.JsonProperty("LanguageCode")]
         public string LanguageCode{ get; set; }
 
         /// <summary>
         /// Language description, length less than 100.
         /// </summary>
-        [JsonProperty("LanguageDescription")]
+        [Newtonsoft.Json.JsonProperty("LanguageDescription")]
         public string LanguageDescription{ get; set; }
 
 

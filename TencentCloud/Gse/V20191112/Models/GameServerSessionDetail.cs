@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GameServerSessionDetail : AbstractModel
+    public class GameServerSessionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Game server session
         /// </summary>
-        [JsonProperty("GameServerSession")]
+        [Newtonsoft.Json.JsonProperty("GameServerSession")]
         public GameServerSession GameServerSession{ get; set; }
 
         /// <summary>
         /// Protection policy. Valid values: NoProtection, FullProtection
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ProtectionPolicy")]
+        [Newtonsoft.Json.JsonProperty("ProtectionPolicy")]
         public string ProtectionPolicy{ get; set; }
 
 

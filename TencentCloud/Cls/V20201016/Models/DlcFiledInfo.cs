@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcFiledInfo : AbstractModel
+    public class DlcFiledInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Field name in the cls log</p>
         /// </summary>
-        [JsonProperty("ClsField")]
+        [Newtonsoft.Json.JsonProperty("ClsField")]
         public string ClsField{ get; set; }
 
         /// <summary>
         /// <p>Column name of the data lake computing service table</p>
         /// </summary>
-        [JsonProperty("DlcField")]
+        [Newtonsoft.Json.JsonProperty("DlcField")]
         public string DlcField{ get; set; }
 
         /// <summary>
         /// <p>Data lake computing service field Type</p><p>Enumeration value:</p><ul><li>int|string|struct: See <a href="https://www.tencentcloud.com/document/product/1342/53778?from_cn_redirect=1#Column">Type definition in DLC Column</a></li></ul>
         /// </summary>
-        [JsonProperty("DlcFieldType")]
+        [Newtonsoft.Json.JsonProperty("DlcFieldType")]
         public string DlcFieldType{ get; set; }
 
         /// <summary>
         /// <p>Parsing failure padding field</p>
         /// </summary>
-        [JsonProperty("FillField")]
+        [Newtonsoft.Json.JsonProperty("FillField")]
         public string FillField{ get; set; }
 
         /// <summary>
         /// <p>Whether to disable</p>
         /// </summary>
-        [JsonProperty("Disable")]
+        [Newtonsoft.Json.JsonProperty("Disable")]
         public bool? Disable{ get; set; }
 
 

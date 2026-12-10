@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceDetail : AbstractModel
+    public class InstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Billing type. Valid value: 0 (pay-as-you-go)
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0: replica set instance.
         /// - 1: sharded cluster instance.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public ulong? ClusterType{ get; set; }
 
         /// <summary>
         /// Region information
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// AZ information
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
@@ -73,19 +71,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0: basic network.
         /// - 1: VPC.
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public ulong? NetType{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Subnet ID of VPC
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
@@ -96,31 +94,31 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - -2: isolated (yearly/monthly subscription).
         /// - -3: isolated (pay-as-you-go).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Instance IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// Port number
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public ulong? Vport{ get; set; }
 
         /// <summary>
         /// Instance creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Instance expiration time
         /// </summary>
-        [JsonProperty("DeadLine")]
+        [Newtonsoft.Json.JsonProperty("DeadLine")]
         public string DeadLine{ get; set; }
 
         /// <summary>
@@ -134,25 +132,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT: version of the MongoDB 7.0 WiredTiger storage engine.
         /// - MONGO_80_WT: version of the MongoDB 8.0 WiredTiger storage engine.
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
         /// Instance memory specification, in MB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Instance disk specification, in MB.
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// Number of the instance CPU cores.
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public ulong? CpuNum{ get; set; }
 
         /// <summary>
@@ -160,19 +158,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - HIO10G: general HIO 10GE type.
         /// - HCD: Cloud Disk Edition type.
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// Number of secondary nodes of an instance
         /// </summary>
-        [JsonProperty("SecondaryNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryNum")]
         public ulong? SecondaryNum{ get; set; }
 
         /// <summary>
         /// Number of instance shards
         /// </summary>
-        [JsonProperty("ReplicationSetNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationSetNum")]
         public ulong? ReplicationSetNum{ get; set; }
 
         /// <summary>
@@ -181,79 +179,79 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1: automatic renewal.
         /// - 2: no renewal after confirmation.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Used capacity, in MB.
         /// </summary>
-        [JsonProperty("UsedVolume")]
+        [Newtonsoft.Json.JsonProperty("UsedVolume")]
         public ulong? UsedVolume{ get; set; }
 
         /// <summary>
         /// Start time of the maintenance time
         /// </summary>
-        [JsonProperty("MaintenanceStart")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceStart")]
         public string MaintenanceStart{ get; set; }
 
         /// <summary>
         /// End time of the maintenance time
         /// </summary>
-        [JsonProperty("MaintenanceEnd")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceEnd")]
         public string MaintenanceEnd{ get; set; }
 
         /// <summary>
         /// Shard information
         /// </summary>
-        [JsonProperty("ReplicaSets")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSets")]
         public ShardInfo[] ReplicaSets{ get; set; }
 
         /// <summary>
         /// Information of read-only instances
         /// </summary>
-        [JsonProperty("ReadonlyInstances")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyInstances")]
         public DBInstanceInfo[] ReadonlyInstances{ get; set; }
 
         /// <summary>
         /// Information of disaster recovery instances
         /// </summary>
-        [JsonProperty("StandbyInstances")]
+        [Newtonsoft.Json.JsonProperty("StandbyInstances")]
         public DBInstanceInfo[] StandbyInstances{ get; set; }
 
         /// <summary>
         /// Information of temp instances
         /// </summary>
-        [JsonProperty("CloneInstances")]
+        [Newtonsoft.Json.JsonProperty("CloneInstances")]
         public DBInstanceInfo[] CloneInstances{ get; set; }
 
         /// <summary>
         /// Information of associated instances. For a regular instance, this field represents the information of its temp instance; for a temp instance, this field represents the information of its regular instance; and for a read-only instance or a disaster recovery instance, this field represents the information of its primary instance.
         /// </summary>
-        [JsonProperty("RelatedInstance")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstance")]
         public DBInstanceInfo RelatedInstance{ get; set; }
 
         /// <summary>
         /// Instance tag information set
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Instance version
         /// </summary>
-        [JsonProperty("InstanceVer")]
+        [Newtonsoft.Json.JsonProperty("InstanceVer")]
         public ulong? InstanceVer{ get; set; }
 
         /// <summary>
         /// Instance version
         /// </summary>
-        [JsonProperty("ClusterVer")]
+        [Newtonsoft.Json.JsonProperty("ClusterVer")]
         public ulong? ClusterVer{ get; set; }
 
         /// <summary>
         /// Protocol information: mongodb.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public ulong? Protocol{ get; set; }
 
         /// <summary>
@@ -264,67 +262,67 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 3: read-only instance.
         /// - -1: include the formal, read-only, and disaster recovery instance simultaneously.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// Instance status description.
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// Physical instance ID corresponding to the instance. The instances that have been rolled back and replaced have different InstanceIds and RealInstanceIds, which need to be obtained through the physical ID in scenarios such as obtaining monitoring data from Barad.
         /// </summary>
-        [JsonProperty("RealInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RealInstanceId")]
         public string RealInstanceId{ get; set; }
 
         /// <summary>
         /// Number of Mongos nodes.
         /// </summary>
-        [JsonProperty("MongosNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MongosNodeNum")]
         public ulong? MongosNodeNum{ get; set; }
 
         /// <summary>
         /// Mongos node memory, in MB.
         /// </summary>
-        [JsonProperty("MongosMemory")]
+        [Newtonsoft.Json.JsonProperty("MongosMemory")]
         public ulong? MongosMemory{ get; set; }
 
         /// <summary>
         /// Number of Mongos node CPU cores.
         /// </summary>
-        [JsonProperty("MongosCpuNum")]
+        [Newtonsoft.Json.JsonProperty("MongosCpuNum")]
         public ulong? MongosCpuNum{ get; set; }
 
         /// <summary>
         /// Number of ConfigServer nodes.
         /// </summary>
-        [JsonProperty("ConfigServerNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerNodeNum")]
         public ulong? ConfigServerNodeNum{ get; set; }
 
         /// <summary>
         /// Config Server node memory, in MB.
         /// </summary>
-        [JsonProperty("ConfigServerMemory")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerMemory")]
         public ulong? ConfigServerMemory{ get; set; }
 
         /// <summary>
         /// Config Server node disk size, in MB.
         /// </summary>
-        [JsonProperty("ConfigServerVolume")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerVolume")]
         public ulong? ConfigServerVolume{ get; set; }
 
         /// <summary>
         /// Number of ConfigServer node CPU cores.
         /// </summary>
-        [JsonProperty("ConfigServerCpuNum")]
+        [Newtonsoft.Json.JsonProperty("ConfigServerCpuNum")]
         public ulong? ConfigServerCpuNum{ get; set; }
 
         /// <summary>
         /// Number of read-only nodes.
         /// </summary>
-        [JsonProperty("ReadonlyNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyNodeNum")]
         public ulong? ReadonlyNodeNum{ get; set; }
 
 

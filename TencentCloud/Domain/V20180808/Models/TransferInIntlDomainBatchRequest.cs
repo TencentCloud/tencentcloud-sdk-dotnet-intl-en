@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferInIntlDomainBatchRequest : AbstractModel
+    public class TransferInIntlDomainBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The profile ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// The transfer passwords for the domains.
         /// </summary>
-        [JsonProperty("PassWords")]
+        [Newtonsoft.Json.JsonProperty("PassWords")]
         public string[] PassWords{ get; set; }
 
         /// <summary>
         /// The domains to be bulk transferred in.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// The payment method. Valid value: `1` (account balance).
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Whether to enable auto-renewal.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public bool? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Whether to enable the transfer prohibition lock.
         /// </summary>
-        [JsonProperty("TransferProhibition")]
+        [Newtonsoft.Json.JsonProperty("TransferProhibition")]
         public bool? TransferProhibition{ get; set; }
 
         /// <summary>
         /// Whether to enable the update prohibition lock.
         /// </summary>
-        [JsonProperty("UpdateProhibition")]
+        [Newtonsoft.Json.JsonProperty("UpdateProhibition")]
         public bool? UpdateProhibition{ get; set; }
 
         /// <summary>
         /// Whether to enable the 60-day inter-registrar transfer lock.
         /// </summary>
-        [JsonProperty("LockTransfer")]
+        [Newtonsoft.Json.JsonProperty("LockTransfer")]
         public bool? LockTransfer{ get; set; }
 
 

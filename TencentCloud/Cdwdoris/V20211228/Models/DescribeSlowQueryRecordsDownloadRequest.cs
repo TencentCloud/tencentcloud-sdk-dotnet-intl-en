@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSlowQueryRecordsDownloadRequest : AbstractModel
+    public class DescribeSlowQueryRecordsDownloadRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Slow log time
         /// </summary>
-        [JsonProperty("QueryDurationMs")]
+        [Newtonsoft.Json.JsonProperty("QueryDurationMs")]
         public long? QueryDurationMs{ get; set; }
 
         /// <summary>
         /// Start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Sort parameters
         /// </summary>
-        [JsonProperty("DurationMs")]
+        [Newtonsoft.Json.JsonProperty("DurationMs")]
         public string DurationMs{ get; set; }
 
         /// <summary>
         /// Query SQL
         /// </summary>
-        [JsonProperty("Sql")]
+        [Newtonsoft.Json.JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
         /// Sort parameters
         /// </summary>
-        [JsonProperty("ReadRows")]
+        [Newtonsoft.Json.JsonProperty("ReadRows")]
         public string ReadRows{ get; set; }
 
         /// <summary>
         /// Sort parameters
         /// </summary>
-        [JsonProperty("ResultBytes")]
+        [Newtonsoft.Json.JsonProperty("ResultBytes")]
         public string ResultBytes{ get; set; }
 
         /// <summary>
         /// Sort parameters
         /// </summary>
-        [JsonProperty("MemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsage")]
         public string MemoryUsage{ get; set; }
 
         /// <summary>
         /// IsQuery condition
         /// </summary>
-        [JsonProperty("IsQuery")]
+        [Newtonsoft.Json.JsonProperty("IsQuery")]
         public long? IsQuery{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string[] DbName{ get; set; }
 
         /// <summary>
         /// catalog name
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string[] CatalogName{ get; set; }
 
 

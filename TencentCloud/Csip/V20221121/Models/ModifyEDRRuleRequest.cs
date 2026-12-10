@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEDRRuleRequest : AbstractModel
+    public class ModifyEDRRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Policy type / Rule Type: 0-System policy/System Rule, 1-Custom policy/Custom Rule</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>Execution action / Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
         /// </summary>
-        [JsonProperty("AlertAction")]
+        [Newtonsoft.Json.JsonProperty("AlertAction")]
         public long? AlertAction{ get; set; }
 
         /// <summary>
         /// <p>Effective Scope: 0-Specified Hosts, 1-All Hosts, 2-Professional, 3-Flagship, 4-Professional+Flagship     QUUIDS        []string json:&quot;QUUIDS&quot;                                      // Host QUUIDS (when Scope=0)</p>
         /// </summary>
-        [JsonProperty("CWPScope")]
+        [Newtonsoft.Json.JsonProperty("CWPScope")]
         public long? CWPScope{ get; set; }
 
         /// <summary>
         /// <p>Container Image Scope: 0-Specified Images, 1-All Images</p>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public long? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>Switch / Status: 0-Enabled, 1-Disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Policy name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Content Type: md5-File MD5, cmdline-Command Line, dns-DNS, ip_inbound-Inbound IP, ip_outbound-Outbound IP, custom_file-Custom File, process_network-Process Network</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>Alarm Level: 1-High risk, 2-Medium risk, 3-Low risk, 4-Notification</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p>
         /// </summary>
-        [JsonProperty("DetectMode")]
+        [Newtonsoft.Json.JsonProperty("DetectMode")]
         public long? DetectMode{ get; set; }
 
         /// <summary>
         /// <p>Attack phase</p>
         /// </summary>
-        [JsonProperty("AttackStage")]
+        [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
         /// <p>Policy.</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// <p>Policy description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Handle Old Events: 0-No, 1-Yes</p>
         /// </summary>
-        [JsonProperty("DealOldEvents")]
+        [Newtonsoft.Json.JsonProperty("DealOldEvents")]
         public long? DealOldEvents{ get; set; }
 
         /// <summary>
         /// <p>List of MD5 values passed in when ContentType=md5</p>
         /// </summary>
-        [JsonProperty("Md5List")]
+        [Newtonsoft.Json.JsonProperty("Md5List")]
         public string[] Md5List{ get; set; }
 
         /// <summary>
         /// <p>List of file names passed in when ContentType=custom_file (Base64 code)</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string[] FileName{ get; set; }
 
         /// <summary>
         /// <p>Directory list of files passed in when ContentType=custom_file (Base64-encoded)</p>
         /// </summary>
-        [JsonProperty("FileDirectory")]
+        [Newtonsoft.Json.JsonProperty("FileDirectory")]
         public string[] FileDirectory{ get; set; }
 
         /// <summary>
         /// <p>Command line rule passed in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64 encoded</p>
         /// </summary>
-        [JsonProperty("CmdLineRules")]
+        [Newtonsoft.Json.JsonProperty("CmdLineRules")]
         public RuleContentCmdLine CmdLineRules{ get; set; }
 
         /// <summary>
         /// <p>List of domain names passed in when ContentType=dns (Base64-encoded)</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>Outbound IP list passed in when ContentType=ip_outbound (Base64-encoded)</p>
         /// </summary>
-        [JsonProperty("OutboundIP")]
+        [Newtonsoft.Json.JsonProperty("OutboundIP")]
         public string[] OutboundIP{ get; set; }
 
         /// <summary>
         /// <p>Inbound IP list passed in when ContentType=ip_inbound (Base64-encoded)</p>
         /// </summary>
-        [JsonProperty("InboundIP")]
+        [Newtonsoft.Json.JsonProperty("InboundIP")]
         public string[] InboundIP{ get; set; }
 
         /// <summary>
         /// <p>Image ID list / Image IDs (when TCSSScope=0)</p>
         /// </summary>
-        [JsonProperty("ImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ImageIDs")]
         public string[] ImageIDs{ get; set; }
 
         /// <summary>
         /// <p>Process network rule passed in when ContentType=process_network</p>
         /// </summary>
-        [JsonProperty("ProcessNetworkRules")]
+        [Newtonsoft.Json.JsonProperty("ProcessNetworkRules")]
         public RuleContentProcessNetwork ProcessNetworkRules{ get; set; }
 
         /// <summary>
         /// <p>APPID of the selected accounts</p>
         /// </summary>
-        [JsonProperty("TargetAppIDs")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIDs")]
         public ulong?[] TargetAppIDs{ get; set; }
 
         /// <summary>
         /// <p>Allowlisted target machine information of the alarm</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public EdrAlertTarget Target{ get; set; }
 
         /// <summary>
         /// <p>Instance ID and APPID corresponding to the custom asset</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Select all instance IDs and APPIDs excluded from assets</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Security center tag ID list (host asset scope "Select by tag", only applicable to hosts); capacity limit 100 (truncate if exceeded). Tag source API: DescribeAssetTagTree</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>Specify the cluster list to take effect (each item includes AppId + ClusterID, used when TCSSScope=0). The input parameter set has a capacity limit of 3000 (truncated to retain the first 3000 items if exceeded)</p>
         /// </summary>
-        [JsonProperty("ClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDsWithAppId")]
         public ClusterIDWithAppIdItem[] ClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Cluster exclusion list (each item contains AppId + ClusterID); input parameter set capacity limit: 3000 (truncate and retain the first 3000 items if exceeded)</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDsWithAppId")]
         public ClusterIDWithAppIdItem[] ExcludeClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Directly select images (each item contains AppId + ImageID, and filter further on the basis of the cluster). In multi-account scenarios, each account only stores its own images. The input parameter set capacity limit is 3000 (truncate and retain the first 3000 items if exceeded)</p>
         /// </summary>
-        [JsonProperty("ImageIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ImageIDsWithAppId")]
         public ImageIDWithAppIdItem[] ImageIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Container condition matching</p>
         /// </summary>
-        [JsonProperty("ConditionMatches")]
+        [Newtonsoft.Json.JsonProperty("ConditionMatches")]
         public ConditionMatch[] ConditionMatches{ get; set; }
 
         /// <summary>
         /// <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p>
         /// </summary>
-        [JsonProperty("FileOperationRules")]
+        [Newtonsoft.Json.JsonProperty("FileOperationRules")]
         public RuleContentFileOperation FileOperationRules{ get; set; }
 
         /// <summary>
         /// <p>K8s API rule passed when ContentType=k8s_api. Values of all non-empty fields must be Base64-encoded, and k8s_api rules apply only per cluster.</p>
         /// </summary>
-        [JsonProperty("K8sApiRule")]
+        [Newtonsoft.Json.JsonProperty("K8sApiRule")]
         public RuleContentK8sAPI K8sApiRule{ get; set; }
 
 

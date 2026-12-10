@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageConf : AbstractModel
+    public class StorageConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Storage volume name
         /// </summary>
-        [JsonProperty("StorageVolName")]
+        [Newtonsoft.Json.JsonProperty("StorageVolName")]
         public string StorageVolName{ get; set; }
 
         /// <summary>
         /// Storage volume path
         /// </summary>
-        [JsonProperty("StorageVolPath")]
+        [Newtonsoft.Json.JsonProperty("StorageVolPath")]
         public string StorageVolPath{ get; set; }
 
         /// <summary>
         /// Storage volume IP
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StorageVolIp")]
+        [Newtonsoft.Json.JsonProperty("StorageVolIp")]
         public string StorageVolIp{ get; set; }
 
 

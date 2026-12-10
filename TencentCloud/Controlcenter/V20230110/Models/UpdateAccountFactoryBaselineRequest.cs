@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAccountFactoryBaselineRequest : AbstractModel
+    public class UpdateAccountFactoryBaselineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the baseline name, which must be unique and can only contain a combination of english letters, digits, chinese characters, and symbols @, &_[]-, with a length of 1-25 chinese or english characters.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Baseline configuration. overwrite update. can be accessed through controlcenter:GetAccountFactoryBaseline to query existing baseline configuration. can be accessed through controlcenter:ListAccountFactoryBaselineItems to query supported baseline list.
         /// </summary>
-        [JsonProperty("BaselineConfigItems")]
+        [Newtonsoft.Json.JsonProperty("BaselineConfigItems")]
         public BaselineConfigItem[] BaselineConfigItems{ get; set; }
 
 

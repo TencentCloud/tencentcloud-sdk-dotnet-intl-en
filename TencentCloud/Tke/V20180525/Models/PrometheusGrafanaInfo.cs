@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusGrafanaInfo : AbstractModel
+    public class PrometheusGrafanaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Domain name. It will be effective only when the public network access is enabled.
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The private network or public network address
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// `opening`: the public network access is being enabled
         /// `open`: the public network access is enabled
         /// </summary>
-        [JsonProperty("Internet")]
+        [Newtonsoft.Json.JsonProperty("Internet")]
         public string Internet{ get; set; }
 
         /// <summary>
         /// The user name of the grafana admin
         /// </summary>
-        [JsonProperty("AdminUser")]
+        [Newtonsoft.Json.JsonProperty("AdminUser")]
         public string AdminUser{ get; set; }
 
 

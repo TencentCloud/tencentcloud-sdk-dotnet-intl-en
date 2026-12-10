@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceRankRes : AbstractModel
+    public class DescribeDeviceRankRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rankings by number of active devices.</p>
         /// </summary>
-        [JsonProperty("ActiveDeviceRank")]
+        [Newtonsoft.Json.JsonProperty("ActiveDeviceRank")]
         public DescribeDeviceRankData[] ActiveDeviceRank{ get; set; }
 
         /// <summary>
         /// <p>Rankings by number of new devices.</p>
         /// </summary>
-        [JsonProperty("NewDeviceRank")]
+        [Newtonsoft.Json.JsonProperty("NewDeviceRank")]
         public DescribeDeviceRankData[] NewDeviceRank{ get; set; }
 
 

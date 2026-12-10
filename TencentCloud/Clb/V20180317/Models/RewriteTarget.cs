@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewriteTarget : AbstractModel
+    public class RewriteTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Listener ID of the redirection target. this field is valid only when redirection is configured.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetListenerId")]
+        [Newtonsoft.Json.JsonProperty("TargetListenerId")]
         public string TargetListenerId{ get; set; }
 
         /// <summary>
         /// Specifies the forwarding rule ID of redirection target. field is valid only when redirection is configured.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TargetLocationId")]
+        [Newtonsoft.Json.JsonProperty("TargetLocationId")]
         public string TargetLocationId{ get; set; }
 
         /// <summary>
         /// Specifies the redirection status code.
         /// </summary>
-        [JsonProperty("RewriteCode")]
+        [Newtonsoft.Json.JsonProperty("RewriteCode")]
         public long? RewriteCode{ get; set; }
 
         /// <summary>
         /// Whether the matched URL is carried in redirection
         /// </summary>
-        [JsonProperty("TakeUrl")]
+        [Newtonsoft.Json.JsonProperty("TakeUrl")]
         public bool? TakeUrl{ get; set; }
 
         /// <summary>
         /// Redirection type. Manual: Manual redirection; Auto: Automatic redirection
         /// </summary>
-        [JsonProperty("RewriteType")]
+        [Newtonsoft.Json.JsonProperty("RewriteType")]
         public string RewriteType{ get; set; }
 
 

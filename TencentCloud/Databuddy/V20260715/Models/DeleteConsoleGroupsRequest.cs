@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteConsoleGroupsRequest : AbstractModel
+    public class DeleteConsoleGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+        /// List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
 

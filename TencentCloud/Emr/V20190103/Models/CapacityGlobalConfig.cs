@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CapacityGlobalConfig : AbstractModel
+    public class CapacityGlobalConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether label-based scheduling is enabled.
         /// </summary>
-        [JsonProperty("EnableLabel")]
+        [Newtonsoft.Json.JsonProperty("EnableLabel")]
         public bool? EnableLabel{ get; set; }
 
         /// <summary>
         /// Path where the label information is stored if label-based scheduling is enabled.
         /// </summary>
-        [JsonProperty("LabelDir")]
+        [Newtonsoft.Json.JsonProperty("LabelDir")]
         public string LabelDir{ get; set; }
 
         /// <summary>
         /// Whether to overwrite the user-specified queue. true indicates overwriting.
         /// </summary>
-        [JsonProperty("QueueMappingOverride")]
+        [Newtonsoft.Json.JsonProperty("QueueMappingOverride")]
         public bool? QueueMappingOverride{ get; set; }
 
         /// <summary>
         /// Advanced settings.
         /// </summary>
-        [JsonProperty("DefaultSettings")]
+        [Newtonsoft.Json.JsonProperty("DefaultSettings")]
         public DefaultSetting[] DefaultSettings{ get; set; }
 
 

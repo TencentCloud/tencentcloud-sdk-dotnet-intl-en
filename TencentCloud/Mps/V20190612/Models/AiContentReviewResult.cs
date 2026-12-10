@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiContentReviewResult : AbstractModel
+    public class AiContentReviewResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,79 +35,79 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Prohibited.Asr: ASR text prohibited information recognition</li>
         /// <li>Prohibited.Ocr: OCR text prohibited information recognition</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Sampling frequency, i.e., the number of frames captured per second from the video for review.
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public float? SampleRate{ get; set; }
 
         /// <summary>
         /// Video duration reviewed, in seconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public float? Duration{ get; set; }
 
         /// <summary>
         /// Query result of the intelligent porn detection in image task for video content review. Valid when the task type is Porn.
         /// </summary>
-        [JsonProperty("PornTask")]
+        [Newtonsoft.Json.JsonProperty("PornTask")]
         public AiReviewTaskPornResult PornTask{ get; set; }
 
         /// <summary>
         /// Query result of sensitive tasks for intelligent screen in video content review. Valid when the task type is `Terrorism`.
         /// </summary>
-        [JsonProperty("TerrorismTask")]
+        [Newtonsoft.Json.JsonProperty("TerrorismTask")]
         public AiReviewTaskTerrorismResult TerrorismTask{ get; set; }
 
         /// <summary>
         /// Query result of sensitive tasks for intelligent screen in video content review. Valid when the task type is Political.
         /// </summary>
-        [JsonProperty("PoliticalTask")]
+        [Newtonsoft.Json.JsonProperty("PoliticalTask")]
         public AiReviewTaskPoliticalResult PoliticalTask{ get; set; }
 
         /// <summary>
         /// Query result of the ASR text pornography detection task for video content review. Valid when TaskType is Porn.Asr.
         /// </summary>
-        [JsonProperty("PornAsrTask")]
+        [Newtonsoft.Json.JsonProperty("PornAsrTask")]
         public AiReviewTaskPornAsrResult PornAsrTask{ get; set; }
 
         /// <summary>
         /// Query result of the OCR text pornography detection task for video content review. Valid when the task type is Porn.Ocr.
         /// </summary>
-        [JsonProperty("PornOcrTask")]
+        [Newtonsoft.Json.JsonProperty("PornOcrTask")]
         public AiReviewTaskPornOcrResult PornOcrTask{ get; set; }
 
         /// <summary>
         /// Query result of the sensitive task for ASR text in video content review. Valid when the task type is Political.Asr.
         /// </summary>
-        [JsonProperty("PoliticalAsrTask")]
+        [Newtonsoft.Json.JsonProperty("PoliticalAsrTask")]
         public AiReviewTaskPoliticalAsrResult PoliticalAsrTask{ get; set; }
 
         /// <summary>
         /// Query result of sensitive tasks for OCR text in video content review. Valid when the task type is Political.Ocr.
         /// </summary>
-        [JsonProperty("PoliticalOcrTask")]
+        [Newtonsoft.Json.JsonProperty("PoliticalOcrTask")]
         public AiReviewTaskPoliticalOcrResult PoliticalOcrTask{ get; set; }
 
         /// <summary>
         /// Query result of the OCR text sensitive task for video content review. Valid when the task type is Terrorism.Ocr.
         /// </summary>
-        [JsonProperty("TerrorismOcrTask")]
+        [Newtonsoft.Json.JsonProperty("TerrorismOcrTask")]
         public AiReviewTaskTerrorismOcrResult TerrorismOcrTask{ get; set; }
 
         /// <summary>
         /// Query result of the ASR text prohibited content detection task for video content review. Valid when TaskType is Prohibited.Asr.
         /// </summary>
-        [JsonProperty("ProhibitedAsrTask")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedAsrTask")]
         public AiReviewTaskProhibitedAsrResult ProhibitedAsrTask{ get; set; }
 
         /// <summary>
         /// Query result of the OCR text prohibited content detection task for video content review. Valid when the task type is Prohibited.Ocr.
         /// </summary>
-        [JsonProperty("ProhibitedOcrTask")]
+        [Newtonsoft.Json.JsonProperty("ProhibitedOcrTask")]
         public AiReviewTaskProhibitedOcrResult ProhibitedOcrTask{ get; set; }
 
 

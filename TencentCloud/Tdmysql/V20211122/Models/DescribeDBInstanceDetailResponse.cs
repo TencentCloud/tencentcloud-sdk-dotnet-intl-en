@@ -17,389 +17,387 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceDetailResponse : AbstractModel
+    public class DescribeDBInstanceDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance name</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Region</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>Character type vpcid</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Character type subnetid</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Create an instance version</p>
         /// </summary>
-        [JsonProperty("CreateVersion")]
+        [Newtonsoft.Json.JsonProperty("CreateVersion")]
         public string CreateVersion{ get; set; }
 
         /// <summary>
         /// <p>Subnet IP</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>Subnet port</p>
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// <p>Instance status</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Node disk capacity (unit: GB)</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>Number of storage nodes</p>
         /// </summary>
-        [JsonProperty("StorageNodeNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeNum")]
         public long? StorageNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Initialize instance parameters</p>
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public InstanceParam[] InitParams{ get; set; }
 
         /// <summary>
         /// <p>Instance tag information.</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of storage node replicas</p>
         /// </summary>
-        [JsonProperty("Replications")]
+        [Newtonsoft.Json.JsonProperty("Replications")]
         public long? Replications{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>Character set</p>
         /// </summary>
-        [JsonProperty("CharSet")]
+        [Newtonsoft.Json.JsonProperty("CharSet")]
         public string CharSet{ get; set; }
 
         /// <summary>
         /// <p>Node information</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public NodeInfo[] Node{ get; set; }
 
         /// <summary>
         /// <p>Region of the instance</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Instance specification</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Status description in Chinese of the instance</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>CPU cores of the storage node</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Storage node memory size</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Renewal flag</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Payment mode, 0 pay-as-you-go, 1 prepaid</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>Expiration time.</p>
         /// </summary>
-        [JsonProperty("ExpireAt")]
+        [Newtonsoft.Json.JsonProperty("ExpireAt")]
         public string ExpireAt{ get; set; }
 
         /// <summary>
         /// <p>Isolation time</p>
         /// </summary>
-        [JsonProperty("IsolatedAt")]
+        [Newtonsoft.Json.JsonProperty("IsolatedAt")]
         public string IsolatedAt{ get; set; }
 
         /// <summary>
         /// <p>Instance Architecture Type, separate: decoupled architecture; hybrid: peer-to-peer architecture</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Disk Type, CLOUD_HSSD enhanced SSD, CLOUD_TCS local SSD disk</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>List of instance node availability zones. Zones[0] refers to the primary AZ</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Disk usage of the largest node</p>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public long? DiskUsage{ get; set; }
 
         /// <summary>
         /// <p>Whether binlog is enabled</p>
         /// </summary>
-        [JsonProperty("BinlogStatus")]
+        [Newtonsoft.Json.JsonProperty("BinlogStatus")]
         public long? BinlogStatus{ get; set; }
 
         /// <summary>
         /// <p>az mode. 1: Single az 2: Multi-az non-primary az mode 3: Multi-az primary az mode</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>Disaster recovery flag. 1: No disaster recovery relationship; 2: Primary instance for disaster recovery; 3: Disaster Recovery Standby Instance</p>
         /// </summary>
-        [JsonProperty("StandbyFlag")]
+        [Newtonsoft.Json.JsonProperty("StandbyFlag")]
         public long? StandbyFlag{ get; set; }
 
         /// <summary>
         /// <p>cdc node type</p>
         /// </summary>
-        [JsonProperty("BinlogType")]
+        [Newtonsoft.Json.JsonProperty("BinlogType")]
         public string BinlogType{ get; set; }
 
         /// <summary>
         /// <p>1 means supported, 0 means unsupported</p>
         /// </summary>
-        [JsonProperty("TimingModifyInstanceFlag")]
+        [Newtonsoft.Json.JsonProperty("TimingModifyInstanceFlag")]
         public long? TimingModifyInstanceFlag{ get; set; }
 
         /// <summary>
         /// <p>cpu cores of the columnar node</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeCpu")]
         public long? ColumnarNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Columnar node memory size</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeMem")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeMem")]
         public long? ColumnarNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Number of columnar nodes</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeNum")]
         public long? ColumnarNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Columnar node disk size</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeDisk")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeDisk")]
         public long? ColumnarNodeDisk{ get; set; }
 
         /// <summary>
         /// <p>Columnar node disk type</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeStorageType")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeStorageType")]
         public string ColumnarNodeStorageType{ get; set; }
 
         /// <summary>
         /// <p>Columnar node specification</p>
         /// </summary>
-        [JsonProperty("ColumnarNodeSpecCode")]
+        [Newtonsoft.Json.JsonProperty("ColumnarNodeSpecCode")]
         public string ColumnarNodeSpecCode{ get; set; }
 
         /// <summary>
         /// <p>Columnar storage vip</p>
         /// </summary>
-        [JsonProperty("ColumnarVip")]
+        [Newtonsoft.Json.JsonProperty("ColumnarVip")]
         public string ColumnarVip{ get; set; }
 
         /// <summary>
         /// <p>Columnar vport</p>
         /// </summary>
-        [JsonProperty("ColumnarVport")]
+        [Newtonsoft.Json.JsonProperty("ColumnarVport")]
         public long? ColumnarVport{ get; set; }
 
         /// <summary>
         /// <p>Whether the instance supports columnar storage</p>
         /// </summary>
-        [JsonProperty("IsSupportColumnar")]
+        [Newtonsoft.Json.JsonProperty("IsSupportColumnar")]
         public bool? IsSupportColumnar{ get; set; }
 
         /// <summary>
         /// <p>Instance type</p>
         /// </summary>
-        [JsonProperty("InstanceCategory")]
+        [Newtonsoft.Json.JsonProperty("InstanceCategory")]
         public long? InstanceCategory{ get; set; }
 
         /// <summary>
         /// <p>Compatible mode</p>
         /// </summary>
-        [JsonProperty("SQLMode")]
+        [Newtonsoft.Json.JsonProperty("SQLMode")]
         public string SQLMode{ get; set; }
 
         /// <summary>
         /// <p>Whether modification of the number of replicas is supported</p>
         /// </summary>
-        [JsonProperty("IsSwitchFullReplicationsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsSwitchFullReplicationsEnable")]
         public bool? IsSwitchFullReplicationsEnable{ get; set; }
 
         /// <summary>
         /// <p>Instance type</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>dumper vip</p>
         /// </summary>
-        [JsonProperty("DumperVip")]
+        [Newtonsoft.Json.JsonProperty("DumperVip")]
         public string DumperVip{ get; set; }
 
         /// <summary>
         /// <p>dumper vport</p>
         /// </summary>
-        [JsonProperty("DumperVport")]
+        [Newtonsoft.Json.JsonProperty("DumperVport")]
         public long? DumperVport{ get; set; }
 
         /// <summary>
         /// <p>ccu adjustment range of the svls instance</p>
         /// </summary>
-        [JsonProperty("AutoScaleConfig")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleConfig")]
         public AutoScalingConfig AutoScaleConfig{ get; set; }
 
         /// <summary>
         /// <p>Parameter template id</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Parameter template name</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>Instance analysis engine mode</p><p>Enumeration value:</p><ul><li>libra: LibraDB analysis engine instance</li></ul>
         /// </summary>
-        [JsonProperty("AnalysisMode")]
+        [Newtonsoft.Json.JsonProperty("AnalysisMode")]
         public string AnalysisMode{ get; set; }
 
         /// <summary>
         /// <p>Analysis engine instance relationship</p>
         /// </summary>
-        [JsonProperty("AnalysisRelationInfos")]
+        [Newtonsoft.Json.JsonProperty("AnalysisRelationInfos")]
         public AnalysisRelationInfo[] AnalysisRelationInfos{ get; set; }
 
         /// <summary>
         /// <p>Analysis engine instance info</p><p>Cpu, Memory, and Disk reuse top-level fields</p>
         /// </summary>
-        [JsonProperty("AnalysisInstanceInfo")]
+        [Newtonsoft.Json.JsonProperty("AnalysisInstanceInfo")]
         public AnalysisInstanceInfo AnalysisInstanceInfo{ get; set; }
 
         /// <summary>
         /// <p>Maintenance window configuration</p>
         /// </summary>
-        [JsonProperty("MaintenanceWindow")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceWindow")]
         public MaintenanceWindowInfo MaintenanceWindow{ get; set; }
 
         /// <summary>
         /// <p>Whether transparent encryption is enabled. 0: not enabled; 1: enabled</p>
         /// </summary>
-        [JsonProperty("EncryptionEnable")]
+        [Newtonsoft.Json.JsonProperty("EncryptionEnable")]
         public long? EncryptionEnable{ get; set; }
 
         /// <summary>
         /// <p>Real use kms region for subsequent calls to the kms service</p>
         /// </summary>
-        [JsonProperty("EncryptionKmsRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptionKmsRegion")]
         public string EncryptionKmsRegion{ get; set; }
 
         /// <summary>
         /// <p>serverless automatic configuration adjustment configuration</p>
         /// </summary>
-        [JsonProperty("AutoScaleConfigs")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleConfigs")]
         public AutoScalingConfig[] AutoScaleConfigs{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFaceIdResultIntlRequest : AbstractModel
+    public class GetFaceIdResultIntlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the SDK-based selfie verification process, which is generated when the `GetFaceIdTokenIntl` API is called.	
         /// </summary>
-        [JsonProperty("SdkToken")]
+        [Newtonsoft.Json.JsonProperty("SdkToken")]
         public string SdkToken{ get; set; }
 
 

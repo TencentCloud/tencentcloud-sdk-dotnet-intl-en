@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterRuntimeConfigRequest : AbstractModel
+    public class ModifyClusterRuntimeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID, required
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// This field is required when it is required to modify the runtime version based on another K8S version. For example, in scenarios where conflicts occur during upgrade verification.
         /// </summary>
-        [JsonProperty("DstK8SVersion")]
+        [Newtonsoft.Json.JsonProperty("DstK8SVersion")]
         public string DstK8SVersion{ get; set; }
 
         /// <summary>
         /// This field is required when it is required to modify the runtime of a cluster.
         /// </summary>
-        [JsonProperty("ClusterRuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("ClusterRuntimeConfig")]
         public RuntimeConfig ClusterRuntimeConfig{ get; set; }
 
         /// <summary>
         /// This field is required when it is required to modify the runtime of a node pool, specifying the part to be modified.
         /// </summary>
-        [JsonProperty("NodePoolRuntimeConfig")]
+        [Newtonsoft.Json.JsonProperty("NodePoolRuntimeConfig")]
         public NodePoolRuntime[] NodePoolRuntimeConfig{ get; set; }
 
 

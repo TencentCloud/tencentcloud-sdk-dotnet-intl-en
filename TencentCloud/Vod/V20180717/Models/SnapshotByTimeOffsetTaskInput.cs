@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotByTimeOffsetTaskInput : AbstractModel
+    public class SnapshotByTimeOffsetTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Time point screenshot template ID.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>List of screenshot time points. Time points support two formats: s and %.</p><li>The unit for a string that ends with s is second. For example, 3.5s means the time point is at 3.5 seconds.</li><li>The unit for a string that ends with % is a percentage of the video duration. For example, 10% means the time point is at 10% of the video's total duration.</li>
         /// </summary>
-        [JsonProperty("ExtTimeOffsetSet")]
+        [Newtonsoft.Json.JsonProperty("ExtTimeOffsetSet")]
         public string[] ExtTimeOffsetSet{ get; set; }
 
         /// <summary>
         /// <p>List of screencapturing time points, unit: <font color="red">ms</font>. This parameter is no longer recommended. We recommend that you use the ExtTimeOffsetSet parameter.</p>
         /// </summary>
-        [JsonProperty("TimeOffsetSet")]
+        [Newtonsoft.Json.JsonProperty("TimeOffsetSet")]
         public float?[] TimeOffsetSet{ get; set; }
 
         /// <summary>
         /// <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
 

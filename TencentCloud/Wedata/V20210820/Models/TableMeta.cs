@@ -17,334 +17,332 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableMeta : AbstractModel
+    public class TableMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global Unique ID of the Table
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Table NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Person in ChargeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// Data Source Global Unique ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// Cluster Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Data Source Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table Path
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TablePath")]
+        [Newtonsoft.Json.JsonProperty("TablePath")]
         public string TablePath{ get; set; }
 
         /// <summary>
         /// Chinese Table Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableNameCn")]
+        [Newtonsoft.Json.JsonProperty("TableNameCn")]
         public string TableNameCn{ get; set; }
 
         /// <summary>
         /// Metadata Tenant ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MetastoreId")]
+        [Newtonsoft.Json.JsonProperty("MetastoreId")]
         public long? MetastoreId{ get; set; }
 
         /// <summary>
         /// Technology Type, available values: HIVE,MYSQL,KAFKA, HBASE
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MetastoreType")]
+        [Newtonsoft.Json.JsonProperty("MetastoreType")]
         public string MetastoreType{ get; set; }
 
         /// <summary>
         /// Table Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Column Separator
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnSeparator")]
+        [Newtonsoft.Json.JsonProperty("ColumnSeparator")]
         public string ColumnSeparator{ get; set; }
 
         /// <summary>
         /// Storage Format
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageFormat")]
+        [Newtonsoft.Json.JsonProperty("StorageFormat")]
         public string StorageFormat{ get; set; }
 
         /// <summary>
         /// Storage Volume, Byte Count
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// Table Types, such as hive MANAGED_TABLE;EXTERNAL_TABLE
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Creation TimeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Latest Data Modification Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Latest DDL Modification Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DdlModifyTime")]
+        [Newtonsoft.Json.JsonProperty("DdlModifyTime")]
         public string DdlModifyTime{ get; set; }
 
         /// <summary>
         /// Last Access Time of Data
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// Project Name in English
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Data Directory ID (may be multiple)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BizCatalogIds")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogIds")]
         public string[] BizCatalogIds{ get; set; }
 
         /// <summary>
         /// Data Directory (may be multiple)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("BizCatalogNames")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogNames")]
         public string[] BizCatalogNames{ get; set; }
 
         /// <summary>
         /// true for Favorited/false indicates not favorited
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HasFavorite")]
+        [Newtonsoft.Json.JsonProperty("HasFavorite")]
         public bool? HasFavorite{ get; set; }
 
         /// <summary>
         /// LifecycleNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LifeCycleTime")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleTime")]
         public long? LifeCycleTime{ get; set; }
 
         /// <summary>
         /// Storage Volume, displayed in appropriate units
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageSizeWithUnit")]
+        [Newtonsoft.Json.JsonProperty("StorageSizeWithUnit")]
         public string StorageSizeWithUnit{ get; set; }
 
         /// <summary>
         /// Instance ID of the Data Source Engine: e.g., EMR Cluster Instance ID/Data Source Instance ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Data Source Technology Type: HIVE/MYSQL/HBASE/KAFKA etc.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TechnologyType")]
+        [Newtonsoft.Json.JsonProperty("TechnologyType")]
         public string TechnologyType{ get; set; }
 
         /// <summary>
         /// Table English Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableNameEn")]
+        [Newtonsoft.Json.JsonProperty("TableNameEn")]
         public string TableNameEn{ get; set; }
 
         /// <summary>
         /// Project IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Number of partitions in Kafka Topic
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public string Partitions{ get; set; }
 
         /// <summary>
         /// Number of replicas in Kafka Topic
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ReplicationFactor")]
+        [Newtonsoft.Json.JsonProperty("ReplicationFactor")]
         public string ReplicationFactor{ get; set; }
 
         /// <summary>
         /// Project English and Chinese Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ProjectDisplayName")]
+        [Newtonsoft.Json.JsonProperty("ProjectDisplayName")]
         public string ProjectDisplayName{ get; set; }
 
         /// <summary>
         /// Last Modified Time of Data
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DataModifyTime")]
+        [Newtonsoft.Json.JsonProperty("DataModifyTime")]
         public string DataModifyTime{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Current user has Administrator Privileges
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HasAdminAuthority")]
+        [Newtonsoft.Json.JsonProperty("HasAdminAuthority")]
         public bool? HasAdminAuthority{ get; set; }
 
         /// <summary>
         /// Data Source Display Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceDisplayName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceDisplayName")]
         public string DatasourceDisplayName{ get; set; }
 
         /// <summary>
         /// Database ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Total favorites on the table under the tenant
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FavoriteCount")]
+        [Newtonsoft.Json.JsonProperty("FavoriteCount")]
         public long? FavoriteCount{ get; set; }
 
         /// <summary>
         /// Total likes on the table under the tenant
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LikeCount")]
+        [Newtonsoft.Json.JsonProperty("LikeCount")]
         public long? LikeCount{ get; set; }
 
         /// <summary>
         /// true for liked/false for not liked status
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HasLike")]
+        [Newtonsoft.Json.JsonProperty("HasLike")]
         public bool? HasLike{ get; set; }
 
         /// <summary>
         /// Asset score of the table
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TablePropertyScore")]
+        [Newtonsoft.Json.JsonProperty("TablePropertyScore")]
         public TablePropertyScore TablePropertyScore{ get; set; }
 
         /// <summary>
         /// Heat value of the table
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableHeat")]
+        [Newtonsoft.Json.JsonProperty("TableHeat")]
         public TableHeat TableHeat{ get; set; }
 
         /// <summary>
         /// Data source ownerProjectId
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OwnerProjectId")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectId")]
         public string OwnerProjectId{ get; set; }
 
         /// <summary>
         /// Table Owner ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableOwnerId")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerId")]
         public string TableOwnerId{ get; set; }
 
         /// <summary>
         /// System Source -CLUSTER, DB - Self Definition Source
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DataSourceCategory")]
+        [Newtonsoft.Json.JsonProperty("DataSourceCategory")]
         public string DataSourceCategory{ get; set; }
 
         /// <summary>
         /// Table Field Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public SearchColumnDocVO[] Columns{ get; set; }
 
         /// <summary>
@@ -352,48 +350,48 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// TABLE, VIEW, MANAGED_TABLE (Hive managed table), EXTERNAL_TABLE (Hive external table), VIRTUAL_VIEW (virtual view), MATERIALIZED_VIEW (materialized view), LATERAL_VIEW, INDEX_TABLE (index table), END_SELECT (query structure), INSTANCE (intermediate temporary table type (data lineage)), CDW (CDW table type)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MetaCrawlType")]
+        [Newtonsoft.Json.JsonProperty("MetaCrawlType")]
         public string MetaCrawlType{ get; set; }
 
         /// <summary>
         /// Is View
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IsView")]
+        [Newtonsoft.Json.JsonProperty("IsView")]
         public bool? IsView{ get; set; }
 
         /// <summary>
         /// Storage locationNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Determine if it is a partitioned table 1 Yes 0 No
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("IsPartitionTable")]
+        [Newtonsoft.Json.JsonProperty("IsPartitionTable")]
         public long? IsPartitionTable{ get; set; }
 
         /// <summary>
         /// Partition Field Key
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PartitionColumns")]
+        [Newtonsoft.Json.JsonProperty("PartitionColumns")]
         public string[] PartitionColumns{ get; set; }
 
         /// <summary>
         /// Lifecycle - Partition Retention Days [Valid when Partition Retention Policy is applied]
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PartitionExpireDays")]
+        [Newtonsoft.Json.JsonProperty("PartitionExpireDays")]
         public long? PartitionExpireDays{ get; set; }
 
         /// <summary>
         /// Table Ancillary Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TableProperties")]
+        [Newtonsoft.Json.JsonProperty("TableProperties")]
         public TableMetaProperty[] TableProperties{ get; set; }
 
 

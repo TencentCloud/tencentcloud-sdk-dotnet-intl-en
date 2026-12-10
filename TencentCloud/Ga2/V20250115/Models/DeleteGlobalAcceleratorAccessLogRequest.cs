@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlobalAcceleratorAccessLogRequest : AbstractModel
+    public class DeleteGlobalAcceleratorAccessLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log Unique Id</p>
         /// </summary>
-        [JsonProperty("LogPushTaskId")]
+        [Newtonsoft.Json.JsonProperty("LogPushTaskId")]
         public string LogPushTaskId{ get; set; }
 
         /// <summary>
         /// <p>Unique Id of the GA instance</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
 

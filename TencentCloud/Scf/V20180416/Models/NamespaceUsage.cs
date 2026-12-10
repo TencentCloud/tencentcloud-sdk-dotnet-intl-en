@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceUsage : AbstractModel
+    public class NamespaceUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function array
         /// </summary>
-        [JsonProperty("Functions")]
+        [Newtonsoft.Json.JsonProperty("Functions")]
         public string[] Functions{ get; set; }
 
         /// <summary>
         /// Namespace name
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Number of functions in namespace
         /// </summary>
-        [JsonProperty("FunctionsCount")]
+        [Newtonsoft.Json.JsonProperty("FunctionsCount")]
         public long? FunctionsCount{ get; set; }
 
         /// <summary>
         /// Total memory quota of the namespace
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalConcurrencyMem")]
         public long? TotalConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Concurrency usage of the namespace
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalAllocatedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalAllocatedConcurrencyMem")]
         public long? TotalAllocatedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Provisioned concurrency usage of the namespace
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalAllocatedProvisionedMem")]
+        [Newtonsoft.Json.JsonProperty("TotalAllocatedProvisionedMem")]
         public long? TotalAllocatedProvisionedMem{ get; set; }
 
 

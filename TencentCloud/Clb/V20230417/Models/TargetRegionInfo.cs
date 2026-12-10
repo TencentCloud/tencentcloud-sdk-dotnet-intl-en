@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20230417.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetRegionInfo : AbstractModel
+    public class TargetRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region of the target, such as ap-guangzhou
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Network of the target. For VPC, the format is vpc-abcd1234. For a basic network, the value is 0.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Target's network, in the format of 86323 for a private network, or 0 if it is a basic network
         /// </summary>
-        [JsonProperty("NumericalVpcId")]
+        [Newtonsoft.Json.JsonProperty("NumericalVpcId")]
         public long? NumericalVpcId{ get; set; }
 
 

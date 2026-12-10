@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolumeMount : AbstractModel
+    public class VolumeMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mount volume name.
         /// </summary>
-        [JsonProperty("MountName")]
+        [Newtonsoft.Json.JsonProperty("MountName")]
         public string MountName{ get; set; }
 
         /// <summary>
         /// Mount path.
         /// </summary>
-        [JsonProperty("MountPath")]
+        [Newtonsoft.Json.JsonProperty("MountPath")]
         public string MountPath{ get; set; }
 
         /// <summary>
         /// Mount type.
         /// </summary>
-        [JsonProperty("SubPathMode")]
+        [Newtonsoft.Json.JsonProperty("SubPathMode")]
         public string SubPathMode{ get; set; }
 
         /// <summary>
         /// Sub-path.
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
         /// <summary>
         /// Mounting mode. Valid values: ReadWrite and OnlyRead.
         /// </summary>
-        [JsonProperty("MountMode")]
+        [Newtonsoft.Json.JsonProperty("MountMode")]
         public string MountMode{ get; set; }
 
 

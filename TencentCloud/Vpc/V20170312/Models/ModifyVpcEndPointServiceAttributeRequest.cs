@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcEndPointServiceAttributeRequest : AbstractModel
+    public class ModifyVpcEndPointServiceAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Endpoint service ID
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Endpoint service name
         /// </summary>
-        [JsonProperty("EndPointServiceName")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceName")]
         public string EndPointServiceName{ get; set; }
 
         /// <summary>
         /// Whether to automatically accept VPC endpoint connection requests. Valid values: <ui><li>`true`: yes<li>`false`: no</ul>
         /// </summary>
-        [JsonProperty("AutoAcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoAcceptFlag")]
         public bool? AutoAcceptFlag{ get; set; }
 
         /// <summary>
         /// Real server ID in the format of `lb-xxx`.
         /// </summary>
-        [JsonProperty("ServiceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstanceId")]
         public string ServiceInstanceId{ get; set; }
 
 

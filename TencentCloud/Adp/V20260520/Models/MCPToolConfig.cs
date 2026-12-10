@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPToolConfig : AbstractModel
+    public class MCPToolConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Input parameter</p>
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public RequestParam[] Inputs{ get; set; }
 
         /// <summary>
         /// <p>Output parameters</p>
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public ResponseParam[] Outputs{ get; set; }
 
         /// <summary>
         /// <p>Tool meta information</p>
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public MCPToolMeta Meta{ get; set; }
 
         /// <summary>
         /// <p>Whether the interactive interface (MCP Apps) and plug-in-level tags are supported. Default value: false</p>
         /// </summary>
-        [JsonProperty("SupportsApps")]
+        [Newtonsoft.Json.JsonProperty("SupportsApps")]
         public bool? SupportsApps{ get; set; }
 
 

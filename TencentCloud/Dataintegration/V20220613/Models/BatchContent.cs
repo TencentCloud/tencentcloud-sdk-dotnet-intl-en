@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dataintegration.V20220613.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchContent : AbstractModel
+    public class BatchContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Message body
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// Key of a message
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
 

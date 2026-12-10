@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryVoucherAmountByUinItem : AbstractModel
+    public class QueryVoucherAmountByUinItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Customer UIN
         /// </summary>
-        [JsonProperty("ClientUin")]
+        [Newtonsoft.Json.JsonProperty("ClientUin")]
         public long? ClientUin{ get; set; }
 
         /// <summary>
         /// Voucher quota
         /// </summary>
-        [JsonProperty("TotalAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalAmount")]
         public float? TotalAmount{ get; set; }
 
         /// <summary>
         /// Voucher amount
         /// </summary>
-        [JsonProperty("RemainAmount")]
+        [Newtonsoft.Json.JsonProperty("RemainAmount")]
         public float? RemainAmount{ get; set; }
 
 

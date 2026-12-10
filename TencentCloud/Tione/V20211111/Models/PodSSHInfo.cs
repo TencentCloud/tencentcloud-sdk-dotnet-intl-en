@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodSSHInfo : AbstractModel
+    public class PodSSHInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP address of the Pod.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// SSH port of the Pod.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// SSH access command.
         /// </summary>
-        [JsonProperty("LoginCommand")]
+        [Newtonsoft.Json.JsonProperty("LoginCommand")]
         public string LoginCommand{ get; set; }
 
 

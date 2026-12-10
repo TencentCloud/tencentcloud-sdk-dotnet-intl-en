@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskVideoComprehensionOutput : AbstractModel
+    public class AiAnalysisTaskVideoComprehensionOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Details of the video (audio) recognition output content.
         /// </summary>
-        [JsonProperty("VideoComprehensionAnalysisResult")]
+        [Newtonsoft.Json.JsonProperty("VideoComprehensionAnalysisResult")]
         public string VideoComprehensionAnalysisResult{ get; set; }
 
         /// <summary>
         /// Extended information for video (audio) understanding.
         /// </summary>
-        [JsonProperty("VideoComprehensionExtInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoComprehensionExtInfo")]
         public string VideoComprehensionExtInfo{ get; set; }
 
         /// <summary>
         /// Video storyboard understanding result
         /// </summary>
-        [JsonProperty("VideoComprehensionResultList")]
+        [Newtonsoft.Json.JsonProperty("VideoComprehensionResultList")]
         public VideoComprehensionResultItem[] VideoComprehensionResultList{ get; set; }
 
 

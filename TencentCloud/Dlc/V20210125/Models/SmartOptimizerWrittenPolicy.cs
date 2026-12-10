@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerWrittenPolicy : AbstractModel
+    public class SmartOptimizerWrittenPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// none/enable/disable/default
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WrittenEnable")]
+        [Newtonsoft.Json.JsonProperty("WrittenEnable")]
         public string WrittenEnable{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("AdvancePolicy")]
+        [Newtonsoft.Json.JsonProperty("AdvancePolicy")]
         public WrittenAdvancePolicy AdvancePolicy{ get; set; }
 
 

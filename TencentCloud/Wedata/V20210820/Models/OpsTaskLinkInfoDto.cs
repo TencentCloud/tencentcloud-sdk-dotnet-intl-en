@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpsTaskLinkInfoDto : AbstractModel
+    public class OpsTaskLinkInfoDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Downstream task ID
         /// </summary>
-        [JsonProperty("TaskTo")]
+        [Newtonsoft.Json.JsonProperty("TaskTo")]
         public string TaskTo{ get; set; }
 
         /// <summary>
         /// Upstream task ID
         /// </summary>
-        [JsonProperty("TaskFrom")]
+        [Newtonsoft.Json.JsonProperty("TaskFrom")]
         public string TaskFrom{ get; set; }
 
         /// <summary>
         /// Dependency Edge Type 1,"real_real" indicates task->task; 2, "virtual_real" crossed workflow task->task
         /// </summary>
-        [JsonProperty("LinkType")]
+        [Newtonsoft.Json.JsonProperty("LinkType")]
         public string LinkType{ get; set; }
 
         /// <summary>
         /// Dependency Edge ID
         /// </summary>
-        [JsonProperty("LinkId")]
+        [Newtonsoft.Json.JsonProperty("LinkId")]
         public string LinkId{ get; set; }
 
         /// <summary>
         /// To distinguish newly added cyclic dependency. Default is normal, for cyclic dependency it is circulate
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("LinkStyle")]
+        [Newtonsoft.Json.JsonProperty("LinkStyle")]
         public string LinkStyle{ get; set; }
 
 

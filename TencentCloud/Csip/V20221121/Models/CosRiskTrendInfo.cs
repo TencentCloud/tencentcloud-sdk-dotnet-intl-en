@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosRiskTrendInfo : AbstractModel
+    public class CosRiskTrendInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Current date.
         /// </summary>
-        [JsonProperty("CurrentDateStr")]
+        [Newtonsoft.Json.JsonProperty("CurrentDateStr")]
         public string CurrentDateStr{ get; set; }
 
         /// <summary>
         /// Risk data information
         /// </summary>
-        [JsonProperty("RiskDataSet")]
+        [Newtonsoft.Json.JsonProperty("RiskDataSet")]
         public CosRiskInfo[] RiskDataSet{ get; set; }
 
 

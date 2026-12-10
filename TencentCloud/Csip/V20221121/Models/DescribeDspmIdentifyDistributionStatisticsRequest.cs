@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDspmIdentifyDistributionStatisticsRequest : AbstractModel
+    public class DescribeDspmIdentifyDistributionStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Statistics type</p><p>Enumeration values:</p><ul><li>FieldTop5Asset: Top 5 identification fields</li><li>FieldCategoryDistribution: Classification distribution of identification fields</li><li>FieldLevelDistribution: Field level distribution of identification fields</li><li>AssetDistribution: Asset distribution of identification</li></ul>
         /// </summary>
-        [JsonProperty("StatType")]
+        [Newtonsoft.Json.JsonProperty("StatType")]
         public string StatType{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p><p>Enumeration values:</p><ul><li>cdb: TencentDB for MySQL</li><li>mariadb: TencentDB for MariaDB</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Recognition template id</p>
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
 

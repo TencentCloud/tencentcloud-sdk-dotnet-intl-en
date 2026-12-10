@@ -17,111 +17,109 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SingaporeIDCard : AbstractModel
+    public class SingaporeIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Chinese Name
         /// </summary>
-        [JsonProperty("ChName")]
+        [Newtonsoft.Json.JsonProperty("ChName")]
         [System.Obsolete]
         public string ChName{ get; set; }
 
         /// <summary>
         /// Chinese Name
         /// </summary>
-        [JsonProperty("ChineseName")]
+        [Newtonsoft.Json.JsonProperty("ChineseName")]
         public string ChineseName{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         [System.Obsolete]
         public string EnName{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Identity card number
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         [System.Obsolete]
         public string ID{ get; set; }
 
         /// <summary>
         /// Identity number
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Sex
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Country of birth
         /// </summary>
-        [JsonProperty("CountryOfBirth")]
+        [Newtonsoft.Json.JsonProperty("CountryOfBirth")]
         [System.Obsolete]
         public string CountryOfBirth{ get; set; }
 
         /// <summary>
         /// Country of birth
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Birthday
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Address (back field)
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Nationality (back field)
         /// </summary>
-        [JsonProperty("Race")]
+        [Newtonsoft.Json.JsonProperty("Race")]
         public string Race{ get; set; }
 
         /// <summary>
         /// Nric number (back field)
         /// </summary>
-        [JsonProperty("NRICCode")]
+        [Newtonsoft.Json.JsonProperty("NRICCode")]
         public string NRICCode{ get; set; }
 
         /// <summary>
         /// Post number (back field)
         /// </summary>
-        [JsonProperty("PostCode")]
+        [Newtonsoft.Json.JsonProperty("PostCode")]
         public string PostCode{ get; set; }
 
         /// <summary>
         /// Expires on (back field)
         /// </summary>
-        [JsonProperty("DateOfExpiration")]
+        [Newtonsoft.Json.JsonProperty("DateOfExpiration")]
         public string DateOfExpiration{ get; set; }
 
         /// <summary>
         /// Issue date (field on the back)
         /// </summary>
-        [JsonProperty("DateOfIssue")]
+        [Newtonsoft.Json.JsonProperty("DateOfIssue")]
         public string DateOfIssue{ get; set; }
 
 

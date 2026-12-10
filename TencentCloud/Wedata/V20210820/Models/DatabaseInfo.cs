@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatabaseInfo : AbstractModel
+    public class DatabaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data source name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// Data Source IDNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Database nameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Database id
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// Instance Id
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Data source typeNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public ulong? DatasourceType{ get; set; }
 
         /// <summary>
         /// Database Original Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("OriginDatabaseName")]
         public string OriginDatabaseName{ get; set; }
 
         /// <summary>
         /// Schema NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("OriginSchemaName")]
+        [Newtonsoft.Json.JsonProperty("OriginSchemaName")]
         public string OriginSchemaName{ get; set; }
 
         /// <summary>
         /// 0 or Not Returned. Undefined, 1. generation 2. development
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DsEnvType")]
+        [Newtonsoft.Json.JsonProperty("DsEnvType")]
         public long? DsEnvType{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSGeoIp : AbstractModel
+    public class DDoSGeoIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region information
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long?[] RegionId{ get; set; }
 
         /// <summary>
         /// Whether to remove all settings when empty strings are passed in. Default value: `off` (remove)
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
 

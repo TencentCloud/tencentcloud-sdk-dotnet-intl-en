@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebVTTFontStyle : AbstractModel
+    public class WebVTTFontStyle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text color, 6 hexadecimal characters in RGB (not required #).
         /// </summary>
-        [JsonProperty("TextColor")]
+        [Newtonsoft.Json.JsonProperty("TextColor")]
         public string TextColor{ get; set; }
 
         /// <summary>
         /// Background color, 6 hexadecimal characters in RGB (not required #)
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
         /// <summary>
         /// Background opacity parameter. A number from 0 to 100. The default value is 0 (fully transparent).
         /// </summary>
-        [JsonProperty("BackgroundAlpha")]
+        [Newtonsoft.Json.JsonProperty("BackgroundAlpha")]
         public long? BackgroundAlpha{ get; set; }
 
         /// <summary>
         /// Font size, in vh (1% of height), default value 0 means auto.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public long? FontSize{ get; set; }
 
         /// <summary>
         /// The position of the text box, default value AUTO, can be empty; it represents the percentage of video height and supports integers from 0 to 100.
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public string Line{ get; set; }
 
         /// <summary>
         /// The alignment mode of the text box on the Line. Available values: START, CENTER, END. Default: START. Can be blank.
         /// </summary>
-        [JsonProperty("LineAlignment")]
+        [Newtonsoft.Json.JsonProperty("LineAlignment")]
         public string LineAlignment{ get; set; }
 
         /// <summary>
         /// The position of the text box in another direction is a percentage of the video width or height, defaults to AUTO, and can be empty.
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// The alignment mode of the text box on Position. Available values: LINE_LEFT, LINE_RIGHT, CENTER, AUTO. Default value: AUTO. Can be empty.
         /// </summary>
-        [JsonProperty("PositionAlignment")]
+        [Newtonsoft.Json.JsonProperty("PositionAlignment")]
         public string PositionAlignment{ get; set; }
 
         /// <summary>
         /// The size of the text box, a percentage of video width/height, value (0, 100], default AUTO, can be empty.
         /// </summary>
-        [JsonProperty("CueSize")]
+        [Newtonsoft.Json.JsonProperty("CueSize")]
         public string CueSize{ get; set; }
 
         /// <summary>
         /// Text alignment mode, available values START, CENTER, END, LEFT, RIGHT; default value CENTER, can be empty.
         /// </summary>
-        [JsonProperty("TextAlignment")]
+        [Newtonsoft.Json.JsonProperty("TextAlignment")]
         public string TextAlignment{ get; set; }
 
 

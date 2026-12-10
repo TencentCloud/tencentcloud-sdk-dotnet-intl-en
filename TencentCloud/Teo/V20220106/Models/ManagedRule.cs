@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagedRule : AbstractModel
+    public class ManagedRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the rule
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// Rule description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Rule type
         /// </summary>
-        [JsonProperty("RuleTypeName")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeName")]
         public string RuleTypeName{ get; set; }
 
         /// <summary>
         /// Rule level
         /// </summary>
-        [JsonProperty("RuleLevelDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleLevelDesc")]
         public string RuleLevelDesc{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Rule status: `block`, `allow`
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Tag of the rule
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleTags")]
+        [Newtonsoft.Json.JsonProperty("RuleTags")]
         public string[] RuleTags{ get; set; }
 
         /// <summary>
         /// Description of the rule type
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeDesc")]
         public string RuleTypeDesc{ get; set; }
 
         /// <summary>
         /// ID of the rule type
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RuleTypeId")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeId")]
         public long? RuleTypeId{ get; set; }
 
 

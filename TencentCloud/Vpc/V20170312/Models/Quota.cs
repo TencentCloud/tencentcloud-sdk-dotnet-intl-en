@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota name. Value range:<br><li>`TOTAL_EIP_QUOTA`:EIP quota under the user's current region<br><li>`DAILY_EIP_APPLY`: Number of EIP applications submitted daily under the user's current region<br><li>`DAILY_PUBLIC_IP_ASSIGN`: Number of public IP reassignments under the user's current region.
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
         /// <summary>
         /// Current count
         /// </summary>
-        [JsonProperty("QuotaCurrent")]
+        [Newtonsoft.Json.JsonProperty("QuotaCurrent")]
         public long? QuotaCurrent{ get; set; }
 
         /// <summary>
         /// Quota
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public long? QuotaLimit{ get; set; }
 
 

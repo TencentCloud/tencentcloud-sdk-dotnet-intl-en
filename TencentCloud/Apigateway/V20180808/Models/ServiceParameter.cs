@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceParameter : AbstractModel
+    public class ServiceParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API backend service parameter name, which is used only if `ServiceType` is `HTTP`. The frontend and backend parameter names can be different.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Position of API backend service parameter, such as `head`, which is used only if `ServiceType` is `HTTP`. The positions of frontend and backend parameters can be different.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public string Position{ get; set; }
 
         /// <summary>
         /// Position of the API frontend parameter corresponding to the backend service parameter, such as `head`, which is used only if `ServiceType` is `HTTP`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelevantRequestParameterPosition")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterPosition")]
         public string RelevantRequestParameterPosition{ get; set; }
 
         /// <summary>
         /// Name of the API frontend parameter corresponding to the backend service parameter, which is used only if `ServiceType` is `HTTP`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelevantRequestParameterName")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterName")]
         public string RelevantRequestParameterName{ get; set; }
 
         /// <summary>
         /// Default value of API backend service parameter, which is used only if `ServiceType` is `HTTP`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// API backend service parameter remarks, which is used only if `ServiceType` is `HTTP`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelevantRequestParameterDesc")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterDesc")]
         public string RelevantRequestParameterDesc{ get; set; }
 
         /// <summary>
         /// API backend service parameter type, which is used only if `ServiceType` is `HTTP`.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RelevantRequestParameterType")]
+        [Newtonsoft.Json.JsonProperty("RelevantRequestParameterType")]
         public string RelevantRequestParameterType{ get; set; }
 
 

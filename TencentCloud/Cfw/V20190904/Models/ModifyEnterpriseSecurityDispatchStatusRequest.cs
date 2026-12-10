@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEnterpriseSecurityDispatchStatusRequest : AbstractModel
+    public class ModifyEnterpriseSecurityDispatchStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status. Values: `0` (Publish now), `1` (Stop publishing)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

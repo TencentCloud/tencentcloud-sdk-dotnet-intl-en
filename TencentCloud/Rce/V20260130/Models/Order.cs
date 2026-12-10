@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Order : AbstractModel
+    public class Order : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>The ID of the order</p>
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// <p>The amount of the order</p>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public Amount Amount{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the items in the order</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public Item[] Items{ get; set; }
 
         /// <summary>
         /// <p>The detail information of the delivery associated with the order</p>
         /// </summary>
-        [JsonProperty("Delivery")]
+        [Newtonsoft.Json.JsonProperty("Delivery")]
         public Delivery Delivery{ get; set; }
 
 

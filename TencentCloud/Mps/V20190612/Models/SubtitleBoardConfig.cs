@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleBoardConfig : AbstractModel
+    public class SubtitleBoardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Subtitle suppression module background configuration switch, 0 for off, 1 for on, default 0
         /// </summary>
-        [JsonProperty("SubtitleBoardConfigSwitch")]
+        [Newtonsoft.Json.JsonProperty("SubtitleBoardConfigSwitch")]
         public long? SubtitleBoardConfigSwitch{ get; set; }
 
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: The origin point of the coordinate axis is located at the bottom of the central axis of the source video, and the benchmark of the subtitle base plate is at the bottom of its central axis, refer to the figure below.
         /// ![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
         /// </summary>
-        [JsonProperty("BoardX")]
+        [Newtonsoft.Json.JsonProperty("BoardX")]
         public long? BoardX{ get; set; }
 
         /// <summary>
         /// BoardX unit, 0 pixel, 1 percentage, default is 0, pixel
         /// </summary>
-        [JsonProperty("BoardXUnit")]
+        [Newtonsoft.Json.JsonProperty("BoardXUnit")]
         public long? BoardXUnit{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// Note: The origin of the coordinate axes is at the bottom of the central axis of the source video, and the benchmark of the subtitle background base plate is at the bottom of its central axis. See the following diagram:
         /// ![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
         /// </summary>
-        [JsonProperty("BoardY")]
+        [Newtonsoft.Json.JsonProperty("BoardY")]
         public long? BoardY{ get; set; }
 
         /// <summary>
         /// BoardY unit, 0 pixel, 1 percentage, default is 0, pixel
         /// </summary>
-        [JsonProperty("BoardYUnit")]
+        [Newtonsoft.Json.JsonProperty("BoardYUnit")]
         public long? BoardYUnit{ get; set; }
 
         /// <summary>
@@ -74,13 +72,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for percentages: [0, 100].
         /// If background is enabled and this parameter is not specified, the default width is 90% of the source video width.
         /// </summary>
-        [JsonProperty("BoardWidth")]
+        [Newtonsoft.Json.JsonProperty("BoardWidth")]
         public long? BoardWidth{ get; set; }
 
         /// <summary>
         /// Background width measurement unit. 0: pixel, 1: percentage. Default is 0 (pixel).
         /// </summary>
-        [JsonProperty("BoardWidthUnit")]
+        [Newtonsoft.Json.JsonProperty("BoardWidthUnit")]
         public long? BoardWidthUnit{ get; set; }
 
         /// <summary>
@@ -89,20 +87,20 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - Value range for percentages: [0, 100].
         /// If background is enabled and this parameter is not specified, the default height is 15% of the source video height.
         /// </summary>
-        [JsonProperty("BoardHeight")]
+        [Newtonsoft.Json.JsonProperty("BoardHeight")]
         public long? BoardHeight{ get; set; }
 
         /// <summary>
         /// Base plate height unit, 0 pixel, 1 percentage, defaults to 0, pixel
         /// </summary>
-        [JsonProperty("BoardHeightUnit")]
+        [Newtonsoft.Json.JsonProperty("BoardHeightUnit")]
         public long? BoardHeightUnit{ get; set; }
 
         /// <summary>
         /// Board color. Format: 0xRRGGBB.
         /// Default value: 0x000000 (black).
         /// </summary>
-        [JsonProperty("BoardColor")]
+        [Newtonsoft.Json.JsonProperty("BoardColor")]
         public string BoardColor{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>1: completely opaque.</li>
         /// Default value: 0.8.
         /// </summary>
-        [JsonProperty("BoardAlpha")]
+        [Newtonsoft.Json.JsonProperty("BoardAlpha")]
         public float? BoardAlpha{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEmrApplicationStaticsRequest : AbstractModel
+    public class DescribeEmrApplicationStaticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Start timestamp (s).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End timestamp (s).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// Filtered queue name.
         /// </summary>
-        [JsonProperty("Queues")]
+        [Newtonsoft.Json.JsonProperty("Queues")]
         public string[] Queues{ get; set; }
 
         /// <summary>
         /// Filtered username.
         /// </summary>
-        [JsonProperty("Users")]
+        [Newtonsoft.Json.JsonProperty("Users")]
         public string[] Users{ get; set; }
 
         /// <summary>
         /// Filtered job type.
         /// </summary>
-        [JsonProperty("ApplicationTypes")]
+        [Newtonsoft.Json.JsonProperty("ApplicationTypes")]
         public string[] ApplicationTypes{ get; set; }
 
         /// <summary>
         /// Grouping field. Valid values: queue, user, and applicationType.
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// Sorting field. Valid values: sumMemorySeconds, sumVCoreSeconds, sumHDFSBytesWritten, and sumHDFSBytesRead.
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sorting order. Valid values: 0 (descending) and 1 (ascending).
         /// </summary>
-        [JsonProperty("IsAsc")]
+        [Newtonsoft.Json.JsonProperty("IsAsc")]
         public long? IsAsc{ get; set; }
 
         /// <summary>
         /// Page number.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Value range: [10, 100].
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySandboxAlertStatusRequest : AbstractModel
+    public class ModifySandboxAlertStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// DLP: data leakage protection
         /// LLM_AUDIT: LLM audit
         /// </summary>
-        [JsonProperty("AlertType")]
+        [Newtonsoft.Json.JsonProperty("AlertType")]
         public string AlertType{ get; set; }
 
         /// <summary>
@@ -40,14 +38,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST: Host
         /// CONTAINER: Container
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// Alarm record ID list
         /// Input parameter limits: non-empty, 1-100 in length, take effect after deduplication.
         /// </summary>
-        [JsonProperty("IDList")]
+        [Newtonsoft.Json.JsonProperty("IDList")]
         public long?[] IDList{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// PASS: allowlisted
         /// DELETE: Delete (cannot be undone)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

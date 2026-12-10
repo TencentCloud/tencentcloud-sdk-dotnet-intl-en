@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessBaseInfo : AbstractModel
+    public class ProcessBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// process startup user
         /// </summary>
-        [JsonProperty("ProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartUser")]
         public string ProcessStartUser{ get; set; }
 
         /// <summary>
         /// Process user group
         /// </summary>
-        [JsonProperty("ProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("ProcessUserGroup")]
         public string ProcessUserGroup{ get; set; }
 
         /// <summary>
         /// Process path
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Process command line parameters
         /// </summary>
-        [JsonProperty("ProcessParam")]
+        [Newtonsoft.Json.JsonProperty("ProcessParam")]
         public string ProcessParam{ get; set; }
 
 

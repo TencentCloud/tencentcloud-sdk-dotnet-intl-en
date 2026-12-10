@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailHost : AbstractModel
+    public class DetailHost : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -36,49 +34,49 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> online: started;</li>
         /// <li>offline: closed.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Domain name.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// Site name.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Assigned Cname domain name
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// Resource ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Lock status.
         /// </summary>
-        [JsonProperty("Lock")]
+        [Newtonsoft.Json.JsonProperty("Lock")]
         public long? Lock{ get; set; }
 
         /// <summary>
         /// Domain name status type.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
@@ -87,85 +85,85 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> mainland: Chinese mainland;</li>
         /// <li> overseas: outside the Chinese mainland.</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Acceleration type configuration item.
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public AccelerateType AccelerateType{ get; set; }
 
         /// <summary>
         /// Https configuration item.
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// Cache configuration item.
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public CacheConfig CacheConfig{ get; set; }
 
         /// <summary>
         /// Origin server configuration item.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// Security type.
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public SecurityType SecurityType{ get; set; }
 
         /// <summary>
         /// Cache key configuration item.
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// Intelligent compression configuration item.
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Waf protection configuration item.
         /// </summary>
-        [JsonProperty("Waf")]
+        [Newtonsoft.Json.JsonProperty("Waf")]
         public Waf Waf{ get; set; }
 
         /// <summary>
         /// CC protection configuration item.
         /// </summary>
-        [JsonProperty("CC")]
+        [Newtonsoft.Json.JsonProperty("CC")]
         public CC CC{ get; set; }
 
         /// <summary>
         /// DDoS protection configuration.
         /// </summary>
-        [JsonProperty("DDoS")]
+        [Newtonsoft.Json.JsonProperty("DDoS")]
         public DDoS DDoS{ get; set; }
 
         /// <summary>
         /// Intelligent routing configuration item.
         /// </summary>
-        [JsonProperty("SmartRouting")]
+        [Newtonsoft.Json.JsonProperty("SmartRouting")]
         public SmartRouting SmartRouting{ get; set; }
 
         /// <summary>
         /// Ipv6 access configuration item.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Configuration of whether to carry the region of the client IP during origin-pull.
         /// </summary>
-        [JsonProperty("ClientIpCountry")]
+        [Newtonsoft.Json.JsonProperty("ClientIpCountry")]
         public ClientIpCountry ClientIpCountry{ get; set; }
 
 

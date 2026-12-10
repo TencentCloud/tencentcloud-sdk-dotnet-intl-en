@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerExtraConf : AbstractModel
+    public class ContainerExtraConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Proxy access type for computing jobs, such as Spark jobs and the RayCluster UI. If not specified, Internal is used by default.</p><p>Enumeration values:</p><ul><li>Internal: access through the private network LB proxy.</li><li>Public: access through the public network LB proxy.</li><li>None: No LB proxy access is created.</li></ul>
         /// </summary>
-        [JsonProperty("JobAccessProxyType")]
+        [Newtonsoft.Json.JsonProperty("JobAccessProxyType")]
         public string JobAccessProxyType{ get; set; }
 
 

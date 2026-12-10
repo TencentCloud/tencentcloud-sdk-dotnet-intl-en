@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkFlowSummary : AbstractModel
+    public class WorkFlowSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow name.
         /// </summary>
-        [JsonProperty("WorkflowName")]
+        [Newtonsoft.Json.JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
         /// Workflow running ID.
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// Node information.
         /// </summary>
-        [JsonProperty("RunNodes")]
+        [Newtonsoft.Json.JsonProperty("RunNodes")]
         public WorkflowRunNodeInfo[] RunNodes{ get; set; }
 
         /// <summary>
         /// Tab.
         /// </summary>
-        [JsonProperty("OptionCards")]
+        [Newtonsoft.Json.JsonProperty("OptionCards")]
         public string[] OptionCards{ get; set; }
 
         /// <summary>
         /// Output results of multiple bubbles.
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public string[] Outputs{ get; set; }
 
         /// <summary>
         /// Workflow release time, Unix timestamp.
         /// </summary>
-        [JsonProperty("WorkflowReleaseTime")]
+        [Newtonsoft.Json.JsonProperty("WorkflowReleaseTime")]
         public string WorkflowReleaseTime{ get; set; }
 
 

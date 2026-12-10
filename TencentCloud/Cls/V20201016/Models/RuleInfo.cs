@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleInfo : AbstractModel
+    public class RuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Full-text index configuration. If empty, full-text indexing is not enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FullText")]
+        [Newtonsoft.Json.JsonProperty("FullText")]
         public FullTextInfo FullText{ get; set; }
 
         /// <summary>
         /// Key-value index configuration. If empty, key-value indexing is not enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyValue")]
+        [Newtonsoft.Json.JsonProperty("KeyValue")]
         public RuleKeyValueInfo KeyValue{ get; set; }
 
         /// <summary>
         /// Metadata field index configuration. If empty, metadata field indexing is not enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public RuleTagInfo Tag{ get; set; }
 
         /// <summary>
         /// Key-value index automatic configuration. If empty, the feature is not enabled.Once enabled, fields within logs are automatically added to the key-value index, including fields added to logs subsequently.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DynamicIndex")]
+        [Newtonsoft.Json.JsonProperty("DynamicIndex")]
         public DynamicIndex DynamicIndex{ get; set; }
 
 

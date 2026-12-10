@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrModifyPostPayCoresRequest : AbstractModel
+    public class CreateOrModifyPostPayCoresRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Upper limit for elastic billing. Minimum value: `500`.
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
 

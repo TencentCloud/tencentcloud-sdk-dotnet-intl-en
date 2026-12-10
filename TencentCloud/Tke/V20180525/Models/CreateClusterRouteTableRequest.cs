@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRouteTableRequest : AbstractModel
+    public class CreateClusterRouteTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Route table name, usually the cluster ID
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// Route table CIDR
         /// </summary>
-        [JsonProperty("RouteTableCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("RouteTableCidrBlock")]
         public string RouteTableCidrBlock{ get; set; }
 
         /// <summary>
         /// VPC bound to the route table
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Whether to ignore CIDR and VPC route table conflicts, 0 means not to ignore, 1 means to ignore. The default is not to ignore.
         /// </summary>
-        [JsonProperty("IgnoreClusterCidrConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreClusterCidrConflict")]
         public long? IgnoreClusterCidrConflict{ get; set; }
 
 

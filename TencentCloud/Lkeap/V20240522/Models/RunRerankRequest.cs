@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunRerankRequest : AbstractModel
+    public class RunRerankRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query content.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Document list, up to 20 documents.
         /// </summary>
-        [JsonProperty("Docs")]
+        [Newtonsoft.Json.JsonProperty("Docs")]
         public string[] Docs{ get; set; }
 
         /// <summary>
         /// Model name. Default: lke-reranker-base.
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
 

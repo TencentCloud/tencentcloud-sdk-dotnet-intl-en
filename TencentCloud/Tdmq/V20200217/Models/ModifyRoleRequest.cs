@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoleRequest : AbstractModel
+    public class ModifyRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Role name, which can contain up to 32 letters, digits, hyphens, and underscores.
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// Cluster ID (required)
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Remarks (up to 128 characters).
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Batch binds namespace information.
         /// </summary>
-        [JsonProperty("EnvironmentRoleSets")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentRoleSets")]
         public EnvironmentRoleSet[] EnvironmentRoleSets{ get; set; }
 
         /// <summary>
         /// Unbinds all namespaces. set to true.
         /// </summary>
-        [JsonProperty("UnbindAllEnvironment")]
+        [Newtonsoft.Json.JsonProperty("UnbindAllEnvironment")]
         public bool? UnbindAllEnvironment{ get; set; }
 
 

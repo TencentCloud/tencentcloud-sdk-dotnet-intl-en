@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Module : AbstractModel
+    public class Module : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module ID.
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// Module name.
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
         /// <summary>
@@ -42,86 +40,86 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// DELETING: deleting 
         /// DELETEFAILED: failed to delete.
         /// </summary>
-        [JsonProperty("ModuleState")]
+        [Newtonsoft.Json.JsonProperty("ModuleState")]
         public string ModuleState{ get; set; }
 
         /// <summary>
         /// Default system disk size.
         /// </summary>
-        [JsonProperty("DefaultSystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultSystemDiskSize")]
         public long? DefaultSystemDiskSize{ get; set; }
 
         /// <summary>
         /// Default data disk size.
         /// </summary>
-        [JsonProperty("DefaultDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataDiskSize")]
         public long? DefaultDataDiskSize{ get; set; }
 
         /// <summary>
         /// Default model.
         /// </summary>
-        [JsonProperty("InstanceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeConfig")]
         public InstanceTypeConfig InstanceTypeConfig{ get; set; }
 
         /// <summary>
         /// Default image.
         /// </summary>
-        [JsonProperty("DefaultImage")]
+        [Newtonsoft.Json.JsonProperty("DefaultImage")]
         public Image DefaultImage{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Default outbound bandwidth.
         /// </summary>
-        [JsonProperty("DefaultBandwidth")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandwidth")]
         public long? DefaultBandwidth{ get; set; }
 
         /// <summary>
         /// Tag set.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Whether to disable IP direct access.
         /// </summary>
-        [JsonProperty("CloseIpDirect")]
+        [Newtonsoft.Json.JsonProperty("CloseIpDirect")]
         public long? CloseIpDirect{ get; set; }
 
         /// <summary>
         /// List of default security group IDs.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Default inbound bandwidth.
         /// </summary>
-        [JsonProperty("DefaultBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandwidthIn")]
         public long? DefaultBandwidthIn{ get; set; }
 
         /// <summary>
         /// Custom script data
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
         /// System disk information.
         /// </summary>
-        [JsonProperty("SystemDisk")]
+        [Newtonsoft.Json.JsonProperty("SystemDisk")]
         public SystemDisk SystemDisk{ get; set; }
 
         /// <summary>
         /// Data disk information.
         /// </summary>
-        [JsonProperty("DataDisks")]
+        [Newtonsoft.Json.JsonProperty("DataDisks")]
         public DataDisk[] DataDisks{ get; set; }
 
 

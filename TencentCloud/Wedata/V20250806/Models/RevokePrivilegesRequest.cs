@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokePrivilegesRequest : AbstractModel
+    public class RevokePrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource array. data source is ResourceType and ResourceUri in the Resource of the ListPermissions API response.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public PrivilegeResource[] Resources{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 1. for SubjectType and SubjectValues, refer to SubjectType and SubjectValue in SubjectDetails returned by the ListPermissions api.
         /// 2. during batch reclamation, the length of the Subjects array must match the length of the Privileges permission point, and the data must have a one-to-one correspondence.
         /// </summary>
-        [JsonProperty("Subjects")]
+        [Newtonsoft.Json.JsonProperty("Subjects")]
         public Subject[] Subjects{ get; set; }
 
         /// <summary>
         /// Permission point, Name originates from the Name in PermissionDetails of the ListPermissions API response, such as BROWSE, GRANT_PRIVILEGES.
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public PrivilegeInfo[] Privileges{ get; set; }
 
 

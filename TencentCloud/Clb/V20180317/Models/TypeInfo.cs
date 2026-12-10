@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TypeInfo : AbstractModel
+    public class TypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operator type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Specification availability.
         /// </summary>
-        [JsonProperty("SpecAvailabilitySet")]
+        [Newtonsoft.Json.JsonProperty("SpecAvailabilitySet")]
         public SpecAvailability[] SpecAvailabilitySet{ get; set; }
 
 

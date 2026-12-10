@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcPartitionInfo : AbstractModel
+    public class DlcPartitionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Field names in cls logs</p>
         /// </summary>
-        [JsonProperty("ClsField")]
+        [Newtonsoft.Json.JsonProperty("ClsField")]
         public string ClsField{ get; set; }
 
         /// <summary>
         /// <p>Column name of the dlc table</p>
         /// </summary>
-        [JsonProperty("DlcField")]
+        [Newtonsoft.Json.JsonProperty("DlcField")]
         public string DlcField{ get; set; }
 
         /// <summary>
         /// <p>Refer to <a href="https://www.tencentcloud.com/document/product/1342/53778?from_cn_redirect=1#Column">Type definition in DLC Column</a></p><p>Enumeration value:</p><ul><li>int|string|array: Refer to <a href="https://www.tencentcloud.com/document/product/1342/53778?from_cn_redirect=1#Column">Type definition in DLC Column</a></li></ul>
         /// </summary>
-        [JsonProperty("DlcFieldType")]
+        [Newtonsoft.Json.JsonProperty("DlcFieldType")]
         public string DlcFieldType{ get; set; }
 
 

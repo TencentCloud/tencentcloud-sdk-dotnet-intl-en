@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationDialogConfig : AbstractModel
+    public class VoiceConversationDialogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,38 +29,38 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - 1: Manual. The bot is interrupted only by the Interrupt command from the server or client API.
         /// - 2: Keyword.
         /// </summary>
-        [JsonProperty("InterruptMode")]
+        [Newtonsoft.Json.JsonProperty("InterruptMode")]
         public ulong? InterruptMode{ get; set; }
 
         /// <summary>
         /// Minimum duration of user speech that triggers an automatic interrupt. Default: 200. Unit: ms.
         /// </summary>
-        [JsonProperty("InterruptSpeechDuration")]
+        [Newtonsoft.Json.JsonProperty("InterruptSpeechDuration")]
         public ulong? InterruptSpeechDuration{ get; set; }
 
         /// <summary>
         /// Preset keywords that interrupt the bot. Use them when the user must explicitly indicate the intent to interrupt. You can set up to 128 keywords. Applies only when `InterruptMode` is 2.
         /// </summary>
-        [JsonProperty("InterruptKeywords")]
+        [Newtonsoft.Json.JsonProperty("InterruptKeywords")]
         public string[] InterruptKeywords{ get; set; }
 
         /// <summary>
         /// How long the user is silent before the bot asks a follow-up question. Valid range: 0 to 300. 0 turns this off. Default: 0. Unit: seconds.
         /// 
         /// </summary>
-        [JsonProperty("SilenceFollowUp")]
+        [Newtonsoft.Json.JsonProperty("SilenceFollowUp")]
         public ulong? SilenceFollowUp{ get; set; }
 
         /// <summary>
         /// <p>Text of the proactive follow-up question.</p>
         /// </summary>
-        [JsonProperty("SilenceFollowUpText")]
+        [Newtonsoft.Json.JsonProperty("SilenceFollowUpText")]
         public string SilenceFollowUpText{ get; set; }
 
         /// <summary>
         /// Welcome message the bot broadcasts when an anchor enters the room for the first time. It is broadcast again when the anchor leaves the room and enters again.
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
 

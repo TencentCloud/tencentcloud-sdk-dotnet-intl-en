@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListFilesRequest : AbstractModel
+    public class ListFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace id</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>Parent directory. If left blank, the root node is queried by default.</p>
         /// </summary>
-        [JsonProperty("Parent")]
+        [Newtonsoft.Json.JsonProperty("Parent")]
         public FolderLocator Parent{ get; set; }
 
         /// <summary>
         /// <p>Filter by file type</p>
         /// </summary>
-        [JsonProperty("FileTypes")]
+        [Newtonsoft.Json.JsonProperty("FileTypes")]
         public string[] FileTypes{ get; set; }
 
         /// <summary>
         /// <p>Fuzzy matching by file name</p>
         /// </summary>
-        [JsonProperty("NameKeyword")]
+        [Newtonsoft.Json.JsonProperty("NameKeyword")]
         public string NameKeyword{ get; set; }
 
         /// <summary>
         /// <p>Filter by owner UIN. Multiple values are OR-related</p>
         /// </summary>
-        [JsonProperty("OwnerUserUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUserUins")]
         public string[] OwnerUserUins{ get; set; }
 
         /// <summary>
         /// <p>Whether to list folders only. Default false.</p>
         /// </summary>
-        [JsonProperty("OnlyFolder")]
+        [Newtonsoft.Json.JsonProperty("OnlyFolder")]
         public bool? OnlyFolder{ get; set; }
 
         /// <summary>
         /// <p>Sorting field list, for example, creation time [{Name: 'CreateTime', Direction: 'DESC'}], file name [{Name: 'Name', Direction: 'ASC'}]</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
         /// <summary>
         /// <p>Page number. Default value: 1. Minimum value: 1.</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Entries per page. Default: 10. Minimum value: 10. Maximum value: 100</p><p>Value range: [10, 100]</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLogMessageByConditionRequest : AbstractModel
+    public class ListLogMessageByConditionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User pool ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// Pagination data
         /// </summary>
-        [JsonProperty("Pageable")]
+        [Newtonsoft.Json.JsonProperty("Pageable")]
         public Pageable Pageable{ get; set; }
 
         /// <summary>
         /// Start timestamp accurate to the millisecond
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// 
         /// <li> **events** </li>	Values can be one or multiple items in ["SIGNUP", "USER_UPDATE", "USER_DELETE", "USER_CREATE", "ACCOUNT_LINKING"].
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

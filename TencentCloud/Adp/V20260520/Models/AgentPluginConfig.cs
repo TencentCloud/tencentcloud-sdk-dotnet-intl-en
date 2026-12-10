@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginConfig : AbstractModel
+    public class AgentPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>plugin_id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>Plug-in Header parameter</p>
         /// </summary>
-        [JsonProperty("HeaderParameterList")]
+        [Newtonsoft.Json.JsonProperty("HeaderParameterList")]
         public AgentPluginParameter[] HeaderParameterList{ get; set; }
 
         /// <summary>
         /// <p>Plug-in Query parameter</p>
         /// </summary>
-        [JsonProperty("QueryParameterList")]
+        [Newtonsoft.Json.JsonProperty("QueryParameterList")]
         public AgentPluginParameter[] QueryParameterList{ get; set; }
 
         /// <summary>
         /// <p>Whether to use CAM one-click authorization. This parameter is valid only when auth_type=2</p>
         /// </summary>
-        [JsonProperty("EnableCamRoleAuth")]
+        [Newtonsoft.Json.JsonProperty("EnableCamRoleAuth")]
         public bool? EnableCamRoleAuth{ get; set; }
 
         /// <summary>
         /// <p>Authorization type</p><p>Enumeration values:</p><ul><li>0: No authentication</li><li>1: API Key</li><li>2: CAM authorization</li><li>3: OAuth2.0 authorization</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// <p>OAuth authorization and consent mode; 0 - developer authorization; 1 - user authorization (valid only when auth_type=3)</p>
         /// </summary>
-        [JsonProperty("OAuthConsent")]
+        [Newtonsoft.Json.JsonProperty("OAuthConsent")]
         public long? OAuthConsent{ get; set; }
 
         /// <summary>
         /// <p>Credential configuration</p>
         /// </summary>
-        [JsonProperty("CredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("CredentialConfig")]
         public AgentPluginCredentialConfig CredentialConfig{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxLLMAuditRuleRef : AbstractModel
+    public class TrafficSandboxLLMAuditRuleRef : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LLM audit system rule ID (string)
         /// </summary>
-        [JsonProperty("SystemRuleID")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleID")]
         public string SystemRuleID{ get; set; }
 
         /// <summary>
         /// LLM audit system rule name
         /// </summary>
-        [JsonProperty("SystemRuleName")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleName")]
         public string SystemRuleName{ get; set; }
 
 

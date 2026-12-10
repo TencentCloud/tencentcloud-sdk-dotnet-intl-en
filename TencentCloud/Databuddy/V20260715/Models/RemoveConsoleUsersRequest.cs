@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveConsoleUsersRequest : AbstractModel
+    public class RemoveConsoleUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+        /// <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
         /// </summary>
-        [JsonProperty("UserUins")]
+        [Newtonsoft.Json.JsonProperty("UserUins")]
         public string[] UserUins{ get; set; }
 
 

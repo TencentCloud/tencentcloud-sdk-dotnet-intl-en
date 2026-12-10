@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLaunchTemplateDefaultVersionRequest : AbstractModel
+    public class ModifyLaunchTemplateDefaultVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The launch template ID
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// The number of the version that you want to set as the default version
         /// </summary>
-        [JsonProperty("DefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersion")]
         public long? DefaultVersion{ get; set; }
 
 

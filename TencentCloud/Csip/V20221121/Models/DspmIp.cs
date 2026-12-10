@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIp : AbstractModel
+    public class DspmIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP address
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// ip type. public: public network; private: private network
         /// </summary>
-        [JsonProperty("IpType")]
+        [Newtonsoft.Json.JsonProperty("IpType")]
         public string IpType{ get; set; }
 
         /// <summary>
         /// ip tag information
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether it has been tagged with information
         /// </summary>
-        [JsonProperty("IsRemarked")]
+        [Newtonsoft.Json.JsonProperty("IsRemarked")]
         public long? IsRemarked{ get; set; }
 
         /// <summary>
         /// ip belongs to the instance id
         /// </summary>
-        [JsonProperty("ResourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceInstanceId")]
         public string ResourceInstanceId{ get; set; }
 
         /// <summary>
         /// ip-associated product
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// ip region
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public DspmArea Area{ get; set; }
 
         /// <summary>
         /// Whether it is a new ip address
         /// </summary>
-        [JsonProperty("IsNewIp")]
+        [Newtonsoft.Json.JsonProperty("IsNewIp")]
         public long? IsNewIp{ get; set; }
 
 

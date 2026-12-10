@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OCRResult : AbstractModel
+    public class OCRResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether the identity authentication or OCR process is successful.</p>
         /// </summary>
-        [JsonProperty("IsPass")]
+        [Newtonsoft.Json.JsonProperty("IsPass")]
         public bool? IsPass{ get; set; }
 
         /// <summary>
         /// <p>Base64 of the front image of the identity document</p>
         /// </summary>
-        [JsonProperty("CardImageBase64")]
+        [Newtonsoft.Json.JsonProperty("CardImageBase64")]
         public string CardImageBase64{ get; set; }
 
         /// <summary>
         /// <p>ID document recognition result</p>
         /// </summary>
-        [JsonProperty("CardInfo")]
+        [Newtonsoft.Json.JsonProperty("CardInfo")]
         [System.Obsolete]
         public CardInfo CardInfo{ get; set; }
 
         /// <summary>
         /// <p>ID document recognition result (when CheckMode value is 4, the OriginalCardInfo field is returned; in other scenarios, the current field is returned)</p>
         /// </summary>
-        [JsonProperty("NormalCardInfo")]
+        [Newtonsoft.Json.JsonProperty("NormalCardInfo")]
         public NormalCardInfo NormalCardInfo{ get; set; }
 
         /// <summary>
         /// <p>Request id</p>
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// <p>Base64 of the front cropped image of the identity document</p>
         /// </summary>
-        [JsonProperty("CardCutImageBase64")]
+        [Newtonsoft.Json.JsonProperty("CardCutImageBase64")]
         public string CardCutImageBase64{ get; set; }
 
         /// <summary>
         /// <p>Base64 of the edge-cropped image of the back of an identity document</p>
         /// </summary>
-        [JsonProperty("CardBackCutImageBase64")]
+        [Newtonsoft.Json.JsonProperty("CardBackCutImageBase64")]
         public string CardBackCutImageBase64{ get; set; }
 
         /// <summary>
         /// <p>Alarm code</p><p>Enumeration value:</p><ul><li>-9101: alarm for incomplete document border</li><li>-9102: alarm for document photocopy</li><li>-9103: alarm for document rephotographing</li><li>-9104: document PS alarm</li><li>-9107: document reflective alarm</li><li>-9108: alarm for blurry document</li><li>-9109: alarm capability not enabled</li></ul>
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// <p>Original document recognition information (when CheckMode value is 4, the current field will be returned)</p>
         /// </summary>
-        [JsonProperty("OriginalCardInfo")]
+        [Newtonsoft.Json.JsonProperty("OriginalCardInfo")]
         public string OriginalCardInfo{ get; set; }
 
         /// <summary>
         /// <p>Portrait matting in the document</p>
         /// </summary>
-        [JsonProperty("HeadImageBase64")]
+        [Newtonsoft.Json.JsonProperty("HeadImageBase64")]
         public string HeadImageBase64{ get; set; }
 
         /// <summary>
         /// <p>Base64 of the back image of the identity document</p>
         /// </summary>
-        [JsonProperty("CardBackImageBase64")]
+        [Newtonsoft.Json.JsonProperty("CardBackImageBase64")]
         public string CardBackImageBase64{ get; set; }
 
         /// <summary>
@@ -97,7 +95,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// COMPLETED: Verification completed with no alerts.
         /// ABNORMAL: Verification completed with alerts raised.
         /// </summary>
-        [JsonProperty("CardResultStatus")]
+        [Newtonsoft.Json.JsonProperty("CardResultStatus")]
         public string CardResultStatus{ get; set; }
 
 

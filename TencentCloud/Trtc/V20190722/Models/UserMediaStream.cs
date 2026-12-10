@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserMediaStream : AbstractModel
+    public class UserMediaStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The user information.
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public MixUserInfo UserInfo{ get; set; }
 
         /// <summary>
         /// The stream type. 0: Camera; 1: Screen sharing. If you do not pass this parameter, 0 will be used.
         /// </summary>
-        [JsonProperty("StreamType")]
+        [Newtonsoft.Json.JsonProperty("StreamType")]
         public ulong? StreamType{ get; set; }
 
 

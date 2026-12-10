@@ -17,49 +17,75 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSignListStatus : AbstractModel
+    public class DescribeSignListStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Signature ID.
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public ulong? SignId{ get; set; }
 
         /// <summary>
         /// Whether it is Global SMS. 0: Mainland China SMS; 1: Global SMS.
         /// </summary>
-        [JsonProperty("International")]
+        [Newtonsoft.Json.JsonProperty("International")]
         public ulong? International{ get; set; }
 
         /// <summary>
         /// Signature application status. Valid values: 0: approved; 1: under review.
         /// -1: application rejected or failed.
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// Review reply, i.e., response given by the reviewer, which is usually the reason for rejection.
         /// </summary>
-        [JsonProperty("ReviewReply")]
+        [Newtonsoft.Json.JsonProperty("ReviewReply")]
         public string ReviewReply{ get; set; }
 
         /// <summary>
         /// Signature name.
         /// </summary>
-        [JsonProperty("SignName")]
+        [Newtonsoft.Json.JsonProperty("SignName")]
         public string SignName{ get; set; }
 
         /// <summary>
         /// Application submission time in the format of UNIX timestamp in seconds.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
+
+        /// <summary>
+        /// Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+        /// Note: Not applicable to Global SMS. The default value is 0.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QualificationId")]
+        public ulong? QualificationId{ get; set; }
+
+        /// <summary>
+        /// Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+        /// Note: Not applicable to Global SMS. The default value is an empty string.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QualificationName")]
+        public string QualificationName{ get; set; }
+
+        /// <summary>
+        /// Qualification status for Mainland China SMS. Valid values:
+        /// 0: under review;
+        /// 1: approved;
+        /// 2: rejected;
+        /// 3: pending resubmission after supplementation;
+        /// 4: under review after modification;
+        /// 5: rejected after modification.
+        /// This field is not currently supported by this API and can be ignored.
+        /// Note: Not applicable to Global SMS. The default value is 0.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QualificationStatusCode")]
+        public long? QualificationStatusCode{ get; set; }
 
 
         /// <summary>
@@ -73,6 +99,9 @@ namespace TencentCloud.Sms.V20210111.Models
             this.SetParamSimple(map, prefix + "ReviewReply", this.ReviewReply);
             this.SetParamSimple(map, prefix + "SignName", this.SignName);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
+            this.SetParamSimple(map, prefix + "QualificationId", this.QualificationId);
+            this.SetParamSimple(map, prefix + "QualificationName", this.QualificationName);
+            this.SetParamSimple(map, prefix + "QualificationStatusCode", this.QualificationStatusCode);
         }
     }
 }

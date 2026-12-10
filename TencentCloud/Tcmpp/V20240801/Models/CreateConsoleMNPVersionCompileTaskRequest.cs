@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateConsoleMNPVersionCompileTaskRequest : AbstractModel
+    public class CreateConsoleMNPVersionCompileTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program ID
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Version
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// External URL of the document
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// Internal URL of the document
         /// </summary>
-        [JsonProperty("FileInnerUrl")]
+        [Newtonsoft.Json.JsonProperty("FileInnerUrl")]
         public string FileInnerUrl{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Type 2 Version
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// Version introduction
         /// </summary>
-        [JsonProperty("MNPVersionIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionIntro")]
         public string MNPVersionIntro{ get; set; }
 
         /// <summary>
         /// Version description
         /// </summary>
-        [JsonProperty("MNPVersionDesc")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionDesc")]
         public string MNPVersionDesc{ get; set; }
 
         /// <summary>
         /// Type 1 Unencrypted 2 Encrypted 3 Source
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
         /// <summary>
         /// Upload platform 1- TCMPP 2 WeChat 3. TCMPP + WeChat
         /// </summary>
-        [JsonProperty("ReleaseChannel")]
+        [Newtonsoft.Json.JsonProperty("ReleaseChannel")]
         public long? ReleaseChannel{ get; set; }
 
 

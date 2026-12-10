@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrmKey : AbstractModel
+    public class DrmKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DRM key, which is a 32-bit hexadecimal string.
         /// Note: uppercase letters in the string will be automatically converted to lowercase ones.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Widevine encryption is required. Selectable options: SD/HD/UHD1/UHD2/AUDIO/ALL.
         /// Among them, ALL represents select ALL. If ALL is specified, you cannot add other tracks.
         /// </summary>
-        [JsonProperty("Track")]
+        [Newtonsoft.Json.JsonProperty("Track")]
         public string Track{ get; set; }
 
         /// <summary>
         /// KeyId for Widevine encryption, a 32-bit length hexadecimal string.
         /// Note: The string will be modified to lowercase.
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// https://tools.ietf.org/html/rfc3826
         /// Note: The string will be modified to lowercase.
         /// </summary>
-        [JsonProperty("Iv")]
+        [Newtonsoft.Json.JsonProperty("Iv")]
         public string Iv{ get; set; }
 
         /// <summary>
         /// uri of the license server. AES128 is used. Can be empty.
         /// </summary>
-        [JsonProperty("KeyUri")]
+        [Newtonsoft.Json.JsonProperty("KeyUri")]
         public string KeyUri{ get; set; }
 
 

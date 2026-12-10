@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdjustJobSpeedRequest : AbstractModel
+    public class AdjustJobSpeedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job ID.
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Target RPS. The value should be greater than the initial RPS and less than the maximum RPS.
         /// </summary>
-        [JsonProperty("TargetRequestsPerSecond")]
+        [Newtonsoft.Json.JsonProperty("TargetRequestsPerSecond")]
         public long? TargetRequestsPerSecond{ get; set; }
 
 

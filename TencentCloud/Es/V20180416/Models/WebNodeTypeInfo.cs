@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebNodeTypeInfo : AbstractModel
+    public class WebNodeTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of nodes to visualize, fixed as 1
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public ulong? NodeNum{ get; set; }
 
         /// <summary>
         /// Visualize node specifications
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
 

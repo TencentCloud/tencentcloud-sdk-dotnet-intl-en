@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessDeviceRiskPremiumProRequest : AbstractModel
+    public class AssessDeviceRiskPremiumProRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Device fingerprint token, obtained after integration of the device fingerprint SDK into your website or application</p>
         /// </summary>
-        [JsonProperty("DeviceToken")]
+        [Newtonsoft.Json.JsonProperty("DeviceToken")]
         public string DeviceToken{ get; set; }
 
         /// <summary>
         /// <p>User client IP address (IPv4 or IPv6)</p>
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
 

@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessEventTendencyInfo : AbstractModel
+    public class AbnormalProcessEventTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// Number of pending proxy events
         /// </summary>
-        [JsonProperty("ProxyToolEventCount")]
+        [Newtonsoft.Json.JsonProperty("ProxyToolEventCount")]
         public long? ProxyToolEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending lateral movement events
         /// </summary>
-        [JsonProperty("TransferControlEventCount")]
+        [Newtonsoft.Json.JsonProperty("TransferControlEventCount")]
         public long? TransferControlEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending malicious command events
         /// </summary>
-        [JsonProperty("AttackCmdEventCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCmdEventCount")]
         public long? AttackCmdEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending reverse shell events
         /// </summary>
-        [JsonProperty("ReverseShellEventCount")]
+        [Newtonsoft.Json.JsonProperty("ReverseShellEventCount")]
         public long? ReverseShellEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending fileless execution events
         /// </summary>
-        [JsonProperty("FilelessEventCount")]
+        [Newtonsoft.Json.JsonProperty("FilelessEventCount")]
         public long? FilelessEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending high-risk command events
         /// </summary>
-        [JsonProperty("RiskCmdEventCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCmdEventCount")]
         public long? RiskCmdEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending events of unusual startups found in the child process of the sensitive service
         /// </summary>
-        [JsonProperty("AbnormalChildProcessEventCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalChildProcessEventCount")]
         public long? AbnormalChildProcessEventCount{ get; set; }
 
         /// <summary>
         /// Number of pending custom rule events
         /// </summary>
-        [JsonProperty("UserDefinedRuleEventCount")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedRuleEventCount")]
         public long? UserDefinedRuleEventCount{ get; set; }
 
 

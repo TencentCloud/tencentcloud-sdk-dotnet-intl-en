@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetPolicyItem : AbstractModel
+    public class ComplianceAssetPolicyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the customer check item
         /// </summary>
-        [JsonProperty("CustomerPolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemId")]
         public ulong? CustomerPolicyItemId{ get; set; }
 
         /// <summary>
         /// Original ID of the check item
         /// </summary>
-        [JsonProperty("BasePolicyItemId")]
+        [Newtonsoft.Json.JsonProperty("BasePolicyItemId")]
         public ulong? BasePolicyItemId{ get; set; }
 
         /// <summary>
         /// Check item name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Category of the check item
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Compliance standard ID
         /// </summary>
-        [JsonProperty("BenchmarkStandardId")]
+        [Newtonsoft.Json.JsonProperty("BenchmarkStandardId")]
         public ulong? BenchmarkStandardId{ get; set; }
 
         /// <summary>
         /// Compliance standard name
         /// </summary>
-        [JsonProperty("BenchmarkStandardName")]
+        [Newtonsoft.Json.JsonProperty("BenchmarkStandardName")]
         public string BenchmarkStandardName{ get; set; }
 
         /// <summary>
         /// Severity
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// `CHECK_FINISHED`: Checked.
         /// `CHECK_FAILED`: Check failed.
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
@@ -81,31 +79,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// RESULT_PASSED: Passed.
         /// RESULT_FAILED: failed
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
 
         /// <summary>
         /// ID of the allowlist item corresponding to the detection item. If it exists and is not 0, it means the detection item is ignored by the user.
         /// </summary>
-        [JsonProperty("WhitelistId")]
+        [Newtonsoft.Json.JsonProperty("WhitelistId")]
         public ulong? WhitelistId{ get; set; }
 
         /// <summary>
         /// Handling suggestion
         /// </summary>
-        [JsonProperty("FixSuggestion")]
+        [Newtonsoft.Json.JsonProperty("FixSuggestion")]
         public string FixSuggestion{ get; set; }
 
         /// <summary>
         /// Last detection time.
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// Verification information
         /// </summary>
-        [JsonProperty("VerifyInfo")]
+        [Newtonsoft.Json.JsonProperty("VerifyInfo")]
         public string VerifyInfo{ get; set; }
 
 

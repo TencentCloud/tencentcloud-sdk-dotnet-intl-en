@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWordSamplesRequest : AbstractModel
+    public class CreateWordSamplesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 6. Review: ASR- and OCR-based inappropriate information recognition; equivalent to 3+4
         /// 7. All: ASR- and OCR-based content recognition and inappropriate information detection; equivalent to 1+2+3+4
         /// </summary>
-        [JsonProperty("Usages")]
+        [Newtonsoft.Json.JsonProperty("Usages")]
         public string[] Usages{ get; set; }
 
         /// <summary>
         /// Keyword. Array length limit: 100.
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public AiSampleWordInfo[] Words{ get; set; }
 
 

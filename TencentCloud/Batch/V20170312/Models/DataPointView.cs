@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataPointView : AbstractModel
+    public class DataPointView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The time when monitoring data is collected
         /// </summary>
-        [JsonProperty("Timestamps")]
+        [Newtonsoft.Json.JsonProperty("Timestamps")]
         public long?[] Timestamps{ get; set; }
 
         /// <summary>
         /// Monitoring metric data; if involved in the gap time of monitoring data of multiple instances, the value will be null
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public float?[] Values{ get; set; }
 
 

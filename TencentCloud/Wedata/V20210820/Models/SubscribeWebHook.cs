@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeWebHook : AbstractModel
+    public class SubscribeWebHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Robot Type, currently supports Feishu
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HookType")]
+        [Newtonsoft.Json.JsonProperty("HookType")]
         public string HookType{ get; set; }
 
         /// <summary>
         /// Group Robot Webhook Address, configuration method refer to https://intl.cloud.tencent.com/document/product/1254/70736?from_cn_redirect=1
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("HookAddress")]
+        [Newtonsoft.Json.JsonProperty("HookAddress")]
         public string HookAddress{ get; set; }
 
 

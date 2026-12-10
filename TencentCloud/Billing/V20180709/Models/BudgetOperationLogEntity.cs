@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetOperationLogEntity : AbstractModel
+    public class BudgetOperationLogEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Payer Uin
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public ulong? PayerUin{ get; set; }
 
         /// <summary>
         /// User Uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public ulong? OwnerUin{ get; set; }
 
         /// <summary>
         /// Operation user Uin
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public ulong? OperateUin{ get; set; }
 
         /// <summary>
         /// Date
         /// </summary>
-        [JsonProperty("BillDay")]
+        [Newtonsoft.Json.JsonProperty("BillDay")]
         public ulong? BillDay{ get; set; }
 
         /// <summary>
         /// month
         /// </summary>
-        [JsonProperty("BillMonth")]
+        [Newtonsoft.Json.JsonProperty("BillMonth")]
         public string BillMonth{ get; set; }
 
         /// <summary>
         /// Modify type: ADD (add new), UPDATE (update), DELETE (delete)
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// modification information
         /// </summary>
-        [JsonProperty("DiffValue")]
+        [Newtonsoft.Json.JsonProperty("DiffValue")]
         public BudgetInfoDiffEntity[] DiffValue{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Modify channel: CONSOLE/API
         /// </summary>
-        [JsonProperty("OperationChannel")]
+        [Newtonsoft.Json.JsonProperty("OperationChannel")]
         public string OperationChannel{ get; set; }
 
         /// <summary>
         /// Budget project id
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
 

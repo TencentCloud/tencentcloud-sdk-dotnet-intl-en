@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityAuditLogExportTasksRequest : AbstractModel
+    public class DeleteSecurityAuditLogExportTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security audit group ID.
         /// </summary>
-        [JsonProperty("SecAuditGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecAuditGroupId")]
         public string SecAuditGroupId{ get; set; }
 
         /// <summary>
         /// List of log export task IDs. This API will ignore task IDs that do not exist or have been deleted.
         /// </summary>
-        [JsonProperty("AsyncRequestIds")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestIds")]
         public ulong?[] AsyncRequestIds{ get; set; }
 
         /// <summary>
         /// Service type. Valid value: `mysql` (TencentDB for MySQL).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

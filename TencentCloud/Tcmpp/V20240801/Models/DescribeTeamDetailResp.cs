@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTeamDetailResp : AbstractModel
+    public class DescribeTeamDetailResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Team name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Team role type 1-Mini program team 2-Application team
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TeamRoleType")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleType")]
         public long? TeamRoleType{ get; set; }
 
         /// <summary>
         /// Admin account
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AdminUserAccount")]
+        [Newtonsoft.Json.JsonProperty("AdminUserAccount")]
         public string AdminUserAccount{ get; set; }
 
         /// <summary>
         /// Creator
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateUser")]
+        [Newtonsoft.Json.JsonProperty("CreateUser")]
         public string CreateUser{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Number of team members
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemberCount")]
+        [Newtonsoft.Json.JsonProperty("MemberCount")]
         public long? MemberCount{ get; set; }
 
         /// <summary>
         /// Number of bound mini program teams
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BindMiniTeamCount")]
+        [Newtonsoft.Json.JsonProperty("BindMiniTeamCount")]
         public long? BindMiniTeamCount{ get; set; }
 
         /// <summary>
         /// Name of the bound team
         /// </summary>
-        [JsonProperty("BindTeamName")]
+        [Newtonsoft.Json.JsonProperty("BindTeamName")]
         public string BindTeamName{ get; set; }
 
         /// <summary>
         /// Team registration link
         /// </summary>
-        [JsonProperty("RegisterLink")]
+        [Newtonsoft.Json.JsonProperty("RegisterLink")]
         public string RegisterLink{ get; set; }
 
         /// <summary>
         /// Application name. It’s required when querying details of a mini program team.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
 

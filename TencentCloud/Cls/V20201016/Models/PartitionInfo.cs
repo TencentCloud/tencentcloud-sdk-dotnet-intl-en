@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PartitionInfo : AbstractModel
+    public class PartitionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Partition ID
         /// </summary>
-        [JsonProperty("PartitionId")]
+        [Newtonsoft.Json.JsonProperty("PartitionId")]
         public long? PartitionId{ get; set; }
 
         /// <summary>
         /// Partition status. Valid values: `readwrite`, `readonly`
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Partition hash start key
         /// </summary>
-        [JsonProperty("InclusiveBeginKey")]
+        [Newtonsoft.Json.JsonProperty("InclusiveBeginKey")]
         public string InclusiveBeginKey{ get; set; }
 
         /// <summary>
         /// Partition hash end key
         /// </summary>
-        [JsonProperty("ExclusiveEndKey")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveEndKey")]
         public string ExclusiveEndKey{ get; set; }
 
         /// <summary>
         /// Partition Creation Time
         /// Time format: yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// Time format: yyyy-MM-dd HH:mm:ss
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastWriteTime")]
+        [Newtonsoft.Json.JsonProperty("LastWriteTime")]
         public string LastWriteTime{ get; set; }
 
 

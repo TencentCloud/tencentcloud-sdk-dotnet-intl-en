@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceParamRequest : AbstractModel
+    public class ModifyInstanceParamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Cluster parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
         /// </summary>
-        [JsonProperty("ClusterParamList")]
+        [Newtonsoft.Json.JsonProperty("ClusterParamList")]
         public ModifyParamItem[] ClusterParamList{ get; set; }
 
         /// <summary>
         /// Instance parameter list, for example, [{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
         /// </summary>
-        [JsonProperty("InstanceParamList")]
+        [Newtonsoft.Json.JsonProperty("InstanceParamList")]
         public ModifyParamItem[] InstanceParamList{ get; set; }
 
         /// <summary>
         /// yes: modify within the Ops time window. no: immediately execute (default value).
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
 

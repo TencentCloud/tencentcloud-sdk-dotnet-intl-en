@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificatesRequest : AbstractModel
+    public class DescribeCertificatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination offset, starting from 0. default is 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of items per page. default is 10. maximum value is 1000; values exceeding 1000 will be treated as 1000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Search keywords, supporting fuzzy match by certificate id, remark name, and certificate domain name.
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// Certificate type. `CA`: client certificate; `SVR`: server certificate
         /// </summary>
-        [JsonProperty("CertificateType")]
+        [Newtonsoft.Json.JsonProperty("CertificateType")]
         public string CertificateType{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Default sorting is by certificate application time in descending order. Sort by expiration date if the following values are passed: DESC for descending order of certificate expiration time, ASC for ascending order.
         /// </summary>
-        [JsonProperty("ExpirationSort")]
+        [Newtonsoft.Json.JsonProperty("ExpirationSort")]
         public string ExpirationSort{ get; set; }
 
         /// <summary>
         /// Certificate status: 0=under review, 1=approved, 2=review failed, 3=expired, 4=dns record added, 5=enterprise certificate, pending submission, 6=order cancellation in progress, 7=canceled, 8=documents submitted, pending upload of confirmation letter, 9=certificate revocation in progress, 10=revoked, 11=reissue in progress, 12=pending upload of revocation confirmation letter, 13=free certificate pending document submission, 14=refunded, 15=certificate migration in progress.
         /// </summary>
-        [JsonProperty("CertificateStatus")]
+        [Newtonsoft.Json.JsonProperty("CertificateStatus")]
         public ulong?[] CertificateStatus{ get; set; }
 
         /// <summary>
         /// Whether the certificate can be deployed. `1`: yes; `0`: no
         /// </summary>
-        [JsonProperty("Deployable")]
+        [Newtonsoft.Json.JsonProperty("Deployable")]
         public ulong? Deployable{ get; set; }
 
         /// <summary>
         /// Whether to filter uploaded hosted certificates. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("Upload")]
+        [Newtonsoft.Json.JsonProperty("Upload")]
         public long? Upload{ get; set; }
 
         /// <summary>
         /// Whether to filter renewable certificates. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("Renew")]
+        [Newtonsoft.Json.JsonProperty("Renew")]
         public long? Renew{ get; set; }
 
         /// <summary>
         /// Filter by source. `upload`: Uploaded certificate; `buy`: Tencent Cloud certificate. If this parameter is left empty, all certificates will be queried.
         /// </summary>
-        [JsonProperty("FilterSource")]
+        [Newtonsoft.Json.JsonProperty("FilterSource")]
         public string FilterSource{ get; set; }
 
         /// <summary>
         /// Whether to filter Chinese SM certificates. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("IsSM")]
+        [Newtonsoft.Json.JsonProperty("IsSM")]
         public long? IsSM{ get; set; }
 
         /// <summary>
         /// Whether to filter expiring certificates. `1`: Yes; `0`: No.
         /// </summary>
-        [JsonProperty("FilterExpiring")]
+        [Newtonsoft.Json.JsonProperty("FilterExpiring")]
         public ulong? FilterExpiring{ get; set; }
 
         /// <summary>
         /// Whether the certificate can be hosted. Valid values: `1` for yes and `0` for no.
         /// </summary>
-        [JsonProperty("Hostable")]
+        [Newtonsoft.Json.JsonProperty("Hostable")]
         public ulong? Hostable{ get; set; }
 
         /// <summary>
         /// Filter certificates with specified tags.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Whether to filter certificates pending issue: 1 for filtering, 0 and null for no filtering.
         /// </summary>
-        [JsonProperty("IsPendingIssue")]
+        [Newtonsoft.Json.JsonProperty("IsPendingIssue")]
         public long? IsPendingIssue{ get; set; }
 
         /// <summary>
         /// Filter certificates by the specified certificate id, only supports certificate ids with permission.
         /// </summary>
-        [JsonProperty("CertIds")]
+        [Newtonsoft.Json.JsonProperty("CertIds")]
         public string[] CertIds{ get; set; }
 
 

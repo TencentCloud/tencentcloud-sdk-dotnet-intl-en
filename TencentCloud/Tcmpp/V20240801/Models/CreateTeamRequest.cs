@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTeamRequest : AbstractModel
+    public class CreateTeamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Team name
         /// </summary>
-        [JsonProperty("TeamName")]
+        [Newtonsoft.Json.JsonProperty("TeamName")]
         public string TeamName{ get; set; }
 
         /// <summary>
         /// Administrator name
         /// </summary>
-        [JsonProperty("AdminUserId")]
+        [Newtonsoft.Json.JsonProperty("AdminUserId")]
         public string AdminUserId{ get; set; }
 
         /// <summary>
         /// Permission assigned to the team. 1: Mini program; 2: Application (only one of these types is supported)
         /// </summary>
-        [JsonProperty("TeamRoleTypeList")]
+        [Newtonsoft.Json.JsonProperty("TeamRoleTypeList")]
         public long?[] TeamRoleTypeList{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Platform ID, required for API call
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Associated team ID
         /// </summary>
-        [JsonProperty("RelatedTeamId")]
+        [Newtonsoft.Json.JsonProperty("RelatedTeamId")]
         public string RelatedTeamId{ get; set; }
 
 

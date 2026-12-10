@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetaData : AbstractModel
+    public class MetaData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Metadata key
         /// </summary>
-        [JsonProperty("MetaKey")]
+        [Newtonsoft.Json.JsonProperty("MetaKey")]
         public string MetaKey{ get; set; }
 
         /// <summary>
         /// Metadata value
         /// </summary>
-        [JsonProperty("MetaValue")]
+        [Newtonsoft.Json.JsonProperty("MetaValue")]
         public string MetaValue{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppealingStatus : AbstractModel
+    public class AppealingStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether the avatar is under appeal
         /// </summary>
-        [JsonProperty("AvatarInAppeal")]
+        [Newtonsoft.Json.JsonProperty("AvatarInAppeal")]
         public bool? AvatarInAppeal{ get; set; }
 
         /// <summary>
         /// Is the fallback response included in the appeal?
         /// </summary>
-        [JsonProperty("FallbackReplyInAppeal")]
+        [Newtonsoft.Json.JsonProperty("FallbackReplyInAppeal")]
         public bool? FallbackReplyInAppeal{ get; set; }
 
         /// <summary>
         /// Whether the welcome message is required in an appeal
         /// </summary>
-        [JsonProperty("GreetingInAppeal")]
+        [Newtonsoft.Json.JsonProperty("GreetingInAppeal")]
         public bool? GreetingInAppeal{ get; set; }
 
         /// <summary>
         /// Whether the application name is under appeal
         /// </summary>
-        [JsonProperty("NameInAppeal")]
+        [Newtonsoft.Json.JsonProperty("NameInAppeal")]
         public bool? NameInAppeal{ get; set; }
 
         /// <summary>
         /// Whether the role description is in the appeal
         /// </summary>
-        [JsonProperty("RoleInAppeal")]
+        [Newtonsoft.Json.JsonProperty("RoleInAppeal")]
         public bool? RoleInAppeal{ get; set; }
 
 

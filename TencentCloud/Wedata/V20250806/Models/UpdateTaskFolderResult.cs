@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTaskFolderResult : AbstractModel
+    public class UpdateTaskFolderResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Update status. true indicates update succeeded, false indicates update failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

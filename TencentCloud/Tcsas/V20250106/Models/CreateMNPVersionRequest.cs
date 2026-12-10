@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMNPVersionRequest : AbstractModel
+    public class CreateMNPVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini-program appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Version number.</p>
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// <p>URL of the mini program file exported from the IDE and uploaded to the file server.<p>
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>Version description.</p>
         /// </summary>
-        [JsonProperty("MNPVersionIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionIntro")]
         public string MNPVersionIntro{ get; set; }
 
         /// <summary>
         /// <p>Version type. Valid values: 1: Debug version; 2: Development version. Default value: 2.</p>
         /// </summary>
-        [JsonProperty("VersionType")]
+        [Newtonsoft.Json.JsonProperty("VersionType")]
         public long? VersionType{ get; set; }
 
         /// <summary>
         /// <p>Compilation conditions.</p>
         /// </summary>
-        [JsonProperty("CompileCondition")]
+        [Newtonsoft.Json.JsonProperty("CompileCondition")]
         public string CompileCondition{ get; set; }
 
         /// <summary>
         /// <p>Compilation configuration.</p>
         /// </summary>
-        [JsonProperty("CompileConfig")]
+        [Newtonsoft.Json.JsonProperty("CompileConfig")]
         public string CompileConfig{ get; set; }
 
         /// <summary>
         /// <p>CICD ID</p>
         /// </summary>
-        [JsonProperty("PipelineId")]
+        [Newtonsoft.Json.JsonProperty("PipelineId")]
         public string PipelineId{ get; set; }
 
         /// <summary>
         /// <p>Internal file URL.</p>
         /// </summary>
-        [JsonProperty("FileInnerUrl")]
+        [Newtonsoft.Json.JsonProperty("FileInnerUrl")]
         public string FileInnerUrl{ get; set; }
 
 

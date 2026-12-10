@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EDRRule : AbstractModel
+    public class EDRRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Policy ID.</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// <p>Policy type. 0: System policy; 1: Custom policy</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>Policy name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Policy description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Content Type: md5-File MD5, cmdline-Command Line, dns-DNS, ip_inbound-Inbound IP, ip_outbound-Outbound IP, custom_file-Custom File, process_network-Process Network</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>Executed Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// <p>Alarm Level: 0-None, 1-High, 2-Medium, 3-Low, 4-Reminder</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p>
         /// </summary>
-        [JsonProperty("DetectMode")]
+        [Newtonsoft.Json.JsonProperty("DetectMode")]
         public long? DetectMode{ get; set; }
 
         /// <summary>
         /// <p>Detection mode / Detect Type: 0-Host Detection, 1-Network Detection</p>
         /// </summary>
-        [JsonProperty("DetectType")]
+        [Newtonsoft.Json.JsonProperty("DetectType")]
         public long? DetectType{ get; set; }
 
         /// <summary>
         /// <p>Attack phase</p>
         /// </summary>
-        [JsonProperty("AttackStage")]
+        [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
         /// <p>Effective asset scope of host / Effective Scope: 0-Specified Hosts, 1-All Hosts, 2-Professional, 3-Flagship, 4-Professional+Flagship</p>
         /// </summary>
-        [JsonProperty("CWPScope")]
+        [Newtonsoft.Json.JsonProperty("CWPScope")]
         public long? CWPScope{ get; set; }
 
         /// <summary>
         /// <p>Selected host at host runtime</p>
         /// </summary>
-        [JsonProperty("QUUIDS")]
+        [Newtonsoft.Json.JsonProperty("QUUIDS")]
         public string[] QUUIDS{ get; set; }
 
         /// <summary>
         /// <p>Status: 0-Enabled, 1-Disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Modification time.</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>Whether interception is supported / Support Block: 0-Not Supported, 1-Supported</p>
         /// </summary>
-        [JsonProperty("SupportBlock")]
+        [Newtonsoft.Json.JsonProperty("SupportBlock")]
         public long? SupportBlock{ get; set; }
 
         /// <summary>
         /// <p>MD5 list. This field is filled when ContentType is md5.</p>
         /// </summary>
-        [JsonProperty("Md5List")]
+        [Newtonsoft.Json.JsonProperty("Md5List")]
         public string[] Md5List{ get; set; }
 
         /// <summary>
         /// <p>File name list, filled when ContentType=custom_file</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string[] FileName{ get; set; }
 
         /// <summary>
         /// <p>File directory list, fill when ContentType=custom_file</p>
         /// </summary>
-        [JsonProperty("FileDirectory")]
+        [Newtonsoft.Json.JsonProperty("FileDirectory")]
         public string[] FileDirectory{ get; set; }
 
         /// <summary>
         /// <p>Domain name list. Fill in when ContentType=dns</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>Outbound IP list, populated when ContentType=ip_outbound</p>
         /// </summary>
-        [JsonProperty("OutboundIP")]
+        [Newtonsoft.Json.JsonProperty("OutboundIP")]
         public string[] OutboundIP{ get; set; }
 
         /// <summary>
         /// <p>Inbound IP list, filled when ContentType=ip_inbound</p>
         /// </summary>
-        [JsonProperty("InboundIP")]
+        [Newtonsoft.Json.JsonProperty("InboundIP")]
         public string[] InboundIP{ get; set; }
 
         /// <summary>
         /// <p>Command line rule, filled when ContentType=cmdline</p>
         /// </summary>
-        [JsonProperty("CmdLineRules")]
+        [Newtonsoft.Json.JsonProperty("CmdLineRules")]
         public RuleContentCmdLine CmdLineRules{ get; set; }
 
         /// <summary>
         /// <p>Container Image Scope: 0-Specified Images, 1-All Images</p>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public long? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>Image ID list that takes effect / Image IDs (when TCSSScope=0)</p>
         /// </summary>
-        [JsonProperty("ImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ImageIDs")]
         public string[] ImageIDs{ get; set; }
 
         /// <summary>
         /// <p>Image name regular expression / Image Names Regex</p>
         /// </summary>
-        [JsonProperty("ImageNamesRegex")]
+        [Newtonsoft.Json.JsonProperty("ImageNamesRegex")]
         public string ImageNamesRegex{ get; set; }
 
         /// <summary>
         /// <p>Confidence: 0-Low, 1-Medium, 2-High</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// <p>Excluded host list / Excluded Host QUUIDS</p>
         /// </summary>
-        [JsonProperty("ExcludeQUUIDS")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQUUIDS")]
         public string[] ExcludeQUUIDS{ get; set; }
 
         /// <summary>
         /// <p>Excluded image id list / Excluded Image IDs</p>
         /// </summary>
-        [JsonProperty("ExcludeImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImageIDs")]
         public string[] ExcludeImageIDs{ get; set; }
 
         /// <summary>
         /// <p>Process network rules</p>
         /// </summary>
-        [JsonProperty("ProcessNetworkRules")]
+        [Newtonsoft.Json.JsonProperty("ProcessNetworkRules")]
         public RuleContentProcessNetwork ProcessNetworkRules{ get; set; }
 
         /// <summary>
         /// <p>APPID corresponding to the policy.</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>Selected instance ID range</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Excluded instance ID</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID list that takes effect (with a value when TCSSScope=0; empty returns [])</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID list for exclusion (empty returns [])</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDs")]
         public string[] ExcludeClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>Container condition matching.</p>
         /// </summary>
-        [JsonProperty("ConditionMatches")]
+        [Newtonsoft.Json.JsonProperty("ConditionMatches")]
         public ConditionMatch[] ConditionMatches{ get; set; }
 
         /// <summary>
         /// <p>Security center tag</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public EDRRuleTagItem[] TagItems{ get; set; }
 
 

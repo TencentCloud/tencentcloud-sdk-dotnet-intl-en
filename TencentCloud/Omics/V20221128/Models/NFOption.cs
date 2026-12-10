@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NFOption : AbstractModel
+    public class NFOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Config.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// Profile.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public string Profile{ get; set; }
 
         /// <summary>
         /// Report.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Report")]
+        [Newtonsoft.Json.JsonProperty("Report")]
         public bool? Report{ get; set; }
 
         /// <summary>
         /// Resume.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resume")]
+        [Newtonsoft.Json.JsonProperty("Resume")]
         public bool? Resume{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - 23.10.1
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NFVersion")]
+        [Newtonsoft.Json.JsonProperty("NFVersion")]
         public string NFVersion{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetPolicySetItem : AbstractModel
+    public class ComplianceAssetPolicySetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("CustomerAssetItemId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAssetItemId")]
         public ulong? CustomerAssetItemId{ get; set; }
 
         /// <summary>
         /// List of IDs of check items to be ignored in the specified asset. If it is empty, it indicates all.
         /// </summary>
-        [JsonProperty("CustomerPolicyItemIdSet")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemIdSet")]
         public ulong?[] CustomerPolicyItemIdSet{ get; set; }
 
 

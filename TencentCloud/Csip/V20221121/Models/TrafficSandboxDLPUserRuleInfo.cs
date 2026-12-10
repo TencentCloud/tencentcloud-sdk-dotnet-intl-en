@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxDLPUserRuleInfo : AbstractModel
+    public class TrafficSandboxDLPUserRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File name match dimension: summarized and deduplicated file name/regular list
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string[] FileName{ get; set; }
 
         /// <summary>
         /// File size limit dimension (interval)
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public TrafficSandboxDLPFileSizeRange FileSize{ get; set; }
 
         /// <summary>
         /// File format limited dimensions: format/category list after aggregation and deduplication
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string[] FileType{ get; set; }
 
         /// <summary>
         /// Outbound domain name detection dimension (single Value Object)
         /// </summary>
-        [JsonProperty("URLRule")]
+        [Newtonsoft.Json.JsonProperty("URLRule")]
         public TrafficSandboxDLPURLRuleItem URLRule{ get; set; }
 
         /// <summary>
         /// Outbound content detection dimension (multi-line, name + regular)
         /// </summary>
-        [JsonProperty("TrafficRule")]
+        [Newtonsoft.Json.JsonProperty("TrafficRule")]
         public TrafficSandboxDLPTrafficRuleItem[] TrafficRule{ get; set; }
 
 

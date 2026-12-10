@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEmailAddressRequest : AbstractModel
+    public class CreateEmailAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Your sender address. (You can create up to 10 sender addresses for each domain.)
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
         /// <summary>
         /// Sender name.
         /// </summary>
-        [JsonProperty("EmailSenderName")]
+        [Newtonsoft.Json.JsonProperty("EmailSenderName")]
         public string EmailSenderName{ get; set; }
 
 

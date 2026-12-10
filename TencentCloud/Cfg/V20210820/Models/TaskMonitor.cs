@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskMonitor : AbstractModel
+    public class TaskMonitor : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Experiment monitoring metric ID
         /// </summary>
-        [JsonProperty("TaskMonitorId")]
+        [Newtonsoft.Json.JsonProperty("TaskMonitorId")]
         public long? TaskMonitorId{ get; set; }
 
         /// <summary>
         /// Monitoring metric ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricId")]
+        [Newtonsoft.Json.JsonProperty("MetricId")]
         public ulong? MetricId{ get; set; }
 
         /// <summary>
         /// Object type ID of the monitoring metric
         /// </summary>
-        [JsonProperty("TaskMonitorObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("TaskMonitorObjectTypeId")]
         public long? TaskMonitorObjectTypeId{ get; set; }
 
         /// <summary>
         /// Metric name
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// Instance ID list
         /// </summary>
-        [JsonProperty("InstancesIds")]
+        [Newtonsoft.Json.JsonProperty("InstancesIds")]
         public string[] InstancesIds{ get; set; }
 
         /// <summary>
         /// Metric in Chinese
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MetricChineseName")]
+        [Newtonsoft.Json.JsonProperty("MetricChineseName")]
         public string MetricChineseName{ get; set; }
 
         /// <summary>
         /// Unit
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

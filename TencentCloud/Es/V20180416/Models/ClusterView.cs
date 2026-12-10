@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterView : AbstractModel
+    public class ClusterView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster health status
         /// </summary>
-        [JsonProperty("Health")]
+        [Newtonsoft.Json.JsonProperty("Health")]
         public float? Health{ get; set; }
 
         /// <summary>
         /// Whether the cluster is visible
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public float? Visible{ get; set; }
 
         /// <summary>
         /// Whether to fuse the cluster
         /// </summary>
-        [JsonProperty("Break")]
+        [Newtonsoft.Json.JsonProperty("Break")]
         public float? Break{ get; set; }
 
         /// <summary>
         /// Average Disk Usage
         /// </summary>
-        [JsonProperty("AvgDiskUsage")]
+        [Newtonsoft.Json.JsonProperty("AvgDiskUsage")]
         public float? AvgDiskUsage{ get; set; }
 
         /// <summary>
         /// Average memory utilization
         /// </summary>
-        [JsonProperty("AvgMemUsage")]
+        [Newtonsoft.Json.JsonProperty("AvgMemUsage")]
         public float? AvgMemUsage{ get; set; }
 
         /// <summary>
         /// Average CPU Usage
         /// </summary>
-        [JsonProperty("AvgCpuUsage")]
+        [Newtonsoft.Json.JsonProperty("AvgCpuUsage")]
         public float? AvgCpuUsage{ get; set; }
 
         /// <summary>
         /// Total storage size of a cluster.
         /// </summary>
-        [JsonProperty("TotalDiskSize")]
+        [Newtonsoft.Json.JsonProperty("TotalDiskSize")]
         public ulong? TotalDiskSize{ get; set; }
 
         /// <summary>
         /// Client request node
         /// </summary>
-        [JsonProperty("TargetNodeTypes")]
+        [Newtonsoft.Json.JsonProperty("TargetNodeTypes")]
         public string[] TargetNodeTypes{ get; set; }
 
         /// <summary>
         /// Number of online nodes
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// Total number of nodes
         /// </summary>
-        [JsonProperty("TotalNodeNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNodeNum")]
         public long? TotalNodeNum{ get; set; }
 
         /// <summary>
         /// Number of Data Nodes
         /// </summary>
-        [JsonProperty("DataNodeNum")]
+        [Newtonsoft.Json.JsonProperty("DataNodeNum")]
         public long? DataNodeNum{ get; set; }
 
         /// <summary>
         /// Index count
         /// </summary>
-        [JsonProperty("IndexNum")]
+        [Newtonsoft.Json.JsonProperty("IndexNum")]
         public long? IndexNum{ get; set; }
 
         /// <summary>
         /// Number of documents
         /// </summary>
-        [JsonProperty("DocNum")]
+        [Newtonsoft.Json.JsonProperty("DocNum")]
         public long? DocNum{ get; set; }
 
         /// <summary>
         /// Used bytes of the disk
         /// </summary>
-        [JsonProperty("DiskUsedInBytes")]
+        [Newtonsoft.Json.JsonProperty("DiskUsedInBytes")]
         public long? DiskUsedInBytes{ get; set; }
 
         /// <summary>
         /// Number of shards
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public long? ShardNum{ get; set; }
 
         /// <summary>
         /// Number of primary shards
         /// </summary>
-        [JsonProperty("PrimaryShardNum")]
+        [Newtonsoft.Json.JsonProperty("PrimaryShardNum")]
         public long? PrimaryShardNum{ get; set; }
 
         /// <summary>
         /// Number of migrating shards
         /// </summary>
-        [JsonProperty("RelocatingShardNum")]
+        [Newtonsoft.Json.JsonProperty("RelocatingShardNum")]
         public long? RelocatingShardNum{ get; set; }
 
         /// <summary>
         /// Number of initializing shards.
         /// </summary>
-        [JsonProperty("InitializingShardNum")]
+        [Newtonsoft.Json.JsonProperty("InitializingShardNum")]
         public long? InitializingShardNum{ get; set; }
 
         /// <summary>
         /// Number of unassigned shards
         /// </summary>
-        [JsonProperty("UnassignedShardNum")]
+        [Newtonsoft.Json.JsonProperty("UnassignedShardNum")]
         public long? UnassignedShardNum{ get; set; }
 
         /// <summary>
         /// Enterprise Edition COS storage capacity size in GB
         /// </summary>
-        [JsonProperty("TotalCosStorage")]
+        [Newtonsoft.Json.JsonProperty("TotalCosStorage")]
         public long? TotalCosStorage{ get; set; }
 
         /// <summary>
         /// bucket name for storing cos searchable snapshots in the Enterprise Edition cluster
         /// </summary>
-        [JsonProperty("SearchableSnapshotCosBucket")]
+        [Newtonsoft.Json.JsonProperty("SearchableSnapshotCosBucket")]
         public string SearchableSnapshotCosBucket{ get; set; }
 
         /// <summary>
         /// App ID of the cos bucket for searchable snapshots in the Enterprise Edition cluster
         /// </summary>
-        [JsonProperty("SearchableSnapshotCosAppId")]
+        [Newtonsoft.Json.JsonProperty("SearchableSnapshotCosAppId")]
         public string SearchableSnapshotCosAppId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverwriteWhiteBoxDeviceFingerprintsRequest : AbstractModel
+    public class OverwriteWhiteBoxDeviceFingerprintsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// White-box key ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Device fingerprint list. If the list is empty, it means to delete all fingerprint information corresponding to the key. There can be up to 200 entries in the list.
         /// </summary>
-        [JsonProperty("DeviceFingerprints")]
+        [Newtonsoft.Json.JsonProperty("DeviceFingerprints")]
         public DeviceFingerprint[] DeviceFingerprints{ get; set; }
 
 

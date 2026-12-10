@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateAddressesRequest : AbstractModel
+    public class AllocateAddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The number of EIPs. Default: 1.
         /// </summary>
-        [JsonProperty("AddressCount")]
+        [Newtonsoft.Json.JsonProperty("AddressCount")]
         public long? AddressCount{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>CTCC: China Telecom</li>
         /// <li>CUCC: China Unicom</li></ul>Note: Only certain regions support static single-line IP addresses.</li></ul>
         /// </summary>
-        [JsonProperty("InternetServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("InternetServiceProvider")]
         public string InternetServiceProvider{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>TRAFFIC_POSTPAID_BY_HOUR: billed by hourly traffic on a pay-as-you-go basis</li></ul>Default value: TRAFFIC_POSTPAID_BY_HOUR</li>
         /// <li>If you are not a bill-by-IP account beta user, the EIP billing is the same as that for the instance bound to the EIP. Therefore, you do not need to pass in this parameter.</li></ul>
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
@@ -58,13 +56,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`TRAFFIC_POSTPAID_BY_HOUR`: 1 Mbps to 100 Mbps</li></ul>Default value: 1 Mbps </li>
         /// <li>If you are not a bill-by-IP account beta user, the EIP outbound bandwidth cap is subject to the bandwidth cap of the instance bound to the EIP. Therefore, you do not need to pass in this parameter. </li></ul>
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// A required billing parameter for an EIP billed by monthly bandwidth subscription. For EIPs using other billing modes, it can be ignored.
         /// </summary>
-        [JsonProperty("AddressChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("AddressChargePrepaid")]
         public AddressChargePrepaid AddressChargePrepaid{ get; set; }
 
         /// <summary>
@@ -74,20 +72,20 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// </ul>
         /// <ul style="margin:0"><li>For beta users of Anti-DDoS IP, the value can be: <ul><li>`AntiDDoSEIP`: Anti-DDoS EIP</li></ul>Note that Anti-DDoS IPs are only available in partial regions. </li></ul>
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// Anycast publishing region
         /// <ul style="margin:0"><li>Valid for users who have activated AIA. Values:<ul><li>ANYCAST_ZONE_GLOBAL: global publishing region </li><li>ANYCAST_ZONE_OVERSEAS: overseas publishing region</li><li><b>**[Disused]**</b> ANYCAST_ZONE_A: publishing region A (updated to ANYCAST_ZONE_GLOBAL)</li><li><b>**[Disused]**</b> ANYCAST_ZONE_B: publishing region B (updated to ANYCAST_ZONE_GLOBAL)</li></ul>Default: ANYCAST_ZONE_OVERSEAS.</li></ul>
         /// </summary>
-        [JsonProperty("AnycastZone")]
+        [Newtonsoft.Json.JsonProperty("AnycastZone")]
         public string AnycastZone{ get; set; }
 
         /// <summary>
         /// Specify IP address to apply for an EIP; each account has a quota of three times per month.
         /// </summary>
-        [JsonProperty("VipCluster")]
+        [Newtonsoft.Json.JsonProperty("VipCluster")]
         public string[] VipCluster{ get; set; }
 
         /// <summary>
@@ -96,31 +94,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <ul style="margin:0"><li>Valid for users who have activated the AIA. Values:<ul><li>TRUE: the Anycast EIP can be bound to CLB instances.</li>
         /// <li>FALSE: the Anycast EIP can be bound to CVMs, NAT gateways, and HAVIPs.</li></ul>Default: FALSE.</li></ul>
         /// </summary>
-        [JsonProperty("ApplicableForCLB")]
+        [Newtonsoft.Json.JsonProperty("ApplicableForCLB")]
         public bool? ApplicableForCLB{ get; set; }
 
         /// <summary>
         /// List of tags to be bound.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// The unique ID of a BGP bandwidth package. If you configure this parameter and set InternetChargeType as BANDWIDTH_PACKAGE, the new EIP is added to this package and billed by the bandwidth package mode.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// EIP name, which is the custom EIP name given by the user when applying for the EIP. Default: not named
         /// </summary>
-        [JsonProperty("AddressName")]
+        [Newtonsoft.Json.JsonProperty("AddressName")]
         public string AddressName{ get; set; }
 
         /// <summary>
         /// CDC unique ID
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
@@ -130,25 +128,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 
         /// Note: To use a dedicated resource pool, submit a ticket (https://console.cloud.tencent.com/workorder/category) for consultation. Contact your business manager for specific pricing details.
         /// </summary>
-        [JsonProperty("IsDedicatedAddressPool")]
+        [Newtonsoft.Json.JsonProperty("IsDedicatedAddressPool")]
         public bool? IsDedicatedAddressPool{ get; set; }
 
         /// <summary>
         /// Network egress. It defaults to `center_egress1`.
         /// </summary>
-        [JsonProperty("Egress")]
+        [Newtonsoft.Json.JsonProperty("Egress")]
         public string Egress{ get; set; }
 
         /// <summary>
         /// Anti-DDoS service package ID. This is required when you want to request an Anti-DDoS IP.
         /// </summary>
-        [JsonProperty("AntiDDoSPackageId")]
+        [Newtonsoft.Json.JsonProperty("AntiDDoSPackageId")]
         public string AntiDDoSPackageId{ get; set; }
 
         /// <summary>
         /// A string used to ensure the idempotency of the request. Generate a value based on your client. This can ensure that the value is unique for different requests. It only supports ASCII characters and can contain up to 64 characters. 
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
 

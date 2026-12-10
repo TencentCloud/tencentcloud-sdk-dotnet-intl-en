@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicableProducts : AbstractModel
+    public class ApplicableProducts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Valid values: `all products` or names of the applicable products (string). Multiple names are separated by commas.
         /// </summary>
-        [JsonProperty("GoodsName")]
+        [Newtonsoft.Json.JsonProperty("GoodsName")]
         public string GoodsName{ get; set; }
 
         /// <summary>
         /// Valid values: `postPay`: pay-as-you-go; `prePay`: prepaid; `riPay`: reserved instance; empty or `*`: all. If `GoodsName` contains multiple product names and `PayMode` is `*`, it indicates that the voucher can be used in all billing modes for each of the products.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
 

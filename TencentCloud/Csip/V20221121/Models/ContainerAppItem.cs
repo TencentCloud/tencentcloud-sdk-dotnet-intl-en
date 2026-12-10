@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerAppItem : AbstractModel
+    public class ContainerAppItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application comprehensive type, for example, web, app, or db
         /// </summary>
-        [JsonProperty("MainType")]
+        [Newtonsoft.Json.JsonProperty("MainType")]
         public string MainType{ get; set; }
 
         /// <summary>
         /// Specific application types, such as nginx or redis
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Application version number
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Running username.
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// Executable file path
         /// </summary>
-        [JsonProperty("ExePath")]
+        [Newtonsoft.Json.JsonProperty("ExePath")]
         public string ExePath{ get; set; }
 
         /// <summary>
         /// Configuration file path
         /// </summary>
-        [JsonProperty("ConfigPath")]
+        [Newtonsoft.Json.JsonProperty("ConfigPath")]
         public string ConfigPath{ get; set; }
 
         /// <summary>
         /// Number of associated processes
         /// </summary>
-        [JsonProperty("ProcessCnt")]
+        [Newtonsoft.Json.JsonProperty("ProcessCnt")]
         public long? ProcessCnt{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLinearAssemblyCDNDomainWithChannelRequest : AbstractModel
+    public class DescribeLinearAssemblyCDNDomainWithChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Channel Id.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
 

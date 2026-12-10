@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CDNDomainConfig : AbstractModel
+    public class CDNDomainConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,115 +28,115 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>overseas: acceleration outside China;</li>
         /// <li>global: global acceleration.</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// Origin server configuration.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// IP allowlist/blocklist configuration.
         /// </summary>
-        [JsonProperty("IpFilter")]
+        [Newtonsoft.Json.JsonProperty("IpFilter")]
         public IpFilter IpFilter{ get; set; }
 
         /// <summary>
         /// UA Blocklist/Allowlist Configuration.
         /// </summary>
-        [JsonProperty("UserAgentFilter")]
+        [Newtonsoft.Json.JsonProperty("UserAgentFilter")]
         public UserAgentFilter UserAgentFilter{ get; set; }
 
         /// <summary>
         /// 301/302 origin-pull follow configuration.
         /// </summary>
-        [JsonProperty("FollowRedirect")]
+        [Newtonsoft.Json.JsonProperty("FollowRedirect")]
         public FollowRedirect FollowRedirect{ get; set; }
 
         /// <summary>
         /// Request header configuration.
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public RequestHeader RequestHeader{ get; set; }
 
         /// <summary>
         /// header configuration.
         /// </summary>
-        [JsonProperty("ResponseHeader")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeader")]
         public ResponseHeader ResponseHeader{ get; set; }
 
         /// <summary>
         /// Cache expiration time configuration.
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public Cache Cache{ get; set; }
 
         /// <summary>
         /// Https configuration.
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// Timestamp hotlink protection configuration.
         /// </summary>
-        [JsonProperty("Authentication")]
+        [Newtonsoft.Json.JsonProperty("Authentication")]
         public Authentication Authentication{ get; set; }
 
         /// <summary>
         /// Forced redirect configuration for access protocols.
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Referer anti-leech configuration.
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public Referer Referer{ get; set; }
 
         /// <summary>
         /// Browser cache configuration.
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// Ipv6 access configuration.
         /// </summary>
-        [JsonProperty("Ipv6Access")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Access")]
         public Ipv6Access Ipv6Access{ get; set; }
 
         /// <summary>
         /// Quic access configuration.
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// Authentication configuration for AWS S3 origin-pull.
         /// </summary>
-        [JsonProperty("AwsPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("AwsPrivateAccess")]
         public AwsPrivateAccess AwsPrivateAccess{ get; set; }
 
         /// <summary>
         /// Authentication configuration for origin-pull from Alibaba Cloud OSS.
         /// </summary>
-        [JsonProperty("OssPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OssPrivateAccess")]
         public OssPrivateAccess OssPrivateAccess{ get; set; }
 
         /// <summary>
         /// Huawei Cloud object storage origin-pull authentication configuration.
         /// </summary>
-        [JsonProperty("HwPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("HwPrivateAccess")]
         public HwPrivateAccess HwPrivateAccess{ get; set; }
 
         /// <summary>
         /// Authentication configuration for origin-pull from other vendors' object storage.
         /// </summary>
-        [JsonProperty("OthersPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("OthersPrivateAccess")]
         public OthersPrivateAccess OthersPrivateAccess{ get; set; }
 
 

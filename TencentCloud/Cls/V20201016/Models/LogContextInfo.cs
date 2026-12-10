@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogContextInfo : AbstractModel
+    public class LogContextInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log source device
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// Collection path
         /// </summary>
-        [JsonProperty("Filename")]
+        [Newtonsoft.Json.JsonProperty("Filename")]
         public string Filename{ get; set; }
 
         /// <summary>
         /// Log content
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// Log package number
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// Log number in log package
         /// </summary>
-        [JsonProperty("PkgLogId")]
+        [Newtonsoft.Json.JsonProperty("PkgLogId")]
         public long? PkgLogId{ get; set; }
 
         /// <summary>
         /// Log timestamp
         /// </summary>
-        [JsonProperty("BTime")]
+        [Newtonsoft.Json.JsonProperty("BTime")]
         public long? BTime{ get; set; }
 
         /// <summary>
         /// Log source host name
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Raw log (only available when there is an error in creating the log index).
         /// </summary>
-        [JsonProperty("RawLog")]
+        [Newtonsoft.Json.JsonProperty("RawLog")]
         public string RawLog{ get; set; }
 
         /// <summary>
         /// Cause for log index creation exception. It has a value only when a log index creation exception occurs.
         /// </summary>
-        [JsonProperty("IndexStatus")]
+        [Newtonsoft.Json.JsonProperty("IndexStatus")]
         public string IndexStatus{ get; set; }
 
         /// <summary>
         /// Highlighted description of the log content
         /// </summary>
-        [JsonProperty("HighLights")]
+        [Newtonsoft.Json.JsonProperty("HighLights")]
         public HighLightItem[] HighLights{ get; set; }
 
 

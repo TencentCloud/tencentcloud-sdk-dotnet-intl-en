@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchGetVideoSnapshotImageUrlRequest : AbstractModel
+    public class BatchGetVideoSnapshotImageUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Image Id</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>Valid period of the image URL, unit: seconds</p><p>Value range: [60, 86400]</p><p>Default value: 600</p>
         /// </summary>
-        [JsonProperty("ImageUrlExpires")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlExpires")]
         public long? ImageUrlExpires{ get; set; }
 
 

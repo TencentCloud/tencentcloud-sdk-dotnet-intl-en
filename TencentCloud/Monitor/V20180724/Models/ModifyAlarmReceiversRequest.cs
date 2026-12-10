@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAlarmReceiversRequest : AbstractModel
+    public class ModifyAlarmReceiversRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of a policy group whose recipient needs to be modified.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// Required. The value is fixed to monitor.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// New recipient information. If this parameter is not configured, all recipients will be deleted.
         /// </summary>
-        [JsonProperty("ReceiverInfos")]
+        [Newtonsoft.Json.JsonProperty("ReceiverInfos")]
         public ReceiverInfo[] ReceiverInfos{ get; set; }
 
 

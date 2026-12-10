@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Summary : AbstractModel
+    public class Summary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Capacity usage in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("CapacityUsed")]
         public ulong? CapacityUsed{ get; set; }
 
         /// <summary>
         /// COS STANDARD storage usage in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StandardCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("StandardCapacityUsed")]
         public ulong? StandardCapacityUsed{ get; set; }
 
         /// <summary>
         /// COS STANDARD_IA storage usage in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DegradeCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("DegradeCapacityUsed")]
         public ulong? DegradeCapacityUsed{ get; set; }
 
         /// <summary>
         /// COS ARCHIVE storage usage in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ArchiveCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("ArchiveCapacityUsed")]
         public ulong? ArchiveCapacityUsed{ get; set; }
 
         /// <summary>
         /// COS DEEP ARCHIVE storage usage in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeepArchiveCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("DeepArchiveCapacityUsed")]
         public ulong? DeepArchiveCapacityUsed{ get; set; }
 
         /// <summary>
         /// COS INTELLIGENT TIERING storage usage in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IntelligentCapacityUsed")]
+        [Newtonsoft.Json.JsonProperty("IntelligentCapacityUsed")]
         public ulong? IntelligentCapacityUsed{ get; set; }
 
 

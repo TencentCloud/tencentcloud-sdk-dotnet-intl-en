@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApmPrometheusRuleRequest : AbstractModel
+    public class ModifyApmPrometheusRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Business system ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the rule name to modify.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Rule status: 1 (enabled), 2 (disabled), 3 (deleted).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Applications where the rule takes effect. input an empty string for all applications. if this is not modified, pass the old rule.
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Match type: 0 - precision match, 1 - prefix match, 2 - suffix match (if not modified, the old rule must be passed).
         /// </summary>
-        [JsonProperty("MetricMatchType")]
+        [Newtonsoft.Json.JsonProperty("MetricMatchType")]
         public long? MetricMatchType{ get; set; }
 
         /// <summary>
         /// Specifies the rule for customer-defined metric names with cache hit.
         /// </summary>
-        [JsonProperty("MetricNameRule")]
+        [Newtonsoft.Json.JsonProperty("MetricNameRule")]
         public string MetricNameRule{ get; set; }
 
 

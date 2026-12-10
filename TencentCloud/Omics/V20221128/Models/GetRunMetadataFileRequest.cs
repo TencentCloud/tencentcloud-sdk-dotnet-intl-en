@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRunMetadataFileRequest : AbstractModel
+    public class GetRunMetadataFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Run UUID
         /// </summary>
-        [JsonProperty("RunUuid")]
+        [Newtonsoft.Json.JsonProperty("RunUuid")]
         public string RunUuid{ get; set; }
 
         /// <summary>
         /// Project ID
         /// (If you leave it blank, the default item in the specified region will be used.)
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - execution_trace.txt
         /// - pipeline_dag.html
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - execution_trace.txt
         /// - pipeline_dag.html
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
 

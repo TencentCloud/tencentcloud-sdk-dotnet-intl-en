@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUpstreamRequest : AbstractModel
+    public class DeleteUpstreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the upstream to be deleted
         /// </summary>
-        [JsonProperty("UpstreamId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamId")]
         public string UpstreamId{ get; set; }
 
 

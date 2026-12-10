@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallBackTemplateInfo : AbstractModel
+    public class CallBackTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// Template name.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Stream starting callback URL.
         /// </summary>
-        [JsonProperty("StreamBeginNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamBeginNotifyUrl")]
         public string StreamBeginNotifyUrl{ get; set; }
 
         /// <summary>
         /// Stream mixing callback URL (disused)
         /// </summary>
-        [JsonProperty("StreamMixNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamMixNotifyUrl")]
         public string StreamMixNotifyUrl{ get; set; }
 
         /// <summary>
         /// Interruption callback URL.
         /// </summary>
-        [JsonProperty("StreamEndNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamEndNotifyUrl")]
         public string StreamEndNotifyUrl{ get; set; }
 
         /// <summary>
         /// Recording callback URL.
         /// </summary>
-        [JsonProperty("RecordNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordNotifyUrl")]
         public string RecordNotifyUrl{ get; set; }
 
         /// <summary>
         /// Screencapturing callback URL.
         /// </summary>
-        [JsonProperty("SnapshotNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNotifyUrl")]
         public string SnapshotNotifyUrl{ get; set; }
 
         /// <summary>
         /// Porn detection callback URL.
         /// </summary>
-        [JsonProperty("PornCensorshipNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PornCensorshipNotifyUrl")]
         public string PornCensorshipNotifyUrl{ get; set; }
 
         /// <summary>
         /// Callback authentication key.
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// The push error callback URL.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PushExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PushExceptionNotifyUrl")]
         public string PushExceptionNotifyUrl{ get; set; }
 
         /// <summary>
         /// The audio/video moderation callback URL.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AudioAuditNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioAuditNotifyUrl")]
         public string AudioAuditNotifyUrl{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentConfig : AbstractModel
+    public class AgentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The robot's UserId is used to enter a room and initiate a task. note that this UserId cannot be duplicated with the host or audience [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#UserId) in the current room. if multiple tasks are initiated in a room, the robot's UserId cannot be mutually duplicated. otherwise, the previous task will be interrupted. ensure the robot's UserId is unique in the room.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Signature verification corresponding to the chatbot's UserId, namely, the UserId and UserSig serve as the login password for the chatbot to enter the room. for specific calculation methods, see TRTC solution for calculating.
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// UserId for robot stream pulling. after fill, the robot performs stream pulling and processes in real time.
         /// </summary>
-        [JsonProperty("TargetUserId")]
+        [Newtonsoft.Json.JsonProperty("TargetUserId")]
         public string TargetUserId{ get; set; }
 
         /// <summary>
         /// Exceeding MaxIdleTime in the room with no streaming automatically shuts down the backend task. default value is 60s.
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// Robot'S greeting.
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
         /// <summary>
         /// Intelligent interruption mode, defaults to 0. 0 means server-side automatic interruption. 1 means the server does not interrupt, and the client sends an interruption signal to perform interruption.
         /// </summary>
-        [JsonProperty("InterruptMode")]
+        [Newtonsoft.Json.JsonProperty("InterruptMode")]
         public ulong? InterruptMode{ get; set; }
 
         /// <summary>
         /// Used when InterruptMode is 0, in milliseconds, defaults to 500ms. indicates the server will interrupt when it detects continuous voice for InterruptSpeechDuration milliseconds.
         /// </summary>
-        [JsonProperty("InterruptSpeechDuration")]
+        [Newtonsoft.Json.JsonProperty("InterruptSpeechDuration")]
         public ulong? InterruptSpeechDuration{ get; set; }
 
         /// <summary>
@@ -71,19 +69,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// -0 means a new dialogue is automatically triggered when the server detects a complete sentence through automatic speech recognition.
         /// -1 indicates the client determines whether to manually send a chat signaling trigger for a new dialogue upon receiving the caption message.
         /// </summary>
-        [JsonProperty("TurnDetectionMode")]
+        [Newtonsoft.Json.JsonProperty("TurnDetectionMode")]
         public ulong? TurnDetectionMode{ get; set; }
 
         /// <summary>
         /// Whether to filter out sentences where the user only says one word. true indicates filtering, false indicates no filtering. default value is true.
         /// </summary>
-        [JsonProperty("FilterOneWord")]
+        [Newtonsoft.Json.JsonProperty("FilterOneWord")]
         public bool? FilterOneWord{ get; set; }
 
         /// <summary>
         /// Welcome message priority. valid values: 0 (default), 1 (high priority). high priority messages cannot be interrupted.
         /// </summary>
-        [JsonProperty("WelcomeMessagePriority")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessagePriority")]
         public ulong? WelcomeMessagePriority{ get; set; }
 
         /// <summary>
@@ -95,25 +93,25 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 5: english curly braces {}.
         /// Empty by default, means no filtering.
         /// </summary>
-        [JsonProperty("FilterBracketsContent")]
+        [Newtonsoft.Json.JsonProperty("FilterBracketsContent")]
         public ulong? FilterBracketsContent{ get; set; }
 
         /// <summary>
         /// Ambient sound settings.
         /// </summary>
-        [JsonProperty("AmbientSound")]
+        [Newtonsoft.Json.JsonProperty("AmbientSound")]
         public AmbientSound AmbientSound{ get; set; }
 
         /// <summary>
         /// Voiceprint configuration.
         /// </summary>
-        [JsonProperty("VoicePrint")]
+        [Newtonsoft.Json.JsonProperty("VoicePrint")]
         public VoicePrint VoicePrint{ get; set; }
 
         /// <summary>
         /// Semantic sentence segmentation detection.
         /// </summary>
-        [JsonProperty("TurnDetection")]
+        [Newtonsoft.Json.JsonProperty("TurnDetection")]
         public TurnDetection TurnDetection{ get; set; }
 
         /// <summary>
@@ -121,14 +119,14 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// -0 means display as soon as possible without synchronizing with audio playback. at this point, subtitles are fully delivered, and subsequent subtitles will include previous ones.
         /// -1 indicates sentence-level real-time display, which synchronizes with audio playback. only when the current sentence's corresponding audio playback is complete will the next subtitle be delivered. at this point, subtitles are delivered incrementally, and the terminal needs to concatenate the leading and trailing subtitles to form a complete subtitle.
         /// </summary>
-        [JsonProperty("SubtitleMode")]
+        [Newtonsoft.Json.JsonProperty("SubtitleMode")]
         public ulong? SubtitleMode{ get; set; }
 
         /// <summary>
         /// Interruption word list. during AI speaking, only speak words in the list to interrupt AI speaking.
         /// Note: interrupt words avoid triggering AI reply.
         /// </summary>
-        [JsonProperty("InterruptWordList")]
+        [Newtonsoft.Json.JsonProperty("InterruptWordList")]
         public string[] InterruptWordList{ get; set; }
 
 

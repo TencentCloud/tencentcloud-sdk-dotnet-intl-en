@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskResult : AbstractModel
+    public class TaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ExitCode of the execution.
         /// </summary>
-        [JsonProperty("ExitCode")]
+        [Newtonsoft.Json.JsonProperty("ExitCode")]
         public long? ExitCode{ get; set; }
 
         /// <summary>
         /// Base64-encoded command output. The maximum length is 24 KB.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public string Output{ get; set; }
 
         /// <summary>
         /// Command execution start time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecStartTime")]
         public string ExecStartTime{ get; set; }
 
         /// <summary>
         /// Execution end time of the command. format: YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecEndTime")]
         public string ExecEndTime{ get; set; }
 
         /// <summary>
         /// Dropped bytes of the command output.
         /// </summary>
-        [JsonProperty("Dropped")]
+        [Newtonsoft.Json.JsonProperty("Dropped")]
         public ulong? Dropped{ get; set; }
 
         /// <summary>
         /// COS URL of the logs.
         /// </summary>
-        [JsonProperty("OutputUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputUrl")]
         public string OutputUrl{ get; set; }
 
         /// <summary>
         /// Error message for uploading logs to COS.
         /// </summary>
-        [JsonProperty("OutputUploadCOSErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("OutputUploadCOSErrorInfo")]
         public string OutputUploadCOSErrorInfo{ get; set; }
 
 

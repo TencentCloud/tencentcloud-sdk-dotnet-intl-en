@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomRiskRuleItem : AbstractModel
+    public class CustomRiskRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Risk rule ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// <p>Tencent Cloud</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>Risk title</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
         /// <p>Risk classification</p>
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public string Classify{ get; set; }
 
         /// <summary>
         /// <p>Risk level.</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>Risk rule opening status</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Number of associated accounts</p>
         /// </summary>
-        [JsonProperty("RelatedUinCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedUinCount")]
         public ulong? RelatedUinCount{ get; set; }
 
         /// <summary>
         /// <p>Number of accounts with policy activation</p>
         /// </summary>
-        [JsonProperty("PolicyEnableCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyEnableCount")]
         public ulong? PolicyEnableCount{ get; set; }
 
         /// <summary>
         /// <p>Asset type</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>Whether the rule is free</p>
         /// </summary>
-        [JsonProperty("IsFree")]
+        [Newtonsoft.Json.JsonProperty("IsFree")]
         public ulong? IsFree{ get; set; }
 
         /// <summary>
         /// <p>Check type</p>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// <p>Security clause specification</p>
         /// </summary>
-        [JsonProperty("StandardTerms")]
+        [Newtonsoft.Json.JsonProperty("StandardTerms")]
         public StandardTerm[] StandardTerms{ get; set; }
 
         /// <summary>
         /// <p>Asset type icon</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
         /// <summary>
         /// <p>Rule enabled by default</p>
         /// </summary>
-        [JsonProperty("EnableDefault")]
+        [Newtonsoft.Json.JsonProperty("EnableDefault")]
         public ulong? EnableDefault{ get; set; }
 
 

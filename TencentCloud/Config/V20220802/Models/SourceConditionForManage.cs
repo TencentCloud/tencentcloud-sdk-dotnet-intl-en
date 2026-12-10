@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceConditionForManage : AbstractModel
+    public class SourceConditionForManage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compliance status when the condition is empty. Valid values: COMPLIANT, NON_COMPLIANT, and NOT_APPLICABLE.
         /// </summary>
-        [JsonProperty("EmptyAs")]
+        [Newtonsoft.Json.JsonProperty("EmptyAs")]
         public string EmptyAs{ get; set; }
 
         /// <summary>
         /// Configuration path
         /// </summary>
-        [JsonProperty("SelectPath")]
+        [Newtonsoft.Json.JsonProperty("SelectPath")]
         public string SelectPath{ get; set; }
 
         /// <summary>
         /// Operator.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Whether it is mandatory.
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// Expected value
         /// </summary>
-        [JsonProperty("DesiredValue")]
+        [Newtonsoft.Json.JsonProperty("DesiredValue")]
         public string DesiredValue{ get; set; }
 
 

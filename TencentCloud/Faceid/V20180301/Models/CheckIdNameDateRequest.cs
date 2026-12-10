@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckIdNameDateRequest : AbstractModel
+    public class CheckIdNameDateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Identity card number.
         /// </summary>
-        [JsonProperty("IdCard")]
+        [Newtonsoft.Json.JsonProperty("IdCard")]
         public string IdCard{ get; set; }
 
         /// <summary>
         /// ID card validity start time.
         /// -Format: YYYYMMDD, for example: 20210701.
         /// </summary>
-        [JsonProperty("ValidityBegin")]
+        [Newtonsoft.Json.JsonProperty("ValidityBegin")]
         public string ValidityBegin{ get; set; }
 
         /// <summary>
         /// ID card expiration time.
         /// Format: YYYYMMDD, use "00000000" for long-term, for example: 20210701.
         /// </summary>
-        [JsonProperty("ValidityEnd")]
+        [Newtonsoft.Json.JsonProperty("ValidityEnd")]
         public string ValidityEnd{ get; set; }
 
         /// <summary>
         /// Sensitive data encryption info.
         /// -Users with encryption requirements for incoming information (name, identity card number) can use this parameter. For details, please click the left-side link.
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
 

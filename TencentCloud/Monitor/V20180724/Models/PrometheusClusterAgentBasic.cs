@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusClusterAgentBasic : AbstractModel
+    public class PrometheusClusterAgentBasic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Cluster type
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Whether to enable public network CLB
         /// </summary>
-        [JsonProperty("EnableExternal")]
+        [Newtonsoft.Json.JsonProperty("EnableExternal")]
         public bool? EnableExternal{ get; set; }
 
         /// <summary>
         /// Pod configurations of components deployed in the cluster
         /// </summary>
-        [JsonProperty("InClusterPodConfig")]
+        [Newtonsoft.Json.JsonProperty("InClusterPodConfig")]
         public PrometheusClusterAgentPodConfig InClusterPodConfig{ get; set; }
 
         /// <summary>
         /// External labels, which will be attached to all metrics collected by this cluster
         /// </summary>
-        [JsonProperty("ExternalLabels")]
+        [Newtonsoft.Json.JsonProperty("ExternalLabels")]
         public Label[] ExternalLabels{ get; set; }
 
         /// <summary>
         /// Whether to install the default collection configuration.
         /// </summary>
-        [JsonProperty("NotInstallBasicScrape")]
+        [Newtonsoft.Json.JsonProperty("NotInstallBasicScrape")]
         public bool? NotInstallBasicScrape{ get; set; }
 
         /// <summary>
         /// Whether to collect metrics (`true`: Drop all metrics; `false`: Collect default metrics)
         /// </summary>
-        [JsonProperty("NotScrape")]
+        [Newtonsoft.Json.JsonProperty("NotScrape")]
         public bool? NotScrape{ get; set; }
 
         /// <summary>
         /// Whether to enable the default recording rule
         /// </summary>
-        [JsonProperty("OpenDefaultRecord")]
+        [Newtonsoft.Json.JsonProperty("OpenDefaultRecord")]
         public bool? OpenDefaultRecord{ get; set; }
 
 

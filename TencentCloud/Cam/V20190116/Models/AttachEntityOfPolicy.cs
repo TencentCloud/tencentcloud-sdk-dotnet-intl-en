@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachEntityOfPolicy : AbstractModel
+    public class AttachEntityOfPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Entity ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Entity Name
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Entity UIN
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Type of entity association. 1: Associate by users; 2: Associate by User Groups
         /// </summary>
-        [JsonProperty("RelatedType")]
+        [Newtonsoft.Json.JsonProperty("RelatedType")]
         public ulong? RelatedType{ get; set; }
 
         /// <summary>
         /// Policy association time
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AttachmentTime")]
+        [Newtonsoft.Json.JsonProperty("AttachmentTime")]
         public string AttachmentTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSchedulesRequest : AbstractModel
+    public class DescribeSchedulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The IDs of the schemes to query. Array length limit: 100.
         /// </summary>
-        [JsonProperty("ScheduleIds")]
+        [Newtonsoft.Json.JsonProperty("ScheduleIds")]
         public long?[] ScheduleIds{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`AwsS3FileUpload`: The scheme is triggered when a file is uploaded to AWS S3.</li>
         /// If you do not specify this parameter or leave it empty, all schemes will be returned regardless of the trigger type.
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
@@ -45,19 +43,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>`Disabled`</li>
         /// If you do not specify this parameter, all schemes will be returned regardless of the status.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The maximum number of records to return. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

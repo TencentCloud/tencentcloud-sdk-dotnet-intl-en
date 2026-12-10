@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataCheckStat : AbstractModel
+    public class DataCheckStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total Tables
         /// </summary>
-        [JsonProperty("TableTotal")]
+        [Newtonsoft.Json.JsonProperty("TableTotal")]
         public ulong? TableTotal{ get; set; }
 
         /// <summary>
         /// Total Number of Fields
         /// </summary>
-        [JsonProperty("ColumnTotal")]
+        [Newtonsoft.Json.JsonProperty("ColumnTotal")]
         public ulong? ColumnTotal{ get; set; }
 
         /// <summary>
         /// Number of Table Configuration Checks
         /// </summary>
-        [JsonProperty("TableConfig")]
+        [Newtonsoft.Json.JsonProperty("TableConfig")]
         public ulong? TableConfig{ get; set; }
 
         /// <summary>
         /// Number of Field Configuration Checks
         /// </summary>
-        [JsonProperty("ColumnConfig")]
+        [Newtonsoft.Json.JsonProperty("ColumnConfig")]
         public ulong? ColumnConfig{ get; set; }
 
         /// <summary>
         /// Actual Number of Table Checks
         /// </summary>
-        [JsonProperty("TableExec")]
+        [Newtonsoft.Json.JsonProperty("TableExec")]
         public ulong? TableExec{ get; set; }
 
         /// <summary>
         /// Actual Number of Field Checks
         /// </summary>
-        [JsonProperty("ColumnExec")]
+        [Newtonsoft.Json.JsonProperty("ColumnExec")]
         public ulong? ColumnExec{ get; set; }
 
 

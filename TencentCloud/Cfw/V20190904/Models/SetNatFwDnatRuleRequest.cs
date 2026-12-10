@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetNatFwDnatRuleRequest : AbstractModel
+    public class SetNatFwDnatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: Create new; 1: Use existing
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// Operation type. Valid values: add, del, and modify.
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// Firewall instance ID. This field is required.
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
         /// <summary>
         /// List of added/deleted DNAT rules
         /// </summary>
-        [JsonProperty("AddOrDelDnatRules")]
+        [Newtonsoft.Json.JsonProperty("AddOrDelDnatRules")]
         public CfwNatDnatRule[] AddOrDelDnatRules{ get; set; }
 
         /// <summary>
         /// Original DNAT rule before change
         /// </summary>
-        [JsonProperty("OriginDnat")]
+        [Newtonsoft.Json.JsonProperty("OriginDnat")]
         public CfwNatDnatRule OriginDnat{ get; set; }
 
         /// <summary>
         /// New DNAT rule after change
         /// </summary>
-        [JsonProperty("NewDnat")]
+        [Newtonsoft.Json.JsonProperty("NewDnat")]
         public CfwNatDnatRule NewDnat{ get; set; }
 
 

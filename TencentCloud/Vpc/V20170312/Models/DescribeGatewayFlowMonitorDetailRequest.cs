@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGatewayFlowMonitorDetailRequest : AbstractModel
+    public class DescribeGatewayFlowMonitorDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The point in time. This indicates details of this minute will be queried. For example, in `2019-02-28 18:15:20`, details at `18:15` will be queried.
         /// </summary>
-        [JsonProperty("TimePoint")]
+        [Newtonsoft.Json.JsonProperty("TimePoint")]
         public string TimePoint{ get; set; }
 
         /// <summary>
         /// The instance ID of the VPN gateway, such as `vpn-ltjahce6`.
         /// </summary>
-        [JsonProperty("VpnId")]
+        [Newtonsoft.Json.JsonProperty("VpnId")]
         public string VpnId{ get; set; }
 
         /// <summary>
         /// The instance ID of the Direct Connect gateway, such as `dcg-ltjahce6`.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// The instance ID of the peering connection, such as `pcx-ltjahce6`.
         /// </summary>
-        [JsonProperty("PeeringConnectionId")]
+        [Newtonsoft.Json.JsonProperty("PeeringConnectionId")]
         public string PeeringConnectionId{ get; set; }
 
         /// <summary>
         /// The instance ID of the NAT gateway, such as `nat-ltjahce6`.
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The returned quantity.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// The order field supports `InPkg`, `OutPkg`, `InTraffic`, and `OutTraffic`.
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// Order methods. Ascending: `ASC`, Descending: `DESC`.
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

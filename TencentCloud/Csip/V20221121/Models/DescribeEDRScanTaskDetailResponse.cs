@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEDRScanTaskDetailResponse : AbstractModel
+    public class DescribeEDRScanTaskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Overall status: WAIT/SCANNING/FINISHED/FAILED/CANCELED/TERMINATED/TIMEOUT</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Task type: HOST/CONTAINER</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// <p>Trigger mode: MANUAL/CYCLE</p>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Task start time</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>Task end time</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Detection mode: full/quick/include/exclude</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// <p>Selected path list</p>
         /// </summary>
-        [JsonProperty("CustomPaths")]
+        [Newtonsoft.Json.JsonProperty("CustomPaths")]
         public string[] CustomPaths{ get; set; }
 
         /// <summary>
         /// <p>Timeout period (in seconds)</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Whether deep detection is enabled: 0-No/1-Yes</p>
         /// </summary>
-        [JsonProperty("EnableMemShellScan")]
+        [Newtonsoft.Json.JsonProperty("EnableMemShellScan")]
         public long? EnableMemShellScan{ get; set; }
 
         /// <summary>
         /// <p>Creator account AppId</p>
         /// </summary>
-        [JsonProperty("CreateAppID")]
+        [Newtonsoft.Json.JsonProperty("CreateAppID")]
         public ulong? CreateAppID{ get; set; }
 
         /// <summary>
         /// <p>Task creator account name (enriched by backend)</p>
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
         /// <p>Creator cloud type</p>
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// <p>Total number of task assets</p>
         /// </summary>
-        [JsonProperty("TotalAssetCount")]
+        [Newtonsoft.Json.JsonProperty("TotalAssetCount")]
         public long? TotalAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Completed number of assets</p>
         /// </summary>
-        [JsonProperty("FinishedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("FinishedAssetCount")]
         public long? FinishedAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of risk assets</p>
         /// </summary>
-        [JsonProperty("RiskAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAssetCount")]
         public long? RiskAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Host asset list (has a value when TaskType is HOST)</p>
         /// </summary>
-        [JsonProperty("HostList")]
+        [Newtonsoft.Json.JsonProperty("HostList")]
         public EDRScanTaskHostItem[] HostList{ get; set; }
 
         /// <summary>
         /// <p>Container asset list (has a value when TaskType=CONTAINER)</p>
         /// </summary>
-        [JsonProperty("ContainerList")]
+        [Newtonsoft.Json.JsonProperty("ContainerList")]
         public EDRScanTaskContainerItem[] ContainerList{ get; set; }
 
         /// <summary>
         /// <p>Total number of items in the asset list under current filter conditions</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

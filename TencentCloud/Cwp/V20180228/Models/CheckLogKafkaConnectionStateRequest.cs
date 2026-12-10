@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckLogKafkaConnectionStateRequest : AbstractModel
+    public class CheckLogKafkaConnectionStateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access method: 1 - public network domain name access; 2 - supported environment access
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public ulong? AccessType{ get; set; }
 
         /// <summary>
         /// Access address: domain name or IP, with port
         /// </summary>
-        [JsonProperty("AccessAddr")]
+        [Newtonsoft.Json.JsonProperty("AccessAddr")]
         public string AccessAddr{ get; set; }
 
         /// <summary>
         /// Username
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// 0 - without password; 1 - with password
         /// </summary>
-        [JsonProperty("HasPwd")]
+        [Newtonsoft.Json.JsonProperty("HasPwd")]
         public ulong? HasPwd{ get; set; }
 
         /// <summary>
         /// Password, using AES encryption
         /// </summary>
-        [JsonProperty("Pwd")]
+        [Newtonsoft.Json.JsonProperty("Pwd")]
         public string Pwd{ get; set; }
 
         /// <summary>
         /// Kafka instance ID
         /// </summary>
-        [JsonProperty("KafkaId")]
+        [Newtonsoft.Json.JsonProperty("KafkaId")]
         public string KafkaId{ get; set; }
 
         /// <summary>
         /// Kafka version
         /// </summary>
-        [JsonProperty("InsVersion")]
+        [Newtonsoft.Json.JsonProperty("InsVersion")]
         public string InsVersion{ get; set; }
 
 

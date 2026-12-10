@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CsvInfo : AbstractModel
+    public class CsvInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to print `key` on the first row of the CSV file
         /// </summary>
-        [JsonProperty("PrintKey")]
+        [Newtonsoft.Json.JsonProperty("PrintKey")]
         public bool? PrintKey{ get; set; }
 
         /// <summary>
         /// Names of keys
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Keys")]
+        [Newtonsoft.Json.JsonProperty("Keys")]
         public string[] Keys{ get; set; }
 
         /// <summary>
         /// Field delimiter
         /// </summary>
-        [JsonProperty("Delimiter")]
+        [Newtonsoft.Json.JsonProperty("Delimiter")]
         public string Delimiter{ get; set; }
 
         /// <summary>
         /// Escape character used to enclose any field delimiter in field content. You can enter only a single quotation mark, double quotation mark, or an empty string.
         /// </summary>
-        [JsonProperty("EscapeChar")]
+        [Newtonsoft.Json.JsonProperty("EscapeChar")]
         public string EscapeChar{ get; set; }
 
         /// <summary>
         /// Content used to populate non-existing fields
         /// </summary>
-        [JsonProperty("NonExistingField")]
+        [Newtonsoft.Json.JsonProperty("NonExistingField")]
         public string NonExistingField{ get; set; }
 
 

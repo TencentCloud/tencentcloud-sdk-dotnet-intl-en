@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCCFrequencyRulesRequest : AbstractModel
+    public class DeleteCCFrequencyRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `net`: Anti-DDoS Ultimate
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Access frequency control rule ID for CC protection
         /// </summary>
-        [JsonProperty("CCFrequencyRuleId")]
+        [Newtonsoft.Json.JsonProperty("CCFrequencyRuleId")]
         public string CCFrequencyRuleId{ get; set; }
 
 

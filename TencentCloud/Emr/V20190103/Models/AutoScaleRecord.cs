@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScaleRecord : AbstractModel
+    public class AutoScaleRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Scaling rule name.</p>
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// <p>&quot;SCALE_OUT&quot; and &quot;SCALE_IN&quot;, indicating scale-out and scale-in, respectively.</p>
         /// </summary>
-        [JsonProperty("ScaleAction")]
+        [Newtonsoft.Json.JsonProperty("ScaleAction")]
         public string ScaleAction{ get; set; }
 
         /// <summary>
         /// <p>The value is &quot;SUCCESS&quot;, &quot;FAILED&quot;, &quot;PART_SUCCESS&quot;, or &quot;IN_PROCESS&quot;, indicating success, failure, partial success, and in-process, respectively.</p>
         /// </summary>
-        [JsonProperty("ActionStatus")]
+        [Newtonsoft.Json.JsonProperty("ActionStatus")]
         public string ActionStatus{ get; set; }
 
         /// <summary>
         /// <p>Flow trigger time.</p>
         /// </summary>
-        [JsonProperty("ActionTime")]
+        [Newtonsoft.Json.JsonProperty("ActionTime")]
         public string ActionTime{ get; set; }
 
         /// <summary>
         /// <p>Scaling-related description.</p>
         /// </summary>
-        [JsonProperty("ScaleInfo")]
+        [Newtonsoft.Json.JsonProperty("ScaleInfo")]
         public string ScaleInfo{ get; set; }
 
         /// <summary>
         /// <p>Valid only when ScaleAction is SCALE_OUT.</p>
         /// </summary>
-        [JsonProperty("ExpectScaleNum")]
+        [Newtonsoft.Json.JsonProperty("ExpectScaleNum")]
         public long? ExpectScaleNum{ get; set; }
 
         /// <summary>
         /// <p>Flow end time.</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>Policy type. Load-based scaling or time-based scaling. 1 indicates load-based scaling, and 2 indicates time-based scaling.</p>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
         /// <p>Specifications information used during scale-out.</p>
         /// </summary>
-        [JsonProperty("SpecInfo")]
+        [Newtonsoft.Json.JsonProperty("SpecInfo")]
         public string SpecInfo{ get; set; }
 
         /// <summary>
         /// <p>Compensatory scale-out. Valid values: 0 (disable) and 1 (enable).</p>
         /// </summary>
-        [JsonProperty("CompensateFlag")]
+        [Newtonsoft.Json.JsonProperty("CompensateFlag")]
         public long? CompensateFlag{ get; set; }
 
         /// <summary>
         /// <p>Number of compensations.</p>
         /// </summary>
-        [JsonProperty("CompensateCount")]
+        [Newtonsoft.Json.JsonProperty("CompensateCount")]
         public long? CompensateCount{ get; set; }
 
         /// <summary>
         /// <p>Number of retries.</p>
         /// </summary>
-        [JsonProperty("RetryCount")]
+        [Newtonsoft.Json.JsonProperty("RetryCount")]
         public ulong? RetryCount{ get; set; }
 
         /// <summary>
         /// <p>Retry information.</p>
         /// </summary>
-        [JsonProperty("RetryInfo")]
+        [Newtonsoft.Json.JsonProperty("RetryInfo")]
         public string RetryInfo{ get; set; }
 
         /// <summary>
         /// <p>Retry description in English.</p>
         /// </summary>
-        [JsonProperty("RetryEnReason")]
+        [Newtonsoft.Json.JsonProperty("RetryEnReason")]
         public string RetryEnReason{ get; set; }
 
         /// <summary>
         /// <p>Retry description.</p>
         /// </summary>
-        [JsonProperty("RetryReason")]
+        [Newtonsoft.Json.JsonProperty("RetryReason")]
         public string RetryReason{ get; set; }
 
         /// <summary>
         /// <p>Missing category.</p>
         /// </summary>
-        [JsonProperty("ShortageClass")]
+        [Newtonsoft.Json.JsonProperty("ShortageClass")]
         public long? ShortageClass{ get; set; }
 
 

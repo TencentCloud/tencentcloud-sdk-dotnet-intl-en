@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetadataInfo : AbstractModel
+    public class MetadataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// data format, rawlog/json
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Fields to be delivered, including __SOURCE__, __FILENAME__
         /// ,\_\_TIMESTAMP\_\_,\_\_HOSTNAME\_\_,\_\_PKG\_ID\_\_
         /// </summary>
-        [JsonProperty("MetaFields")]
+        [Newtonsoft.Json.JsonProperty("MetaFields")]
         public string[] MetaFields{ get; set; }
 
         /// <summary>
         /// Whether to deliver the __TAG__ field
         /// </summary>
-        [JsonProperty("EnableTag")]
+        [Newtonsoft.Json.JsonProperty("EnableTag")]
         public bool? EnableTag{ get; set; }
 
         /// <summary>
         /// Whether JSON is flattened. Required when delivering the __TAG__ field.
         /// </summary>
-        [JsonProperty("TagJsonTiled")]
+        [Newtonsoft.Json.JsonProperty("TagJsonTiled")]
         public bool? TagJsonTiled{ get; set; }
 
 

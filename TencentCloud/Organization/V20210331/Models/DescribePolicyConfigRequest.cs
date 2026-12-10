@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyConfigRequest : AbstractModel
+    public class DescribePolicyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Organization Id. call the api [DescribeOrganization](https://www.tencentcloud.com/document/product/850/67059?from_cn_redirect=1) to obtain it.
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public ulong? OrganizationId{ get; set; }
 
         /// <summary>
         /// Policy type. Default value: 0; valid values: 0 (service control policy) and 1 (Tag policy).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

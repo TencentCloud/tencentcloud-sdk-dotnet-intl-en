@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskLinkBrief : AbstractModel
+    public class TriggerTaskLinkBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LinkId")]
+        [Newtonsoft.Json.JsonProperty("LinkId")]
         public string LinkId{ get; set; }
 
         /// <summary>
         /// Workflow ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Workflow version ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WorkflowVersionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowVersionId")]
         public string WorkflowVersionId{ get; set; }
 
         /// <summary>
         /// Upstream task ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpstreamTaskId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamTaskId")]
         public string UpstreamTaskId{ get; set; }
 
         /// <summary>
         /// Downstream task ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DownstreamTaskId")]
+        [Newtonsoft.Json.JsonProperty("DownstreamTaskId")]
         public string DownstreamTaskId{ get; set; }
 
 

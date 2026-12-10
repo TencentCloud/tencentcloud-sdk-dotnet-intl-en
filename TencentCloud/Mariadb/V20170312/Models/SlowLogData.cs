@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogData : AbstractModel
+    public class SlowLogData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Statement checksum for querying details
         /// </summary>
-        [JsonProperty("CheckSum")]
+        [Newtonsoft.Json.JsonProperty("CheckSum")]
         public string CheckSum{ get; set; }
 
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// Abstracted SQL statement
         /// </summary>
-        [JsonProperty("FingerPrint")]
+        [Newtonsoft.Json.JsonProperty("FingerPrint")]
         public string FingerPrint{ get; set; }
 
         /// <summary>
         /// Average lock time
         /// </summary>
-        [JsonProperty("LockTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("LockTimeAvg")]
         public string LockTimeAvg{ get; set; }
 
         /// <summary>
         /// Maximum lock time
         /// </summary>
-        [JsonProperty("LockTimeMax")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMax")]
         public string LockTimeMax{ get; set; }
 
         /// <summary>
         /// Minimum lock time
         /// </summary>
-        [JsonProperty("LockTimeMin")]
+        [Newtonsoft.Json.JsonProperty("LockTimeMin")]
         public string LockTimeMin{ get; set; }
 
         /// <summary>
         /// Total lock time
         /// </summary>
-        [JsonProperty("LockTimeSum")]
+        [Newtonsoft.Json.JsonProperty("LockTimeSum")]
         public string LockTimeSum{ get; set; }
 
         /// <summary>
         /// Number of queries
         /// </summary>
-        [JsonProperty("QueryCount")]
+        [Newtonsoft.Json.JsonProperty("QueryCount")]
         public string QueryCount{ get; set; }
 
         /// <summary>
         /// Average query time
         /// </summary>
-        [JsonProperty("QueryTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAvg")]
         public string QueryTimeAvg{ get; set; }
 
         /// <summary>
         /// Maximum query time
         /// </summary>
-        [JsonProperty("QueryTimeMax")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMax")]
         public string QueryTimeMax{ get; set; }
 
         /// <summary>
         /// Minimum query time
         /// </summary>
-        [JsonProperty("QueryTimeMin")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMin")]
         public string QueryTimeMin{ get; set; }
 
         /// <summary>
         /// Total query time
         /// </summary>
-        [JsonProperty("QueryTimeSum")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeSum")]
         public string QueryTimeSum{ get; set; }
 
         /// <summary>
         /// Number of scanned rows
         /// </summary>
-        [JsonProperty("RowsExaminedSum")]
+        [Newtonsoft.Json.JsonProperty("RowsExaminedSum")]
         public string RowsExaminedSum{ get; set; }
 
         /// <summary>
         /// Number of sent rows
         /// </summary>
-        [JsonProperty("RowsSentSum")]
+        [Newtonsoft.Json.JsonProperty("RowsSentSum")]
         public string RowsSentSum{ get; set; }
 
         /// <summary>
         /// Last execution time
         /// </summary>
-        [JsonProperty("TsMax")]
+        [Newtonsoft.Json.JsonProperty("TsMax")]
         public string TsMax{ get; set; }
 
         /// <summary>
         /// First execution time
         /// </summary>
-        [JsonProperty("TsMin")]
+        [Newtonsoft.Json.JsonProperty("TsMin")]
         public string TsMin{ get; set; }
 
         /// <summary>
         /// Account
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Sample SQL
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExampleSql")]
+        [Newtonsoft.Json.JsonProperty("ExampleSql")]
         public string ExampleSql{ get; set; }
 
         /// <summary>
         /// Host address of account
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
 

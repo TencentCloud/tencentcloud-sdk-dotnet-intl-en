@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRemediationRequest : AbstractModel
+    public class CreateRemediationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Rule ID.</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Remediation type. Valid values: SCF (serverless cloud function, custom remediation).</p>
         /// </summary>
-        [JsonProperty("RemediationType")]
+        [Newtonsoft.Json.JsonProperty("RemediationType")]
         public string RemediationType{ get; set; }
 
         /// <summary>
         /// <p>Remediation template ID.</p>
         /// </summary>
-        [JsonProperty("RemediationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RemediationTemplateId")]
         public string RemediationTemplateId{ get; set; }
 
         /// <summary>
         /// <p>Remediation execution mode.<br>Valid values: MANUAL_EXECUTION (manual execution).</p>
         /// </summary>
-        [JsonProperty("InvokeType")]
+        [Newtonsoft.Json.JsonProperty("InvokeType")]
         public string InvokeType{ get; set; }
 
         /// <summary>
         /// <p>Template source for executing remediation. Valid values:<br>CUSTOM: custom template.</p>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
 

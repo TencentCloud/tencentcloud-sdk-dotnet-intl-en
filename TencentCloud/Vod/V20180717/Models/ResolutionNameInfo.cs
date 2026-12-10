@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResolutionNameInfo : AbstractModel
+    public class ResolutionNameInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Video short side length. Measurement unit: pixel.
         /// </summary>
-        [JsonProperty("MinEdgeLength")]
+        [Newtonsoft.Json.JsonProperty("MinEdgeLength")]
         public ulong? MinEdgeLength{ get; set; }
 
         /// <summary>
         /// Display name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

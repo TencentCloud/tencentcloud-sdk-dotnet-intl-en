@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendBatchMessagesRequest : AbstractModel
+    public class SendBatchMessagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the topic to which to send the message. It is better to be the full path of the topic, such as `tenant/namespace/topic`. If it is not specified, `public/default` will be used by default.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Content of the message to be sent
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// String-Type token, which is optional and will be automatically obtained by the system.
         /// </summary>
-        [JsonProperty("StringToken")]
+        [Newtonsoft.Json.JsonProperty("StringToken")]
         public string StringToken{ get; set; }
 
         /// <summary>
         /// Producer name, which must be globally unique. If it is not configured, the system will automatically generate one.
         /// </summary>
-        [JsonProperty("ProducerName")]
+        [Newtonsoft.Json.JsonProperty("ProducerName")]
         public string ProducerName{ get; set; }
 
         /// <summary>
         /// Message sending timeout period in seconds. Default value: 30s
         /// </summary>
-        [JsonProperty("SendTimeout")]
+        [Newtonsoft.Json.JsonProperty("SendTimeout")]
         public long? SendTimeout{ get; set; }
 
         /// <summary>
         /// Maximum number of produced messages which can be cached in the memory. Default value: 1000
         /// </summary>
-        [JsonProperty("MaxPendingMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxPendingMessages")]
         public long? MaxPendingMessages{ get; set; }
 
         /// <summary>
         /// Maximum number of messages in each batch. Default value: 1000 messages/batch
         /// </summary>
-        [JsonProperty("BatchingMaxMessages")]
+        [Newtonsoft.Json.JsonProperty("BatchingMaxMessages")]
         public long? BatchingMaxMessages{ get; set; }
 
         /// <summary>
         /// Maximum wait time for each batch, after which the batch will be sent no matter whether the specified number or size of messages in the batch is reached. Default value: 10 ms
         /// </summary>
-        [JsonProperty("BatchingMaxPublishDelay")]
+        [Newtonsoft.Json.JsonProperty("BatchingMaxPublishDelay")]
         public long? BatchingMaxPublishDelay{ get; set; }
 
         /// <summary>
         /// Maximum allowed size of messages in each batch. Default value: 128 KB
         /// </summary>
-        [JsonProperty("BatchingMaxBytes")]
+        [Newtonsoft.Json.JsonProperty("BatchingMaxBytes")]
         public long? BatchingMaxBytes{ get; set; }
 
 

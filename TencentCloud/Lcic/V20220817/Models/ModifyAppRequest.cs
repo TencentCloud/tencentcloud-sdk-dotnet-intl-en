@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAppRequest : AbstractModel
+    public class ModifyAppRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LCIC SdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Callback URL. Currently, only port 80 and port 443 are supported.
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public string Callback{ get; set; }
 
         /// <summary>
         /// The callback key.
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// Transfer Id
         /// </summary>
-        [JsonProperty("TransferId")]
+        [Newtonsoft.Json.JsonProperty("TransferId")]
         public string TransferId{ get; set; }
 
         /// <summary>
         /// Transfer Url
         /// </summary>
-        [JsonProperty("TransferUrl")]
+        [Newtonsoft.Json.JsonProperty("TransferUrl")]
         public string TransferUrl{ get; set; }
 
 

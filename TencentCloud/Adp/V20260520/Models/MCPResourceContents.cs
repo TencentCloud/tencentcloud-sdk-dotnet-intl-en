@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPResourceContents : AbstractModel
+    public class MCPResourceContents : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Binary content. Either this parameter or text must be specified.</p>
         /// </summary>
-        [JsonProperty("Blob")]
+        [Newtonsoft.Json.JsonProperty("Blob")]
         public string Blob{ get; set; }
 
         /// <summary>
         /// <p>JSON: Original _meta of a single resource</p>
         /// </summary>
-        [JsonProperty("Meta")]
+        [Newtonsoft.Json.JsonProperty("Meta")]
         public string Meta{ get; set; }
 
         /// <summary>
         /// <p>MIME type. The HTML of the MCP App is text/html;profile=mcp-app</p>
         /// </summary>
-        [JsonProperty("MimeType")]
+        [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
         /// <summary>
         /// <p>Text content. Either this field or blob is required.</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>Resource URI</p>
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
 

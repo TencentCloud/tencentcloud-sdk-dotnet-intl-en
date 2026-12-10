@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckItem : AbstractModel
+    public class CheckItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Check item name
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public string Item{ get; set; }
 
         /// <summary>
         /// Verification result of this item
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// Details of validation failed and modification suggestions
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// Detailed explanation of validation failure and modification suggestions
         /// </summary>
-        [JsonProperty("ExpectedValue")]
+        [Newtonsoft.Json.JsonProperty("ExpectedValue")]
         public string ExpectedValue{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSourceAssetRequest : AbstractModel
+    public class DescribeSourceAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fuzzy search
         /// </summary>
-        [JsonProperty("FuzzySearch")]
+        [Newtonsoft.Json.JsonProperty("FuzzySearch")]
         public string FuzzySearch{ get; set; }
 
         /// <summary>
         /// Asset type. 1: public network; 2: private network
         /// </summary>
-        [JsonProperty("InsType")]
+        [Newtonsoft.Json.JsonProperty("InsType")]
         public string InsType{ get; set; }
 
         /// <summary>
         /// If ChooseType is 1, grouped assets are queried; if ChooseType is not 1, non-grouped assets are queried
         /// </summary>
-        [JsonProperty("ChooseType")]
+        [Newtonsoft.Json.JsonProperty("ChooseType")]
         public string ChooseType{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Maximum number of results returned per page. For example, if it is set to 10, 10 results will be returned at most.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset of search results
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

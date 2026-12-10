@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateInstancesRequest : AbstractModel
+    public class TerminateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// One or more instance IDs to be operated. You can obtain the instance ID through the `InstanceId` in the return value from the API [DescribeInstances](https://intl.cloud.tencent.com/document/api/213/15728?from_cn_redirect=1). The maximum number of instances per request is 100.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -36,14 +34,14 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 
         /// This feature is currently in gradually released phase. To access it, please contact us.
         /// </summary>
-        [JsonProperty("ReleaseAddress")]
+        [Newtonsoft.Json.JsonProperty("ReleaseAddress")]
         public bool? ReleaseAddress{ get; set; }
 
         /// <summary>
         /// Whether to release a monthly subscription data disk mounted on an instance. true: Release the data disk along with termination of the instance. false: Only terminate the instance.
         /// Default value: `false`.
         /// </summary>
-        [JsonProperty("ReleasePrepaidDataDisks")]
+        [Newtonsoft.Json.JsonProperty("ReleasePrepaidDataDisks")]
         public bool? ReleasePrepaidDataDisks{ get; set; }
 
 

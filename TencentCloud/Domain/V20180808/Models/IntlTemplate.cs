@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntlTemplate : AbstractModel
+    public class IntlTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The registrant contact.
         /// </summary>
-        [JsonProperty("RegistrantContact")]
+        [Newtonsoft.Json.JsonProperty("RegistrantContact")]
         public RegistrantContact RegistrantContact{ get; set; }
 
         /// <summary>
         /// The admin contact.
         /// </summary>
-        [JsonProperty("AdminContact")]
+        [Newtonsoft.Json.JsonProperty("AdminContact")]
         public AdminContact AdminContact{ get; set; }
 
         /// <summary>
         /// The technical contact.
         /// </summary>
-        [JsonProperty("TechnicalContact")]
+        [Newtonsoft.Json.JsonProperty("TechnicalContact")]
         public TechnicalContact TechnicalContact{ get; set; }
 
         /// <summary>
         /// The contact person for bills.
         /// </summary>
-        [JsonProperty("BillingContact")]
+        [Newtonsoft.Json.JsonProperty("BillingContact")]
         public BillingContact BillingContact{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// The profile ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Whether the profile is the default one.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// The last update time.
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
 

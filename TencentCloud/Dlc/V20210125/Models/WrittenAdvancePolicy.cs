@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WrittenAdvancePolicy : AbstractModel
+    public class WrittenAdvancePolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CompactEnable")]
+        [Newtonsoft.Json.JsonProperty("CompactEnable")]
         public string CompactEnable{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DeleteEnable")]
+        [Newtonsoft.Json.JsonProperty("DeleteEnable")]
         public string DeleteEnable{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MinInputFiles")]
+        [Newtonsoft.Json.JsonProperty("MinInputFiles")]
         public long? MinInputFiles{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("TargetFileSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("TargetFileSizeBytes")]
         public long? TargetFileSizeBytes{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RetainLast")]
+        [Newtonsoft.Json.JsonProperty("RetainLast")]
         public long? RetainLast{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("BeforeDays")]
+        [Newtonsoft.Json.JsonProperty("BeforeDays")]
         public long? BeforeDays{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ExpiredSnapshotsIntervalMin")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSnapshotsIntervalMin")]
         public long? ExpiredSnapshotsIntervalMin{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("RemoveOrphanIntervalMin")]
+        [Newtonsoft.Json.JsonProperty("RemoveOrphanIntervalMin")]
         public long? RemoveOrphanIntervalMin{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CowCompactEnable")]
+        [Newtonsoft.Json.JsonProperty("CowCompactEnable")]
         public string CowCompactEnable{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CompactStrategy")]
+        [Newtonsoft.Json.JsonProperty("CompactStrategy")]
         public string CompactStrategy{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SortOrders")]
+        [Newtonsoft.Json.JsonProperty("SortOrders")]
         public SortOrder[] SortOrders{ get; set; }
 
 

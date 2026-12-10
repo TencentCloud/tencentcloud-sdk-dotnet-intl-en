@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateWorkflowRequest : AbstractModel
+    public class UpdateWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Workspace ID, which can be obtained through ListWorkspaces. Required.</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
-        /// <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+        /// <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
-        /// <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+        /// <p>List of field names to clear, used to reset the specified fields to empty.</p>
         /// </summary>
-        [JsonProperty("FieldToRemoveList")]
+        [Newtonsoft.Json.JsonProperty("FieldToRemoveList")]
         public string[] FieldToRemoveList{ get; set; }
 
         /// <summary>
-        /// <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+        /// <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
         /// </summary>
-        [JsonProperty("NewSetting")]
+        [Newtonsoft.Json.JsonProperty("NewSetting")]
         public Workflow NewSetting{ get; set; }
 
 

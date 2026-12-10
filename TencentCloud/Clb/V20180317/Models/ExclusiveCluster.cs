@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExclusiveCluster : AbstractModel
+    public class ExclusiveCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer-4 dedicated cluster list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("L4Clusters")]
+        [Newtonsoft.Json.JsonProperty("L4Clusters")]
         public ClusterItem[] L4Clusters{ get; set; }
 
         /// <summary>
         /// Layer-7 dedicated cluster list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("L7Clusters")]
+        [Newtonsoft.Json.JsonProperty("L7Clusters")]
         public ClusterItem[] L7Clusters{ get; set; }
 
         /// <summary>
         /// vpcgw cluster
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClassicalCluster")]
+        [Newtonsoft.Json.JsonProperty("ClassicalCluster")]
         public ClusterItem ClassicalCluster{ get; set; }
 
 

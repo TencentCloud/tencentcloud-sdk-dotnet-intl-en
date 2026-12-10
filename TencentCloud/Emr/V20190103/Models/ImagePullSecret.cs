@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImagePullSecret : AbstractModel
+    public class ImagePullSecret : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Namespace of the source key.
         /// </summary>
-        [JsonProperty("SourceNamespace")]
+        [Newtonsoft.Json.JsonProperty("SourceNamespace")]
         public string SourceNamespace{ get; set; }
 
         /// <summary>
         /// Key name list.
         /// </summary>
-        [JsonProperty("SecretNames")]
+        [Newtonsoft.Json.JsonProperty("SecretNames")]
         public string[] SecretNames{ get; set; }
 
 

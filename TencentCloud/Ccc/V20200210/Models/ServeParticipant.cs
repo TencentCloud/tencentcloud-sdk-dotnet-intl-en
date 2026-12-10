@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServeParticipant : AbstractModel
+    public class ServeParticipant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Agent email.
         /// </summary>
-        [JsonProperty("Mail")]
+        [Newtonsoft.Json.JsonProperty("Mail")]
         public string Mail{ get; set; }
 
         /// <summary>
         /// Agent phone number.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Ringing timestamp, unix second-level timestamp.
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// Answer timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public long? AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// End timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("EndedTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndedTimestamp")]
         public long? EndedTimestamp{ get; set; }
 
         /// <summary>
         /// Recording id can be indexed to the agent side recording.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Participant type: "staffseat", "outboundseat", "staffphoneseat".
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Transfer source agent information.
         /// </summary>
-        [JsonProperty("TransferFrom")]
+        [Newtonsoft.Json.JsonProperty("TransferFrom")]
         public string TransferFrom{ get; set; }
 
         /// <summary>
         /// Transfer source participant type is consistent with the type value.
         /// </summary>
-        [JsonProperty("TransferFromType")]
+        [Newtonsoft.Json.JsonProperty("TransferFromType")]
         public string TransferFromType{ get; set; }
 
         /// <summary>
         /// Transfer destination agent information.
         /// </summary>
-        [JsonProperty("TransferTo")]
+        [Newtonsoft.Json.JsonProperty("TransferTo")]
         public string TransferTo{ get; set; }
 
         /// <summary>
         /// Transfer destination participant type, which is consistent with type values.
         /// </summary>
-        [JsonProperty("TransferToType")]
+        [Newtonsoft.Json.JsonProperty("TransferToType")]
         public string TransferToType{ get; set; }
 
         /// <summary>
         /// Skill group id.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
         /// <summary>
@@ -103,37 +101,37 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// 
         /// For english details, see [reference](https://www.tencentcloud.com/document/product/1229/71847?lang=en).
         /// </summary>
-        [JsonProperty("EndStatusString")]
+        [Newtonsoft.Json.JsonProperty("EndStatusString")]
         public string EndStatusString{ get; set; }
 
         /// <summary>
         /// Recording url.
         /// </summary>
-        [JsonProperty("RecordURL")]
+        [Newtonsoft.Json.JsonProperty("RecordURL")]
         public string RecordURL{ get; set; }
 
         /// <summary>
         /// Participant sequence number, starting from 0.
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public long? Sequence{ get; set; }
 
         /// <summary>
         /// Start timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// Skill group name.
         /// </summary>
-        [JsonProperty("SkillGroupName")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupName")]
         public string SkillGroupName{ get; set; }
 
         /// <summary>
         /// Address of the third-party cos for transferring recording.
         /// </summary>
-        [JsonProperty("CustomRecordURL")]
+        [Newtonsoft.Json.JsonProperty("CustomRecordURL")]
         public string CustomRecordURL{ get; set; }
 
 

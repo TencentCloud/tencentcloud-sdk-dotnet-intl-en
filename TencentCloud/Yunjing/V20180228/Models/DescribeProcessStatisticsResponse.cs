@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProcessStatisticsResponse : AbstractModel
+    public class DescribeProcessStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of records in process statistics list.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// Process statistics list array.
         /// </summary>
-        [JsonProperty("ProcessStatistics")]
+        [Newtonsoft.Json.JsonProperty("ProcessStatistics")]
         public ProcessStatistics[] ProcessStatistics{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

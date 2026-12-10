@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateProhibitionIntlBatchRequest : AbstractModel
+    public class UpdateProhibitionIntlBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The domain array.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Whether to enable update prohibition. Valid values: `true` (enable), `false` (disable).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

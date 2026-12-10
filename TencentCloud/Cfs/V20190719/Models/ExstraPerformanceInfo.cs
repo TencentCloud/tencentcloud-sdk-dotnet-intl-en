@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExstraPerformanceInfo : AbstractModel
+    public class ExstraPerformanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fixed: final value is fixed.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Additional purchase CFS performance value in MB/s.
         /// </summary>
-        [JsonProperty("Performance")]
+        [Newtonsoft.Json.JsonProperty("Performance")]
         public long? Performance{ get; set; }
 
 

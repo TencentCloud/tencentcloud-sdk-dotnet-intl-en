@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQMessageTrack : AbstractModel
+    public class RocketMQMessageTrack : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer group
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
@@ -39,20 +37,20 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// ENTER_DLQ: specifies whether the message enters the dead letter queue.
         /// Consumption status UNKNOWN.
         /// </summary>
-        [JsonProperty("ConsumeStatus")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStatus")]
         public string ConsumeStatus{ get; set; }
 
         /// <summary>
         /// Message trace type
         /// </summary>
-        [JsonProperty("TrackType")]
+        [Newtonsoft.Json.JsonProperty("TrackType")]
         public string TrackType{ get; set; }
 
         /// <summary>
         /// Exception information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExceptionDesc")]
+        [Newtonsoft.Json.JsonProperty("ExceptionDesc")]
         public string ExceptionDesc{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// -DIFF_OFFSET: Calculate by server offset
         /// -TRACE_REPORT: Judge by the reported path.
         /// </summary>
-        [JsonProperty("ConsumeStatusSource")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStatusSource")]
         public string ConsumeStatusSource{ get; set; }
 
 

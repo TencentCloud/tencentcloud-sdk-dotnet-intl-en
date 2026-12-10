@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecoverBackUpJobRequest : AbstractModel
+    public class RecoverBackUpJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("BackUpJobId")]
+        [Newtonsoft.Json.JsonProperty("BackUpJobId")]
         public long? BackUpJobId{ get; set; }
 
         /// <summary>
         /// Number of new table replicas recovered
         /// </summary>
-        [JsonProperty("ReplicationNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationNum")]
         public long? ReplicationNum{ get; set; }
 
         /// <summary>
         /// Whether to retain the configuration in the source table during recovery. 1 indicates that the configurations in the source table are retained.
         /// </summary>
-        [JsonProperty("ReserveSourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ReserveSourceConfig")]
         public long? ReserveSourceConfig{ get; set; }
 
         /// <summary>
         /// 0: default; 1: cos recovery
         /// </summary>
-        [JsonProperty("RecoverType")]
+        [Newtonsoft.Json.JsonProperty("RecoverType")]
         public long? RecoverType{ get; set; }
 
         /// <summary>
         /// CosSourceInfo object
         /// </summary>
-        [JsonProperty("CosSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("CosSourceInfo")]
         public CosSourceInfo CosSourceInfo{ get; set; }
 
         /// <summary>
         /// 0: default; 1: regular execution
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public long? ScheduleType{ get; set; }
 
         /// <summary>
         /// YY-MM-DD Hour : Minute : Second
         /// </summary>
-        [JsonProperty("NextTime")]
+        [Newtonsoft.Json.JsonProperty("NextTime")]
         public string NextTime{ get; set; }
 
         /// <summary>
         /// Scheduling name
         /// </summary>
-        [JsonProperty("ScheduleName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleName")]
         public string ScheduleName{ get; set; }
 
         /// <summary>
         /// create update
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// Recovery granularity: All, Database, and Table
         /// </summary>
-        [JsonProperty("RecoverScope")]
+        [Newtonsoft.Json.JsonProperty("RecoverScope")]
         public string RecoverScope{ get; set; }
 
         /// <summary>
         /// Recover database: If you back up by database, this field is required. Use commas to separate databases.
         /// </summary>
-        [JsonProperty("RecoverDatabase")]
+        [Newtonsoft.Json.JsonProperty("RecoverDatabase")]
         public string RecoverDatabase{ get; set; }
 
 

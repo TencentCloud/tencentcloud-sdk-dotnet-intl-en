@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupAssociationStatistics : AbstractModel
+    public class SecurityGroupAssociationStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group instance ID.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Number of ECM instances.
         /// </summary>
-        [JsonProperty("ECM")]
+        [Newtonsoft.Json.JsonProperty("ECM")]
         public long? ECM{ get; set; }
 
         /// <summary>
         /// Number of ECM modules.
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public long? Module{ get; set; }
 
         /// <summary>
         /// Number of ENI instances.
         /// </summary>
-        [JsonProperty("ENI")]
+        [Newtonsoft.Json.JsonProperty("ENI")]
         public long? ENI{ get; set; }
 
         /// <summary>
         /// Number of times the security group is referenced by other security groups.
         /// </summary>
-        [JsonProperty("SG")]
+        [Newtonsoft.Json.JsonProperty("SG")]
         public long? SG{ get; set; }
 
         /// <summary>
         /// Number of CLB instances.
         /// </summary>
-        [JsonProperty("CLB")]
+        [Newtonsoft.Json.JsonProperty("CLB")]
         public long? CLB{ get; set; }
 
         /// <summary>
         /// Binding statistics of all instances.
         /// </summary>
-        [JsonProperty("InstanceStatistics")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatistics")]
         public InstanceStatistic[] InstanceStatistics{ get; set; }
 
         /// <summary>
         /// Total number of all resources (excluding resources referenced by security groups).
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

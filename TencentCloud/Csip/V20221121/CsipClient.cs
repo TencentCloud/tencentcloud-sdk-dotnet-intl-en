@@ -18,25 +18,22 @@
 namespace TencentCloud.Csip.V20221121
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Csip.V20221121.Models;
 
-   public class CsipClient : AbstractClient{
+   public class CsipClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "csip.intl.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1441";
+       private const string sdkVersion = "SDK_NET_3.0.1444";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public CsipClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.EN_US })
+        public CsipClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.EN_US })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Csip.V20221121
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public CsipClient(Credential credential, string region, ClientProfile profile)
+        public CsipClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -5441,6 +5438,69 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Host asset fingerprint - software application list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineAppsResponse"/></returns>
+        public Task<DescribeCWPMachineAppsResponse> DescribeCWPMachineApps(DescribeCWPMachineAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineAppsResponse>(req, "DescribeCWPMachineApps");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - software application list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineAppsResponse"/></returns>
+        public DescribeCWPMachineAppsResponse DescribeCWPMachineAppsSync(DescribeCWPMachineAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineAppsResponse>(req, "DescribeCWPMachineApps")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - kernel module list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineCoreModulesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineCoreModulesResponse"/></returns>
+        public Task<DescribeCWPMachineCoreModulesResponse> DescribeCWPMachineCoreModules(DescribeCWPMachineCoreModulesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineCoreModulesResponse>(req, "DescribeCWPMachineCoreModules");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - kernel module list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineCoreModulesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineCoreModulesResponse"/></returns>
+        public DescribeCWPMachineCoreModulesResponse DescribeCWPMachineCoreModulesSync(DescribeCWPMachineCoreModulesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineCoreModulesResponse>(req, "DescribeCWPMachineCoreModules")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - database list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineDatabasesResponse"/></returns>
+        public Task<DescribeCWPMachineDatabasesResponse> DescribeCWPMachineDatabases(DescribeCWPMachineDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineDatabasesResponse>(req, "DescribeCWPMachineDatabases");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - database list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineDatabasesResponse"/></returns>
+        public DescribeCWPMachineDatabasesResponse DescribeCWPMachineDatabasesSync(DescribeCWPMachineDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineDatabasesResponse>(req, "DescribeCWPMachineDatabases")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Host details
         /// </summary>
         /// <param name="req"><see cref="DescribeCWPMachineDetailRequest"/></param>
@@ -5458,6 +5518,69 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCWPMachineDetailResponse DescribeCWPMachineDetailSync(DescribeCWPMachineDetailRequest req)
         {
             return InternalRequestAsync<DescribeCWPMachineDetailResponse>(req, "DescribeCWPMachineDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - environment variable list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineEnvsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineEnvsResponse"/></returns>
+        public Task<DescribeCWPMachineEnvsResponse> DescribeCWPMachineEnvs(DescribeCWPMachineEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineEnvsResponse>(req, "DescribeCWPMachineEnvs");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - environment variable list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineEnvsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineEnvsResponse"/></returns>
+        public DescribeCWPMachineEnvsResponse DescribeCWPMachineEnvsSync(DescribeCWPMachineEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineEnvsResponse>(req, "DescribeCWPMachineEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - start service list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineInitServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineInitServicesResponse"/></returns>
+        public Task<DescribeCWPMachineInitServicesResponse> DescribeCWPMachineInitServices(DescribeCWPMachineInitServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineInitServicesResponse>(req, "DescribeCWPMachineInitServices");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - start service list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineInitServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineInitServicesResponse"/></returns>
+        public DescribeCWPMachineInitServicesResponse DescribeCWPMachineInitServicesSync(DescribeCWPMachineInitServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineInitServicesResponse>(req, "DescribeCWPMachineInitServices")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Jar package list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineJarsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineJarsResponse"/></returns>
+        public Task<DescribeCWPMachineJarsResponse> DescribeCWPMachineJars(DescribeCWPMachineJarsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineJarsResponse>(req, "DescribeCWPMachineJars");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Jar package list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineJarsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineJarsResponse"/></returns>
+        public DescribeCWPMachineJarsResponse DescribeCWPMachineJarsSync(DescribeCWPMachineJarsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineJarsResponse>(req, "DescribeCWPMachineJars")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -5483,6 +5606,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// Host asset fingerprint - Scheduled task list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePlanTasksRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePlanTasksResponse"/></returns>
+        public Task<DescribeCWPMachinePlanTasksResponse> DescribeCWPMachinePlanTasks(DescribeCWPMachinePlanTasksRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePlanTasksResponse>(req, "DescribeCWPMachinePlanTasks");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Scheduled task list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePlanTasksRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePlanTasksResponse"/></returns>
+        public DescribeCWPMachinePlanTasksResponse DescribeCWPMachinePlanTasksSync(DescribeCWPMachinePlanTasksRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePlanTasksResponse>(req, "DescribeCWPMachinePlanTasks")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Host asset fingerprint - port
         /// </summary>
         /// <param name="req"><see cref="DescribeCWPMachinePortsRequest"/></param>
@@ -5500,6 +5644,195 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCWPMachinePortsResponse DescribeCWPMachinePortsSync(DescribeCWPMachinePortsRequest req)
         {
             return InternalRequestAsync<DescribeCWPMachinePortsResponse>(req, "DescribeCWPMachinePorts")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Process list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineProcessRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineProcessResponse"/></returns>
+        public Task<DescribeCWPMachineProcessResponse> DescribeCWPMachineProcess(DescribeCWPMachineProcessRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineProcessResponse>(req, "DescribeCWPMachineProcess");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Process list.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineProcessRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineProcessResponse"/></returns>
+        public DescribeCWPMachineProcessResponse DescribeCWPMachineProcessSync(DescribeCWPMachineProcessRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineProcessResponse>(req, "DescribeCWPMachineProcess")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - system installation package list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemPkgsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemPkgsResponse"/></returns>
+        public Task<DescribeCWPMachineSystemPkgsResponse> DescribeCWPMachineSystemPkgs(DescribeCWPMachineSystemPkgsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemPkgsResponse>(req, "DescribeCWPMachineSystemPkgs");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - system installation package list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemPkgsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemPkgsResponse"/></returns>
+        public DescribeCWPMachineSystemPkgsResponse DescribeCWPMachineSystemPkgsSync(DescribeCWPMachineSystemPkgsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemPkgsResponse>(req, "DescribeCWPMachineSystemPkgs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - resource monitoring list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemsResponse"/></returns>
+        public Task<DescribeCWPMachineSystemsResponse> DescribeCWPMachineSystems(DescribeCWPMachineSystemsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemsResponse>(req, "DescribeCWPMachineSystems");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - resource monitoring list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemsResponse"/></returns>
+        public DescribeCWPMachineSystemsResponse DescribeCWPMachineSystemsSync(DescribeCWPMachineSystemsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemsResponse>(req, "DescribeCWPMachineSystems")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineUsersRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineUsersResponse"/></returns>
+        public Task<DescribeCWPMachineUsersResponse> DescribeCWPMachineUsers(DescribeCWPMachineUsersRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineUsersResponse>(req, "DescribeCWPMachineUsers");
+        }
+
+        /// <summary>
+        /// Host list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineUsersRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineUsersResponse"/></returns>
+        public DescribeCWPMachineUsersResponse DescribeCWPMachineUsersSync(DescribeCWPMachineUsersRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineUsersResponse>(req, "DescribeCWPMachineUsers")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to collect statistics on the number of host protection versions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineVersionStatisticsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineVersionStatisticsResponse"/></returns>
+        public Task<DescribeCWPMachineVersionStatisticsResponse> DescribeCWPMachineVersionStatistics(DescribeCWPMachineVersionStatisticsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineVersionStatisticsResponse>(req, "DescribeCWPMachineVersionStatistics");
+        }
+
+        /// <summary>
+        /// This API is used to collect statistics on the number of host protection versions.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineVersionStatisticsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineVersionStatisticsResponse"/></returns>
+        public DescribeCWPMachineVersionStatisticsResponse DescribeCWPMachineVersionStatisticsSync(DescribeCWPMachineVersionStatisticsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineVersionStatisticsResponse>(req, "DescribeCWPMachineVersionStatistics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web application list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebAppsResponse"/></returns>
+        public Task<DescribeCWPMachineWebAppsResponse> DescribeCWPMachineWebApps(DescribeCWPMachineWebAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebAppsResponse>(req, "DescribeCWPMachineWebApps");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web application list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebAppsResponse"/></returns>
+        public DescribeCWPMachineWebAppsResponse DescribeCWPMachineWebAppsSync(DescribeCWPMachineWebAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebAppsResponse>(req, "DescribeCWPMachineWebApps")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web framework list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebFramesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebFramesResponse"/></returns>
+        public Task<DescribeCWPMachineWebFramesResponse> DescribeCWPMachineWebFrames(DescribeCWPMachineWebFramesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebFramesResponse>(req, "DescribeCWPMachineWebFrames");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web framework list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebFramesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebFramesResponse"/></returns>
+        public DescribeCWPMachineWebFramesResponse DescribeCWPMachineWebFramesSync(DescribeCWPMachineWebFramesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebFramesResponse>(req, "DescribeCWPMachineWebFrames")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web site list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebLocationsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebLocationsResponse"/></returns>
+        public Task<DescribeCWPMachineWebLocationsResponse> DescribeCWPMachineWebLocations(DescribeCWPMachineWebLocationsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebLocationsResponse>(req, "DescribeCWPMachineWebLocations");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web site list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebLocationsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebLocationsResponse"/></returns>
+        public DescribeCWPMachineWebLocationsResponse DescribeCWPMachineWebLocationsSync(DescribeCWPMachineWebLocationsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebLocationsResponse>(req, "DescribeCWPMachineWebLocations")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web application list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebServicesResponse"/></returns>
+        public Task<DescribeCWPMachineWebServicesResponse> DescribeCWPMachineWebServices(DescribeCWPMachineWebServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebServicesResponse>(req, "DescribeCWPMachineWebServices");
+        }
+
+        /// <summary>
+        /// Host asset fingerprint - Web application list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebServicesResponse"/></returns>
+        public DescribeCWPMachineWebServicesResponse DescribeCWPMachineWebServicesSync(DescribeCWPMachineWebServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebServicesResponse>(req, "DescribeCWPMachineWebServices")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -5563,6 +5896,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCWPScanIpInfoResponse DescribeCWPScanIpInfoSync(DescribeCWPScanIpInfoRequest req)
         {
             return InternalRequestAsync<DescribeCWPScanIpInfoResponse>(req, "DescribeCWPScanIpInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to provide an overview of host data.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPSummaryRequest"/></param>
+        /// <returns><see cref="DescribeCWPSummaryResponse"/></returns>
+        public Task<DescribeCWPSummaryResponse> DescribeCWPSummary(DescribeCWPSummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPSummaryResponse>(req, "DescribeCWPSummary");
+        }
+
+        /// <summary>
+        /// This API is used to provide an overview of host data.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPSummaryRequest"/></param>
+        /// <returns><see cref="DescribeCWPSummaryResponse"/></returns>
+        public DescribeCWPSummaryResponse DescribeCWPSummarySync(DescribeCWPSummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPSummaryResponse>(req, "DescribeCWPSummary")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -7138,6 +7492,29 @@ namespace TencentCloud.Csip.V20221121
         public DescribeDspmAccessTopologyIpsResponse DescribeDspmAccessTopologyIpsSync(DescribeDspmAccessTopologyIpsRequest req)
         {
             return InternalRequestAsync<DescribeDspmAccessTopologyIpsResponse>(req, "DescribeDspmAccessTopologyIps")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to query the overview card data of database access topology (database-level/table-level), including the number of source IPs, access accounts, accessed databases/tables, and access counts in the last 7 days and last 30 days.
+        /// The data is pre-aggregated in the backend, so there is no aggregation overhead on the query side. The output parameter LastCalcTime indicates the last calculation time of the data, which can be used to determine data freshness.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDspmAccessTopologySummaryRequest"/></param>
+        /// <returns><see cref="DescribeDspmAccessTopologySummaryResponse"/></returns>
+        public Task<DescribeDspmAccessTopologySummaryResponse> DescribeDspmAccessTopologySummary(DescribeDspmAccessTopologySummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeDspmAccessTopologySummaryResponse>(req, "DescribeDspmAccessTopologySummary");
+        }
+
+        /// <summary>
+        /// This API is used to query the overview card data of database access topology (database-level/table-level), including the number of source IPs, access accounts, accessed databases/tables, and access counts in the last 7 days and last 30 days.
+        /// The data is pre-aggregated in the backend, so there is no aggregation overhead on the query side. The output parameter LastCalcTime indicates the last calculation time of the data, which can be used to determine data freshness.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDspmAccessTopologySummaryRequest"/></param>
+        /// <returns><see cref="DescribeDspmAccessTopologySummaryResponse"/></returns>
+        public DescribeDspmAccessTopologySummaryResponse DescribeDspmAccessTopologySummarySync(DescribeDspmAccessTopologySummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeDspmAccessTopologySummaryResponse>(req, "DescribeDspmAccessTopologySummary")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12266,6 +12643,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// This API is used to query other vulnerabilities that are within the same "asset + component" scope as the current vulnerability to be fixed and support one-click fixing. It is used to guide users to consolidate and deliver fixes before submitting a fix task, reducing duplicate snapshot creation and fix task queuing for the same asset.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixRecommendListRequest"/></param>
+        /// <returns><see cref="DescribeVulFixRecommendListResponse"/></returns>
+        public Task<DescribeVulFixRecommendListResponse> DescribeVulFixRecommendList(DescribeVulFixRecommendListRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixRecommendListResponse>(req, "DescribeVulFixRecommendList");
+        }
+
+        /// <summary>
+        /// This API is used to query other vulnerabilities that are within the same "asset + component" scope as the current vulnerability to be fixed and support one-click fixing. It is used to guide users to consolidate and deliver fixes before submitting a fix task, reducing duplicate snapshot creation and fix task queuing for the same asset.
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixRecommendListRequest"/></param>
+        /// <returns><see cref="DescribeVulFixRecommendListResponse"/></returns>
+        public DescribeVulFixRecommendListResponse DescribeVulFixRecommendListSync(DescribeVulFixRecommendListRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixRecommendListResponse>(req, "DescribeVulFixRecommendList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// This API is used to query details of a specified vulnerability repair task, including remediation status and snapshot status of each host, and supports pagination and filtering.
         /// </summary>
         /// <param name="req"><see cref="DescribeVulFixTaskDetailRequest"/></param>
@@ -13378,6 +13776,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyCSIPRaspLicenseUnBindsResponse ModifyCSIPRaspLicenseUnBindsSync(ModifyCSIPRaspLicenseUnBindsRequest req)
         {
             return InternalRequestAsync<ModifyCSIPRaspLicenseUnBindsResponse>(req, "ModifyCSIPRaspLicenseUnBinds")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to modify the cluster audit log status.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyClusterAuditLogStatusRequest"/></param>
+        /// <returns><see cref="ModifyClusterAuditLogStatusResponse"/></returns>
+        public Task<ModifyClusterAuditLogStatusResponse> ModifyClusterAuditLogStatus(ModifyClusterAuditLogStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyClusterAuditLogStatusResponse>(req, "ModifyClusterAuditLogStatus");
+        }
+
+        /// <summary>
+        /// This API is used to modify the cluster audit log status.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyClusterAuditLogStatusRequest"/></param>
+        /// <returns><see cref="ModifyClusterAuditLogStatusResponse"/></returns>
+        public ModifyClusterAuditLogStatusResponse ModifyClusterAuditLogStatusSync(ModifyClusterAuditLogStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyClusterAuditLogStatusResponse>(req, "ModifyClusterAuditLogStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -14512,6 +14931,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageVulWhitelistResponse ModifyImageVulWhitelistSync(ModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<ModifyImageVulWhitelistResponse>(req, "ModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// This API is used to save a CLS shipping rule.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryDetailResponse"/></returns>
+        public Task<ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetail(ModifyLogAnalysisCLSDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail");
+        }
+
+        /// <summary>
+        /// This API is used to save a CLS shipping rule.
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryDetailResponse"/></returns>
+        public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetailSync(ModifyLogAnalysisCLSDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Vpc : AbstractModel
+    public class Vpc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC` name.
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// `VPC` instance `ID`, such as `vpc-azd4dt1c`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// The `IPv4` `CIDR` of the `VPC`.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Whether it is the default `VPC`.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// Whether multicast is enabled.
         /// </summary>
-        [JsonProperty("EnableMulticast")]
+        [Newtonsoft.Json.JsonProperty("EnableMulticast")]
         public bool? EnableMulticast{ get; set; }
 
         /// <summary>
         /// Creation Time.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// `DNS` list.
         /// </summary>
-        [JsonProperty("DnsServerSet")]
+        [Newtonsoft.Json.JsonProperty("DnsServerSet")]
         public string[] DnsServerSet{ get; set; }
 
         /// <summary>
         /// DHCP domain name option value.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// `DHCP` option set `ID`.
         /// </summary>
-        [JsonProperty("DhcpOptionsId")]
+        [Newtonsoft.Json.JsonProperty("DhcpOptionsId")]
         public string DhcpOptionsId{ get; set; }
 
         /// <summary>
         /// Whether `DHCP` is enabled.
         /// </summary>
-        [JsonProperty("EnableDhcp")]
+        [Newtonsoft.Json.JsonProperty("EnableDhcp")]
         public bool? EnableDhcp{ get; set; }
 
         /// <summary>
         /// The `IPv6` `CIDR` of the `VPC`.
         /// </summary>
-        [JsonProperty("Ipv6CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlock")]
         public string Ipv6CidrBlock{ get; set; }
 
         /// <summary>
         /// Tag key-value pair
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// Auxiliary CIDR
         /// </summary>
-        [JsonProperty("AssistantCidrSet")]
+        [Newtonsoft.Json.JsonProperty("AssistantCidrSet")]
         public AssistantCidr[] AssistantCidrSet{ get; set; }
 
         /// <summary>
         /// Vpc association with CCN route publish policy. true: enables cidr route publishing. false: enables subnet route publishing. default is subnet route publishing when creating a vpc. to select cidr route publishing, submit a ticket for adding to allowlist.
         /// </summary>
-        [JsonProperty("EnableRouteVpcPublish")]
+        [Newtonsoft.Json.JsonProperty("EnableRouteVpcPublish")]
         public bool? EnableRouteVpcPublish{ get; set; }
 
         /// <summary>
         /// Returns the multi-operator IPv6 Cidr Block.
         /// </summary>
-        [JsonProperty("Ipv6CidrBlockSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6CidrBlockSet")]
         public ISPIPv6CidrBlock[] Ipv6CidrBlockSet{ get; set; }
 
 

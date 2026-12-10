@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneCapacityConf : AbstractModel
+    public class ZoneCapacityConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ ID, such as ap-guangzhou-3
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Availability zone name.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Whether the AZ is sold out.
         /// </summary>
-        [JsonProperty("IsSaleout")]
+        [Newtonsoft.Json.JsonProperty("IsSaleout")]
         public bool? IsSaleout{ get; set; }
 
         /// <summary>
         /// Whether the default AZ is used.
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
@@ -54,19 +52,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - basenet: basic network.
         /// - vpcnet: VPC.
         /// </summary>
-        [JsonProperty("NetWorkType")]
+        [Newtonsoft.Json.JsonProperty("NetWorkType")]
         public string[] NetWorkType{ get; set; }
 
         /// <summary>
         /// Information of an AZ, such as product specifications in it
         /// </summary>
-        [JsonProperty("ProductSet")]
+        [Newtonsoft.Json.JsonProperty("ProductSet")]
         public ProductConf[] ProductSet{ get; set; }
 
         /// <summary>
         /// AZ ID, such as 100003
         /// </summary>
-        [JsonProperty("OldZoneId")]
+        [Newtonsoft.Json.JsonProperty("OldZoneId")]
         public long? OldZoneId{ get; set; }
 
 

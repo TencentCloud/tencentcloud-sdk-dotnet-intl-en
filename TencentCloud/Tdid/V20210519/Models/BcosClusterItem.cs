@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BcosClusterItem : AbstractModel
+    public class BcosClusterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ChainId")]
+        [Newtonsoft.Json.JsonProperty("ChainId")]
         public ulong? ChainId{ get; set; }
 
         /// <summary>
         /// The network name.
         /// </summary>
-        [JsonProperty("ChainName")]
+        [Newtonsoft.Json.JsonProperty("ChainName")]
         public string ChainName{ get; set; }
 
         /// <summary>
         /// The number of organizations.
         /// </summary>
-        [JsonProperty("AgencyCount")]
+        [Newtonsoft.Json.JsonProperty("AgencyCount")]
         public ulong? AgencyCount{ get; set; }
 
         /// <summary>
         /// The consortium ID.
         /// </summary>
-        [JsonProperty("ConsortiumId")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumId")]
         public ulong? ConsortiumId{ get; set; }
 
         /// <summary>
         /// The creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// The expiration time.
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// The network status.
         /// </summary>
-        [JsonProperty("ChainStatus")]
+        [Newtonsoft.Json.JsonProperty("ChainStatus")]
         public ulong? ChainStatus{ get; set; }
 
         /// <summary>
         /// The resource ID.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// The cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The consortium name.
         /// </summary>
-        [JsonProperty("ConsortiumName")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumName")]
         public string ConsortiumName{ get; set; }
 
         /// <summary>
         /// The organization ID.
         /// </summary>
-        [JsonProperty("AgencyId")]
+        [Newtonsoft.Json.JsonProperty("AgencyId")]
         public ulong? AgencyId{ get; set; }
 
         /// <summary>
         /// The renewal status.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// The network mode.
         /// </summary>
-        [JsonProperty("TotalNetworkNode")]
+        [Newtonsoft.Json.JsonProperty("TotalNetworkNode")]
         public ulong? TotalNetworkNode{ get; set; }
 
         /// <summary>
         /// The number of nodes created.
         /// </summary>
-        [JsonProperty("TotalCreateNode")]
+        [Newtonsoft.Json.JsonProperty("TotalCreateNode")]
         public ulong? TotalCreateNode{ get; set; }
 
         /// <summary>
         /// The total number of groups.
         /// </summary>
-        [JsonProperty("TotalGroups")]
+        [Newtonsoft.Json.JsonProperty("TotalGroups")]
         public ulong? TotalGroups{ get; set; }
 
 

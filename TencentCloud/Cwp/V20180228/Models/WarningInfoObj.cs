@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarningInfoObj : AbstractModel
+    public class WarningInfoObj : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event alarm type. 1: offline; 2: Trojan; 3: abnormal log-in; 4: brute force cracking; 5: vulnerability (including types of values 9, 10, 11, and 12); 6: high-risk command; 7: reverse shell; 8: local privilege escalation; 9: application vulnerability; 10: web CMS vulnerability; 11: emergency vulnerability; 12: security baseline; 13: tampering prevention; 14: malicious request; 15: network attack; 16: Windows system vulnerability; 17: Linux software vulnerability; 18: core file monitoring; 19: client uninstallation; 20: client offline.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 1: disable alarm; 0: enable alarm
         /// </summary>
-        [JsonProperty("DisablePhoneWarning")]
+        [Newtonsoft.Json.JsonProperty("DisablePhoneWarning")]
         public ulong? DisablePhoneWarning{ get; set; }
 
         /// <summary>
         /// Start time. Format: HH:mm.
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// End time. Format: HH:mm.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Time zone information
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// Vulnerability level control bit (corresponding to the decimal storage in the database)
         /// </summary>
-        [JsonProperty("ControlBit")]
+        [Newtonsoft.Json.JsonProperty("ControlBit")]
         public ulong? ControlBit{ get; set; }
 
         /// <summary>
         /// Vulnerability level control bits in binary. Each bit indicates the enabling status of the corresponding vulnerability level on the page: low, medium, and high (0: disabled; 1: enabled). For example, 101 indicates that both low and high levels are enabled.
         /// </summary>
-        [JsonProperty("ControlBits")]
+        [Newtonsoft.Json.JsonProperty("ControlBits")]
         public string ControlBits{ get; set; }
 
         /// <summary>
         /// Alarm Host Range Type. 0: All Hosts; 1: By Project; 2: By Tencent Cloud Tag; 3: By Host Security Tag; 4: Custom Hosts
         /// </summary>
-        [JsonProperty("HostRange")]
+        [Newtonsoft.Json.JsonProperty("HostRange")]
         public long? HostRange{ get; set; }
 
         /// <summary>
         /// Configured Number of Hosts in the Range of Alarm, used by the frontend to decide when to display prompt information.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

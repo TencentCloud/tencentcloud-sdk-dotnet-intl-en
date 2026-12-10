@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageInfo : AbstractModel
+    public class UsageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of namespaces
         /// </summary>
-        [JsonProperty("NamespacesCount")]
+        [Newtonsoft.Json.JsonProperty("NamespacesCount")]
         public long? NamespacesCount{ get; set; }
 
         /// <summary>
         /// Namespace details
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public NamespaceUsage[] Namespace{ get; set; }
 
         /// <summary>
         /// Upper limit of user concurrency memory in the current region
         /// </summary>
-        [JsonProperty("TotalConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalConcurrencyMem")]
         public long? TotalConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Quota of configured user concurrency memory in the current region
         /// </summary>
-        [JsonProperty("TotalAllocatedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalAllocatedConcurrencyMem")]
         public long? TotalAllocatedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// Quota of account concurrency actually configured by user
         /// </summary>
-        [JsonProperty("UserConcurrencyMemLimit")]
+        [Newtonsoft.Json.JsonProperty("UserConcurrencyMemLimit")]
         public long? UserConcurrencyMemLimit{ get; set; }
 
 

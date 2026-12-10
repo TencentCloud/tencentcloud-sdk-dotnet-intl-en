@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SplitShardConfig : AbstractModel
+    public class SplitShardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shard IDs in array
         /// </summary>
-        [JsonProperty("ShardInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("ShardInstanceIds")]
         public string[] ShardInstanceIds{ get; set; }
 
         /// <summary>
         /// Data split ratio at 50% (fixed)
         /// </summary>
-        [JsonProperty("SplitRate")]
+        [Newtonsoft.Json.JsonProperty("SplitRate")]
         public long? SplitRate{ get; set; }
 
         /// <summary>
         /// Shard memory capacity in GB
         /// </summary>
-        [JsonProperty("ShardMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardMemory")]
         public long? ShardMemory{ get; set; }
 
         /// <summary>
         /// Shard storage capacity in GB
         /// </summary>
-        [JsonProperty("ShardStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardStorage")]
         public long? ShardStorage{ get; set; }
 
 

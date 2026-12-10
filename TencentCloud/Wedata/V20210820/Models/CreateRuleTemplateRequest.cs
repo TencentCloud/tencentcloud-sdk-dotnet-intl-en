@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRuleTemplateRequest : AbstractModel
+    public class CreateRuleTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template Type 1. System Template 2. Custom Definition Template
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Template Name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Quality Inspection Dimension 1. Accuracy 2. Uniqueness 3. Integrity 4. Consistency 5. Timeliness 6. Validity
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// Source Data Object Type 1. Constant 2. Offline Table Level 2. Offline Field Level
         /// </summary>
-        [JsonProperty("SourceObjectType")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectType")]
         public ulong? SourceObjectType{ get; set; }
 
         /// <summary>
         /// Template Description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Corresponding Engine Type of the Source
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
         /// <summary>
         /// Whether to Associate with Other Databases and Tables
         /// </summary>
-        [JsonProperty("MultiSourceFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiSourceFlag")]
         public bool? MultiSourceFlag{ get; set; }
 
         /// <summary>
         /// SQL Expression
         /// </summary>
-        [JsonProperty("SqlExpression")]
+        [Newtonsoft.Json.JsonProperty("SqlExpression")]
         public string SqlExpression{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Whether to add where parameter
         /// </summary>
-        [JsonProperty("WhereFlag")]
+        [Newtonsoft.Json.JsonProperty("WhereFlag")]
         public bool? WhereFlag{ get; set; }
 
 

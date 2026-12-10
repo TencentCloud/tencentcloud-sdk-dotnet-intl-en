@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceOffline : AbstractModel
+    public class ResourceOffline : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,21 +27,21 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public long? ResourceId{ get; set; }
 
         /// <summary>
         /// Resource decommissioning time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceDeleteTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceDeleteTime")]
         public string ResourceDeleteTime{ get; set; }
 
         /// <summary>
         /// Resource decommissioning reminder
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceDeleteMessage")]
+        [Newtonsoft.Json.JsonProperty("ResourceDeleteMessage")]
         public string ResourceDeleteMessage{ get; set; }
 
 

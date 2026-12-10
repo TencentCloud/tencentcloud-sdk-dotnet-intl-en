@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBaselineUserWeakPasswordConfRequest : AbstractModel
+    public class ModifyBaselineUserWeakPasswordConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Weak password dictionary plaintext, an empty string is allowed to clear the configuration.</p>
         /// </summary>
-        [JsonProperty("UserConf")]
+        [Newtonsoft.Json.JsonProperty("UserConf")]
         public string UserConf{ get; set; }
 
         /// <summary>
         /// List of member account Appids in the group account scenario. Leave this empty for non-group accounts or when querying only the current account.
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

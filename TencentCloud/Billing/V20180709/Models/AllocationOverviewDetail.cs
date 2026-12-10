@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocationOverviewDetail : AbstractModel
+    public class AllocationOverviewDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier of a cost allocation unit
         /// </summary>
-        [JsonProperty("TreeNodeUniqKey")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }
 
         /// <summary>
         /// Name of a cost allocation unit
         /// </summary>
-        [JsonProperty("TreeNodeUniqKeyName")]
+        [Newtonsoft.Json.JsonProperty("TreeNodeUniqKeyName")]
         public string TreeNodeUniqKeyName{ get; set; }
 
         /// <summary>
         /// Date: Settlement date
         /// </summary>
-        [JsonProperty("BillDate")]
+        [Newtonsoft.Json.JsonProperty("BillDate")]
         public string BillDate{ get; set; }
 
         /// <summary>
         /// Collected fees (cash): Cash directly collected to the cost allocation unit based on the collection rules
         /// </summary>
-        [JsonProperty("GatherCashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherCashPayAmount")]
         public string GatherCashPayAmount{ get; set; }
 
         /// <summary>
         /// Collected fees (voucher): Resource vouchers directly collected to the cost allocation unit based on the collection rules
         /// </summary>
-        [JsonProperty("GatherVoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherVoucherPayAmount")]
         public string GatherVoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Collected fees (free credit): Resource free credit directly collected to the cost allocation unit based on the collection rules
         /// </summary>
-        [JsonProperty("GatherIncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherIncentivePayAmount")]
         public string GatherIncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Collected fees (royalty amount): Resource royalty amount directly collected to the cost allocation unit based on the collection rules
         /// </summary>
-        [JsonProperty("GatherTransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("GatherTransferPayAmount")]
         public string GatherTransferPayAmount{ get; set; }
 
         /// <summary>
         /// Allocated fees (cash): Resource cash allocated to the cost allocation unit based on the allocation rules
         /// </summary>
-        [JsonProperty("AllocateCashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateCashPayAmount")]
         public string AllocateCashPayAmount{ get; set; }
 
         /// <summary>
         /// Allocated fees (voucher): Resource vouchers allocated to the cost allocation unit based on the allocation rules
         /// </summary>
-        [JsonProperty("AllocateVoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateVoucherPayAmount")]
         public string AllocateVoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Allocated fees (free credit): Resource free credit allocated to the cost allocation unit based on the allocation rules
         /// </summary>
-        [JsonProperty("AllocateIncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateIncentivePayAmount")]
         public string AllocateIncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Allocated fees (royalty amount): Resource royalty amount allocated to the cost allocation unit based on the allocation rules
         /// </summary>
-        [JsonProperty("AllocateTransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("AllocateTransferPayAmount")]
         public string AllocateTransferPayAmount{ get; set; }
 
         /// <summary>
         /// Total fees (cash): Total fees of the cost allocation unit, Collected Fees (Cash) + Allocated Fees (Cash)
         /// </summary>
-        [JsonProperty("TotalCashPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalCashPayAmount")]
         public string TotalCashPayAmount{ get; set; }
 
         /// <summary>
         /// Total fees (voucher): Total fees of the cost allocation unit, Collected Fees (Voucher) + Allocated Fees (Voucher)
         /// </summary>
-        [JsonProperty("TotalVoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalVoucherPayAmount")]
         public string TotalVoucherPayAmount{ get; set; }
 
         /// <summary>
         /// Total fees (free credit): Total fees of the cost allocation unit, Collected Fees (Free Credit) + Allocated Fees (Free Credit)
         /// </summary>
-        [JsonProperty("TotalIncentivePayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalIncentivePayAmount")]
         public string TotalIncentivePayAmount{ get; set; }
 
         /// <summary>
         /// Total fees (royalty amount): Total fees of the cost allocation unit, Collected Fees (Royalty Amount) + Allocated Fees (Royalty Amount)
         /// </summary>
-        [JsonProperty("TotalTransferPayAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalTransferPayAmount")]
         public string TotalTransferPayAmount{ get; set; }
 
         /// <summary>
         /// Collected fees (discounted total): Total resource amount after discount directly collected to the cost allocation unit based on the collection rules
         /// </summary>
-        [JsonProperty("GatherRealCost")]
+        [Newtonsoft.Json.JsonProperty("GatherRealCost")]
         public string GatherRealCost{ get; set; }
 
         /// <summary>
         /// Allocated fees (discounted total): Total resource amount after discount directly allocated to the cost allocation unit based on the allocation rules
         /// </summary>
-        [JsonProperty("AllocateRealCost")]
+        [Newtonsoft.Json.JsonProperty("AllocateRealCost")]
         public string AllocateRealCost{ get; set; }
 
         /// <summary>
         /// Total fees (discounted total): Total fees of the cost allocation unit, Collected Fees (discounted total) + Allocated Fees (discounted total)
         /// </summary>
-        [JsonProperty("RealTotalCost")]
+        [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
         /// Proportion (discounted total): Total fees (discounted total) of the Cost Allocation Unit/Total Fees (discounted total) * 100%
         /// </summary>
-        [JsonProperty("Ratio")]
+        [Newtonsoft.Json.JsonProperty("Ratio")]
         public string Ratio{ get; set; }
 
         /// <summary>
         /// Month-on-month ratio (discounted total): [Total fees (discounted total) of the cost allocation unit in this month - Total fees (discounted total) of the cost allocation unit in the previous month]/Total fees (discounted total) of the cost allocation unit in the previous month * 100%
         /// </summary>
-        [JsonProperty("Trend")]
+        [Newtonsoft.Json.JsonProperty("Trend")]
         public string Trend{ get; set; }
 
         /// <summary>
@@ -150,43 +148,43 @@ namespace TencentCloud.Billing.V20180709.Models
         /// downward - Downward
         /// none - Stable
         /// </summary>
-        [JsonProperty("TrendType")]
+        [Newtonsoft.Json.JsonProperty("TrendType")]
         public string TrendType{ get; set; }
 
         /// <summary>
         /// GatherCostBeforeTax
         /// </summary>
-        [JsonProperty("GatherCostBeforeTax")]
+        [Newtonsoft.Json.JsonProperty("GatherCostBeforeTax")]
         public string GatherCostBeforeTax{ get; set; }
 
         /// <summary>
         /// AllocateCostBeforeTax
         /// </summary>
-        [JsonProperty("AllocateCostBeforeTax")]
+        [Newtonsoft.Json.JsonProperty("AllocateCostBeforeTax")]
         public string AllocateCostBeforeTax{ get; set; }
 
         /// <summary>
         /// TotalCostBeforeTax
         /// </summary>
-        [JsonProperty("TotalCostBeforeTax")]
+        [Newtonsoft.Json.JsonProperty("TotalCostBeforeTax")]
         public string TotalCostBeforeTax{ get; set; }
 
         /// <summary>
         /// GatherTax
         /// </summary>
-        [JsonProperty("GatherTax")]
+        [Newtonsoft.Json.JsonProperty("GatherTax")]
         public string GatherTax{ get; set; }
 
         /// <summary>
         /// AllocateTax
         /// </summary>
-        [JsonProperty("AllocateTax")]
+        [Newtonsoft.Json.JsonProperty("AllocateTax")]
         public string AllocateTax{ get; set; }
 
         /// <summary>
         /// TotalTax
         /// </summary>
-        [JsonProperty("TotalTax")]
+        [Newtonsoft.Json.JsonProperty("TotalTax")]
         public string TotalTax{ get; set; }
 
 

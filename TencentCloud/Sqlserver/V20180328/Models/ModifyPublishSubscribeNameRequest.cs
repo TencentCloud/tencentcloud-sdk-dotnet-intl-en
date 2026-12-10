@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPublishSubscribeNameRequest : AbstractModel
+    public class ModifyPublishSubscribeNameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Publish/subscribe ID.
         /// </summary>
-        [JsonProperty("PublishSubscribeId")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeId")]
         public ulong? PublishSubscribeId{ get; set; }
 
         /// <summary>
         /// Publish/subscribe name to be modified.
         /// </summary>
-        [JsonProperty("PublishSubscribeName")]
+        [Newtonsoft.Json.JsonProperty("PublishSubscribeName")]
         public string PublishSubscribeName{ get; set; }
 
 

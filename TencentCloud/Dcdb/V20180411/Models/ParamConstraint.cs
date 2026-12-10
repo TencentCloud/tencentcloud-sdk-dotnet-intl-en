@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamConstraint : AbstractModel
+    public class ParamConstraint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Constraint type, such as `enum` and `section`
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// List of valid values when constraint type is `enum`
         /// </summary>
-        [JsonProperty("Enum")]
+        [Newtonsoft.Json.JsonProperty("Enum")]
         public string Enum{ get; set; }
 
         /// <summary>
         /// Range when constraint type is `section`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public ConstraintRange Range{ get; set; }
 
         /// <summary>
         /// List of valid values when constraint type is `string`
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public string String{ get; set; }
 
 

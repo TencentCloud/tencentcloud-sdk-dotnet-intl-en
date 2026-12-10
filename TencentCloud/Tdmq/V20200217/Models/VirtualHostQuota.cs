@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirtualHostQuota : AbstractModel
+    public class VirtualHostQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("MaxVirtualHost")]
+        [Newtonsoft.Json.JsonProperty("MaxVirtualHost")]
         public long? MaxVirtualHost{ get; set; }
 
         /// <summary>
         /// Number of created vhosts.
         /// </summary>
-        [JsonProperty("UsedVirtualHost")]
+        [Newtonsoft.Json.JsonProperty("UsedVirtualHost")]
         public long? UsedVirtualHost{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of connections allowed per vhost.
         /// </summary>
-        [JsonProperty("MaxConnectionPerVhost")]
+        [Newtonsoft.Json.JsonProperty("MaxConnectionPerVhost")]
         public long? MaxConnectionPerVhost{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of switches allowed in one vhost.
         /// </summary>
-        [JsonProperty("MaxExchangePerVhost")]
+        [Newtonsoft.Json.JsonProperty("MaxExchangePerVhost")]
         public long? MaxExchangePerVhost{ get; set; }
 
         /// <summary>
         /// Specifies the maximum number of queue machines allowed in one vhost.
         /// </summary>
-        [JsonProperty("MaxQueuePerVhost")]
+        [Newtonsoft.Json.JsonProperty("MaxQueuePerVhost")]
         public long? MaxQueuePerVhost{ get; set; }
 
 

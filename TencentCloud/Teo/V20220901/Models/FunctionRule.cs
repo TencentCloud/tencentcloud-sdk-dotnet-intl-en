@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionRule : AbstractModel
+    public class FunctionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule ID.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Rule condition list. There is an OR relationship between items in the list.
         /// </summary>
-        [JsonProperty("FunctionRuleConditions")]
+        [Newtonsoft.Json.JsonProperty("FunctionRuleConditions")]
         public FunctionRuleCondition[] FunctionRuleConditions{ get; set; }
 
         /// <summary>
@@ -42,55 +40,55 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> weight: select a function based on the weight ratio;</li>
         /// <li> region: country/region selection function based on client IP.</li>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// Specify the function ID to be executed. Valid when TriggerType is direct.
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// Name of the function to execute.
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Function selection configuration based on client IP country/region.
         /// </summary>
-        [JsonProperty("RegionMappingSelections")]
+        [Newtonsoft.Json.JsonProperty("RegionMappingSelections")]
         public FunctionRegionSelection[] RegionMappingSelections{ get; set; }
 
         /// <summary>
         /// Function selection configuration based on weight.
         /// </summary>
-        [JsonProperty("WeightedSelections")]
+        [Newtonsoft.Json.JsonProperty("WeightedSelections")]
         public FunctionWeightedSelection[] WeightedSelections{ get; set; }
 
         /// <summary>
         /// Priority of a trigger rule for a function. The larger the value, the higher the priority.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// Rule description.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time, which adopts Coordinated Universal Time (UTC) and follows the date and time format of the ISO 8601 standard.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update time, which adopts Coordinated Universal Time (UTC) and follows the date and time format of the ISO 8601 standard.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

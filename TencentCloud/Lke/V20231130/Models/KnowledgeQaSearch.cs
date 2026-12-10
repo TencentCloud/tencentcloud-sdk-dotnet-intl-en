@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaSearch : AbstractModel
+    public class KnowledgeQaSearch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Knowledge source: doc (document), qa (question & answering), taskflow (business process), search (search enhancement).
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Q&A - reply flexibility, 1: directly reply if the answer has been accepted. 2: reply after the accepted answer has been polished.
         /// </summary>
-        [JsonProperty("ReplyFlexibility")]
+        [Newtonsoft.Json.JsonProperty("ReplyFlexibility")]
         public ulong? ReplyFlexibility{ get; set; }
 
         /// <summary>
         /// Search enhancement - search engine status.
         /// </summary>
-        [JsonProperty("UseSearchEngine")]
+        [Newtonsoft.Json.JsonProperty("UseSearchEngine")]
         public bool? UseSearchEngine{ get; set; }
 
         /// <summary>
         /// Whether to display the search engine retrieval status.
         /// </summary>
-        [JsonProperty("ShowSearchEngine")]
+        [Newtonsoft.Json.JsonProperty("ShowSearchEngine")]
         public bool? ShowSearchEngine{ get; set; }
 
         /// <summary>
         /// Knowledge source, whether to select.
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public bool? IsEnabled{ get; set; }
 
         /// <summary>
         /// Maximum number of Q&A recalls, defaults to 2, limited to 5.
         /// </summary>
-        [JsonProperty("QaTopN")]
+        [Newtonsoft.Json.JsonProperty("QaTopN")]
         public ulong? QaTopN{ get; set; }
 
         /// <summary>
         /// Maximum number of documents recalls, defaults to 3, limited to 5.
         /// </summary>
-        [JsonProperty("DocTopN")]
+        [Newtonsoft.Json.JsonProperty("DocTopN")]
         public ulong? DocTopN{ get; set; }
 
         /// <summary>
         /// Retrieval confidence degree, valid for documents and Q&A. Value range: 0.01 - 0.99.
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// Resource status, 1: the resource is available; 2: the resource is exhausted.
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public ulong? ResourceStatus{ get; set; }
 
 

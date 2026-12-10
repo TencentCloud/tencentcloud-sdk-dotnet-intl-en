@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PutEvaluationsRequest : AbstractModel
+    public class PutEvaluationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Callback token. Get the value of the ResultToken parameter from the input parameters of the selected scf cloud function in the custom rule.
         /// <a href="https://www.tencentcloud.com/document/product/583/9210?from_cn_redirect=1#.E5.87.BD.E6.95.B0.E5.85.A5.E5.8F.82.3Ca-id.3D.22input.22.3E.3C.2Fa.3E" target="_blank">SCF input parameters</a>
         /// </summary>
-        [JsonProperty("ResultToken")]
+        [Newtonsoft.Json.JsonProperty("ResultToken")]
         public string ResultToken{ get; set; }
 
         /// <summary>
         /// Custom rule evaluation result information.
         /// </summary>
-        [JsonProperty("Evaluations")]
+        [Newtonsoft.Json.JsonProperty("Evaluations")]
         public Evaluation[] Evaluations{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReferredSecurityGroup : AbstractModel
+    public class ReferredSecurityGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security group instance ID.
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// IDs of all referred security group instances.
         /// </summary>
-        [JsonProperty("ReferredSecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ReferredSecurityGroupIds")]
         public string[] ReferredSecurityGroupIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyValueArrayInfo : AbstractModel
+    public class KeyValueArrayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field requiring Key-Value or Meta Field Index configuration
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Field index description
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public ValueInfo Value{ get; set; }
 
 

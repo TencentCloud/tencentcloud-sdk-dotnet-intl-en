@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserGroupInfoSearchCriteria : AbstractModel
+    public class UserGroupInfoSearchCriteria : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Search by name. The match criteria include user group name and user group ID.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

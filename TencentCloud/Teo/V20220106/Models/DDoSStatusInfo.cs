@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSStatusInfo : AbstractModel
+    public class DDoSStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This field is not supported. Value: `off`.
         /// </summary>
-        [JsonProperty("AiStatus")]
+        [Newtonsoft.Json.JsonProperty("AiStatus")]
         public string AiStatus{ get; set; }
 
         /// <summary>
         /// User appid
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public string Appid{ get; set; }
 
         /// <summary>
         /// Protection level. Values: `low`, `middle`, and `high`.
         /// </summary>
-        [JsonProperty("PlyLevel")]
+        [Newtonsoft.Json.JsonProperty("PlyLevel")]
         public string PlyLevel{ get; set; }
 
 

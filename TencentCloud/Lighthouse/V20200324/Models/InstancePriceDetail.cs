@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstancePriceDetail : AbstractModel
+    public class InstancePriceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Price inquiry information.
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public InstancePrice InstancePrice{ get; set; }
 
         /// <summary>
         /// Discount gradient details. each gradient includes duration, discount percentage, total price, discount price, and discount details (user discount, official website discount, final discount).
         /// </summary>
-        [JsonProperty("DiscountDetail")]
+        [Newtonsoft.Json.JsonProperty("DiscountDetail")]
         public DiscountDetail[] DiscountDetail{ get; set; }
 
 

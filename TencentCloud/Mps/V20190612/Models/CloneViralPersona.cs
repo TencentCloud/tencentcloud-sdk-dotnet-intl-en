@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralPersona : AbstractModel
+    public class CloneViralPersona : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Model gender. Values: male/female/any</p>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>Age segment. Values: teenager/youth/middle_aged/senior</p>
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// <p>Appearance feature. Values: caucasian/asian/latino/african/middle_eastern</p>
         /// </summary>
-        [JsonProperty("Ethnicity")]
+        [Newtonsoft.Json.JsonProperty("Ethnicity")]
         public string Ethnicity{ get; set; }
 
         /// <summary>
         /// <p>Body type. Values: slim / standard / athletic / chubby</p>
         /// </summary>
-        [JsonProperty("BodyType")]
+        [Newtonsoft.Json.JsonProperty("BodyType")]
         public string BodyType{ get; set; }
 
 

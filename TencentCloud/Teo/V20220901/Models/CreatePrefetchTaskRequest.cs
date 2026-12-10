@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePrefetchTaskRequest : AbstractModel
+    public class CreatePrefetchTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// If you wish to quickly submit Targets Url under different sites, you can fill it in as *, but the premise is that the account calling the API must have permission for all site resources under the root account.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// http://www.example.com/example.txt.
         /// Note: The number of submitted tasks is limited by the quota of a billing package. Check EO billing packages (https://www.tencentcloud.com/document/product/1552/77380?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public string[] Targets{ get; set; }
 
         /// <summary>
@@ -49,20 +47,20 @@ namespace TencentCloud.Teo.V20220901.Models
         /// Note:
         /// This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Whether to encode the url. If the content contains non-ASCII characters, enable this switch to perform encoding (following the RFC3986 encoding rule).
         /// </summary>
-        [JsonProperty("EncodeUrl")]
+        [Newtonsoft.Json.JsonProperty("EncodeUrl")]
         [System.Obsolete]
         public bool? EncodeUrl{ get; set; }
 
         /// <summary>
         /// If you need to carry HTTP header information for preheating, you can pass in this parameter. Otherwise, leave it empty.
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public Header[] Headers{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// Note:
         /// This parameter is an allowlist feature. If needed, contact Tencent Cloud Engineers.
         /// </summary>
-        [JsonProperty("PrefetchMediaSegments")]
+        [Newtonsoft.Json.JsonProperty("PrefetchMediaSegments")]
         public string PrefetchMediaSegments{ get; set; }
 
 

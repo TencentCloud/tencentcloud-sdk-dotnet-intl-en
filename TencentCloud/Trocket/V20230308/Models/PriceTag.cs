@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceTag : AbstractModel
+    public class PriceTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Price name. Enumeration values: tps: basic price of TPS; stepTps: TPS step size.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Step size corresponding to the billing item.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Step")]
+        [Newtonsoft.Json.JsonProperty("Step")]
         public long? Step{ get; set; }
 
 

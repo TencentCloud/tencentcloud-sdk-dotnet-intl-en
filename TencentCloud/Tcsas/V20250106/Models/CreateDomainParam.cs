@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainParam : AbstractModel
+    public class CreateDomainParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of domain URLs.
         /// </summary>
-        [JsonProperty("DomainUrlList")]
+        [Newtonsoft.Json.JsonProperty("DomainUrlList")]
         public string[] DomainUrlList{ get; set; }
 
         /// <summary>
         /// Domain type. Valid values: 1: Request domain; 2: Business domain; 3: Socket domain; 4: File upload; 5: File download. 
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
 

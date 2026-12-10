@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamDetail : AbstractModel
+    public class ParamDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// Default value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// Indicates whether the restart is required.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// Current value.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunningValue")]
+        [Newtonsoft.Json.JsonProperty("RunningValue")]
         public string RunningValue{ get; set; }
 
         /// <summary>
         /// Value range.
         /// </summary>
-        [JsonProperty("ValueRange")]
+        [Newtonsoft.Json.JsonProperty("ValueRange")]
         public ValueRange ValueRange{ get; set; }
 
         /// <summary>
         /// Unit.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// Introduction in English.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShortDesc")]
+        [Newtonsoft.Json.JsonProperty("ShortDesc")]
         public string ShortDesc{ get; set; }
 
         /// <summary>
         /// Parameter name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
 

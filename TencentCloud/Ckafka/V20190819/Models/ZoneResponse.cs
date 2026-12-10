@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneResponse : AbstractModel
+    public class ZoneResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <P>Specifies the zone list.</p>.
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public ZoneInfo[] ZoneList{ get; set; }
 
         /// <summary>
         /// <P>Maximum number of instances that can be purchased.</p>.
         /// </summary>
-        [JsonProperty("MaxBuyInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxBuyInstanceNum")]
         public long? MaxBuyInstanceNum{ get; set; }
 
         /// <summary>
         /// <p>Maximum purchase bandwidth in Mb/s.</p>.
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// <P>Unit price for postpayment.</p>.
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public Price UnitPrice{ get; set; }
 
         /// <summary>
         /// <P>Message unit price for postpayment.</p>.
         /// </summary>
-        [JsonProperty("MessagePrice")]
+        [Newtonsoft.Json.JsonProperty("MessagePrice")]
         public Price MessagePrice{ get; set; }
 
         /// <summary>
         /// <P>User-Exclusive cluster information.</p>.
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public ClusterInfo[] ClusterInfo{ get; set; }
 
         /// <summary>
         /// <P>Specifies the standard version configuration to purchase.</p>.
         /// </summary>
-        [JsonProperty("Standard")]
+        [Newtonsoft.Json.JsonProperty("Standard")]
         public string Standard{ get; set; }
 
         /// <summary>
         /// <P>Specifies the purchase of standard version s2 configuration.</p>.
         /// </summary>
-        [JsonProperty("StandardS2")]
+        [Newtonsoft.Json.JsonProperty("StandardS2")]
         public string StandardS2{ get; set; }
 
         /// <summary>
         /// <P>Specifies the configuration for purchasing professional edition.</p>.
         /// </summary>
-        [JsonProperty("Profession")]
+        [Newtonsoft.Json.JsonProperty("Profession")]
         public string Profession{ get; set; }
 
         /// <summary>
         /// <P>Purchase physical dedicated edition configuration.</p>.
         /// </summary>
-        [JsonProperty("Physical")]
+        [Newtonsoft.Json.JsonProperty("Physical")]
         public string Physical{ get; set; }
 
         /// <summary>
         /// <p>Specifies the public network bandwidth. valid values: 3Mbps to 999Mbps. only supported in pro edition. abandoned, meaningless.</p>.
         /// </summary>
-        [JsonProperty("PublicNetwork")]
+        [Newtonsoft.Json.JsonProperty("PublicNetwork")]
         public string PublicNetwork{ get; set; }
 
         /// <summary>
         /// <P>Public network bandwidth configuration.</p>.
         /// </summary>
-        [JsonProperty("PublicNetworkLimit")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkLimit")]
         public string PublicNetworkLimit{ get; set; }
 
         /// <summary>
         /// <p>Request Id.</p>.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// <P>Specifies the pagination offset.</p>.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <P>Specifies the pagination limit.</p>.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <P>Specifies whether the tag is mandatory.</p>.
         /// </summary>
-        [JsonProperty("ForceCheckTag")]
+        [Newtonsoft.Json.JsonProperty("ForceCheckTag")]
         public bool? ForceCheckTag{ get; set; }
 
 

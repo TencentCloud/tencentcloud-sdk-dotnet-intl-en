@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntlDomainInfo : AbstractModel
+    public class IntlDomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The auto-renewal flag. Valid values: `0` (disabled by default), `1` (enabled), `2` (disabled).
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// The registration time.
         /// </summary>
-        [JsonProperty("CreationDate")]
+        [Newtonsoft.Json.JsonProperty("CreationDate")]
         public string CreationDate{ get; set; }
 
         /// <summary>
         /// The domain ID.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// The DNS status. Valid values: `1` (DNSPod), `2` (others), `3` (unknown).
         /// </summary>
-        [JsonProperty("DnsStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsStatus")]
         public long? DnsStatus{ get; set; }
 
         /// <summary>
         /// The domains.
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// The domain status.
         /// </summary>
-        [JsonProperty("DomainStatus")]
+        [Newtonsoft.Json.JsonProperty("DomainStatus")]
         public string[] DomainStatus{ get; set; }
 
         /// <summary>
@@ -74,85 +72,85 @@ namespace TencentCloud.Domain.V20180808.Models
         /// `TransferTransing`: Transfer in progress.
         /// `TransferFailed`: Transfer failed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The expiration date.
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// The auto-renewal flag. Valid values: `1` (enabled), `2` (disabled), `3` (disabled by default).
         /// </summary>
-        [JsonProperty("ExpireMessage")]
+        [Newtonsoft.Json.JsonProperty("ExpireMessage")]
         public long? ExpireMessage{ get; set; }
 
         /// <summary>
         /// Whether the domain is a premium one.
         /// </summary>
-        [JsonProperty("IsPremium")]
+        [Newtonsoft.Json.JsonProperty("IsPremium")]
         public bool? IsPremium{ get; set; }
 
         /// <summary>
         /// The DNS server of the domain.
         /// </summary>
-        [JsonProperty("Dns")]
+        [Newtonsoft.Json.JsonProperty("Dns")]
         public string[] Dns{ get; set; }
 
         /// <summary>
         /// The contact information.
         /// </summary>
-        [JsonProperty("ContactInfo")]
+        [Newtonsoft.Json.JsonProperty("ContactInfo")]
         public IntlContactInfo ContactInfo{ get; set; }
 
         /// <summary>
         /// The number of years available for renewal. The value `0` indicates that the domain has reached its maximum validity period (10 years) and cannot be renewed.
         /// </summary>
-        [JsonProperty("CanRenewYears")]
+        [Newtonsoft.Json.JsonProperty("CanRenewYears")]
         public long? CanRenewYears{ get; set; }
 
         /// <summary>
         /// The registrar type. If the value is `epp`, the registration time on the page is followed by (UTC). Otherwise, it is followed by (UTC+8).
         /// </summary>
-        [JsonProperty("RegistrarType")]
+        [Newtonsoft.Json.JsonProperty("RegistrarType")]
         public string RegistrarType{ get; set; }
 
         /// <summary>
         /// The account to which the domain belongs.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// The profile ID.
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// Whether DNSSEC is supported.
         /// </summary>
-        [JsonProperty("SupportDnssec")]
+        [Newtonsoft.Json.JsonProperty("SupportDnssec")]
         public bool? SupportDnssec{ get; set; }
 
         /// <summary>
         /// WHOIS privacy service status. Valid values: `1` (enabled), `2` (disabled), `3` (enabling), `4` (disabling).
         /// </summary>
-        [JsonProperty("WhoisPrivacy")]
+        [Newtonsoft.Json.JsonProperty("WhoisPrivacy")]
         public long? WhoisPrivacy{ get; set; }
 
         /// <summary>
         /// Valid values: `NotModify` (not modified), `Modifying`, `Failed` (failed to modify)
         /// </summary>
-        [JsonProperty("ModifyStatus")]
+        [Newtonsoft.Json.JsonProperty("ModifyStatus")]
         public string ModifyStatus{ get; set; }
 
         /// <summary>
         /// Valid values: `NotModify` (not modified), `Modifying`, `Failed` (failed to modify)
         /// </summary>
-        [JsonProperty("DnsModifyStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsModifyStatus")]
         public string DnsModifyStatus{ get; set; }
 
 

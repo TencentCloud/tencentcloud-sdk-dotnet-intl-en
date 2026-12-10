@@ -17,70 +17,68 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainErrorPageInfo : AbstractModel
+    public class DomainErrorPageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration ID of a custom error response
         /// </summary>
-        [JsonProperty("ErrorPageId")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageId")]
         public string ErrorPageId{ get; set; }
 
         /// <summary>
         /// Listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Original error code
         /// </summary>
-        [JsonProperty("ErrorNos")]
+        [Newtonsoft.Json.JsonProperty("ErrorNos")]
         public long?[] ErrorNos{ get; set; }
 
         /// <summary>
         /// New error code
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NewErrorNo")]
+        [Newtonsoft.Json.JsonProperty("NewErrorNo")]
         public long? NewErrorNo{ get; set; }
 
         /// <summary>
         /// Response header to be cleared
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClearHeaders")]
+        [Newtonsoft.Json.JsonProperty("ClearHeaders")]
         public string[] ClearHeaders{ get; set; }
 
         /// <summary>
         /// Response header to be set
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SetHeaders")]
+        [Newtonsoft.Json.JsonProperty("SetHeaders")]
         public HttpHeaderParam[] SetHeaders{ get; set; }
 
         /// <summary>
         /// Configured response body (excluding HTTP header)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// Rule status. 0: success
         /// Note: this field may return null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CsipRiskCenterStatistics : AbstractModel
+    public class CsipRiskCenterStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total Number of Port Risks
         /// </summary>
-        [JsonProperty("PortTotal")]
+        [Newtonsoft.Json.JsonProperty("PortTotal")]
         public ulong? PortTotal{ get; set; }
 
         /// <summary>
         /// High Port Risk Count
         /// </summary>
-        [JsonProperty("PortHighLevel")]
+        [Newtonsoft.Json.JsonProperty("PortHighLevel")]
         public ulong? PortHighLevel{ get; set; }
 
         /// <summary>
         /// 	Total number of weak password risks
         /// </summary>
-        [JsonProperty("WeakPasswordTotal")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordTotal")]
         public ulong? WeakPasswordTotal{ get; set; }
 
         /// <summary>
         /// High Weak Password Risk Count
         /// </summary>
-        [JsonProperty("WeakPasswordHighLevel")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordHighLevel")]
         public ulong? WeakPasswordHighLevel{ get; set; }
 
         /// <summary>
         /// Website Risk Count
         /// </summary>
-        [JsonProperty("WebsiteTotal")]
+        [Newtonsoft.Json.JsonProperty("WebsiteTotal")]
         public ulong? WebsiteTotal{ get; set; }
 
         /// <summary>
         /// Number of High Risks on Websites
         /// </summary>
-        [JsonProperty("WebsiteHighLevel")]
+        [Newtonsoft.Json.JsonProperty("WebsiteHighLevel")]
         public ulong? WebsiteHighLevel{ get; set; }
 
         /// <summary>
         /// Time of the Latest Scan
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
         /// Number of Vulnerability Risks
         /// </summary>
-        [JsonProperty("VULTotal")]
+        [Newtonsoft.Json.JsonProperty("VULTotal")]
         public long? VULTotal{ get; set; }
 
         /// <summary>
         /// Number of High-Risk Vulnerability Risks
         /// </summary>
-        [JsonProperty("VULHighLevel")]
+        [Newtonsoft.Json.JsonProperty("VULHighLevel")]
         public long? VULHighLevel{ get; set; }
 
         /// <summary>
         /// Number of Configuration Item Risks
         /// </summary>
-        [JsonProperty("CFGTotal")]
+        [Newtonsoft.Json.JsonProperty("CFGTotal")]
         public long? CFGTotal{ get; set; }
 
         /// <summary>
         /// Number of High-Risk Configuration Item Risks
         /// </summary>
-        [JsonProperty("CFGHighLevel")]
+        [Newtonsoft.Json.JsonProperty("CFGHighLevel")]
         public long? CFGHighLevel{ get; set; }
 
         /// <summary>
         /// Mapping Service Risk Count
         /// </summary>
-        [JsonProperty("ServerTotal")]
+        [Newtonsoft.Json.JsonProperty("ServerTotal")]
         public long? ServerTotal{ get; set; }
 
         /// <summary>
         /// High Mapping Service Risk Count
         /// </summary>
-        [JsonProperty("ServerHighLevel")]
+        [Newtonsoft.Json.JsonProperty("ServerHighLevel")]
         public long? ServerHighLevel{ get; set; }
 
         /// <summary>
         /// Number of host baseline risks
         /// </summary>
-        [JsonProperty("HostBaseLineRiskTotal")]
+        [Newtonsoft.Json.JsonProperty("HostBaseLineRiskTotal")]
         public long? HostBaseLineRiskTotal{ get; set; }
 
         /// <summary>
         /// Number of high-risk risks in the host baseline
         /// </summary>
-        [JsonProperty("HostBaseLineRiskHighLevel")]
+        [Newtonsoft.Json.JsonProperty("HostBaseLineRiskHighLevel")]
         public long? HostBaseLineRiskHighLevel{ get; set; }
 
         /// <summary>
         /// Number of baseline risks in the container
         /// </summary>
-        [JsonProperty("PodBaseLineRiskTotal")]
+        [Newtonsoft.Json.JsonProperty("PodBaseLineRiskTotal")]
         public long? PodBaseLineRiskTotal{ get; set; }
 
         /// <summary>
         /// Number of high-risk risks in the container baseline
         /// </summary>
-        [JsonProperty("PodBaseLineRiskHighLevel")]
+        [Newtonsoft.Json.JsonProperty("PodBaseLineRiskHighLevel")]
         public long? PodBaseLineRiskHighLevel{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordBatchRequest : AbstractModel
+    public class ModifyRecordBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of record IDs. You can view all DNS records and their IDs via the `DescribeRecordList` API.
         /// </summary>
-        [JsonProperty("RecordIdList")]
+        [Newtonsoft.Json.JsonProperty("RecordIdList")]
         public ulong?[] RecordIdList{ get; set; }
 
         /// <summary>
         /// The field to be modified. Valid values: `sub_domain`, `record_type`, `area`, `value`, `mx`, `ttl`, `status`.
         /// </summary>
-        [JsonProperty("Change")]
+        [Newtonsoft.Json.JsonProperty("Change")]
         public string Change{ get; set; }
 
         /// <summary>
         /// The value to be changed to, which is required and subject to the `change` field.
         /// </summary>
-        [JsonProperty("ChangeTo")]
+        [Newtonsoft.Json.JsonProperty("ChangeTo")]
         public string ChangeTo{ get; set; }
 
         /// <summary>
         /// The record value to be changed to, which is required only if the `change` field is `record_type`.
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// MX record priority, which is required only if the `Change` field is `mx`.
         /// </summary>
-        [JsonProperty("MX")]
+        [Newtonsoft.Json.JsonProperty("MX")]
         public string MX{ get; set; }
 
 

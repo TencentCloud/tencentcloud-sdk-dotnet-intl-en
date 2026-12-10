@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlanSettings : AbstractModel
+    public class PlanSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Configuration message of the scheduled recording task.
         /// </summary>
-        [JsonProperty("TimedRecordSettings")]
+        [Newtonsoft.Json.JsonProperty("TimedRecordSettings")]
         public TimedRecordSettings TimedRecordSettings{ get; set; }
 
 

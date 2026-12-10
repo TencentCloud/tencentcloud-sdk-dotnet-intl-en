@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTkeAppChartListRequest : AbstractModel
+    public class GetTkeAppChartListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Type specifies the application category. valid values include log, scheduler, network, storage, monitor, dns, image, other, and invisible.
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// Specifies the supported operating systems of the app. valid values: arm32, arm64, amd64.
         /// </summary>
-        [JsonProperty("Arch")]
+        [Newtonsoft.Json.JsonProperty("Arch")]
         public string Arch{ get; set; }
 
         /// <summary>
         /// ClusterType specifies the type of the cluster. valid values are tke and eks.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
 

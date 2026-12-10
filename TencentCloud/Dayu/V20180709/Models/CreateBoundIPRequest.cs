@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBoundIPRequest : AbstractModel
+    public class CreateBoundIPRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgp`: Anti-DDoS Pro (Single IP); `bgp-multip`: Anti-DDoS Pro (Multi-IP)
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Array of IPs to be bound to the Anti-DDoS instance. For Anti-DDoS Pro Single IP instance, this array can contain only one IP. If there are no IPs to bind, it can be empty; however, either `BoundDevList` or `UnBoundDevList` must not be empty;
         /// </summary>
-        [JsonProperty("BoundDevList")]
+        [Newtonsoft.Json.JsonProperty("BoundDevList")]
         public BoundIpInfo[] BoundDevList{ get; set; }
 
         /// <summary>
         /// Array of IPs to be unbound from Anti-DDoS instance. For Anti-DDoS Pro Single IP instance, this array can contain only one IP; if there are no IPs to unbind, it can be empty; however, either `BoundDevList` or `UnBoundDevList` must not be empty;
         /// </summary>
-        [JsonProperty("UnBoundDevList")]
+        [Newtonsoft.Json.JsonProperty("UnBoundDevList")]
         public BoundIpInfo[] UnBoundDevList{ get; set; }
 
         /// <summary>
         /// [Disused]
         /// </summary>
-        [JsonProperty("CopyPolicy")]
+        [Newtonsoft.Json.JsonProperty("CopyPolicy")]
         public string CopyPolicy{ get; set; }
 
 

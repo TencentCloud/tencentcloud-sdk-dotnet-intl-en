@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceEIP : AbstractModel
+    public class ServiceEIP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable access from the TI-ONE private network to external resources.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableEIP")]
+        [Newtonsoft.Json.JsonProperty("EnableEIP")]
         public bool? EnableEIP{ get; set; }
 
         /// <summary>
         /// User VPC ID.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// User subnet ID.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
 

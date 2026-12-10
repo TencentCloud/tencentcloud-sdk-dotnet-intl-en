@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrivateZoneRequest : AbstractModel
+    public class ModifyPrivateZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private domain ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Whether to enable subdomain recursive DNS. Valid values: ENABLED, DISABLED
         /// </summary>
-        [JsonProperty("DnsForwardStatus")]
+        [Newtonsoft.Json.JsonProperty("DnsForwardStatus")]
         public string DnsForwardStatus{ get; set; }
 
         /// <summary>
         /// Whether to enable CNAME flattening. Valid values: `ENABLED` and `DISABLED`.
         /// </summary>
-        [JsonProperty("CnameSpeedupStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedupStatus")]
         public string CnameSpeedupStatus{ get; set; }
 
 

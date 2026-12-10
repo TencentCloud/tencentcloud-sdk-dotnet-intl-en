@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRiskDnsEventListRequest : AbstractModel
+    public class ExportRiskDnsEventListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>BeginTime - String - Required: no - start time of last access</li>
         /// <li>EndTime - String - required: no - end time of last access</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting method: [ASC: ascending order|DESC: descending order]
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting field: [AccessCount: number of requests|LastTime: last request time]
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
 

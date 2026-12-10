@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneSoftwareConfig : AbstractModel
+    public class SceneSoftwareConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of deployed components. Different EMR product versions (ProductVersion) have different optional component lists. For details about how to query the optional component lists for different product versions, see [Component Version](https://www.tencentcloud.com/document/product/589/20279?from_cn_redirect=1).
         /// Example values: hive and flink.
         /// </summary>
-        [JsonProperty("Software")]
+        [Newtonsoft.Json.JsonProperty("Software")]
         public string[] Software{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// Hadoop-Hbase
         /// Hadoop-Default
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
 

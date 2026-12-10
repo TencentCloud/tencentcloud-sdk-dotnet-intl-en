@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupOffsetPartition : AbstractModel
+    public class GroupOffsetPartition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic `partitionId`
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
         /// <summary>
         /// Offset position submitted by consumer
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Supports consumers to submit messages with imported metadata for other purposes, currently an empty string.
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string Metadata{ get; set; }
 
         /// <summary>
         /// Error code
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Latest offset of current partition
         /// </summary>
-        [JsonProperty("LogEndOffset")]
+        [Newtonsoft.Json.JsonProperty("LogEndOffset")]
         public long? LogEndOffset{ get; set; }
 
         /// <summary>
         /// Number of unconsumed messages
         /// </summary>
-        [JsonProperty("Lag")]
+        [Newtonsoft.Json.JsonProperty("Lag")]
         public long? Lag{ get; set; }
 
 

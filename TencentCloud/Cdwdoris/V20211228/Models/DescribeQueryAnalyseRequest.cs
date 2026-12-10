@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeQueryAnalyseRequest : AbstractModel
+    public class DescribeQueryAnalyseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Use the user who has corresponding permissions for operations. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Password corresponding to the user. If the TCHouse-D cluster uses a kernel account registered by a CAM user, you do not need to fill it in.
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// Start time of operation period
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time of operation period.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// SQL fragments (fuzzy query supported)
         /// </summary>
-        [JsonProperty("SQLFragment")]
+        [Newtonsoft.Json.JsonProperty("SQLFragment")]
         public string SQLFragment{ get; set; }
 
         /// <summary>
         /// Catalog filter condition
         /// </summary>
-        [JsonProperty("CatalogFilter")]
+        [Newtonsoft.Json.JsonProperty("CatalogFilter")]
         public string CatalogFilter{ get; set; }
 
         /// <summary>
         /// Database name filter condition
         /// </summary>
-        [JsonProperty("DatabaseFilter")]
+        [Newtonsoft.Json.JsonProperty("DatabaseFilter")]
         public string DatabaseFilter{ get; set; }
 
         /// <summary>
         /// SQL type filter criteria
         /// </summary>
-        [JsonProperty("SQLTypeFilter")]
+        [Newtonsoft.Json.JsonProperty("SQLTypeFilter")]
         public string SQLTypeFilter{ get; set; }
 
         /// <summary>
         /// Sorting field
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// Sorting order: asc (ascending) or desc (descending)
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// Minimum query execution time, in milliseconds.
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public ulong? QueryTime{ get; set; }
 
         /// <summary>
         /// Page number, defaults to 1.
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Number of records per page, defaults to 10.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

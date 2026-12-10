@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceDetailAttributesInfo : AbstractModel
+    public class FaceDetailAttributesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Age. Value range: [0,65], where 65 indicates 65 years old or above. 
         /// If `FaceAttributesType` does not include `Age` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public long? Age{ get; set; }
 
         /// <summary>
         /// Beauty score. Value range: [0,100]. 
         /// If `FaceAttributesType` does not include `Beauty` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Beauty")]
+        [Newtonsoft.Json.JsonProperty("Beauty")]
         public long? Beauty{ get; set; }
 
         /// <summary>
@@ -43,21 +41,21 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: relaxed; 1: happy; 2: surprised; 3: angry; 4: sad; 5: disgusted; 6: scared.
         /// If `FaceAttributesType` does not include `Emotion` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Emotion")]
+        [Newtonsoft.Json.JsonProperty("Emotion")]
         public AttributeItem Emotion{ get; set; }
 
         /// <summary>
         /// Eye information, including whether glasses are worn, whether eyes are closed, whether the person has double eyelids, and the eye size. 
         /// If `FaceAttributesType` does not include `Eye` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Eye")]
+        [Newtonsoft.Json.JsonProperty("Eye")]
         public Eye Eye{ get; set; }
 
         /// <summary>
         /// Eyebrow information, including whether the eyebrows are thick, curved, or long. 
         /// If `FaceAttributesType` does not include `Eyebrow` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Eyebrow")]
+        [Newtonsoft.Json.JsonProperty("Eyebrow")]
         public Eyebrow Eyebrow{ get; set; }
 
         /// <summary>
@@ -65,28 +63,28 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: male; 1: female.	
         /// If `FaceAttributesType` does not include `Gender` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public AttributeItem Gender{ get; set; }
 
         /// <summary>
         /// Hair information, including length, bang, and color. 
         /// If `FaceAttributesType` does not include `Hair` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Hair")]
+        [Newtonsoft.Json.JsonProperty("Hair")]
         public Hair Hair{ get; set; }
 
         /// <summary>
         /// Hat information, including whether a hat is worn, hat style, and hat color. 
         /// If `FaceAttributesType` does not include `Hat` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Hat")]
+        [Newtonsoft.Json.JsonProperty("Hat")]
         public Hat Hat{ get; set; }
 
         /// <summary>
         /// Pose information, including the face pitch, yaw, and roll. 
         /// If `FaceAttributesType` does not include `Headpose` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("HeadPose")]
+        [Newtonsoft.Json.JsonProperty("HeadPose")]
         public HeadPose HeadPose{ get; set; }
 
         /// <summary>
@@ -94,14 +92,14 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: no mask; 1: the mask is worn and does not cover the face; 2: the mask is worn and covers the chin; 3: the mask is worn and covers the mouth; 4: the mask is worn properly.
         /// If `FaceAttributesType` does not include `Mask` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Mask")]
+        [Newtonsoft.Json.JsonProperty("Mask")]
         public AttributeItem Mask{ get; set; }
 
         /// <summary>
         /// Mouth information, including whether the mouth is open and the lip thickness. 
         /// If `FaceAttributesType` does not include `Mouth` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Mouth")]
+        [Newtonsoft.Json.JsonProperty("Mouth")]
         public Mouth Mouth{ get; set; }
 
         /// <summary>
@@ -109,7 +107,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: no beard; 1: beard detected. 
         /// If `FaceAttributesType` does not include `Moustache` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Moustache")]
+        [Newtonsoft.Json.JsonProperty("Moustache")]
         public AttributeItem Moustache{ get; set; }
 
         /// <summary>
@@ -117,7 +115,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: upturned nose; 1: aquiline nose; 2: general nose; 3: bulbous nose.
         /// If `FaceAttributesType` does not include `Nose` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public AttributeItem Nose{ get; set; }
 
         /// <summary>
@@ -125,7 +123,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: square; 1: triangular; 2: oval; 3: heart-shaped; 4: round.
         /// If `FaceAttributesType` does not include `Shape` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Shape")]
+        [Newtonsoft.Json.JsonProperty("Shape")]
         public AttributeItem Shape{ get; set; }
 
         /// <summary>
@@ -133,14 +131,14 @@ namespace TencentCloud.Iai.V20200303.Models
         /// The `Type` values of the `AttributeItem` include: 0: yellow; 1: brown; 2: black; 3: white.
         /// If `FaceAttributesType` does not include `Skin` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Skin")]
+        [Newtonsoft.Json.JsonProperty("Skin")]
         public AttributeItem Skin{ get; set; }
 
         /// <summary>
         /// Smile level. Value range: [0,100]. 
         /// If `FaceAttributesType` does not include `Smile` or more than 5 faces are detected, this parameter will still be returned but meaningless.
         /// </summary>
-        [JsonProperty("Smile")]
+        [Newtonsoft.Json.JsonProperty("Smile")]
         public long? Smile{ get; set; }
 
 

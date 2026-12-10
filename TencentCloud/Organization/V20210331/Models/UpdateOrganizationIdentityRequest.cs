@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOrganizationIdentityRequest : AbstractModel
+    public class UpdateOrganizationIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Identity ID, which can be obtained through [ListOrganizationIdentity](https://intl.cloud.tencent.com/document/product/850/82934?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public ulong? IdentityId{ get; set; }
 
         /// <summary>
         /// Identity description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Identity policy.
         /// </summary>
-        [JsonProperty("IdentityPolicy")]
+        [Newtonsoft.Json.JsonProperty("IdentityPolicy")]
         public IdentityPolicy[] IdentityPolicy{ get; set; }
 
 

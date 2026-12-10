@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultDenySecurityActionParameters : AbstractModel
+    public class DefaultDenySecurityActionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Default interception disposition action configuration for managed rules. Supported configuration parameters of DenyActionParameters: <li>ReturnCustomPage: whether to use a custom page.</li><li>ResponseCode: status code of the custom page.</li><li>ErrorPageId: PageId of the custom page.</li>
         /// </summary>
-        [JsonProperty("ManagedRules")]
+        [Newtonsoft.Json.JsonProperty("ManagedRules")]
         public DenyActionParameters ManagedRules{ get; set; }
 
         /// <summary>
         /// Security protection rules other than managed rules (custom rules, rate limit, and Bot management function) default interception disposition action configuration. Configuration parameters supported by DenyActionParameters: <li>ReturnCustomPage: whether to use a custom page.</li><li>ResponseCode: status code of the custom page.</li><li>ErrorPageId: PageId of the custom page.</li>
         /// </summary>
-        [JsonProperty("OtherModules")]
+        [Newtonsoft.Json.JsonProperty("OtherModules")]
         public DenyActionParameters OtherModules{ get; set; }
 
 

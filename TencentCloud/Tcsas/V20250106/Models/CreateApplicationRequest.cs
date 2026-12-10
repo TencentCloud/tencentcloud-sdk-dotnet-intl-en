@@ -17,75 +17,73 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApplicationRequest : AbstractModel
+    public class CreateApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Superapp name.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Superapp logo URL.
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Team ID.
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// Superapp introduction.
         /// </summary>
-        [JsonProperty("Intro")]
+        [Newtonsoft.Json.JsonProperty("Intro")]
         public string Intro{ get; set; }
 
         /// <summary>
         /// Superapp type. Valid values: 1: Test; 2: Production.
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         [System.Obsolete]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// Android app package name.
         /// </summary>
-        [JsonProperty("AndroidAppKey")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppKey")]
         [System.Obsolete]
         public string AndroidAppKey{ get; set; }
 
         /// <summary>
         /// iOS app bundle ID.
         /// </summary>
-        [JsonProperty("IosAppKey")]
+        [Newtonsoft.Json.JsonProperty("IosAppKey")]
         [System.Obsolete]
         public string IosAppKey{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         [System.Obsolete]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Scheme.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
 

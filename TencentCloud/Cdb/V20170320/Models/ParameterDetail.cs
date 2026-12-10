@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParameterDetail : AbstractModel
+    public class ParameterDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Parameter name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Parameter type. Valid values: `integer`, `enum`, `float`, `string`, `func`
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// Default value of the parameter
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// Parameter description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Current value of the parameter
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// Whether the database needs to be restarted for the modified parameter to take effect. Value range: 0 (no); 1 (yes)
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public long? NeedReboot{ get; set; }
 
         /// <summary>
         /// Maximum value of the parameter
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// Minimum value of the parameter
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public long? Min{ get; set; }
 
         /// <summary>
         /// Enumerated values of the parameter. It is null if the parameter is non-enumerated
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// Maximum parameter value, which is valid only when `ParamType` is set to `func`
         /// </summary>
-        [JsonProperty("MaxFunc")]
+        [Newtonsoft.Json.JsonProperty("MaxFunc")]
         public string MaxFunc{ get; set; }
 
         /// <summary>
         /// Minimum parameter value, which is valid only when `ParamType` is set to `func`
         /// </summary>
-        [JsonProperty("MinFunc")]
+        [Newtonsoft.Json.JsonProperty("MinFunc")]
         public string MinFunc{ get; set; }
 
         /// <summary>
         /// Whether the parameter cannot be modified
         /// </summary>
-        [JsonProperty("IsNotSupportEdit")]
+        [Newtonsoft.Json.JsonProperty("IsNotSupportEdit")]
         public bool? IsNotSupportEdit{ get; set; }
 
 

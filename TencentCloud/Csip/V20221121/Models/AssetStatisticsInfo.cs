@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetStatisticsInfo : AbstractModel
+    public class AssetStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Total number of assets</p>
         /// </summary>
-        [JsonProperty("AssetTotalCount")]
+        [Newtonsoft.Json.JsonProperty("AssetTotalCount")]
         public ulong? AssetTotalCount{ get; set; }
 
         /// <summary>
         /// <p>New asset count in the last 7 days</p>
         /// </summary>
-        [JsonProperty("AssetAddCount")]
+        [Newtonsoft.Json.JsonProperty("AssetAddCount")]
         public ulong? AssetAddCount{ get; set; }
 
         /// <summary>
         /// <p>Number of risky assets</p>
         /// </summary>
-        [JsonProperty("RiskAssetCount")]
+        [Newtonsoft.Json.JsonProperty("RiskAssetCount")]
         public ulong? RiskAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of assets with alarms.</p>
         /// </summary>
-        [JsonProperty("AlarmAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmAssetCount")]
         public ulong? AlarmAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of public network assets</p>
         /// </summary>
-        [JsonProperty("PublicAssetCount")]
+        [Newtonsoft.Json.JsonProperty("PublicAssetCount")]
         public ulong? PublicAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Number of exposed assets</p>
         /// </summary>
-        [JsonProperty("ExposeAssetCount")]
+        [Newtonsoft.Json.JsonProperty("ExposeAssetCount")]
         public ulong? ExposeAssetCount{ get; set; }
 
         /// <summary>
         /// <p>Host asset quantity</p>
         /// </summary>
-        [JsonProperty("CloudHostAssetCount")]
+        [Newtonsoft.Json.JsonProperty("CloudHostAssetCount")]
         public ulong? CloudHostAssetCount{ get; set; }
 
 

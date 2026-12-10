@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryDetails : AbstractModel
+    public class QueryDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Initiating User
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Initiator")]
+        [Newtonsoft.Json.JsonProperty("Initiator")]
         public string Initiator{ get; set; }
 
         /// <summary>
@@ -36,77 +34,77 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SourceAddress")]
+        [Newtonsoft.Json.JsonProperty("SourceAddress")]
         public string SourceAddress{ get; set; }
 
         /// <summary>
         /// Initial request ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InitialRequestId")]
+        [Newtonsoft.Json.JsonProperty("InitialRequestId")]
         public string InitialRequestId{ get; set; }
 
         /// <summary>
         /// catalog name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// Database name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// SQL Type: 0 is non-query, 1 is query, -1 is unrestricted.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SQLType")]
+        [Newtonsoft.Json.JsonProperty("SQLType")]
         public string SQLType{ get; set; }
 
         /// <summary>
         /// SQL statement
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SQLStatement")]
+        [Newtonsoft.Json.JsonProperty("SQLStatement")]
         public string SQLStatement{ get; set; }
 
         /// <summary>
         /// Execution start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Runtime (s)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// The number of read rows
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RowsRead")]
+        [Newtonsoft.Json.JsonProperty("RowsRead")]
         public ulong? RowsRead{ get; set; }
 
         /// <summary>
         /// Read data volume (MB)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DataRead")]
+        [Newtonsoft.Json.JsonProperty("DataRead")]
         public float? DataRead{ get; set; }
 
         /// <summary>
         /// Memory usage (MB)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemoryUsage")]
+        [Newtonsoft.Json.JsonProperty("MemoryUsage")]
         public float? MemoryUsage{ get; set; }
 
 

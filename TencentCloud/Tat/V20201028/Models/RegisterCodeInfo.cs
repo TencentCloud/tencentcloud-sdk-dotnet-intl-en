@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterCodeInfo : AbstractModel
+    public class RegisterCodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Registration code ID.
         /// </summary>
-        [JsonProperty("RegisterCodeId")]
+        [Newtonsoft.Json.JsonProperty("RegisterCodeId")]
         public string RegisterCodeId{ get; set; }
 
         /// <summary>
         /// Describes the registration code.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Prefix of the registered instance name.
         /// </summary>
-        [JsonProperty("InstanceNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("InstanceNamePrefix")]
         public string InstanceNamePrefix{ get; set; }
 
         /// <summary>
         /// The number of instances the registration code allows.
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public long? RegisterLimit{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Tat.V20201028.Models
         /// The format is YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// The registration code limits tat_agent to register only from the public outbound ip described by IpAddressRange.
         /// </summary>
-        [JsonProperty("IpAddressRange")]
+        [Newtonsoft.Json.JsonProperty("IpAddressRange")]
         public string IpAddressRange{ get; set; }
 
         /// <summary>
         /// Is the registration code available.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// The number of registered registration codes.
         /// </summary>
-        [JsonProperty("RegisteredCount")]
+        [Newtonsoft.Json.JsonProperty("RegisteredCount")]
         public long? RegisteredCount{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// The format is YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// The format is YYYY-MM-DDThh:MM:ssZ.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

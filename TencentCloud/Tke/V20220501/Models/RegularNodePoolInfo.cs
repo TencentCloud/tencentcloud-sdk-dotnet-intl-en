@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegularNodePoolInfo : AbstractModel
+    public class RegularNodePoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LaunchConfigurationId configuration
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// Auto-scaling group ID
         /// </summary>
-        [JsonProperty("AutoscalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupId")]
         public string AutoscalingGroupId{ get; set; }
 
         /// <summary>
         /// NodeCountSummary node list
         /// </summary>
-        [JsonProperty("NodeCountSummary")]
+        [Newtonsoft.Json.JsonProperty("NodeCountSummary")]
         public NodeCountSummary NodeCountSummary{ get; set; }
 
         /// <summary>
         /// Status information
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AutoscalingGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupStatus")]
         public string AutoscalingGroupStatus{ get; set; }
 
         /// <summary>
         /// Maximum number of nodes
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MaxNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodesNum")]
         public long? MaxNodesNum{ get; set; }
 
         /// <summary>
         /// Minimum number of nodes
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("MinNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodesNum")]
         public long? MinNodesNum{ get; set; }
 
         /// <summary>
         /// Desired number of nodes
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("DesiredNodesNum")]
+        [Newtonsoft.Json.JsonProperty("DesiredNodesNum")]
         public long? DesiredNodesNum{ get; set; }
 
         /// <summary>
         /// Node pool osName
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("NodePoolOs")]
+        [Newtonsoft.Json.JsonProperty("NodePoolOs")]
         public string NodePoolOs{ get; set; }
 
         /// <summary>
         /// Node configuration
         /// Note: This field may return "null", indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskDetailRequest : AbstractModel
+    public class DescribeTaskDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID, which is returned after a task is created
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Whether to show all segments. If it’s not specified, only hit segments are shown.
         /// </summary>
-        [JsonProperty("ShowAllSegments")]
+        [Newtonsoft.Json.JsonProperty("ShowAllSegments")]
         public bool? ShowAllSegments{ get; set; }
 
 

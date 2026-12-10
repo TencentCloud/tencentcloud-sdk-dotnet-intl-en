@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertHistoryRecord : AbstractModel
+    public class AlertHistoryRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm record ID
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// Alarm policy ID
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// Alarm policy name
         /// </summary>
-        [JsonProperty("AlarmName")]
+        [Newtonsoft.Json.JsonProperty("AlarmName")]
         public string AlarmName{ get; set; }
 
         /// <summary>
         /// ID of the monitored object
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Name of the monitored object
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Region of the monitored object
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Trigger condition
         /// </summary>
-        [JsonProperty("Trigger")]
+        [Newtonsoft.Json.JsonProperty("Trigger")]
         public string Trigger{ get; set; }
 
         /// <summary>
         /// Number of cycles for which the alarm lasts. An alarm will be triggered only after the trigger condition is met for the number of cycles specified by `TriggerCount`.
         /// </summary>
-        [JsonProperty("TriggerCount")]
+        [Newtonsoft.Json.JsonProperty("TriggerCount")]
         public long? TriggerCount{ get; set; }
 
         /// <summary>
         /// Alert notification sent frequency, in minutes
         /// </summary>
-        [JsonProperty("AlarmPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmPeriod")]
         public long? AlarmPeriod{ get; set; }
 
         /// <summary>
         /// Notification group
         /// </summary>
-        [JsonProperty("Notices")]
+        [Newtonsoft.Json.JsonProperty("Notices")]
         public AlertHistoryNotice[] Notices{ get; set; }
 
         /// <summary>
         /// Duration of the alarm in minutes
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Alarm status. Valid values: `0` (uncleared), `1` (cleared), `2` (expired)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Alarm occurrence time, Unix timestamp in milliseconds (ms)
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Corresponding group information when alarm grouping is triggered
         /// </summary>
-        [JsonProperty("GroupTriggerCondition")]
+        [Newtonsoft.Json.JsonProperty("GroupTriggerCondition")]
         public GroupTriggerConditionInfo[] GroupTriggerCondition{ get; set; }
 
         /// <summary>
         /// Alarm level. 0: warning (Warn); 1: reminder (Info); 2: urgent (Critical).
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Monitored object type.
         /// `0`: The same object is specified for all statements. `1`: An object is separately specified for each statement.
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public ulong? MonitorObjectType{ get; set; }
 
         /// <summary>
         /// Notification channel type. 0 represents the internal notification channel of cls. 1 represents the Tencent Cloud observability platform notification channel.
         /// </summary>
-        [JsonProperty("SendType")]
+        [Newtonsoft.Json.JsonProperty("SendType")]
         public ulong? SendType{ get; set; }
 
 

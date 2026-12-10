@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePredictiveDialingCampaignsElement : AbstractModel
+    public class DescribePredictiveDialingCampaignsElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <Task id>.
         /// </summary>
-        [JsonProperty("CampaignId")]
+        [Newtonsoft.Json.JsonProperty("CampaignId")]
         public long? CampaignId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Task status 0 - ready to start, 1 - in progress, 2 - paused, 3 - terminated, 4 - completed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Task status reasons 0 - normal, 1 - manually ended, 2 - ended due to overtime.
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public long? StatusReason{ get; set; }
 
         /// <summary>
         /// Number of called numbers.
         /// </summary>
-        [JsonProperty("CalleeCount")]
+        [Newtonsoft.Json.JsonProperty("CalleeCount")]
         public long? CalleeCount{ get; set; }
 
         /// <summary>
         /// Number of completed calls.
         /// </summary>
-        [JsonProperty("FinishedCalleeCount")]
+        [Newtonsoft.Json.JsonProperty("FinishedCalleeCount")]
         public long? FinishedCalleeCount{ get; set; }
 
         /// <summary>
         /// Running priority of multiple tasks in the same application, from high to low 1 - 5.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// ID of the used skill group of agents.
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
 

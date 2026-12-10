@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Rule : AbstractModel
+    public class Rule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Judgment condition for executing the feature.
         /// Note: The feature can be executed if any condition in the array is met.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public RuleAndConditions[] Conditions{ get; set; }
 
         /// <summary>
         /// Executed feature. Note: Actions and SubRules cannot be both empty.
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public Action[] Actions{ get; set; }
 
         /// <summary>
         /// Nested rule. Note: SubRules and Actions cannot be both empty.
         /// </summary>
-        [JsonProperty("SubRules")]
+        [Newtonsoft.Json.JsonProperty("SubRules")]
         public SubRuleItem[] SubRules{ get; set; }
 
 

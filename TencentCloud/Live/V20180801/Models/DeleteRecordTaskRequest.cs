@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRecordTaskRequest : AbstractModel
+    public class DeleteRecordTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID returned by `CreateRecordTask`. The recording task specified by `TaskId` will be deleted.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

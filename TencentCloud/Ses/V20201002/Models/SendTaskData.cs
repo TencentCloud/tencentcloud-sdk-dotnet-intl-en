@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendTaskData : AbstractModel
+    public class SendTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Sender address
         /// </summary>
-        [JsonProperty("FromEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("FromEmailAddress")]
         public string FromEmailAddress{ get; set; }
 
         /// <summary>
         /// Recipient group ID
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
         /// <summary>
         /// Task status. `1`: to start; `5`: sending; `6`: sending suspended today; `7`: sending error; `10`: sent
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public ulong? TaskStatus{ get; set; }
 
         /// <summary>
         /// Task type. `1`: immediate; `2`: scheduled; `3`: recurring
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public ulong? TaskType{ get; set; }
 
         /// <summary>
         /// Number of emails requested to be sent
         /// </summary>
-        [JsonProperty("RequestCount")]
+        [Newtonsoft.Json.JsonProperty("RequestCount")]
         public ulong? RequestCount{ get; set; }
 
         /// <summary>
         /// Number of emails sent
         /// </summary>
-        [JsonProperty("SendCount")]
+        [Newtonsoft.Json.JsonProperty("SendCount")]
         public ulong? SendCount{ get; set; }
 
         /// <summary>
         /// Number of emails cached
         /// </summary>
-        [JsonProperty("CacheCount")]
+        [Newtonsoft.Json.JsonProperty("CacheCount")]
         public ulong? CacheCount{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Task update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Email subject
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// Template and template data.
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public Template Template{ get; set; }
 
         /// <summary>
         /// Parameters of a recurring task
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("CycleParam")]
+        [Newtonsoft.Json.JsonProperty("CycleParam")]
         public CycleEmailParam CycleParam{ get; set; }
 
         /// <summary>
         /// Parameters of a scheduled task
         /// Note: This field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("TimedParam")]
+        [Newtonsoft.Json.JsonProperty("TimedParam")]
         public TimedEmailParam TimedParam{ get; set; }
 
         /// <summary>
         /// Task exception information.
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// Recipient group name
         /// </summary>
-        [JsonProperty("ReceiversName")]
+        [Newtonsoft.Json.JsonProperty("ReceiversName")]
         public string ReceiversName{ get; set; }
 
 

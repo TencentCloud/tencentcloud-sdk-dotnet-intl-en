@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncodedStartCmdInfo : AbstractModel
+    public class EncodedStartCmdInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Startup command of the task, which is input in base64 format. Note that the complete input of {"StartCmd":"","PsStartCmd":"","WorkerStartCmd":""} is required for conversion.
         /// </summary>
-        [JsonProperty("StartCmdInfo")]
+        [Newtonsoft.Json.JsonProperty("StartCmdInfo")]
         public string StartCmdInfo{ get; set; }
 
 

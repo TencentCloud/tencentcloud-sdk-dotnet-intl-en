@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetUserBlockedByStrRoomIdRequest : AbstractModel
+    public class SetUserBlockedByStrRoomIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The application ID.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// The room ID (string).
         /// </summary>
-        [JsonProperty("StrRoomId")]
+        [Newtonsoft.Json.JsonProperty("StrRoomId")]
         public string StrRoomId{ get; set; }
 
         /// <summary>
         /// The user ID.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 2: Disable audio only,
         /// 3: Disable video only.
         /// </summary>
-        [JsonProperty("IsMute")]
+        [Newtonsoft.Json.JsonProperty("IsMute")]
         public ulong? IsMute{ get; set; }
 
 

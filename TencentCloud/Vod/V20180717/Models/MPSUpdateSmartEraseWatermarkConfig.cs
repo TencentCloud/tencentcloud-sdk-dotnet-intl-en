@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSUpdateSmartEraseWatermarkConfig : AbstractModel
+    public class MPSUpdateSmartEraseWatermarkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Watermark removal method.<br> <strong>Auto removal:</strong> Automatically identifies watermarks in the video through model A and generates a new video after removal. Suitable for dynamic watermarks. When using auto removal, if you do not specify AutoAreas, auto removal will be performed on the full screen of the video; if AutoAreas is specified, auto removal will be performed on your specified areas instead.<br><strong>Specified area erasure:</strong> For static watermarks with relatively fixed positions, it is recommended to directly specify the erasure area. When you choose specified area erasure, please import at least one specified area. - auto: auto removal - custom: specified area erasure</p>
         /// </summary>
-        [JsonProperty("WatermarkEraseMethod")]
+        [Newtonsoft.Json.JsonProperty("WatermarkEraseMethod")]
         public string WatermarkEraseMethod{ get; set; }
 
         /// <summary>
         /// <p>Watermark removal model. Basic Edition: provides average effects and high cost performance. It applies to animations or videos with clean backgrounds. Advanced Edition: provides better effectiveness and applies to realistic-style videos such as mini-dramas. </p><ul><li>basic </li><li>advanced</li></ul>
         /// </summary>
-        [JsonProperty("WatermarkModel")]
+        [Newtonsoft.Json.JsonProperty("WatermarkModel")]
         public string WatermarkModel{ get; set; }
 
         /// <summary>
         /// <p>Automatically erase custom regions. For selected regions, use the AI model to automatically detect and erase existing targets. Note: When the erase method is set to custom, this parameter will not take effect. To clear regions, input []. If not provided, the template region information remains unchanged.</p>
         /// </summary>
-        [JsonProperty("AutoAreas")]
+        [Newtonsoft.Json.JsonProperty("AutoAreas")]
         public MPSEraseArea[] AutoAreas{ get; set; }
 
         /// <summary>
         /// <p>Designate the removal of custom regions. For specified regions, directly perform erasure without detection and recognition within a selected time range. Note: Import [] to clear regions. The template region information remains unchanged if not imported.</p>
         /// </summary>
-        [JsonProperty("CustomAreas")]
+        [Newtonsoft.Json.JsonProperty("CustomAreas")]
         public MPSEraseTimeArea[] CustomAreas{ get; set; }
 
 

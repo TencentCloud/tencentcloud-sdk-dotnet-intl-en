@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferClusterZoneRequest : AbstractModel
+    public class TransferClusterZoneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source cluster Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Target zone
         /// </summary>
-        [JsonProperty("DstZone")]
+        [Newtonsoft.Json.JsonProperty("DstZone")]
         public string DstZone{ get; set; }
 
         /// <summary>
         /// Threshold for primary-secondary data latency verification during cross-AZ migration, in milliseconds (ms).
         /// </summary>
-        [JsonProperty("MaxLag")]
+        [Newtonsoft.Json.JsonProperty("MaxLag")]
         public long? MaxLag{ get; set; }
 
         /// <summary>
         /// Immediate: immediate execution. InMaintain: execute within the time window.
         /// </summary>
-        [JsonProperty("TransferType")]
+        [Newtonsoft.Json.JsonProperty("TransferType")]
         public string TransferType{ get; set; }
 
         /// <summary>
         /// Secondary AZ in a multi-availability zone
         /// </summary>
-        [JsonProperty("DstSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("DstSlaveZone")]
         public string DstSlaveZone{ get; set; }
 
         /// <summary>
         /// Target zone info for proxy migration
         /// </summary>
-        [JsonProperty("ProxyZones")]
+        [Newtonsoft.Json.JsonProperty("ProxyZones")]
         public ProxyZone[] ProxyZones{ get; set; }
 
 

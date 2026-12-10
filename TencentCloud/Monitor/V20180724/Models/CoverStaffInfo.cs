@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoverStaffInfo : AbstractModel
+    public class CoverStaffInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shift personnel ID group.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CoverStaffIDs")]
+        [Newtonsoft.Json.JsonProperty("CoverStaffIDs")]
         public string[] CoverStaffIDs{ get; set; }
 
         /// <summary>
         /// Shift start time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CoverStartTime")]
+        [Newtonsoft.Json.JsonProperty("CoverStartTime")]
         public long? CoverStartTime{ get; set; }
 
         /// <summary>
         /// Shift end time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CoverEndTime")]
+        [Newtonsoft.Json.JsonProperty("CoverEndTime")]
         public long? CoverEndTime{ get; set; }
 
 

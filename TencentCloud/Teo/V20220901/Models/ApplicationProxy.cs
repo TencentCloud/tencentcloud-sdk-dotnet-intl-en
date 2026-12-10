@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationProxy : AbstractModel
+    public class ApplicationProxy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Site name.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Proxy ID.
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// When ProxyType=hostname, it indicates a domain name or subdomain.
         /// When ProxyType=instance, it indicates the proxy name.
         /// </summary>
-        [JsonProperty("ProxyName")]
+        [Newtonsoft.Json.JsonProperty("ProxyName")]
         public string ProxyName{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`hostname`: Create by subdomain name;</li>
         /// <li>`instance`: Create by instance.</li>
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`ip`: Anycast IP;</li>
         /// <li>`domain`: CNAME.</li>
         /// </summary>
-        [JsonProperty("PlatType")]
+        [Newtonsoft.Json.JsonProperty("PlatType")]
         public string PlatType{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>overseas: global (excluding the Chinese mainland).</li>
         /// Default value: overseas
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0: Disable security;</li>
         /// <li>1: Enable security.</li>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public long? SecurityType{ get; set; }
 
         /// <summary>
@@ -87,13 +85,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0: disable acceleration;</li>
         /// <li>1: Enable acceleration.</li>
         /// </summary>
-        [JsonProperty("AccelerateType")]
+        [Newtonsoft.Json.JsonProperty("AccelerateType")]
         public long? AccelerateType{ get; set; }
 
         /// <summary>
         /// Session hold time, in seconds.
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -104,7 +102,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>stopping: disabling;</li>
         /// <li>fail: deployment or disabling failed.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -114,44 +112,44 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>recover: unblocked;</li>
         /// <li>`recovering`: The name server is being unblocked.</li>
         /// </summary>
-        [JsonProperty("BanStatus")]
+        [Newtonsoft.Json.JsonProperty("BanStatus")]
         public string BanStatus{ get; set; }
 
         /// <summary>
         /// Scheduling information.
         /// </summary>
-        [JsonProperty("ScheduleValue")]
+        [Newtonsoft.Json.JsonProperty("ScheduleValue")]
         public string[] ScheduleValue{ get; set; }
 
         /// <summary>
         /// When ProxyType=hostname:
         /// Indicates the unique ID of the proxy acceleration.
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
         /// <summary>
         /// Ipv6 access configuration.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Update time.
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Rule list.
         /// </summary>
-        [JsonProperty("ApplicationProxyRules")]
+        [Newtonsoft.Json.JsonProperty("ApplicationProxyRules")]
         public ApplicationProxyRule[] ApplicationProxyRules{ get; set; }
 
         /// <summary>
         /// Acceleration optimization configuration for the Chinese mainland.
         /// </summary>
-        [JsonProperty("AccelerateMainland")]
+        [Newtonsoft.Json.JsonProperty("AccelerateMainland")]
         public AccelerateMainland AccelerateMainland{ get; set; }
 
 

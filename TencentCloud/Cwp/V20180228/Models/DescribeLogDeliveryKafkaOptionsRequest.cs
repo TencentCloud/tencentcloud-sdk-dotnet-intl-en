@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogDeliveryKafkaOptionsRequest : AbstractModel
+    public class DescribeLogDeliveryKafkaOptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Kafka instance ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryPermission : AbstractModel
+    public class CategoryPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether the current user can add subcategories</p>
         /// </summary>
-        [JsonProperty("CanAdd")]
+        [Newtonsoft.Json.JsonProperty("CanAdd")]
         public bool? CanAdd{ get; set; }
 
         /// <summary>
         /// <p>Whether the current user can delete the category</p>
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// <p>Whether the current user can edit this category</p>
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
 

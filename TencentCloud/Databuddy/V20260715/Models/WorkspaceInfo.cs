@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkspaceInfo : AbstractModel
+    public class WorkspaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Workspace ID
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// Workspace name
         /// </summary>
-        [JsonProperty("WorkspaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceName")]
         public string WorkspaceName{ get; set; }
 
         /// <summary>
         /// Workspace description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Workspace region (for example, ap-guangzhou)
         /// </summary>
-        [JsonProperty("WorkspaceRegion")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceRegion")]
         public string WorkspaceRegion{ get; set; }
 
         /// <summary>
-        /// Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+        /// Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// Failure reason (valid when Status=2, indicating creation failure)
+        /// Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
         /// </summary>
-        [JsonProperty("ErrorReason")]
+        [Newtonsoft.Json.JsonProperty("ErrorReason")]
         public string ErrorReason{ get; set; }
 
         /// <summary>
         /// Creator information
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public StandardUserInfo Creator{ get; set; }
 
         /// <summary>
-        /// Creation time. Millisecond timestamp
+        /// Creation time, a timestamp in milliseconds
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// Last update time. Timestamp in milliseconds
+        /// Update time, a timestamp in milliseconds
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// Whether the current user has access permission for the workspace
+        /// Indicates whether the current user has access to the workspace.
         /// </summary>
-        [JsonProperty("HasAccess")]
+        [Newtonsoft.Json.JsonProperty("HasAccess")]
         public bool? HasAccess{ get; set; }
 
 

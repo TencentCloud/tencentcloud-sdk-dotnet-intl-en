@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTextSettings : AbstractModel
+    public class DescribeTextSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Text
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// Origin
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// The watermark image's horizontal distance from the origin as a percentage of the video width
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public long? XPos{ get; set; }
 
         /// <summary>
         /// The watermark image's vertical distance from the origin as a percentage of the video height
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public long? YPos{ get; set; }
 
         /// <summary>
         /// Font size
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public long? FontSize{ get; set; }
 
         /// <summary>
         /// Font color
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
 

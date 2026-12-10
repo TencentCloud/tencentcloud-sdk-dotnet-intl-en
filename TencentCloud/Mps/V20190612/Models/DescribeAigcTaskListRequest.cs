@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcTaskListRequest : AbstractModel
+    public class DescribeAigcTaskListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Start query page</p>
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// <p>How many data entries to retrieve on the current page</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>Query filter conditions.</p>
         /// </summary>
-        [JsonProperty("QueryTaskFilter")]
+        [Newtonsoft.Json.JsonProperty("QueryTaskFilter")]
         public QueryTaskFilter QueryTaskFilter{ get; set; }
 
 

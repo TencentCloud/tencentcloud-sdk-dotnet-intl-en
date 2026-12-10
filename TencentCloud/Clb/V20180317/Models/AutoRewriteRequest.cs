@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoRewriteRequest : AbstractModel
+    public class AutoRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// `HTTPS:443` listener ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// The domain name to be redirected under the listener `HTTPS:443`. If it is left empty, all domain names under the listener `HTTPS:443` will be configured with redirects.
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Redirection status code. Valid values: 301, 302, and 307.
         /// </summary>
-        [JsonProperty("RewriteCodes")]
+        [Newtonsoft.Json.JsonProperty("RewriteCodes")]
         public long?[] RewriteCodes{ get; set; }
 
         /// <summary>
         /// Whether the matched URL is carried in redirection.
         /// </summary>
-        [JsonProperty("TakeUrls")]
+        [Newtonsoft.Json.JsonProperty("TakeUrls")]
         public bool?[] TakeUrls{ get; set; }
 
 

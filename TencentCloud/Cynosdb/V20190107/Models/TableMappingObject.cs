@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableMappingObject : AbstractModel
+    public class TableMappingObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source instance Id
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Map database names
         /// </summary>
-        [JsonProperty("MapDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("MapDatabaseName")]
         public string MapDatabaseName{ get; set; }
 
         /// <summary>
         /// Mapping table name
         /// </summary>
-        [JsonProperty("MapTableName")]
+        [Newtonsoft.Json.JsonProperty("MapTableName")]
         public string MapTableName{ get; set; }
 
         /// <summary>
         /// Synchronization status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Sync progress
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public float? Process{ get; set; }
 
         /// <summary>
         /// Delay
         /// </summary>
-        [JsonProperty("Lag")]
+        [Newtonsoft.Json.JsonProperty("Lag")]
         public long? Lag{ get; set; }
 
         /// <summary>
         /// Message
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Whether it is the main table
         /// </summary>
-        [JsonProperty("IsPrimary")]
+        [Newtonsoft.Json.JsonProperty("IsPrimary")]
         public bool? IsPrimary{ get; set; }
 
         /// <summary>
         /// Fill value of the virtual column
         /// </summary>
-        [JsonProperty("VirtualColValue")]
+        [Newtonsoft.Json.JsonProperty("VirtualColValue")]
         public string VirtualColValue{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainAliasRequest : AbstractModel
+    public class DeleteDomainAliasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain alias ID. You can view all domain aliases and their IDs via the `DescribeDomainAliasList` API.
         /// </summary>
-        [JsonProperty("DomainAliasId")]
+        [Newtonsoft.Json.JsonProperty("DomainAliasId")]
         public long? DomainAliasId{ get; set; }
 
         /// <summary>
         /// Domain
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// The domain ID. `DomainId` takes priority over `Domain`. If `DomainId` is passed in, `Domain` is ignored. You can view all `Domain` and `DomainId` values via the `DescribeDomainList` API.
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public long? DomainId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatFwVpcDnsSwitchRequest : AbstractModel
+    public class ModifyNatFwVpcDnsSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT firewall ID
         /// </summary>
-        [JsonProperty("NatFwInsId")]
+        [Newtonsoft.Json.JsonProperty("NatFwInsId")]
         public string NatFwInsId{ get; set; }
 
         /// <summary>
         /// DNS toggle list
         /// </summary>
-        [JsonProperty("DnsVpcSwitchLst")]
+        [Newtonsoft.Json.JsonProperty("DnsVpcSwitchLst")]
         public DnsVpcSwitch[] DnsVpcSwitchLst{ get; set; }
 
 

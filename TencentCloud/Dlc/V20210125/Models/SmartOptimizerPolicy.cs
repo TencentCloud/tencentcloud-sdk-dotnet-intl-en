@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartOptimizerPolicy : AbstractModel
+    public class SmartOptimizerPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to inherit it
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Inherit")]
+        [Newtonsoft.Json.JsonProperty("Inherit")]
         public string Inherit{ get; set; }
 
         /// <summary>
         /// ResourceInfo
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceInfo[] Resources{ get; set; }
 
         /// <summary>
         /// SmartOptimizerWrittenPolicy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Written")]
+        [Newtonsoft.Json.JsonProperty("Written")]
         public SmartOptimizerWrittenPolicy Written{ get; set; }
 
         /// <summary>
         /// SmartOptimizerLifecyclePolicy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public SmartOptimizerLifecyclePolicy Lifecycle{ get; set; }
 
         /// <summary>
         /// SmartOptimizerIndexPolicy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public SmartOptimizerIndexPolicy Index{ get; set; }
 
 

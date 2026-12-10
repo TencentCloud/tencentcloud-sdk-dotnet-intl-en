@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineImageVersion : AbstractModel
+    public class DataEngineImageVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the major version of the image
         /// </summary>
-        [JsonProperty("ImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionId")]
         public string ImageVersionId{ get; set; }
 
         /// <summary>
         /// Name of the major version of the image
         /// </summary>
-        [JsonProperty("ImageVersion")]
+        [Newtonsoft.Json.JsonProperty("ImageVersion")]
         public string ImageVersion{ get; set; }
 
         /// <summary>
         /// Description of the major version of the image
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Whether it is a public version: 1: public version; 2: private version
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public ulong? IsPublic{ get; set; }
 
         /// <summary>
         /// Cluster types: SparkSQL, PrestoSQL, and SparkBatch
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// Version status. 1: initializing; 2: online; 3: offline
         /// </summary>
-        [JsonProperty("IsSharedEngine")]
+        [Newtonsoft.Json.JsonProperty("IsSharedEngine")]
         public ulong? IsSharedEngine{ get; set; }
 
         /// <summary>
         /// Version status. 1: initializing; 2: online; 3: offline
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public ulong? State{ get; set; }
 
         /// <summary>
         /// Insert time
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

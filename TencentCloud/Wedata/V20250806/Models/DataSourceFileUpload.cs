@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceFileUpload : AbstractModel
+    public class DataSourceFileUpload : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Truststore authentication file, default filename truststore.jks.
         /// </summary>
-        [JsonProperty("TrustStore")]
+        [Newtonsoft.Json.JsonProperty("TrustStore")]
         public string TrustStore{ get; set; }
 
         /// <summary>
         /// Keystore authentication file, default filename keystore.jks.
         /// </summary>
-        [JsonProperty("KeyStore")]
+        [Newtonsoft.Json.JsonProperty("KeyStore")]
         public string KeyStore{ get; set; }
 
         /// <summary>
         /// core-site.xml file.
         /// </summary>
-        [JsonProperty("CoreSite")]
+        [Newtonsoft.Json.JsonProperty("CoreSite")]
         public string CoreSite{ get; set; }
 
         /// <summary>
         /// hdfs-site.xml file.
         /// </summary>
-        [JsonProperty("HdfsSite")]
+        [Newtonsoft.Json.JsonProperty("HdfsSite")]
         public string HdfsSite{ get; set; }
 
         /// <summary>
         /// hive-site.xml file.
         /// </summary>
-        [JsonProperty("HiveSite")]
+        [Newtonsoft.Json.JsonProperty("HiveSite")]
         public string HiveSite{ get; set; }
 
         /// <summary>
         /// hbase-site file.
         /// </summary>
-        [JsonProperty("HBASESite")]
+        [Newtonsoft.Json.JsonProperty("HBASESite")]
         public string HBASESite{ get; set; }
 
         /// <summary>
         /// Keytab file, default filename [data source name].keytab.
         /// </summary>
-        [JsonProperty("KeyTab")]
+        [Newtonsoft.Json.JsonProperty("KeyTab")]
         public string KeyTab{ get; set; }
 
         /// <summary>
         /// krb5.conf file.
         /// </summary>
-        [JsonProperty("KRB5Conf")]
+        [Newtonsoft.Json.JsonProperty("KRB5Conf")]
         public string KRB5Conf{ get; set; }
 
         /// <summary>
         /// Private key, default filename private_key.pem.
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// Public key, default filename public_key.pem.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
 

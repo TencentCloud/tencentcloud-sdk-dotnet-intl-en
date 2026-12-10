@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBSBackupSetCommentRequest : AbstractModel
+    public class ModifyDBSBackupSetCommentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Backup set ID. the value comes from the DescribeDBSBackupSets api response.</p>
         /// </summary>
-        [JsonProperty("BackupSetId")]
+        [Newtonsoft.Json.JsonProperty("BackupSetId")]
         public long? BackupSetId{ get; set; }
 
         /// <summary>
         /// <P>Backup notes.</p>
         /// </summary>
-        [JsonProperty("NewBackupName")]
+        [Newtonsoft.Json.JsonProperty("NewBackupName")]
         public string NewBackupName{ get; set; }
 
 

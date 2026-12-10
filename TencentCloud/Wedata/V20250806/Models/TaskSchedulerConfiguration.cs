@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskSchedulerConfiguration : AbstractModel
+    public class TaskSchedulerConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,86 +34,86 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// MINUTE_CYCLE: specifies the minute cycle.
         /// CRONTAB_CYCLE: specifies the crontab expression type
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// Time zone.
         /// </summary>
-        [JsonProperty("ScheduleTimeZone")]
+        [Newtonsoft.Json.JsonProperty("ScheduleTimeZone")]
         public string ScheduleTimeZone{ get; set; }
 
         /// <summary>
         /// 0 2 3 1,L,2 * ?	
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// Effective date.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End date
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Execution time. the left-closed interval.
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// Execution time. right closed interval.
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// Whether calendar scheduling is enabled. Valid values: 1 (enabled), 0 (disabled).
         /// </summary>
-        [JsonProperty("CalendarOpen")]
+        [Newtonsoft.Json.JsonProperty("CalendarOpen")]
         public string CalendarOpen{ get; set; }
 
         /// <summary>
         /// Calendar id.
         /// </summary>
-        [JsonProperty("CalendarId")]
+        [Newtonsoft.Json.JsonProperty("CalendarId")]
         public string CalendarId{ get; set; }
 
         /// <summary>
         /// Calendar name, which needs to be obtained from DescribeScheduleCalendarPageList API.
         /// </summary>
-        [JsonProperty("CalendarName")]
+        [Newtonsoft.Json.JsonProperty("CalendarName")]
         public string CalendarName{ get; set; }
 
         /// <summary>
         /// Self-Dependent. Valid values: parallel, serial, orderly. Default value: serial. 
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public string SelfDepend{ get; set; }
 
         /// <summary>
         /// Specifies the upstream dependency array.
         /// </summary>
-        [JsonProperty("UpstreamDependencyConfigList")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDependencyConfigList")]
         public DependencyTaskBrief[] UpstreamDependencyConfigList{ get; set; }
 
         /// <summary>
         /// Downstream dependency array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DownstreamDependencyConfigList")]
+        [Newtonsoft.Json.JsonProperty("DownstreamDependencyConfigList")]
         public DependencyTaskBrief[] DownstreamDependencyConfigList{ get; set; }
 
         /// <summary>
         /// Array of Events
         /// </summary>
-        [JsonProperty("EventListenerList")]
+        [Newtonsoft.Json.JsonProperty("EventListenerList")]
         public EventListener[] EventListenerList{ get; set; }
 
         /// <summary>
@@ -127,25 +125,25 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// * NONE: Rerun or refill is not allowed regardless of success or failure.
         /// </summary>
-        [JsonProperty("AllowRedoType")]
+        [Newtonsoft.Json.JsonProperty("AllowRedoType")]
         public string AllowRedoType{ get; set; }
 
         /// <summary>
         /// Output parameter list.
         /// </summary>
-        [JsonProperty("ParamTaskOutList")]
+        [Newtonsoft.Json.JsonProperty("ParamTaskOutList")]
         public OutTaskParameter[] ParamTaskOutList{ get; set; }
 
         /// <summary>
         /// Input parameter list.
         /// </summary>
-        [JsonProperty("ParamTaskInList")]
+        [Newtonsoft.Json.JsonProperty("ParamTaskInList")]
         public InTaskParameter[] ParamTaskInList{ get; set; }
 
         /// <summary>
         /// Output registration.
         /// </summary>
-        [JsonProperty("TaskOutputRegistryList")]
+        [Newtonsoft.Json.JsonProperty("TaskOutputRegistryList")]
         public TaskDataRegistry[] TaskOutputRegistryList{ get; set; }
 
         /// <summary>
@@ -153,14 +151,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// T_PLUS_0: specifies t+0 generation. default policy.
         /// T_PLUS_1: specifies t+1 generation.
         /// </summary>
-        [JsonProperty("InitStrategy")]
+        [Newtonsoft.Json.JsonProperty("InitStrategy")]
         public string InitStrategy{ get; set; }
 
         /// <summary>
         /// Scheduling type: 0 normal scheduling 1 dry-run scheduling, defaults to 0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScheduleRunType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleRunType")]
         [System.Obsolete]
         public long? ScheduleRunType{ get; set; }
 
@@ -168,42 +166,42 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// (Deprecated, recommend using DownstreamDependencyConfigList) downstream dependency array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DownStreamDependencyConfigList")]
+        [Newtonsoft.Json.JsonProperty("DownStreamDependencyConfigList")]
         [System.Obsolete]
         public DependencyTaskBrief[] DownStreamDependencyConfigList{ get; set; }
 
         /// <summary>
         /// Task scheduling priority. valid values: 4 (high), 5 (medium), 6 (low). default: 6.
         /// </summary>
-        [JsonProperty("RunPriority")]
+        [Newtonsoft.Json.JsonProperty("RunPriority")]
         [System.Obsolete]
         public ulong? RunPriority{ get; set; }
 
         /// <summary>
         /// Retry policy. retry wait time in minutes. default: 5.
         /// </summary>
-        [JsonProperty("RetryWait")]
+        [Newtonsoft.Json.JsonProperty("RetryWait")]
         [System.Obsolete]
         public long? RetryWait{ get; set; }
 
         /// <summary>
         /// Specifies the maximum attempts of the retry policy. default: 4.
         /// </summary>
-        [JsonProperty("MaxRetryAttempts")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryAttempts")]
         [System.Obsolete]
         public long? MaxRetryAttempts{ get; set; }
 
         /// <summary>
         /// Timeout Handling Policy: Execution Timeout (in minutes), default: -1
         /// </summary>
-        [JsonProperty("ExecutionTTL")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTTL")]
         [System.Obsolete]
         public long? ExecutionTTL{ get; set; }
 
         /// <summary>
         /// Timeout Handling Policy: Wait Duration Timeout  (in minutes), default: -1
         /// </summary>
-        [JsonProperty("WaitExecutionTotalTTL")]
+        [Newtonsoft.Json.JsonProperty("WaitExecutionTotalTTL")]
         [System.Obsolete]
         public string WaitExecutionTotalTTL{ get; set; }
 
@@ -211,42 +209,42 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Scheduling type: 0 normal scheduling 1 dry-run scheduling, defaults to 0.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public long? ScheduleType{ get; set; }
 
         /// <summary>
         /// Task scheduling priority execution priority 4 high 5 medium 6 low, default: 6.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RunPriorityType")]
+        [Newtonsoft.Json.JsonProperty("RunPriorityType")]
         public long? RunPriorityType{ get; set; }
 
         /// <summary>
         /// Retry policy retry wait time, in minutes: default: 5.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetryWaitMinute")]
+        [Newtonsoft.Json.JsonProperty("RetryWaitMinute")]
         public long? RetryWaitMinute{ get; set; }
 
         /// <summary>
         /// Retry policy maximum attempts. default: 4.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxRetryNumber")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryNumber")]
         public long? MaxRetryNumber{ get; set; }
 
         /// <summary>
         /// Timeout handling strategy runtime timeout (unit: minutes) defaults to -1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExecutionTTLMinute")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTTLMinute")]
         public long? ExecutionTTLMinute{ get; set; }
 
         /// <summary>
         /// Timeout handling strategy wait for the total duration timeout (measurement unit: minutes) defaults to -1.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WaitExecutionTotalTTLMinute")]
+        [Newtonsoft.Json.JsonProperty("WaitExecutionTotalTTLMinute")]
         public long? WaitExecutionTotalTTLMinute{ get; set; }
 
 

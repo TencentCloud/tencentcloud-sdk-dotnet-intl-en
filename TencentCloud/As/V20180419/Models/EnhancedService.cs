@@ -17,36 +17,34 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enables the Cloud Security service. If this parameter is not specified, the Cloud Security service will be enabled by default.
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// Enables the Cloud Monitor service. If this parameter is not specified, the Cloud Monitor service will be enabled by default.
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunMonitorServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// Deprecated parameter.
         /// </summary>
-        [JsonProperty("AutomationService")]
+        [Newtonsoft.Json.JsonProperty("AutomationService")]
         [System.Obsolete]
         public RunAutomationServiceEnabled[] AutomationService{ get; set; }
 
         /// <summary>
         /// Enable TAT service. If this parameter is not specified, the default logic is the same as that of the CVM instance. Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutomationToolsService")]
+        [Newtonsoft.Json.JsonProperty("AutomationToolsService")]
         public RunAutomationServiceEnabled AutomationToolsService{ get; set; }
 
 

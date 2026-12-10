@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusInstancesRequest : AbstractModel
+    public class DescribePrometheusInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queries by instance ID or IDs. Instance ID is in the format of `prom-xxxxxxxx`. Up to 100 instances can be queried in one request.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -43,43 +41,43 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>9: Service suspended for overdue payment</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long?[] InstanceStatus{ get; set; }
 
         /// <summary>
         /// Filter by instance name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Filter by AZ in the format of `ap-guangzhou-1`
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// Filter by tag key-value pair. The `tag-key` should be replaced with a specific tag key.
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public PrometheusTag[] TagFilters{ get; set; }
 
         /// <summary>
         /// Filter by instance IPv4 address
         /// </summary>
-        [JsonProperty("IPv4Address")]
+        [Newtonsoft.Json.JsonProperty("IPv4Address")]
         public string[] IPv4Address{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <li>2: Yearly/Monthly subscription</li>
         /// <li>3: Pay-as-you-go</li>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public long? InstanceChargeType{ get; set; }
 
 

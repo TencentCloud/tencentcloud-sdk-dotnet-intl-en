@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcAudioCloneInput : AbstractModel
+    public class CreateAigcAudioCloneInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Original audio file. The model will use the voice type of the audio passed in this parameter as an example to replicate the timbre.</p>
         /// </summary>
-        [JsonProperty("AudioFileInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioFileInfo")]
         public AigcAudioCloneInputFileInfo AudioFileInfo{ get; set; }
 
         /// <summary>
         /// <p>Custom Voice ID.</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Clone the audition parameter.</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>Sample audio for voice replication.</p>
         /// </summary>
-        [JsonProperty("PromptAudioFileInfo")]
+        [Newtonsoft.Json.JsonProperty("PromptAudioFileInfo")]
         public AigcAudioCloneInputFileInfo PromptAudioFileInfo{ get; set; }
 
         /// <summary>
         /// <p>Text content corresponding to the sample audio.</p>
         /// </summary>
-        [JsonProperty("PromptText")]
+        [Newtonsoft.Json.JsonProperty("PromptText")]
         public string PromptText{ get; set; }
 
         /// <summary>
         /// <p>Pass-through parameter.</p>
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
 

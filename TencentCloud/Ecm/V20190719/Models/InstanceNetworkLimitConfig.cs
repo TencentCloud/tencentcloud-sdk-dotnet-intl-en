@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNetworkLimitConfig : AbstractModel
+    public class InstanceNetworkLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// ENI quantity limit
         /// </summary>
-        [JsonProperty("NetworkInterfaceLimit")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceLimit")]
         public long? NetworkInterfaceLimit{ get; set; }
 
         /// <summary>
         /// Private IP quantity limit per ENI
         /// </summary>
-        [JsonProperty("InnerIpPerNetworkInterface")]
+        [Newtonsoft.Json.JsonProperty("InnerIpPerNetworkInterface")]
         public long? InnerIpPerNetworkInterface{ get; set; }
 
         /// <summary>
         /// Public IP limit per instance
         /// </summary>
-        [JsonProperty("PublicIpPerInstance")]
+        [Newtonsoft.Json.JsonProperty("PublicIpPerInstance")]
         public long? PublicIpPerInstance{ get; set; }
 
 

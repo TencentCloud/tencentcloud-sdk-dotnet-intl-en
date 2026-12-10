@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGlobalDomainACLRequest : AbstractModel
+    public class DescribeGlobalDomainACLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pagination offset. 
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// Domain type. Valid value: 1: Allowed; 2: Blocked.
         /// </summary>
-        [JsonProperty("DomainTypes")]
+        [Newtonsoft.Json.JsonProperty("DomainTypes")]
         public long?[] DomainTypes{ get; set; }
 
         /// <summary>
         /// Search keyword (domain).
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

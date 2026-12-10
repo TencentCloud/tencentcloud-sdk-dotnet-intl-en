@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelSummary : AbstractModel
+    public class LabelSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag ID.</p>
         /// </summary>
-        [JsonProperty("LabelId")]
+        [Newtonsoft.Json.JsonProperty("LabelId")]
         public string LabelId{ get; set; }
 
         /// <summary>
         /// <p>Metadata configuration (configuration message when the tag is set to metadata)</p>
         /// </summary>
-        [JsonProperty("MetaValue")]
+        [Newtonsoft.Json.JsonProperty("MetaValue")]
         public MetaValue MetaValue{ get; set; }
 
         /// <summary>
         /// <p>Tag name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Number of resources referring to the tag</p>
         /// </summary>
-        [JsonProperty("RefCount")]
+        [Newtonsoft.Json.JsonProperty("RefCount")]
         public ulong? RefCount{ get; set; }
 
         /// <summary>
         /// <p>Tag value (standard word + synonym list)</p>
         /// </summary>
-        [JsonProperty("TermList")]
+        [Newtonsoft.Json.JsonProperty("TermList")]
         public LabelTerm[] TermList{ get; set; }
 
         /// <summary>
         /// <p>Total number of tag values.</p>
         /// </summary>
-        [JsonProperty("TermTotalCount")]
+        [Newtonsoft.Json.JsonProperty("TermTotalCount")]
         public ulong? TermTotalCount{ get; set; }
 
 

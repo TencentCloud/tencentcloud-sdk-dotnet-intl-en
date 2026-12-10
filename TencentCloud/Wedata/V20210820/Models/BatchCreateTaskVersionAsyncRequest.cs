@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchCreateTaskVersionAsyncRequest : AbstractModel
+    public class BatchCreateTaskVersionAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task information
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public BatchCreateTaskVersionDTO[] Tasks{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Specifies whether to run automatically
         /// </summary>
-        [JsonProperty("AutoRun")]
+        [Newtonsoft.Json.JsonProperty("AutoRun")]
         public bool? AutoRun{ get; set; }
 
         /// <summary>
         /// Alert method: email-email; sms-sms; wecom-wecom
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string AlarmWays{ get; set; }
 
         /// <summary>
         /// Alarm object: 1. Project Administrator. 2. Task Owner
         /// </summary>
-        [JsonProperty("AlarmRecipientTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipientTypes")]
         public string AlarmRecipientTypes{ get; set; }
 
         /// <summary>
         /// Whether validation is required to check if the parent task has been submitted to scheduling
         /// </summary>
-        [JsonProperty("NeedCheckParentSubmitted")]
+        [Newtonsoft.Json.JsonProperty("NeedCheckParentSubmitted")]
         public bool? NeedCheckParentSubmitted{ get; set; }
 
 

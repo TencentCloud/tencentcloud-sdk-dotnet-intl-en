@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBlockIPListRequest : AbstractModel
+    public class ModifyBlockIPListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
@@ -39,31 +37,31 @@ namespace TencentCloud.Clb.V20180317.Models
         /// <li> del_blocked (deletes IPs from blocklist)</li>
         /// <li> flush_blocked (clears blocklist)</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Header field that stores real client IPs
         /// </summary>
-        [JsonProperty("ClientIPField")]
+        [Newtonsoft.Json.JsonProperty("ClientIPField")]
         public string ClientIPField{ get; set; }
 
         /// <summary>
         /// List of blocked IPs. The array can contain up to 200,000 entries in one operation.
         /// </summary>
-        [JsonProperty("BlockIPList")]
+        [Newtonsoft.Json.JsonProperty("BlockIPList")]
         public string[] BlockIPList{ get; set; }
 
         /// <summary>
         /// Expiration time in seconds. Default value: 3600
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// IP adding policy. Valid value: fifo (if a blocklist is full, new IPs added to the blocklist will adopt the first-in first-out policy)
         /// </summary>
-        [JsonProperty("AddStrategy")]
+        [Newtonsoft.Json.JsonProperty("AddStrategy")]
         public string AddStrategy{ get; set; }
 
 

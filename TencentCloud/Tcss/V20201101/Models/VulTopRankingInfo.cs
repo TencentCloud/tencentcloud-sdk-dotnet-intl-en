@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulTopRankingInfo : AbstractModel
+    public class VulTopRankingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Severity. Valid values: `CRITICAL` (critical); `HIGH` (high);`MIDDLE` (medium);`LOW` (low).
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Number of affected images
         /// </summary>
-        [JsonProperty("AffectedImageCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedImageCount")]
         public long? AffectedImageCount{ get; set; }
 
         /// <summary>
         /// Number of affected containers
         /// </summary>
-        [JsonProperty("AffectedContainerCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedContainerCount")]
         public long? AffectedContainerCount{ get; set; }
 
         /// <summary>
         /// Vulnerability ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// POC ID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
 

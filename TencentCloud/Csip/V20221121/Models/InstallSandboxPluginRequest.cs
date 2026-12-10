@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallSandboxPluginRequest : AbstractModel
+    public class InstallSandboxPluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST: HOST
         /// CONTAINER: Container
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// Installation target range
         /// Input parameter limits: If EffectType is INCLUDE, EffectAssets must not be empty. If EffectType is EXCLUDE, EffectAssets can be an empty array (meaning deployment to all AI Agent assets).
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
 

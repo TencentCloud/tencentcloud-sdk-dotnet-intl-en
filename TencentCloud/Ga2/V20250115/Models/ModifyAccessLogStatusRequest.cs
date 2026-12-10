@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessLogStatusRequest : AbstractModel
+    public class ModifyAccessLogStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Log Unique Id</p>
         /// </summary>
-        [JsonProperty("LogPushTaskId")]
+        [Newtonsoft.Json.JsonProperty("LogPushTaskId")]
         public string LogPushTaskId{ get; set; }
 
         /// <summary>
         /// <p>Status (Start START, Stop STOP)</p><p>Enumeration values:</p><ul><li>START: Start</li><li>STOP: Stop</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Unique Id of the GA instance.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
 

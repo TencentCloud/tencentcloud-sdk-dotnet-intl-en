@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpstreamHealthCheckConfig : AbstractModel
+    public class UpstreamHealthCheckConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enable active health check
         /// </summary>
-        [JsonProperty("EnableActiveHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableActiveHealthCheck")]
         public bool? EnableActiveHealthCheck{ get; set; }
 
         /// <summary>
         /// Active health check configuration
         /// </summary>
-        [JsonProperty("ActiveHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("ActiveHealthCheck")]
         public KongActiveHealthCheck ActiveHealthCheck{ get; set; }
 
         /// <summary>
         /// Enable passive health check
         /// </summary>
-        [JsonProperty("EnablePassiveHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnablePassiveHealthCheck")]
         public bool? EnablePassiveHealthCheck{ get; set; }
 
         /// <summary>
         /// Passive health check configuration
         /// </summary>
-        [JsonProperty("PassiveHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("PassiveHealthCheck")]
         public KongPassiveHealthCheck PassiveHealthCheck{ get; set; }
 
         /// <summary>
         /// Consecutive health threshold, unit: times
         /// </summary>
-        [JsonProperty("Successes")]
+        [Newtonsoft.Json.JsonProperty("Successes")]
         public ulong? Successes{ get; set; }
 
         /// <summary>
         /// Continuous anomaly threshold, unit: times	
         /// </summary>
-        [JsonProperty("Failures")]
+        [Newtonsoft.Json.JsonProperty("Failures")]
         public ulong? Failures{ get; set; }
 
         /// <summary>
         /// Timeout threshold, unit: times
         /// </summary>
-        [JsonProperty("Timeouts")]
+        [Newtonsoft.Json.JsonProperty("Timeouts")]
         public ulong? Timeouts{ get; set; }
 
         /// <summary>
         /// Healthy HTTP status code
         /// </summary>
-        [JsonProperty("HealthyHttpStatuses")]
+        [Newtonsoft.Json.JsonProperty("HealthyHttpStatuses")]
         public ulong?[] HealthyHttpStatuses{ get; set; }
 
         /// <summary>
         /// abnormal HTTP status code
         /// </summary>
-        [JsonProperty("UnhealthyHttpStatuses")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyHttpStatuses")]
         public ulong?[] UnhealthyHttpStatuses{ get; set; }
 
         /// <summary>
         /// Health check monitoring blocks nodes with a weight of 0 in reported data
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreZeroWeightNodes")]
+        [Newtonsoft.Json.JsonProperty("IgnoreZeroWeightNodes")]
         [System.Obsolete]
         public bool? IgnoreZeroWeightNodes{ get; set; }
 
         /// <summary>
         /// Health check supports nodes with support weights of 0
         /// </summary>
-        [JsonProperty("ZeroWeightHeathCheck")]
+        [Newtonsoft.Json.JsonProperty("ZeroWeightHeathCheck")]
         public bool? ZeroWeightHeathCheck{ get; set; }
 
 

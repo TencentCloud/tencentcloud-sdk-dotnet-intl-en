@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDevicesRequest : AbstractModel
+    public class GetDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Display records per page. When both PageSize and PageNumber are -1, match all devices with unlimited entries on one page.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Currently viewed page number. When PageSize and PageNumber are both -1, match all devices with unlimited entries on one page.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// Search for a device by keyword (ID or device name). Leave it empty to match all devices.
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 1: Your own equipment;
         /// 2: Third-party device
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public long? DeviceType{ get; set; }
 
 

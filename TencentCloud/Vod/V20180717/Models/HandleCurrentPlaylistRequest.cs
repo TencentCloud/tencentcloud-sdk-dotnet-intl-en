@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HandleCurrentPlaylistRequest : AbstractModel
+    public class HandleCurrentPlaylistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Carousel playlist unique identifier.
         /// </summary>
-        [JsonProperty("RoundPlayId")]
+        [Newtonsoft.Json.JsonProperty("RoundPlayId")]
         public string RoundPlayId{ get; set; }
 
         /// <summary>
         /// Operation type. Valid values: <li>Insert: Insert a program into the current playlist. The inserted program remains valid in subsequent carousel processes.</li> <li>InsertTemporary: Temporarily insert a program into the current playlist. Temporarily inserted programs are only effective during this carousel process.</li><li>Delete: Delete a program from the playlist. Currently playing programs cannot be deleted.</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// Playlist program ID. <li>When Operation is Insert, this field is required. It means the inserted program list is located after this program.</li> <li>When Operation is InsertTemporary, this field is optional. If not filled in, the program is inserted at the latest insertion point. If this field is filled in and SegmentIndex is also filled in, the program is inserted after the SegmentIndex fragment of the program corresponding to ItemId. Otherwise, it is inserted after this program.</li> <li>When Operation is Delete, this field is required. It means to delete this program. Currently playing programs cannot be deleted.</li>
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// Index number of the M3U8 file shard. The SegmentIndex of the first shard in an M3U8 file is 0. This parameter is valid when Operation is InsertTemporary and ItemId has a value.
         /// </summary>
-        [JsonProperty("SegmentIndex")]
+        [Newtonsoft.Json.JsonProperty("SegmentIndex")]
         public long? SegmentIndex{ get; set; }
 
         /// <summary>
         /// Program list. Required when Operation is Insert, InsertTemporary, or Delete. Indicates the program list to operate. Maximum list length: 10.
         /// </summary>
-        [JsonProperty("RoundPlaylist")]
+        [Newtonsoft.Json.JsonProperty("RoundPlaylist")]
         public RoundPlayListItemInfo[] RoundPlaylist{ get; set; }
 
 

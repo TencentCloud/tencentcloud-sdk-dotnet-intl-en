@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomHeaderRequest : AbstractModel
+    public class DescribeCustomHeaderRequest : TencentCloud.Common.AbstractModel
     {
         
 

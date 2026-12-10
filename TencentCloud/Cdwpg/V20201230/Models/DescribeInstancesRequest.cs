@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Searches by instance ID.
         /// </summary>
-        [JsonProperty("SearchInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceId")]
         public string SearchInstanceId{ get; set; }
 
         /// <summary>
         /// Searches by instance name.
         /// </summary>
-        [JsonProperty("SearchInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceName")]
         public string SearchInstanceName{ get; set; }
 
         /// <summary>
         /// Offset.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Limit.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Searched tag list.
         /// </summary>
-        [JsonProperty("SearchTags")]
+        [Newtonsoft.Json.JsonProperty("SearchTags")]
         public SearchTags[] SearchTags{ get; set; }
 
 

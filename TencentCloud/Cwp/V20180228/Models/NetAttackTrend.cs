@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetAttackTrend : AbstractModel
+    public class NetAttackTrend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Time Point, e.g., 2023-05-06
         /// </summary>
-        [JsonProperty("DateTime")]
+        [Newtonsoft.Json.JsonProperty("DateTime")]
         public string DateTime{ get; set; }
 
         /// <summary>
         /// Attack count
         /// </summary>
-        [JsonProperty("AttackCount")]
+        [Newtonsoft.Json.JsonProperty("AttackCount")]
         public ulong? AttackCount{ get; set; }
 
         /// <summary>
         /// Attack Attempts
         /// </summary>
-        [JsonProperty("TryAttackCount")]
+        [Newtonsoft.Json.JsonProperty("TryAttackCount")]
         public ulong? TryAttackCount{ get; set; }
 
         /// <summary>
         /// Attack Success Count
         /// </summary>
-        [JsonProperty("SuccAttackCount")]
+        [Newtonsoft.Json.JsonProperty("SuccAttackCount")]
         public ulong? SuccAttackCount{ get; set; }
 
 

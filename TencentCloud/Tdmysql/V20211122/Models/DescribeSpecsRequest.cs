@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpecsRequest : AbstractModel
+    public class DescribeSpecsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of replicas. Currently supported range: 1-3. Default is 3.</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
         /// <summary>
         /// <p>Exclusive instance</p>
         /// </summary>
-        [JsonProperty("IsExclusiveInstance")]
+        [Newtonsoft.Json.JsonProperty("IsExclusiveInstance")]
         public long? IsExclusiveInstance{ get; set; }
 
         /// <summary>
         /// <p>Availability zone combination list</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
 

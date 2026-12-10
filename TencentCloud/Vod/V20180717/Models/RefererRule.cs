@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefererRule : AbstractModel
+    public class RefererRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>directory: The specified path takes effect;</li>
         /// <li>path: The absolute path takes effect.</li>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>For directory, fill in the path, such as /xxx/test/;</li>
         /// <li>For path, fill in the absolute path, such as /xxx/test.html.</li>
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>whitelist: allowlist;</li>
         /// <li>blocklist: Blocklist.</li>
         /// </summary>
-        [JsonProperty("RefererType")]
+        [Newtonsoft.Json.JsonProperty("RefererType")]
         public string RefererType{ get; set; }
 
         /// <summary>
         /// referer list.
         /// </summary>
-        [JsonProperty("Referers")]
+        [Newtonsoft.Json.JsonProperty("Referers")]
         public string[] Referers{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// When the anti-hotlinking type is allowlist, true indicates that empty referer is allowed, and false indicates that it is not allowed;
         /// If the anti-hotlinking type is a blocklist, true indicates that empty referers are denied, and false indicates that empty referers are not denied.
         /// </summary>
-        [JsonProperty("AllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("AllowEmpty")]
         public bool? AllowEmpty{ get; set; }
 
 

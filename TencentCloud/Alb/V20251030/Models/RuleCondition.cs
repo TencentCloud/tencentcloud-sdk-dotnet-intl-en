@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCondition : AbstractModel
+    public class RuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,19 +32,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Cookie:Cookie.
         /// SourceIp: Source IP.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Cookie configuration.
         /// </summary>
-        [JsonProperty("CookieConfig")]
+        [Newtonsoft.Json.JsonProperty("CookieConfig")]
         public HTTPCookieInfo[] CookieConfig{ get; set; }
 
         /// <summary>
         /// HTTP Header configuration.
         /// </summary>
-        [JsonProperty("HeaderConfig")]
+        [Newtonsoft.Json.JsonProperty("HeaderConfig")]
         public HTTPHeaderInfo HeaderConfig{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Regular expression matching. A value that begins with a tilde (~) indicates regular expression matching. Supported character sets: a-z 0-9 . - ? = ~ _ - + \ ^ * ! $ & | ( ) [ ] .
         /// Wildcard matching. An asterisk (*) matches multiple characters, and a half-width question mark (?) matches any single character. Supported character sets: a-z 0-9 . - _ * ?.
         /// </summary>
-        [JsonProperty("HostConfig")]
+        [Newtonsoft.Json.JsonProperty("HostConfig")]
         public string[] HostConfig{ get; set; }
 
         /// <summary>
         /// Request method. Parameter values: HEAD, GET, POST, OPTIONS, PUT, PATCH, DELETE.
         /// </summary>
-        [JsonProperty("MethodConfig")]
+        [Newtonsoft.Json.JsonProperty("MethodConfig")]
         public string[] MethodConfig{ get; set; }
 
         /// <summary>
@@ -71,19 +69,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// For regular expression matching, it must start with `~`. A `~` at the beginning means case-sensitive, and `~*` at the beginning means case-insensitive. Supported character sets: a-z A-Z 0-9 . - _ / = ? ~ ^ * $ : ( ) [ ] + |.
         /// Wildcard matching. * means multiple character wildcard, and ? means any single character wildcard. Supported character sets: a-z A-Z 0-9 . - _ / = :.
         /// </summary>
-        [JsonProperty("PathConfig")]
+        [Newtonsoft.Json.JsonProperty("PathConfig")]
         public string[] PathConfig{ get; set; }
 
         /// <summary>
         /// Query string configuration.
         /// </summary>
-        [JsonProperty("QueryStringConfig")]
+        [Newtonsoft.Json.JsonProperty("QueryStringConfig")]
         public HTTPQueryStringInfo[] QueryStringConfig{ get; set; }
 
         /// <summary>
         /// Source IP matching configuration. CIDR format, IP address x.x.x.x/32, IP range x.x.x.x/24.
         /// </summary>
-        [JsonProperty("SourceIpConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceIpConfig")]
         public string[] SourceIpConfig{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuWaterMarkText : AbstractModel
+    public class McuWaterMarkText : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The text.
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// The watermark width (pixels).
         /// </summary>
-        [JsonProperty("WaterMarkWidth")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkWidth")]
         public ulong? WaterMarkWidth{ get; set; }
 
         /// <summary>
         /// The watermark height (pixels).
         /// </summary>
-        [JsonProperty("WaterMarkHeight")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkHeight")]
         public ulong? WaterMarkHeight{ get; set; }
 
         /// <summary>
         /// The horizontal offset (pixels) of the watermark.
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// The vertical offset (pixels) of the watermark.
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// The font size.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public ulong? FontSize{ get; set; }
 
         /// <summary>
         /// The text color. The default color is white. Values for some commonly used colors: Red: `0xcc0033`; yellow: `0xcc9900`; green: `0xcccc33`; blue: `0x99CCFF`; black: `0x000000`; white: `0xFFFFFF`; gray: `0x999999`.	
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// The text fill color. If you do not specify this parameter, the fill color will be transparent. Values for some commonly used colors: Red: `0xcc0033`; yellow: `0xcc9900`; green: `0xcccc33`; blue: `0x99CCFF`; black: `0x000000`; white: `0xFFFFFF`; gray: `0x999999`.	
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DynamicPosType")]
+        [Newtonsoft.Json.JsonProperty("DynamicPosType")]
         public ulong? DynamicPosType{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public ulong? ZOrder{ get; set; }
 
         /// <summary>
         /// Watermark font, by default if left blank is Tencent. valid values: Tencent (default), SourceHanSans.
         /// </summary>
-        [JsonProperty("Font")]
+        [Newtonsoft.Json.JsonProperty("Font")]
         public string Font{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRabbitMQServerlessExchangeRequest : AbstractModel
+    public class CreateRabbitMQServerlessExchangeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// VHost parameter.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// exchange name.
         /// </summary>
-        [JsonProperty("ExchangeName")]
+        [Newtonsoft.Json.JsonProperty("ExchangeName")]
         public string ExchangeName{ get; set; }
 
         /// <summary>
         /// Specifies the exchange type. valid values: "fanout", "direct", "topic", "headers".
         /// </summary>
-        [JsonProperty("ExchangeType")]
+        [Newtonsoft.Json.JsonProperty("ExchangeType")]
         public string ExchangeType{ get; set; }
 
         /// <summary>
         /// Specifies the remark for exchange.
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Specifies whether it is a persistent exchange. when the cluster restarts, all exchanges with this field set to "false" will be cleared.
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// Whether to auto-delete this exchange. if set to "true", the exchange will be automatically deleted when all routing relationships on the current exchange are unbound.
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// Specifies whether it is an internal exchange. if set to "true", messages cannot be directly delivered to this exchange. they need to be forwarded through another exchange in the routing settings.
         /// </summary>
-        [JsonProperty("Internal")]
+        [Newtonsoft.Json.JsonProperty("Internal")]
         public bool? Internal{ get; set; }
 
         /// <summary>
         /// Alternative exchange. if a message cannot be sent to the current exchange, it will be sent to this alternative exchange.
         /// </summary>
-        [JsonProperty("AlternateExchange")]
+        [Newtonsoft.Json.JsonProperty("AlternateExchange")]
         public string AlternateExchange{ get; set; }
 
         /// <summary>
         /// exchange type behind delay type, supports "fanout", "direct", "topic", "headers".
         /// </summary>
-        [JsonProperty("DelayedExchangeType")]
+        [Newtonsoft.Json.JsonProperty("DelayedExchangeType")]
         public string DelayedExchangeType{ get; set; }
 
 

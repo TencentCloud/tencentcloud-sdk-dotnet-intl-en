@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRansomDefenseEventsStatusRequest : AbstractModel
+    public class ModifyRansomDefenseEventsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// An array of event IDs that need to be modified, and batch operation is supported.
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// Operations. 0: Pending; 1: Processed; 2: Trusted; 9: Delete Record
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Whether to update all events with the same path.
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
 

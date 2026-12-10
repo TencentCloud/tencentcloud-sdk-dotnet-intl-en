@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFileResult : AbstractModel
+    public class DeleteFileResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Deleted file ID.</p>
+        /// <p>ID of the deleted file</p>
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
-        /// <p>Whether deletion is successful</p>
+        /// <p>Whether the deletion is successful</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

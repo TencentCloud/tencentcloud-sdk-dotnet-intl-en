@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependencyConfig : AbstractModel
+    public class DependencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Only five types of periodic execution dependency configurations: HOUR, DAY, WEEK, MONTH, YEAR, CRONTAB, MINUTE
         /// </summary>
-        [JsonProperty("DependConfType")]
+        [Newtonsoft.Json.JsonProperty("DependConfType")]
         public string DependConfType{ get; set; }
 
         /// <summary>
         /// Dependency Configuration Subordinate Period Type, CURRENT_HOUR, PREVIOUS_HOUR, CURRENT_DAY, PREVIOUS_DAY, PREVIOUS_WEEK, PREVIOUS_FRIDAY, PREVIOUS_WEEKEND, CURRENT_MONTH, PREVIOUS_MONTH, PREVIOUS_END_OF_MONTH
         ///      * PREVIOUS_BEGIN_OF_MONTH,ALL_MONTH_OF_YEAR,ALL_DAY_OF_YEAR,CURRENT_YEAR,CURRENT,CURRENT_MINUTE,PREVIOUS_MINUTE_CYCLE,PREVIOUS_HOUR_CYCLE
         /// </summary>
-        [JsonProperty("SubordinateCyclicType")]
+        [Newtonsoft.Json.JsonProperty("SubordinateCyclicType")]
         public string SubordinateCyclicType{ get; set; }
 
         /// <summary>
         /// WAITING, waiting (default policy) EXECUTING: executing
         /// </summary>
-        [JsonProperty("DependencyStrategy")]
+        [Newtonsoft.Json.JsonProperty("DependencyStrategy")]
         public string DependencyStrategy{ get; set; }
 
         /// <summary>
         /// Parent Task Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ParentTask")]
+        [Newtonsoft.Json.JsonProperty("ParentTask")]
         public TaskInnerInfo ParentTask{ get; set; }
 
         /// <summary>
         /// Subtask Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SonTask")]
+        [Newtonsoft.Json.JsonProperty("SonTask")]
         public TaskInnerInfo SonTask{ get; set; }
 
 

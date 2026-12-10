@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeoIp : AbstractModel
+    public class GeoIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// Country name
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// Continent name
         /// </summary>
-        [JsonProperty("Continent")]
+        [Newtonsoft.Json.JsonProperty("Continent")]
         public string Continent{ get; set; }
 
         /// <summary>
         /// Country name in English
         /// </summary>
-        [JsonProperty("CountryEn")]
+        [Newtonsoft.Json.JsonProperty("CountryEn")]
         public string CountryEn{ get; set; }
 
         /// <summary>
         /// Continent name in English
         /// </summary>
-        [JsonProperty("ContinentEn")]
+        [Newtonsoft.Json.JsonProperty("ContinentEn")]
         public string ContinentEn{ get; set; }
 
 

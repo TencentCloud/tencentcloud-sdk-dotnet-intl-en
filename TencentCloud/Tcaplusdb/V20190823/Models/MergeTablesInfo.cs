@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MergeTablesInfo : AbstractModel
+    public class MergeTablesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Information of tables to be merged
         /// </summary>
-        [JsonProperty("MergeTables")]
+        [Newtonsoft.Json.JsonProperty("MergeTables")]
         public CompareTablesInfo MergeTables{ get; set; }
 
         /// <summary>
         /// Whether to check indexes
         /// </summary>
-        [JsonProperty("CheckIndex")]
+        [Newtonsoft.Json.JsonProperty("CheckIndex")]
         public bool? CheckIndex{ get; set; }
 
 

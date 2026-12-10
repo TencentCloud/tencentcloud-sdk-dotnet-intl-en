@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosRiskScanTaskRequest : AbstractModel
+    public class CreateCosRiskScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Bucket list to scan
         /// </summary>
-        [JsonProperty("BucketNameSet")]
+        [Newtonsoft.Json.JsonProperty("BucketNameSet")]
         public CosBucketInfo[] BucketNameSet{ get; set; }
 
         /// <summary>
         /// Whether to scan all buckets
         /// </summary>
-        [JsonProperty("IsScanAllBucket")]
+        [Newtonsoft.Json.JsonProperty("IsScanAllBucket")]
         public bool? IsScanAllBucket{ get; set; }
 
 

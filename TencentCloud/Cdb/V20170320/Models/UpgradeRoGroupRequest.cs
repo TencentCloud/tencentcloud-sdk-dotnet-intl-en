@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeRoGroupRequest : AbstractModel
+    public class UpgradeRoGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ID of the RO group.
         /// </summary>
-        [JsonProperty("UniqRoGroupId")]
+        [Newtonsoft.Json.JsonProperty("UniqRoGroupId")]
         public string UniqRoGroupId{ get; set; }
 
 

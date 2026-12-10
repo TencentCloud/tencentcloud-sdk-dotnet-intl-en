@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MerchantBindApprovalResp : AbstractModel
+    public class MerchantBindApprovalResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Operation response result. A value of true indicates that the operation succeeded.</p>
         /// </summary>
-        [JsonProperty("ApprovalResult")]
+        [Newtonsoft.Json.JsonProperty("ApprovalResult")]
         public bool? ApprovalResult{ get; set; }
 
         /// <summary>
         /// <p>Approval number. Required as an input parameter when calling the API to approve merchant binding.</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
 

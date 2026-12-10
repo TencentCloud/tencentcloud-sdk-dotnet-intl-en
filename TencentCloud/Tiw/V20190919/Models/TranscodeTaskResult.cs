@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranscodeTaskResult : AbstractModel
+    public class TranscodeTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Transcoding result URL.
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
         /// Target resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// Title (usually the document name).
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Number of transcoded pages.
         /// </summary>
-        [JsonProperty("Pages")]
+        [Newtonsoft.Json.JsonProperty("Pages")]
         public long? Pages{ get; set; }
 
         /// <summary>
@@ -54,31 +52,31 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If the document transcoding request carries the ThumbnailResolution parameter and the transcoding type is dynamic transcoding, this parameter is not null. In other cases, this parameter is null.
         /// </summary>
-        [JsonProperty("ThumbnailUrl")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailUrl")]
         public string ThumbnailUrl{ get; set; }
 
         /// <summary>
         /// Resolution of the thumbnail generated for dynamic transcoding
         /// </summary>
-        [JsonProperty("ThumbnailResolution")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailResolution")]
         public string ThumbnailResolution{ get; set; }
 
         /// <summary>
         /// URL for downloading the transcoded and compressed file. If `CompressFileType` carried in the document transcoding request is null or is not a supported compression format, this parameter is null.
         /// </summary>
-        [JsonProperty("CompressFileUrl")]
+        [Newtonsoft.Json.JsonProperty("CompressFileUrl")]
         public string CompressFileUrl{ get; set; }
 
         /// <summary>
         /// Task execution error code.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Task execution error message.
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
 

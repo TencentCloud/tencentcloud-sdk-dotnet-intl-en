@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillDownloadUrlRequest : AbstractModel
+    public class DescribeBillDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// billDetail=L3-Detailed Bill	
         /// billPack
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Earliest start month supported is 2021-01
         /// L0-PDF&bill package does not support download for the current month. Please download the monthly bill after billing on the 1st of next month at 19:00.
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Downloaded account ID list. By default, the query returns the account statement of the current account. If the group management account needs to download the self-pay bills of member accounts, enter the member account UIN in this field.
         /// </summary>
-        [JsonProperty("ChildUin")]
+        [Newtonsoft.Json.JsonProperty("ChildUin")]
         public string[] ChildUin{ get; set; }
 
 

@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPolicyModelOutPut : AbstractModel
+    public class BackupPolicyModelOutPut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Backup end time</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupEndTime")]
+        [Newtonsoft.Json.JsonProperty("BackupEndTime")]
         public string BackupEndTime{ get; set; }
 
         /// <summary>
         /// <p>Backup method</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>Backup start time</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("BackupStartTime")]
         public string BackupStartTime{ get; set; }
 
         /// <summary>
         /// <p>Engine type</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DBType")]
+        [Newtonsoft.Json.JsonProperty("DBType")]
         public string DBType{ get; set; }
 
         /// <summary>
         /// <p>Engine version</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// <p>Whether full backup is enabled</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableFull")]
+        [Newtonsoft.Json.JsonProperty("EnableFull")]
         public long? EnableFull{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable log backup</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnableLog")]
+        [Newtonsoft.Json.JsonProperty("EnableLog")]
         public long? EnableLog{ get; set; }
 
         /// <summary>
         /// <p>Expected next backup time</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ExpectedNextBackupPeriod")]
+        [Newtonsoft.Json.JsonProperty("ExpectedNextBackupPeriod")]
         public string ExpectedNextBackupPeriod{ get; set; }
 
         /// <summary>
         /// <p>Full backup retention time</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FullRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("FullRetentionPeriod")]
         public long? FullRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>Policy ID</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Log retention days</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("LogRetentionPeriod")]
         public long? LogRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>Days of the week to perform backup</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PeriodTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodTime")]
         public string PeriodTime{ get; set; }
 
         /// <summary>
         /// <p>Region</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Backup cycle type 0:Weekly</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public long? PeriodType{ get; set; }
 
 

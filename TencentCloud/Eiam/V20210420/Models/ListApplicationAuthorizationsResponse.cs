@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListApplicationAuthorizationsResponse : AbstractModel
+    public class ListApplicationAuthorizationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Returned list of application authorization information.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthorizationInfoList")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationInfoList")]
         public AuthorizationInfo[] AuthorizationInfoList{ get; set; }
 
         /// <summary>
         /// Total number of returned application information items.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

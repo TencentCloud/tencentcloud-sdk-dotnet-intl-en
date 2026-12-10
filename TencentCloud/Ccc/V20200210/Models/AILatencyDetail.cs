@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AILatencyDetail : AbstractModel
+    public class AILatencyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dialog ID.
         /// </summary>
-        [JsonProperty("RoundId")]
+        [Newtonsoft.Json.JsonProperty("RoundId")]
         public string RoundId{ get; set; }
 
         /// <summary>
         /// Specifies the asr latency in milliseconds.
         /// </summary>
-        [JsonProperty("ASRLatency")]
+        [Newtonsoft.Json.JsonProperty("ASRLatency")]
         public long? ASRLatency{ get; set; }
 
         /// <summary>
         /// Specifies the tts delay in milliseconds.
         /// </summary>
-        [JsonProperty("TTSLatency")]
+        [Newtonsoft.Json.JsonProperty("TTSLatency")]
         public long? TTSLatency{ get; set; }
 
         /// <summary>
         /// llm latency (ms).
         /// </summary>
-        [JsonProperty("LLMLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMLatency")]
         public long? LLMLatency{ get; set; }
 
         /// <summary>
         /// llm first token latency (ms).
         /// </summary>
-        [JsonProperty("LLMFirstTokenLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMFirstTokenLatency")]
         public long? LLMFirstTokenLatency{ get; set; }
 
         /// <summary>
         /// End-To-End delay (ms).
         /// </summary>
-        [JsonProperty("ETELatency")]
+        [Newtonsoft.Json.JsonProperty("ETELatency")]
         public long? ETELatency{ get; set; }
 
 

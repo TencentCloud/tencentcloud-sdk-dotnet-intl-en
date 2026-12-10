@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetInfoDiffEntity : AbstractModel
+    public class BudgetInfoDiffEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Modify properties
         /// </summary>
-        [JsonProperty("Property")]
+        [Newtonsoft.Json.JsonProperty("Property")]
         public string Property{ get; set; }
 
         /// <summary>
         /// Content before modification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Before")]
+        [Newtonsoft.Json.JsonProperty("Before")]
         public string Before{ get; set; }
 
         /// <summary>
         /// Content after modification.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("After")]
+        [Newtonsoft.Json.JsonProperty("After")]
         public string After{ get; set; }
 
 

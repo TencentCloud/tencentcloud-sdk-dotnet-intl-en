@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmAssociation : AbstractModel
+    public class ApmAssociation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID of the associated product</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
 
         /// <summary>
         /// <p>Association status: 1 (enabled), 2 (not enabled), 3 (invalid)</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>CKafka message topic</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>Ckafka consumption topic</p><p>Used for Kafka metric delivery</p>
         /// </summary>
-        [JsonProperty("MetricTopic")]
+        [Newtonsoft.Json.JsonProperty("MetricTopic")]
         public string MetricTopic{ get; set; }
 
 

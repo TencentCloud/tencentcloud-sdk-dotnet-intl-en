@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRecTaskRequest : AbstractModel
+    public class CreateRecTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// **16k_id:** Engine for Indonesian.
         /// **16k_th:** Engine for Thai.
         /// </summary>
-        [JsonProperty("EngineModelType")]
+        [Newtonsoft.Json.JsonProperty("EngineModelType")]
         public string EngineModelType{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 16k engines: Only support mono.**ChannelNum should be set to 1.**
         /// 8k engines: Support both mono and stereo. **It is recommended to set ChannelNum to 2 (indicating stereo)**. Stereo can physically distinguish speakers to avoid recognition mistakes caused by overlapping speech. It can provide the best speaker separation and recognition effects. Once stereo is set, the speakers are automatically separated. **You do not need to enable the speaker separation feature**. You can use the default values for related parameters (**SpeakerDiarization and SpeakerNumber**). For speakerId in the returned ResultDetail, the value 0 represents the left channel, and the value 1 represents the right channel.
         /// </summary>
-        [JsonProperty("ChannelNum")]
+        [Newtonsoft.Json.JsonProperty("ChannelNum")]
         public ulong? ChannelNum{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 4: **[Value-added paid feature]** The basic recognition result and word-level [detailed recognition result](https://intl.cloud.tencent.com/document/api/1093/37824?from_cn_redirect=1#SentenceDetail) (containing word-level timestamps, speech speed value, and **punctuation**). The recognition results are segmented by NLP semantics. **This format applies to scenarios such as meeting and court record transcription** and is supported only for 8k_zh and 16k_zh engines.
         /// 5: **[Value-added paid feature]** Basic recognition result and word-level [detailed recognition result](https://intl.cloud.tencent.com/document/api/1093/37824?from_cn_redirect=1#SentenceDetail) (containing word-level timestamps, speech speed value, and **punctuation**). The oral-to-written transcription result is also output, which has excluded modal particles and consecutive identical words, optimized expressions, and corrected speech mistakes. **This format applies to scenarios of generating minutes for online and offline meetings** and is supported only for 8k_zh and 16k_zh engines.
         /// </summary>
-        [JsonProperty("ResTextFormat")]
+        [Newtonsoft.Json.JsonProperty("ResTextFormat")]
         public ulong? ResTextFormat{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 0: Audio URL.
         /// 1: Local audio file (body of the POST request)
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
@@ -81,13 +79,13 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 
         /// Note: The audio data size cannot exceed 5 MB.
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// Data length (before Base64 encoding)
         /// </summary>
-        [JsonProperty("DataLen")]
+        [Newtonsoft.Json.JsonProperty("DataLen")]
         public ulong? DataLen{ get; set; }
 
         /// <summary>
@@ -98,7 +96,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 1. Make sure that the total audio duration of recording files does not exceed 5 hours. Otherwise, recognition may fail.
         /// 2. Pay attention to file download to avoid download failure.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// - If you use the polling method to obtain recognition results, this parameter is not required.
         /// - It is recommended to include your business ID and other information in the callback URL for handling business logic.
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
@@ -124,7 +122,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// Note:
         /// If an 8k engine is used and ChannelNum is set to 2 (stereo), use the default values for corresponding parameters as stated in the **ChannelNum** parameter description.
         /// </summary>
-        [JsonProperty("SpeakerDiarization")]
+        [Newtonsoft.Json.JsonProperty("SpeakerDiarization")]
         public long? SpeakerDiarization{ get; set; }
 
         /// <summary>
@@ -134,32 +132,32 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 1-10: Specify the number of speakers.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("SpeakerNumber")]
+        [Newtonsoft.Json.JsonProperty("SpeakerNumber")]
         public long? SpeakerNumber{ get; set; }
 
         /// <summary>
         /// This service is not available.
         /// </summary>
-        [JsonProperty("HotwordId")]
+        [Newtonsoft.Json.JsonProperty("HotwordId")]
         public string HotwordId{ get; set; }
 
         /// <summary>
         /// This service is not available.
         /// </summary>
-        [JsonProperty("ReinforceHotword")]
+        [Newtonsoft.Json.JsonProperty("ReinforceHotword")]
         [System.Obsolete]
         public long? ReinforceHotword{ get; set; }
 
         /// <summary>
         /// This service is not available.
         /// </summary>
-        [JsonProperty("CustomizationId")]
+        [Newtonsoft.Json.JsonProperty("CustomizationId")]
         public string CustomizationId{ get; set; }
 
         /// <summary>
         /// This service is not available.
         /// </summary>
-        [JsonProperty("EmotionRecognition")]
+        [Newtonsoft.Json.JsonProperty("EmotionRecognition")]
         public long? EmotionRecognition{ get; set; }
 
         /// <summary>
@@ -169,7 +167,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 1: Enable.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("EmotionalEnergy")]
+        [Newtonsoft.Json.JsonProperty("EmotionalEnergy")]
         public long? EmotionalEnergy{ get; set; }
 
         /// <summary>
@@ -179,7 +177,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 3: Enable conversion for math-related letters.
         /// The default value is 1.
         /// </summary>
-        [JsonProperty("ConvertNumMode")]
+        [Newtonsoft.Json.JsonProperty("ConvertNumMode")]
         public long? ConvertNumMode{ get; set; }
 
         /// <summary>
@@ -189,7 +187,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 2: Replace dirty words with .
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("FilterDirty")]
+        [Newtonsoft.Json.JsonProperty("FilterDirty")]
         public long? FilterDirty{ get; set; }
 
         /// <summary>
@@ -199,7 +197,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 2: Filter out all punctuation.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("FilterPunc")]
+        [Newtonsoft.Json.JsonProperty("FilterPunc")]
         public long? FilterPunc{ get; set; }
 
         /// <summary>
@@ -209,7 +207,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 2: Filter out all modal particles.
         /// The default value is 0.
         /// </summary>
-        [JsonProperty("FilterModal")]
+        [Newtonsoft.Json.JsonProperty("FilterModal")]
         public long? FilterModal{ get; set; }
 
         /// <summary>
@@ -220,13 +218,13 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 
         /// Note: To enable this feature, ResTextFormat should be set to 3. The recognition result can be obtained from FinalSentence by parsing the list in the returned ResultDetail.
         /// </summary>
-        [JsonProperty("SentenceMaxLength")]
+        [Newtonsoft.Json.JsonProperty("SentenceMaxLength")]
         public long? SentenceMaxLength{ get; set; }
 
         /// <summary>
         /// Additional parameter. **(This parameter is meaningless. Ignore it.)**
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
         /// <summary>
@@ -250,19 +248,19 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 
         /// - When the weight of a term is set to 100, the term enhancement feature is enabled to replace homophones of this term. (This feature is supported only for 8k_zh and 16k_zh engines.) For example, if you configure "mizhi 1|100", the recognized word "mizhi 2", which is a homophone of "mizhi 2", will be forcibly replaced with "mizhi 2". It is recommended that you enable this feature based on the actual needs. You can set the weight to 100 for only critical and necessary terms. The overall accuracy will be affected if the weight is set to 100 for too many terms.
         /// </summary>
-        [JsonProperty("HotwordList")]
+        [Newtonsoft.Json.JsonProperty("HotwordList")]
         public string HotwordList{ get; set; }
 
         /// <summary>
         /// List of keyword IDs for recognition. This parameter is left blank by default, indicating that no keyword is recognized. You can enter up to 10 IDs.
         /// </summary>
-        [JsonProperty("KeyWordLibIdList")]
+        [Newtonsoft.Json.JsonProperty("KeyWordLibIdList")]
         public string[] KeyWordLibIdList{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ReplaceTextId")]
+        [Newtonsoft.Json.JsonProperty("ReplaceTextId")]
         public string ReplaceTextId{ get; set; }
 
 

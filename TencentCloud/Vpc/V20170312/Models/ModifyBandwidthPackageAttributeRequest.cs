@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBandwidthPackageAttributeRequest : AbstractModel
+    public class ModifyBandwidthPackageAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the bandwidth package.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
         /// <summary>
         /// The name of the bandwidth package.
         /// </summary>
-        [JsonProperty("BandwidthPackageName")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageName")]
         public string BandwidthPackageName{ get; set; }
 
         /// <summary>
         /// The billing mode of the bandwidth package. Values: 
         /// `TOP5_POSTPAID_BY_MONTH`: Bill by the top 5 bandwidth value of the current month in a postpaid manner
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
 

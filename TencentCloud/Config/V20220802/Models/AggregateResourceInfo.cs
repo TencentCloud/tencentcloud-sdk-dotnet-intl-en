@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregateResourceInfo : AbstractModel
+    public class AggregateResourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Resource name
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// Resource status.
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public string ResourceStatus{ get; set; }
 
         /// <summary>
         /// Deletion status. Valid values: 1 (deleted) and 0 (not deleted).
         /// </summary>
-        [JsonProperty("ResourceDelete")]
+        [Newtonsoft.Json.JsonProperty("ResourceDelete")]
         public ulong? ResourceDelete{ get; set; }
 
         /// <summary>
         /// Resource creation time
         /// </summary>
-        [JsonProperty("ResourceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceCreateTime")]
         public string ResourceCreateTime{ get; set; }
 
         /// <summary>
         /// Tag information.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// AZ.
         /// </summary>
-        [JsonProperty("ResourceZone")]
+        [Newtonsoft.Json.JsonProperty("ResourceZone")]
         public string ResourceZone{ get; set; }
 
         /// <summary>
         /// Compliance status
         /// </summary>
-        [JsonProperty("ComplianceResult")]
+        [Newtonsoft.Json.JsonProperty("ComplianceResult")]
         public string ComplianceResult{ get; set; }
 
         /// <summary>
         /// Resource owner ID.
         /// </summary>
-        [JsonProperty("ResourceOwnerId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerId")]
         public ulong? ResourceOwnerId{ get; set; }
 
         /// <summary>
         /// User Nickname
         /// </summary>
-        [JsonProperty("ResourceOwnerName")]
+        [Newtonsoft.Json.JsonProperty("ResourceOwnerName")]
         public string ResourceOwnerName{ get; set; }
 
 

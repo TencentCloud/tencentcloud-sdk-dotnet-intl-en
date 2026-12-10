@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReverseShellSystemPolicyConfigRequest : AbstractModel
+    public class ModifyReverseShellSystemPolicyConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Intranet alert display</p>
         /// </summary>
-        [JsonProperty("InnerNetAlarmShow")]
+        [Newtonsoft.Json.JsonProperty("InnerNetAlarmShow")]
         public bool? InnerNetAlarmShow{ get; set; }
 
         /// <summary>
         /// <p>Display internal ip</p>
         /// </summary>
-        [JsonProperty("InnerIPShow")]
+        [Newtonsoft.Json.JsonProperty("InnerIPShow")]
         public bool? InnerIPShow{ get; set; }
 
         /// <summary>
         /// <p>Host range: 0-Specified 1-All 2-Professional Edition 3-Flagship Edition 4-Professional + Flagship</p>
         /// </summary>
-        [JsonProperty("CWPScope")]
+        [Newtonsoft.Json.JsonProperty("CWPScope")]
         public long? CWPScope{ get; set; }
 
         /// <summary>
         /// <p>Specified host list (used when CWPScope=0)</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Host exclusion list</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Tag ID list</p>
         /// </summary>
-        [JsonProperty("TagIDs")]
+        [Newtonsoft.Json.JsonProperty("TagIDs")]
         public string[] TagIDs{ get; set; }
 
         /// <summary>
         /// <p>Container scope: 0-within specified clusters 1-all clusters</p>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public long? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>Specify the cluster list (used when TCSSScope=0)</p>
         /// </summary>
-        [JsonProperty("ClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDsWithAppId")]
         public ClusterIDWithAppIdItem[] ClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>Cluster exclusion list</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDsWithAppId")]
         public ClusterIDWithAppIdItem[] ExcludeClusterIDsWithAppId{ get; set; }
 
 

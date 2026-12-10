@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPMAUMetricCardRequest : AbstractModel
+    public class DescribeMNPMAUMetricCardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("SourceMonth")]
+        [Newtonsoft.Json.JsonProperty("SourceMonth")]
         public long? SourceMonth{ get; set; }
 
         /// <summary>
         /// Data type. Valid values: 0: Non-production data; 1: Production data.
         /// </summary>
-        [JsonProperty("DataType")]
+        [Newtonsoft.Json.JsonProperty("DataType")]
         public long? DataType{ get; set; }
 
         /// <summary>
         /// Tenant ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// End time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("TargetMonth")]
+        [Newtonsoft.Json.JsonProperty("TargetMonth")]
         public long? TargetMonth{ get; set; }
 
         /// <summary>
         /// Superapp ID prefixed with "app".
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Mini program appid. If not empty, results are filtered by mini program appid.
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// Mini program team ID. If not empty, results are filtered by mini program team ID.
         /// </summary>
-        [JsonProperty("MNPTeamId")]
+        [Newtonsoft.Json.JsonProperty("MNPTeamId")]
         public long? MNPTeamId{ get; set; }
 
 

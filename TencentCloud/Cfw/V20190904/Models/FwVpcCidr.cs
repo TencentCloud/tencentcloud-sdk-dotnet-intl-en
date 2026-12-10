@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwVpcCidr : AbstractModel
+    public class FwVpcCidr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// IP range of the firewall. The mask must be at least /24.
         /// </summary>
-        [JsonProperty("FwCidr")]
+        [Newtonsoft.Json.JsonProperty("FwCidr")]
         public string FwCidr{ get; set; }
 
 

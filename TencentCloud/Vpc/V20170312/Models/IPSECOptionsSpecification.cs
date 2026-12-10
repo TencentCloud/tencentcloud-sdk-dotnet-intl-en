@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPSECOptionsSpecification : AbstractModel
+    public class IPSECOptionsSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Encryption algorithm. Valid values: `3DES-CBC`, `AES-CBC-128`, `AES-CBC-192`, `AES-CBC-256`, `DES-CBC`, `SM4`, and `NULL`; default value: `AES-CBC-128`.
         /// </summary>
-        [JsonProperty("EncryptAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgorithm")]
         public string EncryptAlgorithm{ get; set; }
 
         /// <summary>
         /// Authentication algorithm. Valid values: `MD5`, `SHA1` and `SHA-256`; default value: `SHA1`.
         /// </summary>
-        [JsonProperty("IntegrityAlgorith")]
+        [Newtonsoft.Json.JsonProperty("IntegrityAlgorith")]
         [System.Obsolete]
         public string IntegrityAlgorith{ get; set; }
 
         /// <summary>
         /// IPsec SA lifetime (in sec). Value range: 180-604800
         /// </summary>
-        [JsonProperty("IPSECSaLifetimeSeconds")]
+        [Newtonsoft.Json.JsonProperty("IPSECSaLifetimeSeconds")]
         public ulong? IPSECSaLifetimeSeconds{ get; set; }
 
         /// <summary>
         /// PFS. Available value: 'NULL', 'DH-GROUP1', 'DH-GROUP2', 'DH-GROUP5', 'DH-GROUP14', and 'DH-GROUP24'. Default is NULL.
         /// </summary>
-        [JsonProperty("PfsDhGroup")]
+        [Newtonsoft.Json.JsonProperty("PfsDhGroup")]
         public string PfsDhGroup{ get; set; }
 
         /// <summary>
         /// IPsec SA lifetime (in KB). Value range: 2560-604800
         /// </summary>
-        [JsonProperty("IPSECSaLifetimeTraffic")]
+        [Newtonsoft.Json.JsonProperty("IPSECSaLifetimeTraffic")]
         public ulong? IPSECSaLifetimeTraffic{ get; set; }
 
 

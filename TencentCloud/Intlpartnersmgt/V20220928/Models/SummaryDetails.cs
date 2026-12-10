@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryDetails : AbstractModel
+    public class SummaryDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product information list.
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public BusinessInfo[] Business{ get; set; }
 
         /// <summary>
         /// Original price.
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public string OriginalCost{ get; set; }
 
         /// <summary>
         /// Voucher amount.
         /// </summary>
-        [JsonProperty("VoucherPayAmount")]
+        [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
         /// RI deduction.
         /// </summary>
-        [JsonProperty("RICost")]
+        [Newtonsoft.Json.JsonProperty("RICost")]
         public string RICost{ get; set; }
 
         /// <summary>
         /// <TOTAL_AMOUNT>.
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
         /// <summary>
         /// Classification dimension summary key.
         /// </summary>
-        [JsonProperty("GroupKey")]
+        [Newtonsoft.Json.JsonProperty("GroupKey")]
         public string GroupKey{ get; set; }
 
         /// <summary>
         /// Summary value by classification dimension.
         /// </summary>
-        [JsonProperty("GroupValue")]
+        [Newtonsoft.Json.JsonProperty("GroupValue")]
         public string GroupValue{ get; set; }
 
 

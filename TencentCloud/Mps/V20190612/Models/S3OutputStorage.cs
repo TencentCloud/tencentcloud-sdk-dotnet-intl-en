@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class S3OutputStorage : AbstractModel
+    public class S3OutputStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// S3 bucket.
         /// </summary>
-        [JsonProperty("S3Bucket")]
+        [Newtonsoft.Json.JsonProperty("S3Bucket")]
         public string S3Bucket{ get; set; }
 
         /// <summary>
         /// Region of the S3 bucket.
         /// </summary>
-        [JsonProperty("S3Region")]
+        [Newtonsoft.Json.JsonProperty("S3Region")]
         public string S3Region{ get; set; }
 
         /// <summary>
         /// AWS private network upload key id for media content.
         /// </summary>
-        [JsonProperty("S3SecretId")]
+        [Newtonsoft.Json.JsonProperty("S3SecretId")]
         public string S3SecretId{ get; set; }
 
         /// <summary>
         /// key for uploading media content over the AWS private network.
         /// </summary>
-        [JsonProperty("S3SecretKey")]
+        [Newtonsoft.Json.JsonProperty("S3SecretKey")]
         public string S3SecretKey{ get; set; }
 
 

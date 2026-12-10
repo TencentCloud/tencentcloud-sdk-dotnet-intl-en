@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBruteAttackRulesRequest : AbstractModel
+    public class ModifyBruteAttackRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Brute-force attack determination rule</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public BruteAttackRule[] Rules{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayOriginACLInfo : AbstractModel
+    public class MultiPathGatewayOriginACLInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Currently effective origin-pull IP range.
         /// </summary>
-        [JsonProperty("MultiPathGatewayCurrentOriginACL")]
+        [Newtonsoft.Json.JsonProperty("MultiPathGatewayCurrentOriginACL")]
         public MultiPathGatewayCurrentOriginACL MultiPathGatewayCurrentOriginACL{ get; set; }
 
         /// <summary>
         /// When the origin-pull IP range is updated, this field will return the origin-pull IP range that will take effect in the next version, including a contrast with the current origin-pull IP range. If there is no update, this field is empty.
         /// </summary>
-        [JsonProperty("MultiPathGatewayNextOriginACL")]
+        [Newtonsoft.Json.JsonProperty("MultiPathGatewayNextOriginACL")]
         public MultiPathGatewayNextOriginACL MultiPathGatewayNextOriginACL{ get; set; }
 
 

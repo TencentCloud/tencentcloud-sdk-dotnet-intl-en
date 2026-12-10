@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PeakNetworkRegionInfo : AbstractModel
+    public class PeakNetworkRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region information
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Peak network set
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PeakNetworkSet")]
+        [Newtonsoft.Json.JsonProperty("PeakNetworkSet")]
         public PeakNetwork[] PeakNetworkSet{ get; set; }
 
 

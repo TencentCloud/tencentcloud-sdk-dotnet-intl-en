@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageItem : AbstractModel
+    public class MessageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The message type. `0`: Text; `1`: Image.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MessageType")]
+        [Newtonsoft.Json.JsonProperty("MessageType")]
         public long? MessageType{ get; set; }
 
         /// <summary>
         /// The text. This parameter is valid if `MessageType` is `0`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TextMessage")]
+        [Newtonsoft.Json.JsonProperty("TextMessage")]
         public string TextMessage{ get; set; }
 
         /// <summary>
         /// The image URL. This parameter is valid if `MessageType` is `1`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageMessage")]
+        [Newtonsoft.Json.JsonProperty("ImageMessage")]
         public string ImageMessage{ get; set; }
 
         /// <summary>
         /// Customize the message content. Vaild when message type=2.
         /// </summary>
-        [JsonProperty("CustomMessage")]
+        [Newtonsoft.Json.JsonProperty("CustomMessage")]
         public CustomMsgContent CustomMessage{ get; set; }
 
 

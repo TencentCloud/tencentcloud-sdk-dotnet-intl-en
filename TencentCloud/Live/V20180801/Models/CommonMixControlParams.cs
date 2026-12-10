@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixControlParams : AbstractModel
+    public class CommonMixControlParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Value range: [0,1]. 
         /// If 1 is entered, when the layer resolution in the parameter is different from the actual video resolution, the video will be automatically cropped according to the resolution set by the layer.
         /// </summary>
-        [JsonProperty("UseMixCropCenter")]
+        [Newtonsoft.Json.JsonProperty("UseMixCropCenter")]
         public long? UseMixCropCenter{ get; set; }
 
         /// <summary>
         /// Value range: [0,1].
         /// If this parameter is set to 1, when both `InputStreamList` and `OutputParams.OutputStreamType` are set to 1, you can copy a stream instead of canceling it.
         /// </summary>
-        [JsonProperty("AllowCopy")]
+        [Newtonsoft.Json.JsonProperty("AllowCopy")]
         public long? AllowCopy{ get; set; }
 
         /// <summary>
         /// Valid values: 0, 1
         /// If you set this parameter to 1, SEI (Supplemental Enhanced Information) of the input streams will be passed through.
         /// </summary>
-        [JsonProperty("PassInputSei")]
+        [Newtonsoft.Json.JsonProperty("PassInputSei")]
         public long? PassInputSei{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KVPair : AbstractModel
+    public class KVPair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key name
         /// 
         /// </summary>
-        [JsonProperty("K")]
+        [Newtonsoft.Json.JsonProperty("K")]
         public string K{ get; set; }
 
         /// <summary>
         /// The value. do not pass SQL (the request will be deemed as an attack on the api). if needed, transcode the SQL with Base64 and decode it.
         /// </summary>
-        [JsonProperty("V")]
+        [Newtonsoft.Json.JsonProperty("V")]
         public string V{ get; set; }
 
 

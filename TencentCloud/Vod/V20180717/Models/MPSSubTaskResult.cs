@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSSubTaskResult : AbstractModel
+    public class MPSSubTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -46,37 +44,37 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>SmartSubtitle.OcrFullTextTask: intelligent text extraction subtitle task.</li>
         /// <li>SmartErase: intelligent erasure task.</li>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// Task status. It has three values: PROCESSING, SUCCESS, and FAIL.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Error code. `0` indicates success. Other values indicate failure.
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public string ErrCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Input of the MPS video processing task. This field corresponds to the Input result returned by the MPS task, returned in JSON format.
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// Output of the MPS video processing task.
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public MPSTaskOutput Output{ get; set; }
 
 

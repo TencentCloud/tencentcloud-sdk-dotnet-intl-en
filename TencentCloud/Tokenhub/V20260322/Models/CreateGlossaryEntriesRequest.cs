@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlossaryEntriesRequest : AbstractModel
+    public class CreateGlossaryEntriesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Termbase ID. Obtain through the API DescribeGlossaries.
         /// </summary>
-        [JsonProperty("GlossaryId")]
+        [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
         /// <summary>
         /// Terminology entry list. At a time 100.
         /// </summary>
-        [JsonProperty("Entries")]
+        [Newtonsoft.Json.JsonProperty("Entries")]
         public GlossaryEntryInput[] Entries{ get; set; }
 
 

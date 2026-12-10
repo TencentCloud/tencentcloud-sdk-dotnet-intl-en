@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPVersionCompileTaskSubSimpleInfo : AbstractModel
+    public class DescribeMNPVersionCompileTaskSubSimpleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
         /// Prefix of the package name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PathPrefix")]
+        [Newtonsoft.Json.JsonProperty("PathPrefix")]
         public string PathPrefix{ get; set; }
 
         /// <summary>
         /// Package size in bytes
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PkgSize")]
+        [Newtonsoft.Json.JsonProperty("PkgSize")]
         public long? PkgSize{ get; set; }
 
 

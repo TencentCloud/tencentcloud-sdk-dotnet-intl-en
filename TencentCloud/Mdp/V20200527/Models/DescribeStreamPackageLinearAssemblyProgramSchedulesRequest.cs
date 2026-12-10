@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageLinearAssemblyProgramSchedulesRequest : AbstractModel
+    public class DescribeStreamPackageLinearAssemblyProgramSchedulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query all Programs under a Channel.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// Window duration information, in seconds.
         /// </summary>
-        [JsonProperty("TimeWindow")]
+        [Newtonsoft.Json.JsonProperty("TimeWindow")]
         public ulong? TimeWindow{ get; set; }
 
         /// <summary>
         /// Paging query page number, the value range is [1, 1000].
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public ulong? PageNum{ get; set; }
 
         /// <summary>
         /// Paging query the size of each page, the value range is [1, 1000].
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

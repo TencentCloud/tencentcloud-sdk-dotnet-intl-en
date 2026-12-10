@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HlsSpecialParam : AbstractModel
+    public class HlsSpecialParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timeout period for restarting an interrupted HLS push.
         /// Value range: [0, 1,800].
         /// </summary>
-        [JsonProperty("FlowContinueDuration")]
+        [Newtonsoft.Json.JsonProperty("FlowContinueDuration")]
         public ulong? FlowContinueDuration{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileRequest : AbstractModel
+    public class CreateFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File ID. Its value should be the corresponding directory of the file in the COS bucket after it has been uploaded in the previous step.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// File type. 1 represents parameter file, 2 represents protocol file, 3 represents request file.
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public long? Kind{ get; set; }
 
         /// <summary>
         /// Filename.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// File size.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// File type. The 'folder' represents a folder; if not specified, it represents a file.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Number of Rows.
         /// </summary>
-        [JsonProperty("LineCount")]
+        [Newtonsoft.Json.JsonProperty("LineCount")]
         public long? LineCount{ get; set; }
 
         /// <summary>
         /// First few rows of file.
         /// </summary>
-        [JsonProperty("HeadLines")]
+        [Newtonsoft.Json.JsonProperty("HeadLines")]
         public string[] HeadLines{ get; set; }
 
         /// <summary>
         /// Last few rows of file.
         /// </summary>
-        [JsonProperty("TailLines")]
+        [Newtonsoft.Json.JsonProperty("TailLines")]
         public string[] TailLines{ get; set; }
 
         /// <summary>
         /// Whether the header is in the file.
         /// </summary>
-        [JsonProperty("HeaderInFile")]
+        [Newtonsoft.Json.JsonProperty("HeaderInFile")]
         public bool? HeaderInFile{ get; set; }
 
         /// <summary>
         /// Header.
         /// </summary>
-        [JsonProperty("HeaderColumns")]
+        [Newtonsoft.Json.JsonProperty("HeaderColumns")]
         public string[] HeaderColumns{ get; set; }
 
         /// <summary>
         /// Files in the folder.
         /// </summary>
-        [JsonProperty("FileInfos")]
+        [Newtonsoft.Json.JsonProperty("FileInfos")]
         public FileInfo[] FileInfos{ get; set; }
 
 

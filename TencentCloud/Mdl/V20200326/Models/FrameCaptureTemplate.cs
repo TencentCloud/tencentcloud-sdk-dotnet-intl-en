@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FrameCaptureTemplate : AbstractModel
+    public class FrameCaptureTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Screenshot template name. Limited to uppercase and lowercase letters and digits. Length [1, 20].
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Screenshot width. Optional. The input range is [0, 3000] and must be a multiple of 2.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// Screenshot height, optional, input range [0, 3000], must be a multiple of 2
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// Screenshot interval, an integer between 1 and 3600.
         /// </summary>
-        [JsonProperty("CaptureInterval")]
+        [Newtonsoft.Json.JsonProperty("CaptureInterval")]
         public ulong? CaptureInterval{ get; set; }
 
         /// <summary>
         /// Screenshot measurement unit, supports only SECONDS.
         /// </summary>
-        [JsonProperty("CaptureIntervalUnits")]
+        [Newtonsoft.Json.JsonProperty("CaptureIntervalUnits")]
         public string CaptureIntervalUnits{ get; set; }
 
         /// <summary>
         /// Stretch behavior, supports [DEFAULT|STRETCH_TO_OUTPUT], default is DEFAULT.
         /// </summary>
-        [JsonProperty("ScalingBehavior")]
+        [Newtonsoft.Json.JsonProperty("ScalingBehavior")]
         public string ScalingBehavior{ get; set; }
 
         /// <summary>
         /// Sharpening degree, an integer between 0 and 100.
         /// </summary>
-        [JsonProperty("Sharpness")]
+        [Newtonsoft.Json.JsonProperty("Sharpness")]
         public ulong? Sharpness{ get; set; }
 
 

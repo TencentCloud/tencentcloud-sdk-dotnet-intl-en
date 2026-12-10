@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Item : AbstractModel
+    public class Item : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Id
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public long? ItemId{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// Custom threshold.
         /// </summary>
-        [JsonProperty("CustomItemValues")]
+        [Newtonsoft.Json.JsonProperty("CustomItemValues")]
         public ulong?[] CustomItemValues{ get; set; }
 
         /// <summary>
         /// Category of a detection item.
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
 

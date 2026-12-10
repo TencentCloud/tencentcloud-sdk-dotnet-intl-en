@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyBackupToVaultRequest : AbstractModel
+    public class CopyBackupToVaultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Target safe ID. The backup file will be copied to this safe</p>
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// <p>Backup file ID list. Supports batch replication of multiple backup files</p>
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public long?[] BackupIds{ get; set; }
 
 

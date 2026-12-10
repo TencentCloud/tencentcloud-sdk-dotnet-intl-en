@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessImageAsyncTaskInput : AbstractModel
+    public class ProcessImageAsyncTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image async processing template ID.
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// Extended parameters for asynchronous image processing.
         /// </summary>
-        [JsonProperty("ExtendedParameter")]
+        [Newtonsoft.Json.JsonProperty("ExtendedParameter")]
         public ProcessImageAsyncInputExtendedParameter ExtendedParameter{ get; set; }
 
 

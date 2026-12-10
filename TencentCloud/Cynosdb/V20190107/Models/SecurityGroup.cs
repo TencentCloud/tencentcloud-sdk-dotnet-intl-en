@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroup : AbstractModel
+    public class SecurityGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Creation time. Time format: yyyy-mm-dd hh:mm:ss
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Inbound rule
         /// </summary>
-        [JsonProperty("Inbound")]
+        [Newtonsoft.Json.JsonProperty("Inbound")]
         public PolicyRule[] Inbound{ get; set; }
 
         /// <summary>
         /// Outbound rule
         /// </summary>
-        [JsonProperty("Outbound")]
+        [Newtonsoft.Json.JsonProperty("Outbound")]
         public PolicyRule[] Outbound{ get; set; }
 
         /// <summary>
         /// Security group ID
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// Security group name.
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// Security group remarks
         /// </summary>
-        [JsonProperty("SecurityGroupRemark")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupRemark")]
         public string SecurityGroupRemark{ get; set; }
 
 

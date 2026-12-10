@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// Task name
         /// </summary>
-        [JsonProperty("TaskTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskTitle")]
         public string TaskTitle{ get; set; }
 
         /// <summary>
         /// Task description
         /// </summary>
-        [JsonProperty("TaskDescription")]
+        [Newtonsoft.Json.JsonProperty("TaskDescription")]
         public string TaskDescription{ get; set; }
 
         /// <summary>
         /// Custom tag
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskTag")]
+        [Newtonsoft.Json.JsonProperty("TaskTag")]
         public string TaskTag{ get; set; }
 
         /// <summary>
         /// Task status. 1001: not started; 1002: in progress (executing); 1003: in progress (paused); 1004: execution ended.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// Task end status, indicating the status of the task when it ends. 0: not ended; 1: successful; 2: failed; 3: terminated.
         /// </summary>
-        [JsonProperty("TaskStatusType")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusType")]
         public long? TaskStatusType{ get; set; }
 
         /// <summary>
         /// Protection policy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskProtectStrategy")]
+        [Newtonsoft.Json.JsonProperty("TaskProtectStrategy")]
         public string TaskProtectStrategy{ get; set; }
 
         /// <summary>
         /// Task creation time
         /// </summary>
-        [JsonProperty("TaskCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskCreateTime")]
         public string TaskCreateTime{ get; set; }
 
         /// <summary>
         /// Task update time
         /// </summary>
-        [JsonProperty("TaskUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskUpdateTime")]
         public string TaskUpdateTime{ get; set; }
 
         /// <summary>
         /// Task action group
         /// </summary>
-        [JsonProperty("TaskGroups")]
+        [Newtonsoft.Json.JsonProperty("TaskGroups")]
         public TaskGroup[] TaskGroups{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskStartTime")]
         public string TaskStartTime{ get; set; }
 
         /// <summary>
@@ -100,122 +98,122 @@ namespace TencentCloud.Cfg.V20210820.Models
         /// 
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskEndTime")]
         public string TaskEndTime{ get; set; }
 
         /// <summary>
         /// Whether expectations are met. 1: expectations met; 2: expectations not met.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskExpect")]
+        [Newtonsoft.Json.JsonProperty("TaskExpect")]
         public long? TaskExpect{ get; set; }
 
         /// <summary>
         /// Experiment record
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskSummary")]
+        [Newtonsoft.Json.JsonProperty("TaskSummary")]
         public string TaskSummary{ get; set; }
 
         /// <summary>
         /// Task mode. 1: manual execution; 2: automatic execution.
         /// </summary>
-        [JsonProperty("TaskMode")]
+        [Newtonsoft.Json.JsonProperty("TaskMode")]
         public long? TaskMode{ get; set; }
 
         /// <summary>
         /// Automatic pause duration. Unit: minutes.
         /// </summary>
-        [JsonProperty("TaskPauseDuration")]
+        [Newtonsoft.Json.JsonProperty("TaskPauseDuration")]
         public long? TaskPauseDuration{ get; set; }
 
         /// <summary>
         /// Main account that creates the experiment
         /// </summary>
-        [JsonProperty("TaskOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("TaskOwnerUin")]
         public string TaskOwnerUin{ get; set; }
 
         /// <summary>
         /// Region ID
         /// </summary>
-        [JsonProperty("TaskRegionId")]
+        [Newtonsoft.Json.JsonProperty("TaskRegionId")]
         public long? TaskRegionId{ get; set; }
 
         /// <summary>
         /// Monitoring metric list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskMonitors")]
+        [Newtonsoft.Json.JsonProperty("TaskMonitors")]
         public TaskMonitor[] TaskMonitors{ get; set; }
 
         /// <summary>
         /// Protection policy
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskPolicy")]
+        [Newtonsoft.Json.JsonProperty("TaskPolicy")]
         public DescribePolicy TaskPolicy{ get; set; }
 
         /// <summary>
         /// Tag list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagWithDescribe[] Tags{ get; set; }
 
         /// <summary>
         /// ID of the associated experiment plan
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskPlanId")]
+        [Newtonsoft.Json.JsonProperty("TaskPlanId")]
         public long? TaskPlanId{ get; set; }
 
         /// <summary>
         /// Name of the associated experiment plan
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskPlanTitle")]
+        [Newtonsoft.Json.JsonProperty("TaskPlanTitle")]
         public string TaskPlanTitle{ get; set; }
 
         /// <summary>
         /// ID of the associated application
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Name of the associated application
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// Associated alarm metrics
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlarmPolicy")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public string[] AlarmPolicy{ get; set; }
 
         /// <summary>
         /// Associated APM services
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ApmServiceList")]
+        [Newtonsoft.Json.JsonProperty("ApmServiceList")]
         public ApmServiceInfo[] ApmServiceList{ get; set; }
 
         /// <summary>
         /// ID of the associated threat verification item
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VerifyId")]
+        [Newtonsoft.Json.JsonProperty("VerifyId")]
         public ulong? VerifyId{ get; set; }
 
         /// <summary>
         /// Guardrail processing method. 1: roll back sequentially; 2: pause experiment.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyDealType")]
+        [Newtonsoft.Json.JsonProperty("PolicyDealType")]
         public long? PolicyDealType{ get; set; }
 
 

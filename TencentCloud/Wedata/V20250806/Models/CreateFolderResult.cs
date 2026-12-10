@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFolderResult : AbstractModel
+    public class CreateFolderResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Folder ID upon successful creation. error will be reported if creation failed.
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
 

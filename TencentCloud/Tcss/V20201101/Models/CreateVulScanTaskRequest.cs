@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulScanTaskRequest : AbstractModel
+    public class CreateVulScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Local image scan range type</p><p>Enumeration value:</p><ul><li>ALL: All local images</li><li>NOT_SCAN: All authorized unscanned local images</li><li>IMAGEIDS: Selected local image IDs</li><li>CLUSTER: Cluster filtering</li></ul>
         /// </summary>
-        [JsonProperty("LocalImageScanType")]
+        [Newtonsoft.Json.JsonProperty("LocalImageScanType")]
         public string LocalImageScanType{ get; set; }
 
         /// <summary>
         /// <p>Scan by authorized local image IDs, which takes precedence over scanning by authorized local images that meet the conditions.</p>
         /// </summary>
-        [JsonProperty("LocalImageIDs")]
+        [Newtonsoft.Json.JsonProperty("LocalImageIDs")]
         public string[] LocalImageIDs{ get; set; }
 
         /// <summary>
         /// <p>Repository image scan range type. ALL: All repository images. NOT_SCAN: Total authorized unscanned repository images. IMAGEIDS: Selected repository image IDs.</p>
         /// </summary>
-        [JsonProperty("RegistryImageScanType")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageScanType")]
         public string RegistryImageScanType{ get; set; }
 
         /// <summary>
         /// <p>Scan by authorized repository image IDs, which takes precedence over scanning by authorized repository images that meet the conditions.</p>
         /// </summary>
-        [JsonProperty("RegistryImageIDs")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageIDs")]
         public ulong?[] RegistryImageIDs{ get; set; }
 
         /// <summary>
         /// <p>Task ID for local image re-vulnerability scanning</p>
         /// </summary>
-        [JsonProperty("LocalTaskID")]
+        [Newtonsoft.Json.JsonProperty("LocalTaskID")]
         public long? LocalTaskID{ get; set; }
 
         /// <summary>
         /// <p>Task ID for repository image re-vulnerability scanning</p>
         /// </summary>
-        [JsonProperty("RegistryTaskID")]
+        [Newtonsoft.Json.JsonProperty("RegistryTaskID")]
         public long? RegistryTaskID{ get; set; }
 
         /// <summary>
         /// <p>Local image container runtime</p>
         /// </summary>
-        [JsonProperty("LocalImageContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("LocalImageContainerRunning")]
         public bool? LocalImageContainerRunning{ get; set; }
 
         /// <summary>
         /// <p>Image Container in repository is running</p>
         /// </summary>
-        [JsonProperty("RegistryImageContainerRunning")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageContainerRunning")]
         public bool? RegistryImageContainerRunning{ get; set; }
 
         /// <summary>
         /// <p>Whether the repository image is the latest</p>
         /// </summary>
-        [JsonProperty("IsLatest")]
+        [Newtonsoft.Json.JsonProperty("IsLatest")]
         public bool? IsLatest{ get; set; }
 
         /// <summary>
         /// <p>Local image id to remove</p>
         /// </summary>
-        [JsonProperty("ExcludeLocalImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeLocalImageIDs")]
         public string[] ExcludeLocalImageIDs{ get; set; }
 
         /// <summary>
         /// <p>id of the repository image to remove</p>
         /// </summary>
-        [JsonProperty("ExcludeRegistryImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeRegistryImageIDs")]
         public ulong?[] ExcludeRegistryImageIDs{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("LocalClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("LocalClusterIDs")]
         public string[] LocalClusterIDs{ get; set; }
 
 

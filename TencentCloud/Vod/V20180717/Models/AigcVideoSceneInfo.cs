@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcVideoSceneInfo : AbstractModel
+    public class AigcVideoSceneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AI video generation scenario type. Optional values:
         /// - product_showcase: 360-degree product showcase.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Product display parameters
         /// </summary>
-        [JsonProperty("ProductShowcaseConfig")]
+        [Newtonsoft.Json.JsonProperty("ProductShowcaseConfig")]
         public ProductShowcaseConfig ProductShowcaseConfig{ get; set; }
 
 

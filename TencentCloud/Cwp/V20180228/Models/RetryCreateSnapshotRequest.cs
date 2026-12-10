@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetryCreateSnapshotRequest : AbstractModel
+    public class RetryCreateSnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Fix task ID
         /// </summary>
-        [JsonProperty("FixId")]
+        [Newtonsoft.Json.JsonProperty("FixId")]
         public ulong? FixId{ get; set; }
 
         /// <summary>
         /// Host QUUID
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// Unique ID of the snapshot returned by the task progress
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpaceListRequest : AbstractModel
+    public class DescribeSpaceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Support fuzzy search by space name.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

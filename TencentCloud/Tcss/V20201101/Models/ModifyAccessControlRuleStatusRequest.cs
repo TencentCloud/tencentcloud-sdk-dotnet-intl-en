@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccessControlRuleStatusRequest : AbstractModel
+    public class ModifyAccessControlRuleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy IDs
         /// </summary>
-        [JsonProperty("RuleIdSet")]
+        [Newtonsoft.Json.JsonProperty("RuleIdSet")]
         public string[] RuleIdSet{ get; set; }
 
         /// <summary>
         /// Policy switch. Valid values: `true` (on); `false` (off).
         /// </summary>
-        [JsonProperty("IsEnable")]
+        [Newtonsoft.Json.JsonProperty("IsEnable")]
         public bool? IsEnable{ get; set; }
 
 

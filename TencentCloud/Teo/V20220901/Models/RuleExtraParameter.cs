@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExtraParameter : AbstractModel
+    public class RuleExtraParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> Action: Parameters required to modify HTTP header. Select RewirteAction for RuleAction;</li>
         /// <li> StatusCode: Parameters required for status code related features. Select CodeAction for RuleAction.</li>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -38,14 +36,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> CUSTOM_NUM: The parameter value is user-customized, int type;</li>
         /// <li>CUSTOM_STRING: The parameter value is user-customized, string type.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Optional parameter values.
         /// Note: When the value of Id is StatusCode, the values in the array are integers. Fill in the parameter value as an integer in string format.
         /// </summary>
-        [JsonProperty("Choices")]
+        [Newtonsoft.Json.JsonProperty("Choices")]
         public string[] Choices{ get; set; }
 
 

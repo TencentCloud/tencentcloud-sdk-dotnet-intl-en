@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuLayout : AbstractModel
+    public class McuLayout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User media stream parameters. if left blank, tencent cloud backend fills them automatically by the room entry sequence of the uplink host.
         /// </summary>
-        [JsonProperty("UserMediaStream")]
+        [Newtonsoft.Json.JsonProperty("UserMediaStream")]
         public UserMediaStream UserMediaStream{ get; set; }
 
         /// <summary>
         /// The width of the sub-screen in the output, unit: pixel value. defaults to 0 if left blank.
         /// </summary>
-        [JsonProperty("ImageWidth")]
+        [Newtonsoft.Json.JsonProperty("ImageWidth")]
         public ulong? ImageWidth{ get; set; }
 
         /// <summary>
         /// The height of the sub-screen in the output, in pixel values. default is 0.
         /// </summary>
-        [JsonProperty("ImageHeight")]
+        [Newtonsoft.Json.JsonProperty("ImageHeight")]
         public ulong? ImageHeight{ get; set; }
 
         /// <summary>
         /// The X-axis offset of the sub-screen in the output, unit: pixel value. the sum of LocationX and ImageWidth must not exceed the total width of the mixed stream output. default is 0.
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// The Y-axis offset of the sub-screen in the output, unit: pixel value. the sum of LocationY and ImageHeight must not exceed the total height of the mixed stream output. default is 0 if left blank.
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// The hierarchy of the sub-screen in the output. default is 0.
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public ulong? ZOrder{ get; set; }
 
         /// <summary>
         /// The display mode of the sub-screen in the output: 0 for crop, 1 for scale and display background, 2 for scale and display black background. defaults to 0 if left blank.
         /// </summary>
-        [JsonProperty("RenderMode")]
+        [Newtonsoft.Json.JsonProperty("RenderMode")]
         public ulong? RenderMode{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// White: 0xFFFFFF.
         /// Gray: 0x999999.
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
         /// <summary>
@@ -85,19 +83,19 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1. make sure the image link is accessible. the backend single download timeout period is 10 seconds with a maximum of 3 retries. if the image download fails eventually, the placeholder image will not take effect.
         /// 2. supported character sets for urls: ['0-9', 'a-z', 'a-z', '-', '.', '_', '~', ':', '/', '?', '#', '[', ']', '@', '!', '&', '(', ')', '*', '+', ',', '%', '=', ';', '|']. make sure url characters are within the supported character sets. if characters outside the supported character sets exist, the placeholder image will not take effect.
         /// </summary>
-        [JsonProperty("BackgroundImageUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImageUrl")]
         public string BackgroundImageUrl{ get; set; }
 
         /// <summary>
         /// Customer custom crop, targeting the input stream.
         /// </summary>
-        [JsonProperty("CustomCrop")]
+        [Newtonsoft.Json.JsonProperty("CustomCrop")]
         public McuCustomCrop CustomCrop{ get; set; }
 
         /// <summary>
         /// The display mode of the sub-background image in the output: 0 for crop, 1 for scale and display background, 2 for scale and display black background, 3 for variable-scale scaling, 4 for custom rendering. defaults to 3 if left blank.
         /// </summary>
-        [JsonProperty("BackgroundRenderMode")]
+        [Newtonsoft.Json.JsonProperty("BackgroundRenderMode")]
         public ulong? BackgroundRenderMode{ get; set; }
 
         /// <summary>
@@ -106,13 +104,13 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 1. the image aspect ratio of the template should be close to the target frame aspect ratio to avoid deformation of the template effect when scaling to fit the target frame. 2. the transparent template only takes effect when RenderMode is 0 (crop). 3. make sure the image link is accessible. the backend single download timeout period is 10 seconds with a maximum of 3 retries. if the image download fails eventually, the transparent template will not take effect.
         /// 2. url supported character sets: ['0-9','a-z','a-z','-', '.', '_', '~', ':', '/', '?', '#', '[', ']','@', '!', '&', '(', ')', '*', '+', ',', '%', '=', ';', '|']. make sure url characters are within the supported character sets. if characters outside the supported character sets exist, the transparent template will not take effect.
         /// </summary>
-        [JsonProperty("TransparentUrl")]
+        [Newtonsoft.Json.JsonProperty("TransparentUrl")]
         public string TransparentUrl{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("BackgroundCustomRender")]
+        [Newtonsoft.Json.JsonProperty("BackgroundCustomRender")]
         public McuBackgroundCustomRender BackgroundCustomRender{ get; set; }
 
         /// <summary>
@@ -125,7 +123,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 2(10) means the sub background color is valid only when upstream flow scaling.
         /// 3(11) indicates the sub-background color takes effect in both placeholder image scaling and upstream flow scaling.
         /// </summary>
-        [JsonProperty("BackGroundColorMode")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColorMode")]
         public ulong? BackGroundColorMode{ get; set; }
 
 

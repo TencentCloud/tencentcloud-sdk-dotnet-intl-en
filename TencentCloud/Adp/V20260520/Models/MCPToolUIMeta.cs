@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPToolUIMeta : AbstractModel
+    public class MCPToolUIMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Associated UI resource URI in UI:// scheme, format: UI://&lt;plug-in flag&gt;/&lt;resource name&gt;-&lt;version&gt;. This field is the entry to the interactive UI of MCP Apps. If not empty, it means the tool supports Apps (shown as "text + interactive UI"). If empty, it is a plain text tool. It is automatically identified and filled based on the tool sync result and does not support manual editing.</p>
         /// </summary>
-        [JsonProperty("ResourceUri")]
+        [Newtonsoft.Json.JsonProperty("ResourceUri")]
         public string ResourceUri{ get; set; }
 
         /// <summary>
         /// <p>Visibility declaration for tool callers. Value range: model (callable by models), app (callable by UI). Multiple selections allowed, for example [&quot;model&quot;,&quot;app&quot;]. Independent of ResourceUri (SEP-1865) and can exist independently. For example, a backend app-only tool is [&quot;app&quot;]. When ResourceUri is non-empty and this field is not specified, it is normalized to [&quot;model&quot;,&quot;app&quot;] by default. Existing non-Apps tools remain empty.</p><p>Enumeration values:</p><ul><li>model: Supports model</li><li>app: Supports app</li></ul>
         /// </summary>
-        [JsonProperty("Visibility")]
+        [Newtonsoft.Json.JsonProperty("Visibility")]
         public string[] Visibility{ get; set; }
 
 

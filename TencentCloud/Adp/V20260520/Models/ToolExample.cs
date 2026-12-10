@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolExample : AbstractModel
+    public class ToolExample : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Request parameters</p>
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public string Request{ get; set; }
 
         /// <summary>
         /// <p>Response parameter.</p>
         /// </summary>
-        [JsonProperty("Response")]
+        [Newtonsoft.Json.JsonProperty("Response")]
         public string Response{ get; set; }
 
 

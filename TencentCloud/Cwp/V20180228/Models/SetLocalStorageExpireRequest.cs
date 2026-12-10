@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetLocalStorageExpireRequest : AbstractModel
+    public class SetLocalStorageExpireRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Key
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Expiration time (unit: second)
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public ulong? Expire{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReleaseFileSignRequest : AbstractModel
+    public class DescribeReleaseFileSignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Timeout period. If it is not set, it will be 5 minutes by default
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Bucket type. Valid values: `1`: (Web, which is the default value), `2` (Application).
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
 

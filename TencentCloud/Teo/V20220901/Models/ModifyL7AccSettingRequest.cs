@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL7AccSettingRequest : AbstractModel
+    public class ModifyL7AccSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Global configuration for site acceleration. The configuration in this parameter takes effect for all domain names under the site. You just need to directly modify the desired configuration. Other configuration not passed in will keep its original status.
         /// 
         /// </summary>
-        [JsonProperty("ZoneConfig")]
+        [Newtonsoft.Json.JsonProperty("ZoneConfig")]
         public ZoneConfig ZoneConfig{ get; set; }
 
 

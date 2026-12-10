@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAbWatermarkPlayUrlRequest : AbstractModel
+    public class GetAbWatermarkPlayUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Client UUID, 32-bit unsigned integer, [0, 4294967295].
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public ulong? Uuid{ get; set; }
 
         /// <summary>
         /// Channel ID of Stream Package.
         /// </summary>
-        [JsonProperty("StreamPackageChannelId")]
+        [Newtonsoft.Json.JsonProperty("StreamPackageChannelId")]
         public string StreamPackageChannelId{ get; set; }
 
         /// <summary>
         /// Original play URL.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

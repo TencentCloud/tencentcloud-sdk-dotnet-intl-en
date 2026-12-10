@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyKafkaRechargeRequest : AbstractModel
+    public class ModifyKafkaRechargeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Create a Kafka Data Subscription Task (https://www.tencentcloud.com/document/product/614/94448?from_cn_redirect=1) to obtain the Kafka import configuration Id.
         /// -Get the Kafka import configuration Id by searching the [Kafka Data Subscription Task list](https://www.tencentcloud.com/document/product/614/94446?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
@@ -37,44 +35,44 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// - Obtain the log topic Id through [Create Log Topic](https://www.tencentcloud.com/document/product/614/56456?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Kafka data import configuration name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Import Kafka type. 0: Tencent Cloud CKafka; 1: user-built kafka.
         /// </summary>
-        [JsonProperty("KafkaType")]
+        [Newtonsoft.Json.JsonProperty("KafkaType")]
         public ulong? KafkaType{ get; set; }
 
         /// <summary>
         /// Tencent Cloud CKafka instance ID. Required when KafkaType is 0.
         /// - Obtain the instance id by searching the instance list information (https://www.tencentcloud.com/document/product/597/40835?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("KafkaInstance")]
+        [Newtonsoft.Json.JsonProperty("KafkaInstance")]
         public string KafkaInstance{ get; set; }
 
         /// <summary>
         /// Service address, which is required when KafkaType is 1.
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// Whether ServerAddr is an encrypted connection. Required when KafkaType is 1.
         /// </summary>
-        [JsonProperty("IsEncryptionAddr")]
+        [Newtonsoft.Json.JsonProperty("IsEncryptionAddr")]
         public bool? IsEncryptionAddr{ get; set; }
 
         /// <summary>
         /// Encrypted access protocol. It is required when the parameter KafkaType is 1 and the parameter IsEncryptionAddr is true.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public KafkaProtocolInfo Protocol{ get; set; }
 
         /// <summary>
@@ -82,31 +80,31 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// -When Kafka Type is Tencent Cloud CKafka: Get TopicName by searching the topic list (https://www.tencentcloud.com/document/product/597/40847?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("UserKafkaTopics")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopics")]
         public string UserKafkaTopics{ get; set; }
 
         /// <summary>
         /// Kafka consumer group name
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// Log import rule
         /// </summary>
-        [JsonProperty("LogRechargeRule")]
+        [Newtonsoft.Json.JsonProperty("LogRechargeRule")]
         public LogRechargeRuleInfo LogRechargeRule{ get; set; }
 
         /// <summary>
         /// Import control, 1: suspend; 2: start.
         /// </summary>
-        [JsonProperty("StatusControl")]
+        [Newtonsoft.Json.JsonProperty("StatusControl")]
         public ulong? StatusControl{ get; set; }
 
         /// <summary>
         /// User kafka extended information
         /// </summary>
-        [JsonProperty("UserKafkaMeta")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaMeta")]
         public UserKafkaMeta UserKafkaMeta{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecRuleTaskData : AbstractModel
+    public class ExecRuleTaskData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Indexes of nodes that needs to be executed based on the conditional judgment for quality inspection.
         /// </summary>
-        [JsonProperty("RearDriveIndex")]
+        [Newtonsoft.Json.JsonProperty("RearDriveIndex")]
         public long?[] RearDriveIndex{ get; set; }
 
 

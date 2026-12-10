@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixSummaryItem : AbstractModel
+    public class VulFixSummaryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Vulnerability ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability name</p>
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// <p>CVE id</p>
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// <p>Number of affected hosts</p>
         /// </summary>
-        [JsonProperty("AffectedCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedCount")]
         public long? AffectedCount{ get; set; }
 
         /// <summary>
         /// <p>Whether the system needs to be restarted after repair</p>
         /// </summary>
-        [JsonProperty("NeedReboot")]
+        [Newtonsoft.Json.JsonProperty("NeedReboot")]
         public bool? NeedReboot{ get; set; }
 
         /// <summary>
         /// <p>Whether one-click repair is supported. true - support; false - not support</p>
         /// </summary>
-        [JsonProperty("FixSwitch")]
+        [Newtonsoft.Json.JsonProperty("FixSwitch")]
         public bool? FixSwitch{ get; set; }
 
 

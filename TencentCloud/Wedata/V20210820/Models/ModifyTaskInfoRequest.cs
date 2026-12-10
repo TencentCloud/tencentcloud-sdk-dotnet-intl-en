@@ -17,204 +17,202 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskInfoRequest : AbstractModel
+    public class ModifyTaskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Task ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Execution time, in minutes, applicable to daily/weekly/monthly/yearly scheduling. For example, with daily scheduling, executing once at 02:00 AM every day, delayTime is 120 minutes
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public long? DelayTime{ get; set; }
 
         /// <summary>
         /// Start Time
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public long? StartupTime{ get; set; }
 
         /// <summary>
         /// Self-Dependency Type  1: Sequential serial, one at a time, queued, 2: Unordered serial, one at a time, not queued, 3: Parallel, multiple at once
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public long? SelfDepend{ get; set; }
 
         /// <summary>
         /// Effective Start Time, format yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Effective End Time, format yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Scheduling Configuration - Elastic Cycle Configuration, applicable to Hourly/Weekly/Monthly/Yearly schedules. For hourly tasks scheduled at 0, 3, 4 o'clock, it would be '0,3,4'.
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// "Cycle Type  0:crontab, 1:Minute,2:Hour,3:Day,4:Week,5:Month,6:One-time,7:User driven,10:Flexible cycle Week,11:Flexible cycle Month,12:Year,13:Immediate Trigger Instant type, isolated from normal cycle scheduling task logic
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public long? CycleType{ get; set; }
 
         /// <summary>
         /// Step Length, Interval Time, minimum of 1
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public long? CycleStep{ get; set; }
 
         /// <summary>
         /// Cron Expression is required only for Cron Tab Scheduling
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// Execution Time Left Closed Interval, format: HH:mm. Applicable only to hourly scheduling. For example, for hourly tasks, it specifies the effective interval every day
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// Execution Time Right Closed Interval, format: HH:mm. Applicable only to hourly scheduling. For example, for hourly tasks, it specifies the effective interval every day
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// New Task Name
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// Failure Retry Interval, in minutes, a default value has already been provided during task creation
         /// </summary>
-        [JsonProperty("RetryWait")]
+        [Newtonsoft.Json.JsonProperty("RetryWait")]
         public long? RetryWait{ get; set; }
 
         /// <summary>
         /// Number of Retry Attempts on Failure, a default value has already been provided during task creation
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public long? TryLimit{ get; set; }
 
         /// <summary>
         /// Whether to Retry, 1 for yes
         /// </summary>
-        [JsonProperty("Retriable")]
+        [Newtonsoft.Json.JsonProperty("Retriable")]
         public long? Retriable{ get; set; }
 
         /// <summary>
         /// Running Priority, 4 for High, 5 for Medium, 6 for Low
         /// </summary>
-        [JsonProperty("RunPriority")]
+        [Newtonsoft.Json.JsonProperty("RunPriority")]
         public long? RunPriority{ get; set; }
 
         /// <summary>
         /// Extended Task Configuration
         /// </summary>
-        [JsonProperty("TaskExt")]
+        [Newtonsoft.Json.JsonProperty("TaskExt")]
         public TaskExtInfo[] TaskExt{ get; set; }
 
         /// <summary>
         /// Execution Resource Group ID, needs to be created on the Resource Management Service and bind to a CVM machine
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// Resource Pool Queue Name
         /// </summary>
-        [JsonProperty("YarnQueue")]
+        [Newtonsoft.Json.JsonProperty("YarnQueue")]
         public string YarnQueue{ get; set; }
 
         /// <summary>
         /// Specific Execution Machine under Resource Group, 'any' means it can run on any machine.
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// Person in Charge
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         [System.Obsolete]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// Task notes
         /// </summary>
-        [JsonProperty("Notes")]
+        [Newtonsoft.Json.JsonProperty("Notes")]
         public string Notes{ get; set; }
 
         /// <summary>
         /// Task Parameters
         /// </summary>
-        [JsonProperty("TaskParamInfos")]
+        [Newtonsoft.Json.JsonProperty("TaskParamInfos")]
         public ParamInfo[] TaskParamInfos{ get; set; }
 
         /// <summary>
         /// Source Data Source
         /// </summary>
-        [JsonProperty("SourceServer")]
+        [Newtonsoft.Json.JsonProperty("SourceServer")]
         public string SourceServer{ get; set; }
 
         /// <summary>
         /// Target Data Source
         /// </summary>
-        [JsonProperty("TargetServer")]
+        [Newtonsoft.Json.JsonProperty("TargetServer")]
         public string TargetServer{ get; set; }
 
         /// <summary>
         /// Supports Workflow Dependencies yes/no, default no
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
         /// <summary>
         /// Dependency Configuration
         /// </summary>
-        [JsonProperty("DependencyConfigDTOs")]
+        [Newtonsoft.Json.JsonProperty("DependencyConfigDTOs")]
         public DependencyConfig[] DependencyConfigDTOs{ get; set; }
 
         /// <summary>
         /// Execution Duration
         /// </summary>
-        [JsonProperty("ExecutionTTL")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTTL")]
         public long? ExecutionTTL{ get; set; }
 
         /// <summary>
         /// Whether the Script has Changed
         /// </summary>
-        [JsonProperty("ScriptChange")]
+        [Newtonsoft.Json.JsonProperty("ScriptChange")]
         public bool? ScriptChange{ get; set; }
 
         /// <summary>
         /// Responsible Person ID
         /// </summary>
-        [JsonProperty("InChargeIds")]
+        [Newtonsoft.Json.JsonProperty("InChargeIds")]
         public string[] InChargeIds{ get; set; }
 
 

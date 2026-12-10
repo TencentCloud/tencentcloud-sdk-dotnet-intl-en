@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Makers.V20261113.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Project : AbstractModel
+    public class Project : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Project ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Project name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Project status. Normal, Ban, Unlink, Process, Pending, Offline</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Site ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>Acceleration region. mainland, overseas, global</p>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <p>Code source. Github, Gitee, Coding, Upload, Gitlab, Bitbucket, Cnb</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>Create Source. Template, Custom, CLI, Guest</p>
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// <p>Preset domain name.</p>
         /// </summary>
-        [JsonProperty("PresetDomain")]
+        [Newtonsoft.Json.JsonProperty("PresetDomain")]
         public string PresetDomain{ get; set; }
 
         /// <summary>
         /// <p>Preset domain name status</p>
         /// </summary>
-        [JsonProperty("PresetDomainStatus")]
+        [Newtonsoft.Json.JsonProperty("PresetDomainStatus")]
         public string PresetDomainStatus{ get; set; }
 
         /// <summary>
         /// <p>Project root directory</p>
         /// </summary>
-        [JsonProperty("RootDir")]
+        [Newtonsoft.Json.JsonProperty("RootDir")]
         public string RootDir{ get; set; }
 
         /// <summary>
         /// <p>Build artifact directory</p>
         /// </summary>
-        [JsonProperty("OutputDir")]
+        [Newtonsoft.Json.JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
         /// <p>Build command</p>
         /// </summary>
-        [JsonProperty("BuildCmd")]
+        [Newtonsoft.Json.JsonProperty("BuildCmd")]
         public string BuildCmd{ get; set; }
 
         /// <summary>
         /// <p>Installation command</p>
         /// </summary>
-        [JsonProperty("InstallCmd")]
+        [Newtonsoft.Json.JsonProperty("InstallCmd")]
         public string InstallCmd{ get; set; }
 
         /// <summary>
         /// <p>Framework</p>
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// <p>Node.js version</p>
         /// </summary>
-        [JsonProperty("NodejsVersion")]
+        [Newtonsoft.Json.JsonProperty("NodejsVersion")]
         public string NodejsVersion{ get; set; }
 
         /// <summary>
         /// <p>Repository address</p>
         /// </summary>
-        [JsonProperty("RepoUrl")]
+        [Newtonsoft.Json.JsonProperty("RepoUrl")]
         public string RepoUrl{ get; set; }
 
         /// <summary>
         /// <p>Repository owner</p>
         /// </summary>
-        [JsonProperty("RepoOwner")]
+        [Newtonsoft.Json.JsonProperty("RepoOwner")]
         public string RepoOwner{ get; set; }
 
         /// <summary>
         /// <p>Repository name</p>
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// <p>Production branch</p>
         /// </summary>
-        [JsonProperty("RepoBranch")]
+        [Newtonsoft.Json.JsonProperty("RepoBranch")]
         public string RepoBranch{ get; set; }
 
         /// <summary>
         /// <p>Preview Branch</p>
         /// </summary>
-        [JsonProperty("RepoPreBranches")]
+        [Newtonsoft.Json.JsonProperty("RepoPreBranches")]
         public string[] RepoPreBranches{ get; set; }
 
         /// <summary>
         /// <p>Deployment region</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public Regions Regions{ get; set; }
 
         /// <summary>
         /// <p>Environment variable.</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public ProjectEnvVar[] EnvVars{ get; set; }
 
         /// <summary>
         /// <p>Custom domain name</p>
         /// </summary>
-        [JsonProperty("CustomDomains")]
+        [Newtonsoft.Json.JsonProperty("CustomDomains")]
         public CustomDomainItem[] CustomDomains{ get; set; }
 
         /// <summary>
         /// <p>Last deployment</p>
         /// </summary>
-        [JsonProperty("Deployment")]
+        [Newtonsoft.Json.JsonProperty("Deployment")]
         public ProjectDeployment Deployment{ get; set; }
 
         /// <summary>
         /// <p>Whether it is an Agent project. 1: yes, 0: no</p>
         /// </summary>
-        [JsonProperty("IsAgent")]
+        [Newtonsoft.Json.JsonProperty("IsAgent")]
         public long? IsAgent{ get; set; }
 
         /// <summary>
         /// <p>Agent framework. Non-Agent project is empty</p>
         /// </summary>
-        [JsonProperty("AgentFramework")]
+        [Newtonsoft.Json.JsonProperty("AgentFramework")]
         public string AgentFramework{ get; set; }
 
         /// <summary>
         /// <p>Whether it hits a user-level wildcard domain name. 1: yes, 0: no</p>
         /// </summary>
-        [JsonProperty("IsTld")]
+        [Newtonsoft.Json.JsonProperty("IsTld")]
         public long? IsTld{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// <p>Update time.</p>
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
 

@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DimensionNew : AbstractModel
+    public class DimensionNew : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dimension key ID displayed on the backend
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Dimension key name displayed on the frontend
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether it is required
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// List of supported operators
         /// </summary>
-        [JsonProperty("Operators")]
+        [Newtonsoft.Json.JsonProperty("Operators")]
         public Operator[] Operators{ get; set; }
 
         /// <summary>
         /// Whether multiple items can be selected
         /// </summary>
-        [JsonProperty("IsMultiple")]
+        [Newtonsoft.Json.JsonProperty("IsMultiple")]
         public bool? IsMultiple{ get; set; }
 
         /// <summary>
         /// Whether it can be modified after creation
         /// </summary>
-        [JsonProperty("IsMutable")]
+        [Newtonsoft.Json.JsonProperty("IsMutable")]
         public bool? IsMutable{ get; set; }
 
         /// <summary>
         /// Whether it is displayed to users
         /// </summary>
-        [JsonProperty("IsVisible")]
+        [Newtonsoft.Json.JsonProperty("IsVisible")]
         public bool? IsVisible{ get; set; }
 
         /// <summary>
         /// Whether it can be used to filter policies
         /// </summary>
-        [JsonProperty("CanFilterPolicy")]
+        [Newtonsoft.Json.JsonProperty("CanFilterPolicy")]
         public bool? CanFilterPolicy{ get; set; }
 
         /// <summary>
         /// Whether it can be used to filter historical alarms
         /// </summary>
-        [JsonProperty("CanFilterHistory")]
+        [Newtonsoft.Json.JsonProperty("CanFilterHistory")]
         public bool? CanFilterHistory{ get; set; }
 
         /// <summary>
         /// Whether it can be used as an aggregate dimension
         /// </summary>
-        [JsonProperty("CanGroupBy")]
+        [Newtonsoft.Json.JsonProperty("CanGroupBy")]
         public bool? CanGroupBy{ get; set; }
 
         /// <summary>
         /// Whether it must be used as an aggregate dimension
         /// </summary>
-        [JsonProperty("MustGroupBy")]
+        [Newtonsoft.Json.JsonProperty("MustGroupBy")]
         public bool? MustGroupBy{ get; set; }
 
         /// <summary>
         /// The key to be replaced on the frontend
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ShowValueReplace")]
+        [Newtonsoft.Json.JsonProperty("ShowValueReplace")]
         public string ShowValueReplace{ get; set; }
 
 

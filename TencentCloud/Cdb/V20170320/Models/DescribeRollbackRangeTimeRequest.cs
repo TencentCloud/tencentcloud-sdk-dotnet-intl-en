@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRollbackRangeTimeRequest : AbstractModel
+    public class DescribeRollbackRangeTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID list. An instance ID is in the format of cdb-c1nl9rpv, which is the same as the instance ID displayed on the TencentDB Console page.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Whether the clone instance and the source instance are in the same AZ. Valid values: `true` (yes), `false` (no).
         /// </summary>
-        [JsonProperty("IsRemoteZone")]
+        [Newtonsoft.Json.JsonProperty("IsRemoteZone")]
         public string IsRemoteZone{ get; set; }
 
         /// <summary>
         /// The region of the clone instance, such as `ap-guangzhou`.
         /// </summary>
-        [JsonProperty("BackupRegion")]
+        [Newtonsoft.Json.JsonProperty("BackupRegion")]
         public string BackupRegion{ get; set; }
 
 

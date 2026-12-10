@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceTypeQuota : AbstractModel
+    public class InstanceTypeQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Availability zone code.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Model specifications.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Model family.
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// Model family name
         /// </summary>
-        [JsonProperty("InstanceFamilyName")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyName")]
         public string InstanceFamilyName{ get; set; }
 
         /// <summary>
         /// Number of CPU cores.
         /// </summary>
-        [JsonProperty("CpuCores")]
+        [Newtonsoft.Json.JsonProperty("CpuCores")]
         public long? CpuCores{ get; set; }
 
         /// <summary>
         /// CPU type.
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
         /// <summary>
         /// Memory size (GB).
         /// </summary>
-        [JsonProperty("MemoryGb")]
+        [Newtonsoft.Json.JsonProperty("MemoryGb")]
         public long? MemoryGb{ get; set; }
 
         /// <summary>
         /// System disk type.
         /// </summary>
-        [JsonProperty("SystemDiskType")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskType")]
         public string SystemDiskType{ get; set; }
 
         /// <summary>
         /// System disk size (GB).
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public long? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// Number of system disks.
         /// </summary>
-        [JsonProperty("SystemDiskCount")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskCount")]
         public ulong? SystemDiskCount{ get; set; }
 
         /// <summary>
         /// Data disk type.
         /// </summary>
-        [JsonProperty("DataDiskType")]
+        [Newtonsoft.Json.JsonProperty("DataDiskType")]
         public string DataDiskType{ get; set; }
 
         /// <summary>
         /// Data disk size (GB).
         /// </summary>
-        [JsonProperty("DataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("DataDiskSize")]
         public long? DataDiskSize{ get; set; }
 
         /// <summary>
         /// Number of data disks.
         /// </summary>
-        [JsonProperty("DataDiskCount")]
+        [Newtonsoft.Json.JsonProperty("DataDiskCount")]
         public ulong? DataDiskCount{ get; set; }
 
         /// <summary>
         /// Second set of data disk types
         /// </summary>
-        [JsonProperty("SecondaryDataDiskType")]
+        [Newtonsoft.Json.JsonProperty("SecondaryDataDiskType")]
         public string SecondaryDataDiskType{ get; set; }
 
         /// <summary>
         /// Data disk size of the second group (GB)
         /// </summary>
-        [JsonProperty("SecondaryDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SecondaryDataDiskSize")]
         public long? SecondaryDataDiskSize{ get; set; }
 
         /// <summary>
         /// Number of data disks in the second set
         /// </summary>
-        [JsonProperty("SecondaryDataDiskCount")]
+        [Newtonsoft.Json.JsonProperty("SecondaryDataDiskCount")]
         public long? SecondaryDataDiskCount{ get; set; }
 
         /// <summary>
         /// Disk description string (backward compatibility).
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Network interface type.
         /// </summary>
-        [JsonProperty("NetworkInterfaceType")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceType")]
         public string NetworkInterfaceType{ get; set; }
 
         /// <summary>
         /// GPU type. Empty string if no GPU is available.
         /// </summary>
-        [JsonProperty("GpuType")]
+        [Newtonsoft.Json.JsonProperty("GpuType")]
         public string GpuType{ get; set; }
 
         /// <summary>
         /// Quota quantity
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public ulong? Quota{ get; set; }
 
 

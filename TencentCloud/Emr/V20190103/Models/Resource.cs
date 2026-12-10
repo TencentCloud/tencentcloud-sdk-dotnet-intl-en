@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Node specification description, such as CVM.SA2.</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// <p>Valid values:<br>&quot;LOCAL_SSD&quot;   3     // Local SSD<br>&quot;CLOUD_SSD&quot;   4     // Cloud SSD<br>&quot;CLOUD_PREMIUM&quot;  5  // Premium Disk<br>&quot;CLOUD_HSSD&quot;   6    // Enhanced SSD<br>&quot;CLOUD_THROUGHPUT&quot; 11// Throughput-Optimized Cloud Disk<br>&quot;CLOUD_TSSD&quot;  12     // Tremendous SSD<br>&quot;CLOUD_BSSD&quot;    13   // Balanced SSD<br>&quot;CLOUD_BIGDATA&quot; 14   // Big Data Cloud Disk<br>&quot;CLOUD_HIGHIO&quot;  15   // High-IO Cloud Disk </p><p>This field is invalid. The actual system disk type is determined based on the data disk type and node type. If the node supports the selected data disk type, the system disk type is consistent with the data disk. It is recommended to use the CreateCluster API.</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// <p>Data disk type. Valid values:</p><p>CLOUD_SSD: Cloud SSD</p><p>CLOUD_PREMIUM: Premium Disk</p><p>CLOUD_BASIC: Cloud Basic Disk</p><p>LOCAL_BASIC: Local Basic Disk</p><p>LOCAL_SSD: Local SSD</p><p>CLOUD_HSSD: Enhanced SSD</p><p>CLOUD_THROUGHPUT: Throughput-Optimized Cloud Disk</p><p>CLOUD_TSSD: Tremendous SSD</p><p>CLOUD_BIGDATA: Big Data Cloud Disk</p><p>CLOUD_HIGHIO: High-IO Cloud Disk</p><p>CLOUD_BSSD: Balanced SSD</p><p>REMOTE_SSD: Remote SSD Disk</p>
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>Memory capacity (MB).</p>
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// <p>Number of CPU cores.</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Data disk capacity.</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>System disk capacity.</p>
         /// </summary>
-        [JsonProperty("RootSize")]
+        [Newtonsoft.Json.JsonProperty("RootSize")]
         public long? RootSize{ get; set; }
 
         /// <summary>
         /// <p>Cloud disk list. When the data disk is a single cloud disk, use the DiskType and DiskSize parameters directly. Use MultiDisks for extra disks.</p>
         /// </summary>
-        [JsonProperty("MultiDisks")]
+        [Newtonsoft.Json.JsonProperty("MultiDisks")]
         public MultiDisk[] MultiDisks{ get; set; }
 
         /// <summary>
         /// <p>List of tags to be bound.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Specifications type, such as S2.MEDIUM8.</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>Number of local disks. This field has been deprecated.</p>
         /// </summary>
-        [JsonProperty("LocalDiskNum")]
+        [Newtonsoft.Json.JsonProperty("LocalDiskNum")]
         public ulong? LocalDiskNum{ get; set; }
 
         /// <summary>
         /// <p>Number of local disks, such as 2.</p>
         /// </summary>
-        [JsonProperty("DiskNum")]
+        [Newtonsoft.Json.JsonProperty("DiskNum")]
         public ulong? DiskNum{ get; set; }
 
         /// <summary>
         /// <p>GPU information.</p>
         /// </summary>
-        [JsonProperty("GpuDesc")]
+        [Newtonsoft.Json.JsonProperty("GpuDesc")]
         public string GpuDesc{ get; set; }
 
         /// <summary>
         /// <p>Number of partitions in a placement group.</p>
         /// </summary>
-        [JsonProperty("PartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("PartitionNumber")]
         public long? PartitionNumber{ get; set; }
 
         /// <summary>
         /// <p>High-performance cluster ID.</p>
         /// </summary>
-        [JsonProperty("HCCHpcClusterId")]
+        [Newtonsoft.Json.JsonProperty("HCCHpcClusterId")]
         public string HCCHpcClusterId{ get; set; }
 
         /// <summary>
         /// <p>Custom hostname.</p>
         /// </summary>
-        [JsonProperty("CustomNodeName")]
+        [Newtonsoft.Json.JsonProperty("CustomNodeName")]
         public string CustomNodeName{ get; set; }
 
         /// <summary>
         /// <p>GPU image driver configuration.</p>
         /// </summary>
-        [JsonProperty("GpuImageDriver")]
+        [Newtonsoft.Json.JsonProperty("GpuImageDriver")]
         public GpuImageDriverSpec GpuImageDriver{ get; set; }
 
 

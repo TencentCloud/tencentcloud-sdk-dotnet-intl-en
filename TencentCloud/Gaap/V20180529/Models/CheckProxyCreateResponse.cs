@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckProxyCreateResponse : AbstractModel
+    public class CheckProxyCreateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Queries whether a connection with the specified configuration can be created. 1: yes; 0: no.
         /// </summary>
-        [JsonProperty("CheckFlag")]
+        [Newtonsoft.Json.JsonProperty("CheckFlag")]
         public ulong? CheckFlag{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpBlockData : AbstractModel
+    public class IpBlockData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Status (Blocked: Blocked; UnBlocking: Unblocking; UnBlockFailed: Unblock failed)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Resource IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// Blocking Time
         /// </summary>
-        [JsonProperty("BlockTime")]
+        [Newtonsoft.Json.JsonProperty("BlockTime")]
         public string BlockTime{ get; set; }
 
         /// <summary>
         /// Unblock Time (Estimated Unblock Time)
         /// </summary>
-        [JsonProperty("UnBlockTime")]
+        [Newtonsoft.Json.JsonProperty("UnBlockTime")]
         public string UnBlockTime{ get; set; }
 
         /// <summary>
         /// Unblock type (user: self-service unblocking; auto: automatic unblocking; update: upgrade unblocking; bind: Anti-DDoS Pro binding unblocking)
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// Anti-DDoS flag, 0: non-Anti-DDoS, 1: Anti-DDoS
         /// </summary>
-        [JsonProperty("ProtectFlag")]
+        [Newtonsoft.Json.JsonProperty("ProtectFlag")]
         public ulong? ProtectFlag{ get; set; }
 
 

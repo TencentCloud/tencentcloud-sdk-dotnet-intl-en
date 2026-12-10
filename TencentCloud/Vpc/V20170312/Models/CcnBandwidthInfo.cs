@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnBandwidthInfo : AbstractModel
+    public class CcnBandwidthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The CCN ID that the bandwidth belongs to.
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// The creation time of the instance.
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// The expiration time of the instance.
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// The unique ID of the bandwidth instance.
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RegionFlowControlId")]
+        [Newtonsoft.Json.JsonProperty("RegionFlowControlId")]
         public string RegionFlowControlId{ get; set; }
 
         /// <summary>
         /// The billing flag.
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// The information of the bandwidth regions and bandwidth caps. The parameter is only returned for the cross-region limit mode, but not for egress limit.
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CcnRegionBandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("CcnRegionBandwidthLimit")]
         public CcnRegionBandwidthLimit CcnRegionBandwidthLimit{ get; set; }
 
         /// <summary>
         /// Cloud marketplace instance ID.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MarketId")]
+        [Newtonsoft.Json.JsonProperty("MarketId")]
         public string MarketId{ get; set; }
 
         /// <summary>
         /// The list of tags to be bound.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

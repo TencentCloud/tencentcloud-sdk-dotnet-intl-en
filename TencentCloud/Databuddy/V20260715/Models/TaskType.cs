@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskType : AbstractModel
+    public class TaskType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>Task type: SQL: for executing SQL queries and data processing operations; DATA_INTEGRATION: for offline data access operations; NOTEBOOK: used to run Notebook scripts; RUN_WORKFLOW: for executing nested workflows; PYTHON: used to run Python scripts; RAY_JOB: used to run Ray jobs; DATA_QUALITY: for data quality monitoring; IF_ELSE: for conditional branch judgment; FOR_EACH: for loop traversal execution;</p>
+        /// <p>Task type: SQL: Used to execute SQL queries and data processing operations; DATA_INTEGRATION: Used for offline data integration operations; NOTEBOOK: Used to run Notebook scripts; RUN_WORKFLOW: Used to execute nested workflows; PYTHON: Used to run Python scripts; RAY_JOB: Used to run Ray jobs; DATA_QUALITY: Used for data quality monitoring; IF_ELSE: Used for conditional branch judgment; FOR_EACH: Used for loop traversal execution;</p>
         /// </summary>
-        [JsonProperty("TaskTypeName")]
+        [Newtonsoft.Json.JsonProperty("TaskTypeName")]
         public string TaskTypeName{ get; set; }
 
         /// <summary>
-        /// <p>Notebook type extended information</p>
+        /// <p>Notebook type extension information</p>
         /// </summary>
-        [JsonProperty("Notebook")]
+        [Newtonsoft.Json.JsonProperty("Notebook")]
         [System.Obsolete]
         public TaskTypeNotebookExt Notebook{ get; set; }
 
         /// <summary>
-        /// <p>List of task extended attributes. For details, see the description of TaskType.TaskPropertyList.</p>
+        /// <p>List of task extension attributes. For details, see the description of TaskType.TaskPropertyList.</p>
         /// </summary>
-        [JsonProperty("TaskTypePropertyList")]
+        [Newtonsoft.Json.JsonProperty("TaskTypePropertyList")]
         public TaskTypeProperty[] TaskTypePropertyList{ get; set; }
 
         /// <summary>
-        /// <p>Runtime attribute list. For specific values, fill in reference to the TaskType.RuntimePropertyList description</p>
+        /// <p>List of runtime attributes. For details, see the description of TaskType.RuntimePropertyList.</p>
         /// </summary>
-        [JsonProperty("RuntimePropertyList")]
+        [Newtonsoft.Json.JsonProperty("RuntimePropertyList")]
         public TaskTypeProperty[] RuntimePropertyList{ get; set; }
 
 

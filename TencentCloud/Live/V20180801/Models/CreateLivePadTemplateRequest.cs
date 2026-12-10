@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLivePadTemplateRequest : AbstractModel
+    public class CreateLivePadTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Template name. Maximum length: 255 bytes. Only Chinese, English, numbers, _, and - are supported.
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// Gasket content.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Description information. Maximum length: 1024 bytes. Only Chinese, English, numbers, _, and - are supported.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// The waiting time for disconnection. Value range: 0-30000. Unit: ms.
         /// </summary>
-        [JsonProperty("WaitDuration")]
+        [Newtonsoft.Json.JsonProperty("WaitDuration")]
         public ulong? WaitDuration{ get; set; }
 
         /// <summary>
         /// Maximum shim duration. Value range: 0 - positive infinity. Unit: ms.
         /// </summary>
-        [JsonProperty("MaxDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxDuration")]
         public ulong? MaxDuration{ get; set; }
 
         /// <summary>
         /// Shim content type: 1: image, 2: video. Default value: 1.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfoMember : AbstractModel
+    public class GroupInfoMember : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID generated for consumer in consumer group by coordinator
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
 
         /// <summary>
         /// `client.id` information by the client consumer SDK
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// Generally stores client IP address
         /// </summary>
-        [JsonProperty("ClientHost")]
+        [Newtonsoft.Json.JsonProperty("ClientHost")]
         public string ClientHost{ get; set; }
 
         /// <summary>
         /// Stores the information of partition assigned to this consumer
         /// </summary>
-        [JsonProperty("Assignment")]
+        [Newtonsoft.Json.JsonProperty("Assignment")]
         public Assignment Assignment{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardSubscribeInfo : AbstractModel
+    public class DashboardSubscribeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Dashboard subscription ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// Dashboard subscription name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Dashboard ID.
         /// </summary>
-        [JsonProperty("DashboardId")]
+        [Newtonsoft.Json.JsonProperty("DashboardId")]
         public string DashboardId{ get; set; }
 
         /// <summary>
         /// Dashboard subscription time.
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public string Cron{ get; set; }
 
         /// <summary>
         /// Dashboard subscription data.
         /// </summary>
-        [JsonProperty("SubscribeData")]
+        [Newtonsoft.Json.JsonProperty("SubscribeData")]
         public DashboardSubscribeData SubscribeData{ get; set; }
 
         /// <summary>
         /// Creation time of dashboard subscription record. Format: `YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Dashboard subscription record update time. Format: YYYY-MM-DD HH:MM:SS
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Last time for successful sending of dashboard subscription record. Format: `YYYY-MM-DD HH:MM:SS`
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// Cloud primary account ID.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// Sub-account ID under coud main account.
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
         /// <summary>
         /// Last sending status of the dashboard subscription records. success: all sent successfully; fail: not sent; partialSuccess: partially sent successfully.
         /// </summary>
-        [JsonProperty("LastStatus")]
+        [Newtonsoft.Json.JsonProperty("LastStatus")]
         public string LastStatus{ get; set; }
 
 

@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileSystemRequest : AbstractModel
+    public class ModifyFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File system ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// File system name
         /// </summary>
-        [JsonProperty("FileSystemName")]
+        [Newtonsoft.Json.JsonProperty("FileSystemName")]
         public string FileSystemName{ get; set; }
 
         /// <summary>
         /// File system description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// File system capacity (in bytes), which can range from 1 GB to 1 PB and must be an integer multiple of 1 GB
         /// Note: the file system capacity after change cannot be smaller than the currently used capacity
         /// </summary>
-        [JsonProperty("CapacityQuota")]
+        [Newtonsoft.Json.JsonProperty("CapacityQuota")]
         public ulong? CapacityQuota{ get; set; }
 
         /// <summary>
         /// List of superuser names, which can be an empty array
         /// </summary>
-        [JsonProperty("SuperUsers")]
+        [Newtonsoft.Json.JsonProperty("SuperUsers")]
         public string[] SuperUsers{ get; set; }
 
         /// <summary>
         /// Whether to verify POSIX ACL
         /// </summary>
-        [JsonProperty("PosixAcl")]
+        [Newtonsoft.Json.JsonProperty("PosixAcl")]
         public bool? PosixAcl{ get; set; }
 
         /// <summary>
         /// Whether to enable verification of Ranger service addresses
         /// </summary>
-        [JsonProperty("EnableRanger")]
+        [Newtonsoft.Json.JsonProperty("EnableRanger")]
         public bool? EnableRanger{ get; set; }
 
         /// <summary>
         /// List of Ranger service addresses, which can be an empty array
         /// </summary>
-        [JsonProperty("RangerServiceAddresses")]
+        [Newtonsoft.Json.JsonProperty("RangerServiceAddresses")]
         public string[] RangerServiceAddresses{ get; set; }
 
 

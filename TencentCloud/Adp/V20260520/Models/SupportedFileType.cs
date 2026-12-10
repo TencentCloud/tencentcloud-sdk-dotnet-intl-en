@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SupportedFileType : AbstractModel
+    public class SupportedFileType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>File type (for example, txt, pdf, jpg; extension is recommended)</p>
         /// </summary>
-        [JsonProperty("FileExt")]
+        [Newtonsoft.Json.JsonProperty("FileExt")]
         public string FileExt{ get; set; }
 
         /// <summary>
         /// <p>File size limit (unit: byte)</p>
         /// </summary>
-        [JsonProperty("MaxSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxSizeBytes")]
         public string MaxSizeBytes{ get; set; }
 
 

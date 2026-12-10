@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTokenPlanApiKeyUsageDetailRequest : AbstractModel
+    public class DescribeTokenPlanApiKeyUsageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
 

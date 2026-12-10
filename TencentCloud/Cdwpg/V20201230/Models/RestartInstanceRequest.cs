@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartInstanceRequest : AbstractModel
+    public class RestartInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance name. Example: cdwpg-xxxx.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Types of node that need to restart. Valid values: gtm, cn, dn and fn.
         /// </summary>
-        [JsonProperty("NodeTypes")]
+        [Newtonsoft.Json.JsonProperty("NodeTypes")]
         public string[] NodeTypes{ get; set; }
 
         /// <summary>
         /// Specifies th ID of nodes that need to restart.
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

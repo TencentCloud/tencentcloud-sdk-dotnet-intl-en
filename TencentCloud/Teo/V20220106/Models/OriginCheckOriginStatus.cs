@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginCheckOriginStatus : AbstractModel
+    public class OriginCheckOriginStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `healthy`: Healthy; `unhealthy`: Unhealthy; `process`: Checking origin.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// List of unhealthy origin groups when `Status = unhealthy`
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string[] Host{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Amount : AbstractModel
+    public class Amount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Currency code</p><p>Parameter format: Compliant with the ISO 4217 standard</p>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// <p>Original amount in currency</p>
         /// </summary>
-        [JsonProperty("OriginalAmount")]
+        [Newtonsoft.Json.JsonProperty("OriginalAmount")]
         public float? OriginalAmount{ get; set; }
 
         /// <summary>
         /// <p>Current exchange rate of base currency converted to USD</p>
         /// </summary>
-        [JsonProperty("ExchangeRateUSD")]
+        [Newtonsoft.Json.JsonProperty("ExchangeRateUSD")]
         public float? ExchangeRateUSD{ get; set; }
 
         /// <summary>
         /// <p>Current exchange rate of base currency converted to CNY</p>
         /// </summary>
-        [JsonProperty("ExchangeRateCNY")]
+        [Newtonsoft.Json.JsonProperty("ExchangeRateCNY")]
         public float? ExchangeRateCNY{ get; set; }
 
 

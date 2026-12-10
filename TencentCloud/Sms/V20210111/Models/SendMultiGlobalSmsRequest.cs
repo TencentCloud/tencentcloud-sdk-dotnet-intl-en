@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMultiGlobalSmsRequest : AbstractModel
+    public class SendMultiGlobalSmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The SMS `SdkAppId` generated after an application is added in the [SMS console](https://console.cloud.tencent.com/smsv2/app-manage), such as 2400006666.
         /// </summary>
-        [JsonProperty("SmsSdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppId")]
         public string SmsSdkAppId{ get; set; }
 
         /// <summary>
         /// Multi SMS information list. Up to 200 phone numbers are supported in one request, which should be all Global SMS numbers. Each element contains a phone number and its corresponding template, template parameters, and other information.
         /// </summary>
-        [JsonProperty("MultiSmsInfoSet")]
+        [Newtonsoft.Json.JsonProperty("MultiSmsInfoSet")]
         public MultiSmsInfo[] MultiSmsInfoSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateBucketCORSOptRequest : AbstractModel
+    public class UpdateBucketCORSOptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Allowed access source. For details, see [COS Documentation](https://intl.cloud.tencent.com/document/product/436/8279?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("AllowedOrigins")]
+        [Newtonsoft.Json.JsonProperty("AllowedOrigins")]
         public string[] AllowedOrigins{ get; set; }
 
         /// <summary>
         /// Allowed HTTP method(s). Multiple methods are allowed, including PUT, GET, POST, and HEAD. For details, see [COS Documentation](https://intl.cloud.tencent.com/document/product/436/8279?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("AllowedMethods")]
+        [Newtonsoft.Json.JsonProperty("AllowedMethods")]
         public string[] AllowedMethods{ get; set; }
 
         /// <summary>
         /// Specifies the custom HTTP request headers that the browser is allowed to include in a CORS request. Wildcard (*) is supported, indicating allowing all headers (recommended). For details, see [COS Documentation](https://intl.cloud.tencent.com/document/product/436/8279?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("AllowedHeaders")]
+        [Newtonsoft.Json.JsonProperty("AllowedHeaders")]
         public string[] AllowedHeaders{ get; set; }
 
         /// <summary>
         /// Sets the validity duration for the CORS configuration (in second). For details, see [COS Documentation](https://intl.cloud.tencent.com/document/product/436/8279?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("MaxAgeSeconds")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeSeconds")]
         public long? MaxAgeSeconds{ get; set; }
 
         /// <summary>
         /// CORS response header(s) that can be exposed to the browser, case-insensitive. If this parameter is not specified, the browser can access only simple response headers Cache-Control, Content-Type, Expires, and Last-Modified by default. For details, see [COS Documentation](https://intl.cloud.tencent.com/document/product/436/8279?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("ExposeHeaders")]
+        [Newtonsoft.Json.JsonProperty("ExposeHeaders")]
         public string[] ExposeHeaders{ get; set; }
 
 

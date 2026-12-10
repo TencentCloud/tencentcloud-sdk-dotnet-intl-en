@@ -17,127 +17,125 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaseClusterInfo : AbstractModel
+    public class BaseClusterInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster Type, EMR/CDW, etc.
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Cluster NameNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Region Chinese
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RegionCn")]
+        [Newtonsoft.Json.JsonProperty("RegionCn")]
         public string RegionCn{ get; set; }
 
         /// <summary>
         /// Region English
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RegionEn")]
+        [Newtonsoft.Json.JsonProperty("RegionEn")]
         public string RegionEn{ get; set; }
 
         /// <summary>
         /// RegionNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RegionArea")]
+        [Newtonsoft.Json.JsonProperty("RegionArea")]
         public string RegionArea{ get; set; }
 
         /// <summary>
         /// Whether the Cluster is Used
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Used")]
+        [Newtonsoft.Json.JsonProperty("Used")]
         public bool? Used{ get; set; }
 
         /// <summary>
         /// Cluster StatusNote: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Cluster State Information
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StatusInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusInfo")]
         public string StatusInfo{ get; set; }
 
         /// <summary>
         /// Cluster Storage Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// Cluster Computing Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ComputeType")]
+        [Newtonsoft.Json.JsonProperty("ComputeType")]
         public string ComputeType{ get; set; }
 
         /// <summary>
         /// Cluster Resource Quantity
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ClusterResource")]
+        [Newtonsoft.Json.JsonProperty("ClusterResource")]
         public string ClusterResource{ get; set; }
 
         /// <summary>
         /// Cluster Payment Method
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// Cluster Creation Time
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Additional Configuration
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ExtraConf")]
+        [Newtonsoft.Json.JsonProperty("ExtraConf")]
         public string ExtraConf{ get; set; }
 
         /// <summary>
         /// Ranger Account Name
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("RangerUserName")]
+        [Newtonsoft.Json.JsonProperty("RangerUserName")]
         public string RangerUserName{ get; set; }
 
         /// <summary>
         /// CDW Account (for display)
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CdwUserName")]
+        [Newtonsoft.Json.JsonProperty("CdwUserName")]
         public string CdwUserName{ get; set; }
 
 

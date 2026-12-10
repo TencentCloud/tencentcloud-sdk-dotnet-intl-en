@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageOsList : AbstractModel
+    public class ImageOsList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Supported Windows OS
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Windows")]
+        [Newtonsoft.Json.JsonProperty("Windows")]
         public string[] Windows{ get; set; }
 
         /// <summary>
         /// Supported Linux OS
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Linux")]
+        [Newtonsoft.Json.JsonProperty("Linux")]
         public string[] Linux{ get; set; }
 
 

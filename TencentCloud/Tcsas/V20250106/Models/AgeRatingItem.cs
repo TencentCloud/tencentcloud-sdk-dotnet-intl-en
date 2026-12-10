@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgeRatingItem : AbstractModel
+    public class AgeRatingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Age rating standard.</p><p>Valid values:</p><ul><li>apple: Apple</li><li>iarc: Android.</li></ul>
         /// </summary>
-        [JsonProperty("StandardId")]
+        [Newtonsoft.Json.JsonProperty("StandardId")]
         public string StandardId{ get; set; }
 
         /// <summary>
         /// <p>Applicable age for age rating.</p>
         /// </summary>
-        [JsonProperty("AgeRating")]
+        [Newtonsoft.Json.JsonProperty("AgeRating")]
         public long? AgeRating{ get; set; }
 
         /// <summary>
         /// <p>Age rating label.</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
 

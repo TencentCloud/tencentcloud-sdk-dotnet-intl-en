@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRocketMQMsgRequest : AbstractModel
+    public class DescribeRocketMQMsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// namespace. The 4.x common Cluster Namespace is fixed as: tdmq_default
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic name. Pass in the group ID when querying a dead letter queue.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Message ID
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// ID of a TDMQ for Pulsar message
         /// </summary>
-        [JsonProperty("PulsarMsgId")]
+        [Newtonsoft.Json.JsonProperty("PulsarMsgId")]
         public string PulsarMsgId{ get; set; }
 
         /// <summary>
         /// The value of this parameter is `true` when you query a dead letter queue. It only applies to TDMQ for RocketMQ.
         /// </summary>
-        [JsonProperty("QueryDlqMsg")]
+        [Newtonsoft.Json.JsonProperty("QueryDlqMsg")]
         [System.Obsolete]
         public bool? QueryDlqMsg{ get; set; }
 
         /// <summary>
         /// The value is true when querying dead letters, and only valid for RocketMQ.
         /// </summary>
-        [JsonProperty("QueryDeadLetterMessage")]
+        [Newtonsoft.Json.JsonProperty("QueryDeadLetterMessage")]
         public bool? QueryDeadLetterMessage{ get; set; }
 
         /// <summary>
         /// Pagination offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Pagination limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filters consumption details based on the consumer group name.
         /// </summary>
-        [JsonProperty("FilterTrackGroup")]
+        [Newtonsoft.Json.JsonProperty("FilterTrackGroup")]
         public string FilterTrackGroup{ get; set; }
 
 

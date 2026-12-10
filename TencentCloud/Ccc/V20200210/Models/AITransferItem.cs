@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AITransferItem : AbstractModel
+    public class AITransferItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the function calling for transfer to human.
         /// </summary>
-        [JsonProperty("TransferFunctionName")]
+        [Newtonsoft.Json.JsonProperty("TransferFunctionName")]
         public string TransferFunctionName{ get; set; }
 
         /// <summary>
         /// Takes effect when transferfunctionenable is true; the description of transfer_to_human function calling defaults to "transfer to human when the user has to transfer to human (like says transfer to human) or you are instructed to do so.".
         /// </summary>
-        [JsonProperty("TransferFunctionDesc")]
+        [Newtonsoft.Json.JsonProperty("TransferFunctionDesc")]
         public string TransferFunctionDesc{ get; set; }
 
         /// <summary>
         /// Skill group id for transferring to human agent.
         /// </summary>
-        [JsonProperty("TransferSkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("TransferSkillGroupId")]
         public ulong? TransferSkillGroupId{ get; set; }
 
 

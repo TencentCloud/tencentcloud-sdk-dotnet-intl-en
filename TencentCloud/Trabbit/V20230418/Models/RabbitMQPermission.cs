@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQPermission : AbstractModel
+    public class RabbitMQPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Specifies the username, which is the user associated with the permission.
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// vhost name.
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// Types of permissions. declare related operations. for the user, it is operable to perform operations on the resource name under the vhost that matches the regular expression.
         /// </summary>
-        [JsonProperty("ConfigRegexp")]
+        [Newtonsoft.Json.JsonProperty("ConfigRegexp")]
         public string ConfigRegexp{ get; set; }
 
         /// <summary>
         /// Types of permissions. message write related operations. the user can operate on the resource names under the vhost that match the regular expression.
         /// </summary>
-        [JsonProperty("WriteRegexp")]
+        [Newtonsoft.Json.JsonProperty("WriteRegexp")]
         public string WriteRegexp{ get; set; }
 
         /// <summary>
         /// Types of permissions. message read related operations. the user can operate on the resource name under the vhost that matches the regular expression.
         /// </summary>
-        [JsonProperty("ReadRegexp")]
+        [Newtonsoft.Json.JsonProperty("ReadRegexp")]
         public string ReadRegexp{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Modification time
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

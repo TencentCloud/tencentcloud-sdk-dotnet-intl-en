@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatGatewayDestinationIpPortTranslationNatRuleRequest : AbstractModel
+    public class ModifyNatGatewayDestinationIpPortTranslationNatRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the NAT gateway, such as `nat-df45454`.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// The port forwarding rule of the source NAT gateway.
         /// </summary>
-        [JsonProperty("SourceNatRule")]
+        [Newtonsoft.Json.JsonProperty("SourceNatRule")]
         public DestinationIpPortTranslationNatRule SourceNatRule{ get; set; }
 
         /// <summary>
         /// The port forwarding rule of the destination NAT gateway.
         /// </summary>
-        [JsonProperty("DestinationNatRule")]
+        [Newtonsoft.Json.JsonProperty("DestinationNatRule")]
         public DestinationIpPortTranslationNatRule DestinationNatRule{ get; set; }
 
 

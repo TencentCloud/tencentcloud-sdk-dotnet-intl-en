@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TLogInfo : AbstractModel
+    public class TLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compromised servers
         /// </summary>
-        [JsonProperty("OutNum")]
+        [Newtonsoft.Json.JsonProperty("OutNum")]
         public long? OutNum{ get; set; }
 
         /// <summary>
         /// Unhandled alerts
         /// </summary>
-        [JsonProperty("HandleNum")]
+        [Newtonsoft.Json.JsonProperty("HandleNum")]
         public long? HandleNum{ get; set; }
 
         /// <summary>
         /// Vulnerability attacks
         /// </summary>
-        [JsonProperty("VulNum")]
+        [Newtonsoft.Json.JsonProperty("VulNum")]
         public long? VulNum{ get; set; }
 
         /// <summary>
         /// Detected networks
         /// </summary>
-        [JsonProperty("NetworkNum")]
+        [Newtonsoft.Json.JsonProperty("NetworkNum")]
         public long? NetworkNum{ get; set; }
 
         /// <summary>
         /// Blocklist
         /// </summary>
-        [JsonProperty("BanNum")]
+        [Newtonsoft.Json.JsonProperty("BanNum")]
         public long? BanNum{ get; set; }
 
         /// <summary>
         /// Brute force attacks
         /// </summary>
-        [JsonProperty("BruteForceNum")]
+        [Newtonsoft.Json.JsonProperty("BruteForceNum")]
         public long? BruteForceNum{ get; set; }
 
 

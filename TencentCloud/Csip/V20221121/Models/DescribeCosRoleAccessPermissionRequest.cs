@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosRoleAccessPermissionRequest : AbstractModel
+    public class DescribeCosRoleAccessPermissionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Associated appid
         /// </summary>
-        [JsonProperty("RelAppId")]
+        [Newtonsoft.Json.JsonProperty("RelAppId")]
         public long? RelAppId{ get; set; }
 
         /// <summary>
         /// Role id to view
         /// </summary>
-        [JsonProperty("RelRoleId")]
+        [Newtonsoft.Json.JsonProperty("RelRoleId")]
         public string RelRoleId{ get; set; }
 
         /// <summary>
         /// Bucket name
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// Filter.
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
 
 

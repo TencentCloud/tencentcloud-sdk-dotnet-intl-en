@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientAttestationRule : AbstractModel
+    public class ClientAttestationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the client authentication rule.<br>Different rule configuration operations are supported by rule ID:<br> <li> <b>Add</b> a new rule: leave ID empty or do not specify the ID parameter;</li><li> <b>Modify</b> an existing rule: specify the rule ID to be updated/modified;</li><li> <b>Delete</b> an existing rule: existing rules not included in the ClientAttestationRule list in the BotManagement parameter will be deleted.</li></p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>Name of the client authentication rule.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Whether the rule is enabled. Valid values: <li>on: enabled;</li><li>off: disabled.</li></p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
         /// <summary>
         /// <p>Priority of rules. A smaller value indicates higher priority. Value range: 0-100. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// <p>The specific content of the rule must comply with the expression syntax. For detailed specifications, see the product document.</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// <p>Client authentication option ID.</p>
         /// </summary>
-        [JsonProperty("AttesterId")]
+        [Newtonsoft.Json.JsonProperty("AttesterId")]
         public string AttesterId{ get; set; }
 
         /// <summary>
         /// <p>Handling method when client authentication fails. SecurityAction.Name values are as follows:</p><ul><li>Allow: allow, where AllowActionParameters supports MinDelayTime and MaxDelayTime configuration;</li><li>Deny: block, where DenyActionParameters supports BlockIp, ReturnCustomPage, and Stall configuration;</li><li>Monitor: observe;</li><li>Challenge: challenge, where ChallengeActionParameters.ChallengeOption supports JSChallenge, ManagedChallenge, InterstitialChallenge, and InlineChallenge;</li><li>Redirect: redirect to a URL.</li></ul>
         /// </summary>
-        [JsonProperty("InvalidAttestationAction")]
+        [Newtonsoft.Json.JsonProperty("InvalidAttestationAction")]
         public SecurityAction InvalidAttestationAction{ get; set; }
 
         /// <summary>
         /// <p>Client device configuration. If the DeviceProfiles parameter value is not specified in the ClientAttestationRules parameter: keep the existing client device configuration without modification.</p>
         /// </summary>
-        [JsonProperty("DeviceProfiles")]
+        [Newtonsoft.Json.JsonProperty("DeviceProfiles")]
         public DeviceProfile[] DeviceProfiles{ get; set; }
 
         /// <summary>
         /// <p>Account protection configuration.</p>
         /// </summary>
-        [JsonProperty("AccountProtectionSettings")]
+        [Newtonsoft.Json.JsonProperty("AccountProtectionSettings")]
         public AccountProtectionSettings AccountProtectionSettings{ get; set; }
 
 

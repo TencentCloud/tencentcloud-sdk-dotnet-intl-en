@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpHeaderInfo : AbstractModel
+    public class IncrementalMigrationHttpHeaderInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,19 +28,19 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>FOLLOW_PART: Pass through partial header info;</li>
         /// <li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
         /// </summary>
-        [JsonProperty("HeaderFollowMode")]
+        [Newtonsoft.Json.JsonProperty("HeaderFollowMode")]
         public string HeaderFollowMode{ get; set; }
 
         /// <summary>
         /// Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
         /// </summary>
-        [JsonProperty("FollowHttpHeaderKeySet")]
+        [Newtonsoft.Json.JsonProperty("FollowHttpHeaderKeySet")]
         public string[] FollowHttpHeaderKeySet{ get; set; }
 
         /// <summary>
         /// Add new collection of key-value pairs for Header.
         /// </summary>
-        [JsonProperty("NewHttpHeaderSet")]
+        [Newtonsoft.Json.JsonProperty("NewHttpHeaderSet")]
         public IncrementalMigrationHttpHeader[] NewHttpHeaderSet{ get; set; }
 
 

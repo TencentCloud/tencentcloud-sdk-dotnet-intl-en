@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTypeNotebookExt : AbstractModel
+    public class TaskTypeNotebookExt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+        /// <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         [System.Obsolete]
         public string Source{ get; set; }
 
         /// <summary>
-        /// <p>For frontend display usage, meaningless to the execution platform</p>
+        /// <p>Used for frontend display only and has no meaning for the execution platform.</p>
         /// </summary>
-        [JsonProperty("DisplayPath")]
+        [Newtonsoft.Json.JsonProperty("DisplayPath")]
         [System.Obsolete]
         public string DisplayPath{ get; set; }
 
         /// <summary>
         /// <p>Notebook relative path</p>
         /// </summary>
-        [JsonProperty("NotebookPath")]
+        [Newtonsoft.Json.JsonProperty("NotebookPath")]
         [System.Obsolete]
         public string NotebookPath{ get; set; }
 
         /// <summary>
         /// <p>Notebook absolute path</p>
         /// </summary>
-        [JsonProperty("NotebookAbsolutePath")]
+        [Newtonsoft.Json.JsonProperty("NotebookAbsolutePath")]
         [System.Obsolete]
         public string NotebookAbsolutePath{ get; set; }
 

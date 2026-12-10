@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormalHKIDCard : AbstractModel
+    public class NormalHKIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Chinese name
         /// </summary>
-        [JsonProperty("ChineseName")]
+        [Newtonsoft.Json.JsonProperty("ChineseName")]
         public string ChineseName{ get; set; }
 
         /// <summary>
         /// English name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Chinese telegraph code corresponding to the Chinese name
         /// </summary>
-        [JsonProperty("RegistrationNumber")]
+        [Newtonsoft.Json.JsonProperty("RegistrationNumber")]
         public string RegistrationNumber{ get; set; }
 
         /// <summary>
         /// Gender: "M" (male) or "F" (female).
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Permanent resident ID card: 0: non-permanent; 1: permanent; -1: unknown
         /// </summary>
-        [JsonProperty("Permanent")]
+        [Newtonsoft.Json.JsonProperty("Permanent")]
         public string Permanent{ get; set; }
 
         /// <summary>
         /// Identity number
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Document symbol, the symbol under the date of birth, for example, "***AZ"
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public string Symbol{ get; set; }
 
         /// <summary>
         /// Date of first issue
         /// </summary>
-        [JsonProperty("IssuedDate")]
+        [Newtonsoft.Json.JsonProperty("IssuedDate")]
         public string IssuedDate{ get; set; }
 
         /// <summary>
         /// Most recent date of issue
         /// </summary>
-        [JsonProperty("CurrentIssueDate")]
+        [Newtonsoft.Json.JsonProperty("CurrentIssueDate")]
         public string CurrentIssueDate{ get; set; }
 
         /// <summary>
         /// Hong Kong identity card version. HKID-2003: 2003 edition identity card. HKID-2018: 2018 edition identity card.
         /// </summary>
-        [JsonProperty("HKIDVersion")]
+        [Newtonsoft.Json.JsonProperty("HKIDVersion")]
         public string HKIDVersion{ get; set; }
 
 

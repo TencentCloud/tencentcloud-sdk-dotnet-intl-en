@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafConfig : AbstractModel
+    public class WafConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Switch
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Protection level: `loose`, `normal`, `strict`, `stricter`, `custom`
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Mode: `block`, `observe`, `close`
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// WAF rule allowlist/blocklist
         /// </summary>
-        [JsonProperty("WafRules")]
+        [Newtonsoft.Json.JsonProperty("WafRules")]
         public WafRule WafRules{ get; set; }
 
         /// <summary>
         /// AI rule engine
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("AiRule")]
+        [Newtonsoft.Json.JsonProperty("AiRule")]
         public AiRule AiRule{ get; set; }
 
 

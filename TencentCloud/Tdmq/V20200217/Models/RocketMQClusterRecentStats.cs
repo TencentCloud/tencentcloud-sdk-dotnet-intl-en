@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterRecentStats : AbstractModel
+    public class RocketMQClusterRecentStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of topics
         /// </summary>
-        [JsonProperty("TopicNum")]
+        [Newtonsoft.Json.JsonProperty("TopicNum")]
         public ulong? TopicNum{ get; set; }
 
         /// <summary>
         /// Number of produced messages
         /// </summary>
-        [JsonProperty("ProducedMsgNum")]
+        [Newtonsoft.Json.JsonProperty("ProducedMsgNum")]
         public ulong? ProducedMsgNum{ get; set; }
 
         /// <summary>
         /// Number of consumed messages
         /// </summary>
-        [JsonProperty("ConsumedMsgNum")]
+        [Newtonsoft.Json.JsonProperty("ConsumedMsgNum")]
         public ulong? ConsumedMsgNum{ get; set; }
 
         /// <summary>
         /// Number of retained messages
         /// </summary>
-        [JsonProperty("AccumulativeMsgNum")]
+        [Newtonsoft.Json.JsonProperty("AccumulativeMsgNum")]
         public ulong? AccumulativeMsgNum{ get; set; }
 
 

@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceDetail : AbstractModel
+    public class SentenceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Final recognition result of a sentence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FinalSentence")]
+        [Newtonsoft.Json.JsonProperty("FinalSentence")]
         public string FinalSentence{ get; set; }
 
         /// <summary>
         /// Intermediate recognition result of a sentence. The sentence is split into multiple phrases by spaces.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SliceSentence")]
+        [Newtonsoft.Json.JsonProperty("SliceSentence")]
         public string SliceSentence{ get; set; }
 
         /// <summary>
         /// Oral-to-written transcription result. This parameter has a value only if the corresponding feature is enabled.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WrittenText")]
+        [Newtonsoft.Json.JsonProperty("WrittenText")]
         public string WrittenText{ get; set; }
 
         /// <summary>
         /// Start time of a sentence (ms).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StartMs")]
+        [Newtonsoft.Json.JsonProperty("StartMs")]
         public long? StartMs{ get; set; }
 
         /// <summary>
         /// End time of a sentence (ms).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EndMs")]
+        [Newtonsoft.Json.JsonProperty("EndMs")]
         public long? EndMs{ get; set; }
 
         /// <summary>
         /// Number of words in a sentence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WordsNum")]
+        [Newtonsoft.Json.JsonProperty("WordsNum")]
         public long? WordsNum{ get; set; }
 
         /// <summary>
         /// Word details of a sentence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Words")]
+        [Newtonsoft.Json.JsonProperty("Words")]
         public SentenceWords[] Words{ get; set; }
 
         /// <summary>
         /// Speech speed of a sentence. Unit: Number of words per second.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpeechSpeed")]
+        [Newtonsoft.Json.JsonProperty("SpeechSpeed")]
         public float? SpeechSpeed{ get; set; }
 
         /// <summary>
@@ -85,35 +83,35 @@ namespace TencentCloud.Asr.V20190614.Models
         /// Different values represent different speakers in mono mode. For the speakerId values, 0 represents the left channel, and 1 represents the right channel in stereo mode if an 8k engine is used.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SpeakerId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerId")]
         public long? SpeakerId{ get; set; }
 
         /// <summary>
         /// Emotional energy value. This value is the result of dividing the sound volume in dB by 10. Value range: [1,10]. The higher the value, the stronger the emotion.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EmotionalEnergy")]
+        [Newtonsoft.Json.JsonProperty("EmotionalEnergy")]
         public float? EmotionalEnergy{ get; set; }
 
         /// <summary>
         /// Silent duration between the current sentence and the last sentence.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SilenceTime")]
+        [Newtonsoft.Json.JsonProperty("SilenceTime")]
         public long? SilenceTime{ get; set; }
 
         /// <summary>
         /// Emotion type. (This parameter may be left blank in two scenarios: 1. No corresponding resource package exists; 2. The emotion is not recognized because it is not strong enough, which is related to the emotional energy.)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EmotionType")]
+        [Newtonsoft.Json.JsonProperty("EmotionType")]
         public string[] EmotionType{ get; set; }
 
         /// <summary>
         /// List of recognized keywords.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("KeyWordResults")]
+        [Newtonsoft.Json.JsonProperty("KeyWordResults")]
         public KeyWordResult[] KeyWordResults{ get; set; }
 
 

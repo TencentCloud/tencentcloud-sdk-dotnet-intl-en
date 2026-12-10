@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateOpsAlarmRuleRequest : AbstractModel
+    public class UpdateOpsAlarmRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Specifies the unique id of the Alarm rule, obtained through the GetAlarmRule/ListAlarmRule api.
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
         /// <summary>
         /// Specifies the new rule name of the Alarm rule.
         /// </summary>
-        [JsonProperty("AlarmRuleName")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleName")]
         public string AlarmRuleName{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// Project-level Monitoring - Monitors overall task fluctuations within a project:
         /// 7 = Project fluctuation monitoring alarm
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public long? MonitorObjectType{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// 3 (Project): MonitorObjectIds should be a list of project IDs.
         /// </summary>
-        [JsonProperty("MonitorObjectIds")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectIds")]
         public string[] MonitorObjectIds{ get; set; }
 
         /// <summary>
@@ -99,7 +97,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// reconciliationMismatch: Alarm when the number of mismatched records in reconciliation exceeds the threshold
         /// </summary>
-        [JsonProperty("AlarmTypes")]
+        [Newtonsoft.Json.JsonProperty("AlarmTypes")]
         public string[] AlarmTypes{ get; set; }
 
         /// <summary>
@@ -113,31 +111,31 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 
         /// Project Fluctuation Alarms - Require configuration of the fluctuation rate and the debounce cycle.
         /// </summary>
-        [JsonProperty("AlarmRuleDetail")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleDetail")]
         public AlarmRuleDetail AlarmRuleDetail{ get; set; }
 
         /// <summary>
         /// Enable status of the Alarm rule. valid values: 0 (disabled), 1 (enabled).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Alarm level. 1. ordinary, 2. important, 3. critical.
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public long? AlarmLevel{ get; set; }
 
         /// <summary>
         /// Describes the Alarm recipient configuration message.
         /// </summary>
-        [JsonProperty("AlarmGroups")]
+        [Newtonsoft.Json.JsonProperty("AlarmGroups")]
         public AlarmGroup[] AlarmGroups{ get; set; }
 
         /// <summary>
         /// Alarm description.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

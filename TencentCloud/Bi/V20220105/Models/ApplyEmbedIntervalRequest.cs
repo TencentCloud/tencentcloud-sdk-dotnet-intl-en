@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyEmbedIntervalRequest : AbstractModel
+    public class ApplyEmbedIntervalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Shares the project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Shares the page ID. This field is empty (0) for embedding a dashboard and is not passed for embedding ChatBI.
         /// </summary>
-        [JsonProperty("PageId")]
+        [Newtonsoft.Json.JsonProperty("PageId")]
         public ulong? PageId{ get; set; }
 
         /// <summary>
         /// Token requiring extension.
         /// </summary>
-        [JsonProperty("BIToken")]
+        [Newtonsoft.Json.JsonProperty("BIToken")]
         public string BIToken{ get; set; }
 
         /// <summary>
         /// Alternate field.
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// embed: page/dashboard embedding.
         /// chatBIEmbed: ChatBI embedding.
         /// </summary>
-        [JsonProperty("Intention")]
+        [Newtonsoft.Json.JsonProperty("Intention")]
         public string Intention{ get; set; }
 
         /// <summary>
         /// panel: dashboard; page: page.
         /// project, during ChatBI embedding.
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
 

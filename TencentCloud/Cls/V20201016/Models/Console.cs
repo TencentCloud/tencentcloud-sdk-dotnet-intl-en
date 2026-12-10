@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Console : AbstractModel
+    public class Console : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DataSight Console Id</p>
         /// </summary>
-        [JsonProperty("ConsoleId")]
+        [Newtonsoft.Json.JsonProperty("ConsoleId")]
         public string ConsoleId{ get; set; }
 
         /// <summary>
         /// <p>Access method: public - internet, internal - intranet</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string[] AccessMode{ get; set; }
 
         /// <summary>
         /// <p>Log-in methods: 0-account password authentication, 1-anonymous login, 2-third-party authentication login</p>
         /// </summary>
-        [JsonProperty("LoginMode")]
+        [Newtonsoft.Json.JsonProperty("LoginMode")]
         public ulong? LoginMode{ get; set; }
 
         /// <summary>
         /// <p>Custom domain name prefix</p>
         /// </summary>
-        [JsonProperty("DomainPrefix")]
+        [Newtonsoft.Json.JsonProperty("DomainPrefix")]
         public string DomainPrefix{ get; set; }
 
         /// <summary>
         /// <p>User account information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Accounts")]
+        [Newtonsoft.Json.JsonProperty("Accounts")]
         public ConsoleAccount[] Accounts{ get; set; }
 
         /// <summary>
         /// <p>Private network type, defaults to 0</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IntranetType")]
+        [Newtonsoft.Json.JsonProperty("IntranetType")]
         public ulong? IntranetType{ get; set; }
 
         /// <summary>
         /// <p>Private network region</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IntranetRegion")]
+        [Newtonsoft.Json.JsonProperty("IntranetRegion")]
         public string IntranetRegion{ get; set; }
 
         /// <summary>
         /// <p>Private network VpcId</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>Private subnet SubnetId</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Anonymous login account information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AnonymousLogin")]
+        [Newtonsoft.Json.JsonProperty("AnonymousLogin")]
         public AnonymousLoginInfo AnonymousLogin{ get; set; }
 
         /// <summary>
         /// <p>auth user role information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthRoles")]
+        [Newtonsoft.Json.JsonProperty("AuthRoles")]
         public AuthRoleInfo[] AuthRoles{ get; set; }
 
         /// <summary>
         /// <p>Bound tag information</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Custom hidden parameter</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HideParams")]
+        [Newtonsoft.Json.JsonProperty("HideParams")]
         public string[] HideParams{ get; set; }
 
         /// <summary>
         /// <p>Access Control Rule</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccessControlRules")]
+        [Newtonsoft.Json.JsonProperty("AccessControlRules")]
         public AccessControlRule[] AccessControlRules{ get; set; }
 
         /// <summary>
         /// <p>Remark</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
         /// <summary>
         /// <p>Customize menu</p>
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Menus")]
+        [Newtonsoft.Json.JsonProperty("Menus")]
         public string[] Menus{ get; set; }
 
         /// <summary>
         /// <p>Public access domain name</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>private network access domain</p>
         /// </summary>
-        [JsonProperty("IntranetDomain")]
+        [Newtonsoft.Json.JsonProperty("IntranetDomain")]
         public string IntranetDomain{ get; set; }
 
 

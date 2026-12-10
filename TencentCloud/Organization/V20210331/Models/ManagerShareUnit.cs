@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagerShareUnit : AbstractModel
+    public class ManagerShareUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Shared unit ID.</p>.
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// <P>Shared unit name.</p>.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Shared unit administrator Uin.</p>.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
         /// <summary>
         /// <p>Shared unit administrator OwnerUin.</p>.
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public long? OwnerUin{ get; set; }
 
         /// <summary>
         /// <P>Shared unit region.</p>.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <P>Description.</P>.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <P>Creation time.</p>.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <P>The number of resources in a shared unit.</p>.
         /// </summary>
-        [JsonProperty("ShareResourceNum")]
+        [Newtonsoft.Json.JsonProperty("ShareResourceNum")]
         public long? ShareResourceNum{ get; set; }
 
         /// <summary>
         /// <P>The number of members in a shared unit.</p>.
         /// </summary>
-        [JsonProperty("ShareMemberNum")]
+        [Newtonsoft.Json.JsonProperty("ShareMemberNum")]
         public long? ShareMemberNum{ get; set; }
 
         /// <summary>
         /// <P>Sharing scope. valid values: 1: only sharing within a group organization is allowed; 2: sharing with any account is allowed.</p>.
         /// </summary>
-        [JsonProperty("ShareScope")]
+        [Newtonsoft.Json.JsonProperty("ShareScope")]
         public ulong? ShareScope{ get; set; }
 
         /// <summary>
         /// <P>The number of departments in a shared unit.</p>.
         /// </summary>
-        [JsonProperty("ShareNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ShareNodeNum")]
         public long? ShareNodeNum{ get; set; }
 
 

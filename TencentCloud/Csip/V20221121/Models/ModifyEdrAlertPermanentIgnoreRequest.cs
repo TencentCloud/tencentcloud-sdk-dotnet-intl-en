@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdrAlertPermanentIgnoreRequest : AbstractModel
+    public class ModifyEdrAlertPermanentIgnoreRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Alarm locating list (cross-account supported), up to 500 entries</p>
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public EdrAlertTargetForIgnore[] Targets{ get; set; }
 
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

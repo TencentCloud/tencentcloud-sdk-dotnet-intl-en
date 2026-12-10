@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScreenMachinesRequest : AbstractModel
+    public class DescribeScreenMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Host region
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// Private IP address or host alias
         /// </summary>
-        [JsonProperty("MachineIpOrAlias")]
+        [Newtonsoft.Json.JsonProperty("MachineIpOrAlias")]
         public string MachineIpOrAlias{ get; set; }
 
         /// <summary>
         /// Risky host type. 0: all types; 1: risky host; 2: host with potential risks; 3: host that is shut down or offline; 4: host with no risk.
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public ulong? SecurityStatus{ get; set; }
 
 

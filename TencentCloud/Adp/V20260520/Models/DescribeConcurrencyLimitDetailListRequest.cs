@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConcurrencyLimitDetailListRequest : AbstractModel
+    public class DescribeConcurrencyLimitDetailListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Query time range (Unix seconds)</p>
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public TimeRange TimeRange{ get; set; }
 
         /// <summary>
         /// <p>View scope: business view / space view / application view</p>
         /// </summary>
-        [JsonProperty("ViewScope")]
+        [Newtonsoft.Json.JsonProperty("ViewScope")]
         public ViewScope ViewScope{ get; set; }
 
         /// <summary>
         /// <p>Extended filtering. Filter combination rule: multiple items use AND, and value_list within the same item uses OR. Supported Names: concurrency_type (qpm_tpm/dedicated, default qpm_tpm), model_name (required), space_id, app_id/resource_id/source_id (application ID, multiple selection), metric_source_type (METRIC_SOURCE_TYPE_* Enumeration Name or integer)</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
         /// <summary>
         /// <p>Page number, starting from 0</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>Number of items per page. Maximum value: 100.</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopologySpreadConstraint : AbstractModel
+    public class TopologySpreadConstraint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Maximum deviation value.</p>
         /// </summary>
-        [JsonProperty("MaxSkew")]
+        [Newtonsoft.Json.JsonProperty("MaxSkew")]
         public long? MaxSkew{ get; set; }
 
         /// <summary>
         /// <p>Topology domain key.</p>
         /// </summary>
-        [JsonProperty("TopologyKey")]
+        [Newtonsoft.Json.JsonProperty("TopologyKey")]
         public string TopologyKey{ get; set; }
 
         /// <summary>
         /// <p>Handling policy, which is used when constraints are not met.</p>
         /// </summary>
-        [JsonProperty("WhenUnsatisfiable")]
+        [Newtonsoft.Json.JsonProperty("WhenUnsatisfiable")]
         public string WhenUnsatisfiable{ get; set; }
 
         /// <summary>
         /// <p>Tag selector.</p>
         /// </summary>
-        [JsonProperty("LabelSelector")]
+        [Newtonsoft.Json.JsonProperty("LabelSelector")]
         public LabelSelector LabelSelector{ get; set; }
 
         /// <summary>
         /// <p>Minimum number of topology domains.</p>
         /// </summary>
-        [JsonProperty("MinDomains")]
+        [Newtonsoft.Json.JsonProperty("MinDomains")]
         public long? MinDomains{ get; set; }
 
         /// <summary>
         /// <p>Node affinity policy.</p>
         /// </summary>
-        [JsonProperty("NodeAffinityPolicy")]
+        [Newtonsoft.Json.JsonProperty("NodeAffinityPolicy")]
         public string NodeAffinityPolicy{ get; set; }
 
         /// <summary>
         /// <p>Node taint policy.</p>
         /// </summary>
-        [JsonProperty("NodeTaintsPolicy")]
+        [Newtonsoft.Json.JsonProperty("NodeTaintsPolicy")]
         public string NodeTaintsPolicy{ get; set; }
 
         /// <summary>
         /// <p>List of tag keys to be matched.</p>
         /// </summary>
-        [JsonProperty("MatchLabelKeys")]
+        [Newtonsoft.Json.JsonProperty("MatchLabelKeys")]
         public string[] MatchLabelKeys{ get; set; }
 
 

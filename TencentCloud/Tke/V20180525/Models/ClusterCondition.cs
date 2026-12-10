@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterCondition : AbstractModel
+    public class ClusterCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Process type
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Process status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Last time when the status is probed
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastProbeTime")]
+        [Newtonsoft.Json.JsonProperty("LastProbeTime")]
         public string LastProbeTime{ get; set; }
 
         /// <summary>
         /// Last time when transiting to the process
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastTransitionTime")]
+        [Newtonsoft.Json.JsonProperty("LastTransitionTime")]
         public string LastTransitionTime{ get; set; }
 
         /// <summary>
         /// Reasons for transiting to the process
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// More information on transition
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

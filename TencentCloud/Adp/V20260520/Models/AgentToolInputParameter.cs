@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolInputParameter : AbstractModel
+    public class AgentToolInputParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tool name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Tool description</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Tool parameter type</p><p>Enumeration values:</p><ul><li>0: STRING</li><li>1: INT</li><li>2: FLOAT</li><li>3: BOOL</li><li>4: OBJECT</li><li>5: ARRAY_STRING</li><li>6: ARRAY_INT</li><li>7: ARRAY_FLOAT</li><li>8: ARRAY_BOOL</li><li>9: ARRAY_OBJECT</li><li>20: ARRAY_ARRAY</li><li>99: NULL</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Required or not</p>
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// <p>Sub-parameter, used only when the data type is OBJECT or ARRAY&lt;&gt;</p>
         /// </summary>
-        [JsonProperty("SubParameterList")]
+        [Newtonsoft.Json.JsonProperty("SubParameterList")]
         public AgentToolInputParameter[] SubParameterList{ get; set; }
 
         /// <summary>
         /// <p>Whether to hide from the model in mode</p>
         /// </summary>
-        [JsonProperty("IsHidden")]
+        [Newtonsoft.Json.JsonProperty("IsHidden")]
         public bool? IsHidden{ get; set; }
 
         /// <summary>
         /// <p>Parameters in types of OneOf</p>
         /// </summary>
-        [JsonProperty("OneOfList")]
+        [Newtonsoft.Json.JsonProperty("OneOfList")]
         public AgentToolInputParameter[] OneOfList{ get; set; }
 
         /// <summary>
         /// <p>Parameters in types of AnyOf</p>
         /// </summary>
-        [JsonProperty("AnyOfList")]
+        [Newtonsoft.Json.JsonProperty("AnyOfList")]
         public AgentToolInputParameter[] AnyOfList{ get; set; }
 
         /// <summary>
         /// <p>Source of parameter value</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public AgentInput Input{ get; set; }
 
 

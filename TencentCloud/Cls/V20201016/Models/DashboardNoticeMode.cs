@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DashboardNoticeMode : AbstractModel
+    public class DashboardNoticeMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - DingTalk: DingTalk
         /// -Lark
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public string ReceiverType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -When ReceiverType is `Group`, Values is the user Group id. Query the user Group list (https://www.tencentcloud.com/document/product/598/34589?from_cn_redirect=1) to obtain the user Group id.
         /// -When ReceiverType is `Email`, Values is the user email.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Support: ["Email","Sms","WeChat","Phone"].
         /// -   When ReceiverType is `Email` or `WeCom`, ReceiverChannels is unavailable.
         /// </summary>
-        [JsonProperty("ReceiverChannels")]
+        [Newtonsoft.Json.JsonProperty("ReceiverChannels")]
         public string[] ReceiverChannels{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -When it is `Lark`, the Url is the chatbot Webhook address.
         /// -When ReceiverType is `Uin`, `Group`, or `Email`, the Url field must be empty.
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDetailInfo : AbstractModel
+    public class VulDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Vulnerability ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>CveID</p>
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
@@ -51,20 +49,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// APPLICATION: Application vulnerability
         /// EMERGENCY: Urgent vulnerability
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// Vulnerability disclosure time
         /// Parameter format: YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
         /// </summary>
-        [JsonProperty("CheckMethod")]
+        [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// NOT_SUPPORTED: Not supported
         /// NOT_ENABLED: not enabled
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
@@ -83,57 +81,57 @@ namespace TencentCloud.Csip.V20221121.Models
         /// true: Support
         /// false: Not supported
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
         /// VPR rating information (including rating result, description, and phased score)
         /// </summary>
-        [JsonProperty("VRPRatingInfo")]
+        [Newtonsoft.Json.JsonProperty("VRPRatingInfo")]
         public VPRRatingInfo VRPRatingInfo{ get; set; }
 
         /// <summary>
         /// CVSS score
         /// Valid values: [0.0, 10.0]
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
         /// VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public VPRLabel[] Label{ get; set; }
 
         /// <summary>
         /// Vulnerability remark
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Vulnerability overview
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// Number of hosts with vulnerability protection enabled
         /// </summary>
-        [JsonProperty("DefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCount")]
         public ulong? DefendHostCount{ get; set; }
 
         /// <summary>
         /// Number of hosts with vulnerability defense disabled
         /// </summary>
-        [JsonProperty("NotDefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("NotDefendHostCount")]
         public ulong? NotDefendHostCount{ get; set; }
 
         /// <summary>
         /// Last scan time
         /// Parameter format: YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
@@ -146,13 +144,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH: High risk
         /// CRITICAL
         /// </summary>
-        [JsonProperty("CVSSLevel")]
+        [Newtonsoft.Json.JsonProperty("CVSSLevel")]
         public string CVSSLevel{ get; set; }
 
         /// <summary>
         /// Description list of affected software (each item such as openssl < 1.1.1k)
         /// </summary>
-        [JsonProperty("VulAffect")]
+        [Newtonsoft.Json.JsonProperty("VulAffect")]
         public string[] VulAffect{ get; set; }
 
         /// <summary>
@@ -161,75 +159,75 @@ namespace TencentCloud.Csip.V20221121.Models
         /// true: Recorded
         /// false: Not recorded
         /// </summary>
-        [JsonProperty("KVERecord")]
+        [Newtonsoft.Json.JsonProperty("KVERecord")]
         public bool? KVERecord{ get; set; }
 
         /// <summary>
         /// KVE collection time
         /// Parameter format: YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("KVERecordTime")]
+        [Newtonsoft.Json.JsonProperty("KVERecordTime")]
         public string KVERecordTime{ get; set; }
 
         /// <summary>
         /// EPSS score (vulnerability type probability prediction)
         /// Valid values: [0.0, 1.0]
         /// </summary>
-        [JsonProperty("EPSSScore")]
+        [Newtonsoft.Json.JsonProperty("EPSSScore")]
         public float? EPSSScore{ get; set; }
 
         /// <summary>
         /// Affected vendor list
         /// </summary>
-        [JsonProperty("AffectVendor")]
+        [Newtonsoft.Json.JsonProperty("AffectVendor")]
         public string[] AffectVendor{ get; set; }
 
         /// <summary>
         /// List of affected products
         /// </summary>
-        [JsonProperty("AffectProduct")]
+        [Newtonsoft.Json.JsonProperty("AffectProduct")]
         public string[] AffectProduct{ get; set; }
 
         /// <summary>
         /// Vulnerability type mechanism description
         /// </summary>
-        [JsonProperty("Mechanism")]
+        [Newtonsoft.Json.JsonProperty("Mechanism")]
         public string Mechanism{ get; set; }
 
         /// <summary>
         /// Pre-deployment instructions for vulnerability type
         /// </summary>
-        [JsonProperty("Precondition")]
+        [Newtonsoft.Json.JsonProperty("Precondition")]
         public string Precondition{ get; set; }
 
         /// <summary>
         /// Latest vulnerability spread trend data list (by date)
         /// </summary>
-        [JsonProperty("LatestTrend")]
+        [Newtonsoft.Json.JsonProperty("LatestTrend")]
         public VulSpreadTrend[] LatestTrend{ get; set; }
 
         /// <summary>
         /// <p>Solution</p>
         /// </summary>
-        [JsonProperty("FixSolution")]
+        [Newtonsoft.Json.JsonProperty("FixSolution")]
         public string FixSolution{ get; set; }
 
         /// <summary>
         /// <p>Reference link</p>
         /// </summary>
-        [JsonProperty("RefLink")]
+        [Newtonsoft.Json.JsonProperty("RefLink")]
         public string RefLink{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability severity description</p>
         /// </summary>
-        [JsonProperty("HarmDescription")]
+        [Newtonsoft.Json.JsonProperty("HarmDescription")]
         public string HarmDescription{ get; set; }
 
         /// <summary>
         /// <p>Vulnerability Impact product</p>
         /// </summary>
-        [JsonProperty("AffectVendorProduct")]
+        [Newtonsoft.Json.JsonProperty("AffectVendorProduct")]
         public VulVendorProduct[] AffectVendorProduct{ get; set; }
 
 

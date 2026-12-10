@@ -17,369 +17,367 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataEngineInfo : AbstractModel
+    public class DataEngineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DataEngine name
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Engine type: spark/presto
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// Cluster resource type spark_private/presto_private/presto_cu/spark_cu
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Quota ID
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
         /// <summary>
         /// Data engine status -2 deleted, -1 failed, 0 initializing, 1 suspended, 2 running, 3 ready to delete, and 4 deleting
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// Cluster specifications
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// Billing mode: 0 shared mode, 1 pay-as-you-go, and 2 monthly subscription
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// Minimum number of clusters
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MinClusters")]
+        [Newtonsoft.Json.JsonProperty("MinClusters")]
         public long? MinClusters{ get; set; }
 
         /// <summary>
         /// Maximum number of clusters
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MaxClusters")]
+        [Newtonsoft.Json.JsonProperty("MaxClusters")]
         public long? MaxClusters{ get; set; }
 
         /// <summary>
         /// Whether to recover automatically
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoResume")]
+        [Newtonsoft.Json.JsonProperty("AutoResume")]
         public bool? AutoResume{ get; set; }
 
         /// <summary>
         /// Automatic recovery time
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("SpendAfter")]
+        [Newtonsoft.Json.JsonProperty("SpendAfter")]
         public long? SpendAfter{ get; set; }
 
         /// <summary>
         /// Cluster IP range
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// Whether it is the default engine
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("DefaultDataEngine")]
+        [Newtonsoft.Json.JsonProperty("DefaultDataEngine")]
         public bool? DefaultDataEngine{ get; set; }
 
         /// <summary>
         /// Returned Message
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Engine ID
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
         /// <summary>
         /// Operator
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// Expiration time
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// Isolation time
         /// </summary>
-        [JsonProperty("IsolatedTime")]
+        [Newtonsoft.Json.JsonProperty("IsolatedTime")]
         public string IsolatedTime{ get; set; }
 
         /// <summary>
         /// Rectification time
         /// </summary>
-        [JsonProperty("ReversalTime")]
+        [Newtonsoft.Json.JsonProperty("ReversalTime")]
         public string ReversalTime{ get; set; }
 
         /// <summary>
         /// Username
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("UserAlias")]
+        [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
         /// Key-value pair collection
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagInfo[] TagList{ get; set; }
 
         /// <summary>
         /// Permissions owned by the engine
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Permissions")]
+        [Newtonsoft.Json.JsonProperty("Permissions")]
         public string[] Permissions{ get; set; }
 
         /// <summary>
         /// Whether to automatically suspend the cluster: False (by default) means that the cluster is not automatically suspended; true means that the cluster is automatically suspended.
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoSuspend")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspend")]
         public bool? AutoSuspend{ get; set; }
 
         /// <summary>
         /// Scheduling policy of starting and ending the cluster: 0 (by default) indicates turning off the scheduling policy; 1 indicates turning on the scheduling policy. (Note: The scheduling policy of starting and ending the cluster and the automatic suspension policy are mutually exclusive.)
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CrontabResumeSuspend")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspend")]
         public long? CrontabResumeSuspend{ get; set; }
 
         /// <summary>
         /// Scheduled start and end policy. Complex type: Include start and end time and the cluster suspension strategy.
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CrontabResumeSuspendStrategy")]
+        [Newtonsoft.Json.JsonProperty("CrontabResumeSuspendStrategy")]
         public CrontabResumeSuspendStrategy CrontabResumeSuspendStrategy{ get; set; }
 
         /// <summary>
         /// Type of the task executed by the engine. Valid value: SQL/BATCH
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineExecType")]
+        [Newtonsoft.Json.JsonProperty("EngineExecType")]
         public string EngineExecType{ get; set; }
 
         /// <summary>
         /// Automatic renewal flag: 0 means the initial state and there is no automatic renewal by default. If the user has the privilege to retain services with advanced payment, there will be an automatic renewal. 1 means that there is an automatic renewal. 2 means that there is surely no automatic renewal.
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// Cluster automatic suspension time
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoSuspendTime")]
+        [Newtonsoft.Json.JsonProperty("AutoSuspendTime")]
         public long? AutoSuspendTime{ get; set; }
 
         /// <summary>
         /// Network connection configuration
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("NetworkConnectionSet")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionSet")]
         public NetworkConnection[] NetworkConnectionSet{ get; set; }
 
         /// <summary>
         /// Jump address of ui
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("UiURL")]
+        [Newtonsoft.Json.JsonProperty("UiURL")]
         public string UiURL{ get; set; }
 
         /// <summary>
         /// Type of the engine resource
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Cluster image version ID
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionId")]
         public string ImageVersionId{ get; set; }
 
         /// <summary>
         /// Minor cluster image version ID
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ChildImageVersionId")]
+        [Newtonsoft.Json.JsonProperty("ChildImageVersionId")]
         public string ChildImageVersionId{ get; set; }
 
         /// <summary>
         /// Cluster image version name
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ImageVersionName")]
+        [Newtonsoft.Json.JsonProperty("ImageVersionName")]
         public string ImageVersionName{ get; set; }
 
         /// <summary>
         /// Whether to enable the standby cluster
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("StartStandbyCluster")]
+        [Newtonsoft.Json.JsonProperty("StartStandbyCluster")]
         public bool? StartStandbyCluster{ get; set; }
 
         /// <summary>
         /// Whether the elastic scaling of the spark jar monthly subscription cluster is enabled
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public bool? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// Upper limit of the spark jar's monthly subscribed cluster elasticity
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public long? ElasticLimit{ get; set; }
 
         /// <summary>
         /// Whether it is the default engine
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("DefaultHouse")]
+        [Newtonsoft.Json.JsonProperty("DefaultHouse")]
         public bool? DefaultHouse{ get; set; }
 
         /// <summary>
         /// Maximum concurrency number of a single cluster
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public long? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// Maximum time for the task to queue
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("TolerableQueueTime")]
+        [Newtonsoft.Json.JsonProperty("TolerableQueueTime")]
         public long? TolerableQueueTime{ get; set; }
 
         /// <summary>
         /// User AppID
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("UserAppId")]
+        [Newtonsoft.Json.JsonProperty("UserAppId")]
         public long? UserAppId{ get; set; }
 
         /// <summary>
         /// User uin
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// SessionResourceTemplate
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("SessionResourceTemplate")]
+        [Newtonsoft.Json.JsonProperty("SessionResourceTemplate")]
         public SessionResourceTemplate SessionResourceTemplate{ get; set; }
 
         /// <summary>
         /// Automatic authorization switch
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AutoAuthorization")]
+        [Newtonsoft.Json.JsonProperty("AutoAuthorization")]
         public bool? AutoAuthorization{ get; set; }
 
         /// <summary>
         /// Engine version, supporting Native/SuperSQL
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineGeneration")]
+        [Newtonsoft.Json.JsonProperty("EngineGeneration")]
         public string EngineGeneration{ get; set; }
 
         /// <summary>
         /// Detailed engine type, supporting SparkSQL/SparkBatch/PrestoSQL/Kyuubi
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineTypeDetail")]
+        [Newtonsoft.Json.JsonProperty("EngineTypeDetail")]
         public string EngineTypeDetail{ get; set; }
 
         /// <summary>
         /// Engine network ID
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineNetworkId")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkId")]
         public string EngineNetworkId{ get; set; }
 
         /// <summary>
         /// Number of resource groups associated with the standard engine
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineResourceGroupCount")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceGroupCount")]
         public long? EngineResourceGroupCount{ get; set; }
 
         /// <summary>
         /// Current usage of the engine (Cu)
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineResourceUsedCU")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceUsedCU")]
         public long? EngineResourceUsedCU{ get; set; }
 
         /// <summary>
         /// Access information of the engine
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AccessInfos")]
+        [Newtonsoft.Json.JsonProperty("AccessInfos")]
         public AccessInfo[] AccessInfos{ get; set; }
 
         /// <summary>
         /// Name of the network where the engine is located
         /// Note: The returned value of this field may be null, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("EngineNetworkName")]
+        [Newtonsoft.Json.JsonProperty("EngineNetworkName")]
         public string EngineNetworkName{ get; set; }
 
 

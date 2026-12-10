@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstructionConfig : AbstractModel
+    public class InstructionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Role definition</p>
         /// </summary>
-        [JsonProperty("RolePosition")]
+        [Newtonsoft.Json.JsonProperty("RolePosition")]
         public string RolePosition{ get; set; }
 
         /// <summary>
         /// <p>Core responsibility</p>
         /// </summary>
-        [JsonProperty("CoreDuty")]
+        [Newtonsoft.Json.JsonProperty("CoreDuty")]
         public string CoreDuty{ get; set; }
 
         /// <summary>
         /// <p>Core principle</p>
         /// </summary>
-        [JsonProperty("CoreTruths")]
+        [Newtonsoft.Json.JsonProperty("CoreTruths")]
         public string CoreTruths{ get; set; }
 
         /// <summary>
         /// <p>Style constraints</p>
         /// </summary>
-        [JsonProperty("Vibe")]
+        [Newtonsoft.Json.JsonProperty("Vibe")]
         public string Vibe{ get; set; }
 
         /// <summary>
         /// <p>Notes</p>
         /// </summary>
-        [JsonProperty("Boundaries")]
+        [Newtonsoft.Json.JsonProperty("Boundaries")]
         public string Boundaries{ get; set; }
 
 

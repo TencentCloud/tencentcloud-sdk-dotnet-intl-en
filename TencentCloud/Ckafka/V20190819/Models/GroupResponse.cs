@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupResponse : AbstractModel
+    public class GroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Counting.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// GroupList
         /// </summary>
-        [JsonProperty("GroupList")]
+        [Newtonsoft.Json.JsonProperty("GroupList")]
         public DescribeGroup[] GroupList{ get; set; }
 
         /// <summary>
         /// Specifies the consumer group quota.
         /// </summary>
-        [JsonProperty("GroupCountQuota")]
+        [Newtonsoft.Json.JsonProperty("GroupCountQuota")]
         public ulong? GroupCountQuota{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDiskBackupRequest : AbstractModel
+    public class CreateDiskBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the cloud disk for which to create a backup point.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Name of the cloud disk backup point, which can contain up to 100 characters.
         /// </summary>
-        [JsonProperty("DiskBackupName")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupName")]
         public string DiskBackupName{ get; set; }
 
 

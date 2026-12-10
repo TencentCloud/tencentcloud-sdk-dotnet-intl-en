@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAttributeKeyRequest : AbstractModel
+    public class GetAttributeKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Website type. Valid values: zh, en. If this parameter is left empty, `zh` will be used by default
         /// </summary>
-        [JsonProperty("WebsiteType")]
+        [Newtonsoft.Json.JsonProperty("WebsiteType")]
         public string WebsiteType{ get; set; }
 
 

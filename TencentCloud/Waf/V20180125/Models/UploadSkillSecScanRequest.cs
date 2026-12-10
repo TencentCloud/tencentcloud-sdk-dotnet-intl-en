@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadSkillSecScanRequest : AbstractModel
+    public class UploadSkillSecScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Service ID.</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>Base64-encoded data of the zip archive.</p>
         /// </summary>
-        [JsonProperty("FileData")]
+        [Newtonsoft.Json.JsonProperty("FileData")]
         public string FileData{ get; set; }
 
         /// <summary>
         /// <p>Name of the compressed Skill file, ending with .zip.</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

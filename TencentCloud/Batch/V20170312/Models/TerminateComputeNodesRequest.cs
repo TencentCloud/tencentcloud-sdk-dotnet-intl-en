@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateComputeNodesRequest : AbstractModel
+    public class TerminateComputeNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compute environment ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// List of compute node IDs
         /// </summary>
-        [JsonProperty("ComputeNodeIds")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeIds")]
         public string[] ComputeNodeIds{ get; set; }
 
 

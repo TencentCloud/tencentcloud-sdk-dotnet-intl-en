@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchGetVLPlanSourceFileURLRequest : AbstractModel
+    public class BatchGetVLPlanSourceFileURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Analysis result ID list. Up to 200.</p>
         /// </summary>
-        [JsonProperty("VLPlanResultIds")]
+        [Newtonsoft.Json.JsonProperty("VLPlanResultIds")]
         public string[] VLPlanResultIds{ get; set; }
 
         /// <summary>
         /// <p>URL validity period (in seconds). Value range: [60, 86400]. Default: 600</p>
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
 

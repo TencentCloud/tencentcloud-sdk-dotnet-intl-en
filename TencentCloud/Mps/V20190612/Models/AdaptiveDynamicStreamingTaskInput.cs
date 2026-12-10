@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdaptiveDynamicStreamingTaskInput : AbstractModel
+    public class AdaptiveDynamicStreamingTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Adaptive bitrate streaming template ID.</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// <p>Watermark list. Up to 10 image or text watermarks are supported.</p>
         /// </summary>
-        [JsonProperty("WatermarkSet")]
+        [Newtonsoft.Json.JsonProperty("WatermarkSet")]
         public WatermarkInput[] WatermarkSet{ get; set; }
 
         /// <summary>
         /// <p>Digital watermark parameter.</p>
         /// </summary>
-        [JsonProperty("BlindWatermark")]
+        [Newtonsoft.Json.JsonProperty("BlindWatermark")]
         public BlindWatermarkInput BlindWatermark{ get; set; }
 
         /// <summary>
         /// <p>Target storage for files after adaptive bitrate streaming. If this is not specified, the upper-level OutputStorage value is used.</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>Output path for the manifest file after adaptive bitrate streaming, which can be a relative or absolute path.<br>To define the output path, the path must end with <code>.{format}</code>. For variable names, see <a href="https://www.tencentcloud.com/document/product/862/37039?from_cn_redirect=1">Filename Variables</a>.<br>Relative path example:</p><li>Filename_{variable name}.{format}</li><li>Filename.{format}</li>Absolute path example:<li>/custom path/Filename_{variable name}.{format}</li>If this is not specified, the default relative path is {inputName}_adaptiveDynamicStreaming_{definition}.{format}.
         /// </summary>
-        [JsonProperty("OutputObjectPath")]
+        [Newtonsoft.Json.JsonProperty("OutputObjectPath")]
         public string OutputObjectPath{ get; set; }
 
         /// <summary>
         /// <p>Output path for substream files after adaptive bitrate streaming, which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}.{format}</code>.</p>
         /// </summary>
-        [JsonProperty("SubStreamObjectName")]
+        [Newtonsoft.Json.JsonProperty("SubStreamObjectName")]
         public string SubStreamObjectName{ get; set; }
 
         /// <summary>
         /// <p>Output path for segment files after adaptive bitrate streaming (HLS only), which can only be a relative path. If this is not specified, the default relative path is <code>{inputName}_adaptiveDynamicStreaming_{definition}_{subStreamNumber}_{segmentNumber}.{format}</code>.</p>
         /// </summary>
-        [JsonProperty("SegmentObjectName")]
+        [Newtonsoft.Json.JsonProperty("SegmentObjectName")]
         public string SegmentObjectName{ get; set; }
 
         /// <summary>
         /// <p>External subtitle feature. Specifies the subtitle file to be inserted.</p>
         /// </summary>
-        [JsonProperty("AddOnSubtitles")]
+        [Newtonsoft.Json.JsonProperty("AddOnSubtitles")]
         public AddOnSubtitle[] AddOnSubtitles{ get; set; }
 
         /// <summary>
         /// <p>Drm information.</p>
         /// </summary>
-        [JsonProperty("DrmInfo")]
+        [Newtonsoft.Json.JsonProperty("DrmInfo")]
         public DrmInfo DrmInfo{ get; set; }
 
         /// <summary>
         /// <p>Adaptive bitrate streaming template type. Valid values:<br>Common: audio and video.<br>PureAudio: audio only.</p>
         /// </summary>
-        [JsonProperty("DefinitionType")]
+        [Newtonsoft.Json.JsonProperty("DefinitionType")]
         public string DefinitionType{ get; set; }
 
         /// <summary>
         /// <p>Hard subtitle (burned-in subtitle) feature. Specifies the subtitle source, font size, location, and other subtitle parameters.</p>
         /// </summary>
-        [JsonProperty("SubtitleTemplate")]
+        [Newtonsoft.Json.JsonProperty("SubtitleTemplate")]
         public SubtitleTemplate SubtitleTemplate{ get; set; }
 
         /// <summary>
         /// <p>Extended transcoding parameter field.</p>
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
         /// <summary>
         /// <p>Set the frame at the specified pts time as a key frame and segment it. Unit: milliseconds (a relative deviation of &lt;=1ms is allowed). When gop and segment duration are specified simultaneously, they will work together. Note that RawPts needs to be enabled, keep the frame rate following the source, and ensure the passed-in pts time has a corresponding frame in the source.</p>
         /// </summary>
-        [JsonProperty("KeyPTSList")]
+        [Newtonsoft.Json.JsonProperty("KeyPTSList")]
         public long?[] KeyPTSList{ get; set; }
 
         /// <summary>
         /// <p>External audio feature. Specifies the audio files to be inserted.</p>
         /// </summary>
-        [JsonProperty("AddOnAudios")]
+        [Newtonsoft.Json.JsonProperty("AddOnAudios")]
         public AddOnAudio[] AddOnAudios{ get; set; }
 
         /// <summary>
         /// <p>When not empty, directly replace the StreamInfos field of the template. The field format is the same as the StreamInfos when creating an adaptive template.</p>
         /// </summary>
-        [JsonProperty("StdExtStreamInfos")]
+        [Newtonsoft.Json.JsonProperty("StdExtStreamInfos")]
         public AdaptiveStreamTemplate[] StdExtStreamInfos{ get; set; }
 
 

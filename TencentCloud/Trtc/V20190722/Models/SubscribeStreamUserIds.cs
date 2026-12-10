@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeStreamUserIds : AbstractModel
+    public class SubscribeStreamUserIds : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The allowlist for audio subscription. For example, `["1", "2", "3"]` means to only subscribe to the audios of users 1, 2, and 3, and ["1.*$"] means to only subscribe to the audios of users whose ID prefix is `1`. If this parameter is left empty, the audios of all anchors in the room will be received. The array can contain at most 32 elements.
         /// </summary>
-        [JsonProperty("SubscribeAudioUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeAudioUserIds")]
         public string[] SubscribeAudioUserIds{ get; set; }
 
         /// <summary>
         /// The blocklist for audio subscription. For example, `["1", "2", "3"]` means to not subscribe to the audios of users 1, 2, and 3, and `["1.*$"]` means to not subscribe to users whose ID prefix is `1`. If this parameter is left empty, the audios of all anchors in the room will be received. The array can contain at most 32 elements.
         /// </summary>
-        [JsonProperty("UnSubscribeAudioUserIds")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeAudioUserIds")]
         public string[] UnSubscribeAudioUserIds{ get; set; }
 
         /// <summary>
         /// The allowlist for video subscription. For example, `["1", "2", "3"]` means to only subscribe to the videos of users 1, 2, and 3, and `["1.*$"]` means to only subscribe to the videos of users whose ID prefix is `1`. If this parameter is left empty, the videos of all anchors in the room will be received. The array can contain at most 32 elements.
         /// </summary>
-        [JsonProperty("SubscribeVideoUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeVideoUserIds")]
         public string[] SubscribeVideoUserIds{ get; set; }
 
         /// <summary>
         /// The blocklist for video subscription. For example, `["1", "2", "3"]` means to not subscribe to the videos of users 1, 2, and 3, and `["1.*$"]` means to not subscribe to the videos of users whose ID prefix is `1`. If this parameter is left empty, the videos of all anchors in the room will be received. The array can contain at most 32 elements.
         /// </summary>
-        [JsonProperty("UnSubscribeVideoUserIds")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeVideoUserIds")]
         public string[] UnSubscribeVideoUserIds{ get; set; }
 
 

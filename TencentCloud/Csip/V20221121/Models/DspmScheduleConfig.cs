@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmScheduleConfig : AbstractModel
+    public class DspmScheduleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduling type: daily, weekly, monthly
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public string ScheduleType{ get; set; }
 
         /// <summary>
         /// If not passed, the day is used for daily scheduling. For weekly scheduling configuration (day of the week (1=Monday, ..., 7=Sunday)), for monthly scheduling configuration (day of the month (1-31)).
         /// </summary>
-        [JsonProperty("Day")]
+        [Newtonsoft.Json.JsonProperty("Day")]
         public ulong? Day{ get; set; }
 
         /// <summary>
         /// Scheduling time configuration
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// Time zone. Default: UTC+8 (Asia/Shanghai)
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
 

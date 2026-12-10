@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableCCCPhoneNumberRequest : AbstractModel
+    public class DisableCCCPhoneNumberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number list starting with 0086.
         /// </summary>
-        [JsonProperty("PhoneNumbers")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumbers")]
         public string[] PhoneNumbers{ get; set; }
 
         /// <summary>
         /// Disable switch: 0 for enable, 1 for disable.
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public long? Disabled{ get; set; }
 
         /// <summary>
         /// TCCC instance application id.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

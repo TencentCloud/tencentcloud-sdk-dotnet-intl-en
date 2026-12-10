@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeImageItem : AbstractModel
+    public class ComposeImageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The media information of the element.
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public ComposeSourceMedia SourceMedia{ get; set; }
 
         /// <summary>
         /// The time of the element in the timeline. If this is not specified, the element will follow the previous element.
         /// </summary>
-        [JsonProperty("TrackTime")]
+        [Newtonsoft.Json.JsonProperty("TrackTime")]
         public ComposeTrackTime TrackTime{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with px, it specifies the distance in pixels. For example, `100px` means that the distance is 100 pixels. </li>
         /// Default value: `50%`.
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// u200c<li>If the value ends with px, it specifies the distance in pixels. For example, `100px` means that the distance is 100 pixels. </li>
         /// Default value: `50%`.
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If `Width` is empty and `Height` is not, the width will be auto scaled. </li>
         /// <li>If `Width` is not empty and `Height` is, the height will be auto scaled. </li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -75,13 +73,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>If `Width` is empty and `Height` is not, the width will be auto scaled. </li>
         /// <li>If `Width` is not empty and `Height` is, the height will be auto scaled. </li>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// The image operations, such as image rotation.
         /// </summary>
-        [JsonProperty("ImageOperations")]
+        [Newtonsoft.Json.JsonProperty("ImageOperations")]
         public ComposeImageOperation[] ImageOperations{ get; set; }
 
 

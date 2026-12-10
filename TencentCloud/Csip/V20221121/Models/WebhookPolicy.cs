@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebhookPolicy : AbstractModel
+    public class WebhookPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Policy ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>Policy name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Enabled status<br>Enumeration values:<br>ON: enable<br>OFF: disable</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Notification item list (module + submodule + severity + handling status)</p>
         /// </summary>
-        [JsonProperty("NotifyItems")]
+        [Newtonsoft.Json.JsonProperty("NotifyItems")]
         public WebhookNotifyItem[] NotifyItems{ get; set; }
 
         /// <summary>
         /// <p>Account range of members to receive</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Notification asset scope</p>
         /// </summary>
-        [JsonProperty("AssetScope")]
+        [Newtonsoft.Json.JsonProperty("AssetScope")]
         public WebhookAssetScope AssetScope{ get; set; }
 
         /// <summary>
         /// <p>Accept format<br>Enumeration values:<br>TEXT: text format<br>JSON: JSON format</p>
         /// </summary>
-        [JsonProperty("ReceiveFormat")]
+        [Newtonsoft.Json.JsonProperty("ReceiveFormat")]
         public string ReceiveFormat{ get; set; }
 
         /// <summary>
         /// <p>Push language<br>Enumeration values:<br>zh: Chinese<br>en: English</p>
         /// </summary>
-        [JsonProperty("MsgLanguage")]
+        [Newtonsoft.Json.JsonProperty("MsgLanguage")]
         public string MsgLanguage{ get; set; }
 
         /// <summary>
         /// <p>Custom passthrough field list. It is an empty array when turned off.</p>
         /// </summary>
-        [JsonProperty("CustomFields")]
+        [Newtonsoft.Json.JsonProperty("CustomFields")]
         public WebhookCustomField[] CustomFields{ get; set; }
 
         /// <summary>
         /// <p>Receiving robot ID list</p>
         /// </summary>
-        [JsonProperty("ReceiverIDList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverIDList")]
         public long?[] ReceiverIDList{ get; set; }
 
         /// <summary>
         /// <p>Simplify info for the receiving robot (for list row display)</p>
         /// </summary>
-        [JsonProperty("ReceiverList")]
+        [Newtonsoft.Json.JsonProperty("ReceiverList")]
         public WebhookReceiverBrief[] ReceiverList{ get; set; }
 
 

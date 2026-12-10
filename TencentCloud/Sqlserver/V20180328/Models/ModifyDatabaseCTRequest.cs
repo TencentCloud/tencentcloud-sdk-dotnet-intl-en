@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDatabaseCTRequest : AbstractModel
+    public class ModifyDatabaseCTRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of database names
         /// </summary>
-        [JsonProperty("DBNames")]
+        [Newtonsoft.Json.JsonProperty("DBNames")]
         public string[] DBNames{ get; set; }
 
         /// <summary>
         /// Enable or disable CT. Valid values: `enable`, `disable`
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Retention period (in days) of change tracking information when CT is enabled. Value range: 3-30. Default value: `3`
         /// </summary>
-        [JsonProperty("ChangeRetentionDay")]
+        [Newtonsoft.Json.JsonProperty("ChangeRetentionDay")]
         public long? ChangeRetentionDay{ get; set; }
 
 

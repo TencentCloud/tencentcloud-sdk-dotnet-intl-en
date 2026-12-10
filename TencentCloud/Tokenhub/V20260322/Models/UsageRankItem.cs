@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageRankItem : AbstractModel
+    public class UsageRankItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global ranking (starting from 1). In pagination scenarios, this is still the position in the full sorting order, not the serial number within the page.
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public long? Rank{ get; set; }
 
         /// <summary>
         /// Object identifier. The apikey dimension is the APIKey ID; the endpoint dimension is the access point; the model dimension is the model name.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Display name of the object. In the apikey dimension, return the APIKey name (deleted APIKeys retain their original names);
         /// Key whose endpoint and model dimensions are equal.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Statistical value within a time period
         /// </summary>
-        [JsonProperty("Stats")]
+        [Newtonsoft.Json.JsonProperty("Stats")]
         public UsageStats Stats{ get; set; }
 
         /// <summary>
         /// List of time series points within a time period
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public UsageSeries Series{ get; set; }
 
 

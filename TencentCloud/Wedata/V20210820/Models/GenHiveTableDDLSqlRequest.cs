@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenHiveTableDDLSqlRequest : AbstractModel
+    public class GenHiveTableDDLSqlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Target Database
         /// </summary>
-        [JsonProperty("SinkDatabase")]
+        [Newtonsoft.Json.JsonProperty("SinkDatabase")]
         public string SinkDatabase{ get; set; }
 
         /// <summary>
         /// Node ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Metadata Type (MYSQL,ORACLE)
         /// </summary>
-        [JsonProperty("MsType")]
+        [Newtonsoft.Json.JsonProperty("MsType")]
         public string MsType{ get; set; }
 
         /// <summary>
         /// Data source ID
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// Source Library Name
         /// </summary>
-        [JsonProperty("SourceDatabase")]
+        [Newtonsoft.Json.JsonProperty("SourceDatabase")]
         public string SourceDatabase{ get; set; }
 
         /// <summary>
         /// Source Table Name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Target Table Metadata Type (HIVE,GBASE)
         /// </summary>
-        [JsonProperty("SinkType")]
+        [Newtonsoft.Json.JsonProperty("SinkType")]
         public string SinkType{ get; set; }
 
         /// <summary>
         /// Source Schema Name
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// Field Information of Upstream Node
         /// </summary>
-        [JsonProperty("SourceFieldInfoList")]
+        [Newtonsoft.Json.JsonProperty("SourceFieldInfoList")]
         public SourceFieldInfo[] SourceFieldInfoList{ get; set; }
 
         /// <summary>
         /// Partition Field
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public Partition[] Partitions{ get; set; }
 
         /// <summary>
         /// Table Creation Attributes
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// Table Creation Mode,0: Wizard Mode,1: ddl
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public long? TableMode{ get; set; }
 
         /// <summary>
         /// DLC Table Version, v1/v2
         /// </summary>
-        [JsonProperty("TableVersion")]
+        [Newtonsoft.Json.JsonProperty("TableVersion")]
         public string TableVersion{ get; set; }
 
         /// <summary>
         /// Whether to Upsert Writes
         /// </summary>
-        [JsonProperty("UpsertFlag")]
+        [Newtonsoft.Json.JsonProperty("UpsertFlag")]
         public bool? UpsertFlag{ get; set; }
 
         /// <summary>
         /// Table Description Information
         /// </summary>
-        [JsonProperty("TableComment")]
+        [Newtonsoft.Json.JsonProperty("TableComment")]
         public string TableComment{ get; set; }
 
         /// <summary>
         /// Threshold for Increased Number of Files, Exceeding Value Will Trigger Small File Merge
         /// </summary>
-        [JsonProperty("AddDataFiles")]
+        [Newtonsoft.Json.JsonProperty("AddDataFiles")]
         public long? AddDataFiles{ get; set; }
 
         /// <summary>
         /// Threshold for Increased Number of Equality Deletes, Exceeding Value Will Trigger Small File Merge
         /// </summary>
-        [JsonProperty("AddEqualityDeletes")]
+        [Newtonsoft.Json.JsonProperty("AddEqualityDeletes")]
         public long? AddEqualityDeletes{ get; set; }
 
         /// <summary>
         /// Threshold for Increased Number of Position Deletes, Exceeding Value Will Trigger Small File Merge
         /// </summary>
-        [JsonProperty("AddPositionDeletes")]
+        [Newtonsoft.Json.JsonProperty("AddPositionDeletes")]
         public long? AddPositionDeletes{ get; set; }
 
         /// <summary>
         /// Threshold for Increased Number of Delete Files
         /// </summary>
-        [JsonProperty("AddDeleteFiles")]
+        [Newtonsoft.Json.JsonProperty("AddDeleteFiles")]
         public long? AddDeleteFiles{ get; set; }
 
         /// <summary>
         /// Downstream Node Data Source ID
         /// </summary>
-        [JsonProperty("TargetDatasourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatasourceId")]
         public string TargetDatasourceId{ get; set; }
 
         /// <summary>
         /// DLC Upsert Primary Key
         /// </summary>
-        [JsonProperty("UpsertKeys")]
+        [Newtonsoft.Json.JsonProperty("UpsertKeys")]
         public string[] UpsertKeys{ get; set; }
 
         /// <summary>
         /// DLC Table Governance Information
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// Target Schema Name
         /// </summary>
-        [JsonProperty("SinkSchemaName")]
+        [Newtonsoft.Json.JsonProperty("SinkSchemaName")]
         public string SinkSchemaName{ get; set; }
 
 

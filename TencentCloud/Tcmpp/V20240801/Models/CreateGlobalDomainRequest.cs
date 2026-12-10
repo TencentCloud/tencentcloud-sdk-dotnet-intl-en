@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlobalDomainRequest : AbstractModel
+    public class CreateGlobalDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name list
         /// </summary>
-        [JsonProperty("DomainUrlList")]
+        [Newtonsoft.Json.JsonProperty("DomainUrlList")]
         public string[] DomainUrlList{ get; set; }
 
         /// <summary>
         /// Domain type. 1: Allowed; 2: Blocked
         /// </summary>
-        [JsonProperty("DomainType")]
+        [Newtonsoft.Json.JsonProperty("DomainType")]
         public long? DomainType{ get; set; }
 
         /// <summary>
         /// Platform ID
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

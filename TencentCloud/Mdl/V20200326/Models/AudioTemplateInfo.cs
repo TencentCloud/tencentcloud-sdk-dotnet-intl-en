@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTemplateInfo : AbstractModel
+    public class AudioTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Only `AttachedInputs.AudioSelectors.Name` can be selected. This parameter is required for RTP_PUSH and UDP_PUSH.
         /// </summary>
-        [JsonProperty("AudioSelectorName")]
+        [Newtonsoft.Json.JsonProperty("AudioSelectorName")]
         public string AudioSelectorName{ get; set; }
 
         /// <summary>
         /// Audio transcoding template name, which can contain 1-20 letters and digits.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Audio encoding format, can only be `AAC` or `PASSTHROUGH`. Default is AAC.
         /// </summary>
-        [JsonProperty("Acodec")]
+        [Newtonsoft.Json.JsonProperty("Acodec")]
         public string Acodec{ get; set; }
 
         /// <summary>
         /// Audio bitrate. If this parameter is left empty, the original value will be used.
         /// Valid values: 6000, 7000, 8000, 10000, 12000, 14000, 16000, 20000, 24000, 28000, 32000, 40000, 48000, 56000, 64000, 80000, 96000, 112000, 128000, 160000, 192000, 224000, 256000, 288000, 320000, 384000, 448000, 512000, 576000, 640000, 768000, 896000, 1024000
         /// </summary>
-        [JsonProperty("AudioBitrate")]
+        [Newtonsoft.Json.JsonProperty("AudioBitrate")]
         public ulong? AudioBitrate{ get; set; }
 
         /// <summary>
         /// Audio language Code, length 2-20.
         /// </summary>
-        [JsonProperty("LanguageCode")]
+        [Newtonsoft.Json.JsonProperty("LanguageCode")]
         public string LanguageCode{ get; set; }
 
         /// <summary>
         /// Audio transcoding special configuration information.
         /// </summary>
-        [JsonProperty("AudioNormalization")]
+        [Newtonsoft.Json.JsonProperty("AudioNormalization")]
         public AudioNormalizationSettings AudioNormalization{ get; set; }
 
         /// <summary>
         /// Audio sampling rate, unit HZ.
         /// </summary>
-        [JsonProperty("AudioSampleRate")]
+        [Newtonsoft.Json.JsonProperty("AudioSampleRate")]
         public ulong? AudioSampleRate{ get; set; }
 
         /// <summary>
         /// Audio encoding parameters.
         /// </summary>
-        [JsonProperty("AudioCodecDetails")]
+        [Newtonsoft.Json.JsonProperty("AudioCodecDetails")]
         public AudioCodecDetail AudioCodecDetails{ get; set; }
 
         /// <summary>
         /// Audio language description, maximum length 100
         /// </summary>
-        [JsonProperty("LanguageDescription")]
+        [Newtonsoft.Json.JsonProperty("LanguageDescription")]
         public string LanguageDescription{ get; set; }
 
 

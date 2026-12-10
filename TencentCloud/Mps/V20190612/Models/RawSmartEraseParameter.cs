@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RawSmartEraseParameter : AbstractModel
+    public class RawSmartEraseParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Removal Type</p><ul><li>subtitle removal</li><li>watermark removal</li><li>privacy protection</li></ul>
         /// </summary>
-        [JsonProperty("EraseType")]
+        [Newtonsoft.Json.JsonProperty("EraseType")]
         public string EraseType{ get; set; }
 
         /// <summary>
         /// <p>Subtitle erasing configuration;<br>This field is required when the value of EraseType is set to subtitle.</p>
         /// </summary>
-        [JsonProperty("EraseSubtitleConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseSubtitleConfig")]
         public SmartEraseSubtitleConfig EraseSubtitleConfig{ get; set; }
 
         /// <summary>
         /// <p>Watermark erasing configuration.<br>This field is required when the value of EraseType is set to watermark.</p>
         /// </summary>
-        [JsonProperty("EraseWatermarkConfig")]
+        [Newtonsoft.Json.JsonProperty("EraseWatermarkConfig")]
         public SmartEraseWatermarkConfig EraseWatermarkConfig{ get; set; }
 
         /// <summary>
         /// <p>Privacy protection configuration.<br>This field is required when the value of EraseType is privacy.</p>
         /// </summary>
-        [JsonProperty("ErasePrivacyConfig")]
+        [Newtonsoft.Json.JsonProperty("ErasePrivacyConfig")]
         public SmartErasePrivacyConfig ErasePrivacyConfig{ get; set; }
 
         /// <summary>
         /// <p>id of the subtitle removal suppression template.</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedId")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedId")]
         public long? SubtitleEmbedId{ get; set; }
 
         /// <summary>
         /// <p>Suppression configuration, enabled by default, moves subtitles back to the original subtitle position.</p>
         /// </summary>
-        [JsonProperty("UseOriginalPos")]
+        [Newtonsoft.Json.JsonProperty("UseOriginalPos")]
         public long? UseOriginalPos{ get; set; }
 
         /// <summary>
         /// <p>Suppression configuration, enabled by default. When enabled, use the original subtitle font size.</p>
         /// </summary>
-        [JsonProperty("UseOriginalSize")]
+        [Newtonsoft.Json.JsonProperty("UseOriginalSize")]
         public long? UseOriginalSize{ get; set; }
 
 

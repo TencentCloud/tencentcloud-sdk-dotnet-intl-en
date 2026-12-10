@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindWorkflowBundleRsp : AbstractModel
+    public class UnbindWorkflowBundleRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation status. `true` indicates success.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiRecognitionResultInfo : AbstractModel
+    public class LiveStreamAiRecognitionResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Content recognition result list.
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public LiveStreamAiRecognitionResultItem[] ResultSet{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TTSParam : AbstractModel
+    public class TTSParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TTS model</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>TTS language must be in the TargetLang list of TranslationParam.</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>The user requesting TTS playback. They must be on the subscription allowlist and not on the blocklist.</p>
         /// </summary>
-        [JsonProperty("TargetUser")]
+        [Newtonsoft.Json.JsonProperty("TargetUser")]
         public TranscriptionUserInfoParams TargetUser{ get; set; }
 
         /// <summary>
         /// <p>The robot user that pushes TTS audio back into the room.</p>
         /// </summary>
-        [JsonProperty("TTSRobotUser")]
+        [Newtonsoft.Json.JsonProperty("TTSRobotUser")]
         public TranscriptionUserInfoParams TTSRobotUser{ get; set; }
 
         /// <summary>
         /// <p>TTS configuration parameters.</p>
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public TTSVoice Voice{ get; set; }
 
 

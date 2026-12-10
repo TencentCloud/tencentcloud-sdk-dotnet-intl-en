@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ctsdb.V20230202.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Spec : AbstractModel
+    public class Spec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1: yearly/monthly subscription; 2: bill by hour.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// Request unit. 0 indicates following the resource configuration.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestUnit")]
+        [Newtonsoft.Json.JsonProperty("RequestUnit")]
         public ulong? RequestUnit{ get; set; }
 
         /// <summary>
         /// Maximum number of CPU cores.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CpuLimit")]
+        [Newtonsoft.Json.JsonProperty("CpuLimit")]
         public float? CpuLimit{ get; set; }
 
         /// <summary>
         /// Maximum memory size (Gi).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MemoryLimit")]
+        [Newtonsoft.Json.JsonProperty("MemoryLimit")]
         public float? MemoryLimit{ get; set; }
 
         /// <summary>
         /// Maximum number of disks (Gi).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DiskLimit")]
+        [Newtonsoft.Json.JsonProperty("DiskLimit")]
         public ulong? DiskLimit{ get; set; }
 
         /// <summary>
         /// Number of business shards.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Shards")]
+        [Newtonsoft.Json.JsonProperty("Shards")]
         public ulong? Shards{ get; set; }
 
         /// <summary>
         /// Number of business nodes.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public ulong? Replicas{ get; set; }
 
 

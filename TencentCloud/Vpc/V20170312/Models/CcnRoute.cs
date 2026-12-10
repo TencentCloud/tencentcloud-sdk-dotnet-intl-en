@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRoute : AbstractModel
+    public class CcnRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the routing policy
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// Destination
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// The type of the next hop (associated instance type). Available types: VPC, DIRECTCONNECT
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// The next hop (associated instance)
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The name of the next hop (associated instance name)
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// The region of the next hop (the region of the associated instance)
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// Update Time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether the route is enabled
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// The UIN (root account) to which the associated instance belongs
         /// </summary>
-        [JsonProperty("InstanceUin")]
+        [Newtonsoft.Json.JsonProperty("InstanceUin")]
         public string InstanceUin{ get; set; }
 
         /// <summary>
         /// Additional status of the route
         /// </summary>
-        [JsonProperty("ExtraState")]
+        [Newtonsoft.Json.JsonProperty("ExtraState")]
         public string ExtraState{ get; set; }
 
         /// <summary>
         /// Whether it is a dynamic route
         /// </summary>
-        [JsonProperty("IsBgp")]
+        [Newtonsoft.Json.JsonProperty("IsBgp")]
         public bool? IsBgp{ get; set; }
 
         /// <summary>
         /// Route priority
         /// </summary>
-        [JsonProperty("RoutePriority")]
+        [Newtonsoft.Json.JsonProperty("RoutePriority")]
         public ulong? RoutePriority{ get; set; }
 
         /// <summary>
         /// Next hop port name (associated instance’s port name)
         /// </summary>
-        [JsonProperty("InstanceExtraName")]
+        [Newtonsoft.Json.JsonProperty("InstanceExtraName")]
         public string InstanceExtraName{ get; set; }
 
 

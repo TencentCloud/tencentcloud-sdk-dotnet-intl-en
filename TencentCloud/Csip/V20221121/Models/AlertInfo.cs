@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlertInfo : AbstractModel
+    public class AlertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// Alarm name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// CWP: Host Security
         /// CSIP: Cloud Security Center
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
@@ -54,159 +52,165 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4: High risk
         /// 5: Critical
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// Attacker
         /// </summary>
-        [JsonProperty("Attacker")]
+        [Newtonsoft.Json.JsonProperty("Attacker")]
         public RoleInfo Attacker{ get; set; }
 
         /// <summary>
         /// Victim.
         /// </summary>
-        [JsonProperty("Victim")]
+        [Newtonsoft.Json.JsonProperty("Victim")]
         public RoleInfo Victim{ get; set; }
 
         /// <summary>
         /// Evidence data (for example, attack content, base64 encoded)
         /// </summary>
-        [JsonProperty("EvidenceData")]
+        [Newtonsoft.Json.JsonProperty("EvidenceData")]
         public string EvidenceData{ get; set; }
 
         /// <summary>
         /// Evidence location (such as protocol port)
         /// </summary>
-        [JsonProperty("EvidenceLocation")]
+        [Newtonsoft.Json.JsonProperty("EvidenceLocation")]
         public string EvidenceLocation{ get; set; }
 
         /// <summary>
         /// Evidence Path
         /// </summary>
-        [JsonProperty("EvidencePath")]
+        [Newtonsoft.Json.JsonProperty("EvidencePath")]
         public string EvidencePath{ get; set; }
 
         /// <summary>
         /// First alarm time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Latest Alarm Time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Alarm count
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Emergency Mitigation Suggestions
         /// </summary>
-        [JsonProperty("UrgentSuggestion")]
+        [Newtonsoft.Json.JsonProperty("UrgentSuggestion")]
         public string UrgentSuggestion{ get; set; }
 
         /// <summary>
         /// Radical Treatment Suggestion
         /// </summary>
-        [JsonProperty("RemediationSuggestion")]
+        [Newtonsoft.Json.JsonProperty("RemediationSuggestion")]
         public string RemediationSuggestion{ get; set; }
 
         /// <summary>
         /// Processing status
         /// 0: Unprocessed; 1: Ignored; 2: Processed.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Alarm Handling Type
         /// </summary>
-        [JsonProperty("ProcessType")]
+        [Newtonsoft.Json.JsonProperty("ProcessType")]
         public string ProcessType{ get; set; }
 
         /// <summary>
         /// Major Category of Alarm
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Alarm Subcategory
         /// </summary>
-        [JsonProperty("SubType")]
+        [Newtonsoft.Json.JsonProperty("SubType")]
         public string SubType{ get; set; }
 
         /// <summary>
         /// Dropdown Field
         /// </summary>
-        [JsonProperty("ExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
         public AlertExtraInfo ExtraInfo{ get; set; }
 
         /// <summary>
         /// Aggregate Fields
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Alarm Date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public string AppID{ get; set; }
 
         /// <summary>
         /// Account name
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// Account ID
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Action
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public ulong? Action{ get; set; }
 
         /// <summary>
         /// Risk detection
         /// </summary>
-        [JsonProperty("RiskInvestigation")]
+        [Newtonsoft.Json.JsonProperty("RiskInvestigation")]
         public string RiskInvestigation{ get; set; }
 
         /// <summary>
         /// Risk handling
         /// </summary>
-        [JsonProperty("RiskTreatment")]
+        [Newtonsoft.Json.JsonProperty("RiskTreatment")]
         public string RiskTreatment{ get; set; }
 
         /// <summary>
         /// Log type
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// Statement retrieval
         /// </summary>
-        [JsonProperty("LogSearch")]
+        [Newtonsoft.Json.JsonProperty("LogSearch")]
         public string LogSearch{ get; set; }
+
+        /// <summary>
+        /// Alarm name in English (temporarily supported for the English version of the China site).
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NameEn")]
+        public string NameEn{ get; set; }
 
 
         /// <summary>
@@ -243,6 +247,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "RiskTreatment", this.RiskTreatment);
             this.SetParamSimple(map, prefix + "LogType", this.LogType);
             this.SetParamSimple(map, prefix + "LogSearch", this.LogSearch);
+            this.SetParamSimple(map, prefix + "NameEn", this.NameEn);
         }
     }
 }

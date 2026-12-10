@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPacketFilterConfigRequest : AbstractModel
+    public class ModifyPacketFilterConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Feature filtering configuration
         /// </summary>
-        [JsonProperty("PacketFilterConfig")]
+        [Newtonsoft.Json.JsonProperty("PacketFilterConfig")]
         public PacketFilterConfig PacketFilterConfig{ get; set; }
 
 

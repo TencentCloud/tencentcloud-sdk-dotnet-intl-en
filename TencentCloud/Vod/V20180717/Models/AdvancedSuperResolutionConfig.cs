@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedSuperResolutionConfig : AbstractModel
+    public class AdvancedSuperResolutionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>OFF: disabled</li>
         /// Default value: ON.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>super: advanced super-resolution.</li>
         /// Default value: standard.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -48,39 +46,39 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>fixed: obtain images of fixed width and height through super-resolution, with forced scaling supported.</li>
         /// <li>percent: magnification factor of super-resolution, which can be a decimal.</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// Overscaling multiplication rate, which can be a decimal.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
         /// Target image width. Cannot exceed 4096.
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Target image height. Cannot exceed 4096.
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Long side length of the target image. It cannot exceed 4096.
         /// Note: This configuration is used when Mode is equal to aspect or fixed, and Width and Height fields are not configured.
         /// </summary>
-        [JsonProperty("LongSide")]
+        [Newtonsoft.Json.JsonProperty("LongSide")]
         public long? LongSide{ get; set; }
 
         /// <summary>
         /// Short side length of the target image. It cannot exceed 4096.
         /// Note: This configuration is used when Mode is equal to aspect or fixed, and Width and Height fields are not configured.
         /// </summary>
-        [JsonProperty("ShortSide")]
+        [Newtonsoft.Json.JsonProperty("ShortSide")]
         public long? ShortSide{ get; set; }
 
 

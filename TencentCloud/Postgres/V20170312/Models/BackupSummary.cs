@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupSummary : AbstractModel
+    public class BackupSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// Number of log backups of an instance
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// Size of log backups of an instance
         /// </summary>
-        [JsonProperty("LogBackupSize")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSize")]
         public ulong? LogBackupSize{ get; set; }
 
         /// <summary>
         /// Number of manually created instance data backups.
         /// </summary>
-        [JsonProperty("ManualBaseBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBaseBackupCount")]
         public ulong? ManualBaseBackupCount{ get; set; }
 
         /// <summary>
         /// Size of manually created instance data backups.
         /// </summary>
-        [JsonProperty("ManualBaseBackupSize")]
+        [Newtonsoft.Json.JsonProperty("ManualBaseBackupSize")]
         public ulong? ManualBaseBackupSize{ get; set; }
 
         /// <summary>
         /// Number of automatically created instance data backups.
         /// </summary>
-        [JsonProperty("AutoBaseBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBaseBackupCount")]
         public ulong? AutoBaseBackupCount{ get; set; }
 
         /// <summary>
         /// Size of automatically created instance data backups.
         /// </summary>
-        [JsonProperty("AutoBaseBackupSize")]
+        [Newtonsoft.Json.JsonProperty("AutoBaseBackupSize")]
         public ulong? AutoBaseBackupSize{ get; set; }
 
         /// <summary>
         /// Total number of backups
         /// </summary>
-        [JsonProperty("TotalBackupCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBackupCount")]
         public ulong? TotalBackupCount{ get; set; }
 
         /// <summary>
         /// Total backup size
         /// </summary>
-        [JsonProperty("TotalBackupSize")]
+        [Newtonsoft.Json.JsonProperty("TotalBackupSize")]
         public ulong? TotalBackupSize{ get; set; }
 
 

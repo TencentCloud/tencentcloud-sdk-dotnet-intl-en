@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDictionariesRequest : AbstractModel
+    public class UpdateDictionariesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Address of the COS main dictionary for IK word segmentation entered during installation, and the dictionary name such as test.dic entered during deletion.
         /// </summary>
-        [JsonProperty("IkMainDicts")]
+        [Newtonsoft.Json.JsonProperty("IkMainDicts")]
         public string[] IkMainDicts{ get; set; }
 
         /// <summary>
         /// Address of the COS stopword dictionary for IK word segmentation during installation. When deleting, enter the dictionary name, for example, test.dic.
         /// </summary>
-        [JsonProperty("IkStopwords")]
+        [Newtonsoft.Json.JsonProperty("IkStopwords")]
         public string[] IkStopwords{ get; set; }
 
         /// <summary>
         /// Address of the synonym dictionary COS during installation, and the dictionary name such as test.dic when deleting.
         /// </summary>
-        [JsonProperty("Synonym")]
+        [Newtonsoft.Json.JsonProperty("Synonym")]
         public string[] Synonym{ get; set; }
 
         /// <summary>
         /// Address of the COS QQ tokenizer dictionary during installation, and the dictionary name such as test.dic during deletion.
         /// </summary>
-        [JsonProperty("QQDict")]
+        [Newtonsoft.Json.JsonProperty("QQDict")]
         public string[] QQDict{ get; set; }
 
         /// <summary>
         /// 0: installation; 1: deletion. Default value: 0
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public long? UpdateType{ get; set; }
 
         /// <summary>
         /// Whether to force restart the cluster. Default value: false
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
 

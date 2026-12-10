@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaKeyFrameDescInfo : AbstractModel
+    public class MediaKeyFrameDescInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of video timestamp information.
         /// </summary>
-        [JsonProperty("KeyFrameDescSet")]
+        [Newtonsoft.Json.JsonProperty("KeyFrameDescSet")]
         public MediaKeyFrameDescItem[] KeyFrameDescSet{ get; set; }
 
 

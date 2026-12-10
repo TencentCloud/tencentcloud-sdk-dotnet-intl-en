@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodePermissionsRequest : AbstractModel
+    public class CreateCodePermissionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Operation object.
         /// </summary>
-        [JsonProperty("AuthorizePermissionObjects")]
+        [Newtonsoft.Json.JsonProperty("AuthorizePermissionObjects")]
         public ExploreAuthorizationObject[] AuthorizePermissionObjects{ get; set; }
 
 

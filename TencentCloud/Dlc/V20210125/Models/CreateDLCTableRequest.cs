@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDLCTableRequest : AbstractModel
+    public class CreateDLCTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Data table configuration information
         /// </summary>
-        [JsonProperty("TableBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
         /// Table type
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// Data table column information
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public TColumn[] Columns{ get; set; }
 
         /// <summary>
         /// Data table partition information
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public TPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// Data table attribute information
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// External table configuration information
         /// </summary>
-        [JsonProperty("ExternalDataConfiguration")]
+        [Newtonsoft.Json.JsonProperty("ExternalDataConfiguration")]
         public ExternalDataConfiguration ExternalDataConfiguration{ get; set; }
 
         /// <summary>
         /// Engine name
         /// </summary>
-        [JsonProperty("DataEngineName")]
+        [Newtonsoft.Json.JsonProperty("DataEngineName")]
         public string DataEngineName{ get; set; }
 
         /// <summary>
         /// Resource group name
         /// </summary>
-        [JsonProperty("ResourceGroupname")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupname")]
         public string ResourceGroupname{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
 

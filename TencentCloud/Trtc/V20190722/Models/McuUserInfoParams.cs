@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuUserInfoParams : AbstractModel
+    public class McuUserInfoParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The user information.
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public MixUserInfo UserInfo{ get; set; }
 
         /// <summary>
         /// Audio mix volume adjustment. value ranges from 0 to 100. 100 indicates the original uplink volume. the default value is 100 if left blank. a lower value results in a lower volume.
         /// Note: this parameter takes effect only when configured in the volume allowlist and is unavailable in other scenarios.
         /// </summary>
-        [JsonProperty("SoundLevel")]
+        [Newtonsoft.Json.JsonProperty("SoundLevel")]
         public ulong? SoundLevel{ get; set; }
 
 

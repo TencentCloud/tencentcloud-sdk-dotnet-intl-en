@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAsyncEventsRequest : AbstractModel
+    public class ListAsyncEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Function name
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// Filter (function version)
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// Filter (invocation type list)
         /// </summary>
-        [JsonProperty("InvokeType")]
+        [Newtonsoft.Json.JsonProperty("InvokeType")]
         public string[] InvokeType{ get; set; }
 
         /// <summary>
         /// Filter (event status list)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// Filter (left-closed-right-open range of execution start time)
         /// </summary>
-        [JsonProperty("StartTimeInterval")]
+        [Newtonsoft.Json.JsonProperty("StartTimeInterval")]
         public TimeInterval StartTimeInterval{ get; set; }
 
         /// <summary>
         /// Filter (left-closed-right-open range of execution end time)
         /// </summary>
-        [JsonProperty("EndTimeInterval")]
+        [Newtonsoft.Json.JsonProperty("EndTimeInterval")]
         public TimeInterval EndTimeInterval{ get; set; }
 
         /// <summary>
         /// Valid values: ASC, DESC. Default value: DESC
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Valid values: StartTime, EndTime. Default value: StartTime
         /// </summary>
-        [JsonProperty("Orderby")]
+        [Newtonsoft.Json.JsonProperty("Orderby")]
         public string Orderby{ get; set; }
 
         /// <summary>
         /// Data offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of results to be returned. Default value: 20. Maximum value: 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Filter (event invocation request ID)
         /// </summary>
-        [JsonProperty("InvokeRequestId")]
+        [Newtonsoft.Json.JsonProperty("InvokeRequestId")]
         public string InvokeRequestId{ get; set; }
 
 

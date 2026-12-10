@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceScheduledScalingEffectiveRange : AbstractModel
+    public class InferenceScheduledScalingEffectiveRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Validity period type. Valid values: <li>LongTerm: permanently valid;</li><li>Custom: custom start and end date.</li></p>
         /// </summary>
-        [JsonProperty("EffectiveType")]
+        [Newtonsoft.Json.JsonProperty("EffectiveType")]
         public string EffectiveType{ get; set; }
 
         /// <summary>
         /// <p>Start date of the valid period. Required when EffectiveType is Custom; do not pass this field when EffectiveType is LongTerm.</p>
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// <p>Termination date of the valid period. Required when EffectiveType is Custom, and cannot be earlier than StartDate. Do not pass this field when EffectiveType is LongTerm.</p>
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
 

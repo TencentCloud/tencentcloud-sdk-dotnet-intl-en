@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceOperation : AbstractModel
+    public class InstanceOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation name, such as create_instance, and scaleout_instance
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Operation result. Success indicates success; Fail indicates failure.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// Operation name description, such as create, and modify the cluster name
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// Operation level, such as Critical, Normal
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// Operation level description, such as high risk, and normal
         /// </summary>
-        [JsonProperty("LevelDesc")]
+        [Newtonsoft.Json.JsonProperty("LevelDesc")]
         public string LevelDesc{ get; set; }
 
         /// <summary>
         /// Operation start time
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Operation end time
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Operation result description, such as Success and Fail.
         /// </summary>
-        [JsonProperty("ResultDesc")]
+        [Newtonsoft.Json.JsonProperty("ResultDesc")]
         public string ResultDesc{ get; set; }
 
         /// <summary>
         /// Operation user ID
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// The jobid corresponding to the operation
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public long? JobId{ get; set; }
 
         /// <summary>
         /// Operation details
         /// </summary>
-        [JsonProperty("OperationDetail")]
+        [Newtonsoft.Json.JsonProperty("OperationDetail")]
         public string OperationDetail{ get; set; }
 
 

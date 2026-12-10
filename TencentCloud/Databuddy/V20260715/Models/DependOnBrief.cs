@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DependOnBrief : AbstractModel
+    public class DependOnBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// Task ID, which can be obtained through the ListWorkflowTasks API.
+        /// Task ID, which can be obtained through ListWorkflowTasks.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
 

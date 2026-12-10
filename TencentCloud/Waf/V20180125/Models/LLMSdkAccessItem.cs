@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMSdkAccessItem : AbstractModel
+    public class LLMSdkAccessItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Service id.</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>Service name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Remarks.</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>SDK access source. This parameter is optional.</p>
         /// </summary>
-        [JsonProperty("SdkSource")]
+        [Newtonsoft.Json.JsonProperty("SdkSource")]
         public string SdkSource{ get; set; }
 
         /// <summary>
         /// <p>Master switch.</p>
         /// </summary>
-        [JsonProperty("MainStatus")]
+        [Newtonsoft.Json.JsonProperty("MainStatus")]
         public bool? MainStatus{ get; set; }
 
         /// <summary>
         /// <p>Rate limiting switch.</p>
         /// </summary>
-        [JsonProperty("LimitRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("LimitRuleStatus")]
         public bool? LimitRuleStatus{ get; set; }
 
         /// <summary>
         /// <p>Content security switch.</p>
         /// </summary>
-        [JsonProperty("ContentRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("ContentRuleStatus")]
         public bool? ContentRuleStatus{ get; set; }
 
         /// <summary>
         /// <p>Creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Modification time.</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of rate limiting rules.</p>
         /// </summary>
-        [JsonProperty("LimitRuleCount")]
+        [Newtonsoft.Json.JsonProperty("LimitRuleCount")]
         public ulong? LimitRuleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of content security rules.</p>
         /// </summary>
-        [JsonProperty("ContentRuleCount")]
+        [Newtonsoft.Json.JsonProperty("ContentRuleCount")]
         public ulong? ContentRuleCount{ get; set; }
 
         /// <summary>
         /// <p>Tool call protection switch.</p>
         /// </summary>
-        [JsonProperty("ToolCallStatus")]
+        [Newtonsoft.Json.JsonProperty("ToolCallStatus")]
         public bool? ToolCallStatus{ get; set; }
 
         /// <summary>
         /// <p>llm inference protection switch.</p>
         /// </summary>
-        [JsonProperty("LLMProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("LLMProtectStatus")]
         public bool? LLMProtectStatus{ get; set; }
 
         /// <summary>
         /// <p>Content compliance detection switch.</p>
         /// </summary>
-        [JsonProperty("ContentComplianceStatus")]
+        [Newtonsoft.Json.JsonProperty("ContentComplianceStatus")]
         public bool? ContentComplianceStatus{ get; set; }
 
         /// <summary>
         /// <p>dlp protection switch.</p>
         /// </summary>
-        [JsonProperty("DLPStatus")]
+        [Newtonsoft.Json.JsonProperty("DLPStatus")]
         public bool? DLPStatus{ get; set; }
 
         /// <summary>
         /// <p>skills protection switch.</p>
         /// </summary>
-        [JsonProperty("SkillsStatus")]
+        [Newtonsoft.Json.JsonProperty("SkillsStatus")]
         public bool? SkillsStatus{ get; set; }
 
         /// <summary>
         /// <p>Intent recognition detection switch.</p>
         /// </summary>
-        [JsonProperty("IntentStatus")]
+        [Newtonsoft.Json.JsonProperty("IntentStatus")]
         public bool? IntentStatus{ get; set; }
 
         /// <summary>
         /// <p>Malicious URL detection switch.</p>
         /// </summary>
-        [JsonProperty("UrlDetectStatus")]
+        [Newtonsoft.Json.JsonProperty("UrlDetectStatus")]
         public bool? UrlDetectStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of effective rules.</p>
         /// </summary>
-        [JsonProperty("EffectiveRules")]
+        [Newtonsoft.Json.JsonProperty("EffectiveRules")]
         public long? EffectiveRules{ get; set; }
 
 

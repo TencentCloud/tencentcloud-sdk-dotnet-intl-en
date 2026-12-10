@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskConfig : AbstractModel
+    public class DiskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <P>Availability zone.</p>.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>CLOUD disk type. valid values as follows:</p><li>CLOUD_BASIC: ordinary CLOUD disk</li><li>CLOUD_PREMIUM: high-performance CLOUD block storage</li><li>CLOUD_SSD: SSD CLOUD disk</li>.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <P>Cloud block storage (cbs) saleable state.</p>.
         /// </summary>
-        [JsonProperty("DiskSalesState")]
+        [Newtonsoft.Json.JsonProperty("DiskSalesState")]
         public string DiskSalesState{ get; set; }
 
         /// <summary>
         /// <p>Maximum CBS size.</p><p>unit: GB</p>.
         /// </summary>
-        [JsonProperty("MaxDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSize")]
         public long? MaxDiskSize{ get; set; }
 
         /// <summary>
         /// <p>Minimum CBS disk size.</p><p>unit: GB</p>.
         /// </summary>
-        [JsonProperty("MinDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MinDiskSize")]
         public long? MinDiskSize{ get; set; }
 
         /// <summary>
         /// <p>Cloud block storage (cbs) step length.</p><p>unit: GB</p>.
         /// </summary>
-        [JsonProperty("DiskStepSize")]
+        [Newtonsoft.Json.JsonProperty("DiskStepSize")]
         public long? DiskStepSize{ get; set; }
 
 

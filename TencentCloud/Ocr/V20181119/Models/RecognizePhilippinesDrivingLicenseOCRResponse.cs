@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognizePhilippinesDrivingLicenseOCRResponse : AbstractModel
+    public class RecognizePhilippinesDrivingLicenseOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Base64 encoded result of portrait photo.
         /// </summary>
-        [JsonProperty("HeadPortrait")]
+        [Newtonsoft.Json.JsonProperty("HeadPortrait")]
         public TextDetectionResult HeadPortrait{ get; set; }
 
         /// <summary>
         /// Full name of the license holder.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public TextDetectionResult Name{ get; set; }
 
         /// <summary>
         /// Last name / surname of the license holder.
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public TextDetectionResult LastName{ get; set; }
 
         /// <summary>
         /// First name of the license holder.
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public TextDetectionResult FirstName{ get; set; }
 
         /// <summary>
         /// Middle name of the license holder.
         /// </summary>
-        [JsonProperty("MiddleName")]
+        [Newtonsoft.Json.JsonProperty("MiddleName")]
         public TextDetectionResult MiddleName{ get; set; }
 
         /// <summary>
         /// Nationality of the license holder.
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public TextDetectionResult Nationality{ get; set; }
 
         /// <summary>
         /// Gender.
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public TextDetectionResult Sex{ get; set; }
 
         /// <summary>
         /// Address of the license holder.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public TextDetectionResult Address{ get; set; }
 
         /// <summary>
         /// Driver's license number.
         /// </summary>
-        [JsonProperty("LicenseNo")]
+        [Newtonsoft.Json.JsonProperty("LicenseNo")]
         public TextDetectionResult LicenseNo{ get; set; }
 
         /// <summary>
         /// Expiration date of the driver's license.
         /// </summary>
-        [JsonProperty("ExpiresDate")]
+        [Newtonsoft.Json.JsonProperty("ExpiresDate")]
         public TextDetectionResult ExpiresDate{ get; set; }
 
         /// <summary>
         /// Code of the issuing agency.
         /// </summary>
-        [JsonProperty("AgencyCode")]
+        [Newtonsoft.Json.JsonProperty("AgencyCode")]
         public TextDetectionResult AgencyCode{ get; set; }
 
         /// <summary>
         /// Date of birth of the license holder.
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public TextDetectionResult Birthday{ get; set; }
 
         /// <summary>
         /// Blood type of the  license holder.
         /// </summary>
-        [JsonProperty("BloodType")]
+        [Newtonsoft.Json.JsonProperty("BloodType")]
         public TextDetectionResult BloodType{ get; set; }
 
         /// <summary>
         /// Height of the license holder, in metres as printed on the card (e.g. 1.69).
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public TextDetectionResult Height{ get; set; }
 
         /// <summary>
         /// Weight of the license holder, in kilograms (e.g. 65).
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public TextDetectionResult Weight{ get; set; }
 
         /// <summary>
         /// Eye color of the license holder (e.g. BLACK).
         /// </summary>
-        [JsonProperty("EyeColor")]
+        [Newtonsoft.Json.JsonProperty("EyeColor")]
         public TextDetectionResult EyeColor{ get; set; }
 
         /// <summary>
         /// Driver's license codes indicating the vehicle categories the license holder is authorized to operate (e.g. A, A1, B, B1, B2, C, D, BE, CE).
         /// </summary>
-        [JsonProperty("DLCodes")]
+        [Newtonsoft.Json.JsonProperty("DLCodes")]
         public TextDetectionResult DLCodes{ get; set; }
 
         /// <summary>
         /// Restrictions that limit the license holder's driving privileges, such as transmission type (AT / MT) or vehicle-class limits.
         /// </summary>
-        [JsonProperty("Restrictions")]
+        [Newtonsoft.Json.JsonProperty("Restrictions")]
         public TextDetectionResult Restrictions{ get; set; }
 
         /// <summary>
         /// Driving conditions of the license holder (e.g. A = must wear glasses, D = daytime driving only).
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public TextDetectionResult Conditions{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

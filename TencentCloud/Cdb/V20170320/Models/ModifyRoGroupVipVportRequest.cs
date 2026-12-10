@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoGroupVipVportRequest : AbstractModel
+    public class ModifyRoGroupVipVportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the RO group.
         /// </summary>
-        [JsonProperty("UGroupId")]
+        [Newtonsoft.Json.JsonProperty("UGroupId")]
         public string UGroupId{ get; set; }
 
         /// <summary>
         /// Target IP address.
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// Target Port.
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public long? DstPort{ get; set; }
 
 

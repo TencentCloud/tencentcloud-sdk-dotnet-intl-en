@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunApplicationRequest : AbstractModel
+    public class RunApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// Run group name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Delivery environment ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Project ID. (If you leave it blank, the default item in the specified region will be used.)
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Run group description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Run input COS path. (Either InputBase64 or InputCosUri must be selected.)
         /// </summary>
-        [JsonProperty("InputCosUri")]
+        [Newtonsoft.Json.JsonProperty("InputCosUri")]
         public string InputCosUri{ get; set; }
 
         /// <summary>
         /// Run input JSON. Base64 encoding is required. (Either InputBase64 or InputCosUri must be selected.)
         /// </summary>
-        [JsonProperty("InputBase64")]
+        [Newtonsoft.Json.JsonProperty("InputBase64")]
         public string InputBase64{ get; set; }
 
         /// <summary>
         /// Batch deliver table ID. Leaving it blank indicates delivery in singleton mode.
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// Batch deliver table row UUID. Leaving it blank indicates all rows of the table.
         /// </summary>
-        [JsonProperty("TableRowUuids")]
+        [Newtonsoft.Json.JsonProperty("TableRowUuids")]
         public string[] TableRowUuids{ get; set; }
 
         /// <summary>
         /// Run cache cleanup time (hours). Leaving it blank or entering 0 indicates no cleanup.
         /// </summary>
-        [JsonProperty("CacheClearDelay")]
+        [Newtonsoft.Json.JsonProperty("CacheClearDelay")]
         public ulong? CacheClearDelay{ get; set; }
 
         /// <summary>
         /// Application version ID. Leaving it blank indicates that the latest version is used.
         /// </summary>
-        [JsonProperty("ApplicationVersionId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionId")]
         public string ApplicationVersionId{ get; set; }
 
         /// <summary>
         /// WDL running option
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public RunOption Option{ get; set; }
 
         /// <summary>
         /// Nextflow running option
         /// </summary>
-        [JsonProperty("NFOption")]
+        [Newtonsoft.Json.JsonProperty("NFOption")]
         public NFOption NFOption{ get; set; }
 
         /// <summary>
         /// Working directory. You can fill in the absolute path in the specified volume. If you leave it blank, the default path in the default volume will be used. Currently, only Nextflow is supported.
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
         /// <summary>
@@ -113,13 +111,13 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - PRIVATE: Private application
         /// - PUBLIC: Public application
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// Volume ID. If you leave it blank, the default volume will be used. Currently, only Nextflow is supported.
         /// </summary>
-        [JsonProperty("VolumeIds")]
+        [Newtonsoft.Json.JsonProperty("VolumeIds")]
         public string[] VolumeIds{ get; set; }
 
 

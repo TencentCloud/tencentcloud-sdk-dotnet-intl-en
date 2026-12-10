@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterStatus : AbstractModel
+    public class ClusterStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster status
         /// </summary>
-        [JsonProperty("ClusterState")]
+        [Newtonsoft.Json.JsonProperty("ClusterState")]
         public string ClusterState{ get; set; }
 
         /// <summary>
         /// Status of nodes in the cluster
         /// </summary>
-        [JsonProperty("ClusterInstanceState")]
+        [Newtonsoft.Json.JsonProperty("ClusterInstanceState")]
         public string ClusterInstanceState{ get; set; }
 
         /// <summary>
         /// Indicates whether the monitoring service is enabled for the cluster
         /// </summary>
-        [JsonProperty("ClusterBMonitor")]
+        [Newtonsoft.Json.JsonProperty("ClusterBMonitor")]
         public bool? ClusterBMonitor{ get; set; }
 
         /// <summary>
         /// Number of cluster nodes being created. "-1" indicates that the request to obtain the node status timed out. "-2" indicates that the request failed.
         /// </summary>
-        [JsonProperty("ClusterInitNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterInitNodeNum")]
         public long? ClusterInitNodeNum{ get; set; }
 
         /// <summary>
         /// Number of running nodes in the cluster. "-1" indicates that the request to obtain the node status timed out. "-2" indicates that the request failed.
         /// </summary>
-        [JsonProperty("ClusterRunningNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterRunningNodeNum")]
         public long? ClusterRunningNodeNum{ get; set; }
 
         /// <summary>
         /// Number of abnormal nodes in the cluster.  "-1" indicates that the request to obtain the node status timed out. "-2" indicates that the request failed.
         /// </summary>
-        [JsonProperty("ClusterFailedNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterFailedNodeNum")]
         public long? ClusterFailedNodeNum{ get; set; }
 
         /// <summary>
         /// Number of shutdown nodes in the cluster.  "-1" indicates that the request to obtain the node status timed out. "-2" indicates that the request failed.
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("ClusterClosedNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterClosedNodeNum")]
         public long? ClusterClosedNodeNum{ get; set; }
 
         /// <summary>
         /// Number of nodes being shut down in the cluster.  "-1" indicates that the request to obtain the node status timed out. "-2" indicates that the request failed.
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("ClusterClosingNodeNum")]
+        [Newtonsoft.Json.JsonProperty("ClusterClosingNodeNum")]
         public long? ClusterClosingNodeNum{ get; set; }
 
         /// <summary>
         /// Indicates whether to enable cluster deletion protection
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("ClusterDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("ClusterDeletionProtection")]
         public bool? ClusterDeletionProtection{ get; set; }
 
         /// <summary>
         /// Indicates whether the cluster is auditable
         /// Note: this field may return `null`, indicating that no valid value can be found.
         /// </summary>
-        [JsonProperty("ClusterAuditEnabled")]
+        [Newtonsoft.Json.JsonProperty("ClusterAuditEnabled")]
         public bool? ClusterAuditEnabled{ get; set; }
 
 

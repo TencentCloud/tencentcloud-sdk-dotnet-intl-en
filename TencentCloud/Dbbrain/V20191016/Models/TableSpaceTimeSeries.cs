@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableSpaceTimeSeries : AbstractModel
+    public class TableSpaceTimeSeries : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table name.
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Database name.
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// Database table storage engine.
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// Monitoring metric data in a unit of time interval.
         /// </summary>
-        [JsonProperty("SeriesData")]
+        [Newtonsoft.Json.JsonProperty("SeriesData")]
         public MonitorFloatMetricSeriesData SeriesData{ get; set; }
 
 

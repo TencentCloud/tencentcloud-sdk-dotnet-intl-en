@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThirdPartyAccountInfo : AbstractModel
+    public class ThirdPartyAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Third-Party account code. `2` indicates WeCom account.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccountCode")]
+        [Newtonsoft.Json.JsonProperty("AccountCode")]
         public string AccountCode{ get; set; }
 
         /// <summary>
         /// Username of the account.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AccountName")]
+        [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
 

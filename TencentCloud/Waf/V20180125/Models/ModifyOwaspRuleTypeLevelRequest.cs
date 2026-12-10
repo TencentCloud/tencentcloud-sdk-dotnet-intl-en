@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOwaspRuleTypeLevelRequest : AbstractModel
+    public class ModifyOwaspRuleTypeLevelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Rule type ID list.
         /// </summary>
-        [JsonProperty("TypeIDs")]
+        [Newtonsoft.Json.JsonProperty("TypeIDs")]
         public string[] TypeIDs{ get; set; }
 
         /// <summary>
         /// Protection level of the rule. valid values: 100 (loose), 200 (normal), 300 (strict), 400 (ultra-strict).
         /// </summary>
-        [JsonProperty("RuleTypeLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeLevel")]
         public long? RuleTypeLevel{ get; set; }
 
 

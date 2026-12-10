@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIvrAudioListRequest : AbstractModel
+    public class DescribeIvrAudioListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Page size, upper limit 50.
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// Page number starting from 0.
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// File alias.
         /// </summary>
-        [JsonProperty("CustomFileName")]
+        [Newtonsoft.Json.JsonProperty("CustomFileName")]
         public string[] CustomFileName{ get; set; }
 
         /// <summary>
         /// Filename.
         /// </summary>
-        [JsonProperty("AudioFileName")]
+        [Newtonsoft.Json.JsonProperty("AudioFileName")]
         public string[] AudioFileName{ get; set; }
 
         /// <summary>
         /// File id.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public ulong?[] FileId{ get; set; }
 
 

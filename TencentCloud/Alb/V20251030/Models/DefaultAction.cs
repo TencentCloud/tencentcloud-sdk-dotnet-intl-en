@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultAction : AbstractModel
+    public class DefaultAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Forwarding target group configuration. When a listener is created, the target group configuration in the forwarding action enables only a single target group.
         /// </summary>
-        [JsonProperty("TargetGroupConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupConfig")]
         public TargetGroupConfig TargetGroupConfig{ get; set; }
 
         /// <summary>
         /// Forward action type. When a listener is created, the default forward action type only supports forwarding to a target group.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

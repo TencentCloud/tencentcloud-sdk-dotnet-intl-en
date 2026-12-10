@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceRequest : AbstractModel
+    public class ModifyDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Whether to only perform pre-check without actually executing the configuration change. true: only return the configuration change plan and pre-check result; false: actually execute the configuration change (default)</p>
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// <p>Number of CPU cores of peer nodes. If not passed, maintain current value unchanged</p>
         /// </summary>
-        [JsonProperty("HybridNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("HybridNodeCpu")]
         public long? HybridNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>Peer-to-peer node memory size in GB. If not passed, maintain current value unchanged</p>
         /// </summary>
-        [JsonProperty("HybridNodeMem")]
+        [Newtonsoft.Json.JsonProperty("HybridNodeMem")]
         public long? HybridNodeMem{ get; set; }
 
         /// <summary>
         /// <p>Number of peer nodes. If not passed, maintain current value unchanged</p>
         /// </summary>
-        [JsonProperty("HybridNodeNum")]
+        [Newtonsoft.Json.JsonProperty("HybridNodeNum")]
         public long? HybridNodeNum{ get; set; }
 
         /// <summary>
         /// <p>Peer-to-peer node disk capacity in GB. If not passed, maintain current value unchanged</p>
         /// </summary>
-        [JsonProperty("Disk")]
+        [Newtonsoft.Json.JsonProperty("Disk")]
         public long? Disk{ get; set; }
 
         /// <summary>
         /// <p>Storage type. Available values: CLOUD_HSSD (enhanced SSD cloud disk), CLOUD_TCS (local disk), CLOUD_BSSD (universal SSD cloud disk). If not specified, the current value remains unchanged.</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>Specification code, for example, 4c8g, 16c32g</p>
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>Target AZ list. If not passed, maintain current value unchanged</p>
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// <p>Availability zone mode. 1: single availability zone. 3: multi-availability zone primary AZ mode</p>
         /// </summary>
-        [JsonProperty("AZMode")]
+        [Newtonsoft.Json.JsonProperty("AZMode")]
         public long? AZMode{ get; set; }
 
         /// <summary>
         /// <p>Primary AZ. This parameter is valid only when AZMode is 3</p>
         /// </summary>
-        [JsonProperty("PrimaryAZ")]
+        [Newtonsoft.Json.JsonProperty("PrimaryAZ")]
         public string PrimaryAZ{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas, value ranges from 1 to 3</p>
         /// </summary>
-        [JsonProperty("FullReplications")]
+        [Newtonsoft.Json.JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
 

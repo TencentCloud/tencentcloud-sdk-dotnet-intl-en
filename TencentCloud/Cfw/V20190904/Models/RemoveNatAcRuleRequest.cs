@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveNatAcRuleRequest : AbstractModel
+    public class RemoveNatAcRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// UUIDs of the rules to delete, which can be obtained by querying the rule list. Note: If [-1] is passed in, all rules are deleted.
         /// </summary>
-        [JsonProperty("RuleUuid")]
+        [Newtonsoft.Json.JsonProperty("RuleUuid")]
         public long?[] RuleUuid{ get; set; }
 
         /// <summary>
         /// Rule direction. Valid values: 1: inbound; 0: outbound.
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

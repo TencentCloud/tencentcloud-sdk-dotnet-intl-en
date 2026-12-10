@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPVersionRequest : AbstractModel
+    public class DescribeMNPVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID returned by the CreateMNPVersion API.</p>
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// <p>Platform ID.</p>
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
         /// <summary>
         /// <p>CI/CD key ID.</p>
         /// </summary>
-        [JsonProperty("PipelineId")]
+        [Newtonsoft.Json.JsonProperty("PipelineId")]
         public string PipelineId{ get; set; }
 
 

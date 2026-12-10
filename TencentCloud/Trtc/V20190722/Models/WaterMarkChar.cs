@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WaterMarkChar : AbstractModel
+    public class WaterMarkChar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The Y coordinate of the text watermark from the top left.
         /// </summary>
-        [JsonProperty("Top")]
+        [Newtonsoft.Json.JsonProperty("Top")]
         public ulong? Top{ get; set; }
 
         /// <summary>
         /// The X coordinate of the text watermark from the top left.
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public ulong? Left{ get; set; }
 
         /// <summary>
         /// The watermark width (pixels).
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
         /// The watermark height (pixels).
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
         /// The text.
         /// </summary>
-        [JsonProperty("Chars")]
+        [Newtonsoft.Json.JsonProperty("Chars")]
         public string Chars{ get; set; }
 
         /// <summary>
         /// The font size (pixels). The default value is `14`.
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public ulong? FontSize{ get; set; }
 
         /// <summary>
         /// The text color. The default color is white.
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// The background color. If this parameter is empty, the background will be transparent (default).
         /// </summary>
-        [JsonProperty("BackGroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackGroundColor")]
         public string BackGroundColor{ get; set; }
 
 

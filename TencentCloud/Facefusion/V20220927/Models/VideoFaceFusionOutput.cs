@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoFaceFusionOutput : AbstractModel
+    public class VideoFaceFusionOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// URL of the video output after video face fusion
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// MD5 value of the video output after video face fusion, which is used for verification
         /// </summary>
-        [JsonProperty("VideoMD5")]
+        [Newtonsoft.Json.JsonProperty("VideoMD5")]
         public string VideoMD5{ get; set; }
 
         /// <summary>
         /// Video width
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// Video height
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// Frames per second
         /// </summary>
-        [JsonProperty("FPS")]
+        [Newtonsoft.Json.JsonProperty("FPS")]
         public long? FPS{ get; set; }
 
         /// <summary>
         /// Video duration, in seconds
         /// </summary>
-        [JsonProperty("DurationInSec")]
+        [Newtonsoft.Json.JsonProperty("DurationInSec")]
         public float? DurationInSec{ get; set; }
 
         /// <summary>
         /// Number of frames
         /// </summary>
-        [JsonProperty("Frame")]
+        [Newtonsoft.Json.JsonProperty("Frame")]
         public long? Frame{ get; set; }
 
 

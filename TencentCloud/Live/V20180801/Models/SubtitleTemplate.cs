@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleTemplate : AbstractModel
+    public class SubtitleTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Template ID. This parameter is not required when calling CreateSubtitleTemplate.<br>This parameter is required when calling ModifySubtitleTemplate.</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>Template name. This parameter is required when calling CreateSubtitleTemplate. The prefix must be "subtitle", and the total name length must be 9–38 bytes.</p>
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// <p>Subtitle description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Font.</p>
         /// </summary>
-        [JsonProperty("Font")]
+        [Newtonsoft.Json.JsonProperty("Font")]
         public string Font{ get; set; }
 
         /// <summary>
         /// <p>Font color.</p>
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
         /// <p>Whether to display the background box. 0: No; 3: Yes.</p>
         /// </summary>
-        [JsonProperty("DisplayBackgroundBox")]
+        [Newtonsoft.Json.JsonProperty("DisplayBackgroundBox")]
         public long? DisplayBackgroundBox{ get; set; }
 
         /// <summary>
         /// <p>Horizontal distance.</p>
         /// </summary>
-        [JsonProperty("XPositionPercent")]
+        [Newtonsoft.Json.JsonProperty("XPositionPercent")]
         public long? XPositionPercent{ get; set; }
 
         /// <summary>
         /// <p>Vertical distance.</p>
         /// </summary>
-        [JsonProperty("YPositionPercent")]
+        [Newtonsoft.Json.JsonProperty("YPositionPercent")]
         public long? YPositionPercent{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of display lines.</p>
         /// </summary>
-        [JsonProperty("MaxLines")]
+        [Newtonsoft.Json.JsonProperty("MaxLines")]
         public long? MaxLines{ get; set; }
 
         /// <summary>
         /// <p>Maximum number of characters per line.</p>
         /// </summary>
-        [JsonProperty("MaxWordsPerLine")]
+        [Newtonsoft.Json.JsonProperty("MaxWordsPerLine")]
         public long? MaxWordsPerLine{ get; set; }
 
         /// <summary>
         /// <p>Preview content.</p>
         /// </summary>
-        [JsonProperty("PreviewContent")]
+        [Newtonsoft.Json.JsonProperty("PreviewContent")]
         public string PreviewContent{ get; set; }
 
         /// <summary>
         /// <p>Preview window width.</p>
         /// </summary>
-        [JsonProperty("PreviewWindowWidth")]
+        [Newtonsoft.Json.JsonProperty("PreviewWindowWidth")]
         public long? PreviewWindowWidth{ get; set; }
 
         /// <summary>
         /// <p>Preview window height.</p>
         /// </summary>
-        [JsonProperty("PreviewWindowHeight")]
+        [Newtonsoft.Json.JsonProperty("PreviewWindowHeight")]
         public long? PreviewWindowHeight{ get; set; }
 
         /// <summary>
         /// <p>Background box color.</p>
         /// </summary>
-        [JsonProperty("BackgroundBoxColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundBoxColor")]
         public long? BackgroundBoxColor{ get; set; }
 
         /// <summary>
         /// <p>Background box opacity. 0: Fully transparent; 100: Fully opaque.</p>
         /// </summary>
-        [JsonProperty("BackgroundBoxAlpha")]
+        [Newtonsoft.Json.JsonProperty("BackgroundBoxAlpha")]
         public long? BackgroundBoxAlpha{ get; set; }
 
         /// <summary>
         /// <p>Language type of the audio/video source.<br>zh (Chinese), en (English), ja (Japanese), ko (Korean).</p>
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
         /// <summary>
         /// <p>Target language.</p>
         /// </summary>
-        [JsonProperty("TargetLanguage")]
+        [Newtonsoft.Json.JsonProperty("TargetLanguage")]
         public string[] TargetLanguage{ get; set; }
 
         /// <summary>
         /// <p>int</p><p>Default value: 0</p><p>Mode. 0: Subtitles; 1: Subtitles + simultaneous interpretation.</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Font of translated subtitles.</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitleFont")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitleFont")]
         public string TranslateSubtitleFont{ get; set; }
 
         /// <summary>
         /// <p>Color of the translated font.</p>
         /// </summary>
-        [JsonProperty("TranslateSubtitleFontColor")]
+        [Newtonsoft.Json.JsonProperty("TranslateSubtitleFontColor")]
         public long? TranslateSubtitleFontColor{ get; set; }
 
         /// <summary>
         /// <p>Subtitle display effect. 1: Delayed steady display; 2: Real-time dynamic display.</p>
         /// </summary>
-        [JsonProperty("DisplayMode")]
+        [Newtonsoft.Json.JsonProperty("DisplayMode")]
         public long? DisplayMode{ get; set; }
 
         /// <summary>
         /// <p>Subtitle delayed display time, in milliseconds. This parameter takes effect only when display_mode is 1.</p>
         /// </summary>
-        [JsonProperty("DelayTimeMS")]
+        [Newtonsoft.Json.JsonProperty("DelayTimeMS")]
         public long? DelayTimeMS{ get; set; }
 
         /// <summary>
         /// <p>Hot word ID.</p>
         /// </summary>
-        [JsonProperty("HotWordsConfID")]
+        [Newtonsoft.Json.JsonProperty("HotWordsConfID")]
         public long? HotWordsConfID{ get; set; }
 
         /// <summary>
         /// <p>Terminology library id.</p>
         /// </summary>
-        [JsonProperty("TermBaseConfID")]
+        [Newtonsoft.Json.JsonProperty("TermBaseConfID")]
         public long? TermBaseConfID{ get; set; }
 
         /// <summary>
         /// <p>Subtitle background type. 1: Preset style; 2: Custom upload.</p>
         /// </summary>
-        [JsonProperty("BackgroundType")]
+        [Newtonsoft.Json.JsonProperty("BackgroundType")]
         public long? BackgroundType{ get; set; }
 
         /// <summary>
         /// <p>Width of the text box as a percentage of the total video width. Value range: 0-100.</p>
         /// </summary>
-        [JsonProperty("TextBoxWidthPercent")]
+        [Newtonsoft.Json.JsonProperty("TextBoxWidthPercent")]
         public long? TextBoxWidthPercent{ get; set; }
 
         /// <summary>
         /// <p>url of the background image, which is the address after the image is uploaded to cos.</p>
         /// </summary>
-        [JsonProperty("BackgroudPicURL")]
+        [Newtonsoft.Json.JsonProperty("BackgroudPicURL")]
         public string BackgroudPicURL{ get; set; }
 
         /// <summary>
         /// <p>Distance from the background image to the leftmost side of the subtitle content as a percentage of the total video width. Value range: -10000 to 10000.</p>
         /// </summary>
-        [JsonProperty("BackgroundPicXPositionPercent")]
+        [Newtonsoft.Json.JsonProperty("BackgroundPicXPositionPercent")]
         public long? BackgroundPicXPositionPercent{ get; set; }
 
         /// <summary>
         /// <p>Distance from the background image to the top-left corner of the subtitle content as a percentage of the total video height. Value range: -10000 to 10000.</p>
         /// </summary>
-        [JsonProperty("BackgroundPicYPositionPercent")]
+        [Newtonsoft.Json.JsonProperty("BackgroundPicYPositionPercent")]
         public long? BackgroundPicYPositionPercent{ get; set; }
 
         /// <summary>
         /// <p>Width of the background image as a percentage of the total subtitle width. Value range: 0-10000.</p>
         /// </summary>
-        [JsonProperty("BackgroundPicWidthPercent")]
+        [Newtonsoft.Json.JsonProperty("BackgroundPicWidthPercent")]
         public long? BackgroundPicWidthPercent{ get; set; }
 
         /// <summary>
         /// <p>Height of the background image as a percentage of the total subtitle height. Value range: 0-10000.</p>
         /// </summary>
-        [JsonProperty("BackgroundPicHeightPercent")]
+        [Newtonsoft.Json.JsonProperty("BackgroundPicHeightPercent")]
         public long? BackgroundPicHeightPercent{ get; set; }
 
         /// <summary>
         /// <p>Distance from the text box to the left side as a percentage of the total video width. Value range: 0-10000.</p>
         /// </summary>
-        [JsonProperty("TextBoxXPositionPercent")]
+        [Newtonsoft.Json.JsonProperty("TextBoxXPositionPercent")]
         public long? TextBoxXPositionPercent{ get; set; }
 
         /// <summary>
         /// <p>Distance from the text box to the bottom as a percentage of the total video height. Value range: 0-10000.</p>
         /// </summary>
-        [JsonProperty("TextBoxYPositionPercent")]
+        [Newtonsoft.Json.JsonProperty("TextBoxYPositionPercent")]
         public long? TextBoxYPositionPercent{ get; set; }
 
         /// <summary>
         /// <p>Real-time voice translation voice id. For specific values, refer to the list of voice ids supported by Tencent Cloud TTS. 1 represents the same voice.</p>
         /// </summary>
-        [JsonProperty("AudioTranslationVoiceType")]
+        [Newtonsoft.Json.JsonProperty("AudioTranslationVoiceType")]
         public long? AudioTranslationVoiceType{ get; set; }
 
         /// <summary>
         /// <p>id of the bound moderation template</p><p>Default value: 0</p><p>The default value is 0, indicating that no moderation template is bound.</p>
         /// </summary>
-        [JsonProperty("AuditConfId")]
+        [Newtonsoft.Json.JsonProperty("AuditConfId")]
         public long? AuditConfId{ get; set; }
 
         /// <summary>
         /// <p>biztype of the bound moderation template</p>
         /// </summary>
-        [JsonProperty("AudioTextBizType")]
+        [Newtonsoft.Json.JsonProperty("AudioTextBizType")]
         public string AudioTextBizType{ get; set; }
 
         /// <summary>
         /// <p>Subtitle mode</p><p>Valid values:</p><ul><li>hardsub: embedded subtitles (hard subtitles, default)</li><li>softsub: sidecar subtitles (HLS + WebVTT)</li></ul><p>Default value: hardsub</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>Monolingual or bilingual option</p><p>Valid values:</p><ul><li>mono: monolingual subtitles</li><li>dual: bilingual subtitles</li></ul><p>Default value: mono</p>
         /// </summary>
-        [JsonProperty("SubtitleLangType")]
+        [Newtonsoft.Json.JsonProperty("SubtitleLangType")]
         public string SubtitleLangType{ get; set; }
 
 

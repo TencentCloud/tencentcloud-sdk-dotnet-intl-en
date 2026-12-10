@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorNotice : AbstractModel
+    public class MonitorNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MonitorNoticeRule in array format
         /// </summary>
-        [JsonProperty("Notices")]
+        [Newtonsoft.Json.JsonProperty("Notices")]
         public MonitorNoticeRule[] Notices{ get; set; }
 
 

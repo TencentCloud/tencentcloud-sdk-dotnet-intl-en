@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRouteConflictsRequest : AbstractModel
+    public class DescribeRouteConflictsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Route table instance ID, such as `rtb-azd4dt1c`.
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// List of conflicting destination ports to be checked.
         /// </summary>
-        [JsonProperty("DestinationCidrBlocks")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlocks")]
         public string[] DestinationCidrBlocks{ get; set; }
 
 

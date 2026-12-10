@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FailOverOption : AbstractModel
+    public class FailOverOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hot backup
         /// </summary>
-        [JsonProperty("FailOverType")]
+        [Newtonsoft.Json.JsonProperty("FailOverType")]
         public string FailOverType{ get; set; }
 
 

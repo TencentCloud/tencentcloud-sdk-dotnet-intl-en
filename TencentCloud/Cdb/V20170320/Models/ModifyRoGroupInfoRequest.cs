@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoGroupInfoRequest : AbstractModel
+    public class ModifyRoGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the RO group, which can be obtained through the [DescribeRoGroups](https://www.tencentcloud.com/document/api/236/40939?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RoGroupId")]
+        [Newtonsoft.Json.JsonProperty("RoGroupId")]
         public string RoGroupId{ get; set; }
 
         /// <summary>
         /// RO group details.
         /// </summary>
-        [JsonProperty("RoGroupInfo")]
+        [Newtonsoft.Json.JsonProperty("RoGroupInfo")]
         public RoGroupAttr RoGroupInfo{ get; set; }
 
         /// <summary>
         /// Weight of instances in the RO group. If modification is needed to set the weight mode of the RO group to user-defined mode (custom), this parameter must be set, and the weight value of each read-only instance needs to be set. The RO instance ID can be obtained through the [DescribeRoGroups](https://www.tencentcloud.com/document/api/236/40939?from_cn_redirect=1) API.
         /// </summary>
-        [JsonProperty("RoWeightValues")]
+        [Newtonsoft.Json.JsonProperty("RoWeightValues")]
         public RoWeightValue[] RoWeightValues{ get; set; }
 
         /// <summary>
         /// Whether to rebalance the loads of read-only replicas in the RO group. Valid values: `1` (yes), `0` (no). Default value: `0`. If this parameter is set to `1`, connections to the read-only replicas in the RO group will be interrupted transiently. Please ensure that your application has a reconnection mechanism.
         /// </summary>
-        [JsonProperty("IsBalanceRoLoad")]
+        [Newtonsoft.Json.JsonProperty("IsBalanceRoLoad")]
         public long? IsBalanceRoLoad{ get; set; }
 
         /// <summary>
         /// This field has been deprecated.
         /// </summary>
-        [JsonProperty("ReplicationDelayTime")]
+        [Newtonsoft.Json.JsonProperty("ReplicationDelayTime")]
         [System.Obsolete]
         public long? ReplicationDelayTime{ get; set; }
 

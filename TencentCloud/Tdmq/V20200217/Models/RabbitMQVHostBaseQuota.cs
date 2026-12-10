@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQVHostBaseQuota : AbstractModel
+    public class RabbitMQVHostBaseQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum number of connections allowed in each vhost.
         /// </summary>
-        [JsonProperty("MaxConnectionPerVhost")]
+        [Newtonsoft.Json.JsonProperty("MaxConnectionPerVhost")]
         public long? MaxConnectionPerVhost{ get; set; }
 
         /// <summary>
         /// Maximum number of exchanges allowed in each vhost.
         /// </summary>
-        [JsonProperty("MaxExchangePerVhost")]
+        [Newtonsoft.Json.JsonProperty("MaxExchangePerVhost")]
         public long? MaxExchangePerVhost{ get; set; }
 
         /// <summary>
         /// Maximum number of queues allowed in a single vhost.
         /// </summary>
-        [JsonProperty("MaxQueuePerVhost")]
+        [Newtonsoft.Json.JsonProperty("MaxQueuePerVhost")]
         public long? MaxQueuePerVhost{ get; set; }
 
 

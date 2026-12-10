@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductSKU : AbstractModel
+    public class ProductSKU : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,79 +29,79 @@ namespace TencentCloud.Trocket.V20230308.Models
         /// PRO, professional edition.
         /// PLATINUM edition.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Specification code
         /// </summary>
-        [JsonProperty("SkuCode")]
+        [Newtonsoft.Json.JsonProperty("SkuCode")]
         public string SkuCode{ get; set; }
 
         /// <summary>
         /// TPS limit
         /// </summary>
-        [JsonProperty("TpsLimit")]
+        [Newtonsoft.Json.JsonProperty("TpsLimit")]
         public long? TpsLimit{ get; set; }
 
         /// <summary>
         /// Elastic TPS upper limit
         /// </summary>
-        [JsonProperty("ScaledTpsLimit")]
+        [Newtonsoft.Json.JsonProperty("ScaledTpsLimit")]
         public long? ScaledTpsLimit{ get; set; }
 
         /// <summary>
         /// Default maximum number of topics.
         /// </summary>
-        [JsonProperty("TopicNumLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumLimit")]
         public long? TopicNumLimit{ get; set; }
 
         /// <summary>
         /// Maximum number of consumer groups
         /// </summary>
-        [JsonProperty("GroupNumLimit")]
+        [Newtonsoft.Json.JsonProperty("GroupNumLimit")]
         public long? GroupNumLimit{ get; set; }
 
         /// <summary>
         /// Default message retention time, in hours
         /// </summary>
-        [JsonProperty("DefaultRetention")]
+        [Newtonsoft.Json.JsonProperty("DefaultRetention")]
         public long? DefaultRetention{ get; set; }
 
         /// <summary>
         /// Adjustable maximum message retention time, in hours
         /// </summary>
-        [JsonProperty("RetentionUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionUpperLimit")]
         public long? RetentionUpperLimit{ get; set; }
 
         /// <summary>
         /// Adjustable minimum message retention time, in hours
         /// </summary>
-        [JsonProperty("RetentionLowerLimit")]
+        [Newtonsoft.Json.JsonProperty("RetentionLowerLimit")]
         public long? RetentionLowerLimit{ get; set; }
 
         /// <summary>
         /// Maximum delayed message duration, in hours
         /// </summary>
-        [JsonProperty("MaxMessageDelay")]
+        [Newtonsoft.Json.JsonProperty("MaxMessageDelay")]
         public long? MaxMessageDelay{ get; set; }
 
         /// <summary>
         /// Whether it is purchasable
         /// </summary>
-        [JsonProperty("OnSale")]
+        [Newtonsoft.Json.JsonProperty("OnSale")]
         public bool? OnSale{ get; set; }
 
         /// <summary>
         /// Billing item information
         /// </summary>
-        [JsonProperty("PriceTags")]
+        [Newtonsoft.Json.JsonProperty("PriceTags")]
         public PriceTag[] PriceTags{ get; set; }
 
         /// <summary>
         /// Default maximum number of topics.
         /// </summary>
-        [JsonProperty("TopicNumUpperLimit")]
+        [Newtonsoft.Json.JsonProperty("TopicNumUpperLimit")]
         public long? TopicNumUpperLimit{ get; set; }
 
 

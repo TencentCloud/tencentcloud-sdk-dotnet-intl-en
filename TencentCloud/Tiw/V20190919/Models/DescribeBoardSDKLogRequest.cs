@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBoardSDKLogRequest : AbstractModel
+    public class DescribeBoardSDKLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the whiteboard application.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// Room ID to be used to query logs.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// User ID to be used to query logs.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Query period, which consists of two Unix timestamps in milliseconds. The first indicates the start time and the second the end time.
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public long?[] TimeRange{ get; set; }
 
         /// <summary>
         /// Interval for aggregating log number queries. Example values: `5m`, `1h`, `4h`
         /// </summary>
-        [JsonProperty("AggregationInterval")]
+        [Newtonsoft.Json.JsonProperty("AggregationInterval")]
         public string AggregationInterval{ get; set; }
 
         /// <summary>
         /// Extra query conditions.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Specifies whether to sort results in ascending order of time.
         /// </summary>
-        [JsonProperty("Ascending")]
+        [Newtonsoft.Json.JsonProperty("Ascending")]
         public bool? Ascending{ get; set; }
 
         /// <summary>
         /// Context key used for recursive extraction. Obtain this parameter in the response to the last request.
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
 

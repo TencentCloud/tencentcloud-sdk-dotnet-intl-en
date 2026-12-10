@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HeuristicCacheConfig : AbstractModel
+    public class HeuristicCacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>`on`: Enable;</li>
         /// <li>`off`: Cache.</li>
         /// </summary>
-        [JsonProperty("HeuristicCacheTimeSwitch")]
+        [Newtonsoft.Json.JsonProperty("HeuristicCacheTimeSwitch")]
         public string HeuristicCacheTimeSwitch{ get; set; }
 
         /// <summary>
         /// Unit: seconds.
         /// </summary>
-        [JsonProperty("HeuristicCacheTime")]
+        [Newtonsoft.Json.JsonProperty("HeuristicCacheTime")]
         public ulong? HeuristicCacheTime{ get; set; }
 
 

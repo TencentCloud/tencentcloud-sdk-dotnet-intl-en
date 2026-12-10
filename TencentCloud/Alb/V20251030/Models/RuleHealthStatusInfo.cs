@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleHealthStatusInfo : AbstractModel
+    public class RuleHealthStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether it is the default forwarding rule.
         /// </summary>
-        [JsonProperty("IsDefaultRule")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultRule")]
         public string IsDefaultRule{ get; set; }
 
         /// <summary>
         /// Forwarding rule ID in the format of `rule-` followed by 8 alphanumeric characters.
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Target group health status.
         /// </summary>
-        [JsonProperty("TargetGroupHealthInfos")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupHealthInfos")]
         public TargetGroupHealthInfo[] TargetGroupHealthInfos{ get; set; }
 
 

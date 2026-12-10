@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrationTaskRequest : AbstractModel
+    public class CreateMigrationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Migration task name.</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
         /// </summary>
-        [JsonProperty("MigrationType")]
+        [Newtonsoft.Json.JsonProperty("MigrationType")]
         public ulong? MigrationType{ get; set; }
 
         /// <summary>
         /// <p>Migration mode. Default value: 0. 0: Full migration.</p>
         /// </summary>
-        [JsonProperty("MigrationMode")]
+        [Newtonsoft.Json.JsonProperty("MigrationMode")]
         public ulong? MigrationMode{ get; set; }
 
         /// <summary>
         /// <p>SecretId of the data source account.</p>
         /// </summary>
-        [JsonProperty("SrcSecretId")]
+        [Newtonsoft.Json.JsonProperty("SrcSecretId")]
         public string SrcSecretId{ get; set; }
 
         /// <summary>
         /// <p>SecretKey of the data source account.</p>
         /// </summary>
-        [JsonProperty("SrcSecretKey")]
+        [Newtonsoft.Json.JsonProperty("SrcSecretKey")]
         public string SrcSecretKey{ get; set; }
 
         /// <summary>
         /// <p>File system instance ID, which can be obtained through <a href="https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1">DescribeCfsFileSystems</a>.</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
         /// </summary>
-        [JsonProperty("FsPath")]
+        [Newtonsoft.Json.JsonProperty("FsPath")]
         public string FsPath{ get; set; }
 
         /// <summary>
         /// <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
         /// </summary>
-        [JsonProperty("CoverType")]
+        [Newtonsoft.Json.JsonProperty("CoverType")]
         public ulong? CoverType{ get; set; }
 
         /// <summary>
         /// <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
         /// </summary>
-        [JsonProperty("SrcService")]
+        [Newtonsoft.Json.JsonProperty("SrcService")]
         public string SrcService{ get; set; }
 
         /// <summary>
         /// <p>Name of the data source bucket. For bucket migration, either BucketName or BucketAddress is required. For inventory migration, this parameter is not required.</p>
         /// </summary>
-        [JsonProperty("BucketName")]
+        [Newtonsoft.Json.JsonProperty("BucketName")]
         public string BucketName{ get; set; }
 
         /// <summary>
         /// <p>Region of the data source bucket.</p>
         /// </summary>
-        [JsonProperty("BucketRegion")]
+        [Newtonsoft.Json.JsonProperty("BucketRegion")]
         public string BucketRegion{ get; set; }
 
         /// <summary>
         /// <p>Address of the data source bucket. For bucket migration, either BucketName or BucketAddress is required. For inventory migration, this parameter is not required.</p>
         /// </summary>
-        [JsonProperty("BucketAddress")]
+        [Newtonsoft.Json.JsonProperty("BucketAddress")]
         public string BucketAddress{ get; set; }
 
         /// <summary>
         /// <p>Inventory address. Required when the migration mode is inventory migration.</p>
         /// </summary>
-        [JsonProperty("ListAddress")]
+        [Newtonsoft.Json.JsonProperty("ListAddress")]
         public string ListAddress{ get; set; }
 
         /// <summary>
         /// <p>Name of the destination file system.</p>
         /// </summary>
-        [JsonProperty("FsName")]
+        [Newtonsoft.Json.JsonProperty("FsName")]
         public string FsName{ get; set; }
 
         /// <summary>
         /// <p>Source bucket path. Default value: /.</p>
         /// </summary>
-        [JsonProperty("BucketPath")]
+        [Newtonsoft.Json.JsonProperty("BucketPath")]
         public string BucketPath{ get; set; }
 
         /// <summary>
         /// <p>Migration direction. 0: Migrate from object storage to file system. 1: Migrate from file system to object storage. Default value: 0.</p>
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public ulong? Direction{ get; set; }
 
 

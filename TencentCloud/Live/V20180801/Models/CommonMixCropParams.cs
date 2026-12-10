@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonMixCropParams : AbstractModel
+    public class CommonMixCropParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Crop width. Value range: [0,2000].
         /// </summary>
-        [JsonProperty("CropWidth")]
+        [Newtonsoft.Json.JsonProperty("CropWidth")]
         public float? CropWidth{ get; set; }
 
         /// <summary>
         /// Crop height. Value range: [0,2000].
         /// </summary>
-        [JsonProperty("CropHeight")]
+        [Newtonsoft.Json.JsonProperty("CropHeight")]
         public float? CropHeight{ get; set; }
 
         /// <summary>
         /// Starting crop X coordinate. Value range: [0,2000].
         /// </summary>
-        [JsonProperty("CropStartLocationX")]
+        [Newtonsoft.Json.JsonProperty("CropStartLocationX")]
         public float? CropStartLocationX{ get; set; }
 
         /// <summary>
         /// Starting crop Y coordinate. Value range: [0,2000].
         /// </summary>
-        [JsonProperty("CropStartLocationY")]
+        [Newtonsoft.Json.JsonProperty("CropStartLocationY")]
         public float? CropStartLocationY{ get; set; }
 
 

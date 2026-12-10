@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentUserInputValue : AbstractModel
+    public class AgentUserInputValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>User input parameter value</p>
         /// </summary>
-        [JsonProperty("ValueList")]
+        [Newtonsoft.Json.JsonProperty("ValueList")]
         public string[] ValueList{ get; set; }
 
 

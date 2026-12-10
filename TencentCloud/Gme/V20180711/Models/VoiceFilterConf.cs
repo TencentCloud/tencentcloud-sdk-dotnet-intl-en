@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceFilterConf : AbstractModel
+    public class VoiceFilterConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Phrase Filtering status. Valid values: `open`, `close`.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Scenario configuration information, such as status and callback URL.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SceneInfos")]
+        [Newtonsoft.Json.JsonProperty("SceneInfos")]
         public SceneInfo[] SceneInfos{ get; set; }
 
 

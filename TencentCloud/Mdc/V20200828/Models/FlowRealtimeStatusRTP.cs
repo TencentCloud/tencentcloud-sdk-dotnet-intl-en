@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdc.V20200828.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusRTP : AbstractModel
+    public class FlowRealtimeStatusRTP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of transmitted packets
         /// </summary>
-        [JsonProperty("Packets")]
+        [Newtonsoft.Json.JsonProperty("Packets")]
         public long? Packets{ get; set; }
 
 

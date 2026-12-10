@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisItems : AbstractModel
+    public class AnalysisItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The name of the database queried by the slow query statement
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// The name of the user who executes the slow query statement
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// The slow query statement whose parameter values are abstracted
         /// </summary>
-        [JsonProperty("NormalQuery")]
+        [Newtonsoft.Json.JsonProperty("NormalQuery")]
         public string NormalQuery{ get; set; }
 
         /// <summary>
         /// The address of the client that executes the slow query statement
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// The number of executions of the slow query statement during the specified period of time
         /// </summary>
-        [JsonProperty("CallNum")]
+        [Newtonsoft.Json.JsonProperty("CallNum")]
         public ulong? CallNum{ get; set; }
 
         /// <summary>
         /// Number of slow SQL statement executions within the specified time range as a percentage of all slow SQL.
         /// </summary>
-        [JsonProperty("CallPercent")]
+        [Newtonsoft.Json.JsonProperty("CallPercent")]
         public float? CallPercent{ get; set; }
 
         /// <summary>
         /// The total execution time of the slow query statement during the specified period of time
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public float? CostTime{ get; set; }
 
         /// <summary>
         /// The ratio (in decimal form) of the total execution time of the slow query statement to that of all slow query statements during the specified period of time
         /// </summary>
-        [JsonProperty("CostPercent")]
+        [Newtonsoft.Json.JsonProperty("CostPercent")]
         public float? CostPercent{ get; set; }
 
         /// <summary>
         /// The shortest execution time (in ms) of the slow query statement during the specified period of time
         /// </summary>
-        [JsonProperty("MinCostTime")]
+        [Newtonsoft.Json.JsonProperty("MinCostTime")]
         public float? MinCostTime{ get; set; }
 
         /// <summary>
         /// The longest execution time (in ms) of the slow query statement during the specified period of time
         /// </summary>
-        [JsonProperty("MaxCostTime")]
+        [Newtonsoft.Json.JsonProperty("MaxCostTime")]
         public float? MaxCostTime{ get; set; }
 
         /// <summary>
         /// The average execution time (in ms) of the slow query statement during the specified period of time
         /// </summary>
-        [JsonProperty("AvgCostTime")]
+        [Newtonsoft.Json.JsonProperty("AvgCostTime")]
         public float? AvgCostTime{ get; set; }
 
         /// <summary>
         /// Start execution time of the first slow SQL within the specified time range.
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// Start execution time of the last slow SQL within the specified time range.
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVirusAutoIsolateExampleSwitchRequest : AbstractModel
+    public class ModifyVirusAutoIsolateExampleSwitchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File MD5 Value
         /// </summary>
-        [JsonProperty("MD5")]
+        [Newtonsoft.Json.JsonProperty("MD5")]
         public string MD5{ get; set; }
 
         /// <summary>
         /// Switch. Valid values: `true` (on); `false` (off).
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

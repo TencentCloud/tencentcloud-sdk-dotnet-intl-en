@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSqlApisRequest : AbstractModel
+    public class DescribeSqlApisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The IP address of the user link
         /// </summary>
-        [JsonProperty("WhiteHost")]
+        [Newtonsoft.Json.JsonProperty("WhiteHost")]
         public string WhiteHost{ get; set; }
 
         /// <summary>
         /// catalog name
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// Catalog collection
         /// </summary>
-        [JsonProperty("Catalogs")]
+        [Newtonsoft.Json.JsonProperty("Catalogs")]
         public string[] Catalogs{ get; set; }
 
 

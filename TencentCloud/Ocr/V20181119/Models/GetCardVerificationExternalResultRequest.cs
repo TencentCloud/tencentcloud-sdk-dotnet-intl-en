@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetCardVerificationExternalResultRequest : AbstractModel
+    public class GetCardVerificationExternalResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Initiates the recognition interface and returns a unique token.
         /// </summary>
-        [JsonProperty("CardVerificationToken")]
+        [Newtonsoft.Json.JsonProperty("CardVerificationToken")]
         public string CardVerificationToken{ get; set; }
 
 

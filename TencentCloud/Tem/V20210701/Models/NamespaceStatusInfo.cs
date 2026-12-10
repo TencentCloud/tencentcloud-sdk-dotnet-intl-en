@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceStatusInfo : AbstractModel
+    public class NamespaceStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the environment
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Environment name
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// TCB envId | EKS clusterId
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Environment status
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// Whether the environment is being started. `null` is returned if it’s not being started.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentStartingStatus")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentStartingStatus")]
         public TemEnvironmentStartingStatus EnvironmentStartingStatus{ get; set; }
 
         /// <summary>
         /// Whether the environment is being stopped. `null` is returned if it’s not being stopped.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EnvironmentStoppingStatus")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentStoppingStatus")]
         public TemEnvironmentStoppingStatus EnvironmentStoppingStatus{ get; set; }
 
 

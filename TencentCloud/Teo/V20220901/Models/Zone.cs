@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Zone : AbstractModel
+    public class Zone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Site name.
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// Identical site identifier. It can contain digits, letters, ".", "-", and "_", up to 200 characters.
         /// </summary>
-        [JsonProperty("AliasZoneName")]
+        [Newtonsoft.Json.JsonProperty("AliasZoneName")]
         public string AliasZoneName{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>mainland: Chinese mainland availability zone;</li>
         /// <li>overseas: global availability zone (excluding the Chinese mainland).</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -60,49 +58,49 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> pages: Pages type;</li>
         /// <li> ai: Edge reasoning access type.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Tag associated with the site.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// List of billable resources.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public Resource[] Resources{ get; set; }
 
         /// <summary>
         /// Site detail of the NS type. This value is returned only when Type is full.
         /// </summary>
-        [JsonProperty("NSDetail")]
+        [Newtonsoft.Json.JsonProperty("NSDetail")]
         public NSDetail NSDetail{ get; set; }
 
         /// <summary>
         /// Site detail of CNAME type. This value is returned only when Type is partial.
         /// </summary>
-        [JsonProperty("CNAMEDetail")]
+        [Newtonsoft.Json.JsonProperty("CNAMEDetail")]
         public CNAMEDetail CNAMEDetail{ get; set; }
 
         /// <summary>
         /// DNSPod managed type site detail. This return value is only available when Type = dnsPodAccess.
         /// </summary>
-        [JsonProperty("DNSPodDetail")]
+        [Newtonsoft.Json.JsonProperty("DNSPodDetail")]
         public DNSPodDetail DNSPodDetail{ get; set; }
 
         /// <summary>
         /// Site creation time.
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// Site modification time.
         /// </summary>
-        [JsonProperty("ModifiedOn")]
+        [Newtonsoft.Json.JsonProperty("ModifiedOn")]
         public string ModifiedOn{ get; set; }
 
         /// <summary>
@@ -113,7 +111,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>`deactivated`: The name server is blocked.</li>
         /// <li> initializing: Package to be bound. </li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> finished: site verified;</li>
         /// <li> pending: verifying site.</li>
         /// </summary>
-        [JsonProperty("CnameStatus")]
+        [Newtonsoft.Json.JsonProperty("CnameStatus")]
         public string CnameStatus{ get; set; }
 
         /// <summary>
@@ -130,19 +128,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> inactive: Not effective;</li>
         /// <li> paused: disabled.</li>
         /// </summary>
-        [JsonProperty("ActiveStatus")]
+        [Newtonsoft.Json.JsonProperty("ActiveStatus")]
         public string ActiveStatus{ get; set; }
 
         /// <summary>
         /// Lock status. Valid values: <li> enable: normal. Modifications are allowed;</li><li> disable: locked. Modifications are not allowed;</li><li> plan_migrate: package migrating. Modifications are not allowed.</li>
         /// </summary>
-        [JsonProperty("LockStatus")]
+        [Newtonsoft.Json.JsonProperty("LockStatus")]
         public string LockStatus{ get; set; }
 
         /// <summary>
         /// Whether to close the site.
         /// </summary>
-        [JsonProperty("Paused")]
+        [Newtonsoft.Json.JsonProperty("Paused")]
         public bool? Paused{ get; set; }
 
         /// <summary>
@@ -150,7 +148,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>0: non-fake site</li>
         /// <li> 1: Fake site.</li>
         /// </summary>
-        [JsonProperty("IsFake")]
+        [Newtonsoft.Json.JsonProperty("IsFake")]
         public long? IsFake{ get; set; }
 
         /// <summary>
@@ -158,43 +156,43 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> enabled: Enable;</li>
         /// <li> disabled: Disable.</li>
         /// </summary>
-        [JsonProperty("CnameSpeedUp")]
+        [Newtonsoft.Json.JsonProperty("CnameSpeedUp")]
         public string CnameSpeedUp{ get; set; }
 
         /// <summary>
         /// Ownership verification information. (This field is a historic reserved field and is no longer maintained. For the corresponding field, see the website type.)
         /// </summary>
-        [JsonProperty("OwnershipVerification")]
+        [Newtonsoft.Json.JsonProperty("OwnershipVerification")]
         public OwnershipVerification OwnershipVerification{ get; set; }
 
         /// <summary>
         /// List of NS currently used by the site. (This field is a reserved field for history and is no longer maintained. According to the website type, see the corresponding field for reference.)
         /// </summary>
-        [JsonProperty("OriginalNameServers")]
+        [Newtonsoft.Json.JsonProperty("OriginalNameServers")]
         public string[] OriginalNameServers{ get; set; }
 
         /// <summary>
         /// List of NS assigned by Tencent Cloud. (This field is a reserved field for history and no longer maintained. For reference, see the corresponding field based on the website type.)
         /// </summary>
-        [JsonProperty("NameServers")]
+        [Newtonsoft.Json.JsonProperty("NameServers")]
         public string[] NameServers{ get; set; }
 
         /// <summary>
         /// User-customized NS information. (This is a reserved field for history and is no longer maintained. Refer to the corresponding field based on the website type.)
         /// </summary>
-        [JsonProperty("VanityNameServers")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServers")]
         public VanityNameServers VanityNameServers{ get; set; }
 
         /// <summary>
         /// User-customized NS IP information. (This is a reserved field for historical purposes and is no longer maintained. Refer to the corresponding field based on the website type.)
         /// </summary>
-        [JsonProperty("VanityNameServersIps")]
+        [Newtonsoft.Json.JsonProperty("VanityNameServersIps")]
         public VanityNameServersIps[] VanityNameServersIps{ get; set; }
 
         /// <summary>
         /// Version management configuration group working mode. Each configuration module of a site can enable "version management mode" or "immediate effect mode" by configuration group dimension. For details, see [Version Management](https://www.tencentcloud.com/document/product/1552/113690?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("WorkModeInfos")]
+        [Newtonsoft.Json.JsonProperty("WorkModeInfos")]
         public ConfigGroupWorkModeInfo[] WorkModeInfos{ get; set; }
 
 

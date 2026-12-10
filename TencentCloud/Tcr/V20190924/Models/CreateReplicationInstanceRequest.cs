@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReplicationInstanceRequest : AbstractModel
+    public class CreateReplicationInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Master instance ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// Region ID of the replication instance
         /// </summary>
-        [JsonProperty("ReplicationRegionId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionId")]
         public ulong? ReplicationRegionId{ get; set; }
 
         /// <summary>
         /// Region name of the replication instance
         /// </summary>
-        [JsonProperty("ReplicationRegionName")]
+        [Newtonsoft.Json.JsonProperty("ReplicationRegionName")]
         public string ReplicationRegionName{ get; set; }
 
         /// <summary>
         /// Whether to sync TCR cloud tags to the COS Bucket
         /// </summary>
-        [JsonProperty("SyncTag")]
+        [Newtonsoft.Json.JsonProperty("SyncTag")]
         public bool? SyncTag{ get; set; }
 
 

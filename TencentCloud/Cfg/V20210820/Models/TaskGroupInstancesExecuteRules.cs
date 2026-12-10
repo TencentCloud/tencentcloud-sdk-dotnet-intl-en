@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupInstancesExecuteRules : AbstractModel
+    public class TaskGroupInstancesExecuteRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance selection mode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecuteMode")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecuteMode")]
         public long? TaskGroupInstancesExecuteMode{ get; set; }
 
         /// <summary>
         /// Proportion of selected machines in selection by proportion mode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecutePercent")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecutePercent")]
         public long? TaskGroupInstancesExecutePercent{ get; set; }
 
         /// <summary>
         /// Number of selected machines in selection by quantity mode
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecuteNum")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecuteNum")]
         public long? TaskGroupInstancesExecuteNum{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCFrequencyRulesResponse : AbstractModel
+    public class DescribeCCFrequencyRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access frequency control rule list
         /// </summary>
-        [JsonProperty("CCFrequencyRuleList")]
+        [Newtonsoft.Json.JsonProperty("CCFrequencyRuleList")]
         public CCFrequencyRule[] CCFrequencyRuleList{ get; set; }
 
         /// <summary>
         /// Access frequency control rule status. Valid values: [on, off];
         /// </summary>
-        [JsonProperty("CCFrequencyRuleStatus")]
+        [Newtonsoft.Json.JsonProperty("CCFrequencyRuleStatus")]
         public string CCFrequencyRuleStatus{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

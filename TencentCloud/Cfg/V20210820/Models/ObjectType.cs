@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ObjectType : AbstractModel
+    public class ObjectType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Object type ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public long? ObjectTypeId{ get; set; }
 
         /// <summary>
         /// Object type name
         /// </summary>
-        [JsonProperty("ObjectTypeTitle")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeTitle")]
         public string ObjectTypeTitle{ get; set; }
 
         /// <summary>
         /// Level-1 object type
         /// </summary>
-        [JsonProperty("ObjectTypeLevelOne")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeLevelOne")]
         public string ObjectTypeLevelOne{ get; set; }
 
         /// <summary>
         /// Object type parameters
         /// </summary>
-        [JsonProperty("ObjectTypeParams")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeParams")]
         public ObjectTypeConfig ObjectTypeParams{ get; set; }
 
         /// <summary>
         /// JSON parsing rule for TKE APIs. If the value is null, no parsing is needed.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectTypeJsonParse")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeJsonParse")]
         public ObjectTypeJsonParse ObjectTypeJsonParse{ get; set; }
 
         /// <summary>
         /// Whether new action is included
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ObjectHasNewAction")]
+        [Newtonsoft.Json.JsonProperty("ObjectHasNewAction")]
         public bool? ObjectHasNewAction{ get; set; }
 
 

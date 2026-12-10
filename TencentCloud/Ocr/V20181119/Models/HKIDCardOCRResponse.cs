@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HKIDCardOCRResponse : AbstractModel
+    public class HKIDCardOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name in Chinese
         /// </summary>
-        [JsonProperty("CnName")]
+        [Newtonsoft.Json.JsonProperty("CnName")]
         public string CnName{ get; set; }
 
         /// <summary>
         /// Name in English
         /// </summary>
-        [JsonProperty("EnName")]
+        [Newtonsoft.Json.JsonProperty("EnName")]
         public string EnName{ get; set; }
 
         /// <summary>
         /// Telecode of the name in Chinese
         /// </summary>
-        [JsonProperty("TelexCode")]
+        [Newtonsoft.Json.JsonProperty("TelexCode")]
         public string TelexCode{ get; set; }
 
         /// <summary>
         /// Gender. Valid values: Male, Female
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
@@ -60,31 +58,31 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 1: permanent;
         /// -1: unknown.
         /// </summary>
-        [JsonProperty("Permanent")]
+        [Newtonsoft.Json.JsonProperty("Permanent")]
         public long? Permanent{ get; set; }
 
         /// <summary>
         /// Identity card number
         /// </summary>
-        [JsonProperty("IdNum")]
+        [Newtonsoft.Json.JsonProperty("IdNum")]
         public string IdNum{ get; set; }
 
         /// <summary>
         /// Document symbol, i.e., the symbol under the date of birth, such as "***AZ"
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public string Symbol{ get; set; }
 
         /// <summary>
         /// Date of first issue
         /// </summary>
-        [JsonProperty("FirstIssueDate")]
+        [Newtonsoft.Json.JsonProperty("FirstIssueDate")]
         public string FirstIssueDate{ get; set; }
 
         /// <summary>
         /// Date of last receipt
         /// </summary>
-        [JsonProperty("CurrentIssueDate")]
+        [Newtonsoft.Json.JsonProperty("CurrentIssueDate")]
         public string CurrentIssueDate{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 2: authentic.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("FakeDetectResult")]
+        [Newtonsoft.Json.JsonProperty("FakeDetectResult")]
         [System.Obsolete]
         public long? FakeDetectResult{ get; set; }
 
@@ -102,20 +100,20 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// Base64-encoded large primary portrait photo from the left side of the new-generation Hong Kong Identity Card.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HeadImage")]
+        [Newtonsoft.Json.JsonProperty("HeadImage")]
         public string HeadImage{ get; set; }
 
         /// <summary>
         /// Base64-encoded small secondary portrait photo from the right side of the new-generation Hong Kong Identity Card.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SmallHeadImage")]
+        [Newtonsoft.Json.JsonProperty("SmallHeadImage")]
         public string SmallHeadImage{ get; set; }
 
         /// <summary>
         /// This field is deprecated and will always return an empty array. Usage is not recommended.
         /// </summary>
-        [JsonProperty("WarningCode")]
+        [Newtonsoft.Json.JsonProperty("WarningCode")]
         [System.Obsolete]
         public long?[] WarningCode{ get; set; }
 
@@ -130,25 +128,25 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// -9108 Alarm for blurry certificate 
         /// -9109 This capability is not enabled. Please contact customer support to activate the alert service.
         /// </summary>
-        [JsonProperty("WarnCardInfos")]
+        [Newtonsoft.Json.JsonProperty("WarnCardInfos")]
         public long?[] WarnCardInfos{ get; set; }
 
         /// <summary>
         /// Text information incorporated within the laser-perforated see-through window on the new-generation Hong Kong Identity Card.
         /// </summary>
-        [JsonProperty("WindowEmbeddedText")]
+        [Newtonsoft.Json.JsonProperty("WindowEmbeddedText")]
         public string WindowEmbeddedText{ get; set; }
 
         /// <summary>
         /// Versions of the Hong Kong Identity Card: HKID-2018, HKID-2003.
         /// </summary>
-        [JsonProperty("HKIDVersion")]
+        [Newtonsoft.Json.JsonProperty("HKIDVersion")]
         public string HKIDVersion{ get; set; }
 
         /// <summary>
         /// The unique request ID, generated by the server, will be returned for every request (if the request fails to reach the server for other reasons, the request will not obtain a RequestId). RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

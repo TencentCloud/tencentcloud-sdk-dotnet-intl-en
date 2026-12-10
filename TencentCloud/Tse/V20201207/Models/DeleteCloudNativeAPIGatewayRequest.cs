@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudNativeAPIGatewayRequest : AbstractModel
+    public class DeleteCloudNativeAPIGatewayRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud native API gateway instance ID.
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Whether to delete the CLS log topic associated with the instance.
         /// </summary>
-        [JsonProperty("DeleteClsTopic")]
+        [Newtonsoft.Json.JsonProperty("DeleteClsTopic")]
         public bool? DeleteClsTopic{ get; set; }
 
 

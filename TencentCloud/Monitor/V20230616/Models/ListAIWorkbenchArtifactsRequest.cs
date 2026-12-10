@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAIWorkbenchArtifactsRequest : AbstractModel
+    public class ListAIWorkbenchArtifactsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Number of items per page</p>
         /// </summary>
-        [JsonProperty("PerPage")]
+        [Newtonsoft.Json.JsonProperty("PerPage")]
         public long? PerPage{ get; set; }
 
         /// <summary>
         /// <p>Page number.</p>
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// <p>Session ID.</p>
         /// </summary>
-        [JsonProperty("SessionIds")]
+        [Newtonsoft.Json.JsonProperty("SessionIds")]
         public string[] SessionIds{ get; set; }
 
         /// <summary>
         /// <p>Message content type</p>
         /// </summary>
-        [JsonProperty("MimeTypes")]
+        [Newtonsoft.Json.JsonProperty("MimeTypes")]
         public string[] MimeTypes{ get; set; }
 
         /// <summary>
         /// <p>Sorting order</p><p>Enumeration values:</p><ul><li>ASC: ascending order</li><li>DESC: descending order</li></ul>
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
 

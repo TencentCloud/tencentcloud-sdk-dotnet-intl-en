@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRocketMQMessageDetailRequest : AbstractModel
+    public class ExportRocketMQMessageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Application namespace.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Topic name.
         /// If it is a dead letter message, isDlqMsg=true.
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Message ID
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// Whether to Includes Message Body
         /// </summary>
-        [JsonProperty("IncludeMsgBody")]
+        [Newtonsoft.Json.JsonProperty("IncludeMsgBody")]
         public bool? IncludeMsgBody{ get; set; }
 
         /// <summary>
         /// Whether It a Dead Letter Message
         /// </summary>
-        [JsonProperty("DeadLetterMsg")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterMsg")]
         public bool? DeadLetterMsg{ get; set; }
 
 

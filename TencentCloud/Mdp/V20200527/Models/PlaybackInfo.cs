@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlaybackInfo : AbstractModel
+    public class PlaybackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Program duration, in milliseconds, valid for live broadcast.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// Program startup method, live broadcast only supports Absolute, on-demand also supports Relative.
         /// </summary>
-        [JsonProperty("TransitionType")]
+        [Newtonsoft.Json.JsonProperty("TransitionType")]
         public string TransitionType{ get; set; }
 
         /// <summary>
         /// Unix timestamp, the start execution time of the program in the Absolute scenario.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// It is related to the insertion order of the selected program, divided into After and Before.
         /// </summary>
-        [JsonProperty("RelativePosition")]
+        [Newtonsoft.Json.JsonProperty("RelativePosition")]
         public string RelativePosition{ get; set; }
 
         /// <summary>
         /// The selected insertion reference program id.
         /// </summary>
-        [JsonProperty("RelativeProgramId")]
+        [Newtonsoft.Json.JsonProperty("RelativeProgramId")]
         public string RelativeProgramId{ get; set; }
 
         /// <summary>
         /// Spacer configuration.
         /// </summary>
-        [JsonProperty("ClipRangeConf")]
+        [Newtonsoft.Json.JsonProperty("ClipRangeConf")]
         public ClipRangeInfo ClipRangeConf{ get; set; }
 
         /// <summary>
         /// RelativeProgramName.
         /// </summary>
-        [JsonProperty("RelativeProgramName")]
+        [Newtonsoft.Json.JsonProperty("RelativeProgramName")]
         public string RelativeProgramName{ get; set; }
 
 

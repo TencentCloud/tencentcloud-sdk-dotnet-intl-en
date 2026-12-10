@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDynamicInstanceRequest : AbstractModel
+    public class ModifyDynamicInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>EMR cluster ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Name of the service that supports DynamicInstance.</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>DynamicInstance type.</p><p>Enumeration values:</p><ul><li>RayCluster: RayCluster type</li></ul>
         /// </summary>
-        [JsonProperty("DynamicInstanceType")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceType")]
         public string DynamicInstanceType{ get; set; }
 
         /// <summary>
         /// <p>DynamicInstance ID.</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceId")]
         public ulong? DynamicInstanceId{ get; set; }
 
         /// <summary>
         /// <p>Updated form configuration (the latest content must be passed for each update field, and it must be complete).</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceForm")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceForm")]
         public ModifyDynamicInstanceForm DynamicInstanceForm{ get; set; }
 
         /// <summary>
         /// <p>Updates the YAML configuration.</p>
         /// </summary>
-        [JsonProperty("DynamicInstanceYaml")]
+        [Newtonsoft.Json.JsonProperty("DynamicInstanceYaml")]
         public string DynamicInstanceYaml{ get; set; }
 
 

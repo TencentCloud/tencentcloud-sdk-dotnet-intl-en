@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartOnlineRecordRequest : AbstractModel
+    public class StartOnlineRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SdkAppId of the customer
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// ID of the room for recording. Value range: (1, 4294967295)
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// User ID used by the recording service for entering a room. The ID cannot exceed 60 bytes in length. Its format is `tic_record_user_${RoomId}_${Random}`, where `${RoomId}` indicates the ID of the room for recording and `${Random}` is a random string.
         /// The ID must be an unused ID in the SDK. The recording service uses the user ID to enter the room for audio, video, and whiteboard recording. If this ID is already used in the SDK, the SDK and recording service will conflict, affecting the recording operation.
         /// </summary>
-        [JsonProperty("RecordUserId")]
+        [Newtonsoft.Json.JsonProperty("RecordUserId")]
         public string RecordUserId{ get; set; }
 
         /// <summary>
         /// Signature corresponding to RecordUserId
         /// </summary>
-        [JsonProperty("RecordUserSig")]
+        [Newtonsoft.Json.JsonProperty("RecordUserSig")]
         public string RecordUserSig{ get; set; }
 
         /// <summary>
         /// (Disused) IM group ID of the whiteboard. By default, it is the same as the room ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Real-time recording video splicing parameter
         /// </summary>
-        [JsonProperty("Concat")]
+        [Newtonsoft.Json.JsonProperty("Concat")]
         public Concat Concat{ get; set; }
 
         /// <summary>
         /// Real-time recording whiteboard parameter, such as the whiteboard width and height
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public Whiteboard Whiteboard{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 1. The stream mixing feature needs to be enabled separately. If you need the feature, contact TIW customer service.
         /// 2. To use the stream mixing feature, the Extras parameter is required and must contain "MIX_STREAM".
         /// </summary>
-        [JsonProperty("MixStream")]
+        [Newtonsoft.Json.JsonProperty("MixStream")]
         public MixStream MixStream{ get; set; }
 
         /// <summary>
@@ -81,19 +79,19 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// List of possible values:
         /// MIX_STREAM - Stream mixing feature
         /// </summary>
-        [JsonProperty("Extras")]
+        [Newtonsoft.Json.JsonProperty("Extras")]
         public string[] Extras{ get; set; }
 
         /// <summary>
         /// Whether to return the audio-only recording file of different streams in the result callback. The file format is mp3.
         /// </summary>
-        [JsonProperty("AudioFileNeeded")]
+        [Newtonsoft.Json.JsonProperty("AudioFileNeeded")]
         public bool? AudioFileNeeded{ get; set; }
 
         /// <summary>
         /// A group of real-time recording parameters. It specifies the streams to be recorded, whether to disable the audio recording, and whether to record only low-resolution videos, etc.
         /// </summary>
-        [JsonProperty("RecordControl")]
+        [Newtonsoft.Json.JsonProperty("RecordControl")]
         public RecordControl RecordControl{ get; set; }
 
         /// <summary>
@@ -105,7 +103,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// VIDEO_GENERATION_MODE - Video generation mode (internal testing, requires email application to activate)
         /// </summary>
-        [JsonProperty("RecordMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMode")]
         public string RecordMode{ get; set; }
 
         /// <summary>
@@ -115,7 +113,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// In `video generation mode`, non-whiteboard signaling messages in the whiteboard group are recorded by default. If `ChatGroupId` is specified, chat messages from the designated group ID will be recorded.
         /// </summary>
-        [JsonProperty("ChatGroupId")]
+        [Newtonsoft.Json.JsonProperty("ChatGroupId")]
         public string ChatGroupId{ get; set; }
 
         /// <summary>
@@ -123,13 +121,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// If no upstream audio/video exists or no operation is performed on the whiteboard for the specified period of time, the recording service automatically stops the recording task.
         /// </summary>
-        [JsonProperty("AutoStopTimeout")]
+        [Newtonsoft.Json.JsonProperty("AutoStopTimeout")]
         public long? AutoStopTimeout{ get; set; }
 
         /// <summary>
         /// Internal parameter. You can ignore this parameter.
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
 

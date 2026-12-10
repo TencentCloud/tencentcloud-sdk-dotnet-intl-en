@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CappingRule : AbstractModel
+    public class CappingRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `directory`: Apply to specified paths.
         /// `path`: Apply to specified absolute paths.
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// For `directory`, enter a path, e.g., `/xxx/test/`.
         /// For `path`, enter an absolute path, e.g., `/xxx/test.html`.
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
         /// Downstream speed value settings (in KB/s)
         /// </summary>
-        [JsonProperty("KBpsThreshold")]
+        [Newtonsoft.Json.JsonProperty("KBpsThreshold")]
         public long? KBpsThreshold{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomerInfoData : AbstractModel
+    public class DescribeCustomerInfoData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Sub-Account uin.
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public string CustomerUin{ get; set; }
 
         /// <summary>
         /// Contact email.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Contact phone number.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// Remarks.
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// Display name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Binding time.
         /// </summary>
-        [JsonProperty("BindTime")]
+        [Newtonsoft.Json.JsonProperty("BindTime")]
         public string BindTime{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// 1: forcibly mandatory (this function is not supported yet).
         /// 2: mandatory arrears. 
         /// </summary>
-        [JsonProperty("AccountStatus")]
+        [Newtonsoft.Json.JsonProperty("AccountStatus")]
         public string AccountStatus{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// Error in review: 2.
         /// 3: pass review.
         /// </summary>
-        [JsonProperty("AuthStatus")]
+        [Newtonsoft.Json.JsonProperty("AuthStatus")]
         public string AuthStatus{ get; set; }
 
         /// <summary>
@@ -87,32 +85,32 @@ namespace TencentCloud.Intlpartnersmgt.V20220928.Models
         /// 0: personal type. 
         /// 1: enterprise type.
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// Specifies the registration time of the cid.
         /// </summary>
-        [JsonProperty("CidRegisterTime")]
+        [Newtonsoft.Json.JsonProperty("CidRegisterTime")]
         public string CidRegisterTime{ get; set; }
 
         /// <summary>
         /// Specifies the registration time of the uin.
         /// </summary>
-        [JsonProperty("UinRegisterTime")]
+        [Newtonsoft.Json.JsonProperty("UinRegisterTime")]
         public string UinRegisterTime{ get; set; }
 
         /// <summary>
         /// Time when real-name authentication passed.
         /// </summary>
-        [JsonProperty("AuthPassTime")]
+        [Newtonsoft.Json.JsonProperty("AuthPassTime")]
         public string AuthPassTime{ get; set; }
 
         /// <summary>
         /// Whether there is consumption.
         /// 0: no consumption; 1: consumption.
         /// </summary>
-        [JsonProperty("HasExpense")]
+        [Newtonsoft.Json.JsonProperty("HasExpense")]
         public long? HasExpense{ get; set; }
 
 

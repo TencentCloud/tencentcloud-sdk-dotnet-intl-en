@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIdentifyRefComplianceInfo : AbstractModel
+    public class DspmIdentifyRefComplianceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Identification template ID</p>
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// <p>Recognition template name.</p>
         /// </summary>
-        [JsonProperty("ComplianceName")]
+        [Newtonsoft.Json.JsonProperty("ComplianceName")]
         public string ComplianceName{ get; set; }
 
         /// <summary>
         /// <p>Identification template type</p><p>Enumeration values:</p><ul><li>0: Built-in</li><li>1: Custom</li></ul>
         /// </summary>
-        [JsonProperty("ComplianceType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceType")]
         public ulong? ComplianceType{ get; set; }
 
 

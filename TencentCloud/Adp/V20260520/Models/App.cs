@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class App : AbstractModel
+    public class App : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Auxiliary information (sub-status/approval/appeal/search for resource/special status)</p>
         /// </summary>
-        [JsonProperty("AuxiliaryInfo")]
+        [Newtonsoft.Json.JsonProperty("AuxiliaryInfo")]
         public AppAuxiliaryInfo AuxiliaryInfo{ get; set; }
 
         /// <summary>
         /// <p>Configuration.</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public AppConfig Config{ get; set; }
 
         /// <summary>
         /// <p>Metadata</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public AppMetadata Metadata{ get; set; }
 
         /// <summary>
         /// <p>Application key information</p>
         /// </summary>
-        [JsonProperty("SecretInfo")]
+        [Newtonsoft.Json.JsonProperty("SecretInfo")]
         public AppSecretInfo SecretInfo{ get; set; }
 
         /// <summary>
         /// <p>Sharing link information (including access control)</p>
         /// </summary>
-        [JsonProperty("ShareUrlInfo")]
+        [Newtonsoft.Json.JsonProperty("ShareUrlInfo")]
         public AppShareURLInfo ShareUrlInfo{ get; set; }
 
         /// <summary>
         /// <p>Status.</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public AppStatusInfo Status{ get; set; }
 
         /// <summary>
         /// <p>Business shared configuration</p>
         /// </summary>
-        [JsonProperty("CorpShareConfig")]
+        [Newtonsoft.Json.JsonProperty("CorpShareConfig")]
         public CorpShareConfig CorpShareConfig{ get; set; }
 
         /// <summary>
         /// <p>List of shared knowledge bases referenced by the application</p>
         /// </summary>
-        [JsonProperty("SharedKbList")]
+        [Newtonsoft.Json.JsonProperty("SharedKbList")]
         public AppSharedKbInfo[] SharedKbList{ get; set; }
 
         /// <summary>
         /// <p>portal shared configuration</p>
         /// </summary>
-        [JsonProperty("PortalShareConfig")]
+        [Newtonsoft.Json.JsonProperty("PortalShareConfig")]
         public PortalShareConfig PortalShareConfig{ get; set; }
 
         /// <summary>
         /// <p>Application-mounted cloud disk</p>
         /// </summary>
-        [JsonProperty("FileVolumeMountList")]
+        [Newtonsoft.Json.JsonProperty("FileVolumeMountList")]
         public FileVolumeMount[] FileVolumeMountList{ get; set; }
 
 

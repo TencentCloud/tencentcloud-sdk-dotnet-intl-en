@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceRenewInstanceRequest : AbstractModel
+    public class InquiryPriceRenewInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Duration of instance renewal. It is used together with TimeUnit. 1 indicates renewal for one month.
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// Instance billing mode. Only the value 1 is supported, indicating yearly/monthly subscription.
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// Resource ID list for nodes pending renewal. Resource ID format: emr-vm-xxxxxxxx. You can query valid resource IDs by logging in to the [console](https://console.cloud.tencent.com/emr).
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
         /// Time unit for instance renewal. Valid values:
         /// <li>m: indicates month.</li>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Currency type. Valid values:
         /// <li>CNY: RMB</li>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// Whether to convert from pay-as-you-go to yearly/monthly subscription. Valid values: 0 (no) and 1 (yes).
         /// </summary>
-        [JsonProperty("ModifyPayMode")]
+        [Newtonsoft.Json.JsonProperty("ModifyPayMode")]
         public long? ModifyPayMode{ get; set; }
 
         /// <summary>
         /// Whether to return the renewal price for each node.
         /// </summary>
-        [JsonProperty("NeedDetail")]
+        [Newtonsoft.Json.JsonProperty("NeedDetail")]
         public bool? NeedDetail{ get; set; }
 
         /// <summary>
         /// Cluster ID. Specify this parameter if you need renewal information for all yearly/monthly subscription nodes in the cluster.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

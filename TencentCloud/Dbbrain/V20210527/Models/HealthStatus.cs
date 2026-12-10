@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthStatus : AbstractModel
+    public class HealthStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Health score out of 100 points.
         /// </summary>
-        [JsonProperty("HealthScore")]
+        [Newtonsoft.Json.JsonProperty("HealthScore")]
         public long? HealthScore{ get; set; }
 
         /// <summary>
         /// Health level. Valid values: `HEALTH` (healthy), `SUB_HEALTH` (sub-healthy), `RISK` (dangerous), and `HIGH_RISK` (high-risk).
         /// </summary>
-        [JsonProperty("HealthLevel")]
+        [Newtonsoft.Json.JsonProperty("HealthLevel")]
         public string HealthLevel{ get; set; }
 
         /// <summary>
         /// Total deducted scores.
         /// </summary>
-        [JsonProperty("ScoreLost")]
+        [Newtonsoft.Json.JsonProperty("ScoreLost")]
         public long? ScoreLost{ get; set; }
 
         /// <summary>
         /// Deduction details.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScoreDetails")]
+        [Newtonsoft.Json.JsonProperty("ScoreDetails")]
         public ScoreDetail[] ScoreDetails{ get; set; }
 
 

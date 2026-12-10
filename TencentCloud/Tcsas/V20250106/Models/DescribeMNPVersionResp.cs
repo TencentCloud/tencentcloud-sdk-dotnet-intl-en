@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNPVersionResp : AbstractModel
+    public class DescribeMNPVersionResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini program appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// Task status. Valid values: 1: Pending; 20: Running; 30: Failed; 60: Succeeded.
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
         /// <p>Task status information.</p>
         /// </summary>
-        [JsonProperty("TaskMsg")]
+        [Newtonsoft.Json.JsonProperty("TaskMsg")]
         public string TaskMsg{ get; set; }
 
         /// <summary>
         /// <p>Mini program version ID (returned upon successful compilation).</p>
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// <p>QR code expiration time.</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>Version QR code.</p>
         /// </summary>
-        [JsonProperty("QRCode")]
+        [Newtonsoft.Json.JsonProperty("QRCode")]
         public string QRCode{ get; set; }
 
         /// <summary>
         /// <p>Compilation package information.</p>
         /// </summary>
-        [JsonProperty("SubPackageInfos")]
+        [Newtonsoft.Json.JsonProperty("SubPackageInfos")]
         public MNPVersionSubPackageInfo[] SubPackageInfos{ get; set; }
 
 

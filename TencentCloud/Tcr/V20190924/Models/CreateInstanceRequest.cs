@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceRequest : AbstractModel
+    public class CreateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Enterprise Edition instance name
         /// </summary>
-        [JsonProperty("RegistryName")]
+        [Newtonsoft.Json.JsonProperty("RegistryName")]
         public string RegistryName{ get; set; }
 
         /// <summary>
         /// Enterprise Edition instance type. Valid values: basic: Basic; standard: Standard; premium: Premium.
         /// </summary>
-        [JsonProperty("RegistryType")]
+        [Newtonsoft.Json.JsonProperty("RegistryType")]
         public string RegistryType{ get; set; }
 
         /// <summary>
         /// Cloud tag description
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
         /// <summary>
         /// Instance billing mode. Valid values: 0: Pay-as-you-go billing; 1: Prepaid. Default value: 0.
         /// </summary>
-        [JsonProperty("RegistryChargeType")]
+        [Newtonsoft.Json.JsonProperty("RegistryChargeType")]
         public long? RegistryChargeType{ get; set; }
 
         /// <summary>
         /// Auto-renewal setting and purchase period
         /// </summary>
-        [JsonProperty("RegistryChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("RegistryChargePrepaid")]
         public RegistryChargePrepaid RegistryChargePrepaid{ get; set; }
 
         /// <summary>
         /// Whether to sync TCR cloud tags to the COS bucket
         /// </summary>
-        [JsonProperty("SyncTag")]
+        [Newtonsoft.Json.JsonProperty("SyncTag")]
         public bool? SyncTag{ get; set; }
 
         /// <summary>
         /// Whether to enable the COS Multi-AZ feature
         /// </summary>
-        [JsonProperty("EnableCosMAZ")]
+        [Newtonsoft.Json.JsonProperty("EnableCosMAZ")]
         public bool? EnableCosMAZ{ get; set; }
 
         /// <summary>
         /// Whether to enable deletion protection
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
 

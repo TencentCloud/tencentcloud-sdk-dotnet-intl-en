@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppConfig : AbstractModel
+    public class AppConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trial configuration
         /// </summary>
-        [JsonProperty("Experience")]
+        [Newtonsoft.Json.JsonProperty("Experience")]
         public AppExperienceConfig Experience{ get; set; }
 
         /// <summary>
         /// Welcome message configuration
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public AppGreetingConfig Greeting{ get; set; }
 
         /// <summary>
         /// Memory configuration
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public AppMemoryConfig Memory{ get; set; }
 
         /// <summary>
         /// Mode-related configuration
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public AppModeConfig Mode{ get; set; }
 
         /// <summary>
         /// Model configuration
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModelConfig Model{ get; set; }
 
         /// <summary>
         /// Online search configuration
         /// </summary>
-        [JsonProperty("WebSearch")]
+        [Newtonsoft.Json.JsonProperty("WebSearch")]
         public AppWebSearchConfig WebSearch{ get; set; }
 
         /// <summary>
         /// Workflow configuration
         /// </summary>
-        [JsonProperty("Workflow")]
+        [Newtonsoft.Json.JsonProperty("Workflow")]
         public AppWorkflowConfig Workflow{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeComputeEnvsRequest : AbstractModel
+    public class DescribeComputeEnvsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of compute environment IDs, which cannot be specified together with the `Filters` parameter.
         /// </summary>
-        [JsonProperty("EnvIds")]
+        [Newtonsoft.Json.JsonProperty("EnvIds")]
         public string[] EnvIds{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Batch.V20170312.Models
         /// <li> `tag:tag-key` - String - Optional - Tag key-value pair. Replace `tag-key` with the actual tag key.</li>
         /// It cannot be specified together with `EnvIds`.
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Maximum number of returned items
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

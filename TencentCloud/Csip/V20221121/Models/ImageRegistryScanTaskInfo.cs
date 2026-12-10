@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRegistryScanTaskInfo : AbstractModel
+    public class ImageRegistryScanTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task ID.</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>Scheduled scan task id.</p>
         /// </summary>
-        [JsonProperty("TimedScanConfigId")]
+        [Newtonsoft.Json.JsonProperty("TimedScanConfigId")]
         public ulong? TimedScanConfigId{ get; set; }
 
         /// <summary>
         /// <p>Automatic matching mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: Select by cluster</li><li>LATEST_VERSION: Scan the latest version image only</li><li>LOCAL_IMAGE: Local image</li></ul>
         /// </summary>
-        [JsonProperty("AutoMatchMode")]
+        [Newtonsoft.Json.JsonProperty("AutoMatchMode")]
         public string[] AutoMatchMode{ get; set; }
 
         /// <summary>
         /// <p>Scan asset mode</p><p>Enumeration values:</p><ul><li>ALL: All</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Automatic matching</li></ul>
         /// </summary>
-        [JsonProperty("ScopeMode")]
+        [Newtonsoft.Json.JsonProperty("ScopeMode")]
         public string ScopeMode{ get; set; }
 
         /// <summary>
         /// <p>Task trigger type</p><p>Enumeration values:</p><ul><li>TIMED: scheduled task</li><li>MANUAL: manual triggering</li></ul>
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// <p>Scan category</p><p>Enumeration values:</p><ul><li>CVE: vulnerability</li><li>RISK: risk</li><li>VIRUS: Trojan</li></ul>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string[] ScanType{ get; set; }
 
         /// <summary>
         /// <p>Image id scanned</p>
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public ulong?[] ImageIds{ get; set; }
 
         /// <summary>
         /// <p>Task status</p><p>Enumeration values:</p><ul><li>RUNNING: Executing</li><li>SUCCESS: Task successful</li><li>TIMEOUT: Task timeout</li><li>FAILED: Task failure</li><li>CANCELLED: Canceled</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Scheduled task associated account name</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
         /// <summary>
         /// <p>appid of the account associated with the scheduled task</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>uin of the associated account for the scheduled task</p>
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>Scan image count</p>
         /// </summary>
-        [JsonProperty("ScanImageCount")]
+        [Newtonsoft.Json.JsonProperty("ScanImageCount")]
         public ulong? ScanImageCount{ get; set; }
 
         /// <summary>
         /// <p>Image count scanned successfully</p>
         /// </summary>
-        [JsonProperty("SuccessImageCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessImageCount")]
         public ulong? SuccessImageCount{ get; set; }
 
         /// <summary>
         /// <p>Image count of scan failure</p>
         /// </summary>
-        [JsonProperty("FailureImageCount")]
+        [Newtonsoft.Json.JsonProperty("FailureImageCount")]
         public ulong? FailureImageCount{ get; set; }
 
         /// <summary>
         /// <p>Number of images ignored by the task</p>
         /// </summary>
-        [JsonProperty("IgnoredImageCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoredImageCount")]
         public ulong? IgnoredImageCount{ get; set; }
 
         /// <summary>
         /// <p>Task cancelled image count</p>
         /// </summary>
-        [JsonProperty("CancelledImageCount")]
+        [Newtonsoft.Json.JsonProperty("CancelledImageCount")]
         public ulong? CancelledImageCount{ get; set; }
 
         /// <summary>
         /// <p>Scan start time</p><p>Parameter format: hh:mm</p>
         /// </summary>
-        [JsonProperty("ScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("ScanStartTime")]
         public string ScanStartTime{ get; set; }
 
         /// <summary>
         /// <p>Scan stop time</p><p>Parameter format: hh:mm</p>
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// <p>Timeout period, in seconds</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>Task cancellation reason</p>
         /// </summary>
-        [JsonProperty("CancelReason")]
+        [Newtonsoft.Json.JsonProperty("CancelReason")]
         public string CancelReason{ get; set; }
 
         /// <summary>
         /// <p>Task name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Scan task scheduling configuration</p>
         /// </summary>
-        [JsonProperty("Schedule")]
+        [Newtonsoft.Json.JsonProperty("Schedule")]
         public ImageScanScheduleConfig Schedule{ get; set; }
 
         /// <summary>
         /// <p>Scan task target</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public ImageScanAssetTarget Target{ get; set; }
 
         /// <summary>
         /// <p>Scan task filtering configuration</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public ImageScanRegistryFilter Filter{ get; set; }
 
 

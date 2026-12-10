@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkInterfacesResponse : AbstractModel
+    public class DescribeNetworkInterfacesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of eligible instances.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// List of instance details.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NetworkInterfaceSet")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceSet")]
         public NetworkInterface[] NetworkInterfaceSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

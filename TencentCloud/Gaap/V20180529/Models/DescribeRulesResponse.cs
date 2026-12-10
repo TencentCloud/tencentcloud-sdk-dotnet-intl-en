@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRulesResponse : AbstractModel
+    public class DescribeRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rule information list classified by domain name type
         /// </summary>
-        [JsonProperty("DomainRuleSet")]
+        [Newtonsoft.Json.JsonProperty("DomainRuleSet")]
         public DomainRuleSet[] DomainRuleSet{ get; set; }
 
         /// <summary>
         /// Total quantity of domain names under this listener
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupCosInfo : AbstractModel
+    public class BackupCosInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The cos bucket where the backup file is located.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// The full cos path where the backup file is located.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CosPath")]
+        [Newtonsoft.Json.JsonProperty("CosPath")]
         public string CosPath{ get; set; }
 
         /// <summary>
         /// Backup file name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SnapShotPath")]
+        [Newtonsoft.Json.JsonProperty("SnapShotPath")]
         public string SnapShotPath{ get; set; }
 
 

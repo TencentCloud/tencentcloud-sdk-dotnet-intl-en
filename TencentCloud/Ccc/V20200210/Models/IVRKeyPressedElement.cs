@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IVRKeyPressedElement : AbstractModel
+    public class IVRKeyPressedElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Hit keyword or press.
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Tag associated with the key.
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// UNIX millisecond timestamp.
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Node tags.
         /// </summary>
-        [JsonProperty("NodeLabel")]
+        [Newtonsoft.Json.JsonProperty("NodeLabel")]
         public string NodeLabel{ get; set; }
 
         /// <summary>
         /// User'S original input.
         /// </summary>
-        [JsonProperty("OriginalContent")]
+        [Newtonsoft.Json.JsonProperty("OriginalContent")]
         public string OriginalContent{ get; set; }
 
         /// <summary>
         /// TTS prompt content.
         /// </summary>
-        [JsonProperty("TTSPrompt")]
+        [Newtonsoft.Json.JsonProperty("TTSPrompt")]
         public string TTSPrompt{ get; set; }
 
 

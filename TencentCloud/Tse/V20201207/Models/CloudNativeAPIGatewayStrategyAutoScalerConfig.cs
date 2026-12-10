@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayStrategyAutoScalerConfig : AbstractModel
+    public class CloudNativeAPIGatewayStrategyAutoScalerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Maximum number of replicas
         /// </summary>
-        [JsonProperty("MaxReplicas")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicas")]
         public long? MaxReplicas{ get; set; }
 
         /// <summary>
         /// Metric list
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public CloudNativeAPIGatewayStrategyAutoScalerConfigMetric[] Metrics{ get; set; }
 
         /// <summary>
         /// Whether metric scaling is enabled
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         [System.Obsolete]
         public bool? Enabled{ get; set; }
 
@@ -49,7 +47,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Creation time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         [System.Obsolete]
         public string CreateTime{ get; set; }
 
@@ -57,7 +55,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Modification time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         [System.Obsolete]
         public string ModifyTime{ get; set; }
 
@@ -65,7 +63,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Policy ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         [System.Obsolete]
         public string StrategyId{ get; set; }
 
@@ -73,7 +71,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Metric configuration ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoScalerId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalerId")]
         [System.Obsolete]
         public string AutoScalerId{ get; set; }
 
@@ -81,7 +79,7 @@ namespace TencentCloud.Tse.V20201207.Models
         /// Metric scaling behavior configuration
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Behavior")]
+        [Newtonsoft.Json.JsonProperty("Behavior")]
         public AutoScalerBehavior Behavior{ get; set; }
 
 

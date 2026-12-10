@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivateNetworkInstanceInfo : AbstractModel
+    public class PrivateNetworkInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Private network instance ID
         /// </summary>
-        [JsonProperty("NetworkInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
         /// Private network instance name
         /// </summary>
-        [JsonProperty("NetworkInstanceName")]
+        [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
         /// <summary>
         /// Availability zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Network address.
         /// </summary>
-        [JsonProperty("Network")]
+        [Newtonsoft.Json.JsonProperty("Network")]
         public string Network{ get; set; }
 
         /// <summary>
         /// Network mask
         /// </summary>
-        [JsonProperty("Mask")]
+        [Newtonsoft.Json.JsonProperty("Mask")]
         public long? Mask{ get; set; }
 
         /// <summary>
         /// Number of associated physical machines
         /// </summary>
-        [JsonProperty("ServerCount")]
+        [Newtonsoft.Json.JsonProperty("ServerCount")]
         public long? ServerCount{ get; set; }
 
         /// <summary>
         /// Available Ip quantity
         /// </summary>
-        [JsonProperty("AvailableIpCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpCount")]
         public long? AvailableIpCount{ get; set; }
 
         /// <summary>
         /// Creation time.
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

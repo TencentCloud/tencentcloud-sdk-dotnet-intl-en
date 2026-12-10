@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaseOverviewResponse : AbstractModel
+    public class DescribeBaseOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of modules
         /// </summary>
-        [JsonProperty("ModuleNum")]
+        [Newtonsoft.Json.JsonProperty("ModuleNum")]
         public long? ModuleNum{ get; set; }
 
         /// <summary>
         /// Number of nodes
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// Number of CPU cores
         /// </summary>
-        [JsonProperty("VcpuNum")]
+        [Newtonsoft.Json.JsonProperty("VcpuNum")]
         public long? VcpuNum{ get; set; }
 
         /// <summary>
         /// Memory size in GB
         /// </summary>
-        [JsonProperty("MemoryNum")]
+        [Newtonsoft.Json.JsonProperty("MemoryNum")]
         public long? MemoryNum{ get; set; }
 
         /// <summary>
         /// Disk size in GB
         /// </summary>
-        [JsonProperty("StorageNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNum")]
         public long? StorageNum{ get; set; }
 
         /// <summary>
         /// Yesterday's network peak in Mbps
         /// </summary>
-        [JsonProperty("NetworkNum")]
+        [Newtonsoft.Json.JsonProperty("NetworkNum")]
         public long? NetworkNum{ get; set; }
 
         /// <summary>
         /// Number of instances
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public long? InstanceNum{ get; set; }
 
         /// <summary>
         /// Number of running instances
         /// </summary>
-        [JsonProperty("RunningNum")]
+        [Newtonsoft.Json.JsonProperty("RunningNum")]
         public long? RunningNum{ get; set; }
 
         /// <summary>
         /// Number of isolated instances
         /// </summary>
-        [JsonProperty("IsolationNum")]
+        [Newtonsoft.Json.JsonProperty("IsolationNum")]
         public long? IsolationNum{ get; set; }
 
         /// <summary>
         /// Number of expired instances
         /// </summary>
-        [JsonProperty("ExpiredNum")]
+        [Newtonsoft.Json.JsonProperty("ExpiredNum")]
         public long? ExpiredNum{ get; set; }
 
         /// <summary>
         /// Number of instances about to expire
         /// </summary>
-        [JsonProperty("WillExpireNum")]
+        [Newtonsoft.Json.JsonProperty("WillExpireNum")]
         public long? WillExpireNum{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeDetailInfo : AbstractModel
+    public class DescribeTranscodeDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The channel ID.
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// The start time (UTC+8) of transcoding in the format of yyyy-MM-dd HH:mm:ss.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// The end time (UTC+8) of transcoding in the format of yyyy-MM-dd HH:mm:ss.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// The duration (s) of transcoding.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
@@ -56,31 +54,31 @@ namespace TencentCloud.Mdl.V20200326.Models
         /// `topspeed_H264`: Top speed codec-H264
         /// `topspeed_H265`: Top speed codec-H265
         /// </summary>
-        [JsonProperty("ModuleCodec")]
+        [Newtonsoft.Json.JsonProperty("ModuleCodec")]
         public string ModuleCodec{ get; set; }
 
         /// <summary>
         /// The target bitrate (Kbps).
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// The transcoding type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The push domain name.
         /// </summary>
-        [JsonProperty("PushDomain")]
+        [Newtonsoft.Json.JsonProperty("PushDomain")]
         public string PushDomain{ get; set; }
 
         /// <summary>
         /// The target resolution.
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

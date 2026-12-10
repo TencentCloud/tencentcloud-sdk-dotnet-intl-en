@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKongCORSResult : AbstractModel
+    public class DescribeKongCORSResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource type.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// Resource ID
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// enabled or not
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Cross-origin Origins
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
         /// Cross-Origin Headers
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string[] Headers{ get; set; }
 
         /// <summary>
         /// Cross-origin Methods
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// Cross-Origin ExposedHeaders
         /// </summary>
-        [JsonProperty("ExposedHeaders")]
+        [Newtonsoft.Json.JsonProperty("ExposedHeaders")]
         public string[] ExposedHeaders{ get; set; }
 
         /// <summary>
         /// Cache time of cross-origin OPTIONS request
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
         /// Whether cross-origin access requests are allowed to carry identity information
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public bool? Credentials{ get; set; }
 
         /// <summary>
         /// Whether to forward cross-origin access requests to the backend
         /// </summary>
-        [JsonProperty("PreFlightContinue")]
+        [Newtonsoft.Json.JsonProperty("PreFlightContinue")]
         public bool? PreFlightContinue{ get; set; }
 
 

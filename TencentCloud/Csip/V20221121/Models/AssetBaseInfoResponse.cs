@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetBaseInfoResponse : AbstractModel
+    public class AssetBaseInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc-id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// vpc-name
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// Asset name
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// Operating system.
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
         /// <summary>
         /// Public IP address
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// Private IP address
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// Region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Asset type
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// Asset ID
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// Number of accounts
         /// </summary>
-        [JsonProperty("AccountNum")]
+        [Newtonsoft.Json.JsonProperty("AccountNum")]
         public ulong? AccountNum{ get; set; }
 
         /// <summary>
         /// Number of Ports
         /// </summary>
-        [JsonProperty("PortNum")]
+        [Newtonsoft.Json.JsonProperty("PortNum")]
         public ulong? PortNum{ get; set; }
 
         /// <summary>
         /// Process quantity
         /// </summary>
-        [JsonProperty("ProcessNum")]
+        [Newtonsoft.Json.JsonProperty("ProcessNum")]
         public ulong? ProcessNum{ get; set; }
 
         /// <summary>
         /// Number of Software Applications
         /// </summary>
-        [JsonProperty("SoftApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("SoftApplicationNum")]
         public ulong? SoftApplicationNum{ get; set; }
 
         /// <summary>
         /// Database Count
         /// </summary>
-        [JsonProperty("DatabaseNum")]
+        [Newtonsoft.Json.JsonProperty("DatabaseNum")]
         public ulong? DatabaseNum{ get; set; }
 
         /// <summary>
         /// Number of Web Applications
         /// </summary>
-        [JsonProperty("WebApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("WebApplicationNum")]
         public ulong? WebApplicationNum{ get; set; }
 
         /// <summary>
         /// Number of services
         /// </summary>
-        [JsonProperty("ServiceNum")]
+        [Newtonsoft.Json.JsonProperty("ServiceNum")]
         public ulong? ServiceNum{ get; set; }
 
         /// <summary>
         /// Web Framework Count
         /// </summary>
-        [JsonProperty("WebFrameworkNum")]
+        [Newtonsoft.Json.JsonProperty("WebFrameworkNum")]
         public ulong? WebFrameworkNum{ get; set; }
 
         /// <summary>
         /// Website Count
         /// </summary>
-        [JsonProperty("WebSiteNum")]
+        [Newtonsoft.Json.JsonProperty("WebSiteNum")]
         public ulong? WebSiteNum{ get; set; }
 
         /// <summary>
         /// Jar Package Count
         /// </summary>
-        [JsonProperty("JarPackageNum")]
+        [Newtonsoft.Json.JsonProperty("JarPackageNum")]
         public ulong? JarPackageNum{ get; set; }
 
         /// <summary>
         /// Started Service Count
         /// </summary>
-        [JsonProperty("StartServiceNum")]
+        [Newtonsoft.Json.JsonProperty("StartServiceNum")]
         public ulong? StartServiceNum{ get; set; }
 
         /// <summary>
         /// Number of Scheduled Tasks
         /// </summary>
-        [JsonProperty("ScheduledTaskNum")]
+        [Newtonsoft.Json.JsonProperty("ScheduledTaskNum")]
         public ulong? ScheduledTaskNum{ get; set; }
 
         /// <summary>
         /// Number of Environment Variables
         /// </summary>
-        [JsonProperty("EnvironmentVariableNum")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentVariableNum")]
         public ulong? EnvironmentVariableNum{ get; set; }
 
         /// <summary>
         /// Number of Kernel Modules
         /// </summary>
-        [JsonProperty("KernelModuleNum")]
+        [Newtonsoft.Json.JsonProperty("KernelModuleNum")]
         public ulong? KernelModuleNum{ get; set; }
 
         /// <summary>
         /// System Installation Package Count
         /// </summary>
-        [JsonProperty("SystemInstallationPackageNum")]
+        [Newtonsoft.Json.JsonProperty("SystemInstallationPackageNum")]
         public ulong? SystemInstallationPackageNum{ get; set; }
 
         /// <summary>
         /// Remaining protection duration
         /// </summary>
-        [JsonProperty("SurplusProtectDay")]
+        [Newtonsoft.Json.JsonProperty("SurplusProtectDay")]
         public ulong? SurplusProtectDay{ get; set; }
 
         /// <summary>
         /// Whether client is installed. 1 for Installed, 0 for Not Installed.
         /// </summary>
-        [JsonProperty("CWPStatus")]
+        [Newtonsoft.Json.JsonProperty("CWPStatus")]
         public ulong? CWPStatus{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// Protection level
         /// </summary>
-        [JsonProperty("ProtectLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectLevel")]
         public string ProtectLevel{ get; set; }
 
         /// <summary>
         /// Protection duration
         /// </summary>
-        [JsonProperty("ProtectedDay")]
+        [Newtonsoft.Json.JsonProperty("ProtectedDay")]
         public ulong? ProtectedDay{ get; set; }
 
 

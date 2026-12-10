@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationMcpApp : AbstractModel
+    public class ConversationMcpApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ResourceUri")]
+        [Newtonsoft.Json.JsonProperty("ResourceUri")]
         public string ResourceUri{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ThreadId")]
+        [Newtonsoft.Json.JsonProperty("ThreadId")]
         public string ThreadId{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ToolResult")]
+        [Newtonsoft.Json.JsonProperty("ToolResult")]
         public string ToolResult{ get; set; }
 
 

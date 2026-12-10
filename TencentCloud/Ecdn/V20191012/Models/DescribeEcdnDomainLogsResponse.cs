@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEcdnDomainLogsResponse : AbstractModel
+    public class DescribeEcdnDomainLogsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log link list.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DomainLogs")]
+        [Newtonsoft.Json.JsonProperty("DomainLogs")]
         public DomainLogs[] DomainLogs{ get; set; }
 
         /// <summary>
         /// Total number of log links.
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

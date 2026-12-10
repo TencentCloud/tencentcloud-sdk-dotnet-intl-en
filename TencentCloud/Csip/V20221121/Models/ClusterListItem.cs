@@ -17,257 +17,255 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterListItem : AbstractModel
+    public class ClusterListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>Asset id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         [System.Obsolete]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>Cluster ID.</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>Cluster name.</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>Cluster type<br>MANAGED_CLUSTER: managed cluster</p>
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// <p>Number of critical alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventCriticalCount")]
         [System.Obsolete]
         public ulong? AlarmEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of high-risk alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventHighCount")]
         [System.Obsolete]
         public ulong? AlarmEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>Number of medium-risk alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventMiddleCount")]
         [System.Obsolete]
         public ulong? AlarmEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk alarm events</p>
         /// </summary>
-        [JsonProperty("AlarmEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmEventLowCount")]
         [System.Obsolete]
         public ulong? AlarmEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>Number of critical risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventCriticalCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCriticalCount")]
         [System.Obsolete]
         public ulong? RiskEventCriticalCount{ get; set; }
 
         /// <summary>
         /// <p>Number of high-severity risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventHighCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventHighCount")]
         [System.Obsolete]
         public ulong? RiskEventHighCount{ get; set; }
 
         /// <summary>
         /// <p>Number of medium-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventMiddleCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventMiddleCount")]
         [System.Obsolete]
         public ulong? RiskEventMiddleCount{ get; set; }
 
         /// <summary>
         /// <p>Number of low-risk events</p>
         /// </summary>
-        [JsonProperty("RiskEventLowCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventLowCount")]
         [System.Obsolete]
         public ulong? RiskEventLowCount{ get; set; }
 
         /// <summary>
         /// <p>Total nodes</p>
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of offline nodes</p>
         /// </summary>
-        [JsonProperty("OfflineNodeCount")]
+        [Newtonsoft.Json.JsonProperty("OfflineNodeCount")]
         public ulong? OfflineNodeCount{ get; set; }
 
         /// <summary>
         /// <p>Total number of nodes not installed</p>
         /// </summary>
-        [JsonProperty("UninstallNodeCount")]
+        [Newtonsoft.Json.JsonProperty("UninstallNodeCount")]
         public ulong? UninstallNodeCount{ get; set; }
 
         /// <summary>
         /// <p>Total cores.</p>
         /// </summary>
-        [JsonProperty("TotalCoresCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCoresCount")]
         public long? TotalCoresCount{ get; set; }
 
         /// <summary>
         /// <p>Number of protected cores</p>
         /// </summary>
-        [JsonProperty("DefendCoresCount")]
+        [Newtonsoft.Json.JsonProperty("DefendCoresCount")]
         [System.Obsolete]
         public long? DefendCoresCount{ get; set; }
 
         /// <summary>
         /// <p>Audit log switch<br>(0: off; 1: on; 2: activation fail; 3: failed to close)</p>
         /// </summary>
-        [JsonProperty("AuditLogSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditLogSwitchStatus")]
         public long? AuditLogSwitchStatus{ get; set; }
 
         /// <summary>
         /// <p>Protection status<br>Defended: Defended</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>Cluster status</p>
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// <p>Region.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>K8s version.</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>Most recent asset synchronization time</p>
         /// </summary>
-        [JsonProperty("LastAssetSyncTime")]
+        [Newtonsoft.Json.JsonProperty("LastAssetSyncTime")]
         public string LastAssetSyncTime{ get; set; }
 
         /// <summary>
         /// <p>Last risk check time</p>
         /// </summary>
-        [JsonProperty("LastRiskCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastRiskCheckTime")]
         public string LastRiskCheckTime{ get; set; }
 
         /// <summary>
         /// <p>Risk status</p>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>Tag list.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Owner name</p>
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// <p>Failure reason</p>
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// <p>Operating sub-status</p>
         /// </summary>
-        [JsonProperty("RunSubStatus")]
+        [Newtonsoft.Json.JsonProperty("RunSubStatus")]
         public string RunSubStatus{ get; set; }
 
         /// <summary>
         /// <p>Cluster access status</p><p>Enumeration values:</p><ul><li>AccessedNone: not connected</li><li>AccessedInstalling: connecting</li><li>AccessedInstalled: connected - unprotected</li><li>AccessedUninstalling: uninstalling</li><li>AccessedUninstallException: uninstallation exception</li><li>AccessedDefended: connected - defended</li><li>AccessedPartialDefence: connected - partially defended</li><li>AccessedException: access exception</li></ul>
         /// </summary>
-        [JsonProperty("AccessedStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedStatus")]
         public string AccessedStatus{ get; set; }
 
         /// <summary>
         /// <p>Integration sub-status</p>
         /// </summary>
-        [JsonProperty("AccessedSubStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessedSubStatus")]
         public string AccessedSubStatus{ get; set; }
 
         /// <summary>
         /// <p>Cluster ca certificate md5 value, unique cluster id</p>
         /// </summary>
-        [JsonProperty("ClusterCaMD5")]
+        [Newtonsoft.Json.JsonProperty("ClusterCaMD5")]
         public string ClusterCaMD5{ get; set; }
 
         /// <summary>
         /// <p>Asset synchronization status</p><p>Enumeration values:</p><ul><li>AssetCheckNone: initial state</li><li>AssetCheckSync: synchronizing</li><li>AssetCheckFinished: synchronization complete</li><li>AssetCheckFailed: synchronization failed</li></ul>
         /// </summary>
-        [JsonProperty("AssetSyncStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetSyncStatus")]
         public string AssetSyncStatus{ get; set; }
 
         /// <summary>
         /// <p>Number of cluster configuration risks</p>
         /// </summary>
-        [JsonProperty("RiskConfigCount")]
+        [Newtonsoft.Json.JsonProperty("RiskConfigCount")]
         [System.Obsolete]
         public ulong? RiskConfigCount{ get; set; }
 
         /// <summary>
         /// <p>Cluster access failure reason</p>
         /// </summary>
-        [JsonProperty("AccessFailedMessage")]
+        [Newtonsoft.Json.JsonProperty("AccessFailedMessage")]
         [System.Obsolete]
         public string AccessFailedMessage{ get; set; }
 
         /// <summary>
         /// <p>Region Chinese Name</p>
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>Region English name</p>
         /// </summary>
-        [JsonProperty("RegionNameEn")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEn")]
         public string RegionNameEn{ get; set; }
 
         /// <summary>
         /// <p>Number of nodes not bound to the Ultimate Edition</p>
         /// </summary>
-        [JsonProperty("UnboundUltimateNodeCount")]
+        [Newtonsoft.Json.JsonProperty("UnboundUltimateNodeCount")]
         public ulong? UnboundUltimateNodeCount{ get; set; }
 
 

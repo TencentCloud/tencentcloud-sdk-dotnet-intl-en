@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLicenseUnBindsRequest : AbstractModel
+    public class ModifyLicenseUnBindsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Resource ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>Authorization type</p><p>Enumeration values:</p><ul><li>1: Pro Edition - monthly subscription</li><li>2: Ultimate Edition - monthly subscription</li></ul>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// <p>Whether all machines (when the number of all machines exceeds the available licenses in the current order, extra machines will be skipped)</p>
         /// </summary>
-        [JsonProperty("IsAll")]
+        [Newtonsoft.Json.JsonProperty("IsAll")]
         public bool? IsAll{ get; set; }
 
         /// <summary>
         /// <p>List of QUUIDs of machines to be bound. Required when IsAll = false; otherwise, ignore the parameter.<br>Maximum length: 100</p>
         /// </summary>
-        [JsonProperty("QuuidList")]
+        [Newtonsoft.Json.JsonProperty("QuuidList")]
         public string[] QuuidList{ get; set; }
 
 

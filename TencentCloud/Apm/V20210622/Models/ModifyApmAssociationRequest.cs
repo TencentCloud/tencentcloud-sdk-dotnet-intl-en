@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApmAssociationRequest : AbstractModel
+    public class ModifyApmAssociationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Associated product name, currently only support Prometheus, CKafka</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>Status of the association relationship: // Association relationship status: 1 (enabled), 2 (disabled)</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>Business system ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>ID of the associated product instance</p>
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
 
         /// <summary>
         /// <p>CKafka message topic</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>Ckafka message topic</p>
         /// </summary>
-        [JsonProperty("MetricTopic")]
+        [Newtonsoft.Json.JsonProperty("MetricTopic")]
         public string MetricTopic{ get; set; }
 
 

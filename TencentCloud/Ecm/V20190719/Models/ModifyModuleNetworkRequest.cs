@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyModuleNetworkRequest : AbstractModel
+    public class ModifyModuleNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Module ID
         /// </summary>
-        [JsonProperty("ModuleId")]
+        [Newtonsoft.Json.JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
         /// Default outbound bandwidth cap
         /// </summary>
-        [JsonProperty("DefaultBandwidth")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandwidth")]
         public long? DefaultBandwidth{ get; set; }
 
         /// <summary>
         /// Default inbound bandwidth cap
         /// </summary>
-        [JsonProperty("DefaultBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("DefaultBandwidthIn")]
         public long? DefaultBandwidthIn{ get; set; }
 
 

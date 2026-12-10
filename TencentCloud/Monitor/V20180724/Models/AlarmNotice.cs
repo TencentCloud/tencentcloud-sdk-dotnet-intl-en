@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmNotice : AbstractModel
+    public class AlarmNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Alarm notification template ID
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Alarm notification template name
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Last modified time
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// Last modified by
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UpdatedBy")]
+        [Newtonsoft.Json.JsonProperty("UpdatedBy")]
         public string UpdatedBy{ get; set; }
 
         /// <summary>
         /// Alarm notification type. Valid values: ALARM (for unresolved alarms), OK (for resolved alarms), ALL (for all alarms)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NoticeType")]
+        [Newtonsoft.Json.JsonProperty("NoticeType")]
         public string NoticeType{ get; set; }
 
         /// <summary>
         /// User notification list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserNotices")]
+        [Newtonsoft.Json.JsonProperty("UserNotices")]
         public UserNotice[] UserNotices{ get; set; }
 
         /// <summary>
         /// Callback notification list
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("URLNotices")]
+        [Newtonsoft.Json.JsonProperty("URLNotices")]
         public URLNotice[] URLNotices{ get; set; }
 
         /// <summary>
         /// Whether it is the system default notification template. Valid values: 0 (no), 1 (yes)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IsPreset")]
+        [Newtonsoft.Json.JsonProperty("IsPreset")]
         public long? IsPreset{ get; set; }
 
         /// <summary>
         /// Notification language. Valid values: zh-CN (Chinese), en-US (English)
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NoticeLanguage")]
+        [Newtonsoft.Json.JsonProperty("NoticeLanguage")]
         public string NoticeLanguage{ get; set; }
 
         /// <summary>
         /// List of IDs of the alarm policies bound to alarm notification template
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
         /// <summary>
         /// Backend AMP consumer ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AMPConsumerId")]
+        [Newtonsoft.Json.JsonProperty("AMPConsumerId")]
         public string AMPConsumerId{ get; set; }
 
         /// <summary>
         /// Channel to push alarm notifications to CLS.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CLSNotices")]
+        [Newtonsoft.Json.JsonProperty("CLSNotices")]
         public CLSNotice[] CLSNotices{ get; set; }
 
         /// <summary>
         /// Tags bound to a notification template
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

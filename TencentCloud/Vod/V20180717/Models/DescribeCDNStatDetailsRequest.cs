@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCDNStatDetailsRequest : AbstractModel
+    public class DescribeCDNStatDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,31 +30,31 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>QUICRequests: number of QUIC requests.</li>
         /// <li>IpVisit: number of IP visits.</li>
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// Start time. Use the [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// End time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD after December 25, 2023, this field must be set to the app ID when accessing resources in VOD applications (whether the default application or a newly created application).</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Domain name list. Up to 20 domain names can be queried for data at a time. By default, the combined usage data of all domain names is returned.
         /// </summary>
-        [JsonProperty("DomainNames")]
+        [Newtonsoft.Json.JsonProperty("DomainNames")]
         public string[] DomainNames{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Africa: Africa.</li>
         /// Default value: Chinese mainland.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -112,7 +110,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Outside Chinese Mainland: overseas.</li>
         /// <li>Other: Other.</li>
         /// </summary>
-        [JsonProperty("Districts")]
+        [Newtonsoft.Json.JsonProperty("Districts")]
         public string[] Districts{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ISPs outside Chinese Mainland: overseas carriers.</li>
         /// <li>Other ISPs: other ISPs.</li>
         /// </summary>
-        [JsonProperty("Isps")]
+        [Newtonsoft.Json.JsonProperty("Isps")]
         public string[] Isps{ get; set; }
 
         /// <summary>
@@ -135,7 +133,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1440: day granularity, returns data at 1-day granularity within the specified query time. If the duration between the start time and end time is more than 24 hours, only day granularity data is supported.</li>
         /// When the time span between StartTime and EndTime is more than 24 hours, DataInterval defaults to 1440.
         /// </summary>
-        [JsonProperty("DataInterval")]
+        [Newtonsoft.Json.JsonProperty("DataInterval")]
         public ulong? DataInterval{ get; set; }
 
 

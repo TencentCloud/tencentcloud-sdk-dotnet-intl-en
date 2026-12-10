@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableFlowLogsRequest : AbstractModel
+    public class DisableFlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Flow log ID.
         /// </summary>
-        [JsonProperty("FlowLogIds")]
+        [Newtonsoft.Json.JsonProperty("FlowLogIds")]
         public string[] FlowLogIds{ get; set; }
 
 

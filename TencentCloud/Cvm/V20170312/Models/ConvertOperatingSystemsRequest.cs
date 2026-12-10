@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConvertOperatingSystemsRequest : AbstractModel
+    public class ConvertOperatingSystemsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of an instance to execute operating system switching.
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Whether it is a minimum scale switching.
         /// </summary>
-        [JsonProperty("MinimalConversion")]
+        [Newtonsoft.Json.JsonProperty("MinimalConversion")]
         public bool? MinimalConversion{ get; set; }
 
         /// <summary>
         /// Whether it is pre-check only.
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Target operating system type for switching. Only TencentOS is supported.
         /// </summary>
-        [JsonProperty("TargetOSType")]
+        [Newtonsoft.Json.JsonProperty("TargetOSType")]
         public string TargetOSType{ get; set; }
 
 

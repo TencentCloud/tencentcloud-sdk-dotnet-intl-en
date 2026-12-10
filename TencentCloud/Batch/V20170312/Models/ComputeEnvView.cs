@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComputeEnvView : AbstractModel
+    public class ComputeEnvView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compute environment ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// Compute environment name
         /// </summary>
-        [JsonProperty("EnvName")]
+        [Newtonsoft.Json.JsonProperty("EnvName")]
         public string EnvName{ get; set; }
 
         /// <summary>
         /// Location information
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Compute node statistical metrics
         /// </summary>
-        [JsonProperty("ComputeNodeMetrics")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeMetrics")]
         public ComputeNodeMetrics ComputeNodeMetrics{ get; set; }
 
         /// <summary>
         /// Compute environment type
         /// </summary>
-        [JsonProperty("EnvType")]
+        [Newtonsoft.Json.JsonProperty("EnvType")]
         public string EnvType{ get; set; }
 
         /// <summary>
         /// Number of desired compute nodes
         /// </summary>
-        [JsonProperty("DesiredComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("DesiredComputeNodeCount")]
         public ulong? DesiredComputeNodeCount{ get; set; }
 
         /// <summary>
         /// Compute environment resource type. Values: `CVM`, `CPM` (Bare Metal)
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// Next action
         /// </summary>
-        [JsonProperty("NextAction")]
+        [Newtonsoft.Json.JsonProperty("NextAction")]
         public string NextAction{ get; set; }
 
         /// <summary>
         /// Number of compute nodes added to the compute environment
         /// </summary>
-        [JsonProperty("AttachedComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedComputeNodeCount")]
         public ulong? AttachedComputeNodeCount{ get; set; }
 
         /// <summary>
         /// Tag list bound to the compute environment.
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

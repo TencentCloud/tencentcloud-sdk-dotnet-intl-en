@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResponseHeader : AbstractModel
+    public class ResponseHeader : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Custom response header switch. Valid values: on, off.
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Custom response header rule array.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HeaderRules")]
+        [Newtonsoft.Json.JsonProperty("HeaderRules")]
         public HttpHeaderPathRule[] HeaderRules{ get; set; }
 
 

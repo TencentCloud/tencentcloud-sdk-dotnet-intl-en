@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CBSInstance : AbstractModel
+    public class CBSInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cloud disk ID.
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// Cloud disk type.
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// Cloud disk name.
         /// </summary>
-        [JsonProperty("DiskName")]
+        [Newtonsoft.Json.JsonProperty("DiskName")]
         public string DiskName{ get; set; }
 
         /// <summary>
         /// Cloud disk size.
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// Cloud disk media type.
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// Whether to delete it with the instance.
         /// </summary>
-        [JsonProperty("DeleteWithInstance")]
+        [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }
 
         /// <summary>
         /// Cloud disk billing mode.
         /// </summary>
-        [JsonProperty("DiskChargeType")]
+        [Newtonsoft.Json.JsonProperty("DiskChargeType")]
         public string DiskChargeType{ get; set; }
 
         /// <summary>
         /// Cloud disk running status.
         /// </summary>
-        [JsonProperty("DiskState")]
+        [Newtonsoft.Json.JsonProperty("DiskState")]
         public string DiskState{ get; set; }
 
         /// <summary>
         /// Whether to perform auto-renewal.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// Expiration time.
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// Whether the cloud disk is mounted on the CVM.
         /// </summary>
-        [JsonProperty("Attached")]
+        [Newtonsoft.Json.JsonProperty("Attached")]
         public bool? Attached{ get; set; }
 
         /// <summary>
         /// Days remaining until disk expiration.
         /// </summary>
-        [JsonProperty("DifferDaysOfDeadline")]
+        [Newtonsoft.Json.JsonProperty("DifferDaysOfDeadline")]
         public long? DifferDaysOfDeadline{ get; set; }
 
         /// <summary>
         /// ID of the CVM instance to which this cloud disk is currently mounted.
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// ID of the CVM to which the cloud disk is mounted.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether the cloud disk is a shared cloud disk.
         /// </summary>
-        [JsonProperty("Shareable")]
+        [Newtonsoft.Json.JsonProperty("Shareable")]
         public bool? Shareable{ get; set; }
 
         /// <summary>
         /// EMR node ID.
         /// </summary>
-        [JsonProperty("EmrResourceId")]
+        [Newtonsoft.Json.JsonProperty("EmrResourceId")]
         public string EmrResourceId{ get; set; }
 
         /// <summary>
         /// Committed use expiration time.
         /// </summary>
-        [JsonProperty("UnderwriteExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("UnderwriteExpiredTime")]
         public string UnderwriteExpiredTime{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// Cloud disk additional performance value. Unit: MB/s.
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public long? ThroughputPerformance{ get; set; }
 
 

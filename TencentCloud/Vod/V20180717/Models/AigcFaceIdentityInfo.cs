@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcFaceIdentityInfo : AbstractModel
+    public class AigcFaceIdentityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Face ID in the video. The same face is treated as different IDs if it appears more than 1s apart in the video.
         /// </summary>
-        [JsonProperty("FaceId")]
+        [Newtonsoft.Json.JsonProperty("FaceId")]
         public string FaceId{ get; set; }
 
         /// <summary>
         /// Schematic diagram of a human face captured from the video.
         /// </summary>
-        [JsonProperty("FaceImage")]
+        [Newtonsoft.Json.JsonProperty("FaceImage")]
         public string FaceImage{ get; set; }
 
         /// <summary>
         /// Start time of the lip-sync interval for this face. It can be used as the best lip-sync start time. Unit: ms.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// End time of the lip-sync interval for the face. Note: This result has a millisecond-level deviation and will be later than the actual interval end. Unit: ms.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

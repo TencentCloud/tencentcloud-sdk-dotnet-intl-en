@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinGameServerSessionBatchResponse : AbstractModel
+    public class JoinGameServerSessionBatchResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Player session list. Up to 25 sessions.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("PlayerSessions")]
+        [Newtonsoft.Json.JsonProperty("PlayerSessions")]
         public PlayerSession[] PlayerSessions{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

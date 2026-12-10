@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quota limit for a single batch submission.
         /// </summary>
-        [JsonProperty("Batch")]
+        [Newtonsoft.Json.JsonProperty("Batch")]
         public long? Batch{ get; set; }
 
         /// <summary>
         /// Daily submission quota limit.
         /// </summary>
-        [JsonProperty("Daily")]
+        [Newtonsoft.Json.JsonProperty("Daily")]
         public long? Daily{ get; set; }
 
         /// <summary>
         /// Daily unconsumed submission quota.
         /// </summary>
-        [JsonProperty("DailyAvailable")]
+        [Newtonsoft.Json.JsonProperty("DailyAvailable")]
         public long? DailyAvailable{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> purge_all: Refresh all cached content;</li>
         /// <li> purge_cache_tag: refresh by cache tag;</li><li> prefetch_url: prefetch by url.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

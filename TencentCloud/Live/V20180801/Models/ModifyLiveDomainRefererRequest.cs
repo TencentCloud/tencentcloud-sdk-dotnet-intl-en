@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveDomainRefererRequest : AbstractModel
+    public class ModifyLiveDomainRefererRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Playback domain name
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// Whether to enable referer allowlist/blocklist authentication for the current domain name
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// List type. Valid values: `0` (blocklist), `1` (allowlist)
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// Whether to allow empty referer. Valid values: `0` (no), `1` (yes)
         /// </summary>
-        [JsonProperty("AllowEmpty")]
+        [Newtonsoft.Json.JsonProperty("AllowEmpty")]
         public long? AllowEmpty{ get; set; }
 
         /// <summary>
         /// Referer list. Separate items in it with semicolons (;).
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public string Rules{ get; set; }
 
 

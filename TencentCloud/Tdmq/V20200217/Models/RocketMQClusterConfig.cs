@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RocketMQClusterConfig : AbstractModel
+    public class RocketMQClusterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Upper limit of TPS per single namespace.
         /// </summary>
-        [JsonProperty("MaxTpsPerNamespace")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsPerNamespace")]
         [System.Obsolete]
         public ulong? MaxTpsPerNamespace{ get; set; }
 
         /// <summary>
         /// Maximum number of namespaces
         /// </summary>
-        [JsonProperty("MaxNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaceNum")]
         public ulong? MaxNamespaceNum{ get; set; }
 
         /// <summary>
         /// Number of used namespaces
         /// </summary>
-        [JsonProperty("UsedNamespaceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedNamespaceNum")]
         public ulong? UsedNamespaceNum{ get; set; }
 
         /// <summary>
         /// Maximum number of topics
         /// </summary>
-        [JsonProperty("MaxTopicNum")]
+        [Newtonsoft.Json.JsonProperty("MaxTopicNum")]
         public ulong? MaxTopicNum{ get; set; }
 
         /// <summary>
         /// Number of used topics
         /// </summary>
-        [JsonProperty("UsedTopicNum")]
+        [Newtonsoft.Json.JsonProperty("UsedTopicNum")]
         public ulong? UsedTopicNum{ get; set; }
 
         /// <summary>
         /// Maximum number of groups
         /// </summary>
-        [JsonProperty("MaxGroupNum")]
+        [Newtonsoft.Json.JsonProperty("MaxGroupNum")]
         public ulong? MaxGroupNum{ get; set; }
 
         /// <summary>
         /// Number of used groups
         /// </summary>
-        [JsonProperty("UsedGroupNum")]
+        [Newtonsoft.Json.JsonProperty("UsedGroupNum")]
         public ulong? UsedGroupNum{ get; set; }
 
         /// <summary>
         /// Maximum message retention period in milliseconds
         /// </summary>
-        [JsonProperty("MaxRetentionTime")]
+        [Newtonsoft.Json.JsonProperty("MaxRetentionTime")]
         public ulong? MaxRetentionTime{ get; set; }
 
         /// <summary>
         /// Maximum message delay in milliseconds
         /// </summary>
-        [JsonProperty("MaxLatencyTime")]
+        [Newtonsoft.Json.JsonProperty("MaxLatencyTime")]
         public ulong? MaxLatencyTime{ get; set; }
 
         /// <summary>
         /// The maximum number of queues in a single topic
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("MaxQueuesPerTopic")]
+        [Newtonsoft.Json.JsonProperty("MaxQueuesPerTopic")]
         public ulong? MaxQueuesPerTopic{ get; set; }
 
         /// <summary>
         /// Topic distribution.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TopicDistribution")]
+        [Newtonsoft.Json.JsonProperty("TopicDistribution")]
         public RocketMQTopicDistribution[] TopicDistribution{ get; set; }
 
         /// <summary>
         /// Maximum number of roles.
         /// </summary>
-        [JsonProperty("MaxRoleNum")]
+        [Newtonsoft.Json.JsonProperty("MaxRoleNum")]
         public long? MaxRoleNum{ get; set; }
 
         /// <summary>
         /// TPS quota.
         /// </summary>
-        [JsonProperty("MaxTpsLimit")]
+        [Newtonsoft.Json.JsonProperty("MaxTpsLimit")]
         public long? MaxTpsLimit{ get; set; }
 
 

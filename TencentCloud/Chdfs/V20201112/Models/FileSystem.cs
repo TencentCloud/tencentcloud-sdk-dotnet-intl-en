@@ -17,91 +17,89 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystem : AbstractModel
+    public class FileSystem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Resource owner `AppId`
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// File system name
         /// </summary>
-        [JsonProperty("FileSystemName")]
+        [Newtonsoft.Json.JsonProperty("FileSystemName")]
         public string FileSystemName{ get; set; }
 
         /// <summary>
         /// File system description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// File system ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// File system block size (in bytes)
         /// </summary>
-        [JsonProperty("BlockSize")]
+        [Newtonsoft.Json.JsonProperty("BlockSize")]
         public ulong? BlockSize{ get; set; }
 
         /// <summary>
         /// File system capacity (in bytes)
         /// </summary>
-        [JsonProperty("CapacityQuota")]
+        [Newtonsoft.Json.JsonProperty("CapacityQuota")]
         public ulong? CapacityQuota{ get; set; }
 
         /// <summary>
         /// File system status (1: creating; 2: created successfully; 3: failed to create)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// List of superuser names
         /// </summary>
-        [JsonProperty("SuperUsers")]
+        [Newtonsoft.Json.JsonProperty("SuperUsers")]
         public string[] SuperUsers{ get; set; }
 
         /// <summary>
         /// POSIX permission control
         /// </summary>
-        [JsonProperty("PosixAcl")]
+        [Newtonsoft.Json.JsonProperty("PosixAcl")]
         public bool? PosixAcl{ get; set; }
 
         /// <summary>
         /// Whether to enable verification of Ranger service addresses
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EnableRanger")]
+        [Newtonsoft.Json.JsonProperty("EnableRanger")]
         public bool? EnableRanger{ get; set; }
 
         /// <summary>
         /// List of Ranger service addresses
         /// Note: this field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("RangerServiceAddresses")]
+        [Newtonsoft.Json.JsonProperty("RangerServiceAddresses")]
         public string[] RangerServiceAddresses{ get; set; }
 
 

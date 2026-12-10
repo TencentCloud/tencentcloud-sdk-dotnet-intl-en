@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Node : AbstractModel
+    public class Node : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone information.
         /// </summary>
-        [JsonProperty("ZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfo")]
         public ZoneInfo ZoneInfo{ get; set; }
 
         /// <summary>
         /// Country/Region information.
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public Country Country{ get; set; }
 
         /// <summary>
         /// Region information.
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public Area Area{ get; set; }
 
         /// <summary>
         /// Province/State information.
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public Province Province{ get; set; }
 
         /// <summary>
         /// City information.
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public City City{ get; set; }
 
         /// <summary>
         /// Region information.
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// List of ISPs.
         /// </summary>
-        [JsonProperty("ISPSet")]
+        [Newtonsoft.Json.JsonProperty("ISPSet")]
         public ISP[] ISPSet{ get; set; }
 
         /// <summary>
         /// Number of ISPs.
         /// </summary>
-        [JsonProperty("ISPNum")]
+        [Newtonsoft.Json.JsonProperty("ISPNum")]
         public long? ISPNum{ get; set; }
 
 

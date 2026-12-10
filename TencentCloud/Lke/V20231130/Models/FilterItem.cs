@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterItem : AbstractModel
+    public class FilterItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filter the content.
         /// For example, you can use "AuditStatus" to filter by review status.
         /// </summary>
-        [JsonProperty("FilterKey")]
+        [Newtonsoft.Json.JsonProperty("FilterKey")]
         public string FilterKey{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Lke.V20231130.Models
         /// "PictureFailed": "Image review failed",
         /// "ContentAndPictureFailed": "Image and content review failed",
         /// </summary>
-        [JsonProperty("FilterValue")]
+        [Newtonsoft.Json.JsonProperty("FilterValue")]
         public string[] FilterValue{ get; set; }
 
 

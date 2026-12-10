@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDomainAndIpRequest : AbstractModel
+    public class DeleteDomainAndIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group Account Member ID
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// Asset
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public PublicIpDomainListKey[] Content{ get; set; }
 
         /// <summary>
         /// Whether to retain path configuration. 1: Yes; Other: No. No if not specified by default.
         /// </summary>
-        [JsonProperty("RetainPath")]
+        [Newtonsoft.Json.JsonProperty("RetainPath")]
         public long? RetainPath{ get; set; }
 
         /// <summary>
         /// Whether to ignore this asset in the future. 1: Yes; Other: No. No if not specified by default.
         /// </summary>
-        [JsonProperty("IgnoreAsset")]
+        [Newtonsoft.Json.JsonProperty("IgnoreAsset")]
         public long? IgnoreAsset{ get; set; }
 
         /// <summary>
         /// Asset tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTag[] Tags{ get; set; }
 
         /// <summary>
         /// Delete type. ALL: deleting all, which will directly ignore the content of Content; Other value: not all, and Content is required. Other value by default.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

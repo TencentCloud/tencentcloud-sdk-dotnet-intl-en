@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoParam : AbstractModel
+    public class LogoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Coordinates of the logo image in the fusion result image. The logo image will be stretched according to the coordinates.
         /// </summary>
-        [JsonProperty("LogoRect")]
+        [Newtonsoft.Json.JsonProperty("LogoRect")]
         public FaceRect LogoRect{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●Either the Base64 code or URL must be provided. If both are provided, URL prevails.
         /// ●Supported image format: JPG or PNG
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// ●Either the Base64 code or URL must be provided. If both are provided, URL prevails.
         /// ●Supported image format: JPG or PNG
         /// </summary>
-        [JsonProperty("LogoImage")]
+        [Newtonsoft.Json.JsonProperty("LogoImage")]
         public string LogoImage{ get; set; }
 
 

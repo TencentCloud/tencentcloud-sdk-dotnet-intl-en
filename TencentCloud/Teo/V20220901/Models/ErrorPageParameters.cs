@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorPageParameters : AbstractModel
+    public class ErrorPageParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of custom error page configurations.
         /// </summary>
-        [JsonProperty("ErrorPageParams")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageParams")]
         public ErrorPage[] ErrorPageParams{ get; set; }
 
 

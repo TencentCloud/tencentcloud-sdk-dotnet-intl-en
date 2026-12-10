@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareResultItem : AbstractModel
+    public class CompareResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Comparison Result, 1 is true, 2 is false
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("FixResult")]
+        [Newtonsoft.Json.JsonProperty("FixResult")]
         public ulong? FixResult{ get; set; }
 
         /// <summary>
         /// Quality SQL Execution Result
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ResultValue")]
+        [Newtonsoft.Json.JsonProperty("ResultValue")]
         public string ResultValue{ get; set; }
 
         /// <summary>
         /// Threshold List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public ThresholdValue[] Values{ get; set; }
 
         /// <summary>
         /// Comparison Operation Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// Comparison Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CompareType")]
+        [Newtonsoft.Json.JsonProperty("CompareType")]
         public ulong? CompareType{ get; set; }
 
         /// <summary>
         /// Value Comparison Type
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ValueComputeType")]
+        [Newtonsoft.Json.JsonProperty("ValueComputeType")]
         public ulong? ValueComputeType{ get; set; }
 
 

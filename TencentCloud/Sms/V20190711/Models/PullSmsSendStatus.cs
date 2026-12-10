@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullSmsSendStatus : AbstractModel
+    public class PullSmsSendStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Actual time of SMS receipt by user.
         /// </summary>
-        [JsonProperty("UserReceiveTime")]
+        [Newtonsoft.Json.JsonProperty("UserReceiveTime")]
         public string UserReceiveTime{ get; set; }
 
         /// <summary>
         /// Actual time of SMS receipt by user in seconds in the format of UNIX timestamp.
         /// </summary>
-        [JsonProperty("UserReceiveUnixTime")]
+        [Newtonsoft.Json.JsonProperty("UserReceiveUnixTime")]
         public ulong? UserReceiveUnixTime{ get; set; }
 
         /// <summary>
         /// Country (or region) code.
         /// </summary>
-        [JsonProperty("NationCode")]
+        [Newtonsoft.Json.JsonProperty("NationCode")]
         public string NationCode{ get; set; }
 
         /// <summary>
         /// Mobile number in the e.164 standard (+[country/region code][mobile number]), such as +8613711112222, which has a + sign followed by 86 (country/region code) and then by 13711112222 (mobile number).
         /// </summary>
-        [JsonProperty("PurePhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PurePhoneNumber")]
         public string PurePhoneNumber{ get; set; }
 
         /// <summary>
         /// Mobile number in a common format such as 13711112222.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// ID of the current delivery.
         /// </summary>
-        [JsonProperty("SerialNo")]
+        [Newtonsoft.Json.JsonProperty("SerialNo")]
         public string SerialNo{ get; set; }
 
         /// <summary>
         /// Whether the SMS message is actually received. Valid values: SUCCESS (success), FAIL (failure).
         /// </summary>
-        [JsonProperty("ReportStatus")]
+        [Newtonsoft.Json.JsonProperty("ReportStatus")]
         public string ReportStatus{ get; set; }
 
         /// <summary>
         /// Description of SMS receipt by user.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

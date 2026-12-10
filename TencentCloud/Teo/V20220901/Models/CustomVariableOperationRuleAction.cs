@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomVariableOperationRuleAction : AbstractModel
+    public class CustomVariableOperationRuleAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Operation name. The name should correspond to the parameter structure. For example, if Name=Set, SetParameters is required. Currently only support filling in Set.</p><li>Set: Custom Variable settings;</li>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Custom Variable parameter settings. If there are multiple operations in this parameter, they are executed in sequence according to the array order. When the value of Name is Set, this parameter is required.</p>
         /// </summary>
-        [JsonProperty("SetParameters")]
+        [Newtonsoft.Json.JsonProperty("SetParameters")]
         public SetParameters SetParameters{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternationalIDPassport : AbstractModel
+    public class InternationalIDPassport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Passport ID
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("Surname")]
+        [Newtonsoft.Json.JsonProperty("Surname")]
         public string Surname{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("GivenName")]
+        [Newtonsoft.Json.JsonProperty("GivenName")]
         public string GivenName{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Gender (F: female, M: male).
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Validity period.
         /// </summary>
-        [JsonProperty("DateOfExpiration")]
+        [Newtonsoft.Json.JsonProperty("DateOfExpiration")]
         public string DateOfExpiration{ get; set; }
 
         /// <summary>
         /// Issuing country
         /// </summary>
-        [JsonProperty("IssuingCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuingCountry")]
         public string IssuingCountry{ get; set; }
 
         /// <summary>
         /// Country region code
         /// </summary>
-        [JsonProperty("NationalityCode")]
+        [Newtonsoft.Json.JsonProperty("NationalityCode")]
         public string NationalityCode{ get; set; }
 
         /// <summary>
         /// MRZ Code sequence in the first row at the bottom
         /// </summary>
-        [JsonProperty("PassportCodeFirst")]
+        [Newtonsoft.Json.JsonProperty("PassportCodeFirst")]
         public string PassportCodeFirst{ get; set; }
 
         /// <summary>
         /// MRZ Code sequence in the second line from the bottom
         /// </summary>
-        [JsonProperty("PassportCodeSecond")]
+        [Newtonsoft.Json.JsonProperty("PassportCodeSecond")]
         public string PassportCodeSecond{ get; set; }
 
 

@@ -17,138 +17,136 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAutoCalloutTaskRequest : AbstractModel
+    public class CreateAutoCalloutTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id (required) can be found at https://console.cloud.tencent.com/ccc.
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// Task starting timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("NotBefore")]
+        [Newtonsoft.Json.JsonProperty("NotBefore")]
         public long? NotBefore{ get; set; }
 
         /// <summary>
         /// List of called numbers.
         /// </summary>
-        [JsonProperty("Callees")]
+        [Newtonsoft.Json.JsonProperty("Callees")]
         public string[] Callees{ get; set; }
 
         /// <summary>
         /// List of calling numbers.
         /// </summary>
-        [JsonProperty("Callers")]
+        [Newtonsoft.Json.JsonProperty("Callers")]
         public string[] Callers{ get; set; }
 
         /// <summary>
         /// IVR Id used for calling. if not filled, AIAgentId needs to be filled.
         /// </summary>
-        [JsonProperty("IvrId")]
+        [Newtonsoft.Json.JsonProperty("IvrId")]
         public ulong? IvrId{ get; set; }
 
         /// <summary>
         /// Task name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <Task description>.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Task stop timestamp. unix second-level timestamp.
         /// </summary>
-        [JsonProperty("NotAfter")]
+        [Newtonsoft.Json.JsonProperty("NotAfter")]
         public long? NotAfter{ get; set; }
 
         /// <summary>
         /// Maximum attempts, 1-3 times.
         /// </summary>
-        [JsonProperty("Tries")]
+        [Newtonsoft.Json.JsonProperty("Tries")]
         public ulong? Tries{ get; set; }
 
         /// <summary>
         /// Custom variable (advanced edition support). using the same variable in the CalleeAttributes field will overwrite here.
         /// </summary>
-        [JsonProperty("Variables")]
+        [Newtonsoft.Json.JsonProperty("Variables")]
         public Variable[] Variables{ get; set; }
 
         /// <summary>
         /// User-Defined data. specifies that using UUI in the CalleeAttributes field will overwrite here.
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// Property of the called.
         /// </summary>
-        [JsonProperty("CalleeAttributes")]
+        [Newtonsoft.Json.JsonProperty("CalleeAttributes")]
         public CalleeAttribute[] CalleeAttributes{ get; set; }
 
         /// <summary>
         /// IANA time zone name. see https://datatracker.ietf.org/doc/html/draft-ietf-netmod-iana-timezones.
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// Available time period.
         /// </summary>
-        [JsonProperty("AvailableTime")]
+        [Newtonsoft.Json.JsonProperty("AvailableTime")]
         public TimeRange[] AvailableTime{ get; set; }
 
         /// <summary>
         /// Intelligent agent ID. if not filled, IvrId needs to be filled.
         /// </summary>
-        [JsonProperty("AIAgentId")]
+        [Newtonsoft.Json.JsonProperty("AIAgentId")]
         public long? AIAgentId{ get; set; }
 
         /// <summary>
         /// Retry interval for task failure. value range: 600-86400 seconds.
         /// </summary>
-        [JsonProperty("RetryInterval")]
+        [Newtonsoft.Json.JsonProperty("RetryInterval")]
         public long? RetryInterval{ get; set; }
 
         /// <summary>
         /// Maximum ringing duration. auto hang up when the duration threshold is reached. only own number supports this parameter.
         /// </summary>
-        [JsonProperty("MaxRingTimeoutSecond")]
+        [Newtonsoft.Json.JsonProperty("MaxRingTimeoutSecond")]
         public long? MaxRingTimeoutSecond{ get; set; }
 
         /// <summary>
         /// <p>Retry according to the specified hang-up reasons (optional hang-up status codes: 202, 203, 204, 205, 206, 207, 208, 210, 212, 213, 215, 216, 217, 218, 219, 221, 222, 234). This only takes effect for tasks using AIAgentID. For the description of hang-up status codes</p>
         /// <p><a href="https://cloud.tencent.com/document/product/679/123938">see details</a></p>
         /// </summary>
-        [JsonProperty("RetryHangupTypes")]
+        [Newtonsoft.Json.JsonProperty("RetryHangupTypes")]
         public string[] RetryHangupTypes{ get; set; }
 
         /// <summary>
         /// Retry based on the specified post-dialogue tag. It only takes effect for AIAgentID tasks that use the dialogue model. Tag information can be queried in the agent configuration.
         /// </summary>
-        [JsonProperty("RetryTags")]
+        [Newtonsoft.Json.JsonProperty("RetryTags")]
         public RetryTagItem[] RetryTags{ get; set; }
 
         /// <summary>
         /// <p>Effective working time configuration. It is recommended to use this field instead of the AvailableTime field. If both are used simultaneously, AvailableTime takes priority.</p>
         /// </summary>
-        [JsonProperty("AvailableWorkTimeConfig")]
+        [Newtonsoft.Json.JsonProperty("AvailableWorkTimeConfig")]
         public AvailableTimeConfig[] AvailableWorkTimeConfig{ get; set; }
 
         /// <summary>
         /// <p>Trigger Strategy</p>
         /// </summary>
-        [JsonProperty("TriggerStrategy")]
+        [Newtonsoft.Json.JsonProperty("TriggerStrategy")]
         public TriggerStrategyItem[] TriggerStrategy{ get; set; }
 
 

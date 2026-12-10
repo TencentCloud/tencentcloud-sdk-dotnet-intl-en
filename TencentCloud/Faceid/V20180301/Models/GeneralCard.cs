@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralCard : AbstractModel
+    public class GeneralCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID number
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Personal number. It is returned when the identity document type is a passport.
         /// </summary>
-        [JsonProperty("PersonalNumber")]
+        [Newtonsoft.Json.JsonProperty("PersonalNumber")]
         public string PersonalNumber{ get; set; }
 
         /// <summary>
         /// MRZ line 1 of the passport
         /// </summary>
-        [JsonProperty("PassportCodeFirst")]
+        [Newtonsoft.Json.JsonProperty("PassportCodeFirst")]
         public string PassportCodeFirst{ get; set; }
 
         /// <summary>
         /// MRZ line 2 of the passport
         /// </summary>
-        [JsonProperty("PassportCodeSecond")]
+        [Newtonsoft.Json.JsonProperty("PassportCodeSecond")]
         public string PassportCodeSecond{ get; set; }
 
         /// <summary>
         /// Expiration date in YYYY-MM-DD format
         /// </summary>
-        [JsonProperty("ExpirationDate")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDate")]
         public string ExpirationDate{ get; set; }
 
         /// <summary>
         /// Expiration date in YYYY-MM-DD format
         /// </summary>
-        [JsonProperty("DueDate")]
+        [Newtonsoft.Json.JsonProperty("DueDate")]
         public string DueDate{ get; set; }
 
         /// <summary>
         /// Issue date in YYYY-MM-DD format
         /// </summary>
-        [JsonProperty("IssuedDate")]
+        [Newtonsoft.Json.JsonProperty("IssuedDate")]
         public string IssuedDate{ get; set; }
 
         /// <summary>
         /// Issuing authority
         /// </summary>
-        [JsonProperty("IssuedAuthority")]
+        [Newtonsoft.Json.JsonProperty("IssuedAuthority")]
         public string IssuedAuthority{ get; set; }
 
         /// <summary>
         /// Issuing country. Return following the ISO 3166 country coding specification.
         /// </summary>
-        [JsonProperty("IssuedCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuedCountry")]
         public string IssuedCountry{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FullName")]
+        [Newtonsoft.Json.JsonProperty("FullName")]
         public string FullName{ get; set; }
 
         /// <summary>
         /// Name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
@@ -102,61 +100,61 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// -F: female
         /// - X: Other gender identity
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// Age. 0 indicates no valid info is obtained.
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public string Age{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// Birth place
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// Document nationality. Return following the ISO 3166 country coding specification.
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Registration number
         /// </summary>
-        [JsonProperty("RegistrationNumber")]
+        [Newtonsoft.Json.JsonProperty("RegistrationNumber")]
         public string RegistrationNumber{ get; set; }
 
         /// <summary>
         /// Document address information
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public Address Address{ get; set; }
 
         /// <summary>
         /// Localized name
         /// </summary>
-        [JsonProperty("FullNameLocal")]
+        [Newtonsoft.Json.JsonProperty("FullNameLocal")]
         public string FullNameLocal{ get; set; }
 
         /// <summary>
         /// Localized name
         /// </summary>
-        [JsonProperty("FirstNameLocal")]
+        [Newtonsoft.Json.JsonProperty("FirstNameLocal")]
         public string FirstNameLocal{ get; set; }
 
         /// <summary>
         /// Localized last name
         /// </summary>
-        [JsonProperty("LastNameLocal")]
+        [Newtonsoft.Json.JsonProperty("LastNameLocal")]
         public string LastNameLocal{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeKafkaConfig : AbstractModel
+    public class SubscribeKafkaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of Kafka partitions. Valid values: 1, 4, 8.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("NumberOfPartitions")]
+        [Newtonsoft.Json.JsonProperty("NumberOfPartitions")]
         public ulong? NumberOfPartitions{ get; set; }
 
         /// <summary>
         /// Partition rules. This field is required when NumberOfPartitions > 1.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DistributeRules")]
+        [Newtonsoft.Json.JsonProperty("DistributeRules")]
         public DistributeRule[] DistributeRules{ get; set; }
 
         /// <summary>
         /// Default partitioning policy. If NumberOfPartitions > 1, this field is required. Data that does not meet the regex in DistributeRules will be partitioned according to the default partitioning policy.Valid values for non-mongo products: table (partitioned by table name); pk (partitioned by table name + primary key). Valid values for mongo: collection (partitioned by collection name). This field is used in conjunction with DistributeRules. If this field is configured, it is considered as configuring a DistributeRules.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DefaultRuleType")]
+        [Newtonsoft.Json.JsonProperty("DefaultRuleType")]
         public string DefaultRuleType{ get; set; }
 
 

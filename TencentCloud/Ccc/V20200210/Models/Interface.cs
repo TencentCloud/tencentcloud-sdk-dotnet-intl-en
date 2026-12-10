@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Interface : AbstractModel
+    public class Interface : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API address
         /// </summary>
-        [JsonProperty("URL")]
+        [Newtonsoft.Json.JsonProperty("URL")]
         public string URL{ get; set; }
 
 

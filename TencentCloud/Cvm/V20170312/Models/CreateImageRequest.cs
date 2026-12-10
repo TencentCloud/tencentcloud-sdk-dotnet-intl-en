@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRequest : AbstractModel
+    public class CreateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image name.
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// ID of the instance from which an image will be created. This parameter is required when using instance to create an image.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Image description.
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// Whether to perform forced power-off operation to create an image.
         /// Valid values:<br><li>true: indicates that an image is created after forced power-off operation</li><br><li>false: indicates that an image is created in the power-on state</li><br><br>Default value: false.<br><br>Creating an image in the power-on state may result in some unbacked-up data, affecting data security.
         /// </summary>
-        [JsonProperty("ForcePoweroff")]
+        [Newtonsoft.Json.JsonProperty("ForcePoweroff")]
         public string ForcePoweroff{ get; set; }
 
         /// <summary>
@@ -55,37 +53,37 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 
         /// Click [here](https://intl.cloud.tencent.com/document/product/213/43498?from_cn_redirect=1) to learn more about Sysprep.
         /// </summary>
-        [JsonProperty("Sysprep")]
+        [Newtonsoft.Json.JsonProperty("Sysprep")]
         public string Sysprep{ get; set; }
 
         /// <summary>
         /// IDs of data disks included in the image. 
         /// </summary>
-        [JsonProperty("DataDiskIds")]
+        [Newtonsoft.Json.JsonProperty("DataDiskIds")]
         public string[] DataDiskIds{ get; set; }
 
         /// <summary>
         /// Specified snapshot ID used to create an image. A system disk snapshot must be included. It cannot be passed together with `InstanceId`.
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string[] SnapshotIds{ get; set; }
 
         /// <summary>
         /// Success status of this request, without affecting the resources involved
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// Tag description list. This parameter is used to bind a tag to a custom image.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// Image family
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
 

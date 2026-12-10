@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TEHDConfigForUpdate : AbstractModel
+    public class TEHDConfigForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>TEHD-200: Top Speed Codec-200 (audio TSC).</li>
         /// Leave it blank to indicate no modification.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Maximum video bitrate. If this parameter is left empty, no modification is made.
         /// </summary>
-        [JsonProperty("MaxVideoBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public long? MaxVideoBitrate{ get; set; }
 
 

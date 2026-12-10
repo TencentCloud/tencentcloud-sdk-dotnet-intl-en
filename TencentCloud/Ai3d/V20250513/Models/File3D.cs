@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class File3D : AbstractModel
+    public class File3D : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the file format.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// File Url (valid for 24 hours).
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// Preview image Url.
         /// </summary>
-        [JsonProperty("PreviewImageUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewImageUrl")]
         public string PreviewImageUrl{ get; set; }
 
 

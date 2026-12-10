@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CategoryItem : AbstractModel
+    public class CategoryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sub-item ID<br>Enumeration values:<br>vulnerability: Vulnerability governance<br>cloud_config: Cloud product configuration governance<br>system_baseline: System baseline risk<br>intrusion_alert: Intrusion threat alarm<br>cloud_api_alert: Cloud API alarm<br>ai_agent_alert: AI Agent security alarm<br>object_storage_alert: Object storage exception alarm<br>database_alert: Database security alarm<br>protection_config: Recommended protection configuration not enabled<br>edition_coverage: Insufficient Pro/Ultimate edition coverage<br>product_expiry: Product expires within 7 days</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>Sub-item name</p>
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// <p>Subclass description</p>
         /// </summary>
-        [JsonProperty("CategoryDesc")]
+        [Newtonsoft.Json.JsonProperty("CategoryDesc")]
         public string CategoryDesc{ get; set; }
 
         /// <summary>
         /// <p>Sub-item deduction limit</p>
         /// </summary>
-        [JsonProperty("MaxDeductScore")]
+        [Newtonsoft.Json.JsonProperty("MaxDeductScore")]
         public long? MaxDeductScore{ get; set; }
 
         /// <summary>
         /// <p>Actual point deduction for sub-items</p>
         /// </summary>
-        [JsonProperty("DeductScore")]
+        [Newtonsoft.Json.JsonProperty("DeductScore")]
         public long? DeductScore{ get; set; }
 
         /// <summary>
         /// <p>Total number of risks</p>
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// <p>Level details, sub-items of risk/threat type have values</p>
         /// </summary>
-        [JsonProperty("SeverityItems")]
+        [Newtonsoft.Json.JsonProperty("SeverityItems")]
         public SeverityItem[] SeverityItems{ get; set; }
 
         /// <summary>
         /// <p>Reason for deduction description</p>
         /// </summary>
-        [JsonProperty("DeductReason")]
+        [Newtonsoft.Json.JsonProperty("DeductReason")]
         public string DeductReason{ get; set; }
 
         /// <summary>
         /// <p>Handling suggestion copywriting</p>
         /// </summary>
-        [JsonProperty("ActionText")]
+        [Newtonsoft.Json.JsonProperty("ActionText")]
         public string ActionText{ get; set; }
 
         /// <summary>
         /// <p>Protection configuration detail, returned only for protection configuration dimension sub-items</p>
         /// </summary>
-        [JsonProperty("ProtectionDetail")]
+        [Newtonsoft.Json.JsonProperty("ProtectionDetail")]
         public ProtectionDetail ProtectionDetail{ get; set; }
 
 

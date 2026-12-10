@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventListener : AbstractModel
+    public class EventListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event name
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// Event cycle. valid values: SECOND, MIN, HOUR, DAY.
         /// </summary>
-        [JsonProperty("EventSubType")]
+        [Newtonsoft.Json.JsonProperty("EventSubType")]
         public string EventSubType{ get; set; }
 
         /// <summary>
         /// Event BROADCAST type: SINGLE, BROADCAST.
         /// </summary>
-        [JsonProperty("EventBroadcastType")]
+        [Newtonsoft.Json.JsonProperty("EventBroadcastType")]
         public string EventBroadcastType{ get; set; }
 
         /// <summary>
         /// Extension Information
         /// 
         /// </summary>
-        [JsonProperty("PropertiesList")]
+        [Newtonsoft.Json.JsonProperty("PropertiesList")]
         public ParamInfo[] PropertiesList{ get; set; }
 
 

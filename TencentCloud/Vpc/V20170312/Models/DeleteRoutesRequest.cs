@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoutesRequest : AbstractModel
+    public class DeleteRoutesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Route table instance ID.
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// Routing policy object. Only the `RouteId` field is required when deleting a routing policy.
         /// </summary>
-        [JsonProperty("Routes")]
+        [Newtonsoft.Json.JsonProperty("Routes")]
         public Route[] Routes{ get; set; }
 
 

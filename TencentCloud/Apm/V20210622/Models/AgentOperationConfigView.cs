@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentOperationConfigView : AbstractModel
+    public class AgentOperationConfigView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether allowlist configuration is enabled for the current API.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetentionValid")]
+        [Newtonsoft.Json.JsonProperty("RetentionValid")]
         public bool? RetentionValid{ get; set; }
 
         /// <summary>
         /// Effective when RetentionValid is false. It indicates blocklist configuration in API settings. The APIs specified in the configuration do not support collection.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreOperation")]
+        [Newtonsoft.Json.JsonProperty("IgnoreOperation")]
         public string IgnoreOperation{ get; set; }
 
         /// <summary>
         /// Effective when RetentionValid is true. It indicates allowlist configuration in API settings. Only the APIs specified in the configuration support collection.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RetentionOperation")]
+        [Newtonsoft.Json.JsonProperty("RetentionOperation")]
         public string RetentionOperation{ get; set; }
 
 

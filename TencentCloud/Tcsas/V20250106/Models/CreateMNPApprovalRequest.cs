@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMNPApprovalRequest : AbstractModel
+    public class CreateMNPApprovalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Mini program version ID.
         /// </summary>
-        [JsonProperty("MNPVersionId")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionId")]
         public long? MNPVersionId{ get; set; }
 
         /// <summary>
         /// submit: Submit an approval request; cancel: Cancel the approval request.
         /// </summary>
-        [JsonProperty("ApplyAction")]
+        [Newtonsoft.Json.JsonProperty("ApplyAction")]
         public string ApplyAction{ get; set; }
 
         /// <summary>
         /// Platform ID.
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunForceSucScheduleInstancesRequest : AbstractModel
+    public class RunForceSucScheduleInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance List
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public InstanceOpsDto[] Instances{ get; set; }
 
         /// <summary>
         /// Check Parent Task Type, true: Check parent task; false: Do not check parent task
         /// </summary>
-        [JsonProperty("CheckFather")]
+        [Newtonsoft.Json.JsonProperty("CheckFather")]
         public bool? CheckFather{ get; set; }
 
         /// <summary>
         /// Rerun Type, 1: Self; 3: Child; 2: Self and Child
         /// </summary>
-        [JsonProperty("RerunType")]
+        [Newtonsoft.Json.JsonProperty("RerunType")]
         public string RerunType{ get; set; }
 
         /// <summary>
         /// Instance Dependency Mode, 1: Self-dependent; 2: Task-dependent; 3: Self and Parent-Child dependent
         /// </summary>
-        [JsonProperty("DependentWay")]
+        [Newtonsoft.Json.JsonProperty("DependentWay")]
         public string DependentWay{ get; set; }
 
         /// <summary>
         /// Rerun Ignore Event Listening or Not
         /// </summary>
-        [JsonProperty("SkipEventListening")]
+        [Newtonsoft.Json.JsonProperty("SkipEventListening")]
         public bool? SkipEventListening{ get; set; }
 
         /// <summary>
         /// Downstream Instance Range 1: Within the workflow 2: Within the project 3: Across all workflows dependent on the project
         /// </summary>
-        [JsonProperty("SonInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SonInstanceType")]
         public string SonInstanceType{ get; set; }
 
         /// <summary>
         /// Query conditions
         /// </summary>
-        [JsonProperty("SearchCondition")]
+        [Newtonsoft.Json.JsonProperty("SearchCondition")]
         public InstanceApiOpsRequest SearchCondition{ get; set; }
 
         /// <summary>
         /// Access type
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public string OptType{ get; set; }
 
         /// <summary>
         /// Operator Name
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// Operator ID
         /// </summary>
-        [JsonProperty("OperatorId")]
+        [Newtonsoft.Json.JsonProperty("OperatorId")]
         public string OperatorId{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Project Identifier
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// Project name
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// Index Page Number
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// Page size
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// Total Data
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Basic Request Information
         /// </summary>
-        [JsonProperty("RequestBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("RequestBaseInfo")]
         public ProjectBaseInfoOpsRequest RequestBaseInfo{ get; set; }
 
         /// <summary>
         /// Whether to Calculate Total
         /// </summary>
-        [JsonProperty("IsCount")]
+        [Newtonsoft.Json.JsonProperty("IsCount")]
         public bool? IsCount{ get; set; }
 
 

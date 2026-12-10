@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessRule : AbstractModel
+    public class AccessRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Permission rule ID
         /// </summary>
-        [JsonProperty("AccessRuleId")]
+        [Newtonsoft.Json.JsonProperty("AccessRuleId")]
         public ulong? AccessRuleId{ get; set; }
 
         /// <summary>
         /// Permission rule address (IP range or IP)
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Permission rule access mode (1: read-only; 2: read-write)
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public ulong? AccessMode{ get; set; }
 
         /// <summary>
         /// Priority (value range: 1–100. The smaller the value, the higher the priority)
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

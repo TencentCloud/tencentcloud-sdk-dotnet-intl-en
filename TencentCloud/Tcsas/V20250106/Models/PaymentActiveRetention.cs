@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PaymentActiveRetention : AbstractModel
+    public class PaymentActiveRetention : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Day 1 active retention of paying users.
         /// </summary>
-        [JsonProperty("OneDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("OneDayRetentionUsers")]
         public long? OneDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 2 active retention of paying users.
         /// </summary>
-        [JsonProperty("TwoDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("TwoDayRetentionUsers")]
         public long? TwoDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 3 active retention of paying users.
         /// </summary>
-        [JsonProperty("ThreeDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("ThreeDayRetentionUsers")]
         public long? ThreeDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 4 active retention of paying users.
         /// </summary>
-        [JsonProperty("FourDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FourDayRetentionUsers")]
         public long? FourDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 5 active retention of paying users.
         /// </summary>
-        [JsonProperty("FiveDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FiveDayRetentionUsers")]
         public long? FiveDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 6 active retention of paying users.
         /// </summary>
-        [JsonProperty("SixDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("SixDayRetentionUsers")]
         public long? SixDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 7 active retention of paying users.
         /// </summary>
-        [JsonProperty("SevenDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("SevenDayRetentionUsers")]
         public long? SevenDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 14 active retention of paying users.
         /// </summary>
-        [JsonProperty("FourteenDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FourteenDayRetentionUsers")]
         public long? FourteenDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 15 active retention of paying users.
         /// </summary>
-        [JsonProperty("FifteenDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FifteenDayRetentionUsers")]
         public long? FifteenDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 30 active retention of paying users.
         /// </summary>
-        [JsonProperty("ThirtyDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("ThirtyDayRetentionUsers")]
         public long? ThirtyDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Number of paying users.
         /// </summary>
-        [JsonProperty("PaymentUserNum")]
+        [Newtonsoft.Json.JsonProperty("PaymentUserNum")]
         public long? PaymentUserNum{ get; set; }
 
         /// <summary>
         /// Data time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
 

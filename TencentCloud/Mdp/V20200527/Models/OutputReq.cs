@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputReq : AbstractModel
+    public class OutputReq : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Output type, distinguish HLS DASH.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// The output group name can be associated with the source group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// The file name output by the channel program after scheduling.
         /// </summary>
-        [JsonProperty("ManifestName")]
+        [Newtonsoft.Json.JsonProperty("ManifestName")]
         public string ManifestName{ get; set; }
 
         /// <summary>
         /// The manifest info, used when Type is HLS.
         /// </summary>
-        [JsonProperty("ManifestConf")]
+        [Newtonsoft.Json.JsonProperty("ManifestConf")]
         public ManifestInfo ManifestConf{ get; set; }
 
         /// <summary>
         /// The manifest info, used when Type is DASH.
         /// </summary>
-        [JsonProperty("DashManifestConf")]
+        [Newtonsoft.Json.JsonProperty("DashManifestConf")]
         public DashManifestInfo DashManifestConf{ get; set; }
 
 

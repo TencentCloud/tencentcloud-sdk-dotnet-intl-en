@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMachineGroupInfoRequest : AbstractModel
+    public class DeleteMachineGroupInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Machine group Id
         /// -Obtain the machine group Id by searching the [machine group list](https://www.tencentcloud.com/document/product/614/56438?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Machine group type
         /// Supported types: `ip` and `label`
         /// </summary>
-        [JsonProperty("MachineGroupType")]
+        [Newtonsoft.Json.JsonProperty("MachineGroupType")]
         public MachineGroupTypeInfo MachineGroupType{ get; set; }
 
 

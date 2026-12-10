@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputInfo : AbstractModel
+    public class InputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input region.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Input ID.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// Input name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Input type.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Array of security groups associated with input.
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// Array of channels associated with input.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AttachedChannels")]
+        [Newtonsoft.Json.JsonProperty("AttachedChannels")]
         public string[] AttachedChannels{ get; set; }
 
         /// <summary>
         /// Input configuration array.
         /// </summary>
-        [JsonProperty("InputSettings")]
+        [Newtonsoft.Json.JsonProperty("InputSettings")]
         public InputSettingInfo[] InputSettings{ get; set; }
 
 

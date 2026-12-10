@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigAliasesInfo : AbstractModel
+    public class ConfigAliasesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// parameter name.
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// Alias-value configuration.
         /// </summary>
-        [JsonProperty("AliasValueList")]
+        [Newtonsoft.Json.JsonProperty("AliasValueList")]
         public AliasValueConf[] AliasValueList{ get; set; }
 
 

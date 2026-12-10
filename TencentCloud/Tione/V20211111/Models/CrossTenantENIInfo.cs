@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossTenantENIInfo : AbstractModel
+    public class CrossTenantENIInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod IP address.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PrimaryIP")]
+        [Newtonsoft.Json.JsonProperty("PrimaryIP")]
         public string PrimaryIP{ get; set; }
 
         /// <summary>
         /// Pod port.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
 

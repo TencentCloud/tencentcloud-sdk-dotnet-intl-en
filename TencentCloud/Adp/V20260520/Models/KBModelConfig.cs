@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBModelConfig : AbstractModel
+    public class KBModelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Embedding model</p>
         /// </summary>
-        [JsonProperty("EmbeddingModel")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingModel")]
         public string EmbeddingModel{ get; set; }
 
         /// <summary>
         /// <p>QA extraction model</p>
         /// </summary>
-        [JsonProperty("QaExtractModel")]
+        [Newtonsoft.Json.JsonProperty("QaExtractModel")]
         public string QaExtractModel{ get; set; }
 
         /// <summary>
         /// <p>Schema generative model</p>
         /// </summary>
-        [JsonProperty("SchemaModel")]
+        [Newtonsoft.Json.JsonProperty("SchemaModel")]
         public string SchemaModel{ get; set; }
 
 

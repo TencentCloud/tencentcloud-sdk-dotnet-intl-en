@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoutePolicyRequest : AbstractModel
+    public class DeleteRoutePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the unique ID of the route reception policy.
         /// </summary>
-        [JsonProperty("RoutePolicyId")]
+        [Newtonsoft.Json.JsonProperty("RoutePolicyId")]
         public string RoutePolicyId{ get; set; }
 
 

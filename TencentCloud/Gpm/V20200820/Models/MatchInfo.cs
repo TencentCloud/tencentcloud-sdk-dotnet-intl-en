@@ -17,178 +17,176 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MatchInfo : AbstractModel
+    public class MatchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MatchCode
         /// </summary>
-        [JsonProperty("MatchCode")]
+        [Newtonsoft.Json.JsonProperty("MatchCode")]
         public string MatchCode{ get; set; }
 
         /// <summary>
         /// Match name
         /// </summary>
-        [JsonProperty("MatchName")]
+        [Newtonsoft.Json.JsonProperty("MatchName")]
         public string MatchName{ get; set; }
 
         /// <summary>
         /// Matchmaking description
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("MatchDesc")]
+        [Newtonsoft.Json.JsonProperty("MatchDesc")]
         public string MatchDesc{ get; set; }
 
         /// <summary>
         /// RuleCode
         /// </summary>
-        [JsonProperty("RuleCode")]
+        [Newtonsoft.Json.JsonProperty("RuleCode")]
         public string RuleCode{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Timeout period
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// Receiving notification address
         /// </summary>
-        [JsonProperty("NotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
         /// Whether to request server resources for the match results. 0: no, 1: request GSE resources
         /// </summary>
-        [JsonProperty("ServerType")]
+        [Newtonsoft.Json.JsonProperty("ServerType")]
         public long? ServerType{ get; set; }
 
         /// <summary>
         /// Region of the server queue
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ServerRegion")]
+        [Newtonsoft.Json.JsonProperty("ServerRegion")]
         public string ServerRegion{ get; set; }
 
         /// <summary>
         /// Server queue
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ServerQueue")]
+        [Newtonsoft.Json.JsonProperty("ServerQueue")]
         public string ServerQueue{ get; set; }
 
         /// <summary>
         /// Custom push data
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CustomPushData")]
+        [Newtonsoft.Json.JsonProperty("CustomPushData")]
         public string CustomPushData{ get; set; }
 
         /// <summary>
         /// Game server session data
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("ServerSessionData")]
+        [Newtonsoft.Json.JsonProperty("ServerSessionData")]
         public string ServerSessionData{ get; set; }
 
         /// <summary>
         /// Game attributes
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("GameProperties")]
+        [Newtonsoft.Json.JsonProperty("GameProperties")]
         public StringKV[] GameProperties{ get; set; }
 
         /// <summary>
         /// Enable or disable the log. 0: disable, 1: enable
         /// </summary>
-        [JsonProperty("LogSwitch")]
+        [Newtonsoft.Json.JsonProperty("LogSwitch")]
         public long? LogSwitch{ get; set; }
 
         /// <summary>
         /// Logset ID
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Logset name
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LogsetName")]
+        [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
         /// Log topic ID
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
         /// Log topic name
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LogTopicName")]
+        [Newtonsoft.Json.JsonProperty("LogTopicName")]
         public string LogTopicName{ get; set; }
 
         /// <summary>
         /// Tag
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public StringKV[] Tags{ get; set; }
 
         /// <summary>
         /// Region
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// User AppId
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// User root account UIN
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// Create user account UIN
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
         /// <summary>
         /// Rule Name
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// Log status. 0: normal, 1: the log set does not exist, 2: the log topic does not exist, 3: neither the log set nor the log topic exists.
         /// Note: this field may return `null`, indicating that no valid value is obtained.
         /// </summary>
-        [JsonProperty("LogStatus")]
+        [Newtonsoft.Json.JsonProperty("LogStatus")]
         public long? LogStatus{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateNatGatewayAddressRequest : AbstractModel
+    public class AssociateNatGatewayAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The ID of the NAT gateway, such as `nat-df45454`.
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// The number of EIPs you want to apply for. Either `AddressCount` or `PublicAddresses` must be passed in.
         /// </summary>
-        [JsonProperty("AddressCount")]
+        [Newtonsoft.Json.JsonProperty("AddressCount")]
         public ulong? AddressCount{ get; set; }
 
         /// <summary>
         /// Array of the EIPs bound to the NAT gateway. Either `AddressCount` or `PublicAddresses` must be passed in.
         /// </summary>
-        [JsonProperty("PublicIpAddresses")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddresses")]
         public string[] PublicIpAddresses{ get; set; }
 
         /// <summary>
         /// The availability zone of the EIP, which is passed in when the EIP is automatically assigned.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The bandwidth size (in Mbps) of the EIP bound to the NAT gateway, which defaults to the maximum value applicable for the current user type.
         /// </summary>
-        [JsonProperty("StockPublicIpAddressesBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("StockPublicIpAddressesBandwidthOut")]
         public ulong? StockPublicIpAddressesBandwidthOut{ get; set; }
 
         /// <summary>
         /// The size of the public network IP bandwidth to be applied for (in Mbps), which defaults to the maximum value applicable for the current user type.
         /// </summary>
-        [JsonProperty("PublicIpAddressesBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAddressesBandwidthOut")]
         public ulong? PublicIpAddressesBandwidthOut{ get; set; }
 
         /// <summary>
         /// Whether the public IP and the NAT gateway must be in the same availability zone. Valid values: `true` and `false`. This parameter is valid only when `Zone` is specified.
         /// </summary>
-        [JsonProperty("PublicIpFromSameZone")]
+        [Newtonsoft.Json.JsonProperty("PublicIpFromSameZone")]
         public bool? PublicIpFromSameZone{ get; set; }
 
 

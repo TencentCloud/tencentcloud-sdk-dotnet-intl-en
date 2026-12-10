@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAsyncJobsRequest : AbstractModel
+    public class DescribeAsyncJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of entries displayed each time during a batch query. Value range: 1–100. Default value: 20.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// Whether there is a token for the next query. Value: not required for the first query or when there is no next query. If there is a next query, the value is the NextToken returned from the last API call.
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// List of RequestIds returned for async requests
         /// </summary>
-        [JsonProperty("RequestIds")]
+        [Newtonsoft.Json.JsonProperty("RequestIds")]
         public string[] RequestIds{ get; set; }
 
 

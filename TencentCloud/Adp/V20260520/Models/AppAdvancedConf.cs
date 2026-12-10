@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppAdvancedConf : AbstractModel
+    public class AppAdvancedConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether to enable context rewrite</p>
         /// </summary>
-        [JsonProperty("EnableContextRewrite")]
+        [Newtonsoft.Json.JsonProperty("EnableContextRewrite")]
         public bool? EnableContextRewrite{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable image and text retrieval.</p>
         /// </summary>
-        [JsonProperty("EnableImageTextRetrieval")]
+        [Newtonsoft.Json.JsonProperty("EnableImageTextRetrieval")]
         public bool? EnableImageTextRetrieval{ get; set; }
 
         /// <summary>
         /// <p>Reply flexibility</p>
         /// </summary>
-        [JsonProperty("ReplyFlexibility")]
+        [Newtonsoft.Json.JsonProperty("ReplyFlexibility")]
         public ulong? ReplyFlexibility{ get; set; }
 
         /// <summary>
         /// <p>Custom configuration on the dialogue side (shared across all modes, with permission to modify configuration dynamically during a dialogue)</p>
         /// </summary>
-        [JsonProperty("DialogCustomConfig")]
+        [Newtonsoft.Json.JsonProperty("DialogCustomConfig")]
         public DialogCustomConfig DialogCustomConfig{ get; set; }
 
         /// <summary>
         /// <p>Intent attainment priority</p>
         /// </summary>
-        [JsonProperty("IntentAchievement")]
+        [Newtonsoft.Json.JsonProperty("IntentAchievement")]
         public IntentAchievementInfo[] IntentAchievement{ get; set; }
 
 

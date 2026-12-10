@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Pod : AbstractModel
+    public class Pod : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Pod name.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Unique ID of the Pod.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// Service payment mode.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// Pod status.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Phase")]
+        [Newtonsoft.Json.JsonProperty("Phase")]
         public string Phase{ get; set; }
 
         /// <summary>
         /// Pod IP address.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// Pod creation time.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Container list.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         [System.Obsolete]
         public Container Containers{ get; set; }
 
         /// <summary>
         /// Container list.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ContainerInfos")]
+        [Newtonsoft.Json.JsonProperty("ContainerInfos")]
         public Container[] ContainerInfos{ get; set; }
 
         /// <summary>
         /// Container calling information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CrossTenantENIInfo")]
+        [Newtonsoft.Json.JsonProperty("CrossTenantENIInfo")]
         public CrossTenantENIInfo CrossTenantENIInfo{ get; set; }
 
         /// <summary>
         /// Instance status information.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Instance scheduling start time.
         /// </summary>
-        [JsonProperty("StartScheduleTime")]
+        [Newtonsoft.Json.JsonProperty("StartScheduleTime")]
         public string StartScheduleTime{ get; set; }
 
         /// <summary>
         /// Supplemental instance status information.
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// Node IP address of the current instance.
         /// </summary>
-        [JsonProperty("NodeIP")]
+        [Newtonsoft.Json.JsonProperty("NodeIP")]
         public string NodeIP{ get; set; }
 
         /// <summary>
         /// Node ID of the current instance.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// Resource group ID to which the instance belonged.
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// Resource group name.
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
         /// <summary>
         /// Resource usage information of the instance.
         /// </summary>
-        [JsonProperty("ResourceInfo")]
+        [Newtonsoft.Json.JsonProperty("ResourceInfo")]
         public ResourceInfo ResourceInfo{ get; set; }
 
 

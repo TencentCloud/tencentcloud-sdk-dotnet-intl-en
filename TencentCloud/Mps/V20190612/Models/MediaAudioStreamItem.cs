@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaAudioStreamItem : AbstractModel
+    public class MediaAudioStreamItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bitrate of the audio stream. Unit: bps.
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// Sampling rate of the audio stream. Unit: hz.
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public long? SamplingRate{ get; set; }
 
         /// <summary>
         /// Audio stream encoding format, for example, aac.
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// Number of audio channels, for example, 2.
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public long? Channel{ get; set; }
 
         /// <summary>
         /// Audio Codecs.
         /// </summary>
-        [JsonProperty("Codecs")]
+        [Newtonsoft.Json.JsonProperty("Codecs")]
         public string Codecs{ get; set; }
 
         /// <summary>
         /// Audio loudness.
         /// </summary>
-        [JsonProperty("Loudness")]
+        [Newtonsoft.Json.JsonProperty("Loudness")]
         public float? Loudness{ get; set; }
 
 

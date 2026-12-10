@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateInstanceRequest : AbstractModel
+    public class UpdateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Instance name (1-50 English letters, Chinese characters, digits, hyphens -, or underscores _)
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Abandoned. Please use NodeInfoList.
         /// Number of nodes (2-50).
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public ulong? NodeNum{ get; set; }
 
         /// <summary>
         /// ES configuration item (JSON format string)
         /// </summary>
-        [JsonProperty("EsConfig")]
+        [Newtonsoft.Json.JsonProperty("EsConfig")]
         public string EsConfig{ get; set; }
 
         /// <summary>
         /// Password of the default user elastic (8–16 characters, including at least two of the following: [a-z,A-Z], [0-9], and special characters [-!@#$%&^*+=_:;,.?])
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// Public access policy for visualization components (Kibana and Cerebro)
         /// </summary>
-        [JsonProperty("EsAcl")]
+        [Newtonsoft.Json.JsonProperty("EsAcl")]
         public EsAcl EsAcl{ get; set; }
 
         /// <summary>
         /// Abandoned. Please use NodeInfoList.
         /// Disk size in GB
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// Abandoned. Please use NodeInfoList.
         /// Node specification<li>ES.S1.SMALL2: 1-core 2G</li><li>ES.S1.MEDIUM4: 2-core 4G</li><li>ES.S1.MEDIUM8: 2-core 8G</li><li>ES.S1.LARGE16: 4-core 16G</li><li>ES.S1.2XLARGE32: 8-core 32G</li><li>ES.S1.4XLARGE32: 16-core 32G</li><li>ES.S1.4XLARGE64: 16-core 64G</li>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// Abandoned. Please use NodeInfoList.
         /// Number of dedicated primary nodes (supports only 3 or 5)
         /// </summary>
-        [JsonProperty("MasterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeNum")]
         public ulong? MasterNodeNum{ get; set; }
 
         /// <summary>
         /// Abandoned. Please use NodeInfoList.
         /// Dedicated primary node specification<li>ES.S1.SMALL2: 1-core 2GB</li><li>ES.S1.MEDIUM4: 2-core 4GB</li><li>ES.S1.MEDIUM8: 2-core 8GB</li><li>ES.S1.LARGE16: 4-core 16GB</li><li>ES.S1.2XLARGE32: 8-core 32GB</li><li>ES.S1.4XLARGE32: 16-core 32GB</li><li>ES.S1.4XLARGE64: 16-core 64GB</li>
         /// </summary>
-        [JsonProperty("MasterNodeType")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeType")]
         public string MasterNodeType{ get; set; }
 
         /// <summary>
         /// Abandoned. Please use NodeInfoList.
         /// Dedicated primary node disk size (in GB. The system default configuration is 50 GB. Customization is temporarily not supported.)
         /// </summary>
-        [JsonProperty("MasterNodeDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeDiskSize")]
         public ulong? MasterNodeDiskSize{ get; set; }
 
         /// <summary>
         /// Whether to force restart when updating the configuration <li>true: force restart</li><li>false: do not force restart</li>Currently, this needs to be set only when updating EsConfig. The default value is false.
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// COS auto backup information
         /// </summary>
-        [JsonProperty("CosBackup")]
+        [Newtonsoft.Json.JsonProperty("CosBackup")]
         public CosBackup CosBackup{ get; set; }
 
         /// <summary>
         /// Node information list. You can transmit only the node to be updated and its corresponding specification information. Supported operations include <li>modifying the count of a node type</li><li>modifying the node specification and disk size of a node type</li><li>adding a node type (you need to simultaneously specify the node type, count, specification, disk, and other information)</li>. You can perform only one of the above operations at a time, and the disk type cannot be modified.
         /// </summary>
-        [JsonProperty("NodeInfoList")]
+        [Newtonsoft.Json.JsonProperty("NodeInfoList")]
         public NodeInfo[] NodeInfoList{ get; set; }
 
         /// <summary>
@@ -119,13 +117,13 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN: enabled.
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("PublicAccess")]
+        [Newtonsoft.Json.JsonProperty("PublicAccess")]
         public string PublicAccess{ get; set; }
 
         /// <summary>
         /// Public network access control list
         /// </summary>
-        [JsonProperty("EsPublicAcl")]
+        [Newtonsoft.Json.JsonProperty("EsPublicAcl")]
         public EsPublicAcl EsPublicAcl{ get; set; }
 
         /// <summary>
@@ -133,7 +131,7 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN: enabled.
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("KibanaPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPublicAccess")]
         public string KibanaPublicAccess{ get; set; }
 
         /// <summary>
@@ -141,61 +139,61 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN: enabled.
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("KibanaPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivateAccess")]
         public string KibanaPrivateAccess{ get; set; }
 
         /// <summary>
         /// Turn on or off user authentication for the basic version of ES 6.8 and above
         /// </summary>
-        [JsonProperty("BasicSecurityType")]
+        [Newtonsoft.Json.JsonProperty("BasicSecurityType")]
         public long? BasicSecurityType{ get; set; }
 
         /// <summary>
         /// Kibana private network port
         /// </summary>
-        [JsonProperty("KibanaPrivatePort")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivatePort")]
         public ulong? KibanaPrivatePort{ get; set; }
 
         /// <summary>
         /// 0: Scale out via blue-green change without restarting the cluster (default) 1: Scale out by unmounting disks with a cluster rolling restart
         /// </summary>
-        [JsonProperty("ScaleType")]
+        [Newtonsoft.Json.JsonProperty("ScaleType")]
         public long? ScaleType{ get; set; }
 
         /// <summary>
         /// Multi-AZ deployment
         /// </summary>
-        [JsonProperty("MultiZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneInfo")]
         public ZoneDetail[] MultiZoneInfo{ get; set; }
 
         /// <summary>
         /// Scenario template type. -1: not enabled. 1: common. 2: log. 3: search
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public long? SceneType{ get; set; }
 
         /// <summary>
         /// Kibana configuration item (JSON format string)
         /// </summary>
-        [JsonProperty("KibanaConfig")]
+        [Newtonsoft.Json.JsonProperty("KibanaConfig")]
         public string KibanaConfig{ get; set; }
 
         /// <summary>
         /// Visualize node configuration
         /// </summary>
-        [JsonProperty("WebNodeTypeInfo")]
+        [Newtonsoft.Json.JsonProperty("WebNodeTypeInfo")]
         public WebNodeTypeInfo WebNodeTypeInfo{ get; set; }
 
         /// <summary>
         /// Switch to the new network architecture
         /// </summary>
-        [JsonProperty("SwitchPrivateLink")]
+        [Newtonsoft.Json.JsonProperty("SwitchPrivateLink")]
         public string SwitchPrivateLink{ get; set; }
 
         /// <summary>
         /// Enable Cerebro
         /// </summary>
-        [JsonProperty("EnableCerebro")]
+        [Newtonsoft.Json.JsonProperty("EnableCerebro")]
         public bool? EnableCerebro{ get; set; }
 
         /// <summary>
@@ -203,7 +201,7 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN: enabled.
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("CerebroPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("CerebroPublicAccess")]
         public string CerebroPublicAccess{ get; set; }
 
         /// <summary>
@@ -211,19 +209,19 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN: enabled.
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("CerebroPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("CerebroPrivateAccess")]
         public string CerebroPrivateAccess{ get; set; }
 
         /// <summary>
         /// Newly-added or modified configuration group information
         /// </summary>
-        [JsonProperty("EsConfigSet")]
+        [Newtonsoft.Json.JsonProperty("EsConfigSet")]
         public EsConfigSetInfo EsConfigSet{ get; set; }
 
         /// <summary>
         /// Maintenance time slot.
         /// </summary>
-        [JsonProperty("OperationDuration")]
+        [Newtonsoft.Json.JsonProperty("OperationDuration")]
         public OperationDurationUpdated OperationDuration{ get; set; }
 
         /// <summary>
@@ -231,31 +229,31 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN: enabled.
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("KibanaAlteringPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaAlteringPublicAccess")]
         public string KibanaAlteringPublicAccess{ get; set; }
 
         /// <summary>
         /// Custom domain name of kibana on the private network
         /// </summary>
-        [JsonProperty("KibanaPrivateDomain")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivateDomain")]
         public string KibanaPrivateDomain{ get; set; }
 
         /// <summary>
         /// Custom domain name of cerebro on the private network
         /// </summary>
-        [JsonProperty("CerebroPrivateDomain")]
+        [Newtonsoft.Json.JsonProperty("CerebroPrivateDomain")]
         public string CerebroPrivateDomain{ get; set; }
 
         /// <summary>
         /// Change to an https cluster. http is selected by default.
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// Outbound access details of the node
         /// </summary>
-        [JsonProperty("OutboundPublicAcls")]
+        [Newtonsoft.Json.JsonProperty("OutboundPublicAcls")]
         public OutboundPublicAcl[] OutboundPublicAcls{ get; set; }
 
         /// <summary>
@@ -263,67 +261,67 @@ namespace TencentCloud.Es.V20180416.Models
         /// OPEN
         /// -CLOSE: disabled.
         /// </summary>
-        [JsonProperty("OutboundPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("OutboundPublicAccess")]
         public string OutboundPublicAccess{ get; set; }
 
         /// <summary>
         /// Parameter for delayed cvm launch
         /// </summary>
-        [JsonProperty("CvmDelayOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("CvmDelayOnlineTime")]
         public ulong? CvmDelayOnlineTime{ get; set; }
 
         /// <summary>
         /// Number of concurrent shard migrations
         /// </summary>
-        [JsonProperty("ShardAllocationConcurrents")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationConcurrents")]
         public ulong? ShardAllocationConcurrents{ get; set; }
 
         /// <summary>
         /// Shard migration concurrency speed
         /// </summary>
-        [JsonProperty("ShardAllocationBytes")]
+        [Newtonsoft.Json.JsonProperty("ShardAllocationBytes")]
         public ulong? ShardAllocationBytes{ get; set; }
 
         /// <summary>
         /// Read-write separation mode: -1: not enabled; 1: local read/write separation; 2: remote read/write separation.
         /// </summary>
-        [JsonProperty("ReadWriteMode")]
+        [Newtonsoft.Json.JsonProperty("ReadWriteMode")]
         public long? ReadWriteMode{ get; set; }
 
         /// <summary>
         /// Whether to enable the placement group async task
         /// </summary>
-        [JsonProperty("EnableScheduleRecoverGroup")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleRecoverGroup")]
         public bool? EnableScheduleRecoverGroup{ get; set; }
 
         /// <summary>
         /// Placement group async task maintenance time slot
         /// </summary>
-        [JsonProperty("EnableScheduleOperationDuration")]
+        [Newtonsoft.Json.JsonProperty("EnableScheduleOperationDuration")]
         public EnableScheduleOperationDuration EnableScheduleOperationDuration{ get; set; }
 
         /// <summary>
         /// Cluster protection: OPEN: enable, CLOSE: disable
         /// </summary>
-        [JsonProperty("EnableDestroyProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDestroyProtection")]
         public string EnableDestroyProtection{ get; set; }
 
         /// <summary>
         /// Auto capacity expansion parameter
         /// </summary>
-        [JsonProperty("AutoScaleDiskInfoList")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDiskInfoList")]
         public AutoScaleDiskInfo[] AutoScaleDiskInfoList{ get; set; }
 
         /// <summary>
         /// Auto-expansion delete parameter
         /// </summary>
-        [JsonProperty("AutoScaleDiskDeleteNodeTypeList")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDiskDeleteNodeTypeList")]
         public string[] AutoScaleDiskDeleteNodeTypeList{ get; set; }
 
         /// <summary>
         /// Other additional configuration, jvm or yml.
         /// </summary>
-        [JsonProperty("OtherConfig")]
+        [Newtonsoft.Json.JsonProperty("OtherConfig")]
         public OtherConfig OtherConfig{ get; set; }
 
 

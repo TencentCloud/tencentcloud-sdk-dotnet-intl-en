@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipSetting : AbstractModel
+    public class PipSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Audio selection: LIVE_SOURCE or AD_SOURCE
         /// </summary>
-        [JsonProperty("AudioSelection")]
+        [Newtonsoft.Json.JsonProperty("AudioSelection")]
         public string AudioSelection{ get; set; }
 
         /// <summary>
         /// Live streaming source layout configuration
         /// </summary>
-        [JsonProperty("LiveSourceLayout")]
+        [Newtonsoft.Json.JsonProperty("LiveSourceLayout")]
         public SourceLayout LiveSourceLayout{ get; set; }
 
         /// <summary>
         /// Advertisement source layout configuration
         /// </summary>
-        [JsonProperty("AdSourceLayout")]
+        [Newtonsoft.Json.JsonProperty("AdSourceLayout")]
         public SourceLayout AdSourceLayout{ get; set; }
 
         /// <summary>
         /// Background image URL, starting with http/https and ending in jpg/jpeg/png (only required for UPLOAD_CREATIVES)
         /// </summary>
-        [JsonProperty("BackgroundImgUrl")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImgUrl")]
         public string BackgroundImgUrl{ get; set; }
 
         /// <summary>
         /// Advertisement video URL, starting with http/https and ending in mp4 (only required for UPLOAD_CREATIVES)
         /// </summary>
-        [JsonProperty("AdSourceUrl")]
+        [Newtonsoft.Json.JsonProperty("AdSourceUrl")]
         public string AdSourceUrl{ get; set; }
 
 

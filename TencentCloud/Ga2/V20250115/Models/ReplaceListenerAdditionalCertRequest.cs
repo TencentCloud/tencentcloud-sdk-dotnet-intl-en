@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceListenerAdditionalCertRequest : AbstractModel
+    public class ReplaceListenerAdditionalCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Global acceleration instance ID.
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// Listener ID.
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// Certificate ID.
         /// </summary>
-        [JsonProperty("AdditionalCertificate")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCertificate")]
         public string AdditionalCertificate{ get; set; }
 
         /// <summary>
         /// Old certificate ID.
         /// </summary>
-        [JsonProperty("OldCertificate")]
+        [Newtonsoft.Json.JsonProperty("OldCertificate")]
         public string OldCertificate{ get; set; }
 
 

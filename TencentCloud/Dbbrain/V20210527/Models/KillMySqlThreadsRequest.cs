@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillMySqlThreadsRequest : AbstractModel
+    public class KillMySqlThreadsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// The stage of a session killing task. Valid values: `Prepare` (preparation stage), `Commit` (commit stage).
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// List of IDs of the MySQL sessions to be killed. This parameter is used in the `Prepare` stage.
         /// </summary>
-        [JsonProperty("Threads")]
+        [Newtonsoft.Json.JsonProperty("Threads")]
         public long?[] Threads{ get; set; }
 
         /// <summary>
         /// Execution ID. This parameter is used in the `Commit` stage.
         /// </summary>
-        [JsonProperty("SqlExecId")]
+        [Newtonsoft.Json.JsonProperty("SqlExecId")]
         public string SqlExecId{ get; set; }
 
         /// <summary>
         /// Service type. Valid values: `mysql` (TencentDB for MySQL), `cynosdb` (TDSQL-C for MySQL). Default value: `mysql`.
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// Whether to record the thread killing history. The default value is `true`, indicating “yes”. You can set it to `false` (“no”) to speed up the killing process.
         /// </summary>
-        [JsonProperty("RecordHistory")]
+        [Newtonsoft.Json.JsonProperty("RecordHistory")]
         public bool? RecordHistory{ get; set; }
 
 

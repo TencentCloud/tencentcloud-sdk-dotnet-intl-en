@@ -17,122 +17,120 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatInstanceInfo : AbstractModel
+    public class NatInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT instance ID
         /// </summary>
-        [JsonProperty("NatinsId")]
+        [Newtonsoft.Json.JsonProperty("NatinsId")]
         public string NatinsId{ get; set; }
 
         /// <summary>
         /// NAT instance name
         /// </summary>
-        [JsonProperty("NatinsName")]
+        [Newtonsoft.Json.JsonProperty("NatinsName")]
         public string NatinsName{ get; set; }
 
         /// <summary>
         /// Instance region
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 0: create new; 1: use existing
         /// </summary>
-        [JsonProperty("FwMode")]
+        [Newtonsoft.Json.JsonProperty("FwMode")]
         public long? FwMode{ get; set; }
 
         /// <summary>
         /// Instance bandwidth (Mbps)
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// Inbound traffic peak bandwidth (bps)
         /// </summary>
-        [JsonProperty("InFlowMax")]
+        [Newtonsoft.Json.JsonProperty("InFlowMax")]
         public long? InFlowMax{ get; set; }
 
         /// <summary>
         /// Outbound traffic peak bandwidth (bps)
         /// </summary>
-        [JsonProperty("OutFlowMax")]
+        [Newtonsoft.Json.JsonProperty("OutFlowMax")]
         public ulong? OutFlowMax{ get; set; }
 
         /// <summary>
         /// Chinese region information
         /// </summary>
-        [JsonProperty("RegionZh")]
+        [Newtonsoft.Json.JsonProperty("RegionZh")]
         public string RegionZh{ get; set; }
 
         /// <summary>
         /// Public IP array
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("EipAddress")]
+        [Newtonsoft.Json.JsonProperty("EipAddress")]
         public string[] EipAddress{ get; set; }
 
         /// <summary>
         /// Array of internal and external IPs
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("VpcIp")]
+        [Newtonsoft.Json.JsonProperty("VpcIp")]
         public string[] VpcIp{ get; set; }
 
         /// <summary>
         /// Array of subnets associated with an instance
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public string[] Subnets{ get; set; }
 
         /// <summary>
         /// 0: normal 1: initializing
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Region information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RegionDetail")]
+        [Newtonsoft.Json.JsonProperty("RegionDetail")]
         public string RegionDetail{ get; set; }
 
         /// <summary>
         /// Availability zone of the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneZh")]
+        [Newtonsoft.Json.JsonProperty("ZoneZh")]
         public string ZoneZh{ get; set; }
 
         /// <summary>
         /// Availability zone of the instance
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ZoneZhBak")]
+        [Newtonsoft.Json.JsonProperty("ZoneZhBak")]
         public string ZoneZhBak{ get; set; }
 
         /// <summary>
         /// Number of used rules.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleUsed")]
+        [Newtonsoft.Json.JsonProperty("RuleUsed")]
         public ulong? RuleUsed{ get; set; }
 
         /// <summary>
         /// The maximum number of rules allowed in the instance.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RuleMax")]
+        [Newtonsoft.Json.JsonProperty("RuleMax")]
         public ulong? RuleMax{ get; set; }
 
 

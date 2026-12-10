@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotGroup : AbstractModel
+    public class SnapshotGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the snapshot group ID.
         /// </summary>
-        [JsonProperty("SnapshotGroupId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupId")]
         public string SnapshotGroupId{ get; set; }
 
         /// <summary>
         /// Snapshot group type. NORMAL: common snapshot group, non-consistent snapshot.
         /// </summary>
-        [JsonProperty("SnapshotGroupType")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupType")]
         public string SnapshotGroupType{ get; set; }
 
         /// <summary>
         /// Specifies whether the snapshot group contains a system disk snapshot.
         /// </summary>
-        [JsonProperty("ContainRootSnapshot")]
+        [Newtonsoft.Json.JsonProperty("ContainRootSnapshot")]
         public bool? ContainRootSnapshot{ get; set; }
 
         /// <summary>
         /// Specifies the snapshot ID list included in the snapshot group.
         /// </summary>
-        [JsonProperty("SnapshotIdSet")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIdSet")]
         public string[] SnapshotIdSet{ get; set; }
 
         /// <summary>
@@ -55,63 +53,63 @@ namespace TencentCloud.Cbs.V20170312.Models
         /// <Li>ROLLBACKING: indicates the rollback is in progress.</li>.
         /// </ul>
         /// </summary>
-        [JsonProperty("SnapshotGroupState")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupState")]
         public string SnapshotGroupState{ get; set; }
 
         /// <summary>
         /// Specifies the snapshot group creation progress.
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// Specifies the snapshot group creation time.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Latest modification time of the snapshot group.
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// Specifies the image list associated with the snapshot group.
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public Image[] Images{ get; set; }
 
         /// <summary>
         /// Specifies the snapshot group name.
         /// </summary>
-        [JsonProperty("SnapshotGroupName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupName")]
         public string SnapshotGroupName{ get; set; }
 
         /// <summary>
         /// Number of images associated with the snapshot group.
         /// </summary>
-        [JsonProperty("ImageCount")]
+        [Newtonsoft.Json.JsonProperty("ImageCount")]
         public ulong? ImageCount{ get; set; }
 
         /// <summary>
         /// Specifies whether the snapshot group has permanent retention.
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// Specifies the snapshot group expiration time.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// Source automatic snapshot policy ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
 

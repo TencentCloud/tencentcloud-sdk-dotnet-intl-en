@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdatePeriodInfo : AbstractModel
+    public class UpdatePeriodInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Document update frequency type: 0 does not update. -H 1-hour granularity. Currently only support 24 (1 day), 72 (3 days), and 168 (7 days). Only valid for the Tencent document type when source=2.
         /// </summary>
-        [JsonProperty("UpdatePeriodH")]
+        [Newtonsoft.Json.JsonProperty("UpdatePeriodH")]
         public ulong? UpdatePeriodH{ get; set; }
 
 

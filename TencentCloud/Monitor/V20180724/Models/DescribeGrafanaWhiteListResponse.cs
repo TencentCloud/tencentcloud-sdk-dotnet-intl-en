@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGrafanaWhiteListResponse : AbstractModel
+    public class DescribeGrafanaWhiteListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array
         /// </summary>
-        [JsonProperty("WhiteList")]
+        [Newtonsoft.Json.JsonProperty("WhiteList")]
         public string[] WhiteList{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

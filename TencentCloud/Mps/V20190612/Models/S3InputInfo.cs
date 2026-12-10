@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class S3InputInfo : AbstractModel
+    public class S3InputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// S3 bucket.
         /// </summary>
-        [JsonProperty("S3Bucket")]
+        [Newtonsoft.Json.JsonProperty("S3Bucket")]
         public string S3Bucket{ get; set; }
 
         /// <summary>
@@ -35,25 +33,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// us-east-1  
         /// eu-west-3
         /// </summary>
-        [JsonProperty("S3Region")]
+        [Newtonsoft.Json.JsonProperty("S3Region")]
         public string S3Region{ get; set; }
 
         /// <summary>
         /// Media resource path in the S3 bucket.
         /// </summary>
-        [JsonProperty("S3Object")]
+        [Newtonsoft.Json.JsonProperty("S3Object")]
         public string S3Object{ get; set; }
 
         /// <summary>
         /// AWS private network access key id for media content.
         /// </summary>
-        [JsonProperty("S3SecretId")]
+        [Newtonsoft.Json.JsonProperty("S3SecretId")]
         public string S3SecretId{ get; set; }
 
         /// <summary>
         /// key for accessing media content over the AWS private network.
         /// </summary>
-        [JsonProperty("S3SecretKey")]
+        [Newtonsoft.Json.JsonProperty("S3SecretKey")]
         public string S3SecretKey{ get; set; }
 
 

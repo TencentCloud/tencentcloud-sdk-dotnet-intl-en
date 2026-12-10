@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentProcessNetwork : AbstractModel
+    public class RuleContentProcessNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Current process</p>
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
         /// <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
         /// </summary>
-        [JsonProperty("DstIP")]
+        [Newtonsoft.Json.JsonProperty("DstIP")]
         public string DstIP{ get; set; }
 
         /// <summary>
         /// <p>Parent process</p>
         /// </summary>
-        [JsonProperty("ParentProcess")]
+        [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
         /// <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
         /// </summary>
-        [JsonProperty("DstPorts")]
+        [Newtonsoft.Json.JsonProperty("DstPorts")]
         public ulong?[] DstPorts{ get; set; }
 
 

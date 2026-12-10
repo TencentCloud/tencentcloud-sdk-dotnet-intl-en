@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftSettingsInfo : AbstractModel
+    public class TimeShiftSettingsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether to enable time shifting. Option [OPEN|CLOSE].
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Enable time-shift bound domain name.
         /// </summary>
-        [JsonProperty("PlayDomain")]
+        [Newtonsoft.Json.JsonProperty("PlayDomain")]
         public string PlayDomain{ get; set; }
 
         /// <summary>
         /// The time when time-shift replay starts, in seconds, range [300, 1209600], default value 300.
         /// </summary>
-        [JsonProperty("StartoverWindow")]
+        [Newtonsoft.Json.JsonProperty("StartoverWindow")]
         public long? StartoverWindow{ get; set; }
 
 

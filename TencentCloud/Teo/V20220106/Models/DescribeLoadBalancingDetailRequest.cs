@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoadBalancingDetailRequest : AbstractModel
+    public class DescribeLoadBalancingDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancingId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancingId")]
         public string LoadBalancingId{ get; set; }
 
 

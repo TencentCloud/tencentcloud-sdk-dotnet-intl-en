@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebPageProtectDirRequest : AbstractModel
+    public class ModifyWebPageProtectDirRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Website protection directory address
         /// </summary>
-        [JsonProperty("ProtectDirAddr")]
+        [Newtonsoft.Json.JsonProperty("ProtectDirAddr")]
         public string ProtectDirAddr{ get; set; }
 
         /// <summary>
         /// Name of the website protection directory
         /// </summary>
-        [JsonProperty("ProtectDirName")]
+        [Newtonsoft.Json.JsonProperty("ProtectDirName")]
         public string ProtectDirName{ get; set; }
 
         /// <summary>
         /// Protected file types, separated by semicolons
         /// </summary>
-        [JsonProperty("ProtectFileType")]
+        [Newtonsoft.Json.JsonProperty("ProtectFileType")]
         public string ProtectFileType{ get; set; }
 
         /// <summary>
         /// Protection machine list information
         /// </summary>
-        [JsonProperty("HostConfig")]
+        [Newtonsoft.Json.JsonProperty("HostConfig")]
         public ProtectHostConfig[] HostConfig{ get; set; }
 
 

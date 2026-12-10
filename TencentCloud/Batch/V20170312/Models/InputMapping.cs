@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputMapping : AbstractModel
+    public class InputMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source path
         /// </summary>
-        [JsonProperty("SourcePath")]
+        [Newtonsoft.Json.JsonProperty("SourcePath")]
         public string SourcePath{ get; set; }
 
         /// <summary>
         /// Destination path
         /// </summary>
-        [JsonProperty("DestinationPath")]
+        [Newtonsoft.Json.JsonProperty("DestinationPath")]
         public string DestinationPath{ get; set; }
 
         /// <summary>
         /// Mounting configuration item parameter
         /// </summary>
-        [JsonProperty("MountOptionParameter")]
+        [Newtonsoft.Json.JsonProperty("MountOptionParameter")]
         public string MountOptionParameter{ get; set; }
 
 

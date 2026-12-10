@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ecdn.V20191012.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEcdnDomainStatisticsRequest : AbstractModel
+    public class DescribeEcdnDomainStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query start time, such as 2019-12-13 00:00:00.
         /// The time span cannot exceed 90 days.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Query end time, such as 2019-12-13 23:59:59.
         /// The time span cannot exceed 90 days.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -44,32 +42,32 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// bandwidth: bandwidth (in bps)
         /// request: number of requests
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public string[] Metrics{ get; set; }
 
         /// <summary>
         /// Specifies the list of domain names to be queried
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// Specifies the project ID to be queried, which can be viewed [here](https://console.cloud.tencent.com/project)
         /// If no domain name is entered, the specified project will be queried; otherwise, the domain name will prevail
         /// </summary>
-        [JsonProperty("Projects")]
+        [Newtonsoft.Json.JsonProperty("Projects")]
         public long?[] Projects{ get; set; }
 
         /// <summary>
         /// Pagination offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of entries per page. Default value: 1000. Maximum value: 3,000.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Ecdn.V20191012.Models
         /// global: global
         /// Default value: global
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
 

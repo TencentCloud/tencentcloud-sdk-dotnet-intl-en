@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWorkloadGroupRequest : AbstractModel
+    public class ModifyWorkloadGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Modified resource group information
         /// </summary>
-        [JsonProperty("WorkloadGroup")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroup")]
         public WorkloadGroupConfig WorkloadGroup{ get; set; }
 
 

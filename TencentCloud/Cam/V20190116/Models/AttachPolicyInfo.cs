@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachPolicyInfo : AbstractModel
+    public class AttachPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Policy ID
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public ulong? PolicyId{ get; set; }
 
         /// <summary>
         /// Policy name
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// Time created
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// How the policy was created: 1: Via console; 2: Via syntax
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("CreateMode")]
+        [Newtonsoft.Json.JsonProperty("CreateMode")]
         public ulong? CreateMode{ get; set; }
 
         /// <summary>
         /// Valid values: `user` and `QCS`
         /// Note: This field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// Policy remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Root account of the operator associating the policy
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OperateOwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OperateOwnerUin")]
         public string OperateOwnerUin{ get; set; }
 
         /// <summary>
         /// The ID of the account associating the policy. If `UinType` is 0, this indicates that this is a sub-account `UIN`. If `UinType` is 1, this indicates this is a role ID
         /// </summary>
-        [JsonProperty("OperateUin")]
+        [Newtonsoft.Json.JsonProperty("OperateUin")]
         public string OperateUin{ get; set; }
 
         /// <summary>
         /// If `UinType` is 0, `OperateUin` indicates that this is a sub-account `UIN`. If `UinType` is 1, `OperateUin` indicates that this is a role ID
         /// </summary>
-        [JsonProperty("OperateUinType")]
+        [Newtonsoft.Json.JsonProperty("OperateUinType")]
         public ulong? OperateUinType{ get; set; }
 
         /// <summary>
         /// Queries if the policy has been deactivated
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Deactived")]
+        [Newtonsoft.Json.JsonProperty("Deactived")]
         public ulong? Deactived{ get; set; }
 
         /// <summary>
         /// List of deprecated products
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DeactivedDetail")]
+        [Newtonsoft.Json.JsonProperty("DeactivedDetail")]
         public string[] DeactivedDetail{ get; set; }
 
 

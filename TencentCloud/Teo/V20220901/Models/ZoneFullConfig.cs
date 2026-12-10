@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneFullConfig : AbstractModel
+    public class ZoneFullConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Syntax version. It defaults to 1.0. An error will be reported if you input other values.</p>
         /// </summary>
-        [JsonProperty("FormatVersion")]
+        [Newtonsoft.Json.JsonProperty("FormatVersion")]
         public string FormatVersion{ get; set; }
 
         /// <summary>
         /// <p>Site-level configuration, including all configuration items in "Site Acceleration". All items are required; otherwise, the configuration is invalid.</p>
         /// </summary>
-        [JsonProperty("ZoneConfig")]
+        [Newtonsoft.Json.JsonProperty("ZoneConfig")]
         public ZoneConfig ZoneConfig{ get; set; }
 
         /// <summary>
         /// <p>Site-level custom variable configuration, including variable definition and variable operations.</p>
         /// </summary>
-        [JsonProperty("ZoneCustomVariables")]
+        [Newtonsoft.Json.JsonProperty("ZoneCustomVariables")]
         public ZoneCustomVariables ZoneCustomVariables{ get; set; }
 
         /// <summary>
         /// <p>Rule-level configuration, including all rules in the rule engine. The array can be empty, indicating that no rules are enabled.</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public ConfigGroupRuleEngineItem[] Rules{ get; set; }
 
         /// <summary>
         /// <p>Web security protection settings, corresponding to the functions supported in "Security Protection - Web Protection" in the console.</p>
         /// </summary>
-        [JsonProperty("WebSecurity")]
+        [Newtonsoft.Json.JsonProperty("WebSecurity")]
         public WebSecurity WebSecurity{ get; set; }
 
         /// <summary>
         /// <p>Edge function trigger rule configuration, including all rules in the edge function. The array can be empty, indicating that no rules are enabled.</p>
         /// </summary>
-        [JsonProperty("FunctionTriggers")]
+        [Newtonsoft.Json.JsonProperty("FunctionTriggers")]
         public ConfigGroupFunctionTrigger[] FunctionTriggers{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbuseReport : AbstractModel
+    public class AbuseReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Send time</p>
         /// </summary>
-        [JsonProperty("DeliverTime")]
+        [Newtonsoft.Json.JsonProperty("DeliverTime")]
         public string DeliverTime{ get; set; }
 
         /// <summary>
         /// <p>Sender address</p>
         /// </summary>
-        [JsonProperty("OriginalMailFrom")]
+        [Newtonsoft.Json.JsonProperty("OriginalMailFrom")]
         public string OriginalMailFrom{ get; set; }
 
         /// <summary>
         /// <p>Receive email address</p>
         /// </summary>
-        [JsonProperty("OriginalRcptTo")]
+        [Newtonsoft.Json.JsonProperty("OriginalRcptTo")]
         public string OriginalRcptTo{ get; set; }
 
         /// <summary>
         /// <p>Sender domain name</p>
         /// </summary>
-        [JsonProperty("FromDomain")]
+        [Newtonsoft.Json.JsonProperty("FromDomain")]
         public string FromDomain{ get; set; }
 
         /// <summary>
         /// <p>Complaint time</p>
         /// </summary>
-        [JsonProperty("ComplainTime")]
+        [Newtonsoft.Json.JsonProperty("ComplainTime")]
         public string ComplainTime{ get; set; }
 
         /// <summary>
         /// <p>Recipient domain name</p>
         /// </summary>
-        [JsonProperty("Mta")]
+        [Newtonsoft.Json.JsonProperty("Mta")]
         public string Mta{ get; set; }
 
         /// <summary>
         /// <p>Source ip</p>
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// <p>Data time</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// <p>Template ID</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>bulkId</p>
         /// </summary>
-        [JsonProperty("BulkId")]
+        [Newtonsoft.Json.JsonProperty("BulkId")]
         public string BulkId{ get; set; }
 
         /// <summary>
         /// <p>Message-Id of the mail</p>
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// <p>Complaint time</p>
         /// </summary>
-        [JsonProperty("AbuseTime")]
+        [Newtonsoft.Json.JsonProperty("AbuseTime")]
         public string AbuseTime{ get; set; }
 
         /// <summary>
         /// <p>Email Subject</p>
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
 

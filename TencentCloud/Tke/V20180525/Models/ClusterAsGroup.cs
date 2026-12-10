@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterAsGroup : AbstractModel
+    public class ClusterAsGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scaling group ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// Scaling group status (`enabled`, `enabling`, `disabled`, `disabling`, `updating`, `deleting`, `scaleDownEnabling`, `scaleDownDisabling`)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Whether the node is set to unschedulable
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("IsUnschedulable")]
+        [Newtonsoft.Json.JsonProperty("IsUnschedulable")]
         public bool? IsUnschedulable{ get; set; }
 
         /// <summary>
         /// Scaling group label list
         /// Note: this field may return null, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
 

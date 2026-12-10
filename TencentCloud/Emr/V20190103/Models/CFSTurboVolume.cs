@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CFSTurboVolume : AbstractModel
+    public class CFSTurboVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Storage volume name.</p>
         /// </summary>
-        [JsonProperty("VolumeName")]
+        [Newtonsoft.Json.JsonProperty("VolumeName")]
         public string VolumeName{ get; set; }
 
         /// <summary>
         /// <p>File system ID.</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// <p>CFSId</p>
         /// </summary>
-        [JsonProperty("FSId")]
+        [Newtonsoft.Json.JsonProperty("FSId")]
         public string FSId{ get; set; }
 
         /// <summary>
         /// <p>Mount point IP address.</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// <p>CFS subdirectory.</p>
         /// </summary>
-        [JsonProperty("SubPath")]
+        [Newtonsoft.Json.JsonProperty("SubPath")]
         public string SubPath{ get; set; }
 
         /// <summary>
         /// <p>Lustre mount root directory. The default value is /cfs.</p>
         /// </summary>
-        [JsonProperty("RootDir")]
+        [Newtonsoft.Json.JsonProperty("RootDir")]
         public string RootDir{ get; set; }
 
 

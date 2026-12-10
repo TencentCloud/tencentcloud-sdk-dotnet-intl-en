@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIndexRequest : AbstractModel
+    public class CreateIndexRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Log topic Id.
         /// -Obtain the log topic Id through [Get Log Topic List](https://www.tencentcloud.com/document/product/614/56454?from_cn_redirect=1).
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Index rule
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public RuleInfo Rule{ get; set; }
 
         /// <summary>
         /// Whether to take effect. Default value: true
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// * `false`: Full-text indexing does not include internal fields.
         /// * `true`: Full-text indexing includes internal fields.
         /// </summary>
-        [JsonProperty("IncludeInternalFields")]
+        [Newtonsoft.Json.JsonProperty("IncludeInternalFields")]
         public bool? IncludeInternalFields{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// * `1`: Full-text indexing includes all metadata fields.
         /// * `2`: Full-text indexing does not include metadata fields.
         /// </summary>
-        [JsonProperty("MetadataFlag")]
+        [Newtonsoft.Json.JsonProperty("MetadataFlag")]
         public ulong? MetadataFlag{ get; set; }
 
         /// <summary>
         /// Custom log parsing exception storage fields
         /// </summary>
-        [JsonProperty("CoverageField")]
+        [Newtonsoft.Json.JsonProperty("CoverageField")]
         public string CoverageField{ get; set; }
 
 

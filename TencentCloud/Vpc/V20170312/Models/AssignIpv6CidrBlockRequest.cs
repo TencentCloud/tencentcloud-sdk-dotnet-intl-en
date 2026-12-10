@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6CidrBlockRequest : AbstractModel
+    public class AssignIpv6CidrBlockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The `ID` of the `VPC`, such as `vpc-f49l6u0z`.
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

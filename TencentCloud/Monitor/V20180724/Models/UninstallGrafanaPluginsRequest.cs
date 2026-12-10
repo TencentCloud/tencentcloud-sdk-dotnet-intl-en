@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UninstallGrafanaPluginsRequest : AbstractModel
+    public class UninstallGrafanaPluginsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of plugin IDs, such as "PluginIds": [ "grafana-clock-panel" ]. The plugin ID can be obtained through the `DescribePluginOverviews` API.
         /// </summary>
-        [JsonProperty("PluginIds")]
+        [Newtonsoft.Json.JsonProperty("PluginIds")]
         public string[] PluginIds{ get; set; }
 
         /// <summary>
         /// TCMG instance ID, such as “grafana-abcdefg”.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

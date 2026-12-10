@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceRenewLoadBalancerRequest : AbstractModel
+    public class InquiryPriceRenewLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cloud load balancer instance. you can call the [DescribeLoadBalancers](https://www.tencentcloud.com/document/product/1108/48459?from_cn_redirect=1) API to query the ID.
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Renewal period
         /// </summary>
-        [JsonProperty("LoadBalancerChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerChargePrepaid")]
         public LBChargePrepaid LoadBalancerChargePrepaid{ get; set; }
 
 

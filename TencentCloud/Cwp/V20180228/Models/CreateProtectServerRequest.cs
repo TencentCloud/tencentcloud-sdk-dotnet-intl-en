@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProtectServerRequest : AbstractModel
+    public class CreateProtectServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Protection directory address
         /// </summary>
-        [JsonProperty("ProtectDir")]
+        [Newtonsoft.Json.JsonProperty("ProtectDir")]
         public string ProtectDir{ get; set; }
 
         /// <summary>
         /// Information of protected machines
         /// </summary>
-        [JsonProperty("ProtectHostConfig")]
+        [Newtonsoft.Json.JsonProperty("ProtectHostConfig")]
         public ProtectHostConfig[] ProtectHostConfig{ get; set; }
 
 

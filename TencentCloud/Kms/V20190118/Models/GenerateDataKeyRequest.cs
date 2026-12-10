@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateDataKeyRequest : AbstractModel
+    public class GenerateDataKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Globally unique CMK ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
         /// </summary>
-        [JsonProperty("KeySpec")]
+        [Newtonsoft.Json.JsonProperty("KeySpec")]
         public string KeySpec{ get; set; }
 
         /// <summary>
         /// Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
         /// </summary>
-        [JsonProperty("NumberOfBytes")]
+        [Newtonsoft.Json.JsonProperty("NumberOfBytes")]
         public ulong? NumberOfBytes{ get; set; }
 
         /// <summary>
         /// JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
         /// </summary>
-        [JsonProperty("EncryptionContext")]
+        [Newtonsoft.Json.JsonProperty("EncryptionContext")]
         public string EncryptionContext{ get; set; }
 
         /// <summary>
         /// PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
         /// </summary>
-        [JsonProperty("EncryptionPublicKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptionPublicKey")]
         public string EncryptionPublicKey{ get; set; }
 
         /// <summary>
         /// Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
         /// </summary>
-        [JsonProperty("EncryptionAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptionAlgorithm")]
         public string EncryptionAlgorithm{ get; set; }
 
         /// <summary>
         /// Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
         /// </summary>
-        [JsonProperty("IsHostedByKms")]
+        [Newtonsoft.Json.JsonProperty("IsHostedByKms")]
         public ulong? IsHostedByKms{ get; set; }
 
         /// <summary>
         /// Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
         /// </summary>
-        [JsonProperty("DataKeyName")]
+        [Newtonsoft.Json.JsonProperty("DataKeyName")]
         public string DataKeyName{ get; set; }
 
         /// <summary>
         /// Describes the data key. maximum 100 bytes.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
         /// </summary>
-        [JsonProperty("HsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("HsmClusterId")]
         public string HsmClusterId{ get; set; }
 
         /// <summary>
         /// Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

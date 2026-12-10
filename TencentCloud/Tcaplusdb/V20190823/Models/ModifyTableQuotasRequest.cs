@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTableQuotasRequest : AbstractModel
+    public class ModifyTableQuotasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID of the cluster where the table to be scaled resides
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// List of quotas of tables selected for modification
         /// </summary>
-        [JsonProperty("TableQuotas")]
+        [Newtonsoft.Json.JsonProperty("TableQuotas")]
         public SelectedTableInfoNew[] TableQuotas{ get; set; }
 
 

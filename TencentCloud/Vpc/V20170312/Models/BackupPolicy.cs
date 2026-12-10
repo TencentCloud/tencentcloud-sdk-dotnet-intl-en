@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPolicy : AbstractModel
+    public class BackupPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Scheduled backup day. Values: `monday`, `tuesday`, `wednesday`, `thursday`, `friday`, `saturday`, `sunday`.
         /// </summary>
-        [JsonProperty("BackupDay")]
+        [Newtonsoft.Json.JsonProperty("BackupDay")]
         public string BackupDay{ get; set; }
 
         /// <summary>
         /// Backup point in time. Format: HH:mm:ss.
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
 

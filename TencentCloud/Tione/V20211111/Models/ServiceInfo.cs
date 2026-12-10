@@ -17,248 +17,246 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceInfo : AbstractModel
+    public class ServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Expected number of running Pods. The instance is 0 when the stop status is reached.Corresponding relationships under different billing and scaling modes are as follows.PREPAID and POSTPAID_BY_HOUR:Corresponding number of instances in the manual scaling mode.Corresponding number of instances based on the default time-based policy in the auto-scaling mode.HYBRID_PAID:
         /// Corresponding number of instances for postpaid instances in the manual scaling mode.Corresponding number of instances under the default time-based policy for postpaid instances in the auto-scaling mode.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// Image information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// Environment variables.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public EnvVar[] Env{ get; set; }
 
         /// <summary>
         /// Resource information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceInfo Resources{ get; set; }
 
         /// <summary>
         /// Type specifications corresponding to the postpaid instance.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// Model information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModelInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelInfo")]
         public ModelInfo ModelInfo{ get; set; }
 
         /// <summary>
         /// Whether to enable logs.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public bool? LogEnable{ get; set; }
 
         /// <summary>
         /// Log configurations.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public LogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// Whether to enable authentication.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AuthorizationEnable")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationEnable")]
         public bool? AuthorizationEnable{ get; set; }
 
         /// <summary>
         /// HPA configurations.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HorizontalPodAutoscaler")]
+        [Newtonsoft.Json.JsonProperty("HorizontalPodAutoscaler")]
         public HorizontalPodAutoscaler HorizontalPodAutoscaler{ get; set; }
 
         /// <summary>
         /// Description of the service status.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public WorkloadStatus Status{ get; set; }
 
         /// <summary>
         /// Weight.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Weight")]
+        [Newtonsoft.Json.JsonProperty("Weight")]
         public ulong? Weight{ get; set; }
 
         /// <summary>
         /// Total resources.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResourceTotal")]
+        [Newtonsoft.Json.JsonProperty("ResourceTotal")]
         public ResourceInfo ResourceTotal{ get; set; }
 
         /// <summary>
         /// Number of historical instances.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OldReplicas")]
+        [Newtonsoft.Json.JsonProperty("OldReplicas")]
         public long? OldReplicas{ get; set; }
 
         /// <summary>
         /// This parameter is valid when the billing mode is HYBRID_PAID, and is used to identify the number of prepaid instances in the hybrid billing mode. The default value is 1 if this parameter is left unspecified.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HybridBillingPrepaidReplicas")]
+        [Newtonsoft.Json.JsonProperty("HybridBillingPrepaidReplicas")]
         public long? HybridBillingPrepaidReplicas{ get; set; }
 
         /// <summary>
         /// Number of instances during the historical HYBRID_PAID period. The user restores services.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("OldHybridBillingPrepaidReplicas")]
+        [Newtonsoft.Json.JsonProperty("OldHybridBillingPrepaidReplicas")]
         public long? OldHybridBillingPrepaidReplicas{ get; set; }
 
         /// <summary>
         /// Whether to enable hot update for the model. By default, hot update is disabled.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModelHotUpdateEnable")]
+        [Newtonsoft.Json.JsonProperty("ModelHotUpdateEnable")]
         public bool? ModelHotUpdateEnable{ get; set; }
 
         /// <summary>
         /// Service specification alias.
         /// </summary>
-        [JsonProperty("InstanceAlias")]
+        [Newtonsoft.Json.JsonProperty("InstanceAlias")]
         public string InstanceAlias{ get; set; }
 
         /// <summary>
         /// Instance quantity adjusting mode. Defaults to manual.Supported valid values: AUTO (automatic), MANUAL (manual).Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScaleMode")]
+        [Newtonsoft.Json.JsonProperty("ScaleMode")]
         public string ScaleMode{ get; set; }
 
         /// <summary>
         /// Scheduled scaling task.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CronScaleJobs")]
+        [Newtonsoft.Json.JsonProperty("CronScaleJobs")]
         public CronScaleJob[] CronScaleJobs{ get; set; }
 
         /// <summary>
         /// Scheduled scaling policy.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScaleStrategy")]
+        [Newtonsoft.Json.JsonProperty("ScaleStrategy")]
         public string ScaleStrategy{ get; set; }
 
         /// <summary>
         /// Configurations of the scheduled stop.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ScheduledAction")]
+        [Newtonsoft.Json.JsonProperty("ScheduledAction")]
         public ScheduledAction ScheduledAction{ get; set; }
 
         /// <summary>
         /// Instance list.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PodList")]
+        [Newtonsoft.Json.JsonProperty("PodList")]
         [System.Obsolete]
         public string[] PodList{ get; set; }
 
         /// <summary>
         /// Pod list information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Pods")]
+        [Newtonsoft.Json.JsonProperty("Pods")]
         [System.Obsolete]
         public Pod Pods{ get; set; }
 
         /// <summary>
         /// Pod list information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PodInfos")]
+        [Newtonsoft.Json.JsonProperty("PodInfos")]
         public Pod[] PodInfos{ get; set; }
 
         /// <summary>
         /// Configurations related to speed limit and throttling of services.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceLimit")]
+        [Newtonsoft.Json.JsonProperty("ServiceLimit")]
         public ServiceLimit ServiceLimit{ get; set; }
 
         /// <summary>
         /// Whether to enable model acceleration, which is only valid for models in the StableDiffusion (dynamic acceleration) format.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ModelTurboEnable")]
+        [Newtonsoft.Json.JsonProperty("ModelTurboEnable")]
         public bool? ModelTurboEnable{ get; set; }
 
         /// <summary>
         /// Mounting.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("VolumeMount")]
+        [Newtonsoft.Json.JsonProperty("VolumeMount")]
         public VolumeMount VolumeMount{ get; set; }
 
         /// <summary>
         /// Inference code information.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("InferCodeInfo")]
+        [Newtonsoft.Json.JsonProperty("InferCodeInfo")]
         public InferCodeInfo InferCodeInfo{ get; set; }
 
         /// <summary>
         /// Service startup command.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// Settings of enabling the TI-ONE private network to access external resources.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceEIP")]
+        [Newtonsoft.Json.JsonProperty("ServiceEIP")]
         public ServiceEIP ServiceEIP{ get; set; }
 
         /// <summary>
         /// Service port, with the default value of 8501.Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServicePort")]
+        [Newtonsoft.Json.JsonProperty("ServicePort")]
         public long? ServicePort{ get; set; }
 
         /// <summary>
         /// Graceful exit time limit of the service, in seconds. Default value: 30. Minimum value: 1.
         /// </summary>
-        [JsonProperty("TerminationGracePeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("TerminationGracePeriodSeconds")]
         public long? TerminationGracePeriodSeconds{ get; set; }
 
         /// <summary>
         /// Command executed before the service instance stops. The instance ends after the command execution is completed or after the execution time exceeds the graceful exit time limit.
         /// </summary>
-        [JsonProperty("PreStopCommand")]
+        [Newtonsoft.Json.JsonProperty("PreStopCommand")]
         public string[] PreStopCommand{ get; set; }
 
         /// <summary>
         /// Whether to enable the gRPC port.
         /// </summary>
-        [JsonProperty("GrpcEnable")]
+        [Newtonsoft.Json.JsonProperty("GrpcEnable")]
         public bool? GrpcEnable{ get; set; }
 
         /// <summary>
         /// Health probe.
         /// </summary>
-        [JsonProperty("HealthProbe")]
+        [Newtonsoft.Json.JsonProperty("HealthProbe")]
         public HealthProbe HealthProbe{ get; set; }
 
         /// <summary>
         /// Rolling update configurations.
         /// </summary>
-        [JsonProperty("RollingUpdate")]
+        [Newtonsoft.Json.JsonProperty("RollingUpdate")]
         public RollingUpdate RollingUpdate{ get; set; }
 
         /// <summary>
         /// Number of instances per replica. This parameter is valid only when the deployment type is DIST or ROLE. Default value: 1.
         /// </summary>
-        [JsonProperty("InstancePerReplicas")]
+        [Newtonsoft.Json.JsonProperty("InstancePerReplicas")]
         public long? InstancePerReplicas{ get; set; }
 
         /// <summary>
         /// Batch data disk mounting configurations.
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
 

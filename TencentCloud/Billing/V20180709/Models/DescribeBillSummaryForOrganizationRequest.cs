@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBillSummaryForOrganizationRequest : AbstractModel
+    public class DescribeBillSummaryForOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Bill month in the format of "yyyy-mm".
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Bill dimension. Valid values: `business`, `project`, `region`, `payMode`, and `tag`.
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// Tag key. Pass in it when `GroupType` is `tag`.
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string[] TagKey{ get; set; }
 
 

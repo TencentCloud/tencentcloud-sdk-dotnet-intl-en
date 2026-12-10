@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosSettings : AbstractModel
+    public class CosSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Region of COS.
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Bucket name of COS.
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// COS file output path, can be empty, ends with / if not empty.
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// User-defined name supports 1 to 32 characters consisting of digits, letters, underscores (_), and hyphens (-).
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// COS file suffix is only supported for jpg.
         /// </summary>
-        [JsonProperty("FileExt")]
+        [Newtonsoft.Json.JsonProperty("FileExt")]
         public string FileExt{ get; set; }
 
         /// <summary>
         /// Support [unix|utc0]. Default is unix.
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
 

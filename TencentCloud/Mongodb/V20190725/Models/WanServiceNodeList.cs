@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WanServiceNodeList : AbstractModel
+    public class WanServiceNodeList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vip and port information of the instance node.
         /// </summary>
-        [JsonProperty("VipVport")]
+        [Newtonsoft.Json.JsonProperty("VipVport")]
         public string VipVport{ get; set; }
 
         /// <summary>
         /// The listening port of a CLB listener ranges from 1 to 65535.
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public string ListenerPort{ get; set; }
 
 

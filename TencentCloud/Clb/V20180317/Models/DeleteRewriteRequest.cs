@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRewriteRequest : AbstractModel
+    public class DeleteRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CLB instance ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// Source listener ID
         /// </summary>
-        [JsonProperty("SourceListenerId")]
+        [Newtonsoft.Json.JsonProperty("SourceListenerId")]
         public string SourceListenerId{ get; set; }
 
         /// <summary>
         /// Target listener ID
         /// </summary>
-        [JsonProperty("TargetListenerId")]
+        [Newtonsoft.Json.JsonProperty("TargetListenerId")]
         public string TargetListenerId{ get; set; }
 
         /// <summary>
         /// Redirection relationship between forwarding rules
         /// </summary>
-        [JsonProperty("RewriteInfos")]
+        [Newtonsoft.Json.JsonProperty("RewriteInfos")]
         public RewriteLocationMap[] RewriteInfos{ get; set; }
 
 

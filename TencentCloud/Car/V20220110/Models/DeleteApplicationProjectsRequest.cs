@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApplicationProjectsRequest : AbstractModel
+    public class DeleteApplicationProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID list of cloud application projects.
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
 

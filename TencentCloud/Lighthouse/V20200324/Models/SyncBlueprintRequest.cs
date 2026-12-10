@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncBlueprintRequest : AbstractModel
+    public class SyncBlueprintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image ID.
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// List of target regions for image synchronization.
         /// </summary>
-        [JsonProperty("DestinationRegions")]
+        [Newtonsoft.Json.JsonProperty("DestinationRegions")]
         public string[] DestinationRegions{ get; set; }
 
 

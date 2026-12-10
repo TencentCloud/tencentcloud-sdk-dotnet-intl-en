@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEKYCWebhookRequest : AbstractModel
+    public class UpdateEKYCWebhookRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID of the Webhook configuration to be updated</p>
         /// </summary>
-        [JsonProperty("WebhookId")]
+        [Newtonsoft.Json.JsonProperty("WebhookId")]
         public long? WebhookId{ get; set; }
 
         /// <summary>
         /// <p>New Webhook name</p>
         /// </summary>
-        [JsonProperty("WebhookName")]
+        [Newtonsoft.Json.JsonProperty("WebhookName")]
         public string WebhookName{ get; set; }
 
         /// <summary>
         /// <p>New callback URL, must be HTTPS protocol</p>
         /// </summary>
-        [JsonProperty("WebhookURL")]
+        [Newtonsoft.Json.JsonProperty("WebhookURL")]
         public string WebhookURL{ get; set; }
 
         /// <summary>
         /// <p>Callback signature key, up to 128 characters. Used for HMAC-SHA256 signature verification of subsequent callback messages. If not provided, signature is not enabled. We recommend using OpenSSL random bytes to generate the key. Recommended command: openssl rand -base64 32    </p><blockquote><p>Our side uses your configured <code>SignatureKey</code> to calculate the HMAC-SHA256 signature over "timestamp (<code>X-Webhook-Timestamp</code>) + <code>.</code> + request body", and puts the hexadecimal result in the request header <code>X-Webhook-Signature</code>. The message itself is unencrypted and transmitted over HTTPS. Use the same key to recalculate and compare the signature following the same rule to confirm that the notification source is trustworthy and the content has not been tampered with.</p></blockquote>
         /// </summary>
-        [JsonProperty("SignatureKey")]
+        [Newtonsoft.Json.JsonProperty("SignatureKey")]
         public string SignatureKey{ get; set; }
 
 

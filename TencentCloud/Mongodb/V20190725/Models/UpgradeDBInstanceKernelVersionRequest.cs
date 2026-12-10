@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeDBInstanceKernelVersionRequest : AbstractModel
+    public class UpgradeDBInstanceKernelVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of instance IDs, which are in the format of cmgo-p8vnipr5. It is the same as the format of the instance ID displayed on the TencentDB for MongoDB console page.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Whether to perform the upgrade during the maintenance period. 0 - no; 1 - yes.
         /// </summary>
-        [JsonProperty("InMaintenance")]
+        [Newtonsoft.Json.JsonProperty("InMaintenance")]
         public long? InMaintenance{ get; set; }
 
 

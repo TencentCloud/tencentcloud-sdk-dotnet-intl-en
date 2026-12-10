@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessBindingsRequest : AbstractModel
+    public class DescribeRabbitMQServerlessBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance Id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Vhost parameter</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>Pagination offset</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>Pagination limit</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>Search keywords, do fuzzy search based on source exchange name/target resource name</p>
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// <p>Precise search and filter based on source Exchange</p>
         /// </summary>
-        [JsonProperty("SourceExchange")]
+        [Newtonsoft.Json.JsonProperty("SourceExchange")]
         public string SourceExchange{ get; set; }
 
         /// <summary>
         /// <p>Precise search filter based on target QueueName and DestinationExchange cannot be set both at the same time</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>Precise search filter based on target Exchange and QueueName filter cannot be set both at the same time</p>
         /// </summary>
-        [JsonProperty("DestinationExchange")]
+        [Newtonsoft.Json.JsonProperty("DestinationExchange")]
         public string DestinationExchange{ get; set; }
 
 

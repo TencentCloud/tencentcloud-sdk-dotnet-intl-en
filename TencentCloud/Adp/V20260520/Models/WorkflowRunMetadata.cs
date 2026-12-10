@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowRunMetadata : AbstractModel
+    public class WorkflowRunMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User input.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// Name of the main model
         /// </summary>
-        [JsonProperty("MainModelName")]
+        [Newtonsoft.Json.JsonProperty("MainModelName")]
         public string MainModelName{ get; set; }
 
         /// <summary>
         /// API parameter configuration
         /// </summary>
-        [JsonProperty("CustomVariableList")]
+        [Newtonsoft.Json.JsonProperty("CustomVariableList")]
         public CustomVariable[] CustomVariableList{ get; set; }
 
         /// <summary>
         /// Flowchart of the workflow
         /// </summary>
-        [JsonProperty("WorkflowGraph")]
+        [Newtonsoft.Json.JsonProperty("WorkflowGraph")]
         public string WorkflowGraph{ get; set; }
 
 

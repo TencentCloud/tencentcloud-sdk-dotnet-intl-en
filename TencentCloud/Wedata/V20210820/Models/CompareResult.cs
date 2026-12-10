@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareResult : AbstractModel
+    public class CompareResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Comparison Result Item List
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public CompareResultItem[] Items{ get; set; }
 
         /// <summary>
         /// Total Number of Rows Detected
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TotalRows")]
+        [Newtonsoft.Json.JsonProperty("TotalRows")]
         public ulong? TotalRows{ get; set; }
 
         /// <summary>
         /// Number of Rows Passed
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("PassRows")]
+        [Newtonsoft.Json.JsonProperty("PassRows")]
         public ulong? PassRows{ get; set; }
 
         /// <summary>
         /// Number of Rows Failed
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TriggerRows")]
+        [Newtonsoft.Json.JsonProperty("TriggerRows")]
         public ulong? TriggerRows{ get; set; }
 
 

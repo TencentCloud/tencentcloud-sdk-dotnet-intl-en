@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDirectConnectAttributeRequest : AbstractModel
+    public class ModifyDirectConnectAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Connection ID.
         /// </summary>
-        [JsonProperty("DirectConnectId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectId")]
         public string DirectConnectId{ get; set; }
 
         /// <summary>
         /// Connection name.
         /// </summary>
-        [JsonProperty("DirectConnectName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectName")]
         public string DirectConnectName{ get; set; }
 
         /// <summary>
         /// Circuit code of a connection, which is provided by the ISP or connection provider.
         /// </summary>
-        [JsonProperty("CircuitCode")]
+        [Newtonsoft.Json.JsonProperty("CircuitCode")]
         public string CircuitCode{ get; set; }
 
         /// <summary>
         /// VLAN for connection debugging.
         /// </summary>
-        [JsonProperty("Vlan")]
+        [Newtonsoft.Json.JsonProperty("Vlan")]
         public long? Vlan{ get; set; }
 
         /// <summary>
         /// Tencent-side IP address for connection debugging.
         /// </summary>
-        [JsonProperty("TencentAddress")]
+        [Newtonsoft.Json.JsonProperty("TencentAddress")]
         public string TencentAddress{ get; set; }
 
         /// <summary>
         /// User-side IP address for connection debugging.
         /// </summary>
-        [JsonProperty("CustomerAddress")]
+        [Newtonsoft.Json.JsonProperty("CustomerAddress")]
         public string CustomerAddress{ get; set; }
 
         /// <summary>
         /// Name of connection applicant, which is obtained from the account system by default.
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// Email address of connection applicant, which is obtained from the account system by default.
         /// </summary>
-        [JsonProperty("CustomerContactMail")]
+        [Newtonsoft.Json.JsonProperty("CustomerContactMail")]
         public string CustomerContactMail{ get; set; }
 
         /// <summary>
         /// Contact number of connection applicant, which is obtained from the account system by default.
         /// </summary>
-        [JsonProperty("CustomerContactNumber")]
+        [Newtonsoft.Json.JsonProperty("CustomerContactNumber")]
         public string CustomerContactNumber{ get; set; }
 
         /// <summary>
         /// Fault reporting contact person.
         /// </summary>
-        [JsonProperty("FaultReportContactPerson")]
+        [Newtonsoft.Json.JsonProperty("FaultReportContactPerson")]
         public string FaultReportContactPerson{ get; set; }
 
         /// <summary>
         /// Fault reporting contact number.
         /// </summary>
-        [JsonProperty("FaultReportContactNumber")]
+        [Newtonsoft.Json.JsonProperty("FaultReportContactNumber")]
         public string FaultReportContactNumber{ get; set; }
 
         /// <summary>
         /// Fault reporting contact email
         /// </summary>
-        [JsonProperty("FaultReportContactEmail")]
+        [Newtonsoft.Json.JsonProperty("FaultReportContactEmail")]
         public string FaultReportContactEmail{ get; set; }
 
         /// <summary>
         /// Whether the connection applicant has signed the service agreement.
         /// </summary>
-        [JsonProperty("SignLaw")]
+        [Newtonsoft.Json.JsonProperty("SignLaw")]
         public bool? SignLaw{ get; set; }
 
         /// <summary>
         /// Connection's bandwidth
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcmpp.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalDomainModifyRespResp : AbstractModel
+    public class GlobalDomainModifyRespResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0: Success; 1: Allowed domains exist; 2: Blocked domains exist
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
 

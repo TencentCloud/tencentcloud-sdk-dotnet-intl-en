@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLayerVersionsRequest : AbstractModel
+    public class ListLayerVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Layer name
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// Compatible runtimes
         /// </summary>
-        [JsonProperty("CompatibleRuntime")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntime")]
         public string[] CompatibleRuntime{ get; set; }
 
 

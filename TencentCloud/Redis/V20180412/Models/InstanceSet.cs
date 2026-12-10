@@ -17,378 +17,376 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSet : AbstractModel
+    public class InstanceSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance name.</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>Instance ID.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>User AppId. AppId is an application ID with a one-to-one correspondence to the account ID. Some Tencent Cloud products use this AppId.</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public long? Appid{ get; set; }
 
         /// <summary>
         /// <p>Project ID.</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Region ID.<ul><li>1: Guangzhou.</li><li>4: Shanghai.</li><li>5: Hong Kong (China).</li><li>7: Shanghai Finance.</li><li>8: Beijing.</li><li>9: Singapore.</li><li>11: Shenzhen Finance.</li><li>15: Western US (Silicon Valley).</li><li>16: Chengdu.</li><li>17: Frankfurt.</li><li>18: Seoul.</li><li>19: Chongqing.</li><li>22: Eastern US (Virginia).</li><li>23: Bangkok.</li><li>25: Tokyo.</li></ul></p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>Region ID.</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>vpc network ID, such as 75101.</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// <p>Subnet ID under vpc, for example: 46315.</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// <p>Current instance status. <ul><li>0: to be initialized;</li> <li>1: in process;</li> <li>2: running;</li> <li>-2: isolated;</li> <li>-3: to be deleted.</li></ul></p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Instance VIP.</p>
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// <p>Instance port number.</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>Instance creation time, for example, in the format of 2020-01-15 10:20:00.</p>
         /// </summary>
-        [JsonProperty("Createtime")]
+        [Newtonsoft.Json.JsonProperty("Createtime")]
         public string Createtime{ get; set; }
 
         /// <summary>
         /// <p>Instance memory capacity. Unit: MB (1 MB = 1024 KB).</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public float? Size{ get; set; }
 
         /// <summary>
         /// <p>This field is deprecated. Please use the Tencent Cloud observability platform API interface <a href="https://www.tencentcloud.com/document/product/248/31014?from_cn_redirect=1">GetMonitorData</a> to obtain the memory capacity used by the instance.</p>
         /// </summary>
-        [JsonProperty("SizeUsed")]
+        [Newtonsoft.Json.JsonProperty("SizeUsed")]
         [System.Obsolete]
         public float? SizeUsed{ get; set; }
 
         /// <summary>
         /// <p>Instance type.</p><p>Enumeration value:</p><ul><li>2: Redis 2.8 memory edition (standard architecture).</li><li>3: CKV 3.2 memory edition (standard architecture).</li><li>4: CKV 3.2 memory edition (cluster architecture).</li><li>5: Redis 2.8 memory edition (standalone).</li><li>6: Redis 4.0 memory edition (standard architecture).</li><li>7: Redis 4.0 memory edition (cluster architecture).</li><li>8: Redis 5.0 memory edition (standard architecture).</li><li>9: Redis 5.0 memory edition (cluster architecture).</li><li>15: Redis 6.2 memory edition (standard architecture).</li><li>16: Redis 6.2 memory edition (cluster architecture).</li><li>17: Redis 7.0 memory edition (standard architecture).</li><li>18: Redis 7.0 memory edition (cluster architecture).</li><li>19: Valkey 8.0 memory edition (standard architecture).</li><li>20: Valkey 8.0 memory edition (cluster architecture).</li><li>21: Valkey 8.0 memory edition (standard architecture).</li><li>22: Valkey 8.0 memory edition (cluster architecture).</li><li>200: Memcached 1.6 memory edition (cluster architecture).</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>Whether the automatic renewal flag is set for an instance.</p><ul><li>1: set auto-renewal.</li><li>0: automatic renewal flag not set.</li></ul>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>Expiration time of a monthly subscription instance.</p>
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// <p>Engine. Valid values: Redis Community Edition and Tencent Cloud CKV.</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>Product type.<ul><li>standalone: standard version.</li><li>cluster: cluster version.</li></ul></p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>vpc Network id, such as vpc-fk33jsf43kgv.</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>subnet id under vpc, for example: subnet-fd3j6l35mm0.</p>
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>Billing mode.<ul><li>0: Pay-As-You-Go.</li><li>1: Monthly Subscription.</li></ul></p>
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public long? BillingMode{ get; set; }
 
         /// <summary>
         /// <p>Description of instance running status: for example "instance running".</p>
         /// </summary>
-        [JsonProperty("InstanceTitle")]
+        [Newtonsoft.Json.JsonProperty("InstanceTitle")]
         public string InstanceTitle{ get; set; }
 
         /// <summary>
         /// <p>Default termination time of isolated instances. Pay-as-you-go instance offline after isolation. Monthly Subscription instance offline after 7 days. In the format of: 2020-02-15 10:20:00.</p>
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// <p>Substatus of the instance in process returned.</p><ul><li>0: Read and write status of the disk.</li><li>1: Read-only status of the disk due to exceeding limit.</li></ul>
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public long? SubStatus{ get; set; }
 
         /// <summary>
         /// <p>Anti-affinity tag.</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Instance node information.</p>
         /// </summary>
-        [JsonProperty("InstanceNode")]
+        [Newtonsoft.Json.JsonProperty("InstanceNode")]
         public InstanceNode[] InstanceNode{ get; set; }
 
         /// <summary>
         /// <p>Shard size.</p>
         /// </summary>
-        [JsonProperty("RedisShardSize")]
+        [Newtonsoft.Json.JsonProperty("RedisShardSize")]
         public long? RedisShardSize{ get; set; }
 
         /// <summary>
         /// <p>Number of shards.</p>
         /// </summary>
-        [JsonProperty("RedisShardNum")]
+        [Newtonsoft.Json.JsonProperty("RedisShardNum")]
         public long? RedisShardNum{ get; set; }
 
         /// <summary>
         /// <p>Number of replicas.</p>
         /// </summary>
-        [JsonProperty("RedisReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("RedisReplicasNum")]
         public long? RedisReplicasNum{ get; set; }
 
         /// <summary>
         /// <p>Billing ID.</p>
         /// </summary>
-        [JsonProperty("PriceId")]
+        [Newtonsoft.Json.JsonProperty("PriceId")]
         public long? PriceId{ get; set; }
 
         /// <summary>
         /// <p>Time when an instance starts to be isolated.</p>
         /// </summary>
-        [JsonProperty("CloseTime")]
+        [Newtonsoft.Json.JsonProperty("CloseTime")]
         public string CloseTime{ get; set; }
 
         /// <summary>
         /// <p>Read weight of the secondary node.</p><ul><li>0: means disable read-only replica.</li><li>100: means enable read-only replica.</li></ul>
         /// </summary>
-        [JsonProperty("SlaveReadWeight")]
+        [Newtonsoft.Json.JsonProperty("SlaveReadWeight")]
         public long? SlaveReadWeight{ get; set; }
 
         /// <summary>
         /// <p>Tag information associated with an instance.</p>
         /// </summary>
-        [JsonProperty("InstanceTags")]
+        [Newtonsoft.Json.JsonProperty("InstanceTags")]
         public InstanceTagInfo[] InstanceTags{ get; set; }
 
         /// <summary>
         /// <p>Project name.</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>Whether an instance is a password-free instance. <ul><li>true: yes;</li> <li>false: no.</li></ul></p>
         /// </summary>
-        [JsonProperty("NoAuth")]
+        [Newtonsoft.Json.JsonProperty("NoAuth")]
         public bool? NoAuth{ get; set; }
 
         /// <summary>
         /// <p>Number of client connections.</p>
         /// </summary>
-        [JsonProperty("ClientLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientLimit")]
         public long? ClientLimit{ get; set; }
 
         /// <summary>
         /// <p>DTS status (internal parameter, can be ignored by users).</p>
         /// </summary>
-        [JsonProperty("DtsStatus")]
+        [Newtonsoft.Json.JsonProperty("DtsStatus")]
         public long? DtsStatus{ get; set; }
 
         /// <summary>
         /// <p>Upper limit of the shard bandwidth. Unit: MB.</p>
         /// </summary>
-        [JsonProperty("NetLimit")]
+        [Newtonsoft.Json.JsonProperty("NetLimit")]
         public long? NetLimit{ get; set; }
 
         /// <summary>
         /// <p>Password-free instance flag (internal parameter, which can be ignored).</p>
         /// </summary>
-        [JsonProperty("PasswordFree")]
+        [Newtonsoft.Json.JsonProperty("PasswordFree")]
         public long? PasswordFree{ get; set; }
 
         /// <summary>
         /// <p>Internal parameter, which can be ignored. This parameter is not properly named. It is recommended to use the IPv6 parameter to replace it.</p>
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// <p>Internal parameter, which can be ignored.</p>
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public string IPv6{ get; set; }
 
         /// <summary>
         /// <p>Instance read-only flag (internal parameter, which can be ignored).</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public long? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>Internal parameter, which can be ignored.</p>
         /// </summary>
-        [JsonProperty("RemainBandwidthDuration")]
+        [Newtonsoft.Json.JsonProperty("RemainBandwidthDuration")]
         public string RemainBandwidthDuration{ get; set; }
 
         /// <summary>
         /// <p>For Redis instances, ignore this parameter.</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>Monitoring version.<ul><li>1m: 1-minute granularity monitoring. This monitoring granularity has been deprecated. For details, see <a href="https://www.tencentcloud.com/document/product/239/80653?from_cn_redirect=1">TencentDB for Redis 1-Minute Granularity Deprecation Notice</a>.</li><li>5s: 5-second granularity monitoring.</li></ul></p>
         /// </summary>
-        [JsonProperty("MonitorVersion")]
+        [Newtonsoft.Json.JsonProperty("MonitorVersion")]
         public string MonitorVersion{ get; set; }
 
         /// <summary>
         /// <p>Minimum value that can be set for the maximum number of client connections.</p>
         /// </summary>
-        [JsonProperty("ClientLimitMin")]
+        [Newtonsoft.Json.JsonProperty("ClientLimitMin")]
         public long? ClientLimitMin{ get; set; }
 
         /// <summary>
         /// <p>Maximum value that can be set for the maximum number of client connections.</p>
         /// </summary>
-        [JsonProperty("ClientLimitMax")]
+        [Newtonsoft.Json.JsonProperty("ClientLimitMax")]
         public long? ClientLimitMax{ get; set; }
 
         /// <summary>
         /// <p>Detailed node information of the instance.<br>Only multi-AZ instances will be returned.</p>
         /// </summary>
-        [JsonProperty("NodeSet")]
+        [Newtonsoft.Json.JsonProperty("NodeSet")]
         public RedisNodeInfo[] NodeSet{ get; set; }
 
         /// <summary>
         /// <p>Region information of an instance, for example, ap-guangzhou.</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>Public network address.</p>
         /// </summary>
-        [JsonProperty("WanAddress")]
+        [Newtonsoft.Json.JsonProperty("WanAddress")]
         public string WanAddress{ get; set; }
 
         /// <summary>
         /// <p>Polaris service address for internal use.</p>
         /// </summary>
-        [JsonProperty("PolarisServer")]
+        [Newtonsoft.Json.JsonProperty("PolarisServer")]
         public string PolarisServer{ get; set; }
 
         /// <summary>
         /// <p>CDC Redis cluster ID.</p>
         /// </summary>
-        [JsonProperty("RedisClusterId")]
+        [Newtonsoft.Json.JsonProperty("RedisClusterId")]
         public string RedisClusterId{ get; set; }
 
         /// <summary>
         /// <p>CDC cluster ID.</p>
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// <p>Product edition. <ul><li>local: local disk;</li> <li>cloud: cloud disk;</li> <li>cdc: CDC cluster edition.</li></ul></p>
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         /// <p>Current Proxy version of the instance.</p>
         /// </summary>
-        [JsonProperty("CurrentProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentProxyVersion")]
         public string CurrentProxyVersion{ get; set; }
 
         /// <summary>
         /// <p>Current Cache minor version of an instance. If the instance joins a global replication group, the kernel version of the global replication group will be displayed.</p>
         /// </summary>
-        [JsonProperty("CurrentRedisVersion")]
+        [Newtonsoft.Json.JsonProperty("CurrentRedisVersion")]
         public string CurrentRedisVersion{ get; set; }
 
         /// <summary>
         /// <p>Upgradable Proxy version of an instance.</p>
         /// </summary>
-        [JsonProperty("UpgradeProxyVersion")]
+        [Newtonsoft.Json.JsonProperty("UpgradeProxyVersion")]
         public string UpgradeProxyVersion{ get; set; }
 
         /// <summary>
         /// <p>Upgradable Cache minor version of an instance.</p>
         /// </summary>
-        [JsonProperty("UpgradeRedisVersion")]
+        [Newtonsoft.Json.JsonProperty("UpgradeRedisVersion")]
         public string UpgradeRedisVersion{ get; set; }
 
         /// <summary>
         /// <p>Backup mode.</p><ul><li>SecondLevelBackup: second-level backup.</li><li>NormalLevelBackup: normal backup.</li></ul>
         /// </summary>
-        [JsonProperty("BackupMode")]
+        [Newtonsoft.Json.JsonProperty("BackupMode")]
         public string BackupMode{ get; set; }
 
         /// <summary>
         /// <p>Instance destruction protection switch.</p><ul><li>0: disabled.</li><li>1: enabled.</li></ul>
         /// </summary>
-        [JsonProperty("DeleteProtectionSwitch")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtectionSwitch")]
         public long? DeleteProtectionSwitch{ get; set; }
 
 

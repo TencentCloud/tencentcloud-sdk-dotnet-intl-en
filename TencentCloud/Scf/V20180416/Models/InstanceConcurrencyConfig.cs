@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConcurrencyConfig : AbstractModel
+    public class InstanceConcurrencyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Whether intelligent dynamic concurrency is enabled. If set to `FALSE`, static concurrency is used. If set to `''`, the multi-concurrency configuration is canceled.
         /// </summary>
-        [JsonProperty("DynamicEnabled")]
+        [Newtonsoft.Json.JsonProperty("DynamicEnabled")]
         public string DynamicEnabled{ get; set; }
 
         /// <summary>
         /// Maximum number of concurrent requests per instance. Value range: [1,100]
         /// </summary>
-        [JsonProperty("MaxConcurrency")]
+        [Newtonsoft.Json.JsonProperty("MaxConcurrency")]
         public ulong? MaxConcurrency{ get; set; }
 
         /// <summary>
         /// Safety isolation switch
         /// </summary>
-        [JsonProperty("InstanceIsolationEnabled")]
+        [Newtonsoft.Json.JsonProperty("InstanceIsolationEnabled")]
         public string InstanceIsolationEnabled{ get; set; }
 
         /// <summary>
         /// Session-Based or Request-Based. Choose one.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Dynamic concurrency parameter
         /// </summary>
-        [JsonProperty("MixNodeConfig")]
+        [Newtonsoft.Json.JsonProperty("MixNodeConfig")]
         public MixNodeConfig[] MixNodeConfig{ get; set; }
 
         /// <summary>
         /// Session configuration parameters
         /// </summary>
-        [JsonProperty("SessionConfig")]
+        [Newtonsoft.Json.JsonProperty("SessionConfig")]
         public SessionConfig SessionConfig{ get; set; }
 
 

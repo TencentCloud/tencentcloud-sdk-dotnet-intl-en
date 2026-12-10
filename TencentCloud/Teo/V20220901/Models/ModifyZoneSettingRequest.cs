@@ -17,168 +17,166 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyZoneSettingRequest : AbstractModel
+    public class ModifyZoneSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID to be changed.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Cache expiration time configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("CacheConfig")]
+        [Newtonsoft.Json.JsonProperty("CacheConfig")]
         public CacheConfig CacheConfig{ get; set; }
 
         /// <summary>
         /// Node cache key configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("CacheKey")]
+        [Newtonsoft.Json.JsonProperty("CacheKey")]
         public CacheKey CacheKey{ get; set; }
 
         /// <summary>
         /// Browser cache configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public MaxAge MaxAge{ get; set; }
 
         /// <summary>
         /// Offline cache configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("OfflineCache")]
+        [Newtonsoft.Json.JsonProperty("OfflineCache")]
         public OfflineCache OfflineCache{ get; set; }
 
         /// <summary>
         /// Quic access configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("Quic")]
+        [Newtonsoft.Json.JsonProperty("Quic")]
         public Quic Quic{ get; set; }
 
         /// <summary>
         /// Configuration for Post request transmission.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("PostMaxSize")]
+        [Newtonsoft.Json.JsonProperty("PostMaxSize")]
         public PostMaxSize PostMaxSize{ get; set; }
 
         /// <summary>
         /// Intelligent compression configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public Compression Compression{ get; set; }
 
         /// <summary>
         /// Http2 origin-pull configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("UpstreamHttp2")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHttp2")]
         public UpstreamHttp2 UpstreamHttp2{ get; set; }
 
         /// <summary>
         /// Access protocol forcing Https redirection configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("ForceRedirect")]
+        [Newtonsoft.Json.JsonProperty("ForceRedirect")]
         public ForceRedirect ForceRedirect{ get; set; }
 
         /// <summary>
         /// Https acceleration configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("Https")]
+        [Newtonsoft.Json.JsonProperty("Https")]
         public Https Https{ get; set; }
 
         /// <summary>
         /// Origin server configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public Origin Origin{ get; set; }
 
         /// <summary>
         /// Intelligent acceleration configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("SmartRouting")]
+        [Newtonsoft.Json.JsonProperty("SmartRouting")]
         public SmartRouting SmartRouting{ get; set; }
 
         /// <summary>
         /// WebSocket configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("WebSocket")]
+        [Newtonsoft.Json.JsonProperty("WebSocket")]
         public WebSocket WebSocket{ get; set; }
 
         /// <summary>
         /// Client IP origin-pull request header configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("ClientIpHeader")]
+        [Newtonsoft.Json.JsonProperty("ClientIpHeader")]
         public ClientIpHeader ClientIpHeader{ get; set; }
 
         /// <summary>
         /// Cache pre-refresh configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("CachePrefresh")]
+        [Newtonsoft.Json.JsonProperty("CachePrefresh")]
         public CachePrefresh CachePrefresh{ get; set; }
 
         /// <summary>
         /// Ipv6 access configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("Ipv6")]
+        [Newtonsoft.Json.JsonProperty("Ipv6")]
         public Ipv6 Ipv6{ get; set; }
 
         /// <summary>
         /// Configuration of whether to carry the regional information of the client IP during origin-pull.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("ClientIpCountry")]
+        [Newtonsoft.Json.JsonProperty("ClientIpCountry")]
         public ClientIpCountry ClientIpCountry{ get; set; }
 
         /// <summary>
         /// Grpc protocol support configuration.
         /// Leave blank to retain the original configuration.
         /// </summary>
-        [JsonProperty("Grpc")]
+        [Newtonsoft.Json.JsonProperty("Grpc")]
         public Grpc Grpc{ get; set; }
 
         /// <summary>
         /// Network error log configuration. If this field is not specified, the original configuration will be retained.
         /// </summary>
-        [JsonProperty("NetworkErrorLogging")]
+        [Newtonsoft.Json.JsonProperty("NetworkErrorLogging")]
         public NetworkErrorLogging NetworkErrorLogging{ get; set; }
 
         /// <summary>
         /// Image optimization configuration.
         /// Not specified: disabled.
         /// </summary>
-        [JsonProperty("ImageOptimize")]
+        [Newtonsoft.Json.JsonProperty("ImageOptimize")]
         public ImageOptimize ImageOptimize{ get; set; }
 
         /// <summary>
         /// Standard Debug configuration.
         /// </summary>
-        [JsonProperty("StandardDebug")]
+        [Newtonsoft.Json.JsonProperty("StandardDebug")]
         public StandardDebug StandardDebug{ get; set; }
 
         /// <summary>
         /// Just-in-time media processing configuration. The original configuration applies if this field is not specified.
         /// </summary>
-        [JsonProperty("JITVideoProcess")]
+        [Newtonsoft.Json.JsonProperty("JITVideoProcess")]
         public JITVideoProcess JITVideoProcess{ get; set; }
 
 

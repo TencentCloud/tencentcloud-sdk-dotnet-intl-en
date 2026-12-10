@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTopicsRequest : AbstractModel
+    public class DeleteTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Topic set. Up to 20 topics can be deleted at a time.
         /// </summary>
-        [JsonProperty("TopicSets")]
+        [Newtonsoft.Json.JsonProperty("TopicSets")]
         public TopicRecord[] TopicSets{ get; set; }
 
         /// <summary>
         /// Pulsar cluster ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Environment (namespace) name.
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// Whether to forcibly delete a topic. Default value: `false`.
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

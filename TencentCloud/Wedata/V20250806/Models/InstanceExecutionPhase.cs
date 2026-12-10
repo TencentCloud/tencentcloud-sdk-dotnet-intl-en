@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceExecutionPhase : AbstractModel
+    public class InstanceExecutionPhase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start time of the state.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -42,13 +40,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// -SKIP_RUNNING indicates the branch skipped by the upstream branch node in the final state.
         /// -HISTORY indicates compatibility with historical instances before 2024-03-30. no need to pay attention to this enum afterward.
         /// </summary>
-        [JsonProperty("DetailState")]
+        [Newtonsoft.Json.JsonProperty("DetailState")]
         public string DetailState{ get; set; }
 
         /// <summary>
         /// End time of the state.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

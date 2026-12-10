@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateComplexAdaptiveDynamicStreamingTaskRequest : AbstractModel
+    public class CreateComplexAdaptiveDynamicStreamingTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
         /// Media ID of the main media file.
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// Adaptive bitrate parameters. Supports up to 8.
         /// </summary>
-        [JsonProperty("StreamParaSet")]
+        [Newtonsoft.Json.JsonProperty("StreamParaSet")]
         public ComplexAdaptiveDynamicStreamingTaskStreamPara[] StreamParaSet{ get; set; }
 
         /// <summary>
         /// List of opening and ending sequences. Multiple opening and ending sequences are supported, up to 4. If this field is specified, the start time of the media specified in AudioSet and SubtitleSet will automatically adjust to keep synchronized with the main media.
         /// </summary>
-        [JsonProperty("HeadTailSet")]
+        [Newtonsoft.Json.JsonProperty("HeadTailSet")]
         public HeadTailTaskInput[] HeadTailSet{ get; set; }
 
         /// <summary>
         /// Multilingual audio stream parameters. Supports up to 16. Each array element corresponds to an audio stream in the adaptive bitrate stream. To add an audio stream from the main media file to the output adaptive bitrate stream, specify it here. The order of elements in the array determines the order of audio streams in the adaptive bitrate stream. If the input media file contains both video and audio streams, the video stream will be ignored.
         /// </summary>
-        [JsonProperty("AudioSet")]
+        [Newtonsoft.Json.JsonProperty("AudioSet")]
         public ComplexAdaptiveDynamicStreamingTaskAudioInput[] AudioSet{ get; set; }
 
         /// <summary>
         /// Multilingual subtitle parameters. Up to 16 supported. Each array element corresponds to a subtitle stream in the adaptive bitrate stream. The order of elements in the array determines the order of subtitle streams in the adaptive bitrate stream.
         /// </summary>
-        [JsonProperty("SubtitleSet")]
+        [Newtonsoft.Json.JsonProperty("SubtitleSet")]
         public ComplexAdaptiveDynamicStreamingTaskSubtitleInput[] SubtitleSet{ get; set; }
 
 

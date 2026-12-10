@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdp.V20200527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamPackageVodRemuxTasksRequest : AbstractModel
+    public class DeleteStreamPackageVodRemuxTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of VOD remux task ids.
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

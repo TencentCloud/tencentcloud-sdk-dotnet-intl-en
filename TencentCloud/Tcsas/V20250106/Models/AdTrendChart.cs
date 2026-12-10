@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdTrendChart : AbstractModel
+    public class AdTrendChart : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Estimated revenue.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("EstimatedEarnings")]
+        [Newtonsoft.Json.JsonProperty("EstimatedEarnings")]
         public AnalysisData[] EstimatedEarnings{ get; set; }
 
         /// <summary>
         /// Number of requests.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RequestsNumber")]
+        [Newtonsoft.Json.JsonProperty("RequestsNumber")]
         public AnalysisData[] RequestsNumber{ get; set; }
 
         /// <summary>
         /// Number of impressions.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Impressions")]
+        [Newtonsoft.Json.JsonProperty("Impressions")]
         public AnalysisData[] Impressions{ get; set; }
 
         /// <summary>
         /// eCPM (effective cost per mille).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ECPM")]
+        [Newtonsoft.Json.JsonProperty("ECPM")]
         public AnalysisData[] ECPM{ get; set; }
 
         /// <summary>
         /// Number of taps.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ClicksNumber")]
+        [Newtonsoft.Json.JsonProperty("ClicksNumber")]
         public AnalysisData[] ClicksNumber{ get; set; }
 
 

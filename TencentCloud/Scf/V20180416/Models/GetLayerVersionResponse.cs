@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLayerVersionResponse : AbstractModel
+    public class GetLayerVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Compatible runtimes
         /// </summary>
-        [JsonProperty("CompatibleRuntimes")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntimes")]
         public string[] CompatibleRuntimes{ get; set; }
 
         /// <summary>
         /// SHA256 encoding of version file on the layer
         /// </summary>
-        [JsonProperty("CodeSha256")]
+        [Newtonsoft.Json.JsonProperty("CodeSha256")]
         public string CodeSha256{ get; set; }
 
         /// <summary>
         /// Download address of version file on the layer
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// Version creation time
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// Version description
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// License information
         /// </summary>
-        [JsonProperty("LicenseInfo")]
+        [Newtonsoft.Json.JsonProperty("LicenseInfo")]
         public string LicenseInfo{ get; set; }
 
         /// <summary>
         /// Version number
         /// </summary>
-        [JsonProperty("LayerVersion")]
+        [Newtonsoft.Json.JsonProperty("LayerVersion")]
         public long? LayerVersion{ get; set; }
 
         /// <summary>
         /// Layer name
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
         /// Current status of specific layer version. For the status values, [see here](https://intl.cloud.tencent.com/document/product/583/47175?from_cn_redirect=1#.E5.B1.82.EF.BC.88layer.EF.BC.89.E7.8A.B6.E6.80.81)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

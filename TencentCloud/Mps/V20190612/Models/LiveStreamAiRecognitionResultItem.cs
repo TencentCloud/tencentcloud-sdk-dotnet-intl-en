@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiRecognitionResultItem : AbstractModel
+    public class LiveStreamAiRecognitionResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,60 +33,60 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ObjectRecognition: object detection.</li>
         /// <li>TagRecognition: highlights marking.</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Face recognition result, which is valid when Type is
         /// Valid for FaceRecognition.
         /// </summary>
-        [JsonProperty("FaceRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("FaceRecognitionResultSet")]
         public LiveStreamFaceRecognitionResult[] FaceRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Speech keyword recognition result. When Type is
         /// Valid when AsrWordsRecognition is used.
         /// </summary>
-        [JsonProperty("AsrWordsRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsRecognitionResultSet")]
         public LiveStreamAsrWordsRecognitionResult[] AsrWordsRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Text keyword recognition result. When Type is
         /// Valid for OcrWordsRecognition.
         /// </summary>
-        [JsonProperty("OcrWordsRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsRecognitionResultSet")]
         public LiveStreamOcrWordsRecognitionResult[] OcrWordsRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Full speech recognition result. When Type is
         /// Valid when AsrFullTextRecognition is used.
         /// </summary>
-        [JsonProperty("AsrFullTextRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextRecognitionResultSet")]
         public LiveStreamAsrFullTextRecognitionResult[] AsrFullTextRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Full text recognition result. This parameter is returned only when `Type` is set to
         /// Valid for OcrFullTextRecognition.
         /// </summary>
-        [JsonProperty("OcrFullTextRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextRecognitionResultSet")]
         public LiveStreamOcrFullTextRecognitionResult[] OcrFullTextRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Translation result. Valid when Type is TransTextRecognition.
         /// </summary>
-        [JsonProperty("TransTextRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("TransTextRecognitionResultSet")]
         public LiveStreamTransTextRecognitionResult[] TransTextRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Object recognition result, which is valid when Type is ObjectRecognition.
         /// </summary>
-        [JsonProperty("ObjectRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("ObjectRecognitionResultSet")]
         public LiveStreamObjectRecognitionResult[] ObjectRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// Marking point result. Valid when Type is TagRecognition.
         /// </summary>
-        [JsonProperty("TagRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("TagRecognitionResultSet")]
         public LiveStreamTagRecognitionResult[] TagRecognitionResultSet{ get; set; }
 
 

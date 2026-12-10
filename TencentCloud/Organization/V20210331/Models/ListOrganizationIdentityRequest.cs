@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListOrganizationIdentityRequest : AbstractModel
+    public class ListOrganizationIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Offset.  It must be an integer multiple of the value of `Limit`.  Default value: `0`.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// The limit for the number of query results.  Value range:  1-50.  Default value:  `10`.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Search by name.
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// Identity ID, which can be searched by identity ID.
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public ulong? IdentityId{ get; set; }
 
         /// <summary>
         /// Identity type.  Valid values: `1` (Preset), `2` (Custom).
         /// </summary>
-        [JsonProperty("IdentityType")]
+        [Newtonsoft.Json.JsonProperty("IdentityType")]
         public ulong? IdentityType{ get; set; }
 
 

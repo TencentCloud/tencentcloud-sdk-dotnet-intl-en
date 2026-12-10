@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckStep : AbstractModel
+    public class CheckStep : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Step number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepNo")]
+        [Newtonsoft.Json.JsonProperty("StepNo")]
         public ulong? StepNo{ get; set; }
 
         /// <summary>
         /// Step ID such as `ConnectDBCheck`, `VersionCheck`, and `SrcPrivilegeCheck`. The specific check items are subject to source and target instances.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepId")]
+        [Newtonsoft.Json.JsonProperty("StepId")]
         public string StepId{ get; set; }
 
         /// <summary>
         /// Step name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// Result of this check step. Valid values: `pass`, `failed`, `notStarted`, `blocked`, `warning`.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepStatus")]
+        [Newtonsoft.Json.JsonProperty("StepStatus")]
         public string StepStatus{ get; set; }
 
         /// <summary>
         /// Error message in this check step
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StepMessage")]
+        [Newtonsoft.Json.JsonProperty("StepMessage")]
         public string StepMessage{ get; set; }
 
         /// <summary>
         /// Specific check item in this check step
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("DetailCheckItems")]
+        [Newtonsoft.Json.JsonProperty("DetailCheckItems")]
         public DetailCheckItem[] DetailCheckItems{ get; set; }
 
         /// <summary>
         /// Whether this step was skipped
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("HasSkipped")]
+        [Newtonsoft.Json.JsonProperty("HasSkipped")]
         public bool? HasSkipped{ get; set; }
 
 

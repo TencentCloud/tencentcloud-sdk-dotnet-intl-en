@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoScalerRules : AbstractModel
+    public class AutoScalerRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Stability window time. Default is 0 during scaling and 300 during descaling.
         /// </summary>
-        [JsonProperty("StabilizationWindowSeconds")]
+        [Newtonsoft.Json.JsonProperty("StabilizationWindowSeconds")]
         public long? StabilizationWindowSeconds{ get; set; }
 
         /// <summary>
         /// Selection policy basis
         /// </summary>
-        [JsonProperty("SelectPolicy")]
+        [Newtonsoft.Json.JsonProperty("SelectPolicy")]
         public string SelectPolicy{ get; set; }
 
         /// <summary>
         /// Scaling policy
         /// </summary>
-        [JsonProperty("Policies")]
+        [Newtonsoft.Json.JsonProperty("Policies")]
         public AutoScalerPolicy[] Policies{ get; set; }
 
 

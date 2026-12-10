@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGroupRequest : AbstractModel
+    public class ModifyGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Group ID, which is the `GroupId` in the `CreateGroup` API.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Group name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// Custom description field of the group to be modified, which is a `key-value` pair.
         /// </summary>
-        [JsonProperty("GroupExDescriptionInfos")]
+        [Newtonsoft.Json.JsonProperty("GroupExDescriptionInfos")]
         public GroupExDescriptionInfo[] GroupExDescriptionInfos{ get; set; }
 
         /// <summary>
         /// Group remarks
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
 

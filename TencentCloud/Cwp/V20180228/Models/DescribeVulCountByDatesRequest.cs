@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulCountByDatesRequest : AbstractModel
+    public class DescribeVulCountByDatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of past days for data query. Subtract 1 from the actual number of days and fill in the value.
         /// </summary>
-        [JsonProperty("LastDays")]
+        [Newtonsoft.Json.JsonProperty("LastDays")]
         public ulong?[] LastDays{ get; set; }
 
         /// <summary>
         /// Vulnerability category. 1: web CMS vulnerability; 2: application vulnerability; 4: Linux software vulnerability; 5: Windows system vulnerability.
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public ulong? VulCategory{ get; set; }
 
         /// <summary>
         /// Whether the vulnerabilities are emergency vulnerabilities. yes: yes.
         /// </summary>
-        [JsonProperty("IfEmergency")]
+        [Newtonsoft.Json.JsonProperty("IfEmergency")]
         public string IfEmergency{ get; set; }
 
 

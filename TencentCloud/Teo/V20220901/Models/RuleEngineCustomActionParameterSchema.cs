@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleEngineCustomActionParameterSchema : AbstractModel
+    public class RuleEngineCustomActionParameterSchema : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Parameter field name.</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Parameter field data type. Valid values: <li>Boolean: boolean;</li><li>Integer: integer;</li><li>Float: floating-point type;</li><li>String: string;</li><li>ArrayOfInteger: integer array;</li><li>ArrayOfFloat: floating-point array;</li><li>ArrayOfString: array of strings.</li></p>
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// <p>Parameter field description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Parameter field default value.</p>
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// <p>Parameter field unit.</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>Whether the parameter field is required.</p><p>Default value: false</p><p>If filled, it is suitable for all parameter field type verification; if not filled, no verification.</p>
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// <p>Minimum value of the parameter field.</p><p>If filled, it is used to validate the value of integer, floating-point number, integer array, and floating-point number array type parameters. If not filled, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("MinValue")]
+        [Newtonsoft.Json.JsonProperty("MinValue")]
         public float? MinValue{ get; set; }
 
         /// <summary>
         /// <p>Maximum value of the parameter field.</p><p>If filled, it applies to value verification for integers, floating-point numbers, integer arrays, and floating-point number arrays. If left blank, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("MaxValue")]
+        [Newtonsoft.Json.JsonProperty("MaxValue")]
         public float? MaxValue{ get; set; }
 
         /// <summary>
         /// <p>Minimum length of the parameter field.</p><p>If filled, it applies to value verification for string and string array type parameters; if left blank, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("MinLength")]
+        [Newtonsoft.Json.JsonProperty("MinLength")]
         public long? MinLength{ get; set; }
 
         /// <summary>
         /// <p>Maximum length of the parameter field.</p><p>If filled, it is used for value validation of string and string array type parameters; if not filled, no validation is performed.</p>
         /// </summary>
-        [JsonProperty("MaxLength")]
+        [Newtonsoft.Json.JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
         /// <p>Minimum item count of the parameter field.</p><p>If filled, it is used to validate the value of various array type parameters. If not filled, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("MinItems")]
+        [Newtonsoft.Json.JsonProperty("MinItems")]
         public long? MinItems{ get; set; }
 
         /// <summary>
         /// <p>Maximum items in the parameter field.</p><p>If filled, it is suitable for value verification of various array type parameters; if left blank, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("MaxItems")]
+        [Newtonsoft.Json.JsonProperty("MaxItems")]
         public long? MaxItems{ get; set; }
 
         /// <summary>
         /// <p>Whether the parameter field item is unique.</p><p>Default value: false</p><p>If filled, it is suitable for value verification of various array type parameters; if not filled, no verification.</p>
         /// </summary>
-        [JsonProperty("UniqueItems")]
+        [Newtonsoft.Json.JsonProperty("UniqueItems")]
         public bool? UniqueItems{ get; set; }
 
         /// <summary>
         /// <p>Allowed format of the parameter field.</p><p>If filled, verification is required to ensure the string or string array content is appropriate; if left blank, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("AllowedPattern")]
+        [Newtonsoft.Json.JsonProperty("AllowedPattern")]
         public string AllowedPattern{ get; set; }
 
         /// <summary>
         /// <p>Allowed values of the parameter field. If empty, no verification is performed.</p><p>If this parameter is filled, it indicates that the corresponding parameter is an enumeration type, and only values in this parameter array are allowed. If not filled, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("AllowedValues")]
+        [Newtonsoft.Json.JsonProperty("AllowedValues")]
         public string[] AllowedValues{ get; set; }
 
         /// <summary>
         /// <p>Minimum step size of the parameter field. If filled, it applies to value verification for floating-point and floating-point array type parameters; if left blank, no verification is performed.</p>
         /// </summary>
-        [JsonProperty("MultipleOf")]
+        [Newtonsoft.Json.JsonProperty("MultipleOf")]
         public string MultipleOf{ get; set; }
 
 

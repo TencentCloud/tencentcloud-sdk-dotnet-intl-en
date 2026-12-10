@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheKey : AbstractModel
+    public class CacheKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// `on`: Enable full-path cache (i.e., disable Ignore Query String)
         /// `off`: Disable full-path cache (i.e., enable Ignore Query String)
         /// </summary>
-        [JsonProperty("FullUrlCache")]
+        [Newtonsoft.Json.JsonProperty("FullUrlCache")]
         public string FullUrlCache{ get; set; }
 
         /// <summary>
@@ -38,49 +36,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// Off: turn off the switch.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public string IgnoreCase{ get; set; }
 
         /// <summary>
         /// Request parameter contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public QueryStringKey QueryString{ get; set; }
 
         /// <summary>
         /// Cookie contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public CookieKey Cookie{ get; set; }
 
         /// <summary>
         /// Request header contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public HeaderKey Header{ get; set; }
 
         /// <summary>
         /// Custom string contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CacheTag")]
+        [Newtonsoft.Json.JsonProperty("CacheTag")]
         public CacheTagKey CacheTag{ get; set; }
 
         /// <summary>
         /// Request protocol contained in `CacheKey`
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public SchemeKey Scheme{ get; set; }
 
         /// <summary>
         /// Path-specific cache key configuration
         /// Note: This field may return `null`, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("KeyRules")]
+        [Newtonsoft.Json.JsonProperty("KeyRules")]
         public KeyRule[] KeyRules{ get; set; }
 
 

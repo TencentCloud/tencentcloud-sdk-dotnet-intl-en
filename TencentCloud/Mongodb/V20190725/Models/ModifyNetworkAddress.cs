@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkAddress : AbstractModel
+    public class ModifyNetworkAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// New IP
         /// </summary>
-        [JsonProperty("NewIPAddress")]
+        [Newtonsoft.Json.JsonProperty("NewIPAddress")]
         public string NewIPAddress{ get; set; }
 
         /// <summary>
         /// Old IP
         /// </summary>
-        [JsonProperty("OldIpAddress")]
+        [Newtonsoft.Json.JsonProperty("OldIpAddress")]
         public string OldIpAddress{ get; set; }
 
 

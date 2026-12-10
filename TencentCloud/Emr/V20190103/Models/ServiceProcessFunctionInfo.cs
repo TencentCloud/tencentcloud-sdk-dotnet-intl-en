@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceProcessFunctionInfo : AbstractModel
+    public class ServiceProcessFunctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Detection alarm level.
         /// </summary>
-        [JsonProperty("DetectAlert")]
+        [Newtonsoft.Json.JsonProperty("DetectAlert")]
         public string DetectAlert{ get; set; }
 
         /// <summary>
         /// Detection feature description.
         /// </summary>
-        [JsonProperty("DetetcFunctionKey")]
+        [Newtonsoft.Json.JsonProperty("DetetcFunctionKey")]
         [System.Obsolete]
         public string DetetcFunctionKey{ get; set; }
 
         /// <summary>
         /// Detection feature result.
         /// </summary>
-        [JsonProperty("DetetcFunctionValue")]
+        [Newtonsoft.Json.JsonProperty("DetetcFunctionValue")]
         [System.Obsolete]
         public string DetetcFunctionValue{ get; set; }
 
         /// <summary>
         /// Detection result.
         /// </summary>
-        [JsonProperty("DetetcTime")]
+        [Newtonsoft.Json.JsonProperty("DetetcTime")]
         [System.Obsolete]
         public string DetetcTime{ get; set; }
 
         /// <summary>
         /// Detection feature description.
         /// </summary>
-        [JsonProperty("DetectFunctionKey")]
+        [Newtonsoft.Json.JsonProperty("DetectFunctionKey")]
         public string DetectFunctionKey{ get; set; }
 
         /// <summary>
         /// Detection feature result.
         /// </summary>
-        [JsonProperty("DetectFunctionValue")]
+        [Newtonsoft.Json.JsonProperty("DetectFunctionValue")]
         public string DetectFunctionValue{ get; set; }
 
         /// <summary>
         /// Detection result.
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public string DetectTime{ get; set; }
 
 

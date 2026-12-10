@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiverData : AbstractModel
+    public class ReceiverData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Recipient group ID
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
         /// <summary>
         /// Recipient group name
         /// </summary>
-        [JsonProperty("ReceiversName")]
+        [Newtonsoft.Json.JsonProperty("ReceiversName")]
         public string ReceiversName{ get; set; }
 
         /// <summary>
         /// Total number of recipient email addresses
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Recipient list description.
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// List status (1 to be uploaded 2 uploading 3 upload complete).
         /// </summary>
-        [JsonProperty("ReceiversStatus")]
+        [Newtonsoft.Json.JsonProperty("ReceiversStatus")]
         public ulong? ReceiversStatus{ get; set; }
 
         /// <summary>
         /// Creation time, such as 2021-09-28 16:40:35
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Invalid number of recipients.
         /// </summary>
-        [JsonProperty("InvalidCount")]
+        [Newtonsoft.Json.JsonProperty("InvalidCount")]
         public ulong? InvalidCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CurrentOp : AbstractModel
+    public class CurrentOp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation number.
         /// </summary>
-        [JsonProperty("OpId")]
+        [Newtonsoft.Json.JsonProperty("OpId")]
         public long? OpId{ get; set; }
 
         /// <summary>
         /// Namespace where the operation is located, in the format of db.collection.
         /// </summary>
-        [JsonProperty("Ns")]
+        [Newtonsoft.Json.JsonProperty("Ns")]
         public string Ns{ get; set; }
 
         /// <summary>
         /// Execution statement of the operation.
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - remove: deletion operation.
         /// - killcursors: operation of releasing the query cursor.
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// Name of the shard where the operation is performed.
         /// </summary>
-        [JsonProperty("ReplicaSetName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetName")]
         public string ReplicaSetName{ get; set; }
 
         /// <summary>
         /// Name of the node where the operation is performed.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Detailed information about the operation.
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
@@ -79,19 +77,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - primary: primary node.
         /// - secondary: secondary node.
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Execution time of the operation, in ms.
         /// </summary>
-        [JsonProperty("MicrosecsRunning")]
+        [Newtonsoft.Json.JsonProperty("MicrosecsRunning")]
         public ulong? MicrosecsRunning{ get; set; }
 
         /// <summary>
         /// Information about the node where the current operation is performed.
         /// </summary>
-        [JsonProperty("ExecNode")]
+        [Newtonsoft.Json.JsonProperty("ExecNode")]
         public string ExecNode{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityIPGroupRequest : AbstractModel
+    public class DescribeSecurityIPGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Site ID, used to specify the scope of the queried site.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// Specify security IP group ID. <li>When this parameter is provided, only the configuration of the security IP group with the specified ID is queried;</li> <li>When no parameter is passed, information of all security IP groups under the site is returned.</li>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public long?[] GroupIds{ get; set; }
 
 

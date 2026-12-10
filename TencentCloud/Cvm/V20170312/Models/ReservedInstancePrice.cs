@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedInstancePrice : AbstractModel
+    public class ReservedInstancePrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Original upfront payment, in USD.
         /// </summary>
-        [JsonProperty("OriginalFixedPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalFixedPrice")]
         public float? OriginalFixedPrice{ get; set; }
 
         /// <summary>
         /// Discounted upfront payment, in USD.
         /// </summary>
-        [JsonProperty("DiscountFixedPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountFixedPrice")]
         public float? DiscountFixedPrice{ get; set; }
 
         /// <summary>
         /// Original subsequent unit price, in USD/hr.
         /// </summary>
-        [JsonProperty("OriginalUsagePrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalUsagePrice")]
         public float? OriginalUsagePrice{ get; set; }
 
         /// <summary>
         /// Discounted subsequent unit price, in USD/hr.
         /// </summary>
-        [JsonProperty("DiscountUsagePrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountUsagePrice")]
         public float? DiscountUsagePrice{ get; set; }
 
         /// <summary>
         /// Discount on upfront cost. For example, 20.0 indicates 80% off. Note: This field may return null, indicating that no valid value is found.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("FixedPriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("FixedPriceDiscount")]
         public float? FixedPriceDiscount{ get; set; }
 
         /// <summary>
         /// Discount on subsequent cost. For example, 20.0 indicates 80% off. Note: This field may return null, indicating that no valid value is found.
         /// Note: This field may return null, indicating that no valid value is found.
         /// </summary>
-        [JsonProperty("UsagePriceDiscount")]
+        [Newtonsoft.Json.JsonProperty("UsagePriceDiscount")]
         public float? UsagePriceDiscount{ get; set; }
 
 

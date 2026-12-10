@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKnowledgeUsagePieGraphRequest : AbstractModel
+    public class DescribeKnowledgeUsagePieGraphRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application id array.
         /// </summary>
-        [JsonProperty("AppBizIds")]
+        [Newtonsoft.Json.JsonProperty("AppBizIds")]
         public string[] AppBizIds{ get; set; }
 
 

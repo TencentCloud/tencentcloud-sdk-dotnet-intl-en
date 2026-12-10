@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallRecord : AbstractModel
+    public class CallRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Call record ID
         /// </summary>
-        [JsonProperty("CallID")]
+        [Newtonsoft.Json.JsonProperty("CallID")]
         public string CallID{ get; set; }
 
         /// <summary>
         /// Access key
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// Access key remark
         /// </summary>
-        [JsonProperty("AccessKeyRemark")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyRemark")]
         public string AccessKeyRemark{ get; set; }
 
         /// <summary>
         /// Access Key ID
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public ulong? AccessKeyID{ get; set; }
 
         /// <summary>
         /// Source IP for calls
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
         /// <summary>
         /// Source IP remark of a call
         /// </summary>
-        [JsonProperty("SourceIPRemark")]
+        [Newtonsoft.Json.JsonProperty("SourceIPRemark")]
         public string SourceIPRemark{ get; set; }
 
         /// <summary>
         /// Region of the source IP
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// IP type. 0: within the account (no remark). 1: outside the account (no remark). 2: within the account (remarked). 3: outside the account (remarked)
         /// </summary>
-        [JsonProperty("IPType")]
+        [Newtonsoft.Json.JsonProperty("IPType")]
         public long? IPType{ get; set; }
 
         /// <summary>
         /// Name of the called API
         /// </summary>
-        [JsonProperty("EventName")]
+        [Newtonsoft.Json.JsonProperty("EventName")]
         public string EventName{ get; set; }
 
         /// <summary>
         /// API call product name
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
@@ -89,98 +87,98 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0: Console invocation
         /// 1:API
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// Type of user. Valid values: `CAMUser`, `root`, `AssumedRole`.
         /// </summary>
-        [JsonProperty("UserType")]
+        [Newtonsoft.Json.JsonProperty("UserType")]
         public string UserType{ get; set; }
 
         /// <summary>
         /// User/role name
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Policy List
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public string[] PolicySet{ get; set; }
 
         /// <summary>
         /// Call count
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public long? CallCount{ get; set; }
 
         /// <summary>
         /// Call error code
         /// 0: Successful
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// First call time
         /// </summary>
-        [JsonProperty("FirstCallTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCallTime")]
         public string FirstCallTime{ get; set; }
 
         /// <summary>
         /// Last call time
         /// </summary>
-        [JsonProperty("LastCallTime")]
+        [Newtonsoft.Json.JsonProperty("LastCallTime")]
         public string LastCallTime{ get; set; }
 
         /// <summary>
         /// ID of the associated asset for the IP. If it is an empty string, the IP is not associated with any asset.
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// IP associated asset name
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Aggregation date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// Display status.
         /// </summary>
-        [JsonProperty("ShowStatus")]
+        [Newtonsoft.Json.JsonProperty("ShowStatus")]
         public bool? ShowStatus{ get; set; }
 
         /// <summary>
         /// Internet service provider.
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
         /// <summary>
         /// List of vpc information outside the account
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public SourceIPVpcInfo[] VpcInfo{ get; set; }
 
         /// <summary>
         /// List of call request clients
         /// </summary>
-        [JsonProperty("ReqClient")]
+        [Newtonsoft.Json.JsonProperty("ReqClient")]
         public string[] ReqClient{ get; set; }
 
 

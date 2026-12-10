@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Addon : AbstractModel
+    public class Addon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Add-on name
         /// </summary>
-        [JsonProperty("AddonName")]
+        [Newtonsoft.Json.JsonProperty("AddonName")]
         public string AddonName{ get; set; }
 
         /// <summary>
         /// Add-on version
         /// </summary>
-        [JsonProperty("AddonVersion")]
+        [Newtonsoft.Json.JsonProperty("AddonVersion")]
         public string AddonVersion{ get; set; }
 
         /// <summary>
         /// Add-on parameters, which are base64-encoded strings in JSON/
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RawValues")]
+        [Newtonsoft.Json.JsonProperty("RawValues")]
         public string RawValues{ get; set; }
 
         /// <summary>
         /// Add-on status
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Phase")]
+        [Newtonsoft.Json.JsonProperty("Phase")]
         public string Phase{ get; set; }
 
         /// <summary>
         /// Reason for add-on failure
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuWaterMarkImage : AbstractModel
+    public class McuWaterMarkImage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,43 +28,43 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// Make sure the image link has data accessibility. the backend download timeout is 10 seconds with a maximum of 3 retries. if the image download fails eventually, the watermark image will not take effect.
         /// 2. supported character sets for urls: ['0-9', 'a-z', 'a-z', '-', '.', '_', '~', ':', '/', '?', '#', '[', ']', '@', '!', '&', '(', ')', '*', '+', ',', '%', '=', ';', '|']. make sure url characters are within the supported character sets. if any characters exist outside the supported character sets, the watermark image will not take effect.
         /// </summary>
-        [JsonProperty("WaterMarkUrl")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkUrl")]
         public string WaterMarkUrl{ get; set; }
 
         /// <summary>
         /// The watermark width (pixels).
         /// </summary>
-        [JsonProperty("WaterMarkWidth")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkWidth")]
         public ulong? WaterMarkWidth{ get; set; }
 
         /// <summary>
         /// The watermark height (pixels).
         /// </summary>
-        [JsonProperty("WaterMarkHeight")]
+        [Newtonsoft.Json.JsonProperty("WaterMarkHeight")]
         public ulong? WaterMarkHeight{ get; set; }
 
         /// <summary>
         /// The horizontal offset (pixels) of the watermark.
         /// </summary>
-        [JsonProperty("LocationX")]
+        [Newtonsoft.Json.JsonProperty("LocationX")]
         public ulong? LocationX{ get; set; }
 
         /// <summary>
         /// The vertical offset (pixels) of the watermark.
         /// </summary>
-        [JsonProperty("LocationY")]
+        [Newtonsoft.Json.JsonProperty("LocationY")]
         public ulong? LocationY{ get; set; }
 
         /// <summary>
         /// The image layer of the watermark. If you do not pass this parameter, 0 will be used.
         /// </summary>
-        [JsonProperty("ZOrder")]
+        [Newtonsoft.Json.JsonProperty("ZOrder")]
         public ulong? ZOrder{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("DynamicPosType")]
+        [Newtonsoft.Json.JsonProperty("DynamicPosType")]
         public ulong? DynamicPosType{ get; set; }
 
 

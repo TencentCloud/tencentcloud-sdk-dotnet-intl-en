@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDidServiceRequest : AbstractModel
+    public class CreateDidServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The consortium name.
         /// </summary>
-        [JsonProperty("ConsortiumName")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumName")]
         public string ConsortiumName{ get; set; }
 
         /// <summary>
         /// The consortium ID.
         /// </summary>
-        [JsonProperty("ConsortiumId")]
+        [Newtonsoft.Json.JsonProperty("ConsortiumId")]
         public long? ConsortiumId{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// The organization name.
         /// </summary>
-        [JsonProperty("AgencyName")]
+        [Newtonsoft.Json.JsonProperty("AgencyName")]
         public string AgencyName{ get; set; }
 
         /// <summary>
         /// The application name.
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The group name.
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

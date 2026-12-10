@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CronHorizontalAutoscaler : AbstractModel
+    public class CronHorizontalAutoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of a scheduled scaling policy
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -38,25 +36,25 @@ namespace TencentCloud.Tem.V20210701.Models
         /// * * 0-3 (every Sunday through Wednesday)
         /// 1,11,21 * * (1st, 11th, and 21st of every month)
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// Details of a scheduled scaling policy
         /// </summary>
-        [JsonProperty("Schedules")]
+        [Newtonsoft.Json.JsonProperty("Schedules")]
         public CronHorizontalAutoscalerSchedule[] Schedules{ get; set; }
 
         /// <summary>
         /// Enabled or not
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// Policy priority. The higher the value, the higher the priority. The minimum value is 0.
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

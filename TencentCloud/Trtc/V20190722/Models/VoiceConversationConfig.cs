@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationConfig : AbstractModel
+    public class VoiceConversationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// <p>UserId of the anchor whose audio the conversation service subscribes to. Specify one anchor only.</p>
         /// </summary>
-        [JsonProperty("TargetUserId")]
+        [Newtonsoft.Json.JsonProperty("TargetUserId")]
         public string[] TargetUserId{ get; set; }
 
         /// <summary>
         /// <p>Parameters of the bot that publishes TTS audio back to the room.</p>
         /// </summary>
-        [JsonProperty("TTSPushRoomParams")]
+        [Newtonsoft.Json.JsonProperty("TTSPushRoomParams")]
         public TranscriptionUserInfoParams TTSPushRoomParams{ get; set; }
 
         /// <summary>
         /// <p>If an anchor in the conversation stays out of the TRTC room, or stays in the audience role, for longer than `MaxIdleTime`, the conversation task stops automatically. Valid range: 5 to 86400 (24 hours). Default: 30. Unit: seconds.</p>
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public ulong? MaxIdleTime{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - 4: English square brackets
         /// - 5: English curly braces
         /// </summary>
-        [JsonProperty("FilterBracketsContent")]
+        [Newtonsoft.Json.JsonProperty("FilterBracketsContent")]
         public ulong?[] FilterBracketsContent{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// - 0: Show subtitles as soon as possible.
         /// - 1: Show subtitles sentence by sentence in real time.
         /// </summary>
-        [JsonProperty("SubtitleMode")]
+        [Newtonsoft.Json.JsonProperty("SubtitleMode")]
         public ulong? SubtitleMode{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 
         /// - `auto`: The backend detects the end of a sentence from the silence duration, and then calls the LLM.
         /// </summary>
-        [JsonProperty("TurnDetectionMode")]
+        [Newtonsoft.Json.JsonProperty("TurnDetectionMode")]
         public string TurnDetectionMode{ get; set; }
 
 

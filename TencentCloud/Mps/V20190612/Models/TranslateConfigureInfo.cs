@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslateConfigureInfo : AbstractModel
+    public class TranslateConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON: Enable Intelligent Voice Translation task.</li>
         /// <li>OFF: Disables the Intelligent Voice Translation task.</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// Video source language.
         /// </summary>
-        [JsonProperty("SourceLanguage")]
+        [Newtonsoft.Json.JsonProperty("SourceLanguage")]
         public string SourceLanguage{ get; set; }
 
         /// <summary>
         /// Target language.
         /// </summary>
-        [JsonProperty("DestinationLanguage")]
+        [Newtonsoft.Json.JsonProperty("DestinationLanguage")]
         public string DestinationLanguage{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         public string SubtitleFormat{ get; set; }
 
 

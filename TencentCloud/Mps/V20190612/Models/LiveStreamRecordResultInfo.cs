@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamRecordResultInfo : AbstractModel
+    public class LiveStreamRecordResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 0: Recording does not end, returning a single file.
         /// 1: Recording ends, returning all recording files.
         /// </summary>
-        [JsonProperty("RecordOver")]
+        [Newtonsoft.Json.JsonProperty("RecordOver")]
         public ulong? RecordOver{ get; set; }
 
         /// <summary>
         /// File list.
         /// </summary>
-        [JsonProperty("FileResults")]
+        [Newtonsoft.Json.JsonProperty("FileResults")]
         public LiveRecordFile[] FileResults{ get; set; }
 
 

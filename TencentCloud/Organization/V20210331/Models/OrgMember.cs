@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrgMember : AbstractModel
+    public class OrgMember : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Member UIN.
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// Member name.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Member type. Invite: invited, Create: created.
         /// </summary>
-        [JsonProperty("MemberType")]
+        [Newtonsoft.Json.JsonProperty("MemberType")]
         public string MemberType{ get; set; }
 
         /// <summary>
         /// Relationship policy type.
         /// </summary>
-        [JsonProperty("OrgPolicyType")]
+        [Newtonsoft.Json.JsonProperty("OrgPolicyType")]
         public string OrgPolicyType{ get; set; }
 
         /// <summary>
         /// Relational policy name.
         /// </summary>
-        [JsonProperty("OrgPolicyName")]
+        [Newtonsoft.Json.JsonProperty("OrgPolicyName")]
         public string OrgPolicyName{ get; set; }
 
         /// <summary>
         /// Relationship policy permission.
         /// </summary>
-        [JsonProperty("OrgPermission")]
+        [Newtonsoft.Json.JsonProperty("OrgPermission")]
         public OrgPermission[] OrgPermission{ get; set; }
 
         /// <summary>
         /// Node ID.
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public long? NodeId{ get; set; }
 
         /// <summary>
         /// Node name.
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// Remarks
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Update date
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether to allow a member to exit. Valid values: Allow, Denied.
         /// </summary>
-        [JsonProperty("IsAllowQuit")]
+        [Newtonsoft.Json.JsonProperty("IsAllowQuit")]
         public string IsAllowQuit{ get; set; }
 
         /// <summary>
         /// Proxy payer UIN.
         /// </summary>
-        [JsonProperty("PayUin")]
+        [Newtonsoft.Json.JsonProperty("PayUin")]
         public string PayUin{ get; set; }
 
         /// <summary>
         /// Proxy payer name.
         /// </summary>
-        [JsonProperty("PayName")]
+        [Newtonsoft.Json.JsonProperty("PayName")]
         public string PayName{ get; set; }
 
         /// <summary>
         /// Admin identity.
         /// </summary>
-        [JsonProperty("OrgIdentity")]
+        [Newtonsoft.Json.JsonProperty("OrgIdentity")]
         public MemberIdentity[] OrgIdentity{ get; set; }
 
         /// <summary>
         /// Security information binding status  Unbound: Unbound, to be activated: Valid, binding succeeded: Success, binding Failed: Failed.
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public string BindStatus{ get; set; }
 
         /// <summary>
         /// Member's permission status. Valid values: Confirmed, UnConfirmed.
         /// </summary>
-        [JsonProperty("PermissionStatus")]
+        [Newtonsoft.Json.JsonProperty("PermissionStatus")]
         public string PermissionStatus{ get; set; }
 
         /// <summary>
         /// Member tag list.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// Tencent cloud nickname.
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
 

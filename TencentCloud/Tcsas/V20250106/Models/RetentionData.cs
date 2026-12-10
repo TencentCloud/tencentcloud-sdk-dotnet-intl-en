@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetentionData : AbstractModel
+    public class RetentionData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of active users.
         /// </summary>
-        [JsonProperty("ActiveUserCount")]
+        [Newtonsoft.Json.JsonProperty("ActiveUserCount")]
         public long? ActiveUserCount{ get; set; }
 
         /// <summary>
         /// Day 1 retention of active users.
         /// </summary>
-        [JsonProperty("OneDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("OneDayRetentionUsers")]
         public long? OneDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 2 retention of active users.
         /// </summary>
-        [JsonProperty("TwoDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("TwoDayRetentionUsers")]
         public long? TwoDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 3 retention of active users.
         /// </summary>
-        [JsonProperty("ThreeDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("ThreeDayRetentionUsers")]
         public long? ThreeDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 4 retention of active users.
         /// </summary>
-        [JsonProperty("FourDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FourDayRetentionUsers")]
         public long? FourDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 5 retention of active users.
         /// </summary>
-        [JsonProperty("FiveDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FiveDayRetentionUsers")]
         public long? FiveDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 6 retention of active users.
         /// </summary>
-        [JsonProperty("SixDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("SixDayRetentionUsers")]
         public long? SixDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 7 retention of active users.
         /// </summary>
-        [JsonProperty("SevenDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("SevenDayRetentionUsers")]
         public long? SevenDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 14 retention of active users.
         /// </summary>
-        [JsonProperty("FourteenDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("FourteenDayRetentionUsers")]
         public long? FourteenDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Day 30 retention of active users.
         /// </summary>
-        [JsonProperty("ThirtyDayRetentionUsers")]
+        [Newtonsoft.Json.JsonProperty("ThirtyDayRetentionUsers")]
         public long? ThirtyDayRetentionUsers{ get; set; }
 
         /// <summary>
         /// Number of new users.
         /// </summary>
-        [JsonProperty("NewUserCount")]
+        [Newtonsoft.Json.JsonProperty("NewUserCount")]
         public long? NewUserCount{ get; set; }
 
         /// <summary>
         /// Day 1 retention of new users.
         /// </summary>
-        [JsonProperty("OneDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("OneDayRetentionNewUsers")]
         public long? OneDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 2 retention of new users.
         /// </summary>
-        [JsonProperty("TwoDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("TwoDayRetentionNewUsers")]
         public long? TwoDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 3 retention of new users.
         /// </summary>
-        [JsonProperty("ThreeDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("ThreeDayRetentionNewUsers")]
         public long? ThreeDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 4 retention of new users.
         /// </summary>
-        [JsonProperty("FourDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("FourDayRetentionNewUsers")]
         public long? FourDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 5 retention of new users.
         /// </summary>
-        [JsonProperty("FiveDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("FiveDayRetentionNewUsers")]
         public long? FiveDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 6 retention of new users.
         /// </summary>
-        [JsonProperty("SixDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("SixDayRetentionNewUsers")]
         public long? SixDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 7 retention of new users.
         /// </summary>
-        [JsonProperty("SevenDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("SevenDayRetentionNewUsers")]
         public long? SevenDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 14 retention of new users.
         /// </summary>
-        [JsonProperty("FourteenDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("FourteenDayRetentionNewUsers")]
         public long? FourteenDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Day 30 retention of new users.
         /// </summary>
-        [JsonProperty("ThirtyDayRetentionNewUsers")]
+        [Newtonsoft.Json.JsonProperty("ThirtyDayRetentionNewUsers")]
         public long? ThirtyDayRetentionNewUsers{ get; set; }
 
         /// <summary>
         /// Data time in YYYYMMDD format.
         /// </summary>
-        [JsonProperty("DataTime")]
+        [Newtonsoft.Json.JsonProperty("DataTime")]
         public string DataTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNatGatewayDestinationIpPortTranslationNatRulesRequest : AbstractModel
+    public class DescribeNatGatewayDestinationIpPortTranslationNatRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT gateway ID.
         /// </summary>
-        [JsonProperty("NatGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayIds")]
         public string[] NatGatewayIds{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>`private-port`. The private network port.</li>
         /// <li>`description`. The rule description.</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0.
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 20. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

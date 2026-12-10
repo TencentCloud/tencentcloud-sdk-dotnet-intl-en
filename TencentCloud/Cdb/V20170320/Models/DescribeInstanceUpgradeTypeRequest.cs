@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceUpgradeTypeRequest : AbstractModel
+    public class DescribeInstanceUpgradeTypeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Instance ID, which can be obtained through the <a href="https://www.tencentcloud.com/document/product/236/15872?from_cn_redirect=1">DescribeDBInstances</a> API.</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>The number of CPU cores of the target instance. To ensure the input value is valid, please use <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> to get the saleable CPU range of the instance.</p>
         /// </summary>
-        [JsonProperty("DstCpu")]
+        [Newtonsoft.Json.JsonProperty("DstCpu")]
         public float? DstCpu{ get; set; }
 
         /// <summary>
         /// <p>Target instance memory size, measurement unit: MB. To ensure the input value is valid, please use <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> to get the saleable memory size range of the instance.</p>
         /// </summary>
-        [JsonProperty("DstMemory")]
+        [Newtonsoft.Json.JsonProperty("DstMemory")]
         public ulong? DstMemory{ get; set; }
 
         /// <summary>
         /// <p>Target instance disk size, unit: GB. To ensure the input value is valid, please use <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> to get the saleable disk size range of the instance.</p>
         /// </summary>
-        [JsonProperty("DstDisk")]
+        [Newtonsoft.Json.JsonProperty("DstDisk")]
         public ulong? DstDisk{ get; set; }
 
         /// <summary>
         /// <p>Target instance database version. Available values: 5.6, 5.7, 8.0.</p>
         /// </summary>
-        [JsonProperty("DstVersion")]
+        [Newtonsoft.Json.JsonProperty("DstVersion")]
         public string DstVersion{ get; set; }
 
         /// <summary>
         /// <p>Deployment model of the target instance. Defaults to 0. Supported values include: 0 - means single availability zone, 1 - means multi-availability zone.</p>
         /// </summary>
-        [JsonProperty("DstDeployMode")]
+        [Newtonsoft.Json.JsonProperty("DstDeployMode")]
         public long? DstDeployMode{ get; set; }
 
         /// <summary>
         /// <p>Replication type of the target instance. Supported values include: 0 - means async replication, 1 - means semi-sync replication, 2 - means strong sync replication.</p>
         /// </summary>
-        [JsonProperty("DstProtectMode")]
+        [Newtonsoft.Json.JsonProperty("DstProtectMode")]
         public long? DstProtectMode{ get; set; }
 
         /// <summary>
         /// <p>AZ ID of the standby instance 1 of the target instance. You can use the <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> API to obtain the availability zone ID.</p>
         /// </summary>
-        [JsonProperty("DstSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("DstSlaveZone")]
         public long? DstSlaveZone{ get; set; }
 
         /// <summary>
         /// <p>AZ ID of the standby instance 2. You can use the <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> API to obtain the AZ ID.</p>
         /// </summary>
-        [JsonProperty("DstBackupZone")]
+        [Newtonsoft.Json.JsonProperty("DstBackupZone")]
         public long? DstBackupZone{ get; set; }
 
         /// <summary>
         /// <p>Target instance type. Supported values include: "CUSTOM" - general-purpose instance, "EXCLUSIVE" - dedicated instance, "ONTKE" - ONTKE single-node instance, "CLOUD_NATIVE_CLUSTER" - standard type for CLOUD disk, "CLOUD_NATIVE_CLUSTER_EXCLUSIVE" - enhanced type for CLOUD disk.</p>
         /// </summary>
-        [JsonProperty("DstCdbType")]
+        [Newtonsoft.Json.JsonProperty("DstCdbType")]
         public string DstCdbType{ get; set; }
 
         /// <summary>
         /// <p>Primary availability zone ID of the target instance. You can use the <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> API to obtain the AZ ID.</p>
         /// </summary>
-        [JsonProperty("DstZoneId")]
+        [Newtonsoft.Json.JsonProperty("DstZoneId")]
         public long? DstZoneId{ get; set; }
 
         /// <summary>
         /// <p>Node distribution of CDB instances in the dedicated cluster.</p>
         /// </summary>
-        [JsonProperty("NodeDistribution")]
+        [Newtonsoft.Json.JsonProperty("NodeDistribution")]
         public NodeDistribution NodeDistribution{ get; set; }
 
         /// <summary>
         /// <p>Topology configuration for cloud disk edition nodes. Nodeld information can be obtained through the <a href="https://www.tencentcloud.com/document/api/236/105116?from_cn_redirect=1">DescribeClusterInfo</a> API.</p>
         /// </summary>
-        [JsonProperty("ClusterTopology")]
+        [Newtonsoft.Json.JsonProperty("ClusterTopology")]
         public ClusterTopology ClusterTopology{ get; set; }
 
         /// <summary>
         /// <p>AZ ID of the standby instance 3 in the target instance. Use the <a href="https://www.tencentcloud.com/document/product/236/80281?from_cn_redirect=1">DescribeCdbZoneConfig</a> API to obtain the availability zone ID.</p>
         /// </summary>
-        [JsonProperty("DstFourthZone")]
+        [Newtonsoft.Json.JsonProperty("DstFourthZone")]
         public long? DstFourthZone{ get; set; }
 
 

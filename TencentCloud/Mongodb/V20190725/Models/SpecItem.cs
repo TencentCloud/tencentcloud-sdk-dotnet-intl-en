@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecItem : AbstractModel
+    public class SpecItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - Specification type: **HIO10G** indicates the general HIO 10GE type; **HCD** indicates the Cloud Disk Edition type.
         /// - Memory specification, in GB. Valid values: 4, 8, 16, 32, 64, 128, 240, and 512. 128g indicates 128 GB.
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
@@ -38,49 +36,49 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0: selling stopped.
         /// - 1: available for sale.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// Computing resource specification, indicating the number of CPU cores.
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// Memory specification. Unit: MB.
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// Default disk specification. Unit: MB.
         /// </summary>
-        [JsonProperty("DefaultStorage")]
+        [Newtonsoft.Json.JsonProperty("DefaultStorage")]
         public ulong? DefaultStorage{ get; set; }
 
         /// <summary>
         /// Maximum disk specification. Unit: MB.
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// Minimum disk specification. Unit: MB.
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public ulong? MinStorage{ get; set; }
 
         /// <summary>
         /// Maximum number of requests per second. Unit: requests/second.
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// Maximum number of connections supported for the specification.
         /// </summary>
-        [JsonProperty("Conns")]
+        [Newtonsoft.Json.JsonProperty("Conns")]
         public ulong? Conns{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT: version of the MongoDB 7.0 WiredTiger storage engine.
         /// - MONGO_80_WT: version of the MongoDB 8.0 WiredTiger storage engine.
         /// </summary>
-        [JsonProperty("MongoVersionCode")]
+        [Newtonsoft.Json.JsonProperty("MongoVersionCode")]
         public string MongoVersionCode{ get; set; }
 
         /// <summary>
@@ -108,19 +106,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MongoDB version 7.0: 13.
         /// - MongoDB version 8.0: 14.
         /// </summary>
-        [JsonProperty("MongoVersionValue")]
+        [Newtonsoft.Json.JsonProperty("MongoVersionValue")]
         public ulong? MongoVersionValue{ get; set; }
 
         /// <summary>
         /// Instance version information. Valid values: 4.2, 4.4, 5.0, 6.0, 7.0, and 8.0.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// Storage engine. Only WiredTiger is supported.
         /// </summary>
-        [JsonProperty("EngineName")]
+        [Newtonsoft.Json.JsonProperty("EngineName")]
         public string EngineName{ get; set; }
 
         /// <summary>
@@ -128,43 +126,43 @@ namespace TencentCloud.Mongodb.V20190725.Models
         ///  - 1: sharded cluster.
         ///  - 0: replica set cluster.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public ulong? ClusterType{ get; set; }
 
         /// <summary>
         /// Minimum number of nodes for each replica set.
         /// </summary>
-        [JsonProperty("MinNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodeNum")]
         public ulong? MinNodeNum{ get; set; }
 
         /// <summary>
         /// Maximum number of nodes for each replica set.
         /// </summary>
-        [JsonProperty("MaxNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeNum")]
         public ulong? MaxNodeNum{ get; set; }
 
         /// <summary>
         /// Minimum number of shards.
         /// </summary>
-        [JsonProperty("MinReplicateSetNum")]
+        [Newtonsoft.Json.JsonProperty("MinReplicateSetNum")]
         public ulong? MinReplicateSetNum{ get; set; }
 
         /// <summary>
         /// Maximum number of shards.
         /// </summary>
-        [JsonProperty("MaxReplicateSetNum")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicateSetNum")]
         public ulong? MaxReplicateSetNum{ get; set; }
 
         /// <summary>
         /// Minimum number of nodes for each shard.
         /// </summary>
-        [JsonProperty("MinReplicateSetNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MinReplicateSetNodeNum")]
         public ulong? MinReplicateSetNodeNum{ get; set; }
 
         /// <summary>
         /// Maximum number of nodes for each shard.
         /// </summary>
-        [JsonProperty("MaxReplicateSetNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicateSetNodeNum")]
         public ulong? MaxReplicateSetNodeNum{ get; set; }
 
         /// <summary>
@@ -172,7 +170,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         ///  - HIO10G: general high-I/O 10GE type.
         ///  - HCD: cloud disk type.
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
 

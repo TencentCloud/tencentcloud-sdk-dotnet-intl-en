@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhiteboardPushResult : AbstractModel
+    public class WhiteboardPushResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `AUTO`: Pushing automatically stops. `USER_CALL`: The API for stopping pushing is called.
         /// </summary>
-        [JsonProperty("FinishReason")]
+        [Newtonsoft.Json.JsonProperty("FinishReason")]
         public string FinishReason{ get; set; }
 
         /// <summary>
         /// Number of exceptions.
         /// </summary>
-        [JsonProperty("ExceptionCnt")]
+        [Newtonsoft.Json.JsonProperty("ExceptionCnt")]
         public long? ExceptionCnt{ get; set; }
 
         /// <summary>
         /// Room ID.
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public long? RoomId{ get; set; }
 
         /// <summary>
         /// IM group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// Actual push start time.
         /// </summary>
-        [JsonProperty("PushStartTime")]
+        [Newtonsoft.Json.JsonProperty("PushStartTime")]
         public long? PushStartTime{ get; set; }
 
         /// <summary>
         /// Push end time.
         /// </summary>
-        [JsonProperty("PushStopTime")]
+        [Newtonsoft.Json.JsonProperty("PushStopTime")]
         public long? PushStopTime{ get; set; }
 
         /// <summary>
         /// IM timestamp corresponding to the first frame of the whiteboard push video. The timestamp is used for time synchronization between IM messages and the whiteboard push video during playback.
         /// </summary>
-        [JsonProperty("IMSyncTime")]
+        [Newtonsoft.Json.JsonProperty("IMSyncTime")]
         public long? IMSyncTime{ get; set; }
 
         /// <summary>
         /// Task execution error code.
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public long? ErrorCode{ get; set; }
 
         /// <summary>
         /// Error message.
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
 

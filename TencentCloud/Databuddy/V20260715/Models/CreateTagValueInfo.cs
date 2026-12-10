@@ -1,0 +1,48 @@
+/*
+ * Copyright (c) 2018-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing,
+ * software distributed under the License is distributed on an
+ * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+ * KIND, either express or implied.  See the License for the
+ * specific language governing permissions and limitations
+ * under the License.
+ */
+
+namespace TencentCloud.Databuddy.V20260715.Models
+{
+    using System.Collections.Generic;
+
+    public class CreateTagValueInfo : TencentCloud.Common.AbstractModel
+    {
+        
+        /// <summary>
+        /// Tag value content (required).
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TagValue")]
+        public string TagValue{ get; set; }
+
+        /// <summary>
+        /// Tag value weight (optional, positive integer, default: 1). A smaller value indicates a higher ranking. If this parameter is not specified or a value less than or equal to 0 is specified, the default value 1 is used.
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Weight")]
+        public long? Weight{ get; set; }
+
+
+        /// <summary>
+        /// For internal usage only. DO NOT USE IT.
+        /// </summary>
+        public override void ToMap(Dictionary<string, string> map, string prefix)
+        {
+            this.SetParamSimple(map, prefix + "TagValue", this.TagValue);
+            this.SetParamSimple(map, prefix + "Weight", this.Weight);
+        }
+    }
+}
+

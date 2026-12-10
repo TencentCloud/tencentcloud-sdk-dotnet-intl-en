@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NoticeRule : AbstractModel
+    public class NoticeRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -84,25 +82,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// The following example means: the duration of the alarm is greater than 1 minute, equal to or greater than 2 minutes, less than 3 minutes, or less than or equal to 4 minutes.
         /// `{\"Value\":\"AND\",\"Type\":\"Operation\",\"Children\":[{\"Value\":\"OR\",\"Type\":\"Operation\",\"Children\":[{\"Type\":\"Condition\",\"Value\":\"Duration\",\"Children\":[{\"Value\":\">\",\"Type\":\"Compare\"},{\"Value\":1,\"Type\":\"Value\"}]},{\"Type\":\"Condition\",\"Value\":\"Duration\",\"Children\":[{\"Value\":\">=\",\"Type\":\"Compare\"},{\"Value\":2,\"Type\":\"Value\"}]},{\"Type\":\"Condition\",\"Value\":\"Duration\",\"Children\":[{\"Value\":\"<\",\"Type\":\"Compare\"},{\"Value\":3,\"Type\":\"Value\"}]},{\"Type\":\"Condition\",\"Value\":\"Duration\",\"Children\":[{\"Value\":\"<=\",\"Type\":\"Compare\"},{\"Value\":4,\"Type\":\"Value\"}]}]}]}`
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// Alarm notification recipient information.
         /// </summary>
-        [JsonProperty("NoticeReceivers")]
+        [Newtonsoft.Json.JsonProperty("NoticeReceivers")]
         public NoticeReceiver[] NoticeReceivers{ get; set; }
 
         /// <summary>
         /// Alarm notification template callback information, including WeCom, DingTalk, and Lark.
         /// </summary>
-        [JsonProperty("WebCallbacks")]
+        [Newtonsoft.Json.JsonProperty("WebCallbacks")]
         public WebCallback[] WebCallbacks{ get; set; }
 
         /// <summary>
         /// Alarm escalation switch. `true`: enable alarm escalation, `false`: disable alarm escalation. Default: false.
         /// </summary>
-        [JsonProperty("Escalate")]
+        [Newtonsoft.Json.JsonProperty("Escalate")]
         public bool? Escalate{ get; set; }
 
         /// <summary>
@@ -110,19 +108,19 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -Unclaimed and unrecovered: Upgrade if the alert is not restored and no one claims it.
         /// -Unrecovered: Upgrade if the alarm persists without recovery.
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// Escalate alarms interval. Unit: minutes, range `[1, 14400]`.
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public ulong? Interval{ get; set; }
 
         /// <summary>
         /// Notification channel configuration for the next step after alarm severity escalation.
         /// </summary>
-        [JsonProperty("EscalateNotice")]
+        [Newtonsoft.Json.JsonProperty("EscalateNotice")]
         public EscalateNoticeInfo EscalateNotice{ get; set; }
 
 

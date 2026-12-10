@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Project name.</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>Project term base.</p>
         /// </summary>
-        [JsonProperty("TermBase")]
+        [Newtonsoft.Json.JsonProperty("TermBase")]
         public TermBase[] TermBase{ get; set; }
 
         /// <summary>
         /// <p>Project description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>List of characters.</p>
         /// </summary>
-        [JsonProperty("Speakers")]
+        [Newtonsoft.Json.JsonProperty("Speakers")]
         public Speakers[] Speakers{ get; set; }
 
 

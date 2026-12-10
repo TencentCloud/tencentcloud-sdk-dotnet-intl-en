@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhysicalPosition : AbstractModel
+    public class PhysicalPosition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Rack unit
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PosId")]
+        [Newtonsoft.Json.JsonProperty("PosId")]
         public string PosId{ get; set; }
 
         /// <summary>
         /// Rack
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("RackId")]
+        [Newtonsoft.Json.JsonProperty("RackId")]
         public string RackId{ get; set; }
 
         /// <summary>
         /// Switch
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("SwitchId")]
+        [Newtonsoft.Json.JsonProperty("SwitchId")]
         public string SwitchId{ get; set; }
 
 

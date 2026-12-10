@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkflowTaskCountOpsDto : AbstractModel
+    public class WorkflowTaskCountOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of Workflow Tasks
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// Task Type Dimension Statistics
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("TypeCount")]
+        [Newtonsoft.Json.JsonProperty("TypeCount")]
         public PairDto[] TypeCount{ get; set; }
 
         /// <summary>
         /// Task Cycle Type Dimension Statistics
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("CycleCount")]
+        [Newtonsoft.Json.JsonProperty("CycleCount")]
         public PairDto[] CycleCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnonymousInfo : AbstractModel
+    public class AnonymousInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Operation list. Valid values: trackLog: log upload through JS/HTTP; realtimeProducer: log upload through Kafka protocol.
         /// </summary>
-        [JsonProperty("Operations")]
+        [Newtonsoft.Json.JsonProperty("Operations")]
         public string[] Operations{ get; set; }
 
         /// <summary>
         /// List of conditions.
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public ConditionInfo[] Conditions{ get; set; }
 
 

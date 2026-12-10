@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertificateInput : AbstractModel
+    public class CertificateInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authentication type. UNIDIRECTIONAL: one-way authentication; MUTUAL: mutual authentication.
         /// Default value: UNIDIRECTIONAL.
         /// </summary>
-        [JsonProperty("SSLMode")]
+        [Newtonsoft.Json.JsonProperty("SSLMode")]
         public string SSLMode{ get; set; }
 
         /// <summary>
         /// Whether to enable client authentication for mutual authentication. ON: enable it; OPTIONAL: client certificate not required. Default value: ON.
         /// </summary>
-        [JsonProperty("SSLVerifyClient")]
+        [Newtonsoft.Json.JsonProperty("SSLVerifyClient")]
         public string SSLVerifyClient{ get; set; }
 
         /// <summary>
         /// Server certificate ID. If this parameter is not specified, you need to upload a certificate and specify CertContent (server certificate content), CertKey (server certificate key), and CertName (server certificate name).
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// ID of a client certificate. When the listener adopts mutual authentication (i.e., SSLMode = mutual), if you leave this parameter empty, you must upload the client certificate, including CertCaContent and CertCaName.
         /// </summary>
-        [JsonProperty("CertCaId")]
+        [Newtonsoft.Json.JsonProperty("CertCaId")]
         public string CertCaId{ get; set; }
 
         /// <summary>
         /// Name of the uploaded server certificate. If there is no CertId, this parameter is required.
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// Key of the uploaded server certificate. If there is no CertId, this parameter is required.
         /// </summary>
-        [JsonProperty("CertKey")]
+        [Newtonsoft.Json.JsonProperty("CertKey")]
         public string CertKey{ get; set; }
 
         /// <summary>
         /// Content of the uploaded server certificate. If there is no CertId, this parameter is required.
         /// </summary>
-        [JsonProperty("CertContent")]
+        [Newtonsoft.Json.JsonProperty("CertContent")]
         public string CertContent{ get; set; }
 
         /// <summary>
         /// Upload client CA certificate name. if SSLMode=MUTUAL and there is no CertCaId, this parameter is required.
         /// </summary>
-        [JsonProperty("CertCaName")]
+        [Newtonsoft.Json.JsonProperty("CertCaName")]
         public string CertCaName{ get; set; }
 
         /// <summary>
         /// Upload client certificate content. if SSLMode is MUTUAL and there is no CertCaId, this parameter is required.
         /// </summary>
-        [JsonProperty("CertCaContent")]
+        [Newtonsoft.Json.JsonProperty("CertCaContent")]
         public string CertCaContent{ get; set; }
 
 

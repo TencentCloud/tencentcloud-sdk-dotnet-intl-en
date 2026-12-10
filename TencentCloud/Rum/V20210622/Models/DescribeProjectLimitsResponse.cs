@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProjectLimitsResponse : AbstractModel
+    public class DescribeProjectLimitsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of reporting rates
         /// </summary>
-        [JsonProperty("ProjectLimitSet")]
+        [Newtonsoft.Json.JsonProperty("ProjectLimitSet")]
         public ProjectLimit[] ProjectLimitSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

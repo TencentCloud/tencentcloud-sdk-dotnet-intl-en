@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertInfo : AbstractModel
+    public class CertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate name
         /// </summary>
-        [JsonProperty("CertName")]
+        [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
         /// <summary>
         /// Hex sequence number of a certificate
         /// </summary>
-        [JsonProperty("CertSN")]
+        [Newtonsoft.Json.JsonProperty("CertSN")]
         public string CertSN{ get; set; }
 
         /// <summary>
         /// Certificate issuer
         /// </summary>
-        [JsonProperty("IssuerName")]
+        [Newtonsoft.Json.JsonProperty("IssuerName")]
         public string IssuerName{ get; set; }
 
         /// <summary>
         /// Certificate subject
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// Certificate creation time (timestamp in milliseconds)
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// Certificate effective time (timestamp in milliseconds)
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public ulong? EffectiveTime{ get; set; }
 
         /// <summary>
         /// Certificate expiration time (timestamp in milliseconds)
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// X.509 certificate content
         /// </summary>
-        [JsonProperty("CertText")]
+        [Newtonsoft.Json.JsonProperty("CertText")]
         public string CertText{ get; set; }
 
 

@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotPolicy : AbstractModel
+    public class SnapshotPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Snapshot policy name
         /// </summary>
-        [JsonProperty("SnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyName")]
         public string SnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// Backup policy type. Values: `operate` (Manual backup); `time` (Scheduled backup)
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// Snapshot retention period in days. Range: 1 to 365.
         /// </summary>
-        [JsonProperty("KeepTime")]
+        [Newtonsoft.Json.JsonProperty("KeepTime")]
         public ulong? KeepTime{ get; set; }
 
         /// <summary>
         /// Whether to create a new COS bucket. It defaults to `False`.
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateNewCos")]
+        [Newtonsoft.Json.JsonProperty("CreateNewCos")]
         public bool? CreateNewCos{ get; set; }
 
         /// <summary>
         /// Region of the COS bucket
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// COS bucket
         /// </summary>
-        [JsonProperty("CosBucket")]
+        [Newtonsoft.Json.JsonProperty("CosBucket")]
         public string CosBucket{ get; set; }
 
         /// <summary>
         /// Snapshot policy ID
         /// </summary>
-        [JsonProperty("SnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotPolicyId")]
         public string SnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// Scheduled backup policies
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("BackupPolicies")]
+        [Newtonsoft.Json.JsonProperty("BackupPolicies")]
         public BackupPolicy[] BackupPolicies{ get; set; }
 
         /// <summary>
         /// Whether to enable the policy. Values: `True` (default), `False`
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// Creation time
         /// Note: This field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

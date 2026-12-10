@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBPermission : AbstractModel
+    public class KBPermission : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether it is deletable.</p>
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// <p>Whether it is editable</p>
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
         /// <summary>
         /// <p>Whether or not it can be shared</p>
         /// </summary>
-        [JsonProperty("CanShare")]
+        [Newtonsoft.Json.JsonProperty("CanShare")]
         public bool? CanShare{ get; set; }
 
         /// <summary>
         /// <p>Whether it is viewable</p>
         /// </summary>
-        [JsonProperty("CanView")]
+        [Newtonsoft.Json.JsonProperty("CanView")]
         public bool? CanView{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentConfigSettingRequest : AbstractModel
+    public class ModifyAgentConfigSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>List of log collection types. Available values: tcp_src_port/tcp_ingress/http_egress/http_ingress/app_access</p>
         /// </summary>
-        [JsonProperty("LogCollectSettings")]
+        [Newtonsoft.Json.JsonProperty("LogCollectSettings")]
         public string[] LogCollectSettings{ get; set; }
 
         /// <summary>
         /// <p>Asset selection method: all - all paid assets, tag - select by tag, direct - direct selection</p>
         /// </summary>
-        [JsonProperty("AssetSelectionType")]
+        [Newtonsoft.Json.JsonProperty("AssetSelectionType")]
         public string AssetSelectionType{ get; set; }
 
         /// <summary>
         /// <p>Tag ID array used when selecting by tag (used when AssetSelectionType=tag)</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>direct selection of the host instance_id list (used when AssetSelectionType=direct)</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>Exclusion instance_id list of the host (used when AssetSelectionType=all)</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Car.V20220110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserApplicationFileInfo : AbstractModel
+    public class UserApplicationFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application file path.
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// File status. NO_EXIST: not EXIST; EXIST: exist.
         /// </summary>
-        [JsonProperty("FileState")]
+        [Newtonsoft.Json.JsonProperty("FileState")]
         public string FileState{ get; set; }
 
 

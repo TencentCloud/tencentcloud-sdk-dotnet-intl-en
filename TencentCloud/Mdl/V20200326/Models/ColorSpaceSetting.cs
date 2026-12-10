@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mdl.V20200326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColorSpaceSetting : AbstractModel
+    public class ColorSpaceSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Colorspace, supports PASSTHROUGH (passthrough, only supports H265). Can be empty.
         /// </summary>
-        [JsonProperty("ColorSpace")]
+        [Newtonsoft.Json.JsonProperty("ColorSpace")]
         public string ColorSpace{ get; set; }
 
 

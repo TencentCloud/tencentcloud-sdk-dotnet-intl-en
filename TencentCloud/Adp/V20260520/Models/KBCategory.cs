@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KBCategory : AbstractModel
+    public class KBCategory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Whether it can be added</p>
         /// </summary>
-        [JsonProperty("CanAdd")]
+        [Newtonsoft.Json.JsonProperty("CanAdd")]
         public bool? CanAdd{ get; set; }
 
         /// <summary>
         /// <p>Whether it is deletable</p>
         /// </summary>
-        [JsonProperty("CanDelete")]
+        [Newtonsoft.Json.JsonProperty("CanDelete")]
         public bool? CanDelete{ get; set; }
 
         /// <summary>
         /// <p>Whether it is editable</p>
         /// </summary>
-        [JsonProperty("CanEdit")]
+        [Newtonsoft.Json.JsonProperty("CanEdit")]
         public bool? CanEdit{ get; set; }
 
         /// <summary>
         /// <p>Category ID</p>
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public string CategoryId{ get; set; }
 
         /// <summary>
         /// <p>Subcategory list.</p>
         /// </summary>
-        [JsonProperty("ChildList")]
+        [Newtonsoft.Json.JsonProperty("ChildList")]
         public KBCategory[] ChildList{ get; set; }
 
         /// <summary>
         /// <p>Is leaf node (no subcategory)</p>
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// <p>The number of category objects</p>
         /// </summary>
-        [JsonProperty("ItemCount")]
+        [Newtonsoft.Json.JsonProperty("ItemCount")]
         public ulong? ItemCount{ get; set; }
 
         /// <summary>
         /// <p>Metadata configuration (configuration message when this category is set as metadata)</p>
         /// </summary>
-        [JsonProperty("MetaValue")]
+        [Newtonsoft.Json.JsonProperty("MetaValue")]
         public MetaValue MetaValue{ get; set; }
 
         /// <summary>
         /// <p>Category name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

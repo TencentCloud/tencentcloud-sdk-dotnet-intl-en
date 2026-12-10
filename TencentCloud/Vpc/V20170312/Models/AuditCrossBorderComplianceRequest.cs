@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditCrossBorderComplianceRequest : AbstractModel
+    public class AuditCrossBorderComplianceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Service provider. Valid values: `UNICOM`.
         /// </summary>
-        [JsonProperty("ServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("ServiceProvider")]
         public string ServiceProvider{ get; set; }
 
         /// <summary>
         /// Unique ID of compliance review request.
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
         /// Audit behavior. Valid values: `APPROVED` and `DENY`.
         /// </summary>
-        [JsonProperty("AuditBehavior")]
+        [Newtonsoft.Json.JsonProperty("AuditBehavior")]
         public string AuditBehavior{ get; set; }
 
 

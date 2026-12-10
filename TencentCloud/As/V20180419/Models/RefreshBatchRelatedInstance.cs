@@ -17,36 +17,34 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RefreshBatchRelatedInstance : AbstractModel
+    public class RefreshBatchRelatedInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Refresh instance status. if the instance is removed or terminated during refresh, the status will be updated to NOT_FOUND. valid values: <li>WAITING: pending refresh;</li> <li>INIT: initializing;</li> <li>RUNNING: refreshing;</li> <li>FAILED: refresh FAILED;</li> <li>CANCELLED: CANCELLED;</li> <li>SUCCESSFUL: refresh SUCCESSFUL;</li> <li>NOT_FOUND: instance does NOT exist.</li>.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// The most recent scaling activity ID during instance refresh can be queried via the DescribeAutoScalingActivities api.
         /// Please note that scaling activities differ from instance refresh activities; a single instance refresh activity may involve multiple scaling activities.
         /// </summary>
-        [JsonProperty("LastActivityId")]
+        [Newtonsoft.Json.JsonProperty("LastActivityId")]
         public string LastActivityId{ get; set; }
 
         /// <summary>
         /// Describes the instance refresh status.
         /// </summary>
-        [JsonProperty("InstanceStatusMessage")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusMessage")]
         public string InstanceStatusMessage{ get; set; }
 
 

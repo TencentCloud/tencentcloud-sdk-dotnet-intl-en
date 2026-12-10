@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyAlarmCount : AbstractModel
+    public class AccessKeyAlarmCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Access key ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// Access key
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// Alarm count
         /// </summary>
-        [JsonProperty("AlarmCount")]
+        [Newtonsoft.Json.JsonProperty("AlarmCount")]
         public long? AlarmCount{ get; set; }
 
         /// <summary>
         /// Access key status: `0`: disabled, `1`: enabled, `2`: deleted
         /// </summary>
-        [JsonProperty("AccessKeyStatus")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyStatus")]
         public long? AccessKeyStatus{ get; set; }
 
         /// <summary>
         /// AK creation time
         /// </summary>
-        [JsonProperty("AccessKeyCreateTime")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyCreateTime")]
         public string AccessKeyCreateTime{ get; set; }
 
         /// <summary>
         /// Last AK usage time. If it has never been used, "-" is returned.
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
 

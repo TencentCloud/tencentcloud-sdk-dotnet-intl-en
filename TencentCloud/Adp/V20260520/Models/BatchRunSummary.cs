@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchRunSummary : AbstractModel
+    public class BatchRunSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 	Number of failures.
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
         /// <summary>
         /// 	Number of successes.
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// Total batches
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// Failed subscript
         /// </summary>
-        [JsonProperty("FailedIndexList")]
+        [Newtonsoft.Json.JsonProperty("FailedIndexList")]
         public long?[] FailedIndexList{ get; set; }
 
         /// <summary>
         /// 	Batches completed in the previous round
         /// </summary>
-        [JsonProperty("JustCompletedIndexList")]
+        [Newtonsoft.Json.JsonProperty("JustCompletedIndexList")]
         public long?[] JustCompletedIndexList{ get; set; }
 
         /// <summary>
         /// Subscript in running
         /// </summary>
-        [JsonProperty("RunningIndexList")]
+        [Newtonsoft.Json.JsonProperty("RunningIndexList")]
         public long?[] RunningIndexList{ get; set; }
 
         /// <summary>
         /// Subscript of success
         /// </summary>
-        [JsonProperty("SuccessIndexList")]
+        [Newtonsoft.Json.JsonProperty("SuccessIndexList")]
         public long?[] SuccessIndexList{ get; set; }
 
 

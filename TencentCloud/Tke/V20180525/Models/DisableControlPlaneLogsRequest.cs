@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableControlPlaneLogsRequest : AbstractModel
+    public class DisableControlPlaneLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Cluster type. currently only support tke.
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// Component name list. currently supports cluster-autoscaler, kapenter.
         /// </summary>
-        [JsonProperty("ComponentNames")]
+        [Newtonsoft.Json.JsonProperty("ComponentNames")]
         public string[] ComponentNames{ get; set; }
 
         /// <summary>
         /// Specifies whether to delete the logset and topic. if the logset and topic are in use by other collection rules, they will not be deleted.
         /// </summary>
-        [JsonProperty("DeleteLogSetAndTopic")]
+        [Newtonsoft.Json.JsonProperty("DeleteLogSetAndTopic")]
         public bool? DeleteLogSetAndTopic{ get; set; }
 
 

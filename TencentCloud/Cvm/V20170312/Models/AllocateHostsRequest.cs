@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllocateHostsRequest : AbstractModel
+    public class AllocateHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance location. This parameter is used to specify the attributes of an instance, such as its availability zone and project.
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// A string used to ensure the idempotency of the request.
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// Not supported. Configuration of prepaid instances. You can use the parameter to specify the attributes of prepaid instances, such as the subscription period and the auto-renewal plan. This parameter is required for prepaid instances.
         /// </summary>
-        [JsonProperty("HostChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("HostChargePrepaid")]
         public ChargePrepaid HostChargePrepaid{ get; set; }
 
         /// <summary>
         /// Instance [billing type](https://intl.cloud.tencent.com/document/product/213/2180?from_cn_redirect=1). <br><li>`POSTPAID_BY_HOUR`: Hourly-based pay-as-you-go <br>
         /// </summary>
-        [JsonProperty("HostChargeType")]
+        [Newtonsoft.Json.JsonProperty("HostChargeType")]
         public string HostChargeType{ get; set; }
 
         /// <summary>
         /// CDH instance model. Default value: `HS1`.
         /// </summary>
-        [JsonProperty("HostType")]
+        [Newtonsoft.Json.JsonProperty("HostType")]
         public string HostType{ get; set; }
 
         /// <summary>
         /// Quantity of CDH instances purchased. Default value: 1.
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public ulong? HostCount{ get; set; }
 
         /// <summary>
         /// Tag description. You can specify the parameter to associate a tag with an instance.
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
 

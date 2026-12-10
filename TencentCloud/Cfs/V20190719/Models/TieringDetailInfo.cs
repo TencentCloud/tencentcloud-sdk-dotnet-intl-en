@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TieringDetailInfo : AbstractModel
+    public class TieringDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Infrequent access storage capacity</p><p>measurement unit: Byte, B, Byte</p>.
         /// </summary>
-        [JsonProperty("TieringSizeInBytes")]
+        [Newtonsoft.Json.JsonProperty("TieringSizeInBytes")]
         public long? TieringSizeInBytes{ get; set; }
 
         /// <summary>
         /// <p>Cold storage capacity</p><p>measurement unit: Byte, B, Byte</p>.
         /// </summary>
-        [JsonProperty("SecondaryTieringSizeInBytes")]
+        [Newtonsoft.Json.JsonProperty("SecondaryTieringSizeInBytes")]
         public long? SecondaryTieringSizeInBytes{ get; set; }
 
 

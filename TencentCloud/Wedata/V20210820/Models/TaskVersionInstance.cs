@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskVersionInstance : AbstractModel
+    public class TaskVersionInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance Version Number
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public long? InstanceVersion{ get; set; }
 
         /// <summary>
         /// Instance Description
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("VersionDesc")]
+        [Newtonsoft.Json.JsonProperty("VersionDesc")]
         public string VersionDesc{ get; set; }
 
         /// <summary>
         /// 0, "Add",1, "Modify"
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ChangeType")]
+        [Newtonsoft.Json.JsonProperty("ChangeType")]
         public long? ChangeType{ get; set; }
 
         /// <summary>
         /// Version Submitter UIN
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("SubmitterUin")]
+        [Newtonsoft.Json.JsonProperty("SubmitterUin")]
         public string SubmitterUin{ get; set; }
 
         /// <summary>
         /// Submission Date
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceDate")]
+        [Newtonsoft.Json.JsonProperty("InstanceDate")]
         public string InstanceDate{ get; set; }
 
         /// <summary>
         /// 0, "Disabled",1, "Enabled (Production)"
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public long? InstanceStatus{ get; set; }
 
 

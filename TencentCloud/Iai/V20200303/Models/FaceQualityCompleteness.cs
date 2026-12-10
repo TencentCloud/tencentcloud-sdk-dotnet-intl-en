@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceQualityCompleteness : AbstractModel
+    public class FaceQualityCompleteness : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Reference range: [0,80], which means incomplete.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Eyebrow")]
+        [Newtonsoft.Json.JsonProperty("Eyebrow")]
         public long? Eyebrow{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Reference range: [0,80], which means incomplete.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Eye")]
+        [Newtonsoft.Json.JsonProperty("Eye")]
         public long? Eye{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Reference range: [0,60], which means incomplete.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public long? Nose{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Reference range: [0,70], which means incomplete.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Cheek")]
+        [Newtonsoft.Json.JsonProperty("Cheek")]
         public long? Cheek{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Reference range: [0,50], which means incomplete.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Mouth")]
+        [Newtonsoft.Json.JsonProperty("Mouth")]
         public long? Mouth{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// Reference range: [0,70], which means incomplete.
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Chin")]
+        [Newtonsoft.Json.JsonProperty("Chin")]
         public long? Chin{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraLogset : AbstractModel
+    public class ExtraLogset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Logset information
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Logset")]
+        [Newtonsoft.Json.JsonProperty("Logset")]
         public LogSetInfo Logset{ get; set; }
 
         /// <summary>
         /// Log topic information
         /// Note: this field may return `null`, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public TopicInfo[] Topics{ get; set; }
 
 

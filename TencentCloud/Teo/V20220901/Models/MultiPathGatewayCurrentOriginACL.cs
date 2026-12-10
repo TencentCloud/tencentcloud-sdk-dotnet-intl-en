@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayCurrentOriginACL : AbstractModel
+    public class MultiPathGatewayCurrentOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Origin-pull IP range details.
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// Version.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>false: The confirmation of updating to the latest origin-pull IP is not completed;</li>
         /// Note: When this parameter returns false, confirm in time whether your origin server firewall settings are updated to the latest origin-pull IP range to avoid origin-pull failure.
         /// </summary>
-        [JsonProperty("IsPlaned")]
+        [Newtonsoft.Json.JsonProperty("IsPlaned")]
         public string IsPlaned{ get; set; }
 
 

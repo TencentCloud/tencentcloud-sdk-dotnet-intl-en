@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEmergencyVulListRequest : AbstractModel
+    public class DescribeEmergencyVulListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Quantity of returns. The maximum value is 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// Offset, which defaults to 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
@@ -44,25 +42,25 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Uuids- String - required: no - host uuid</li>
         /// <li>IsSupportDefense - int- required: no - whether to support defense: 0: no; 1: yes</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// Sorting method: desc and asc
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// Sorting field PublishDate  LastScanTime HostCount
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// Whether hot spot vulnerabilities
         /// </summary>
-        [JsonProperty("HotspotAttack")]
+        [Newtonsoft.Json.JsonProperty("HotspotAttack")]
         public bool? HotspotAttack{ get; set; }
 
 

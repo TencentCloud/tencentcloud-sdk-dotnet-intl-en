@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpOriginInfo : AbstractModel
+    public class IncrementalMigrationHttpOriginInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Incremental migration origin server address info.
         /// </summary>
-        [JsonProperty("EndpointInfo")]
+        [Newtonsoft.Json.JsonProperty("EndpointInfo")]
         public IncrementalMigrationHttpEndpointInfo EndpointInfo{ get; set; }
 
         /// <summary>
         /// Incremental migration origin server file info.
         /// </summary>
-        [JsonProperty("FileInfo")]
+        [Newtonsoft.Json.JsonProperty("FileInfo")]
         public IncrementalMigrationOriginFileInfo FileInfo{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataBackfillRange : AbstractModel
+    public class DataBackfillRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Start date in yyyy-MM-dd format. indicates the start from 00:00:00 on the specified date.
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// End date in the format yyyy-MM-dd, indicates ending at 23:59:59 of the specified date.
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// Start time of each day between [StartDate, EndDate] in HH:mm format. effective for tasks with a period of hours or less.
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// End time point between [StartDate, EndDate] in HH:mm format. effective for tasks with a period of hours or less.
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineUserWeakPasswordConfRequest : AbstractModel
+    public class DescribeBaselineUserWeakPasswordConfRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of member account Appids in the group account scenario. Leave it empty for non-group accounts or when querying only the current account.
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

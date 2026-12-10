@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Docker : AbstractModel
+    public class Docker : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// For Docker Hub, enter "[user/repo]:[tag]"; for Tencent Registry, enter "ccr.ccs.tencentyun.com/[namespace/repo]:[tag]"
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// Docker Hub username or Tencent Registry username
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// Docker Hub password or Tencent Registry password
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// For Docker Hub, this can be left blank, but please ensure public network access is present. For Tencent Registry, the server address is "ccr.ccs.tencentyun.com"
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
         /// Maximum retry attempts to load docket images. Range: 0 - 10. Default: `0`
         /// </summary>
-        [JsonProperty("MaxRetryCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryCount")]
         public ulong? MaxRetryCount{ get; set; }
 
         /// <summary>
         /// Docker image loading timeout period (in seconds). Range: 1 - 360
         /// </summary>
-        [JsonProperty("DelayOnRetry")]
+        [Newtonsoft.Json.JsonProperty("DelayOnRetry")]
         public ulong? DelayOnRetry{ get; set; }
 
         /// <summary>
         /// Docker command execution parameter
         /// Note: This field may return `null`, indicating that no valid value was found.
         /// </summary>
-        [JsonProperty("DockerRunOption")]
+        [Newtonsoft.Json.JsonProperty("DockerRunOption")]
         public string DockerRunOption{ get; set; }
 
 

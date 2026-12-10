@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gse.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTimerScalingPolicyRequest : AbstractModel
+    public class DeleteTimerScalingPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique ID of the policy
         /// </summary>
-        [JsonProperty("TimerId")]
+        [Newtonsoft.Json.JsonProperty("TimerId")]
         public string TimerId{ get; set; }
 
         /// <summary>
         /// ID of the fleet to be bound with the policy
         /// </summary>
-        [JsonProperty("FleetId")]
+        [Newtonsoft.Json.JsonProperty("FleetId")]
         public string FleetId{ get; set; }
 
         /// <summary>
         /// Scheduled scaling policy name
         /// </summary>
-        [JsonProperty("TimerName")]
+        [Newtonsoft.Json.JsonProperty("TimerName")]
         public string TimerName{ get; set; }
 
 

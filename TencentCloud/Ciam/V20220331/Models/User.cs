@@ -17,301 +17,299 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class User : AbstractModel
+    public class User : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// User ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Username
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// Mobile number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// Email address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// Last login time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastSignOn")]
+        [Newtonsoft.Json.JsonProperty("LastSignOn")]
         public long? LastSignOn{ get; set; }
 
         /// <summary>
         /// Creation time
         /// </summary>
-        [JsonProperty("CreatedDate")]
+        [Newtonsoft.Json.JsonProperty("CreatedDate")]
         public long? CreatedDate{ get; set; }
 
         /// <summary>
         /// Status
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// User source
         /// </summary>
-        [JsonProperty("UserDataSourceEnum")]
+        [Newtonsoft.Json.JsonProperty("UserDataSourceEnum")]
         public string UserDataSourceEnum{ get; set; }
 
         /// <summary>
         /// Nickname
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// Address
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Birthdate")]
+        [Newtonsoft.Json.JsonProperty("Birthdate")]
         public long? Birthdate{ get; set; }
 
         /// <summary>
         /// User group ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserGroups")]
+        [Newtonsoft.Json.JsonProperty("UserGroups")]
         public string[] UserGroups{ get; set; }
 
         /// <summary>
         /// Last modified time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LastModifiedDate")]
+        [Newtonsoft.Json.JsonProperty("LastModifiedDate")]
         public long? LastModifiedDate{ get; set; }
 
         /// <summary>
         /// Custom attribute
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CustomAttributes")]
+        [Newtonsoft.Json.JsonProperty("CustomAttributes")]
         public MemberMap[] CustomAttributes{ get; set; }
 
         /// <summary>
         /// ID card number
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ResidentIdentityCard")]
+        [Newtonsoft.Json.JsonProperty("ResidentIdentityCard")]
         public string ResidentIdentityCard{ get; set; }
 
         /// <summary>
         /// `OpenId` on QQ
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QqOpenId")]
+        [Newtonsoft.Json.JsonProperty("QqOpenId")]
         public string QqOpenId{ get; set; }
 
         /// <summary>
         /// `UnionId` on QQ
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("QqUnionId")]
+        [Newtonsoft.Json.JsonProperty("QqUnionId")]
         public string QqUnionId{ get; set; }
 
         /// <summary>
         /// `WechatOpenId` on WeChat
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WechatOpenId")]
+        [Newtonsoft.Json.JsonProperty("WechatOpenId")]
         public string WechatOpenId{ get; set; }
 
         /// <summary>
         /// `WechatUnionId` on WeChat
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WechatUnionId")]
+        [Newtonsoft.Json.JsonProperty("WechatUnionId")]
         public string WechatUnionId{ get; set; }
 
         /// <summary>
         /// `AlipayUserId` on Alipay
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlipayUserId")]
+        [Newtonsoft.Json.JsonProperty("AlipayUserId")]
         public string AlipayUserId{ get; set; }
 
         /// <summary>
         /// WeCom user ID.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("WeComUserId")]
+        [Newtonsoft.Json.JsonProperty("WeComUserId")]
         public string WeComUserId{ get; set; }
 
         /// <summary>
         /// Description
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// Name
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Coordinate
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Locale")]
+        [Newtonsoft.Json.JsonProperty("Locale")]
         public string Locale{ get; set; }
 
         /// <summary>
         /// Gender
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// Identity verification method
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdentityVerificationMethod")]
+        [Newtonsoft.Json.JsonProperty("IdentityVerificationMethod")]
         public string IdentityVerificationMethod{ get; set; }
 
         /// <summary>
         /// Whether the identity is verified
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IdentityVerified")]
+        [Newtonsoft.Json.JsonProperty("IdentityVerified")]
         public bool? IdentityVerified{ get; set; }
 
         /// <summary>
         /// Job
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public string Job{ get; set; }
 
         /// <summary>
         /// Country/Region
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Nationality")]
+        [Newtonsoft.Json.JsonProperty("Nationality")]
         public string Nationality{ get; set; }
 
         /// <summary>
         /// Whether the account is the primary account (after account merge, this parameter is `true` for primary accounts and `false` for secondary account).
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Primary")]
+        [Newtonsoft.Json.JsonProperty("Primary")]
         public bool? Primary{ get; set; }
 
         /// <summary>
         /// Time zone
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// Whether the account has ever logged in.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AlreadyFirstLogin")]
+        [Newtonsoft.Json.JsonProperty("AlreadyFirstLogin")]
         public bool? AlreadyFirstLogin{ get; set; }
 
         /// <summary>
         /// Tenant ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// User directory ID
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// Version
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// Lock type (locked by admin or locked by login policy)
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LockType")]
+        [Newtonsoft.Json.JsonProperty("LockType")]
         public string LockType{ get; set; }
 
         /// <summary>
         /// Lock time
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public long? LockTime{ get; set; }
 
         /// <summary>
         /// Index field 1
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexedAttribute1")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute1")]
         public string IndexedAttribute1{ get; set; }
 
         /// <summary>
         /// Index field 2
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexedAttribute2")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute2")]
         public string IndexedAttribute2{ get; set; }
 
         /// <summary>
         /// Index field 3
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexedAttribute3")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute3")]
         public string IndexedAttribute3{ get; set; }
 
         /// <summary>
         /// Index field 4
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexedAttribute4")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute4")]
         public string IndexedAttribute4{ get; set; }
 
         /// <summary>
         /// Index field 5
         /// Note: this field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("IndexedAttribute5")]
+        [Newtonsoft.Json.JsonProperty("IndexedAttribute5")]
         public string IndexedAttribute5{ get; set; }
 
 

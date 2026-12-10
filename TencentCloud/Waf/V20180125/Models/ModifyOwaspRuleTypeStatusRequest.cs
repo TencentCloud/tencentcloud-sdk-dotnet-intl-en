@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOwaspRuleTypeStatusRequest : AbstractModel
+    public class ModifyOwaspRuleTypeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Domain name
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Rule type ID list.
         /// </summary>
-        [JsonProperty("TypeIDs")]
+        [Newtonsoft.Json.JsonProperty("TypeIDs")]
         public string[] TypeIDs{ get; set; }
 
         /// <summary>
         /// The switch status of the rule type. valid values: 0 (disabled), 1 (enabled).
         /// </summary>
-        [JsonProperty("RuleTypeStatus")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeStatus")]
         public long? RuleTypeStatus{ get; set; }
 
 

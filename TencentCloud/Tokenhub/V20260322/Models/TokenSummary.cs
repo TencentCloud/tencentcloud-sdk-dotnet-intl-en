@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenSummary : AbstractModel
+    public class TokenSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Package serial number of the current billing cycle
         /// </summary>
-        [JsonProperty("CycleSeq")]
+        [Newtonsoft.Json.JsonProperty("CycleSeq")]
         public long? CycleSeq{ get; set; }
 
         /// <summary>
         /// Package billing cycle start time (RFC3339)
         /// </summary>
-        [JsonProperty("CycleStartTime")]
+        [Newtonsoft.Json.JsonProperty("CycleStartTime")]
         public string CycleStartTime{ get; set; }
 
         /// <summary>
         /// Package billing cycle end time (RFC3339)
         /// </summary>
-        [JsonProperty("CycleEndTime")]
+        [Newtonsoft.Json.JsonProperty("CycleEndTime")]
         public string CycleEndTime{ get; set; }
 
         /// <summary>
         /// Summary list of tokens grouped by billing item
         /// </summary>
-        [JsonProperty("BillingItems")]
+        [Newtonsoft.Json.JsonProperty("BillingItems")]
         public TokenSummaryBillingItem[] BillingItems{ get; set; }
 
 

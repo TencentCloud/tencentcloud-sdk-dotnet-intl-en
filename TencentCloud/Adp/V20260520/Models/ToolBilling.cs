@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolBilling : AbstractModel
+    public class ToolBilling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Basic Billing Information</p>
         /// </summary>
-        [JsonProperty("BasicBilling")]
+        [Newtonsoft.Json.JsonProperty("BasicBilling")]
         public BasicBilling BasicBilling{ get; set; }
 
         /// <summary>
         /// <table> <tbody> <tr> <td>Enumeration item</td> <td>Enumeration value</td> <td>Description</td> </tr> <tr> <td>BILLING_TYPE_FREE</td> <td>0</td> <td>Free</td> </tr> <tr> <td>BILLING_TYPE_LIMITED_FREE</td> <td>1</td> <td>Limited-time free</td> </tr> <tr> <td>BILLING_TYPE_OFFICIAL_PAID</td> <td>2</td> <td>Official charges</td> </tr> <tr> <td>BILLING_TYPE_OFFICIAL_PAID_OLD_FREE</td> <td>3</td> <td>Official charges (fees for new/upgraded users, limited-time free for existing users)</td> </tr> </tbody> </table>
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// <p>Composite type billing information</p>
         /// </summary>
-        [JsonProperty("ComplexBilling")]
+        [Newtonsoft.Json.JsonProperty("ComplexBilling")]
         public ComplexBilling ComplexBilling{ get; set; }
 
         /// <summary>
         /// <p>Bidirectional billing information</p>
         /// </summary>
-        [JsonProperty("DuplexBilling")]
+        [Newtonsoft.Json.JsonProperty("DuplexBilling")]
         public DuplexBilling DuplexBilling{ get; set; }
 
 

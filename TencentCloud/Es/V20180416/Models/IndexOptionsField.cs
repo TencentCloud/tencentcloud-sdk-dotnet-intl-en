@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexOptionsField : AbstractModel
+    public class IndexOptionsField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Expiration time.</p>
         /// </summary>
-        [JsonProperty("ExpireMaxAge")]
+        [Newtonsoft.Json.JsonProperty("ExpireMaxAge")]
         public string ExpireMaxAge{ get; set; }
 
         /// <summary>
         /// <p>Expiration size</p>
         /// </summary>
-        [JsonProperty("ExpireMaxSize")]
+        [Newtonsoft.Json.JsonProperty("ExpireMaxSize")]
         public string ExpireMaxSize{ get; set; }
 
         /// <summary>
         /// <p>Rollover period</p>
         /// </summary>
-        [JsonProperty("RolloverMaxAge")]
+        [Newtonsoft.Json.JsonProperty("RolloverMaxAge")]
         public string RolloverMaxAge{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable dynamic scrolling</p>
         /// </summary>
-        [JsonProperty("RolloverDynamic")]
+        [Newtonsoft.Json.JsonProperty("RolloverDynamic")]
         public string RolloverDynamic{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable dynamic sharding</p>
         /// </summary>
-        [JsonProperty("ShardNumDynamic")]
+        [Newtonsoft.Json.JsonProperty("ShardNumDynamic")]
         public string ShardNumDynamic{ get; set; }
 
         /// <summary>
         /// <p>Time partition field</p>
         /// </summary>
-        [JsonProperty("TimestampField")]
+        [Newtonsoft.Json.JsonProperty("TimestampField")]
         public string TimestampField{ get; set; }
 
         /// <summary>
         /// <p>Write mode</p>
         /// </summary>
-        [JsonProperty("WriteMode")]
+        [Newtonsoft.Json.JsonProperty("WriteMode")]
         public string WriteMode{ get; set; }
 
         /// <summary>
         /// <p>Whether to enable complete uninstallation</p><p>Enumeration values:</p><ul><li>true: enable complete uninstallation</li><li>false: disable complete uninstallation</li></ul>
         /// </summary>
-        [JsonProperty("FullOffloadedEnable")]
+        [Newtonsoft.Json.JsonProperty("FullOffloadedEnable")]
         public string FullOffloadedEnable{ get; set; }
 
         /// <summary>
         /// <p>Full uninstall lifecycle</p>
         /// </summary>
-        [JsonProperty("FullOffloadedMaxAge")]
+        [Newtonsoft.Json.JsonProperty("FullOffloadedMaxAge")]
         public string FullOffloadedMaxAge{ get; set; }
 
         /// <summary>
         /// <p>Completely uninstall the lifecycle after backup index retrieval</p>
         /// </summary>
-        [JsonProperty("FullOffloadedRetrieveMaxAge")]
+        [Newtonsoft.Json.JsonProperty("FullOffloadedRetrieveMaxAge")]
         public string FullOffloadedRetrieveMaxAge{ get; set; }
 
 

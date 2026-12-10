@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDeployListRequest : AbstractModel
+    public class GetDeployListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The network ID.
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// The group ID.
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public ulong? GroupId{ get; set; }
 
         /// <summary>
         /// The start.
         /// </summary>
-        [JsonProperty("DisplayStart")]
+        [Newtonsoft.Json.JsonProperty("DisplayStart")]
         public ulong? DisplayStart{ get; set; }
 
         /// <summary>
         /// The maximum number of records to return.
         /// </summary>
-        [JsonProperty("DisplayLength")]
+        [Newtonsoft.Json.JsonProperty("DisplayLength")]
         public ulong? DisplayLength{ get; set; }
 
 

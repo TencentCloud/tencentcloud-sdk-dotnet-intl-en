@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceEnumParam : AbstractModel
+    public class InstanceEnumParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Parameter name.</p>
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// <p>Parameter type. For example: Enum.</p>
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// <p>Whether restart is required after parameter values are modified.</p><ul><li>true: required.</li><li>false: not required.</li></ul>
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public string NeedRestart{ get; set; }
 
         /// <summary>
         /// <p>Default parameter value.</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>Current value of the parameter.</p>
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// <p>Parameter description.</p>
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
         /// <summary>
         /// <p>Available values of the parameter.</p>
         /// </summary>
-        [JsonProperty("EnumValue")]
+        [Newtonsoft.Json.JsonProperty("EnumValue")]
         public string[] EnumValue{ get; set; }
 
         /// <summary>
         /// <p>Parameter modification status.</p><ul><li>1: Modifying.</li><li>2: Modified.</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Parameter type</p><p>Enumeration values:</p><ul><li>redis: parameters supported by cache nodes</li><li>redis-interface: parameters supported by proxy</li><li>tendis: parameters supported by tendis</li></ul>
         /// </summary>
-        [JsonProperty("ParamType")]
+        [Newtonsoft.Json.JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
         /// <p>Whether the current instance supports this feature</p>
         /// </summary>
-        [JsonProperty("FeatureSupported")]
+        [Newtonsoft.Json.JsonProperty("FeatureSupported")]
         public bool? FeatureSupported{ get; set; }
 
         /// <summary>
         /// <p>New feature launch date</p><p>Parameter format: time format YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("NewFeatureOnlineTime")]
+        [Newtonsoft.Json.JsonProperty("NewFeatureOnlineTime")]
         public string NewFeatureOnlineTime{ get; set; }
 
         /// <summary>
         /// <p>Regular expression validation rule</p>
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// <p>Input format description</p>
         /// </summary>
-        [JsonProperty("InputDescription")]
+        [Newtonsoft.Json.JsonProperty("InputDescription")]
         public string InputDescription{ get; set; }
 
 

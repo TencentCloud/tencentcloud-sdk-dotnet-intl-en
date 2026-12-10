@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeClusterInstancesRequest : AbstractModel
+    public class UpgradeClusterInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Tke.V20180525.Models
         /// resume: continuing the task
         /// abort: stopping the task
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
@@ -45,37 +43,37 @@ namespace TencentCloud.Tke.V20180525.Models
         /// hot: the hot upgrade of minor version
         /// major: in-place upgrade of major version
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// List of nodes that need to upgrade
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// This parameter is used when the node joins the cluster again. Refer to the API of creating one or more cluster nodes.
         /// </summary>
-        [JsonProperty("ResetParam")]
+        [Newtonsoft.Json.JsonProperty("ResetParam")]
         public UpgradeNodeResetParam ResetParam{ get; set; }
 
         /// <summary>
         /// Whether to skip the pre-upgrade check of the node
         /// </summary>
-        [JsonProperty("SkipPreCheck")]
+        [Newtonsoft.Json.JsonProperty("SkipPreCheck")]
         public bool? SkipPreCheck{ get; set; }
 
         /// <summary>
         /// The maximum tolerable proportion of unavailable pods
         /// </summary>
-        [JsonProperty("MaxNotReadyPercent")]
+        [Newtonsoft.Json.JsonProperty("MaxNotReadyPercent")]
         public float? MaxNotReadyPercent{ get; set; }
 
         /// <summary>
         /// Whether to upgrade node runtime. Values: `true`, `false` (default).
         /// </summary>
-        [JsonProperty("UpgradeRunTime")]
+        [Newtonsoft.Json.JsonProperty("UpgradeRunTime")]
         public bool? UpgradeRunTime{ get; set; }
 
 

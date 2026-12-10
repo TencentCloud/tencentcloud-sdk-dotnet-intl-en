@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PronunciationDict : AbstractModel
+    public class PronunciationDict : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("Pronunciation")]
+        [Newtonsoft.Json.JsonProperty("Pronunciation")]
         public string Pronunciation{ get; set; }
 
 

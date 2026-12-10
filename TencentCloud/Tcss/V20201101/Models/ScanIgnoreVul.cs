@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanIgnoreVul : AbstractModel
+    public class ScanIgnoreVul : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Vulnerability name
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// Vulnerability CVE ID
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// POC ID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// Number of ignored repository images
         /// </summary>
-        [JsonProperty("RegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageCount")]
         public long? RegistryImageCount{ get; set; }
 
         /// <summary>
         /// Update time
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Whether to ignore all images. Valid values: `0` (no); `1` (yes).
         /// </summary>
-        [JsonProperty("IsIgnoreAll")]
+        [Newtonsoft.Json.JsonProperty("IsIgnoreAll")]
         public long? IsIgnoreAll{ get; set; }
 
         /// <summary>
         /// Number of ignored local images
         /// </summary>
-        [JsonProperty("LocalImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalImageCount")]
         public long? LocalImageCount{ get; set; }
 
 

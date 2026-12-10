@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InnerWorkflowTaskRunIterationBrief : AbstractModel
+    public class InnerWorkflowTaskRunIterationBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Task running ID</p>
         /// </summary>
-        [JsonProperty("WorkflowTaskRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowTaskRunId")]
         public string WorkflowTaskRunId{ get; set; }
 
         /// <summary>
         /// <p>Iteration serial number</p>
         /// </summary>
-        [JsonProperty("IterationIndex")]
+        [Newtonsoft.Json.JsonProperty("IterationIndex")]
         public string IterationIndex{ get; set; }
 
         /// <summary>
         /// <p>Start time in milliseconds.</p>
         /// </summary>
-        [JsonProperty("RunStartTime")]
+        [Newtonsoft.Json.JsonProperty("RunStartTime")]
         public string RunStartTime{ get; set; }
 
         /// <summary>
         /// <p>Running end time, unit: timestamp in milliseconds</p>
         /// </summary>
-        [JsonProperty("RunEndTime")]
+        [Newtonsoft.Json.JsonProperty("RunEndTime")]
         public string RunEndTime{ get; set; }
 
         /// <summary>
         /// <p>Running state</p>
         /// </summary>
-        [JsonProperty("RunState")]
+        [Newtonsoft.Json.JsonProperty("RunState")]
         public string RunState{ get; set; }
 
         /// <summary>
         /// <p>Running time, unit: seconds</p>
         /// </summary>
-        [JsonProperty("RunCostTime")]
+        [Newtonsoft.Json.JsonProperty("RunCostTime")]
         public string RunCostTime{ get; set; }
 
         /// <summary>
         /// <p>Running parameter</p>
         /// </summary>
-        [JsonProperty("TaskParams")]
+        [Newtonsoft.Json.JsonProperty("TaskParams")]
         public string TaskParams{ get; set; }
 
         /// <summary>
         /// <p>Error code</p>
         /// </summary>
-        [JsonProperty("ErrorCodeString")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeString")]
         public string ErrorCodeString{ get; set; }
 
 

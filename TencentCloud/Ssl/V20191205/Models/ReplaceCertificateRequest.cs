@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceCertificateRequest : AbstractModel
+    public class ReplaceCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Certificate ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// Validation type. `DNS_AUTO`: automatic DNS validation; `DNS`: manual DNS validation; `FILE`: file validation
         /// </summary>
-        [JsonProperty("ValidType")]
+        [Newtonsoft.Json.JsonProperty("ValidType")]
         public string ValidType{ get; set; }
 
         /// <summary>
         /// Type. `Original`: original certificate CSR; `Upload`: uploaded manually; `Online`: generated online. The default value is original.
         /// </summary>
-        [JsonProperty("CsrType")]
+        [Newtonsoft.Json.JsonProperty("CsrType")]
         public string CsrType{ get; set; }
 
         /// <summary>
         /// CSR content, required when uploading manually.
         /// </summary>
-        [JsonProperty("CsrContent")]
+        [Newtonsoft.Json.JsonProperty("CsrContent")]
         public string CsrContent{ get; set; }
 
         /// <summary>
         /// Password of the key
         /// </summary>
-        [JsonProperty("CsrkeyPassword")]
+        [Newtonsoft.Json.JsonProperty("CsrkeyPassword")]
         public string CsrkeyPassword{ get; set; }
 
         /// <summary>
         /// Reissue reason
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// The CSR encryption algorithm. Valid values: `RSA` (default), `ECC1`, and `SM2`.
         /// This parameter is available for selection only when the value of `CsrType` is `Online`.
         /// </summary>
-        [JsonProperty("CertCSREncryptAlgo")]
+        [Newtonsoft.Json.JsonProperty("CertCSREncryptAlgo")]
         public string CertCSREncryptAlgo{ get; set; }
 
         /// <summary>
         /// The CSR encryption parameters. When `CsrEncryptAlgo` is set to `RSA`, `2048` (default) and `4096` are available for selection; and when`CsrEncryptAlgo` is set to `ECC`, `prime256v1` (default) and `secp384r1` are available for selection. 
         /// </summary>
-        [JsonProperty("CertCSRKeyParameter")]
+        [Newtonsoft.Json.JsonProperty("CertCSRKeyParameter")]
         public string CertCSRKeyParameter{ get; set; }
 
 

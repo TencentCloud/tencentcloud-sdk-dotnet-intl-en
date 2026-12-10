@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChunkDocumentAsyncRequest : AbstractModel
+    public class ChunkDocumentAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// File information.
         /// </summary>
-        [JsonProperty("Document")]
+        [Newtonsoft.Json.JsonProperty("Document")]
         public Document Document{ get; set; }
 
         /// <summary>
         /// Model name, selectable model list: doc-tree-chunk.
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// File slice configuration.
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public ChunkConfigAsync Config{ get; set; }
 
 

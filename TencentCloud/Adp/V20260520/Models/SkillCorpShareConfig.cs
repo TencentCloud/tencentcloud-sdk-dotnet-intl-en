@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillCorpShareConfig : AbstractModel
+    public class SkillCorpShareConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <table> <tbody> <tr> <td>Enumeration item</td> <td>Enumeration value</td> <td>Description</td> </tr> <tr> <td>SHARE_SCOPE_TYPE_UNSPECIFIED</td> <td>0</td> <td></td> </tr> <tr> <td>SHARE_SCOPE_TYPE_ALL</td> <td>1</td> <td></td> </tr> <tr> <td>SHARE_SCOPE_TYPE_ACCOUNT</td> <td>2</td> <td></td> </tr> <tr> <td>SHARE_SCOPE_TYPE_SPACE</td> <td>3</td> <td></td> </tr> </tbody> </table> <p>Enumeration values:</p> <ul> <li>0: Unspecified</li> <li>1: Shared across the business</li> <li>3: Shared by space</li> </ul>
         /// </summary>
-        [JsonProperty("ShareScope")]
+        [Newtonsoft.Json.JsonProperty("ShareScope")]
         public long? ShareScope{ get; set; }
 
         /// <summary>
         /// <p>Share range information. Only spaces are supported. StrId is the space ID, and Name is the space name.</p>
         /// </summary>
-        [JsonProperty("ShareScopeList")]
+        [Newtonsoft.Json.JsonProperty("ShareScopeList")]
         public Identity[] ShareScopeList{ get; set; }
 
 

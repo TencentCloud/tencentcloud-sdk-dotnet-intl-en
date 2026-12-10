@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBInstancesRequest : AbstractModel
+    public class DescribeDCDBInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Query by instance ID or IDs. Instance ID is in the format of dcdbt-2t4cf98d
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// Search field name. Valid values: instancename (search by instance name); vip (search by private IP); all (search by instance ID, instance name, and private IP).
         /// </summary>
-        [JsonProperty("SearchName")]
+        [Newtonsoft.Json.JsonProperty("SearchName")]
         public string SearchName{ get; set; }
 
         /// <summary>
         /// Search keyword. Fuzzy search is supported. Multiple keywords should be separated by line breaks (`\n`).
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// Query by project ID
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// Whether to search by VPC
         /// </summary>
-        [JsonProperty("IsFilterVpc")]
+        [Newtonsoft.Json.JsonProperty("IsFilterVpc")]
         public bool? IsFilterVpc{ get; set; }
 
         /// <summary>
         /// VPC ID, which is valid when `IsFilterVpc` is 1
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC subnet ID, which is valid when `IsFilterVpc` is 1
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Sort by field. Valid values: projectId; createtime; instancename
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// Sort by type. Valid values: desc; asc
         /// </summary>
-        [JsonProperty("OrderByType")]
+        [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
         /// <summary>
         /// Offset. Default value: 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Number of returned results. Default value: 10. Maximum value: 100.
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 1: non-dedicated cluster; 2: dedicated cluster; 0: all
         /// </summary>
-        [JsonProperty("ExclusterType")]
+        [Newtonsoft.Json.JsonProperty("ExclusterType")]
         public long? ExclusterType{ get; set; }
 
         /// <summary>
         /// Identifies whether to use the `ExclusterType` field. false: no; true: yes
         /// </summary>
-        [JsonProperty("IsFilterExcluster")]
+        [Newtonsoft.Json.JsonProperty("IsFilterExcluster")]
         public bool? IsFilterExcluster{ get; set; }
 
         /// <summary>
         /// Dedicated cluster ID
         /// </summary>
-        [JsonProperty("ExclusterIds")]
+        [Newtonsoft.Json.JsonProperty("ExclusterIds")]
         public string[] ExclusterIds{ get; set; }
 
         /// <summary>
         /// Tag key used in queries
         /// </summary>
-        [JsonProperty("TagKeys")]
+        [Newtonsoft.Json.JsonProperty("TagKeys")]
         public string[] TagKeys{ get; set; }
 
         /// <summary>
         /// Instance types used in filtering. Valid values: 1 (dedicated instance), 2 (primary instance), 3 (disaster recovery instance). Multiple values should be separated by commas.
         /// </summary>
-        [JsonProperty("FilterInstanceType")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceType")]
         public string FilterInstanceType{ get; set; }
 
         /// <summary>
         /// Use this filter to include instances in specific statuses
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long?[] Status{ get; set; }
 
         /// <summary>
         /// Use this filter to exclude instances in specific statuses
         /// </summary>
-        [JsonProperty("ExcludeStatus")]
+        [Newtonsoft.Json.JsonProperty("ExcludeStatus")]
         public long?[] ExcludeStatus{ get; set; }
 
 

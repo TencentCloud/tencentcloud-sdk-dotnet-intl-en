@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupListRequest : AbstractModel
+    public class DescribeBackupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cluster ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// Number of returned results. Value range: (0, 100].
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// Record offset. Value range: [0, INF).
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// Database type. Valid values: 
         /// <li> MYSQL </li>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// Backup ID
         /// </summary>
-        [JsonProperty("BackupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupIds")]
         public long?[] BackupIds{ get; set; }
 
         /// <summary>
         /// Backup type. Available values: snapshot (snapshot backup); logic (logical backup).
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// Backup method. Available values: auto (automatic backup); manual (manual backup).
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// Snapshot type. Available values: full (full snapshot); increment (incremental snapshot)
         /// </summary>
-        [JsonProperty("SnapShotType")]
+        [Newtonsoft.Json.JsonProperty("SnapShotType")]
         public string SnapShotType{ get; set; }
 
         /// <summary>
         /// Backup start time.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Backup end time.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Backup file name for fuzzy query
         /// </summary>
-        [JsonProperty("FileNames")]
+        [Newtonsoft.Json.JsonProperty("FileNames")]
         public string[] FileNames{ get; set; }
 
         /// <summary>
         /// Backup notes name. Fuzzy query.
         /// </summary>
-        [JsonProperty("BackupNames")]
+        [Newtonsoft.Json.JsonProperty("BackupNames")]
         public string[] BackupNames{ get; set; }
 
         /// <summary>
         /// Snapshot backup Id list
         /// </summary>
-        [JsonProperty("SnapshotIdList")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIdList")]
         public long?[] SnapshotIdList{ get; set; }
 
         /// <summary>
         /// Backup region
         /// </summary>
-        [JsonProperty("BackupRegion")]
+        [Newtonsoft.Json.JsonProperty("BackupRegion")]
         public string BackupRegion{ get; set; }
 
         /// <summary>
         /// Whether to perform cross-region backup
         /// </summary>
-        [JsonProperty("IsCrossRegionsBackup")]
+        [Newtonsoft.Json.JsonProperty("IsCrossRegionsBackup")]
         public string IsCrossRegionsBackup{ get; set; }
 
         /// <summary>
         /// Status to query.
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public string[] BackupStatus{ get; set; }
 
 

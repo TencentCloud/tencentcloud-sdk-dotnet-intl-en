@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TRTCDataResult : AbstractModel
+    public class TRTCDataResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The StatementID value is fixed as 0 in the monitoring dashboard.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("StatementID")]
+        [Newtonsoft.Json.JsonProperty("StatementID")]
         public long? StatementID{ get; set; }
 
         /// <summary>
         /// Query result data is returned in Columns-Values format.	
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public SeriesInfos[] Series{ get; set; }
 
         /// <summary>
         /// The Total value is fixed as 1 in the dashboard feature monitoring.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

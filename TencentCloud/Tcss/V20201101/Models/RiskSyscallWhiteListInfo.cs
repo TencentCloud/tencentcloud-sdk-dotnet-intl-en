@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskSyscallWhiteListInfo : AbstractModel
+    public class RiskSyscallWhiteListInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Array of image IDs. An empty array indicates all.
         /// </summary>
-        [JsonProperty("ImageIds")]
+        [Newtonsoft.Json.JsonProperty("ImageIds")]
         public string[] ImageIds{ get; set; }
 
         /// <summary>
         /// Syscall name. The `DescribeRiskSyscallNames` API can be called to get the list of enumerated values.
         /// </summary>
-        [JsonProperty("SyscallNames")]
+        [Newtonsoft.Json.JsonProperty("SyscallNames")]
         public string[] SyscallNames{ get; set; }
 
         /// <summary>
         /// Target process
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// Allowed item ID, which is empty if the item is newly created.
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

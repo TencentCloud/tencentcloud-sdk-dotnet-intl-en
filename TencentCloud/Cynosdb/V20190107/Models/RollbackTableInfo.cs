@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackTableInfo : AbstractModel
+    public class RollbackTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Old table name
         /// </summary>
-        [JsonProperty("OldTable")]
+        [Newtonsoft.Json.JsonProperty("OldTable")]
         public string OldTable{ get; set; }
 
         /// <summary>
         /// New table name
         /// </summary>
-        [JsonProperty("NewTable")]
+        [Newtonsoft.Json.JsonProperty("NewTable")]
         public string NewTable{ get; set; }
 
 

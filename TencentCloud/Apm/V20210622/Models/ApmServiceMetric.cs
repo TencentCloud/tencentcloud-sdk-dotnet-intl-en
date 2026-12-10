@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApmServiceMetric : AbstractModel
+    public class ApmServiceMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Field array.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public ApmField[] Fields{ get; set; }
 
         /// <summary>
         /// Tag array
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// Application information
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("ServiceDetail")]
+        [Newtonsoft.Json.JsonProperty("ServiceDetail")]
         public ServiceDetail ServiceDetail{ get; set; }
 
 

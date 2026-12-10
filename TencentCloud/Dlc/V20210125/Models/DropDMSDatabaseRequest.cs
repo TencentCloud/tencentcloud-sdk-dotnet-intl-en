@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropDMSDatabaseRequest : AbstractModel
+    public class DropDMSDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Database name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// Whether to delete the data.
         /// </summary>
-        [JsonProperty("DeleteData")]
+        [Newtonsoft.Json.JsonProperty("DeleteData")]
         public bool? DeleteData{ get; set; }
 
         /// <summary>
         /// Whether to use cascade delete.
         /// </summary>
-        [JsonProperty("Cascade")]
+        [Newtonsoft.Json.JsonProperty("Cascade")]
         public bool? Cascade{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMessagesRequest : AbstractModel
+    public class SendMessagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Name of the topic to which to send the message. It is better to be the full path of the topic, such as `tenant/namespace/topic`. If it is not specified, `public/default` will be used by default.
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// Content of the message to be sent
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// Token used for authentication, which is optional and will be automatically obtained by the system.
         /// </summary>
-        [JsonProperty("StringToken")]
+        [Newtonsoft.Json.JsonProperty("StringToken")]
         public string StringToken{ get; set; }
 
         /// <summary>
         /// Producer name, which is randomly generated and must be globally unique. If you set the producer name manually, the producer may fail to be created, causing message sending failure.
         /// This parameter is used only when a specific producer is allowed to produce messages. It won’t be used in most cases.
         /// </summary>
-        [JsonProperty("ProducerName")]
+        [Newtonsoft.Json.JsonProperty("ProducerName")]
         public string ProducerName{ get; set; }
 
         /// <summary>
         /// Message sending timeout period, which is 30s by default.
         /// </summary>
-        [JsonProperty("SendTimeout")]
+        [Newtonsoft.Json.JsonProperty("SendTimeout")]
         public long? SendTimeout{ get; set; }
 
         /// <summary>
         /// Maximum number of produced messages which can be cached in the memory. Default value: 1000
         /// </summary>
-        [JsonProperty("MaxPendingMessages")]
+        [Newtonsoft.Json.JsonProperty("MaxPendingMessages")]
         public long? MaxPendingMessages{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSecurityAuditLogExportTaskRequest : AbstractModel
+    public class CreateSecurityAuditLogExportTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Security audit group ID.
         /// </summary>
-        [JsonProperty("SecAuditGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecAuditGroupId")]
         public string SecAuditGroupId{ get; set; }
 
         /// <summary>
         /// Exported log start time, such as 2020-12-28 00:00:00.
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// Exported log end time, such as 2020-12-28 01:00:00.
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// Service type. Valid value: `mysql` (TencentDB for MySQL).
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// List of log risk levels. Valid values: `0` (no risk), `1` (low risk), `2` (medium risk), `3` (high risk).
         /// </summary>
-        [JsonProperty("DangerLevels")]
+        [Newtonsoft.Json.JsonProperty("DangerLevels")]
         public long?[] DangerLevels{ get; set; }
 
 

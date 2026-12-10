@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TechnicalContact : AbstractModel
+    public class TechnicalContact : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The first name.
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// The last name.
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// The country or region name, such as `CN`.
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// The province or state name.
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// The city name.
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// The address line 1.
         /// </summary>
-        [JsonProperty("AddressLine")]
+        [Newtonsoft.Json.JsonProperty("AddressLine")]
         public string AddressLine{ get; set; }
 
         /// <summary>
         /// The zip code.
         /// </summary>
-        [JsonProperty("ZipCode")]
+        [Newtonsoft.Json.JsonProperty("ZipCode")]
         public string ZipCode{ get; set; }
 
         /// <summary>
         /// The email address.
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// The mobile number, such as `+86.13600000000`.
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// The company or organization name.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// The job title.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("JobTitle")]
+        [Newtonsoft.Json.JsonProperty("JobTitle")]
         public string JobTitle{ get; set; }
 
         /// <summary>
         /// The address line 2.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("AddressLineTwo")]
+        [Newtonsoft.Json.JsonProperty("AddressLineTwo")]
         public string AddressLineTwo{ get; set; }
 
         /// <summary>
         /// The fax number.
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Fax")]
+        [Newtonsoft.Json.JsonProperty("Fax")]
         public string Fax{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextWatermarkTemplateInputForUpdate : AbstractModel
+    public class TextWatermarkTemplateInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>simkai.ttf: Both Chinese and English are supported;</li>
         /// <li>arial.ttf: Only English is supported.</li>
         /// </summary>
-        [JsonProperty("FontType")]
+        [Newtonsoft.Json.JsonProperty("FontType")]
         public string FontType{ get; set; }
 
         /// <summary>
         /// Font size, in the format of Npx. N is a numerical value with a value range of [0, 1] or [8, 4096].
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public string FontSize{ get; set; }
 
         /// <summary>
         /// Font color in 0xRRGGBB format. Default value: 0xFFFFFF (white).
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0: Completely transparent</li>
         /// <li>1: Completely opaque</li>
         /// </summary>
-        [JsonProperty("FontAlpha")]
+        [Newtonsoft.Json.JsonProperty("FontAlpha")]
         public float? FontAlpha{ get; set; }
 
         /// <summary>
         /// Text content, up to 100 characters.
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSmsSignResponse : AbstractModel
+    public class DeleteSmsSignResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Signature deletion response.
         /// </summary>
-        [JsonProperty("DeleteSignStatus")]
+        [Newtonsoft.Json.JsonProperty("DeleteSignStatus")]
         public DeleteSignStatus DeleteSignStatus{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

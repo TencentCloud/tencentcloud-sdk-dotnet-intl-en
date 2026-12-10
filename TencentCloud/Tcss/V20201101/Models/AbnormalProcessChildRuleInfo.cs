@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AbnormalProcessChildRuleInfo : AbstractModel
+    public class AbnormalProcessChildRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Process path.</p>
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// <p>Policy mode: RULE_MODE_RELEASE: allow<br>   RULE_MODE_ALERT: alarm<br>   RULE_MODE_HOLDUP: block</p>
         /// </summary>
-        [JsonProperty("RuleMode")]
+        [Newtonsoft.Json.JsonProperty("RuleMode")]
         public string RuleMode{ get; set; }
 
         /// <summary>
         /// <p>Command line parameters.</p>
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// <p>Sub-policy ID.</p>
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// <p>Threat level: HIGH, MIDDLE, and LOW.</p>
         /// </summary>
-        [JsonProperty("RuleLevel")]
+        [Newtonsoft.Json.JsonProperty("RuleLevel")]
         public string RuleLevel{ get; set; }
 
 

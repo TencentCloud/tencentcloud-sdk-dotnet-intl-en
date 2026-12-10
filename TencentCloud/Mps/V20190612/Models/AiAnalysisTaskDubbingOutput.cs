@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskDubbingOutput : AbstractModel
+    public class AiAnalysisTaskDubbingOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Dubbed video path.</p>
         /// </summary>
-        [JsonProperty("VideoPath")]
+        [Newtonsoft.Json.JsonProperty("VideoPath")]
         public string VideoPath{ get; set; }
 
         /// <summary>
         /// <p>Tag file path</p>
         /// </summary>
-        [JsonProperty("SpeakerPath")]
+        [Newtonsoft.Json.JsonProperty("SpeakerPath")]
         public string SpeakerPath{ get; set; }
 
         /// <summary>
         /// <p>Voice type id</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>Storage location of the dubbed video.</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>Additional results, currently including subtitle file result URLs</p>
         /// </summary>
-        [JsonProperty("ExtraOutput")]
+        [Newtonsoft.Json.JsonProperty("ExtraOutput")]
         public string ExtraOutput{ get; set; }
 
         /// <summary>
         /// <p>FileId of the dubbed video.</p>
         /// </summary>
-        [JsonProperty("VideoFileId")]
+        [Newtonsoft.Json.JsonProperty("VideoFileId")]
         public string VideoFileId{ get; set; }
 
         /// <summary>
         /// <p>FileId of the tag file.</p>
         /// </summary>
-        [JsonProperty("SpeakerFileId")]
+        [Newtonsoft.Json.JsonProperty("SpeakerFileId")]
         public string SpeakerFileId{ get; set; }
 
 

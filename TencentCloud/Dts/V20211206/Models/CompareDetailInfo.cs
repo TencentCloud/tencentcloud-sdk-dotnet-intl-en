@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareDetailInfo : AbstractModel
+    public class CompareDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Details of inconsistent tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Difference")]
+        [Newtonsoft.Json.JsonProperty("Difference")]
         public DifferenceDetail Difference{ get; set; }
 
         /// <summary>
         /// Details of skipped tables
         /// Note: This field may return null, indicating that no valid values can be obtained.
         /// </summary>
-        [JsonProperty("Skipped")]
+        [Newtonsoft.Json.JsonProperty("Skipped")]
         public SkippedDetail Skipped{ get; set; }
 
 

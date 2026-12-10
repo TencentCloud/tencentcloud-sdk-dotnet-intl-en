@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommandTake : AbstractModel
+    public class CommandTake : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Command name.
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// Time consumed. Unit: ms.
         /// </summary>
-        [JsonProperty("Took")]
+        [Newtonsoft.Json.JsonProperty("Took")]
         public long? Took{ get; set; }
 
 

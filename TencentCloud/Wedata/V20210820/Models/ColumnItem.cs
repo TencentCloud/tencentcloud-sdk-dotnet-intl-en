@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ColumnItem : AbstractModel
+    public class ColumnItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ColumnName1
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// ColumnName1
         /// Note: This field may return null, indicating that no valid value can be obtained.
         /// </summary>
-        [JsonProperty("ColumnRef")]
+        [Newtonsoft.Json.JsonProperty("ColumnRef")]
         public string ColumnRef{ get; set; }
 
 

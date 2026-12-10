@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDirectConnectGatewayAttributeRequest : AbstractModel
+    public class ModifyDirectConnectGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the direct connect gateway, such as `dcg-9o233uri`.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// The direct connect gateway name. You can enter any name within 60 characters.
         /// </summary>
-        [JsonProperty("DirectConnectGatewayName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayName")]
         public string DirectConnectGatewayName{ get; set; }
 
         /// <summary>
         /// The CCN route-learning type. Valid values: `BGP` (Automatic learning), `STATIC` (Static, that is, user-configured). You can only modify `CcnRouteType` for a CCN direct connect gateway with BGP enabled.
         /// </summary>
-        [JsonProperty("CcnRouteType")]
+        [Newtonsoft.Json.JsonProperty("CcnRouteType")]
         public string CcnRouteType{ get; set; }
 
         /// <summary>
         /// CCN route publishing method. Valid values: `standard` and `exquisite`. You can only modify `ModeType` for a CCN direct connect gateway.
         /// </summary>
-        [JsonProperty("ModeType")]
+        [Newtonsoft.Json.JsonProperty("ModeType")]
         public string ModeType{ get; set; }
 
 

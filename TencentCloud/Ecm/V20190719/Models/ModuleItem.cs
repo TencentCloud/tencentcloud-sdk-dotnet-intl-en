@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModuleItem : AbstractModel
+    public class ModuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Instance statistics of the node
         /// </summary>
-        [JsonProperty("NodeInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("NodeInstanceNum")]
         public NodeInstanceNum NodeInstanceNum{ get; set; }
 
         /// <summary>
         /// Module information
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public Module Module{ get; set; }
 
 

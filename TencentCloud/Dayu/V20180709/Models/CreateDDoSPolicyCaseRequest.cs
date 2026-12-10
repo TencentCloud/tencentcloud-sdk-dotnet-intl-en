@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDDoSPolicyCaseRequest : AbstractModel
+    public class CreateDDoSPolicyCaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Anti-DDoS service type. `bgpip`: Anti-DDoS Advanced; `bgp`: Anti-DDoS Pro (single IP); `bgp-multip`: Anti-DDoS Pro (multi-IP), `net`: Anti-DDoS Ultimate
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// Policy scenario name string. Length limit: 64
         /// </summary>
-        [JsonProperty("CaseName")]
+        [Newtonsoft.Json.JsonProperty("CaseName")]
         public string CaseName{ get; set; }
 
         /// <summary>
         /// Development platform. Valid values: [PC (PC client), MOBILE (mobile device), TV (TV), SERVER (server)]
         /// </summary>
-        [JsonProperty("PlatformTypes")]
+        [Newtonsoft.Json.JsonProperty("PlatformTypes")]
         public string[] PlatformTypes{ get; set; }
 
         /// <summary>
         /// Category. Valid values: [WEB (website), GAME (game), APP (application), OTHER (other)]
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// Application protocol. Valid values: [tcp (TCP protocol), udp (UDP protocol), icmp (ICMP protocol), all (other protocols)]
         /// </summary>
-        [JsonProperty("AppProtocols")]
+        [Newtonsoft.Json.JsonProperty("AppProtocols")]
         public string[] AppProtocols{ get; set; }
 
         /// <summary>
         /// TCP start port. Value range: (0, 65535]
         /// </summary>
-        [JsonProperty("TcpSportStart")]
+        [Newtonsoft.Json.JsonProperty("TcpSportStart")]
         public string TcpSportStart{ get; set; }
 
         /// <summary>
         /// TCP end port. Value range: (0, 65535). It must be greater than or equal to the TCP start port.
         /// </summary>
-        [JsonProperty("TcpSportEnd")]
+        [Newtonsoft.Json.JsonProperty("TcpSportEnd")]
         public string TcpSportEnd{ get; set; }
 
         /// <summary>
         /// UDP start port. Value range: (0, 65535]
         /// </summary>
-        [JsonProperty("UdpSportStart")]
+        [Newtonsoft.Json.JsonProperty("UdpSportStart")]
         public string UdpSportStart{ get; set; }
 
         /// <summary>
         /// UDP end port. Value range: (0, 65535). It must be greater than or equal to the UDP start port.
         /// </summary>
-        [JsonProperty("UdpSportEnd")]
+        [Newtonsoft.Json.JsonProperty("UdpSportEnd")]
         public string UdpSportEnd{ get; set; }
 
         /// <summary>
         /// Whether there are customers outside China. Valid values: [no, yes]
         /// </summary>
-        [JsonProperty("HasAbroad")]
+        [Newtonsoft.Json.JsonProperty("HasAbroad")]
         public string HasAbroad{ get; set; }
 
         /// <summary>
         /// Whether to actively initiate outbound TCP requests. Valid values: [no, yes]
         /// </summary>
-        [JsonProperty("HasInitiateTcp")]
+        [Newtonsoft.Json.JsonProperty("HasInitiateTcp")]
         public string HasInitiateTcp{ get; set; }
 
         /// <summary>
         /// Whether to actively initiate outbound UDP requests. Valid values: [no, yes]
         /// </summary>
-        [JsonProperty("HasInitiateUdp")]
+        [Newtonsoft.Json.JsonProperty("HasInitiateUdp")]
         public string HasInitiateUdp{ get; set; }
 
         /// <summary>
         /// Port that actively initiates TCP requests. Value range: (0, 65535]
         /// </summary>
-        [JsonProperty("PeerTcpPort")]
+        [Newtonsoft.Json.JsonProperty("PeerTcpPort")]
         public string PeerTcpPort{ get; set; }
 
         /// <summary>
         /// Port that actively initiates UDP requests. Value range: (0, 65535]
         /// </summary>
-        [JsonProperty("PeerUdpPort")]
+        [Newtonsoft.Json.JsonProperty("PeerUdpPort")]
         public string PeerUdpPort{ get; set; }
 
         /// <summary>
         /// Fixed feature code of TCP payload. Max string length: 512
         /// </summary>
-        [JsonProperty("TcpFootprint")]
+        [Newtonsoft.Json.JsonProperty("TcpFootprint")]
         public string TcpFootprint{ get; set; }
 
         /// <summary>
         /// Fixed feature code of UDP payload. Max string length: 512
         /// </summary>
-        [JsonProperty("UdpFootprint")]
+        [Newtonsoft.Json.JsonProperty("UdpFootprint")]
         public string UdpFootprint{ get; set; }
 
         /// <summary>
         /// Web application API URL
         /// </summary>
-        [JsonProperty("WebApiUrl")]
+        [Newtonsoft.Json.JsonProperty("WebApiUrl")]
         public string[] WebApiUrl{ get; set; }
 
         /// <summary>
         /// Minimum length of TCP packet. Value range: (0, 1500)
         /// </summary>
-        [JsonProperty("MinTcpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MinTcpPackageLen")]
         public string MinTcpPackageLen{ get; set; }
 
         /// <summary>
         /// Maximum length of TCP packet. Value range: (0, 1500). It must be greater than or equal to the minimum length of TCP packet
         /// </summary>
-        [JsonProperty("MaxTcpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MaxTcpPackageLen")]
         public string MaxTcpPackageLen{ get; set; }
 
         /// <summary>
         /// Minimum length of UDP packet. Value range: (0, 1500)
         /// </summary>
-        [JsonProperty("MinUdpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MinUdpPackageLen")]
         public string MinUdpPackageLen{ get; set; }
 
         /// <summary>
         /// Maximum length of UDP packet. Value range: (0, 1500). It must be greater than or equal to the minimum length of UDP packet
         /// </summary>
-        [JsonProperty("MaxUdpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MaxUdpPackageLen")]
         public string MaxUdpPackageLen{ get; set; }
 
         /// <summary>
         /// Whether there are applications using VPN. Valid values: [no, yes]
         /// </summary>
-        [JsonProperty("HasVPN")]
+        [Newtonsoft.Json.JsonProperty("HasVPN")]
         public string HasVPN{ get; set; }
 
         /// <summary>
         /// TCP port list. You can enter a single port, or a port range. Format: 80,443,700-800,53,1000-3000.
         /// </summary>
-        [JsonProperty("TcpPortList")]
+        [Newtonsoft.Json.JsonProperty("TcpPortList")]
         public string TcpPortList{ get; set; }
 
         /// <summary>
         /// UDP port list. You can enter a single port, or a port range. Format: 80,443,700-800,53,1000-3000.
         /// </summary>
-        [JsonProperty("UdpPortList")]
+        [Newtonsoft.Json.JsonProperty("UdpPortList")]
         public string UdpPortList{ get; set; }
 
 

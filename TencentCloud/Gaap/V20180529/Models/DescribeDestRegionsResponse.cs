@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDestRegionsResponse : AbstractModel
+    public class DescribeDestRegionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Total number of origin server regions
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// List of origin server region details
         /// </summary>
-        [JsonProperty("DestRegionSet")]
+        [Newtonsoft.Json.JsonProperty("DestRegionSet")]
         public RegionDetail[] DestRegionSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

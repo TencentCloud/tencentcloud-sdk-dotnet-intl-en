@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTaskTemplatesRequest : AbstractModel
+    public class DeleteTaskTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// This API is used to delete task template information.
         /// </summary>
-        [JsonProperty("TaskTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TaskTemplateIds")]
         public string[] TaskTemplateIds{ get; set; }
 
 

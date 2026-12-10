@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMediaStorageClassRequest : AbstractModel
+    public class ModifyMediaStorageClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique identifier list of media files. Maximum length: 100.
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li> ARCHIVE: Archive storage.</li>
         /// <li> DEEP_ARCHIVE: deep archive storage.</li>
         /// </summary>
-        [JsonProperty("StorageClass")]
+        [Newtonsoft.Json.JsonProperty("StorageClass")]
         public string StorageClass{ get; set; }
 
         /// <summary>
         /// <b>VOD [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID. For customers who activate VOD services after December 25, 2023, when accessing resources in VOD applications (whether the default application or a newly created application), this field must be set to the app ID.</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Standard: standard mode.</li>
         /// <li>Bulk: batch mode.</li>
         /// </summary>
-        [JsonProperty("RestoreTier")]
+        [Newtonsoft.Json.JsonProperty("RestoreTier")]
         public string RestoreTier{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupRecords : AbstractModel
+    public class BackupRecords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Table group ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// Table name
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// Backup source
         /// </summary>
-        [JsonProperty("BackupType")]
+        [Newtonsoft.Json.JsonProperty("BackupType")]
         public string BackupType{ get; set; }
 
         /// <summary>
         /// File tag: TCAPLUS_FULL or OSDATA
         /// </summary>
-        [JsonProperty("FileTag")]
+        [Newtonsoft.Json.JsonProperty("FileTag")]
         public string FileTag{ get; set; }
 
         /// <summary>
         /// Number of shards
         /// </summary>
-        [JsonProperty("ShardCount")]
+        [Newtonsoft.Json.JsonProperty("ShardCount")]
         public ulong? ShardCount{ get; set; }
 
         /// <summary>
         /// Backup batch date
         /// </summary>
-        [JsonProperty("BackupBatchTime")]
+        [Newtonsoft.Json.JsonProperty("BackupBatchTime")]
         public string BackupBatchTime{ get; set; }
 
         /// <summary>
         /// Total size of backup files
         /// </summary>
-        [JsonProperty("BackupFileSize")]
+        [Newtonsoft.Json.JsonProperty("BackupFileSize")]
         public ulong? BackupFileSize{ get; set; }
 
         /// <summary>
         /// Backup success rate
         /// </summary>
-        [JsonProperty("BackupSuccRate")]
+        [Newtonsoft.Json.JsonProperty("BackupSuccRate")]
         public string BackupSuccRate{ get; set; }
 
         /// <summary>
         /// Backup file expiration time
         /// </summary>
-        [JsonProperty("BackupExpireTime")]
+        [Newtonsoft.Json.JsonProperty("BackupExpireTime")]
         public string BackupExpireTime{ get; set; }
 
         /// <summary>
         /// Business ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
 

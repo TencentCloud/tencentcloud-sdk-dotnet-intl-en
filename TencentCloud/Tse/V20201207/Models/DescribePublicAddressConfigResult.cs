@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublicAddressConfigResult : AbstractModel
+    public class DescribePublicAddressConfigResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Gateway instance ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// Public IP address info
         /// </summary>
-        [JsonProperty("ConfigList")]
+        [Newtonsoft.Json.JsonProperty("ConfigList")]
         public PublicAddressConfig[] ConfigList{ get; set; }
 
         /// <summary>
         /// Total number	
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

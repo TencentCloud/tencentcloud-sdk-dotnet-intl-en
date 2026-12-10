@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThailandIDCard : AbstractModel
+    public class ThailandIDCard : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Last name
         /// </summary>
-        [JsonProperty("LastName")]
+        [Newtonsoft.Json.JsonProperty("LastName")]
         public string LastName{ get; set; }
 
         /// <summary>
         /// First name
         /// </summary>
-        [JsonProperty("FirstName")]
+        [Newtonsoft.Json.JsonProperty("FirstName")]
         public string FirstName{ get; set; }
 
         /// <summary>
         /// No.
         /// </summary>
-        [JsonProperty("LicenseNumber")]
+        [Newtonsoft.Json.JsonProperty("LicenseNumber")]
         public string LicenseNumber{ get; set; }
 
         /// <summary>
         /// Date of birth
         /// </summary>
-        [JsonProperty("DateOfBirth")]
+        [Newtonsoft.Json.JsonProperty("DateOfBirth")]
         public string DateOfBirth{ get; set; }
 
         /// <summary>
         /// Expiration date
         /// </summary>
-        [JsonProperty("DateOfExpiry")]
+        [Newtonsoft.Json.JsonProperty("DateOfExpiry")]
         public string DateOfExpiry{ get; set; }
 
         /// <summary>
         /// Issue date
         /// </summary>
-        [JsonProperty("DateOfIssue")]
+        [Newtonsoft.Json.JsonProperty("DateOfIssue")]
         public string DateOfIssue{ get; set; }
 
         /// <summary>
         /// Issuing country
         /// </summary>
-        [JsonProperty("IssuedCountry")]
+        [Newtonsoft.Json.JsonProperty("IssuedCountry")]
         public string IssuedCountry{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceServiceDeploymentRecord : AbstractModel
+    public class InferenceServiceDeploymentRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Deployment record ID.
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>resume: enable;</li>
         /// <li>stop: Disable.</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>succeeded: Deployed successfully;</li>
         /// <li>failed: Deployment failed.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Deployment duration. Unit: seconds.
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Configuration of this inference service deployment.
         /// </summary>
-        [JsonProperty("InferenceServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("InferenceServiceConfig")]
         public InferenceServiceConfig InferenceServiceConfig{ get; set; }
 
         /// <summary>
         /// Deployment initiation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> active: effective configuration currently in use;</li>
         /// <li> inactive: configuration of an earlier version or an abnormal version.</li>
         /// </summary>
-        [JsonProperty("ActiveStatus")]
+        [Newtonsoft.Json.JsonProperty("ActiveStatus")]
         public string ActiveStatus{ get; set; }
 
 

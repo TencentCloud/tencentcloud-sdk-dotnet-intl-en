@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Intlpartnersmgt.V20220928.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRebateDownloadUrlRequest : AbstractModel
+    public class DescribeRebateDownloadUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Month of the commission bill. Format: YYYY-MM.
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// Bill file type. Valid value: CommissionDetail.
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
 

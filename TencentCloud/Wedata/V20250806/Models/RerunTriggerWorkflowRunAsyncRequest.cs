@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RerunTriggerWorkflowRunAsyncRequest : AbstractModel
+    public class RerunTriggerWorkflowRunAsyncRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Project ID.
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// Workflow ID.
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// Running ID of the workflow.
         /// </summary>
-        [JsonProperty("WorkflowExecutionId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionId")]
         public string WorkflowExecutionId{ get; set; }
 
         /// <summary>
         /// Running mode: ordinary running defaults to all parameters: 1, advanced execution selectable task scope and running parameters: 2.
         /// </summary>
-        [JsonProperty("ExecuteType")]
+        [Newtonsoft.Json.JsonProperty("ExecuteType")]
         public string ExecuteType{ get; set; }
 
         /// <summary>
         /// Custom running parameters filled in when the running type is advanced execution.
         /// </summary>
-        [JsonProperty("AdvancedParams")]
+        [Newtonsoft.Json.JsonProperty("AdvancedParams")]
         public SchedulingParameter[] AdvancedParams{ get; set; }
 
         /// <summary>
         /// Advanced execution in mode requires the specified task ID set this time.
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// Specify a scheduling resource group. uses the original scheduling resource group in the default configurations when left empty.
         /// </summary>
-        [JsonProperty("SchedulingResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("SchedulingResourceGroup")]
         public string SchedulingResourceGroup{ get; set; }
 
         /// <summary>
         /// Specify the integration resource group. uses the original integration resource group in configurations by default when empty.
         /// </summary>
-        [JsonProperty("IntegrationResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroup")]
         public string IntegrationResourceGroup{ get; set; }
 
 

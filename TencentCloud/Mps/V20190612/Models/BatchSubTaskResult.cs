@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchSubTaskResult : AbstractModel
+    public class BatchSubTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Input information for a batch task.
         /// </summary>
-        [JsonProperty("InputInfos")]
+        [Newtonsoft.Json.JsonProperty("InputInfos")]
         public MediaInputInfo[] InputInfos{ get; set; }
 
         /// <summary>
         /// Metadata of the original video.
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public MediaMetaData[] Metadatas{ get; set; }
 
         /// <summary>
         /// Execution result of the smart subtitle task.
         /// </summary>
-        [JsonProperty("SmartSubtitlesTaskResult")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitlesTaskResult")]
         public BatchSmartSubtitlesResult SmartSubtitlesTaskResult{ get; set; }
 
 

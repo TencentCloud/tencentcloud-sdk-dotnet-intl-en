@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpekeDrm : AbstractModel
+    public class SpekeDrm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// This field corresponds to the cid field in the Speke request.
         /// Note: Different DRM vendors have different restrictions on this field (for example, SDMC Technology Co., Ltd. does not support this field containing underscores). For specific rules, check with the vendors.
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -38,13 +36,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 
         /// Note: Different DRM manufacturers have different limits on the number of substreams. For example, PallyCon cannot exceed 5 substreams, while DRMtoday supports stream encryption for a maximum of 9 substreams.
         /// </summary>
-        [JsonProperty("KeyServerUrl")]
+        [Newtonsoft.Json.JsonProperty("KeyServerUrl")]
         public string KeyServerUrl{ get; set; }
 
         /// <summary>
         /// Encryption initialization vector (32-byte hexadecimal string). This field content is user-customized.
         /// </summary>
-        [JsonProperty("Vector")]
+        [Newtonsoft.Json.JsonProperty("Vector")]
         public string Vector{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// WideVine+FairPlay, Playready+Fairplay, Widevine+Playready+Fairplay default to cbcs.
         /// Use cenc for Widevine+PlayReady by default.
         /// </summary>
-        [JsonProperty("EncryptionMethod")]
+        [Newtonsoft.Json.JsonProperty("EncryptionMethod")]
         public string EncryptionMethod{ get; set; }
 
         /// <summary>
@@ -66,7 +64,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// preset 0: use the same key to encrypt all substreams;
         /// preset1: use different keys for each substream;
         /// </summary>
-        [JsonProperty("EncryptionPreset")]
+        [Newtonsoft.Json.JsonProperty("EncryptionPreset")]
         public string EncryptionPreset{ get; set; }
 
 

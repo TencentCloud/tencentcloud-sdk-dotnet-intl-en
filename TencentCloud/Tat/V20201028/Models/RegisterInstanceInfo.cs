@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterInstanceInfo : AbstractModel
+    public class RegisterInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Registration code ID.
         /// </summary>
-        [JsonProperty("RegisterCodeId")]
+        [Newtonsoft.Json.JsonProperty("RegisterCodeId")]
         public string RegisterCodeId{ get; set; }
 
         /// <summary>
         /// Managed instance ID.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Managed instance name.
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// Machine ID.
         /// </summary>
-        [JsonProperty("MachineId")]
+        [Newtonsoft.Json.JsonProperty("MachineId")]
         public string MachineId{ get; set; }
 
         /// <summary>
         /// System name. valid values: Linux | Windows.
         /// </summary>
-        [JsonProperty("SystemName")]
+        [Newtonsoft.Json.JsonProperty("SystemName")]
         public string SystemName{ get; set; }
 
         /// <summary>
         /// Host name.
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// Private network IP
         /// </summary>
-        [JsonProperty("LocalIp")]
+        [Newtonsoft.Json.JsonProperty("LocalIp")]
         public string LocalIp{ get; set; }
 
         /// <summary>
         /// Public key.
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
         /// Hosting status.
         /// Return Online means the instance is managed, return Offline means the instance is unhosted.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Creation time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// Last update time. the format is YYYY-MM-DDThh:MM:ssZ.
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// Tag.
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

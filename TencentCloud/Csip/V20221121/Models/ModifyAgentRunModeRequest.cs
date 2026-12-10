@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRunModeRequest : AbstractModel
+    public class ModifyAgentRunModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Group account member id.</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>Custom mode configuration</p>
         /// </summary>
-        [JsonProperty("CustomPolicy")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicy")]
         public CustomAgentRunModePolicy CustomPolicy{ get; set; }
 
         /// <summary>
         /// <p>List of quuids in high protection mode</p>
         /// </summary>
-        [JsonProperty("AdvanceModeQuuids")]
+        [Newtonsoft.Json.JsonProperty("AdvanceModeQuuids")]
         public string[] AdvanceModeQuuids{ get; set; }
 
         /// <summary>
         /// <p>Custom mode quuid list</p>
         /// </summary>
-        [JsonProperty("CustomModeQuuids")]
+        [Newtonsoft.Json.JsonProperty("CustomModeQuuids")]
         public string[] CustomModeQuuids{ get; set; }
 
         /// <summary>
         /// <p>Log enhancement switch. 0: off, 1: on</p>
         /// </summary>
-        [JsonProperty("EnhanceLogMode")]
+        [Newtonsoft.Json.JsonProperty("EnhanceLogMode")]
         public ulong? EnhanceLogMode{ get; set; }
 
         /// <summary>
         /// <p>Malicious file scan automatic poc mode switch. 0: off, 1: on</p>
         /// </summary>
-        [JsonProperty("MalwarePocMode")]
+        [Newtonsoft.Json.JsonProperty("MalwarePocMode")]
         public ulong? MalwarePocMode{ get; set; }
 
         /// <summary>
         /// <p>Whether the quintuple reports the source port. 0: not reported; 1: reported</p>
         /// </summary>
-        [JsonProperty("ReportSourcePort")]
+        [Newtonsoft.Json.JsonProperty("ReportSourcePort")]
         public ulong? ReportSourcePort{ get; set; }
 
         /// <summary>
         /// <p>Log gathering settings, collect TCP source port tcp_src_port, TCP ingress log tcp_ingress, HTTP egress connection log http_egress, HTTP ingress connection log http_ingress, and application access log app_access</p>
         /// </summary>
-        [JsonProperty("LogCollectSettings")]
+        [Newtonsoft.Json.JsonProperty("LogCollectSettings")]
         public string[] LogCollectSettings{ get; set; }
 
 

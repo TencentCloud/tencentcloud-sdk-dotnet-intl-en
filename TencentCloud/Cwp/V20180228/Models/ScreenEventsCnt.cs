@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenEventsCnt : AbstractModel
+    public class ScreenEventsCnt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Displayed content: Total number of pending risks and total number of affected assets
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// Total number of events
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// name: Specific type of the displayed content, including attack event, potential risk, compromised asset, and potentially risky asset
         /// Value: event count after statistics
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public ScreenNameValue[] Category{ get; set; }
 
 

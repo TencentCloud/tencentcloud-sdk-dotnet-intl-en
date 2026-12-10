@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListSchemasRequest : AbstractModel
+    public class ListSchemasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Data catalog name</p>
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
-        /// <p>Maximum number of result entries</p>
+        /// <p>Unique id of the workspace where the call is made</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
+        public string WorkspaceId{ get; set; }
+
+        /// <summary>
+        /// <p>Maximum number of results</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// <p>Pagination token</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
-        /// <p>Unique id of the workspace where the call is made</p>
+        /// <p>Data access option. Optional. Controls whether to return permission information and filter by permission</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
-        public string WorkspaceId{ get; set; }
-
-        /// <summary>
-        /// <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-        /// </summary>
-        [JsonProperty("FetchOption")]
+        [Newtonsoft.Json.JsonProperty("FetchOption")]
         public FetchOption FetchOption{ get; set; }
 
         /// <summary>
-        /// Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+        /// Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty/default, the professional edition TcLake path is used.
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
-        /// Data catalog source. Optional (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Route priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+        /// Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
         /// </summary>
-        [JsonProperty("CatalogSource")]
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
         public string CatalogSource{ get; set; }
 
 
@@ -73,9 +71,9 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "CatalogName", this.CatalogName);
+            this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
             this.SetParamSimple(map, prefix + "MaxResults", this.MaxResults);
             this.SetParamSimple(map, prefix + "PageToken", this.PageToken);
-            this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
             this.SetParamObj(map, prefix + "FetchOption.", this.FetchOption);
             this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
             this.SetParamSimple(map, prefix + "CatalogSource", this.CatalogSource);

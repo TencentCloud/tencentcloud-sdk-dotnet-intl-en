@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbSellConfig : AbstractModel
+    public class CdbSellConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Memory size in MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// CPU core count
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// Minimum disk size in GB
         /// </summary>
-        [JsonProperty("VolumeMin")]
+        [Newtonsoft.Json.JsonProperty("VolumeMin")]
         public long? VolumeMin{ get; set; }
 
         /// <summary>
         /// Maximum disk size in GB
         /// </summary>
-        [JsonProperty("VolumeMax")]
+        [Newtonsoft.Json.JsonProperty("VolumeMax")]
         public long? VolumeMax{ get; set; }
 
         /// <summary>
         /// Disk capacity increment in GB
         /// </summary>
-        [JsonProperty("VolumeStep")]
+        [Newtonsoft.Json.JsonProperty("VolumeStep")]
         public long? VolumeStep{ get; set; }
 
         /// <summary>
         /// IO operations per second
         /// </summary>
-        [JsonProperty("Iops")]
+        [Newtonsoft.Json.JsonProperty("Iops")]
         public long? Iops{ get; set; }
 
         /// <summary>
         /// Application scenario description
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
         /// <summary>
         /// Status. The value `0` indicates that this specification is available.
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// Instance type, possible value ranges from UNIVERSAL (universal type), EXCLUSIVE (exclusive), BASIC (basic), to BASIC_V2 (basic v2).
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// Engine type description. Valid values: `Innodb`, `RocksDB`.
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// Purchasable specifications ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

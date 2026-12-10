@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Controlcenter.V20230110.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineInfoItem : AbstractModel
+    public class BaselineInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Specifies the unique identifier for account factory baseline item, can only contain english letters, digits, and @, ,._[]-:()()[]+=., with a length of 2-128 characters.
         /// </summary>
-        [JsonProperty("Identifier")]
+        [Newtonsoft.Json.JsonProperty("Identifier")]
         public string Identifier{ get; set; }
 
         /// <summary>
         /// Account factory baseline item configuration. different baseline item configuration parameters.
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public string Configuration{ get; set; }
 
         /// <summary>
         /// Specifies the number of accounts for baseline applications.
         /// </summary>
-        [JsonProperty("ApplyCount")]
+        [Newtonsoft.Json.JsonProperty("ApplyCount")]
         public long? ApplyCount{ get; set; }
 
 

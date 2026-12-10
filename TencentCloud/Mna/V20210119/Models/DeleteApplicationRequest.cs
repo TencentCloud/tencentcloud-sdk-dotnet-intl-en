@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApplicationRequest : AbstractModel
+    public class DeleteApplicationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Application ID list
         /// </summary>
-        [JsonProperty("MpApplicationIdList")]
+        [Newtonsoft.Json.JsonProperty("MpApplicationIdList")]
         public DelApplicationList[] MpApplicationIdList{ get; set; }
 
 

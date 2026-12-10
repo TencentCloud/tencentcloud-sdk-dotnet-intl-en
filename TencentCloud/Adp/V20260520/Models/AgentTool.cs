@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentTool : AbstractModel
+    public class AgentTool : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tool configuration field</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public AgentToolBasicConfig Config{ get; set; }
 
         /// <summary>
         /// <p>Tool name</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Tool status</p><p>Enumeration values:</p><ul><li>1: available</li><li>2: unavailable</li><li>3: invalid</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Calling method</p><p>Enumeration values:</p><ul><li>0: Non-streaming</li><li>1: Streaming</li></ul>
         /// </summary>
-        [JsonProperty("StreamMode")]
+        [Newtonsoft.Json.JsonProperty("StreamMode")]
         public long? StreamMode{ get; set; }
 
         /// <summary>
         /// <p>Tool access mode</p><p>Enumeration values:</p><ul><li>0: Not specified</li><li>1: Read-only</li><li>2: Write/Delete</li></ul>
         /// </summary>
-        [JsonProperty("ToolAccessMode")]
+        [Newtonsoft.Json.JsonProperty("ToolAccessMode")]
         public long? ToolAccessMode{ get; set; }
 
 

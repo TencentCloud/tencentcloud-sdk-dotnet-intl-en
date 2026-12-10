@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcsas.V20250106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMNGPreviewResp : AbstractModel
+    public class DescribeMNGPreviewResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Mini game appid.</p>
         /// </summary>
-        [JsonProperty("MNPId")]
+        [Newtonsoft.Json.JsonProperty("MNPId")]
         public string MNPId{ get; set; }
 
         /// <summary>
         /// <p>Mini game name.</p>
         /// </summary>
-        [JsonProperty("MNPName")]
+        [Newtonsoft.Json.JsonProperty("MNPName")]
         public string MNPName{ get; set; }
 
         /// <summary>
         /// <p>Mini game description.</p>
         /// </summary>
-        [JsonProperty("MNPDesc")]
+        [Newtonsoft.Json.JsonProperty("MNPDesc")]
         public string MNPDesc{ get; set; }
 
         /// <summary>
         /// <p>Mini game version.</p>
         /// </summary>
-        [JsonProperty("MNPVersion")]
+        [Newtonsoft.Json.JsonProperty("MNPVersion")]
         public string MNPVersion{ get; set; }
 
         /// <summary>
         /// <p>Mini game version description.</p>
         /// </summary>
-        [JsonProperty("MNPVersionIntro")]
+        [Newtonsoft.Json.JsonProperty("MNPVersionIntro")]
         public string MNPVersionIntro{ get; set; }
 
         /// <summary>
         /// <p>Mini game version QR code URL.</p>
         /// </summary>
-        [JsonProperty("QRCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QRCodeUrl")]
         public string QRCodeUrl{ get; set; }
 
         /// <summary>
         /// <p>Preview path.</p>
         /// </summary>
-        [JsonProperty("PreviewEntrancePath")]
+        [Newtonsoft.Json.JsonProperty("PreviewEntrancePath")]
         public string PreviewEntrancePath{ get; set; }
 
         /// <summary>
         /// <p>Information encoded in the QR code.</p>
         /// </summary>
-        [JsonProperty("QRCodeContent")]
+        [Newtonsoft.Json.JsonProperty("QRCodeContent")]
         public string QRCodeContent{ get; set; }
 
 

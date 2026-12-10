@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginSummary : AbstractModel
+    public class PluginSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plug-in configuration message.</p>
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public PluginConfig Config{ get; set; }
 
         /// <summary>
         /// <p>Whether shared is configured</p>
         /// </summary>
-        [JsonProperty("IsShared")]
+        [Newtonsoft.Json.JsonProperty("IsShared")]
         public bool? IsShared{ get; set; }
 
         /// <summary>
         /// <p>Plugin operation management information.</p>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public PluginOperation Operation{ get; set; }
 
         /// <summary>
         /// <p>plugin_id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>Basic information of the plug-in.</p>
         /// </summary>
-        [JsonProperty("Profile")]
+        [Newtonsoft.Json.JsonProperty("Profile")]
         public PluginProfile Profile{ get; set; }
 
         /// <summary>
         /// <p>Space ID that the plug-in belongs to; empty for built-in plugins</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>Plugin statistical information.</p>
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public PluginStatistics Statistics{ get; set; }
 
         /// <summary>
         /// <p>Plug-in status. 1: available, 2: unavailable </p><p>Enumeration values:</p><ul><li>1: available</li><li>2: unavailable</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>Tool information</p>
         /// </summary>
-        [JsonProperty("ToolList")]
+        [Newtonsoft.Json.JsonProperty("ToolList")]
         public ToolSummary[] ToolList{ get; set; }
 
         /// <summary>
         /// <p>Plugin status information by user dimension</p>
         /// </summary>
-        [JsonProperty("UserState")]
+        [Newtonsoft.Json.JsonProperty("UserState")]
         public PluginUserState UserState{ get; set; }
 
         /// <summary>
         /// <p>Update time, Unix timestamp</p><p>Unit: seconds</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

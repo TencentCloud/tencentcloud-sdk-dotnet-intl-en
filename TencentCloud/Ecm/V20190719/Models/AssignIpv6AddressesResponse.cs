@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6AddressesResponse : AbstractModel
+    public class AssignIpv6AddressesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// List of IPv6 addresses assigned to ENIs.
         /// </summary>
-        [JsonProperty("Ipv6AddressSet")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressSet")]
         public Ipv6Address[] Ipv6AddressSet{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

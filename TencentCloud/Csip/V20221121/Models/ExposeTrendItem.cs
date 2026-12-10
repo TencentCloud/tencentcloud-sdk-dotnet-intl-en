@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExposeTrendItem : AbstractModel
+    public class ExposeTrendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Number of fully open ports
         /// </summary>
-        [JsonProperty("OpenCount")]
+        [Newtonsoft.Json.JsonProperty("OpenCount")]
         public ulong? OpenCount{ get; set; }
 
         /// <summary>
         /// Number of restricted accesses
         /// </summary>
-        [JsonProperty("AclCount")]
+        [Newtonsoft.Json.JsonProperty("AclCount")]
         public ulong? AclCount{ get; set; }
 
         /// <summary>
         /// Number of inaccessible instances
         /// </summary>
-        [JsonProperty("CloseCount")]
+        [Newtonsoft.Json.JsonProperty("CloseCount")]
         public ulong? CloseCount{ get; set; }
 
         /// <summary>
         /// Date
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateForwardingRuleRequest : AbstractModel
+    public class CreateForwardingRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Global acceleration instance ID.</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>Listener ID.</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>Policy ID.</p>
         /// </summary>
-        [JsonProperty("ForwardingPolicyId")]
+        [Newtonsoft.Json.JsonProperty("ForwardingPolicyId")]
         public string ForwardingPolicyId{ get; set; }
 
         /// <summary>
         /// <p>Layer 7 forwarding rule conditional information.</p><p>Array length cannot exceed 1.</p>
         /// </summary>
-        [JsonProperty("RuleConditions")]
+        [Newtonsoft.Json.JsonProperty("RuleConditions")]
         public RuleCondition[] RuleConditions{ get; set; }
 
         /// <summary>
         /// <p>Layer 7 forwarding rule behavior information.</p><p>The length of the array cannot exceed 1.</p>
         /// </summary>
-        [JsonProperty("RuleActions")]
+        [Newtonsoft.Json.JsonProperty("RuleActions")]
         public RuleAction[] RuleActions{ get; set; }
 
         /// <summary>
         /// <p>Origin-pull Header information.</p><p>The maximum length of the array cannot exceed 5. This field is required when RuleActions.RuleActionType is ForwardGroup.</p>
         /// </summary>
-        [JsonProperty("OriginHeaders")]
+        [Newtonsoft.Json.JsonProperty("OriginHeaders")]
         public OriginHeader[] OriginHeaders{ get; set; }
 
         /// <summary>
         /// <p>Whether origin-pull sni is enabled.</p><p>Default value: False</p><p>This field is required when RuleActions.RuleActionType is ForwardGroup.</p>
         /// </summary>
-        [JsonProperty("EnableOriginSni")]
+        [Newtonsoft.Json.JsonProperty("EnableOriginSni")]
         public bool? EnableOriginSni{ get; set; }
 
         /// <summary>
         /// <p>Origin sni.</p><p>Input parameter limit: length cannot exceed 80.</p><p>This field is required when EnableOriginSni is True. This field is required when RuleActions.RuleActionType is ForwardGroup.</p>
         /// </summary>
-        [JsonProperty("OriginSni")]
+        [Newtonsoft.Json.JsonProperty("OriginSni")]
         public string OriginSni{ get; set; }
 
         /// <summary>
         /// <p>Origin-pull host.</p><p>Input parameter limit: length not exceeding 80.</p><p>This field is required when RuleActions.RuleActionType is ForwardGroup.</p>
         /// </summary>
-        [JsonProperty("OriginHost")]
+        [Newtonsoft.Json.JsonProperty("OriginHost")]
         public string OriginHost{ get; set; }
 
         /// <summary>
         /// <p>Origin response headers</p><p>Array length not exceeding 5. An empty array can be passed, representing configuration clearing.</p>
         /// </summary>
-        [JsonProperty("ResponseHeaders")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaders")]
         public ResponseHeaders[] ResponseHeaders{ get; set; }
 
         /// <summary>
         /// <p>Delete origin server response headers</p><p>Array length not exceeding 5. An empty array can be passed, representing configuration clearing.</p>
         /// </summary>
-        [JsonProperty("HideResponseHeaders")]
+        [Newtonsoft.Json.JsonProperty("HideResponseHeaders")]
         public HideResponseHeaders[] HideResponseHeaders{ get; set; }
 
 

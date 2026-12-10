@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseDetail : AbstractModel
+    public class LicenseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Authorization ID
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public ulong? LicenseId{ get; set; }
 
         /// <summary>
         /// Authorization type. 0: Pro Edition - pay-as-you-go; 1: Pro Edition - yearly/monthly subscription; 2: Ultimate Edition - yearly/monthly subscription.
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// Authorization status. 0: not in use; 1: partially in use; 2: used up; 3: unavailable.
         /// </summary>
-        [JsonProperty("LicenseStatus")]
+        [Newtonsoft.Json.JsonProperty("LicenseStatus")]
         public ulong? LicenseStatus{ get; set; }
 
         /// <summary>
         /// Total number of authorizations
         /// </summary>
-        [JsonProperty("LicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("LicenseCnt")]
         public ulong? LicenseCnt{ get; set; }
 
         /// <summary>
         /// Number of used authorizations
         /// </summary>
-        [JsonProperty("UsedLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedLicenseCnt")]
         public ulong? UsedLicenseCnt{ get; set; }
 
         /// <summary>
         /// Order status. 1: normal; 2: isolated; 3: terminated.
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public ulong? OrderStatus{ get; set; }
 
         /// <summary>
         /// Deadline
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// Order resource ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 0: initialization; 1: automatic renewal; 2: no automatic renewal.
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Project ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// Task ID. Default value: 0. It is used to query the binding progress.
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// Time of purchase
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// Whether the order is a trial order
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// Resource alias
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// Platform tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// Number of frozen licenses. 0: unfrozen, values other than 0: number of frozen licenses.
         /// </summary>
-        [JsonProperty("FreezeNum")]
+        [Newtonsoft.Json.JsonProperty("FreezeNum")]
         public long? FreezeNum{ get; set; }
 
 

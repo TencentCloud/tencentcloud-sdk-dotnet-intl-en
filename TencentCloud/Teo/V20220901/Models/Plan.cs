@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Plan : AbstractModel
+    public class Plan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Plan type. Valid values:</p><li>plan-trial: Trial Edition plan;</li><li>plan-personal: Personal Edition plan;</li><li>plan-basic: Basic Edition plan;</li><li>plan-standard: Standard Edition plan;</li><li>plan-enterprise-v2: Enterprise Edition plan;</li><li>plan-enterprise-model-a: Enterprise Edition Model A plan;</li><li>plan-enterprise: Legacy Enterprise Edition plan;</li><li>plan-makers-pro: Makers Pro Edition plan;</li><li>plan-makers-business: Makers Business Edition plan;</li><p>Valid values:</p><ul><li>plan-trial: Trial Edition plan</li><li>plan-personal: Personal Edition plan</li><li>plan-basic: Basic Edition plan</li><li>plan-standard: Standard Edition plan</li><li>plan-enterprise-v2: Enterprise Edition plan</li><li>plan-enterprise-model-a: Enterprise Edition Model A plan</li><li>plan-enterprise: Legacy Enterprise Edition plan</li><li>plan-makers-pro: Makers Pro Edition plan</li><li>plan-makers-business: Makers Business Edition plan</li></ul>
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// <p>Plan ID, in the format of edgeone-2y041pblwaxe.</p>
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// <p>Service region. Valid values:</p><li>mainland: Chinese mainland;</li><li>overseas: Global (excluding the Chinese mainland);</li><li>global: Global (including the Chinese mainland).</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// <p>Auto-renewal switch. Valid values:</p><li>true: Auto-renewal enabled;</li><li>false: Auto-renewal disabled.</li>
         /// </summary>
-        [JsonProperty("AutoRenewal")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewal")]
         public bool? AutoRenewal{ get; set; }
 
         /// <summary>
         /// <p>Plan status. Valid values:</p><li>normal: Normal;</li><li>expiring-soon: Expiring soon;</li><li>expired: Expired;</li><li>isolated: Isolated;</li><li>overdue-isolated: Isolated due to overdue payment.</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>Billing type. Valid values:</p><li>0: Postpaid;</li><li>1: Prepaid.</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>Information of the sites bound to the plan, including site id, site name, and site status.</p>
         /// </summary>
-        [JsonProperty("ZonesInfo")]
+        [Newtonsoft.Json.JsonProperty("ZonesInfo")]
         public ZoneInfo[] ZonesInfo{ get; set; }
 
         /// <summary>
         /// <p>Quota of smart acceleration requests in the plan, in the unit of requests.</p>
         /// </summary>
-        [JsonProperty("SmartRequestCapacity")]
+        [Newtonsoft.Json.JsonProperty("SmartRequestCapacity")]
         public long? SmartRequestCapacity{ get; set; }
 
         /// <summary>
         /// <p>VAU quota in the plan, in the unit of VAUs.</p>
         /// </summary>
-        [JsonProperty("VAUCapacity")]
+        [Newtonsoft.Json.JsonProperty("VAUCapacity")]
         public long? VAUCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of content acceleration traffic in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("AccTrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("AccTrafficCapacity")]
         public long? AccTrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of client authentication traffic in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("ClientAuthTrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("ClientAuthTrafficCapacity")]
         public long? ClientAuthTrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of smart acceleration traffic in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("SmartTrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("SmartTrafficCapacity")]
         public long? SmartTrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of DDoS protection traffic in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("DDoSTrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("DDoSTrafficCapacity")]
         public long? DDoSTrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of security traffic in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("SecTrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("SecTrafficCapacity")]
         public long? SecTrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of security requests in the plan, in the unit of requests.</p>
         /// </summary>
-        [JsonProperty("SecRequestCapacity")]
+        [Newtonsoft.Json.JsonProperty("SecRequestCapacity")]
         public long? SecRequestCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of L4 acceleration traffic in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("L4TrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("L4TrafficCapacity")]
         public long? L4TrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Quota of network optimization traffic for the Chinese mainland in the plan, in the unit of bytes.</p>
         /// </summary>
-        [JsonProperty("CrossMLCTrafficCapacity")]
+        [Newtonsoft.Json.JsonProperty("CrossMLCTrafficCapacity")]
         public long? CrossMLCTrafficCapacity{ get; set; }
 
         /// <summary>
         /// <p>Whether the plan allows binding new sites. Valid values:</p><li>true: Allows binding new sites;</li><li>false: Does not allow binding new sites.</li>
         /// </summary>
-        [JsonProperty("Bindable")]
+        [Newtonsoft.Json.JsonProperty("Bindable")]
         public string Bindable{ get; set; }
 
         /// <summary>
         /// <p>Time when the plan takes effect.</p>
         /// </summary>
-        [JsonProperty("EnabledTime")]
+        [Newtonsoft.Json.JsonProperty("EnabledTime")]
         public string EnabledTime{ get; set; }
 
         /// <summary>
         /// <p>Expiration time of the plan.</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>Features supported by the plan. Valid values: <li>ContentAcceleration: content acceleration;</li><li>SmartAcceleration: smart acceleration;</li><li>L4: L4 acceleration;</li><li>Waf: advanced Web protection;</li><li>QUIC: QUIC;</li><li>CrossMLC: network optimization for the Chinese mainland;</li><li>ProcessMedia: media processing;</li><li>L4DDoS: L4 DDoS protection.</li>Only one of the following L7DDoS specifications can appear: <li>L7DDoS.CM30G: L7 DDoS protection - 30 Gbps guaranteed bandwidth in the Chinese mainland;</li><li>L7DDoS.CM60G: L7 DDoS protection - 60 Gbps guaranteed bandwidth in the Chinese mainland;</li><li>L7DDoS.CM100G: L7 DDoS protection - 100 Gbps guaranteed bandwidth in the Chinese mainland;</li><li>L7DDoS.Anycast300G: L7 DDoS protection - 300 Gbps Anycast guaranteed bandwidth outside the Chinese mainland;</li><li>L7DDoS.AnycastUnlimited: L7 DDoS protection - unlimited Anycast full protection outside the Chinese mainland;</li><li>L7DDoS.CM30G_Anycast300G: L7 DDoS protection - 30 Gbps guaranteed bandwidth in the Chinese mainland and 300 Gbps Anycast guaranteed bandwidth outside the Chinese mainland;</li><li>L7DDoS.CM60G_Anycast300G: L7 DDoS protection - 60 Gbps guaranteed bandwidth in the Chinese mainland and 300 Gbps Anycast guaranteed bandwidth outside the Chinese mainland;</li><li>L7DDoS.CM100G_Anycast300G: L7 DDoS protection - 100 Gbps guaranteed bandwidth in the Chinese mainland and 300 Gbps Anycast guaranteed bandwidth outside the Chinese mainland;</li><li>L7DDoS.CM30G_AnycastUnlimited: L7 DDoS protection - 30 Gbps guaranteed bandwidth in the Chinese mainland and unlimited Anycast full protection outside the Chinese mainland;</li><li>L7DDoS.CM60G_AnycastUnlimited: L7 DDoS protection - 60 Gbps guaranteed bandwidth in the Chinese mainland and unlimited Anycast full protection outside the Chinese mainland;</li><li>L7DDoS.CM100G_AnycastUnlimited: L7 DDoS protection - 100 Gbps guaranteed bandwidth in the Chinese mainland and unlimited Anycast full protection outside the Chinese mainland.</li></p>
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string[] Features{ get; set; }
 
 

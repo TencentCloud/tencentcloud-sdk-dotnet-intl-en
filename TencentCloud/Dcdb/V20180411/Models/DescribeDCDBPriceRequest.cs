@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBPriceRequest : AbstractModel
+    public class DescribeDCDBPriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AZ ID of the purchased instance.
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// The number of instances to be purchased. You can purchase 1-10 instances.
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// Validity period in months
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// Number of nodes in a single shard, which can be obtained
         ///  by querying the instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("ShardNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeCount")]
         public long? ShardNodeCount{ get; set; }
 
         /// <summary>
         /// Shard memory size in GB, which can be obtained 
         ///  by querying the instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("ShardMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardMemory")]
         public long? ShardMemory{ get; set; }
 
         /// <summary>
         /// Shard storage size in GB, which can be obtained
         ///  by querying the instance specification through the `DescribeDBInstanceSpecs` API.
         /// </summary>
-        [JsonProperty("ShardStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardStorage")]
         public long? ShardStorage{ get; set; }
 
         /// <summary>
         /// The number of shards in the instance. Value range: 2-8. Upgrade your instance to have up to 64 shards if you require more.
         /// </summary>
-        [JsonProperty("ShardCount")]
+        [Newtonsoft.Json.JsonProperty("ShardCount")]
         public long? ShardCount{ get; set; }
 
         /// <summary>
         /// Billing type. Valid values: `postpaid` (pay-as-you-go), `prepaid` (yearly/monthly subscription).
         /// </summary>
-        [JsonProperty("Paymode")]
+        [Newtonsoft.Json.JsonProperty("Paymode")]
         public string Paymode{ get; set; }
 
         /// <summary>
@@ -80,13 +78,13 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// `* pent` (cent), 
         /// `* microPent` (microcent).
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

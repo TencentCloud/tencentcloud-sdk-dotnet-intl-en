@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RayCluster : AbstractModel
+    public class RayCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>RayCluster cluster name.</p>
         /// </summary>
-        [JsonProperty("RayClusterName")]
+        [Newtonsoft.Json.JsonProperty("RayClusterName")]
         public string RayClusterName{ get; set; }
 
         /// <summary>
         /// <p>RayCluster cluster ID.</p>
         /// </summary>
-        [JsonProperty("RayClusterId")]
+        [Newtonsoft.Json.JsonProperty("RayClusterId")]
         public long? RayClusterId{ get; set; }
 
         /// <summary>
         /// <p>Number of Pods.</p>
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public long? PodCount{ get; set; }
 
         /// <summary>
         /// <p>Cluster creation time.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Number of Redis instances.</p>
         /// </summary>
-        [JsonProperty("RedisCount")]
+        [Newtonsoft.Json.JsonProperty("RedisCount")]
         public long? RedisCount{ get; set; }
 
         /// <summary>
         /// <p>Creation type.</p><p>Enumeration values:</p><ul><li>1: form creation</li><li>2: YAML creation</li></ul>
         /// </summary>
-        [JsonProperty("SubmitType")]
+        [Newtonsoft.Json.JsonProperty("SubmitType")]
         public long? SubmitType{ get; set; }
 
         /// <summary>
         /// <p>Head access address, which is also the dashboard address.</p>
         /// </summary>
-        [JsonProperty("DashboardUrl")]
+        [Newtonsoft.Json.JsonProperty("DashboardUrl")]
         public string DashboardUrl{ get; set; }
 
         /// <summary>
         /// <p>Namespace.</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>Number of volumes mounted by the RayCluster.</p>
         /// </summary>
-        [JsonProperty("StorageCount")]
+        [Newtonsoft.Json.JsonProperty("StorageCount")]
         public long? StorageCount{ get; set; }
 
 

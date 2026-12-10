@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Filter : AbstractModel
+    public class Filter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The key of the filter parameter.
         /// </summary>
-        [JsonProperty("FilterKey")]
+        [Newtonsoft.Json.JsonProperty("FilterKey")]
         public string FilterKey{ get; set; }
 
         /// <summary>
         /// The value of the filter parameter.
         /// </summary>
-        [JsonProperty("FilterValue")]
+        [Newtonsoft.Json.JsonProperty("FilterValue")]
         public string FilterValue{ get; set; }
 
 

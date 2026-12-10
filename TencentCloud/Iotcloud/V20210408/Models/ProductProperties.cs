@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductProperties : AbstractModel
+    public class ProductProperties : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product description
         /// </summary>
-        [JsonProperty("ProductDescription")]
+        [Newtonsoft.Json.JsonProperty("ProductDescription")]
         public string ProductDescription{ get; set; }
 
         /// <summary>
         /// Authentication type. `1` (default): certificate; `2`: signature
         /// </summary>
-        [JsonProperty("EncryptionType")]
+        [Newtonsoft.Json.JsonProperty("EncryptionType")]
         public string EncryptionType{ get; set; }
 
         /// <summary>
         /// Product region. Valid value: `gz` (Guangzhou)
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// Product type. Valid values:
         /// `0` (default): general; `2`: NB-IoT; `3`: LoRa gateway; `4`: LoRa; `5`: general gateway
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public ulong? ProductType{ get; set; }
 
         /// <summary>
         /// Data format. Valid values: `json` (default), `custom`
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// Platform of the product. Default value: `0`
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// AppEUI at the LoRa product operator, required only for LoRa products
         /// </summary>
-        [JsonProperty("Appeui")]
+        [Newtonsoft.Json.JsonProperty("Appeui")]
         public string Appeui{ get; set; }
 
         /// <summary>
         /// ID of the Thing Specification Language (TSL) model bound to the product. `-1` means no models are bound.
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// Name of the TSL model bound to the product
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// Product key, which is specific to suite products
         /// </summary>
-        [JsonProperty("ProductKey")]
+        [Newtonsoft.Json.JsonProperty("ProductKey")]
         public string ProductKey{ get; set; }
 
         /// <summary>
         /// Dynamic registration type. `0`: disable; `1`: preset device names; `2`: generate device names dynamically
         /// </summary>
-        [JsonProperty("RegisterType")]
+        [Newtonsoft.Json.JsonProperty("RegisterType")]
         public ulong? RegisterType{ get; set; }
 
         /// <summary>
         /// Dynamic registration product key
         /// </summary>
-        [JsonProperty("ProductSecret")]
+        [Newtonsoft.Json.JsonProperty("ProductSecret")]
         public string ProductSecret{ get; set; }
 
         /// <summary>
         /// The maximum number of devices that can be dynamically created when `RegisterType` is set to `2`
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public ulong? RegisterLimit{ get; set; }
 
         /// <summary>
         /// Original product ID of a transferred product. This parameter is empty for products that are not transferred.
         /// </summary>
-        [JsonProperty("OriginProductId")]
+        [Newtonsoft.Json.JsonProperty("OriginProductId")]
         public string OriginProductId{ get; set; }
 
         /// <summary>
         /// Private CA certificate name
         /// </summary>
-        [JsonProperty("PrivateCAName")]
+        [Newtonsoft.Json.JsonProperty("PrivateCAName")]
         public string PrivateCAName{ get; set; }
 
         /// <summary>
         /// Original user ID of a transferred product. This parameter is empty for products that are not transferred.
         /// </summary>
-        [JsonProperty("OriginUserId")]
+        [Newtonsoft.Json.JsonProperty("OriginUserId")]
         public ulong? OriginUserId{ get; set; }
 
 

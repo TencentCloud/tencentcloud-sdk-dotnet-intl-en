@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBandwidthPackageRequest : AbstractModel
+    public class DeleteBandwidthPackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// The unique ID of the bandwidth package to be deleted.
         /// </summary>
-        [JsonProperty("BandwidthPackageId")]
+        [Newtonsoft.Json.JsonProperty("BandwidthPackageId")]
         public string BandwidthPackageId{ get; set; }
 
 

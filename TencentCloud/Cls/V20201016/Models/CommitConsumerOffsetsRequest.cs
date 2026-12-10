@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitConsumerOffsetsRequest : AbstractModel
+    public class CommitConsumerOffsetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Consumer group flag.
         /// </summary>
-        [JsonProperty("ConsumerGroup")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroup")]
         public string ConsumerGroup{ get; set; }
 
         /// <summary>
         /// Consumption machine name.
         /// </summary>
-        [JsonProperty("Consumer")]
+        [Newtonsoft.Json.JsonProperty("Consumer")]
         public string Consumer{ get; set; }
 
         /// <summary>
         /// Logset id
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// Topic partition offset information.
         /// </summary>
-        [JsonProperty("TopicPartitionOffsetsInfo")]
+        [Newtonsoft.Json.JsonProperty("TopicPartitionOffsetsInfo")]
         public TopicPartitionOffsetInfo[] TopicPartitionOffsetsInfo{ get; set; }
 
 

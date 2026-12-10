@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gpm.V20200820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMatchResponse : AbstractModel
+    public class ModifyMatchResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Matchmaking information
         /// </summary>
-        [JsonProperty("MatchInfo")]
+        [Newtonsoft.Json.JsonProperty("MatchInfo")]
         public MatchInfo MatchInfo{ get; set; }
 
         /// <summary>
         /// The unique request ID, which is returned for each request. RequestId is required for locating a problem.
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOriginGroupHealthStatusRequest : AbstractModel
+    public class DescribeOriginGroupHealthStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID.
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// CLB instance ID.
         /// </summary>
-        [JsonProperty("LBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("LBInstanceId")]
         public string LBInstanceId{ get; set; }
 
         /// <summary>
         /// Origin server group ID. If left empty, the health status of all origin server groups under a LoadBalancer is obtained by default.
         /// </summary>
-        [JsonProperty("OriginGroupIds")]
+        [Newtonsoft.Json.JsonProperty("OriginGroupIds")]
         public string[] OriginGroupIds{ get; set; }
 
 

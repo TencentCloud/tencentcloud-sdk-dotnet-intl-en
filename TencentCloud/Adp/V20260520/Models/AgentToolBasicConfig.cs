@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentToolBasicConfig : AbstractModel
+    public class AgentToolBasicConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>plugin_id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>Tool id</p>
         /// </summary>
-        [JsonProperty("ToolId")]
+        [Newtonsoft.Json.JsonProperty("ToolId")]
         public string ToolId{ get; set; }
 
         /// <summary>
         /// <p>Description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Tool input parameter list</p>
         /// </summary>
-        [JsonProperty("InputList")]
+        [Newtonsoft.Json.JsonProperty("InputList")]
         public AgentToolInputParameter[] InputList{ get; set; }
 
         /// <summary>
         /// <p>Tool output parameter list</p>
         /// </summary>
-        [JsonProperty("OutputList")]
+        [Newtonsoft.Json.JsonProperty("OutputList")]
         public AgentToolOutputParameter[] OutputList{ get; set; }
 
         /// <summary>
         /// <p>Tool Header parameter list</p>
         /// </summary>
-        [JsonProperty("HeaderParameterList")]
+        [Newtonsoft.Json.JsonProperty("HeaderParameterList")]
         public AgentPluginParameter[] HeaderParameterList{ get; set; }
 
         /// <summary>
         /// <p>Tool Query parameter list</p>
         /// </summary>
-        [JsonProperty("QueryParameterList")]
+        [Newtonsoft.Json.JsonProperty("QueryParameterList")]
         public AgentPluginParameter[] QueryParameterList{ get; set; }
 
         /// <summary>
         /// <p>Tool source: 0-comes from plug-in, 1-comes from workflow</p>
         /// </summary>
-        [JsonProperty("ToolSource")]
+        [Newtonsoft.Json.JsonProperty("ToolSource")]
         public ulong? ToolSource{ get; set; }
 
         /// <summary>
         /// <p>Whether to disable</p>
         /// </summary>
-        [JsonProperty("IsDisabled")]
+        [Newtonsoft.Json.JsonProperty("IsDisabled")]
         public bool? IsDisabled{ get; set; }
 
 

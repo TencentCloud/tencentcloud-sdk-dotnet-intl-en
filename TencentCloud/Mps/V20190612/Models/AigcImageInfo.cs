@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcImageInfo : AbstractModel
+    public class AigcImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Image URL for video generation. The URL must be accessible from the public network and must be accessible to crawlers.
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1. When the model uses Vidu's q2 multi-reference image generation, it can also be used to specify the subject ID.
         /// 2. If the GV model is used, this serves as the reference method. Valid values are asset and style.
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
 
 

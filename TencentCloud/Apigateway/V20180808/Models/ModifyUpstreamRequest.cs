@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUpstreamRequest : AbstractModel
+    public class ModifyUpstreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Unique upstream ID
         /// </summary>
-        [JsonProperty("UpstreamId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamId")]
         public string UpstreamId{ get; set; }
 
         /// <summary>
         /// Upstream name
         /// </summary>
-        [JsonProperty("UpstreamName")]
+        [Newtonsoft.Json.JsonProperty("UpstreamName")]
         public string UpstreamName{ get; set; }
 
         /// <summary>
         /// Upstream description
         /// </summary>
-        [JsonProperty("UpstreamDescription")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDescription")]
         public string UpstreamDescription{ get; set; }
 
         /// <summary>
         /// Backend protocol. Valid values: `HTTP`, `HTTPS`
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// Upstream access type. Valid values: `IP_PORT`, `K8S`
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// Load balancing algorithm. Valid value: `ROUND_ROBIN`
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// Unique VPC ID.
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// Retry attempts. It defaults to `3`.
         /// </summary>
-        [JsonProperty("Retries")]
+        [Newtonsoft.Json.JsonProperty("Retries")]
         public ulong? Retries{ get; set; }
 
         /// <summary>
         /// Gateway forwarding to the upstream Host request header
         /// </summary>
-        [JsonProperty("UpstreamHost")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHost")]
         public string UpstreamHost{ get; set; }
 
         /// <summary>
         /// List of backend nodes
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public UpstreamNode[] Nodes{ get; set; }
 
         /// <summary>
         /// Health check configuration
         /// </summary>
-        [JsonProperty("HealthChecker")]
+        [Newtonsoft.Json.JsonProperty("HealthChecker")]
         public UpstreamHealthChecker HealthChecker{ get; set; }
 
         /// <summary>
         /// Configuration of TKE service
         /// </summary>
-        [JsonProperty("K8sService")]
+        [Newtonsoft.Json.JsonProperty("K8sService")]
         public K8sService[] K8sService{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompareReportRequest : AbstractModel
+    public class DescribeCompareReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Migration task ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Check task ID
         /// </summary>
-        [JsonProperty("CompareTaskId")]
+        [Newtonsoft.Json.JsonProperty("CompareTaskId")]
         public string CompareTaskId{ get; set; }
 
         /// <summary>
         /// Number of inconsistent objects to be returned
         /// </summary>
-        [JsonProperty("DifferenceLimit")]
+        [Newtonsoft.Json.JsonProperty("DifferenceLimit")]
         public ulong? DifferenceLimit{ get; set; }
 
         /// <summary>
         /// Offset of inconsistent objects
         /// </summary>
-        [JsonProperty("DifferenceOffset")]
+        [Newtonsoft.Json.JsonProperty("DifferenceOffset")]
         public ulong? DifferenceOffset{ get; set; }
 
         /// <summary>
         /// Search criterion: Inconsistent database name
         /// </summary>
-        [JsonProperty("DifferenceDB")]
+        [Newtonsoft.Json.JsonProperty("DifferenceDB")]
         public string DifferenceDB{ get; set; }
 
         /// <summary>
         /// Search criterion: Inconsistent table name
         /// </summary>
-        [JsonProperty("DifferenceTable")]
+        [Newtonsoft.Json.JsonProperty("DifferenceTable")]
         public string DifferenceTable{ get; set; }
 
         /// <summary>
         /// Number of unchecked objects to be returned
         /// </summary>
-        [JsonProperty("SkippedLimit")]
+        [Newtonsoft.Json.JsonProperty("SkippedLimit")]
         public ulong? SkippedLimit{ get; set; }
 
         /// <summary>
         /// Offset of unchecked objects
         /// </summary>
-        [JsonProperty("SkippedOffset")]
+        [Newtonsoft.Json.JsonProperty("SkippedOffset")]
         public ulong? SkippedOffset{ get; set; }
 
         /// <summary>
         /// Search criterion: Unchecked database name
         /// </summary>
-        [JsonProperty("SkippedDB")]
+        [Newtonsoft.Json.JsonProperty("SkippedDB")]
         public string SkippedDB{ get; set; }
 
         /// <summary>
         /// Search criterion: Unchecked table name
         /// </summary>
-        [JsonProperty("SkippedTable")]
+        [Newtonsoft.Json.JsonProperty("SkippedTable")]
         public string SkippedTable{ get; set; }
 
 

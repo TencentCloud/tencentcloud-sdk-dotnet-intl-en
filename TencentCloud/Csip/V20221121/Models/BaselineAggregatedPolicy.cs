@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineAggregatedPolicy : AbstractModel
+    public class BaselineAggregatedPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Parent category ID of the system policy (only for aggregation when PolicyType=SYSTEM; 0 for custom policy).</p>
         /// </summary>
-        [JsonProperty("ParentCategoryID")]
+        [Newtonsoft.Json.JsonProperty("ParentCategoryID")]
         public ulong? ParentCategoryID{ get; set; }
 
         /// <summary>
         /// <p>List of baseline policy IDs involved in this aggregation.</p>
         /// </summary>
-        [JsonProperty("PolicyID")]
+        [Newtonsoft.Json.JsonProperty("PolicyID")]
         public ulong?[] PolicyID{ get; set; }
 
         /// <summary>
         /// <p>Policy Name (custom policy is user input, and system policy is a built-in classification name).</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>Policy description.</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>Number of detection items configured in the policy.</p>
         /// </summary>
-        [JsonProperty("ConfItemCount")]
+        [Newtonsoft.Json.JsonProperty("ConfItemCount")]
         public ulong? ConfItemCount{ get; set; }
 
         /// <summary>
         /// <p>Number of detection items with a result of PASS under this policy.</p>
         /// </summary>
-        [JsonProperty("PassItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassItemCount")]
         public ulong? PassItemCount{ get; set; }
 
         /// <summary>
         /// <p>Number of detection items with result NOT_PASS under this policy.</p>
         /// </summary>
-        [JsonProperty("NotPassItemCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemCount")]
         public ulong? NotPassItemCount{ get; set; }
 
         /// <summary>
         /// <p>Distribution statistics of detection failed items by risk level (LOW/MEDIUM/HIGH/CRITICAL).</p>
         /// </summary>
-        [JsonProperty("NotPassItemRiskLevelStatistic")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemRiskLevelStatistic")]
         public BaselineRiskLevelStatistic[] NotPassItemRiskLevelStatistic{ get; set; }
 
         /// <summary>
         /// <p>Passing rate of the last scan of this policy, unit: percentage (0-100), rounded to two decimal places.</p>
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public float? PassRate{ get; set; }
 
         /// <summary>
         /// <p>Scanning result statistics details of each subcategory under this policy.</p>
         /// </summary>
-        [JsonProperty("CategoryStatistic")]
+        [Newtonsoft.Json.JsonProperty("CategoryStatistic")]
         public BaselineAggregatedCategory[] CategoryStatistic{ get; set; }
 
         /// <summary>
         /// <p>Baseline policy type. Values:</p><ul><li>SYSTEM: system policy (CSIP built-in)</li><li>SELF: user-defined policy</li></ul>
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// <p>Detect asset major category, case-sensitive host baseline and container cluster baseline. Parameter values:</p><ul><li>HOST: Host</li><li>CLUSTER: Container cluster</li></ul>
         /// </summary>
-        [JsonProperty("CheckAssetType")]
+        [Newtonsoft.Json.JsonProperty("CheckAssetType")]
         public string CheckAssetType{ get; set; }
 
         /// <summary>
         /// <p>Whether the baseline category has been scanned</p>
         /// </summary>
-        [JsonProperty("Scanned")]
+        [Newtonsoft.Json.JsonProperty("Scanned")]
         public bool? Scanned{ get; set; }
 
 

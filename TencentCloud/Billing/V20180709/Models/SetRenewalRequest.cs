@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetRenewalRequest : AbstractModel
+    public class SetRenewalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Product code.
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// Region code.
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// Instance ID. Only one can be specified.
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// NOTIFY_AND_AUTO_RENEW: automatic renewal.
         /// DISABLE_NOTIFY_AND_MANUAL_RENEW: non-renewal upon expiration.
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// If it is year, support: 1-5.
         /// Supported range mainly depends on the product side.
         /// </summary>
-        [JsonProperty("RenewPeriod")]
+        [Newtonsoft.Json.JsonProperty("RenewPeriod")]
         public string RenewPeriod{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// Year y, month m
         /// Supported range mainly depends on the product side.
         /// </summary>
-        [JsonProperty("RenewPeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("RenewPeriodUnit")]
         public string RenewPeriodUnit{ get; set; }
 
 
